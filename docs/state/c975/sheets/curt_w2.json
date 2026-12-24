@@ -1,0 +1,19 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-07-08: Pattern Energy agreed to sell 600 MW of its SunZia wind power to Salt River Project, a public utility in central Arizona: 400 MW from the fall of 2026, rising to 600 MW by the summer of 2027.",
+   "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+   "said": "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Pattern Energy agreed to sell 600 MW of its SunZia wind power to Salt River Project, a public utility in central Arizona: 400 MW from the fall of 2026, rising to 600 MW by the summer of 2027.\" is still open as of 2026-07-08: The step to 600 MW was still ahead, by the summer of 2027.",
+   "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+   "said": "SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027."
+  }
+ ]
+}

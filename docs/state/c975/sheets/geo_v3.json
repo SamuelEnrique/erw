@@ -1,0 +1,61 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Critical Energy: its named investors include Backed by MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
+   "url": "https://michaelpalank.substack.com/p/power-through-critical-energy",
+   "said": "Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Critical Energy: its latest funding round is seed rounds, with a new debt facility, USD 22 million, debt included, 2026-06-17, from MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
+   "url": "https://michaelpalank.substack.com/p/power-through-critical-energy",
+   "said": "Jun 17, 2026 ... Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Amazon: what it does in the niche: Will take geothermal power for its future data centers near Reno, Nevada: it is working with NV Energy to add 100 MW from Zanskar to the grid, and calls this its first data center powered in part by dedicated geothermal power. (as of 2026-05-08)",
+   "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+   "said": "Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. ... This is Amazon’s first data center powered in part by dedicated geothermal power"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-05-08: Amazon said it is working with NV Energy to add 100 MW of geothermal power from Zanskar to the grid for its future data centers near Reno, Nevada, beside 600 MW of solar and 600 MW of batteries from Primergy, and that it pays all costs of powering its data centers, new generation included.",
+   "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+   "said": "May 8, 2026 8:00 AM ... Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. Amazon covers all costs associated with powering its data centers, including any new energy infrastructure and generation"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Amazon said it is working with NV Energy to add 100 MW of geothermal power from Zanskar to the grid for its future data centers near Reno, Nevada, beside 600 MW of solar and 600 MW of batteries from Primergy, and that it pays all costs of powering its data centers, new generation included.\" is still open as of 2026-12-01: The Nevada commission's decision on NV Energy's resource plan was still to come in December 2026, and its decision on the utility's agreements with large customers in the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/90144/000110465926133116/tm2630582-1_424b5.htm",
+   "said": "SUBJECT TO COMPLETION, DATED DECEMBER 1, 2026 ... executed large-load electric service agreements representing approximately 3.4 gigawatts (“GW”) of load. These agreements are subject to PUCN approval, and a PUCN decision on these agreements is anticipated in the first quarter of 2027, following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-01-13: The Sacramento Municipal Utility District (SMUD) and Calpine extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.",
+   "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+   "said": "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Sacramento Municipal Utility District (SMUD) and Calpine extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.\" is done, and nothing later changed it: The contract adds ten years to the original term and takes in 13 geothermal plants: 125 MW in 2028 and 2029, then 150 MW from 2030 through 2042.",
+   "url": "https://www.energy.ca.gov/filebrowser/download/9190?fid=9190",
+   "said": "The power purchase agreement (PPA) with Geysers Power Company LLC is being amended to extend the original term of the contract by ten years through December 31, 2042, and increase the contracted-for geothermal energy and capacity from 100 megawatts (MW) to 125 MW from 2028 through 2029, inclusive, and from 125 MW to 150 MW from 2030 through 2042, inclusive. The energy is procured from a portfolio of 13 geothermal generating facilities."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2025-07-04: The One Big Beautiful Bill Act (Public Law 119-21) ended the federal clean electricity production credit, section 45Y, for wind and solar plants begun more than 12 months after the act and placed in service after 2027. It set no such end for other plants, geothermal among them, whose phase-out is counted from calendar year 2032.",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+   "said": "Public Law 119-21 ... July 4, 2025 ... SEC. 70512. TERMINATION AND RESTRICTIONS ON CLEAN ELECTRICITY PRODUCTION CREDIT. ... Termination for Wind and Solar Facilities.--Section 45Y(d) is amended-- ... the term `applicable year' means calendar year 2032. ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... the term `applicable facility' means a qualified facility which-- ``(i) uses wind to produce electricity ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The One Big Beautiful Bill Act (Public Law 119-21) ended the federal clean electricity production credit, section 45Y, for wind and solar plants begun more than 12 months after the act and placed in service after 2027. It set no such end for other plants, geothermal among them, whose phase-out is counted from calendar year 2032.\" is done, and nothing later changed it: Under both credits, for production (45Y) and for investment (48E), a project whose construction begins by the end of 2033 earns the full credit, one begun in 2034 earns 75%, one begun in 2035 earns 50%, and one begun in 2036 or later earns none.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "Pursuant to recently enacted amendments to Internal Revenue Code Sections 45Y and 48E under the “One Big Beautiful Bill Act,” projects that begin construction by the end of 2033 will receive the full tax credit; those beginning in 2034-2035 get a reduced credit of 75% and 50%, respectively; and projects that begin construction in 2036 or later lose the tax credits entirely."
+  }
+ ]
+}

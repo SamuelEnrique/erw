@@ -3,7 +3,7 @@
  "key": "queue",
  "niche": "Projects that leave the interconnection queue",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/queue_try1.md",
   "docs/state/c930/reports/queue_try2.md",
@@ -16,27 +16,27 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+     "https://www.piqenergy.com/article/piq-energy-raises"
     ],
-    "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-    "publisher": "CLAI Ventures (an investor in Piq Energy)",
-    "read": "2026-12-21",
+    "said": "Piq raises $5M seed round Oversubscribed round",
+    "publisher": "Piq Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Active Impact Investments (lead of the seed round), Cisco Foundation, New Climate Ventures and CLAI Ventures",
+    "value": "Active Impact Investments, which lists it in its portfolio",
     "pages": [
-     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+     "https://www.activeimpactinvestments.com/portfolio"
     ],
-    "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-    "publisher": "CLAI Ventures (an investor in Piq Energy)",
-    "read": "2026-12-21",
+    "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers",
+    "publisher": "Active Impact Investments, an investor in Piq Energy",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4c",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
@@ -47,10 +47,10 @@
     ],
     "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
     "publisher": "Piq Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "date": "2026-07-08",
     "kind": "Seed",
@@ -61,18 +61,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells software that runs power system studies, and lets project developers model withdrawal and cluster scenarios to see how their share of grid costs moves from one study round to the next.",
+    "value": "Sells software that runs the power system studies a project needs to connect, in minutes rather than months. It serves developers of generation, large loads and utilities.",
     "pages": [
      "https://www.piqenergy.com/"
     ],
-    "said": "Model hundreds of withdrawal and cluster scenarios to see how your cost allocation shifts across study rounds, so you can identify the best path to interconnection - potentially saving millions in queue deposits.",
+    "said": "With traditional approaches, grid studies take months, delay interconnection, and constrain the grid. With Piq, grid studies take minutes ... Large Loads ... Piq runs power system studies in minutes.",
     "publisher": "Piq Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -240,21 +240,21 @@
     "publisher": "Pearl Street Technologies",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Enverus, which announced the purchase on 13 March 2025",
+    "value": "Enverus, of which it is a part",
     "pages": [
-     "https://www.prnewswire.com/news-releases/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid-302401156.html"
+     "https://pearlstreettechnologies.com/about-us/"
     ],
-    "said": "AUSTIN, Texas, March 13, 2025 /PRNewswire/ -- Enverus, the most trusted energy-dedicated SaaS company announced today that it has acquired Pearl Street Technologies, a leading provider of automation solutions that streamline interconnection studies for transmission providers, utilities and energy developers.",
-    "publisher": "Enverus",
+    "said": "Pearl Street Technologies, a Part of Enverus was founded in 2018 in Pittsburgh, Pennsylvania.",
+    "publisher": "Pearl Street Technologies",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -273,8 +273,8 @@
     "publisher": "Pearl Street Technologies",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -345,14 +345,14 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html"
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
     ],
-    "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors",
-    "publisher": "Nira Energy",
+    "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy ... the company has been profitable since its founding in 2021",
+    "publisher": "Energize Capital, an investor in Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v13",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -364,8 +364,8 @@
     "publisher": "Energize Capital, an investor in Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v13",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
@@ -378,8 +378,8 @@
     "publisher": "Energize Capital, an investor in Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v13",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "date": "2025-05-29",
     "kind": "Strategic growth investment",
@@ -404,8 +404,8 @@
     "publisher": "Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v13",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -874,41 +874,41 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
-    "publisher": "GridStrong",
-    "read": "2026-12-21",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Congruent Ventures (lead of the seed round), Energize Capital and Engie Renewables North America",
+    "value": "Congruent Ventures (lead of the seed round), Energize Capital and ENGIE",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
-    "publisher": "GridStrong",
-    "read": "2026-12-21",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
    "round": {
     "value": "Seed, USD 10 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
-    "publisher": "GridStrong",
-    "read": "2026-12-21",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "date": "2025-09-17",
     "kind": "Seed",
@@ -925,10 +925,10 @@
     ],
     "said": "Automated model quality testing across the interconnection queue, tested against the operator's own rulebook, with pass or fail and the evidence delivered into the operator's systems.",
     "publisher": "GridStrong",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -938,27 +938,27 @@
    "status": {
     "value": "Subsidiary",
     "pages": [
-     "https://www.landgate.com/about-us"
+     "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/"
     ],
-    "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects",
-    "publisher": "LandGate",
-    "read": "2026-12-22",
+    "said": "today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue terms",
+     "day": "2026-12-23"
     }
    },
    "owner": {
     "value": "Wood Mackenzie, which announced the purchase on 24 June 2026",
     "pages": [
-     "https://www.landgate.com/news/wood-mackenzie-acquires-landgate"
+     "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/"
     ],
-    "said": "24 June 2026 - Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
-    "publisher": "LandGate and Wood Mackenzie",
-    "read": "2026-12-22",
+    "said": "Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue terms",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -968,20 +968,7 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Sells site selection data for energy projects, with its own studies of how much power can be taken at more than 21,000 US grid connection points.",
-    "pages": [
-     "https://www.landgate.com/"
-    ],
-    "said": "Proprietary offtake capacity studies at 21,000+ Points of Interconnection across the US.",
-    "publisher": "LandGate",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-12-21"
-   }
+   "role": null
   },
   {
    "name": "Cleanview",
@@ -994,7 +981,7 @@
     "publisher": "Cleanview",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v17",
+     "by": "second reader, queue 3p",
      "day": "2026-12-22"
     }
    },
@@ -1007,7 +994,7 @@
     "publisher": "Cleanview",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v18",
+     "by": "second reader, queue 3p",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1019,18 +1006,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells data on US power projects and data centers. Its clean energy tracker covers planned projects in the major interconnection queues, which are the lists of projects waiting to connect to a grid: it counts 2,857 solar, 2,064 battery and 550 wind projects. For each kind it gives the share with a signed interconnection agreement, and it names the developers behind the projects",
+    "value": "Sells data on US power projects and data centers. A year's subscription to its data on every planned and operating power project connected to the grid, solar, wind, storage and gas, is listed at USD 9,000",
     "pages": [
-     "https://www.cleanview.co/"
+     "https://www.cleanview.co/pricing"
     ],
-    "said": "Track every data center and power project in the US ... Contact salesSee pricing ... Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting. Solar 2,857 planned projects ... Signed interconnection agreement 54% ... Battery storage 2,064 planned projects ... Signed interconnection agreement 35% ... Wind 550 planned projects ... Signed interconnection agreement 56%",
+    "said": "Simple, transparent pricing for Cleanview's data subscriptions and API. ... Track every data center and power project in the US ... Grid power projects subscription ... $9,000 a year ... Every planned and operating power project connected to the grid: solar, wind, storage, and gas.",
     "publisher": "Cleanview",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v6",
+     "by": "second reader, queue 3p",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1366,7 +1353,7 @@
   {
    "name": "Current Hydro",
    "status": {
-    "value": "Private",
+    "value": "Subsidiary",
     "pages": [
      "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction"
     ],
@@ -1374,8 +1361,8 @@
     "publisher": "Current Hydro",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_s1",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1387,7 +1374,157 @@
     "publisher": "Current Hydro",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_s1",
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
+    "pages": [
+     "https://www.currenthydro.com/"
+    ],
+    "said": "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams.",
+    "publisher": "Current Hydro",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Enverus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
+    ],
+    "said": "private equity funds affiliated with Blackstone (“Blackstone”) have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Blackstone, whose private equity funds agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital",
+    "pages": [
+     "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
+    ],
+    "said": "AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells energy data and software; its datasets include transmission and interconnection. In December 2026 it took in Grid Strategies, a grid policy consultancy, as part of its power and renewables team.",
+    "pages": [
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
+    ],
+    "said": "(Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Enverus’ proprietary power, transmission, gas, land, interconnection, and market datasets. Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-16"
+   }
+  },
+  {
+   "name": "Grid Strategies",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
+    ],
+    "said": "officially joins Enverus, the Energy Performance Company. ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Enverus, which it joined on 16 December 2026",
+    "pages": [
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
+    ],
+    "said": "(Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Advises on transmission planning, interconnection, load growth and the rules of FERC and the states.",
+    "pages": [
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
+    ],
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-16"
+   }
+  },
+  {
+   "name": "E Source",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Align Capital Partners",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1399,18 +1536,296 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
+    "value": "Serves utilities. In August 2026 it bought Aneden Consulting, to strengthen what it offers utilities, developers and hyperscalers (the largest data center companies) in interconnection due diligence and compliance work.",
     "pages": [
-     "https://www.currenthydro.com/"
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
     ],
-    "said": "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams.",
-    "publisher": "Current Hydro",
-    "read": "2026-12-21",
+    "said": "E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... This acquisition strengthens E Source's ability to guide utilities, developers and hyperscalers through interconnection due diligence and compliance work ... Aneden will be part of E Source's growing Grid Engineering and Interconnection solution area.",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v3",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-08-24"
+   }
+  },
+  {
+   "name": "Aneden Consulting",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "E Source (the \"Company\") has acquired Aneden Consulting",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "E Source, which bought it in August 2026",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A power systems engineering firm founded in 2017 that works on interconnection for grid operators, transmission owners, independent power producers and renewable developers.",
+    "pages": [
+     "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/"
+    ],
+    "said": "Founded in 2017, Aneden Consulting is a power systems engineering firm serving transmission asset owners, independent system operators, regional transmission organizations, independent power producers, and renewable energy developers across the United States and Canada.",
+    "publisher": "Taft (Aneden's law firm)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-26"
+   }
+  },
+  {
+   "name": "Critical Loop",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners and Hanover (leads of the Series A), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 26 million",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "LOS ANGELES, California (April 13, 2026) ... Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-04-13",
+    "kind": "Series A",
+    "amount": "USD 26 million",
+    "investors": "Conifer Infrastructure Partners and Hanover (leads), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A neighbor of the niche: it sets up batteries, generation and its own power controller at industrial sites, so that they can run or expand while the grid connection is still years away.",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. Critical Loop's approach couples flexible interconnection with microgrids to close that gap to days or weeks. The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "Halcyon",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Energize Capital (lead of the Series A), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others.",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 21 million",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others.",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-03-16",
+    "kind": "Series A",
+    "amount": "USD 21 million",
+    "investors": "Energize Capital (lead), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A neighbor of the niche: it turns the filings of utility regulators and other public energy documents into data that can be searched, for developers, utilities and investors.",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "These documents contain insights that are mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale. ... the platform transforms previously unstructured text into searchable, traceable, and analysis-ready d",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-03-16"
+   }
+  },
+  {
+   "name": "Golden State Wind",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.goldenstatewind.com/"
+    ],
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW.",
+    "publisher": "Golden State Wind",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Ocean Winds, itself a joint venture of EDP Renewables and ENGIE, and Reventus Power, a portfolio company of CPP Investments",
+    "pages": [
+     "https://www.goldenstatewind.com/"
+    ],
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW. ... Created as a 50/50 joint venture of EDP Renewables and ENGIE ... As a portfolio company of CPP Investments’ Sustainable Energies group, Reventus invests flexibly",
+    "publisher": "Golden State Wind",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Held a federal lease for offshore wind off California. In April 2026 it agreed to give the lease up.",
+    "pages": [
+     "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy"
+    ],
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-04-27"
+   }
+  },
+  {
+   "name": "Bluepoint Wind",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy"
+    ],
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners, a part of BlackRock (50%), and Ocean Winds (50%)",
+    "pages": [
+     "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy"
+    ],
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Held a federal offshore wind lease (OCS-A 0537). In April 2026 it agreed to give the lease up.",
+    "pages": [
+     "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy"
+    ],
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases ... Bluepoint Wind offshore wind project (Lease No. OCS-A 0537)",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-04-27"
    }
   }
  ],

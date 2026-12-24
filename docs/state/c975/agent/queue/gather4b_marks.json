@@ -1,0 +1,26 @@
+{
+ "by": "second reader, queue 4b",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.owner": {
+   "mark": "right",
+   "why": "Note: the words Its named investors include stand twice in the claim. Piq's news page also names CLAI Ventures."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "10 August 2026 is the date of an article by CLAI Ventures that Piq's news page lists, not a day the page gives for the investment. CLAI's own announcement, quoted on the first sheet, tells it as money put in beside the investors of the seed round already announced on 8 July. As written it reads as a second, later investment. Say that CLAI Ventures' investment was announced on 10 August 2026."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Note: the page's headline says that CLAI Ventures invests; nothing later on the page changes it."
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"by": "second reader, biodiesel w1", "day": "2026-12-22",
+ "marks": {
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": "", "note": "The page covers biodiesel plants only, for October 2026, and measures against EIA's operable capacity of about 157.5 million gallons a month; the claim says no more than that."},
+  "e2": {"mark": "right", "why": "", "note": "The IRS page says it in these words; Notice 2026-53 section 3.01 limits the 2025 safe harbor to crops grown with low-carbon farm practices, which the claim could add."},
+  "e2.state": {"mark": "wrong", "why": "The September 2026 model did not come 'since' the notice: Holland & Knight says DOE released it 'in conjunction with the release of the Notice' and Bracewell says 'concurrently' (8 September 2026), and the energy.gov page gives no release date; only the amendment is a later version. The rest (amended version the latest, page last updated 25 November 2026) holds. Right would be: The Department of Energy put out the September 2026 version of the emissions model that the credit uses together with the notice, and has since amended it. Its page, last updated on 25 November 2026, gives that amended version as the latest.", "pages": ["https://www.hklaw.com/en/insights/publications/2026/09/section-45z-2026-emissions-rate-table", "https://www.bracewell.com/resources/treasury-and-irs-issue-guidance-on-emissions-rates-for-clean-fuel-production-credit/"]}
+ }}

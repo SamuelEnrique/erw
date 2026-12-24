@@ -1,0 +1,75 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "day": "2026-12-22",
+ "by": "gatherer, coal 2b",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Omnis Pleasants, owner of the 1,278 MW Pleasants coal plant in West",
+   "date": "2026-07-26",
+   "what": "Omnis Pleasants, LLC filed for Chapter 11 protection in the federal bankruptcy court in Delaware.",
+   "kind": "other",
+   "parties": "Omnis Pleasants, State of West Virginia",
+   "law": true,
+   "rank": 1,
+   "url": "https://cases.stretto.com/pleasantspowerstation",
+   "title": "Omnis Pleasants, LLC, case page of the claims agent",
+   "said": "On July 26, 2026 (the \"Petition Date\"), Omnis Pleasants, LLC filed a voluntary petition for relief under Chapter 11 of the United States Bankruptcy Code. The Debtor's bankruptcy case is administered under Case No. 26-11169 before the Honorable Karen B. Owens in the United States Bankruptcy Court for the District of Delaware",
+   "publisher": "Stretto, claims agent of Omnis Pleasants",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-27",
+    "what": "The company said that it filed to support a sale process, which it expects to end with an independent third party buying the Pleasants Power Station, its 1,278 MW coal plant.",
+    "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+    "publisher": "Omnis Pleasants",
+    "said": "BELMONT, W.Va., July 27, 2026 ... to support a sale process. ... continue our sale process, which Pleasants expects will culminate in an independent third party purchasing the Pleasants Power Station ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant"
+   }
+  },
+  {
+   "gap": "Colorado regulators let Comanche Unit 2, 330 MW, run through 2026, past",
+   "date": "2025-12",
+   "what": "Colorado regulators let Comanche Unit 2, 330 MW, run through 2026, past its closing date of 31 December 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Xcel Energy, Public Service Company of Colorado",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000009/xel-20251231.htm",
+   "title": "Xcel Energy, Form 10-K for 2025",
+   "said": "PSCo Comanche 2 (c) 330 ... In December 2025, the CPUC issued a decision approving a variance that allows for the continued operation of Comanche Unit 2 in 2026, past the previously established retirement date of Dec. 31, 2025.",
+   "publisher": "Xcel Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-22",
+    "what": "The federal list of planned retirements, in its issue of 22 December 2026, still has Comanche Unit 2 retiring in December 2026.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_06",
+    "publisher": "US Energy Information Administration",
+    "said": "Release Date: December 22, 2026 ... Table 6.6. Planned U.S. Electric Generating Unit Retirements ... 2026 12 15466 Public Service Co of Colorado Electric Utility Comanche (CO) CO 470 2 335.0 Conventional Steam Coal"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-18",
+   "what": "Babcock & Wilcox, which supplies steam-generating and environmental equipment and services for it, sold 12.4 million new shares to the public and received USD 218.2 million.",
+   "kind": "other",
+   "parties": "Babcock & Wilcox",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "We generate the vast majority of our revenues from the supply of, and aftermarket services for, steam-generating, environmental and auxiliary equipment. ... On May 18, 2026, we completed a public offering of our common stock pursuant to an underwriting agreement dated May 14, 2026 ... At closing, we issued 12.4 million shares of our common stock and received proceeds of $218.2 million",
+   "publisher": "Babcock & Wilcox",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "It also sold 4.4 million shares at market prices for USD 41.9 million in the first nine months of 2026, under a programme of up to USD 200.0 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm",
+    "said": "having an aggregate offering price of up to $200.0 million through the 2025 Agents. For the nine months ended September 30, 2026, 4.4 million shares have been sold pursuant to the 2025 Sales Agreement for net proceeds of $41.9 million.",
+    "publisher": "Babcock & Wilcox"
+   }
+  }
+ ],
+ "permission": []
+}

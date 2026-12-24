@@ -1,0 +1,22 @@
+{
+ "by": "second reader, geo_v13",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "The figures are there (6.5 and 8.2 cents per kWh, 2025 dollars, and the warning), but the averages are not said to be for all geothermal contracts: footnote 47 to Table B-2 says the CCA totals for each technology exclude expenditures from Index + REC contracts, and the note to Table B-1 says the IOU table does not include Index + REC contracts, so they cover fixed-price contracts only (the CCA geothermal Index + REC column shows a dash, with no word on whether that means none), and the claim must say so."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-01-13: The Sacramento Municipal Utility District (SMUD) and Calpine announced that they had extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.",
+   "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+   "said": "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Sacramento Municipal Utility District (SMUD) and Calpine announced that they had extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.\" is done, and nothing later changed it: The agreement is reached: SMUD's purchase rises in steps from 100 MW to 150 MW, and the contract runs through 2042.",
+   "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+   "said": "SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042."
+  }
+ ]
+}

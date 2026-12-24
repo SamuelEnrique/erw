@@ -1,0 +1,265 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Pearl Street Technologies: what it does in the niche: Makes SUGAR, software with which grid operators run connection studies faster. The Southwest Power Pool and the Midcontinent ISO have deployed it, the company says. Its page quotes a vice president of the Southwest Power Pool, David Kelley: a step that took three weeks was done in one session of thirty minutes or less (as of 2026-12-22)",
+   "url": "https://pearlstreettechnologies.com/transmission-providers/",
+   "said": "Follow the lead of SPP and MISO, both of which have deployed SUGAR™ ... a typical three-week process was reduced to a single working session lasting thirty minutes or less. ... David Kelley"
+  },
+  {
+   "id": "c2.role",
+   "claim": "GridCARE: what it does in the niche: Makes software that finds unused capacity on the power grid for data centers, the load side of the grid. In October 2025 a project with the utility Portland General Electric opened a path to more than 400 MW in Hillsboro, Oregon, the first 80 MW due in 2026, its release says (as of 2026-05-15)",
+   "url": "https://fev.vc/?p=4658",
+   "said": "In October 2025, a joint project with Portland General Electric validated the model in a top U.S. data center market ... unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026."
+  },
+  {
+   "id": "c3.role",
+   "claim": "ThinkLabs AI: what it does in the niche: Sells utilities AI models of their transmission network that run a full interconnection assessment in minutes; it counts more than 15 investor-owned utilities served and more than 10 GW of large load connection projects analyzed (as of 2026-12-22)",
+   "url": "https://thinklabs.ai/transmission-planning",
+   "said": "runs a full interconnection assessment in minutes ... 10+GWs of large load interconnection projects analyzed ... >15 IOUs served"
+  },
+  {
+   "id": "c4.status",
+   "claim": "CTC Global: is Private, today",
+   "url": "https://www.greenbeltcapital.com/portfolio.html",
+   "said": "Greenbelt Capital Partners portfolio ... CTC Global Advanced conductors for high-voltage transmission cables enabling grid modernization and capacity expansion."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Entergy Louisiana: what it does in the niche: A utility of the Entergy group that builds the power plants its customers use. It asked its commission to certify seven gas units of 5,278 MW for a second data center of Meta (as of 2026-11-02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+   "said": "Entergy Louisiana entered into an electric service agreement with Evest LLC (Evest), a subsidiary of Meta Platforms, Inc., in connection with establishing service to a second new data center ... Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Entergy Louisiana: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+   "said": "Registrant Subsidiaries Entergy Arkansas, LLC, Entergy Louisiana, LLC, Entergy Mississippi, LLC, Entergy New Orleans, LLC, Entergy Texas, Inc., and System Energy Resources, Inc."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Entergy Louisiana: is owned by Entergy Corporation",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+   "said": "filed with the SEC by Entergy Corporation and its Registrant Subsidiaries ... Registrant Subsidiaries Entergy Arkansas, LLC, Entergy Louisiana, LLC"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Invenergy: what it does in the niche: A developer, owner and operator of power plants in North America, with more than 26 GW under operation (as of 2026-12-22)",
+   "url": "https://invenergy.com/",
+   "said": "We are North America’s largest privately held developer, owner, and operator of power infrastructure. ... 26+GW Under Operation"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Invenergy: is Private, today",
+   "url": "https://invenergy.com/",
+   "said": "We are North America’s largest privately held developer, owner, and operator of power infrastructure."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Vesper Energy: what it does in the niche: Develops, owns and operates large solar and storage projects; its pipeline is more than 11,000 MW in over 35 projects (as of 2026-12-22)",
+   "url": "https://vesperenergy.com/about/",
+   "said": "Vesper Energy develops, owns, and operates utility-scale solar and battery storage projects across the United States ... Today, Vesper's active development pipeline spans more than 11,000 MW across 35+ projects"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Vesper Energy: is Private, today",
+   "url": "https://vesperenergy.com/about/",
+   "said": "In 2020, following the acquisition by Magnetar Capital, the company was rebranded as Vesper Energy. ... Vesper Energy's three equity partners, Elda River, GCM Grosvenor, and Magnetar Capital"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Vesper Energy: its named investors include Magnetar Capital, Elda River and GCM Grosvenor",
+   "url": "https://vesperenergy.com/about/",
+   "said": "In 2020, following the acquisition by Magnetar Capital, the company was rebranded as Vesper Energy. ... Vesper Energy's three equity partners, Elda River, GCM Grosvenor, and Magnetar Capital"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Cypress Creek Energy: what it does in the niche: Develops, owns and operates large power plants and energy storage; it owns about 4.3 GW at more than 200 locations (as of 2026-12-22)",
+   "url": "https://eqtgroup.com/about/current-portfolio/cypress-creek",
+   "said": "The Company develops, owns, and operates utility-scale generation and energy storage assets, with an owned portfolio of approximately 4.3 GW across over 200 locations"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Cypress Creek Energy: is Private, today",
+   "url": "https://eqtgroup.com/about/current-portfolio/cypress-creek",
+   "said": "An EQT portfolio company. ... Fund EQT Infrastructure V Entry 2021"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Cypress Creek Energy: is owned by EQT Infrastructure V, a fund of EQT",
+   "url": "https://eqtgroup.com/about/current-portfolio/cypress-creek",
+   "said": "An EQT portfolio company. ... Fund EQT Infrastructure V Entry 2021"
+  },
+  {
+   "id": "c9.role",
+   "claim": "GridTracker: what it does in the niche: Sells data on requests to connect, gathered every day from more than 50 queues; its researchers are co-authors of Berkeley Lab's yearly queue report (as of 2026-12-22)",
+   "url": "https://www.interconnection.fyi/about-gridtracker",
+   "said": "50+ Queues Covered Daily Data Refreshes ... GridTracker researchers co-author LBNL's Queued Up report (2025 & 2026 editions)"
+  },
+  {
+   "id": "c10.role",
+   "claim": "PowerWorld: what it does in the niche: Makes Simulator, a program that solves power flows, and sells it from a public price list (as of 2026-12-22)",
+   "url": "https://www.powerworld.com/",
+   "said": "PowerWorld's wide range of products provide the tools needed by transmission planners, power marketers, system operators and trainers, educators"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.\" is still open as of 2026-12-03: The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-03: Congress gave whoever studies a connection a right to the grid data it needs. Section 2111 of the act says a person asked for the data must provide it within 15 days, unless the Federal Energy Regulatory Commission (FERC) sets another time. A transmission provider may name a person or a tool that helps it as its representative for such requests. A breach can bring civil penalties. FERC must issue at least one rule or order on this within a year.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Congress gave whoever studies a connection a right to the grid data it needs. Section 2111 of the act says a person asked for the data must provide it within 15 days, unless the Federal Energy Regulatory Commission (FERC) sets another time. A transmission provider may name a person or a tool that helps it as its representative for such requests. A breach can bring civil penalties. FERC must issue at least one rule or order on this within a year.\" is still open as of 2026-12-03: The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-03: Congress told the Federal Energy Regulatory Commission and the Secretary of Energy to publish, within a year, a specification of the grid data that would let connection studies run fully by software, with no further data requests during a study. Section 2111 has them consult, among others, firms with experience of automated grid study software.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Congress told the Federal Energy Regulatory Commission and the Secretary of Energy to publish, within a year, a specification of the grid data that would let connection studies run fully by software, with no further data requests during a study. Section 2111 has them consult, among others, firms with experience of automated grid study software.\" is still open as of 2026-12-03: The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-16: Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.",
+   "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+   "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.\" is still open as of 2026-11-02: Before the decision, Entergy gave the seven units as 5,278 MW at about USD 12.9 billion, with start dates in 2030 and 2031.",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+   "said": "seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... The seven new combined cycle combustion turbine generation resources have various estimated in-service dates in 2030 and 2031."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-12-02: GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%.",
+   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+   "said": "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%.\" is still open as of 2026-12-22: The count is refreshed every day from the public queues of more than 50 grid operators and utilities.",
+   "url": "https://www.interconnection.fyi/about-gridtracker",
+   "said": "GridTracker, the research firm behind the interconnection data in LBNL's Queued Up ... 50+ Queues Covered Daily Data Refreshes"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-07-14: GridTracker counted a shorter wait in the first half of 2026: plants that came online had waited a median of 4.8 years from their request, against 5.5 years for those of 2025. Projects that withdrew had spent a median of 21 months in the queue, against 35 months in 2025.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "Projects that reached commercial operation in the first half waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"GridTracker counted a shorter wait in the first half of 2026: plants that came online had waited a median of 4.8 years from their request, against 5.5 years for those of 2025. Projects that withdrew had spent a median of 21 months in the queue, against 35 months in 2025.\" is done, and nothing later changed it: In the same half year 245 GW withdrew and 224 GW of new requests came in; the queue ended June at 1,919 GW, 3.5% smaller than at the start of the year.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-02: GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024.",
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "said": "Projects that reached commercial operation last year waited a median of 5.9 years from queue entry, up from 5.1 years in 2024"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024.\" was followed on 2026-07-14: The July letter gives 5.5 years for projects completing in 2025, and does not say why the figure moved.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "down from 5.5 years for projects completing in 2025"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-02: About 488 GW of capacity held signed connection agreements at the end of 2025, about 19 GW of it suspended, by GridTracker's count.",
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "said": "As of the end of 2025, roughly 488 GW of capacity holds signed GIAs, including about 19 GW in suspended status."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"About 488 GW of capacity held signed connection agreements at the end of 2025, about 19 GW of it suspended, by GridTracker's count.\" is done, and nothing later changed it: GridTracker put the whole queue at the end of 2025 at 1,971 GW, against 2,273 GW a year before.",
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "said": "It's smaller: 1,971 GW versus 2,273 GW a year earlier, a 13% reduction."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-01: Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.",
+   "url": "https://www.ercot.com/files/docs/2026/11/30/December-1-2026-Planning-Guide.pdf",
+   "said": "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.\" is still open as of 2026-12-22: ERCOT has put a monthly file of these costs beside its queue report since March 2026. It posts none for a month in which the companies report no cost.",
+   "url": "https://www.ercot.com/gridinfo/resource",
+   "said": "Starting March 2026, the monthly GIS report file series includes the Transmission Interconnection Costs Report. ... Note: If TSPs provide no costs for the previous month, a cost report will not be posted for that month."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-22: A public price for grid study software: PowerWorld lists its power flow program Simulator from USD 11,000 for a first license. A site license is USD 33,000 and a license for a whole organization USD 66,000.",
+   "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+   "said": "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. Simulator Pricing with no Add-ons First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 Corporate License*see below US$66,000"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"A public price for grid study software: PowerWorld lists its power flow program Simulator from USD 11,000 for a first license. A site license is USD 33,000 and a license for a whole organization USD 66,000.\" is still open as of 2026-12-22: A site license with every add-on is USD 323,400. Upkeep after the first year costs 28% of the license price a year, 30% from 1 June 2027.",
+   "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+   "said": "commercial users may renew the maintenance agreement at what is currently 28% but on June 1, 2027, will increase to 30% of the corresponding license’s price at that time. ... Site* License of Simulator with all add-ons ... Site License US$323,400"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2023-03: What sensors cost on one line: in 2021 PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was put at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile, Idaho National Laboratory records.",
+   "url": "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf",
+   "said": "DLR Ampacimon w/PPL ... 2021 ... Deployed 18 sensors across 3 circuits of 230 kV line. ... Pennsylvania ... Reconductor costs were estimated at $0.5 million/mile, double circuit costs were estimated at $2-3 million/mile. The DLR installation is under $1million in total cost."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"What sensors cost on one line: in 2021 PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was put at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile, Idaho National Laboratory records.\" is done, and nothing later changed it: The projected gain in rating was 25% to 29% on average, from a simulation made before the sensors went up.",
+   "url": "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf",
+   "said": "Simulation results prior to the installation show that DLR should provide a 25-29% average gain"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-10-28: GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter. It expected at least 130 GW by the end of the year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter. It expected at least 130 GW by the end of the year.\" was followed on 2026-12-03: Its chief executive said that the company would sign 15 to 20 GW of new gas contracts in the fourth quarter, against at least 13 GW expected in October.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "At October earnings, we talked about doing at least 13 gigawatts of new contracts in the fourth quarter. Sitting here today, we'll do somewhere between 15 and 20 gigawatts of new contracts in the fourth quarter"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-08-10: Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
+   "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/correction-from-source-fermi-announces-binding-lease-agreement-with-tensorwave-1205913",
+   "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.\" was followed on 2026-11-23: On 23 November 2026 Fermi said that a customer's prepayment agreement had been fulfilled and the money paid to it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm",
+   "said": "November 23, 2026 ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company."
+  }
+ ]
+}

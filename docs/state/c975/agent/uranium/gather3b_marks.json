@@ -1,0 +1,22 @@
+{
+ "by": "second reader, uranium 3b",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The Federal Register page is of 3 November 2026 and sets the day ahead; Morgan Lewis (1 December 2026) gives the same day, and no delay was seen."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Silex's own page, read 2026-12-22, still says the TRL-7 programme goes on; the NRC licence of 30 November 2026 did not change that."
+  }
+ }
+}

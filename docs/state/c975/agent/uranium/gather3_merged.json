@@ -1,0 +1,18 @@
+{
+ "kept": 27,
+ "dropped": [
+  {
+   "id": "e10.state",
+   "claim": "the event \"The NRC finalized a rule on contested hearings over reactor and other licence applications. It sets schedules meant to finish most cases in about a year and the simplest in roughly six months, and starts a hearing before the staff's technical review is done.\" is still open as of 2026-10-30: The rule takes effect 30 days after its publication in the Federal Register and covers only hearing opportunities that open from then on.",
+   "mark": "wrong",
+   "why": "Overtaken: the page of 2026-10-30 gives no date, only 30 days after a publication then expected the next week. Morgan Lewis (morganlewis.com, Up and Atom, December 2026) says the revisions take effect December 3 and apply to hearing opportunities offered on or after that date, so by today the rule is in force and the event is not still open."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Global Laser Enrichment's SILEX laser enrichment reached Technology Readiness Level 6, operation under plant-like conditions, and an outside company confirmed it, its majority owner Silex says.\" was followed on 2026-11-30: The next step, Level 7, is a demonstration with full-scale production equipment. Silex says the work on it goes on.",
+   "mark": "wrong",
+   "why": "The page dates only the NRC licence to 30 November 2026; it says the TRL-7 work goes on, with no date, so nothing in this cell \"followed on 2026-11-30\". TRL-7 is not reached: the state is still open, as of the day the page was read (2026-12-22), or as of 2026-10-16 from Silex's AGM slides (\"TRL-7 activities underway\"); or the cell should give the licence itself as what followed on 30 November."
+  }
+ ],
+ "pointers": []
+}

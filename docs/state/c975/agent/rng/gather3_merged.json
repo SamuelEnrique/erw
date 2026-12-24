@@ -1,0 +1,18 @@
+{
+ "kept": 50,
+ "dropped": [
+  {
+   "id": "e13",
+   "claim": "on 2025-03: Montauk Renewables formed GreenWave Energy Partners, which earns by finding vehicles for other producers' gas. Montauk holds 51% and Pioneer Renewable Energy Marketing 49%. GreenWave gives other makers of RNG access to outlets in transport that Montauk calls exclusive, and Montauk is paid in separated RINs. It is not expected to use Montauk's own gas.",
+   "mark": "wrong",
+   "why": "The page does not say GreenWave earns by finding vehicles: it says the venture dispenses RNG 'through expanded transportation fuel uses under the RFS' and gives other producers access to 'exclusive unique and proprietary pathways', and never says what burns the gas; the date, the 51% and 49%, the separated RINs and that Montauk's own gas is not expected to be used are right."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-11-16: The outlets that burn Montauk Renewables' gas in vehicles take a growing share of its RINs. In the third quarter of 2026 they kept 2,191 thousand of the 16,237 thousand RINs made, or 13.5%, against 1,178 thousand of 11,228 thousand, or 10.5%, a year before (computed).",
+   "mark": "wrong",
+   "why": "The two quarters are right (13.5% against 10.5%), but the share is not growing on the same page's longer count: over the first nine months of 2026 the counterparties kept 5,224 thousand of 45,886 thousand RINs, or 11.4%, against 4,288 thousand of 31,570 thousand, or 13.6%, a year before."
+  }
+ ],
+ "pointers": []
+}

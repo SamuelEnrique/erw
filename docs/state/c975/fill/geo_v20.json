@@ -1,0 +1,119 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, the second reader's corrections of geo_v18",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-29",
+   "what": "An earthquake of magnitude 3.21 struck 15 km from Milford, Utah, the largest of three above magnitude 3 there in 2026, by the measurements of the University of Utah's seismic network. The others were 3.13 on 12 September and 3.12 on 7 November. The catalog gives no cause for them.",
+   "kind": "record or published count",
+   "parties": "University of Utah Seismograph Stations; U.S. Geological Survey",
+   "law": false,
+   "rank": 1,
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+   "title": "USGS earthquake catalog: magnitude 3 and above around Milford, Utah, 2023 to 21 December 2026",
+   "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+   "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "Smaller earthquakes went on in December: the latest of magnitude 2 or more was 2.13 on 14 December 2026.",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2026-12-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "said": "2026-12-14T14:08:03.340Z | 38.493 | -112.899 | 2.84 | 2.13 ... 14 km NE of Milford, Utah | earthquake"
+   }
+  },
+  {
+   "gap": "2026-12-21 The federal earthquake catalog counts 144",
+   "date": "2026-12-21",
+   "what": "The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more within 30 km of Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.",
+   "kind": "record or published count",
+   "parties": "U.S. Geological Survey; University of Utah Seismograph Stations",
+   "law": false,
+   "rank": 1,
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2026-01-01&endtime=2026-12-22",
+   "title": "USGS earthquake catalog: magnitude 2 and above around Milford, Utah, 2026",
+   "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+   "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\"",
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "In the whole of 2025 the same count was 13.",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2025-01-01&endtime=2026-01-01",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 13 ... \"place\": \"15 km NE of Milford, Utah\""
+   }
+  },
+  {
+   "gap": "2025-01-24 The seismologists of Utah FORGE",
+   "date": "2025-01-24",
+   "what": "The seismologists of Utah FORGE, the research site next to Fervo Energy's Cape Station, wrote that Cape Station's injections had brought more and larger earthquakes than their own, some above magnitude 2. They put the project's warning levels at magnitude 2 for amber and magnitude 3 for red.",
+   "kind": "other",
+   "parties": "University of Utah Seismograph Stations; Utah FORGE; Fervo Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://gdr.openei.org/files/1706/TLS_V2_final.pdf",
+   "title": "Utah FORGE Traffic Light System (Version 2)",
+   "publisher": "University of Utah Seismograph Stations, in the Department of Energy's Geothermal Data Repository",
+   "said": "a commercial EGS facility is being established on leases adjacent to the Utah FORGE facility, Cape Station (Fervo). ... Operations at Cape Station have incorporated larger injected volumes and rates than have been pumped at Utah FORGE and the seismic response has been more significant--more seismic events and larger magnitudes, including M > 2 events (Figure 1). ... The Cape Station TLS uses an Amber threshold of M ≥ 2 and a Red threshold of M ≥ 3, but operational actions differ between operations.",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-29",
+    "what": "The University of Utah's seismic network measured three earthquakes above magnitude 3 near Milford, Utah, in 2026: 3.13 on 12 September, 3.12 on 7 November and 3.21 on 29 November.",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-02-12",
+   "what": "Fervo Energy said that drilling costs fell from USD 9.4 million to USD 4.8 million a well across its first four horizontal wells at Cape Station, Utah. Its fastest well there took 21 days, 70% less than the first horizontal well of Project Red, its earlier project, in 2022.",
+   "kind": "record or published count",
+   "parties": "Fervo Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.dcvc.com/press-releases/fervo-energy-drilling-results-show-rapid-advancement-of-geothermal-performance/",
+   "title": "Fervo Energy Drilling Results Show Rapid Advancement of Geothermal Performance",
+   "publisher": "Fervo Energy (its release, on the site of its investor DCVC)",
+   "said": "Fervo drilled its fastest Cape well in just 21 days, a 70% reduction in drilling time from Fervo’s first horizontal well drilled at Project Red in 2022. This increase in drilling efficiency has translated into significant cost reductions, with drilling costs across the first four horizontal wells at Cape falling from $9.4 million to $4.8 million per well.",
+   "state": {
+    "is": "followed",
+    "date": "2026-05-12",
+    "what": "The prospectus of its public offering said that drilling times fell by approximately 75% from 2022 to 2025, and drilling costs per foot by approximately 70%.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+    "publisher": "Fervo Energy (SEC filing)",
+    "said": "reducing drilling times by approximately 75% from 2022 to 2025 and lowering per-foot drilling costs by approximately 70% over the same period"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2023-07-13",
+   "what": "Seismologists of the University of Utah published a study of 40 years of earthquakes in central Utah, in which 80% of the sequences were swarms, that is, groups of quakes close in time and place. They suspect that hot water moving through cracks in the rock sets them off. An earlier study had looked at a swarm of hundreds of small quakes around Milford in the spring of 2021.",
+   "kind": "record or published count",
+   "parties": "University of Utah",
+   "law": false,
+   "rank": 2,
+   "url": "https://attheu.utah.edu/research/what-can-earthquake-swarms-tell-us-about-seismicity-in-the-west/",
+   "title": "What can earthquake 'swarms' tell us about seismicity in the West?",
+   "publisher": "University of Utah",
+   "said": "dozens of earthquake swarms that have been recorded over the past 40 years ... In central Utah, seismic swarms are much more common than any other type of sequence. We looked into all types of sequences, but 80% of the sequences are swarms. ... The researchers suspect the earthquakes are triggered by hot water, powered by geothermal activity, coursing through fissures in Earth’s crust. ... The study greatly expanded on another recent study that focused exclusively on a swarm of hundreds of small quakes around Milford in the spring of 2021.",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "In 2026 the federal catalog counted 144 earthquakes of magnitude 2 or more within 30 km of Milford, up to 21 December. The catalog gives no cause for them.",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2026-01-01&endtime=2026-12-22",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\""
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": [],
+ "not_found_events": []
+}

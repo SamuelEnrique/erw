@@ -1,0 +1,494 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "editor, uranium 2",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "TerraPower",
+   "role": {
+    "value": "Reactor developer that needs HALEU for its first Natrium plant, in Wyoming. It has two agreements to buy it from the plant that ASP Isotopes plans in South Africa, one of them for up to 150 metric tons over ten years from 2028, and has promised that plant a conditional loan of USD 22.0 million, none of it drawn by 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "as_of": "2026-09-30",
+    "said": "conditional commitments from TerraPower to the Company through one of its wholly-owned U.S.-based subsidiaries (\"Borrower\") for a multiple advance term loan totaling $22.0 million for the purpose of partially funding the construction of a proposed new uranium enrichment facility in South Africa. ... No drawdowns have been requested as of September 30, 2026. ... The initial core supply agreement is intended to support the supply of the required first fuel cores for the initial loading of TerraPower's Natrium project in Wyoming. The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons of HALEU, commencing in 2028 through end of 2037."
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "publisher": "TerraPower",
+    "said": "announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai"
+   },
+   "owner": {
+    "value": "Bill Gates (founder), NVentures (NVIDIA's venture arm) and HD Hyundai",
+    "as": "investors",
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "publisher": "TerraPower",
+    "said": "both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai"
+   },
+   "round": {
+    "date": "2026-01-20",
+    "kind": "strategic investment",
+    "amount": "no sum on the company's own page",
+    "investors": "Korea Hydro & Nuclear Power",
+    "url": "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base",
+    "publisher": "TerraPower",
+    "said": "January 20, 2026 - TerraPower announced today that Korea Hydro & Nuclear Power (KHNP) has joined SK as part of the company's visionary investor base"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "BWX Technologies",
+   "role": {
+    "value": "Holds a sole-source contract from the National Nuclear Security Administration, worth up to USD 1.5 billion as separate orders are placed, to license, build and run a pilot centrifuge enrichment plant for defence. Its uranium will not go to commercial nuclear power.",
+    "url": "https://www.energy.gov/nnsa/articles/nnsa-selects-bwxt-duece-pilot-plant-award",
+    "publisher": "US National Nuclear Security Administration",
+    "as_of": "2025-09-16",
+    "said": "sole-source contract to BWXT Enrichment Operations, LLC for the licensing, manufacturing development, facility construction, and operations of a Domestic Uranium Enrichment Centrifuge Experiment (DUECE) pilot plant. ... The pilot plant scope will take place through an Indefinite Delivery, Indefinite Quantity (IDIQ) contract vehicle valued at $1.5 billion, utilizing discrete task orders. ... The DUECE technology will not be used to produce enriched uranium for the commercial nuclear power industry."
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: BWXT",
+    "url": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000051/bwxt-20260930.htm",
+    "publisher": "BWX Technologies (SEC filing)",
+    "said": "Common Stock, $0.01 par value BWXT New York Stock Exchange"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-03",
+   "what": "The President signed the Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, which reforms federal permitting. One section of it changes how uranium enrichment plants are licensed.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The President; Congress; NRC",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "title": "Congressional Bill H.R. 2347 Signed into Law",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Federal permitting process",
+   "publisher": "The White House",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "Section 1502 allows the building of a uranium enrichment plant to start before the NRC grants its licence, on the terms that hold for other fuel plants. The NRC can still refuse the licence, and has 180 days from the law's enactment to write the rules.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+    "said": "SEC. 1502. LICENSING OF URANIUM ENRICHMENT FACILITIES. ... Construction of a uranium enrichment facility prior to the issuance of a license under sections 53 and 63 for that facility shall be permitted under the same terms and conditions applicable to other fuel cycle facilities licensed under those sections. ... including the authority to deny an application for such a license ... Not later than 180 days after the date of enactment of this Act, the Commission shall issue or revise regulations to carry out this section",
+    "publisher": "US Congress (the enrolled bill, govinfo)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-27",
+   "what": "The NRC put back the end of its review of Orano's Oak Ridge enrichment plant from April 2027 to June 2027, because Orano had answered only part of its questions. It said the plant's structural design criteria were a high-impact issue still unresolved, and that late or incomplete answers may mean an 18-month review.",
+   "kind": "licence or permit",
+   "parties": "Orano; US Nuclear Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nrc.gov/docs/ML2628/ML26286A050.pdf",
+   "title": "Updated review schedule for the Orano Enrichment USA LLC special nuclear material license application",
+   "said": "In its acceptance letter, the NRC provided a schedule for completing the review by April 2027. ... Orano has provided final responses to only a portion of the RAIs. ... the NRC staff identified Orano's structural design criteria as a high-impact technical issue. ... a resolution has not yet been reached. ... the NRC staff now anticipates completing the review of the application by June 2027. ... If the necessary RAI responses and supporting information is incomplete or is not provided in a timely manner, the staff may assign an 18-month review schedule.",
+   "publisher": "US Nuclear Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "Orano said it expects the review to conclude in mid-2027.",
+    "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+    "said": "Dec. 10, 2026 ... The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
+    "publisher": "Orano USA"
+   }
+  },
+  {
+   "gap": "Orano puts the cost of building its planned enrichment plant",
+   "date": "2026-11",
+   "what": "Orano puts the cost of building its planned enrichment plant at Oak Ridge, Tennessee, at USD 5 billion, site work included. For a plant of 7.4 million SWU a year at most, that is about USD 676 for each SWU of yearly capacity (computed).",
+   "kind": "record or published count",
+   "parties": "Orano; US Nuclear Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nrc.gov/docs/ML2631/ML26317A254.pdf",
+   "title": "NRC, draft environmental impact statement for the Project IKE enrichment facility",
+   "said": "with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year. ... Orano estimates the total cost to construct the IKE facility (including site preparation) would be $5 billion",
+   "publisher": "US Nuclear Regulatory Commission",
+   "computed": [
+    {
+     "figure": "676",
+     "how": "5 * 1000 / 7.4"
+    }
+   ],
+   "state": {
+    "is": "still open",
+    "date": "2026-10-27",
+    "what": "The plant has no licence yet. The NRC's staff now expects to finish its review by June 2027, not by April 2027 as first planned.",
+    "url": "https://www.nrc.gov/docs/ML2628/ML26286A050.pdf",
+    "said": "the NRC provided a schedule for completing the review by April 2027. ... the NRC staff now anticipates completing the review of the application by June 2027.",
+    "publisher": "US Nuclear Regulatory Commission"
+   }
+  },
+  {
+   "gap": "Ur-Energy sold 460,000 pounds of uranium in the first nine months",
+   "date": "2026-09-30",
+   "what": "Ur-Energy sold 460,000 pounds of uranium in the first nine months of 2026. Half of it, 230,000 pounds, it had mined in Wyoming: that sold at an average USD 66.03 a pound against a cost of USD 52.08, a profit of USD 13.95. The other 230,000 pounds it had bought: that sold at USD 67.08 against a cost of USD 71.06, a loss of USD 3.98.",
+   "kind": "record or published count",
+   "parties": "Ur-Energy Inc.",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+   "title": "Ur-Energy quarterly report (10-Q) to 30 September 2026",
+   "said": "we sold 460,000 pounds of U3O8 at an average price of $66.56 per pound ... we sold 230,000 produced pounds at an average price per pound sold of $66.03 and an average cost per pound sold of $52.08, which resulted in an average profit per pound sold of $13.95 ... we sold 230,000 non-produced pounds at an average price per pound sold of $67.08 and an average cost per pound sold of $71.06, which resulted in an average loss per pound sold of $3.98",
+   "publisher": "Ur-Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "These are the nine months' booked figures. Some of its contracts were priced in 2022 and 2023, when uranium was cheaper.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+    "said": "490,000 pounds were negotiated as base-escalated contracts in 2022 and 2023 when the long-term price was between $43 and $57",
+    "publisher": "Ur-Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-18",
+   "what": "Energy Fuels received a conditional commitment from the US Office of Strategic Capital for a loan of USD 725 million over 20 years, to expand the critical minerals processing at its White Mesa Mill in Utah and to build a rare earth metals and alloys plant in the United States.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Energy Fuels; US Office of Strategic Capital",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+   "title": "Energy Fuels quarterly report (10-Q) to 30 September 2026",
+   "said": "On June 18, 2026, the Company received a conditional $725 million financing commitment from the OSC ... the OSC would extend to Energy Fuels a $725 million loan with a tenor of 20 years to support the planned expansion of the Company's critical minerals processing capabilities at its White Mesa Mill in Utah as well as a planned rare earth metals and alloys facility to be constructed in the United States.",
+   "publisher": "Energy Fuels (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The loan is not signed: it depends on further due diligence, final agreements and approvals.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+    "said": "Under a commitment agreement that is subject to further due diligence, finalization of agreements, customary closing conditions, and approvals",
+    "publisher": "Energy Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "Utah gave Anfield Energy draft copies of the renewed radioactive materials licence",
+   "date": "2026-10-21",
+   "what": "Utah gave Anfield Energy draft copies of the renewed radioactive materials licence and the groundwater permit for its Shootaring Canyon mill, one of three licensed and built conventional uranium mills in the United States. The drafts would let it make up to 3 million pounds of yellowcake a year.",
+   "kind": "licence or permit",
+   "parties": "Anfield Energy; Utah Division of Waste Management and Radiation Control",
+   "law": false,
+   "rank": 1,
+   "url": "https://anfieldenergy.com/anfield-energy-receives-draft-renewed-radioactive-materials-license-and-draft-groundwater-discharge-permit-for-shootaring-canyon-mill-from-utah-dwmrc/",
+   "title": "Anfield Energy Receives Draft Renewed Radioactive Materials License and Draft Groundwater Discharge Permit for Shootaring Canyon Mill from Utah DWMRC",
+   "said": "On October 21, 2026, the Utah ... provided the Company with draft copies of both the proposed renewed radioactive materials license for the Mill (the \"Draft License\") and the proposed groundwater discharge permit for the Mill (the \"Draft Permit\"). Shootaring is one of only three licensed, permitted, and constructed conventional uranium mills in the United States ... the mill production rate shall not exceed 1,500 tons - that is, 3 million pounds - of yellowcake per year",
+   "publisher": "Anfield Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "Anfield has sent Utah its comments on both drafts and expected a provisional licence in the coming weeks. It plans to produce uranium in early 2028.",
+    "url": "https://anfieldenergy.com/anfield-energy-inc-provides-corporate-update-for-the-second-half-of-2026/",
+    "said": "the Company has reviewed both documents and provided feedback to the State of Utah in order to facilitate the finalization of these items. ... the expected receipt of the provisional license in the coming weeks. ... The Company continues to execute on its plan to reach uranium production in early 2028.",
+    "publisher": "Anfield Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-31",
+   "what": "Anfield Energy, which owns the Shootaring Canyon uranium mill in Utah, closed an underwritten public offering of 1,715,000 shares at USD 4.00 each, for USD 6.9 million before costs. Uranium Energy Corp, already a holder, took part.",
+   "kind": "private round or project finance",
+   "parties": "Anfield Energy; Uranium Energy Corp",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001519469/000117184326005130/exh_991.htm",
+   "title": "Anfield Energy closes its underwritten public offering (Form 6-K, exhibit 99.1)",
+   "said": "has closed its previously announced underwritten public offering (the \"Offering\") of 1,715,000 common shares ... at a price of US$4.00 per Common Share for aggregate gross proceeds to the Company of US$6.9 million. ... includes participation from existing strategic investor Uranium Energy Corp.",
+   "publisher": "Anfield Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-07-31",
+    "what": "The offering is closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001519469/000117184326005130/exh_991.htm",
+    "said": "has closed its previously announced underwritten public offering",
+    "publisher": "Anfield Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "Centrus's share last sold at USD 103.29 on 30 October 2026, the company said in a filing that let the sellers of Westerman resell the shares they were paid with.",
+   "kind": "record or published count",
+   "parties": "Centrus Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000110465926121326/tm2628683d1_s3asr.htm",
+   "title": "Centrus Energy, registration of resale shares (Form S-3ASR)",
+   "said": "We are registering the Resale Shares on behalf of the selling stockholder ... On October 30, 2026, the last reported sale price of our common stock was $103.29 per share.",
+   "publisher": "Centrus Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-04",
+    "what": "Shares that its chief executive gave up to cover tax were priced at USD 83.50 each on 4 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077847/xslF345X06/wk-form4_1796743247.xml",
+    "said": "President and CEO ... Class A Common Stock 12/04/2026 F 1,804(2) D $83.50 ... Shares surrendered to the Company to satisfy tax withholding",
+    "publisher": "Centrus Energy's chief executive (SEC Form 4)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Centrus also sold 278,114 new shares on the market in the first nine months of 2026, for USD 55.0 million, or USD 54.2 million after the agents' fees.",
+   "kind": "private round or project finance",
+   "parties": "Centrus Energy",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "title": "Centrus Energy quarterly report (10-Q) to 30 September 2026",
+   "said": "the Company sold through ATM offerings an aggregate of 278,114 shares of its Class A Common Stock at the market price in the nine months ended September 30, 2026 for a total of $55.0 million. After expenses and commissions paid to the agents, the Company's proceeds totaled $54.2 million",
+   "publisher": "Centrus Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The shares are sold.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "the Company sold through ATM offerings an aggregate of 278,114 shares",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "All 12,710 thousand SWU of enrichment that US reactor owners bought in 2025 came under long-term contracts, EIA's table by contract type shows: it lists no spot purchase.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/marketing/table17.php",
+   "title": "EIA, Uranium Marketing Annual Report, table 17",
+   "said": "Purchases of enrichment services by owners and operators of U.S. civilian nuclear power reactors by contract type in delivery year, 2025 ... Long-term 2,930 9,780 12,710 Total 2,930 9,780 12,710",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-07-29",
+    "what": "It is the count for 2025; EIA's next yearly report will give 2026.",
+    "url": "https://www.eia.gov/uranium/marketing/table17.php",
+    "said": "Purchases of enrichment services by owners and operators of U.S. civilian nuclear power reactors by contract type in delivery year, 2025",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "The uranium that US reactor owners have yet to contract for falls mostly after 2030: 29,611 thousand pounds in 2026 to 2030 and 156,667 thousand (computed) in 2031 to 2035, 84% (computed) of the 186,278 thousand in all, EIA reported. For 2026 it is 952 thousand pounds, for 2028 6,036 thousand and for 2034 37,236 thousand.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/marketing/table11.php",
+   "title": "EIA, Uranium Marketing Annual Report, table 11",
+   "said": "Unfilled uranium market requirements of owners and operators of U.S. civilian nuclear power reactors, 2025-2035 thousand pounds U3O8 equivalent ... 2026 3,186 5,109 952 952 ... 2028 11,522 20,031 6,036 9,346 ... 2030 20,473 52,446 12,021 29,611 2031 32,600 85,046 23,061 52,672 ... 2034 26,416 184,211 37,236 149,849 2035 - -- 36,429 186,278",
+   "publisher": "EIA",
+   "computed": [
+    {
+     "figure": "156,667",
+     "how": "186278 - 29611"
+    },
+    {
+     "figure": "84",
+     "how": "(186278 - 29611) / 186278 * 100"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-07-29",
+    "what": "These are the owners' reported needs at the end of 2025.",
+    "url": "https://www.eia.gov/uranium/marketing/table11.php",
+    "said": "As of December 31, 2025",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "US reactor owners expect to send less uranium to enrichers than they expected a year earlier: 39,399 thousand pounds in 2026, 36,345 thousand in 2028 and 37,093 thousand in 2030, against 44,235, 41,111 and 42,673 thousand in the plans of a year before, EIA reported.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/marketing/table15.php",
+   "title": "EIA, Uranium Marketing Annual Report, table 15",
+   "said": "Shipments of uranium feed by owners and operators of U.S. civilian nuclear power reactors to domestic and foreign enrichment suppliers, 2026-2035 thousand pounds U3O8 equivalent ... As of December 31, 2024 As of December 31, 2025 ... 2026 44,235 39,399 ... 2028 41,111 36,345 ... 2030 42,673 37,093",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-07-29",
+    "what": "These are the owners' plans at the end of 2025.",
+    "url": "https://www.eia.gov/uranium/marketing/table15.php",
+    "said": "As of December 31, 2025",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-14",
+   "what": "Peninsula Energy, which owns the Lance uranium operation in Wyoming, arranged USD 56 million to bring it towards full production: about USD 25.9 million (computed) of new shares at AUD 0.35 each and a USD 30 million convertible note from Washington H. Soul Pattinson.",
+   "kind": "private round or project finance",
+   "parties": "Peninsula Energy; Washington H. Soul Pattinson",
+   "law": false,
+   "rank": 2,
+   "url": "https://announcements.asx.com.au/asxpdf/20260514/pdf/06zlb8jwn8jlln.pdf",
+   "title": "Peninsula secures US$56M funding package",
+   "said": "Peninsula Energy secures US$56 million funding package to accelerate mine development and production growth towards full scale production at the Lance Uranium Project in Wyoming, USA. ... at A$0.35 per share to raise up to A$21.8 million (US$15.7 million1) before costs ... at an offer price of A$0.35 per share to raise up to A$14.2 million (US$10.2 million1) before costs ... A binding commitment for a US$30 million convertible note debt facility secured with Washington H. Soul Pattinson & Co",
+   "publisher": "Peninsula Energy (ASX announcement)",
+   "computed": [
+    {
+     "figure": "25.9",
+     "how": "15.7 + 10.2"
+    }
+   ],
+   "state": {
+    "is": "followed",
+    "date": "2026-10-30",
+    "what": "The convertible note was drawn in full in the quarter to September 2026, which Peninsula ended with USD 33.6 million of cash.",
+    "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07601fk0319q7j.pdf",
+    "said": "Quarter-end cash balance of US$33.6 million, following full drawdown of the Soul Patts Convertible Debt Facility during the quarter.",
+    "publisher": "Peninsula Energy (ASX announcement)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-29",
+   "what": "Radiant, a microreactor developer that buys HALEU, told the SEC it was offering up to USD 350,000,018 of shares and had sold USD 268,805,033 of them, to 40 investors.",
+   "kind": "private round or project finance",
+   "parties": "Radiant",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1914078/000191407825000005/xslFormDX01/primary_doc.xml",
+   "title": "Radiant, notice of exempt offering of securities (Form D)",
+   "said": "Total Offering Amount $350,000,018 USD or Indefinite Total Amount Sold $268,805,033 USD Total Remaining to be Sold $81,194,985 USD ... who already have invested in the offering: 40",
+   "publisher": "Radiant (SEC Form D)",
+   "state": {
+    "is": "followed",
+    "date": "2026-02-17",
+    "what": "Lockheed Martin Ventures invested as well, with no sum on Radiant's own page; Radiant called the round further oversubscribed.",
+    "url": "https://radiantnuclear.com/news/lockheed-strategic-investment",
+    "said": "announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant's current financing round.",
+    "publisher": "Radiant"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "Radiant said its Kaleidos microreactor had reached first criticality, a chain reaction that sustains itself, at Idaho National Laboratory, with its full commercial fuel load.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Radiant; Idaho National Laboratory",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+   "title": "Radiant Starts Full-Power, Extended-Duration Microreactor Test Campaign With First Criticality at INL's DOME",
+   "said": "December 16, 2026 ... its Kaleidos microreactor has achieved first criticality ... at Idaho National Laboratory (INL). ... initiated a self-sustaining nuclear chain reaction in Kaleidos using its full commercial fuel load and reactor core.",
+   "publisher": "Radiant",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The run at full power is still to come. Radiant plans its first deliveries to customers from 2028.",
+    "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+    "said": "planned deliveries to military and commercial customers beginning in 2028. ... This marks the first nuclear operation of the system ahead of its planned progression to full-power testing.",
+    "publisher": "Radiant"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "The NRC issued a construction permit for the Long Mott plant in Calhoun County, Texas, four X-energy Xe-100 reactors that are to supply steam and power to a Dow site. It was the third permit of the year for an advanced reactor.",
+   "kind": "licence or permit",
+   "parties": "Long Mott Energy; X-energy; Dow; NRC",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-083",
+   "title": "NRC Issues First Construction Permit in Nearly 60 Years for High-Temperature Gas-Cooled Reactor",
+   "said": "November 9, 2026 ... has issued a construction permit for the Long Mott Generating Station in Calhoun County, Texas ... It is the third advanced reactor construction permit the NRC has issued this year ... Designed to include four X-energy Xe-100 reactors, the facility will primarily generate high-temperature steam for industrial use at the Dow Seadrift Operations site.",
+   "publisher": "US Nuclear Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The plant needs a separate operating licence before it can load fuel.",
+    "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-083",
+    "said": "Before loading fuel or operating the reactors, the company must obtain a separate operating license from the NRC.",
+    "publisher": "US Nuclear Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-15",
+   "what": "Ur-Energy, which mines uranium in Wyoming, issued USD 120.0 million of convertible notes at 4.75% a year, due in January 2031, which holders can turn into shares at about USD 1.73 each.",
+   "kind": "private round or project finance",
+   "parties": "Ur-Energy Inc.",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+   "title": "Ur-Energy quarterly report (10-Q) to 30 September 2026",
+   "said": "On December 15, 2025, the Company issued $120.0 million aggregate principal amount of Convertible Senior Notes ... bear interest at a rate of 4.75% annually, payable semiannually in arrears, beginning July 15, 2026, and mature on January 15, 2031. ... represents an initial conversion price of approximately $1.73 per common share",
+   "publisher": "Ur-Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "All of the notes were still outstanding on 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+    "said": "Convertible Senior Notes due January 2031 September 30, 2026 December 31, 2025 Notes issued at face value 120,000 120,000",
+    "publisher": "Ur-Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07-31",
+   "what": "Fuel for 100 GW of today's US-type reactors for a year takes 18,863 metric tons of natural uranium and 14 million SWU, by a national laboratory study. At its average prices, USD 153 per SWU among them, the fuel costs USD 4,055 a kilogram, 39% (computed) of it natural uranium with its conversion and transport and 24% (computed) enrichment.",
+   "kind": "record or published count",
+   "parties": "Argonne and Brookhaven national laboratories",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.osti.gov/servlets/purl/3005957",
+   "title": "Assessment of Deep Burnup HALEU Fuel Impact and Requirements",
+   "said": "Table 4-1 PWR fuel system requirements and production for 100 GWe-yr per year generation. ... Natural Uranium (MT U) 18,863 ... Category III Enrichment (million SWU) 14 ... All steps (e.g., NU transport, conversion to UF6) shown in Figure 4-1 through Figure 4-6 are included in the calculations. ... Table 5-1 PWR LFCAE Using Mean Unit Costs. ... NU-related Costs 1,598 ... Enrichment Costs 959 ... Total ($/kg) 4,055 ... LALEU SWU $/kgU 119 153 188",
+   "publisher": "Argonne National Laboratory",
+   "computed": [
+    {
+     "figure": "39",
+     "how": "1598 / 4055 * 100"
+    },
+    {
+     "figure": "24",
+     "how": "959 / 4055 * 100"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2025-07-31",
+    "what": "It is a finished study.",
+    "url": "https://www.osti.gov/servlets/purl/3005957",
+    "said": "July 31, 2025 ANL/NSE-25/37",
+    "publisher": "Argonne National Laboratory"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+   "why": "its robots file shuts this reader out; the law's text was read on govinfo.gov instead"
+  },
+  {
+   "url": "https://www.ans.org/news/2026-11-13/article-8579/extension-for-rai-responses-delays-project-ike-review/",
+   "why": "its robots file shuts this reader out; the NRC's own letter was read instead"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index",
+   "why": "its robots file refuses, so SEC filings could not be searched by their words"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "by": "second reader, queue 3b",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "\"Nothing later changed it\" does not hold. The leases were then cancelled: the Interior Department's letter on Invenergy's Gulf of Maine lease OCS-A 0567 gives 6 July 2026 as the agreement's effective date and cancels the lease (https://www.boem.gov/renewable-energy/state-activities/cancellation-letter-ocs-0567). On 22 September 2026 New York and seven other states sued in the federal court in Maine to have the cancellations of three of the leases (OCS-A 0542, 0562 and 0567) set aside (https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf). The state should be \"followed on 2026-09-22\"."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

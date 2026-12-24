@@ -1,0 +1,1536 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "by": "filler, coal 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "CMS Energy (Consumers Energy)",
+   "role": {
+    "value": "Parent of Consumers Energy, the Michigan utility that owns most of J.H. Campbell, 1,407 MW of coal it may not retire while federal emergency orders run; it seeks USD 303 million of net cost for the time from the first order to 30 September 2026.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+    "said": "CMS Energy is an energy company operating primarily in Michigan. It is the parent holding company of several subsidiaries, including Consumers, an electric and gas utility ... Consumers obtained MPSC approval to retire J.H. Campbell, totaling 1,407 MW of nameplate capacity. The retirement of J.H. Campbell is subject to temporary extensions under emergency orders issued by the U.S. Secretary of Energy. ... From the date the first emergency order became effective through September 30, 2026, the amount Consumers expects to seek recovery from FERC associated with the emergency orders, including amounts already requested, is $303 million after applying MISO revenues",
+    "publisher": "CMS Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: CMS",
+    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+    "said": "Title of each class Trading Symbol(s) Name of each exchange on which registered CMS Energy Corporation Common Stock, $0.01 par value CMS New York Stock Exchange",
+    "publisher": "CMS Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "NiSource (NIPSCO)",
+   "role": {
+    "value": "Parent of NIPSCO, whose Schahfer coal plant in Indiana was to retire at the end of 2025 and runs on under federal orders; NIPSCO has deferred USD 141.4 million of cost to comply.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
+    "said": "NIPSCO Northern Indiana Public Service Company LLC ... Before the planned retirement of the R.M. Schahfer coal facility at the end of December 2025, NIPSCO received the first of several successive emergency orders under Section 202(c) of the Federal Power Act, to continue operating in 90-day increments, currently through December 18, 2026. ... As of September 30, 2026, $141.4 million has been deferred to non-current regulatory assets for incremental costs incurred to comply with the Section 202(c) emergency order",
+    "publisher": "NiSource"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: NI",
+    "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
+    "said": "Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock, par value $0.01 per share NI NYSE",
+    "publisher": "NiSource"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "CenterPoint Energy",
+   "role": {
+    "value": "Utility holding company that owns F.B. Culley Unit 2 in Indiana, a coal unit due to retire by the end of 2025 that four federal orders kept running through 18 December 2026.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+    "said": "CenterPoint Energy is a public utility holding company. ... While preferred portfolios in Indiana Electric's 2025 IRP (similar to previous IRPs) included the retirement of F.B. Culley Unit 2, a coal-fired generation unit, by the end of 2025, the U.S. Department of Energy issued emergency 202(c) orders (the \"DOE Order\") in December 2025, March 2026, June 2026 and September 2026 directing Indiana Electric to continue operating the unit through December 18, 2026.",
+    "publisher": "CenterPoint Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: CNP",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+    "said": "CenterPoint Energy, Inc. Common Stock, $0.01 par value CNP New York Stock Exchange",
+    "publisher": "CenterPoint Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Tri-State Generation and Transmission Association",
+   "role": {
+    "value": "Power supply cooperative that runs the Craig coal station in Colorado: it shares Unit 1 (427 MW) and Unit 2 (410 MW) and owns all of Unit 3 (448 MW).",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-01-23",
+    "url": "https://tristate.coop/tri-state-makes-craig-generating-station-unit-1-available-operate-compliance-doe-emergency-order",
+    "said": "Tri-State makes Craig Generating Station Unit 1 available to operate in compliance with DOE emergency order ... Craig Units 1 and 2 are part of the Yampa Project, jointly owned with multiple utility services providers including Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy and Salt River Project, with Tri-State as the operating entity. Tri-State owns 100% of Unit 3. Craig Unit 1's capacity is 427 megawatts. Unit 2, with a capacity of 410 megawatts, and Unit 3, with a capacity of 448 megawatts, are scheduled to retire in 2028.",
+    "publisher": "Tri-State Generation and Transmission Association"
+   },
+   "status": {
+    "value": "Nonprofit",
+    "url": "https://www.sec.gov/Archives/edgar/data/1637880/000163788026000052/tris-20260930.htm",
+    "said": "Tri-State is a taxable wholesale electric power generation and transmission cooperative operating on a not-for-profit basis",
+    "publisher": "Tri-State Generation and Transmission Association"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   }
+  },
+  {
+   "name": "Tennessee Valley Authority",
+   "role": {
+    "value": "Federal power agency with four coal plants, 24 units and 5,815 MW of summer net capability, burning about 14 million tons of coal a year.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+    "said": "At September 30, 2026, TVA had four coal-fired plants consisting of 24 units, accounting for 5,815 MW of summer net ... Coal consumption at TVA's coal-fired generating facilities during both 2026 and 2025 was approximately 14 million tons.",
+    "publisher": "Tennessee Valley Authority"
+   },
+   "status": {
+    "value": "Government",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+    "said": "TENNESSEE VALLEY AUTHORITY (Exact name of registrant as specified in its charter) A corporate agency of the United States created by an act of Congress",
+    "publisher": "Tennessee Valley Authority"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   }
+  },
+  {
+   "name": "Southern Company",
+   "role": {
+    "value": "Parent of the Alabama, Georgia and Mississippi power utilities; coal made 20 percent of its power in the first nine months of 2026, at a fuel cost of 3.59 cents a kWh.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+    "said": "traditional electric operating companies Alabama Power, Georgia Power, and Mississippi Power ... Third Quarter 2026 Third Quarter 2025 Year-to-Date 2026 Year-to-Date 2025 Total generation (in billions of KWHs) 57 53 152 144 Total purchased power (in billions of KWHs) 6 6 16 16 Sources of generation (percent) - Gas 53 53 51 51 Coal 21 21 20 20 Nuclear 18 19 19 19 Hydro 1 1 2 3 Wind, Solar, and Other 7 6 8 7 Cost of fuel, generated (in cents per net KWH)- Gas 3.38 3.13 3.62 3.40 Coal 3.75 3.68 3.59 3.81",
+    "publisher": "Southern Company"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: SO",
+    "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+    "said": "The Southern Company Common Stock, par value $0.01 per share SO New York Stock Exchange (NYSE)",
+    "publisher": "Southern Company"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Duke Energy",
+   "role": {
+    "value": "Utility holding company whose Carolinas plants include Belews Creek (2,220 MW) and Marshall (2,078 MW), which burn coal and gas; coal gave 14.5 percent of its energy in 2025, at a delivered fuel cost of 4.19 cents a kWh.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+    "said": "Cost of Delivered Fuel per Net Generation by Source Kilowatt-hour Generated (Cents) 2025 2024 2023 2025 2024 2023 Natural gas and fuel oil(a) 33.5 % 34.7 % 33.3 % 3.95 3.39 3.81 Nuclear(a) 27.5 % 27.5 % 28.4 % 0.58 0.58 0.58 Coal(a) 14.5 % 14.1 % 12.8 % 4.19 4.09 4.07 ... Belews Creek Fossil Coal/Gas NC 2,220 Marshall Fossil Coal/Gas NC 2,078",
+    "publisher": "Duke Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: DUK",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+    "said": "Duke Energy Common Stock, $0.001 par value DUK New York Stock Exchange LLC",
+    "publisher": "Duke Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "American Electric Power",
+   "role": {
+    "value": "Utility holding company whose regulated plants took 19 million tons of coal in 2025 at USD 54.86 a ton; coal made 43 percent of their power, and it owns Amos (2,950 MW) and Mountaineer (1,320 MW) in West Virginia.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+    "said": "used by the Vertically Integrated Utilities: 2025 2024 2023 Coal and Lignite 43% ... Total coal and lignite delivered to the plants (in millions of tons) 19 17 21 Average cost per ton of coal and lignite delivered $ 54.86 ... Amos 3 WV Steam - Coal 2,950 1971 Mountaineer 1 WV Steam - Coal 1,320",
+    "publisher": "American Electric Power"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: AEP",
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+    "said": "American Electric Power Company Inc. Common Stock, $6.50 par value AEP The NASDAQ Stock Market LLC",
+    "publisher": "American Electric Power"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "PacifiCorp",
+   "role": {
+    "value": "Utility in six western states that owns 4,164 MW of coal capacity at eight plants, Hunter, Huntington, Dave Johnston and Jim Bridger the largest.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe-20251231.htm",
+    "said": "PacifiCorp, an indirect wholly owned subsidiary of BHE, is a U.S. regulated electric utility company headquartered in Oregon that serves approximately 2.1 million retail electric customers in portions of Utah, Oregon, Wyoming, Washington, Idaho and California. ... COAL(4): Hunter Nos. 1, 2 and 3 Castle Dale, UT Coal 1978-1983 1,363 1,158 Huntington Nos. 1 and 2 Huntington, UT Coal 1974-1977 909 909 Dave Johnston Nos. 1, 2, 3 and 4 Glenrock, WY Coal 1959-1972 745 745 Jim Bridger Nos. 3 and 4 Rock Springs, WY Coal 1976-1979 1,049 700 Wyodak Gillette, WY Coal 1978 332 266 Craig Nos. 1 and 2 Craig, CO Coal 1979-1980 837 161 Colstrip Nos. 3 and 4 Colstrip, MT Coal 1984-1986 1,480 148 Hayden Nos. 1 and 2 Hayden, CO Coal 1965-1976 441 77 7,156 4,164",
+    "publisher": "Berkshire Hathaway Energy"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe-20251231.htm",
+    "said": "PacifiCorp, an indirect wholly owned subsidiary of BHE, is a U.S. regulated electric utility company",
+    "publisher": "Berkshire Hathaway Energy"
+   },
+   "owner": {
+    "value": "BHE (Berkshire Hathaway Energy)",
+    "url": "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe-20251231.htm",
+    "said": "PacifiCorp, an indirect wholly owned subsidiary of BHE, is a U.S. regulated electric utility company",
+    "publisher": "Berkshire Hathaway Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Xcel Energy",
+   "role": {
+    "value": "Utility holding company with the Sherco Unit 1 coal unit in Minnesota, booked as due to retire, and Comanche Unit 3 in Colorado, which was out of service from August 2025 to September 2026.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm",
+    "said": "Plant to be retired (a) ... Amounts include Sherco Units 1 & 3 and A.S. King for NSP-Minnesota; Comanche Unit 3, Craig Unit 2, Hayden Units 1 and 2 for PSCo ... A performance framework applicable to the operation of Comanche Unit 3 coal facility from effective date of rates through 2029. PSCo also agreed to file a prudence review related to the outage at the unit (from August 2025 to September 2026) in June 2027.",
+    "publisher": "Xcel Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: XEL",
+    "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm",
+    "said": "Common Stock, $2.50 par value XEL Nasdaq Stock Market LLC",
+    "publisher": "Xcel Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "NorthWestern Energy",
+   "role": {
+    "value": "Utility that took over the Avista and Puget shares of Colstrip Units 3 and 4 for USD 0 on 1 January 2026 and now bears their operating cost.",
+    "part": "Utility and cooperative coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
+    "said": "In January 2023, and July 2024, we entered into definitive agreements with Avista Corporation (Avista) and Puget Sound Energy (Puget), respectively, to acquire their respective interests in Colstrip Units 3 and 4 for $0 and completed these 12 acquisitions on January 1, 2026. Accordingly, we are responsible for the associated operating costs beginning on January 1, 2026",
+    "publisher": "NorthWestern Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: NWE",
+    "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
+    "said": "Common stock NWE Nasdaq Stock Market LLC",
+    "publisher": "NorthWestern Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Vistra",
+   "role": {
+    "value": "Power producer that lists four coal plants in Illinois and Ohio with expected coal retirement dates, 3,928 MW in all: Baldwin, Kincaid, Miami Fort and Newton, going between mid 2027 and early 2028.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "said": "Facility Location ISO/RTO Fuel Type Net Capacity (MW) Expected Coal Retirement Date Segment Baldwin Baldwin, IL MISO Coal 1,185 By the end of 2027 (a) East Kincaid Kincaid, IL PJM Coal 1,108 By the middle of 2027 (a) East Miami Fort North Bend, OH PJM Coal 1,020 By early 2028 East Newton Newton, IL MISO Coal 615 By the end of 2027 (a) East Total 3,928 ____________ (a)Expected retirement dates may change if economic or other conditions dictate, or if we are required to continue running the plants for grid reliability reasons.",
+    "publisher": "Vistra"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: VST",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "said": "Common stock, par value $0.01 per share VST New York Stock Exchange",
+    "publisher": "Vistra"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Talen Energy",
+   "role": {
+    "value": "Power producer paid USD 145 million a year in fixed cost, or USD 312 per MW-day, for a longer life of its 1,273 MW Brandon Shores coal plant in Maryland, kept open until transmission upgrades are ready.",
+    "part": "Independent coal plant owners",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+    "said": "The Brandon Shores and H.A. Wagner RMR arrangements extend the operating life of these plants through May 31, 2029, or until such time the necessary transmission upgrades are placed into service. Beginning June 1, 2025, the RMR arrangements provide an annual fixed-cost payment of $145 million ($312/MWd) for Brandon Shores ... Brandon Shores (e) 1,273 100 % 1,273 Coal RMR MD",
+    "publisher": "Talen Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: TLN",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+    "said": "Common stock, par value $0.001 per share TLN The Nasdaq Global Select Market",
+    "publisher": "Talen Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "NRG Energy",
+   "role": {
+    "value": "Power producer with 6,345 MW of coal, 4,202 MW of it in Texas; the Texas coal units made 21,184 thousand MWh in 2025, a capacity factor of 58 percent (computed).",
+    "part": "Independent coal plant owners",
+    "as_of": "2025-12-31",
+    "computed": [
+     {
+      "figure": "58",
+      "how": "21,184 * 1000 / (4,202 * 8,760) * 100"
+     }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
+    "said": "The following table summarizes NRG's generation portfolio as of December 31, 2025: (In MW)(a) Type Texas East West/Other(b) Total Natural gas 5,069 80 113 5,262 Coal 4,202 1,538 605 6,345 ... Net Generation (In thousands of MWh) 2025 2024 2023 Texas Coal 21,184",
+    "publisher": "NRG Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: NRG",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm",
+    "said": "Common Stock, par value $0.01 NRG New York Stock Exchange",
+    "publisher": "NRG Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Hallador Energy",
+   "role": {
+    "value": "Owner of the 1,080 MW Merom coal plant in Indiana and of coal mines there; in the first nine months of 2026 each MWh sold brought USD 60.21 of energy and capacity revenue against USD 26.33 of fuel.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+    "said": "Sunrise mines bituminous coal in Indiana to serve various power plants ... the Merom Station, which is a two-unit, 1,080-megawatt rated coal fired power plant located in Sullivan County, Indiana. ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 (in thousands) (in thousands) (per MWh) (per MWh) MWh Generated (in thousands) 1,408 1,530 3,143 3,706 MWh Purchased (in thousands) 145 48 513 264 MWh Sold (in thousands) 1,553 1,578 3,656 3,970 ... Delivered Energy $ 47.76 $ 49.29 $ 45.76 $ 48.88 Accredited Capacity Revenue 12.03 9.80 14.45 11.36 Electric Sales $ 59.79 $ 59.08 $ 60.21 $ 60.24 Fuel $ (27.97) $ (28.36) $ (26.33) $ (26.23)",
+    "publisher": "Hallador Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: HNRG",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+    "said": "Common Shares, $.01 par value HNRG Nasdaq",
+    "publisher": "Hallador Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "TransAlta",
+   "role": {
+    "value": "Canadian power producer that owns the 700 MW coal-fired Centralia Unit 2 in Washington, held available by federal order with no production, and plans to convert it to gas.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+    "said": "On Sept. 14, 2026, the Company received another order from the U.S. Department of Energy (the Order) requiring that our 700 MW Centralia Unit 2 facility (Facility) remain available for operation ... No production at Centralia Unit 2 in the Energy Transition segment. ... for the Centralia Coal-to-Gas conversion project",
+    "publisher": "TransAlta"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: TAC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000117184326008036/exh_991.htm",
+    "said": "TransAlta Corporation (TransAlta or the Company) (TSX: TA) (NYSE: TAC)",
+    "publisher": "TransAlta"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Longview Power",
+   "role": {
+    "value": "Runs a 710 MW coal plant at Maidsville, West Virginia.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-12-22",
+    "url": "https://mtstateenergy.com/",
+    "said": "Longview Power A 710 MW coal-fired facility in Maidsville, WV",
+    "publisher": "Mountain State Energy Holdings"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://mtstateenergy.com/",
+    "said": "MSEH is the parent company of several energy and environmental affiliates that share one purpose: ensuring America's power infrastructure remains strong, affordable, and sustainable. Longview Power A 710 MW coal-fired facility in Maidsville, WV",
+    "publisher": "Mountain State Energy Holdings"
+   },
+   "owner": {
+    "value": "Mountain State Energy Holdings (MSEH)",
+    "url": "https://mtstateenergy.com/",
+    "said": "MSEH is the parent company of several energy and environmental affiliates that share one purpose: ensuring America's power infrastructure remains strong, affordable, and sustainable. Longview Power A 710 MW coal-fired facility in Maidsville, WV",
+    "publisher": "Mountain State Energy Holdings",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Omnis Pleasants (Pleasants Power Station)",
+   "role": {
+    "value": "Owner of the 1,278 MW Pleasants coal plant in West Virginia, in Chapter 11 since July 2026 and up for sale.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-07-27",
+    "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+    "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. Pleasants is taking this action to facilitate restructuring negotiations between stakeholders and to support a sale process. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant that provides critical generation capacity to the regional market, supports grid reliability and employs a dedicated workforce of nearly 140 West Virginians.",
+    "publisher": "Omnis Pleasants, LLC"
+   },
+   "not_found": {
+    "status": "its Chapter 11 release and its claims agent's case page: neither says who owns it",
+    "owner": "its Chapter 11 release and its claims agent's case page: neither names the parent",
+    "round": "its Chapter 11 release and its claims agent's case page: no equity round is told"
+   }
+  },
+  {
+   "name": "Peabody Energy",
+   "role": {
+    "value": "Coal miner whose thermal coal sales inside the United States from its Powder River Basin and other US thermal mines were USD 268.0 million and USD 206.1 million in the third quarter of 2026.",
+    "part": "Coal supply to power plants",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000070/btu-20260930.htm",
+    "said": "Three Months Ended September 30, 2026 Seaborne Thermal Seaborne Metallurgical Powder River Basin Other U.S. Thermal Corporate and Other (1) Consolidated (Dollars in millions) Thermal coal Domestic $ 40.0 $ - $ 268.0 $ 206.1",
+    "publisher": "Peabody Energy"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: BTU",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000070/btu-20260930.htm",
+    "said": "Common Stock, par value $0.01 per share BTU New York Stock Exchange",
+    "publisher": "Peabody Energy"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Core Natural Resources",
+   "role": {
+    "value": "Coal miner that drew about 37 percent of its 2025 coal revenue from US electric power generators.",
+    "part": "Coal supply to power plants",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+    "said": "During the year ended December 31, 2025, approximately 37% of our coal revenue was from U.S. electric power generators",
+    "publisher": "Core Natural Resources"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: CNR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000068/cnr-20260930.htm",
+    "said": "Common Stock, $0.01 par value CNR New York Stock Exchange",
+    "publisher": "Core Natural Resources"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Alliance Resource Partners",
+   "role": {
+    "value": "Second largest coal producer in the eastern United States; US electric utilities bought 89.2 percent of the tons it sold in 2025.",
+    "part": "Coal supply to power plants",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
+    "said": "We are the second largest coal producer in the eastern United States ... where 89.2% of our 2025 tons sold were purchased by domestic electric utilities",
+    "publisher": "Alliance Resource Partners"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: ARLP",
+    "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926123864/arlp-20260930x10q.htm",
+    "said": "Common units representing limited partner interests ARLP NASDAQ Global Select Market",
+    "publisher": "Alliance Resource Partners"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Navajo Transitional Energy Company",
+   "role": {
+    "value": "Coal miner that owns the Navajo Mine, seven percent of the Four Corners coal plant, and mines in Montana and Wyoming.",
+    "part": "Coal supply to power plants",
+    "as_of": "2026-12-22",
+    "url": "https://navenergy.com/about-ntec/",
+    "said": "NTEC owns the Navajo Mine and currently holds a seven-percent interest in the Four Corners Power Plant. It also owns and operates mines in Montana and Wyoming, as well as mining operations throughout the Southwest.",
+    "publisher": "Navajo Transitional Energy Company"
+   },
+   "status": {
+    "value": "State-owned",
+    "url": "https://navenergy.com/about-ntec/",
+    "said": "Its sole shareholder is the Navajo Nation.",
+    "publisher": "Navajo Transitional Energy Company"
+   },
+   "owner": {
+    "value": "The Navajo Nation",
+    "url": "https://navenergy.com/about-ntec/",
+    "said": "Its sole shareholder is the Navajo Nation.",
+    "publisher": "Navajo Transitional Energy Company",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   }
+  },
+  {
+   "name": "BNSF Railway",
+   "role": {
+    "value": "Railroad that carries coal: USD 2,275 million of coal freight revenue in the first nine months of 2026, on lower volumes that it puts down first to plant retirements.",
+    "part": "Coal supply to power plants",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/934612/000093461226000017/bni-20260930.htm",
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Consumer Products $ 2,470 $ 2,121 $ 6,889 $ 6,126 Agricultural and Energy Products 1,935 1,628 5,639 4,810 Industrial Products 1,490 1,293 4,125 3,782 Coal 811 795 2,275 2,245 ... Coal volumes decreased primarily due to plant retirements and lower demand attributable to lower natural gas prices.",
+    "publisher": "Burlington Northern Santa Fe, LLC"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/934612/000093461226000017/bni-20260930.htm",
+    "said": "The Registrant's principal operating subsidiary is BNSF Railway Company (BNSF Railway). ... On February 12, 2010, Berkshire Hathaway Inc., a Delaware corporation (Berkshire), acquired 100 percent of the outstanding shares of Burlington Northern Santa Fe Corporation common stock that it did not already own.",
+    "publisher": "Burlington Northern Santa Fe, LLC"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Inc., through Burlington Northern Santa Fe",
+    "url": "https://www.sec.gov/Archives/edgar/data/934612/000093461226000017/bni-20260930.htm",
+    "said": "The Registrant's principal operating subsidiary is BNSF Railway Company (BNSF Railway). ... On February 12, 2010, Berkshire Hathaway Inc., a Delaware corporation (Berkshire), acquired 100 percent of the outstanding shares of Burlington Northern Santa Fe Corporation common stock that it did not already own.",
+    "publisher": "Burlington Northern Santa Fe, LLC",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Babcock & Wilcox",
+   "role": {
+    "value": "Supplier of emission controls and energy technology, coal included, to electric utilities, with aftermarket services that keep existing power plants running.",
+    "part": "Plant equipment, upkeep and emission controls",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000018/bw-20251231.htm",
+    "said": "providing diversified energy and emissions control solutions to a broad range of industrial, electrical utility, municipal and other customers. We support global energy needs and baseload power demand by providing advanced technologies that utilize coal, natural gas, hydrogen, waste and biomass to produce energy, environmental solutions and carbon capture systems. Our proven platforms help utilities, data centers, oil and gas, and other industries meet rising demand, while our comprehensive aftermarket services keep existing power plants operating efficiently.",
+    "publisher": "Babcock & Wilcox"
+   },
+   "status": {
+    "value": "Public",
+    "ticker": "NYSE: BW",
+    "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm",
+    "said": "Common Stock, $0.01 par value BW New York Stock Exchange",
+    "publisher": "Babcock & Wilcox"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "NAES",
+   "role": {
+    "value": "Contract operator and maintainer of power plants; the manager of the New Madrid plant of AECI is among the clients it quotes.",
+    "part": "Plant equipment, upkeep and emission controls",
+    "as_of": "2026-12-22",
+    "url": "https://www.naes.com/",
+    "said": "We are the energy industry's leading independent O&M service provider, but our expertise spans industrial, conventional energy and renewable energy facilities. ... Senior Plant Manager | AECI New Madrid",
+    "publisher": "NAES Corporation"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.naes.com/about/",
+    "said": "2001 NAES acquired by Itochu",
+    "publisher": "NAES Corporation"
+   },
+   "owner": {
+    "value": "Itochu",
+    "url": "https://www.naes.com/about/",
+    "said": "2001 NAES acquired by Itochu",
+    "publisher": "NAES Corporation",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Gecko Robotics",
+   "role": {
+    "value": "Gathers data on power plant equipment with robots and joins it in one software system, so that plants can spend less and run more safely.",
+    "part": "Plant equipment, upkeep and emission controls",
+    "as_of": "2026-12-22",
+    "url": "https://www.geckorobotics.com/power",
+    "said": "integrates robot-collected data layers with disparate data sources into one system. ... is helping power plants optimize CapEx, enhance safety",
+    "publisher": "Gecko Robotics"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+    "said": "doubled its valuation from its previous funding round, with a Series D valuation of $1.25 Billion. The round was led by new investors Cox Enterprises, and continuing investors USIT, XN, Founders Fund, and YCombinator.",
+    "publisher": "Gecko Robotics"
+   },
+   "owner": {
+    "value": "Cox Enterprises, USIT, XN, Founders Fund, YCombinator",
+    "url": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+    "said": "The round was led by new investors Cox Enterprises, and continuing investors USIT, XN, Founders Fund, and YCombinator.",
+    "publisher": "Gecko Robotics",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-06-12",
+    "kind": "Series D",
+    "amount": "not disclosed",
+    "investors": "Cox Enterprises (lead), USIT, XN, Founders Fund, YCombinator",
+    "url": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+    "said": "PITTSBURGH, PA - 12 June 2025 ... doubled its valuation from its previous funding round, with a Series D valuation of $1.25 Billion. The round was led by new investors Cox Enterprises, and continuing investors USIT, XN, Founders Fund, and YCombinator.",
+    "publisher": "Gecko Robotics"
+   }
+  },
+  {
+   "name": "ION Clean Energy",
+   "role": {
+    "value": "Develops carbon capture technology for industrial and fossil power plants; its site now puts gas and biomass power first.",
+    "part": "Plant equipment, upkeep and emission controls",
+    "as_of": "2026-12-22",
+    "url": "https://www.ioncleanenergy.com/",
+    "said": "ION is a leading developer of CO2 capture technology capable of reducing CO2 emissions from industrial and fossil power sources. ... Natural gas and biomass power generation with carbon capture (Blue Power and BECCS) are available now",
+    "publisher": "ION Clean Energy"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.ioncleanenergy.com/news-post/ion-clean-energy-announces-45-million-investment-from-chevron-new-energies-and-carbon-direct-capital-and-leadership-transition",
+    "said": "ION Clean Energy (ION) announces it has raised $45 million fromChevron New Energies (CNE), a division of Chevron U.S.A. Inc., who is leading the round, and Carbon Direct Capital.",
+    "publisher": "ION Clean Energy"
+   },
+   "owner": {
+    "value": "Chevron New Energies, Carbon Direct Capital",
+    "url": "https://www.ioncleanenergy.com/news-post/ion-clean-energy-announces-45-million-investment-from-chevron-new-energies-and-carbon-direct-capital-and-leadership-transition",
+    "said": "ION Clean Energy (ION) announces it has raised $45 million fromChevron New Energies (CNE), a division of Chevron U.S.A. Inc., who is leading the round, and Carbon Direct Capital.",
+    "publisher": "ION Clean Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2024-10-16",
+    "kind": "Corporate venture investment",
+    "amount": "not disclosed",
+    "investors": "Williams",
+    "url": "https://www.ioncleanenergy.com/news-post/williams-invests-in-ion-clean-energy",
+    "said": "October 16, 2024 ... Williams has invested in ION Clean Energy, a carbon capture technology firm",
+    "publisher": "ION Clean Energy"
+   }
+  },
+  {
+   "name": "Eco Material Technologies",
+   "role": {
+    "value": "Supplies coal ash, natural pozzolans and synthetic gypsum to concrete makers from more than 100 sites across 46 states and Canada.",
+    "part": "Coal ash and plant site reuse",
+    "as_of": "2026-12-22",
+    "url": "https://ecomaterial.com/",
+    "said": "North America's leading supplier of coal ash, natural pozzolans, and synthetic gypsum coast to coast. ... Our standard SCMs, such as fly ash, can be used to economically produce concrete ... Serves over 6,000 unique customer locations from 100+ sites across 46 states and Canada",
+    "publisher": "Eco Material Technologies"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828026009043/crh-20251231.htm",
+    "said": "Our largest acquisition in 2025 was in our Americas Materials Solutions segment where we acquired Eco Material, a leading supplier of SCMs in North America, for a total consideration of $2.1 billion.",
+    "publisher": "CRH"
+   },
+   "owner": {
+    "value": "CRH",
+    "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828026009043/crh-20251231.htm",
+    "said": "Our largest acquisition in 2025 was in our Americas Materials Solutions segment where we acquired Eco Material, a leading supplier of SCMs in North America, for a total consideration of $2.1 billion.",
+    "publisher": "CRH",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Charah Solutions",
+   "role": {
+    "value": "Cleans up, handles and recycles coal ash at over 40 coal plant sites, more than 20 million tons of it.",
+    "part": "Coal ash and plant site reuse",
+    "as_of": "2026-12-22",
+    "url": "https://charah.com/about-us/",
+    "said": "Today, we have operations in over 40 coal-fired generation sites nationwide and routinely handle or beneficiate more than 20 million tons of ash",
+    "publisher": "Charah Solutions"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123035286/brhc20055816_8k.htm",
+    "said": "each holder of Company common stock ceased to have any rights as a stockholder of the Company ... at the Effective Time, the Company became a wholly owned subsidiary of Parent and, accordingly, a change in control of the Company occurred. ... Ms. Graziano, age 40, serves as Partner and as Chair of the Investment Committee at SER Capital Partners",
+    "publisher": "Charah Solutions"
+   },
+   "owner": {
+    "value": "Investment funds affiliated with SER Capital Partners",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123029267/ny20008842x2_defm14a.htm",
+    "said": "Upon completion of the transactions contemplated thereby, Charah will be a direct wholly owned subsidiary of Parent. The Parent is a wholly owned subsidiary of investment funds affiliated with SER Capital Partners, LLC (\"SER\"), a private investment firm focused on sustainable investment.",
+    "publisher": "Charah Solutions",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "NorthStar Group (Trans Ash)",
+   "role": {
+    "value": "Closes and cleans up coal ash ponds and landfills for utilities through Trans Ash, which it bought in January 2023.",
+    "part": "Coal ash and plant site reuse",
+    "as_of": "2023-01-13",
+    "url": "https://www.jflco.com/news-article/147/northstar-group-announces-acquisition-of-trans-ash/",
+    "said": "January 13, 2023 ... announced the completion of the acquisition of Trans Ash Inc. ... Trans Ash is a leading provider of coal ash (or coal combustion residuals (\"CCR\")) services to utility customers across North America. For decades, the Company has delivered best-in-class, turnkey solutions to their customer base, including CCR basin closure services, CCR landfill closure and construction services, civil construction services, and operations support.",
+    "publisher": "J.F. Lehman & Company"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.jflco.com/portfolio-details/7/northstar-group",
+    "said": "NorthStar Group www.northstar.com Status Current ... J.F. Lehman & Company and NorthStar Group Continue Partnership Through Continuation Fund",
+    "publisher": "J.F. Lehman & Company"
+   },
+   "owner": {
+    "value": "Investment affiliates of J.F. Lehman & Company",
+    "url": "https://www.jflco.com/news-article/147/northstar-group-announces-acquisition-of-trans-ash/",
+    "said": "NorthStar Group (\"NorthStar\"), a portfolio company of investment affiliates of J.F. Lehman & Company",
+    "publisher": "J.F. Lehman & Company",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "PHNX Materials",
+   "role": {
+    "value": "Start-up that refines landfilled coal ash into cement material and metals; it has a pilot plant in Ohio.",
+    "part": "Coal ash and plant site reuse",
+    "as_of": "2026-12-22",
+    "url": "https://www.phnxmaterials.com/",
+    "said": "we transform unusable landfilled coal ash into sustainable products. Join our journey as we leverage cutting-edge chemistry to create a cleaner planet by producing a green SCM, titanium, aluminum and rare-earth elements. ... from our pilot plant in Ohio to our labs in California",
+    "publisher": "PHNX Materials"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.phnxmaterials.com/",
+    "said": "$15M+ Total Funding Raised",
+    "publisher": "PHNX Materials"
+   },
+   "not_found": {
+    "owner": "its site shows its backers as pictures only, with no names in the text",
+    "round": "its site gives a total raised of more than USD 15 million and no round, date or investor; no release of a round was found"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+   "said": "J.H. Campbell Generating Complex, a three-unit coal-fueled electric generating facility comprised of Units 1 and 2, which are wholly owned by Consumers, and Unit 3, which Consumers jointly owns with the Michigan Public Power Agency, holding a 4.80-percent interest, and Wolverine Power, holding a 1.89-percent interest",
+   "publisher": "CMS Energy",
+   "plant": "J.H. Campbell, Michigan",
+   "owner": "Consumers Energy (Units 1 and 2, and most of Unit 3, shared with the Michigan Public Power Agency and Wolverine)",
+   "counted": "1,407 MW of nameplate capacity"
+  },
+  {
+   "url": "https://www.ferc.gov/sites/default/files/2026-03/EL26-36-000.pdf",
+   "said": "Northern Indiana Public Service Company LLC (NIPSCO) filed a complaint ... The Schahfer Units, located in northwestern Indiana, are coal-fired units that each have a maximum capacity of 437.5 MW. NIPSCO planned to retire the units on December 31, 2025",
+   "publisher": "Federal Energy Regulatory Commission",
+   "plant": "R.M. Schahfer Units 17 and 18, Indiana",
+   "owner": "Northern Indiana Public Service Company (NIPSCO)",
+   "counted": "437.5 MW each at most"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+   "said": "F.B. Culley Unit 2 (CenterPoint Energy) While preferred portfolios in Indiana Electric's 2025 IRP (similar to previous IRPs) included the retirement of F.B. Culley Unit 2, a coal-fired generation unit, by the end of 2025",
+   "publisher": "CenterPoint Energy",
+   "plant": "F.B. Culley Unit 2, Indiana",
+   "owner": "CenterPoint Energy",
+   "counted": "one coal unit"
+  },
+  {
+   "url": "https://tristate.coop/tri-state-makes-craig-generating-station-unit-1-available-operate-compliance-doe-emergency-order",
+   "said": "Craig Units 1 and 2 are part of the Yampa Project, jointly owned with multiple utility services providers including Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy and Salt River Project, with Tri-State as the operating entity. Tri-State owns 100% of Unit 3. Craig Unit 1's capacity is 427 megawatts.",
+   "publisher": "Tri-State Generation and Transmission Association",
+   "plant": "Craig Unit 1, Colorado",
+   "owner": "Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy and Salt River Project",
+   "counted": "427 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+   "said": "requiring that our 700 MW Centralia Unit 2 facility (Facility) remain available for operation",
+   "publisher": "TransAlta",
+   "plant": "Centralia Unit 2, Washington",
+   "owner": "TransAlta",
+   "counted": "700 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "said": "TVA-Operated Generating Facilities ... Coal-Fired Cumberland Tennessee 2 2,470",
+   "publisher": "Tennessee Valley Authority",
+   "plant": "Cumberland, Tennessee",
+   "owner": "Tennessee Valley Authority",
+   "counted": "2,470 MW of summer net capability"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm",
+   "said": "Amounts include Sherco Units 1 & 3 and A.S. King for NSP-Minnesota",
+   "publisher": "Xcel Energy",
+   "plant": "Sherco Unit 1, Minnesota",
+   "owner": "Northern States Power-Minnesota (Xcel Energy)",
+   "counted": "one of two coal units left at the plant"
+  },
+  {
+   "url": "https://www.energy.gov/documents/doe-order-no-202-26-53-stanton-3",
+   "said": "Stanton Unit 1 (464.5 MW)3 is a coal-fired electric generating unit owned and operated by the Orlando Utilities Commission (OUC)",
+   "publisher": "US Department of Energy",
+   "plant": "Stanton Unit 1, Florida",
+   "owner": "Orlando Utilities Commission",
+   "counted": "464.5 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "Our Electric Operations segment includes the electric power generation facilities of the Merom Station, which is a two-unit, 1,080-megawatt rated coal fired power plant located in Sullivan County, Indiana.",
+   "publisher": "Hallador Energy",
+   "plant": "Merom, Indiana",
+   "owner": "Hallador Energy",
+   "counted": "1,080 MW"
+  },
+  {
+   "url": "https://mtstateenergy.com/",
+   "said": "MSEH is the parent company of several energy and environmental affiliates that share one purpose: ensuring America's power infrastructure remains strong, affordable, and sustainable. Longview Power A 710 MW coal-fired facility in Maidsville, WV",
+   "publisher": "Mountain State Energy Holdings",
+   "plant": "Longview, West Virginia",
+   "owner": "Mountain State Energy Holdings",
+   "counted": "710 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+   "said": "Brandon Shores (e) 1,273 100 % 1,273 Coal RMR MD",
+   "publisher": "Talen Energy",
+   "plant": "Brandon Shores, Maryland",
+   "owner": "Talen Energy",
+   "counted": "1,273 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+   "said": "Baldwin Baldwin, IL MISO Coal 1,185 By the end of 2027 (a) East Kincaid Kincaid, IL PJM Coal 1,108 By the middle of 2027 (a) East Miami Fort North Bend, OH PJM Coal 1,020 By early 2028 East Newton Newton, IL MISO Coal 615 By the end of 2027 (a) East Total 3,928",
+   "publisher": "Vistra",
+   "plant": "Baldwin, Kincaid, Miami Fort and Newton, Illinois and Ohio",
+   "owner": "Vistra",
+   "counted": "3,928 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm",
+   "said": "Powerton Powerton power plant, a 1,538 MW coal-fueled plant",
+   "publisher": "NRG Energy",
+   "plant": "Powerton, Illinois",
+   "owner": "NRG Energy",
+   "counted": "1,538 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+   "said": "Mitchell (a) 2 WV Steam - Coal 780 1971 ... KPCo owns a 50% interest in the Mitchell Plant units. WPCo owns the remaining 50%.",
+   "publisher": "American Electric Power",
+   "plant": "Mitchell, West Virginia",
+   "owner": "Kentucky Power (KPCo) and Wheeling Power (WPCo), half each",
+   "counted": "780 MW each half"
+  }
+ ],
+ "events": [
+  {
+   "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+   "said": "The orders direct the Northern Indiana Public Service Company (NIPSCO), CenterPoint Energy, and the Midcontinent Independent System Operator, Inc. (MISO) to take all measures necessary to ensure specified generation units at both the R.M. Schahfer and F.B. Culley electric generating facilities in Indiana are available to operate. ... Certain generation units at these coal plants were scheduled to shut down at the end of 2025. ... Since the U.S. Department of Energy's original orders were issued on December 23, 2025",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2025-12-23",
+   "what": "The Department of Energy ordered two Indiana coal plants, Schahfer and Culley, to stay available past their planned shutdown at the end of 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "NIPSCO, CenterPoint Energy",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Trump Administration Keeps Indiana Coal Electric Generating Units Operating to Support Grid Reliability",
+   "state": {
+    "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+    "said": "Energy.gov December 19, 2026 ... Together, these orders are keeping more than 950 MW of coal-fired generation available ... These orders are in effect beginning on December 19, 2026, through March 18, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-12-19",
+    "what": "The orders were renewed again, from 19 December 2026 through 18 March 2027, keeping more than 950 MW of coal available."
+   }
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-31/html/2025-24102.htm",
+   "said": "An Extension of the Latest Compliance Deadlines for the 2024 Rule's Zero-Discharge Limitations Until 2034 Is Warranted Based on the Adverse Impacts on Customer Rates Resulting From the Cumulative Costs of Complying With Multiple Rules in Short Succession ... BA Transport Water No later than No later than Yes. (Generally Applicable December 31, 2029. December 31, 2034.",
+   "publisher": "Federal Register",
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "EPA put off by five years, to no later than 31 December 2034, the date by which coal plants must meet the 2024 zero-discharge limits on bottom ash transport water.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Environmental Protection Agency",
+   "law": "Clean Water Act, steam electric effluent limitations guidelines",
+   "rank": 2,
+   "title": "Steam electric effluent limitations guidelines: deadline extensions, final rule",
+   "state": {
+    "url": "https://www.epa.gov/newsreleases/epa-reinforces-commitment-supporting-reliable-affordable-coal-fired-electricity",
+    "said": "May 13, 2026 ... is proposing a rule to revise wastewater limits, known as effluent limitations guidelines (ELG), for steam electric power plants that will help improve grid reliability and lower electricity prices while continuing to support clean and safe water resources. If finalized, EPA's proposal is estimated to reduce electricity generation costs by as much as $1.1 billion annually",
+    "publisher": "US Environmental Protection Agency",
+    "is": "followed",
+    "date": "2026-05-13",
+    "what": "EPA proposed to loosen the wastewater limits themselves, which it says could cut generation cost by as much as USD 1.1 billion a year."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
+   "said": "In January 2023, and July 2024, we entered into definitive agreements with Avista Corporation (Avista) and Puget Sound Energy (Puget), respectively, to acquire their respective interests in Colstrip Units 3 and 4 for $0 and completed these 12 acquisitions on January 1, 2026. ... Avista Interests - The 222 megawatts of generation capacity",
+   "publisher": "NorthWestern Energy",
+   "gap": "",
+   "date": "2026-01-01",
+   "what": "NorthWestern Energy took over the Avista and Puget shares of Colstrip Units 3 and 4 in Montana for USD 0, 222 MW of it from Avista.",
+   "kind": "acquisition or merger",
+   "parties": "NorthWestern Energy, Avista, Puget Sound Energy",
+   "law": "",
+   "rank": 2,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
+    "said": "In January 2023, and July 2024, we entered into definitive agreements with Avista Corporation (Avista) and Puget Sound Energy (Puget), respectively, to acquire their respective interests in Colstrip Units 3 and 4 for $0 and completed these 12 acquisitions on January 1, 2026.",
+    "publisher": "NorthWestern Energy",
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "Both purchases closed on 1 January 2026."
+   }
+  },
+  {
+   "url": "https://tristate.coop/tri-state-makes-craig-generating-station-unit-1-available-operate-compliance-doe-emergency-order",
+   "said": "On Dec. 30, 2025, owners of the Craig Station received the emergency order ... Unit 1 went into an outage on Dec. 19, 2025, due to a mechanical failure of a valve. Tri-State and the other co-owners took the necessary steps to repair the valve in a timely manner and as noted, the unit was available to operate by Tuesday, Jan. 20, 2026.",
+   "publisher": "Tri-State Generation and Transmission Association",
+   "gap": "",
+   "date": "2026-01-20",
+   "what": "Craig Unit 1 in Colorado was ready to run again after a valve failed on 19 December 2025, so that its owners could obey a federal order that reached them on 30 December.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy, Salt River Project",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Tri-State makes Craig Generating Station Unit 1 available to operate in compliance with DOE emergency order",
+   "state": {
+    "url": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
+    "said": "Energy.gov December 19, 2026 ... From January through September 2026, during the period covered by previous orders, Craig Unit 1 generated 77,260 megawatt-hours (MWh) of electricity ... The order is in effect from December 26, 2026, through March 24, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-12-19",
+    "what": "The Department of Energy renewed the order from 26 December 2026 through 24 March 2027; the unit made 77,260 MWh from January through September 2026."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "said": "In February 2026, TVA published final supplemental EISs with the preferred alternatives of continued operations of KIF and CUF in conjunction with the other capacity projects being constructed at the Kingston and Cumberland sites. In addition, in February 2026, the TVA Board separately authorized TVA, at the direction and discretion of the Chief Executive Officer (\"CEO\"), to operate KIF and CUF in accordance with all applicable laws and regulatory requirements, including all requirements imposed by any applicable permits, and directed TVA staff to apply for any permits that may be applicable for TVA to continue to operate the coal units along with the new gas units",
+   "publisher": "Tennessee Valley Authority",
+   "gap": "",
+   "date": "2026-02",
+   "what": "The Tennessee Valley Authority board authorized the Kingston and Cumberland coal plants to keep running along with the new gas units at those sites.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Tennessee Valley Authority",
+   "law": "",
+   "rank": 1,
+   "title": "Annual report for the year ended 30 September 2026",
+   "state": {
+    "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+    "said": "Energy.gov December 15, 2026 ... The emergency order directs the Tennessee Valley Authority (TVA) to operate Units 1 and 2 of the coal-fired Cumberland Fossil Plant (Cumberland) in Cumberland City, Tennessee, as needed to meet electricity demand ... TVA's current air permit prohibits simultaneous operation of the two units ... The order is effective from December 15, 2026, through March 14, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "The Department of Energy ordered Cumberland Units 1 and 2 to run as needed through 14 March 2027; the plant's air permit bars running both at once."
+   }
+  },
+  {
+   "url": "https://www.epa.gov/node/299028",
+   "said": "February 19, 2026 ... In today's final action, EPA repealed the Biden Administration's 2024 amendments to the National Emission Standards for Hazardous Air Pollutants: Coal- and Oil-Fired Electric Utility Steam Generating Units (EGUs) - a rule commonly known as the Mercury and Air Toxics Standards for power plants, or simply MATS. ... The final rule is expected to save an estimated $670 million",
+   "publisher": "US Environmental Protection Agency",
+   "gap": "",
+   "date": "2026-02-19",
+   "what": "EPA repealed the 2024 tightening of the mercury and air toxics limits for coal and oil plants, a step it expects to save USD 670 million.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Environmental Protection Agency",
+   "law": "Clean Air Act, Mercury and Air Toxics Standards",
+   "rank": 1,
+   "title": "EPA Continues to Reverse Democrats' War on Beautiful Clean Coal, Finalizes Repeal of Costly Restrictions on Baseload Power Generation",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm",
+    "said": "On February 24, 2026, the EPA promulgated a final rule repealing the majority of the 2024 rule amending the MATS rule, which also has been challenged in the D.C. Circuit.",
+    "publisher": "NRG Energy",
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The repeal is under challenge in the D.C. Circuit."
+   }
+  },
+  {
+   "url": "https://www.ferc.gov/sites/default/files/2026-03/EL26-36-000.pdf",
+   "said": "(Issued March 19, 2026) ... to add a provision (Proposed Tariff Provision) to allocate the costs of keeping Units 17 and 18 of the Schahfer generating plant (collectively, Schahfer Units) in operation ... In this order, we grant the Complaint and find that the Proposed Tariff Provision is just and reasonable, subject to modification",
+   "publisher": "Federal Energy Regulatory Commission",
+   "gap": "",
+   "date": "2026-03-19",
+   "what": "The Federal Energy Regulatory Commission granted the complaint of NIPSCO, so that the cost of keeping Schahfer Units 17 and 18 open under the federal order can be shared out through the MISO tariff.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "NIPSCO, MISO",
+   "law": "Federal Power Act, sections 202(c), 306 and 309",
+   "rank": 1,
+   "title": "Order on Complaint, Northern Indiana Public Service Company LLC v. Midcontinent Independent System Operator, Inc., Docket EL26-36-000",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
+    "said": "In August 2026, NIPSCO filed its Sections 205, 202(c), and 309 filing to recover $38.0 million of net costs incurred in the first quarter of 2026 to comply with the December 2025 Section 202(c) emergency order. In September 2026, NIPSCO filed its Section 205, 202(c), and 309 filing to recover an additional $62.6 million of net costs incurred in the second quarter of 2026",
+    "publisher": "NiSource",
+    "is": "followed",
+    "date": "2026-09",
+    "what": "NIPSCO asked to recover USD 62.6 million of net cost for the second quarter of 2026, after USD 38.0 million for the first."
+   }
+  },
+  {
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67427",
+   "said": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire.",
+   "publisher": "US Energy Information Administration",
+   "gap": "",
+   "date": "2026-04-13",
+   "what": "The Energy Information Administration counted 2.6 GW of coal capacity retired in 2025, the least since 2010, against 8.5 GW that owners had planned.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": "",
+   "rank": 1,
+   "title": "Today in Energy, 13 April 2026",
+   "state": {
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67427",
+    "said": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010.",
+    "publisher": "US Energy Information Administration",
+    "is": "final",
+    "date": "2026-04-13",
+    "what": "The count for 2025 is published."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-secretary-keeps-coal-fired-power-generation-alive-florida",
+   "said": "The emergency order directs the Orlando Utilities Commission (OUC) to ensure that Unit 1 at the Stanton Energy Center (Stanton) in Orlando, Florida, a coal-fired power plant, remains available to operate. Unit 1 was slated to enter a premature extended cold shutdown in June 2026. ... This order is in effect beginning on June 4, 2026, through September 1, 2026.",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-06-04",
+   "what": "The Department of Energy ordered Stanton Unit 1 in Orlando, Florida, to stay available when it was about to go into a long cold shutdown.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Orlando Utilities Commission",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 2,
+   "title": "Energy Secretary Keeps Coal-Fired Power Generation Alive in Florida",
+   "state": {
+    "url": "https://www.energy.gov/node/4861663",
+    "said": "On November 30, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-53 ... This order is in effect beginning on December 1, 2026, through February 28, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The order was renewed from 1 December 2026 through 28 February 2027."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-department-invest-350-million-build-modernize-and-restart-coal-plants",
+   "said": "The four projects selected under DOE's \"Restoring Reliability: Coal Recommissioning and Modernization\" initiative will receive up to $350 million to expand and reinvigorate America's coal fleet through targeted upgrades that increase efficiency, extend plant life, and add dependable capacity. Combined, these projects could add or preserve approximately 3,565 megawatts (MW) of coal-fired generation capacity ... One project in Cumberland, Maryland, plans to recommission a 205-MW coal facility that ceased operations in 2024.",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-06-04",
+   "what": "The Department of Energy chose four coal projects for up to USD 350 million, among them the restart of a 205 MW plant in Cumberland, Maryland, that shut in 2024.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy and four selected projects",
+   "law": "",
+   "rank": 1,
+   "title": "Energy Department to Invest $350 Million to Build, Modernize, and Restart Coal Plants",
+   "state": {
+    "url": "https://www.energy.gov/articles/energy-department-invest-350-million-build-modernize-and-restart-coal-plants",
+    "said": "today announced the selection of four coal modernization and reliability projects",
+    "publisher": "US Department of Energy",
+    "is": "final",
+    "date": "2026-06-04",
+    "what": "The four projects are selected."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-coal-capacity-13-plants-and",
+   "said": "June 4, 2026 ... The DPA funding includes up to $425 million for twelve projects selected to expand and reinvigorate America's coal fleet",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-06-04",
+   "what": "The Department of Energy set aside up to USD 425 million of Defense Production Act money for twelve projects at coal plants.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Alliant, Basin Electric, Duke Energy, East Kentucky Power, Hallador, Wheeling Power and others",
+   "law": "Defense Production Act, Title III",
+   "rank": 1,
+   "title": "Energy Department to Use Defense Production Act Funding to Expand Coal Capacity at 13 Plants and Build Export Infrastructure",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+    "said": "construct a new mechanical draft cooling tower which would allow for continued operation of the 780 MW Mitchell Plant Unit 2 and (b) recover the related estimated investment of $191 million. ... In June 2026, the Department of Energy awarded $51 million to support the WPCo and KPCo Mitchell Plant Cooling Tower investment. In October 2026, the KPSC issued an order conditionally approving construction and cost recovery ... Additionally in October 2026, the WVPSC issued an order approving construction.",
+    "publisher": "American Electric Power",
+    "is": "followed",
+    "date": "2026-10",
+    "what": "Kentucky and West Virginia regulators approved a new cooling tower at Mitchell Unit 2 (780 MW), a USD 191 million job with USD 51 million of federal money awarded in June."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "In July 2026, AGR entered into a PSA to acquire the Longview Power Plant, a 710 MW coal-fired generation facility located in Monongalia County, West Virginia.",
+   "publisher": "American Electric Power",
+   "gap": "",
+   "date": "2026-07",
+   "what": "A unit of American Electric Power agreed to buy the 710 MW Longview coal plant in West Virginia.",
+   "kind": "acquisition or merger",
+   "parties": "American Electric Power, Longview Power",
+   "law": "",
+   "rank": 1,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+    "said": "The transaction is subject to customary closing conditions, including approval from the FERC ... The Company currently expects the acquisition to close in the fourth quarter of 2026 or the first quarter of 2027",
+    "publisher": "American Electric Power",
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "The sale awaited FERC approval and was expected to close in the fourth quarter of 2026 or the first quarter of 2027."
+   }
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+   "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. Pleasants is taking this action to facilitate restructuring negotiations between stakeholders and to support a sale process. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant",
+   "publisher": "Omnis Pleasants, LLC",
+   "gap": "",
+   "date": "2026-07-26",
+   "what": "Omnis Pleasants, owner of the 1,278 MW Pleasants coal plant in West Virginia, filed for Chapter 11 protection to support a sale of the plant.",
+   "kind": "other",
+   "parties": "Omnis Pleasants, State of West Virginia",
+   "law": "US Bankruptcy Code, Chapter 11",
+   "rank": 1,
+   "title": "Omnis Pleasants, LLC Initiates Voluntary Chapter 11 Proceeding to Facilitate Stakeholder Negotiations and Sale Process",
+   "state": {
+    "url": "https://cases.stretto.com/pleasantspowerstation",
+    "said": "On July 26, 2026 (the \"Petition Date\"), Omnis Pleasants, LLC filed a voluntary petition for relief under Chapter 11 of the United States Bankruptcy Code. The Debtor's bankruptcy case is administered under Case No. 26-11169 before the Honorable Karen B. Owens ... Government Bar Date January 22, 2027",
+    "publisher": "Stretto, claims agent of the bankruptcy court",
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The case runs on in the Delaware bankruptcy court, with claims by governments due by 22 January 2027."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+   "said": "In August 2026, the FERC approved the extensions of the Brandon Shores and H.A. Wagner RMR agreements through May 31, 2031.",
+   "publisher": "Talen Energy",
+   "gap": "",
+   "date": "2026-08",
+   "what": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the agreements that pay Talen to keep Brandon Shores and H.A. Wagner open for reliability.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Talen Energy, PJM",
+   "law": "Federal Power Act",
+   "rank": 1,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+    "said": "In September 2026, the Maryland Office of People's Counsel submitted a request for rehearing of the order.",
+    "publisher": "Talen Energy",
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The Maryland Office of People's Counsel asked for a rehearing in September 2026."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+   "said": "Coleto Creek in the Texas segment retired as a coal-fueled facility in September 2026 and is being repowered as a gas-fueled facility with an estimated completion date of December 2026.",
+   "publisher": "Vistra",
+   "gap": "",
+   "date": "2026-09",
+   "what": "Vistra retired its Coleto Creek plant in Texas as a coal plant and began to turn it into a gas plant.",
+   "kind": "failure, fire or closure",
+   "parties": "Vistra",
+   "law": "",
+   "rank": 1,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "said": "Coleto Creek in the Texas segment retired as a coal-fueled facility in September 2026 and is being repowered as a gas-fueled facility with an estimated completion date of December 2026. ... as a natural gas-fueled plant with up to 600 MW of capacity.",
+    "publisher": "Vistra",
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The change to gas was expected to be done in December 2026, with up to 600 MW of capacity."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+   "said": "In September 2026, the Company sold its 12.34% interest in the Keystone generation facility and certain related assets for $73 million in cash, after taking into account closing working capital and other purchase price adjustments. The final proceeds are subject to a customary post-closing true-up. A gain on sale of $66 million",
+   "publisher": "Talen Energy",
+   "gap": "",
+   "date": "2026-09",
+   "what": "Talen sold its 12.34 percent share of the Keystone power plant for USD 73 million in cash, a gain of USD 66 million.",
+   "kind": "acquisition or merger",
+   "parties": "Talen Energy; the buyer is not named",
+   "law": "",
+   "rank": 2,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+    "said": "In September 2026, the Company sold its 12.34% interest in the Keystone generation facility and certain related assets for $73 million in cash, after taking into account closing working capital and other purchase price adjustments. The final proceeds are subject to a customary post-closing true-up.",
+    "publisher": "Talen Energy",
+    "is": "final",
+    "date": "2026-09",
+    "what": "The sale closed in September 2026, subject to a customary true-up."
+   }
+  },
+  {
+   "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf",
+   "said": "Decided September 11, 2026 ... We hold that section 202(c) is best read to apply where the Department identifies a risk of substantial harm from inadequate electricity supply that calls for immediate action by DOE in particular, as opposed to by the states. Because the circumstances DOE identified in the challenged order do not warrant resort to section 202(c) as 7 correctly interpreted, we grant the petitions for review and vacate the Order.",
+   "publisher": "US Court of Appeals for the District of Columbia Circuit",
+   "gap": "",
+   "date": "2026-09-11",
+   "what": "The federal appeals court in Washington struck down the first order that kept the Campbell plant open, holding that the emergency power covers only a risk that calls for immediate federal action.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "State of Michigan, US Department of Energy, Consumers Energy",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Michigan v. Department of Energy, No. 25-1159",
+   "state": {
+    "url": "https://www.energy.gov/documents/202-26-54-202c-centralia-order",
+    "said": "DOE disagrees with the Michigan decision, Fed. Resp'ts' Pet. for Reh'g En Banc or Panel Reh'g, Michigan v. U.S. Dep't of Energy, No. 25-1159 (D.C. Cir. Oct. 26, 2026) and is evaluating its options in light of the court's December 4, 2026, denial of DOE's rehearing petition. In any event, this order is consistent with the opinion in Michigan.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-12-04",
+    "what": "The court refused to rehear the case; the Department of Energy says it disagrees, is weighing its options and still issues orders."
+   }
+  },
+  {
+   "url": "https://www.epa.gov/newsreleases/epa-finalizes-repeal-2024-power-plant-regulations-delivering-300-billion-savings",
+   "said": "September 14, 2026 ... announced the repeal of the majority of the Biden administration's greenhouse gas requirements for U.S. power plants, an action the agency projects will save $310 billion, and proposed rescinding every remaining greenhouse gas standard for the power sector.",
+   "publisher": "US Environmental Protection Agency",
+   "gap": "",
+   "date": "2026-09-14",
+   "what": "EPA repealed most of the 2024 carbon limits on power plants, which it projects will save USD 310 billion.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Environmental Protection Agency",
+   "law": "Clean Air Act, section 111",
+   "rank": 1,
+   "title": "EPA Finalizes Repeal of 2024 Power Plant Regulations, Delivering $300+ Billion in Savings, Proposes Repeal of All Remaining Greenhouse Gas Emissions Standards for Power Plants",
+   "state": {
+    "url": "https://www.epa.gov/stationary-sources-air-pollution/greenhouse-gas-standards-and-guidelines-fossil-fuel-fired-power",
+    "said": "On October 1 and 2, 2026 EPA held a virtual public hearing for the proposed Rescission of the Greenhouse Gas Findings for Fossil Fuel-Fired Power Plants and Repeal of Regulations for Power Plant Greenhouse Gas Emissions Under CAA Section 111.",
+    "publisher": "US Environmental Protection Agency",
+    "is": "still open",
+    "date": "2026-10-02",
+    "what": "A second proposal, to end every remaining greenhouse gas rule for power plants, went through a public hearing on 1 and 2 October 2026."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+   "said": "From the date the first emergency order became effective through September 30, 2026, the amount Consumers expects to seek recovery from FERC associated with the emergency orders, including amounts already requested, is $303 million after applying MISO revenues",
+   "publisher": "CMS Energy",
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Consumers Energy put the net cost of keeping Campbell open under the federal orders at USD 303 million from the first order through 30 September 2026.",
+   "kind": "record or published count",
+   "parties": "Consumers Energy",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Quarterly report for the period ended 30 September 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+    "said": "In January 2026, Consumers filed a request at FERC seeking recovery and allocation of the net financial impact of complying with the May 2025 emergency order, which was $42 million after applying MISO revenues ... FERC approval of this filing, which encompasses recovery sought by the joint 34 Table of Contents owners of J.H. Campbell, remains pending.",
+    "publisher": "CMS Energy",
+    "is": "still open",
+    "date": "2026-10-27",
+    "what": "The first request to recover the cost, for USD 42 million, still awaited FERC approval."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+   "said": "for the Centralia facility for the period of Sept. 13 to Dec. 11, 2026. ... On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
+   "publisher": "TransAlta",
+   "gap": "",
+   "date": "2026-10-01",
+   "what": "The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its cost under the first federal order that holds the Centralia plant open.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "TransAlta",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Management's discussion and analysis, third quarter of 2026",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+    "said": "On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
+    "publisher": "TransAlta",
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The request for the second order was rejected on 19 October; both rulings said that TransAlta may recover cost and may file again."
+   }
+  },
+  {
+   "url": "https://navenergy.com/aps-extends-four-corners-power-plant-operations-beyond-2031/",
+   "said": "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the ... of the Four Corners Power Plant (FCPP) beyond 2031.",
+   "publisher": "Navajo Transitional Energy Company",
+   "gap": "",
+   "date": "2026-10-01",
+   "what": "Navajo Transitional Energy Company said that Arizona Public Service had decided to run the Four Corners coal plant beyond 2031.",
+   "kind": "other",
+   "parties": "Arizona Public Service, Navajo Transitional Energy Company",
+   "law": "",
+   "rank": 1,
+   "title": "APS Extends Four Corners Power Plant Operations Beyond 2031",
+   "state": {
+    "url": "https://navenergy.com/aps-extends-four-corners-power-plant-operations-beyond-2031/",
+    "said": "welcomed the decision by Arizona Public Service to extend the operation of the Four Corners Power Plant (FCPP) beyond 2031.",
+    "publisher": "Navajo Transitional Energy Company",
+    "is": "final",
+    "date": "2026-10-01",
+    "what": "The decision is made; the release gives no new end date."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/documents/doe-order-no-202-26-51",
+   "said": "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... This Order shall be effective on November 15, 2026, through February 12, 2027 ... Issued in Washington, D.C. on this 13th day of November 2026.",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-11-13",
+   "what": "The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available from 15 November 2026 through 12 February 2027.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Consumers Energy, MISO",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Order No. 202-26-51",
+   "state": {
+    "url": "https://www.energy.gov/documents/doe-order-no-202-26-51",
+    "said": "This Order shall be effective on November 15, 2026, through February 12, 2027",
+    "publisher": "US Department of Energy",
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The order runs through 12 February 2027."
+   }
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026075099/hnrg-exhibit_991.htm",
+   "said": "the Indiana Utility Regulatory Commission has approved its previously announced 12-year capacity agreement with a subsidiary of a utility. The Commission's order, issued on November 18, 2026, satisfies the regulatory approval condition to the agreement, which is now effective. ... is expected to generate more than $1 billion in capacity revenue from the Company's Merom Generating Station through mid-2040.",
+   "publisher": "Hallador Energy",
+   "gap": "",
+   "date": "2026-11-18",
+   "what": "Indiana regulators approved a 12-year sale of capacity from Hallador's Merom coal plant, worth more than USD 1 billion through mid-2040.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Hallador Energy; the buyer is a subsidiary of a utility",
+   "law": "",
+   "rank": 1,
+   "title": "Hallador Energy Receives Regulatory Approval for $1B, 12-Year Capacity Sale",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026075099/hnrg-exhibit_991.htm",
+    "said": "The Commission's order, issued on November 18, 2026, satisfies the regulatory approval condition to the agreement, which is now effective.",
+    "publisher": "Hallador Energy",
+    "is": "final",
+    "date": "2026-11-18",
+    "what": "The approval was the last condition, and the agreement is in force."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "said": "Energy.gov December 12, 2026 ... The emergency order directs TransAlta Centralia Generation, LLC (TransAlta) to ensure that Unit 2 of the Centralia Generating Facility in Centralia, Washington, a coal-fired electric generating unit, remains available to operate. Centralia Unit 2 was originally scheduled to shut down at the end of 2025. ... The unit can generate up to 729.9 megawatts (MW) of electricity",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-12-12",
+   "what": "The Department of Energy again ordered Centralia Unit 2 in Washington to stay available, a coal unit of up to 729.9 MW that was due to shut at the end of 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "TransAlta",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Energy Secretary Keeps Northwest Coal Electric Generating Unit Online",
+   "state": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000117184326008036/exh_991.htm",
+    "said": "Dec. 14, 2026 ... The Order mandates that Centralia Unit 2 in Washington state remain available for operation, for a period of 90 days, until March 12, 2027. TransAlta will continue to comply with the Order and to work with the U.S. Department of Energy and Washington state government in relation thereto.",
+    "publisher": "TransAlta",
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "TransAlta said it will comply for the 90 days of the order, until 12 March 2027."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "said": "Energy.gov December 15, 2026 ... The emergency order directs the Tennessee Valley Authority (TVA) to operate Units 1 and 2 ... The order follows an application submitted by TVA on November 30, 2026. ... have a combined nameplate capacity of 2,210 MW.",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-12-15",
+   "what": "The Department of Energy ordered both units of the Cumberland coal plant in Tennessee, 2,210 MW, to run as needed this winter, at the request of the Tennessee Valley Authority.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Tennessee Valley Authority",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+   "state": {
+    "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+    "said": "The order is effective from December 15, 2026, through March 14, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "The order runs through 14 March 2027."
+   }
+  },
+  {
+   "url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+   "said": "Energy.gov December 19, 2026 ... The order directs Northern States Power-Minnesota (NSP) and the Midcontinent Independent System Operator, Inc. (MISO) to ensure Unit 1 at the coal-fired Sherburne County Generating Station (Sherco) in Sherburne County, Minnesota, remains available to operate. ... Sherco Unit 1 was originally slated to shut down in 2026.",
+   "publisher": "US Department of Energy",
+   "gap": "",
+   "date": "2026-12-19",
+   "what": "The Department of Energy ordered Unit 1 of the Sherco coal plant in Minnesota, due to shut in 2026, to stay available.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Northern States Power-Minnesota (Xcel Energy), MISO",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts",
+   "state": {
+    "url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+    "said": "The order is in effect from December 31, 2026, through March 31, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "still open",
+    "date": "2026-12-19",
+    "what": "The order runs from 31 December 2026 through 31 March 2027."
+   }
+  },
+  {
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_a",
+   "said": "Data for October 2026 Release Date: December 22, 2026 ... Table 6.07.A. Capacity Factors for Utility Scale Generators Primarily Using Fossil Fuels Coal ... Time Adjusted Capacity (MW) Capacity Factor ... 2025 169,851.7 48.8% ... October 167,461.9 41.6% ... Values for 2026 are preliminary.",
+   "publisher": "US Energy Information Administration",
+   "gap": "",
+   "date": "2026-12-22",
+   "what": "The Energy Information Administration put US coal capacity in operation at 167,461.9 MW in October 2026, run at 41.6 percent of its capacity that month; for all of 2025 it was 169,851.7 MW at 48.8 percent.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": "",
+   "rank": 1,
+   "title": "Electric Power Monthly, Table 6.07.A, data for October 2026",
+   "state": {
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_a",
+    "said": "Next Release Date: January 25, 2027 ... Values for 2026 are preliminary.",
+    "publisher": "US Energy Information Administration",
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The figures for 2026 are preliminary; the next release is due on 25 January 2027."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.ecpgp.com/",
+   "why": "robots file refused (HTTP 403): the owner's page for the Gavin and Lightstone coal plants"
+  },
+  {
+   "url": "https://www.sierraclub.org/press-releases",
+   "why": "robots file refused (HTTP 403): a party's own releases in the emergency order cases"
+  },
+  {
+   "url": "https://www.sercapitalpartners.com/",
+   "why": "robots file shuts Claude out by name: the owner of Charah Solutions"
+  },
+  {
+   "url": "https://www.citybiz.co/",
+   "why": "robots file shuts Claude out by name"
+  },
+  {
+   "url": "https://cases.ra.kroll.com/",
+   "why": "robots file shuts Claude out by name"
+  },
+  {
+   "url": "https://www.michigan.gov/ag/news/press-releases",
+   "why": "robots file refused (HTTP 403): the Attorney General's releases on the Campbell case"
+  },
+  {
+   "url": "https://www.publicpower.org/",
+   "why": "HTTP 403: the public power association's news on the orders"
+  },
+  {
+   "url": "https://www.gavinpower.com/",
+   "why": "no answer from the server: the Gavin plant's own site"
+  },
+  {
+   "url": "https://www.lightstonegen.com/",
+   "why": "no answer from the server: Lightstone Generation's own site"
+  }
+ ]
+}

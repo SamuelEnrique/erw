@@ -1,0 +1,22 @@
+{
+ "by": "second reader, queue 2c",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "Note: FERC accepted the process subject to condition; that the charge is published before each year's requests stands in the commissioner's concurrence attached to the order."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Note: the 20% and the 50% also come after what the load owes is collected; the forfeit in (h)(1)(E) is worded as security posted under an intermediate agreement."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

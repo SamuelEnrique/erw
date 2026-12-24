@@ -1,0 +1,772 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "editor, queue 4",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Golden State Wind",
+   "role": {
+    "value": "Held a federal lease for offshore wind off California. In April 2026 it agreed to give the lease up.",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases",
+    "publisher": "US Department of the Interior",
+    "as_of": "2026-04-27"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.goldenstatewind.com/",
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW.",
+    "publisher": "Golden State Wind"
+   },
+   "owner": {
+    "value": "Ocean Winds, itself a joint venture of EDP Renewables and ENGIE, and Reventus Power, a portfolio company of CPP Investments",
+    "as": "owner",
+    "url": "https://www.goldenstatewind.com/",
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW. ... Created as a 50/50 joint venture of EDP Renewables and ENGIE ... As a portfolio company of CPP Investments’ Sustainable Energies group, Reventus invests flexibly",
+    "publisher": "Golden State Wind"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Bluepoint Wind",
+   "role": {
+    "value": "Held a federal offshore wind lease (OCS-A 0537). In April 2026 it agreed to give the lease up.",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases ... Bluepoint Wind offshore wind project (Lease No. OCS-A 0537)",
+    "publisher": "US Department of the Interior",
+    "as_of": "2026-04-27"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior"
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners, a part of BlackRock (50%), and Ocean Winds (50%)",
+    "as": "owner",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Current Hydro",
+   "role": {
+    "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
+    "said": "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams.",
+    "publisher": "Current Hydro",
+    "as_of": "2026-12-21",
+    "url": "https://www.currenthydro.com/"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm.",
+    "publisher": "Current Hydro",
+    "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction"
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners, an infrastructure investment firm",
+    "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm.",
+    "publisher": "Current Hydro",
+    "as": "owner",
+    "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Grid Strategies",
+   "role": {
+    "value": "Advises on transmission planning, interconnection, load growth and the rules of FERC and the states.",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Grid Strategies",
+    "as_of": "2026-12-16"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "officially joins Enverus, the Energy Performance Company. ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Grid Strategies"
+   },
+   "owner": {
+    "value": "Enverus, which it joined on 16 December 2026",
+    "as": "owner",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "(Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Grid Strategies"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Enverus",
+   "role": {
+    "value": "Sells energy data and software; its datasets include transmission and interconnection. In December 2026 it took in Grid Strategies, a grid policy consultancy, as part of its power and renewables team.",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "(Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Enverus’ proprietary power, transmission, gas, land, interconnection, and market datasets. Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Grid Strategies",
+    "as_of": "2026-12-16"
+   },
+   "status": {
+    "value": "Private",
+    "said": "private equity funds affiliated with Blackstone (“Blackstone”) have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
+   },
+   "owner": {
+    "value": "Blackstone, whose private equity funds agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital",
+    "said": "AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "as": "owner",
+    "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Pearl Street Technologies",
+   "role": {
+    "value": "Sells software that automates interconnection studies for grid operators and developers; it says operators have contracted it for more than 500 GW and that it has modeled more than 2000 generation and storage projects.",
+    "said": "500+ GW contracted by ISOs to automate interconnection processes 2000+ Projects Modeled more than 2000 generation and storage projects",
+    "publisher": "Pearl Street Technologies",
+    "as_of": "2026-12-21",
+    "url": "https://pearlstreettechnologies.com/"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "said": "By Pearl Street Technologies, a Part of Enverus",
+    "publisher": "Pearl Street Technologies",
+    "url": "https://pearlstreettechnologies.com/"
+   },
+   "owner": {
+    "value": "Enverus, of which it is a part",
+    "as": "owner",
+    "url": "https://pearlstreettechnologies.com/about-us/",
+    "said": "Pearl Street Technologies, a Part of Enverus was founded in 2018 in Pittsburgh, Pennsylvania.",
+    "publisher": "Pearl Street Technologies"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Nira Energy",
+   "role": {
+    "value": "Sells software that developers use to choose sites and make queue decisions before and during interconnection studies; it reports more than 100 developers as users and more than 700 GW of projects modeled.",
+    "said": "100+ Developers Use Nira Energy 700+ GW Projects Modeled ... Enable Generation Developers to make smarter siting and queue decisions",
+    "publisher": "Nira Energy",
+    "as_of": "2026-12-21",
+    "url": "https://www.niraenergy.com/"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy",
+    "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy ... the company has been profitable since its founding in 2021",
+    "publisher": "Energize Capital, an investor in Nira Energy"
+   },
+   "owner": {
+    "value": "Energize Capital, which led the investment of May 2025 and took two seats on the board",
+    "said": "May 29th, 2025 ... Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira's board.",
+    "publisher": "Energize Capital, an investor in Nira Energy",
+    "as": "investors",
+    "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+   },
+   "round": {
+    "value": "Strategic growth investment, not disclosed",
+    "said": "May 29th, 2025 ... Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira's board.",
+    "publisher": "Energize Capital, an investor in Nira Energy",
+    "date": "2025-05-29",
+    "kind": "Strategic growth investment",
+    "amount": "not disclosed",
+    "investors": "led by Energize Capital",
+    "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+   }
+  },
+  {
+   "name": "GridStrong",
+   "role": {
+    "value": "Sells software that tests the models project owners must hand in, across an operator's whole interconnection queue, and reports pass or fail against that operator's rules.",
+    "said": "Automated model quality testing across the interconnection queue, tested against the operator's own rulebook, with pass or fail and the evidence delivered into the operator's systems.",
+    "publisher": "GridStrong",
+    "as_of": "2026-12-21",
+    "url": "https://www.gridstrong.ai/"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong"
+   },
+   "owner": {
+    "value": "Congruent Ventures (lead of the seed round), Energize Capital and ENGIE",
+    "as": "investors",
+    "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong"
+   },
+   "round": {
+    "value": "Seed, USD 10 million",
+    "date": "2025-09-17",
+    "kind": "Seed",
+    "amount": "USD 10 million",
+    "investors": "led by Congruent Ventures",
+    "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+    "said": "Sep 17th, 2025 ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in GridStrong"
+   }
+  },
+  {
+   "name": "Piq Energy",
+   "role": {
+    "value": "Sells software that runs the power system studies a project needs to connect, in minutes rather than months. It serves developers of generation, large loads and utilities.",
+    "url": "https://www.piqenergy.com/",
+    "said": "With traditional approaches, grid studies take months, delay interconnection, and constrain the grid. With Piq, grid studies take minutes ... Large Loads ... Piq runs power system studies in minutes.",
+    "publisher": "Piq Energy",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.piqenergy.com/article/piq-energy-raises",
+    "said": "Piq raises $5M seed round Oversubscribed round",
+    "publisher": "Piq Energy"
+   },
+   "owner": {
+    "value": "Active Impact Investments, which lists it among its holdings; the other holders are not named on a page of theirs that could be read",
+    "as": "investors",
+    "url": "https://www.activeimpactinvestments.com/portfolio",
+    "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers",
+    "publisher": "Active Impact Investments, an investor in Piq Energy"
+   },
+   "round": {
+    "value": "Seed, USD 5 million",
+    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
+    "publisher": "Piq Energy",
+    "date": "2026-07-08",
+    "kind": "Seed",
+    "amount": "USD 5 million",
+    "investors": "",
+    "url": "https://www.piqenergy.com/article/piq-energy-raises"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "The Midcontinent grid operator, MISO, asked FERC to change its rules so as to speed up what it calls its legacy queue. It filed the plan, the Legacy Queue Acceleration Proposal, on 21 September 2026 and asked that it take effect on 19 October.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Midcontinent Independent System Operator (MISO); FERC",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf",
+   "title": "Combined Notice of Filings #1, Federal Register, 25 September 2026",
+   "said": "Docket Numbers: ER26–3813–000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026–09–21_Att X ... Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921–5258.",
+   "publisher": "Federal Energy Regulatory Commission, in the Federal Register",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "Comments on the filing were due by 5 October 2026. FERC's answer was not found on any page that could be opened.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf",
+    "said": "Docket Numbers: ER26–3813–000. ... Filed Date: 9/21/26. ... Accession Number: 20260921–5258. ... Comment Date: 5 p.m. ET 10/5/26.",
+    "publisher": "Federal Energy Regulatory Commission, in the Federal Register"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "AES wrote off USD 128 million before tax in the first nine months of 2026 on US renewable projects that it judged no longer viable, after USD 132 million in the same months of 2025. When it gives a project up, it writes off all it has spent on developing it. The report does not say how many of these projects were waiting in an interconnection queue, or what part of the sum was queue deposits.",
+   "kind": "record or published count",
+   "parties": "AES",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+   "title": "AES Corporation, quarterly report to 30 September 2026 (Form 10-Q)",
+   "said": "AES Clean Energy Development has a pipeline of U.S. renewables projects that are in various stages of development and construction. In some cases, if development efforts are not successful, the Company may abandon a particular project, writing off all the intangible assets and capitalized development costs incurred. ... The Company recognized $128 million and $132 million of pre-tax asset impairment expense related to the write-off of projects that were determined to be no longer viable during the nine months ended September 30, 2026 and 2025, respectively.",
+   "publisher": "The AES Corporation (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "USD 90 million of it fell in the third quarter of 2026, mostly after a review of budgets and of projects still in development.",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+    "said": "The $90 million of pre-tax impairment expense recorded during the three months ended September 30, 2026 was primarily related to a review of project budgets and the strategic evaluation of certain development-stage assets, resulting in the write-down of projects that no longer meet our investment criteria.",
+    "publisher": "The AES Corporation (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-05-09",
+   "what": "ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.",
+   "kind": "private round or project finance",
+   "parties": "ThinkLabs AI; GE Vernova",
+   "law": false,
+   "rank": 2,
+   "url": "https://thinklabs.ai/news?58806ce6_page=3",
+   "title": "ThinkLabs AI, news",
+   "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova.",
+   "publisher": "ThinkLabs AI",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-22",
+    "what": "The company now names Energy Impact Partners as leader of its USD 28 million Series A, with NVIDIA's venture arm and Edison International. Its founder and chief executive was a general manager at GE Vernova.",
+    "url": "https://thinklabs.ai/about",
+    "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International. ... served as General Manager of Grid Orchestration at GE Vernova",
+    "publisher": "ThinkLabs AI"
+   }
+  },
+  {
+   "gap": "The Interior Department agreed with two offshore wind developers to end their",
+   "date": "2026-04-27",
+   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases, on the model of its earlier deal with TotalEnergies. Bluepoint Wind belongs half to Global Infrastructure Partners, part of BlackRock, and half to Ocean Winds. Global Infrastructure Partners is to be repaid the bid for its lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, is also half owned by Ocean Winds. It can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Global Infrastructure Partners; Ocean Winds; Bluepoint Wind; Golden State Wind",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+   "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+   "said": "following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind. ... has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse ... California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-22",
+    "what": "Eight states, New York first among them, sued on 22 September 2026 in a federal court in New York to undo the Bluepoint Wind settlement and the cancellation of its lease. It concerns that one lease.",
+    "url": "https://www.mass.gov/doc/bluepoint-complaint/download",
+    "said": "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE EASTERN DISTRICT OF NEW YORK STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... between the United States and Bluepoint that unlawfully cancels offshore wind lease number OCS-A 0537 (the Lease) ... Vacating the Lease cancellation and Settlement Agreement",
+    "publisher": "State of New York and seven other states (their complaint)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "California's grid operator, CAISO, lists the projects that left its older study groups by name. The largest exit of 2026 was Jove Solar, a 2,000 MW solar and battery project in La Paz County, Arizona, withdrawn on 16 July 2026 at the developer's request, more than five years after it applied. Other large ones were Ranegras PVS (700 MW, 7 April), Yuha Desert Battery (600 MW, 28 May) and Descendant Ranch 1 (500 MW, 27 May), which had a signed agreement. The report leaves out Cluster 15 and later groups.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO); Jove Solar; Ranegras PVS; Yuha Desert Battery; Descendant Ranch 1",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 The California ISO Controlled Grid Generation Queue for All ... DESCENDANT RANCH 1 1496 4/11/2018 4/16/2018 WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 Energy Only ... Executed IC Request ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 Energy Only Off-Peak LA PAZ AZ ... IC Request ... RANEGRAS PVS 2025 4/7/2021 4/15/2021 WITHDRAWN 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 Full Capacity ... YUHA DESERT BATTERY 2176 4/2/2021 4/15/2021 WITHDRAWN 5/28/2026 C14 Storage Batter 633.10 600 Energy Only",
+   "publisher": "California ISO",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The exits go on: the last one the report shows is dated 14 December 2026.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 The California ISO Controlled Grid Generation Queue for All: Active ... WITHDRAWN 12/14/2026",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12",
+   "what": "Five requests of 1,300 MW each (G1051 to G1055) stood in the first group study of the Bonneville Power Administration (BPA), its list of December 2025 shows. The list gives queue numbers and not the developers' names.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-1-Cost-Estimate.pdf",
+   "title": "Interconnection Customer's share of the Phase One Cluster Study of the Transition Cluster",
+   "said": "share of the Phase One Cluster Study of the Transition Cluster (revised December 2025) ... G1051 1300 $68,214.71 G1052 1300 $68,214.71 G1053 1300 $68,214.71 G1054 1300 $68,214.71 G1055 1300 $68,214.71",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "All five have withdrawn, BPA wrote in September 2026. They were in the South Oregon 1 area, where 17 requests left and three remain.",
+    "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+    "said": "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its North 1 area, in central Washington, after the first phase of its group study: 14 requests withdrew, and 21 remain, for 6,850 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-NO1_P1-R1.pdf",
+   "title": "2025 Transition Cluster Study, North 1, Phase 1, Revision 1",
+   "said": "September 2026 ... Withdrawals: G0639, G0732, G0744, G0760, G0761, G0817, G0819, G0820, G0914, G0915, G0954, G1010, G1043, G1047 ... It includes 21 total IRs seeking a total combined 6,850 MW of Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Lower Columbia 1 area, in northern Oregon, after the first phase of its group study: 9 requests withdrew, and 15 remain, for 4,877 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-LC1_P1-R1.pdf",
+   "title": "2025 Transition Cluster Study, Lower Columbia 1, Phase 1, Revision 1",
+   "said": "September 2026 ... Withdrawals: G0699, G0728, G0795, G0797, G0838, G0839, G0946, G0989, G1041 ... It includes 15 total IRs seeking a total combined 4,877 MW of Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Tri-Cities/Umatilla 1 area, in southeastern Washington and northern Oregon, after the first phase of its group study: 8 requests withdrew, and 15 remain, for 6,736 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-TU1_P1-R1.pdf",
+   "title": "2025 Transition Cluster Study, Tri-Cities/Umatilla 1, Phase 1, Revision 1",
+   "said": "September 2026 ... withdrawals of the following requests: G0778, G0834, G0854, G0855, G0872, G0965, G1012, and G1013. ... It includes 15 total IRs seeking a combined total of 6,736 MW of Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Lower Columbia 2 area, in the Columbia Gorge, in Oregon and Washington, after the first phase of its group study: 4 requests withdrew, and 14 remain, for 4,123 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-LC2_P1-R1.pdf",
+   "title": "2025 Transition Cluster Study, Lower Columbia 2, Phase 1, Revision 1",
+   "said": "September 2026 ... withdrawals of the following requests: G0792, G0796, G0947 and G0948. ... It includes 14 total IRs seeking a total combined 4,123 MW of Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Western Washington area, in Mason, Thurston and Cowlitz counties, after the first phase of its group study: 3 requests withdrew, and 4 remain, for 850 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-WE1_P1-R1.pdf",
+   "title": "2025 Transition Cluster Study, Western Washington, Phase 1, Revision 1",
+   "said": "September 2026 ... withdrawals of the following requests: G0973, G0921 and G0992. ... It includes 4 total IRs seeking combined 850 MW total Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "From January to March 2026 9 projects left CAISO's older study groups, for 1,509 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 3/9/2026 C08 Wind Turbine Wind 206 200 ... 2/9/2026 C13 Storage Batter 675 220 ... 1/7/2026 C13 Storage Batter 407 400 ... 2/13/2026 C14 Storage Batter 50.50 49.20 ... 1/14/2026 C14 Storage Batter 213.55 200 ... 3/24/2026 C14 Photovoltaic Stora Solar Batte 131.43 65.47 130 ... 3/4/2026 C14 Photovoltaic Stora Solar Batte 163.2680 163.2680 160 ... 2/13/2026 C14 Storage Batter 51.40 50 ... 2/4/2026 C14 Storage Batter 102.04 100",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 3/9/2026 C08 Wind Turbine Wind 206 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "1,509",
+     "how": "200 + 220 + 400 + 49.20 + 200 + 130 + 160 + 50 + 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "In April 2026 9 projects left CAISO's older study groups, for 2,625 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 4/7/2026 C14 Storage Batter 203.6990 200 ... 4/7/2026 C14 Storage Batter 151.7416 150 ... 4/20/2026 C14 Storage Batter 100.90 100 ... 4/20/2026 C14 Storage Batter 201.80 200 ... 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 ... 4/27/2026 C14 Storage Batter 408.12 400 ... 4/23/2026 C14 Storage Batter 410.76 400 ... 4/7/2026 C14 Storage Batter 213.5487 200 ... 4/7/2026 C14 Photovoltaic Stora Solar Batte 286.13 286.13 275",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 4/7/2026 C14 Storage Batter 203.6990 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "2,625",
+     "how": "200 + 150 + 100 + 200 + 700 + 400 + 400 + 200 + 275"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "In May 2026 12 projects left CAISO's older study groups, for 3,070 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 ... 5/13/2026 C12 Storage Batter 200 200 ... 5/21/2026 C13 Storage Batter 52 50 ... 5/14/2026 C14 Storage Batter 256.29 250 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 410 411.3018 400 ... 5/28/2026 C14 Storage Batter 30.80 30 ... 5/26/2026 C14 Storage Photo Batter Solar 430.1920 430.1920 300 ... 5/27/2026 C14 Storage Batter 200 200 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 223.33 110.87 220 ... 5/28/2026 C14 Storage Batter 71.30 70 ... 5/28/2026 C14 Storage Batter 633.10 600 ... 5/14/2026 C14 Storage Batter 256 250",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "3,070",
+     "how": "500 + 200 + 50 + 250 + 400 + 30 + 300 + 200 + 220 + 70 + 600 + 250"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "In June 2026 7 projects left CAISO's older study groups, for 1,865 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 6/19/2026 C10 Wind Turbine Wind 400 400 ... 6/8/2026 C14 Storage Batter 400 400 ... 6/1/2026 C14 Storage Batter 120.62 100 ... 6/1/2026 C14 Storage Batter 365.12 300 ... 6/26/2026 C14 Storage Batter 100.90 65 ... 6/1/2026 C14 Storage Batter 312.96 300 ... 6/1/2026 C14 Storage Batter 312.96 300",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "1,865",
+     "how": "400 + 400 + 100 + 300 + 65 + 300 + 300"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12",
+   "what": "From July to December 2026 15 projects left CAISO's older study groups, for 4,810 MW (computed), by the days of withdrawal in its queue report (the report was run on 21 December). The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200 ... 9/16/2026 C11 Storage Batter 124.30 120 ... 10/6/2026 C12 Storage Batter 354.88 350 ... 8/25/2026 C12 Storage Photo Batter Solar 360 360 360 ... 7/13/2026 C13 Storage Photo Batter Solar 84.8117 84.9957 80 ... 7/29/2026 C13 Storage Batter 256.8750 250 ... 7/13/2026 C14 Storage Batter 75.60 75 ... 11/9/2026 C14 Storage Batter 102.6720 100 ... 7/1/2026 C14 Storage Batter 79.5871 75 ... 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 ... 12/8/2026 C14 Photovoltaic Stora Solar Batte 153.50 153.50 150 ... 9/17/2026 C14 Storage Batter 300 300 ... 12/14/2026 C14 Storage Batter 213.5957 200 ... 8/12/2026 C14 Storage Batter 252 250 ... 7/16/2026 C14 Storage Batter 304.3999 300",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "4,810",
+     "how": "200 + 120 + 350 + 360 + 80 + 250 + 75 + 100 + 75 + 2000 + 150 + 300 + 200 + 250 + 300"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-02-09",
+   "what": "Two of the 11 areas in the first group study of the Bonneville Power Administration (BPA), Western Oregon and South Oregon 2, began 2026 with 37 requests for 9,160 MW together (computed). The whole group had 167 requests.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+   "title": "Transition Cluster, Phase One Review Meeting, 9 February 2026",
+   "said": "Customer Review Period Meeting February 9, 2026 ... GRAND TOTAL 167 60,499 -41,567 59 ... South2 8 2,700 -1,700 2 ... WestOR 29 6,460 -4,040 10 ... 11 Cluster Areas",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "Every request in both areas has withdrawn.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "167 Transition Requests were evaluated in the Phase One Cluster Study ... (SO2) South Oregon 2 [All Requests Withdrawn] ... (WE2) Western OR [All Requests Withdrawn] ... Current Status (Last Updated: 12/02/26)",
+    "publisher": "Bonneville Power Administration"
+   },
+   "computed": [
+    {
+     "figure": "37",
+     "how": "29 + 8"
+    },
+    {
+     "figure": "9,160",
+     "how": "6,460 + 2,700"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its South Oregon 1 area, in Crook and Lake counties, after the first phase of its group study: 17 requests withdrew, and 3 remain, for 980 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+   "title": "2025 Transition Cluster Study, South Oregon 1, Phase 1, Revision 2",
+   "said": "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "Enverus, an energy data and software company, took in Grid Strategies, a",
+   "date": "2026-12-16",
+   "what": "Enverus, an energy data and software company, took in Grid Strategies, a consultancy on transmission planning, interconnection and federal grid policy. The release gives no price.",
+   "kind": "acquisition or merger",
+   "parties": "Enverus; Grid Strategies",
+   "law": false,
+   "rank": 2,
+   "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+   "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
+   "said": "AUSTIN, Texas (Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company. ... Enverus is a leading energy AI and technology company",
+   "publisher": "Grid Strategies",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Grid Strategies is now part of the Power & Renewables team of Enverus.",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Grid Strategies"
+   }
+  },
+  {
+   "gap": "Blackstone's private equity funds agreed to buy Enverus, an energy data company,",
+   "date": "2025-08-06",
+   "what": "Blackstone's private equity funds agreed to buy Enverus, an energy data company, from Hellman & Friedman and Genstar Capital.",
+   "kind": "acquisition or merger",
+   "parties": "Blackstone; Enverus; Hellman & Friedman; Genstar Capital",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
+   "title": "Blackstone Announces Agreement to Acquire Enverus",
+   "said": "NEW YORK, NY, AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+   "publisher": "Genstar Capital",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "Enverus's chief executive spoke in December 2026 of the last year with the backing of Blackstone. No notice of the closing was found.",
+    "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+    "said": "(Dec. 16, 2026) ... said Manuj Nikhanj, CEO of Enverus. ... specifically in the last year with the backing of Blackstone",
+    "publisher": "Grid Strategies"
+   }
+  },
+  {
+   "gap": "Piq Energy, whose software runs the grid studies needed to connect new",
+   "date": "2026-07-08",
+   "what": "Piq Energy, whose software runs the grid studies needed to connect new projects, announced a USD 5 million seed round.",
+   "kind": "private round or project finance",
+   "parties": "Piq Energy; Active Impact Investments",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "title": "Piq raises $5M seed round",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
+   "publisher": "Piq Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-07-08",
+    "what": "The company says that the round was oversubscribed. It does not name the investors there.",
+    "url": "https://www.piqenergy.com/article/piq-energy-raises",
+    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck",
+    "publisher": "Piq Energy"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
+   "why": "terms bar an automated reader (Substack); it tells of the request for a free exit"
+  },
+  {
+   "url": "https://www.enverus.com/newsroom/",
+   "why": "its robots file cannot be read (403); it would carry the release of 13 March 2025 on Pearl Street"
+  },
+  {
+   "url": "https://www.utilitydive.com/news/ferc-miso-interconnection-queue-study/875449/",
+   "why": "answers 403; by a reader's search extract it reports FERC's approval of the free exit"
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19661/combined-notice-of-filings-1",
+   "why": "robots file; the same notice was read at govinfo.gov"
+  }
+ ]
+}

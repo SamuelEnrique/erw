@@ -1,0 +1,61 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "DISA Uranium: its latest funding round is private placement, more than USD 45 million of further commitments, which take the placement to more than USD 150 million, 2026-12-14, from Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-15: How much enrichment the United States will need is wide open: LIS Technologies, which wants to sell it, told investors that the need in 2045 ranges from about 11 million SWU in a low case to about 39 million SWU in a case in which nuclear capacity about triples by 2050. It put today's US capacity at less than 5 million SWU a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+   "said": "projected U.S. separative work unit (“SWU”) requirements range from approximately 11 million SWU in 2045 under the low-case scenario to approximately 39 million SWU in 2045 under a high-growth scenario in which U.S. nuclear capacity approximately triples by 2050. By comparison, current U.S. domestic enrichment capacity is less than 5 million SWU per year"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"How much enrichment the United States will need is wide open: LIS Technologies, which wants to sell it, told investors that the need in 2045 ranges from about 11 million SWU in a low case to about 39 million SWU in a case in which nuclear capacity about triples by 2050. It put today's US capacity at less than 5 million SWU a year.\" is still open as of 2026-12-15: These are scenarios of a market study, not orders. The low case itself has about 114 GWe of US reactors in 2045, against about 99 GWe on 31 March 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+   "said": "Under the low-case scenario presented in the UxC Report, U.S. nuclear capacity is projected to be approximately 114 GWe in 2045, compared to approximately 99 GWe of operable capacity as of March 31, 2026."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-05: Antares signed a multi-year contract with Urenco for HALEU for its microreactors, which Urenco calls the first of its kind.",
+   "url": "https://www.urenco.com/services/advanced-fuels",
+   "said": "On track to make customer deliveries in the early 2030s. Antares Nuclear and Urenco signed the first long-term, multi-year commercial contract for a supply of HALEU in May, 2026. This is to power Antares' factory-produced microreactors."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Antares signed a multi-year contract with Urenco for HALEU for its microreactors, which Urenco calls the first of its kind.\" is still open as of 2026-11-16: Urenco's HALEU plant at Capenhurst is still being developed and is planned to come online in 2031.",
+   "url": "https://www.urenco.com/news/global/2026/urenco-signs-haleu-deal-with-swedish-amr-company",
+   "said": "16 November 2026 ... a HALEU facility that is already under development ... our Advanced Fuels Facility in Capenhurst, which is planned to come online in 2031."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-08-13: Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.",
+   "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results",
+   "said": "In Almelo, a new centrifuge hall has been built; and in Gronau, the first new centrifuges have been installed in an existing plant"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.\" is still open as of 2026-12-22: Urenco's page, read that day, says it is adding a further 1.5 million SWU a year at Almelo, the later part from 2030, and about 20% in Germany. It says its new US plant, once it runs from 2032, will let it supply more than 45% of US demand for enriched uranium.",
+   "url": "https://www.urenco.com/services/enrichment",
+   "said": "Once operational from 2032, the new plant will increase capacity at our US site by nearly 50%, enabling us to supply more than 45% of US demand for enriched uranium. ... at our site in Almelo, the Netherlands, is progressing as planned. In 2025, we announced our intention to double our expansion target, adding a further 1.5 million SWU of capacity, with the latter phase expected to come online from 2030 onwards. At our German site, construction activity on our expansion project to increase enrichment capacity by around 20% is also continuing"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-03: DISA Uranium said it plans to build a uranium processing facility at the Lisbon Valley Mill site in San Juan County, Utah, owned by a BHP subsidiary, and signed a memorandum of understanding with Utah.",
+   "url": "https://disauranium.com/news/",
+   "said": "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"DISA Uranium said it plans to build a uranium processing facility at the Lisbon Valley Mill site in San Juan County, Utah, owned by a BHP subsidiary, and signed a memorandum of understanding with Utah.\" is still open as of 2026-12-14: DISA is still weighing whether to buy the site and rebuild there. For the site it has a memorandum of understanding, which is not binding, and an agreement that gives it access.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "Under a Memorandum of Understanding (MOU) and site access agreement with BHP Legacy Assets and Rio Algom Mining LLC, DISA Uranium is evaluating a potential acquisition and redevelopment of the site. ... the non-binding nature of the MOUs"
+  }
+ ]
+}

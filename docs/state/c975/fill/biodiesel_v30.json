@@ -1,0 +1,79 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "a mender, chain 975",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "A credit under California's Low Carbon Fuel Standard, which stands for one metric ton of greenhouse gas, sold for USD 88 on average in November 2026, with 4,340,000 credits changing hands. The average was USD 63 in the first quarter of 2026, USD 65 in the second and USD 75 in the third, and USD 60 over the whole of 2025.",
+   "kind": "record or published count",
+   "parties": "California Air Resources Board",
+   "law": false,
+   "rank": 2,
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2026-12/November%202026%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf",
+   "title": "Monthly LCFS Credit Transfer Activity Report for November 2026",
+   "said": "Monthly LCFS Credit Transfer Activity Report for November 2026 Posted on 12/08/2026 ... Total Volume¹ ² Average Price¹ ³ (numbers) (credits-MTs) ($ per Credit) Nov-26 312 4,340,000 $88 ... Q3 2026 1,264 18,228,000 $75 Q2 2026 1,300 17,245,000 $65 Q1 2026 1,238 17,527,000 $63 ... CY 2025 4,486 79,088,000 $60",
+   "publisher": "California Air Resources Board",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "A year before, in November 2025, the average was USD 56 a credit, with 3,805,000 credits changing hands.",
+    "url": "https://ww2.arb.ca.gov/sites/default/files/2025-12/November%202025%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf",
+    "publisher": "California Air Resources Board",
+    "said": "Monthly LCFS Credit Transfer Activity Report for November 2025 Posted on 12/9/2025 ... (credits-MTs) ($ per Credit) Nov-25 216 3,805,000 $56"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "The bank of unused credits in California's Low Carbon Fuel Standard shrank to 34.80 million metric tons at the end of June 2026. Fuel suppliers ran up 10.21 million tons of deficits in the second quarter of 2026, against 8.15 million tons of new credits.",
+   "kind": "record or published count",
+   "parties": "California Air Resources Board",
+   "law": false,
+   "rank": 2,
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/dashboard/quarterlysummary/Q2%202026%20Data%20Summary.pdf",
+   "title": "2026 LCFS Quarterly Data Summary, Report No. 2, 30 October 2026",
+   "said": "Approximately 8.15 million metric tons (MT) of credits were generated in Q2 2026 compared to 10.21 million MT of deficits. Cumulatively through Q2 2026, 242.14 million MT credits and 207.34 million MT deficits have been generated, for a net 34.80 million MT credits. Please note that these figures are subject to change as regulated entities may correct their quarterly data.",
+   "publisher": "California Air Resources Board",
+   "state": {
+    "is": "final",
+    "date": "2026-10-30",
+    "what": "A year before, at the end of June 2025, the bank held 43.40 million metric tons, and new credits still outran deficits, 9.67 million tons against 6.49 million in the quarter.",
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/dashboard/quarterlysummary/Q2%202025%20Data%20Summary.pdf",
+    "publisher": "California Air Resources Board",
+    "said": "Approximately 9.67 million metric tons (MT) of credits were generated in Q2 2025 compared to 6.49 million MT of deficits. Cumulatively through Q2 2025, 211.08 million MT credits and 167.68 million MT deficits have been generated, for a net 43.40 million MT credits."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07-01",
+   "what": "California's amended Low Carbon Fuel Standard took effect and limits the credits for diesel made from crop oils: soybean, canola and sunflower oil together may earn them on up to 20 percent of a company's yearly biomass-based diesel reported in the state. For companies that had a certified pathway, or had applied for one, before 1 July 2025, the limit starts on 1 January 2028.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "California Air Resources Board",
+   "law": true,
+   "rank": 1,
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2025-07/atta1_finalcomparison_070125.pdf",
+   "title": "Low Carbon Fuel Standard, the amended sections as approved, unofficial version of 1 July 2025",
+   "said": "The effective date of the approved amendments is July 1, 2025. ... Biomass-based diesel produced from soybean oil, canola oil, and sunflower oil is eligible for LCFS credits for up to 20 percent combined of total biomass-based diesel annual production reporting, by company ... For companies which have submitted a biomass-based diesel pathway certification application under CA-GREET3.0 or which have a certified biomass- based diesel pathway prior July 1, 2025, this provision takes effect beginning January 1, 2028.",
+   "publisher": "California Air Resources Board",
+   "state": {
+    "is": "still open",
+    "date": "2026-03",
+    "what": "The amended rule can also tighten by itself: from 15 May 2027 the Board announces each quarter whether the carbon limits on fuel are cut further, which needs a credit bank above 3 times the average quarterly deficit and more credits than deficits over four quarters. A tighter schedule would start on 1 January of the year after.",
+    "url": "https://ww2.arb.ca.gov/sites/default/files/2026-03/AAM%20Guidance%20Document%20-%20Final.pdf",
+    "publisher": "California Air Resources Board",
+    "said": "March 2026 ... These triggered reductions in the CI benchmark would help strengthen market stability if transportation fuel decarbonization is occurring rapidly ... Starting May 15, 2027, and every quarter after, the Executive Officer will announce on the LCFS website whether the Automatic Acceleration Mechanism has been triggered ... The Credit Bank to Average Quarterly Deficit Ratio exceeds 3 ... Credit Generation exceeds Deficit Generation ... will take effect January 1 of the calendar year after the Automatic Acceleration Mechanism was triggered."
+   }
+  }
+ ],
+ "not_found": [
+  "The same week of December 2025: the Air Resources Board's weekly page shows only the latest week, and its weekly log is a spreadsheet the page reader does not open. The monthly reports of November 2026 and November 2025 are used instead."
+ ],
+ "press_only": [],
+ "permission": []
+}

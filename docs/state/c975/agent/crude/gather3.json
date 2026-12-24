@@ -1,0 +1,436 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "editor, crude 3",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "what": "The United States imported 683 thousand barrels of crude a day from Venezuela in September 2026, against 102 thousand a year before and 137 thousand in December 2025. The most in any month of 2026 to September was 701 thousand, in July.",
+   "kind": "record or published count",
+   "parties": "United States; Venezuela",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+   "title": "U.S. Imports from Venezuela of Crude Oil, monthly",
+   "said": "2025 287 209 253 170 118 86 7 39 102 135 139 137 2026 200 231 373 429 471 630 701 655 683 ... Release Date: 11/30/2026",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "September 2026 is the last month counted; the next release is set for 31 December 2026.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+    "said": "2025 287 209 253 170 118 86 7 39 102 135 139 137 2026 200 231 373 429 471 630 701 655 683 ... Release Date: 11/30/2026 Next Release Date: 12/31/2026",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-06",
+   "what": "The Energy Information Administration said July's imports of crude from Venezuela were the most since May 2017. It laid the rise to strong demand from US refineries and to the easing of US limits on buying there, and said many Gulf Coast refineries are built for heavy sour crude such as Venezuela's.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration; Venezuela",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+   "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
+   "said": "In July 2026, U.S. imports of crude oil from Venezuela averaged 701,000 barrels per day (b/d), the most since May 2017 ... Increased imports from Venezuela are supported by high crude oil demand from U.S. refineries because of high global refinery margins and the easing of U.S. government restrictions on purchases from the country. Many refineries on the U.S. Gulf Coast (PADD 3) are configured to process heavy sour crude oil grades, such as those from Venezuela.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "September 2026 came to 683 thousand barrels a day, after 655 thousand in August.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+    "said": "2025 287 209 253 170 118 86 7 39 102 135 139 137 2026 200 231 373 429 471 630 701 655 683 ... Release Date: 11/30/2026",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-14",
+   "what": "Venezuela exported about 1.14 million barrels of crude a day on average from April to September 2026, against about 870 thousand in 2025, by the count of Kpler, a data company. The United States is the largest destination it could identify in 2026, followed by India and Spain.",
+   "kind": "record or published count",
+   "parties": "Venezuela; Kpler",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kpler.com/blog/venezuelas-oil-trade-reopened-the-risk-moved-to-the-vessel",
+   "title": "Venezuela's oil trade reopened. The risk moved to the vessel.",
+   "said": "Kpler flows data shows that Venezuelan crude exports averaged about 870 kbd in 2025 ... From April to September, they averaged about 1.14 mbd. ... In 2026, the US is the largest identified destination, followed by India and Spain.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-10-14",
+    "what": "The count runs to September 2026; the US licences behind the trade were amended in August and September.",
+    "url": "https://www.kpler.com/blog/venezuelas-oil-trade-reopened-the-risk-moved-to-the-vessel",
+    "said": "October 14, 2026 ... From April to September, they averaged about 1.14 mbd. ... August to September 2026: OFAC continued to amend these licences and ease some contract conditions.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-28",
+   "what": "The US Treasury's sanctions office issued General License 46E, which authorizes certain activities with oil and petrochemical products from Venezuela.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Treasury, Office of Foreign Assets Control",
+   "law": true,
+   "rank": 2,
+   "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+   "title": "Venezuela-Related Sanctions",
+   "said": "Venezuela General License 46E - Authorizing Certain Activities Involving Venezuelan-Origin Oil or Petrochemical Products (September 28, 2026)",
+   "publisher": "US Treasury, Office of Foreign Assets Control",
+   "state": {
+    "is": "final",
+    "date": "2026-09-28",
+    "what": "The license stands on the office's list of general licenses, with others for Venezuela's oil.",
+    "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+    "said": "Venezuela General License 46E - Authorizing Certain Activities Involving Venezuelan-Origin Oil or Petrochemical Products (September 28, 2026)",
+    "publisher": "US Treasury, Office of Foreign Assets Control"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "Trafigura said in its annual report that, at the request of the US government, it gave logistical and marketing services for the sale of Venezuelan oil, under US licences.",
+   "kind": "other",
+   "parties": "Trafigura; US government",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf",
+   "title": "Trafigura Annual Report 2026",
+   "said": "At the request of the US government, we used those ... capabilities to provide logistical and marketing ... services to facilitate the sale of Venezuelan oil, ... operating under relevant US licences",
+   "publisher": "Trafigura (2026 annual report)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The report covers the year that ended on 30 September 2026.",
+    "url": "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf",
+    "said": "services to facilitate the sale of Venezuelan oil, ... as of 30 September 2026",
+    "publisher": "Trafigura (2026 annual report)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration forecast that the Strategic Petroleum Reserve would hold 253.8 million barrels at the end of 2026, 241.4 million at the end of March 2027 and of June, 293.0 million at the end of September and 344.6 million at the end of 2027. So it expects the reserve to rise by 103.2 million barrels (computed), all of it in the second half of the year.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration; Strategic Petroleum Reserve",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf",
+   "title": "Short-Term Energy Outlook, December 2026: Table 4a",
+   "said": "Short-Term Energy Outlook - December 2026 ... Crude oil in SPR (e) ................................................................................. 396.7 403.0 407.0 413.5 414.8 322.2 283.4 253.8 241.4 241.4 293.0 344.6 413.5 253.8 344.6",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "A forecast; the next outlook is due on 12 January 2027.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "Release Date: December 8, 2026 | ... Next Release Date: January 12, 2027",
+    "publisher": "US Energy Information Administration"
+   },
+   "computed": [
+    {
+     "figure": "103.2",
+     "how": "344.6 - 241.4"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration forecast that US crude imports would exceed exports by 1.38 million barrels a day in the first quarter of 2027, 1.74 million in the second, 2.61 million in the third and 2.17 million in the fourth. In 2026 the figure was 0.73 million in the second quarter, the lowest of the year, and 2.51 million in the third.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf",
+   "title": "Short-Term Energy Outlook, December 2026: Table 4a, crude oil net imports by quarter",
+   "said": "Short-Term Energy Outlook - December 2026 ... Crude oil net imports (d) ............................................................ 2.09 2.42 2.39 1.93 2.39 0.73 2.51 1.95 1.38 1.74 2.61 2.17 2.21 1.90 1.98 ... (d) Net imports equal gross imports minus gross exports.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "A forecast; the next outlook is due on 12 January 2027.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "Release Date: December 8, 2026 | ... Next Release Date: January 12, 2027",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Kpler, a data company, said crude supply from the Middle East outside Iran had stayed close to its level before the war in spite of continued attacks, and counted a world surplus of about 1.4 million barrels a day in the fourth quarter.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+   "title": "Risk premium unwinds as politics shift in Israel and the US; fundamentals still point lower",
+   "said": "Our S&D shows a ~1.4 mbd global surplus in Q4 2026 and a ~1.7 mbd crude surplus in 2027. ... The Dubai M1-M3 spread averaged under $1/bbl in November and briefly slipped into contango, and non-Iranian Middle East crude supply stayed close to pre-war levels despite continued attacks.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-12-11",
+    "what": "It expected a surplus of crude of about 1.7 million barrels a day in 2027.",
+    "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+    "said": "December 11, 2026 ... Our S&D shows a ~1.4 mbd global surplus in Q4 2026 and a ~1.7 mbd crude surplus in 2027.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration put the crude production shut in across the Middle East at 3.2 million barrels a day in November 2026, up from 1.8 million in October and below the peak of 10.9 million in May.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+   "title": "Short-Term Energy Outlook, December 2026: Global oil markets",
+   "said": "We estimate that crude oil production shut-ins increased in November. We assess that production shut-ins in the Middle East averaged 3.2 million barrels per day (b/d) in November, up from 1.8 million b/d in October but below the 10.9 million b/d peak in May.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "It forecast that about as much would stay shut in December.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "Release Date: December 8, 2026 ... Shut-in volumes in our forecast remain essentially flat in December",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Crude leaving through the Strait of Hormuz averaged about 10.3 million barrels a day in early December 2026, by the count of Kpler, a data company. Together with what loads in the Gulf of Oman, the flow had peaked at 16.8 million in late October.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "title": "VLCC rates search for a floor as MRs surge",
+   "said": "December 11, 2026 ... Hormuz crude clearance averaged about 10.3 mbd last week, with preliminary data for this week slightly lower. Total Hormuz and Gulf of Oman crude flows continue to edge lower since peaking at 16.8 Mbd in late October.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "By 12 December the week through Hormuz had fallen to 7.5 million barrels a day, against 13.5 million before the war.",
+    "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+    "said": "Dec 14, 2026 ... Hormuz crude clearance averaged 7.5 Mbd over the week to 12 December, nearly than half the pre-war 13.5 Mbd.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "Enterprise Products reported that its crude business earned a gross operating margin of USD 1,181 million in the first nine months of 2026, against 1,148 million a year before. Its share of the Seaway pipeline gave USD 28 million more, of which 15 million came from higher loading and other fees.",
+   "kind": "record or published count",
+   "parties": "Enterprise Products Partners",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+   "title": "Enterprise Products Partners, 10-Q for the third quarter of 2026",
+   "said": "Segment gross operating margin $ 367 $ 371 $ 1,181 $ 1,148 ... Gross operating margin from our equity investment in the Seaway Pipeline increased a net $28 million period-to-period primarily due to higher loading and other fee revenues, which accounted for a $15 million increase",
+   "publisher": "Enterprise Products Partners (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "The figures are for the nine months to 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Gross operating margin from our Crude Oil Pipelines & Services segment for the nine months ended September 30, 2026 increased $33 million when compared to the nine months ended September 30, 2025.",
+    "publisher": "Enterprise Products Partners (10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "Crude averaged USD 87.20 a barrel at Houston and USD 86.76 at Midland in the third quarter of 2026, against 85.79 for WTI at Cushing, by the index prices Enterprise Products prints. In the second quarter Houston stood USD 2.57 above Cushing, and in the third USD 1.41 (computed).",
+   "kind": "record or published count",
+   "parties": "Enterprise Products Partners; Argus",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+   "title": "Enterprise Products Partners, 10-Q for the third quarter of 2026: average index prices for crude oil",
+   "said": "WTI Crude Oil, $/barrel Midland Crude Oil, $/barrel Houston Crude Oil, $/barrel ... 2026 by quarter: 1st Quarter $71.93 $73.97 $74.67 2nd Quarter $92.71 $94.61 $95.28 3rd Quarter $85.79 $86.76 $87.20 2026 Averages $83.48 $85.11 $85.72",
+   "publisher": "Enterprise Products Partners (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "The Midland and Houston prices are those reported by Argus; no later quarter is printed yet.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Midland and Houston crude oil prices are based on commercial index prices as reported by Argus.",
+    "publisher": "Enterprise Products Partners (10-Q)"
+   },
+   "computed": [
+    {
+     "figure": "2.57",
+     "how": "95.28 - 92.71"
+    },
+    {
+     "figure": "1.41",
+     "how": "87.20 - 85.79"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "Energy Transfer reported that its crude business earned USD 2,574 million in the first nine months of 2026, against 2,220 million a year before. Trading brought in USD 365 million more, terminals 7 million more, and pipeline transport 78 million less.",
+   "kind": "record or published count",
+   "parties": "Energy Transfer",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+   "title": "Energy Transfer, 10-Q for the third quarter of 2026",
+   "said": "Crude oil transportation and services 871 746 125 2,574 2,220 354 ... due to a $365 million increase from crude marketing activities due to more favorable market conditions (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods), a $30 million increase in gathering revenue, and a $7 million increase in crude terminal revenue; partially offset by a $78 million decrease in transportation revenue",
+   "publisher": "Energy Transfer (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The figures are for the nine months to 30 September 2026. The company expects USD 100 million of the trading gain to be given back as losses on derivatives later.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+    "said": "For the nine months ended September 30, 2026 compared to the same period last year ... (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods)",
+    "publisher": "Energy Transfer (10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-02",
+   "what": "Gibson Energy, which owns the Gateway crude export terminal in Texas, reported that its pipelines and tanks earned a record CAD 177 million before interest, tax and depreciation in the third quarter of 2026, CAD 23 million more than a year before. It named a full quarter of its Chauvin assets as the main cause.",
+   "kind": "record or published count",
+   "parties": "Gibson Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+   "title": "Gibson Energy Reports Third Quarter 2026 Results",
+   "said": "All financial figures are in Canadian dollars unless otherwise noted ... Generated record Infrastructure adjusted EBITDA(1) of $177 million and record Infrastructure adjusted EBITDA per share, driven primarily by a full quarter of contributions from the Chauvin Infrastructure Assets ... a $23 million increase from the third quarter of 2025",
+   "publisher": "Gibson Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-11-02",
+    "what": "The release gives no earnings for Gateway alone.",
+    "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+    "said": "announced today its financial and operating results for the three and nine months ended September 30, 2026.",
+    "publisher": "Gibson Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "Frontline let a very large crude carrier built in 2016 for three years at USD 110,000 a day in the first year, 70,000 in the second and 45,000 in the third. It let another of the same age for two years at 110,000 and then 70,000.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Frontline",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+   "title": "Frontline, third quarter 2026 results",
+   "said": "In July 2026, the Company entered into a two-year time charter-out agreement for one VLCC, built in 2016, at an average rate of $90,000 per day, with a rate structure of $110,000 per day in the first year and $70,000 per day in the second year ... In July 2026, the Company entered into a three-year time charter-out agreement for one VLCC, built in 2016, at an average rate of $75,000 per day, with a rate structure of $110,000 per day in the first year, $70,000 per day in the second year and $45,000 per day in the third year",
+   "publisher": "Frontline",
+   "state": {
+    "is": "followed",
+    "date": "2026-10",
+    "what": "In October 2026 it let a Suezmax, a smaller tanker also built in 2016, for three years at USD 80,000 a day.",
+    "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+    "said": "In October 2026, the Company entered into a three-year time charter-out agreement for one Suezmax tanker, built in 2016, at a rate of $80,000 per day, which commenced in October 2026.",
+    "publisher": "Frontline"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Teekay Tankers let a Suezmax tanker for 12 months at USD 101,300 a day.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Teekay Tankers",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+   "title": "Teekay Tankers, third quarter 2026 results",
+   "said": "In September 2026, the Company time chartered-out one Suezmax tanker for a term of 12 months at a rate of $101,300 per day.",
+   "publisher": "Teekay Tankers",
+   "state": {
+    "is": "final",
+    "date": "2026-09",
+    "what": "The charter runs for 12 months.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+    "said": "In September 2026, the Company time chartered-out one Suezmax tanker for a term of 12 months at a rate of $101,300 per day.",
+    "publisher": "Teekay Tankers"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-04",
+   "what": "DHT Holdings said private owners were gathering the fleet of very large crude carriers into fewer hands, and that it expected them soon to control at least 25% of those that trade within the sanctions rules and are not tied to one customer.",
+   "kind": "other",
+   "parties": "DHT Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726000086/ex99-1.htm",
+   "title": "DHT Holdings, fourth quarter 2025 results",
+   "said": "Concurrently, a fundamental shift in fleet ownership is taking place with fleet consolidation by private actors gaining meaningful traction. We expect the aggregators to soon control at least 25% of the compliant tramping VLCC fleet",
+   "publisher": "DHT Holdings",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "In November it wrote of one private aggregator, whose purchases earlier in the year had left the supply of ships for single voyages in fragments. It names no buyer.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+    "said": "Private consolidation is tightening market dynamics following a structural fleet consolidation by a private aggregator earlier in the year, resulting in fragmented spot supply and restricted information flows.",
+    "publisher": "DHT Holdings"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "The White House said an interim trade deal with India was substantially concluded, and that India intends to buy USD 500 billion of US products over five years, energy among them. It gives no figure for crude oil.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "United States; India",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "said": "December 16, 2026 ... President Trump announced the substantial conclusion of an interim trade deal with India ... once signed, India will: ... India also intends to purchase $500 billion of U.S. products including energy, aircraft and aircraft parts, and technology products over the next five years.",
+   "publisher": "The White House",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The deal is not signed yet.",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+    "said": "December 16, 2026 ... Pursuant to this historic bilateral trade deal, once signed, India will:",
+    "publisher": "The White House"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "MPLX held an indirect interest of 16% in the Wink to Webster crude pipeline.",
+   "kind": "other",
+   "parties": "MPLX; Wink to Webster Pipeline LLC",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000009/mplx-20251231.htm",
+   "title": "MPLX, 10-K for 2025",
+   "said": "The investment in W2W Holdings LLC includes our 16 percent indirect interest in Wink to Webster Pipeline LLC.",
+   "publisher": "MPLX (10-K)",
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "It is the holding at the end of 2025.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000009/mplx-20251231.htm",
+    "said": "The investment in W2W Holdings LLC includes our 16 percent indirect interest in Wink to Webster Pipeline LLC.",
+    "publisher": "MPLX (10-K)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/121526-trump-eyes-deal-with-xi-to-send-us-oil-to-china-for-refining",
+   "why": "its robots file cannot be read (HTTP 403); the press in any case"
+  },
+  {
+   "url": "https://www.ferc.gov/general-information-1/oil-pipeline-index",
+   "why": "HTTP 403"
+  }
+ ]
+}

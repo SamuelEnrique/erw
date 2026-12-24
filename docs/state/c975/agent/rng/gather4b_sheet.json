@@ -1,0 +1,109 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-30: EPA's file of November 2026 shows 134,372,940 D3 RINs of 2025 that had been separated from their gas and not yet retired: 133,980,518 free and 392,422 locked (the sum computed). Another 1,070,894,246 had been separated and then retired. The file does not say who holds them, or who has met the requirement for 2025.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Cellulosic Biofuel (D3) | Separated | 0 | 1070894246 | 392422 | 133980518",
+   "computed": [
+    {
+     "figure": "134372940",
+     "how": "133980518+392422"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"EPA's file of November 2026 shows 134,372,940 D3 RINs of 2025 that had been separated from their gas and not yet retired: 133,980,518 free and 392,422 locked (the sum computed). Another 1,070,894,246 had been separated and then retired. The file does not say who holds them, or who has met the requirement for 2025.\" is still open as of 2026-10-16: EPA says that RINs of 2025 must be used for 2026 or they expire, and that such RINs may meet at most 20 percent of what a company owes.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+   "said": "although the RFS regulations limit the use of these carryover RINs to 20 percent of the obligated party's RVO ... 2025 carryover RINs must be used for compliance in 2026 or they will expire."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-05: Clean Energy Fuels sold the investment tax credit of its South Fork dairy RNG plant for USD 23.6 million, at a cost of USD 1.5 million for the sale. It also passed USD 4.0 million on to an outside holder in the South Fork entity. The credit can be taken back until October 2030, and the company is insured against that.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "the Company sold the ITC for gross proceeds of $23.6 million and incurred transaction costs of $1.5 million ... the Company recorded $4.0 million of income allocated, and distributed, to the noncontrolling interest in the consolidated South Fork entity. ... the ITC sold is subject to recapture through the fifth (5th) anniversary of the date the facility was placed in service, through October 2030 for which the Company has obtained a tax credit insurance policy."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Clean Energy Fuels sold the investment tax credit of its South Fork dairy RNG plant for USD 23.6 million, at a cost of USD 1.5 million for the sale. It also passed USD 4.0 million on to an outside holder in the South Fork entity. The credit can be taken back until October 2030, and the company is insured against that.\" is done, and nothing later changed it: The company ties the USD 4.0 million to the sale of the credit.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "a $4.0 million distribution to non-controlling interest resulting from the ITC sale"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-05: In its first nine months of 2026 the South Fork dairy RNG plant brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). Of the USD 7.7 million, USD 6.9 million was booked in the third quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
+   "computed": [
+    {
+     "figure": "61",
+     "how": "7.7/(3.5+1.5+7.7)*100"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"In its first nine months of 2026 the South Fork dairy RNG plant brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). Of the USD 7.7 million, USD 6.9 million was booked in the third quarter.\" is done, and nothing later changed it: It is the latest quarter the company has reported.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "For the quarterly period ended September 30, 2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-05: Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, the plant in its own books, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "created a 50-50 joint venture ... Production volume, GGEs (in millions) ... bpJV ... Number of projects - 5 5 5 6 5 6 Production volume - 1.0 1.5 0.3 1.4 1.0 3.4 ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3 ... The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually.",
+   "computed": [
+    {
+     "figure": "41",
+     "how": "3.4/8.2*100"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, the plant in its own books, made 1.3 million in the nine months and 0.6 million in the third quarter.\" is done, and nothing later changed it: The company names manure, running time and the yield of each plant as what decides output.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "Our estimated production may not reflect actual production from the projects, which depends on many variables including, but not limited to: (i) quantity and quality of the manure; (ii) operational up-time of the facility; and (iii) actual productivity of the facility."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-16: Montauk Renewables counts on three things to get through the next year: a twelve-month pause of its loan's covenant tests, more borrowing from the same lender, and new money from shareholders for its swine waste plant in Turkey, North Carolina. For the first two it has a term sheet with the lender that is signed but not binding; the shareholder money is still under discussion with its board. It held USD 12,449 thousand of free cash on 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "We have executed a non-binding term sheet with the Lender of our New Senior Credit Facility for an amendment to borrow additional debt and temporarily forbear and standstill certain debt covenant requirements ... based on discussions with our Board on potential additional shareholder financing dedicated to the development of our Turkey, North Carolina facility ... for a period of twelve months for future debt covenant requirements and borrow additional debt under our New Senior Credit Facility and receive additional shareholder financing. ... recover residual natural resources from swine waste ... our cash and cash equivalents, net of restricted cash, was $12,449"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Montauk Renewables counts on three things to get through the next year: a twelve-month pause of its loan's covenant tests, more borrowing from the same lender, and new money from shareholders for its swine waste plant in Turkey, North Carolina. For the first two it has a term sheet with the lender that is signed but not binding; the shareholder money is still under discussion with its board. It held USD 12,449 thousand of free cash on 30 September 2026.\" is still open as of 2026-11-16: Montauk warns that it may not succeed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "there can be no assurance that we will be successful or that any needed financing will be available in the future at terms acceptable to us or at all."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-16: Montauk Renewables says its next three landfill RNG projects are delayed, and why. Bowerman still lacks state approval for its gas connection, and the landfill's owner wants the plant elsewhere. At Tulsa Montauk is rethinking where to connect. At Rumpke the landfill asked for a new design that can also compress gas and fill vehicles; Montauk also expects the landfill to delay the wellfield equipment that Montauk plans there.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "Significant factors contributing to the temporary development delays at the projects above include, but are not limited to: ... Bowerman RNG Facility: continued lack of approval from state regulatory agencies for our proposed gas interconnection and a proposal from the landfill host to change the location of the RNG facility ... Tulsa RNG Facility: our reconsideration of current interconnection location ... Rumpke RNG Relocation Project: a request by the landfill to change the design of the facility to include the ability to add compression and vehicle filling capacity and an expected delay from the landfill with respect to our planned wellfield infrastructure"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Montauk Renewables says its next three landfill RNG projects are delayed, and why. Bowerman still lacks state approval for its gas connection, and the landfill's owner wants the plant elsewhere. At Tulsa Montauk is rethinking where to connect. At Rumpke the landfill asked for a new design that can also compress gas and fill vehicles; Montauk also expects the landfill to delay the wellfield equipment that Montauk plans there.\" is still open as of 2026-11-16: Montauk is also holding back spending, and may owe others for that.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "we may owe contractual penalties or damages to third parties for reducing or changing the timeline for capital expenditures."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-03: Companies carried 72,428,101 cellulosic RINs of 2024 forward, D3 and D7 counted together. EPA took off 55,110,052 that companies still owed for 2024 and had to make good with the 2025 requirement. That left 17,318,049 to use for 2025. The first figure is before what was put off, the last after it.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "subtracting out the 2024 compliance deficits, which have to be satisfied at the time of compliance with the 2025 standards ... Table 1.8.1-4: Effective 2024 Carryover RINs ... Cellulosic biofuel D3+D7 72,428,101 55,110,052 17,318,049 ... Represents the effective number of 2024 carryover RINs that are available for compliance with the 2025 standards after accounting for deficits carried forward from 2024 into 2025."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Companies carried 72,428,101 cellulosic RINs of 2024 forward, D3 and D7 counted together. EPA took off 55,110,052 that companies still owed for 2024 and had to make good with the 2025 requirement. That left 17,318,049 to use for 2025. The first figure is before what was put off, the last after it.\" is still open as of 2026-03: EPA wrote that it could not say how many will be left over for 2026 and 2027.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "we are unable to provide a quantitative analysis of the number of carryover RINs that may be available for compliance with the 2026 and 2027 standards"
+  }
+ ]
+}

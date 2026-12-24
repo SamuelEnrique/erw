@@ -1,0 +1,438 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "gatherer, queue 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Enverus",
+   "role": {
+    "value": "Sells energy data and software; its datasets include transmission and interconnection. In December 2026 it took in Grid Strategies, a grid policy consultancy, as part of its power and renewables team.",
+    "as_of": "2026-12-16",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Enverus' proprietary power, transmission, gas, land, interconnection, and market datasets. Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
+    "said": "private equity funds affiliated with Blackstone (“Blackstone”) have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)"
+   },
+   "owner": {
+    "value": "Blackstone, whose backing over the last year its chief executive names; the size of the stake is not given",
+    "as": "investors",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "\"Over the last three years and specifically in the last year with the backing of Blackstone, acquisitions that continue to enhance energy performance",
+    "publisher": "Enverus"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Grid Strategies",
+   "role": {
+    "value": "Advises on transmission planning, interconnection, load growth and the rules of FERC and the states.",
+    "as_of": "2026-12-16",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Enverus"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "officially joins Enverus, the Energy Performance Company. ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus"
+   },
+   "owner": {
+    "value": "Enverus, which it joined on 16 December 2026",
+    "as": "owner",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "Dec. 16, 2026 /PRNewswire/ -- Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Enverus"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Piq Energy",
+   "role": {
+    "value": "Sells software that automates the power system studies a project needs to connect, and reruns them as the queue changes. All its revenue comes from subscriptions. An investor says that the tool helped one customer avoid USD 10 million of queue deposits.",
+    "as_of": "2026-08-10",
+    "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+    "said": "building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... PIQ’s queue management tooling helped one customer avoid $10 million in MISO queue deposits by refining their portfolio composition. ... based on rapidly rerunning scenarios as queue conditions change ... its revenue is entirely subscription-based",
+    "publisher": "CLAI Ventures (an investor in Piq Energy)"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+    "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
+    "publisher": "CLAI Ventures (an investor in Piq Energy)"
+   },
+   "owner": {
+    "value": "Active Impact Investments (lead of the seed round), Cisco Foundation, New Climate Ventures and CLAI Ventures",
+    "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+    "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
+    "publisher": "CLAI Ventures (an investor in Piq Energy)",
+    "as": "investors"
+   },
+   "round": {
+    "value": "Seed, USD 5 million",
+    "url": "https://www.piqenergy.com/article/piq-energy-raises",
+    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
+    "publisher": "Piq Energy",
+    "date": "2026-07-08",
+    "kind": "Seed",
+    "amount": "USD 5 million",
+    "investors": ""
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones. At USD 500 per kW a 100 MW plant would face USD 50 million. Those who leave generally do not pay the full quoted cost, but study and milestone fees already paid are typically not returned.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; PacifiCorp; Bonneville Power Administration; Duke Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+   "said": "Projects that withdraw their interconnection requests generally are not required to pay the full quoted interconnection costs, although milestone or study fees already paid are typically nonrefundable. ... high interconnection costs of $500/kW represent charges of $50 million for a 100MW generator. ... We rely on mean statistics ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The report stands as published. Of the projects it holds a cost estimate for, 1,001 had withdrawn, 623 were active and 172 were operating.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "said": "Most projects with cost estimates ultimately withdraw from the queue (1,001), ... followed by active (623), unknown (223), operational (172)",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-09",
+   "what": "The Bonneville Power Administration (BPA), a federal power agency and grid operator in the Pacific Northwest, presented the first results of its Transition Cluster, a study of interconnection requests as one group. The group held 167 requests for 60,499 MW in 11 areas. Western Oregon had 29 of them, for 6,460 MW, and an area called South Oregon 2 had 8, for 2,700 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+   "title": "Transition Phase One Cluster Study, Customer Review Period Meeting",
+   "said": "Customer Review Period Meeting February 9, 2026 ... GRAND TOTAL 167 60,499 -41,567 59 ... South2 8 2,700 -1,700 2 ... WestOR 29 6,460 -4,040 10 ... 11 Cluster Areas",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-06-02",
+    "what": "BPA said that 138 of the 167 requests had filed the papers needed to stay, so 29 had not (computed). Over 80% of the filings came in the last two days allowed.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20260602-delay-in-large-generator-interconnection-phase-one-cluster-re-study-deci",
+    "said": "Out of 167 requests that participated in the Phase One Cluster Study, BPA received 138 redemonstrations, with over 80% of them arriving on the last two days of the Customer Review Period.",
+    "publisher": "Bonneville Power Administration",
+    "computed": [
+     {
+      "figure": "29",
+      "how": "167 - 138"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-01",
+   "what": "BPA began the second phase of the study of its first group of interconnection requests.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026",
+   "title": "Generator Interconnection Phase Two Cluster Study Begins Dec. 1, 2026",
+   "said": "BPA is providing formal notification that the Phase Two Cluster Study of the Transition Cluster Study of large generator interconnection requests will begin on Dec. 1, 2026.",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The second phase is under way, and two of the study areas are empty: every request in Western Oregon and in South Oregon 2 has been withdrawn.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "(SO2) South Oregon 2 [All Requests Withdrawn] ... (WE2) Western OR [All Requests Withdrawn] ... Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "BPA put the grid cost of one 280 MW solar and battery request in Lake County, Oregon (G0826) at USD 83 million, in its corrected study of the South Oregon 1 area. Eight requests then shared the cost of a new substation and a 500 kV line at the same point on the grid.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS-CA-SO1-P1-1_ic.pdf",
+   "title": "2025 Transition Cluster Study, Cluster Area South 1, Phase 1, Revision 1",
+   "said": "February 2026 PREPARED BY BPA Transmission Planning ... G0826 Solar, BESS Bonanza-NOB 500 kV 280 -280 Lake, OR 12/31/2027 ... G0826 gen-tie terminal $83M ... G0826, G0841, G1050, G1051, Same as above thresholds for 0 to -1200 Participation in new BPA AC-RAS Algorithms G1052, G1053, generation, in opposite direction G1054, G1055 ... G0826 280 12.50% 3.58% $0M $9M $83M",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "The other requests left, and the same project now stands alone at that point with a cost of USD 1,540 million, or USD 5,500 per kW (computed), because it would carry the whole of a 165-mile line. In all 17 requests withdrew from South Oregon 1 and three remain, for 980 MW. The figure is a non-binding estimate.",
+    "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+    "said": "September 2026 PREPARED BY BPA Transmission Planning ... Withdrawals: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, G1055 ... SO1 includes 3 total IRs seeking combined 980 MW total generation ... non-binding good faith estimates. ... Construct 165 miles of 500 kV transmission line from Bonanza to POI to NOB. ... G0826 280 100.00% $131M NOB #1 100.00% $1400M $9M $1540M",
+    "publisher": "Bonneville Power Administration",
+    "computed": [
+     {
+      "figure": "5,500",
+      "how": "1540 * 1000000 / (280 * 1000)"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-01",
+   "what": "BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request in the group, or if the project's own upgrade cost had risen by more than 40% from the study report before.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Bonneville Power Administration; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Transmission-Rate-Schedules-and-GRSPs.pdf",
+   "title": "Final Transmission Rate Schedules and General Rate Schedule Provisions, section II.N, Generator Interconnection Withdrawal Charge",
+   "said": "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the GIW Charge applies after executing an Interconnection Facilities Study Agreement ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... does not reach Commercial Operation after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs assigned to the Interconnection Request in the preceding Cluster Study Report",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The transition group has not reached the stage at which the charge starts: it is still in Phase Two of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-19",
+   "what": "FERC denied RWE Clean Energy's complaint over the grid cost that drove its Maryland Blue Crab project out of PJM's queue. The project was 100 MW of solar and 25 MW of batteries. RWE said that one study round had given it USD 1.25 million of upgrades and the next about USD 71.6 million, to rebuild some eight miles of line: about USD 573 per kW (computed). It withdrew on 21 October 2025 and said that staying without posting security would have cost it a deposit of about USD 10 million.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; RWE Clean Energy; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-03/EL26-7-000.pdf",
+   "title": "RWE Clean Energy, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-7-000",
+   "said": "ORDER DENYING COMPLAINT (Issued March 19, 2026) ... a 100 MW solar generation facility and a 25 MW battery storage facility located in Dorchester County, Maryland ... costing a total of $1.25 million ... approximately $71.6 million to rebuild an approximately 8-mile 230 kV transmission line ... it would forfeit its previously posted Readiness Deposit, of approximately $10 million, if RWE did not provide written notice of its withdrawal ... RWE states that it submitted a written notice of withdrawal on October 21, 2025. ... We deny the complaint, as discussed below.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-03-19",
+    "what": "The project stays out of the queue. FERC found that RWE had not shown that PJM broke its tariff or that the tariff was unjust.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-03/EL26-7-000.pdf",
+    "said": "We deny the complaint, as discussed below. We find that RWE fails to demonstrate that PJM violated its Tariff by misapplying the Generator Deliverability Procedure in Manual 14B or that PJM's Tariff is unjust, unreasonable, or unduly discriminatory or preferential.",
+    "publisher": "Federal Energy Regulatory Commission"
+   },
+   "computed": [
+    {
+     "figure": "573",
+     "how": "71.6 * 1000000 / ((100 + 25) * 1000)"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "ERCOT told large loads in Batch Zero that it must have any withdrawal or cut by 5 p.m. on 29 January 2027 and will not extend the date. A load that asks later stays in the study as submitted, and can leave only after the study has allotted capacity, when part of its security is at risk. ERCOT also resumed approvals to switch on data centers, which it had paused after the governor's letter of 3 August 2026, for base loads that passed its check.",
+   "kind": "market design or grid operator's rule",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "title": "Market Notice M-E121826-01",
+   "said": "NOTICE DATE: December 18, 2026 ... ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that ... has passed the Batch Zero eligibility verification. ... by 5:00 p.m. Central Prevailing Time (CPT) on January 29, 2027. ... ERCOT will not accept adjustments after the deadline and will not extend it. ... the Large Load will remain in the Batch Zero Interconnection Study as submitted. ... only after ERCOT issues a study report that allocates transmission capacity ... is subject to the financial security provisions of Section 25.194(h)(1).",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "The window to leave is open until 29 January 2027. The schedule assumes that the Public Utility Commission of Texas settles the complaints of excluded and disqualified loads by 31 March 2027.",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+    "said": "ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027. ... ERCOT must receive each adjustment ... on January 29, 2027",
+    "publisher": "ERCOT"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "Enverus, an energy data and software company, took in Grid Strategies, a consultancy on transmission planning, interconnection and federal grid policy. The release gives no price.",
+   "kind": "acquisition or merger",
+   "parties": "Enverus; Grid Strategies",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+   "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
+   "said": "AUSTIN, Texas, Dec. 16, 2026 /PRNewswire/ -- Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company.",
+   "publisher": "Enverus",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Grid Strategies is now part of the Power & Renewables team of Enverus.",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-18",
+   "what": "PacifiCorp posted the requests of its Cluster 6, and 19 of them, for about 1.9 GW, had already withdrawn before they appeared in the queue data, GridTracker reported. The cluster holds 100 active requests for about 15 GW and is smaller than the ones before it.",
+   "kind": "record or published count",
+   "parties": "GridTracker; PacifiCorp",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "title": "Large Load Reform on the Horizon",
+   "said": "This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp’s previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-18",
+    "what": "The count stands as GridTracker published it. The window for requests ran from 10 September to 21 October 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+    "said": "filed during the application window from Sep 10 to Oct 21.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "FERC refused to let PJM return approximately USD 44.1 million of readiness",
+   "date": "2026-04-16",
+   "what": "FERC refused to let PJM return approximately USD 44.1 million of readiness deposits to Murphy Solar and Bells Solar, two projects of 126 MW each by affiliates of SunEnergy1. That is about USD 175,000 per MW (computed). Both had left the queue, saying that the change in federal tax credits made them uneconomic, and FERC said that their deposits shield other developers from the costs of their exit.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Murphy Solar; Bells Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-04/ER26-1020-000.pdf",
+   "title": "Murphy Solar, LLC and Bells Solar, LLC, Order Denying Waiver Request, Docket No. ER26-1020-000",
+   "said": "ORDER DENYING WAIVER REQUEST (Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC (collectively, SE1 Parties) on behalf of their affiliates Murphy Solar, LLC and Bells Solar, LLC ... two separate proposed 126 MW solar generating facilities ... since the tax credits are vital to the economics of both projects, this change in circumstances required withdrawal from PJM's interconnection queue ... the approximately $44.1 million in Readiness Deposits submitted by Murphy and Bells shield other interconnection customers from additional costs resulting from their decision to withdraw from the queue. ... Accordingly, we deny SE1 Parties' requested waiver.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026. PJM asked FERC on 2 June 2026 to deny it, and pointed to the later ruling against the Gaston and Bethel solar projects as a related case; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+    "said": "in response to the request for rehearing filed by SunEnergy1, LLC (\"SunEnergy1\") ... the Commission should deny rehearing of its order denying the waiver requested by SE1 Parties. ... Docket No. ER26-1020-001 (May 14, 2026) ... the Commission spoke to this issue in a related complaint, and its analysis there is relevant here. In the Gaston Green Acres Solar proceeding, Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC HWY 11 Solar, LLC ... June 2, 2026",
+    "publisher": "PJM Interconnection (its answer filed at FERC)",
+    "is": "still open"
+   },
+   "computed": [
+    {
+     "figure": "175,000",
+     "how": "44.1 * 1000000 / (126 + 126)"
+    }
+   ]
+  },
+  {
+   "gap": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and",
+   "date": "2026-05-21",
+   "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), two companies of the SunEnergy1 group, who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. That is about USD 697 per kW for Gaston and USD 555 per kW for Bethel (computed). PJM said that the rise came from the exit of other projects. FERC said that the two chose to stay, knowing the risks.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Gaston Green Acres Solar; Bethel NC Hwy 11 Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-05/EL26-39-000.pdf",
+   "title": "Gaston Green Acres Solar, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-39-000",
+   "said": "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Gaston and Bethel are each indirect wholly owned subsidiaries of SEI DevCo, LLC. ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so ... the two project developers were wholly owned subsidiaries of the SunEnergy1 group",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "date": "2026-07-07",
+    "what": "The two companies asked FERC on 22 June 2026 to hear the case again, and PJM asked it to refuse; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260707-el26-39-001.pdf",
+    "said": "in response to the request for rehearing filed by Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC Hwy 11 Solar, LLC ... (June 22, 2026) (\"Rehearing Request\") ... The Commission should continue to reject Complainants' arguments and deny the Rehearing Request.",
+    "publisher": "PJM Interconnection",
+    "is": "still open"
+   },
+   "computed": [
+    {
+     "figure": "697",
+     "how": "16030381 / (23 * 1000)"
+    },
+    {
+     "figure": "555",
+     "how": "38874396 / (70 * 1000)"
+    }
+   ]
+  },
+  {
+   "gap": "The Public Utility Commission of Texas's interconnection rule for large loads took",
+   "date": "2026-10-08",
+   "what": "The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. A load of 75 megawatts (MW) or more posts security of USD 50,000 per MW. If it withdraws after the study has allotted it capacity, a load that had still to be studied gives up 20% of the security on that capacity, or USD 10,000 per MW (computed), and one that ERCOT had classed as committed gives up 50%, or USD 25,000 per MW (computed). A load that neither withdraws in time nor signs an agreement may lose it all.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "title": "Interconnection Standards for Large Load Customers, 16 TAC section 25.194",
+   "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "date": "2026-12-16",
+    "what": "Leaving before the study costs less: loads may withdraw or shrink until 29 January 2027 and get the security on what they give up back, less what they owe. ERCOT's schedule puts the last day to commit after the study at 7 December 2027.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Filed Date - 2026-12-16 ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+    "is": "still open"
+   },
+   "computed": [
+    {
+     "figure": "10,000",
+     "how": "50000 * 20 / 100"
+    },
+    {
+     "figure": "25,000",
+     "how": "50000 * 50 / 100"
+    }
+   ]
+  },
+  {
+   "gap": "GridTracker counted 35.8 GW of withdrawals in 204 projects over the last",
+   "date": "2026-11-05",
+   "what": "GridTracker counted 35.8 GW of withdrawals in 204 projects over the last two weeks of October 2026, and most of it came from one study group of the Midcontinent Independent System Operator (MISO). That group reached a decision point on 20 October, after a study had set each project's share of the cost of grid upgrades. The projects that left held less than half of the group's capacity but most of its upgrade cost, and the typical one faced several times the cost per kilowatt of one that stayed. Most of that cost lay in the south of the region. The higher the cost assigned to a project, the more likely it was to leave, GridTracker found, but cost was not the only reason: some projects with low assigned costs left too, and a few with very high ones stayed.",
+   "kind": "record or published count",
+   "parties": "GridTracker; Midcontinent Independent System Operator",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+   "title": "Queue Update: 25 GW Withdraws from MISO, Fast-track Gas Grows, and More",
+   "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... between October 17 and 30 ... MISO drives nearly all of the activity this period ... reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs. ... The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ... the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... withdrawal rates in DPP-2022 rise steadily with cost. ... under $150/kW, about a fifth of capacity withdrew, while seven projects (1.3 GW) remain in the queue despite allocations above $600/kW. ... MISO South accounted for ... about three-quarters of its allocated costs",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "date": "2026-12-02",
+    "what": "The next weeks were quieter: GridTracker counted 7.1 GW in 42 projects in its report of 2 December 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)",
+    "is": "followed"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://emp.lbl.gov/interconnection_costs",
+   "why": "the robots file asks for 90 seconds between requests; the same report was read at eta-publications.lbl.gov"
+  },
+  {
+   "url": "https://ferc.gov/news-events/news/summaries-december-2026-commission-meeting",
+   "why": "answers 403 to an automated reader"
+  },
+  {
+   "url": "https://www.ferc.gov/news-events/news/decisions-notices/07232026-07232026",
+   "why": "answers 403; it may hold notices that rehearing requests are denied by operation of law"
+  },
+  {
+   "url": "https://www.enverus.com/newsroom/",
+   "why": "the robots file answers 403"
+  },
+  {
+   "url": "https://www.gridtracker.com/pricing",
+   "why": "the robots file cannot be read (HTTP 522)"
+  }
+ ]
+}

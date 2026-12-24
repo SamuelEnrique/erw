@@ -1,0 +1,47 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "mender of the look-again pass (geo_w1)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Fervo Energy and Google announced a 396 MW power purchase agreement for the enhanced geothermal GeoCluster at Cape Station, Utah, expected online in 2028, with an option for Google to take approximately 600 MW more.",
+   "date": "2026-09-01",
+   "what": "Fervo Energy and Google announced a 396 MW power purchase agreement for the enhanced geothermal GeoCluster at Cape Station, Utah, expected online in 2028, with an option for Google to take approximately 600 MW more.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fervo Energy; Google",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+   "title": "Exhibit 99.1 of Fervo Energy's Form 8-K, 1 September 2026",
+   "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google to enable the continued development of the Cape Station enhanced geothermal systems (EGS) GeoCluster, expected to come online in 2028. ... As part of the PPA, Fervo will offer Google an option to expand its offtake by approximately 600 MW, for a total of nearly 1 GW, by June 2030.",
+   "publisher": "Fervo Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "Fervo said its 400 MW development at Cape Station was under construction and contracted, and that it held a conditional commitment from the Department of Energy for a loan to finance it and a further 600 MW. The loan has not closed: due diligence and final documents remain.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm",
+    "said": "Department of Energy's Office of Energy Dominance Financing (EDF) to finance Fervo's Cape Station 400 MW development, now under construction and contracted, and a subsequent 600 MW expansion. ... December 16, 2026 ... The conditional commitment remains subject to satisfaction of customary conditions, including completion of due diligence, definitive documentation, and other closing requirements.",
+    "publisher": "Fervo Energy"
+   }
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Fervo Energy and Longroad Energy, 18 November 2026: 105 MW more of firm transmission on the Milford line, 505 MW in all, from 2028, subject to final regulatory approvals (found by geo_v22, not read again). It overtakes the event of 10 November 2026 on 300 MW of transmission rights.",
+   "url": "https://finviz.com/news/424581/fervo-energy-and-longroad-energy-execute-105-megawatt-long-term-transmission-service-agreement-expanding-transmission-at-cape-station"
+  }
+ ],
+ "not_found": [
+  "The Nevada commission's decision on NV Energy's 2026 resource plan, due in December 2026, on which the agreements of Ormat and Zanskar wait."
+ ],
+ "permission": [
+  {
+   "url": "https://puc.nv.gov/",
+   "why": "its robots file disallows it: the docket of NV Energy's 2026 resource plan"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "key": "rng",
  "niche": "Renewable natural gas for transport (D3 RINs)",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/rng_try1.md",
   "docs/state/c930/reports/rng_try2.md",
@@ -650,15 +650,15 @@
     }
    },
    "owner": {
-    "value": "UGI Energy Services holds 99.99%, through UGI Dakota, LLC; the other owners, Sevana Bioenergy and a subsidiary of California Bioenergy, manage the projects day to day",
+    "value": "UGI Energy Services and South Dakota Biogas LLC. CalBio bought Sevana Bioenergy's interest in South Dakota Biogas in August 2026",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+     "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/"
     ],
-    "said": "Ownership Interest Investees 2026 2025 2026 2025 ... MBL Bioenergy 226 222 99.99% 99.99% ... MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy. ... our partners manage the day-to-day project management and operations for MBL Bioenergy and its subsidiaries.",
-    "publisher": "UGI Corporation (SEC filing)",
+    "said": "September 23, 2026 ... California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC, a joint venture previously held by the two companies. South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy",
+    "publisher": "CalBio, by the American Biogas Council",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v9",
+     "by": "second reader, rng 1",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -681,18 +681,18 @@
     }
    ],
    "role": {
-    "value": "Joint venture that develops dairy RNG projects in South Dakota: three dairy waste digester systems.",
+    "value": "Joint venture that develops and runs dairy RNG at eight farms in South Dakota, in three clusters: about 5.5 million gallons equivalent (GGE) of vehicle fuel a year (computed).",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+     "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/"
     ],
-    "said": "The sole purpose of MBL Bioenergy is the development of RNG projects in South Dakota comprising three dairy waste anaerobic digester systems.",
-    "publisher": "UGI Corporation",
-    "read": "2026-12-21",
+    "said": "MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... Combined, the three clusters are producing approximately 2,000,000 standard cubic feet of renewable compressed natural gas (“R-CNG”) per day, equivalent to approximately 15,000 gasoline gallon equivalents (“GGEs”) of vehicle-ready fuel, or approximately 5,500,000 GGEs annually.",
+    "publisher": "CalBio, by the American Biogas Council",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-09-23"
    }
   },
   {
@@ -1238,10 +1238,10 @@
     ],
     "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1251,10 +1251,10 @@
     ],
     "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -1265,16 +1265,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Buys, markets and supplies RNG, for vehicle fleets among others, and handles compliance: over 55 projects and over 140 transport distribution points, by its own count.",
+    "value": "Supplies, takes and markets RNG and handles its compliance: over 55 projects and over 140 transport distribution points, by its own undated page, which does not say who owns those points.",
     "pages": [
      "https://www.us-energy.com/alternative-energy/renewable-natural-gas/"
     ],
     "said": "Renewable natural gas (RNG) supply, offtake, and marketing from U.S. Energy. 55+ projects, 140+ transportation distribution points, in-house compliance.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -1329,10 +1329,10 @@
     ],
     "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1342,16 +1342,30 @@
     ],
     "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "owned by funds"
+    "value": "Minority investment, not disclosed",
+    "pages": [
+     "https://www.ingka.com/newsroom/turning-meatball-scraps-into-renewable-gas-ikea-u-s-and-vanguard-renewables-tackle-food-waste/"
+    ],
+    "said": "September 18, 2025 ... Ingka Investments, the investment arm of Ingka Group, the largest IKEA retailer, has made a minority investment in Vanguard Renewables, a leader in transforming unavoidable food waste into renewable natural gas",
+    "publisher": "Ingka Group",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    },
+    "date": "2025-09-18",
+    "kind": "Minority investment",
+    "amount": "not disclosed",
+    "investors": "Ingka Investments, the investment arm of Ingka Group, the largest IKEA retailer",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -1362,10 +1376,10 @@
     ],
     "said": "Vanguard Renewables has acquired Generate Upcycle’s North American operations, merging two industry leaders to create the leading food waste-to-renewable natural gas platform.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     },
     "as_of": "2026-09-21"
    }
@@ -1665,8 +1679,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "closely held"
+    "value": "Joint development agreement: equity for dairy RNG projects that Maas builds and manages, not a stake in the company, up to USD 132.0 million contemplated, of which USD 12.0 million was paid in during 2025 and USD 36.0 million in the first nine months of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
+    ],
+    "said": "On May 8, 2024, the Company entered into a joint development agreement (the “Maas JDA”) with Maas Energy Works, LLC (“Maas”) ... Maas will manage and oversee the development, construction, operations and maintenance of such approved projects. ... The Company contemplates investing up to $132.0 million of equity capital in production projects in connection with the Maas JDA. ... In the year ended December 31, 2025, the Project LLC issued capital calls totaling $12.0 million, which have been contributed by the Company. In the nine months ended September 30, 2026, the Company contributed $36.0 million pursuant to capital calls issued by the Project LLC.",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 2b",
+     "day": "2026-12-22"
+    },
+    "date": "2024-05-08",
+    "kind": "Joint development agreement: equity for dairy RNG projects that Maas builds and manages, not a stake in the company",
+    "amount": "up to USD 132.0 million contemplated, of which USD 12.0 million was paid in during 2025 and USD 36.0 million in the first nine months of 2026",
+    "investors": "Clean Energy Fuels",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -2220,22 +2248,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company, not disclosed",
+    "value": "Project financing for two landfill RNG plants in Ohio, a loan of USD 130 million to build them and one of USD 77 million against their tax credits, USD 207 million",
     "pages": [
-     "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility"
+     "https://investors.hasi.com/news/press-releases/detail/294/vision-rng-secures-207-million-in-financing-from-hasi-to"
     ],
-    "said": "LILY, Ky. (Dec. 7, 2026) ... Peaks Renewables, a subsidiary of Summit Utilities, Inc., announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky. The facility captures biogas from the Laurel Ridge Landfill ... We're proud to build on the strong foundation Vision RNG created",
-    "publisher": "Peaks Renewables",
+    "said": "October 16, 2024 ... Vision RNG (VRNG), a leader in renewable natural gas (RNG) production, has closed on an aggregate $207 million in project financing with HASI, a leading investor in climate solutions. ... The financing package includes both a $130 million construction facility and a $77 million investment tax credit (ITC) bridge loan",
+    "publisher": "HASI",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v15",
+     "by": "second reader, rng 2",
      "day": "2026-12-22"
     },
-    "date": "2026-12-07",
-    "kind": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company",
-    "amount": "not disclosed",
-    "investors": "Peaks Renewables, a subsidiary of Summit Utilities, as the buyer",
-    "class": "investment"
+    "date": "2024-10-16",
+    "kind": "Project financing for two landfill RNG plants in Ohio, a loan of USD 130 million to build them and one of USD 77 million against their tax credits",
+    "amount": "USD 207 million",
+    "investors": "HASI",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [],
@@ -2499,6 +2527,94 @@
     },
     "as_of": "2026-10-01"
    }
+  },
+  {
+   "name": "Lightning Renewables, LLC",
+   "status": null,
+   "owner": {
+    "value": "Archaea Energy (60%) and Republic Services (40%), at the end of September 2022",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm"
+    ],
+    "said": "The Company holds a 60% ownership interest in the Lightning JV ... Republic holds a 40% noncontrolling ownership interest in the Lightning JV",
+    "publisher": "Archaea Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "status: the second reader marked what was found wrong: The page is Archaea's quarterly report for September 2022, four years old: it calls Lightning a joint venture with Republic and cannot say what is so today; no later page read shows a change (Republic's report of 30 September 2026 still carries such a venture, unnamed), so the cell needs a newer page.",
+    "round: not found on a primary page"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Joint venture of Archaea Energy and Republic Services, formed in 2022 to build 39 RNG plants at Republic's landfills across the US.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm"
+    ],
+    "said": "Lightning Renewables, LLC, a joint venture with Republic Services Renewable Energy, LLC ... On May 5, 2022, the Company and Republic Services, Inc. (“Republic”) announced the formation of the Lightning JV to develop 39 RNG projects across the U.S. that will be located at various landfill sites owned or operated by Republic.",
+    "publisher": "Archaea Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2022-09-30"
+   }
+  },
+  {
+   "name": "Love's Alternative Energy (Trillium until April 2025)",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "Love's, today announced a member of its family of companies, Trillium Energy Solutions, a top provider of alternative fueling solutions, will be rebranded as Love's Alternative Energy.",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Love's, a family-owned operator of travel stops",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "a member of its family of companies, Trillium Energy Solutions ... will be rebranded as Love's Alternative Energy ... the family-owned and -operated business headquartered in Oklahoma City ... The company's core business is travel stops and convenience stores",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs a network of compressed natural gas stations: 107 locations in the US and Canada, by its owner's count of April 2025, after it bought 44 from U.S. Energy. All its US stations are supplied with 100% RNG.",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "its recent acquisition of 44 public and private CNG stations from U.S. Energy. This brings the CNG dispensing network to 107 locations nationwide and in Canada. All of the U.S. CNG station are supplied with 100% renewable natural gas (RNG).",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    },
+    "as_of": "2025-04-28"
+   }
   }
  ],
  "plants": [
@@ -2614,6 +2730,8 @@
  "gaps": [
   "PSI Fuels: status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
   "PSI Fuels: owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
-  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
+  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing",
+  "Lightning Renewables, LLC: status: the second reader marked what was found wrong: The page is Archaea's quarterly report for September 2022, four years old: it calls Lightning a joint venture with Republic and cannot say what is so today; no later page read shows a change (Republic's report of 30 September 2026 still carries such a venture, unnamed), so the cell needs a newer page.",
+  "Lightning Renewables, LLC: round: not found on a primary page"
  ]
 }

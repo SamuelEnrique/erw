@@ -1,0 +1,8 @@
+clean
+LOOK AT
+- a constant: sum 'bowlo': 365, days in a year
+- a constant: sum 'bowhi': 365, days in a year
+- a constant: sum 'tullo': 365, days in a year
+- a constant: sum 'tulhi': 365, days in a year
+- a constant: sum 'rumlo': 365, days in a year
+- a constant: sum 'rumhi': 365, days in a year

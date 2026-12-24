@@ -1,0 +1,11 @@
+clean
+LOOK AT
+- a constant: sum 'amday': 61, days in April and May
+- a constant: sum 'restday': 334, days from 1 January to 30 November
+- a constant: sum 'restday': 61, days in April and May
+- a constant: sum 'ra': 12, months in a year
+- a constant: sum 'pwr': 8760, hours in a year
+- a constant: sum 'eq': 1000, S68 gives it as 1 billion
+- a constant: sum 'four': 1000, S68 gives it as 1 billion
+- a constant: sum 'debt': 1400, S50 gives it as 1.4 billion
+- a constant: sum 'debt': 1280, S26 gives it as 1.28 billion

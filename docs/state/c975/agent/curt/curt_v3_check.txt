@@ -1,0 +1,15 @@
+clean
+LOOK AT
+- a constant: sum 'amday': 61, days in April and May
+- a constant: sum 'q2e': 4, S21, a price of minus 4: the buyer is paid USD 4
+- a constant: sum 'ra': 12, months in a year
+- a constant: sum 'pwr': 8760, hours in a year
+- a constant: sum 'eq': 1000, S68 gives it as 1 billion
+- a constant: sum 'pf': 1400, S50 gives it as 1.4 billion
+- a constant: sum 'cc': 1280, S26 gives it as 1.28 billion
+- a constant: sum 'dmar': 31, days in March
+- a constant: sum 'djun': 30, days in June
+- a constant: sum 'djo': 123, days from July to October
+- a constant: sum 'dnov': 30, days in November
+- a constant: sum 'five': 1000, S68 gives it as 1 billion
+- a constant: sum 'sysday': 61, days in April and May

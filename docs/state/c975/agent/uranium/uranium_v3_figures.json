@@ -1,0 +1,1767 @@
+{
+ "tables": [
+  {
+   "name": "rus",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_russia"
+  },
+  {
+   "name": "fra",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_france"
+  },
+  {
+   "name": "uk",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_united_kingdom"
+  },
+  {
+   "name": "nld",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_netherlands"
+  },
+  {
+   "name": "ger",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_germany"
+  },
+  {
+   "name": "usa",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_from_united_states"
+  },
+  {
+   "name": "etot",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_total"
+  },
+  {
+   "name": "prod",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "us_production"
+  },
+  {
+   "name": "prodlb",
+   "t": "T1",
+   "table": "eia_uranium_supply_annual",
+   "entity": "eia_uranium_supply:us",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "variable": "us_production",
+   "from": "2024-01-01"
+  },
+  {
+   "name": "eus",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_us_origin"
+  },
+  {
+   "name": "efo",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_foreign_origin"
+  },
+  {
+   "name": "eall",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "enrichment_total"
+  },
+  {
+   "name": "buy",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "purchased_total"
+  },
+  {
+   "name": "buyf",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "purchased_foreign_origin"
+  },
+  {
+   "name": "invo",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "inventories_owners"
+  },
+  {
+   "name": "invs",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "inventories_us_suppliers"
+  },
+  {
+   "name": "invt",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "inventories_total"
+  },
+  {
+   "name": "load",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "uranium_loaded"
+  },
+  {
+   "name": "feed",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06,
+   "variable": "feed_deliveries"
+  },
+  {
+   "name": "eprice",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "variable": "enrichment_price"
+  },
+  {
+   "name": "ptot",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "variable": "price_purchased_total"
+  },
+  {
+   "name": "pspot",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "variable": "price_purchased_spot"
+  },
+  {
+   "name": "plong",
+   "t": "T2",
+   "table": "eia_uranium_marketing_annual",
+   "entity": "eia_uranium:us",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "variable": "price_purchased_long_term"
+  },
+  {
+   "name": "qtot",
+   "t": "T3",
+   "table": "eia_uranium_production_quarterly",
+   "variable": "production",
+   "by": "quarter",
+   "how": "value",
+   "entity": "eia_u3o8:total"
+  },
+  {
+   "name": "qwm",
+   "t": "T3",
+   "table": "eia_uranium_production_quarterly",
+   "variable": "production",
+   "by": "quarter",
+   "how": "value",
+   "entity": "eia_u3o8:white_mesa_mill"
+  },
+  {
+   "name": "gen",
+   "t": "T4",
+   "table": "eia_state_generation_monthly",
+   "entity": "eia:generation:US:NUC",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2025-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "months",
+   "t": "T4",
+   "table": "eia_state_generation_monthly",
+   "entity": "eia:generation:US:NUC",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "count",
+   "from": "2025-01-01",
+   "to": "2025-12-31"
+  }
+ ],
+ "sums": [
+  {
+   "name": "rs2020",
+   "figure": "22.8",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2020, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2020"
+    ],
+    "b": [
+     "etot",
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "rs2021",
+   "figure": "27.8",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2021, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2021"
+    ],
+    "b": [
+     "etot",
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "rs2022",
+   "figure": "24.0",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2022, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2022"
+    ],
+    "b": [
+     "etot",
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "rs2023",
+   "figure": "27.2",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2023, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2023"
+    ],
+    "b": [
+     "etot",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "rs2024",
+   "figure": "20.1",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2024, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2024"
+    ],
+    "b": [
+     "etot",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "rs2025",
+   "figure": "25.8",
+   "what": "Russia's part of the enrichment US reactor owners bought in 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "rus",
+     "2025"
+    ],
+    "b": [
+     "etot",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "avg5",
+   "figure": "14.3",
+   "what": "enrichment bought a year, average of 2021 to 2025, million SWU",
+   "how": "(a+b+c+d+e)/5",
+   "in": {
+    "a": [
+     "etot",
+     "2021"
+    ],
+    "b": [
+     "etot",
+     "2022"
+    ],
+    "c": [
+     "etot",
+     "2023"
+    ],
+    "d": [
+     "etot",
+     "2024"
+    ],
+    "e": [
+     "etot",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "us2027",
+   "figure": "5.0",
+   "what": "capacity at Eunice when the current additions are done, million SWU a year",
+   "how": "a + b/1000000",
+   "in": {
+    "a": [
+     4.3,
+     "S3"
+    ],
+    "b": [
+     700000,
+     "S3"
+    ]
+   }
+  },
+  {
+   "name": "addrus",
+   "figure": "21",
+   "what": "the 700,000 SWU being added at Eunice as a part of the enrichment bought from Russia in 2025, percent",
+   "how": "100 * (a/1000000) / b",
+   "in": {
+    "a": [
+     700000,
+     "S3"
+    ],
+    "b": [
+     "rus",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "hole",
+   "figure": "2.6",
+   "what": "Russian enrichment bought in 2025 less the 700,000 SWU being added at Eunice, million SWU",
+   "how": "b - a/1000000",
+   "in": {
+    "a": [
+     700000,
+     "S3"
+    ],
+    "b": [
+     "rus",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "part27",
+   "figure": "35",
+   "what": "Eunice's 5.0 million SWU as a part of the five-year average bought, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "us2027"
+    ],
+    "b": [
+     "avg5"
+    ]
+   }
+  },
+  {
+   "name": "ur36",
+   "figure": "7.1",
+   "what": "Eunice with the current additions and the new plant, million SWU a year",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "us2027"
+    ],
+    "b": [
+     2.1,
+     "S3"
+    ]
+   }
+  },
+  {
+   "name": "low",
+   "figure": "16.6",
+   "what": "four owners' US plans at the lower figure each gives, million SWU a year",
+   "how": "a + b + c + d",
+   "in": {
+    "a": [
+     "ur36"
+    ],
+    "b": [
+     3.5,
+     "S12"
+    ],
+    "c": [
+     4,
+     "S36"
+    ],
+    "d": [
+     2,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "high",
+   "figure": "22.6",
+   "what": "four owners' US plans at the higher figure each gives in normal running, million SWU a year",
+   "how": "a + b + c + d",
+   "in": {
+    "a": [
+     "ur36"
+    ],
+    "b": [
+     3.5,
+     "S12"
+    ],
+    "c": [
+     6,
+     "S35"
+    ],
+    "d": [
+     6,
+     "S51"
+    ]
+   }
+  },
+  {
+   "name": "lowx",
+   "figure": "1.2",
+   "what": "the lower total against the five-year average bought, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "low"
+    ],
+    "b": [
+     "avg5"
+    ]
+   }
+  },
+  {
+   "name": "highx",
+   "figure": "1.6",
+   "what": "the higher total against the five-year average bought, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "high"
+    ],
+    "b": [
+     "avg5"
+    ]
+   }
+  },
+  {
+   "name": "usorig",
+   "figure": "68",
+   "what": "US-origin enrichment bought in 2025 against Eunice's 4.3 million SWU a year, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "usa",
+     "2025"
+    ],
+    "b": [
+     4.3,
+     "S3"
+    ]
+   }
+  },
+  {
+   "name": "loadavg",
+   "figure": "44.8",
+   "what": "uranium in the fuel loaded a year, average of 2021 to 2025, million pounds",
+   "how": "(a+b+c+d+e)/5",
+   "in": {
+    "a": [
+     "load",
+     "2021"
+    ],
+    "b": [
+     "load",
+     "2022"
+    ],
+    "c": [
+     "load",
+     "2023"
+    ],
+    "d": [
+     "load",
+     "2024"
+    ],
+    "e": [
+     "load",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "cover",
+   "figure": "1.2",
+   "what": "owners' enriched UF6 at the end of 2025 in years of average loadings",
+   "how": "a / 1000 / b",
+   "in": {
+    "a": [
+     51818,
+     "S86"
+    ],
+    "b": [
+     "loadavg"
+    ]
+   }
+  },
+  {
+   "name": "coverrus",
+   "figure": "4.5",
+   "what": "the same stock in years of a part of fuel as large as Russia's part of 2025's enrichment",
+   "how": "a / 1000 / b / (c / 100)",
+   "in": {
+    "a": [
+     51818,
+     "S86"
+    ],
+    "b": [
+     "loadavg"
+    ],
+    "c": [
+     "rs2025"
+    ]
+   }
+  },
+  {
+   "name": "spotover",
+   "figure": "87",
+   "what": "spot price of enrichment on 30 September 2026 above the average paid in 2025, percent",
+   "how": "100 * (a / b - 1)",
+   "in": {
+    "a": [
+     203,
+     "S29"
+    ],
+    "b": [
+     "eprice",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "longover",
+   "figure": "66",
+   "what": "long-term price of enrichment of October 2026 above the average paid in 2025, percent",
+   "how": "100 * (a / b - 1)",
+   "in": {
+    "a": [
+     180,
+     "S48"
+    ],
+    "b": [
+     "eprice",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "extra",
+   "figure": "906",
+   "what": "the same SWU at USD 180 instead of the price paid, more a year, USD million",
+   "how": "a * (c - b)",
+   "in": {
+    "a": [
+     "etot",
+     "2025"
+    ],
+    "b": [
+     "eprice",
+     "2025"
+    ],
+    "c": [
+     180,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "lbmwh",
+   "figure": "0.052",
+   "what": "uranium in the fuel loaded in 2025 for each MWh generated that year, pounds",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "load",
+     "2025"
+    ],
+    "b": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "swumwh",
+   "figure": "0.016",
+   "what": "enrichment bought in 2025 for each MWh generated that year, SWU",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "etot",
+     "2025"
+    ],
+    "b": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "upaid",
+   "figure": "3.04",
+   "what": "uranium at the average price paid in 2025, USD per MWh",
+   "how": "a * b / c",
+   "in": {
+    "a": [
+     "load",
+     "2025"
+    ],
+    "b": [
+     "ptot",
+     "2025"
+    ],
+    "c": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "epaid",
+   "figure": "1.76",
+   "what": "enrichment at the average price paid in 2025, USD per MWh",
+   "how": "a * b / c",
+   "in": {
+    "a": [
+     "etot",
+     "2025"
+    ],
+    "b": [
+     "eprice",
+     "2025"
+    ],
+    "c": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "ulong",
+   "figure": "5.13",
+   "what": "uranium at the long-term price of November 2026, USD per MWh",
+   "how": "a * b / c",
+   "in": {
+    "a": [
+     "load",
+     "2025"
+    ],
+    "b": [
+     98.5,
+     "S18"
+    ],
+    "c": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "elong",
+   "figure": "2.91",
+   "what": "enrichment at the long-term price of October 2026, USD per MWh",
+   "how": "a * b / c",
+   "in": {
+    "a": [
+     "etot",
+     "2025"
+    ],
+    "b": [
+     180,
+     "S48"
+    ],
+    "c": [
+     "gen",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "paid2",
+   "figure": "4.80",
+   "what": "uranium and enrichment together at the prices paid in 2025, USD per MWh",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "upaid"
+    ],
+    "b": [
+     "epaid"
+    ]
+   }
+  },
+  {
+   "name": "long2",
+   "figure": "8.04",
+   "what": "uranium and enrichment together at the long-term prices of late 2026, USD per MWh",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "ulong"
+    ],
+    "b": [
+     "elong"
+    ]
+   }
+  },
+  {
+   "name": "more",
+   "figure": "3.24",
+   "what": "the difference between the two, USD per MWh",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "long2"
+    ],
+    "b": [
+     "paid2"
+    ]
+   }
+  },
+  {
+   "name": "morepart",
+   "figure": "14",
+   "what": "that difference as a part of the whole running cost of 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "more"
+    ],
+    "b": [
+     23.89,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "fuelpart",
+   "figure": "28",
+   "what": "fuel as a part of the whole running cost of 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     6.64,
+     "S43"
+    ],
+    "b": [
+     23.89,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "m_uuuu",
+   "figure": "40.43",
+   "what": "Energy Fuels, price less cost, USD a pound",
+   "how": "a - b",
+   "in": {
+    "a": [
+     78.18,
+     "S52"
+    ],
+    "b": [
+     37.75,
+     "S52"
+    ]
+   }
+  },
+  {
+   "name": "m_euown",
+   "figure": "13.26",
+   "what": "enCore, own pounds, price less cost, USD a pound",
+   "how": "a - b",
+   "in": {
+    "a": [
+     74.0,
+     "S53"
+    ],
+    "b": [
+     60.74,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "m_eubuy",
+   "figure": "9.01",
+   "what": "enCore, bought pounds, cost above price, USD a pound",
+   "how": "b - a",
+   "in": {
+    "a": [
+     74.0,
+     "S53"
+    ],
+    "b": [
+     83.01,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "c_uec",
+   "figure": "50.88",
+   "what": "Uranium Energy, cost of the bought pounds it sold: sales less gross profit, USD a pound",
+   "how": "(a - b) / c * 1000000",
+   "in": {
+    "a": [
+     37.25,
+     "S81"
+    ],
+    "b": [
+     16.9,
+     "S81"
+    ],
+    "c": [
+     400000,
+     "S81"
+    ]
+   }
+  },
+  {
+   "name": "m_uec",
+   "figure": "42.25",
+   "what": "Uranium Energy, bought pounds, price less cost, USD a pound",
+   "how": "a - b",
+   "in": {
+    "a": [
+     93.13,
+     "S81"
+    ],
+    "b": [
+     "c_uec"
+    ]
+   }
+  },
+  {
+   "name": "bought2",
+   "figure": "790,000",
+   "what": "of them, pounds Ur-Energy and enCore had bought in",
+   "how": "a + b",
+   "in": {
+    "a": [
+     230000,
+     "S27"
+    ],
+    "b": [
+     560000,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "sold2",
+   "figure": "1,145,000",
+   "what": "pounds sold by Ur-Energy and enCore in the first nine months of 2026",
+   "how": "a + b",
+   "in": {
+    "a": [
+     460000,
+     "S27"
+    ],
+    "b": [
+     685000,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "boughtpart",
+   "figure": "69",
+   "what": "bought pounds as a part of those two companies' sales, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "bought2"
+    ],
+    "b": [
+     "sold2"
+    ]
+   }
+  },
+  {
+   "name": "wm25",
+   "figure": "1,014,558",
+   "what": "White Mesa's output in 2025, pounds",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     148856,
+     "S107"
+    ],
+    "b": [
+     180755,
+     "S107"
+    ],
+    "c": [
+     684947,
+     "S107"
+    ]
+   }
+  },
+  {
+   "name": "rest25",
+   "figure": "1,093,963",
+   "what": "all other US sites' output in 2025, pounds",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "prodlb",
+     "2025"
+    ],
+    "b": [
+     "wm25"
+    ]
+   }
+  },
+  {
+   "name": "isruse",
+   "figure": "8",
+   "what": "that output as a part of the 13.3 million pounds a year the five operating in situ plants could make, percent",
+   "how": "100 * a / b / 1000000",
+   "in": {
+    "a": [
+     "rest25"
+    ],
+    "b": [
+     13.3,
+     "S70"
+    ]
+   }
+  },
+  {
+   "name": "nine26",
+   "figure": "2,370,252",
+   "what": "US output in the first nine months of 2026, pounds",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     1039075,
+     "S107"
+    ],
+    "b": [
+     1087504,
+     "S23"
+    ],
+    "c": [
+     243673,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "four",
+   "figure": "3,413,726",
+   "what": "US output in the four quarters to September 2026, pounds",
+   "how": "a + b",
+   "in": {
+    "a": [
+     1043474,
+     "S107"
+    ],
+    "b": [
+     "nine26"
+    ]
+   }
+  },
+  {
+   "name": "wm4",
+   "figure": "2,340,793",
+   "what": "White Mesa's output in the same four quarters, the last of them without it, pounds",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     684947,
+     "S107"
+    ],
+    "b": [
+     788404,
+     "S107"
+    ],
+    "c": [
+     "qwm",
+     "2026-Q2"
+    ]
+   }
+  },
+  {
+   "name": "wmpart",
+   "figure": "69",
+   "what": "White Mesa's part of the four quarters' output, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "wm4"
+    ],
+    "b": [
+     "four"
+    ]
+   }
+  },
+  {
+   "name": "prodpart",
+   "figure": "4.5",
+   "what": "US output of 2025 against the uranium US reactor owners bought that year, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "prod",
+     "2025"
+    ],
+    "b": [
+     "buy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "peakpart",
+   "figure": "4.8",
+   "what": "US output of 2025 against that of 1980, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "prod",
+     "2025"
+    ],
+    "b": [
+     "prod",
+     "1980"
+    ]
+   }
+  },
+  {
+   "name": "open",
+   "figure": "52",
+   "what": "uranium not yet under contract as a part of the most needed to 2035, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     186,
+     "S83"
+    ],
+    "b": [
+     360,
+     "S83"
+    ]
+   }
+  },
+  {
+   "name": "feedt",
+   "figure": "12.3",
+   "what": "uranium sent to be enriched in 2025, thousand tonnes of uranium",
+   "how": "a * p * u",
+   "in": {
+    "a": [
+     "feed",
+     "2025"
+    ],
+    "p": [
+     0.45359237,
+     "kilograms in a pound"
+    ],
+    "u": [
+     0.848,
+     "part of U3O8's weight that is uranium"
+    ]
+   }
+  },
+  {
+   "name": "mtw",
+   "figure": "6.8",
+   "what": "10 thousand tonnes of UF6, thousand tonnes of uranium",
+   "how": "a * u",
+   "in": {
+    "a": [
+     10,
+     "S116"
+    ],
+    "u": [
+     0.676,
+     "part of UF6's weight that is uranium"
+    ]
+   }
+  },
+  {
+   "name": "mtwpart",
+   "figure": "55",
+   "what": "Metropolis's 10 thousand tonnes of UF6 against the uranium sent to be enriched in 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "mtw"
+    ],
+    "b": [
+     "feedt"
+    ]
+   }
+  },
+  {
+   "name": "cap74",
+   "figure": "676",
+   "what": "Orano, build cost for each SWU of yearly capacity at the 7.4 million maximum, USD",
+   "how": "a * 1000 / b",
+   "in": {
+    "a": [
+     5,
+     "S35"
+    ],
+    "b": [
+     7.4,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "cap60",
+   "figure": "833",
+   "what": "Orano, the same at the 6 million of normal running, USD",
+   "how": "a * 1000 / b",
+   "in": {
+    "a": [
+     5,
+     "S35"
+    ],
+    "b": [
+     6,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "capgle",
+   "figure": "293",
+   "what": "Global Laser Enrichment, announced cost for each SWU of the 6 million, USD",
+   "how": "a * 1000 / b",
+   "in": {
+    "a": [
+     1.76,
+     "S110"
+    ],
+    "b": [
+     6,
+     "S51"
+    ]
+   }
+  },
+  {
+   "name": "ike180",
+   "figure": "1.08",
+   "what": "6 million SWU sold at USD 180, USD billion a year",
+   "how": "a * b / 1000",
+   "in": {
+    "a": [
+     6,
+     "S35"
+    ],
+    "b": [
+     180,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "ike180p",
+   "figure": "22",
+   "what": "those sales as a part of the USD 5 billion build cost, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "ike180"
+    ],
+    "b": [
+     5,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ike108",
+   "figure": "0.65",
+   "what": "6 million SWU sold at the average price paid in 2025, USD billion a year",
+   "how": "a * b / 1000",
+   "in": {
+    "a": [
+     6,
+     "S35"
+    ],
+    "b": [
+     "eprice",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "ike108p",
+   "figure": "13",
+   "what": "those sales as a part of the USD 5 billion build cost, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "ike108"
+    ],
+    "b": [
+     5,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ledmargin",
+   "figure": "32",
+   "what": "gross margin of Centrus's enriched uranium business, first nine months of 2026, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     72.6,
+     "S29"
+    ],
+    "b": [
+     229.8,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "cont",
+   "figure": "87",
+   "what": "part of Centrus's enriched uranium orders that depends on capacity not yet built, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     5.4,
+     "S29"
+    ],
+    "b": [
+     6.2,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "funds",
+   "figure": "106.1",
+   "what": "uranium held by the Sprott trust and Yellow Cake, million pounds",
+   "how": "a / 1000000 + b",
+   "in": {
+    "a": [
+     81697348,
+     "S1"
+    ],
+    "b": [
+     24.37,
+     "S150"
+    ]
+   }
+  },
+  {
+   "name": "fundsx",
+   "figure": "2.3",
+   "what": "that against the uranium US reactor owners bought in 2025, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "funds"
+    ],
+    "b": [
+     "buy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "priv",
+   "figure": "169.2",
+   "what": "private rounds of companies that supply fuel, counting only those whose sum a primary page gives, USD million",
+   "how": "a + b + c + (d + e) / 1000000",
+   "in": {
+    "a": [
+     105,
+     "S73"
+    ],
+    "b": [
+     33,
+     "S103"
+    ],
+    "c": [
+     7,
+     "S62"
+    ],
+    "d": [
+     17098912,
+     "S113"
+    ],
+    "e": [
+     7127780,
+     "S113"
+    ]
+   }
+  },
+  {
+   "name": "ant",
+   "figure": "935",
+   "what": "Antares's two rounds of 2026, equity and debt, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     470,
+     "S88"
+    ],
+    "b": [
+     465,
+     "S9"
+    ]
+   }
+  },
+  {
+   "name": "fed",
+   "figure": "2.73",
+   "what": "federal awards of 5 January 2026, USD billion",
+   "how": "a + b / 1000",
+   "in": {
+    "a": [
+     2.7,
+     "S120"
+    ],
+    "b": [
+     28,
+     "S120"
+    ]
+   }
+  },
+  {
+   "name": "defer",
+   "figure": "600,000",
+   "what": "Ur-Energy's 2026 deliveries put off, pounds",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     150000,
+     "S27"
+    ],
+    "b": [
+     150000,
+     "S27"
+    ],
+    "c": [
+     300000,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "foreign",
+   "figure": "93",
+   "what": "uranium of foreign origin in 2025's deliveries, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     43495,
+     "S87"
+    ],
+    "b": [
+     46871,
+     "S87"
+    ]
+   }
+  },
+  {
+   "name": "uecoct",
+   "figure": "234.40",
+   "what": "Uranium Energy's public offering of October 2025, gross, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     203.83,
+     "S81"
+    ],
+    "b": [
+     30.57,
+     "S81"
+    ]
+   }
+  },
+  {
+   "name": "late",
+   "figure": "156.7",
+   "what": "uranium not yet under contract for 2031 to 2035, million pounds",
+   "how": "(a - b) / 1000",
+   "in": {
+    "a": [
+     186278,
+     "S169"
+    ],
+    "b": [
+     29611,
+     "S169"
+    ]
+   }
+  },
+  {
+   "name": "latepart",
+   "figure": "84",
+   "what": "that as a part of all uranium not yet under contract to 2035, percent",
+   "how": "100 * a * 1000 / b",
+   "in": {
+    "a": [
+     "late"
+    ],
+    "b": [
+     186278,
+     "S169"
+    ]
+   }
+  },
+  {
+   "name": "feed28",
+   "figure": "13",
+   "what": "uranium owners expect to send to be enriched in 2028 above what they sent in 2025, percent",
+   "how": "100 * (a / 1000 / b - 1)",
+   "in": {
+    "a": [
+     36345,
+     "S170"
+    ],
+    "b": [
+     "feed",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "feed28cut",
+   "figure": "12",
+   "what": "the same expectation for 2028 below the one of a year earlier, percent",
+   "how": "100 * (1 - a / b)",
+   "in": {
+    "a": [
+     36345,
+     "S170"
+    ],
+    "b": [
+     41111,
+     "S170"
+    ]
+   }
+  },
+  {
+   "name": "pwru",
+   "figure": "189",
+   "what": "uranium a pressurised water reactor needs for 1,000 MW running a full year, tonnes",
+   "how": "a / n",
+   "in": {
+    "a": [
+     18863,
+     "S174"
+    ],
+    "n": [
+     100,
+     "the study counts 100 GW running a year"
+    ]
+   }
+  },
+  {
+   "name": "pwrs",
+   "figure": "140,000",
+   "what": "enrichment for the same, SWU",
+   "how": "a * 1000000 / n",
+   "in": {
+    "a": [
+     14,
+     "S174"
+    ],
+    "n": [
+     100,
+     "the study counts 100 GW running a year"
+    ]
+   }
+  },
+  {
+   "name": "pwrlb",
+   "figure": "0.056",
+   "what": "the same uranium for each MWh, pounds of U3O8",
+   "how": "a * 1000 / u / p / (1000 * h)",
+   "in": {
+    "a": [
+     "pwru"
+    ],
+    "u": [
+     0.848,
+     "part of U3O8's weight that is uranium"
+    ],
+    "p": [
+     0.45359237,
+     "kilograms in a pound"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "pwrswu",
+   "figure": "0.016",
+   "what": "the same enrichment for each MWh, SWU",
+   "how": "a / (1000 * h)",
+   "in": {
+    "a": [
+     "pwrs"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "pen",
+   "figure": "25.9",
+   "what": "Peninsula Energy, the two share sales of May 2026, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     15.7,
+     "S171"
+    ],
+    "b": [
+     10.2,
+     "S171"
+    ]
+   }
+  },
+  {
+   "name": "leuoct",
+   "figure": "44",
+   "what": "Centrus's last share price of 30 October 2026 below its close of 8 September, percent",
+   "how": "100 * (1 - a / b)",
+   "in": {
+    "a": [
+     103.29,
+     "S165"
+    ],
+    "b": [
+     185.53,
+     "S180"
+    ]
+   }
+  },
+  {
+   "name": "leudec",
+   "figure": "55",
+   "what": "the price of Centrus shares given up for tax on 4 December 2026 below the close of 8 September, percent",
+   "how": "100 * (1 - a / b)",
+   "in": {
+    "a": [
+     83.5,
+     "S166"
+    ],
+    "b": [
+     185.53,
+     "S180"
+    ]
+   }
+  },
+  {
+   "name": "dep",
+   "figure": "17.3",
+   "what": "Ur-Energy's cash deposits for deliveries put off, USD million",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     4.1,
+     "S27"
+    ],
+    "b": [
+     4.2,
+     "S27"
+    ],
+    "c": [
+     9.0,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "bought3",
+   "figure": "35",
+   "what": "bought pounds of Ur-Energy and enCore as a part of all pounds the two and Energy Fuels sold, percent",
+   "how": "100 * a / (b + c)",
+   "in": {
+    "a": [
+     "bought2"
+    ],
+    "b": [
+     "sold2"
+    ],
+    "c": [
+     1140000,
+     "S52"
+    ]
+   }
+  },
+  {
+   "name": "wm25p",
+   "figure": "48",
+   "what": "White Mesa's part of 2025's output, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "wm25"
+    ],
+    "b": [
+     "prodlb",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "award",
+   "figure": "18",
+   "what": "the federal award as a part of Orano's build cost, percent",
+   "how": "100 * a / (b * 1000)",
+   "in": {
+    "a": [
+     900,
+     "S120"
+    ],
+    "b": [
+     5,
+     "S35"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "The plant is to grow to 6 million SWU over six years",
+   "why": "Searched all sources for 1.76: only S110 has it, and its words name the project, 240 jobs and the depleted uranium, no capacity in SWU and no phase."
+  },
+  {
+   "said": "No owner of a planned US plant says what one SWU will cost to make",
+   "why": "Searched every source for 'per SWU' and '/SWU': S12 gives a fall of about 35% and no dollars, S48 uses the market's USD 180, S29, S83 and S174 are market or study prices; nothing in S35, S36, S51, S60, S99, S113."
+  },
+  {
+   "said": "What is not known",
+   "why": "A heading of the report, not a claim about a source."
+  },
+  {
+   "said": "The EIA tables give the uranium owners have still to buy",
+   "why": "S169 (table 11), S170 (table 15), S168 (table 17), S83, S84 read: enrichment is told only as bought in the past year; S134 names Russia with no amount."
+  }
+ ]
+}

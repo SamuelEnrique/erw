@@ -1,0 +1,3888 @@
+{
+ "tables": [
+  {
+   "name": "sy",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "sm",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "s2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "s2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "wy",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "wm",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "w2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "w2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "cm",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "shm",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "cy",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_mwh",
+   "by": "year",
+   "how": "sum",
+   "from": "2014-06-01"
+  },
+  {
+   "name": "oy",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_output_mwh",
+   "by": "year",
+   "how": "sum",
+   "from": "2014-06-01"
+  },
+  {
+   "name": "cr12",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-11-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "or12",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_output_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-11-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "cjo25",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "ojo25",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_output_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "s2025js",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "w2025js",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "s2026js",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "w2026js",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "loc",
+   "t": "T2",
+   "table": "caiso_curtailment_causes_monthly",
+   "entity": "caiso:ISO",
+   "variable": "solar_local_share_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "locy",
+   "t": "T2",
+   "table": "caiso_curtailment_causes_monthly",
+   "entity": "caiso:ISO",
+   "variable": "solar_local_share_ytd_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "ch",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "battery_charging_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "chd",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "battery_days_held",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "chjn",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "battery_charging_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "whil",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_while_charging_share_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "cbd",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_mwh_battery_days",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh7",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h07",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh7",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h07",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh8",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h08",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh8",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h08",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh9",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h09",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh9",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h09",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh10",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h10",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh10",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h10",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh11",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h11",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh11",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h11",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh12",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h12",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh12",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h12",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh13",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h13",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh13",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h13",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh14",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h14",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh14",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h14",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh15",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h15",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh15",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h15",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh16",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h16",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh16",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h16",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bh17",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_battery_charging_mw_h17",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "kh17",
+   "t": "T3",
+   "table": "caiso_curtailment_profile",
+   "entity": "caiso:ISO",
+   "variable": "avg_curtailed_mw_h17",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "fmw",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_operating_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "fmwh",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_operating_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "dur",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_operating_mwh_per_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "uc",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_under_construction",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2026",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2026",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2027",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2027",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2028",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2028",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2029",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2029",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2030",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2030",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pl2031",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "battery_planned_mw_online_2031",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "efmw",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "battery_operating_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "efmwh",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "battery_operating_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "edur",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "battery_operating_mwh_per_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "smw",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:caiso",
+   "variable": "solar_operating_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "esmw",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "solar_operating_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "dch",
+   "t": "T5",
+   "table": "storage_daily_cycle",
+   "entity": "caiso:ISO",
+   "variable": "mwh_charged",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "ddi",
+   "t": "T5",
+   "table": "storage_daily_cycle",
+   "entity": "caiso:ISO",
+   "variable": "mwh_discharged",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "sps",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "caiso:TH_SP15_GEN-APND",
+   "variable": "solar_sales_per_mw",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "spe",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "caiso:TH_SP15_GEN-APND",
+   "variable": "solar_energy_per_mw",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "spcap",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "caiso:TH_SP15_GEN-APND",
+   "variable": "solar_capture_price",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "spf",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "caiso:TH_SP15_GEN-APND",
+   "variable": "flat_price",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "ers",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "ercot:HB_HUBAVG",
+   "variable": "solar_sales_per_mw",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "ere",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "ercot:HB_HUBAVG",
+   "variable": "solar_energy_per_mw",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "ercap",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "ercot:HB_HUBAVG",
+   "variable": "solar_capture_price",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "erf",
+   "t": "T6",
+   "table": "merchant_revenue_monthly",
+   "entity": "ercot:HB_HUBAVG",
+   "variable": "flat_price",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "hsolar",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "solar_below_hsl_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hpsolar",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "solar_below_hsl_share_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hwind",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "wind_below_hsl_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hpwind",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "wind_below_hsl_share_pct",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "sl2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_local_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "ss2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "wl2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_local_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "ws2025jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-11-30"
+  },
+  {
+   "name": "sl2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_local_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "ss2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "wl2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_local_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "ws2026jn",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-11-30"
+  },
+  {
+   "name": "ss26am",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-04-01",
+   "to": "2026-05-31"
+  },
+  {
+   "name": "ws26am",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_system_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-04-01",
+   "to": "2026-05-31"
+  },
+  {
+   "name": "ojo26",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_output_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "cjo26",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "share_curtailed_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "sgy",
+   "t": "T1",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "solar_generation_mwh",
+   "by": "year",
+   "how": "sum"
+  },
+  {
+   "name": "hwh",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "wind_hsl_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hsh",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "solar_hsl_mwh",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hrw",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "wind_hours_held",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hrs",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "solar_hours_held",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "hrm",
+   "t": "T7",
+   "table": "ercot_wind_solar_hsl_monthly",
+   "entity": "ercot:system",
+   "variable": "solar_hours_in_month",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "dwb",
+   "t": "T9",
+   "table": "ercot_wind_solar_hsl_daily",
+   "entity": "ercot:system",
+   "variable": "wind_below_hsl_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-12-01",
+   "to": "2026-12-21"
+  },
+  {
+   "name": "dwh",
+   "t": "T9",
+   "table": "ercot_wind_solar_hsl_daily",
+   "entity": "ercot:system",
+   "variable": "wind_hsl_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-12-01",
+   "to": "2026-12-21"
+  },
+  {
+   "name": "dsb",
+   "t": "T9",
+   "table": "ercot_wind_solar_hsl_daily",
+   "entity": "ercot:system",
+   "variable": "solar_below_hsl_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-12-01",
+   "to": "2026-12-21"
+  },
+  {
+   "name": "dsh",
+   "t": "T9",
+   "table": "ercot_wind_solar_hsl_daily",
+   "entity": "ercot:system",
+   "variable": "solar_hsl_mwh",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-12-01",
+   "to": "2026-12-21"
+  },
+  {
+   "name": "epl",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "battery_planned_mw",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "euc",
+   "t": "T4",
+   "table": "storage_buildout_monthly",
+   "entity": "iso:ercot",
+   "variable": "battery_planned_mw_under_construction",
+   "by": "month",
+   "how": "value"
+  }
+ ],
+ "sums": [
+  {
+   "name": "tot25",
+   "figure": "3,736,342",
+   "what": "CAISO wind and solar output cut, January to November 2025, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "s2025jn",
+     "all"
+    ],
+    "b": [
+     "w2025jn",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tot26",
+   "figure": "5,599,122",
+   "what": "the same, January to November 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "s2026jn",
+     "all"
+    ],
+    "b": [
+     "w2026jn",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "rise",
+   "figure": "50",
+   "what": "rise between the two, percent",
+   "how": "100*(b/a-1)",
+   "in": {
+    "a": [
+     "tot25"
+    ],
+    "b": [
+     "tot26"
+    ]
+   }
+  },
+  {
+   "name": "am",
+   "figure": "2,908,983",
+   "what": "cut in April and May 2026, MWh",
+   "how": "a+b+d+e",
+   "in": {
+    "a": [
+     "sm",
+     "2026-04"
+    ],
+    "b": [
+     "sm",
+     "2026-05"
+    ],
+    "d": [
+     "wm",
+     "2026-04"
+    ],
+    "e": [
+     "wm",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "amday",
+   "figure": "47,688",
+   "what": "cut on the average day of April and May 2026, MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "am"
+    ],
+    "b": [
+     61,
+     "days in April and May"
+    ]
+   }
+  },
+  {
+   "name": "y2014",
+   "figure": "40,863",
+   "what": "CAISO wind and solar cut, 2014, MWh (June to December)",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2014"
+    ],
+    "b": [
+     "wy",
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "p2014",
+   "figure": "0.3",
+   "what": "cut as a share of output plus cut, 2014, percent (June to December)",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2014"
+    ],
+    "b": [
+     "oy",
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "y2015",
+   "figure": "187,770",
+   "what": "CAISO wind and solar cut, 2015, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2015"
+    ],
+    "b": [
+     "wy",
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "p2015",
+   "figure": "0.7",
+   "what": "cut as a share of output plus cut, 2015, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2015"
+    ],
+    "b": [
+     "oy",
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "y2016",
+   "figure": "302,162",
+   "what": "CAISO wind and solar cut, 2016, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2016"
+    ],
+    "b": [
+     "wy",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "p2016",
+   "figure": "0.9",
+   "what": "cut as a share of output plus cut, 2016, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2016"
+    ],
+    "b": [
+     "oy",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "y2017",
+   "figure": "379,418",
+   "what": "CAISO wind and solar cut, 2017, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2017"
+    ],
+    "b": [
+     "wy",
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "p2017",
+   "figure": "1.0",
+   "what": "cut as a share of output plus cut, 2017, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2017"
+    ],
+    "b": [
+     "oy",
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "y2018",
+   "figure": "461,043",
+   "what": "CAISO wind and solar cut, 2018, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2018"
+    ],
+    "b": [
+     "wy",
+     "2018"
+    ]
+   }
+  },
+  {
+   "name": "p2018",
+   "figure": "1.0",
+   "what": "cut as a share of output plus cut, 2018, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2018"
+    ],
+    "b": [
+     "oy",
+     "2018"
+    ]
+   }
+  },
+  {
+   "name": "y2019",
+   "figure": "965,241",
+   "what": "CAISO wind and solar cut, 2019, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2019"
+    ],
+    "b": [
+     "wy",
+     "2019"
+    ]
+   }
+  },
+  {
+   "name": "p2019",
+   "figure": "2.1",
+   "what": "cut as a share of output plus cut, 2019, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2019"
+    ],
+    "b": [
+     "oy",
+     "2019"
+    ]
+   }
+  },
+  {
+   "name": "y2020",
+   "figure": "1,587,496",
+   "what": "CAISO wind and solar cut, 2020, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2020"
+    ],
+    "b": [
+     "wy",
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "p2020",
+   "figure": "3.3",
+   "what": "cut as a share of output plus cut, 2020, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2020"
+    ],
+    "b": [
+     "oy",
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "y2021",
+   "figure": "1,504,803",
+   "what": "CAISO wind and solar cut, 2021, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2021"
+    ],
+    "b": [
+     "wy",
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "p2021",
+   "figure": "2.8",
+   "what": "cut as a share of output plus cut, 2021, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2021"
+    ],
+    "b": [
+     "oy",
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "y2022",
+   "figure": "2,449,248",
+   "what": "CAISO wind and solar cut, 2022, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2022"
+    ],
+    "b": [
+     "wy",
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "p2022",
+   "figure": "4.2",
+   "what": "cut as a share of output plus cut, 2022, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2022"
+    ],
+    "b": [
+     "oy",
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "y2023",
+   "figure": "2,659,526",
+   "what": "CAISO wind and solar cut, 2023, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2023"
+    ],
+    "b": [
+     "wy",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "p2023",
+   "figure": "4.2",
+   "what": "cut as a share of output plus cut, 2023, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2023"
+    ],
+    "b": [
+     "oy",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "y2024",
+   "figure": "3,423,377",
+   "what": "CAISO wind and solar cut, 2024, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2024"
+    ],
+    "b": [
+     "wy",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "p2024",
+   "figure": "4.5",
+   "what": "cut as a share of output plus cut, 2024, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2024"
+    ],
+    "b": [
+     "oy",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "y2025",
+   "figure": "3,765,628",
+   "what": "CAISO wind and solar cut, 2025, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2025"
+    ],
+    "b": [
+     "wy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "p2025",
+   "figure": "4.5",
+   "what": "cut as a share of output plus cut, 2025, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2025"
+    ],
+    "b": [
+     "oy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "y2026",
+   "figure": "5,599,122",
+   "what": "CAISO wind and solar cut, 2026, MWh (January to November)",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sy",
+     "2026"
+    ],
+    "b": [
+     "wy",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "p2026",
+   "figure": "6.5",
+   "what": "cut as a share of output plus cut, 2026, percent (January to October)",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cy",
+     "2026"
+    ],
+    "b": [
+     "oy",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "nov26",
+   "figure": "301,252",
+   "what": "cut in November 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-11"
+    ],
+    "b": [
+     "wm",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "m202501",
+   "figure": "130,267",
+   "what": "CAISO wind and solar cut, 2025-01, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-01"
+    ],
+    "b": [
+     "wm",
+     "2025-01"
+    ]
+   }
+  },
+  {
+   "name": "m202502",
+   "figure": "502,516",
+   "what": "CAISO wind and solar cut, 2025-02, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-02"
+    ],
+    "b": [
+     "wm",
+     "2025-02"
+    ]
+   }
+  },
+  {
+   "name": "m202503",
+   "figure": "919,020",
+   "what": "CAISO wind and solar cut, 2025-03, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-03"
+    ],
+    "b": [
+     "wm",
+     "2025-03"
+    ]
+   }
+  },
+  {
+   "name": "m202504",
+   "figure": "738,185",
+   "what": "CAISO wind and solar cut, 2025-04, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-04"
+    ],
+    "b": [
+     "wm",
+     "2025-04"
+    ]
+   }
+  },
+  {
+   "name": "m202505",
+   "figure": "451,683",
+   "what": "CAISO wind and solar cut, 2025-05, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-05"
+    ],
+    "b": [
+     "wm",
+     "2025-05"
+    ]
+   }
+  },
+  {
+   "name": "m202506",
+   "figure": "255,879",
+   "what": "CAISO wind and solar cut, 2025-06, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-06"
+    ],
+    "b": [
+     "wm",
+     "2025-06"
+    ]
+   }
+  },
+  {
+   "name": "m202507",
+   "figure": "145,458",
+   "what": "CAISO wind and solar cut, 2025-07, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-07"
+    ],
+    "b": [
+     "wm",
+     "2025-07"
+    ]
+   }
+  },
+  {
+   "name": "m202508",
+   "figure": "130,107",
+   "what": "CAISO wind and solar cut, 2025-08, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-08"
+    ],
+    "b": [
+     "wm",
+     "2025-08"
+    ]
+   }
+  },
+  {
+   "name": "m202509",
+   "figure": "179,634",
+   "what": "CAISO wind and solar cut, 2025-09, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-09"
+    ],
+    "b": [
+     "wm",
+     "2025-09"
+    ]
+   }
+  },
+  {
+   "name": "m202510",
+   "figure": "256,403",
+   "what": "CAISO wind and solar cut, 2025-10, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-10"
+    ],
+    "b": [
+     "wm",
+     "2025-10"
+    ]
+   }
+  },
+  {
+   "name": "m202511",
+   "figure": "27,190",
+   "what": "CAISO wind and solar cut, 2025-11, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-11"
+    ],
+    "b": [
+     "wm",
+     "2025-11"
+    ]
+   }
+  },
+  {
+   "name": "m202512",
+   "figure": "29,286",
+   "what": "CAISO wind and solar cut, 2025-12, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2025-12"
+    ],
+    "b": [
+     "wm",
+     "2025-12"
+    ]
+   }
+  },
+  {
+   "name": "m202601",
+   "figure": "26,573",
+   "what": "CAISO wind and solar cut, 2026-01, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-01"
+    ],
+    "b": [
+     "wm",
+     "2026-01"
+    ]
+   }
+  },
+  {
+   "name": "m202602",
+   "figure": "242,714",
+   "what": "CAISO wind and solar cut, 2026-02, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-02"
+    ],
+    "b": [
+     "wm",
+     "2026-02"
+    ]
+   }
+  },
+  {
+   "name": "m202603",
+   "figure": "774,415",
+   "what": "CAISO wind and solar cut, 2026-03, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-03"
+    ],
+    "b": [
+     "wm",
+     "2026-03"
+    ]
+   }
+  },
+  {
+   "name": "m202604",
+   "figure": "1,459,998",
+   "what": "CAISO wind and solar cut, 2026-04, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-04"
+    ],
+    "b": [
+     "wm",
+     "2026-04"
+    ]
+   }
+  },
+  {
+   "name": "m202605",
+   "figure": "1,448,985",
+   "what": "CAISO wind and solar cut, 2026-05, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-05"
+    ],
+    "b": [
+     "wm",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "m202606",
+   "figure": "600,082",
+   "what": "CAISO wind and solar cut, 2026-06, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-06"
+    ],
+    "b": [
+     "wm",
+     "2026-06"
+    ]
+   }
+  },
+  {
+   "name": "m202607",
+   "figure": "241,071",
+   "what": "CAISO wind and solar cut, 2026-07, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-07"
+    ],
+    "b": [
+     "wm",
+     "2026-07"
+    ]
+   }
+  },
+  {
+   "name": "m202608",
+   "figure": "154,937",
+   "what": "CAISO wind and solar cut, 2026-08, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-08"
+    ],
+    "b": [
+     "wm",
+     "2026-08"
+    ]
+   }
+  },
+  {
+   "name": "m202609",
+   "figure": "166,629",
+   "what": "CAISO wind and solar cut, 2026-09, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-09"
+    ],
+    "b": [
+     "wm",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "name": "m202610",
+   "figure": "182,465",
+   "what": "CAISO wind and solar cut, 2026-10, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sm",
+     "2026-10"
+    ],
+    "b": [
+     "wm",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pjo25",
+   "figure": "5.0",
+   "what": "share cut, January to October 2025, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "cjo25",
+     "all"
+    ],
+    "b": [
+     "ojo25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "over",
+   "figure": "21",
+   "what": "eleven months of 2026 above the plan's 2035 figure, percent",
+   "how": "100*(a/1000/b-1)",
+   "in": {
+    "a": [
+     "tot26"
+    ],
+    "b": [
+     4634,
+     "S59"
+    ]
+   }
+  },
+  {
+   "name": "we26",
+   "figure": "333,440",
+   "what": "curtailment avoided by real-time trade, January to September 2026, MWh",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     80832,
+     "S29"
+    ],
+    "b": [
+     197404,
+     "S29"
+    ],
+    "d": [
+     55204,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "we25",
+   "figure": "221,954",
+   "what": "the same, January to September 2025, MWh",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     76015,
+     "S29"
+    ],
+    "b": [
+     112712,
+     "S29"
+    ],
+    "d": [
+     33227,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "wes26",
+   "figure": "6.5",
+   "what": "avoided over cut, January to September 2026, percent",
+   "how": "100*a/(b+d)",
+   "in": {
+    "a": [
+     "we26"
+    ],
+    "b": [
+     "s2026js",
+     "all"
+    ],
+    "d": [
+     "w2026js",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "wes25",
+   "figure": "6.4",
+   "what": "avoided over cut, January to September 2025, percent",
+   "how": "100*a/(b+d)",
+   "in": {
+    "a": [
+     "we25"
+    ],
+    "b": [
+     "s2025js",
+     "all"
+    ],
+    "d": [
+     "w2025js",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "chx",
+   "figure": "3.1",
+   "what": "energy taken by batteries over energy cut, January to November 2026",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "chjn",
+     "all"
+    ],
+    "b": [
+     "tot26"
+    ]
+   }
+  },
+  {
+   "name": "cdmay",
+   "figure": "52,864",
+   "what": "energy CAISO's batteries took on the average day of 2026-05, MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ch",
+     "2026-05"
+    ],
+    "b": [
+     "chd",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "cfmay",
+   "figure": "96",
+   "what": "that as a share of the fleet's energy rating, 2026-05, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "cdmay"
+    ],
+    "b": [
+     "fmwh",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "pw",
+   "figure": "45",
+   "what": "charging in the hour from noon, May 2026, as a share of the fleet's power rating, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "bh12",
+     "2026-05"
+    ],
+    "b": [
+     "fmw",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "plmwh",
+   "figure": "39,401",
+   "what": "planned batteries in CAISO's area at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "ucmwh",
+   "figure": "18,904",
+   "what": "of which under construction, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "uc",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2026",
+   "figure": "6,598",
+   "what": "planned for 2026 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2026",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2027",
+   "figure": "15,707",
+   "what": "planned for 2027 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2027",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2028",
+   "figure": "11,941",
+   "what": "planned for 2028 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2028",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2029",
+   "figure": "2,511",
+   "what": "planned for 2029 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2029",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2030",
+   "figure": "1,905",
+   "what": "planned for 2030 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2030",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "pm2031",
+   "figure": "740",
+   "what": "planned for 2031 at the present fleet's hours, MWh",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pl2031",
+     "2026-10"
+    ],
+    "b": [
+     "dur",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "cw",
+   "figure": "6.1",
+   "what": "Clearway's MWh tied to curtailment as a share of generated or sold, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     1099,
+     "S25"
+    ],
+    "b": [
+     17975,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "rt",
+   "figure": "0.864",
+   "what": "energy returned over energy taken, CAISO's batteries, January to November 2026",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ddi",
+     "all"
+    ],
+    "b": [
+     "dch",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "q2e",
+   "figure": "25.6",
+   "what": "gain on one MWh taken before noon and sold in the evening, Edison's area, April to June 2026, USD",
+   "how": "r*b+a",
+   "in": {
+    "r": [
+     "rt"
+    ],
+    "a": [
+     4,
+     "S21, a price of minus 4: the buyer is paid USD 4"
+    ],
+    "b": [
+     25,
+     "S21"
+    ]
+   }
+  },
+  {
+   "name": "q2p",
+   "figure": "17.9",
+   "what": "gain on one MWh taken before noon and sold in the evening, Pacific Gas and Electric's area, April to June 2026, USD",
+   "how": "r*b-a",
+   "in": {
+    "r": [
+     "rt"
+    ],
+    "a": [
+     8,
+     "S21"
+    ],
+    "b": [
+     30,
+     "S21"
+    ]
+   }
+  },
+  {
+   "name": "q3e",
+   "figure": "31.9",
+   "what": "gain on one MWh taken before noon and sold in the evening, Edison's area, July to September 2026, USD",
+   "how": "r*b-a",
+   "in": {
+    "r": [
+     "rt"
+    ],
+    "a": [
+     32,
+     "S20"
+    ],
+    "b": [
+     74,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "q3p",
+   "figure": "23.0",
+   "what": "gain on one MWh taken before noon and sold in the evening, Pacific Gas and Electric's area, July to September 2026, USD",
+   "how": "r*b-a",
+   "in": {
+    "r": [
+     "rt"
+    ],
+    "a": [
+     34,
+     "S20"
+    ],
+    "b": [
+     66,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "ra",
+   "figure": "121.32",
+   "what": "a year of the capacity price, USD per kW",
+   "how": "a*b",
+   "in": {
+    "a": [
+     10.11,
+     "S38"
+    ],
+    "b": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "bat",
+   "figure": "166",
+   "what": "capacity price and market revenue together, USD per kW a year",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "ra"
+    ],
+    "b": [
+     45,
+     "S32"
+    ]
+   }
+  },
+  {
+   "name": "ckw",
+   "figure": "2,400",
+   "what": "Cormorant's cost per kW, USD",
+   "how": "1000*a/b",
+   "in": {
+    "a": [
+     600,
+     "S120"
+    ],
+    "b": [
+     250,
+     "S120"
+    ]
+   }
+  },
+  {
+   "name": "yrs",
+   "figure": "14",
+   "what": "years of that income to equal that cost",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ckw"
+    ],
+    "b": [
+     "bat"
+    ]
+   }
+  },
+  {
+   "name": "sol1",
+   "figure": "23.05",
+   "what": "what the data center pays for a curtailed MWh, with the cooperative's fee, USD",
+   "how": "a+b",
+   "in": {
+    "a": [
+     20.7,
+     "S23"
+    ],
+    "b": [
+     2.35,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "brm",
+   "figure": "679,752",
+   "what": "Briscoe's revenue less running, rent, property taxes and general costs, 2025, USD",
+   "how": "a-b-d-e-g",
+   "in": {
+    "a": [
+     8950927,
+     "S88"
+    ],
+    "b": [
+     7024449,
+     "S88"
+    ],
+    "d": [
+     695668,
+     "S88"
+    ],
+    "e": [
+     340901,
+     "S88"
+    ],
+    "g": [
+     210157,
+     "S88"
+    ]
+   }
+  },
+  {
+   "name": "brp",
+   "figure": "1.3",
+   "what": "that as a share of the price Soluna paid, percent",
+   "how": "100*a/(b*1000000)",
+   "in": {
+    "a": [
+     "brm"
+    ],
+    "b": [
+     53.0,
+     "S114"
+    ]
+   }
+  },
+  {
+   "name": "rent",
+   "figure": "105.3",
+   "what": "base rent a year, USD million",
+   "how": "1000*a/b",
+   "in": {
+    "a": [
+     1.053,
+     "S5"
+    ],
+    "b": [
+     10,
+     "S5"
+    ]
+   }
+  },
+  {
+   "name": "pwr",
+   "figure": "10.7",
+   "what": "a year of power for 52.8 MW at the curtailed price and fee, USD million",
+   "how": "a*b*d/1000000",
+   "in": {
+    "a": [
+     52.8,
+     "S5"
+    ],
+    "b": [
+     8760,
+     "hours in a year"
+    ],
+    "d": [
+     "sol1"
+    ]
+   }
+  },
+  {
+   "name": "pwp",
+   "figure": "10",
+   "what": "that as a share of the rent, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "pwr"
+    ],
+    "b": [
+     "rent"
+    ]
+   }
+  },
+  {
+   "name": "h2",
+   "figure": "527",
+   "what": "fixed hydrogen costs per kW of electrolyzer a year, USD",
+   "how": "a/(b*1000)",
+   "in": {
+    "a": [
+     115879000,
+     "S132"
+    ],
+    "b": [
+     220,
+     "S131"
+    ]
+   }
+  },
+  {
+   "name": "fill",
+   "figure": "32",
+   "what": "hours of full draw that 5 GWh stands for",
+   "how": "1000*a/b",
+   "in": {
+    "a": [
+     5,
+     "S97"
+    ],
+    "b": [
+     155,
+     "S145"
+    ]
+   }
+  },
+  {
+   "name": "good",
+   "figure": "525",
+   "what": "the two data centers at Goodnight, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     265,
+     "S74"
+    ],
+    "b": [
+     260,
+     "S74"
+    ]
+   }
+  },
+  {
+   "name": "cpa",
+   "figure": "55",
+   "what": "evening generation charge plus delivery, cents per kWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     28,
+     "S39"
+    ],
+    "b": [
+     27,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "ppl",
+   "figure": "140",
+   "what": "the 2026 cut at USD 25 per MWh, USD million",
+   "how": "a*b/1000000",
+   "in": {
+    "a": [
+     "tot26"
+    ],
+    "b": [
+     25,
+     "S41"
+    ]
+   }
+  },
+  {
+   "name": "pph",
+   "figure": "196",
+   "what": "the 2026 cut at USD 35 per MWh, USD million",
+   "how": "a*b/1000000",
+   "in": {
+    "a": [
+     "tot26"
+    ],
+    "b": [
+     35,
+     "S41"
+    ]
+   }
+  },
+  {
+   "name": "eq",
+   "figure": "2,857",
+   "what": "six equity raises, USD million",
+   "how": "a+b+d+e+f+i",
+   "in": {
+    "a": [
+     1000,
+     "S68 gives it as 1 billion"
+    ],
+    "b": [
+     750,
+     "S69"
+    ],
+    "d": [
+     550,
+     "S73"
+    ],
+    "e": [
+     230,
+     "S62"
+    ],
+    "f": [
+     225,
+     "S33"
+    ],
+    "i": [
+     102,
+     "S136"
+    ]
+   }
+  },
+  {
+   "name": "eqoff",
+   "figure": "239",
+   "what": "Emerald AI's two rounds and GridCARE's, USD million",
+   "how": "g+h+j",
+   "in": {
+    "g": [
+     150,
+     "S60"
+    ],
+    "h": [
+     25,
+     "S60"
+    ],
+    "j": [
+     64,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "sp2023",
+   "figure": "32.22",
+   "what": "solar's average price at SP15, 2023, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sps",
+     "2023"
+    ],
+    "b": [
+     "spe",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "sp2024",
+   "figure": "9.32",
+   "what": "solar's average price at SP15, 2024, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sps",
+     "2024"
+    ],
+    "b": [
+     "spe",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "sp2025",
+   "figure": "14.28",
+   "what": "solar's average price at SP15, 2025, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sps",
+     "2025"
+    ],
+    "b": [
+     "spe",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "sp2026",
+   "figure": "14.18",
+   "what": "solar's average price at SP15, 2026, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sps",
+     "2026"
+    ],
+    "b": [
+     "spe",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "er2023",
+   "figure": "70.68",
+   "what": "solar's average price at ERCOT's hub average, 2023, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ers",
+     "2023"
+    ],
+    "b": [
+     "ere",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "er2024",
+   "figure": "22.84",
+   "what": "solar's average price at ERCOT's hub average, 2024, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ers",
+     "2024"
+    ],
+    "b": [
+     "ere",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "er2025",
+   "figure": "24.47",
+   "what": "solar's average price at ERCOT's hub average, 2025, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ers",
+     "2025"
+    ],
+    "b": [
+     "ere",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "er2026",
+   "figure": "23.11",
+   "what": "solar's average price at ERCOT's hub average, 2026, USD per MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ers",
+     "2026"
+    ],
+    "b": [
+     "ere",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "txw1",
+   "figure": "5.5",
+   "what": "ERCOT wind cut in 2025, the share taken of output delivered, million MWh",
+   "how": "a*b/100",
+   "in": {
+    "a": [
+     116.0,
+     "S195"
+    ],
+    "b": [
+     4.7,
+     "S105"
+    ]
+   }
+  },
+  {
+   "name": "txw2",
+   "figure": "5.7",
+   "what": "the same, the share taken of what the plants could have made, million MWh",
+   "how": "a*b/(100-b)",
+   "in": {
+    "a": [
+     116.0,
+     "S195"
+    ],
+    "b": [
+     4.7,
+     "S105"
+    ]
+   }
+  },
+  {
+   "name": "txs1",
+   "figure": "3.9",
+   "what": "ERCOT solar cut in 2025, the monitor's share of output delivered, million MWh",
+   "how": "a*b/100",
+   "in": {
+    "a": [
+     64.5,
+     "S195"
+    ],
+    "b": [
+     6,
+     "S105"
+    ]
+   }
+  },
+  {
+   "name": "txs2",
+   "figure": "4.8",
+   "what": "the same, Berkeley Lab's share of what the plants could have made, million MWh",
+   "how": "a*b/(100-b)",
+   "in": {
+    "a": [
+     64.5,
+     "S195"
+    ],
+    "b": [
+     6.9,
+     "S41"
+    ]
+   }
+  },
+  {
+   "name": "tx1",
+   "figure": "9.3",
+   "what": "ERCOT wind and solar cut in 2025, lower figure, million MWh, added before rounding",
+   "how": "(a*b+d*e)/100",
+   "in": {
+    "a": [
+     116.0,
+     "S195"
+    ],
+    "b": [
+     4.7,
+     "S105"
+    ],
+    "d": [
+     64.5,
+     "S195"
+    ],
+    "e": [
+     6,
+     "S105"
+    ]
+   }
+  },
+  {
+   "name": "tx2",
+   "figure": "10.5",
+   "what": "the same, higher figure, million MWh, added before rounding",
+   "how": "a*b/(100-b)+d*e/(100-e)",
+   "in": {
+    "a": [
+     116.0,
+     "S195"
+    ],
+    "b": [
+     4.7,
+     "S105"
+    ],
+    "d": [
+     64.5,
+     "S195"
+    ],
+    "e": [
+     6.9,
+     "S41"
+    ]
+   }
+  },
+  {
+   "name": "txo",
+   "figure": "180.5",
+   "what": "ERCOT wind and solar output, 2025, million MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     116.0,
+     "S195"
+    ],
+    "b": [
+     64.5,
+     "S195"
+    ]
+   }
+  },
+  {
+   "name": "txx1",
+   "figure": "2.5",
+   "what": "ERCOT's cut over CAISO's, 2025, lower",
+   "how": "1000000*a/b",
+   "in": {
+    "a": [
+     "tx1"
+    ],
+    "b": [
+     "y2025"
+    ]
+   }
+  },
+  {
+   "name": "txx2",
+   "figure": "2.8",
+   "what": "ERCOT's cut over CAISO's, 2025, higher",
+   "how": "1000000*a/b",
+   "in": {
+    "a": [
+     "tx2"
+    ],
+    "b": [
+     "y2025"
+    ]
+   }
+  },
+  {
+   "name": "jump",
+   "figure": "1,862,779",
+   "what": "rise of the cut, January to November 2025 to 2026, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "tot26"
+    ],
+    "b": [
+     "tot25"
+    ]
+   }
+  },
+  {
+   "name": "jsol",
+   "figure": "1,678,857",
+   "what": "of it solar, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "s2026jn",
+     "all"
+    ],
+    "b": [
+     "s2025jn",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "jsolp",
+   "figure": "90",
+   "what": "that as a part of the rise, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "jsol"
+    ],
+    "b": [
+     "jump"
+    ]
+   }
+  },
+  {
+   "name": "jloc",
+   "figure": "1,478,117",
+   "what": "of it filed as local, MWh",
+   "how": "a+b-d-e",
+   "in": {
+    "a": [
+     "sl2026jn",
+     "all"
+    ],
+    "b": [
+     "wl2026jn",
+     "all"
+    ],
+    "d": [
+     "sl2025jn",
+     "all"
+    ],
+    "e": [
+     "wl2025jn",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "jlocp",
+   "figure": "79",
+   "what": "that as a part of the rise, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "jloc"
+    ],
+    "b": [
+     "jump"
+    ]
+   }
+  },
+  {
+   "name": "jsys",
+   "figure": "384,662",
+   "what": "of it filed as a surplus of the whole area, MWh",
+   "how": "a+b-d-e",
+   "in": {
+    "a": [
+     "ss2026jn",
+     "all"
+    ],
+    "b": [
+     "ws2026jn",
+     "all"
+    ],
+    "d": [
+     "ss2025jn",
+     "all"
+    ],
+    "e": [
+     "ws2025jn",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "jsysp",
+   "figure": "21",
+   "what": "that as a part of the rise, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "jsys"
+    ],
+    "b": [
+     "jump"
+    ]
+   }
+  },
+  {
+   "name": "jam",
+   "figure": "1,719,115",
+   "what": "of it in April and May, MWh",
+   "how": "a-b-d",
+   "in": {
+    "a": [
+     "am"
+    ],
+    "b": [
+     "m202504"
+    ],
+    "d": [
+     "m202505"
+    ]
+   }
+  },
+  {
+   "name": "outg",
+   "figure": "7",
+   "what": "rise of wind and solar output delivered, January to October 2025 to 2026, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "ojo26",
+     "all"
+    ],
+    "b": [
+     "ojo25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "amsys",
+   "figure": "442,669",
+   "what": "cut filed as a surplus of the whole area, April and May 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "ss26am",
+     "all"
+    ],
+    "b": [
+     "ws26am",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cfout",
+   "figure": "83",
+   "what": "May 2026: the same after the loss of a full cycle, percent",
+   "how": "100*r*a/b",
+   "in": {
+    "r": [
+     "rt"
+    ],
+    "a": [
+     "cdmay"
+    ],
+    "b": [
+     "fmwh",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "btm",
+   "figure": "705",
+   "what": "data centers approved behind wind and solar plants, MW",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     265,
+     "S74"
+    ],
+    "b": [
+     260,
+     "S74"
+    ],
+    "d": [
+     180,
+     "S196"
+    ]
+   }
+  },
+  {
+   "name": "pf",
+   "figure": "2,886",
+   "what": "project finance, USD million",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     920,
+     "S122"
+    ],
+    "b": [
+     566,
+     "S4"
+    ],
+    "d": [
+     1400,
+     "S50 gives it as 1.4 billion"
+    ]
+   }
+  },
+  {
+   "name": "cc",
+   "figure": "2,005",
+   "what": "company credit, USD million",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     500,
+     "S137"
+    ],
+    "b": [
+     1280,
+     "S26 gives it as 1.28 billion"
+    ],
+    "d": [
+     225,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "q25",
+   "figure": "1,551,803",
+   "what": "cut in January to March 2025, MWh",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     "m202501"
+    ],
+    "b": [
+     "m202502"
+    ],
+    "d": [
+     "m202503"
+    ]
+   }
+  },
+  {
+   "name": "q26",
+   "figure": "1,043,702",
+   "what": "cut in January to March 2026, MWh",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     "m202601"
+    ],
+    "b": [
+     "m202602"
+    ],
+    "d": [
+     "m202603"
+    ]
+   }
+  },
+  {
+   "name": "h25",
+   "figure": "994,672",
+   "what": "cut in June to November 2025, MWh",
+   "how": "a+b+d+e+f+g",
+   "in": {
+    "a": [
+     "m202506"
+    ],
+    "b": [
+     "m202507"
+    ],
+    "d": [
+     "m202508"
+    ],
+    "e": [
+     "m202509"
+    ],
+    "f": [
+     "m202510"
+    ],
+    "g": [
+     "m202511"
+    ]
+   }
+  },
+  {
+   "name": "h26",
+   "figure": "1,646,437",
+   "what": "cut in June to November 2026, MWh",
+   "how": "a+b+d+e+f+g",
+   "in": {
+    "a": [
+     "m202606"
+    ],
+    "b": [
+     "m202607"
+    ],
+    "d": [
+     "m202608"
+    ],
+    "e": [
+     "m202609"
+    ],
+    "f": [
+     "m202610"
+    ],
+    "g": [
+     "nov26"
+    ]
+   }
+  },
+  {
+   "name": "jq",
+   "figure": "-508,101",
+   "what": "change of the cut, January to March 2025 to 2026, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "q26"
+    ],
+    "b": [
+     "q25"
+    ]
+   }
+  },
+  {
+   "name": "jh",
+   "figure": "651,766",
+   "what": "change of the cut, June to November 2025 to 2026, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "h26"
+    ],
+    "b": [
+     "h25"
+    ]
+   }
+  },
+  {
+   "name": "potg",
+   "figure": "8.5",
+   "what": "rise of output and cut together, January to October 2025 to 2026, percent",
+   "how": "100*((a+b)/(d+e)-1)",
+   "in": {
+    "a": [
+     "ojo26",
+     "all"
+    ],
+    "b": [
+     "cjo26",
+     "all"
+    ],
+    "d": [
+     "ojo25",
+     "all"
+    ],
+    "e": [
+     "cjo25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "addc",
+   "figure": "25",
+   "what": "part of the added energy that was cut, percent",
+   "how": "100*(b-e)/((a+b)-(d+e))",
+   "in": {
+    "a": [
+     "ojo26",
+     "all"
+    ],
+    "b": [
+     "cjo26",
+     "all"
+    ],
+    "d": [
+     "ojo25",
+     "all"
+    ],
+    "e": [
+     "cjo25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "amloc",
+   "figure": "85",
+   "what": "part of the cut of April and May 2026 filed as local, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     "amsys"
+    ],
+    "b": [
+     "am"
+    ]
+   }
+  },
+  {
+   "name": "noosw",
+   "figure": "3,319",
+   "what": "the plan's cut for 2035 without its offshore wind zone, GWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     4634,
+     "S59"
+    ],
+    "b": [
+     1315,
+     "S59"
+    ]
+   }
+  },
+  {
+   "name": "over2",
+   "figure": "69",
+   "what": "eleven months of 2026 above that, percent",
+   "how": "100*(a/1000/b-1)",
+   "in": {
+    "a": [
+     "tot26"
+    ],
+    "b": [
+     "noosw"
+    ]
+   }
+  },
+  {
+   "name": "sol181",
+   "figure": "181",
+   "what": "Soluna's three sites in Texas on wind power, MW",
+   "how": "a+b+d",
+   "in": {
+    "a": [
+     50,
+     "S182"
+    ],
+    "b": [
+     48,
+     "S182"
+    ],
+    "d": [
+     83,
+     "S182"
+    ]
+   }
+  },
+  {
+   "name": "mine",
+   "figure": "-2,000",
+   "what": "Soluna's own mining, January to September 2026: revenue less direct costs and its own overhead, USD thousand",
+   "how": "a-b-d",
+   "in": {
+    "a": [
+     5742,
+     "S23"
+    ],
+    "b": [
+     7630,
+     "S23"
+    ],
+    "d": [
+     112,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "host",
+   "figure": "2,377",
+   "what": "the same for hosting, USD thousand",
+   "how": "a-b-d",
+   "in": {
+    "a": [
+     31790,
+     "S23"
+    ],
+    "b": [
+     27361,
+     "S23"
+    ],
+    "d": [
+     2052,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "minep",
+   "figure": "59",
+   "what": "power as a share of mining revenue, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     3392,
+     "S23"
+    ],
+    "b": [
+     5742,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "hostp",
+   "figure": "51",
+   "what": "power as a share of hosting revenue, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     16300,
+     "S23"
+    ],
+    "b": [
+     31790,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "sysday",
+   "figure": "7,257",
+   "what": "cut filed as a surplus of the whole area on the average day of April and May 2026, MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "amsys"
+    ],
+    "b": [
+     61,
+     "days in April and May"
+    ]
+   }
+  },
+  {
+   "name": "locday",
+   "figure": "40,431",
+   "what": "the rest of that day's cut, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "amday"
+    ],
+    "b": [
+     "sysday"
+    ]
+   }
+  },
+  {
+   "name": "listx",
+   "figure": "5.4",
+   "what": "the batteries on the federal list over that part, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "plmwh"
+    ],
+    "b": [
+     "sysday"
+    ]
+   }
+  },
+  {
+   "name": "n2029",
+   "figure": "4,000",
+   "what": "Buttonbush and Rexford 2, due in 2029, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     3200,
+     "S18"
+    ],
+    "b": [
+     800,
+     "S77"
+    ]
+   }
+  },
+  {
+   "name": "wer",
+   "figure": "50",
+   "what": "rise of the cuts avoided by real-time trade, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "we26"
+    ],
+    "b": [
+     "we25"
+    ]
+   }
+  },
+  {
+   "name": "sol25",
+   "figure": "5.7",
+   "what": "CAISO's solar cut as a share of solar output plus cut, 2025, percent",
+   "how": "100*a/(a+b)",
+   "in": {
+    "a": [
+     "sy",
+     "2025"
+    ],
+    "b": [
+     "sgy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "ckl",
+   "figure": "1,652",
+   "what": "four hours of battery at that cost, USD per kW",
+   "how": "a*b",
+   "in": {
+    "a": [
+     413,
+     "S41"
+    ],
+    "b": [
+     4,
+     "hours"
+    ]
+   }
+  },
+  {
+   "name": "yrl",
+   "figure": "10",
+   "what": "years of the same income to equal that cost",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "ckl"
+    ],
+    "b": [
+     "bat"
+    ]
+   }
+  },
+  {
+   "name": "site",
+   "figure": "469.5",
+   "what": "wind and solar plant at Goodnight and Taygete II, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     265.5,
+     "S74"
+    ],
+    "b": [
+     204,
+     "S196"
+    ]
+   }
+  },
+  {
+   "name": "two",
+   "figure": "780",
+   "what": "Antora and Hydrostor, equity raised, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     550,
+     "S73"
+    ],
+    "b": [
+     230,
+     "S62"
+    ]
+   }
+  },
+  {
+   "name": "cwr",
+   "figure": "29",
+   "what": "rise of Clearway's MWh tied to curtailment, January to September 2025 to 2026, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     1099,
+     "S25"
+    ],
+    "b": [
+     852,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "to",
+   "figure": "956,365",
+   "what": "ERCOT wind and solar below their limit, October 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "hwind",
+     "2026-10"
+    ],
+    "b": [
+     "hsolar",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "tn",
+   "figure": "935,832",
+   "what": "the same, November 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "hwind",
+     "2026-11"
+    ],
+    "b": [
+     "hsolar",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "td",
+   "figure": "947,713",
+   "what": "the same, 1 to 21 December 2026, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "dwb",
+     "all"
+    ],
+    "b": [
+     "dsb",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "top",
+   "figure": "6.1",
+   "what": "October 2026: that as a share of the limit, percent",
+   "how": "100*a/(b+d)",
+   "in": {
+    "a": [
+     "to"
+    ],
+    "b": [
+     "hwh",
+     "2026-10"
+    ],
+    "d": [
+     "hsh",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "tnp",
+   "figure": "7.1",
+   "what": "November 2026: that as a share of the limit, percent",
+   "how": "100*a/(b+d)",
+   "in": {
+    "a": [
+     "tn"
+    ],
+    "b": [
+     "hwh",
+     "2026-11"
+    ],
+    "d": [
+     "hsh",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "tdp",
+   "figure": "8.3",
+   "what": "1 to 21 December 2026: that as a share of the limit, percent",
+   "how": "100*a/(b+d)",
+   "in": {
+    "a": [
+     "td"
+    ],
+    "b": [
+     "dwh",
+     "all"
+    ],
+    "d": [
+     "dsh",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tdw",
+   "figure": "7.7",
+   "what": "the same for wind, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "dwb",
+     "all"
+    ],
+    "b": [
+     "dwh",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tds",
+   "figure": "9.4",
+   "what": "the same for solar, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "dsb",
+     "all"
+    ],
+    "b": [
+     "dsh",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tday",
+   "figure": "31,020",
+   "what": "ERCOT wind and solar below their limit on the average day of October and November 2026, MWh",
+   "how": "(a+b)/d",
+   "in": {
+    "a": [
+     "to"
+    ],
+    "b": [
+     "tn"
+    ],
+    "d": [
+     61,
+     "days in October and November"
+    ]
+   }
+  },
+  {
+   "name": "p40",
+   "figure": "18.2",
+   "what": "CAISO's plan for 2040, wind and solar cut, million MWh",
+   "how": "a/1000",
+   "in": {
+    "a": [
+     18177,
+     "S59"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "That is a scale, not a loss",
+   "why": "Searched the page's own words of every source for compensation or payment for curtailed output and for a contract price of curtailment: the one contract price found is Soluna's 20.70 (S23), which is a sale to a data center and not a rule for sharing a cut's cost under a power purchase agreement; S41 gives contract prices only."
+  },
+  {
+   "said": "Pattern Energy | Private",
+   "why": "S192's own words: \"Financial details were not disclosed.\""
+  },
+  {
+   "said": "Lancium | Private",
+   "why": "S193 says NVIDIA has made a strategic investment and gives no amount."
+  },
+  {
+   "said": "What is not known",
+   "why": "A heading; the open items under it were searched for in the whole saved pages: payment for curtailed output beyond Briscoe's contract, a split of California's rise by cause, plants named as cut.",
+   "words": [
+    "paid for curtailment",
+    "compensated for curtailment",
+    "curtailment payment",
+    "increase in curtailment"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "no financial close announced",
+   "why": "S62, S63 and S66 were searched for a financial close of Willow Rock: none; the store says so to 21 December 2026."
+  },
+  {
+   "said": "Neither Antora nor the state's orders give",
+   "why": "S37, S73, S97, S98, S144 and S145 were searched for a rate or a price of heat or power: none.",
+   "words": [
+    "competitively priced",
+    "per MMBtu",
+    "price of heat",
+    "heat price"
+   ],
+   "seen": {
+    "S37": "calls the heat competitively priced; no figure",
+    "S97": "calls the heat competitively priced; no figure"
+   }
+  },
+  {
+   "said": "Neither CAISO nor its market monitor divides the rise",
+   "why": "S14, S20, S21, S27, S28 and S31 were read for a split of the rise by cause: none has one. EIA's article S89 has none either.",
+   "words": [
+    "increase in curtailment",
+    "curtailment increased",
+    "increased curtailment",
+    "curtailments increased",
+    "higher curtailment",
+    "more curtailment",
+    "curtailment rose"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "The pages of Rune, Crusoe and Antora do not say",
+   "why": "S206 and S207 (Rune), S47, S74 and S76 (Crusoe), S37, S73, S97, S98, S144 and S145 (Antora) were searched for a price of power: none.",
+   "words": [
+    "competitively priced",
+    "cents per kWh",
+    "per kilowatt-hour",
+    "power purchase price"
+   ],
+   "seen": {
+    "S37": "calls the heat sold to Pratt Energy competitively priced; no figure",
+    "S97": "calls the heat sold to POET competitively priced; no figure",
+    "S39": "a household delivery charge, not a price these three pay",
+    "S59": "the cost of new lines to customers",
+    "S209": "IREN's rivals, no price",
+    "S191": "wind power bought by Ava, no price",
+    "S105": "offers of batteries in the market, no price of these three"
+   }
+  },
+  {
+   "said": "Rune, which puts computers at solar plants, gives no sum",
+   "why": "S206 and S207 are the company's pages; neither names a round or a sum, opened again on 22 December 2026.",
+   "words": [
+    "Rune raised",
+    "Rune raises",
+    "Rune Series A"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "Of the owners in section 6.1 only Clearway gives",
+   "why": "The pages of the owners (S25, S26, S115, S116, S142, S166, S191) were searched for curtail: S25 alone holds a figure."
+  },
+  {
+   "said": "Emerald AI | Private",
+   "why": "Not shown to use surplus power: S60, S211 and S212 speak of cutting use when the grid is short; none names curtailed or surplus power."
+  },
+  {
+   "said": "ERCOT publishes no monthly count of curtailment",
+   "why": "T7's own header says ERCOT publishes no curtailment figure; S105 is a yearly report of the market monitor; S213, a paper for ERCOT's board, gives one moment of 18 March 2026."
+  },
+  {
+   "said": "What its Kati 1 site pays at another wind farm",
+   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none; S53 and S182 opened again on 22 December 2026.",
+   "words": [
+    "Las Majadas"
+   ],
+   "seen": {
+    "S23": "a loss compensation cost of 2025 tied to the wind farm; no price of power",
+    "S53": "names the wind farm that powers the campus; no price"
+   }
+  },
+  {
+   "said": "ERCOT files no such label",
+   "why": "S105's shares are of cuts due to full lines only, and T7's estimate has no cause; S105, S150, S151, S213 and S215 were searched for a split of the Texas cut into full lines and a surplus of the whole grid: none."
+  },
+  {
+   "said": "Equity in a project, no sum",
+   "why": "S37's whole page was searched for million: no sum of the project's equity.",
+   "words": [
+    "Copenhagen Infrastructure Partners"
+   ],
+   "seen": {
+    "S37": "the round and its investors, with no sum"
+   }
+  },
+  {
+   "said": "Rondo Energy | Held by",
+   "why": "'Only' is S172's own: powered exclusively by an on-site array. S220 gives no sum. The two public lenders' pages were read on 23 December 2026 and are closed to the report by their terms (permission.md), so their sums stay out.",
+   "words": [
+    "invests in Rondo",
+    "investment in Rondo",
+    "Rondo raises",
+    "Rondo has raised"
+   ],
+   "seen": {
+    "S220": "the investment of June 2024 itself, with no sum"
+   }
+  }
+ ]
+}

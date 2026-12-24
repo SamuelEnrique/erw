@@ -1,0 +1,154 @@
+{
+ "by": "second reader, tc 4p",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page does not use the word private; it calls Enverus 'a Blackstone company'."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "The page says both 'a Blackstone company' and 'backed by Blackstone'; it gives no share."
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The cited page speaks of no award: it says GridStrong was 'selected' and is 'one of four organizations leading projects' under the initiative, and that the platform built under the project is already in production. The awards stand on the Energy Department's page of 15 December 2026 (https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0), which announced them that day though some projects were already under way. Cite that page for the award, or say 'one of four firms leading federal projects for faster connection'."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": "The page is of September 2025 and does not use the word private; the company's own pages, read in December 2026, show no sale or listing."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": "The day is that of the investor's article; the company's own pages, read in December 2026, show no later round."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The page does not use the word private; it reports a venture round of September 2026."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": "The page also gives 36 million for the same round, in Australian newspapers' headlines and without naming the currency; 26 million is the company's own figure."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "The day is that of the bulletin in which the notice is printed. The page says 'certain' projects for federal land as well as offshore."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The release says 'seven additional generation units' and 'approximately 5,300 megawatts', which matches the filing."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "wrong",
+   "why": "The release names neither power lines nor a price: it says the software automates engineering design for utilities, with uses in 'distribution, substation and protection & controls', and it is silent on the terms. Say 'the design of substations and distribution networks' and 'the release gives no price'. The day, the buyer and the seller are on the page."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "The release of 17 April 2026 announces that the sale has been completed; it does not say on which day it closed."
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

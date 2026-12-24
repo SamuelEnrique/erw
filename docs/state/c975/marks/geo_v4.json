@@ -1,0 +1,14 @@
+{
+ "by": "second reader, geo v4",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "The inputs are on the page and the sum is right (4.7 billion over 396 x 8,760 x 15 is USD 90.3), but the result is a floor and the cell gives it as what the contract works out at: Fervo's 10-Q for the same quarter says the backlog is \"calculated using expected energy output over the entire term of each PPA and reflects contracted pricing (including any escalators or indexation)\", so output below 396 MW in every hour means a higher price (about USD 100 at 90% output, about USD 109 at the roughly 83% capacity factor of the illustrative project in Fervo's own May 2026 prospectus), and the figure is an average over 15 years, not a starting price. The contract was also signed on 2026-08-26, 9 November being only the day of the results. Words that would be right: \"Fervo Energy's 15-year, 396 MW contract with Google, signed on 26 August 2026, took its contracted revenue from approximately USD 7.2 billion to approximately USD 11.9 billion. That implies an average of at least about USD 90 per MWh over the term, price rises included (computed as if all 396 MW ran every hour; Fervo counts expected output, which it does not give for this contract, and lower output means a higher price). Neither its results nor its filing on the signing states the price.\""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

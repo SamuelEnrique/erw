@@ -1,0 +1,246 @@
+{
+ "by": "second reader, tc 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The first customer is gone: Fermi's release of 12 November 2026 (https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm) says Fermi and TensorWave have terminated the 222 MW lease signed in August 2026 and that the company is pre-lease, with an unnamed hyperscaler's agreements for 600 MW ahead of a lease; the 17 GW, the gas plant and the private grid still stand."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "5 March 2026 is only the 'Last updated' day of a Crux blog post that repeats the figure from an earlier report; Crux's own Q&A last updated 24 February 2026 (https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays) already gives it, as what 'will be safe harbored' by mid-2026, not as already secured."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The page says it; since then the coal association, the miners' union and an energy users' group asked the commission to reconsider (Dominion Post, 1 December 2026) and three groups appealed the plant's surcharge to the state's Supreme Court (17 December 2026), which the state could add."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": "True of the day; the lease was terminated by 12 November 2026, so the event should not stand without that state."
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "The lease no longer waits on guaranties and financing: Fermi's release of 12 November 2026 (https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm) says the TensorWave lease of August 2026 and the AMD credit support tied to it are terminated."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "The notice itself does not speak of costs; BPA's Phase One reports (25TCS CA-SO1, section 11.2) do give each request's cost estimate."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The page names no court: it says only that a lawsuit was filed that day challenging FERC's approval, and the words 'Court of Appeals' or 'D.C. Circuit' stand nowhere on it; the parties, the day and the study are right."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

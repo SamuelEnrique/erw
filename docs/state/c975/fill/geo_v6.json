@@ -1,0 +1,94 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Fervo Energy",
+   "role": {
+    "value": "Develops and runs enhanced geothermal plants, chiefly Cape Station in Utah. It has 36 MW in operation, 33 MW of it the first block of Cape Station, and 466 MW under construction. It has sold 1,054 MW under binding contracts, for approximately USD 11.9 billion of contracted revenue.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+    "said": "Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue ... On September 30, Fervo declared commercial operation for GeoBlock 1 ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Capacity in operation reached 36 megawatts, up from 3 megawatts at the end of Q2, while capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "as_of": "2026-11-09"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "Fervo Energy reported 1,054 MW under binding power purchase agreements, representing approximately USD 11.9 billion of contracted revenue, up from 658 MW and approximately USD 7.2 billion at the end of June 2026; the increase of 396 MW and about USD 4.7 billion (computed) came with the signing of the Google contract.",
+   "kind": "record or published count",
+   "parties": "Fervo Energy; Google",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "title": "Fervo Energy Reports Third Quarter 2026 Results",
+   "said": "With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026.",
+   "publisher": "Fervo Energy (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The sum counts the output expected under each contract over its whole term and assumes every party performs in full. Fervo says it may change with the timing of its projects, with lower production, or with contracts amended or ended.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+    "said": "Backlog is calculated using expected energy output, as defined in each PPA, over the entire term of each PPA and reflects contracted pricing (including any escalators or indexation) and full counterparty performance ... Backlog is an operating metric and may change based on project timing, production variability or curtailment, and potential contract amendments or termination.",
+    "publisher": "Fervo Energy (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "396",
+     "how": "1054 - 658"
+    },
+    {
+     "figure": "4.7",
+     "how": "11.9 - 7.2"
+    }
+   ]
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20261203346910/en/TerraWave-Comes-out-of-Stealth-After-Drilling-the-First-Meter-of-Hard-Rock-With-a-Laser-Alone-a-Key-Step-Toward-Affordable-Accessible-Always-On-Geothermal-Power",
+   "why": "TerraWave's own release, on its USD 22 million: the host's robots file times out"
+  },
+  {
+   "url": "https://www.iid.com/",
+   "why": "its robots file answers HTTP 403 (Imperial Irrigation District, contract with BHE Renewables)"
+  },
+  {
+   "url": "https://eigpartners.com/news/",
+   "why": "its robots file cannot be read, HTTP 202 (EIG and Power Planet)"
+  },
+  {
+   "url": "https://www.squareonelabs.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.undergroundventures.com/",
+   "why": "its robots file cannot be read"
+  }
+ ],
+ "press_only": [
+  "TerraWave Energy: the round led by Square One Labs, with Ormat New Ventures, Trust Ventures, Doral Energy-Tech Ventures and UP.Partners: https://www.thinkgeoenergy.com/terrawave-raises-22m-to-fund-laser-drilling-technology-for-geothermal/",
+  "Critical Energy: USD 22 million, June 2026, led by Susa Ventures and Upfront Ventures, told by some as a USD 19 million seed and USD 3 million of venture debt from Silicon Valley Bank: https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/",
+  "Amazon as the user of Zanskar's 100 MW through NV Energy, May 2026: https://www.thinkgeoenergy.com/zanskar-to-supply-100-mw-of-geothermal-power-to-amazon-data-centres/",
+  "Calpine and SMUD, 100 to 150 MW to 2042 (named by reader A without a page)",
+  "BHE Renewables and Imperial Irrigation District, 86 MW, reported 5 October 2026 (named by reader A without a page)"
+ ],
+ "not_found_events": [
+  "Calpine and SMUD: smud.org's news page, calpine.com's news and geothermal pages and constellationenergy.com's news page do not tell of it",
+  "BHE Renewables and Imperial Irrigation District: bherenewables.com's news page does not tell of it; iid.com cannot be read",
+  "Fervo's supply agreement with Baker Hughes and Turboden for 1.7 GW: the 10-Q names both suppliers and no such agreement",
+  "XGS Energy's well in New Mexico (December 2026): not on the home page or the news page as read",
+  "Sage Geosystems' Texas plant and its agreement with Meta: sagegeosystems.com/news answers HTTP 404"
+ ]
+}

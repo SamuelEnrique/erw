@@ -1,0 +1,190 @@
+{
+ "by": "second reader, curt 1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The page does not say Clearway loses these megawatt-hours: it counts the 1,099 thousand MWh \"associated with curtailment activities\" inside its MWh generated/sold, and 11.1 GW is the gross capacity of its portfolio, not all owned by it."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "USD 43 per MWh is the whole capacity value of solar with a battery (2.8 times that of solar alone, so about USD 15 of it was there before), not the added part; the whole gain is only USD 42 (37 to 79), so the sentence misstates what capacity added."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Note: the USD 20.70 rate for curtailed energy already stood in the 8-K/A of 17 June 2026; the 10-Q of 16 November adds what counts as a curtailment interval."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "Soluna has owned the wind farm only since 1 April 2026 (same 10-Q), so the USD 5.2 million is six months of its ownership, not nine: the farm's own first-quarter accounts (8-K of 7 December 2026) show a further USD 2,921,458 before the purchase."
+  },
+  "e8": {
+   "mark": "wrong",
+   "why": "The purchase closed on 1 April 2026, not 2 April: the 10-Q of 16 November 2026 and the 8-K of 7 December 2026 both give 1 April; 2 April is the day of the press release, which says the company \"has closed\" it."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "wrong",
+   "why": "Out of date on 11 December 2026: the S-4 itself says motions for rehearing had been filed, with 6 December as the last day to act, and a petition filed in the Travis County court over docket 59029 (texasscorecard.com, file dated 11 December 2026) says the commission overruled its motion on 12 November and appeals the order."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "Note: that Google pays all the costs is Google's own promise (\"will pay\"); see e18.state."
+  },
+  "e18.state": {
+   "mark": "wrong",
+   "why": "Later pages change the state: the agreement was filed with Minnesota's utility commission on 14 April 2026 and awaits its decision (mn.gov/puc data centers page), and on 1 October 2026 the Attorney General's office said Xcel has not shown that Google will pay all the costs."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": "Note: the same page says the system \"will be fully operational later this year\"."
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

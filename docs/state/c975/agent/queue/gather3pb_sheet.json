@@ -1,0 +1,55 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06-29: Duke Energy agreed with the Interior Department to give up its offshore wind lease in the Carolina Long Bay area, valued at USD 129 million, for a partial reimbursement. It is to put the same amount into more generating capacity for its customers in the Carolinas.",
+   "url": "https://www.doi.gov/node/67266",
+   "said": "06/29/2026 ... Today, the Department of the Interior announced a settlement agreement with Duke Energy ... As part of the settlement agreement, Duke will voluntarily terminate its offshore wind lease located in the Carolina Long Bay area valued at $129 million and reinvest that same amount in additional generating capacity to better serve its customers in the Carolinas. ... This landmark settlement agreement provides partial reimbursement for an offshore wind lease"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Duke Energy agreed with the Interior Department to give up its offshore wind lease in the Carolina Long Bay area, valued at USD 129 million, for a partial reimbursement. It is to put the same amount into more generating capacity for its customers in the Carolinas.\" was followed on 2026-09-22: The eight states that sued on 22 September 2026 over other offshore wind leases name this agreement in their complaint among those they call unlawful.",
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "said": "Filed 09/22/26 ... C. Other Settlement Agreements ... this time for Duke Energy’s former lease in the Carolina Long Bay ... In total, as of September 22, 2026, Federal Defendants have unlawfully agreed to pay more than $4 billion of taxpayer money"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-07-14: Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and projects of a Southwest Power Pool study group that left once they saw their study results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and projects of a Southwest Power Pool study group that left once they saw their study results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.\" was followed on 2026-12-02: The queue stood at about 2.00 TW in 8,771 projects on 2 December 2026, a little under the 2.01 TW of the issue before. Withdrawals in the period were 7.1 GW in 42 projects.",
+   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+   "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-13: FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests. The first charge was still to come: the operator expected to post it by the end of 2026, and its first window for requests is to close 60 days after that.",
+   "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... closing 60 days after the date that SPP posts the initial GRID-C rate ... SPP states that it expects to post the initial GRID-C rate by the end of 2026. ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests. The first charge was still to come: the operator expected to post it by the end of 2026, and its first window for requests is to close 60 days after that.\" is still open as of 2026-12-22: The first charge has been posted: the operator's page on the process, as read on 22 December 2026, lists the official rates among its documents. The page does not show the day of the posting.",
+   "url": "https://www.spp.org/engineering/consolidated-planning-process/",
+   "said": "SPP Consolidated Planning Process (CPP) ... RELATED DOCUMENTS ... GRID-C_Official_Rates_Posting"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-02: Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "no recent natural gas projects completed all studies in our ... sample ... Natural gas projects that have ... recently withdrawn from the interconnection ... queue do not seem to do so primarily for cost ... reasons ($219/kW), especially as projects ... that completed the study process in 2011- ... 2017 have similar costs ($213/kW)"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies.\" is done, and nothing later changed it: The report stands as published. Its mean for the gas projects that withdrew lately is from studies of 2018 to 2024.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "Averages represent 2018-2024 studies for complete (left) and all (right) projects."
+  }
+ ]
+}

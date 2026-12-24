@@ -1,0 +1,4818 @@
+{
+ "tables": [
+  {
+   "name": "cap",
+   "t": "T1",
+   "table": "eia_capacity_factors_annual",
+   "entity": "eia_epa_cf:coal:all",
+   "variable": "time_adjusted_capacity",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "cf",
+   "t": "T1",
+   "table": "eia_capacity_factors_annual",
+   "entity": "eia_epa_cf:coal:all",
+   "variable": "capacity_factor",
+   "by": "year",
+   "how": "value",
+   "times": 100
+  },
+  {
+   "name": "capm",
+   "t": "T2",
+   "table": "eia_capacity_factors_monthly",
+   "entity": "eia_epa_cf:coal:all",
+   "variable": "time_adjusted_capacity",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "cfm",
+   "t": "T2",
+   "table": "eia_capacity_factors_monthly",
+   "entity": "eia_epa_cf:coal:all",
+   "variable": "capacity_factor",
+   "by": "month",
+   "how": "value",
+   "times": 100
+  },
+  {
+   "name": "gen",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": "net_generation_coal_mwh",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2001-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "genall",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": [
+    "net_generation_coal_mwh",
+    "net_generation_hydro_mwh",
+    "net_generation_natural_gas_mwh",
+    "net_generation_not_itemized_mwh",
+    "net_generation_nuclear_mwh",
+    "net_generation_oil_and_other_mwh",
+    "net_generation_other_renewables_mwh",
+    "net_generation_solar_mwh",
+    "net_generation_wind_mwh"
+   ],
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2001-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "n2025",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": "net_generation_coal_mwh",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "nall2025",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": [
+    "net_generation_coal_mwh",
+    "net_generation_hydro_mwh",
+    "net_generation_natural_gas_mwh",
+    "net_generation_not_itemized_mwh",
+    "net_generation_nuclear_mwh",
+    "net_generation_oil_and_other_mwh",
+    "net_generation_other_renewables_mwh",
+    "net_generation_solar_mwh",
+    "net_generation_wind_mwh"
+   ],
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "n2026",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": "net_generation_coal_mwh",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "nall2026",
+   "t": "T3",
+   "table": "state_generation_mix_monthly",
+   "entity": "eia:US",
+   "variable": [
+    "net_generation_coal_mwh",
+    "net_generation_hydro_mwh",
+    "net_generation_natural_gas_mwh",
+    "net_generation_not_itemized_mwh",
+    "net_generation_nuclear_mwh",
+    "net_generation_oil_and_other_mwh",
+    "net_generation_other_renewables_mwh",
+    "net_generation_solar_mwh",
+    "net_generation_wind_mwh"
+   ],
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "fleet",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal"
+   }
+  },
+  {
+   "name": "due2026",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2026-01-01",
+     "2026-02-01",
+     "2026-03-01",
+     "2026-04-01",
+     "2026-05-01",
+     "2026-06-01",
+     "2026-07-01",
+     "2026-08-01",
+     "2026-09-01",
+     "2026-10-01",
+     "2026-11-01",
+     "2026-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2027",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2027-01-01",
+     "2027-02-01",
+     "2027-03-01",
+     "2027-04-01",
+     "2027-05-01",
+     "2027-06-01",
+     "2027-07-01",
+     "2027-08-01",
+     "2027-09-01",
+     "2027-10-01",
+     "2027-11-01",
+     "2027-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2028",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2028-01-01",
+     "2028-02-01",
+     "2028-03-01",
+     "2028-04-01",
+     "2028-05-01",
+     "2028-06-01",
+     "2028-07-01",
+     "2028-08-01",
+     "2028-09-01",
+     "2028-10-01",
+     "2028-11-01",
+     "2028-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2029",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2029-01-01",
+     "2029-02-01",
+     "2029-03-01",
+     "2029-04-01",
+     "2029-05-01",
+     "2029-06-01",
+     "2029-07-01",
+     "2029-08-01",
+     "2029-09-01",
+     "2029-10-01",
+     "2029-11-01",
+     "2029-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2030",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2030-01-01",
+     "2030-02-01",
+     "2030-03-01",
+     "2030-04-01",
+     "2030-05-01",
+     "2030-06-01",
+     "2030-07-01",
+     "2030-08-01",
+     "2030-09-01",
+     "2030-10-01",
+     "2030-11-01",
+     "2030-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2031",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2031-01-01",
+     "2031-02-01",
+     "2031-03-01",
+     "2031-04-01",
+     "2031-05-01",
+     "2031-06-01",
+     "2031-07-01",
+     "2031-08-01",
+     "2031-09-01",
+     "2031-10-01",
+     "2031-11-01",
+     "2031-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2032",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2032-01-01",
+     "2032-02-01",
+     "2032-03-01",
+     "2032-04-01",
+     "2032-05-01",
+     "2032-06-01",
+     "2032-07-01",
+     "2032-08-01",
+     "2032-09-01",
+     "2032-10-01",
+     "2032-11-01",
+     "2032-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2033",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2033-01-01",
+     "2033-02-01",
+     "2033-03-01",
+     "2033-04-01",
+     "2033-05-01",
+     "2033-06-01",
+     "2033-07-01",
+     "2033-08-01",
+     "2033-09-01",
+     "2033-10-01",
+     "2033-11-01",
+     "2033-12-01"
+    ]
+   }
+  },
+  {
+   "name": "due2034",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "planned_retirement_date": [
+     "2034-01-01",
+     "2034-02-01",
+     "2034-03-01",
+     "2034-04-01",
+     "2034-05-01",
+     "2034-06-01",
+     "2034-07-01",
+     "2034-08-01",
+     "2034-09-01",
+     "2034-10-01",
+     "2034-11-01",
+     "2034-12-01"
+    ]
+   }
+  },
+  {
+   "name": "mw_campbell",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1710",
+     "1710.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_schahfer",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6085",
+     "6085.0"
+    ],
+    "generator_id": [
+     "17",
+     "18"
+    ]
+   }
+  },
+  {
+   "name": "mw_culley",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1012",
+     "1012.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_craig1",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6021",
+     "6021.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_centralia",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3845",
+     "3845.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_stanton",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "564",
+     "564.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_sherco1",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6090",
+     "6090.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_comanche2",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "470",
+     "470.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_brandon",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "602",
+     "602.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_columbia",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "8023",
+     "8023.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_kingston16",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3407",
+     "3407.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   }
+  },
+  {
+   "name": "mw_cumb1",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3399",
+     "3399.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_fourc",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2442",
+     "2442.0"
+    ],
+    "generator_id": [
+     "4",
+     "5"
+    ]
+   }
+  },
+  {
+   "name": "mw_keystone",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3136",
+     "3136.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_pleasants",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6004",
+     "6004.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_merom",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6213",
+     "6213.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_longview",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "56671",
+     "56671.0"
+    ],
+    "generator_id": [
+     "MKA01"
+    ]
+   }
+  },
+  {
+   "name": "mw_colstrip",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6076",
+     "6076.0"
+    ],
+    "generator_id": [
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "name": "mw_oakcreek",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "4041",
+     "4041.0"
+    ],
+    "generator_id": [
+     "7",
+     "8"
+    ]
+   }
+  },
+  {
+   "name": "mw_miamifort",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2832",
+     "2832.0"
+    ],
+    "generator_id": [
+     "7",
+     "8"
+    ]
+   }
+  },
+  {
+   "name": "mw_baldwin",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "889",
+     "889.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_kincaid",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "876",
+     "876.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_newton",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6017",
+     "6017.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_cardinal3",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2828",
+     "2828.0"
+    ],
+    "generator_id": [
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_rockport",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6166",
+     "6166.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_coleto",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6178",
+     "6178.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "ret2011",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2011-01-01",
+     "2011-02-01",
+     "2011-03-01",
+     "2011-04-01",
+     "2011-05-01",
+     "2011-06-01",
+     "2011-07-01",
+     "2011-08-01",
+     "2011-09-01",
+     "2011-10-01",
+     "2011-11-01",
+     "2011-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2012",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2012-01-01",
+     "2012-02-01",
+     "2012-03-01",
+     "2012-04-01",
+     "2012-05-01",
+     "2012-06-01",
+     "2012-07-01",
+     "2012-08-01",
+     "2012-09-01",
+     "2012-10-01",
+     "2012-11-01",
+     "2012-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2013",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2013-01-01",
+     "2013-02-01",
+     "2013-03-01",
+     "2013-04-01",
+     "2013-05-01",
+     "2013-06-01",
+     "2013-07-01",
+     "2013-08-01",
+     "2013-09-01",
+     "2013-10-01",
+     "2013-11-01",
+     "2013-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2014",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2014-01-01",
+     "2014-02-01",
+     "2014-03-01",
+     "2014-04-01",
+     "2014-05-01",
+     "2014-06-01",
+     "2014-07-01",
+     "2014-08-01",
+     "2014-09-01",
+     "2014-10-01",
+     "2014-11-01",
+     "2014-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2015",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2015-01-01",
+     "2015-02-01",
+     "2015-03-01",
+     "2015-04-01",
+     "2015-05-01",
+     "2015-06-01",
+     "2015-07-01",
+     "2015-08-01",
+     "2015-09-01",
+     "2015-10-01",
+     "2015-11-01",
+     "2015-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2016",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2016-01-01",
+     "2016-02-01",
+     "2016-03-01",
+     "2016-04-01",
+     "2016-05-01",
+     "2016-06-01",
+     "2016-07-01",
+     "2016-08-01",
+     "2016-09-01",
+     "2016-10-01",
+     "2016-11-01",
+     "2016-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2017",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2017-01-01",
+     "2017-02-01",
+     "2017-03-01",
+     "2017-04-01",
+     "2017-05-01",
+     "2017-06-01",
+     "2017-07-01",
+     "2017-08-01",
+     "2017-09-01",
+     "2017-10-01",
+     "2017-11-01",
+     "2017-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2018",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2018-01-01",
+     "2018-02-01",
+     "2018-03-01",
+     "2018-04-01",
+     "2018-05-01",
+     "2018-06-01",
+     "2018-07-01",
+     "2018-08-01",
+     "2018-09-01",
+     "2018-10-01",
+     "2018-11-01",
+     "2018-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2019",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2019-01-01",
+     "2019-02-01",
+     "2019-03-01",
+     "2019-04-01",
+     "2019-05-01",
+     "2019-06-01",
+     "2019-07-01",
+     "2019-08-01",
+     "2019-09-01",
+     "2019-10-01",
+     "2019-11-01",
+     "2019-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2020",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2020-01-01",
+     "2020-02-01",
+     "2020-03-01",
+     "2020-04-01",
+     "2020-05-01",
+     "2020-06-01",
+     "2020-07-01",
+     "2020-08-01",
+     "2020-09-01",
+     "2020-10-01",
+     "2020-11-01",
+     "2020-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2021",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2021-01-01",
+     "2021-02-01",
+     "2021-03-01",
+     "2021-04-01",
+     "2021-05-01",
+     "2021-06-01",
+     "2021-07-01",
+     "2021-08-01",
+     "2021-09-01",
+     "2021-10-01",
+     "2021-11-01",
+     "2021-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2022",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2022-01-01",
+     "2022-02-01",
+     "2022-03-01",
+     "2022-04-01",
+     "2022-05-01",
+     "2022-06-01",
+     "2022-07-01",
+     "2022-08-01",
+     "2022-09-01",
+     "2022-10-01",
+     "2022-11-01",
+     "2022-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2023",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2023-01-01",
+     "2023-02-01",
+     "2023-03-01",
+     "2023-04-01",
+     "2023-05-01",
+     "2023-06-01",
+     "2023-07-01",
+     "2023-08-01",
+     "2023-09-01",
+     "2023-10-01",
+     "2023-11-01",
+     "2023-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2024",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2024-01-01",
+     "2024-02-01",
+     "2024-03-01",
+     "2024-04-01",
+     "2024-05-01",
+     "2024-06-01",
+     "2024-07-01",
+     "2024-08-01",
+     "2024-09-01",
+     "2024-10-01",
+     "2024-11-01",
+     "2024-12-01"
+    ]
+   }
+  },
+  {
+   "name": "ret2025",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "retirement_date": [
+     "2025-01-01",
+     "2025-02-01",
+     "2025-03-01",
+     "2025-04-01",
+     "2025-05-01",
+     "2025-06-01",
+     "2025-07-01",
+     "2025-08-01",
+     "2025-09-01",
+     "2025-10-01",
+     "2025-11-01",
+     "2025-12-01"
+    ]
+   }
+  },
+  {
+   "name": "g_schahfer",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6085:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_merom",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6213:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_longview",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:56671:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_pleasants",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6004:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_colstrip",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6076:ST:SUB:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_brandon",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:602:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_miamifort",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:2832:ST:BIT:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "g_baldwin",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:889:ST:SUB:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "o25_campbell",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1710:ST:BIT:",
+    "eia923m:1710:ST:SUB:",
+    "eia923m:1710:ST:LIG:",
+    "eia923m:1710:ST:RC:",
+    "eia923m:1710:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_campbell",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1710:ST:BIT:",
+    "eia923m:1710:ST:SUB:",
+    "eia923m:1710:ST:LIG:",
+    "eia923m:1710:ST:RC:",
+    "eia923m:1710:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_craig",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6021:ST:BIT:",
+    "eia923m:6021:ST:SUB:",
+    "eia923m:6021:ST:LIG:",
+    "eia923m:6021:ST:RC:",
+    "eia923m:6021:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_craig",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6021:ST:BIT:",
+    "eia923m:6021:ST:SUB:",
+    "eia923m:6021:ST:LIG:",
+    "eia923m:6021:ST:RC:",
+    "eia923m:6021:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_schahfer",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6085:ST:BIT:",
+    "eia923m:6085:ST:SUB:",
+    "eia923m:6085:ST:LIG:",
+    "eia923m:6085:ST:RC:",
+    "eia923m:6085:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_schahfer",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6085:ST:BIT:",
+    "eia923m:6085:ST:SUB:",
+    "eia923m:6085:ST:LIG:",
+    "eia923m:6085:ST:RC:",
+    "eia923m:6085:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_culley",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1012:ST:BIT:",
+    "eia923m:1012:ST:SUB:",
+    "eia923m:1012:ST:LIG:",
+    "eia923m:1012:ST:RC:",
+    "eia923m:1012:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_culley",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1012:ST:BIT:",
+    "eia923m:1012:ST:SUB:",
+    "eia923m:1012:ST:LIG:",
+    "eia923m:1012:ST:RC:",
+    "eia923m:1012:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_stanton",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:564:ST:BIT:",
+    "eia923m:564:ST:SUB:",
+    "eia923m:564:ST:LIG:",
+    "eia923m:564:ST:RC:",
+    "eia923m:564:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_stanton",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:564:ST:BIT:",
+    "eia923m:564:ST:SUB:",
+    "eia923m:564:ST:LIG:",
+    "eia923m:564:ST:RC:",
+    "eia923m:564:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_centralia",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3845:ST:BIT:",
+    "eia923m:3845:ST:SUB:",
+    "eia923m:3845:ST:LIG:",
+    "eia923m:3845:ST:RC:",
+    "eia923m:3845:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_centralia",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3845:ST:BIT:",
+    "eia923m:3845:ST:SUB:",
+    "eia923m:3845:ST:LIG:",
+    "eia923m:3845:ST:RC:",
+    "eia923m:3845:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_longview",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:56671:ST:BIT:",
+    "eia923m:56671:ST:SUB:",
+    "eia923m:56671:ST:LIG:",
+    "eia923m:56671:ST:RC:",
+    "eia923m:56671:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_longview",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:56671:ST:BIT:",
+    "eia923m:56671:ST:SUB:",
+    "eia923m:56671:ST:LIG:",
+    "eia923m:56671:ST:RC:",
+    "eia923m:56671:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_pleasants",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6004:ST:BIT:",
+    "eia923m:6004:ST:SUB:",
+    "eia923m:6004:ST:LIG:",
+    "eia923m:6004:ST:RC:",
+    "eia923m:6004:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_pleasants",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6004:ST:BIT:",
+    "eia923m:6004:ST:SUB:",
+    "eia923m:6004:ST:LIG:",
+    "eia923m:6004:ST:RC:",
+    "eia923m:6004:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_colstrip",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6076:ST:BIT:",
+    "eia923m:6076:ST:SUB:",
+    "eia923m:6076:ST:LIG:",
+    "eia923m:6076:ST:RC:",
+    "eia923m:6076:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_colstrip",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6076:ST:BIT:",
+    "eia923m:6076:ST:SUB:",
+    "eia923m:6076:ST:LIG:",
+    "eia923m:6076:ST:RC:",
+    "eia923m:6076:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_brandon",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:602:ST:BIT:",
+    "eia923m:602:ST:SUB:",
+    "eia923m:602:ST:LIG:",
+    "eia923m:602:ST:RC:",
+    "eia923m:602:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_brandon",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:602:ST:BIT:",
+    "eia923m:602:ST:SUB:",
+    "eia923m:602:ST:LIG:",
+    "eia923m:602:ST:RC:",
+    "eia923m:602:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_miamifort",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:2832:ST:BIT:",
+    "eia923m:2832:ST:SUB:",
+    "eia923m:2832:ST:LIG:",
+    "eia923m:2832:ST:RC:",
+    "eia923m:2832:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_miamifort",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:2832:ST:BIT:",
+    "eia923m:2832:ST:SUB:",
+    "eia923m:2832:ST:LIG:",
+    "eia923m:2832:ST:RC:",
+    "eia923m:2832:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_baldwin",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:889:ST:BIT:",
+    "eia923m:889:ST:SUB:",
+    "eia923m:889:ST:LIG:",
+    "eia923m:889:ST:RC:",
+    "eia923m:889:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_baldwin",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:889:ST:BIT:",
+    "eia923m:889:ST:SUB:",
+    "eia923m:889:ST:LIG:",
+    "eia923m:889:ST:RC:",
+    "eia923m:889:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_merom",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6213:ST:BIT:",
+    "eia923m:6213:ST:SUB:",
+    "eia923m:6213:ST:LIG:",
+    "eia923m:6213:ST:RC:",
+    "eia923m:6213:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_merom",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6213:ST:BIT:",
+    "eia923m:6213:ST:SUB:",
+    "eia923m:6213:ST:LIG:",
+    "eia923m:6213:ST:RC:",
+    "eia923m:6213:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "c25h1",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-06-30"
+  },
+  {
+   "name": "c25q3",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-07-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "c26h1",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-06-30"
+  },
+  {
+   "name": "c26q3",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-07-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "sch_jf",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:6085:ST:BIT:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-02-28"
+  },
+  {
+   "name": "sch_rest",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:6085:ST:BIT:",
+   "variable": "net_generation",
+   "by": "month",
+   "how": "value",
+   "times": 0.001,
+   "from": "2026-03-01"
+  },
+  {
+   "name": "pc",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:COW",
+   "variable": "cost_per_mmbtu",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "pcm",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:COW",
+   "variable": "cost_per_mmbtu",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pclate",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:COW",
+   "variable": "cost_per_mmbtu",
+   "by": "year",
+   "how": "mean",
+   "from": "2026-03-01"
+  },
+  {
+   "name": "pg",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:NG",
+   "variable": "cost_per_mmbtu",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "pgm",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:NG",
+   "variable": "cost_per_mmbtu",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "pglate",
+   "t": "T7",
+   "table": "eia_power_plant_fuel_costs",
+   "entity": "eia:plant_fuel_cost:US:NG",
+   "variable": "cost_per_mmbtu",
+   "by": "year",
+   "how": "mean",
+   "from": "2026-03-01"
+  },
+  {
+   "name": "hc",
+   "t": "T8",
+   "table": "eia_heat_rates_annual",
+   "entity": "eia_epa_heat_rate:coal",
+   "variable": "heat_rate",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "hg",
+   "t": "T8",
+   "table": "eia_heat_rates_annual",
+   "entity": "eia_epa_heat_rate:natural_gas",
+   "variable": "heat_rate",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "mw_daniel",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6073",
+     "6073.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_daniel2",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6073",
+     "6073.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_winyah",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6249",
+     "6249.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "name": "mw_belle",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6034",
+     "6034.0"
+    ],
+    "generator_id": [
+     "ST1",
+     "ST2"
+    ]
+   }
+  },
+  {
+   "name": "mw_monroe34",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1733",
+     "1733.0"
+    ],
+    "generator_id": [
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "name": "mw_monroe12",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1733",
+     "1733.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_tolk",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6194",
+     "6194.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_sioux",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2107",
+     "2107.0"
+    ],
+    "generator_id": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_spruce",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "7097",
+     "7097.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_king",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1915",
+     "1915.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_craig3",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6021",
+     "6021.0"
+    ],
+    "generator_id": [
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_sherco3",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6090",
+     "6090.0"
+    ],
+    "generator_id": [
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_com3",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "470",
+     "470.0"
+    ],
+    "generator_id": [
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_gallatin",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3403",
+     "3403.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "name": "mw_mayo",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6250",
+     "6250.0"
+    ],
+    "generator_id": [
+     "1"
+    ]
+   }
+  },
+  {
+   "name": "mw_shawnee",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1379",
+     "1379.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  },
+  {
+   "name": "mw_cumb2",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "3399",
+     "3399.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_crystal",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "628",
+     "628.0"
+    ],
+    "generator_id": [
+     "ST4",
+     "5",
+     "4",
+     "ST5"
+    ]
+   }
+  },
+  {
+   "name": "mw_ghent2",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1356",
+     "1356.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
+   "name": "mw_duke",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "operator": [
+     "Duke Energy Carolinas, LLC",
+     "Duke Energy Florida, LLC",
+     "Duke Energy Indiana, LLC",
+     "Duke Energy Kentucky Inc",
+     "Duke Energy Progress - (NC)"
+    ]
+   }
+  },
+  {
+   "name": "mw_southern",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "operator": [
+     "Alabama Power Co",
+     "Georgia Power Co",
+     "Mississippi Power Co"
+    ]
+   }
+  },
+  {
+   "name": "sal",
+   "t": "T12",
+   "table": "eia_retail_sales_monthly",
+   "entity": "eia:retail_sales:US:ALL",
+   "variable": "retail_sales",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2015-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "salc",
+   "t": "T12",
+   "table": "eia_retail_sales_monthly",
+   "entity": "eia:retail_sales:US:COM",
+   "variable": "retail_sales",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2015-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "sali",
+   "t": "T12",
+   "table": "eia_retail_sales_monthly",
+   "entity": "eia:retail_sales:US:IND",
+   "variable": "retail_sales",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2015-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "salr",
+   "t": "T12",
+   "table": "eia_retail_sales_monthly",
+   "entity": "eia:retail_sales:US:RES",
+   "variable": "retail_sales",
+   "by": "year",
+   "how": "sum",
+   "times": 1e-06,
+   "from": "2015-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "oct25",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "month",
+   "how": "value",
+   "times": 0.001,
+   "from": "2025-10-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "oct26",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "month",
+   "how": "value",
+   "times": 0.001,
+   "from": "2026-10-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "mw_martin",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6146",
+     "6146.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_oak",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6180",
+     "6180.0"
+    ],
+    "generator_id": [
+     "OG1",
+     "OG2"
+    ]
+   }
+  },
+  {
+   "name": "schiller",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2367",
+     "2367.0"
+    ],
+    "retirement_date": [
+     "2025-10-01"
+    ]
+   }
+  }
+ ],
+ "sums": [
+  {
+   "name": "cap_drop_pc",
+   "figure": "41",
+   "what": "the same fall, percent of 2015",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "cap",
+     2015
+    ],
+    "b": [
+     "cap",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "cap_drop_yr",
+   "figure": "11,623",
+   "what": "the same fall, average a year, MW",
+   "how": "(a-b)/10",
+   "in": {
+    "a": [
+     "cap",
+     2015
+    ],
+    "b": [
+     "cap",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "gen_drop",
+   "figure": "6.7",
+   "what": "fall of coal power, January to September 2026 against the same months of 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "n2025",
+     2025
+    ],
+    "b": [
+     "n2026",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "gen_rise25",
+   "figure": "12.7",
+   "what": "rise of coal power from 2024 to 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "gen",
+     2024
+    ],
+    "b": [
+     "gen",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "gen_peak",
+   "figure": "64",
+   "what": "fall of coal power from 2007, the highest year of the table, to 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "gen",
+     2007
+    ],
+    "b": [
+     "gen",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "share01",
+   "figure": "51",
+   "what": "coal's part of US utility-scale power in 2001, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "gen",
+     2001
+    ],
+    "b": [
+     "genall",
+     2001
+    ]
+   }
+  },
+  {
+   "name": "share25",
+   "figure": "16.6",
+   "what": "coal's part of US utility-scale power in 2025, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "gen",
+     2025
+    ],
+    "b": [
+     "genall",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "share26",
+   "figure": "15.1",
+   "what": "coal's part in January to September 2026, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "n2026",
+     2026
+    ],
+    "b": [
+     "nall2026",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "share259",
+   "figure": "16.6",
+   "what": "coal's part in January to September 2025, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "n2025",
+     2025
+    ],
+    "b": [
+     "nall2025",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fuel_price",
+   "figure": "6.8",
+   "what": "rise of the delivered price a ton, October 2026 against October 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     45.43,
+     "S2"
+    ],
+    "b": [
+     48.5,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "held",
+   "figure": "4,372.9",
+   "what": "summer capacity of the ten units at seven plants under orders to stay available, MW",
+   "how": "a+b+c+d+e+f+g",
+   "in": {
+    "a": [
+     "mw_campbell",
+     "all"
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ],
+    "c": [
+     "mw_culley",
+     "all"
+    ],
+    "d": [
+     "mw_craig1",
+     "all"
+    ],
+    "e": [
+     "mw_centralia",
+     "all"
+    ],
+    "f": [
+     "mw_stanton",
+     "all"
+    ],
+    "g": [
+     "mw_sherco1",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "held_pc",
+   "figure": "2.6",
+   "what": "the same, percent of the coal fleet's summer capacity",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "held"
+    ],
+    "b": [
+     "fleet",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "left26",
+   "figure": "3,249.5",
+   "what": "units listed to retire in 2026 that are under an order, MW",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "due2026",
+     "all"
+    ],
+    "b": [
+     "mw_comanche2",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "craig_cf",
+   "figure": "2.8",
+   "what": "Craig Unit 1's output of January to September 2026, percent of full summer output",
+   "how": "100*a/(b*c)",
+   "in": {
+    "a": [
+     77260,
+     "S4"
+    ],
+    "b": [
+     "mw_craig1",
+     "all"
+    ],
+    "c": [
+     6552,
+     "hours of January to September"
+    ]
+   }
+  },
+  {
+   "name": "cf_schahfer",
+   "figure": "22",
+   "what": "Schahfer's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_schahfer",
+     2025
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_merom",
+   "figure": "56",
+   "what": "Merom's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_merom",
+     2025
+    ],
+    "b": [
+     "mw_merom",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_longview",
+   "figure": "74",
+   "what": "Longview's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_longview",
+     2025
+    ],
+    "b": [
+     "mw_longview",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_pleasants",
+   "figure": "3.3",
+   "what": "Pleasants's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_pleasants",
+     2025
+    ],
+    "b": [
+     "mw_pleasants",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_colstrip",
+   "figure": "71",
+   "what": "Colstrip's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_colstrip",
+     2025
+    ],
+    "b": [
+     "mw_colstrip",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_brandon",
+   "figure": "21",
+   "what": "Brandon Shores's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_brandon",
+     2025
+    ],
+    "b": [
+     "mw_brandon",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_miamifort",
+   "figure": "75",
+   "what": "Miami Fort's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_miamifort",
+     2025
+    ],
+    "b": [
+     "mw_miamifort",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cf_baldwin",
+   "figure": "64",
+   "what": "Baldwin's coal-fired output of 2025, percent of full summer output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     "g_baldwin",
+     2025
+    ],
+    "b": [
+     "mw_baldwin",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "d_campbell",
+   "figure": "37",
+   "what": "fall of Campbell's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_campbell",
+     2025
+    ],
+    "b": [
+     "o26_campbell",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_craig",
+   "figure": "34",
+   "what": "fall of Craig's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_craig",
+     2025
+    ],
+    "b": [
+     "o26_craig",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_schahfer",
+   "figure": "76",
+   "what": "fall of Schahfer's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_schahfer",
+     2025
+    ],
+    "b": [
+     "o26_schahfer",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_culley",
+   "figure": "69",
+   "what": "rise of Culley's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "o25_culley",
+     2025
+    ],
+    "b": [
+     "o26_culley",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_stanton",
+   "figure": "14",
+   "what": "rise of Stanton's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "o25_stanton",
+     2025
+    ],
+    "b": [
+     "o26_stanton",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_h1",
+   "figure": "62",
+   "what": "fall of Campbell's output, January to June 2026 against 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "c25h1",
+     2025
+    ],
+    "b": [
+     "c26h1",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_q3",
+   "figure": "55",
+   "what": "rise of Campbell's output, July to September 2026 against 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "c25q3",
+     2025
+    ],
+    "b": [
+     "c26q3",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_cf26",
+   "figure": "42",
+   "what": "Campbell's output of January to October 2026, percent of full summer output",
+   "how": "100*a*1000/(b*c)",
+   "in": {
+    "a": [
+     "o26_campbell",
+     2026
+    ],
+    "b": [
+     "mw_campbell",
+     "all"
+    ],
+    "c": [
+     7296,
+     "hours of January to October"
+    ]
+   }
+  },
+  {
+   "name": "camp_cf25",
+   "figure": "67",
+   "what": "Campbell's output of January to October 2025, percent of full summer output",
+   "how": "100*a*1000/(b*c)",
+   "in": {
+    "a": [
+     "o25_campbell",
+     2025
+    ],
+    "b": [
+     "mw_campbell",
+     "all"
+    ],
+    "c": [
+     7296,
+     "hours of January to October"
+    ]
+   }
+  },
+  {
+   "name": "left26_pc",
+   "figure": "91",
+   "what": "units listed to retire in 2026 that are under an order, percent of all listed for 2026",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "left26"
+    ],
+    "b": [
+     "due2026",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "camp_cost",
+   "figure": "647",
+   "what": "Campbell's cost under the orders before market revenue, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     303,
+     "S22"
+    ],
+    "b": [
+     344,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "camp_cover",
+   "figure": "53",
+   "what": "the part of it met by market revenue, percent",
+   "how": "100*b/(a+b)",
+   "in": {
+    "a": [
+     303,
+     "S22"
+    ],
+    "b": [
+     344,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "camp_first",
+   "figure": "65",
+   "what": "the part of the first order's cost met by market revenue, percent",
+   "how": "100*b/(a+b)",
+   "in": {
+    "a": [
+     42,
+     "S22"
+    ],
+    "b": [
+     78,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "nip_net",
+   "figure": "107.9",
+   "what": "NIPSCO's cost set aside for the Schahfer orders less market revenue, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     141.4,
+     "S23"
+    ],
+    "b": [
+     33.5,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "nip_cover",
+   "figure": "24",
+   "what": "the part of NIPSCO's cost met by market revenue, percent",
+   "how": "100*b/a",
+   "in": {
+    "a": [
+     141.4,
+     "S23"
+    ],
+    "b": [
+     33.5,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "net_two",
+   "figure": "410.9",
+   "what": "net cost of the orders at Consumers and NIPSCO to 30 September 2026, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     303,
+     "S22"
+    ],
+    "b": [
+     "nip_net"
+    ]
+   }
+  },
+  {
+   "name": "sch_q1",
+   "figure": "585",
+   "what": "Schahfer's net cost of the first quarter of 2026, USD a MW-day",
+   "how": "a*1000000/(b*c)",
+   "in": {
+    "a": [
+     38.0,
+     "S23"
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ],
+    "c": [
+     90,
+     "days of the first quarter"
+    ]
+   }
+  },
+  {
+   "name": "sch_q2",
+   "figure": "953",
+   "what": "Schahfer's net cost of the second quarter of 2026, USD a MW-day",
+   "how": "a*1000000/(b*c)",
+   "in": {
+    "a": [
+     62.6,
+     "S23"
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ],
+    "c": [
+     91,
+     "days of the second quarter"
+    ]
+   }
+  },
+  {
+   "name": "sch_q3m",
+   "figure": "7.3",
+   "what": "Schahfer's net cost of the third quarter of 2026, by difference, USD million",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     "nip_net"
+    ],
+    "b": [
+     38.0,
+     "S23"
+    ],
+    "c": [
+     62.6,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "sch_q3",
+   "figure": "110",
+   "what": "the same, USD a MW-day",
+   "how": "a*1000000/(b*c)",
+   "in": {
+    "a": [
+     "sch_q3m"
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ],
+    "c": [
+     92,
+     "days of the third quarter"
+    ]
+   }
+  },
+  {
+   "name": "cen_total",
+   "figure": "19.2",
+   "what": "fixed cost TransAlta claimed for Centralia's first order, USD million",
+   "how": "2*a",
+   "in": {
+    "a": [
+     9.6,
+     "USD million, half of the claim: the USD 9,600,000 of S41"
+    ]
+   }
+  },
+  {
+   "name": "cen_day",
+   "figure": "315",
+   "what": "the same, USD a MW-day",
+   "how": "2*a/(b*c)",
+   "in": {
+    "a": [
+     9600000,
+     "S41"
+    ],
+    "b": [
+     700,
+     "S19"
+    ],
+    "c": [
+     87,
+     "S41"
+    ]
+   }
+  },
+  {
+   "name": "mer_buy",
+   "figure": "14",
+   "what": "MWh bought in, percent of the MWh Merom's owner sold, January to September 2026",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     513,
+     "S18"
+    ],
+    "b": [
+     3656,
+     "S18"
+    ]
+   }
+  },
+  {
+   "name": "mer_buy25",
+   "figure": "7",
+   "what": "the same, 2025",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     264,
+     "S18"
+    ],
+    "b": [
+     3970,
+     "S18"
+    ]
+   }
+  },
+  {
+   "name": "mer_gdrop",
+   "figure": "15",
+   "what": "fall of the MWh Merom made, January to September 2026 against 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     3706,
+     "S18"
+    ],
+    "b": [
+     3143,
+     "S18"
+    ]
+   }
+  },
+  {
+   "name": "mer_c29mwh",
+   "figure": "27.25",
+   "what": "the capacity sold for 2029 over the MWh Merom made in 2025, USD a MWh",
+   "how": "a*1000/b",
+   "in": {
+    "a": [
+     130.97,
+     "S18"
+    ],
+    "b": [
+     "g_merom",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "mer_x",
+   "figure": "2.1",
+   "what": "Merom's contracted capacity price of 2030 over that of the rest of 2026, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     502,
+     "S18"
+    ],
+    "b": [
+     244,
+     "S18"
+    ]
+   }
+  },
+  {
+   "name": "fc2019",
+   "figure": "21.2",
+   "what": "coal's fuel cost a MWh in 2019: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2019
+    ],
+    "b": [
+     "hc",
+     2019
+    ]
+   }
+  },
+  {
+   "name": "fg2019",
+   "figure": "22.7",
+   "what": "gas's fuel cost a MWh in 2019, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2019
+    ],
+    "b": [
+     "hg",
+     2019
+    ]
+   }
+  },
+  {
+   "name": "fc2020",
+   "figure": "20.3",
+   "what": "coal's fuel cost a MWh in 2020: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2020
+    ],
+    "b": [
+     "hc",
+     2020
+    ]
+   }
+  },
+  {
+   "name": "fg2020",
+   "figure": "18.8",
+   "what": "gas's fuel cost a MWh in 2020, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2020
+    ],
+    "b": [
+     "hg",
+     2020
+    ]
+   }
+  },
+  {
+   "name": "fc2021",
+   "figure": "20.8",
+   "what": "coal's fuel cost a MWh in 2021: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2021
+    ],
+    "b": [
+     "hc",
+     2021
+    ]
+   }
+  },
+  {
+   "name": "fg2021",
+   "figure": "41.4",
+   "what": "gas's fuel cost a MWh in 2021, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2021
+    ],
+    "b": [
+     "hg",
+     2021
+    ]
+   }
+  },
+  {
+   "name": "fc2022",
+   "figure": "25.2",
+   "what": "coal's fuel cost a MWh in 2022: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2022
+    ],
+    "b": [
+     "hc",
+     2022
+    ]
+   }
+  },
+  {
+   "name": "fg2022",
+   "figure": "54.9",
+   "what": "gas's fuel cost a MWh in 2022, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2022
+    ],
+    "b": [
+     "hg",
+     2022
+    ]
+   }
+  },
+  {
+   "name": "fc2023",
+   "figure": "26.8",
+   "what": "coal's fuel cost a MWh in 2023: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2023
+    ],
+    "b": [
+     "hc",
+     2023
+    ]
+   }
+  },
+  {
+   "name": "fg2023",
+   "figure": "26.7",
+   "what": "gas's fuel cost a MWh in 2023, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2023
+    ],
+    "b": [
+     "hg",
+     2023
+    ]
+   }
+  },
+  {
+   "name": "fc2024",
+   "figure": "26.6",
+   "what": "coal's fuel cost a MWh in 2024: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2024
+    ],
+    "b": [
+     "hc",
+     2024
+    ]
+   }
+  },
+  {
+   "name": "fg2024",
+   "figure": "21.6",
+   "what": "gas's fuel cost a MWh in 2024, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2024
+    ],
+    "b": [
+     "hg",
+     2024
+    ]
+   }
+  },
+  {
+   "name": "fc2025",
+   "figure": "25.6",
+   "what": "coal's fuel cost a MWh in 2025: price times heat rate, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2025
+    ],
+    "b": [
+     "hc",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fg2025",
+   "figure": "30.5",
+   "what": "gas's fuel cost a MWh in 2025, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2025
+    ],
+    "b": [
+     "hg",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fc2026",
+   "figure": "26.1",
+   "what": "coal's fuel cost a MWh, January to September 2026, at the heat rate of 2025, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pc",
+     2026
+    ],
+    "b": [
+     "hc",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fg2026",
+   "figure": "32.9",
+   "what": "gas's fuel cost a MWh, January to September 2026, at the heat rate of 2025, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pg",
+     2026
+    ],
+    "b": [
+     "hg",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fcl",
+   "figure": "26.2",
+   "what": "coal's fuel cost a MWh, March to September 2026, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pclate",
+     2026
+    ],
+    "b": [
+     "hc",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fgl",
+   "figure": "24.0",
+   "what": "gas's fuel cost a MWh, March to September 2026, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pglate",
+     2026
+    ],
+    "b": [
+     "hg",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fgj",
+   "figure": "79.0",
+   "what": "gas's fuel cost a MWh in January 2026, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pgm",
+     "2026-01"
+    ],
+    "b": [
+     "hg",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "fcj",
+   "figure": "26.0",
+   "what": "coal's fuel cost a MWh in January 2026, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "pcm",
+     "2026-01"
+    ],
+    "b": [
+     "hc",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "tva_twh",
+   "figure": "25.3",
+   "what": "power from TVA's coal plants in the year to September 2026, thousand GWh",
+   "how": "a/(b*10)",
+   "in": {
+    "a": [
+     839,
+     "S24"
+    ],
+    "b": [
+     3.31,
+     "S24"
+    ]
+   }
+  },
+  {
+   "name": "tva_cf",
+   "figure": "50",
+   "what": "the same, percent of full summer output",
+   "how": "100*a*1000000/(b*8760)",
+   "in": {
+    "a": [
+     "tva_twh"
+    ],
+    "b": [
+     5815,
+     "S24"
+    ]
+   }
+  },
+  {
+   "name": "nrg_cf",
+   "figure": "58",
+   "what": "output of NRG's Texas coal units in 2025, percent of full output",
+   "how": "100*a*1000/(b*8760)",
+   "in": {
+    "a": [
+     21184,
+     "S69"
+    ],
+    "b": [
+     4202,
+     "S69"
+    ]
+   }
+  },
+  {
+   "name": "dated",
+   "figure": "38,691.3",
+   "what": "coal capacity with a retirement date in EIA's file, 2026 to 2034, MW",
+   "how": "a+b+c+d+e+f+g+h+i",
+   "in": {
+    "a": [
+     "due2026",
+     "all"
+    ],
+    "b": [
+     "due2027",
+     "all"
+    ],
+    "c": [
+     "due2028",
+     "all"
+    ],
+    "d": [
+     "due2029",
+     "all"
+    ],
+    "e": [
+     "due2030",
+     "all"
+    ],
+    "f": [
+     "due2031",
+     "all"
+    ],
+    "g": [
+     "due2032",
+     "all"
+    ],
+    "h": [
+     "due2033",
+     "all"
+    ],
+    "i": [
+     "due2034",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dated_pc",
+   "figure": "23",
+   "what": "the same, percent of the coal fleet",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "dated"
+    ],
+    "b": [
+     "fleet",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "undated",
+   "figure": "128,998.6",
+   "what": "coal capacity with no date, MW",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "fleet",
+     "all"
+    ],
+    "b": [
+     "dated"
+    ]
+   }
+  },
+  {
+   "name": "two",
+   "figure": "18,278.5",
+   "what": "coal capacity listed to retire in 2027 and 2028, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "due2027",
+     "all"
+    ],
+    "b": [
+     "due2028",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "past",
+   "figure": "5,975.3",
+   "what": "listed capacity whose date an owner or a regulator has put off or allowed to slip: Brandon Shores, Columbia, Kingston 1 to 6, Cumberland 1, Daniel 2, Winyah, MW",
+   "how": "a+b+c+d+e+g",
+   "in": {
+    "a": [
+     "mw_brandon",
+     "all"
+    ],
+    "b": [
+     "mw_columbia",
+     "all"
+    ],
+    "c": [
+     "mw_kingston16",
+     "all"
+    ],
+    "d": [
+     "mw_cumb1",
+     "all"
+    ],
+    "e": [
+     "mw_daniel2",
+     "all"
+    ],
+    "g": [
+     "mw_winyah",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "soft",
+   "figure": "9,224.8",
+   "what": "listed capacity under an order or with a date put off or allowed to slip, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left26"
+    ],
+    "b": [
+     "past"
+    ]
+   }
+  },
+  {
+   "name": "soft_pc",
+   "figure": "24",
+   "what": "the same, percent of all dated capacity",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "soft"
+    ],
+    "b": [
+     "dated"
+    ]
+   }
+  },
+  {
+   "name": "war_kw",
+   "figure": "761",
+   "what": "cost of restarting Warrior Run, USD a kW, gross",
+   "how": "a/(b*1000)",
+   "in": {
+    "a": [
+     156000000,
+     "S38"
+    ],
+    "b": [
+     205,
+     "S36"
+    ]
+   }
+  },
+  {
+   "name": "mit_kw",
+   "figure": "245",
+   "what": "cost of Mitchell Unit 2's cooling tower, USD a kW",
+   "how": "a*1000/b",
+   "in": {
+    "a": [
+     191,
+     "S32"
+    ],
+    "b": [
+     780,
+     "S32"
+    ]
+   }
+  },
+  {
+   "name": "ghe_kw",
+   "figure": "386",
+   "what": "cost of Ghent Unit 2's pollution control, USD a kW of summer capacity",
+   "how": "a/(b*1000)",
+   "in": {
+    "a": [
+     187300000,
+     "S53"
+    ],
+    "b": [
+     "mw_ghent2",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "oak_kw",
+   "figure": "967",
+   "what": "book value of Oak Creek Units 7 and 8, USD a kW of summer capacity",
+   "how": "a*1000/b",
+   "in": {
+    "a": [
+     595.7,
+     "S43"
+    ],
+    "b": [
+     "mw_oakcreek",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "new_lo",
+   "figure": "5.3",
+   "what": "a new coal plant with 30 percent captured over a large gas plant, cost a kW, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     5520,
+     "S44"
+    ],
+    "b": [
+     1032,
+     "S44"
+    ]
+   }
+  },
+  {
+   "name": "new_hi",
+   "figure": "7.5",
+   "what": "the same with 95 percent captured, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     7770,
+     "S44"
+    ],
+    "b": [
+     1032,
+     "S44"
+    ]
+   }
+  },
+  {
+   "name": "ala_hi",
+   "figure": "9.7",
+   "what": "1.25 GW at the agency's cost with 95 percent captured, USD billion",
+   "how": "a*b/1000",
+   "in": {
+    "a": [
+     7770,
+     "S44"
+    ],
+    "b": [
+     1.25,
+     "S98"
+    ]
+   }
+  },
+  {
+   "name": "fed_all",
+   "figure": "950",
+   "what": "the three federal programmes' limits, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     350,
+     "S37"
+    ],
+    "b": [
+     425,
+     "S39"
+    ],
+    "c": [
+     175,
+     "S52"
+    ]
+   }
+  },
+  {
+   "name": "undated_pc",
+   "figure": "77",
+   "what": "coal capacity with no date, percent of the fleet",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "undated"
+    ],
+    "b": [
+     "fleet",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sal_rise",
+   "figure": "2.4",
+   "what": "rise of US electricity sales, January to October 2026 against 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     3437328,
+     "S102"
+    ],
+    "b": [
+     3521454,
+     "S102"
+    ]
+   }
+  },
+  {
+   "name": "sal_com",
+   "figure": "4.2",
+   "what": "the same, commercial users",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     1263916,
+     "S102"
+    ],
+    "b": [
+     1316636,
+     "S102"
+    ]
+   }
+  },
+  {
+   "name": "sal_ind",
+   "figure": "0.3",
+   "what": "the same, industry",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     880224,
+     "S102"
+    ],
+    "b": [
+     883022,
+     "S102"
+    ]
+   }
+  },
+  {
+   "name": "sal_res",
+   "figure": "2.2",
+   "what": "the same, homes",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     1287051,
+     "S102"
+    ],
+    "b": [
+     1315783,
+     "S102"
+    ]
+   }
+  },
+  {
+   "name": "sal_19",
+   "figure": "7.1",
+   "what": "rise of US electricity sales from 2019 to 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "sal",
+     2019
+    ],
+    "b": [
+     "sal",
+     2025
+    ]
+   }
+  },
+  {
+   "name": "sal_4",
+   "figure": "1.4",
+   "what": "rise of US electricity sales from 2015 to 2019, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "sal",
+     2015
+    ],
+    "b": [
+     "sal",
+     2019
+    ]
+   }
+  },
+  {
+   "name": "steo",
+   "figure": "4.1",
+   "what": "rise of US generation from 2025 to 2027 in the agency's projection, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     4425,
+     "S104"
+    ],
+    "b": [
+     4608,
+     "S104"
+    ]
+   }
+  },
+  {
+   "name": "camp_day",
+   "figure": "434",
+   "what": "Campbell's net cost from 23 May 2025 to 30 September 2026, USD a MW-day",
+   "how": "a*1000000/(b*c)",
+   "in": {
+    "a": [
+     303,
+     "S22"
+    ],
+    "b": [
+     1407,
+     "S22"
+    ],
+    "c": [
+     496,
+     "days from 23 May 2025 to 30 September 2026"
+    ]
+   }
+  },
+  {
+   "name": "camp_mid",
+   "figure": "60",
+   "what": "the part of the next two orders' cost met by market revenue, percent",
+   "how": "100*b/(a+b)",
+   "in": {
+    "a": [
+     97,
+     "S22"
+    ],
+    "b": [
+     144,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "camp_ln",
+   "figure": "164",
+   "what": "net cost of the orders after those three, to 30 September 2026, USD million",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     303,
+     "S22"
+    ],
+    "b": [
+     42,
+     "S22"
+    ],
+    "c": [
+     97,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "camp_lr",
+   "figure": "122",
+   "what": "market revenue of the same, USD million",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     344,
+     "S22"
+    ],
+    "b": [
+     78,
+     "S22"
+    ],
+    "c": [
+     144,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "camp_late",
+   "figure": "43",
+   "what": "the part of their cost met by market revenue, percent",
+   "how": "100*b/(a+b)",
+   "in": {
+    "a": [
+     "camp_ln"
+    ],
+    "b": [
+     "camp_lr"
+    ]
+   }
+  },
+  {
+   "name": "camp_oct",
+   "figure": "41",
+   "what": "fall of Campbell's output, October 2026 against October 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "oct25",
+     "2025-10"
+    ],
+    "b": [
+     "oct26",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "st_cf",
+   "figure": "70",
+   "what": "Stanton Unit 1's output from 4 June to 1 October 2026, percent of full summer output",
+   "how": "100*a*1000/(b*c)",
+   "in": {
+    "a": [
+     906,
+     "S101"
+    ],
+    "b": [
+     "mw_stanton",
+     "all"
+    ],
+    "c": [
+     2856,
+     "hours of 119 days, 4 June to 1 October 2026"
+    ]
+   }
+  },
+  {
+   "name": "cul_cf",
+   "figure": "12",
+   "what": "Culley Unit 2's output of January to September 2026, percent of full summer output",
+   "how": "100*a/(b*c)",
+   "in": {
+    "a": [
+     71710,
+     "S103"
+    ],
+    "b": [
+     "mw_culley",
+     "all"
+    ],
+    "c": [
+     6552,
+     "hours of January to September"
+    ]
+   }
+  },
+  {
+   "name": "sch_draw",
+   "figure": "17",
+   "what": "power Schahfer drew beyond what it made, March to October 2026, GWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "sch_jf",
+     2026
+    ],
+    "b": [
+     "o26_schahfer",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "mer_ebitda",
+   "figure": "19.8",
+   "what": "Merom's segment profit (EBITDA), January to September 2026, USD million",
+   "how": "a*b/1000",
+   "in": {
+    "a": [
+     5.41,
+     "S18"
+    ],
+    "b": [
+     3656,
+     "S18"
+    ]
+   }
+  },
+  {
+   "name": "two_soft",
+   "figure": "3,714.0",
+   "what": "of the capacity listed for 2027 and 2028: Kingston 1 to 6, Cumberland 1, Daniel 2 and Belle River, MW",
+   "how": "a+b+c+d",
+   "in": {
+    "a": [
+     "mw_kingston16",
+     "all"
+    ],
+    "b": [
+     "mw_cumb1",
+     "all"
+    ],
+    "c": [
+     "mw_daniel2",
+     "all"
+    ],
+    "d": [
+     "mw_belle",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "two_pc",
+   "figure": "20",
+   "what": "the same, percent of the capacity listed for those two years",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "two_soft"
+    ],
+    "b": [
+     "two"
+    ]
+   }
+  },
+  {
+   "name": "fed_new",
+   "figure": "107.5",
+   "what": "federal money for the design of the two new plants, USD million",
+   "how": "(a+b)/1000000",
+   "in": {
+    "a": [
+     89000000,
+     "S38"
+    ],
+    "b": [
+     18500000,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "fed_old",
+   "figure": "764.5",
+   "what": "federal money for the 19 jobs at plants at work, USD million",
+   "how": "a-b-c/1000000",
+   "in": {
+    "a": [
+     "fed_all"
+    ],
+    "b": [
+     "fed_new"
+    ],
+    "c": [
+     78000000,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "fed_oldpc",
+   "figure": "80",
+   "what": "the same, percent of all",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "fed_old"
+    ],
+    "b": [
+     "fed_all"
+    ]
+   }
+  },
+  {
+   "name": "sum38",
+   "figure": "350,000,000",
+   "what": "federal money of the four jobs of S38, USD",
+   "how": "a+b+c+d",
+   "in": {
+    "a": [
+     164500000,
+     "S38"
+    ],
+    "b": [
+     78000000,
+     "S38"
+    ],
+    "c": [
+     89000000,
+     "S38"
+    ],
+    "d": [
+     18500000,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "sum53",
+   "figure": "175,000,000",
+   "what": "federal money of the six jobs of S53, USD",
+   "how": "a+b+c+d+e+g",
+   "in": {
+    "a": [
+     34592797,
+     "S53"
+    ],
+    "b": [
+     34000000,
+     "S53"
+    ],
+    "c": [
+     34000000,
+     "S53"
+    ],
+    "d": [
+     35000000,
+     "S53"
+    ],
+    "e": [
+     4273703,
+     "S53"
+    ],
+    "g": [
+     33133500,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "sum110",
+   "figure": "425,000,000",
+   "what": "federal money of the twelve jobs of S110, USD",
+   "how": "a+b+c+d+e+g+h+i+j+k+l+m",
+   "in": {
+    "a": [
+     90600000,
+     "S110"
+    ],
+    "b": [
+     51000000,
+     "S110"
+    ],
+    "c": [
+     46287600,
+     "S110"
+    ],
+    "d": [
+     33400000,
+     "S110"
+    ],
+    "e": [
+     29814400,
+     "S110"
+    ],
+    "g": [
+     28518000,
+     "S110"
+    ],
+    "h": [
+     28400000,
+     "S110"
+    ],
+    "i": [
+     27441000,
+     "S110"
+    ],
+    "j": [
+     27200000,
+     "S110"
+    ],
+    "k": [
+     22513000,
+     "S110"
+    ],
+    "l": [
+     20826000,
+     "S110"
+    ],
+    "m": [
+     19000000,
+     "S110"
+    ]
+   }
+  },
+  {
+   "name": "shares",
+   "figure": "317.6",
+   "what": "new shares sold by Hallador and by Babcock & Wilcox in the twelve months, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     57.5,
+     "S18"
+    ],
+    "b": [
+     218.2,
+     "S80"
+    ],
+    "c": [
+     41.9,
+     "S80"
+    ]
+   }
+  },
+  {
+   "name": "june",
+   "figure": "775",
+   "what": "limits of the two programmes of 4 June 2026, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     350,
+     "S37"
+    ],
+    "b": [
+     425,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "eia5",
+   "figure": "3,240",
+   "what": "the five plants the agency names under federal orders in 2025, MW",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     1331,
+     "S42"
+    ],
+    "b": [
+     670,
+     "S42"
+    ],
+    "c": [
+     722,
+     "S42"
+    ],
+    "d": [
+     90,
+     "S42"
+    ],
+    "e": [
+     427,
+     "S42"
+    ]
+   }
+  },
+  {
+   "name": "plan_pc",
+   "figure": "51",
+   "what": "the capacity under orders, percent of the 6.4 GW planned to close in 2026",
+   "how": "100*a/(b*1000)",
+   "in": {
+    "a": [
+     "left26"
+    ],
+    "b": [
+     6.4,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "cap_cap",
+   "figure": "2.8",
+   "what": "a new coal plant over a new gas plant, each with 95 percent captured, cost a kW, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     7770,
+     "S44"
+    ],
+    "b": [
+     2824,
+     "S44"
+    ]
+   }
+  },
+  {
+   "name": "vst_tx",
+   "figure": "4,165",
+   "what": "Martin Lake and Oak Grove, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "mw_martin",
+     "all"
+    ],
+    "b": [
+     "mw_oak",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "bw_pc",
+   "figure": "53",
+   "what": "Base Electron's part of the rise in Babcock & Wilcox's revenue, January to September 2026, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     209.5,
+     "S80"
+    ],
+    "b": [
+     398.2,
+     "S80"
+    ]
+   }
+  },
+  {
+   "name": "who38",
+   "figure": "1,206.2",
+   "what": "whole cost of the four jobs of S38, USD million",
+   "how": "(a+b+c+d)/1000000",
+   "in": {
+    "a": [
+     819900000,
+     "S38"
+    ],
+    "b": [
+     190375155,
+     "S38"
+    ],
+    "c": [
+     156000000,
+     "S38"
+    ],
+    "d": [
+     39962500,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "who53",
+   "figure": "554.8",
+   "what": "whole cost of the six jobs of S53, USD million",
+   "how": "(a+b+c+d+e+g)/1000000",
+   "in": {
+    "a": [
+     187300000,
+     "S53"
+    ],
+    "b": [
+     87700000,
+     "S53"
+    ],
+    "c": [
+     97821001,
+     "S53"
+    ],
+    "d": [
+     99827232,
+     "S53"
+    ],
+    "e": [
+     73630000,
+     "S53"
+    ],
+    "g": [
+     8547407,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "who110",
+   "figure": "1,250.4",
+   "what": "whole cost of the twelve jobs of S110, USD million",
+   "how": "(a+b+c+d+e+g+h+i+j+k+l+m)/1000000",
+   "in": {
+    "a": [
+     362400000,
+     "S110"
+    ],
+    "b": [
+     158600000,
+     "S110"
+    ],
+    "c": [
+     115719000,
+     "S110"
+    ],
+    "d": [
+     83443088,
+     "S110"
+    ],
+    "e": [
+     74536000,
+     "S110"
+    ],
+    "g": [
+     76579000,
+     "S110"
+    ],
+    "h": [
+     72673513,
+     "S110"
+    ],
+    "i": [
+     70000000,
+     "S110"
+    ],
+    "j": [
+     69691006,
+     "S110"
+    ],
+    "k": [
+     57725674,
+     "S110"
+    ],
+    "l": [
+     60550284,
+     "S110"
+    ],
+    "m": [
+     48500000,
+     "S110"
+    ]
+   }
+  },
+  {
+   "name": "who",
+   "figure": "3,011.5",
+   "what": "whole cost of the 22 jobs, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "who38"
+    ],
+    "b": [
+     "who53"
+    ],
+    "c": [
+     "who110"
+    ]
+   }
+  },
+  {
+   "name": "who_pc",
+   "figure": "32",
+   "what": "the federal part of it, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "fed_all"
+    ],
+    "b": [
+     "who"
+    ]
+   }
+  },
+  {
+   "name": "who_rest",
+   "figure": "2,061.5",
+   "what": "what is left for others to pay, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "who"
+    ],
+    "b": [
+     "fed_all"
+    ]
+   }
+  },
+  {
+   "name": "who_restb",
+   "figure": "2.1",
+   "what": "the same, USD billion",
+   "how": "a/1000",
+   "in": {
+    "a": [
+     "who_rest"
+    ]
+   }
+  }
+ ],
+ "counts": [
+  {
+   "figure": "16",
+   "of": "jobs named in June 2026: four of S38 and twelve of S110"
+  },
+  {
+   "figure": "22",
+   "of": "jobs of the table of federal awards: four of S38, six of S53, twelve of S110"
+  },
+  {
+   "figure": "19",
+   "of": "the same less the two new plants and the restart"
+  }
+ ],
+ "answers": [
+  {
+   "said": "Centralia's does not say so in its own words",
+   "why": "Read S9 whole on 22 and 23 December 2026: it tells TransAlta to keep the unit available and to follow the coordinator's orders; it has no word on economic dispatch or on the hours necessary.",
+   "words": [
+    "economic dispatch",
+    "during the hours necessary",
+    "during hours necessary"
+   ],
+   "seen": {
+    "S4": "holds the clause for its own unit, not for Centralia",
+    "S5": "holds the clause for its own unit, not for Centralia",
+    "S6": "holds the clause for its own unit, not for Centralia",
+    "S7": "holds the clause for its own unit, not for Centralia",
+    "S8": "holds the clause for its own unit, not for Centralia",
+    "S15": "holds the clause for its own unit, not for Centralia",
+    "S55": "holds the clause for its own unit, not for Centralia",
+    "S101": "holds the clause for its own unit, not for Centralia",
+    "S103": "holds the clause for its own unit, not for Centralia",
+    "S28": "the law's own rule for such orders, as the court quotes it",
+    "S45": "the Schahfer order",
+    "S60": "the Craig order",
+    "S64": "how AEP runs its plants",
+    "S24": "the dispatch of gas plants of the Tennessee Valley Authority"
+   }
+  },
+  {
+   "said": "The pages cited on Campbell do not say how much of its fall",
+   "why": "Opened S15 and S22 on 22 December 2026 and searched for outage, maintenance and forced near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage.",
+   "words": [
+    "Campbell outage",
+    "outage at Campbell",
+    "outages at Campbell",
+    "Campbell was offline",
+    "Campbell was not dispatched"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "What the orders cost at Craig, Culley and Stanton",
+   "why": "S54 says that Tri-State is not providing estimates at this time; S33 that a filing for the cost of Culley will be made later; S101 and S4 give no cost.",
+   "words": [
+    "OUC estimates",
+    "costs incurred by OUC",
+    "cost of keeping Craig"
+   ],
+   "seen": {}
+  }
+ ]
+}

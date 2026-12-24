@@ -505,6 +505,16 @@ company and the agency as the investor, never the reverse; a law or a program is
 # checks
 # ---------------------------------------------------------------------------------------------
 
+def written_whole(n, text, pool):
+    """Chain 975 (geothermal try 3: three research awards of "6.3 million" lost beside a page's "$6,300,000"): a number the text gives
+    in millions or billions and a cited page writes out whole."""
+    m = re.search(rf"(?<![\d.]){re.escape(str(n))}\s*(million|billion)\b", text, re.I)
+    if not m:
+        return False
+    whole = round(float(str(n).replace(",", "")) * (1e6 if m.group(1).lower() == "million" else 1e9))
+    return any(re.search(rf"(?<![\d,.]){whole:,}(?![\d,]*\d)", str(t)) for t in pool or [])
+
+
 def check_numbers(r, text, ids, log, where):
     """The text with every number not found in the cited sources replaced by "not confirmed"."""
     import ask as chat_ask
@@ -519,7 +529,7 @@ def check_numbers(r, text, ids, log, where):
     # chain 905 (time-to-connect run f622a6: "... CLAI Ventures, 9Zero (not confirmed: 9)"): a name that begins with its
     # digits (9Zero, 8 Rivers' "8Rivers", 3Degrees) is a name, not a figure
     ident |= set(re.findall(r"\b(\d+)[A-Z][a-z]+\b", text))
-    bad = [b for b in bad if b.replace(",", "") not in ident]
+    bad = [b for b in bad if b.replace(",", "") not in ident and not written_whole(b, text, pool)]
     figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
     if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
         log(f"    {where}: no number in it is in the cited sources {bad[:6]}; written as not confirmed")
@@ -588,6 +598,10 @@ def capital_checked(r, x, log):
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):
         investors = "not disclosed"  # a statement that none is named, not a name: kept as the builder's standard phrase
+        # chain 975 (geothermal try 5: "not disclosed; BBVA is the arranger", its passage given): the bank the page names stays
+        bank = re.match(r"\s*not (?:disclosed|named); ((?:[A-Z][\w&.'-]*(?: (?:and|of|de) (?=[A-Z])| (?=[A-Z])|)){1,6}) (?:is|are) (?:the |its |their )?(?:lead )?(?:arrangers?|agents?|underwriters?|advis[eo]rs?)\.?\s*$", x["investors"] or "")
+        if bank and _norm(bank.group(1)) in pool:
+            investors = "not disclosed; " + x["investors"].split(";", 1)[1].strip().rstrip(".")
     # chain 975 (home solar try 3: "Lenders not named; Breakwall is their agent" printed as "Breakwall is their agent", "ARC and
     # certain co-investors" as "ARC", "Two Fortune 1000 companies, not named" as "not disclosed"): what the page says of holders
     # it does not name stays with the names
@@ -809,8 +823,11 @@ def amount_in_currency(r, x, log):
     pool = re.sub(r"(?<=\d),(?=\d{3})", "", " ".join(r.texts_of(x.get("sources"))))
     for n in dict.fromkeys(re.findall(r"\d[\d,]*(?:\.\d+)?", amt)):
         n = n.replace(",", "")
+        # chain 975 (the writer of geothermal try 3: "6.3 million" cut beside a page's "$6,300,000"): the sum written out whole is the same sum
+        size = re.search(rf"(?<![\d.]){re.escape(n)}\s*(million|billion)\b", amt.replace(",", ""), re.I)
+        whole = f"{float(n) * (1e6 if size.group(1).lower() == 'million' else 1e9):.0f}" if size else ""
         near = any(rx.search(pool[max(0, m.start() - CURRENCY_NEAR):m.end() + CURRENCY_NEAR])
-                   for m in re.finditer(rf"(?<![\d.]){re.escape(n)}(?!\d|\.\d)", pool))
+                   for w in filter(None, (n, whole)) for m in re.finditer(rf"(?<![\d.]){re.escape(w)}(?!\d|\.\d)", pool))
         if not near:
             log(f"    capital {x.get('company')}: {n} of {amt!r} is not written beside {code} in a cited passage; written as not disclosed")
             return "not disclosed"

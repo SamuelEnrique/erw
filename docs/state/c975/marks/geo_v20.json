@@ -1,0 +1,13 @@
+{"by": "second reader, geo v20", "day": "2026-12-22",
+ "marks": {
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "right", "why": ""},
+  "e3": {"mark": "right", "why": "Wording only: the page says the levels are those Cape Station's own system uses; 'They put the project's warning levels at' could be read as the FORGE seismologists setting them. Plainer: 'They wrote that Cape Station's own warning system uses magnitude 2 for amber and magnitude 3 for red.'"},
+  "e3.state": {"mark": "right", "why": "Wording only: no word states a cause, but the cell follows a sentence on Cape Station's injections and lacks the line that e1 and e5.state carry: 'The catalog gives no cause for them.'"},
+  "e4": {"mark": "right", "why": ""},
+  "e4.state": {"mark": "right", "why": ""},
+  "e5": {"mark": "right", "why": ""},
+  "e5.state": {"mark": "right", "why": ""}
+ }}

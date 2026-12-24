@@ -1,0 +1,19 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-05-08: Enbridge said the expansions of its Ingleside crude export terminal and of the Gray Oak pipeline that feeds it were in service: 2.5 million more barrels of storage, 20 million in all, and a pipeline now moving 1,020,000 barrels a day.",
+   "url": "https://www.enbridge.com/stories/2026/may/enbridge-ingleside-energy-center-more-exports-extra-storage-larger-import-volumes",
+   "said": "On May 8, as part of Enbridge’s Q1 financial results ... The EIEC’s Phase VII tank expansion added an extra 2.5 million barrels of storage, bringing the facility’s total to 20 million barrels. Expansion of our Gray Oak Pipeline, the largest of five Texas pipelines delivering oil to the EIEC, is now complete ... with Gray Oak now moving more than a million (1,020,000) barrels per day"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Enbridge said the expansions of its Ingleside crude export terminal and of the Gray Oak pipeline that feeds it were in service: 2.5 million more barrels of storage, 20 million in all, and a pipeline now moving 1,020,000 barrels a day.\" is done, and nothing later changed it: Both are in service.",
+   "url": "https://www.enbridge.com/stories/2026/may/enbridge-ingleside-energy-center-more-exports-extra-storage-larger-import-volumes",
+   "said": "The Gray Oak Pipeline expansion is in service, increasing capacity to roughly 1.02 million barrels per day"
+  }
+ ]
+}

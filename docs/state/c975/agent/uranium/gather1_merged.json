@@ -1,0 +1,30 @@
+{
+ "kept": 52,
+ "dropped": [
+  {
+   "id": "c2.role",
+   "claim": "BWX Technologies: what it does in the niche: Enricher for defence, not for power plants: holds a USD 1.5 billion government contract to build and run a US-designed centrifuge pilot plant (as of 2026-03-12)",
+   "mark": "wrong",
+   "why": "The cited ORNL page does not say pilot plant: it says a USD 1.5 billion award for DUECE licensing, manufacturing development, construction and operations; the pilot plant, and that the 1.5 billion is the value of an order-by-order (IDIQ) contract vehicle, stand on NNSA's page of 2025-09-16 (energy.gov/node/4852834), which should be the source."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-07-31: A pressurised water reactor running a full year at 1 GW needs about 189 tonnes of natural uranium (computed), about 140,000 SWU of enrichment (computed) and about 22 tonnes of finished fuel (computed). The whole fuel cycle, used fuel included, costs about USD 10.1 per MWh, of which natural uranium is 39% and enrichment 24% (computed), at the study's average prices.",
+   "mark": "wrong",
+   "why": "The 39% is the study's 'NU-related Costs' (1,598 of 4,055 USD per kg), which by its own steps and unit costs takes in conversion to UF6 as well as the uranium: uranium alone, at its USD 168.5 per kgU, is about 36% (computed); the tonnes, SWU, USD 10.1 per MWh and enrichment's 24% are right."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Utah gave Anfield Energy draft copies of the renewed radioactive materials licence and the groundwater permit for its Shootaring Canyon mill, one of three licensed and built conventional uranium mills in the United States. The drafts would let it make up to 3 million pounds of yellowcake a year.\" is still open as of 2026-12-16: The drafts must still go out for public comment. Anfield plans to produce uranium in early 2028.",
+   "mark": "wrong",
+   "why": "The cited page of 2026-12-16 says nothing of a public comment still to come: it says Anfield gave the State its feedback on the drafts and expects the provisional license in the coming weeks; the public comment stands only on the company's page of 2026-10-27."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-03-12: BWX Technologies and Oak Ridge National Laboratory agreed to work together on a US-designed centrifuge plant, under the USD 1.5 billion contract the National Nuclear Security Administration gave the company. It is to supply defence uranium, for tritium and naval reactors.",
+   "mark": "wrong",
+   "why": "The day is wrong: 2026-03-12 is the day of ORNL's news page, which says the memorandum was signed 'earlier this month'; it also says the memorandum follows the USD 1.5 billion award, not that it is under it."
+  }
+ ],
+ "pointers": []
+}

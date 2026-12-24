@@ -1,0 +1,137 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "mender, geo_v19",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Sage Geosystems",
+   "role": {
+    "value": "Develops geothermal power and energy storage. It has a 3 MW facility at San Miguel Electric Cooperative in Christine, Texas, which its projects page lists as energy storage. Its first commercial power generation facility, with Ormat in Nevada, is due to be completed in 2027, and it estimates 2030 for a project of 150 MW east of the Rockies.",
+    "url": "https://www.sagegeosystems.com/projects",
+    "said": "2027 Sage's first commercial power generation facility ... Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI) ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027.",
+    "publisher": "Sage Geosystems",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its ",
+   "date": "2026-08-19",
+   "what": "Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its approach to enhanced geothermal systems.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Sage Geosystems; San Miguel Electric Cooperative",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sagegeosystems.com/newsroom?2a7ad679_page=3",
+   "title": "Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach",
+   "publisher": "Sage Geosystems",
+   "said": "08.19.2026 Press Release Press Release 2026 Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach",
+   "state": {
+    "is": "final",
+    "date": "2026-08-19",
+    "what": "The facility, of 3 MW, is at San Miguel Electric Cooperative in Christine, Texas. Sage's projects page lists it as energy storage, the company's first commercial facility of that kind.",
+    "url": "https://www.sagegeosystems.com/projects",
+    "publisher": "Sage Geosystems",
+    "said": "Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI)"
+   }
+  },
+  {
+   "gap": "The Department of the Interior announced a settlement in which Invenergy will give up its affiliates' four offshore wind",
+   "date": "2026-06-17",
+   "what": "The Department of the Interior announced a settlement in which Invenergy will give up its affiliates' four offshore wind leases, in the New York Bight, off California and in the Gulf of Maine, totaling USD 765 million, and redirect that amount to other energy sources, including gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas and Missouri and geothermal projects in the Western United States. The Department gave no split between gas and geothermal.",
+   "kind": "other",
+   "parties": "Department of the Interior; Invenergy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.doi.gov/pressreleases/interior-announces-new-energy-agreement-strengthen-american-energy-security-and-lower",
+   "title": "Interior Announces New Energy Agreement to Strengthen American Energy Security and Lower Costs",
+   "publisher": "U.S. Department of the Interior",
+   "said": "06/17/2026 ... As part of the settlement agreement, Invenergy will voluntarily terminate its affiliates’ four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The lease in the New York Bight is still to be cancelled: under the settlement of 12 June 2026 that follows once Invenergy has shown that it made the necessary investments in conventional energy in the United States.",
+    "url": "https://www.boem.gov/renewable-energy/state-activities/invenergy-ocs-0542",
+    "publisher": "Bureau of Ocean Energy Management",
+    "said": "In accordance with the settlement agreement between the United States and Invenergy Wind Offshore LLC, on June 12, 2026, the Department of the Interior will cancel and rescind Lease No. OCS-A 0542 upon demonstration that Invenergy has made the necessary investments in U.S. conventional energy development. ... Invenergy Wind Offshore, LLC was identified as the winner of Lease Area OCS-A 0542 (83,976 acres) located in federal waters approximately 69 miles offshore New York and 35 miles offshore New Jersey."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-10",
+   "what": "The Department of the Interior cancelled Invenergy's two offshore wind leases in the Gulf of Maine, by letters of 10 July 2026, under settlements signed on 12 June 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Department of the Interior; Bureau of Ocean Energy Management; Invenergy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.boem.gov/renewable-energy/state-activities/maine/gulf-maine",
+   "title": "Gulf of Maine",
+   "publisher": "Bureau of Ocean Energy Management",
+   "said": "In accordance with the settlement agreements between the United States and Invenergy NE Offshore Wind, LLC, the Department of the Interior has cancelled and rescinded the following leases: OCS-A 0562 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026) OCS-A 0567 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026)",
+   "state": {
+    "is": "final",
+    "date": "2026-07-10",
+    "what": "Invenergy's lease off California was cancelled too, after the company gave the Department an audit report on 6 July 2026. The Department was to request USD 111,769,231 for Invenergy from the Treasury's Judgment Fund for that lease.",
+    "url": "https://www.boem.gov/renewable-energy/state-activities/cancellation-letter-ocs-p-0565",
+    "publisher": "Bureau of Ocean Energy Management",
+    "said": "Invenergy California Offshore LLC provided on July 6, 2026, an unqualified accounting audit report and supporting documentation ... DOI is hereby cancelling and rescinding Lease OCS-P 0565. ... DOI will, through the Department of Justice, request payment in the amount of $111,769,231 to Invenergy California Offshore LLC from the Judgment Fund Branch at the United States Department of Treasury."
+   }
+  },
+  {
+   "gap": "The Energy Information Administration reported that Fervo Energy planned a further expansion of its Cape plant in Utah i",
+   "date": "2026-02-19",
+   "what": "The Energy Information Administration reported that Fervo Energy planned a further expansion of its Cape plant in Utah in 2028, after signing two contracts totaling 320 MW with Southern California Edison.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fervo Energy; Southern California Edison; Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+   "title": "Enhanced geothermal systems could expand geothermal power generation",
+   "publisher": "U.S. Energy Information Administration",
+   "said": "February 19, 2026 ... Fervo Energy’s Cape Generating Station under construction in Utah will be the first large-scale commercial-scale EGS generator in the United States. ... The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison.",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-10",
+    "what": "Fervo said that it was renegotiating the delivery timing of certain of its contracts for Phase II of Cape Station, with delivery expected in the early 2030s. It did not name the buyers concerned.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+    "publisher": "Fervo Energy (SEC filing)",
+    "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20260819716532/en/Sage-Geosystems-Places-SMECI-Facility-in-Service-Validating-Key-Elements-of-its-Scalable-EGS-Approach",
+   "why": "Sage's own release of 19 August 2026 on the plant at Christine: businesswire.com is on the list of sites that refuse an automated reader; not fetched"
+  },
+  {
+   "url": "https://www.smeci.net/",
+   "why": "San Miguel Electric Cooperative: its robots file could not be read, so nothing was fetched"
+  },
+  {
+   "url": "https://www.boem.gov/renewable-energy/state-activities/invenergy-ny-settlement-agreement",
+   "why": "read with leave, but the settlement agreement is a scanned PDF with no text; a person can open it for a split between gas and geothermal"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "The 3 MW plant at Christine has made power since April 2026 and sells electricity to the grid; storage was only the first plan",
+   "url": "https://www.canarymedia.com/articles/geothermal/sage-geosystems-next-gen-geothermal-online"
+  }
+ ],
+ "not_found_events": [
+  {
+   "what": "Words of Sage, the cooperative or an agency that the Christine plant makes or sells power",
+   "where": "Sage's home, technology, projects and company pages and its whole newsroom list; the Railroad Commission of Texas's releases of February 2025 and 30 July 2026, which tell only what is planned; the national laboratory's geothermal market report; smeci.net and sagegeo.com could not be read"
+  }
+ ]
+}

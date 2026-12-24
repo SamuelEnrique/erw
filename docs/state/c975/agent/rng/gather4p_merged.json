@@ -1,0 +1,24 @@
+{
+ "kept": 19,
+ "dropped": [
+  {
+   "id": "e1",
+   "claim": "on 2026-03: EPA says exemptions for small refineries have pushed the D3 price down before. From 2019 the price stood well below that of a cellulosic waiver credit and a D5 RIN together, and the average fell to near the D5 price. EPA calls the likely cause an oversupply of D3 RINs, after it had exempted a relatively large number of small refineries for 2017 and 2018. The price rose slowly against D5 from the second half of 2019. D5 is the advanced class.",
+   "mark": "wrong",
+   "why": "The first sentence says flatly that EPA says exemptions have pushed the D3 price down before; the page says only that the low price from 2019 'is likely due to an over-supply of D3 RINs caused by EPA granting a relatively large number of SREs' for 2017 and 2018. The rest of the cell is on the page."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10-16: RINs of 2025 that expire can still help refiners in 2027. EPA explains that a company which uses RINs of 2025 for up to 20 percent of what it owes for 2026 frees RINs of 2026 to carry into 2027. The carried RINs of 2025 themselves expire if they are not used for 2026.",
+   "mark": "wrong",
+   "why": "The first sentence says RINs of 2025 that expire can still help in 2027; the page says the opposite kind of RIN helps: 2025 RINs that are used for up to 20 percent of a 2026 obligation free 2026 RINs to carry into 2027, while those not used for 2026 simply expire."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-05-12: HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture that now holds Ameresco's biogas business, for a commitment of USD 400.0 million. USD 233.8 million was paid to Ameresco at closing, of which USD 57.9 million repaid project debt. Of the other USD 166.2 million, a part went into the venture at closing and the rest follows over time; the report gives no sum for that part. The money is for strategic opportunities, working capital and paying down debt. Ameresco keeps 70%.",
+   "mark": "wrong",
+   "why": "The report does not agree with itself on the clause that a part of the other USD 166.2 million went in at closing: its liquidity section says so, but Note 2 says 'the remaining $166,200 will be contributed to the Joint Venture over a period of time', and the USD 294.4 million it shows as contributed in nine months is the USD 233.8 million less USD 5.4 million of fees plus the USD 66.0 million of August, which leaves nothing for closing."
+  }
+ ],
+ "pointers": []
+}

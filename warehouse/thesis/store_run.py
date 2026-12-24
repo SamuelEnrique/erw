@@ -537,7 +537,7 @@ def tell_later(trends, later, events, checked_ids, log):
     return trends
 
 
-NO_ROUND_FOUND = "no round found on its own pages"
+NO_ROUND_FOUND = "none found"      # (six readers of geothermal: "on its own pages" is the tool talking of itself)
 
 
 # (all four readers of queue and time to connect try 6: "No US listing" reports a lookup, and the reader wants public or private)
@@ -630,10 +630,24 @@ def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
         if x["status"] != "Public" and (x["round"] or x["status"] == "Private" or none_):
             q["round"] = x["round"] or NO_ROUND_FOUND
         out.append(q)
-    out = named_as_owner(out, got, corp_keys, log)
+    out = named_as_owner([kind_said_once(p) for p in out], got, corp_keys, log)
     if kinds:      # the writer's order, a company it did not name after the last
         out.sort(key=lambda p: next((kinds[y["name"]][0] for y in [match(p["name"], got, corp_keys)] if y and y["name"] in kinds), 999))
     return out
+
+
+def kind_said_once(p):
+    """Chain 975 (the writer of geothermal try 3: "Buyer | Buyer: its datacenters", "Oilfield services company | Oilfield services
+    company that works with Ormat"): a role that opens with the words of the kind beside it goes on from there."""
+    kind, value = str(p.get("kind") or "").strip(), p.get("value") if isinstance(p.get("value"), str) else ""
+    m = re.match(rf"(?:an? )?{re.escape(kind)}(?:: | (?:that|which) (?!its |this )(?=[a-z]+s ))", value, re.I) if kind else None
+    if not m and kind:      # geothermal try 4: "Datacenter operator, buyer of geothermal power | Buyer: it has partnerships with"
+        m = re.match(r"([A-Z][a-z]+): it (?=[a-z]+s )", value)
+        m = m if m and m.group(1).lower() in kind.lower() else None
+    if not m or len(value[m.end():].split(".")[0].split()) < 5:
+        return p
+    rest = value[m.end():]
+    return dict(p, value=rest[:1].upper() + rest[1:])
 
 
 def named_as_owner(players, got, corp_keys, log):

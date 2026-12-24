@@ -1,0 +1,1851 @@
+{
+ "tables": [
+  {
+   "name": "exy",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXUS1",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "exm",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXUS2",
+   "variable": "exports_per_day",
+   "by": "month",
+   "how": "value",
+   "from": "2015-01-01"
+  },
+  {
+   "name": "exg",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXP32",
+   "variable": "exports_per_day",
+   "by": "month",
+   "how": "value",
+   "from": "2023-01-01"
+  },
+  {
+   "name": "exgy",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXP31",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "exq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXUS1",
+   "variable": "exports",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "ex5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "ex6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCREXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "imq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRIMUS1",
+   "variable": "imports",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "im5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "im6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "prq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRFPUS1",
+   "variable": "field_production",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "pr5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRFPUS1",
+   "variable": "field_production",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "pr6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRFPUS1",
+   "variable": "field_production",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "runq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRRIUS1",
+   "variable": "refinery_net_input",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "run5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRRIUS1",
+   "variable": "refinery_net_input",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "run6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRRIUS1",
+   "variable": "refinery_net_input",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "scq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRSCUS1",
+   "variable": "stock_change",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "sc5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRSCUS1",
+   "variable": "stock_change",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "sc6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRSCUS1",
+   "variable": "stock_change",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "tvq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPC0_TVP_NUS_MBBL",
+   "variable": "transfers_to_crude_supply",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "tv5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPC0_TVP_NUS_MBBL",
+   "variable": "transfers_to_crude_supply",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "tv6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPC0_TVP_NUS_MBBL",
+   "variable": "transfers_to_crude_supply",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "adjq",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRUA_NUS_1",
+   "variable": "supply_adjustment",
+   "by": "quarter",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01"
+  },
+  {
+   "name": "adj5",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRUA_NUS_1",
+   "variable": "supply_adjustment",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "adj6",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MCRUA_NUS_1",
+   "variable": "supply_adjustment",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "dNL",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NNL:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nNL",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NNL:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "dKR",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NKS:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nKR",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NKS:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "dJP",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NJA:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nJP",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NJA:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "dIN",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NIN:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nIN",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NIN:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "dCA",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NCA:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nCA",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NCA:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "dCN",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-NCH:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "dALL",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPC0",
+   "variable": "exports",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001
+  },
+  {
+   "name": "nALL",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPC0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "gapy",
+   "t": "T3",
+   "table": "crude_price_gap_monthly",
+   "entity": "crude_price_gap:brent_wti",
+   "variable": "brent_over_wti",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "gapm",
+   "t": "T3",
+   "table": "crude_price_gap_monthly",
+   "entity": "crude_price_gap:brent_wti",
+   "variable": "brent_over_wti",
+   "by": "month",
+   "how": "value"
+  },
+  {
+   "name": "bm",
+   "t": "T3",
+   "table": "crude_price_gap_monthly",
+   "entity": "crude_price_gap:brent_wti",
+   "variable": "brent",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "wm",
+   "t": "T3",
+   "table": "crude_price_gap_monthly",
+   "entity": "crude_price_gap:brent_wti",
+   "variable": "wti",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "spr",
+   "t": "T4",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WCSSTUS1",
+   "variable": "stocks",
+   "by": "day",
+   "how": "value",
+   "times": 0.001
+  },
+  {
+   "name": "com",
+   "t": "T4",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WCESTUS1",
+   "variable": "stocks",
+   "by": "day",
+   "how": "value",
+   "times": 0.001
+  },
+  {
+   "name": "wex",
+   "t": "T5",
+   "table": "eia_petroleum_trade_weekly",
+   "entity": "eia:WCREXUS2",
+   "variable": "flow",
+   "by": "day",
+   "how": "value",
+   "from": "2025-11-01"
+  },
+  {
+   "name": "brd",
+   "t": "T6",
+   "table": "eia_fuel_spot_prices",
+   "entity": "eia:brent",
+   "variable": "spot_price",
+   "by": "day",
+   "how": "value",
+   "from": "2026-12-01"
+  },
+  {
+   "name": "wtd",
+   "t": "T6",
+   "table": "eia_fuel_spot_prices",
+   "entity": "eia:wti_cushing",
+   "variable": "spot_price",
+   "by": "day",
+   "how": "value",
+   "from": "2026-12-01"
+  },
+  {
+   "name": "hz",
+   "t": "T7",
+   "table": "portwatch_chokepoint_transits",
+   "entity": "portwatch:chokepoint6",
+   "variable": "n_tanker",
+   "by": "month",
+   "how": "mean",
+   "from": "2026-01-01"
+  }
+ ],
+ "sums": [
+  {
+   "name": "octvol",
+   "figure": "5.1",
+   "what": "Fall in the barrels exported in October 2026 against October 2025, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     128491,
+     "S13"
+    ],
+    "b": [
+     135417,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "octval",
+   "figure": "59.7",
+   "what": "Rise in the value of October's crude exports in a year, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     14149930,
+     "S13"
+    ],
+    "b": [
+     8857941,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "q2ex",
+   "figure": "118.9",
+   "what": "Exports, second quarter of 2026 less the first, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "exq",
+     "2026-Q2"
+    ],
+    "b": [
+     "exq",
+     "2026-Q1"
+    ]
+   }
+  },
+  {
+   "name": "q2run",
+   "figure": "60.6",
+   "what": "Crude put through refineries, second quarter of 2026 less the first, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "runq",
+     "2026-Q2"
+    ],
+    "b": [
+     "runq",
+     "2026-Q1"
+    ]
+   }
+  },
+  {
+   "name": "q2pr",
+   "figure": "41.7",
+   "what": "Production, second quarter of 2026 less the first, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "prq",
+     "2026-Q2"
+    ],
+    "b": [
+     "prq",
+     "2026-Q1"
+    ]
+   }
+  },
+  {
+   "name": "q2im",
+   "figure": "30.4",
+   "what": "Fall in imports, first quarter of 2026 to the second, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "imq",
+     "2026-Q1"
+    ],
+    "b": [
+     "imq",
+     "2026-Q2"
+    ]
+   }
+  },
+  {
+   "name": "cc25",
+   "figure": "2,241",
+   "what": "Corpus Christi's exports a day, January to September 2025, each month by its days, thousand barrels",
+   "how": "(31*m1+28*m2+31*m3+30*m4+31*m5+30*m6+31*m7+31*m8+30*m9)/273/1000",
+   "in": {
+    "m1": [
+     2410546,
+     "S35"
+    ],
+    "m2": [
+     2341867,
+     "S35"
+    ],
+    "m3": [
+     2342595,
+     "S35"
+    ],
+    "m4": [
+     2181462,
+     "S35"
+    ],
+    "m5": [
+     2156680,
+     "S35"
+    ],
+    "m6": [
+     2239314,
+     "S35"
+    ],
+    "m7": [
+     2022517,
+     "S35"
+    ],
+    "m8": [
+     2228194,
+     "S35"
+    ],
+    "m9": [
+     2254031,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "cc26",
+   "figure": "2,224",
+   "what": "The same, January to September 2026",
+   "how": "(31*m1+28*m2+31*m3+30*m4+31*m5+30*m6+31*m7+31*m8+30*m9)/273/1000",
+   "in": {
+    "m1": [
+     2125295,
+     "S35"
+    ],
+    "m2": [
+     2167672,
+     "S35"
+    ],
+    "m3": [
+     2462665,
+     "S35"
+    ],
+    "m4": [
+     2518931,
+     "S35"
+    ],
+    "m5": [
+     2402899,
+     "S35"
+    ],
+    "m6": [
+     2230426,
+     "S35"
+    ],
+    "m7": [
+     1924566,
+     "S35"
+    ],
+    "m8": [
+     2011175,
+     "S35"
+    ],
+    "m9": [
+     2178429,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ccd",
+   "figure": "0.7",
+   "what": "Fall in Corpus Christi's exports a day between the two, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     "cc26"
+    ],
+    "b": [
+     "cc25"
+    ]
+   }
+  },
+  {
+   "name": "us25",
+   "figure": "3,915",
+   "what": "US exports a day, January to September 2025, thousand barrels",
+   "how": "1000*a/273",
+   "in": {
+    "a": [
+     "ex5",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "us26",
+   "figure": "4,443",
+   "what": "US exports a day, January to September 2026, thousand barrels",
+   "how": "1000*a/273",
+   "in": {
+    "a": [
+     "ex6",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "usd",
+   "figure": "13.5",
+   "what": "Rise in US exports, January to September 2026 on 2025, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "ex6",
+     "all"
+    ],
+    "b": [
+     "ex5",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "ot25",
+   "figure": "1,674",
+   "what": "US exports less Corpus Christi's, January to September 2025, thousand barrels a day",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "us25"
+    ],
+    "b": [
+     "cc25"
+    ]
+   }
+  },
+  {
+   "name": "ot26",
+   "figure": "2,219",
+   "what": "The same, January to September 2026",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "us26"
+    ],
+    "b": [
+     "cc26"
+    ]
+   }
+  },
+  {
+   "name": "otd",
+   "figure": "32.5",
+   "what": "Rise in that remainder, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "ot26"
+    ],
+    "b": [
+     "ot25"
+    ]
+   }
+  },
+  {
+   "name": "ot202603",
+   "figure": "1,580",
+   "what": "US exports less Corpus Christi's, 2026-03, thousand barrels a day",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     "exm",
+     "2026-03"
+    ],
+    "b": [
+     2462665,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ot202604",
+   "figure": "3,074",
+   "what": "US exports less Corpus Christi's, 2026-04, thousand barrels a day",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     "exm",
+     "2026-04"
+    ],
+    "b": [
+     2518931,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ot202605",
+   "figure": "3,325",
+   "what": "US exports less Corpus Christi's, 2026-05, thousand barrels a day",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     "exm",
+     "2026-05"
+    ],
+    "b": [
+     2402899,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "ot202609",
+   "figure": "1,920",
+   "what": "US exports less Corpus Christi's, 2026-09, thousand barrels a day",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     "exm",
+     "2026-09"
+    ],
+    "b": [
+     2178429,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "room",
+   "figure": "1,674",
+   "what": "Gulf Coast exports, May 2026 less September 2026, thousand barrels a day",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "exg",
+     "2026-05"
+    ],
+    "b": [
+     "exg",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "name": "gulf25",
+   "figure": "3,829",
+   "what": "Gulf Coast exports a day over 2025, thousand barrels",
+   "how": "1000*a/365",
+   "in": {
+    "a": [
+     "exgy",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "ing",
+   "figure": "47",
+   "what": "Ingleside's loadings of 2025 as a part of the capacity given in July 2026, percent",
+   "how": "100*a/365/b/1000000",
+   "in": {
+    "a": [
+     415420684,
+     "S63"
+    ],
+    "b": [
+     2.4,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "dhtx",
+   "figure": "4.3",
+   "what": "DHT's spot earnings, third quarter 2026 over 2025, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     167100,
+     "S27"
+    ],
+    "b": [
+     38700,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "enb",
+   "figure": "12.8",
+   "what": "Fall in the earnings of Enbridge's Gulf Coast and other systems, nine months, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     1304,
+     "S30"
+    ],
+    "b": [
+     1496,
+     "S30"
+    ]
+   }
+  },
+  {
+   "name": "paa",
+   "figure": "9.9",
+   "what": "Fall in Plains' share of profit of companies it does not control, nine months, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     263,
+     "S37"
+    ],
+    "b": [
+     292,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "over11",
+   "figure": "22.38",
+   "what": "WTI in November 2026 over the price a new Permian well needs, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     89.38,
+     "S2"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "over27",
+   "figure": "11.85",
+   "what": "EIA's WTI for 2027 over the same",
+   "how": "a-b",
+   "in": {
+    "a": [
+     78.85,
+     "S14"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "overp",
+   "figure": "6",
+   "what": "The firms' planning price for 2027 over the same",
+   "how": "a-b",
+   "in": {
+    "a": [
+     73,
+     "S4"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "overq",
+   "figure": "3.94",
+   "what": "EIA's WTI for the last quarter of 2027 over the same",
+   "how": "a-b",
+   "in": {
+    "a": [
+     70.94,
+     "S14"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "whf",
+   "figure": "0.138",
+   "what": "Port of Corpus Christi's charge on a barrel with its surcharge, USD",
+   "how": "a*(1+b/100)",
+   "in": {
+    "a": [
+     0.1251,
+     "S92"
+    ],
+    "b": [
+     10,
+     "S92"
+    ]
+   }
+  },
+  {
+   "name": "landlo",
+   "figure": "1.51",
+   "what": "Pipeline from Crane at the lowest contract rate, and the port's charge, USD a barrel",
+   "how": "a/100+w",
+   "in": {
+    "a": [
+     137.28,
+     "S34"
+    ],
+    "w": [
+     "whf"
+    ]
+   }
+  },
+  {
+   "name": "landhi",
+   "figure": "2.89",
+   "what": "Pipeline from Crane without a contract, and the port's charge, USD a barrel",
+   "how": "a/100+w",
+   "in": {
+    "a": [
+     275,
+     "S34"
+    ],
+    "w": [
+     "whf"
+    ]
+   }
+  },
+  {
+   "name": "seaover",
+   "figure": "6.9",
+   "what": "The voyage to northwest Europe over that higher figure, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     19.81,
+     "S6"
+    ],
+    "b": [
+     "landhi"
+    ]
+   }
+  },
+  {
+   "name": "fobw",
+   "figure": "8.05",
+   "what": "Average price of exported crude at the port over WTI, October 2026, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     110.12,
+     "S13"
+    ],
+    "b": [
+     102.07,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "fobb",
+   "figure": "13.81",
+   "what": "Brent over the average price of exported crude at the port, October 2026, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     123.93,
+     "S3"
+    ],
+    "b": [
+     110.12,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "dlv",
+   "figure": "108.86",
+   "what": "US crude delivered to Rotterdam, 8 December 2026, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "brd",
+     "2026-12-08"
+    ],
+    "b": [
+     7.5,
+     "S6"
+    ]
+   }
+  },
+  {
+   "name": "fob8",
+   "figure": "89.05",
+   "what": "The same less the week's Aframax rate",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "dlv"
+    ],
+    "b": [
+     19.81,
+     "S6"
+    ]
+   }
+  },
+  {
+   "name": "left8",
+   "figure": "4.84",
+   "what": "The same less WTI at Cushing that day",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "fob8"
+    ],
+    "b": [
+     "wtd",
+     "2026-12-08"
+    ]
+   }
+  },
+  {
+   "name": "left8hi",
+   "figure": "4.55",
+   "what": "The same sum at the week's highest freight",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     "dlv"
+    ],
+    "b": [
+     20.1,
+     "S6"
+    ],
+    "c": [
+     "wtd",
+     "2026-12-08"
+    ]
+   }
+  },
+  {
+   "name": "left8lo",
+   "figure": "5.58",
+   "what": "The same sum at the freight of the week before",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     "dlv"
+    ],
+    "b": [
+     19.07,
+     "S6"
+    ],
+    "c": [
+     "wtd",
+     "2026-12-08"
+    ]
+   }
+  },
+  {
+   "name": "g8",
+   "figure": "17.15",
+   "what": "Brent over WTI, 8 December 2026, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "brd",
+     "2026-12-08"
+    ],
+    "b": [
+     "wtd",
+     "2026-12-08"
+    ]
+   }
+  },
+  {
+   "name": "g11",
+   "figure": "5.37",
+   "what": "Brent over WTI, 11 December 2026, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "brd",
+     "2026-12-11"
+    ],
+    "b": [
+     "wtd",
+     "2026-12-11"
+    ]
+   }
+  },
+  {
+   "name": "frx",
+   "figure": "6.2",
+   "what": "Frontline's spot earnings of the third quarter over its break-even, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     148500,
+     "S23"
+    ],
+    "b": [
+     24100,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "frs",
+   "figure": "136.0",
+   "what": "Frontline's price for a new ship, USD million",
+   "how": "a/b",
+   "in": {
+    "a": [
+     1224.0,
+     "S23"
+    ],
+    "b": [
+     9,
+     "ships; nine in the agreement, S23"
+    ]
+   }
+  },
+  {
+   "name": "hlo",
+   "figure": "40.2",
+   "what": "A year's hire at USD 110,000 a day, USD million",
+   "how": "a*365/1000000",
+   "in": {
+    "a": [
+     110000,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "hhi",
+   "figure": "43.8",
+   "what": "A year's hire at USD 120,000 a day, USD million",
+   "how": "a*365/1000000",
+   "in": {
+    "a": [
+     120000,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "plo",
+   "figure": "29.5",
+   "what": "The lower hire as a part of the ship's price, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "hlo"
+    ],
+    "b": [
+     "frs"
+    ]
+   }
+  },
+  {
+   "name": "phi",
+   "figure": "32.2",
+   "what": "The higher hire as a part of the ship's price, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "hhi"
+    ],
+    "b": [
+     "frs"
+    ]
+   }
+  },
+  {
+   "name": "ehtb",
+   "figure": "15",
+   "what": "Added crude over Enterprise's Houston Ship Channel terminal in the third quarter, million barrels",
+   "how": "a*92/1000",
+   "in": {
+    "a": [
+     163,
+     "S42"
+    ]
+   }
+  },
+  {
+   "name": "ehtm",
+   "figure": "0.40",
+   "what": "Added margin on each added barrel there, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     6,
+     "S42"
+    ],
+    "b": [
+     "ehtb"
+    ]
+   }
+  },
+  {
+   "name": "cval",
+   "figure": "38.2",
+   "what": "Crude exports' value, January to October 2026 less 2025, USD billion",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     121860342,
+     "S13"
+    ],
+    "b": [
+     83709247,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "cvol",
+   "figure": "9.6",
+   "what": "Of that, the added barrels at the price of 2025, USD billion",
+   "how": "(a-b)*c/1000000",
+   "in": {
+    "a": [
+     1335007,
+     "S13"
+    ],
+    "b": [
+     1197130,
+     "S13"
+    ],
+    "c": [
+     69.92,
+     "S13"
+    ]
+   }
+  },
+  {
+   "name": "wk26",
+   "figure": "3,703",
+   "what": "Weekly exports, mean of the four weeks to 11 December 2026, thousand barrels a day",
+   "how": "(a+b+c+d)/4",
+   "in": {
+    "a": [
+     "wex",
+     "2026-11-20"
+    ],
+    "b": [
+     "wex",
+     "2026-11-27"
+    ],
+    "c": [
+     "wex",
+     "2026-12-04"
+    ],
+    "d": [
+     "wex",
+     "2026-12-11"
+    ]
+   }
+  },
+  {
+   "name": "wk25",
+   "figure": "3,971",
+   "what": "Weekly exports, mean of the four weeks to 12 December 2025, thousand barrels a day",
+   "how": "(a+b+c+d)/4",
+   "in": {
+    "a": [
+     "wex",
+     "2025-11-21"
+    ],
+    "b": [
+     "wex",
+     "2025-11-28"
+    ],
+    "c": [
+     "wex",
+     "2025-12-05"
+    ],
+    "d": [
+     "wex",
+     "2025-12-12"
+    ]
+   }
+  },
+  {
+   "name": "jpsh",
+   "figure": "70.8",
+   "what": "Japan's part of the rise in exports, January to September 2026 on 2025, percent",
+   "how": "100*(a-b)/(c-d)",
+   "in": {
+    "a": [
+     "dJP",
+     "2026"
+    ],
+    "b": [
+     "nJP",
+     "all"
+    ],
+    "c": [
+     "dALL",
+     "2026"
+    ],
+    "d": [
+     "nALL",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sprytd",
+   "figure": "150.1",
+   "what": "Fall in the strategic reserve, 26 December 2025 to 11 December 2026, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "spr",
+     "2025-12-26"
+    ],
+    "b": [
+     "spr",
+     "2026-12-11"
+    ]
+   }
+  },
+  {
+   "name": "sprq",
+   "figure": "89.4",
+   "what": "Fall in the strategic reserve, 27 March to 26 June 2026, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "spr",
+     "2026-03-27"
+    ],
+    "b": [
+     "spr",
+     "2026-06-26"
+    ]
+   }
+  },
+  {
+   "name": "comq",
+   "figure": "53.3",
+   "what": "Fall in commercial stocks, 27 March to 26 June 2026, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "com",
+     "2026-03-27"
+    ],
+    "b": [
+     "com",
+     "2026-06-26"
+    ]
+   }
+  },
+  {
+   "name": "sprl",
+   "figure": "152.3",
+   "what": "Fall in the strategic reserve, 20 March to 11 December 2026, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "spr",
+     "2026-03-20"
+    ],
+    "b": [
+     "spr",
+     "2026-12-11"
+    ]
+   }
+  },
+  {
+   "name": "sprr",
+   "figure": "19.7",
+   "what": "Of the 172 million awarded, not yet gone from the reserve if all of the fall belongs to the loan, million barrels",
+   "how": "a-b",
+   "in": {
+    "a": [
+     172,
+     "S39"
+    ],
+    "b": [
+     "sprl"
+    ]
+   }
+  },
+  {
+   "name": "sprw",
+   "figure": "3.3",
+   "what": "Fall a week over the four weeks to 11 December 2026, million barrels",
+   "how": "(a-b)/4",
+   "in": {
+    "a": [
+     "spr",
+     "2026-11-13"
+    ],
+    "b": [
+     "spr",
+     "2026-12-11"
+    ]
+   }
+  },
+  {
+   "name": "sprk",
+   "figure": "6",
+   "what": "Weeks the remainder lasts at that rate",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sprr"
+    ],
+    "b": [
+     "sprw"
+    ]
+   }
+  },
+  {
+   "name": "prem",
+   "figure": "25.6",
+   "what": "What is to come back over what was lent, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     216,
+     "S39"
+    ],
+    "b": [
+     172,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "gr27",
+   "figure": "157",
+   "what": "A year of the growth in production EIA expects for 2027, million barrels",
+   "how": "(a-b)*365",
+   "in": {
+    "a": [
+     14.3,
+     "S15"
+    ],
+    "b": [
+     13.87,
+     "S15"
+    ]
+   }
+  },
+  {
+   "name": "pipe3",
+   "figure": "3,735",
+   "what": "The three pipeline purchases, USD million",
+   "how": "a*1000+b+c",
+   "in": {
+    "a": [
+     2.55,
+     "S51"
+    ],
+    "b": [
+     600,
+     "S53"
+    ],
+    "c": [
+     585,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "pipe2",
+   "figure": "1,185",
+   "what": "The two of them that closed, USD million",
+   "how": "b+c",
+   "in": {
+    "b": [
+     600,
+     "S53"
+    ],
+    "c": [
+     585,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "dhts",
+   "figure": "99.1",
+   "what": "Still owed on each of DHT's ten contracts, USD million",
+   "how": "a/b",
+   "in": {
+    "a": [
+     991.3,
+     "S11"
+    ],
+    "b": [
+     10,
+     "ships; ten companies with one contract each, S11"
+    ]
+   }
+  },
+  {
+   "name": "insws",
+   "figure": "93.0",
+   "what": "Still owed on each of International Seaways' three ships being built, USD million",
+   "how": "a/b",
+   "in": {
+    "a": [
+     279,
+     "S46"
+    ],
+    "b": [
+     3,
+     "ships; three newbuildings, S46"
+    ]
+   }
+  },
+  {
+   "name": "bmd",
+   "figure": "1.66",
+   "what": "Blue Marlin's yearly volume in EPA's words as a daily one, million barrels",
+   "how": "a/365",
+   "in": {
+    "a": [
+     605,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "idx",
+   "figure": "1.33",
+   "what": "The old yearly addition to the pipeline ceiling less the new, percentage points",
+   "how": "a+b",
+   "in": {
+    "a": [
+     0.78,
+     "S71"
+    ],
+    "b": [
+     0.55,
+     "S71"
+    ]
+   }
+  },
+  {
+   "name": "tva0",
+   "figure": "142.0",
+   "what": "Transfers into crude supply and EIA's balancing item, Jan to Sep 2025, million barrels",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "tv5",
+     "all"
+    ],
+    "b": [
+     "adj5",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tva1",
+   "figure": "159.1",
+   "what": "Transfers into crude supply and EIA's balancing item, Jan to Sep 2026, million barrels",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "tv6",
+     "all"
+    ],
+    "b": [
+     "adj6",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "tva2",
+   "figure": "66.4",
+   "what": "Transfers into crude supply and EIA's balancing item, Q1 2026, million barrels",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "tvq",
+     "2026-Q1"
+    ],
+    "b": [
+     "adjq",
+     "2026-Q1"
+    ]
+   }
+  },
+  {
+   "name": "tva3",
+   "figure": "49.1",
+   "what": "Transfers into crude supply and EIA's balancing item, Q2 2026, million barrels",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "tvq",
+     "2026-Q2"
+    ],
+    "b": [
+     "adjq",
+     "2026-Q2"
+    ]
+   }
+  },
+  {
+   "name": "tva4",
+   "figure": "43.6",
+   "what": "Transfers into crude supply and EIA's balancing item, Q3 2026, million barrels",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "tvq",
+     "2026-Q3"
+    ],
+    "b": [
+     "adjq",
+     "2026-Q3"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "Enterprise Products [S42] | Crude business of its Houston",
+   "why": "S42 gives the change in margin (6 million) and in volume (163 thousand barrels a day) at the terminal, not the two levels; S41 gives volumes of all terminals."
+  },
+  {
+   "said": "A private terminal's charge to load a ship | not given",
+   "why": "Searched every passage for loading fee, per barrel, /bbl and cents: S34 is a pipeline tariff, S92 the port's public wharfage, S42 names loading revenue with no rate. No page gives a terminal's charge."
+  },
+  {
+   "said": "The premium for that day is not given on the page cited",
+   "why": "S6 gives WTI delivered to Rotterdam for 8 December only."
+  },
+  {
+   "said": "Enbridge does not give Ingleside alone",
+   "why": "S30's line is Gulf Coast & Other Systems, which its note says holds Gray Oak, Cactus II, Ingleside, Southern Lights, Bakken and others; S63, S65 and S87 give volumes and capacity, no earnings."
+  },
+  {
+   "said": "2030 or later | Third dock at Gateway",
+   "why": "S36 gives a cost of $350+ mm and 2030+, no volume; S48 and S99 do not speak of it."
+  },
+  {
+   "said": "No date | Bluewater, off Corpus Christi, Texas",
+   "why": "S90, S91 and S128 searched for barrels and capacity: no volume in the words read."
+  },
+  {
+   "said": "LOOP LLC | Private; Shell 46%",
+   "why": "S127, the state's authority, says in its own words: the first and so far only operational deepwater crude oil export and import terminal in North America."
+  },
+  {
+   "said": "Voyager Portal | Private",
+   "why": "S115 says strategic funding and gives no amount; S116 gives none."
+  },
+  {
+   "said": "Square Robot | Private",
+   "why": "S129 gives the round and Marathon Petroleum's part in it, and no amount."
+  },
+  {
+   "said": "Loan, ceiling raised | Japan Bank for International Cooperation",
+   "why": "S43, S44 and S56 say a crude oil export terminal in deep waters off the coast of Texas, and give no name."
+  },
+  {
+   "said": "The pages point the same way; none of them joins the three",
+   "why": "S43, S44, S56 (bank), S72 (Commerce) and S68 (Sentinel) read for each other's names: the bank and Commerce name no terminal; Sentinel names the trade agreement and neither the bank nor an amount."
+  },
+  {
+   "said": "Sentinel does not state its funding",
+   "why": "S68 says funding received pursuant to the U.S.-Japan Trade Agreement, with no amount; S88, S89, S103 and S134 give none."
+  },
+  {
+   "said": "What a terminal charges to load a ship is on none",
+   "why": "The same search as for the table of one barrel: no page gives a terminal's charge."
+  },
+  {
+   "said": "What is not known",
+   "why": "A heading, not a claim."
+  },
+  {
+   "said": "No page cited gives the Gulf's capacity as a whole",
+   "why": "Searched capacity and capability in every passage: they are of single terminals and pipelines (S65, S87, S99, S100, S102, S120, S122, S124)."
+  },
+  {
+   "said": "Its customers, its cost and its opening date are not given",
+   "why": "S1, S54, S68, S88, S89, S103 and S134 searched for customer, cost, dollars and complete: size and place only. S72 gives USD 2 billion for a terminal it does not name."
+  },
+  {
+   "said": "Contracts to sell.** No long-term contract",
+   "why": "The gatherer searched for a 2026 contract to sell US crude abroad and found none; no passage describes one."
+  },
+  {
+   "said": "Nor does it say where that crude is to come from",
+   "why": "S39 says only that the return of more than 216 million barrels is secured, beginning early next year."
+  }
+ ]
+}

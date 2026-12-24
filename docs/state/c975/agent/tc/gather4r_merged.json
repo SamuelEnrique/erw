@@ -1,0 +1,18 @@
+{
+ "kept": 4,
+ "dropped": [
+  {
+   "id": "c1.owner",
+   "claim": "Invenergy: its named investors include CDPQ and Invenergy's management, the majority owners of Invenergy Renewables in January 2022, when funds managed by Blackstone Infrastructure Partners agreed to invest about USD 3 billion",
+   "mark": "wrong",
+   "why": "The cell quotes the release of January 2022 correctly and gives its date, but a later one on Invenergy's own site has overtaken it: on 21 June 2023 it said that Blackstone's funds had completed a further investment of about USD 1 billion, almost USD 4 billion in all, and that 'ownership includes Blackstone, CDPQ and Invenergy management'. Blackstone is thus an owner and no longer one that 'agreed to invest'. The holding in both releases is in Invenergy Renewables Holdings LLC, which the cell should say. Cite https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.\" was followed on 2026-08-14: FERC put off the dates for PJM on 14 August 2026: responses to its order were due on 16 November and answers to them on 16 December. If PJM or its transmission owners filed rule changes of their own by 16 November, their duty to respond would be suspended and the case would stay on hold until FERC says otherwise.",
+   "mark": "wrong",
+   "why": "The dates are quoted correctly (put off on 14 August; responses due 16 November, answers 16 December 2026), but the order of 21 September that gives them is no longer the state. PJM filed its rule changes on 16 November 2026, as its notice of 18 November says, so the condition in the last sentence was met. The cell also gives PJM's case for an event about the California ISO, which had the same dates and filed on the same day: it told FERC that it believes its rules are just and reasonable without a service for a plant near, but not beside, a large load, and will look at one later (https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf, section E). That is the state of this event."
+  }
+ ],
+ "pointers": []
+}

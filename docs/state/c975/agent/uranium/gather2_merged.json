@@ -1,0 +1,18 @@
+{
+ "kept": 39,
+ "dropped": [
+  {
+   "id": "c1.round",
+   "claim": "TerraPower: its latest funding round is strategic investment, no sum on the company's own page, 2026-01-20, from Korea Hydro & Nuclear Power",
+   "mark": "wrong",
+   "why": "The page says KHNP's investment is made \"through SK's previously announced $250 million investment into TerraPower\", and World Nuclear News (2026-01-21) says SK Innovation transferred part of its own stake to KHNP: it is a sale of an existing holding, not a new funding round of the company; the latest round seen on the company's own pages is the USD 650 million closed on 2025-06-18."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: The President signed the Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, which reforms federal permitting. One section of it changes how uranium enrichment plants are licensed.",
+   "mark": "wrong",
+   "why": "The White House page holds the signing on 2026-12-03, but nothing on uranium enrichment or nuclear licensing: it names environmental and historic preservation reviews, interstate transmission, onshore and offshore energy and a tax point. The second sentence is true, but stands only in section 1502 of the enrolled bill (the page of e1.state), which should be cited for it."
+  }
+ ],
+ "pointers": []
+}

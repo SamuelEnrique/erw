@@ -1,0 +1,122 @@
+{
+ "by": "second reader, uranium 3",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page calls it a joint venture owned by Silex and Cameco; it does not use the word private."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "The slides are of 16 October 2026; the option is at fair market value."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "No later page was found: General Matter's news list to September 2026 and one search show no signed loan. \"Not loans\" is the plain sense of a letter of interest, not the page's words."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "276,095 of the 6,786,495 shares were issued on cashless exercises, so the cash came from the other 6,510,400; do not divide one figure by the other for a price."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "The agreement was amended on 2026-10-13, but the 10-Q to June 2026 already gave the same cash and shares; preferred shares may be added under certain circumstances."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "World Nuclear News (2026-01-21) says SK Innovation transferred part of its own stake."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "No later release was found on the company's press page."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "Overtaken: the page of 2026-10-30 gives no date, only 30 days after a publication then expected the next week. Morgan Lewis (morganlewis.com, Up and Atom, December 2026) says the revisions take effect December 3 and apply to hearing opportunities offered on or after that date, so by today the rule is in force and the event is not still open."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The page dates only the NRC licence to 30 November 2026; it says the TRL-7 work goes on, with no date, so nothing in this cell \"followed on 2026-11-30\". TRL-7 is not reached: the state is still open, as of the day the page was read (2026-12-22), or as of 2026-10-16 from Silex's AGM slides (\"TRL-7 activities underway\"); or the cell should give the licence itself as what followed on 30 November."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, the second reader's corrections of geo_v22",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-12-16 The Department of Energy issued Fervo Energy a conditional commitment",
+   "date": "2026-12-16",
+   "what": "The Department of Energy issued Fervo Energy a conditional commitment for a loan to expand Cape Station in Utah: USD 4.3 billion for project costs, plus about USD 500 million of interest capitalized during construction. It comes in two parts. The first is USD 1.9 billion. The second is USD 2.9 billion: Fervo must choose it by 30 September 2027, and it needs a power purchase agreement that the department approves.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Department of Energy; Fervo Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm",
+   "title": "Fervo Energy, Form 8-K of 16 December 2026",
+   "publisher": "Fervo Energy (SEC filing)",
+   "said": "“Phase 400” and “Phase 600” are to the first and second tranches of the Conditional Loan ... $4.8 billion, including $4.3 billion for eligible project costs and approximately $500 million for capitalized interest during construction (“IDC”): Phase 400: $1.9 billion ($1.75 billion for eligible project costs and approximately $158 million for IDC) Phase 600¹: $2.9 billion ($2.55 billion for eligible project costs and approximately $345 million for IDC) ... Phase 600 requires the Company to elect it by 9/30/2027 and is subject to execution of a power purchase agreement approved by DOE.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The loan is not closed: Fervo must first satisfy technical, legal, environmental and financial conditions, after which the department enters definitive financing documents and funds it. The department says it will support approximately 400 MW of new capacity, with the potential for an additional 600 MW.",
+    "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+    "publisher": "U.S. Department of Energy",
+    "said": "conditional loan commitment of up to $4.3 billion to support one gigawatt of new generating capacity at Fervo Energy’s Project Cape Expansion in Utah. ... EDF’s financing will support the development of approximately 400 MW of next-generation geothermal power in two phases, with the potential for an additional 600 MW ... Fervo must satisfy certain technical, legal, environmental, and financial conditions before the Department enters definitive financing documents and funds the loan."
+   }
+  },
+  {
+   "gap": "2026-08-19 Sage Geosystems announced that it had placed its SMECI facility",
+   "date": "2026-08-19",
+   "what": "Sage Geosystems announced that it had placed in service its facility at San Miguel Electric Cooperative (SMECI), and that this validated key elements of its approach to enhanced geothermal systems.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Sage Geosystems; San Miguel Electric Cooperative",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sagegeosystems.com/newsroom?2a7ad679_page=3",
+   "title": "Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach",
+   "publisher": "Sage Geosystems",
+   "said": "08.19.2026 Press Release Press Release 2026 Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach",
+   "state": {
+    "is": "final",
+    "date": "2026-08-19",
+    "what": "The facility, of 3 MW, is in Christine, Texas.",
+    "url": "https://www.sagegeosystems.com/projects",
+    "publisher": "Sage Geosystems",
+    "said": "Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI)"
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": [],
+ "not_found_events": []
+}

@@ -1,0 +1,9 @@
+- event 2026-09-24 'The U.S. Department of Energy announced that it intends to help fund 31 grid projects in 2': left open on 2026-10-08, 75 days ago; look for news of U.S. Department of Energy since that day
+- Paces: its latest round is of 2024-07-24, 29 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Navitas Capital, Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator)
+- TS Conductor: its latest round is of 2024-07-31, 29 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Wellington Management, which led its Series B in 2024, with National Grid, Quanta Services and NextEra among the others)
+- Electric Power Engineers: its latest round is of 2025-01-07, 23 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Berkshire Partners and the company's management)
+- Smart Wires: its latest round is of 2025-01-29, 23 months ago; look for a later one on the company's own news page, and the news page of each investor it names (BP Energy Partners and Keystone Group, among others)
+- Nira Energy: its latest round is of 2025-05-29, 19 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Energize Capital, among others)
+- Splight: its latest round is of 2025-08-26, 16 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Blue Bear Capital and ZOMA Capital)
+- GridStrong: its latest round is of 2025-09-17, 15 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Congruent Ventures, Energize Capital and Engie Renewables North America, among others)
+- Grid United: no round is held; look on the company's own news page

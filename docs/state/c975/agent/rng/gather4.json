@@ -1,0 +1,366 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "editor, rng 4",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "date": "2026-11-30",
+   "what": "By EPA's file of November 2026, after the 2025 deadline had passed, companies had retired 1,069,830,953 cellulosic (D3) RINs of 2025 to show that they met their yearly requirement. Of the RINs of 2024 they had retired 1,011,063,324 for that purpose. The file sorts by the year the RIN was made, not by the year it was used for.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "title": "RINs retired, by reason, file of November 2026",
+   "said": "2024 | 3 | Cellulosic Biofuel | 80 | Demonstrate annual compliance | 1011063324 ... 2025 | 3 | Cellulosic Biofuel | 80 | Demonstrate annual compliance | 1069830953",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "EPA updates the count each month, and earlier figures can change.",
+    "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+    "said": "The data in these reports may change due to reasons such as remedial actions or updated/resubmitted reports. Monthly updates to RFS program data will be posted publicly on the third Thursday of each month.",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Some D3 RINs of 2025 were left over once companies had met that year's requirement. EPA's file of November 2026 shows 134,372,940 of them separated from their gas and not retired: 133,980,518 free and 392,422 locked (the sum computed). Another 1,070,894,246 had been separated and then retired.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "title": "Available RINs, file of November 2026",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Cellulosic Biofuel (D3) | Separated | 0 | 1070894246 | 392422 | 133980518",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "EPA says that RINs of 2025 must be used for 2026 or they expire, and that such RINs may meet at most 20 percent of what a company owes.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+    "said": "although the RFS regulations limit the use of these carryover RINs to 20 percent of the obligated party's RVO ... 2025 carryover RINs must be used for compliance in 2026 or they will expire.",
+    "publisher": "Environmental Protection Agency (Federal Register)"
+   },
+   "computed": [
+    {
+     "figure": "134372940",
+     "how": "133980518+392422"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Companies may put off part of what they owe to the next year. EPA counts the cellulosic RINs put off in this way at about 55 to 60 million for each of 2023 and 2024. Before 2023 the most in one year had been about 20 million, in 2017.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "title": "Renewable Fuel Standard: standards for 2026 and 2027, final rule, 91 FR, 1 April 2026",
+   "said": "Cellulosic biofuel deficits for 2023 and 2024 were approximately 55-60 million RINs each year. Prior the 2023, the largest cellulosic biofuel deficit in a single year was approximately 20 million RINs in 2017.",
+   "publisher": "Environmental Protection Agency (Federal Register)",
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "The count stands in a note of the final rule.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+    "said": "Cellulosic biofuel deficits for 2023 and 2024 were approximately 55-60 million RINs each year.",
+    "publisher": "Environmental Protection Agency (Federal Register)"
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "what": "Refiners and importers had to show by 1 October 2026 that they had met the requirement for 2025. For 2026 EPA's page no longer gives a day: the reports are due at the next quarterly deadline after the revised 2026 standards take effect. The deadline for 2027 in turn hangs on the standards for 2028.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/reporting-deadlines-fuel-programs",
+   "title": "Reporting deadlines for fuel programs (updated 14 October 2026)",
+   "said": "2025 All obligated parties October 1, 2026 June 1, 2027 ... 2026 All obligated parties Next quarterly reporting deadline after the revised 2026 standards are effective ... 2027 All obligated parties Next quarterly reporting deadline after the 2028 standards are effective",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "The proposal of 16 October 2026 names the day it replaces, 31 March 2027, and gives 1 June 2027 as an example of the new one.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+    "said": "the current compliance reporting deadline is March 31, 2027. As a result of this proposed rule, and per the RFS regulations, the 2026 compliance reporting deadline will be extended ... could have additional time for compliance (e.g., until June 1, 2027)",
+    "publisher": "Environmental Protection Agency (Federal Register)"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Clean Energy Fuels sold the investment tax credit of its South Fork dairy plant in Texas for USD 23.6 million, at a cost of USD 1.5 million for the sale. It also passed USD 4.0 million on to an outside holder in the South Fork entity. The credit can be taken back until October 2030, and the company is insured against that.",
+   "kind": "private round or project finance",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "the Company sold the ITC for gross proceeds of $23.6 million and incurred transaction costs of $1.5 million ... the Company recorded $4.0 million of income allocated, and distributed, to the noncontrolling interest in the consolidated South Fork entity. ... the ITC sold is subject to recapture through the fifth (5th) anniversary of the date the facility was placed in service, through October 2030 for which the Company has obtained a tax credit insurance policy.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The company ties the USD 4.0 million to the sale of the credit.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "a $4.0 million distribution to non-controlling interest resulting from the ITC sale",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "In its first nine months of 2026 the South Fork dairy plant in Texas brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). Of the USD 7.7 million, USD 6.9 million was booked in the third quarter.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is the latest quarter the company has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "For the quarterly period ended September 30, 2026",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "61",
+     "how": "7.7/(3.5+1.5+7.7)*100"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, its own plant in Texas, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels; BP",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "created a 50-50 joint venture ... Production volume, GGEs (in millions) ... bpJV ... Number of projects - 5 5 5 6 5 6 Production volume - 1.0 1.5 0.3 1.4 1.0 3.4 ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3 ... The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The company names manure, running time and the yield of each plant as what decides output.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "Our estimated production may not reflect actual production from the projects, which depends on many variables including, but not limited to: (i) quantity and quality of the manure; (ii) operational up-time of the facility; and (iii) actual productivity of the facility.",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "41",
+     "how": "3.4/8.2*100"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "what": "The Section 45Z tax credit turned the dairy plants that Clean Energy Fuels owns half and half with bp to a gross profit: USD 14,645 thousand in the third quarter of 2026, against a gross loss of USD 4,342 thousand a year before. The credit made up USD 17.2 million of the quarter, against USD 0.7 million. Without it the quarter would have shown a gross loss of about USD 2.6 million (computed). Sales were USD 6,225 thousand, against USD 1,449 thousand.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels; BP",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... created a 50-50 joint venture (the “bpJV”) ... Revenue $ 1,449 $ 6,225 $ 5,070 $ 15,001 Gross profit(1) (4,342) 14,645 (11,244) 10,471 ... For the three and nine months ended September 30, 2025, the PTCs recorded at the JV were $0.7 million and $0.8 million, respectively. For the three and nine months ended September 30, 2026, the PTCs recorded at the JV were $17.2 million and $18.7 million, respectively.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "Over nine months the venture booked USD 18.7 million of the credit, nearly all of it in the third quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "For the three and nine months ended September 30, 2026, the PTCs recorded at the JV were $17.2 million and $18.7 million, respectively.",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "2.6",
+     "how": "17.2-14645/1000"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Clean Energy Fuels' share of its dairy RNG plants earned USD 10,955 thousand in the third quarter of 2026 before interest, tax and depreciation, as the company adjusts it, against a loss of USD 3,316 thousand a year before. The quarter held USD 16.1 million of the Section 45Z tax credit (computed: USD 6.9 million at its own plant and USD 9.2 million through its ventures). Without the credit the plants would have lost about USD 5.1 million (computed). Over nine months they earned USD 7,495 thousand.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "title": "Clean Energy Fuels third quarter 2026 results",
+   "said": "recognition of Section 45Z Production Tax Credits (PTC) comprised of $6.9 million from the Company’s consolidated dairy RNG project and $5.8 million from third party RNG suppliers, and another $9.2 million of PTC that was reported as part of income from equity method investments. ... Adjusted EBITDA of RNG upstream attributable to Clean Energy Fuels Corp. $ (3,316) $ 10,955 $ (10,105) $ 7,495",
+   "publisher": "Clean Energy Fuels",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "For all of 2026 the company expects USD 10 million to USD 12 million from these plants on the same measure.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+    "said": "Adjusted EBITDA attributable to RNG upstream  $ 10,000 - 12,000",
+    "publisher": "Clean Energy Fuels"
+   },
+   "computed": [
+    {
+     "figure": "16.1",
+     "how": "6.9+9.2"
+    },
+    {
+     "figure": "5.1",
+     "how": "6.9+9.2-10955/1000"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Montauk Renewables counts on three things to get through the next year: a twelve-month pause of its loan's covenant tests, more borrowing from the same lender, and new money from shareholders for its swine waste plant in Turkey, North Carolina. None is signed. It held USD 12,449 thousand of free cash on 30 September 2026.",
+   "kind": "private round or project finance",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+   "said": "based on discussions with our Board on potential additional shareholder financing dedicated to the development of our Turkey, North Carolina facility, we expect to be successful in obtaining an amendment to our New Senior Credit Facility to forbear and standstill certain debt covenant requirements for a period of twelve months for future debt covenant requirements and borrow additional debt under our New Senior Credit Facility and receive additional shareholder financing. ... recover residual natural resources from swine waste ... At September 30, 2026 and September 30, 2025, our cash and cash equivalents, net of restricted cash, was $12,449 and $6,766, respectively.",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Montauk warns that it may not succeed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "there can be no assurance that we will be successful or that any needed financing will be available in the future at terms acceptable to us or at all.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Montauk Renewables says its next three landfill RNG projects are delayed, and why. Bowerman still lacks state approval for its gas connection, and the landfill's owner wants the plant elsewhere. At Tulsa Montauk is rethinking where to connect. At Rumpke the landfill asked for a new design that can also compress gas and fill vehicles, and its own work on the gas wells is expected to run late.",
+   "kind": "other",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+   "said": "Significant factors contributing to the temporary development delays at the projects above include, but are not limited to: ... Bowerman RNG Facility: continued lack of approval from state regulatory agencies for our proposed gas interconnection and a proposal from the landfill host to change the location of the RNG facility ... Tulsa RNG Facility: our reconsideration of current interconnection location ... Rumpke RNG Relocation Project: a request by the landfill to change the design of the facility to include the ability to add compression and vehicle filling capacity and an expected delay from the landfill with respect to our planned wellfield infrastructure",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Montauk is also holding back spending, and may owe others for that.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "we may owe contractual penalties or damages to third parties for reducing or changing the timeline for capital expenditures.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "date": "2025-11",
+   "what": "Waga Energy borrowed for its US landfill plants: a loan of USD 180 million over four years to its subsidiary Wagafi US 2, from Crédit Agricole CIB and HSBC Asset Management. USD 60 million of it is for building and USD 120 million for plants already running. At the end of 2025 it had drawn USD 11.7 million.",
+   "kind": "private round or project finance",
+   "parties": "Waga Energy; Crédit Agricole CIB; HSBC Asset Management",
+   "law": false,
+   "rank": 1,
+   "url": "https://waga-energy.com/wp-content/uploads/WAGA-ENERGY-2025-URD_english-version.pdf",
+   "title": "Waga Energy Universal Registration Document 2025",
+   "said": "In November 2025, Waga Energy, through its subsidiary Wagafi US 2, signed a 4-year US$180 million loan with Crédit Agricole Corporate and Investment Bank (Crédit Agricole CIB) and HSBC Asset Management as lender and lending agent to finance or refinance WAGABOX® units in the United States. This loan consists of a US$60 million \"construction\" tranche and a US$120 million \"operations\" tranche, reserved for projects that have begun operations. As of December 31, 2025, the amount drawn on this new loan (\"operating\" tranche) amounted to US$11.7 million",
+   "publisher": "Waga Energy",
+   "state": {
+    "is": "final",
+    "date": "2025-11",
+    "what": "The loan is signed.",
+    "url": "https://waga-energy.com/wp-content/uploads/WAGA-ENERGY-2025-URD_english-version.pdf",
+    "said": "in 2025, the Group signed a new credit line of US$180 million to finance its American projects.",
+    "publisher": "Waga Energy"
+   }
+  },
+  {
+   "date": "2026-06-30",
+   "what": "Waga Energy booked only USD 0.7 million of the Section 45Z tax credit for its four US landfill plants, for 2025 and the first half of 2026 together. The credit depends on output and on the carbon score of the gas.",
+   "kind": "record or published count",
+   "parties": "Waga Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/WAGA-Rapport-financier-semestriel-2026-DEF.pdf",
+   "title": "Waga Energy half-year financial report 2026 (in French)",
+   "said": "« Production Tax Credit » (PTC) défini à l’article 45Z de l’Inflation Reduction Act (« IRA »). Ce crédit d’impôt dépend du volume de biométhane produit et de l’intensité carbone concourant à sa production (« CI Score »). ... Au 1er semestre 2026, le Groupe a constaté un produit de 0,7 millions de dollars US (0,6 millions d’euros), correspondant à l’estimation du PTC généré en 2025 et au 1er semestre 2026 par ses 4 unités en exploitation, net des frais de transfert.",
+   "publisher": "Waga Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-30",
+    "what": "Waga expects to turn the credit into cash in the year after it is earned.",
+    "url": "https://waga-energy.com/wp-content/uploads/WAGA-Rapport-financier-semestriel-2026-DEF.pdf",
+    "said": "le PTC sera monétisé dans l’année qui suit l’exercice auquel il a été généré.",
+    "publisher": "Waga Energy"
+   }
+  },
+  {
+   "date": "2026-05-18",
+   "what": "OPAL Fuels raised the yearly dividend on its older preferred units, the Series A-1 units held by Hillman, from 8% to 12%, to match its newer ones. At most 2% may be paid in more units and the rest must be paid in cash. USD 30,000 thousand of these units were outstanding on 30 September 2026.",
+   "kind": "private round or project finance",
+   "parties": "OPAL Fuels; Hillman RNG Investments",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "title": "OPAL Fuels Form 10-Q, third quarter 2026",
+   "said": "on May 18, 2026, OPAL Fuels amended and restated the terms of its Series A-1 Preferred Units to generally conform them to the terms of its Series A Preferred Units. The amendment increased the annual dividend rate from 8% to 12%, with only up to 2% payable in kind and the remainder payable in cash ... Balance, September 30, 2026 300,000 $ 30,000 1,548,000 $ 157,095 $ 187,095 ... The Series A-1 preferred units held by Hillman RNG Investments LLC (Hillman)",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-05-18",
+    "what": "The new terms are in force.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "on May 18, 2026, OPAL Fuels amended and restated the terms of its Series A-1 Preferred Units",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "what": "Oregon, too, pays for low-carbon transport fuel. Under its Clean Fuels Program the maker or importer of renewable natural gas can register and earn credits. The rule asks for fuel 10 percent less carbon-intensive than in 2015 by 2025, 20 percent by 2030 and 37 percent by 2035.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Oregon Department of Environmental Quality",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.oregon.gov/deq/ghgp/cfp/Pages/CFP-Overview.aspx",
+   "title": "Oregon Clean Fuels Program overview",
+   "said": "For renewable natural gas, propane & jet fuel: producer or importer ... The current rule requires a 10 percent reduction in average carbon intensity from 2015 levels by 2025, followed by a 20 percent reduction by 2030 and 37 percent by 2035. ... Businesses that create fuels that are cleaner than the annual limit generate credits",
+   "publisher": "Oregon Department of Environmental Quality",
+   "state": {
+    "is": "final",
+    "date": "2026-12-23",
+    "what": "The program is in force.",
+    "url": "https://www.oregon.gov/deq/ghgp/cfp/Pages/CFP-Overview.aspx",
+    "said": "Businesses that create fuels that are cleaner than the annual limit generate credits, while higher carbon intensity fuels create deficits.",
+    "publisher": "Oregon Department of Environmental Quality"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "what": "Washington State's Clean Fuel Standard also gives credits for fuels, gaseous ones among them, whose carbon score is below the year's limit. It asks fuel suppliers to cut carbon intensity to 45% below 2017 levels by 2038, or up to 55% under certain conditions.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Washington State Department of Ecology",
+   "law": true,
+   "rank": 2,
+   "url": "https://ecology.wa.gov/air-climate/reducing-greenhouse-gas-emissions/clean-fuel-standard",
+   "title": "Clean Fuel Standard",
+   "said": "Fuels with a carbon intensity score below the standard generate credits. ... the Clean Fuel Standard requires producers and suppliers to reduce their carbon intensity to 45% below 2017 levels by 2038 or up to 55% by 2038 under certain conditions. ... The Clean Fuel Standard incentivizes the production liquid and gaseous alternative fuels, as well as electricity.",
+   "publisher": "Washington State Department of Ecology",
+   "state": {
+    "is": "final",
+    "date": "2026-12-23",
+    "what": "The program is in force. The state says California, Oregon and New Mexico have their own.",
+    "url": "https://ecology.wa.gov/air-climate/reducing-greenhouse-gas-emissions/clean-fuel-standard",
+    "said": "California, Oregon, British Columbia, Canada, and New Mexico have adopted their own clean fuel standards.",
+    "publisher": "Washington State Department of Ecology"
+   }
+  }
+ ],
+ "permission": []
+}

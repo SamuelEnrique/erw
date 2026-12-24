@@ -1,0 +1,78 @@
+{
+ "by": "second reader, rng 6",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Right; EPA's words are 'similar compliance value', and waiver credits exist only for years in which EPA waives the cellulosic volume."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Right as EPA's description of past prices; 'tied' must not be read as an act or rule of EPA. EPA's footnote 46 adds that in a few periods, such as late 2016, a D3 RIN cost more than the two together."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The sentence on 2019 to 2022 is EPA's, but it is not the latest the page gives and 'nothing later changed it' does not hold: the same paragraph says that from 2019 the D3 price was significantly lower than a waiver credit plus a D5 RIN, that no waiver credits were offered for 2023, that D3 RINs stayed around $3 from mid 2023 to December 2024 (above the waiver credit plus D5 price in part of 2024), and that they fell to just under $2.50 for most of 2025."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The date and figures are on this page; that the cellulosic standard counts inside the advanced one is on EPA's overview page (e1.state), not here."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

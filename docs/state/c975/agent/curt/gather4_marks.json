@@ -1,0 +1,98 @@
+{
+ "by": "second reader, curt 4",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "By inference: the page does not use the word private; it shows a limited liability company held as a joint venture, with no listing."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "That the shares are lower than those of the large plants alone follows from the page's note on what it divides by; the page does not say it in words."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "It stands for 2024. The monitor's report on 2025 is out (ERCOT's slides on it are of 13 August 2026), but its curtailment figures could not be read."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "What section 2109 asks stands on the page, but the page is the enrolled bill, which does not say that it was signed or when; the signing on 3 December 2026 is on the White House's notice (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/)."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "wrong",
+   "why": "What section 2214 asks stands on the page, but the page is the enrolled bill, which does not say that it became law or give 3 December 2026; the White House's notice does (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/)."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,827 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "by": "gatherer, coal 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "WEC Energy Group",
+   "role": {
+    "value": "Wisconsin utility group that now means to keep Units 7 and 8 of its Oak Creek coal plant through 2027 and plans to burn coal at Columbia Units 1 and 2 through at least 2030.",
+    "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
+    "said": "On April 1, 2026, we announced plans to extend the operating lives of OCPP Units 7 and 8, and expect to have the units available to meet high energy demand periods through 2027. ... we and the other co-owners of Columbia Units 1 and 2 currently plan to continue coal operations at these units through at least 2030.",
+    "publisher": "WEC Energy Group",
+    "as_of": "2026-09-30",
+    "part": "Utility and cooperative coal plant owners"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
+    "said": "Common Stock, $.01 Par Value WEC New York Stock Exchange",
+    "publisher": "WEC Energy Group",
+    "ticker": "NYSE: WEC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Terra Energy Center",
+   "role": {
+    "value": "Developer of a planned 1.25 GW coal plant in Alaska; it has an agreement in principle to buy USD 1 billion of boilers from Hyundai Heavy Industries Power Systems.",
+    "url": "https://www.doi.gov/trump-administration-announces-deals-totaling-56-billion-during-indo-pacific-energy-security-summit",
+    "said": "Terra Energy Center reached a $1 billion agreement in principle with Hyundai Heavy Industries Power Systems to provide large-scale coal power plant boilers for a 1.25 GW project in Alaska",
+    "publisher": "US Department of the Interior",
+    "as_of": "2026-12-22",
+    "part": "Independent coal plant owners"
+   },
+   "owner": {
+    "value": "KOREIT (USD 500 million committed)",
+    "url": "https://www.doi.gov/trump-administration-announces-deals-totaling-56-billion-during-indo-pacific-energy-security-summit",
+    "said": "KOREIT, one of Korea's largest infrastructure private equity firms, committed $500 million as an equity investment in the Terra Energy Center coal power plant project.",
+    "publisher": "US Department of the Interior",
+    "as": "investors"
+   },
+   "not_found": {
+    "status": "its own sites (terraenergycenter.com and www.terraenergycenter.com) refuse automated reading; the Energy and Interior departments' pages do not say what kind of company it is",
+    "round": "the Interior Department's page gives the USD 500 million commitment of KOREIT but no date; its own sites refuse automated reading"
+   }
+  },
+  {
+   "name": "TerraSpark",
+   "role": {
+    "value": "Developer of a planned 1,600 MW coal plant with carbon capture beside the Mount Storm station in West Virginia, meant to sell power straight to large users on its site; it is at the study stage.",
+    "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0",
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant located near Dominion Energy’s existing Mount Storm station. Developed by TerraSpark, the facility is designed to co-locate with behind-the-meter mixed industry applications. ... The Department of Energy partnership funds Phase 1 (FEED Study) and Phase 2 (Initial Design) of the project.",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-10-05",
+    "part": "Independent coal plant owners"
+   },
+   "not_found": {
+    "status": "the Energy Department's selection page and Mantel's newsroom do not say; its own release is on GlobeNewswire, which refuses automated reading",
+    "owner": "the same pages; none names an owner or a backer",
+    "round": "the same pages; the only money named is the federal award"
+   }
+  },
+  {
+   "name": "Mantel",
+   "role": {
+    "value": "Start-up whose molten-salt carbon capture system is the one chosen for the planned 1,600 MW TerraSpark coal plant in West Virginia.",
+    "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0",
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant ... Developed by TerraSpark ... These systems will feed flue gas to a high-temperature molten-salt carbon capture system developed by Mantel.",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-10-05",
+    "part": "Plant equipment, upkeep and emission controls"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://newsletter.mcj.vc/p/mantel",
+    "said": "we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A",
+    "publisher": "Override Ventures (formerly MCJ)"
+   },
+   "owner": {
+    "value": "Shell Ventures, Eni Next, Engine Ventures, New Climate Ventures, Override Ventures (formerly MCJ)",
+    "url": "https://newsletter.mcj.vc/p/mantel",
+    "said": "Override Ventures (formerly MCJ) backs early-stage founders ... we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A, co-led by Shell Ventures and Eni Next with participation from Engine Ventures, New Climate Ventures, and others.",
+    "publisher": "Override Ventures (formerly MCJ)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-08-24",
+    "kind": "Strategic investment",
+    "amount": "USD 18 million",
+    "investors": "Constellation Technology Ventures, Azimut",
+    "url": "https://mantelcapture.com/newsroom/",
+    "said": "08/24/2026 GlobeNewswire: Mantel Raises Strategic Investment from Constellation Technology Ventures and Azimut 08/24/2026 Axios: Mantel raises $18M for carbon capture",
+    "publisher": "Mantel"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10-21",
+   "what": "The Energy Information Administration put the cost of running a fossil steam plant (coal, oil or gas boilers) at USD 42.12 per MWh for large investor-owned utilities in 2025: 30.62 of fuel, 6.08 of operation and 5.42 of maintenance. The total was 41.32 in 2024. Capital cost is not in it.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/electricity/annual/html/epa_08_04.html",
+   "title": "Table 8.4. Average Power Plant Operating Expenses for Major U.S. Investor-Owned Electric Utilities, 2015 through 2025",
+   "said": "Table 8.4. Average Power Plant Operating Expenses for Major U.S. Investor-Owned Electric Utilities, 2015 through 2025 (Mills per Kilowatthour) Operation Maintenance Year Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale ... 2025 10.14 6.08 9.62 1.77 7.10 5.42 6.81 1.83 Fuel Total Year Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale ... 2024 6.30 28.52 -- 18.59 22.83 41.32 15.43 22.94 2025 6.64 30.62 -- 24.61 23.89 42.12 16.43 28.22",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-21",
+    "what": "The figures for 2025 came out on 21 October 2026; the next issue is due in October 2027.",
+    "url": "https://www.eia.gov/electricity/annual/",
+    "said": "Electric Power Annual With Data for 2025 Release Date: October 21, 2026 Next Release: October 2027",
+    "publisher": "Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-22",
+   "what": "Coal delivered to US power plants and other users cost USD 2.53 per million Btu, or USD 48.50 a ton, in October 2026, up from USD 2.38 and USD 45.43 a year before.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_4_01",
+   "title": "Table 4.1. Receipts, Average Cost, and Quality of Fossil Fuels: Total (All Sectors), 2016 - October 2026",
+   "said": "Table 4.1. Receipts, Average Cost, and Quality of Fossil Fuels: Total (All Sectors), 2016 - October 2026 Coal Petroleum Liquids Receipts Average Cost ... October 665,017 34,901 2.38 45.43 1.32 111.1 ... October 626,484 32,732 2.53 48.50 1.38 108.8",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The next monthly figures are due on 25 January 2027.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_4_01",
+    "said": "Release Date: December 22, 2026 Next Release Date: January 25, 2027",
+    "publisher": "Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration expects US coal use of 420 million short tons in 2026, 7 percent less than in 2025, and 402 million in 2027. The 2026 figure is 10 million tons above its January forecast, which it puts down to a hot summer and in part to delayed retirements.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+   "title": "Short-Term Energy Outlook, December 2026",
+   "said": "Coal consumption, which is largely driven by demand in the electric power sector, totals 420 million short tons (MMst) this year, 7% lower than last year. ... Our current 2026 estimate is 10 MMst more than what we anticipated in our January 2026 Short-Term Energy Outlook. ... Higher than normal temperatures across the country as well as heatwaves affecting different regions drove up consumption from July through September ... higher coal consumption than anticipated in our January forecast may also be partially attributable to delayed retirements. We expect coal consumption in 2027 to decline by 4% compared with 2026 and total 402 MMst.",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "It is a forecast; the next one is due on 12 January 2027.",
+    "url": "https://www.eia.gov/outlooks/steo/",
+    "said": "Release Date: December 8, 2026 | Forecast Completed: December 3, 2026 | Next Release Date: January 12, 2027",
+    "publisher": "Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Hallador's Merom coal plant kept USD 5.41 of segment profit (EBITDA) on each MWh it sold in the first nine months of 2026, down from USD 17.05 a year before. Each MWh brought USD 45.76 for energy and USD 14.45 for capacity; the power it had to buy in cost USD 9.46, up from USD 2.79.",
+   "kind": "record or published count",
+   "parties": "Hallador Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "MWh Generated (in thousands) 1,408 1,530 3,143 3,706 ... Delivered Energy $ 47.76 $ 49.29 $ 45.76 $ 48.88 Accredited Capacity Revenue 12.03 9.80 14.45 11.36 Electric Sales $ 59.79 $ 59.08 $ 60.21 $ 60.24 Fuel $ (27.97) $ (28.36) $ (26.33) $ (26.23) ... Cost of Purchased Power (7.15) (1.31) (9.46) (2.79) Utilities (1.48) (1.19) (1.75) (0.99) Labor (6.31) (5.04) (7.26) (5.98) General and Administrative (0.97) (0.83) (1.18) (1.00) Segment EBITDA 11.34 16.42 5.41 17.05",
+   "publisher": "Hallador Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The third quarter alone was better, at USD 11.34 a MWh, but still below the USD 16.42 of a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+    "said": "Segment EBITDA 11.34 16.42 5.41 17.05",
+    "publisher": "Hallador Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Hallador has sold capacity of its Merom coal plant ahead at prices that double: USD 244 a MW-day for the rest of 2026, USD 262 in 2027, USD 324 in 2028, USD 478 in 2029 and USD 502 in 2030. Its energy is sold ahead at USD 42.93 to USD 50.91 a MWh.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Hallador Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Forward Sales Position 1 2026 2027 2028 2029 2030 2031 - 2035 2036 - 2040 Total Power Accredited Capacity Average daily contracted accredited capacity MW 727 789 768 750 725 697 500 Average contracted accredited capacity price per MWd $ 244 $ 262 $ 324 $ 478 $ 502 $ 499 $ 480 ... Average contracted price per MWh $ 42.93 $ 44.68 $ 44.99 $ 44.47 $ 47.73 $ 50.91",
+   "publisher": "Hallador Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "Some of the sales, which Hallador does not name, still needed approval from Indiana regulators.",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+    "said": "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission.",
+    "publisher": "Hallador Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-07",
+   "what": "Duke Energy Indiana agreed to buy an average of 200 MW of electricity, and capacity credits as well, from the Merom coal plant of Hallador for six years from June 2029.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Hallador Energy; Duke Energy Indiana",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "On October 7, 2026, Hallador Power entered into two agreements with Duke Energy Indiana, LLC (the \"Indiana Utility\"); a six year Power Purchase agreement (the \"Energy PPA\"), which contains an annual average base energy quantity of 200 MW of electricity from the Merom Station, and an agreement under a Master Power Purchase and Sale Agreement (the \"Capacity PPA\"), under which Hallador Power will sell the Indiana Utility certain Zonal Resource Credits. Both agreements run from June 1, 2029 through May 31, 2035.",
+   "publisher": "Hallador Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-07",
+    "what": "Deliveries start on 1 June 2029, and the energy falls away when a unit of the plant is out.",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+    "said": "Both agreements run from June 1, 2029 through May 31, 2035. ... The contract is unit contingent, such that when one or both power generating units at the Merom Station is not producing energy above a certain threshold, the base quantities are reduced",
+    "publisher": "Hallador Energy"
+   }
+  },
+  {
+   "gap": "Indiana regulators approved a 12-year sale of capacity from Hallador's Merom coal plant",
+   "date": "2026-11-18",
+   "what": "Indiana regulators approved a 12-year sale of capacity from Hallador's Merom coal plant, worth more than USD 1 billion through mid-2040, at more than twice the price Hallador had been getting. It takes about two thirds of the plant's capacity from 2029, and Hallador stays free to sell the energy.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Hallador Energy; Indiana Utility Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026075099/hnrg-exhibit_991.htm",
+   "title": "Hallador Energy Receives Regulatory Approval for $1B, 12-Year Capacity Sale",
+   "said": "the Indiana Utility Regulatory Commission has approved its previously announced 12-year capacity agreement with a subsidiary of a utility. The Commission’s order, issued on November 18, 2026 ... is expected to generate more than $1 billion in capacity revenue from the Company’s Merom Generating Station through mid-2040. Priced at more than twice Hallador’s historical capacity pricing ... increasing to approximately two-thirds of the Company’s accredited capacity beginning in 2029 ... The agreement is capacity-only and does not include the sale of energy.",
+   "publisher": "Hallador Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-11-18",
+    "what": "The approval was the last condition, and the agreement is in force.",
+    "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026075099/hnrg-exhibit_991.htm",
+    "said": "satisfies the regulatory approval condition to the agreement, which is now effective",
+    "publisher": "Hallador Energy"
+   }
+  },
+  {
+   "gap": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the agreements",
+   "date": "2026-08",
+   "what": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the agreements that pay Talen to keep Brandon Shores and H.A. Wagner open for reliability. The present agreements pay Brandon Shores USD 145 million a year, or USD 312 a MW-day, and Wagner USD 35 million, or USD 137 a MW-day, with fuel and other variable cost paid on top.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Talen Energy; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Brandon Shores will earn annual fixed-cost payments of $145 million ($312/MWd) ... H.A. Wagner will earn annual fixed-cost payments of $35 million ($137/MWd) ... each facility will receive separate reimbursement for variable costs and approved project investments. ... formally requested extension of the RMR agreements through May 31, 2031. The extension RMR agreements were filed with the FERC in June 2026 and allow for an increase of annual fixed-cost payments to account for cost-of-living adjustments to wages and additional project investments. ... In August 2026, the FERC approved the extension of the RMR agreements.",
+   "publisher": "Talen Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The Maryland Office of People's Counsel asked for a rehearing in September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+    "said": "In September 2026, the Maryland Office of People’s Counsel submitted a request for rehearing of the order.",
+    "publisher": "Talen Energy"
+   }
+  },
+  {
+   "gap": "Consumers Energy put the net cost of keeping Campbell open under the federal orders",
+   "date": "2026-09-30",
+   "what": "Consumers Energy put the net cost of keeping Campbell open under the federal orders at USD 303 million from the first order through 30 September 2026. That is after USD 344 million of market revenue, so the plant earned about 53 percent of the USD 647 million it cost to keep and run (computed).",
+   "kind": "record or published count",
+   "parties": "Consumers Energy; CMS Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "From the date the first emergency order became effective through September 30, 2026, the amount Consumers expects to seek recovery from FERC associated with the emergency orders, including amounts already requested, is $303 million after applying MISO revenues of $344 million.",
+   "publisher": "CMS Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-27",
+    "what": "Two requests to recover the cost, for USD 42 million and USD 97 million, had been made to federal regulators, and approval of the first was still pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+    "said": "In January 2026, Consumers filed a request at FERC seeking recovery and allocation of the net financial impact of complying with the May 2025 emergency order, which was $42 million after applying MISO revenues of $78 million. FERC approval of this filing ... remains pending. In July 2026, Consumers filed subsequent requests with FERC seeking recovery and allocation of the net financial impact of complying with the August 2025 and November 2025 emergency orders, which totaled $97 million",
+    "publisher": "CMS Energy"
+   },
+   "computed": [
+    {
+     "figure": "647",
+     "how": "303 + 344"
+    },
+    {
+     "figure": "53",
+     "how": "344 / (303 + 344) * 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "NIPSCO had set aside USD 141.4 million of cost from keeping Schahfer Units 17 and 18 open under the federal orders, against USD 33.5 million of market revenue.",
+   "kind": "record or published count",
+   "parties": "NIPSCO; NiSource",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "As of September 30, 2026, $141.4 million has been deferred to non-current regulatory assets for incremental costs incurred to comply with the Section 202(c) emergency order and $33.5 million of non-current regulatory liabilities have been established for net MISO revenues.",
+   "publisher": "NiSource",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "NIPSCO has asked federal regulators for USD 38.0 million of net cost for the first quarter of 2026 and USD 62.6 million for the second.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
+    "said": "In August 2026, NIPSCO filed its Sections 205, 202(c), and 309 filing to recover $38.0 million of net costs incurred in the first quarter of 2026 ... In September 2026, NIPSCO filed its Section 205, 202(c), and 309 filing to recover an additional $62.6 million of net costs incurred in the second quarter of 2026",
+    "publisher": "NiSource"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "The Department of Energy ordered Schahfer Units 17 and 18 in Indiana to stay available again although neither unit was running: one was in a planned maintenance outage and the other in a forced outage.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Department of Energy; NIPSCO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/documents/202-26-56-order-schahfer-5",
+   "title": "DOE Order No. 202-26-56",
+   "said": "Currently, Units 17 and 18 are in a Planned Maintenance Outage and Forced Outage, respectively. ... will continue doing so once Units 17 and 18 resume operations as planned in the near future.",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "The new order runs from 19 December 2026 through 18 March 2027.",
+    "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+    "said": "These orders are in effect beginning on December 19, 2026, through March 18, 2027.",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-19",
+   "what": "The Department of Energy said that Craig Unit 1 in Colorado, a coal unit of more than 446 MW held open by its orders, generated 77,260 MWh from January through September 2026.",
+   "kind": "record or published count",
+   "parties": "Department of Energy; Tri-State Generation and Transmission Association",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/node/4861987",
+   "title": "Trump Administration Keeps Colorado Coal-Fired Electric Generating Unit Available to Mitigate Blackout Risks",
+   "said": "Craig Unit 1 was originally scheduled to shut down at the end of 2025 and has a nameplate capacity of more than 446 megawatts (MW). From January through September 2026, during the period covered by previous orders, Craig Unit 1 generated 77,260 megawatt-hours (MWh) of electricity",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-19",
+    "what": "A new order directs Tri-State to keep the unit available.",
+    "url": "https://www.energy.gov/node/4861987",
+    "said": "issued an emergency order to keep a coal-fired electric generating unit in Colorado operating ... The order directs Tri-State Generation and Transmission Association (Tri-State)",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available",
+   "date": "2026-11-13",
+   "what": "The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available from 15 November 2026 through 12 February 2027. It said the plant generated 2,441,255 MWh from January through July 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Department of Energy; Consumers Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/documents/doe-order-no-202-26-51",
+   "title": "DOE Order No. 202-26-51",
+   "said": "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... the total net generation for the Campbell Plant was 2,441,255 MWh from January through July ... This Order shall be effective on November 15, 2026, through February 12, 2027",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The order runs through 12 February 2027.",
+    "url": "https://www.energy.gov/documents/doe-order-no-202-26-51",
+    "said": "This Order shall be effective on November 15, 2026, through February 12, 2027",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-21",
+   "what": "The California grid operator protested a request by TransAlta that it pay half of the fixed cost of keeping Centralia Unit 2 available for the 87 days of the first federal order. The half came to about USD 9.6 million, so the whole was about USD 19.2 million (computed).",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "California Independent System Operator; TransAlta",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/may-21-2026-protest-to-application-of-transalta-centralia-generation-llc-er26-2422.pdf",
+   "title": "Protest of the California Independent System Operator Corporation, Docket No. ER26-2422",
+   "said": "In its application, Centralia proposes to allocate 50 percent of its alleged fixed costs to make Centralia Unit 2 available for the 87-day period between the date of DOE’s December 16, 2025 emergency order and DOE’s March 13, 2026 emergency order to the CAISO. Based on Centralia’s alleged costs, this would amount to approximately $9,600,000. ... Centralia proposes to allocate the remaining 50 percent of its fixed costs for this period to Bonneville.",
+   "publisher": "California Independent System Operator",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-01",
+    "what": "Federal regulators rejected the request, but said that TransAlta may recover its cost and may file again.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+    "said": "On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
+    "publisher": "TransAlta"
+   },
+   "computed": [
+    {
+     "figure": "9.6",
+     "how": "9,600,000 / 1000000"
+    },
+    {
+     "figure": "19.2",
+     "how": "9,600,000 / 50 * 100 / 1000000"
+    }
+   ]
+  },
+  {
+   "gap": "The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its cost",
+   "date": "2026-10-01",
+   "what": "The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its cost under the first federal order that holds the Centralia plant open. The plant generated nothing in the first nine months of 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; TransAlta",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+   "title": "Management's Discussion and Analysis, third quarter 2026",
+   "said": "The Facility had no generation during the nine months ended Sept. 30, 2026. ... On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders",
+   "publisher": "TransAlta",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The request for the second order was rejected on 19 October; both rulings said that TransAlta may recover cost and may file again.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
+    "said": "On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
+    "publisher": "TransAlta"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "The Tennessee Valley Authority paid 3.31 cents of fuel for each kWh from its coal plants in the year to September 2026, less than the 3.58 cents of its gas and oil plants. A year before, coal at 3.27 cents was the dearer of the two, against 2.95 cents.",
+   "kind": "record or published count",
+   "parties": "Tennessee Valley Authority",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "title": "Form 10-K for the year ended September 30, 2026",
+   "said": "Fuel Expense for TVA-Operated Facilities(1) For the years ended September 30 (in millions) Fuel Expense By Source Cost per kWh(4) 2026 2025 2026 2025 Coal(2) $ 839 $ 826 3.31 3.27 Natural gas and/or oil-fired(3) 1,505 1,244 3.58 2.95",
+   "publisher": "Tennessee Valley Authority",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The year is closed and reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+    "said": "Fuel expense increased $242 million for the year ended September 30, 2026, as compared to the prior year. This increase was primarily due to an increase in effective fuel rates due to higher natural gas prices",
+    "publisher": "Tennessee Valley Authority"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third quarter of 2026 from USD 2.29 a year before: the price rose to USD 13.71 but the cost rose more, to USD 12.94. Its other US thermal mines kept USD 7.35 a ton, up from USD 1.87.",
+   "kind": "record or published count",
+   "parties": "Peabody Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000070/btu-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Powder River Basin 13.71 13.36 0.35 3 % 13.66 13.72 (0.06) - % Other U.S. Thermal 59.53 51.77 ... Powder River Basin 12.94 11.07 1.87 17 % 13.11 11.61 1.50 13 % Other U.S. Thermal 52.18 49.90 ... Adjusted EBITDA Margin per Ton ... Powder River Basin 0.77 2.29 (1.52) (66) % 0.55 2.11 (1.56) (74) % Other U.S. Thermal 7.35 1.87 5.48 293 %",
+   "publisher": "Peabody Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "Over nine months the basin margin was USD 0.55 a ton against USD 2.11.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000070/btu-20260930.htm",
+    "said": "Powder River Basin 0.77 2.29 (1.52) (66) % 0.55 2.11 (1.56) (74) %",
+    "publisher": "Peabody Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "The Energy Information Administration put the cost of a new coal plant that captures 95 percent of its carbon at USD 7,770 a kW before interest, and USD 5,520 with 30 percent captured, against USD 1,032 for a large gas plant.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "title": "Assumptions to the Annual Energy Outlook 2026: Electricity Market Module",
+   "said": "Table 3. Cost and performance characteristics of new central station electricity generating technologies ... USC with 30% carbon capture and sequestration (CCS) 2030 650 5 $5,360 1.03 $5,520 $8.68 $49.80 9,751 USC with 95% CCS 2030 650 5 $7,400 1.05 $7,770 $14.36 $90.70 12,293 ... Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "The assumptions are published, in 2025 dollars; the same paper counts 36.2 GW of coal plant closures planned after 2025.",
+    "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+    "said": "April 2026 ... This assumption includes 36.2 GW of coal capacity retirements after 2025.",
+    "publisher": "Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-23",
+   "what": "Owners planned to retire 6.4 GW of coal plants in 2026, almost 4 percent of the US coal fleet, the Energy Information Administration said; it warned that federal orders could put the closures off again.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67206",
+   "title": "Retirement delays of U.S. electric generating capacity may continue in 2026",
+   "said": "In 2026, 6.4 GW of coal-fired capacity is scheduled to retire, which accounts for almost 4% of the U.S. coal fleet that was in operation as of the end of 2025. ... Any renewed or new emergency orders could affect retirements planned for this year as well.",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-22",
+    "what": "The list of units retired from January through October 2026 names no coal unit.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_04",
+    "said": "Table 6.4. Retired Utility Scale Generating Units by Operating Company, Plant, and Month, 2026",
+    "publisher": "Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-22",
+   "what": "Nine coal units, 3,584.5 MW in all (computed), were still listed to retire in November or December 2026: Campbell, Schahfer 17 and 18, Sherco 1, Comanche 2, Culley 2 and Craig 1.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_06",
+   "title": "Table 6.6. Planned U.S. Electric Generating Unit Retirements",
+   "said": "J H Campbell MI 1710 1 260.0 Conventional Steam Coal ... J H Campbell MI 1710 2 279.8 Conventional Steam Coal ... J H Campbell MI 1710 3 790.7 Conventional Steam Coal ... R M Schahfer IN 6085 17 361.0 Conventional Steam Coal ... R M Schahfer IN 6085 18 361.0 Conventional Steam Coal ... Sherburne County MN 6090 1 680.0 Conventional Steam Coal ... Comanche (CO) CO 470 2 335.0 Conventional Steam Coal ... F B Culley IN 1012 2 90.0 Conventional Steam Coal ... Craig (CO) CO 6021 1 427.0 Conventional Steam Coal",
+   "publisher": "Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The list holds what owners have reported; the next issue is due on 25 January 2027.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_06",
+    "said": "Release Date: December 22, 2026 Next Release Date: January 25, 2027 ... Table 6.6. Planned U.S. Electric Generating Unit Retirements",
+    "publisher": "Energy Information Administration"
+   },
+   "computed": [
+    {
+     "figure": "3584.5",
+     "how": "260.0 + 279.8 + 790.7 + 361.0 + 361.0 + 680.0 + 335.0 + 90.0 + 427.0"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-04-01",
+   "what": "WEC Energy Group said it will keep Units 7 and 8 of its Oak Creek coal plant in Wisconsin open through 2027 and not retire them at the end of 2026.",
+   "kind": "other",
+   "parties": "WEC Energy Group",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "On April 1, 2026, we announced plans to extend the operating lives of OCPP Units 7 and 8, and expect to have the units available to meet high energy demand periods through 2027. These units were previously scheduled to be retired at the end of 2026.",
+   "publisher": "WEC Energy Group",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The two units stood in the books at USD 595.7 million; new plants that take over from them are expected from late 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
+    "said": "The extension of these units will serve as a bridge until new dispatchable generation begins to come online, which is expected in late 2027. The total net book value of OCPP Units 7 and 8 was $595.7 million at September 30, 2026",
+    "publisher": "WEC Energy Group"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "Ohio enacted Senate Bill 151, under which a coal plant that agreed in a settlement to shut must keep running, whatever the settlement says, if certain conditions are met. It covers settlements made before the law and plants owned by cooperatives.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of Ohio",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.legislature.ohio.gov/download?key=29276",
+   "title": "Senate Bill 151, 136th General Assembly, bill analysis",
+   "said": "S.B. 151 ... specifically including coal as a potential nonrenewable fuel source, and (2) including facilities owned or operated by an electric cooperative. ... Requires a person subject to a settlement to abandon, close, or shut down a base generating facility, including a settlement entered into before the bill’s effective date, to continue to operate such facility notwithstanding any contrary requirement in the settlement if certain criteria are met.",
+   "publisher": "Ohio Legislative Service Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The governor signed it on 8 December 2026; it takes effect on 9 March 2027.",
+    "url": "https://ohiohouse.gov/legislation/136/sb151/status",
+    "said": "3-9-2027 Effective 12/8/2026 Signed By The Governor",
+    "publisher": "Ohio House of Representatives"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-04",
+   "what": "Colorado enacted a law under which a utility whose coal unit is held open by a federal order must report to state regulators what the unit costs to run and how much power it makes, first after 150 days and then every 90 days.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of Colorado",
+   "law": true,
+   "rank": 2,
+   "url": "https://leg.colorado.gov/bills/hb26-1226",
+   "title": "HB26-1226",
+   "said": "An investor-owned utility or wholesale electric cooperative that is the owner or operator of a unit is required, beginning 150 days after the issuance of a federal order requiring the unit to remain operating after the unit was scheduled to retire (order) and continuing every 90 days until the order is no longer in effect, to file a report with the public utilities commission (commission) that contains certain information about the costs to operate the unit and the amount of electricity gen",
+   "publisher": "Colorado General Assembly",
+   "state": {
+    "is": "final",
+    "date": "2026-06-04",
+    "what": "The act is signed.",
+    "url": "https://leg.colorado.gov/bills/hb26-1226",
+    "said": "Status Became Law ... 06/04/2026 Signed Act",
+    "publisher": "Colorado General Assembly"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-11",
+   "what": "The President ordered the Secretary of War to seek long-term contracts to buy power from coal plants for military sites and other critical facilities.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The President; Department of War",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-17/html/2026-03156.htm",
+   "title": "Executive Order 14386, Strengthening United States National Defense With America's Beautiful Clean Coal Power Generation Fleet",
+   "said": "Executive Order 14386 of February 11, 2026 ... The Secretary of War, in coordination with the Secretary of Energy, shall seek to procure power from the United States coal generation fleet by approving long-term Power Purchase Agreements, or entering into any similar contractual agreements, with coal-fired energy production facilities to serve DOW installations or other mission-critical facilities",
+   "publisher": "Federal Register",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-17",
+    "what": "The order names no plant, amount or price, and depends on money from Congress.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-17/html/2026-03156.htm",
+    "said": "This order shall be implemented consistent with applicable law and subject to the availability of appropriations.",
+    "publisher": "Federal Register"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-03",
+   "what": "Washington's attorney general asked the federal appeals court in the West, the Ninth Circuit, to strike down the order that holds the Centralia coal plant open.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Washington State; Department of Energy; TransAlta",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-asks-appeals-court-reject-department-energy-s-order-revive-transalta",
+   "title": "AG Brown asks appeals court to reject Department of Energy's order to revive the TransAlta coal power plant",
+   "said": "Attorney General Nick Brown today asked the Ninth Circuit Court of Appeals to reject an illegal attempt by the U.S. Department of Energy (DOE) to command the reopening of TransAlta’s decommissioned coal power plant in Centralia.",
+   "publisher": "Washington State Office of the Attorney General",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The Department of Energy again ordered the unit to stay available, saying that its order is consistent with the ruling against it in the Campbell case.",
+    "url": "https://www.energy.gov/documents/202-26-54-202c-centralia-order",
+    "said": "is evaluating its options in light of the court’s December 4, 2026, denial of DOE’s rehearing petition. In any event, this order is consistent with the opinion in Michigan.",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-29",
+   "what": "The federal appeals court in Washington, D.C., put the challenges to the Culley and Schahfer orders on hold until the Campbell case is decided.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "D.C. Circuit; CenterPoint Energy; NIPSCO; Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "On June 29, 2026, the D.C. Circuit granted the U.S. Department of Energy’s unopposed motion to hold the consolidated appeals of the Culley and Schahfer DOE 202(c) orders in abeyance pending disposition of the People of the State of Michigan v. United States Department of Energy",
+   "publisher": "CenterPoint Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-11",
+    "what": "The court struck down the first Campbell order.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+    "said": "the D.C. Circuit on September 11, 2026 vacated the DOE’s May 2025 202(c) Campbell plant order",
+    "publisher": "CenterPoint Energy"
+   }
+  },
+  {
+   "gap": "The Department of Energy chose four coal projects for up to USD 350 million",
+   "date": "2026-06-04",
+   "what": "The Department of Energy chose four coal projects for up to USD 350 million. Restarting the 205 MW Warrior Run plant in Cumberland, Maryland, which shut in 2024, is to cost USD 156 million, half of it federal, or about USD 761 a kW (computed). Alaska's Terra Energy Center gets USD 89 million for engineering, not construction.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Department of Energy; AES; Terra Energy Center; TerraSpark",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0",
+   "title": "Project Selections for Restoring Reliability: Coal Recommissioning and Modernization (Topic 1)",
+   "said": "DOE Funding: $164,500,000 ... The Facility is a 205 MW gross/180 MW net coal facility ... DOE Funding: $78,000,000 Non-DOE Funding: $78,000,000 Total Value: $156,000,000 Alaska Carbon Capture, Utilization, and Storage Coal Commissioning Project ... Terra Energy Center Corporation ... focusing on engineering and design of a 1,250 MW (target gross) nameplate-capacity, coal-fired baseload power facility ... DOE Funding: $89,000,000 Non-DOE Funding: $101,375,155 Total Value: $190,375,155 ... DOE Funding: $18,500,000",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "The four are selected; the same page puts the federal share for the planned 1,600 MW TerraSpark plant in West Virginia at USD 18,500,000, for its study and first design.",
+    "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0",
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant ... The Department of Energy partnership funds Phase 1 (FEED Study) and Phase 2 (Initial Design) of the project. ... DOE Funding: $18,500,000 ... This was last updated October 5, 2026.",
+    "publisher": "US Department of Energy"
+   },
+   "computed": [
+    {
+     "figure": "350",
+     "how": "(164,500,000 + 78,000,000 + 89,000,000 + 18,500,000) / 1000000"
+    },
+    {
+     "figure": "156",
+     "how": "156,000,000 / 1000000"
+    },
+    {
+     "figure": "761",
+     "how": "156,000,000 / 205 / 1000"
+    },
+    {
+     "figure": "89",
+     "how": "89,000,000 / 1000000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-02-11",
+   "what": "The Department of Energy gave USD 175 million to six projects that repair and extend the life of coal plants.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Department of Energy; Kentucky Utilities; Buckeye Power; Duke Energy; Ohio Valley Electric",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/articles/energy-department-announces-175-million-modernize-coal-plants-keeping-affordable-reliable",
+   "title": "Energy Department Announces $175 Million to Modernize Coal Plants, Keeping Affordable Reliable Power Online for Americans",
+   "said": "today announced $175 million in funding for six projects to modernize, retrofit, and extend the useful life of coal-fired power plants that serve rural and remote communities across the United States",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "The largest job, pollution control for the 527 MW Ghent Unit 2 in Kentucky, costs USD 187,300,000, with USD 35,000,000 of it federal; it is due in service in 2028.",
+    "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal",
+    "said": "install SCR system to its 527 MW (gross) coal-fired Unit 2 at Ghent Generating Station near Ghent, Kentucky. The project ... is expected to be placed in service in 2028. ... DOE Funding: $35,000,000 Non-DOE Funding: $152,300,000 (81%) Total Value: $187,300,000 ... This was last updated October 5, 2026.",
+    "publisher": "US Department of Energy"
+   }
+  }
+ ],
+ "key_figures": [
+  {
+   "date": "2026-12-22",
+   "event": "The Energy Information Administration put US coal capacity in operation"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "The Energy Information Administration put the cost of running a fossil steam plant"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Coal delivered to US power plants and other users cost"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Consumers Energy put the net cost of keeping Campbell open"
+  },
+  {
+   "date": "2026-08",
+   "event": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Hallador has sold capacity of its Merom coal plant ahead"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Hallador's Merom coal plant kept USD 5.41"
+  },
+  {
+   "date": "2026-02-23",
+   "event": "Owners planned to retire 6.4 GW of coal plants in 2026"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Pleasants plant: an offer of USD 353 million from Rockland Capital in the bankruptcy sale.",
+   "url": "https://news.bgov.com/bankruptcy-law/rockland-capital-offers-353-million-for-bankrupt-power-plant"
+  },
+  {
+   "what": "Craig Unit 1 costs its owners about USD 1 million a month to keep available.",
+   "url": "https://coloradosun.com/2026/07/21/coal-fired-power-plants-colorado-cost-emergency-order/"
+  },
+  {
+   "what": "Ohio's Senate Bill 151 is aimed at Cardinal Unit 3, due to shut by the end of 2028 under a settlement of 2015.",
+   "url": "https://abc6onyourside.com/news/local/new-ohio-law-offers-lifeline-for-cardinal-coal-powered-plant-as-data-centers-drive-demand-statehouse-congress-court-enviornment-green-energy-power"
+  },
+  {
+   "what": "The Alaska coal plant of Terra Energy Center is said to be in doubt.",
+   "url": "https://www.eenews.net/articles/the-first-us-coal-plant-in-a-decade-is-on-shaky-ground/"
+  }
+ ],
+ "not_found": [
+  "The price American Electric Power pays for Longview: its 10-Q of 28 October 2026 gives none.",
+  "A buyer's name for Talen's share of Keystone: its 10-Q gives none.",
+  "A signed contract of the Department of War with a coal plant.",
+  "A Supreme Court petition in the Campbell case, or a ruling of the Ninth Circuit on Centralia.",
+  "The cost of keeping Craig Unit 1 available, on a page of its owners.",
+  "A later round of Gecko Robotics or ION Clean Energy, or a dated round of PHNX Materials."
+ ],
+ "permission": [
+  {
+   "url": "https://www.terraenergycenter.com/",
+   "why": "The robots file cannot be read (HTTP 403). It is the developer's own site for the Alaska coal plant."
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/08/24/3349835/0/en/mantel-raises-strategic-investment-from-constellation-technology-ventures-and-azimut-to-scale-commercial-carbon-capture-deployment.html",
+   "why": "The robots file cannot be read (HTTP 403). It is Mantel's own release of its raise."
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/06/05/3307372/0/en/terraspark-energy-campus-wins-18-5m-doe-grant-for-west-virginia-power-and-carbon-capture-project.html",
+   "why": "The robots file cannot be read (HTTP 403). It is TerraSpark's own release."
+  },
+  {
+   "url": "https://puc.colorado.gov/press-release/fact-sheet-comanche-power-plant-unit-2-retirement-extension",
+   "why": "The robots file cannot be read (HTTP 403). It is the state's fact sheet on Comanche Unit 2."
+  },
+  {
+   "url": "https://www.ferc.gov/news-events",
+   "why": "The site refused (HTTP 403). FERC's own summaries of its cost orders."
+  },
+  {
+   "url": "https://www.ovec.com/",
+   "why": "The robots file could not be read."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "by": "second reader, curt 2b",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "right",
+   "why": "By inference: the page does not use the word private; it is the company's own page as it stands today, it names venture funds as its backers and no listing, and a search found no listing or sale after the USD 40 million round of September 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

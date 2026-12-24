@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/curt_try1.md",
   "docs/state/c930/reports/curt_try2.md",
@@ -1323,44 +1323,32 @@
   },
   {
    "name": "Rondo Energy",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy-302176925.html"
-    ],
-    "said": "The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB).",
-    "publisher": "Rondo Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
-    }
-   },
+   "status": null,
    "owner": {
-    "value": "Breakthrough Energy Ventures, Energy Impact Partners, SCG, TITAN, Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SEEIT and John Doerr",
+    "value": "Breakthrough Energy Ventures, Energy Impact Partners, SCG, Titan, Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr",
     "pages": [
-     "https://www.prnewswire.com/news-releases/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization-301901797.html"
+     "https://www.rondo.com/news-press/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization"
     ],
-    "said": "The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and TITAN, industrial leaders including Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr.",
+    "said": "August 16, 2023 ... The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and Titan, industrial leaders including Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr.",
     "publisher": "Rondo Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt 4r",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
    "round": {
     "value": "Strategic investment, not disclosed",
     "pages": [
-     "https://www.prnewswire.com/news-releases/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy-302176925.html"
+     "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy"
     ],
-    "said": "ALAMEDA, Calif., June 19, 2024 ... The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB).",
+    "said": "June 19, 2024 H&M Group invests in Rondo Energy to further strengthen their climate strategy ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB).",
     "publisher": "Rondo Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt 4r",
+     "day": "2026-12-23"
     },
     "date": "2024-06-19",
     "kind": "Strategic investment",
@@ -1368,7 +1356,9 @@
     "investors": "H&M Group",
     "class": "equity round"
    },
-   "gaps": [],
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Maker of brick heat batteries; a 100 MWh unit charged only by on-site solar gives round-the-clock steam to a fuel plant in California since October 2025",
@@ -1499,18 +1489,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Software that lets data centers move their load with the grid; its first full data center deployment, in California, cut use at CAISO's peak on a hot day, after sunset when solar output is gone",
+    "value": "Its Emerald Conductor software steers the computing jobs of an AI data center, and the power sources on its site, to lower the center's draw when the grid is under stress; it runs at an entire data center in California",
     "pages": [
-     "https://www.emeraldai.co/"
+     "https://emerald.ai/blog/emerald-ai-raises-150-million-series-a"
     ],
-    "said": "Counteracting the California Duck Curve Emerald's first multi-MW, full data center deployment cut power use during peak California CAISO demand on a hot summer day, reducing load after sunset when solar generation goes dark.",
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed while protecting the performance of critical AI workloads. ... deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain",
     "publisher": "Emerald AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026"
+    "as_of": "2026-08-25"
    }
   },
   {
@@ -1965,16 +1955,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns 51% of the joint venture with Soluna for a data center near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years",
+    "value": "Builds and runs AI data centers. Owns 51% of the joint venture with Soluna for one near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years",
     "pages": [
      "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
     ],
-    "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid.",
+    "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... It then partnered with Applied, a builder and operator of AI data centers ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid.",
     "publisher": "Soluna Holdings, its partner in the venture",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_v5",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-11"
    }
@@ -2137,22 +2127,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series B, USD 25 million",
+    "value": "new capital in the first half of 2026, series not named, NOK 79.2 million",
     "pages": [
-     "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally"
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
     ],
-    "said": "July 16, 2024 ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
-    "publisher": "Heimdall Power",
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_w3",
      "day": "2026-12-22"
     },
-    "date": "2024-07-16",
-    "kind": "Series B",
-    "amount": "USD 25 million",
-    "investors": "Orlen, NRP Zero and the Steinsvik Family Office (co-leads)",
-    "class": "equity round"
+    "date": "2026",
+    "kind": "new capital in the first half of 2026, series not named",
+    "amount": "NOK 79.2 million",
+    "investors": "Investinor, the Norwegian state's investment company, with NOK 15.0 million (18.9%); the others are not named",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -2526,6 +2516,292 @@
     },
     "as_of": "2026-08-24"
    }
+  },
+  {
+   "name": "Clearway Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    ],
+    "said": "Clearway Energy, Inc. (NYSE: CWEN) (the “Company”) today reported third quarter 2026 financial results",
+    "publisher": "Clearway Energy, Inc.",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: CWEN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "One of the largest owners of clean power plants in the U.S., with about 11.1 GW of wind, solar and storage in its portfolio; the output it reports includes 1,099 thousand MWh associated with curtailment in the first nine months of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    ],
+    "said": "MWh generated/sold includes 72 and 62 MWh (in thousands) associated with curtailment activities for the three months ended September 30, 2026 and 2025, respectively, and 1,099 and 852 for the nine months ended September 30, 2026 and 2025, respectively. ... one of the largest owners of clean energy generation assets in the US ... approximately 13.9 GW of gross capacity in 27 states, including 11.1 GW of wind, solar, and energy storage",
+    "publisher": "Clearway Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-09"
+   }
+  },
+  {
+   "name": "Rune",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.rune.energy/careers"
+    ],
+    "said": "Backed by ... Spark Capital ... Union Square Ventures ... Lowercarbon Capital ... Activate Capital ... Rune ... 480 Ellis St, Mountain View, CA 94043",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2b",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund and Vestas Ventures",
+    "pages": [
+     "https://www.rune.energy/careers"
+    ],
+    "said": "Backed by ... Spark Capital ... Union Square Ventures ... Lowercarbon Capital ... Activate Capital ... Timeless Partners ... Committed Capital ... Logos Fund ... Vestas Ventures",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Puts computers for AI at solar plants, wired to the plant's own direct-current line, on what it calls stranded solar power; its site gives more than 80 MW of contracted power",
+    "pages": [
+     "https://www.rune.energy/"
+    ],
+    "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. Compute at the point of generation. ... Purpose-built capacity on stranded solar. ... Contracted power 80 MW+",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "ChronoScale",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "ChronoScale Holdings Corporation (Nasdaq: CHRN)",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: CHRN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "AI computing company, majority-owned by Applied Digital, that leased the planned data center of 52.8 MW beside the Briscoe Wind Farm in Texas for 10 years; Applied Digital also owns 51% of the landlord",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease for 52.8 MW of critical IT capacity between a subsidiary of the joint venture, as landlord, and a subsidiary of ChronoScale, as tenant",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-11"
+   }
+  },
+  {
+   "name": "GridCARE",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures (lead), John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... National Grid Partners and Future Energy Ventures; Laurene Powell Jobs‘ Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 64 million",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3b",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its software models the state of the grid in real time to find spare capacity in the grid already built, so that a data center can connect in months rather than years",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "unlocking capacity in the grid we’ve already built ... GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-15"
+   }
+  },
+  {
+   "name": "IREN",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+    ],
+    "said": "Our Ordinary shares have been listed on the Nasdaq Global Select Market since November 17, 2021 under the symbol “IREN.”",
+    "publisher": "IREN",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: IREN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs data centers at Childress in the Texas Panhandle, a region with much renewable power, planned at 750 MW, on power bought at prices linked to the wholesale market; it is taking out its Bitcoin machines to make room for AI",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+    ],
+    "said": "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... we procure electricity under market-based arrangements linked to wholesale energy prices. ... Childress, Texas, United States 750MW ... our Childress site is located in the Panhandle region of Texas, which generates significant renewable energy.",
+    "publisher": "IREN",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-27"
+   }
+  },
+  {
+   "name": "ACES Delta",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://aces-delta.com/newsroom/"
+    ],
+    "said": "ACES Delta, LLC, a joint venture with Mitsubishi Power Americas, Inc.",
+    "publisher": "ACES Delta",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Chevron, which bought a major interest in September 2023, and Mitsubishi Power, in a joint venture",
+    "pages": [
+     "https://aces-delta.com/newsroom/"
+    ],
+    "said": "ACES Delta is a joint effort between Chevron and Mitsubishi Power. ... Sep. 12, 2023 ... Chevron U.S.A. Inc., through its Chevron New Energies division, announced the acquisition of a major interest in ACES Delta, LLC, a joint venture with Mitsubishi Power Americas, Inc.",
+    "publisher": "ACES Delta",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops ACES I at Delta, Utah, a plant designed to turn electricity, renewable power included, into hydrogen, store it in salt caverns and supply it as fuel for the Intermountain power plant",
+    "pages": [
+     "https://aces-delta.com/project/"
+    ],
+    "said": "They developed the Advanced Clean Energy Storage I (ACES I) project in Delta, Utah ... ACES I is a first-of-its-kind U.S. project designed to convert electricity, including from renewable sources, into hydrogen, store it in underground salt caverns and supply it to fuel power generation when needed. Reliable American energy for the Intermountain Power Project (IPP)",
+    "publisher": "ACES Delta",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [
@@ -2602,5 +2878,8 @@
    }
   }
  ],
- "gaps": []
+ "gaps": [
+  "Rondo Energy: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+ ]
 }

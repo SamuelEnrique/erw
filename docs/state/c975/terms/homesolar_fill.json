@@ -1,0 +1,121 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "chain 975, homesolar terms",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Aurora Solar",
+   "round": {
+    "date": "2022-02-28",
+    "kind": "Series D",
+    "amount": "USD 200 million",
+    "investors": "Coatue and Energize Ventures (leads), Fifth Wall, ICONIQ, Lux Capital, Emerson Collective",
+    "url": "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/",
+    "said": "we’ve raised a $200 million Series D funding",
+    "publisher": "Aurora Solar"
+   },
+   "not_found": {
+    "role": "as the store holds it; not looked for again",
+    "status": "as the store holds it; not looked for again",
+    "owner": "as the store holds it; not looked for again"
+   }
+  },
+  {
+   "name": "OpenSolar",
+   "role": {
+    "value": "Free software with which more than 25,000 solar installers design and sell systems, in over 160 countries",
+    "as_of": "2025-10-02",
+    "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+    "said": "a software platform serving more than 25,000 solar installer businesses in over 160 countries",
+    "publisher": "OpenSolar"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+    "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors",
+    "publisher": "OpenSolar"
+   },
+   "owner": {
+    "value": "Titanium Ventures, Google and 2150 Sustainability Fund",
+    "as": "investors",
+    "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+    "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors",
+    "publisher": "OpenSolar"
+   },
+   "round": {
+    "date": "2025-10-02",
+    "kind": "equity round",
+    "amount": "USD 20 million",
+    "investors": "Titanium Ventures, Google, 2150 Sustainability Fund, others",
+    "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+    "said": "announced new equity financing from leading technology investors ... OpenSolar has now secured $20m in equity financing",
+    "publisher": "OpenSolar"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "EnergySage",
+   "role": {
+    "value": "A marketplace where homeowners compare quotes from vetted solar installers",
+    "as_of": "2023-06-14",
+    "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+    "said": "Customers looking to go solar use EnergySage to shop for products and hire vetted, local installers.",
+    "publisher": "Schneider Electric"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+    "said": "EnergySage, a Schneider Electric company",
+    "publisher": "Schneider Electric"
+   },
+   "owner": {
+    "value": "Schneider Electric",
+    "as": "owner",
+    "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+    "said": "EnergySage, a Schneider Electric company",
+    "publisher": "Schneider Electric"
+   },
+   "not_found": {
+    "round": "as the store holds it; not looked for again"
+   }
+  },
+  {
+   "name": "REC Group",
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf",
+    "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company",
+    "publisher": "REC Group"
+   },
+   "owner": {
+    "value": "Reliance Industries Limited, of India",
+    "as": "owner",
+    "url": "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf",
+    "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company",
+    "publisher": "REC Group"
+   },
+   "not_found": {
+    "role": "as the store holds it; not looked for again",
+    "round": "as the store holds it; not looked for again"
+   }
+  },
+  {
+   "name": "Freedom Forever",
+   "status": {
+    "value": "Private",
+    "url": "https://freedomforever.com/about/newsroom/",
+    "said": "Freedom Forever Ranks No. 3669 on the 2025 Inc. 5000 List of America’s Fastest-Growing Private Companies",
+    "publisher": "Freedom Forever"
+   },
+   "not_found": {
+    "role": "as the store holds it; not looked for again",
+    "owner": "neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
+    "round": "no release, filing or docket entry read here tells of an outside round"
+   }
+  }
+ ],
+ "plants": [],
+ "events": []
+}

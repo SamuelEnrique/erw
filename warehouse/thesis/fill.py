@@ -112,6 +112,11 @@ def press_hosts():
     return PRESS
 
 
+def older_sources(old, url):
+    """The pages an event keeps when it is written again on url: those with a passage, less any whose site is closed to the reader since."""
+    return [s for s in old["sources"] if s.get("passages") and s["url"] != url and not rp.pg.never(s["url"])]
+
+
 def not_primary(url):
     """Why a page is not a primary one, or ""."""
     host = rp.pg.host_of(url)
@@ -121,7 +126,7 @@ def not_primary(url):
         return f"a data vendor's page ({rp.pg.vendor_of(url)})"
     if any(host == h or host.endswith("." + h) for h in press_hosts()):
         return "the press, not a primary page"
-    if re.search(r"(?:^|\.)(?:wikipedia\.org|linkedin\.com|yahoo\.com|marketwatch\.com|stocktitan\.net|tracxn\.com|cbinsights\.com|medium\.com)$", host):
+    if re.search(r"(?:^|\.)(?:wikipedia\.org|linkedin\.com|yahoo\.com|marketwatch\.com|stocktitan\.net|finviz\.com|webull\.com|greenstocknews\.com|tracxn\.com|cbinsights\.com|medium\.com)$", host):
         return "not a primary page"
     return ""
 
@@ -172,7 +177,10 @@ def cells(fill):
 
 
 def _numbers(t):
-    return set(re.findall(r"\d[\d,]*(?:\.\d+)?", (t or "").replace(",", "")))
+    """The numbers of a text. A comma before one or two last digits is a decimal one ("79,2" on a Norwegian page), read both ways."""
+    t = t or ""
+    comma = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{1,2})(?![\d,])", r"\1.\2", t)
+    return set(re.findall(r"\d[\d,]*(?:\.\d+)?", t.replace(",", ""))) | set(re.findall(r"\d+\.\d+", comma.replace(",", "")))
 
 
 def check(fill, read=None):
@@ -272,12 +280,12 @@ def check(fill, read=None):
 
 def worked(computed, said, w, errors):
     """The figures a cell works out from its own passage, {"figure": "37", "how": "5872 / 158.2"}: each number of the sum stands in
-    the passage (or is a plain power of ten), and the sum, done again here, gives the figure to its own last digit."""
+    the passage (or is a plain power of ten, or the 8,760 hours of a year), and the sum, done again here, gives the figure to its own last digit."""
     out = set()
     for c in computed or []:
         how, figure = str(c.get("how") or ""), str(c.get("figure") or "")
         parts = re.findall(r"\d[\d,]*(?:\.\d+)?", how)
-        strange = [p for p in parts if not (_numbers(p) & _numbers(said)) and not re.fullmatch(r"10+", p)]
+        strange = [p for p in parts if not (_numbers(p) & _numbers(said)) and not re.fullmatch(r"10+|8,?760", p)]
         if not parts or strange or not re.fullmatch(r"[\d.,()+\-*/ ]+", how):
             errors.append(f"{w}: the sum {how!r} uses {', '.join(strange) or 'more than plain arithmetic'}, which its passage does not hold")
             continue
@@ -323,6 +331,41 @@ def hyphens(t):
 def _first_hand(x, day, marked, **more):
     return dict({"value": x.get("value"), "pages": [x["url"]], "said": hyphens(x["said"]), "publisher": x.get("publisher", ""), "read": day,
                  "checked": marked}, **more)
+
+
+def pointed_at(e, year):
+    """The store's event a fill's event writes again, or None: the one its `gap` names by its first words, with or without the date
+    before them (geothermal, 22 December: "2026-08-19 Sage Geosystems announced" met no line, and the event stood twice), or the one of
+    the same day that begins alike."""
+    events, gap = year.get("events") or [], str(e.get("gap") or "").strip()
+    day = re.match(r"(20\d\d-\d\d(?:-\d\d)?)[:,]?\s+", gap)
+    words_ = gap[day.end():] if day else gap
+    if words_:
+        named = [o for o in events if str(o["what"]).startswith(words_[:60]) and (not day or str(o["date"]) == day.group(1))]
+        if named:      # two events may open alike (crude, 22 December: the bank's loan of April and its raise of October): the most words, then the day
+            alike = lambda o: len(os.path.commonprefix([str(o["what"]), words_]))      # noqa: E731
+            return max(named, key=lambda o: (alike(o), str(o["date"]) == str(e.get("date"))))
+    return next((o for o in events if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
+
+
+def told_twice(fill, year):
+    """What would stand twice in the store: an event whose `gap` names no line of it, and a new one that a line of the same day tells in
+    nearly the same words."""
+    out, bag = [], lambda t: set(re.findall(r"[a-z0-9.]{3,}", str(t).lower()))
+    for e in fill.get("events") or []:
+        if pointed_at(e, year):
+            continue
+        w = f"event {e.get('date')} {' '.join(str(e.get('what') or '').split()[:7])}"
+        if e.get("gap"):
+            out.append(f"{w}: its gap names no event of the store: {str(e['gap'])[:80]!r}")
+            continue
+        mine = bag(e.get("what"))
+        for o in year.get("events") or []:
+            his = bag(o["what"])
+            if o["date"] == e.get("date") and mine and his and len(mine & his) / min(len(mine), len(his)) >= 0.85:
+                out.append(f"{w}: the store tells it already; point at it with gap: {o['what'][:80]!r}")
+                break
+    return out
 
 
 def merge(fill, marks, comp=None, year=None, today=None):
@@ -385,6 +428,10 @@ def merge(fill, marks, comp=None, year=None, today=None):
             m = said_of.get(f"c{i}.{k}") or {}
             if m.get("mark") == "wrong" and k not in new and cl.filled(row.get(k)) and not row[k].get("checked"):
                 row[k] = None
+        if (said_of.get(f"c{i}.status") or {}).get("mark") != "right" and not cl.filled(row.get("status")):
+            for k in ("owner", "round"):      # chain 975 (session 31027, rng): "no round applies" rests on the status, and goes with one that was refused
+                if cl.not_applying(row.get(k)):
+                    row[k] = None
         settle(row, c.get("not_found") or {}, said_of, i)
     plants = {p["plant"]: p for p in comp.get("plants") or []}
     for i, p in enumerate(fill.get("plants") or [], 1):
@@ -404,9 +451,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
                     "built_from": ["primary pages, each named in its line"], "events": [], "leads": [], "left_out": [], "passes": [], "gaps": []}
     year["built"] = today
     for i, e in enumerate(fill.get("events") or [], 1):
-        old = next((o for o in year["events"] if e.get("gap") and str(o["what"]).startswith(e["gap"][:60])), None) if e.get("gap") else None
-        if old is None:      # an event the store holds already, filled again (its state looked up once more): one line, not two
-            old = next((o for o in year["events"] if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
+        old = pointed_at(e, year)
         ok = right(f"e{i}", claims.get(f"e{i}", "")) if e.get("url") else None
         if ok is None and old is None:
             continue
@@ -416,7 +461,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
             new = {"date": e["date"], "what": e["what"], "kind": e["kind"], "rank": e.get("rank") or 2, "parties": e.get("parties") or "",
                    "sources": [src], "found_by": "chain 975", "lead": "", "day": day, "law": bool(e.get("law")), "read": day, "said": hyphens(e["said"]), "checked": ok}
             if old is not None:
-                new["sources"] += [s for s in old["sources"] if s.get("passages") and s["url"] != e["url"]]
+                new["sources"] += older_sources(old, e["url"])
                 year["events"][year["events"].index(old)] = new
             else:
                 year["events"].append(new)
@@ -469,6 +514,40 @@ def comp_gaps(comp):
     return out
 
 
+def days_since(when, today):
+    """Whole days from a date of the store (a day, a month or a year, taken at its end) to today; None for none."""
+    m = re.fullmatch(r"(\d{4})(?:-(\d\d))?(?:-(\d\d))?", str(when or ""))
+    if not m:
+        return None
+    y, mo, d = int(m.group(1)), int(m.group(2) or 12), m.group(3)
+    day = dt.date(y, mo, int(d)) if d else dt.date(y + mo // 12, mo % 12 + 1, 1) - dt.timedelta(days=1)
+    return (today - day).days
+
+
+def look_again(comp, year, today, round_days=300, event_days=30):
+    """Chain 975 (both readers of geothermal try 5: XGS's round of March 2025 told as its latest, with a Series B of February 2026 on an
+    investor's own page; 300 MW of transmission told as it stood on 10 November, overtaken eight days later): the checked cells that time
+    may have overtaken, each with where to look. A filled cell is not a current one. The latest word first in rank, then the oldest."""
+    out = []
+    for c in comp.get("companies") or []:
+        x = c.get("round")
+        if (c.get("status") or {}).get("value") != "Private":
+            continue
+        owner = (c.get("owner") or {}).get("value") or ""
+        where = "the company's own news page" + (f", and the news page of each investor it names ({owner[:140]})" if (c.get("owner") or {}).get("as") == "investors" else "")
+        age = days_since(x.get("date"), today) if cl.filled(x) else None
+        if cl.filled(x) and age is not None and age > round_days:
+            out.append((2, -age, f"{c['name']}: its latest round is of {x['date']}, {round(age / 30.44)} months ago; look for a later one on {where}"))
+        elif not cl.filled(x) and not cl.not_applying(x):
+            out.append((3, 0, f"{c['name']}: no round is held; look on {where}"))
+    for e in (year or {}).get("events") or []:
+        s = e.get("state") or {}
+        age = days_since(s.get("date"), today)
+        if e.get("rank") == 1 and s.get("is") == "still open" and age is not None and age > event_days:
+            out.append((1, -age, f"event {e['date']} {e['what'][:90]!r}: left open on {s['date']}, {age} days ago; look for news of {e.get('parties') or 'its parties'} since that day"))
+    return [t for _, _, t in sorted(out)]
+
+
 def audit():
     """Every list's cells: first-hand and checked, second-hand (from a held report), empty."""
     rows = []
@@ -491,7 +570,7 @@ def audit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=("check", "sheet", "merge", "audit"))
+    ap.add_argument("command", choices=("check", "sheet", "merge", "audit", "again"), help="again KEY: the checked cells time may have overtaken")
     ap.add_argument("fill", nargs="?")
     ap.add_argument("--marks")
     ap.add_argument("--out")
@@ -505,6 +584,10 @@ def main(argv=None):
             f = lambda t: f"{t[0]} checked, {t[1]} held, {t[2]} none applies, {t[3]} empty"
             print(f"| {n['key']} | {n['companies']} | {f(n['role'])} | {f(n['status'])} | {f(n['owner'])} | {f(n['round'])} | {n['plants'][0]} of {n['plants'][1]} | {n['events'][0]} of {n['events'][1]} | {n['stateless']} |")
         return 0
+    if a.command == "again":
+        lines = look_again(store_companies(a.fill), store_events(a.fill), dt.date.today()) if a.fill else []
+        print("\n".join("- " + x for x in lines) or "nothing to look at again" if a.fill else "a niche's key is needed")
+        return 0 if a.fill else 2
     if not a.fill or not os.path.exists(a.fill):
         print("a fill file is needed")
         return 2
@@ -515,7 +598,8 @@ def main(argv=None):
         print(f"the fill is not JSON: {exc}")
         return 2
     if a.command == "check":
-        errors = check(fill)
+        held_ = os.path.join(STORE_E, f"{fill.get('key')}.json")
+        errors = check(fill) + (told_twice(fill, json.load(open(held_, encoding="utf-8"))) if os.path.exists(held_) else [])
         print("\n".join(errors) or f"clean: {len(cells(fill))} cells, every passage stands in its page")
         return 1 if errors else 0
     if a.command == "sheet":

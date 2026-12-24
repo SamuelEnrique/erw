@@ -1,0 +1,53 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "chain 975, geo terms",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-04-16 Zanskar closed USD 40 million in a non-recourse Development Capital Facility co-",
+   "date": "2026-04-16",
+   "what": "Zanskar closed USD 40 million in a non-recourse Development Capital Facility co-led by Just Climate and Spring Lane Capital, structured to grow to USD 100 million, for the pre-construction work of its geothermal projects.",
+   "kind": "private round or project finance",
+   "parties": "Zanskar; Just Climate; Spring Lane Capital",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+   "said": "today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million",
+   "publisher": "Just Climate (co-lead lender)",
+   "title": "Zanskar closes $40 million in novel development capital financing, structured to scale to $100 million",
+   "state": {
+    "is": "final",
+    "date": "2026-04-16",
+    "what": "The financing is closed, by the lender's own release.",
+    "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+    "said": "today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million",
+    "publisher": "Just Climate (co-lead lender)"
+   }
+  },
+  {
+   "gap": "2026-04-13 Zanskar and California Community Power, which represents nine community choice a",
+   "date": "2026-04-13",
+   "what": "Zanskar and California Community Power, which represents nine community choice aggregators, announced an agreement under which Zanskar looks for new geothermal fields in California and the aggregators may buy power from them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Zanskar; California Community Power",
+   "law": false,
+   "rank": 2,
+   "url": "https://cacommunitypower.org/cc-power-signs-3-geode-agreements-to-incentivize-california-geothermal-development/",
+   "said": "Sacramento, CA, April 13, 2026 – California Community Power (CC Power) has executed Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreements with three geothermal developers ... Zanskar will utilize its market-leading prospecting toolkit and AI platform to identify and pursue and develop undiscovered greenfield geothermal projects within the CAISO balancing authority area for CC Power’s procurement. ... California Community Power is a joint powers authority comprised of nine California CCAs.",
+   "publisher": "California Community Power",
+   "title": "CC Power Signs 3 GEODE Agreements to Incentivize California Geothermal Development",
+   "state": {
+    "is": "still open",
+    "date": "2026-04-13",
+    "what": "It gives the aggregators an opportunity to buy, not a contract to buy: Zanskar must first find the fields.",
+    "url": "https://cacommunitypower.org/cc-power-signs-3-geode-agreements-to-incentivize-california-geothermal-development/",
+    "said": "Through the GEODE Agreements, CC Power and each developer will work in good faith to mature commercial relationships, track project development milestones, and work toward negotiating long-term power purchase agreements.",
+    "publisher": "California Community Power"
+   }
+  }
+ ]
+}

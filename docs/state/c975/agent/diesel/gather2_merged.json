@@ -1,0 +1,30 @@
+{
+ "kept": 40,
+ "dropped": [
+  {
+   "id": "c1.role",
+   "claim": "CVR Energy: what it does in the niche: Refiner in Kansas and Oklahoma, of about 206,500 barrels a day of crude oil, that agreed in November 2026 to buy Marathon Petroleum's plants at St. Paul Park, of 105,000, and Mandan, of 72,000 (as of 2026-11-05)",
+   "mark": "wrong",
+   "why": "Overtaken: the purchase CVR 'agreed to' closed on 15 December 2026, so it now owns and runs the St. Paul Park and Mandan refineries too (its 8-K of that day, sec.gov .../000137613926000054/cvi-20261215.htm, the page of c1.status). The capacities, 206,500, 105,000 and 72,000 barrels a day, are as the page gives them."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Amber Energy: what it does in the niche: Buyer that the federal court in Delaware approved on 25 November 2025 for the parent of Citgo; it expected to close in 2026, once regulators allowed it (as of 2025-11-25)",
+   "mark": "wrong",
+   "why": "The cited page is more than a year old and 'expected to close in 2026' no longer tells where the sale stands: on 21 October 2026 Reuters said it had not been executed, awaited US Treasury approval, and that Amber faced an April deadline to keep its offer (wsau.com/2026/10/21/factbox-long-fight-over-refiner-citgo-progresses-at-us-appeals-court/); it is also under appeal and under Gold Reserve's motion of 30 November."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-10-21: The federal appeals court for the Third Circuit was due to hear argument on 21 October 2026 in the appeal over the sale of the parent of Citgo to Elliott and Amber Energy.",
+   "mark": "wrong",
+   "why": "The cited page is of 14 August 2026 and gives only a date to come; the argument was held that day, 21 October 2026, for more than two hours (Reuters at wsau.com/2026/10/21/factbox-long-fight-over-refiner-citgo-progresses-at-us-appeals-court/; Law360 at mlex.com), so 'was due to hear' must become 'heard', with that page cited."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Kpler said the US Gulf Coast had supplied almost half of the diesel that northwest Europe imported over the past twelve months, a much larger share than a year before.\" was followed on 2026-10-26: US diesel exports to Europe averaged about 160 thousand barrels a day so far in October, against 298 thousand in September, while those to Latin America rose to about 970 thousand.",
+   "mark": "wrong",
+   "why": "The figures are as the page of 26 October 2026 gives them, but they are overtaken: Kpler's own post of 11 December 2026 (kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge) has transatlantic middle distillate volumes from the US Gulf rising to 600 thousand barrels a day in the first ten days of December, so the fall to 160 thousand is not where it stands."
+  }
+ ],
+ "pointers": []
+}

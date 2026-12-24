@@ -126,7 +126,7 @@ class AfterTheReaders(unittest.TestCase):
         import run as R
         no = lambda *_: None      # noqa: E731
         s = {"points": [[f"{2003 + i}-01-01", v] for i, v in enumerate([72, 92.2, 80, 78, 70, 66, 65, 64, 69.9])], "freq": "P1Y", "unit": "percent", "id": "x"}
-        self.assertEqual(R.says_high("It was 69.9% in 2011.", s, no, "t"), "It was 69.9% in 2011. The highest value from 2003 on was 92.2%, for 2004.")
+        self.assertEqual(R.says_high("It was 69.9% in 2011.", s, no, "t"), "It was 69.9% in 2011. The highest value from 2003 on was 92.2%, in 2004.")
         self.assertEqual(R.says_high("It was 69.9% in 2011, below its peak.", s, no, "t"), "It was 69.9% in 2011, below its peak.")
         import pandas as pd
         table = pd.DataFrame([dict(entity="queue:us:all", variable=v, ts_utc="2011-01-01T00:00:00Z", value=x) for v, x in (("cohort_operating_mw_pct", 8.3), ("cohort_withdrawn_mw_pct", 69.9))])
@@ -632,7 +632,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.title_says_open("Less operates", f"8.3% operated. {open_}", [fact], say, "t")[1], "8.3% operated.")
         s = {"unit": "percent", "freq": "annual", "points": [(str(y), v) for y, v in zip(range(2008, 2019), (92.227, 83, 84, 85, 78, 66, 70, 64, 70, 65, 69.9))]}
         self.assertEqual(R.says_high("In 2018 it was 69.9%, against 92.2% in 2008.", s, say, "t"), "In 2018 it was 69.9%, against 92.2% in 2008.")
-        self.assertIn("The highest value from 2008 on was 92.2%, for 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
+        self.assertIn("The highest value from 2008 on was 92.2%, in 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
 
     def test_no_round_found_is_not_said_over_an_equity_raise(self):
         import datetime as dt
@@ -684,6 +684,8 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                               row("2026-08-26", "Salt Creek Midstream", "Acquisition, closed October 2026", "600 million USD", "Enbridge"),
                               row("2026-09-09", "Tallgrass Energy", "acquisition, agreed and not closed", "2.55 billion USD", "Enbridge")], lambda *_: None)["text"]
         self.assertIn("The largest equity round below is Kpler's: growth equity, over USD 1.5 billion", got)
+        ipo = R.lead_of_rows([row("2026-08-01", "Alpha", "Series B", "180 million USD", "x"), row("2026-05-13", "Gamma", "initial public offering", "2.2 billion USD", "public investors")], lambda *_: None)["text"]
+        self.assertIn("The largest public sale of shares below is Gamma's: initial public offering", ipo)      # not an "other" deal beside a round a tenth of its size
         self.assertIn("The largest other closed deal below is the acquisition of Salt Creek Midstream by Enbridge, USD 600 million", got)
         self.assertIn("The largest deal agreed and not closed below is the acquisition of Tallgrass Energy by Enbridge, USD 2.55 billion in September 2026.", got)
 
@@ -841,6 +843,10 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         got, n = go(words="Six more are being built", replacement="Six more US plants are being built.")
         self.assertEqual(got["timing"]["text"]["text"], "Eleven US terminals were exporting. Six more US plants are being built.")
         self.assertEqual(go(other="ten are US plants")[1], 0)                      # a proof that stands nowhere
+        # one sentence of a risk mended, the other stays (geothermal try 4: a risk lost the two sentences that held its figures)
+        risk = dict(rep(), risks=[{"risk": "Eleven US terminals compete. Six more are being built.", "how": "Prices fall.", "not_known": "When.", "sources": ["S1"]}])
+        got, n = lr.mend(risk, {"faults": [dict(f, words="Eleven US terminals compete.", replacement="Nine US terminals compete.")]}, Run(), R.only_confirmed, R.sentences, lambda *_: None)
+        self.assertEqual((got["risks"][0]["risk"], n), ("Nine US terminals compete. Six more are being built.", 1))
         self.assertEqual(go(words="Twelve terminals")[1], 0)                       # words the report does not hold
         self.assertEqual(go(words="The largest is X.")[1], 0)                      # a line the store and the table own
         got, n = go(replacement="About 77 US terminals were exporting.")           # a number no page holds: the sentence goes, not the number stands
@@ -944,6 +950,62 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         out = SR.named_as_owner([{"name": "Enbridge", "value": "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines."}], got, set(), lambda *_: None)
         self.assertEqual(out[0]["value"], "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines. Also a part owner of Gray Oak Pipeline.")
 
+    def test_a_finished_law_tells_what_it_sets(self):
+        """The writer of geothermal try 3: H.R. 2347 "reforms federal permitting", its terms in the event's own state."""
+        law = {"date": "2026-12-03", "what": "The President signed H.R. 2347, which reforms federal permitting.", "law": True,
+               "state": {"is": "final", "date": "2026-12-03", "what": "It makes lease sales yearly instead of every 2 years and sets 30-day steps for a permit."}}
+        self.assertIn("30-day steps", SY.stands(law))
+        self.assertEqual(SY.stands(dict(law, state=dict(law["state"], what="The Act became law on 3 December 2026."))), "")      # nothing the line lacks
+        self.assertEqual(SY.stands(dict(law, law=False)), "")
+
+    def test_a_loan_not_closed_leads_over_a_smaller_award(self):
+        import run as R
+        row = lambda c, k, a: {"company": c, "kind": k, "amount": a, "date": "2026-12-16", "investors": "U.S. Department of Energy", "sources": ["S1"]}      # noqa: E731
+        got = R.lead_of_rows([row("Alpha", "conditional commitment for a federal loan, not closed", "up to 4.8 billion USD"),
+                              row("Beta", "federal selection for two projects, award still to be negotiated", "up to approximately 35 million USD")], lambda *_: None)["text"]
+        self.assertIn("Alpha's: conditional commitment for a federal loan, up to USD 4.8 billion", got)
+        self.assertNotIn("Beta", got)
+        small = R.lead_of_rows([row("Alpha", "conditional commitment for a federal loan, not closed", "up to 4.8 billion USD"), row("Gamma", "federal research award", "6.3 million USD")], lambda *_: None)["text"]
+        self.assertEqual((small.count("Alpha's"), small.count("Gamma")), (1, 0))      # a sum a hundredth of it leads nothing
+        self.assertIn("up to approximately USD 35 million", R.lead_of_rows([row("Beta", "federal award", "up to approximately 35 million USD")], lambda *_: None)["text"])
+
+    def test_what_the_writer_of_geothermal_try_4_listed(self):
+        import run as R
+        log = lambda *_: None      # noqa: E731
+        bids = {"title": "bonus bids", "unit": "million USD", "freq": "P1Y", "points": [["2008-01-01", 28.0], ["2020-01-01", 0.11], ["2021-01-01", 1.56], ["2022-01-01", 3.75], ["2023-01-01", 0.21], ["2024-01-01", 0.83], ["2025-01-01", 17.94]]}
+        said = "Companies paid USD 17.9 million in 2025, USD 17.1 million more than in 2024 and USD 17.8 million more than in 2020, though 36% less than in 2008, the highest year. More follows."
+        self.assertEqual(R.long_span_lead(said, bids, log, "t"), "Companies paid USD 17.9 million in 2025, USD 17.1 million more than in 2024 and USD 17.8 million more than in 2020. More follows.")
+        self.assertIn("in 2025, against 0.1 million USD in 2020.", R.long_span_lead("Companies paid USD 17.9 million in 2025, 36% less than in 2008.", bids, log, "t"))
+        self.assertTrue(R.latest_is({"points": [["2024", 1], ["2025", 5]]}, "highest"))
+        years = {"freq": "P1Y", "points": [["2001-01-01", 3], ["2013-01-01", 1], ["2024-01-01", 2], ["2025-01-01", 5]]}
+        self.assertEqual(R.whole_span("5 MW, the highest of any year from 2013 to 2025.", years), "5 MW, the highest of any year from 2001 to 2025.")
+        self.assertEqual(R.whole_span("the lowest of any year from 2013 to 2025", years), "the lowest of any year from 2013 to 2025")
+        self.assertFalse(R.latest_is({"points": [["2024", 9], ["2025", 5]]}, "highest"))
+        self.assertFalse(R.plant_decision("Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy", R.ev.KINDS[5], [{"name": "Energy Department Partners", "status": "Private"}]))
+        got = R.st_.kind_said_once({"kind": "Datacenter operator, buyer of geothermal power", "value": "Buyer: it has partnerships with two developers of geothermal power."})
+        self.assertEqual(got["value"], "Has partnerships with two developers of geothermal power.")
+
+    def test_a_sum_a_page_writes_out_whole_is_the_same_sum(self):
+        import run as R
+        f = R.tb.written_whole
+        self.assertTrue(f("6.3", "USD 6.3 million", ["an award of $6,300,000 to Blade"]))
+        self.assertFalse(f("6.3", "USD 6.3 million", ["an award of $6,300,000,000 to Blade"]))
+        self.assertFalse(f("6.3", "6.3 MW", ["an award of $6,300,000 to Blade"]))
+
+    def test_a_role_does_not_say_its_kind_twice(self):
+        f = lambda k, v: SR.kind_said_once({"kind": k, "value": v})["value"]      # noqa: E731
+        self.assertEqual(f("Buyer", "Buyer: its datacenters in New Mexico take the power."), "Its datacenters in New Mexico take the power.")
+        self.assertEqual(f("Oilfield services company", "Oilfield services company that works with Ormat on one pilot."), "Works with Ormat on one pilot.")
+        self.assertEqual(f("Developer", "Developer of the plant."), "Developer of the plant.")
+        self.assertEqual(f("Grid operator", "Grid operator that every new power plant must go through."), "Grid operator that every new power plant must go through.")
+
+    def test_a_contract_s_size_is_no_second_count_of_the_series(self):
+        import run as R
+        s = {"title": "capacity that asked for a connection", "unit": "MW", "id": "x", "points": [("2006-01-01", 391.0), ("2025-01-01", 3451.2)]}
+        kept_ = "It was 3,451 MW in 2025. One developer holds rights for 300 MW, not enough for the 396 MW contracted by its buyer."
+        self.assertEqual(R.scaled_twin(kept_, s, lambda *_: None, "t"), kept_)
+        self.assertEqual(R.scaled_twin("It was 3,451 MW in 2025. Another count gives 396 MW.", s, lambda *_: None, "t"), "It was 3,451 MW in 2025.")
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"
@@ -1030,6 +1092,97 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(SR.capital([], [x], keys, "2025-12-21", {}, lambda *_: None), [])
         got = SR.capital([], [x], keys, "2025-12-10", {}, lambda *_: None)
         self.assertEqual(got[0]["amount"], "more than 300 million USD")
+
+    def test_a_copy_of_a_release_on_a_finance_site_is_no_primary_page(self):
+        import fill as FL
+        for u in ("https://finviz.com/news/424581/x", "https://www.webull.com/news/1", "https://greenstocknews.com/news/nasdaq/frvo/x"):
+            self.assertEqual(FL.not_primary(u), "not a primary page")
+        self.assertEqual(FL.not_primary("https://www.sec.gov/Archives/x.htm"), "")
+
+    def test_a_decimal_comma_is_read_as_one(self):
+        import fill as FL
+        self.assertTrue({"79.2", "15.0"} <= FL._numbers("Heimdall Power AS 79,2 15,0 18,9 %"))
+        self.assertEqual(FL._numbers("USD 6,300,000 for 1,054 MW at 27.5"), {"6300000", "1054", "27.5"})
+
+    def test_what_the_writer_of_geothermal_try_6_found(self):
+        import run as R
+        s = {"title": "nameplate capacity of the units that started in the year", "id": "x", "unit": "MW", "points": [["2008-01-01", 64], ["2025-01-01", 23]]}
+        f = "Units of 23 MW started in 2025. Plants plan to add 60.0 MW in the next twelve months."
+        self.assertEqual(R.scaled_twin(f, s, lambda *_: None, "t"), f)
+        self.assertEqual(R.scaled_twin("Units of 23 MW started in 2025. Another count gives 60.0 MW.", s, lambda *_: None, "t"), "Units of 23 MW started in 2025.")
+        ipo = {"date": "2026-05-12", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2,173.5 million USD", "investors": "buyers of the public offering, through underwriters", "sources": ["S1"]}
+        self.assertNotIn("from buyers", R.lead_of_rows([ipo], lambda *_: None, {})["text"])
+
+    def test_a_filled_cell_that_time_may_have_overtaken_is_named(self):
+        import datetime as dt
+        import fill as FL
+        day = dt.date(2026, 12, 22)
+        c = lambda n, **k: dict({"name": n, "status": {"value": "Private", "checked": {}}}, **k)      # noqa: E731
+        comp = {"companies": [c("XGS", round={"value": "new financing", "date": "2025-03", "checked": {}}, owner={"value": "Backed by ClearSky", "as": "investors"}),
+                              c("Sage", round={"value": "Series B", "date": "2026-01-21", "checked": {}}), c("Bare"),
+                              {"name": "Ormat", "status": {"value": "Public"}, "round": {"applies": False, "why": "public"}}]}
+        e = lambda **k: dict({"date": "2026-11-10", "what": "Fervo holds 300 MW", "rank": 1, "parties": "Fervo Energy", "state": {"is": "still open", "date": "2026-11-10"}}, **k)      # noqa: E731
+        got = FL.look_again(comp, {"events": [e(), e(what="closed", state={"is": "final", "date": "2026-01-01"}), e(what="minor", rank=2), e(what="fresh", state={"is": "still open", "date": "2026-12-16"})]}, day)
+        self.assertEqual([x.split(":")[0].split("'")[0].strip() for x in got], ["event 2026-11-10", "XGS", "Sage", "Bare"])
+        self.assertIn("ClearSky", got[1])
+        self.assertEqual(FL.days_since("2025-12", day), 356)
+        self.assertIsNone(FL.days_since("", day))
+
+    def test_what_the_writer_of_geothermal_try_5_found(self):
+        import build as B
+        import run as R
+        s = {"freq": "P1Y", "points": [["2001-01-01", 127], ["2024-01-01", 154], ["2025-01-01", 3451]]}
+        self.assertEqual(R.since_first("Projects asked for far more connections than ever before", s), "Projects asked for far more connections than in any year since 2001")
+        self.assertEqual(R.since_first("Bids are higher than ever", {"freq": "P1Y", "points": [["2008-01-01", 28], ["2024-01-01", 1], ["2025-01-01", 18]]}), "")
+        self.assertEqual(R.since_first("Bids rose", s), "Bids rose")
+        self.assertEqual(R.year_before_named("Less new capacity started than in the year before", s), "Less new capacity started in 2025 than in 2024")
+        self.assertEqual(R.year_before_named("Less started in 2025 than in the year before", s), "Less started in 2025 than in the year before")
+        self.assertEqual(R.last_year_words("Requests reached a high in 2025.", [s["points"]], 2026), "Requests reached a high last year.")
+        self.assertEqual(R.last_year_words("Requests reached a high in 2024.", [s["points"]], 2026), "Requests reached a high in 2024.")
+        said = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020, and 36% less than in 2008, the highest year. More came."
+        self.assertEqual(R.without_far_percent(said), "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020. More came.")
+        bids = {"id": "erw:onrr_revenue_monthly|onrr_geothermal_bonus:US|geothermal_bonus_bids"}
+        self.assertIn("total receipts, which is more than the bonus bids", R.bids_and_receipts("Bids were 17.9. The Bureau reported USD 42.4 million in geothermal lease sales.", bids))
+        self.assertEqual(R.bids_and_receipts("Bids were 17.9.", bids), "Bids were 17.9.")
+        self.assertEqual(R.bids_and_receipts("USD 42.4 million in geothermal lease sales.", s), "USD 42.4 million in geothermal lease sales.")
+        row = {"kind": "debt financing", "investors": "not disclosed; BBVA is the arranger", "sources": ["S1"]}
+        self.assertEqual(R.buyers_words(row)["investors"], "not named; BBVA is the arranger")
+
+        class Run:
+            def texts_of(self, ids):
+                return ["it has appointed BBVA, a leading global financial group, to arrange the financing, 2026-11-17"]
+        x = {"company": "CTR", "date": "2026-11-17", "investors": "not disclosed; BBVA is the arranger", "investors_spans": ["it has appointed BBVA"], "sources": ["S1"]}
+        self.assertEqual(B.capital_checked(Run(), x, lambda *_: None)[1], "not disclosed; BBVA is the arranger")
+        self.assertEqual(B.capital_checked(Run(), dict(x, investors="not disclosed; HSBC is the arranger"), lambda *_: None)[1], "not disclosed")
+
+    def test_what_the_readers_of_geothermal_try_6_found(self):
+        import run as R
+        s = {"freq": "P1Y", "unit": "million USD", "points": [["2008-01-01", 28.0], ["2024-01-01", 0.8], ["2025-01-01", 17.9]]}
+        fact = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and a high of USD 28.0 million in 2008. The bureau reported USD 42.4 million in 2026."
+        self.assertEqual(R.still_below("Bids jumped in 2025, still below 2008", fact, s), "Bids jumped in 2025")
+        less = fact.replace("42.4", "12.4")
+        self.assertEqual(R.still_below("Bids jumped in 2025, still below 2008", less, s), "Bids jumped in 2025, still below 2008")
+        self.assertEqual(R.still_below("Bids jumped in 2025", fact, s), "Bids jumped in 2025")
+        told = ["2026-12-15: Shares were sold at USD 12.90 each, in a sale of 27,767 shares that an officer of the company made under a trading plan set in September."]
+        said = "The price was USD 27.00, an officer of the company sold shares at USD 12.90 in December 2026, and buyers have sued."
+        self.assertEqual(R.sale_under_plan(said, told), "The price was USD 27.00, an officer of the company sold shares at USD 12.90 in December 2026 under a trading plan set in September, and buyers have sued.")
+        self.assertEqual(R.sale_under_plan(said, ["An officer sold shares at USD 12.90."]), said)
+        import empty_lines as EL
+        title = "Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy Development"
+        self.assertTrue(EL.why_is_title({"title": title, "why": "The Department of Energy makes USD 99 million available to 21 geothermal projects across the country."}))
+        self.assertFalse(EL.why_is_title({"title": title, "why": "It pays for wells hotter than 375 degrees, and the awards are still to be negotiated."}))
+
+    def test_a_rewritten_event_takes_the_place_of_the_old_one(self):
+        import fill as FL
+        old = {"date": "2026-08-19", "what": "Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its approach."}
+        year = {"events": [{"date": "2026-08-19", "what": "Another thing happened on that day in Texas."}, old]}
+        new = "Sage Geosystems announced that it had placed in service its facility at San Miguel Electric Cooperative (SMECI), and that this validated key elements of its approach."
+        for gap in ("2026-08-19 Sage Geosystems announced that it had placed its", "Sage Geosystems announced that it had placed its"):
+            self.assertIs(FL.pointed_at({"date": "2026-08-19", "what": new, "gap": gap}, year), old)
+        self.assertIsNone(FL.pointed_at({"date": "2026-08-19", "what": new, "gap": "2026-08-18 Sage Geosystems announced that it had placed its"}, year))
+        self.assertIn("names no event", FL.told_twice({"events": [{"date": "2026-08-19", "what": new, "gap": "2026-08-19 Sage placed"}]}, year)[0])
+        self.assertIn("tells it already", FL.told_twice({"events": [{"date": "2026-08-19", "what": new, "gap": ""}]}, year)[0])
+        self.assertEqual(FL.told_twice({"events": [{"date": "2026-08-20", "what": "Sage began drilling a new well in Nevada.", "gap": ""}]}, year), [])
 
     def test_an_owner_is_told_once(self):
         row = {"role": "", "owner": "Its employees: more than 1,400 are shareholders", "owner_as": "owner", "newer": True}

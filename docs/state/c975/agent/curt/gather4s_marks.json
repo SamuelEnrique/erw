@@ -1,0 +1,22 @@
+{
+ "by": "second reader, curt 4s",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "Every fact stands on the page, but not on that date: Oncor told investors this in a quarterly report filed on 5 November 2026, which itself speaks of 28 and 31 October as past; only the commission's extension to 6 December 2026 is of October (the order in Docket 59315 is of 15 October 2026). Dated 2026-11-05, with the extension left as \"in October\", the claim would be right."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The petition, its plaintiffs (Great Southern Ranch, Inc., French Land & Cattle Ltd. and Dr. Frank V. Terrell), the court and the line are right, but the page does not say that the commission voted on 12 November 2026: it says that on that day the commission issued a memorandum stating that it had voted not to add the motions to any open meeting agenda, and the memorandum (https://interchange.puc.texas.gov/Documents/59315_5865_1701832.PDF) gives no day of the vote. The page also says that the motion was then overruled by operation of law on 6 December 2026, the 100th day, which is what opened the way to court and which the claim leaves out."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The line is one project in two applications, Bell County East to Big Hill and Big Hill to Sand Lake; the first recommendation was of 20 August 2026 and the commission sent the case back in September. The words \"not an independent basis for need\" stand in a sentence that also reports how the builders themselves describe the benefit; the judges adopt them."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The memorandum is the standing one of that day (item 657, filed after an earlier one, item 653, and two void letters), and the docket's list to 19 December 2026 shows nothing later from the commission."
+  }
+ }
+}

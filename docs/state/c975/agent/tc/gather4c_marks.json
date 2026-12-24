@@ -1,0 +1,38 @@
+{
+ "by": "second reader, tc 4c",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "January 2026 is when the reporting duty begins; the first public file of the costs came with ERCOT's queue report from March 2026, as e2.state says."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "The report does not name the customer; Fermi's release of 12 November 2026 says it is not TensorWave, whose lease was terminated, and that it had not yet signed a lease."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

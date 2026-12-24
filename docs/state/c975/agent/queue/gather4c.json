@@ -1,0 +1,48 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "gatherer, queue 4c",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Piq Energy",
+   "owner": {
+    "value": "Active Impact Investments, which lists it in its portfolio",
+    "as": "investors",
+    "url": "https://www.activeimpactinvestments.com/portfolio",
+    "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers",
+    "publisher": "Active Impact Investments, an investor in Piq Energy"
+   },
+   "not_found": {
+    "role": "in the store already, from gather4",
+    "status": "in the store already, from gather4",
+    "round": "in the store already, from gather4"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-08-10",
+   "what": "CLAI Ventures' investment in Piq Energy was announced on 10 August 2026, in an article by CLAI Ventures that Piq's news page lists. The page gives no sum for it, and the only funding round it lists is the USD 5 million seed round announced on 8 July 2026.",
+   "kind": "private round or project finance",
+   "parties": "Piq Energy; CLAI Ventures",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.piqenergy.com/article",
+   "title": "Piq Energy, news",
+   "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement",
+   "publisher": "Piq Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-08-10",
+    "what": "The announcement stands on the news page, and no later round is listed there.",
+    "url": "https://www.piqenergy.com/article",
+    "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement",
+    "publisher": "Piq Energy"
+   }
+  }
+ ]
+}

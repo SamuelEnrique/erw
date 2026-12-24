@@ -1,0 +1,33 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "look-again pass 1, chain 975",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Eight US LNG export projects made up the 17.71 Bcf a day",
+   "date": "2026-09-30",
+   "what": "Eight US LNG export projects made up the 17.71 Bcf a day under construction on 30 September 2026: CP2 with 3.96, Port Arthur 3.82, Rio Grande 3.61, Louisiana LNG 2.33, Golden Pass 1.71, Commonwealth 1.21, Delfin 0.60 and Corpus Christi 0.47. First operation was estimated for 2027 at CP2, Port Arthur and Rio Grande, 2029 at Louisiana LNG and 2030 at Commonwealth and Delfin. Permitted projects still without a decision were Alaska LNG at 2.55 Bcf a day, Lake Charles at 2.33, Gulf LNG at 1.53 and Texas LNG at 0.56.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy; Venture Global; Sempra Infrastructure Partners; NextDecade; Woodside; Golden Pass LNG; Caturus; Delfin; Cheniere",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+   "title": "LNG Snapshot, 30 September 2026",
+   "said": "4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... 7 Golden Pass| Sabine Pass, TX 2.57 1.71 0.86 ... 9 Lake Charles | Lake Charles, LA 2.33 0 0 N/A Pending FID ... 10 Delfin | Gulf 1.80 0.60 0 2030 (est.) ... 11 Port Arthur | Port Arthur, TX 3.82 3.82 0 2027 (est.) ... Louisiana LNG Infrastructure | Calcasieu Under 12 3.88 2.33 0 2029 (est.) ... 13 Gulf LNG | Jackson County, MS 1.53 0 0 N/A Pending FID ... 15 Rio Grande LNG | Brownsville, TX 3.61 3.61 0 2027 (est.) ... 16 Texas LNG | Brownsville, TX 0.56 0 0 N/A Pending FID 17 Alaska LNG | Kenai Peninsula, AK 2.55 0 0 N/A Pending FID ... 18 Commonwealth| Cameron Parish, LA 1.21 1.21 0 2030 (est.) ... 19 Venture Global CP2 | Cameron Parish, LA 3.96 3.96 0 2027 (est.) ... U.S. TOTAL 49.81 17.71 20.71",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Cheniere decided the first phase of the Sabine Pass expansion in Louisiana, about 6.5 to 7.0 million tonnes a year, and told Bechtel to start building. It comes on top of the eight projects in this count.",
+    "url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
+    "said": "has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc. ... Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum",
+    "publisher": "Cheniere Energy"
+   }
+  }
+ ],
+ "permission": []
+}

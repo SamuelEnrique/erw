@@ -1,0 +1,18 @@
+{
+ "kept": 35,
+ "dropped": [
+  {
+   "id": "c2.role",
+   "claim": "GridStrong: what it does in the niche: Sells software that tests the computer models a plant or data center must hand in with its request to connect, before a grid operator does; one of four winners of federal awards for faster connection in December 2026 (as of 2026-12-15)",
+   "mark": "wrong",
+   "why": "The cited page speaks of no award: it says GridStrong was 'selected' and is 'one of four organizations leading projects' under the initiative, and that the platform built under the project is already in production. The awards stand on the Energy Department's page of 15 December 2026 (https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0), which announced them that day though some projects were already under way. Cite that page for the award, or say 'one of four firms leading federal projects for faster connection'."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-03-04: Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.",
+   "mark": "wrong",
+   "why": "The release names neither power lines nor a price: it says the software automates engineering design for utilities, with uses in 'distribution, substation and protection & controls', and it is silent on the terms. Say 'the design of substations and distribution networks' and 'the release gives no price'. The day, the buyer and the seller are on the page."
+  }
+ ],
+ "pointers": []
+}

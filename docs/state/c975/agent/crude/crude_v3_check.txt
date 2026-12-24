@@ -1,0 +1,6 @@
+clean
+LOOK AT
+- a constant: sum 'frs': 9, ships; nine in the agreement, S23
+- a constant: sum 'dhtv': 10, ships; ten companies with one contract each, S11
+- a constant: sum 'old8': 8, ships; eight in the agreement, S149
+- a constant: sum 'old2': 2, ships; two in the agreement, S23

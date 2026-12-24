@@ -1,0 +1,48 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "by": "filler, diesel 3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Vitol",
+   "not_found": {
+    "role": "kept from the first fill",
+    "owner": "kept from the second fill",
+    "status": "No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
+    "round": "Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings."
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10-02",
+   "what": "The trading house Gunvor announced that it is changing its name to Centalion and intends to move its head office from Cyprus to Singapore. The employees who own it had voted on the new name in July 2026.",
+   "kind": "other",
+   "parties": "Centalion (formerly Gunvor)",
+   "law": false,
+   "rank": 3,
+   "url": "https://centalion.com/news/gunvor-becomes-centalion/",
+   "title": "Gunvor becomes Centalion",
+   "said": "GENEVA (2 October 2026) - The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... The decision to rename and rebrand followed a full partnership referendum held in July 2026",
+   "publisher": "Centalion",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The company now uses the new name. It still says it intends to move.",
+    "url": "https://centalion.com/",
+    "said": "We also intend to relocate our parent holding company from Cyprus to Singapore. ... Centalion is a privately-held partnership",
+    "publisher": "Centalion"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/8326-20",
+   "why": "robots.txt shuts the reader out by name."
+  }
+ ]
+}

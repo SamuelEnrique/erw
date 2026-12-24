@@ -1,0 +1,400 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "editor, curt 3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridCARE",
+   "role": {
+    "value": "Its software models the state of the grid in real time to find spare capacity in the grid already built, so that a data center can connect in months rather than years",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "unlocking capacity in the grid we’ve already built ... GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "as_of": "2026-05-15"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in GridCARE"
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures (lead), John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... National Grid Partners and Future Energy Ventures; Laurene Powell Jobs‘ Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 64 million",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "date": "2026-05-15",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "role": {
+    "value": "Its Emerald Conductor software steers the computing jobs of an AI data center, and the power sources on its site, to lower the center's draw when the grid is under stress; it runs at an entire data center in California",
+    "url": "https://emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed while protecting the performance of critical AI workloads. ... deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain",
+    "publisher": "Emerald AI",
+    "as_of": "2026-08-25"
+   },
+   "not_found": {
+    "status": "not looked for again: the store's cell stands",
+    "owner": "not looked for again: the store's cell stands",
+    "round": "not looked for again: the store's cell stands"
+   }
+  },
+  {
+   "name": "IREN",
+   "role": {
+    "value": "Runs data centers at Childress in the Texas Panhandle, a region with much renewable power, planned at 750 MW, on power bought at prices linked to the wholesale market; it is taking out its Bitcoin machines to make room for AI",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+    "said": "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... we procure electricity under market-based arrangements linked to wholesale energy prices. ... Childress, Texas, United States 750MW ... our Childress site is located in the Panhandle region of Texas, which generates significant renewable energy.",
+    "publisher": "IREN",
+    "as_of": "2026-08-27"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+    "said": "Our Ordinary shares have been listed on the Nasdaq Global Select Market since November 17, 2021 under the symbol “IREN.”",
+    "publisher": "IREN",
+    "ticker": "Nasdaq: IREN"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "Hydropower in the Pacific Northwest was 20 percent higher in April to June 2026 than a year earlier, by about 3,230 MW, CAISO's market monitor reported. What the region sent its neighbors on net rose by roughly 2,380 MW, largely due to that water.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "title": "2026 Second Quarter Report on Market Issues and Performance",
+   "said": "In the Pacific Northwest, hydroelectric generation in the second quarter of 2026 increased 3,230 (20 percent) compared to the same quarter of 2025, and increased 4,560 MW (32 percent) compared to the second quarter of 2024. ... Net interchange after dynamic transfers decreased (i.e., net exports increased) in the Pacific Northwest by roughly 2,380 MW (397 percent). ... The increase in net exports in the Pacific Northwest was largely due to increases in hydroelectric generation during all hours in the region.",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September hydropower there was still 10 percent higher than a year earlier, by 1,430 MW, and what the region sent out on net was up by roughly 1,300 MW.",
+    "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+    "said": "hydroelectric generation represented 84 percent of all renewable generation in the Pacific Northwest, with an increase of 1,430 MW (10 percent) from the same quarter of the previous year. ... Net interchange after dynamic transfers decreased (i.e., net exports increased) in the Intermountain West and Pacific Northwest by roughly 50 MW (38 percent) and 1,300 MW (148 percent), respectively.",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "The California region, which counts Los Angeles and two other areas beside CAISO's, took in approximately 950 MW more from its neighbors on net in April to June 2026 than a year earlier, 53 percent more, though its average demand fell by 1.1 percent, CAISO's market monitor reported. Its own solar output fell by 170 MW, or 2 percent, and its hydropower by about 450 MW.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "title": "2026 Second Quarter Report on Market Issues and Performance",
+   "said": "Average load in California decreased by 1.1 percent ... Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent) ... California includes BANC, CAISO, LADWP, and TIDC. ... net interchange after dynamic transfers (red line) increased in California, the Desert Southwest, and the Intermountain West by approximately 950 MW (53 percent), 20 MW (38 percent), and 260 MW (127 percent), respectively.",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September the same measure was up by only approximately 30 MW, or 1 percent.",
+    "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+    "said": "In comparing the third quarters of 2025 and 2026, net interchange after dynamic transfers (red line) increased in California and the Desert Southwest by approximately 30 MW (1 percent) and 250 MW (29 percent), respectively.",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "Soluna Holdings won the right to move power from its Bitcoin",
+   "date": "2026-12-03",
+   "what": "Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital gets USD 10 million, USD 4.0 million of it at closing, and gives up its stakes in the two sites for minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Soluna Holdings; Spring Lane Capital",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/",
+   "title": "Soluna Unlocks Power for AI in Spring Lane Restructuring",
+   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna’s equity partner at both bitcoin sites, will receive $10 million ... $4.0 million was paid at closing and $6.0 million by Dec. 15, 2026. ... Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied, in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The stakes pass only when each AI project is cleared to be built. Until then Soluna takes 75% of the free cash flow of the two Bitcoin sites, to recover USD 27.5 million it paid toward debt.",
+    "url": "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/",
+    "said": "Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied ... SLNH now receives 75% of the free cash flow from Bitcoin mining and hosting at D2 and K1 to recover the $27.5M it paid toward Generate debt in August and October 2026.",
+    "publisher": "Soluna Holdings"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Soluna Holdings lost USD 2.0 million on its own Bitcoin mining in the first nine months of 2026, on revenue of USD 5.7 million, after USD 3.4 million of power and USD 2.7 million of wear on its machines (computed). The loss is counted before head-office costs.",
+   "kind": "other",
+   "parties": "Soluna Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Cost of revenue- depreciation and accretion expense 2,659 3,979 2,050 - 8,688 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832 Segment operating income (loss) $ (2,000)",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "What a unit of Bitcoin computing earned in a day fell 37% in a year, from USD 55.96 to USD 35.06 on average in July to September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+    "said": "Average hashprice declined 37%, from $55.96 to $35.06, reflecting growth in average network difficulty and a decline in the average price of Bitcoin between the comparable periods.",
+    "publisher": "Soluna Holdings"
+   },
+   "computed": [
+    {
+     "figure": "5.7",
+     "how": "5742/1000"
+    },
+    {
+     "figure": "3.4",
+     "how": "3392/1000"
+    },
+    {
+     "figure": "2.7",
+     "how": "2659/1000"
+    },
+    {
+     "figure": "2.0",
+     "how": "2000/1000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Soluna Holdings took in USD 31.8 million from renting space and power to other Bitcoin miners in the first nine months of 2026, and had USD 2.4 million left after the costs of that business, USD 16.3 million of it power (computed).",
+   "kind": "other",
+   "parties": "Soluna Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "Approximately USD 870 thousand of the hosting revenue came once, from a contract that ended. Apart from hosting, payments for cutting use when the Texas grid operator asks brought USD 1,109 thousand in the nine months.",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+    "said": "Demand response service revenue 251 389 1,109 1,057 ... including approximately $870 thousand of nonrecurring revenue from the KULR contract termination",
+    "publisher": "Soluna Holdings"
+   },
+   "computed": [
+    {
+     "figure": "31.8",
+     "how": "31790/1000"
+    },
+    {
+     "figure": "16.3",
+     "how": "16300/1000"
+    },
+    {
+     "figure": "2.4",
+     "how": "(31790-27361-2052)/1000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09-14",
+   "what": "ERCOT conditionally classed Soluna's 100 MW Dorothy campus as base load in its Batch Zero study, after the 166 MW at Kati, so that 266 MW of the company's Texas connections are to be kept and spared further study.",
+   "kind": "market design or grid operator's rule",
+   "parties": "ERCOT; Soluna Holdings",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.solunacomputing.com/news/soluna-secures-conditional-base-load-position-for-project-dorothys-100-mw-in-ercot-batch-zero/",
+   "title": "Soluna Secures Conditional Base Load Position for Project Dorothy's 100 MW in ERCOT Batch Zero",
+   "said": "ERCOT has conditionally classified its 100 MW Project Dorothy campus as Base Load in Batch Zero. The classification follows last week’s conditional Base Load position for the full 166 MW at Project Kati. ... 266 megawatts across both of our Texas campuses is now conditionally classified as base load ... A Base Load classification preserves a project’s interconnection capacity based on prior study work and exempts it from further reliability evaluation or megawatt allocation within the study.",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The class still waited on ERCOT's checks in mid-November, and a request for 50 MW more at Dorothy was under study.",
+    "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+    "said": "These classifications preserve existing capacity and exempt it from further reliability evaluation and megawatt allocation in the Batch Zero study, pending completion of ERCOT’s verification process. An additional 50 MW request at Dorothy is under study.",
+    "publisher": "Soluna Holdings"
+   }
+  },
+  {
+   "gap": "CAISO's updated transmission plan models 4,634 GWh of wind and solar",
+   "date": "2026-08-27",
+   "what": "CAISO's updated transmission plan models 4,634 GWh of wind and solar power curtailed in 2035, 2.10% of what the plants could make. Of that, 1,315 GWh is in the plan's offshore wind zone at Diablo Canyon, 9.30% of what that wind could make; without it the figure is 3,319 GWh (computed).",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+   "title": "2025-2026 Transmission Plan, updated 27 August 2026",
+   "said": "Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... OSW-Diablo Canyon 12,819 1,315 14,134 9.30% 12,273 1,861 14,134 13.17% ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-08-27",
+    "what": "For 2040 the same plan models 18,177 GWh cut, 6.15%, of which 6,658 GWh is in the Fresno area.",
+    "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+    "said": "PG&E Fresno 20,773 843 21,616 3.90% 39,586 6,658 46,244 14.40% ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "3319",
+     "how": "4634-1315"
+    }
+   ]
+  },
+  {
+   "gap": "Alphabet agreed to buy Intersect for USD 4.75 billion in cash",
+   "date": "2025-12-22",
+   "what": "Alphabet agreed to buy Intersect for USD 4.75 billion in cash plus the assumption of debt. It left out Intersect's operating plants in Texas and its operating and planned ones in California, which stay an independent company backed by TPG Rise Climate, Climate Adaptive Infrastructure and Greenbelt Capital Partners.",
+   "kind": "acquisition or merger",
+   "parties": "Alphabet; Google; Intersect; TPG Rise Climate; Climate Adaptive Infrastructure; Greenbelt Capital Partners",
+   "law": false,
+   "rank": 1,
+   "url": "https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx",
+   "title": "Alphabet Announces Agreement to Acquire Intersect to Advance U.S. Energy Innovation",
+   "said": "Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition. Those assets continue to operate as an independent company, supported by existing investors TPG Rise Climate, Climate Adaptive Infrastructure, and Greenbelt Capital Partners.",
+   "publisher": "Alphabet",
+   "state": {
+    "is": "followed",
+    "date": "2026-03-10",
+    "what": "Alphabet completed the purchase for USD 5.9 billion, after purchase price adjustments.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+    "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments.",
+    "publisher": "Alphabet"
+   }
+  },
+  {
+   "gap": "Jupiter Power, a battery owner based in Austin, announced USD 1.4",
+   "date": "2026-09-16",
+   "what": "Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan, closed in four deals between April and July 2026. Two of them, USD 536 million and USD 258 million, pay for five batteries in Texas alone; USD 294 million pays for two in Michigan; USD 281 million covers two in Texas and one in Michigan.",
+   "kind": "private round or project finance",
+   "parties": "Jupiter Power; HSBC; SMBC; AB CarVal; Nuveen; ING Capital; Societe Generale; MUFG",
+   "law": false,
+   "rank": 2,
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "title": "Jupiter Power Secures $1.4 Billion in Project Financing for Ten Utility-Scale Battery Energy Storage Projects",
+   "said": "$1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... a $536 million senior secured facility ... This will finance the construction of three other Texas projects ... a $281 million senior secured note issuance ... Tidwell Prairie I and St. Gall II in Texas, and Tibbits in Michigan. ... a $294 million financing package ... Grand Basin and Voyager I, a two-project BESS portfolio in Michigan ... a $258 million senior secured facility ... in April to finance the development and construction of Callisto II and Pamela Heights I, two Texas projects",
+   "publisher": "Jupiter Power",
+   "state": {
+    "is": "final",
+    "date": "2026-07",
+    "what": "All four deals had closed by July 2026. The ten batteries come to 1,500 MW and 3,600 MWh.",
+    "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+    "said": "totaling 1,500 MW / 3,600 MWh of capacity. ... Closing between April and July 2026",
+    "publisher": "Jupiter Power"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-27",
+   "what": "IREN, whose data centers include Childress in Texas, told that it had begun to take out its Bitcoin machines to make room for AI. Its programs to cut use when the grid needs it brought USD 10.4 million in the year to June 2026, against USD 7.7 million the year before (computed).",
+   "kind": "other",
+   "parties": "IREN",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+   "title": "Form 10-K for the year ended June 30, 2026",
+   "said": "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... Childress, Texas, United States 750MW ... a $2.7 million increase in demand response program income at the Group’s site at Childress. ... Demand response program income $ 10,407 $ 7,715 $ 1,566",
+   "publisher": "IREN",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "In July to September 2026 the company's other operating income fell to USD 2 million from USD 4 million a year earlier, mainly because Childress earned less from those programs.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+    "said": "Other operating income for the three months ended September 30, 2026 and 2025 was $2 million and $4 million, respectively. The decrease was primarily due to lower demand response program income at our site at Childress during the three months ended September 30, 2026.",
+    "publisher": "IREN"
+   },
+   "computed": [
+    {
+     "figure": "10.4",
+     "how": "10407/1000"
+    },
+    {
+     "figure": "7.7",
+     "how": "7715/1000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-03-18",
+   "what": "Wind and solar reached 86.77% of the power in use on ERCOT's grid, a record at that date, at 10:33 on 18 March 2026: they made 43,399 MW while 2,148 MW more was being cut.",
+   "kind": "record or published count",
+   "parties": "ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ercot.com/files/docs/2026/04/13/8-System-Operations-Update.pdf",
+   "title": "Item 8: System Operations Update, Board of Directors Meeting, April 20-21, 2026",
+   "said": "The renewable penetration record of 86.77% was set on 3/18/26 at 10:33 (yellow line). Renewable generation at the time of the record was 43,399 MW and Wind/Solar curtailment was 2,148 MW.",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "final",
+    "date": "2026-04-20",
+    "what": "The first page of the same paper gives the cut as 2,231 MW, so the two pages differ by 83 MW (computed).",
+    "url": "https://www.ercot.com/files/docs/2026/04/13/8-System-Operations-Update.pdf",
+    "said": "Renewable generation was recorded as 43,399 MW and wind/solar curtailment Board of Directors Meeting was 2,231 MW. ... Wind/Solar curtailment was 2,148 MW.",
+    "publisher": "ERCOT",
+    "computed": [
+     {
+      "figure": "83",
+      "how": "2231-2148"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-21",
+   "what": "Silicon Valley Power, the city utility of Santa Clara, California, and Emerald AI announced a pilot in which data centers cut their use on the utility's signal in the hours of peak load, to free room on the grid for more of them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Silicon Valley Power; Emerald AI; NVIDIA",
+   "law": false,
+   "rank": 2,
+   "url": "https://emerald.ai/blog/silicon-valley-power-and-emerald-ai-launch-pilot-to-demonstrate-flexible-data-centers-in-santa-clara",
+   "title": "Silicon Valley Power and Emerald AI Launch Pilot to Demonstrate Flexible Data Centers in Santa Clara and Unlock Power Capacity for AI",
+   "said": "April 21, 2026 - Silicon Valley Power (SVP), the municipally owned utility of the City of Santa Clara, and Emerald AI today announced a pilot program ... the data center will precisely respond to SVP signals to support the grid during periods of peak load, while protecting AI workload performance. By proving that advanced computing facilities can dynamically adjust their power usage, the pilot aims to unlock additional capacity across SVP's network.",
+   "publisher": "Emerald AI",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-25",
+    "what": "By August 2026 the utility had a program that gives a data center more access to the grid in exchange for flexible use it can check and call on.",
+    "url": "https://emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "Emerald AI partnered with Silicon Valley Power to launch its first-in-the-nation Flexible Load Interconnection Program, which grants data centers expanded grid access in exchange for verified, dispatchable flexibility.",
+    "publisher": "Emerald AI"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://gridcare.ai/",
+   "why": "the site's robots file shuts out automated readers; GridCARE's cells rest on its investor's copy of the release"
+  },
+  {
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/05/renewable-energy-curtailment-offers-a-surplus-opportunity-for-texas-data-centers",
+   "why": "the robots file cannot be read (HTTP 403)"
+  }
+ ]
+}

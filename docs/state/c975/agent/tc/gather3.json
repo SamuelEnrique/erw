@@ -1,0 +1,362 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "editor, tc 3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Pearl Street Technologies",
+   "role": {
+    "value": "Makes SUGAR, software with which grid operators run connection studies faster. The Southwest Power Pool and the Midcontinent ISO have deployed SUGAR, the company says. A customer quoted on its page says that a step in building the study model, which took three to four weeks and up to two months, now takes about a week or less",
+    "url": "https://pearlstreettechnologies.com/transmission-providers/",
+    "said": "SUGAR™ helps transmission providers manage an increasing volume of interconnection applications by accelerating time-consuming study processes. ... Follow the lead of SPP and MISO, both of which have deployed SUGAR™ ... Previously it would take our engineers, using the brute-force engineering judgment method, three to four weeks, up to two months, to get these models to a solved, converged state. Pearl Street can do that for us in about a week or less.",
+    "publisher": "Pearl Street Technologies",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "TS Conductor",
+   "role": {
+    "value": "Makes an advanced conductor that it says gives a line 2 to 3 times more capacity. It says that Montana-Dakota Utilities finished rewiring 11 miles of 230 kV line with it a year ahead of schedule and saved 40% of the estimated construction cost",
+    "url": "https://tsconductor.com/",
+    "said": "TS Conductor is the most capital-efficient path to 2–3× more capacity. ... Montana-Dakota Utilities (MDU) – Napoleon to Heskett DETAILS MDU completed a 11-mile reconductoring project on a 230kV line ... The project saved 40% on estimated construction costs. Reconductoring was completed a year ahead of schedule",
+    "publisher": "TS Conductor",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "role": {
+    "value": "Makes GridInterConnect, software in which transmission providers run requests to connect from application to commissioning. The company says that it can bring delays in the queue down from 30 months to 12 or less",
+    "url": "https://www.gridunity.com/gridinterconnect-for-transmission",
+    "said": "GridInterConnect for Transmission Streamlining Transmission Interconnection from Request to Commissioning Drive interconnection queue delays down from 30 to 12 months or less with GridUnity's data-driven Interconnection solutions. ... from application submission through study and final commissioning",
+    "publisher": "GridUnity",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "its about, careers, lab and news pages, all read 22 December 2026: none says who owns it",
+    "owner": "the same pages; SEC's company search is closed to readers by its robots file",
+    "round": "the same pages: they name only its own spending and a federal grant"
+   }
+  },
+  {
+   "name": "CTC Global",
+   "owner": {
+    "value": "Greenbelt Capital Partners, among others",
+    "as": "investors",
+    "url": "https://www.greenbeltcapital.com/portfolio.html",
+    "said": "Greenbelt Capital Partners portfolio ... CTC Global Advanced conductors for high-voltage transmission cables enabling grid modernization and capacity expansion.",
+    "publisher": "Greenbelt Capital Partners"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "its own site cannot be read; Greenbelt lists it in its portfolio on 22 December 2026 and does not say private",
+    "round": "the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The deadline to begin construction passed for wind and solar plants",
+   "date": "2026-07-04",
+   "what": "The deadline to begin construction passed for wind and solar plants that want the clean electricity tax credits without a date for entering service; those begun later must be in service by the end of 2027.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "U.S. Congress; Internal Revenue Service; wind and solar developers",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, memorandum opinion, on the law as amended",
+   "said": "As amended, both tax credits remain available for wind and solar projects that begin construction on or before July 4, 2026. ... However, wind projects and solar projects that begin construction after that date are not eligible for the credits unless the eligible facilities are placed in service on or before December 31, 2027.",
+   "publisher": "U.S. District Court for the District of Columbia",
+   "state": {
+    "is": "final",
+    "date": "2026-07-04",
+    "what": "How long a plant that began in time has depends on the year it was begun. It is taken to have been built without a break if it is in service no more than four calendar years after that year: by the end of 2028 for a start in 2024, of 2029 for 2025 and of 2030 for 2026 (computed). The IRS set this for the older credits and the newer ones alike. A plant that is later can still qualify, if the facts and circumstances show that work on it was continuous.",
+    "url": "https://www.irs.gov/irb/2022-52_IRB",
+    "said": "for purposes of the Physical Work Test and Five Percent Safe Harbor, taxpayers must demonstrate either continuous construction or continuous efforts (Continuity Requirement) ... Whether a taxpayer meets the Continuity Requirement under either test is determined by the relevant facts and circumstances. ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began for purposes of ... Taxpayers may rely on the Continuity Safe Harbor provided the facility is placed in service no more than four calendar years after the calendar year during which construction began.",
+    "publisher": "Internal Revenue Service"
+   }
+  },
+  {
+   "gap": "The U.S. District Court for the District of Columbia struck down",
+   "date": "2026-06-06",
+   "what": "The U.S. District Court for the District of Columbia struck down IRS Notice 2025-42, which had let most wind and solar projects show that they had begun construction only by physical work. The court vacated the notice in full, for everyone, and sent it back to the IRS, four weeks before the deadline of 4 July 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "U.S. District Court for the District of Columbia; Internal Revenue Service; Oregon Environmental Council",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, memorandum opinion",
+   "said": "MEMORANDUM OPINION (June 6, 2026) ... the Court concludes that it may decide the claims of five of the seven Plaintiffs, that the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... all wind and most solar projects completed after the end of 2027 will be eligible for the Section 45Y production tax credit and the Section 48E investment tax credit only if \"physical work of a significant nature begins\" on or before July 4, 2026. ... The Court declines to limit the relief granted in this manner.",
+   "publisher": "U.S. District Court for the District of Columbia",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-04",
+    "what": "The government's 60 days to appeal ended on 5 August 2026 with no notice of appeal, the law firm Clifford Chance wrote on 4 September. The one ordinary step left was to ask for more time by the close of business that day; without it, the ordinary ways to appeal would be used up. Developers could then look again at how they show a start made on or after 2 September 2025, above all where a project had also met the 5% test by 4 July 2026. The IRS may still write new guidance.",
+    "url": "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/IRS%20Notice%202025-42%20Appeal%20Deadline%20Nears.pdf",
+    "said": "September 04, 2026 ... The government had 60 days from entry of judgment to file a notice of appeal. The government’s appeal window expired on August 5, 2026. ... it must do so by close of business September 4, 2026 (today). ... As of the date of this publication, the government has not filed a notice of appeal. ... the government’s ordinary direct-appeal options would be exhausted. ... projects which began construction on or after September 2, 2025. ... where such projects have also met the 5% test on or before July 4, 2026. ... The vacatur does not prevent Treasury or the IRS from issuing new beginning of construction guidance.",
+    "publisher": "Clifford Chance"
+   }
+  },
+  {
+   "gap": "Crux, a finance platform for clean energy, estimated that by mid-2026",
+   "date": "2026-02-24",
+   "what": "Crux, a finance platform for clean energy, estimated in February 2026 that by the middle of the year about 170 GW of wind and solar would have secured tax credits by an early start of construction. About 70 GW of it was secured under the older credits, and the rest under the credits that replaced them. It counted announced projects not yet in service against each start date, from 31 December 2024 to 4 July 2026.",
+   "kind": "record or published count",
+   "parties": "Crux",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays",
+   "title": "The state of clean energy finance in 2025: Q&A with Crux's Katie Bays",
+   "said": "Last updated: February 24, 2026 ... the volume of projects that had been announced but had not yet entered service based upon the various safe-harbor milestones ... whether December 31, 2024, all the way through July 4, 2026. ... Our estimate is that by mid-2026, roughly 170 gigawatts of wind and solar capacity will be safe harbored into either the legacy tax credits or a technology-neutral tax credit. Of that, we estimate about 70 gigawatts are safe harbored into the legacy tax credit rules.",
+   "publisher": "Crux",
+   "state": {
+    "is": "final",
+    "date": "2026-02-24",
+    "what": "The estimate was made before the deadline of 4 July 2026. Crux says that some large investors prefer projects under the older credits.",
+    "url": "https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays",
+    "said": "Last updated: February 24, 2026 ... some large tax equity investors do have a stated preference for projects that are eligible for legacy tax credits.",
+    "publisher": "Crux"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-12",
+   "what": "The IRS issued guidance on the foreign sourcing rule for the clean electricity credits: how a developer works out whether a plant or a storage project has had material assistance from a prohibited foreign entity, which would shut it out of the credits.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Internal Revenue Service; U.S. Department of the Treasury",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.irs.gov/newsroom/news-releases-for-february-2026",
+   "title": "News releases for February 2026",
+   "said": "Feb. 12, 2026 ... The Department of the Treasury and the Internal Revenue Service today issued a notice providing guidance for determining whether electricity-producing qualified facilities, energy storage technologies, or eligible components are receiving material assistance from a prohibited foreign entity (PFE) and would be ineligible for certain energy tax credits.",
+   "publisher": "Internal Revenue Service",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-12",
+    "what": "The rule turns on the start of construction too: it reaches plants and storage whose construction begins after 31 December 2025, so a start made by then is free of it. The guidance is interim; the Treasury and the IRS say that proposed regulations are to follow.",
+    "url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf",
+    "said": "This notice describes interim guidance regarding restrictions to certain energy credits ... intend to issue more comprehensive proposed regulations ... a qualified facility does not include any facility for which construction begins after December 31, 2025, if the construction of such facility includes any material assistance from a PFE ... energy storage technology does not include any property the construction of which begins after December 31, 2025",
+    "publisher": "Internal Revenue Service"
+   }
+  },
+  {
+   "gap": "About 549 GW of capacity had a draft or signed interconnection",
+   "date": "2026-06",
+   "what": "About 549 GW of capacity had a draft or signed interconnection agreement at the end of 2025 but was not yet operating, Berkeley Lab counted: 256 GW of solar, 161 GW of storage, 76 GW of wind and 45 GW of gas.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "549 GW of capacity already has a draft or executed interconnection agreement (IA) but has not yet reached commercial operations ... including 256 GW of solar, 161 GW of storage, 76 GW of wind, and 45 GW of gas.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Set against the requests still active, Berkeley Lab prints a smaller figure: 536 GW, or 26% of the active capacity, had a draft or signed agreement. By technology that is 32% of solar, 33% of wind, 22% of storage and 18% of gas. It counts requests that are suspended, or on hold, apart from the active ones.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "The implication of “suspended” differs by balancing area but generally means the request is on hold ... 26% (536 GW) has a draft or executed interconnection agreement (IA) ... 32% of solar has a draft or signed IA, 18% of gas, 33% of wind, and 22% of storage",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "The sample behind Berkeley Lab's median waits changed between 2024 and",
+   "date": "2026-06",
+   "what": "The sample behind Berkeley Lab's median waits changed between 2024 and 2025, so a small rise or fall can come from the mix of grids and not from the queues. For the wait from request to operation, which eased slightly in 2025, the Midcontinent ISO gave many projects in 2024 and none in 2025, the Southwest Power Pool gave far more than before, and the utilities of the Southeast gave 19, down from 55. For the wait from request to signed agreement the mix moved less: Texas, where that step is usually shorter, gave 153 projects in 2024 and 225 in 2025, a little under half of the sample in both years.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ISO-NE 5 19 16 8 19 19 10 MISO 68 57 73 75 76 60 108 ... Southeast 33 12 10 5 1 0 0 West 55 50 35 26 60 12 11 ... came from ERCOT, which typically has relatively shorter durations ... has trended up, but declined slightly in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 29 36 21 26 27 45 0 ... SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The wait to a signed agreement leaves out several large regions: for agreements of 2024 and 2025 the sample holds no project of PJM, the New York ISO or the utilities of the Southeast. Berkeley Lab says that a large part of its data for those two years is from Texas, and that the dates of recent agreements could not be had from several regions.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... NYISO 14 24 35 8 23 0 0 PJM 29 26 35 10 0 0 0 ... Southeast 33 12 10 5 1 0 0 ... A large portion of the 2024-2025 data in this analysis are from ERCOT. ... execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "ERCOT, the Texas grid operator, told its Board that 1,847 requests",
+   "date": "2026-12-07",
+   "what": "ERCOT, the Texas grid operator, told its Board that 1,847 requests to connect power plants, 461 GW in all, were active at the end of October 2026: 160 GW of batteries, 152 GW of solar, 95 GW of gas, 50 GW of wind and 5 GW of other plants. Projects it has marked inactive are not in the count.",
+   "kind": "record or published count",
+   "parties": "ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+   "title": "Item 11: Interconnection and Grid Analysis Update, Board of Directors Meeting, December 7-8, 2026",
+   "said": "December 7-8, 2026 ... 1,847 active generation interconnection requests totaling 461 GW as of October 31, 2026 Solar 152 GW, Wind 50 GW, Gas 95 GW, Battery 160 GW / 384 GWh, and Other 5 GW (Excludes capacity associated with projects designated as Inactive per Planning Guide Section 5.2.5)",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Gas is what grows, and fast: its requests stood at 95 GW, up from 48 GW one year before. The papers of June and September 2026 had 65 GW and 80 GW.",
+    "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+    "said": "There are now 95 GW of natural gas generation ... in interconnection requests, up from 48 GW one ... year ago ... Gas generation interconnection requests are 95 GW, up from 80 ... GW in the Sept. update and 65 GW in the June update",
+    "publisher": "ERCOT"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-01",
+   "what": "In Texas a new power plant began to carry part of its own connection cost. For agreements signed after 31 December 2025, the generator pays what its transmission company spends on the interconnection facilities above an allowance: USD 14 million at 138 kV or less and USD 20 million at a higher voltage, both in amounts of 2024 that are adjusted each year. For agreements signed by that day the transmission company pays for all new transmission facilities.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf",
+   "title": "16 TAC 25.195, Terms and Conditions for Transmission Service",
+   "said": "If the SGIA between the transmission-level generator and the TSP is executed on or before December 31, 2025, then the TSP is responsible for the cost of installing any new transmission facilities. ... is executed after December 31, 2025, then the interconnecting transmission-level generator is responsible for all costs of installing interconnection facilities that are incurred by the TSP that exceed the allowance ... 138 kV or less, the allowance beginning on January 1, 2026, is based on the 2024 amount of $14,000,000 ... higher than 138kV, the allowance beginning on January 1, 2026, is based on the 2024 amount of $20,000,000",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "Upgrades to the wider grid stay with the transmission company. The company may collect the cost above the allowance before it builds, and the allowance follows the US consumer price index.",
+    "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf",
+    "said": "The TSP is responsible for the costs of installing any transmission system upgrades deemed necessary by the TSP. ... The annual adjustment will be proportional to the third quarter to third quarter percentage change in the national Consumer Price Index ... The TSP may collect such costs as a contribution in aid to construction prior to procuring, designing, and constructing",
+    "publisher": "Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-08",
+   "what": "Voltus, which pays businesses and homes to cut or shift their use of power and sells the result into the power markets, raised a USD 225 million Series D led by Generation Investment Management, with Activate Capital and Vitol as co-leads.",
+   "kind": "private round or project finance",
+   "parties": "Voltus; Generation Investment Management; Activate Capital; Vitol",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.voltus.co/press/voltus-series-d-funding",
+   "title": "Voltus Raises $225 Million to Make Flexibility Foundational to the Grid",
+   "said": "SAN FRANCISCO, October 8, 2026 ... Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol.",
+   "publisher": "Voltus",
+   "state": {
+    "is": "final",
+    "date": "2026-10-08",
+    "what": "The round is announced. Voltus works with capacity that is already on the grid, not with plants that wait to connect to it.",
+    "url": "https://www.voltus.co/press/voltus-series-d-funding",
+    "said": "it taps the latent capacity in batteries, cooling systems, and industrial processes at thousands of businesses and homes, and dispatches it into electricity markets every day. ... the fastest, most cost effective and lowest-carbon source of new capacity is often the one already connected to the grid",
+    "publisher": "Voltus"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-08",
+   "what": "VEIR, which makes superconducting power delivery systems for AI data centers, closed a USD 110 million Series C led jointly by Matter Venture Partners and Tyche Partners.",
+   "kind": "private round or project finance",
+   "parties": "VEIR; Matter Venture Partners; Tyche Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://veir.com/news/fundraising-announcement-series-c",
+   "title": "VEIR Raises $110 Million Series C to Accelerate Commercialization of Superconducting Power Delivery Technology for AI Data Centers",
+   "said": "October 8, 2026 ... VEIR, a U.S.-based designer and manufacturer of superconducting power delivery systems for AI data centers, today announced the closing of an oversubscribed $110 million Series C financing round co-led by Matter Venture Partners and Tyche Partners",
+   "publisher": "VEIR",
+   "state": {
+    "is": "final",
+    "date": "2026-10-08",
+    "what": "The round is closed and brings what the company has raised to USD 225 million.",
+    "url": "https://veir.com/news/fundraising-announcement-series-c",
+    "said": "today announced the closing of an oversubscribed $110 million Series C financing round ... brings the company’s total capital raised to $225 million.",
+    "publisher": "VEIR"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-28",
+   "what": "GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter.",
+   "kind": "record or published count",
+   "parties": "GE Vernova",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+   "title": "GE Vernova reports strong third quarter 2026 financial performance",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
+   "publisher": "GE Vernova",
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "Orders run far ahead of deliveries: in the first nine months of 2026 the company took orders for 36.7 GW of gas turbines and delivered 12.8 GW.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+    "said": "Nine months ended September 30 Orders in units 2026 2025 2026 2025 ... Gas Turbine Gigawatts 16.6 7.4 36.7 19.6 ... Sales in units 2026 2025 2026 2025 ... Gas Turbine Gigawatts 5.3 4.0 12.8 12.2",
+    "publisher": "GE Vernova"
+   }
+  },
+  {
+   "gap": "Tapestry published the final results of the first live use of",
+   "date": "2026-11-10",
+   "what": "Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process. By its own account the first review of those papers went from two months to less than 24 hours, at a median of 6 minutes and 15 seconds an application; that leaves out the engineering studies.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Tapestry; PJM Interconnection, L.L.C.",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1",
+   "title": "Field Notes: HyperQ deployment in PJM's Cycle 1",
+   "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... at a median runtime of 6 minutes and 15 seconds per application. ... 2 months -> < 24 hours Faster intake and initial review of site control documentation ... operational performance for initial site control evaluations, not the entirety of downstream technical or engineering study ... In its first live deployment",
+   "publisher": "Tapestry",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "PJM, quoted on Tapestry's page, calls the results preliminary and a promising basis for the pace it needs to reach its target of a 12-month process, with its own experts in control. Tapestry says it is now applying the method to checking technical data.",
+    "url": "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1",
+    "said": "HyperQ’s preliminary results demonstrate a repeatable model ... while keeping our PJM subject matter experts in absolute control, HyperQ provides a promising basis for the foundational velocity needed to hit PJM’s target 12-month interconnection timeline. ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation",
+    "publisher": "Tapestry"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.gridcare.ai/",
+   "why": "robots.txt shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.verse.inc/",
+   "why": "robots.txt shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.ferc.gov/news-events/news",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://insidelines.pjm.com/",
+   "why": "robots.txt cannot be read (HTTP 202)"
+  },
+  {
+   "url": "https://ctcglobal.com/",
+   "why": "robots.txt cannot be read (HTTP 202)"
+  },
+  {
+   "url": "https://www.endeavourcapital.com/portfolio/",
+   "why": "robots.txt cannot be read"
+  },
+  {
+   "url": "https://www.courtlistener.com/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://www.prweb.com/releases/ts-conductor-raises-60-million-from-industry-leading-investors-to-expand-us-production-of-high-capacity-power-lines-302207238.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+   "why": "robots.txt disallows it"
+  }
+ ]
+}

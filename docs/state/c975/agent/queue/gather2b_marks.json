@@ -1,0 +1,62 @@
+{
+ "by": "second reader, queue 2b",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note: by Clifford Chance's briefing of 4 September 2026 no appeal had been filed when the 60 days ended on 5 August; no later appeal or new IRS notice was found."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Note: FERC accepted the process subject to condition; that the charge is published before each year's requests stands in the commissioner's concurrence attached to the order."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The page gives the board's step of 17 November 2026 but does not say that this is the first portfolio planned with the new process. That is true, by SPP's draft report linked from the page ('the first portfolio developed under the Consolidated Planning Process', spp.org/Documents/78379): add that report as the source, or leave the words out."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Note: the table counts requests under the Resource Interconnection Standards and does not name Cluster 15; its 145 is the same count as the cluster's."
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The claim says a load that withdraws after the study has allotted it capacity gives up part of its security, but by (h)(1)(B) of the rule two classes get all of it back, less what they owe: those of sections 9.2.1.1(1)(e) and 9.2.1.1(1)(g) of the guide. ERCOT's audit of 10 December 2026 counts 57 loads, 31,215 MW, in class (e) alone, against 14 in class (f). The 20%, the 50%, the security of the standard agreement and the forfeit are right. The second reader missed this in the first writing of the cell."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

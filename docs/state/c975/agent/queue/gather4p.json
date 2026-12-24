@@ -1,0 +1,239 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "editor, queue 4p",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-23",
+   "what": "PowerWorld publishes the prices of Simulator, its power flow software, for commercial buyers. The base package costs USD 11,000 for a first license, USD 5,500 for each further one and USD 33,000 for a site license, which covers all users at one location. Add-ons are priced apart.",
+   "kind": "other",
+   "parties": "PowerWorld Corporation",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+   "title": "Simulator Pricing",
+   "said": "PowerWorld Simulator solves fully functional power flows ... Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. ... First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 ... *A site license allows for an unlimited number of installations or concurrent instances utilized by users physically working at one geographic location",
+   "publisher": "PowerWorld Corporation",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-23",
+    "what": "The prices stand on the page on the day read. The yearly renewal of support, now 28% of the license's price, goes to 30% on 1 June 2027.",
+    "said": "commercial users may renew the maintenance agreement at what is currently 28% but on June 1, 2027, will increase to 30% of the corresponding license’s price at that time.",
+    "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+    "publisher": "PowerWorld Corporation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "CAISO's report on its older study groups gives a reason for each withdrawal, and the usual one is a request by the developer. Three exits of 2026 bear another, a deficiency that was not cured: Mount Laguna Wind 2 (400 MW, 19 June), Gnarly Osage (300 MW, 16 July) and Greenwood Energy Storage (250 MW, 12 August), 950 MW together (computed). The first and the last show an executed agreement.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO); Mount Laguna Wind 2; Gnarly Osage; Greenwood Energy Storage",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Reason for ... Withdrawal ... MOUNT LAGUNA WIND 2 1429 4/28/2017 5/1/2017 WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400 Energy Only ... Executed Failure to Cure ... Deficiency ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 ... IC Request ... GREENWOOD ENERGY 2121 4/6/2021 4/15/2021 WITHDRAWN 8/12/2026 C14 Storage Batter 252 250 Full Capacity ... Executed Failure to Cure STORAGE ... Deficiency ... GNARLY OSAGE 2157 4/1/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Storage Batter 304.3999 300 Energy Only ... Failure to Cure ... Deficiency",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "Four other exits of 2026, all at the developer's request, show a terminated agreement: Ajo Power Bank (120 MW), Sandpiper Storage (200 MW), Scafell Storage (50 MW) and Ariella Solar (160 MW), 530 MW together (computed).",
+    "computed": [
+     {
+      "figure": "530",
+      "how": "120 + 200 + 50 + 160"
+     }
+    ],
+    "said": "AJO POWER BANK 1442 4/5/2018 4/16/2018 WITHDRAWN 9/16/2026 C11 Storage Batter 124.30 120 Energy Only ... Terminated IC Request ... SANDPIPER STORAGE 1657 4/2/2019 4/15/2019 WITHDRAWN 5/13/2026 C12 Storage Batter 200 200 Partial Capacity ... Terminated IC Request ... SCAFELL STORAGE 1820 4/12/2020 4/15/2020 WITHDRAWN 5/21/2026 C13 Storage Batter 52 50 Energy Only ... Terminated IC Request ... ARIELLA SOLAR 2017 4/14/2021 4/15/2021 WITHDRAWN 3/4/2026 C14 Photovoltaic Stora Solar Batte 163.2680 163.2680 160 Energy Only ... Terminated IC Request",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "950",
+     "how": "400 + 300 + 250"
+    }
+   ]
+  },
+  {
+   "gap": "FERC denied Oklo's complaint against the removal of its 750 MW project",
+   "date": "2026-09-24",
+   "what": "FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01. The case turned on the corrected computer model of the plant, which showed that only its 300 MW of fuel cells would be stable, and not its nuclear and gas units. FERC found that an applicant has only one chance to correct the faults PJM first finds. It added that Oklo can still correct the faults and submit the project to the next cycle, Cycle 02.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Oklo; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "title": "Oklo Inc. v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-101-000",
+   "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Cycle 01 ... entitle the Applicant to only one opportunity to cure PJM's initial deficiency notice ... PJM found that Oklo's cure model only demonstrated that the 300 MW IBR (fuel cell) portion of the 750 MW facility would be stable, rather than showing that the entire 750 MW Project, including the nuclear and natural gas units would be stable. ... While we deny the complaint, we note that Oklo can still cure the additional errors and submit the Project to PJM’s Cycle 02.",
+   "publisher": "Federal Energy Regulatory Commission (its order, on PJM's site)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-06",
+    "what": "Oklo told its investors of the loss in its report for the third quarter of 2026. It calls the project an early-stage one in Virginia, separate from its application for a campus in Ohio.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+    "said": "We have experienced an adverse outcome in this process. FERC denied our complaint challenging PJM Interconnection, L.L.C.'s (\"PJM\") withdrawal of an interconnection request for an early-stage potential project in Virginia. That proceeding concerned a request separate from the Ohio campus application. ... Date: November 6, 2026",
+    "publisher": "Oklo, filed at the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "Eight states that sued over offshore wind leases said that by 22",
+   "date": "2026-09-22",
+   "what": "Eight states that sued over offshore wind leases said that by 22 September 2026 the federal government had agreed to pay developers more than USD 4 billion to cancel such leases. The count is theirs, and so is the claim that the payments, from a fund for judgments and settlements, are unlawful. The complaint names a payment for five developers: USD 928 million for TotalEnergies, USD 765 million for Bluepoint Wind, USD 120 million for Golden State Wind, USD 765 million for four leases of Invenergy's affiliates and USD 1.22 billion for RWE. For Duke Energy it gives none. The projects of four of them in the New York Bight, those of Invenergy, TotalEnergies, Bluepoint Wind and RWE, could have added about 11.1 gigawatts (GW), the states say.",
+   "kind": "record or published count",
+   "parties": "State of New York and seven other states; US Department of the Interior",
+   "law": false,
+   "rank": 1,
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "title": "State of New York et al. v. U.S. Department of the Interior et al., complaint, District of Maine",
+   "said": "for a payment of $928 million ... reimburse the companies $765 million and $120 million, respectively ... to cancel four leases held by Invenergy affiliates in the New York Bight, Gulf of Maine, and Central Coast of California in exchange for paying the developers $765 million ... As of September 22, 2026, Federal Defendants have, in violation of law, committed to pay more than $4 billion in taxpayer money from the Judgment Fund to cancel offshore wind leases ... Duke Energy’s former lease in the Carolina Long Bay, and in early August 2026, RWE U.S. Offshore announced that Interior would pay it $1.22 billion to cancel three leases ... Together, the canceled Invenergy, TotalEnergies, Bluepoint Wind, and RWE wind projects in the New York Bight could have added approximately 11.1 gigawatts of generating capacity",
+   "publisher": "State of New York and seven other states (their complaint)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Massachusetts announced on 15 December 2026 that eight states are also suing over RWE's lease off New York and New Jersey, for which it was paid USD 1.1 billion.",
+    "url": "https://www.mass.gov/news/ag-campbell-challenges-trump-administrations-unlawful-settlement-with-rwe-to-cancel-offshore-wind-lease",
+    "said": "12/15/2026 ... Massachusetts Attorney General Andrea Joy Campbell joined seven other state attorneys general in suing the Trump Administration for unlawfully paying German offshore wind developer RWE $1.1 billion to abandon a major offshore wind project off the coast of New York and New Jersey ... The lawsuit challenges the administration's cancellation of RWE's lease and an agreement",
+    "publisher": "Massachusetts Attorney General"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-05",
+   "what": "Under CAISO's rules in the form in force from 5 August 2026 the charge for leaving grows with the study a project has reached. It is the greater of the study deposit and a second sum. That sum is two times the project's share of study costs in the cluster study, 5% of its estimated network upgrade costs in the restudy, 10% in the facilities study, and 20% once it has signed its interconnection agreement.",
+   "kind": "market design or grid operator's rule",
+   "parties": "CAISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/appendix-kk-resource-interconnection-standards-as-of-aug-05-2026.pdf",
+   "title": "Appendix KK, Resource Interconnection Standards, as of 5 August 2026",
+   "said": "Withdrawal Penalty will be the greater of: (1) the Interconnection Customer’s study deposit ... or (2) as follows ... during the Cluster Study ... two (2) times its actual allocated cost of all studies performed ... during the Cluster Restudy ... five percent (5%) of its estimated Network Upgrade costs. ... during the Interconnection Facilities Study ... ten percent (10%) of its estimated Network Upgrade costs. ... If Interconnection Customer has executed a GIA ... and subsequently withdraws its Interconnection Request or if Interconnection Customer’s Generating Facility otherwise does not reach Commercial Operation, that Interconnection Customer’s Withdrawal Penalty will be twenty percent (20%) of its estimated Network Upgrade costs.",
+   "publisher": "CAISO",
+   "state": {
+    "is": "final",
+    "date": "2026-08-05",
+    "what": "The rules name the penalty's start as well: a project that leaves before the first cluster study begins pays none.",
+    "said": "prior to the commencement of the initial Cluster Study, Interconnection Customer will not be subject to a Withdrawal Penalty.",
+    "url": "https://www.caiso.com/documents/appendix-kk-resource-interconnection-standards-as-of-aug-05-2026.pdf",
+    "publisher": "CAISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Berkeley Lab dates a large withdrawal in California by a rule of its own. For projects of CAISO's Cluster 15, the class of 2023, that were not filed again, it takes the deadline for filing again as the day of withdrawal.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; CAISO",
+   "law": false,
+   "rank": 2,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, slide deck, June 2026",
+   "said": "(3) For CAISO Cluster 15 projects that failed to resubmit, the resubmittal deadline is used as the withdrawal date.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The lab says too that the pause and the filing again of 2024 led to many withdrawals and to some changes in the capacity asked for.",
+    "said": "CAISO required Cluster 15 to pause due to FERC Order 2023 ... and resubmit in 2024, resulting in many withdrawals and some changes to requested capacity.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "PowerGEM, whose software grid operators use for interconnection analysis, took a growth",
+   "date": "2026-05-14",
+   "what": "PowerGEM, whose software grid operators use for interconnection analysis, took a growth investment from General Atlantic's BeyondNetZero fund and said it had bought Telos Energy, an engineering consultancy in power system analysis, resource planning and market forecasts.",
+   "kind": "private round or project finance",
+   "parties": "PowerGEM; General Atlantic; TA Associates; Telos Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "title": "PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy",
+   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy ... its recent acquisition of Telos Energy (Telos), an engineering consulting company that specializes in complex power system analysis, integrated resource planning, and market forecasting. ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis.",
+   "publisher": "TA Associates (PowerGEM's release)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-19",
+    "what": "PowerGEM went on buying: it acquired Power Info, whose software keeps and exchanges models of the power grid.",
+    "url": "https://power-gem.co/powergem-llc-acquires-power-info-llc/",
+    "said": "August 19, 2026 - PowerGEM, LLC has acquired Power Info, LLC, a provider of software that delivers an accelerated, more reliable way for power system engineers to model the power grid",
+    "publisher": "PowerGEM"
+   }
+  },
+  {
+   "gap": "FERC refused to let PJM return approximately USD 44.1 million of readiness",
+   "date": "2026-04-16",
+   "what": "FERC refused to let PJM return approximately USD 44.1 million of readiness deposits to Murphy Solar and Bells Solar, two projects of 126 MW each by affiliates of SunEnergy1. That is about USD 175,000 per MW (computed). The sum was at risk and is not a loss already fixed: under the tariff the deposits of those that leave first pay for grid upgrades left short of money, and what remains is refunded pro rata. FERC noted that 20 upgrades the two had helped to pay for still had to be funded.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Murphy Solar; Bells Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-04/ER26-1020-000.pdf",
+   "title": "Murphy Solar, LLC and Bells Solar, LLC, Order Denying Waiver Request, Docket No. ER26-1020-000",
+   "said": "(Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC ... Readiness Deposit funds will be applied to underfunded network upgrades on a pro-rata share ... If all underfunded network upgrades are made whole relative to the withdrawn New Service Requests, remaining Readiness Deposits will be refunded on a pro-rata share. ... two separate proposed 126 MW solar generating facilities ... Murphy and Bells are at risk of losing approximately $44.1 million in Readiness Deposits. ... 20 network upgrades to which those projects had previously contributed still remain and must be funded. ... Accordingly, we deny SE1 Parties' requested waiver.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC on 2 June 2026 to deny it. PJM said that the deposits forfeited in the whole study group do not cover the upgrades left short of money, and that the rest will have to be recovered from the developers that remain. No order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+    "publisher": "PJM Interconnection (its answer filed at FERC)",
+    "said": "in response to the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) ... the Commission should deny rehearing of its order denying the waiver requested by SE1 Parties. ... Docket No. ER26-1020-001 (May 14, 2026) ... in forfeited Readiness Deposits is available to fund the ... in TC1 network upgrade costs still remain underfunded, which will have to be recovered from the remaining TC1 Project Developers. ... June 2, 2026"
+   },
+   "computed": [
+    {
+     "figure": "175,000",
+     "how": "44.1 * 1000000 / (126 + 126)"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "Quoted connection costs in five areas outside the regional grid operators, PacifiCorp, the Bonneville Power Administration and three Duke Energy areas, are higher than in five regional operators' areas, Berkeley Lab found. That holds for recent projects of every status, withdrawn ones included, and the cost of upgrades to the wider network explains most of it.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; PacifiCorp; Bonneville Power Administration; Duke Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+   "said": "across 5 BAs (PAC, BPA, ... Duke Progress /Carolinas / Florida) ... Recent interconnection costs in our BA sample are higher than in ISOs ... from five ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status ... Network upgrade costs explain most of the differences ... even costs for withdrawn projects are higher in non-ISO BAs.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The lab adds that in these areas most requests withdraw after they receive cost estimates, and that only 15% of projects from before 2019 were in operation by the end of 2024.",
+    "said": "Most requests withdraw after ... receiving cost estimates, and only ... 15% of pre-2019 projects were ... online by end of 2024.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "CAISO reported how far its new intake rules had thinned Cluster 15",
+   "date": "2025-06-12",
+   "what": "CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity. CAISO parts the fall into two phases: the developers' choice whether to file again under the new process, and then the scoring and ranking of the projects.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf",
+   "title": "Summary of Cluster 15 Intake Scoring Results",
+   "said": "reduced to more manageable levels in two phases: the decision to re-submit interconnection requests under the new reformed process (including Order No. 2023 requirements) and the scoring and ranking of projects ... Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%",
+   "publisher": "California Independent System Operator",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "More requests have left since. By CAISO's count of requests under its present rules, the cluster study was finished for 145 in the fourth quarter of 2025 and a restudy for 102 in the second quarter of 2026. Developers withdrew 37 requests in the fourth quarter of 2025, and 8 and 15 in the second and third quarters of 2026.",
+    "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
+    "publisher": "California Independent System Operator"
+   }
+  }
+ ]
+}

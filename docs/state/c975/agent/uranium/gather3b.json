@@ -1,0 +1,54 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "gatherer, uranium 3b",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The NRC finalized a rule on contested hearings over reactor and other",
+   "date": "2026-10-30",
+   "what": "The NRC finalized a rule on contested hearings over reactor and other licence applications. It sets schedules meant to finish most cases in about a year and the simplest in roughly six months, and starts a hearing before the staff's technical review is done.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Nuclear Regulatory Commission",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-082",
+   "title": "NRC Finalizes Contested Hearing Rule, Will Resolve Simplest Cases Within Six Months",
+   "said": "October 30, 2026 ... today finalized a rule that overhauls the process for contested hearings on reactor and other licensing applications. The rule sets firm schedules designed to complete most cases in about a year and the simplest cases in roughly six months. ... Rather than waiting for NRC staff to finish their technical review, hearings will start as soon as practicable once a contested issue, or “contention,” is admitted.",
+   "publisher": "US Nuclear Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "The rule took effect on 3 December 2026 and covers proceedings noticed from that day on.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/html/2026-22443.htm",
+    "publisher": "US Nuclear Regulatory Commission, in the Federal Register",
+    "said": "Streamlining Contested Adjudications in Licensing Proceedings ... This final rule is effective on December 3, 2026, and applies to contested adjudicatory proceedings noticed on or after the effective date."
+   }
+  },
+  {
+   "gap": "Global Laser Enrichment's SILEX laser enrichment reached Technology Readiness Level 6, operation",
+   "date": "2025-10",
+   "what": "Global Laser Enrichment's SILEX laser enrichment reached Technology Readiness Level 6, operation under plant-like conditions, and an outside company confirmed it, its majority owner Silex says.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Global Laser Enrichment; Silex Systems",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.silex.com.au/silex-technology/global-laser-enrichment/",
+   "title": "Silex Systems: Global Laser Enrichment",
+   "said": "GLE achieved TRL-6 for the SILEX laser uranium enrichment technology in October 2025 ... operating large-scale, third-generation laser-based uranium enrichment technology under plant-like conditions (i.e., at TRL-6, with full independent validation of TRL-6 achievement provided by a leading Fortune 1000 technology provider in October 2025).",
+   "publisher": "Silex Systems (its majority owner)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "Work toward Level 7, a full-scale demonstration in a plant-like environment, is under way.",
+    "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+    "publisher": "Silex Systems",
+    "said": "16 October 2026 ... (full-scale demonstration in plant-like environment) underway ... TRL-7 activities underway, focusing on technology maturation"
+   }
+  }
+ ],
+ "permission": []
+}

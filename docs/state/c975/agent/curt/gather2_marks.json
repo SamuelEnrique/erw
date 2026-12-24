@@ -1,0 +1,146 @@
+{
+ "by": "second reader, curt 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim)."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The IFC page, last updated 8 May 2025, shows IFC's own equity investment of 6 May 2025 but not that it is Rondo's latest round; CB Insights' page (a vendor page) lists a later one, of 22 May 2025, from Aramco Ventures."
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The page as read holds no adoption date (its text stops near page 99 of 141 and '2026' is nowhere in it), so 26 March 2026 does not stand on it; the rule, the 120 days and the 60 days do, and ERCOT's notice M-F073126-01 (https://www.ercot.com/services/comm/mkt_notices/M-F073126-01) gives the date."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The page ties only the adjusted EBITDA of USD 6 million to 11 million to the first twelve months; the USD 20.0 million to 24.4 million is an 'annualized revenue contribution', not revenue projected for the first twelve months."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

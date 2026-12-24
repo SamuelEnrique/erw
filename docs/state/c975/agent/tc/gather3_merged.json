@@ -1,0 +1,12 @@
+{
+ "kept": 26,
+ "dropped": [
+  {
+   "id": "e8",
+   "claim": "on 2026-01-01: In Texas a new power plant began to carry part of its own connection cost. For agreements signed after 31 December 2025, the generator pays what its transmission company spends on the interconnection facilities above an allowance: USD 14 million at 138 kV or less and USD 20 million at a higher voltage, both in amounts of 2024 that are adjusted each year. For agreements signed by that day the transmission company pays for all new transmission facilities.",
+   "mark": "wrong",
+   "why": "The first sentence says too much: by paragraph (f)(1) of the same rule a new generator pays for its own step-up transformers and protective devices whatever the day of its agreement, so it did not begin in 2026 to carry part of its connection cost; what began is that it carries part of what the transmission company spends. The dates, the allowances and the rest of the cell are right."
+  }
+ ],
+ "pointers": []
+}

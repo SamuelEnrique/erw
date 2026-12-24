@@ -1,0 +1,48 @@
+{
+ "kept": 46,
+ "dropped": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06-06: A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. The notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.",
+   "mark": "wrong",
+   "why": "The page says the notice kept the Five Percent Safe Harbor for solar projects of no more than 1.5 megawatts and removed it for all wind and most solar; the claim says it was removed without that exception. The rest (the day, arbitrary and capricious, vacated in full, sent back) is right."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.\" was followed on 2026-06-29: The first window for new projects under the process opened in April 2026. In June the operator said that a committee would take up the transition study in October, after which the charges could be published.",
+   "mark": "wrong",
+   "why": "Out of date: the page is of 29 June 2026, and SPP's own pages now say its board authorized construction notices for the 2026 plan and transition study portfolio on 17 November 2026 (spp.org/engineering/transmission-planning/integrated-transmission-planning/) and list an official posting of the GRID-C rates (spp.org/engineering/consolidated-planning-process/; the rates file itself could not be read)."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.\" was followed on 2026-11-18: Part of Bonneville's exit was undone in the data. GridTracker reported on 18 November 2026 that 32 Bonneville requests had returned to active status. It gave no reason in that line.",
+   "mark": "wrong",
+   "why": "The page says only that 32 BPA requests returned to active status in the data; it does not say that they are among the 58 that left in August, so 'part of the exit was undone' is not on the page. The same issue counts 9 further BPA withdrawals, 3.07 GW, which the claim leaves out."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-08-24: E Source, a utilities company owned by Align Capital Partners, bought Aneden Consulting, an engineering firm for grid connection studies and compliance founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.",
+   "mark": "wrong",
+   "why": "The page calls E Source a 'utilities-focused portfolio company', a firm that serves utilities, not 'a utilities company'. The rest (the day, the buyer, the owner, 2017, no price, the growth of the queues) is right."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.\" was followed on 2025-07-29: CAISO's report to FERC of 29 July 2025 counts the same 145 projects (computed) as qualified: 96 deliverable, 1 merchant deliverable, 39 energy only and 9 energy only without repayment.",
+   "mark": "wrong",
+   "why": "Out of date: the page is of July 2025, and Cluster 15 has shrunk since. CAISO posted on 17 December 2025 that a restudy was required, and GridTracker's issue of 29 July 2026 counts about 11.6 GW of exits from the cluster over two periods (newsletter.interconnection.fyi/p/queue-update-load-cluster-studies). The count of 145 itself is right for the start of the study."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It counts as a large load one of 75 megawatts (MW) or more. For Batch Zero the rule names no amount of security per MW: it works on what a load posted under ERCOT's Planning Guide. A load that had still to be studied and withdraws after it was allotted capacity gives up 20% of the security on that capacity, and one that ERCOT had classed as committed by its security gives up 50%. A load that neither withdraws in time nor signs an agreement may lose it all.",
+   "mark": "wrong",
+   "why": "The rule does name an amount for Batch Zero loads: under (h)(3) such a load must sign the standard agreement by subsection (f), whose security is the greater of USD 50,000 per MW of contracted peak demand and the upgrade costs the batch zero study allots to it. Only the 20% and 50% shares work on what was posted under the Planning Guide. The 50% class (Planning Guide 9.2.1.1(1)(f)) is also not 'committed by its security' alone: ERCOT's sheet asks for site control, approvals and contractor contracts too."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-09-19: For loads that count as committed because of the security they posted, ERCOT's question sheet shows no single price per MW. The local grid company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was needed.",
+   "mark": "wrong",
+   "why": "The amounts are right, but the page does not say these loads count as committed because of the security they posted: the sheet asks a load of this class (Planning Guide 9.2.1.1(1)(f)) to show site control, discretionary approvals, signed general and substation contractor contracts and paid direct connection costs as well as security."
+  }
+ ],
+ "pointers": []
+}

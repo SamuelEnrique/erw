@@ -3,7 +3,7 @@
  "key": "tc",
  "niche": "Time to connect new power plants to the grid",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/packets/final/tc.md",
   "docs/state/c930/reports/tc_try1.md",
@@ -14,6 +14,55 @@
   "docs/state/c950/event_faults_c945.json"
  ],
  "events": [
+  {
+   "date": "2026-12-22",
+   "what": "A public price for grid study software: PowerWorld lists its power flow program Simulator from USD 11,000 for a first license. A site license is USD 33,000 and a license for a whole organization USD 66,000.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "PowerWorld Corporation",
+   "sources": [
+    {
+     "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+     "title": "PowerWorld Simulator and Add-On Pricing",
+     "page_age": "",
+     "passages": [
+      "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. Simulator Pricing with no Add-ons First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 Corporate License*see below US$66,000"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. Simulator Pricing with no Add-ons First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 Corporate License*see below US$66,000",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "A site license with every add-on is USD 323,400. Upkeep after the first year costs 28% of the license price a year, 30% from 1 June 2027.",
+    "pages": [
+     "https://www.powerworld.com/download-purchase/how-to-purchase/pricing"
+    ],
+    "said": "commercial users may renew the maintenance agreement at what is currently 28% but on June 1, 2027, will increase to 30% of the corresponding license’s price at that time. ... Site* License of Simulator with all add-ons ... Site License US$323,400",
+    "publisher": "PowerWorld Corporation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
   {
    "date": "2026-12-17",
    "what": "The Public Utility Commission of Texas changed how transmission costs are shared, from four monthly peaks a year to 12, and set a minimum bill for large loads that starts once facilities built for them are energized.",
@@ -64,24 +113,24 @@
    }
   },
   {
-   "date": "2026-12-16",
-   "what": "Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.",
-   "kind": "acquisition or merger",
+   "date": "2026-12-17",
+   "what": "FERC refused to put five RWE projects back into the first cycle of PJM's reformed interconnection process: four battery projects and one wind farm that PJM had withdrawn over faults in their applications. RWE had not shown that PJM broke its own rules, FERC found.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "Enverus; Grid Strategies; Blackstone",
+   "parties": "Federal Energy Regulatory Commission; RWE Americas; PJM Interconnection",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
-     "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
+     "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+     "title": "Order denying complaint, RWE Americas, LLC v. PJM Interconnection, L.L.C., Docket EL26-106-000",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus."
+      "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... withdrawal of the York River BESS 1, York River BESS 2, Meade BESS, Kendell County BESS, and Livingston Wind 2 projects (collectively, Projects) ... from Cycle 01 of PJM's interconnection study process ... the deficiencies listed in PJM's withdrawal notice relate to technical modeling data ... We find that RWE failed to meet its burden to show that PJM violated the Tariff ... RWE's complaint is hereby denied"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
+      "by": "second reader, tc 1",
       "day": "2026-12-22"
      }
     }
@@ -91,23 +140,268 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... withdrawal of the York River BESS 1, York River BESS 2, Meade BESS, Kendell County BESS, and Livingston Wind 2 projects (collectively, Projects) ... from Cycle 01 of PJM's interconnection study process ... the deficiencies listed in PJM's withdrawal notice relate to technical modeling data ... We find that RWE failed to meet its burden to show that PJM violated the Tariff ... RWE's complaint is hereby denied",
    "checked": {
-    "by": "second reader, tc_v12",
+    "by": "second reader, tc 1",
     "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "FERC denied a like complaint from Lanyard, which plans a large battery, the same day, and noted that it could still mend its application and enter the second cycle.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf"
+    ],
+    "said": "Lanyard states that the Project is a proposed ... battery energy storage system ... While we deny the complaint, we note that Lanyard can still attempt to cure the remaining deficiencies and submit the Project to PJM's Cycle 02. ... Lanyard's complaint is hereby denied",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "what": "FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+     "title": "Order on rehearing, clarification, and compliance filing, Docket EL25-49-003",
+     "page_age": "",
+     "passages": [
+      "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4r",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained",
+   "checked": {
+    "by": "second reader, tc 4r",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "FERC ordered these four ways in December 2025. It has now accepted PJM's third filing to put its orders into the rules, in effect from 16 April 2026.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "On December 18, 2025, the Commission issued an order in the show cause proceeding in Docket No. EL25-49-000 ... The Commission also directed PJM to revise its Tariff to clarify that an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may ... (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4r",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Enverus; Grid Strategies; Blackstone",
+   "sources": [
+    {
+     "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+     "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
+     "page_age": "",
+     "passages": [
+      "AUSTIN, Texas (Dec. 16, 2026) - Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "AUSTIN, Texas (Dec. 16, 2026) - Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-12-16",
     "what": "Grid Strategies is now part of Enverus. Enverus says that acquisitions, with the backing of Blackstone, remain its focus.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
     ],
     "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone, acquisitions that continue to enhance energy performance across the ecosystem ... remain our dedicated focus for the future.",
-    "publisher": "Enverus",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Louisiana's utility commission approved seven generating units of about 5,300 MW in all and three batteries, tied to Entergy Louisiana's agreement to supply Meta's data center in Richland Parish.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Louisiana Public Service Commission; Entergy Louisiana; Meta",
+   "sources": [
+    {
+     "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+     "title": "Meta's data center in Richland Parish brings $4B in customer benefits",
+     "page_age": "",
+     "passages": [
+      "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The approval is given. Meta is bound to minimum bills for 20 years, so that its payments exceed the cost of the added supply.",
+    "pages": [
+     "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+    ],
+    "said": "The agreement also includes minimum bill obligations for 20 years to ensure that revenue received from Meta will exceed the cost of incremental resources needed to serve the project during the term of the Meta contract. ... The Commission’s action approves seven additional generation units and three batteries",
+    "publisher": "Entergy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v12",
+     "by": "second reader, tc 4c",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "what": "GridStrong, which sells software for the computer models that a plant must hand in with its request, put a figure on that paperwork: testing the models takes 26 to 42 engineer-hours a round in three of the largest US grid operator regions, and an application goes through two to six rounds.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "GridStrong",
+   "sources": [
+    {
+     "url": "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing",
+     "title": "GridStrong Selected for U.S. Department of Energy Initiative to Speed Grid Connections with AI",
+     "page_age": "",
+     "passages": [
+      "GridStrong conducted surveys with the largest market participants that demonstrate the scope of the problem: Model quality testing takes 26 to 42 engineer-hours per cycle in three of the largest U.S. grid operator regions. ... Applications go through two to six review cycles, six on average at one large grid operator."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "GridStrong conducted surveys with the largest market participants that demonstrate the scope of the problem: Model quality testing takes 26 to 42 engineer-hours per cycle in three of the largest U.S. grid operator regions. ... Applications go through two to six review cycles, six on average at one large grid operator.",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "GridStrong says that its own platform, now in production, cuts the test to under 4 engineer-hours a round. The figures are the company's own, from its surveys and its measurements.",
+    "pages": [
+     "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing"
+    ],
+    "said": "Published December 15, 2026 ... The GridStrong Automated Model Quality Testing Platform built under the project is in production and in use across North America ... fell about 85-90%, from 26 to 42 engineer-hours per cycle to under 4.",
+    "publisher": "GridStrong",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "what": "The U.S. Department of Energy announced USD 19.1 million for four projects that use artificial intelligence, which it calls super intelligence, to speed up requests to connect new power sources to the grid: GridCARE gets USD 8 million, Tapestry USD 5.8 million, GridStrong USD 2.8 million and New York University USD 2.5 million.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "U.S. Department of Energy; GridCARE; Tapestry; GridStrong; New York University",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0",
+     "title": "Super Intelligence Projects Aim to Accelerate Grid Connections and Bring More Power Online",
+     "page_age": "",
+     "passages": [
+      "December 15, 2026 ... today announced four projects using super intelligence (SI) tools to accelerate the connection of new energy resources to the grid. ... $19.1 million in awards will support advanced tools to identify application errors, streamline interconnection reviews, and reduce costly delays. ... GridCARE: $8 million Tapestry: $5.8 million GridStrong: $2.8 million New York University: $2.5 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 15, 2026 ... today announced four projects using super intelligence (SI) tools to accelerate the connection of new energy resources to the grid. ... $19.1 million in awards will support advanced tools to identify application errors, streamline interconnection reviews, and reduce costly delays. ... GridCARE: $8 million Tapestry: $5.8 million GridStrong: $2.8 million New York University: $2.5 million",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "Several regional grid operators report that more than 80% of applications need corrections before their studies can begin, the Department says. The programme aims to cut the 9 to 12 months that can be lost there.",
+    "pages": [
+     "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0"
+    ],
+    "said": "Multiple regional transmission organizations (RTOs) report that more than 80% of interconnection applications require corrections before technical studies can begin. SI4Ix aims to reduce the 9- to 12-month delays that can occur before interconnection studies begin.",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
      "day": "2026-12-22"
     }
    }
@@ -162,6 +456,55 @@
    }
   },
   {
+   "date": "2026-12-09",
+   "what": "Congress passed S. 5848, which makes technical changes to the Bipartisan American Affordability and Jobs Act of 2026. Among the sections it amends are 2101, on permits for transmission lines, and 2107, on what data centers pay for transmission service. It keeps sites used mainly for Internet access, cable or telecommunications service out of the Act's term for a data center, \"computational load site\". The text mentions neither the connection of power plants to the grid nor access to grid data.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5848enr/html/BILLS-119s5848enr.htm",
+     "title": "S. 5848, technical changes to the Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+     "page_age": "",
+     "passages": [
+      "[S. 5848 Enrolled Bill (ENR)] ... To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act ... (g) Transmission Permitting.--Section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by section 2101 ... (h) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--Section 2107(a)(2)(E) ... The term `computational load site' does not include-- ... a facility or any equipment that is primarily used to provide-- ... wireline or mobile Internet access ... cable service ... or telecommunications service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "[S. 5848 Enrolled Bill (ENR)] ... To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act ... (g) Transmission Permitting.--Section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by section 2101 ... (h) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--Section 2107(a)(2)(E) ... The term `computational load site' does not include-- ... a facility or any equipment that is primarily used to provide-- ... wireline or mobile Internet access ... cable service ... or telecommunications service",
+   "checked": {
+    "by": "second reader, tc 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Congress passed the bill on 9 December 2026. When FERC issued its order of 17 December 2026, the bill had not yet been presented to the President for signature.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "(Issued December 17, 2026) ... Congress on December 9, 2026, passed S. 5848, a bill that makes certain technical changes to the Bipartisan American Affordability and Jobs Act of 2026, which has not yet been presented to the President for signature.",
+    "publisher": "Federal Energy Regulatory Commission, order of 17 December 2026, footnote 17",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-07",
    "what": "ERCOT's Board voted unanimously to recommend PGRR146, a rule that would run its stability assessment every four months instead of every three; a new large generator must be in an assessment before it first connects, and one hoping to connect from January to April would have to qualify by the 1 July before.",
    "kind": "market design or grid operator's rule",
@@ -207,6 +550,67 @@
     "checked": {
      "by": "second reader, tc_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "ERCOT, the Texas grid operator, told its Board that 1,847 requests to connect power plants, 461 GW in all, were active at the end of October 2026: 160 GW of batteries, 152 GW of solar, 95 GW of gas, 50 GW of wind and 5 GW of other plants. Projects it has marked inactive are not in the count.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+     "title": "Item 11: Interconnection and Grid Analysis Update, Board of Directors Meeting, December 7-8, 2026",
+     "page_age": "",
+     "passages": [
+      "December 7-8, 2026 ... 1,847 active generation interconnection requests totaling 461 GW as of October 31, 2026 Solar 152 GW, Wind 50 GW, Gas 95 GW, Battery 160 GW / 384 GWh, and Other 5 GW (Excludes capacity associated with projects designated as Inactive per Planning Guide Section 5.2.5)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.ercot.com/files/docs/2026/05/24/8-Interconnection-and-Grid-Analysis-Update.pdf",
+     "title": "PUBLIC Item 8: Interconnection and Grid Analysis Update Jeff Billo Vice",
+     "page_age": "",
+     "passages": [
+      "Item 8: Interconnection and Grid Analysis Update\n\nBoard of Directors Meeting\n\nJune 1-2, 2026\n\n• ERCOT is tracking ~438 GW of Large Load Interconnectio...",
+      "Item 8: Interconnection and Key Takeaways Grid Analysis Update • ERCOT is tracking ~438 GW of Large Load Interconnection requests and ~452 GW of Jeff Billo Generation Interconnection requests. Large Load Interconnection Requests PUBLIC ERCOT is tracking 438 GW of Large Load Interconnection Requests"
+     ],
+     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 7-8, 2026 ... 1,847 active generation interconnection requests totaling 461 GW as of October 31, 2026 Solar 152 GW, Wind 50 GW, Gas 95 GW, Battery 160 GW / 384 GWh, and Other 5 GW (Excludes capacity associated with projects designated as Inactive per Planning Guide Section 5.2.5)",
+   "checked": {
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Gas is what grows, and fast: its requests stood at 95 GW, up from 48 GW one year before. The papers of June and September 2026 had 65 GW and 80 GW.",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf"
+    ],
+    "said": "There are now 95 GW of natural gas generation ... in interconnection requests, up from 48 GW one ... year ago ... Gas generation interconnection requests are 95 GW, up from 80 ... GW in the Sept. update and 65 GW in the June update",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -358,6 +762,300 @@
    }
   },
   {
+   "date": "2026-12-03",
+   "what": "Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require public utility transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2110",
+     "page_age": "",
+     "passages": [
+      "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress gave whoever studies a connection a right to the grid data it needs. Section 2111 of the act says a person asked for the data must provide it within 15 days, unless the Federal Energy Regulatory Commission (FERC) sets another time. A transmission provider may name a person or a tool that helps it as its representative for such requests. A breach can bring civil penalties. FERC must issue at least one rule or order on this within a year.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2111",
+     "page_age": "",
+     "passages": [
+      "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress told the Federal Energy Regulatory Commission and the Secretary of Energy to publish, within a year, a specification of the grid data that would let connection studies run fully by software, with no further data requests during a study. Section 2111 has them consult, among others, firms with experience of automated grid study software.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission; Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2111(b)",
+     "page_age": "",
+     "passages": [
+      "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "The solar industry's association and Wood Mackenzie estimated that about 240 GW (direct current) of utility-scale solar began construction in time to keep its tax credits, with over 10 GW more of commercial and community solar.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline of roughly 240 GWdc for utility-scale solar and over 10 GWdc for commercial and community solar."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline of roughly 240 GWdc for utility-scale solar and over 10 GWdc for commercial and community solar.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "The same report names delays in connecting to the grid as a key risk to these projects, and expects solar additions of 46 to 50 GW (direct current) a year through 2030.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "Developers continue to execute on safe-harbored pipelines ahead of tax credit deadlines, but interconnection delays are a key risk to watch. ... Annual additions remain relatively flat between 46 and 50 GWdc through 2030, then ease to 42 GWdc in 2031.",
+    "publisher": "Solar Energy Industries Association",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "Connecting new projects took about 11% of what was invested in the US transmission grid in 2024 and 2025, up from about 4% in 2014 to 2018, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-12/transmission_cost_trends_final.pdf",
+     "title": "The Price of Power Delivery: Transmission Cost Trends and Drivers",
+     "page_age": "",
+     "passages": [
+      "December 2026 ... Interconnection costs were ~11% of total transmission CapEx from 2024-2025, up from ~4% from 2014-2018"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 2026 ... Interconnection costs were ~11% of total transmission CapEx from 2024-2025, up from ~4% from 2014-2018",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "Building got dearer over the same years: an index of the cost of transmission plant rose 27% from 2022 to 2025, against 10% for consumer prices.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-12/transmission_cost_trends_final.pdf"
+    ],
+    "said": "Handy-Whitman index for total transmission plant costs rose 27% from 2022 to 2025, compared to 10% growth in CPI",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Fermi America said that the obligations under a customer's prepayment agreement had been fulfilled.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Fermi America",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm",
+     "title": "Fermi Inc., Form 8-K of 23 November 2026",
+     "page_age": "",
+     "passages": [
+      "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company.",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "The amounts due under the agreement have been paid to the company.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm"
+    ],
+    "said": "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company.",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-17",
    "what": "The U.S. Department of Energy announced a conditional loan commitment of up to USD 2.8 billion for Grid United's Wyoming Intertie, a transmission project that would add about 1.8 GW of transfer capacity in Wyoming.",
    "kind": "loan, guarantee, award or programme",
@@ -420,6 +1118,55 @@
    }
   },
   {
+   "date": "2026-11-17",
+   "what": "West Virginia's utility commission approved a 1,200 MW combined-cycle gas plant at Maidsville for two FirstEnergy utilities, at an estimated USD 2.5 billion. That is about USD 2,083 per kW (computed).",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Public Service Commission of West Virginia; FirstEnergy; Mon Power; Potomac Edison",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000148/ex991-investorpresentati.htm",
+     "title": "FirstEnergy, investor presentation of 20 November 2026, exhibit 99.1 to its Form 8-K",
+     "page_age": "",
+     "passages": [
+      "Order Issued 11/17/26 (Docket Number: 26-0108-E-CN) Key Statistics Total (CCGT / Solar) Total Investment(2) $2.7B ($2.5B / $0.2B) ... Mon Power (MP) and Potomac Edison (PE-WV) reached a major milestone with regulatory approval to build 1,200 MW combined cycle gas turbine (CCGT) facility in Maidsville, WV"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Order Issued 11/17/26 (Docket Number: 26-0108-E-CN) Key Statistics Total (CCGT / Solar) Total Investment(2) $2.7B ($2.5B / $0.2B) ... Mon Power (MP) and Potomac Edison (PE-WV) reached a major milestone with regulatory approval to build 1,200 MW combined cycle gas turbine (CCGT) facility in Maidsville, WV",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "The plant is planned to operate from the end of 2031.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000148/ex991-investorpresentati.htm"
+    ],
+    "said": "Published November 20, 2026 ... Operational Date 12/31/2031 (CCGT), 2027-2030 (Solar)",
+    "publisher": "FirstEnergy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-16",
    "what": "PJM asked FERC to approve Fast Energization, a new process that would study new power plants and large loads together, once a year, and is meant to be done within a year; today they go through separate ones.",
    "kind": "market design or grid operator's rule",
@@ -465,6 +1212,55 @@
     "checked": {
      "by": "second reader, tc_v13",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "PJM filed its responses to two FERC orders: the order of the large load show cause case, Docket EL26-67, and the order on co-located load in Docket EL25-49.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "PJM Interconnection; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261201-board-response-to-flexibility-providers-letter-re-load-flexibility-and-pjms-show-cause-response.pdf",
+     "title": "PJM's letter to flexibility providers on its show cause response, 1 December 2026",
+     "page_age": "",
+     "passages": [
+      "December 1, 2026 ... Large Load Show Cause Order in Docket No. EL26-67 and Co- Located Load Rehearing and Compliance Order in Docket No. EL25-49-002. ... PJM filed its responses to FERC on November 16 in the referenced dockets"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "December 1, 2026 ... Large Load Show Cause Order in Docket No. EL26-67 and Co- Located Load Rehearing and Compliance Order in Docket No. EL25-49-002. ... PJM filed its responses to FERC on November 16 in the referenced dockets",
+   "checked": {
+    "by": "second reader, tc 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "FERC has yet to rule. In its order of 17 December 2026 it noted that PJM and its transmission owners each made a filing on 16 November 2026 that involves co-located load, and said that it would address them in a later order.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "(Issued December 17, 2026) ... on November 16, 2026, PJM and the transmission owners filed FPA section 205 filings that involve Co-Located Load in Docket Nos. ER27-531- 000 and ER27-520-000, respectively. Those filings will be addressed in a subsequent order(s).",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
     }
    }
   },
@@ -535,7 +1331,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc 3",
       "day": "2026-12-22"
      }
     },
@@ -560,21 +1356,21 @@
    "read": "2026-12-22",
    "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... at a median runtime of 6 minutes and 15 seconds per application. ... 2 months -> < 24 hours Faster intake and initial review of site control documentation ... operational performance for initial site control evaluations, not the entirety of downstream technical or engineering study ... In its first live deployment",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-10",
-    "what": "Tapestry says it is now applying the same method to checking technical data and to screening developers' applications before they are sent in.",
+    "what": "PJM, quoted on Tapestry's page, calls the results preliminary and a promising basis for the pace it needs to reach its target of a 12-month process, with its own experts in control. Tapestry says it is now applying the method to checking technical data.",
     "pages": [
      "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1"
     ],
-    "said": "November 10, 2026 ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation: ... Developer prescreening: A pre-submission workflow where developers use AI to find compliance gaps in their applications",
-    "publisher": "Tapestry (Google)",
+    "said": "HyperQ’s preliminary results demonstrate a repeatable model ... while keeping our PJM subject matter experts in absolute control, HyperQ provides a promising basis for the foundational velocity needed to hit PJM’s target 12-month interconnection timeline. ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation",
+    "publisher": "Tapestry",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc 3",
      "day": "2026-12-22"
     }
    }
@@ -624,6 +1420,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter. It expected at least 130 GW by the end of the year.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GE Vernova",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+     "title": "GE Vernova reports strong third quarter 2026 financial performance",
+     "page_age": "",
+     "passages": [
+      "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-03",
+    "what": "Its chief executive said that the company would sign 15 to 20 GW of new gas contracts in the fourth quarter, against at least 13 GW expected in October.",
+    "pages": [
+     "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
+    ],
+    "said": "At October earnings, we talked about doing at least 13 gigawatts of new contracts in the fourth quarter. Sitting here today, we'll do somewhere between 15 and 20 gigawatts of new contracts in the fourth quarter",
+    "publisher": "GE Vernova",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
      "day": "2026-12-22"
     }
    }
@@ -727,6 +1572,104 @@
    }
   },
   {
+   "date": "2026-10-08",
+   "what": "Voltus, which pays businesses and homes to cut or shift their use of power and sells the result into the power markets, raised a USD 225 million Series D led by Generation Investment Management, with Activate Capital and Vitol as co-leads.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Voltus; Generation Investment Management; Activate Capital; Vitol",
+   "sources": [
+    {
+     "url": "https://www.voltus.co/press/voltus-series-d-funding",
+     "title": "Voltus Raises $225 Million to Make Flexibility Foundational to the Grid",
+     "page_age": "",
+     "passages": [
+      "SAN FRANCISCO, October 8, 2026 ... Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "SAN FRANCISCO, October 8, 2026 ... Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol.",
+   "checked": {
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-08",
+    "what": "The round is announced. Voltus works with capacity that is already on the grid, not with plants that wait to connect to it.",
+    "pages": [
+     "https://www.voltus.co/press/voltus-series-d-funding"
+    ],
+    "said": "it taps the latent capacity in batteries, cooling systems, and industrial processes at thousands of businesses and homes, and dispatches it into electricity markets every day. ... the fastest, most cost effective and lowest-carbon source of new capacity is often the one already connected to the grid",
+    "publisher": "Voltus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "what": "VEIR, which makes superconducting power delivery systems for AI data centers, closed a USD 110 million Series C led jointly by Matter Venture Partners and Tyche Partners.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "VEIR; Matter Venture Partners; Tyche Partners",
+   "sources": [
+    {
+     "url": "https://veir.com/news/fundraising-announcement-series-c",
+     "title": "VEIR Raises $110 Million Series C to Accelerate Commercialization of Superconducting Power Delivery Technology for AI Data Centers",
+     "page_age": "",
+     "passages": [
+      "October 8, 2026 ... VEIR, a U.S.-based designer and manufacturer of superconducting power delivery systems for AI data centers, today announced the closing of an oversubscribed $110 million Series C financing round co-led by Matter Venture Partners and Tyche Partners"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 8, 2026 ... VEIR, a U.S.-based designer and manufacturer of superconducting power delivery systems for AI data centers, today announced the closing of an oversubscribed $110 million Series C financing round co-led by Matter Venture Partners and Tyche Partners",
+   "checked": {
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-08",
+    "what": "The round is closed and brings what the company has raised to USD 225 million.",
+    "pages": [
+     "https://veir.com/news/fundraising-announcement-series-c"
+    ],
+    "said": "today announced the closing of an oversubscribed $110 million Series C financing round ... brings the company’s total capital raised to $225 million.",
+    "publisher": "VEIR",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-05",
    "what": "ISO New England opened its first full cluster study, in which requests to connect new power plants are studied together. Until recently it studied them one at a time, in the order they came. Developers had until the middle of November to apply.",
    "kind": "market design or grid operator's rule",
@@ -825,37 +1768,184 @@
    }
   },
   {
+   "date": "2026-10",
+   "what": "A large solar plant that came online in 2025 cost USD 1.69 per watt of grid-side capacity to build, up 2% in a year, Berkeley Lab found. Its power cost USD 61 per MWh over its life without tax credits and USD 41 with them, up 24% since 2022.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "The capacity-weighted installed cost of solar projects that came online in 2025 increased slightly to $1.69/W ($1.31/W ), up 2% from 2024 ... The generation-weighted LCOE from utility-scale PV has increased by 24% since 2022 to $61/MWh (without tax credits) or $41/MWh (with tax credits) in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The capacity-weighted installed cost of solar projects that came online in 2025 increased slightly to $1.69/W ($1.31/W ), up 2% from 2024 ... The generation-weighted LCOE from utility-scale PV has increased by 24% since 2022 to $61/MWh (without tax credits) or $41/MWh (with tax credits) in 2025.",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "What buyers pay under long contracts has risen too: since 2022 prices have typically been USD 25 to 35 per MWh in California and the West outside the grid markets, and USD 45 to 80 elsewhere.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Levelized PPA prices have also trended upward the last few years. Since 2022, PPA prices have typically landed between $25-35/MWh in CAISO and the non-ISO West and between $45-$80/MWh elsewhere",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "A year of waiting has a price: the power and capacity of US solar were worth USD 41 per MWh on the wholesale market in 2025, up 32%, Berkeley Lab found, and the plants it follows ran at 23% of capacity on average. A year's output of one MW was thus worth about USD 82,607 (computed). In Texas solar was worth the least, USD 23 per MWh, or about USD 46,340 a MW (computed at the same 23%).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis ... The cumulative net capacity factor across the full sample is 23% ... ERCOT had the lowest standalone solar value at $23/MWh"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis ... The cumulative net capacity factor across the full sample is 23% ... ERCOT had the lowest standalone solar value at $23/MWh",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The margin behind that income is thin: after tax credits, plants that came online in 2024 were worth USD 3 per MWh more than their power cost, as a national average.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits).",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Solar plants that came online in 2025 sell their power under contracts at USD 34 per MWh on average, up 12% from the plants of 2024, Berkeley Lab found; half of them get between USD 27 and 47.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "PPAs for projects in our sample that commenced operations in 2025 had an average levelized price of $34/MWh. ... This is a 12% increase from 2024 ... Note: $27-47/MWh range reflects 25th-75th percentiles of levelized PPA prices."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "PPAs for projects in our sample that commenced operations in 2025 had an average levelized price of $34/MWh. ... This is a 12% increase from 2024 ... Note: $27-47/MWh range reflects 25th-75th percentiles of levelized PPA prices.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "These contracts were mostly signed one and a half to four years before the plants began, so they tell the prices of the years of waiting, not today's.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "The PPAs shown here are typically executed 1.5-4 years before the ... commercial operation date.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-24",
-   "what": "The U.S. Department of Energy announced that it intends to help fund 31 grid projects in 26 states, USD 5.25 billion of work in all, with USD 1.9 billion of federal money and USD 3.35 billion from the recipients; it says the rebuilt lines and grid-enhancing technology will free over 23 GW of capacity.",
+   "what": "The U.S. Department of Energy announced that it intends to help fund 31 grid projects in 26 states, USD 5.25 billion of work in all: USD 1.9 billion of federal money and USD 3.35 billion from the recipients. They are to rewire or rebuild more than 1,500 miles of lines and put grid-enhancing technology on nearly 21,000 miles, which the Department says will free over 23 GW. That is at most about USD 228 for each kilowatt freed (computed).",
    "kind": "loan, guarantee, award or programme",
    "rank": 1,
    "parties": "U.S. Department of Energy",
    "sources": [
     {
      "url": "https://www.energy.gov/articles/energy-department-announces-speed-power-investments-across-26-states-lower-electricity",
-     "title": "Energy Department announces Speed to Power investments across 26 states",
+     "title": "Energy Department Announces Speed to Power Investments Across 26 States to Lower Electricity Costs and Improve Grid Reliability",
      "page_age": "",
      "passages": [
-      "today announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's Speed to Power through Accelerated Reconductoring and other Key Advanced Transmission Technology Upgrades (SPARK) initiative. ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding ... Together, these efforts will make over 23 gigawatts of additional electricity capacity available."
+      "today announced its intention to help fund 31 grid-improvement projects across 26 states ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding ... Project recipients are expected to reconductor or rebuild more than 1,500 miles of transmission lines and deploy Grid-Enhancing Technologies (GETs) across nearly 21,000 miles. Together, these efforts will make over 23 gigawatts of additional electricity capacity available."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's Speed to Power through Accelerated Reconductoring and other Key Advanced Transmission Technology Upgrades (SPARK) initiative. ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding ... Together, these efforts will make over 23 gigawatts of additional electricity capacity available.",
+   "read": "2026-12-22",
+   "said": "today announced its intention to help fund 31 grid-improvement projects across 26 states ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding ... Project recipients are expected to reconductor or rebuild more than 1,500 miles of transmission lines and deploy Grid-Enhancing Technologies (GETs) across nearly 21,000 miles. Together, these efforts will make over 23 gigawatts of additional electricity capacity available.",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -868,7 +1958,56 @@
     "publisher": "U.S. Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v12",
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "what": "Investinor, a shareholder of Heimdall Power, reported on 23 September 2026 that the maker of power line sensors took in NOK 79.2 million of new capital in the first half of the year, of which Investinor gave NOK 15.0 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Heimdall Power; Investinor",
+   "sources": [
+    {
+     "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+     "title": "Investinor, half-year report, first half of 2026 (in Norwegian)",
+     "page_age": "",
+     "passages": [
+      "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_w3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+   "checked": {
+    "by": "second reader, tc_w3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The money was paid in by the end of June 2026.",
+    "pages": [
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
+    ],
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_w3",
      "day": "2026-12-22"
     }
    }
@@ -968,6 +2107,104 @@
     "checked": {
      "by": "second reader, tc_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "what": "Amazon Web Services launched Agentic Grid Planning, a programme that gives utilities AI agents to speed up their connection studies. At Duke Energy, the utility it works with, preparing the data went from two weeks of manual work to hours, it says.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Amazon Web Services; Duke Energy",
+   "sources": [
+    {
+     "url": "https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies",
+     "title": "AWS Launches Agentic Grid Planning Program to Accelerate Interconnection Studies",
+     "page_age": "",
+     "passages": [
+      "September 17, 2026 ... has announced Agentic Grid Planning on AWS, a program that helps utilities accelerate interconnection studies by providing access to AWS-managed AI agents. Duke Energy, the collaborating utility, has seen data preparation tasks go from two weeks of manual work to hours utilizing these agents."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 17, 2026 ... has announced Agentic Grid Planning on AWS, a program that helps utilities accelerate interconnection studies by providing access to AWS-managed AI agents. Duke Energy, the collaborating utility, has seen data preparation tasks go from two weeks of manual work to hours utilizing these agents.",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-17",
+    "what": "Engineers still direct each study and make the final decisions. Amazon gives a lack of them as the reason for the programme.",
+    "pages": [
+     "https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies"
+    ],
+    "said": "At the same time, demand for interconnection studies is outpacing the number of qualified engineers available to perform them. ... Engineers direct the study and make final engineering decisions.",
+    "publisher": "Amazon Web Services",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "what": "Gridsight, whose software shows utilities how much their networks can carry, raised a USD 26 million Series B led by Insight Partners.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Gridsight; Insight Partners; Airtree",
+   "sources": [
+    {
+     "url": "https://www.gridsight.ai/newsroom",
+     "title": "Newsroom, with the company's announcement of its Series B",
+     "page_age": "",
+     "passages": [
+      "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability ... Gridsight raises $26M to expand its AI-powered grid capacity platform across the US and Australia. ... September 1, 2026 ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability ... Gridsight raises $26M to expand its AI-powered grid capacity platform across the US and Australia. ... September 1, 2026 ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-01",
+    "what": "The software is made to connect new demand and small plants on local networks.",
+    "pages": [
+     "https://www.gridsight.ai/"
+    ],
+    "said": "show utilities what their networks can carry, where and when. Connect new demand faster ... the complexity of the distribution grid is rising ... Utilities are being asked to connect more distributed energy resources",
+    "publisher": "Gridsight",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1080,6 +2317,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-24",
+   "what": "E Source, which serves utilities, bought Aneden Consulting, an engineering firm for connection studies and compliance, whose clients are grid operators, utilities and developers.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "E Source; Align Capital Partners; Aneden Consulting",
+   "sources": [
+    {
+     "url": "https://www.esource.com/event/e-source-acquires-aneden-consulting-deepen-interconnection-engineering-capabilities",
+     "title": "E Source Acquires Aneden Consulting to Deepen Interconnection Engineering Capabilities",
+     "page_age": "",
+     "passages": [
+      "August 24, 2026 - E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "August 24, 2026 - E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-24",
+    "what": "E Source is a portfolio company of the private equity firm Align Capital Partners. Neither its release nor the seller's lawyers give a price.",
+    "pages": [
+     "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/"
+    ],
+    "said": "Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source, a utilities-focused portfolio company of Align Capital Partners.",
+    "publisher": "Taft Stettinius & Hollister, counsel to Aneden Consulting",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-08-10",
+   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Fermi America; TensorWave",
+   "sources": [
+    {
+     "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/correction-from-source-fermi-announces-binding-lease-agreement-with-tensorwave-1205913",
+     "title": "Fermi Announces Binding Lease Agreement with TensorWave (correction from source)",
+     "page_age": "",
+     "passages": [
+      "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
+   "checked": {
+    "by": "second reader, tc 4b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "The lease is over: Fermi said that it and TensorWave had terminated it. Another customer, which Fermi does not name, agreed to prepay USD 200 million toward a first 600 MW but had not signed a lease.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
+    ],
+    "said": "DALLAS, November 12, 2026 ... an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... $200 million prepayment agreement: Provides for substantial upfront customer funding in connection with the proposed 600 MW development. ... The parties continue to work toward a definitive long-term lease ... The customer’s identity remains confidential. ... Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026.",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4b",
      "day": "2026-12-22"
     }
    }
@@ -1314,41 +2649,29 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-08-10",
-    "what": "Active Impact Investments led the round, with the Cisco Foundation, New Climate Ventures and CLAI Ventures among the other investors.",
-    "pages": [
-     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
-    ],
-    "said": "Aug 10, 2026 ... Today, we are pleased to announce our investment in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-    "publisher": "CLAI Ventures (an investor in the round)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc_v5",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
    "date": "2026-07-08",
-   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030. It says the work will also help connect new power plants.",
+   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030.",
    "kind": "loan, guarantee, award or programme",
    "rank": 2,
    "parties": "U.S. Department of Energy; AEP Texas",
    "sources": [
     {
      "url": "https://www.aep.com/news/stories/view/12063/",
-     "title": "AEP Texas Advances Reliability and Growth with Federal Funding",
+     "title": "AEP Texas Advances Reliability and Growth with Federal Funding Expected to Save Customers $685 Million",
      "page_age": "",
      "passages": [
-      "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles."
+      "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing ... to finance a portfolio of nearly 100 projects ... AEP Texas plans to use the funds to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles. ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
-      "day": "2026-12-22"
+      "by": "second reader, tc terms",
+      "day": "2026-12-23"
      }
     },
     {
@@ -1365,29 +2688,17 @@
       "by": "second reader, tc_events",
       "day": "2026-12-21"
      }
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/",
-     "title": "DOE closes $3.26 billion transmission loan to AEP Texas",
-     "page_age": "",
-     "passages": [
-      "July 8, 2026\n\nThe Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like ...",
-      "DOE closes $3.26 billion transmission loan to AEP Texas DOE closes $3.26 billion transmission loan to AEP Texas The Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infra"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles.",
+   "read": "2026-12-23",
+   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing ... to finance a portfolio of nearly 100 projects ... AEP Texas plans to use the funds to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles. ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030",
    "checked": {
-    "by": "second reader, tc_v10",
-    "day": "2026-12-22"
+    "by": "second reader, tc terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -1398,20 +2709,84 @@
     ],
     "said": "the subset of Eligible Projects set forth on Schedule 5.01(a) (the \"Anchor Projects\") ... approval by DOE that the Project is an Eligible Project ... ANCHOR PROJECTS 1.Abilene NW to Mulberry Creek 138 kV Rebuild 2.Falfurrias to King Ranch 138 kV Line Rebuild ... 8.Haskell to Rule 69 kV Line Rehab PRELIMINARY ELIGIBLE PROJECTS 1.None.",
     "publisher": "AEP Texas (SEC filing, the loan guarantee agreement)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc terms",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-07-06",
+   "what": "The U.S. Energy Information Administration published what power plants installed in 2024 cost to build, on average per kW: USD 1,882 for wind, USD 1,865 for solar, USD 1,469 for batteries and USD 1,004 for gas. The gas figure rests on 1,866 MW (computed) of combustion turbines, at USD 841, and engines, at USD 1,522.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "U.S. Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/electricity/generatorcosts/",
+     "title": "Construction cost data for electric generators installed in 2024",
+     "page_age": "",
+     "passages": [
+      "Release Date: July 6, 2026 ... Capacity-weighted average cost ($/kW) Solar 1,865 Battery storage 1,469 Wind 1,882 Natural gas 1,004 ... Total capacity (MW) At new plants At existing plants ... Natural gas 1,061 805 ... Natural gas plants by type Capacity-weighted average cost ($/kW) Combustion turbine 841 Internal combustion engine 1,522"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Release Date: July 6, 2026 ... Capacity-weighted average cost ($/kW) Solar 1,865 Battery storage 1,469 Wind 1,882 Natural gas 1,004 ... Total capacity (MW) At new plants At existing plants ... Natural gas 1,061 805 ... Natural gas plants by type Capacity-weighted average cost ($/kW) Combustion turbine 841 Internal combustion engine 1,522",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-06",
+    "what": "It is the latest edition: costs for plants installed in 2025 are due in September 2027.",
+    "pages": [
+     "https://www.eia.gov/electricity/generatorcosts/"
+    ],
+    "said": "EIA expects to publish construction cost data for generators installed in 2025 in September 2027.",
+    "publisher": "U.S. Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc 2",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-07-04",
-   "what": "The deadline to begin construction passed for wind and solar plants that want the clean electricity tax credits without a placed-in-service limit; those begun later must be in service by the end of 2027.",
+   "what": "The deadline to begin construction passed for wind and solar plants that want the clean electricity tax credits without a date for entering service; those begun later must be in service by the end of 2027.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
-   "parties": "Internal Revenue Service; wind and solar developers",
+   "parties": "U.S. Congress; Internal Revenue Service; wind and solar developers",
    "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+     "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, memorandum opinion, on the law as amended",
+     "page_age": "",
+     "passages": [
+      "As amended, both tax credits remain available for wind and solar projects that begin construction on or before July 4, 2026. ... However, wind projects and solar projects that begin construction after that date are not eligible for the credits unless the eligible facilities are placed in service on or before December 31, 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
      "title": "IRS Notice 2025-42, beginning of construction for wind and solar facilities",
@@ -1430,27 +2805,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "in the case of an applicable wind facility or applicable solar facility that is placed in service after December 31, 2027 ... The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline)",
+   "read": "2026-12-22",
+   "said": "As amended, both tax credits remain available for wind and solar projects that begin construction on or before July 4, 2026. ... However, wind projects and solar projects that begin construction after that date are not eligible for the credits unless the eligible facilities are placed in service on or before December 31, 2027.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-07-04",
-    "what": "The clock runs from the start of construction, not from the request to connect. A plant begun by the deadline is taken to have kept building if it is in service within four calendar years after the year it was begun; one begun later earns nothing if it enters service after 31 December 2027.",
+    "what": "How long a plant that began in time has depends on the year it was begun. It is taken to have been built without a break if it is in service no more than four calendar years after that year: by the end of 2028 for a start in 2024, of 2029 for 2025 and of 2030 for 2026 (computed). The IRS set this for the older credits and the newer ones alike. A plant that is later can still qualify, if the facts and circumstances show that work on it was continuous.",
     "pages": [
-     "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
+     "https://www.irs.gov/irb/2022-52_IRB"
     ],
-    "said": "in the case of an applicable wind facility or applicable solar facility that is placed in service after December 31, 2027 ... The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline) ... if a taxpayer places an applicable wind or solar facility in service by the end of a calendar year that is no more than four calendar years after the calendar year during which construction of the applicable wind or solar facility began (Continuity Safe Harbor Deadline), the applicable wind or solar facility will be considered to satisfy the Continuity Requirement",
+    "said": "for purposes of the Physical Work Test and Five Percent Safe Harbor, taxpayers must demonstrate either continuous construction or continuous efforts (Continuity Requirement) ... Whether a taxpayer meets the Continuity Requirement under either test is determined by the relevant facts and circumstances. ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began for purposes of ... Taxpayers may rely on the Continuity Safe Harbor provided the facility is placed in service no more than four calendar years after the calendar year during which construction began.",
     "publisher": "Internal Revenue Service",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1583,7 +2958,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc 1",
       "day": "2026-12-22"
      }
     }
@@ -1595,21 +2970,21 @@
    "read": "2026-12-22",
    "said": "we accept in part and reject in part PJM's proposed Tariff revisions, and we direct PJM to file, within 60 days of the date of issuance of this order, a further compliance filing. Finally, in response to the record developed in the paper hearing, we establish as just and reasonable certain rates, terms, and conditions for the new transmission services directed in the December Order",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc 1",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-11-16",
-    "what": "PJM asked to withdraw the further filing it had made in August 2026, because a new one, made the same day, takes its place.",
+    "date": "2026-12-17",
+    "what": "FERC stood by the order on rehearing, granted some requests to make it clearer and accepted PJM's third compliance filing, in effect from 16 April 2026.",
     "pages": [
-     "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261123/20261123-item-02---november-16-large-load-and-co-located-load-filings-chart.pdf"
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
     ],
-    "said": "on November 16, 2026, in Docket No. ER26-1479-002, PJM filed a motion to withdraw the August 17, 2026 co-located load compliance filing and terminate Docket No. ER26-1479-002 given the filing in Docket No. ER27-531.",
-    "publisher": "PJM Interconnection",
+    "said": "(Issued December 17, 2026) ... (B) In response to the requests for rehearing, the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. (C) The clarification requests of the June 2026 Order are hereby granted in part, as discussed in the body of this order. (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+    "publisher": "Federal Energy Regulatory Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc 1",
      "day": "2026-12-22"
     }
    }
@@ -1678,11 +3053,11 @@
       "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4s",
+      "day": "2026-12-23"
      }
     },
     {
@@ -1703,27 +3078,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
    "checked": {
-    "by": "second reader, tc_v10",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4s",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
-    "date": "2026-12-02",
-    "what": "All six market operators have answered FERC's orders, the Southwest Power Pool last, GridTracker reported on 2 December 2026.",
+    "date": "2026-11-16",
+    "what": "The California ISO answered on 16 November 2026 with proposed rule changes, which it asks FERC to put into effect from 16 February 2027. It proposed no connection service for a plant that is close to a large load but not at the same site. It believes its rules are just and reasonable without one at this time, and has committed to examine the matter in a later round of talks with those concerned.",
     "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
+     "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf"
     ],
-    "said": "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
+    "said": "November 16, 2026 ... Large Loads Tariff Amendment Response to Order to Show Cause ... The CAISO has committed to examining electrically proximate co-location in an upcoming stakeholder initiative ... The CAISO thus believes its tariff is just and reasonable at this time without provisions allowing an interconnection customer to “co-locate” or otherwise be studied with an electrically proximate large load. ... the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027",
+    "publisher": "California ISO, filing with FERC in Docket ER27-532",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v12",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1777,49 +3152,100 @@
    }
   },
   {
-   "date": "2026-06-01",
-   "what": "ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "ERCOT",
+   "date": "2026-06-06",
+   "what": "The U.S. District Court for the District of Columbia struck down IRS Notice 2025-42, which had let most wind and solar projects show that they had begun construction only by physical work. The court vacated the notice in full, for everyone, and sent it back to the IRS, four weeks before the deadline of 4 July 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "U.S. District Court for the District of Columbia; Internal Revenue Service; Oregon Environmental Council",
    "sources": [
     {
-     "url": "https://www.ercot.com/files/docs/2026/05/24/8-Interconnection-and-Grid-Analysis-Update.pdf",
-     "title": "PUBLIC Item 8: Interconnection and Grid Analysis Update Jeff Billo Vice",
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+     "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, memorandum opinion",
      "page_age": "",
      "passages": [
-      "Item 8: Interconnection and Grid Analysis Update\n\nBoard of Directors Meeting\n\nJune 1-2, 2026\n\n• ERCOT is tracking ~438 GW of Large Load Interconnectio...",
-      "Item 8: Interconnection and Key Takeaways Grid Analysis Update • ERCOT is tracking ~438 GW of Large Load Interconnection requests and ~452 GW of Jeff Billo Generation Interconnection requests. Large Load Interconnection Requests PUBLIC ERCOT is tracking 438 GW of Large Load Interconnection Requests"
+      "MEMORANDUM OPINION (June 6, 2026) ... the Court concludes that it may decide the claims of five of the seven Plaintiffs, that the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... all wind and most solar projects completed after the end of 2027 will be eligible for the Section 45Y production tax credit and the Section 48E investment tax credit only if \"physical work of a significant nature begins\" on or before July 4, 2026. ... The Court declines to limit the relief granted in this manner."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "grid operator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": false,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md",
-    "docs/state/c930/reports/tc_try3.md",
-    "docs/state/c930/reports/tc_try2.md"
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "MEMORANDUM OPINION (June 6, 2026) ... the Court concludes that it may decide the claims of five of the seven Plaintiffs, that the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... all wind and most solar projects completed after the end of 2027 will be eligible for the Section 45Y production tax credit and the Section 48E investment tax credit only if \"physical work of a significant nature begins\" on or before July 4, 2026. ... The Court declines to limit the relief granted in this manner.",
+   "checked": {
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-04",
+    "what": "The government's 60 days to appeal ended on 5 August 2026 with no notice of appeal, the law firm Clifford Chance wrote on 4 September. The one ordinary step left was to ask for more time by the close of business that day; without it, the ordinary ways to appeal would be used up. Developers could then look again at how they show a start made on or after 2 September 2025, above all where a project had also met the 5% test by 4 July 2026. The IRS may still write new guidance.",
+    "pages": [
+     "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/IRS%20Notice%202025-42%20Appeal%20Deadline%20Nears.pdf"
+    ],
+    "said": "September 04, 2026 ... The government had 60 days from entry of judgment to file a notice of appeal. The government’s appeal window expired on August 5, 2026. ... it must do so by close of business September 4, 2026 (today). ... As of the date of this publication, the government has not filed a notice of appeal. ... the government’s ordinary direct-appeal options would be exhausted. ... projects which began construction on or after September 2, 2025. ... where such projects have also met the 5% test on or before July 4, 2026. ... The vacatur does not prevent Treasury or the IRS from issuing new beginning of construction guidance.",
+    "publisher": "Clifford Chance",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-02",
+   "what": "After the first study told developers what connecting would cost, 138 of the 167 requests in the Bonneville Power Administration's group renewed their papers to go on, over 80% of them in the last two days allowed.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20260602-delay-in-large-generator-interconnection-phase-one-cluster-re-study-deci",
+     "title": "Delay in Large Generator Interconnection Phase One Cluster Re-Study Decision",
+     "page_age": "",
+     "passages": [
+      "Out of 167 requests that participated in the Phase One Cluster Study, BPA received 138 redemonstrations, with over 80% of them arriving on the last two days of the Customer Review Period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Out of 167 requests that participated in the Phase One Cluster Study, BPA received 138 redemonstrations, with over 80% of them arriving on the last two days of the Customer Review Period.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
    "state": {
     "is": "followed",
-    "date": "2026-12-16",
-    "what": "ERCOT told the Public Utility Commission of Texas that 344 large loads asking for 180,072 MW had qualified for its first batch study, Batch Zero, that 18 asking for 11,237 MW had been disqualified, and that 406 asking for 321.2 GW stood outside it.",
+    "date": "2026-11-20",
+    "what": "Bonneville gave notice that the second phase of the study would begin on 1 December 2026.",
     "pages": [
-     "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
+     "https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026"
     ],
-    "said": "December 16, 2026 ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) ... This chart omits Excluded Load (321.2 GW, 406 projects).",
-    "publisher": "ERCOT (its filing in project 59142 of the Public Utility Commission of Texas)",
-    "read": "2026-12-21",
+    "said": "BPA is providing formal notification that the Phase Two Cluster Study of the Transition Cluster Study of large generator interconnection requests will begin on Dec. 1, 2026.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_last",
-     "day": "2026-12-21"
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1835,39 +3261,26 @@
      "title": "California ISO 2026 year in review",
      "page_age": "",
      "passages": [
-      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power."
+      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc terms",
+      "day": "2026-12-23"
      }
-    },
-    {
-     "url": "https://www.rtoinsider.com/133829-massive-sunzia-wind-project-starts-commercial-operation/",
-     "title": "Massive SunZia Wind Project Starts Commercial Operation - RTO Insider",
-     "page_age": "",
-     "passages": [
-      "Jun 5, 2026",
-      "Elaine Goodman Pattern Energy’s SunZia wind and transmission projects - which combined are the largest clean energy infrastructure proje...",
-      "Pattern Energy’s massive SunZia wind and transmission projects are now delivering power to California customers. Pattern Energy’s massive SunZia wind and transmission projects are now delivering power to California customers. Massive SunZia Wind Project Starts Commercial Operation Pattern Energy’s m"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power.",
+   "read": "2026-12-23",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -1878,10 +3291,10 @@
     ],
     "said": "today announced that SunZia, the largest renewable energy infrastructure project in U.S. history is fully operational.",
     "publisher": "Pattern Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2295,7 +3708,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
+      "by": "second reader, tc 3",
       "day": "2026-12-22"
      }
     }
@@ -2307,21 +3720,21 @@
    "read": "2026-12-22",
    "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ISO-NE 5 19 16 8 19 19 10 MISO 68 57 73 75 76 60 108 ... Southeast 33 12 10 5 1 0 0 West 55 50 35 26 60 12 11 ... came from ERCOT, which typically has relatively shorter durations ... has trended up, but declined slightly in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 29 36 21 26 27 45 0 ... SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19",
    "checked": {
-    "by": "second reader, tc_v12",
+    "by": "second reader, tc 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-06",
-    "what": "Berkeley Lab prints these counts to make plain what its medians rest on. Not all of the data behind them are public.",
+    "what": "The wait to a signed agreement leaves out several large regions: for agreements of 2024 and 2025 the sample holds no project of PJM, the New York ISO or the utilities of the Southeast. Berkeley Lab says that a large part of its data for those two years is from Texas, and that the dates of recent agreements could not be had from several regions.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
     ],
-    "said": "This table is included to provide transparency on the data sample with available IA dates and to contextualize the chart at left. ... Not all data used in this analysis are publicly available.",
+    "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... NYISO 14 24 35 8 23 0 0 PJM 29 26 35 10 0 0 0 ... Southeast 33 12 10 5 1 0 0 ... A large portion of the 2024-2025 data in this analysis are from ERCOT. ... execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions.",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v12",
+     "by": "second reader, tc 3",
      "day": "2026-12-22"
     }
    }
@@ -2344,7 +3757,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
+      "by": "second reader, tc 3",
       "day": "2026-12-22"
      }
     }
@@ -2356,22 +3769,365 @@
    "read": "2026-12-22",
    "said": "549 GW of capacity already has a draft or executed interconnection agreement (IA) but has not yet reached commercial operations ... including 256 GW of solar, 161 GW of storage, 76 GW of wind, and 45 GW of gas.",
    "checked": {
-    "by": "second reader, tc_v12",
+    "by": "second reader, tc 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-06",
-    "what": "What is left for these projects is the second part of the wait: those that began operating in 2025 had taken a median of 31 months from the agreement.",
+    "what": "Set against the requests still active, Berkeley Lab prints a smaller figure: 536 GW, or 26% of the active capacity, had a draft or signed agreement. By technology that is 32% of solar, 33% of wind, 22% of storage and 18% of gas. It counts requests that are suspended, or on hold, apart from the active ones.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
     ],
-    "said": "The median IA to COD duration has trended upwards ... The median was 31 months in 2025",
+    "said": "The implication of “suspended” differs by balancing area but generally means the request is on hold ... 26% (536 GW) has a draft or executed interconnection agreement (IA) ... 32% of solar has a draft or signed IA, 18% of gas, 33% of wind, and 22% of storage",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v12",
+     "by": "second reader, tc 3",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "FERC let Constellation move the grid rights of its Eddystone units to the Crane nuclear plant, the former Three Mile Island Unit 1, which it is restarting. Constellation had asked in March 2026, to cut the number of grid upgrades that must come before Crane can deliver in full.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; Constellation Energy; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
+     "title": "Constellation Energy, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "In 2024, we announced the restart of Three Mile Island Unit 1, renamed as the Crane Clean Energy Center. ... In March 2026, we filed a waiver request with FERC to allow the transfer of capacity interconnection rights (CIRs) from Eddystone to Crane with the aim of reducing the number of contingent upgrades that would need to be completed prior to Crane being fully deliverable to the grid. ... In June 2026, FERC granted the waiver request"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In 2024, we announced the restart of Three Mile Island Unit 1, renamed as the Crane Clean Energy Center. ... In March 2026, we filed a waiver request with FERC to allow the transfer of capacity interconnection rights (CIRs) from Eddystone to Crane with the aim of reducing the number of contingent upgrades that would need to be completed prior to Crane being fully deliverable to the grid. ... In June 2026, FERC granted the waiver request",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The rights have been transferred. Without them Crane faced a long wait: PJM's study had named upgrades with some dates as late as December 2030.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm"
+    ],
+    "said": "PJM's Phase I System Impact Study for Crane identified contingent transmission upgrades that would need to be completed for Crane to be fully deliverable to the grid, some of which suggested projected in-service dates extending as late as December 2030. ... we subsequently transferred the CIRs to Crane.",
+    "publisher": "Constellation Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Texas signs agreements faster: requests made since 2010 took 24 months on average from request to signed agreement on its ERCOT grid. Elsewhere the lighter form of connection, called ERIS, took 37 months and the fuller form 41, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; ERCOT",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "the average IR-IA duration for ERIS requests submitted since 2010 (37 months) is slightly (but significantly; p < 0.001)1 shorter than that for NRIS2 requests (41 months). ... But ERCOT's requests are processed significantly (p < 0.001) faster on average (24 months) than ERIS requests in other regions since 2010."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the average IR-IA duration for ERIS requests submitted since 2010 (37 months) is slightly (but significantly; p < 0.001)1 shorter than that for NRIS2 requests (41 months). ... But ERCOT's requests are processed significantly (p < 0.001) faster on average (24 months) than ERIS requests in other regions since 2010.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The Texas connection is not the same thing: Berkeley Lab calls it similar in theory to ERIS, but often different in practice. In Texas a power plant does not pay for upgrades to the wider grid, which the Lab gives as a likely reason why more requests there reach an agreement.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT. ... utilizes a 'connect and manage' approach, which is similar in theory to ERIS but often differs in practice",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Verse, whose software steers batteries at data centers so that they can be connected to the grid sooner, raised a USD 54 million Series B led by Bessemer Venture Partners.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Verse; Bessemer Venture Partners",
+   "sources": [
+    {
+     "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+     "title": "Powering the AI energy revolution with Verse",
+     "page_age": "",
+     "passages": [
+      "Bessemer Venture Partners leads Verse's $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... Published on Jun 16, 2026 ... By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Bessemer Venture Partners leads Verse's $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... Published on Jun 16, 2026 ... By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "It serves the buyers of power, not the plants that wait to sell it.",
+    "pages": [
+     "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse"
+    ],
+    "said": "Verse built Aria, an AI-powered energy management platform that gives buyers of power a centralized hub to both manage total electricity spend and intelligently dispatch BTM storage assets.",
+    "publisher": "Bessemer Venture Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Berkeley Lab reports a pilot at the Midcontinent ISO in which an automated study with SUGAR, the software of Pearl Street Technologies, shortened the study with very high accuracy.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; Midcontinent ISO; Pearl Street Technologies",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "It is Berkeley Lab's one-line statement in a list of reforms. The Lab does not say who measured the result.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy ... This brief summary of major reforms is not meant to be exhaustive.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "More interconnection agreements were processed in 2025 than in any year before at the California ISO, ERCOT, the Southwest Power Pool and the Midcontinent ISO, Berkeley Lab found. Several regions signed a record capacity of new agreements.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; California ISO; ERCOT; Southwest Power Pool; Midcontinent ISO",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 4, high-level findings",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Interconnection processing volume increased, with record ... capacity of new agreements executed in several regions ... CAISO, ERCOT, SPP, and ... MISO processed more ... interconnection agreements ... (IAs) than any prior year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... Interconnection processing volume increased, with record ... capacity of new agreements executed in several regions ... CAISO, ERCOT, SPP, and ... MISO processed more ... interconnection agreements ... (IAs) than any prior year",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab sets it beside low completion rates and long waits: more was processed, and the average time in queues stayed high in most regions.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Completion rates are generally low; wait times remain long ... The average time projects spent in queues ... remains high in most, but not all, regions.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The Texas grid operator, ERCOT, is not under the jurisdiction of the Federal Energy Regulatory Commission (FERC), so it does not have to follow FERC's Order No. 2023 on connection studies, Berkeley Lab notes.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; ERCOT; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... ERCOT is not under FERC ... jurisdiction, and therefore is not required to comply with Order 2023."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... ERCOT is not under FERC ... jurisdiction, and therefore is not required to comply with Order 2023.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "ERCOT keeps a model of its own, called connect and manage, and goes on automating its studies.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "ERCOT maintains its unique \"Connect and Manage\" model of interconnection, and continues to refine and automate study processes",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The California ISO, ISO New England and the Southwest Power Pool each work with GridUnity to automate the connection process, and the Southwest Power Pool with Hitachi on an artificial intelligence tool for shorter studies, Berkeley Lab reports.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory; GridUnity; Hitachi; California ISO; ISO New England; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... CAISO Interconnection Process Enhancements ... Partnered with GridUnity for interconnection process automation and management. ... ISO-NE Focus on Order 2023 compliance ... Partnered with GridUnity for interconnection process automation and management. ... SPP Launched the Consolidated Planning Process ... Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... CAISO Interconnection Process Enhancements ... Partnered with GridUnity for interconnection process automation and management. ... ISO-NE Focus on Order 2023 compliance ... Partnered with GridUnity for interconnection process automation and management. ... SPP Launched the Consolidated Planning Process ... Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab lists the partnerships and gives no result for them.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation. ... This brief summary of major reforms is not meant to be exhaustive.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2866,6 +4622,55 @@
    }
   },
   {
+   "date": "2026-04",
+   "what": "For its Annual Energy Outlook of 2026 the U.S. Energy Information Administration raised what it assumes a new combined-cycle gas plant costs by about 20%, and a simple gas turbine by about 40%. A combined-cycle plant is put at USD 1,032 to 1,086 per kW, before interest and regional differences.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "U.S. Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+     "title": "Assumptions to the Annual Energy Outlook 2026: Electricity Market Module",
+     "page_age": "",
+     "passages": [
+      "April 2026 ... resulting in about a 40% increase in simple-cycle turbine costs and a 20% increase in combined- cycle plant costs. ... Combined-cycle-single-shaft 2028 627 3 $1,086 1.00 $1,086 $3.49 $16.23 6,226 Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226 ... Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "April 2026 ... resulting in about a 40% increase in simple-cycle turbine costs and a 20% increase in combined- cycle plant costs. ... Combined-cycle-single-shaft 2028 627 3 $1,086 1.00 $1,086 $3.49 $16.23 6,226 Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226 ... Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "The reason it gives is that supply shortages and tight markets for materials and labor have made new gas plants much dearer in recent years.",
+    "pages": [
+     "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf"
+    ],
+    "said": "This study found that the costs for new natural gas-fired plants have increased significantly in recent years due to supply shortages and tight markets for both materials and labor for combustion turbines.",
+    "publisher": "U.S. Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-31",
    "what": "ThinkLabs AI, whose software simulates the behavior of the grid for utilities, announced that it had closed a USD 28 million Series A led by Energy Impact Partners.",
    "kind": "private round or project finance",
@@ -2965,50 +4770,50 @@
   },
   {
    "date": "2026-03-04",
-   "what": "Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.",
+   "what": "Enverus, backed by Blackstone, agreed to buy Spatial Business Systems, whose software automates engineering design for electric and gas utilities, substations and distribution networks included, from an affiliate of the private investment firm Peak Rock Capital. The release gives no price.",
    "kind": "acquisition or merger",
    "rank": 2,
    "parties": "Enverus; Spatial Business Systems; Peak Rock Capital; Blackstone",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html",
+     "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-signs-definitive-agreement-to-sell-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
      "title": "Peak Rock Capital affiliate signs definitive agreement to sell Spatial Business Systems to Enverus, a Blackstone company",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications"
+      "Austin, Texas, March 4, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone. ... SBS is a leading intelligent design automation platform for electric and gas utilities ... AI-driven software solutions across the engineering design life cycle ... with use cases spanning distribution, substation and protection & controls applications"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4pb",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications",
+   "read": "2026-12-23",
+   "said": "Austin, Texas, March 4, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone. ... SBS is a leading intelligent design automation platform for electric and gas utilities ... AI-driven software solutions across the engineering design life cycle ... with use cases spanning distribution, substation and protection & controls applications",
    "checked": {
-    "by": "second reader, tc_v12",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4pb",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-04-17",
-    "what": "The sale was completed on 17 April 2026.",
+    "what": "The sale was announced as completed on 17 April 2026.",
     "pages": [
      "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf"
     ],
-    "said": "April 17, 2026 ... announced today that it has completed its previously announced sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "said": "April 17, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus",
     "publisher": "Peak Rock Capital",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v12",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4pb",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3062,6 +4867,104 @@
    }
   },
   {
+   "date": "2026-03",
+   "what": "Entergy Louisiana asked its state regulator to let it build seven new combined cycle gas units of 5,278 MW in all, at about USD 12.9 billion, and three batteries, in the filing that goes with a second new data center of a Meta subsidiary in north Louisiana.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Entergy Louisiana; Louisiana Public Service Commission; Evest LLC; Meta Platforms",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+     "title": "Entergy Corporation, Form 10-Q for the quarter to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "establishing service to a second new data center to be developed by Evest in north Louisiana. ... Also in March 2026, Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... and three battery energy storage systems"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "establishing service to a second new data center to be developed by Evest in north Louisiana. ... Also in March 2026, Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... and three battery energy storage systems",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "The commission approved the seven units and three batteries on 16 December 2026.",
+    "pages": [
+     "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+    ],
+    "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure ... The Commission’s action approves seven additional generation units and three batteries",
+    "publisher": "Entergy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-02-20",
+   "what": "The U.S. Energy Information Administration said that developers planned to add 86 GW of large power plants to the US grid in 2026, which would be a record, after 53 GW in 2025, the most in a single year since 2002.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "U.S. Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67205",
+     "title": "New U.S. electric generating capacity expected to reach a record high in 2026",
+     "page_age": "",
+     "passages": [
+      "February 20, 2026 ... plan to add 86 gigawatts (GW) of new utility-scale electric generating capacity to the U.S. power grid in 2026 in our latest Preliminary Monthly Electric Generator Inventory report, a record if realized. ... In 2025, 53 GW of new capacity was added to the grid, the largest capacity installation in a single year since 2002."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "February 20, 2026 ... plan to add 86 gigawatts (GW) of new utility-scale electric generating capacity to the U.S. power grid in 2026 in our latest Preliminary Monthly Electric Generator Inventory report, a record if realized. ... In 2025, 53 GW of new capacity was added to the grid, the largest capacity installation in a single year since 2002.",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "With three quarters of the year gone, US capacity had grown by 40,262.8 MW net of closures, of which 17,702.6 MW was solar and 12,374.5 MW batteries.",
+    "pages": [
+     "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01"
+    ],
+    "said": "Data for September 2026 Release Date: November 24, 2026 ... ...... Solar Subtotal Utility Scale Facilities 168,069.0 2,983.6 0.0 171,052.6 2,983.6 17,702.6 ... ...... Batteries Utility Scale Facilities 54,097.0 1,610.8 0.0 55,707.8 1,610.8 12,374.5 ... TOTAL UTILITY SCALE FACILITIES 1,318,809.0 5,271.2 13.8 1,324,066.4 5,257.4 40,262.8",
+    "publisher": "U.S. Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-02-12",
    "what": "PJM awarded a transmission project from its 2025 regional expansion plan window to Grid Growth, a venture of FirstEnergy Transmission and Transource.",
    "kind": "market design or grid operator's rule",
@@ -3107,6 +5010,153 @@
     "checked": {
      "by": "second reader, tc_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-12",
+   "what": "The IRS issued guidance on the foreign sourcing rule for the clean electricity credits: how a developer works out whether a plant or a storage project has had material assistance from a prohibited foreign entity, which would shut it out of the credits.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Internal Revenue Service; U.S. Department of the Treasury",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/newsroom/news-releases-for-february-2026",
+     "title": "News releases for February 2026",
+     "page_age": "",
+     "passages": [
+      "Feb. 12, 2026 ... The Department of the Treasury and the Internal Revenue Service today issued a notice providing guidance for determining whether electricity-producing qualified facilities, energy storage technologies, or eligible components are receiving material assistance from a prohibited foreign entity (PFE) and would be ineligible for certain energy tax credits."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Feb. 12, 2026 ... The Department of the Treasury and the Internal Revenue Service today issued a notice providing guidance for determining whether electricity-producing qualified facilities, energy storage technologies, or eligible components are receiving material assistance from a prohibited foreign entity (PFE) and would be ineligible for certain energy tax credits.",
+   "checked": {
+    "by": "second reader, tc 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-02-12",
+    "what": "The rule turns on the start of construction too: it reaches plants and storage whose construction begins after 31 December 2025, so a start made by then is free of it. The guidance is interim; the Treasury and the IRS say that proposed regulations are to follow.",
+    "pages": [
+     "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"
+    ],
+    "said": "This notice describes interim guidance regarding restrictions to certain energy credits ... intend to issue more comprehensive proposed regulations ... a qualified facility does not include any facility for which construction begins after December 31, 2025, if the construction of such facility includes any material assistance from a PFE ... energy storage technology does not include any property the construction of which begins after December 31, 2025",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-10",
+   "what": "Neara, an Australian company whose digital models of power networks help utilities find unused capacity and connect renewable plants faster, closed a Series D of AUD 90 million led by TCV. Southern California Edison and CenterPoint Energy are among its US customers.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Neara; TCV; Partners Group; EQT; Square Peg Capital; Skip Capital",
+   "sources": [
+    {
+     "url": "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/",
+     "title": "Neara Raises $90 Million to Solve the Global Infrastructure Crisis with AI",
+     "page_age": "",
+     "passages": [
+      "10 February 2026 ... today announced it has closed an AUD 90 million Series D funding round ... The round was led by TCV ... identifying significant underutilised existing network capacity, accelerating new network infrastructure and renewable generation connections ... partnerships with global utilities, including Southern California Edison and CenterPoint Energy, in the United States."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "10 February 2026 ... today announced it has closed an AUD 90 million Series D funding round ... The round was led by TCV ... identifying significant underutilised existing network capacity, accelerating new network infrastructure and renewable generation connections ... partnerships with global utilities, including Southern California Edison and CenterPoint Energy, in the United States.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-15",
+    "what": "Neara bought Zepben, an Australian company whose software models electrical networks for utilities.",
+    "pages": [
+     "https://neara.com/resources/press/neara-acquires-zepben-to-deliver-integrated-physical-and-electrical-digital-twin-capabilities/"
+    ],
+    "said": "15 October 2026 ... today announced it has acquired Zepben, the Australian software company specialising in CIM-based electrical network modelling for utilities",
+    "publisher": "Neara",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-09",
+   "what": "The Bonneville Power Administration said that its first group study of 167 connection requests had cost about USD 1.7 million so far, against an estimate of USD 5 million. That is about USD 10,180 a request (computed).",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+     "title": "Generation Interconnection Transition Cluster Study, Phase One Customer Review Period Meeting, February 9, 2026",
+     "page_age": "",
+     "passages": [
+      "February 9, 2026 ... 167 Requests ... BPA good-faith estimated cost of performing the Transition Phase One Cluster Study: $5M Not final, but current cost is approximately $1.7M"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "February 9, 2026 ... 167 Requests ... BPA good-faith estimated cost of performing the Transition Phase One Cluster Study: $5M Not final, but current cost is approximately $1.7M",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-02-09",
+    "what": "The sum is not final: it was still to take in the review meetings, and developers who withdrew in the review period were to get refunds based on it.",
+    "pages": [
+     "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf"
+    ],
+    "said": "Not final, but current cost is approximately $1.7M ... BPA's final cost will include the review meetings ... Those who withdraw in the Customer Review Period will get refunds based on that cost",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3174,10 +5224,59 @@
       "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects."
      ],
      "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first. In these areas the cost of upgrades to the wider network is often refunded with interest over up to 20 years, but only if the plant begins operating and has paid for all the upgrades, and the interest may not cover the full cost of the money. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+    ],
+    "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation, and all network upgrades have been ... completed and paid for by the new generator. ... Although ICs can receive interest on their network upgrades, it may not fully cover their capital carrying costs. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "What it costs to connect depends on the technology: across all recent requests in five areas outside the organized grid markets the estimate was USD 509 per kW for solar, USD 504 for wind and USD 437 for storage, against USD 150 for gas, Berkeley Lab found. One utility, PacifiCorp, weighs heavily on these averages: it has the most observations, and its costs tend to be higher than the others'.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; PacifiCorp",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+     "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+     "page_age": "",
+     "passages": [
+      "PAC statistics heavily influence the ... \"All BA\" statistics, as this region has the most cost observations. At the same time, PAC interconnection costs tend to be higher than in other regions. ... Among all recent interconnection requests ... (right pale bar) solar ($509/kW), wind ($504/kW), and storage projects ($437/kW) have higher interconnection costs than natural gas ($150/kW)."
+     ],
+     "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
+      "by": "second reader, tc 2",
       "day": "2026-12-22"
      }
     }
@@ -3187,24 +5286,208 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
+   "said": "PAC statistics heavily influence the ... \"All BA\" statistics, as this region has the most cost observations. At the same time, PAC interconnection costs tend to be higher than in other regions. ... Among all recent interconnection requests ... (right pale bar) solar ($509/kW), wind ($504/kW), and storage projects ($437/kW) have higher interconnection costs than natural gas ($150/kW).",
    "checked": {
-    "by": "second reader, tc_v10",
+    "by": "second reader, tc 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-02",
-    "what": "The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first, but in these areas the cost of upgrades to the wider network is often refunded over up to 20 years. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
+    "what": "The gap narrows for projects that finished their studies: USD 216 per kW for solar, USD 103 for wind and USD 151 for storage. No recent gas project had finished them. Size counts too: small projects cost USD 763 per kW and very large ones USD 243.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
     ],
-    "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... up-front expenses that provide system-wide benefits (e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in",
+    "said": "($763/kW for small vs $243/kW for very large projects) ... focusing only on completed studies (left dark bar) for solar ($216/kW), wind ($103/kW), and storage ($151/kW) (but no recent natural gas projects completed all studies in our",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "Connecting a plant costs more outside the organized grid markets than inside five of them, Berkeley Lab found: in its sample of five areas outside, projects that completed their studies cost more than twice as much as those in the markets.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+     "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+     "page_age": "",
+     "passages": [
+      "Recent interconnection costs in our BA sample are higher than in ISOs ... Past Berkeley Lab research collected interconnection data ... from five ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status (complete projects costing more than twice as much)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Recent interconnection costs in our BA sample are higher than in ISOs ... Past Berkeley Lab research collected interconnection data ... from five ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status (complete projects costing more than twice as much).",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "Most of the difference is work on the shared network.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+    ],
+    "said": "Network upgrade costs explain most of the differences, ... although POI costs are also greater in the non-ISO BAs.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+     "title": "How the interconnection queue changed from 2024 to 2025",
+     "page_age": "",
+     "passages": [
+      "Projects that reached commercial operation last year waited a median of 5.9 years from queue entry, up from 5.1 years in 2024"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Projects that reached commercial operation last year waited a median of 5.9 years from queue entry, up from 5.1 years in 2024",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "About 488 GW of capacity held signed connection agreements at the end of 2025, about 19 GW of it suspended, by GridTracker's count.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+     "title": "How the interconnection queue changed from 2024 to 2025",
+     "page_age": "",
+     "passages": [
+      "As of the end of 2025, roughly 488 GW of capacity holds signed GIAs, including about 19 GW in suspended status."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "As of the end of 2025, roughly 488 GW of capacity holds signed GIAs, including about 19 GW in suspended status.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "GridTracker put the whole queue at the end of 2025 at 1,971 GW, against 2,273 GW a year before.",
+    "pages": [
+     "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes"
+    ],
+    "said": "It's smaller: 1,971 GW versus 2,273 GW a year earlier, a 13% reduction.",
+    "publisher": "GridTracker",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01-29",
+   "what": "Electric Power Engineers, an advisory and engineering firm in Austin, Texas, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Electric Power Engineers; Estudios Electricos",
+   "sources": [
+    {
+     "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos",
+     "title": "Electric Power Engineers Acquires Estudios Electricos, Expanding Grid Solutions Capabilities Across Latin America",
+     "page_age": "",
+     "passages": [
+      "AUSTIN, Texas <January 29, 2026> Electric Power Engineers (EPE), a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "AUSTIN, Texas <January 29, 2026> Electric Power Engineers (EPE), a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-29",
+    "what": "The firm keeps its own structure, leadership and name; the release gives no price.",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos"
+    ],
+    "said": "Estudios Eléctricos will continue to operate under its established structure, leadership and regional brand.",
+    "publisher": "Electric Power Engineers",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3561,6 +5844,153 @@
    }
   },
   {
+   "date": "2026-01-01",
+   "what": "In Texas a new power plant began to carry part of what its transmission company spends to connect it. For agreements signed after 31 December 2025, the generator pays the company's costs of installing interconnection facilities above an allowance: USD 14 million at 138 kV or less and USD 20 million at a higher voltage, both in amounts of 2024 that are adjusted each year. For agreements signed by that day the transmission company pays for all new transmission facilities. Under both, the generator pays for its own step-up transformers and the protective devices at the point of connection.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf",
+     "title": "16 TAC 25.195, Terms and Conditions for Transmission Service",
+     "page_age": "",
+     "passages": [
+      "A new transmission-level generator seeking interconnection to a TSP's transmission network is responsible for the cost of installing step-up transformers and protective devices at the point of interconnection ... is executed on or before December 31, 2025, then the TSP is responsible for the cost of installing any new transmission facilities. ... is executed after December 31, 2025, then the interconnecting transmission-level generator is responsible for all costs of installing interconnection facilities that are incurred by the TSP that exceed the allowance ... 138 kV or less, the allowance beginning on January 1, 2026, is based on the 2024 amount of $14,000,000 ... higher than 138kV, the allowance beginning on January 1, 2026, is based on the 2024 amount of $20,000,000"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "A new transmission-level generator seeking interconnection to a TSP's transmission network is responsible for the cost of installing step-up transformers and protective devices at the point of interconnection ... is executed on or before December 31, 2025, then the TSP is responsible for the cost of installing any new transmission facilities. ... is executed after December 31, 2025, then the interconnecting transmission-level generator is responsible for all costs of installing interconnection facilities that are incurred by the TSP that exceed the allowance ... 138 kV or less, the allowance beginning on January 1, 2026, is based on the 2024 amount of $14,000,000 ... higher than 138kV, the allowance beginning on January 1, 2026, is based on the 2024 amount of $20,000,000",
+   "checked": {
+    "by": "second reader, tc 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "Upgrades to the wider grid stay with the transmission company. The company may collect the cost above the allowance before it builds, and the allowance follows the US consumer price index.",
+    "pages": [
+     "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf"
+    ],
+    "said": "The TSP is responsible for the costs of installing any transmission system upgrades deemed necessary by the TSP. ... The annual adjustment will be proportional to the third quarter to third quarter percentage change in the national Consumer Price Index ... The TSP may collect such costs as a contribution in aid to construction prior to procuring, designing, and constructing",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 3b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01",
+   "what": "Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT; Texas transmission service providers",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/11/30/December-1-2026-Planning-Guide.pdf",
+     "title": "ERCOT Planning Guide, 1 December 2026, section 5.2.8.4",
+     "page_age": "",
+     "passages": [
+      "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "ERCOT has put a monthly file of these costs beside its queue report since March 2026. It posts none for a month in which the companies report no cost.",
+    "pages": [
+     "https://www.ercot.com/gridinfo/resource"
+    ],
+    "said": "Starting March 2026, the monthly GIS report file series includes the Transmission Interconnection Costs Report. ... Note: If TSPs provide no costs for the previous month, a cost report will not be posted for that month.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01",
+   "what": "The Bonneville Power Administration, the federal grid owner of the Northwest, reported the first phase of a study of connection requests in groups: 167 requests for about 61,100 MW. One of them, a 100 MW solar and battery project in Washington State, was given an estimate of USD 107 million to connect, or USD 1,070 per kW (computed).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Bonneville Power Administration",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-TU2_P1-0.pdf",
+     "title": "2025 Transition Cluster Study, cluster area Tri-Cities/Umatilla 2, phase 1",
+     "page_age": "",
+     "passages": [
+      "January 2026 ... BPA received 167 Transition Requests that were eligible to participate in the Transition Cluster Study with a total requested Interconnection Service level of approximately 61,100 MW. ... Interconnection Request (IR) G0745 in Adams County, WA. The G0745 request is for a combined solar and battery project seeking a 100 MW total Interconnection Service ... The total estimated cost for interconnection of G0745 is $107M including 40% contingency and overhead rates. BPA's construction of equipment and facilities required to interconnect a generator typically takes between 3 and 10 years to complete"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "January 2026 ... BPA received 167 Transition Requests that were eligible to participate in the Transition Cluster Study with a total requested Interconnection Service level of approximately 61,100 MW. ... Interconnection Request (IR) G0745 in Adams County, WA. The G0745 request is for a combined solar and battery project seeking a 100 MW total Interconnection Service ... The total estimated cost for interconnection of G0745 is $107M including 40% contingency and overhead rates. BPA's construction of equipment and facilities required to interconnect a generator typically takes between 3 and 10 years to complete",
+   "checked": {
+    "by": "second reader, tc 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "The second phase of the study was to begin on 1 December 2026.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026"
+    ],
+    "said": "BPA is providing formal notification that the Phase Two Cluster Study of the Transition Cluster Study of large generator interconnection requests will begin on Dec. 1, 2026.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-12-18",
    "what": "FERC found PJM's tariff unjust and unreasonable because it lacks clear terms for power plants that serve large loads beside them, and ordered new rules and a paper hearing.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -3605,6 +6035,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11-18",
+   "what": "Clean Wisconsin, the Natural Resources Defense Council and the Sierra Club asked the U.S. Court of Appeals for the D.C. Circuit to set aside FERC's approval of the Midcontinent ISO's fast study of new power plants, the Expedited Resource Addition Study.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Clean Wisconsin; Natural Resources Defense Council; Sierra Club; Federal Energy Regulatory Commission; Midcontinent ISO",
+   "sources": [
+    {
+     "url": "https://www.cleanwisconsin.org/wp-content/uploads/2025/11/2025.11.18-MISO-ERAS-Petition-For-Review.pdf",
+     "title": "Joint Petition for Review, Clean Wisconsin et al. v. Federal Energy Regulatory Commission",
+     "page_age": "",
+     "passages": [
+      "CLEAN WISCONSIN, NATURAL RESOURCES DEFENSE COUNCIL, and SIERRA CLUB (\"Petitioners\") jointly petition the United States Court of Appeals for the District of Columbia Circuit to review and set aside the following orders of the Federal Energy Regulatory Commission ... MISO's proposed revisions would establish an Expedited Resource Addition Study through which selected resources are interconnected in an expedited process. ... DATED: November 18, 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "CLEAN WISCONSIN, NATURAL RESOURCES DEFENSE COUNCIL, and SIERRA CLUB (\"Petitioners\") jointly petition the United States Court of Appeals for the District of Columbia Circuit to review and set aside the following orders of the Federal Energy Regulatory Commission ... MISO's proposed revisions would establish an Expedited Resource Addition Study through which selected resources are interconnected in an expedited process. ... DATED: November 18, 2025",
+   "checked": {
+    "by": "second reader, tc 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-01-22",
+    "what": "FERC addressed the arguments against its approval on rehearing and kept to the same result.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-01/ER25-2454-002.pdf"
+    ],
+    "said": "ORDER ADDRESSING ARGUMENTS RAISED ON REHEARING (Issued January 22, 2026) ... we are modifying the discussion in the MISO ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2b",
      "day": "2026-12-22"
     }
    }
@@ -3669,6 +6148,202 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v11",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-07-16",
+   "what": "Heimdall Power, the maker of power line sensors, raised a USD 25 million Series B led by Orlen, NRP Zero and the Steinsvik Family Office.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Heimdall Power; Orlen; NRP Zero; Steinsvik Family Office",
+   "sources": [
+    {
+     "url": "https://www.heimdallpower.com/resources",
+     "title": "Heimdall Power Raises $25 Million USD Series B",
+     "page_age": "",
+     "passages": [
+      "July 16, 2024 • Company news Heimdall Power Raises $25 Million USD Series B Heimdall Power, the global leader in power grid optimization, today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "July 16, 2024 • Company news Heimdall Power Raises $25 Million USD Series B Heimdall Power, the global leader in power grid optimization, today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office.",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-23",
+    "what": "A separate and later sum came in the first half of 2026: NOK 79.2 million, its shareholder Investinor reported.",
+    "pages": [
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
+    ],
+    "said": "Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-04-16",
+   "what": "FERC's national rule sets a price for a place in the queue. By the example in Order No. 2023-A, a plant of 250 MW hands over USD 755,000 when it applies: a USD 5,000 application fee, a USD 250,000 study deposit and a USD 500,000 deposit to show that it is commercially ready.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-16/pdf/2024-06563.pdf",
+     "title": "Improvements to Generator Interconnection Procedures and Agreements, Order No. 2023-A, Federal Register",
+     "page_age": "",
+     "passages": [
+      "consider that a single proposed 250 MW ... generating facility is required to tender ... $755,000 (i.e., a $5,000 application fee, ... a $250,000 study deposit, and a ... $500,000 commercial readiness deposit"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "consider that a single proposed 250 MW ... generating facility is required to tender ... $755,000 (i.e., a $5,000 application fee, ... a $250,000 study deposit, and a ... $500,000 commercial readiness deposit",
+   "checked": {
+    "by": "second reader, tc 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-31",
+    "what": "The U.S. Court of Appeals for the D.C. Circuit upheld the rule and denied the petitions against it.",
+    "pages": [
+     "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf"
+    ],
+    "said": "Decided July 31, 2026 ... We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions.",
+    "publisher": "U.S. Court of Appeals for the D.C. Circuit",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2022-12-27",
+   "what": "Certain offshore projects and projects on federal land may take longer to build and still count as built without a break: up to 10 calendar years after the year construction began, where other plants have four. The IRS says so for the older tax credits, sections 45 and 48.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/irb/2022-52_IRB",
+     "title": "Notice 2022-61, Internal Revenue Bulletin 2022-52",
+     "page_age": "",
+     "passages": [
+      "December 27, 2022 ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began ... Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "December 27, 2022 ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began ... Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2022-12-27",
+    "what": "The sentence names the older credits only, sections 45 and 48. It does not say that the ten years hold for the newer ones.",
+    "pages": [
+     "https://www.irs.gov/irb/2022-52_IRB"
+    ],
+    "said": "Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began.",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2022-12",
+   "what": "Idaho National Laboratory's guide to case studies of grid enhancing technologies was published.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Idaho National Laboratory",
+   "sources": [
+    {
+     "url": "https://www.osti.gov/api/v1/records?title=Case%20Studies%20Grid%20Enhancing%20Technologies",
+     "title": "A Guide to Case Studies of Grid Enhancing Technologies, record of the Office of Scientific and Technical Information",
+     "page_age": "",
+     "passages": [
+      "\"title\": \"A Guide to Case Studies of Grid Enhancing Technologies\", \"contract_number\": \"AC07-05ID14517; \", \"publication_date\": \"2022-12-01T00:00:00Z\" ... \"research_orgs\": [ \"Idaho National Laboratory (INL), Idaho Falls, ID (United States)\" ]"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "\"title\": \"A Guide to Case Studies of Grid Enhancing Technologies\", \"contract_number\": \"AC07-05ID14517; \", \"publication_date\": \"2022-12-01T00:00:00Z\" ... \"research_orgs\": [ \"Idaho National Laboratory (INL), Idaho Falls, ID (United States)\" ]",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2022-12",
+    "what": "One case in it, of about 2021: PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was estimated at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile.",
+    "pages": [
+     "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf"
+    ],
+    "said": "DLR Ampacimon w/PPL ... 2021 ... Deployed 18 sensors across 3 circuits of 230 kV line. ... Pennsylvania ... Reconductor costs were estimated at $0.5 million/mile, double circuit costs were estimated at $2-3 million/mile. The DLR installation is under $1million in total cost.",
+    "publisher": "Idaho National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
      "day": "2026-12-22"
     }
    }
@@ -3790,6 +6465,8 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-07-08 Piq Energy, which makes grid planning software, raised a: told once, and no later held line says where it stands",
+  "2026-02 GridTracker's own count for 2025 had plants waiting a: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

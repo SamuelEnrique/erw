@@ -1,0 +1,162 @@
+{
+ "by": "second reader, diesel 1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The 10-Q is signed 27 October 2026; EDGAR's index gives 28 October as the filing date."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The cited page is of 3 June 2026 and cannot say that the rule stands today; since then EPA proposed, by 13 October 2026, to expand the 2026-2027 rule with obligations carried over from 2025 (afpm.org/newsroom/news/afpm-rfs-reallocation-would-undercut-wh-fuel-affordability-efforts), and the case was joined with others (Argus, 26 June 2026). The 35 cents and the coming brief are as the page says, and I found no ruling either."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "The table is headed December 2026; the release day, 8 December, is on the outlook's own page (petro_prod.php)."
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The forecast figures are right (net exports 1.31 then 1.12, stocks 113.9), but the cited table gives no day for the next outlook; 12 January 2027 stands on another page, eia.gov/outlooks/steo/report/petro_prod.php (the page of e5), which the cell must cite."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "wrong",
+   "why": "The two bans and their days are as the regulation says, but the cited text never calls itself the 22nd set of sanctions; that number stands on other pages, such as globalsanctions.com/2026/12/eu-agrees-22nd-sanctions-package-against-russia/ (14 December 2026), which the cell must cite, or the number must go."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The page does not say 'second'; H.R. 10422 on govinfo.gov, by the same two members on the same day, bears it out."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "True of the page, but a nearer sequel is missing: on 2 October 2026 the president said there would be no diesel export ban (AFP in malaymail.com, 3 October 2026)."
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "The relief extended is the IRS's own, on penalties, reporting and recordkeeping for dyed diesel; the page says nothing of the tax deferral."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-07-08: AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030.",
+   "url": "https://www.aep.com/news/stories/view/12063/",
+   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing ... to finance a portfolio of nearly 100 projects ... AEP Texas plans to use the funds to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles. ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030.\" is still open as of 2026-07-07: The loan agreement of 7 July 2026 names eight eligible projects. The loan pays for a project only once the Department has approved it as eligible, so the others still need that approval.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1721781/000172178126000018/exhibit103loanguaranteeagr.htm",
+   "said": "the subset of Eligible Projects set forth on Schedule 5.01(a) (the \"Anchor Projects\") ... approval by DOE that the Project is an Eligible Project ... ANCHOR PROJECTS 1.Abilene NW to Mulberry Creek 138 kV Rebuild 2.Falfurrias to King Ranch 138 kV Line Rebuild ... 8.Haskell to Rule 69 kV Line Rehab PRELIMINARY ELIGIBLE PROJECTS 1.None."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06: The 550-mile SunZia transmission line, built to carry up to 3,650 MW of New Mexico wind power to Arizona and the California ISO grid, was energized.",
+   "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The 550-mile SunZia transmission line, built to carry up to 3,650 MW of New Mexico wind power to Arizona and the California ISO grid, was energized.\" was followed on 2026-06-18: Pattern Energy announced that SunZia is fully operational.",
+   "url": "https://patternenergy.com/sunzia-comes-online/",
+   "said": "today announced that SunZia, the largest renewable energy infrastructure project in U.S. history is fully operational."
+  }
+ ]
+}

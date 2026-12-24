@@ -1,0 +1,291 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "editor, queue 3p",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Cleanview",
+   "role": {
+    "value": "Sells data on US power projects and data centers. A year's subscription to its data on every planned and operating power project connected to the grid, solar, wind, storage and gas, is listed at USD 9,000",
+    "url": "https://www.cleanview.co/pricing",
+    "said": "Simple, transparent pricing for Cleanview's data subscriptions and API. ... Track every data center and power project in the US ... Grid power projects subscription ... $9,000 a year ... Every planned and operating power project connected to the grid: solar, wind, storage, and gas.",
+    "publisher": "Cleanview",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.cleanview.co/careers",
+    "said": "Cleanview is a profitable, bootstrapped market intelligence company ... We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one.",
+    "publisher": "Cleanview"
+   },
+   "owner": {
+    "value": "its staff in part, since every hire owns a part of it; the shares are not published, and it calls itself bootstrapped",
+    "as": "owner",
+    "url": "https://www.cleanview.co/careers",
+    "said": "We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one.",
+    "publisher": "Cleanview"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "The Interior Department announced its first agreement to pay an offshore wind developer to give up its leases. TotalEnergies is to be paid USD 928 million, what its subsidiaries had paid for two leases off New York and North Carolina, and to put as much into oil and gas development. The eight states that sued over later agreements tell it so in their complaint.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; TotalEnergies",
+   "law": false,
+   "rank": 1,
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "title": "State of New York et al. v. U.S. Department of the Interior et al., complaint, District of Maine",
+   "said": "with French energy company TotalEnergies to terminate both of its offshore wind leases on the Outer Continental Shelf in exchange for a payment of $928 million ... the amount the company’s subsidiaries originally paid for the leases ... and a commitment by TotalEnergies to reinvest that $928 million in oil and gas development. ... In March 2026, Interior announced that it had reached an agreement with TotalEnergies to cancel its wind leases off the coast of New York and North Carolina.",
+   "publisher": "State of New York and seven other states (their complaint)",
+   "state": {
+    "is": "followed",
+    "date": "2026-04-27",
+    "what": "Two more agreements followed on 27 April 2026, with Bluepoint Wind and Golden State Wind, on the model of the one with TotalEnergies.",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "04/27/2026 ... Today, the Department of the Interior announced two additional separate agreements to promote U.S. energy security and affordability following the model of its recent deal with TotalEnergies. Under the new agreements, Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases",
+    "publisher": "US Department of the Interior"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-19",
+   "what": "The Interior Department announced an agreement to cancel Duke Energy's offshore wind lease in the Carolina Long Bay, two days after the one with Invenergy. The complaint of the eight states, which tells it, gives no sum for it.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Duke Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "title": "State of New York et al. v. U.S. Department of the Interior et al., complaint, District of Maine",
+   "said": "On June 17, 2026, Invenergy became the next developer to enter into unlawful agreements with the Federal Government to cancel its leases. ... Two days after announcing the Invenergy deal, Interior announced another lease cancellation and settlement agreement, this time for Duke Energy’s former lease in the Carolina Long Bay",
+   "publisher": "State of New York and seven other states (their complaint)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08",
+    "what": "Another agreement followed in early August 2026, with RWE, over three leases.",
+    "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+    "said": "this time for Duke Energy’s former lease in the Carolina Long Bay, and in early August 2026, RWE U.S. Offshore announced that Interior would pay it $1.22 billion to cancel three leases off the coast of New York, California, and Louisiana.",
+    "publisher": "State of New York and seven other states (their complaint)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-22",
+   "what": "Eight states that sued over offshore wind leases said that by 22 September 2026 the federal government had agreed to pay developers more than USD 4 billion to cancel such leases. The count is theirs, and so is the claim that the payments, from a fund for judgments and settlements, are unlawful.",
+   "kind": "record or published count",
+   "parties": "State of New York and seven other states; US Department of the Interior",
+   "law": false,
+   "rank": 1,
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "title": "State of New York et al. v. U.S. Department of the Interior et al., complaint, District of Maine",
+   "said": "As of September 22, 2026, Federal Defendants have, in violation of law, committed to pay more than $4 billion in taxpayer money from the Judgment Fund to cancel offshore wind leases in return for reinvestment of the money in oil and gas development and other energy projects",
+   "publisher": "State of New York and seven other states (their complaint)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Massachusetts announced on 15 December 2026 that eight states are also suing over RWE's lease off New York and New Jersey, for which it was paid USD 1.1 billion.",
+    "url": "https://www.mass.gov/news/ag-campbell-challenges-trump-administrations-unlawful-settlement-with-rwe-to-cancel-offshore-wind-lease",
+    "said": "12/15/2026 ... Massachusetts Attorney General Andrea Joy Campbell joined seven other state attorneys general in suing the Trump Administration for unlawfully paying German offshore wind developer RWE $1.1 billion to abandon a major offshore wind project off the coast of New York and New Jersey ... The lawsuit challenges the administration's cancellation of RWE's lease and an agreement",
+    "publisher": "Massachusetts Attorney General"
+   }
+  },
+  {
+   "gap": "The Interior Department agreed with two offshore wind developers to end",
+   "date": "2026-04-27",
+   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases, on the model of its earlier deal with TotalEnergies. Global Infrastructure Partners, part of BlackRock, is to be repaid its bid for the Bluepoint Wind lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Global Infrastructure Partners; Bluepoint Wind; Golden State Wind",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+   "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+   "said": "two additional separate agreements to promote U.S. energy security and affordability following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse the company’s bid payment in the amount invested in the LNG project. ... Morro Bay Wind Energy Area, California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-22",
+    "what": "Eight states, New York first among them, sued on 22 September 2026 in a federal court in New York to undo the Bluepoint Wind settlement and the cancellation of its lease. It concerns that one lease.",
+    "url": "https://www.mass.gov/doc/bluepoint-complaint/download",
+    "said": "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE EASTERN DISTRICT OF NEW YORK STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... between the United States and Bluepoint that unlawfully cancels offshore wind lease number OCS-A 0537 (the Lease) ... Vacating the Lease cancellation and Settlement Agreement",
+    "publisher": "State of New York and seven other states (their complaint)"
+   }
+  },
+  {
+   "gap": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319",
+   "date": "2026-07-14",
+   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "kind": "record or published count",
+   "parties": "GridTracker; PJM Interconnection; Southwest Power Pool; Midcontinent ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "title": "Queues Are Healing: What's Happened So Far In 2026",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The queue stood at about 2.00 TW in 8,771 projects on 2 December 2026, a little under the 2.01 TW of the issue before. Withdrawals in the period were 7.1 GW in 42 projects.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "The national interconnection queue passed 2 terawatts (TW) again, but because",
+   "date": "2026-08-12",
+   "what": "The national interconnection queue passed 2 terawatts (TW) again when PJM's first cycle under its reformed process entered GridTracker's data at once. GridTracker had waited for those requests since PJM announced the cycle in late April. The total stood at 2.01 TW in 9,068 projects, against 1.79 TW in 8,335 two weeks before.",
+   "kind": "record or published count",
+   "parties": "GridTracker; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
+   "title": "Queue Update: PJM's Cycle 1 Is In",
+   "said": "Aug 12, 2026 ... we have been waiting for PJM’s release of interconnection queue data for the first cycle of its reformed process since PJM announced it in late April. ... With PJM’s first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The total has hardly moved since: about 2.00 TW in 8,771 projects on 2 December 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which",
+   "date": "2026-03-13",
+   "what": "FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests. The first charge was still to come: the operator expected to post it by the end of 2026, and its first window for requests is to close 60 days after that.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; Southwest Power Pool",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+   "title": "Order Accepting Tariff Revisions, Subject to Condition, Docket No. ER26-414, 194 FERC 61,192 (the order as a law firm posts it)",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... closing 60 days after the date that SPP posts the initial GRID-C rate ... SPP states that it expects to post the initial GRID-C rate by the end of 2026. ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-17",
+    "what": "On 17 November 2026 the operator's board authorized it to send notices to build for select projects in the portfolio of its 2026 transmission plan and its transition study for the new process.",
+    "url": "https://www.spp.org/engineering/transmission-planning/integrated-transmission-planning/",
+    "said": "SPP's 2026 ITP and CPP Transition Study ... At its Nov. 17, 2026 meeting, the board authorized SPP to issue notification to construct (NTC) letters for select projects in the approved portfolio.",
+    "publisher": "Southwest Power Pool"
+   }
+  },
+  {
+   "gap": "BPA's charge for leaving its interconnection queue took effect with its",
+   "date": "2025-10-01",
+   "what": "BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request, or if the project's own upgrade cost rose by more than 40% from one cluster study report to the next, counted between the last two before it leaves, or by more than 100% from the last cluster report to the facilities study. BPA may also waive the charge for good cause.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Bonneville Power Administration; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Transmission-Rate-Schedules-and-GRSPs.pdf",
+   "title": "Final Transmission Rate Schedules and General Rate Schedule Provisions, section II.N, Generator Interconnection Withdrawal Charge",
+   "said": "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the charge will be 10 percent of ... share of estimated Network Upgrade costs ... after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... in the most recent Cluster Study Report issued to the Interconnection Customer prior to withdrawal increased by more than 40 percent from ... the preceding Cluster Study Report ... in the most recent Facilities Study report issued to the Interconnection Customer prior to withdrawal increased by more than 100 percent ... BPA may, in its sole discretion, waive or reduce a GIW Charge if requested by the Interconnection Customer for good cause shown.",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The transition group has not reached the stage at which the charge starts: it is still in Phase Two of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "Projects that left the queue had been quoted more than three",
+   "date": "2026-02",
+   "what": "Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones, all in dollars of 2024. PacifiCorp's projects weigh most in these means. The quote is not the developer's final cost: the part for the wider network, 85% of the total in those years, is often paid back over up to 20 years, but only to a project that is built.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; PacifiCorp; Bonneville Power Administration; Duke Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+   "said": "(e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation ... real $2024-terms/kW ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects. ... PAC statistics heavily influence the ... rising from 35% in ... the 2000s to 85% in",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The report stands as published. The areas differ widely: for projects with completed studies the recent mean was lowest at Bonneville, USD 56 per kW, and highest at Duke Energy Carolinas, USD 497.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "said": "Recent average interconnection costs ... for complete projects are lowest in BPA ($56/kW) and highest in DEC ($497/kW).",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 2,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+   "said": "no recent natural gas projects completed all studies in our ... sample ... Natural gas projects that have ... recently withdrawn from the interconnection ... queue do not seem to do so primarily for cost ... reasons ($219/kW), especially as projects ... that completed the study process in 2011- ... 2017 have similar costs ($213/kW)",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The report stands as published. The means are of the costs quoted in studies of 2018 to 2024.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "said": "Averages represent 2018-2024 studies for complete (left) and all (right) projects.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "FERC gave Greenswitch Wind, a wind project in Macon County, Illinois,",
+   "date": "2026-01-22",
+   "what": "FERC gave Greenswitch Wind, a wind project in Macon County, Illinois, 16 more months to start commercial operation, from 15 December 2027 to 15 April 2029. Without the waiver the grid operator would have had to end its interconnection agreement at the first date. FERC found good faith, a limited request and no harm to others. The waiver lifts no financial duty. Greenswitch said that it had spent approximately USD 12.5 million on developing the project.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Greenswitch Wind; Midcontinent Independent System Operator",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-535-000.pdf",
+   "title": "Greenswitch Wind, LLC, Order Granting Waiver Request, Docket No. ER26-535-000",
+   "said": "ORDER GRANTING WAIVER REQUEST (Issued January 22, 2026) ... wind generating facility located in Macon County, Illinois ... Greenswitch asserts that it has spent approximately $12.5 million developing the Project ... we find that Greenswitch acted in good faith ... we find that the requested waiver is of limited scope ... to allow for a 16-month extension of the commercial operation deadline for the Project, from December 15, 2027 to April 15, 2029. The limited waiver applies only to this deadline and does not relieve Greenswitch of any financial obligations in the Greenswitch GIA. ... Absent waiver, MISO must terminate the Greenswitch GIA ... we find that granting waiver will not have undesirable consequences, such as harming third parties.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-01-22",
+    "what": "The waiver was granted. If the project is not running by 15 April 2029, the agreement can again be ended.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-535-000.pdf",
+    "said": "if the Project does not achieve commercial operation by April 15, 2029, the Greenswitch GIA will be subject to termination by MISO.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC denied Lanyard Power Holdings' complaint over PJM's removal of its",
+   "date": "2026-12-17",
+   "what": "FERC denied Lanyard Power Holdings' complaint over PJM's removal of its Morgantown Battery Project, of 1,122 MW, from Cycle 01, and its request for a waiver. Lanyard said that it had once owned and run the Morgantown coal units at Newburg, Maryland, and kept their connection rights for the project. The case turned on one chance to correct an application: Lanyard had sent the files that were missing, but those files held further faults. FERC said that a waiver after the deadline had passed would be retroactive, which the law on filed rates forbids.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Lanyard Power Holdings; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+   "title": "Lanyard Power Holdings, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint and Waiver Request, Docket No. EL26-107-000",
+   "said": "ORDER DENYING COMPLAINT AND WAIVER REQUEST (Issued December 17, 2026) ... PJM's withdrawal of the Morgantown Battery Project (Project) from the Cycle 01 ... Lanyard states that it previously owned and operated coal generation units located in Newburg, Maryland (Morgantown Units) ... Lanyard states that it retained legacy capacity interconnection rights after the retirement of the Morgantown Units ... the Project is a proposed 1,122 MW battery energy storage system ... Lanyard submitted the missing files, but these files contained further deficiencies ... the same opportunity to cure its submission ... Lanyard's September 9, 2026 request for waiver of the timeframe for PJM to validate or reject the Application in section 403(B)(1)(c) of the Tariff is retroactive in nature and is prohibited by the filed rate doctrine.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "The removal stands. Lanyard may still correct the application and submit the project to PJM's Cycle 02.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+    "said": "While we deny the complaint, we note that Lanyard can still attempt to cure the remaining deficiencies and submit the Project to PJM's Cycle 02.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  }
+ ]
+}

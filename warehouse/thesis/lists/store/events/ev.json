@@ -3,7 +3,7 @@
  "key": "ev",
  "niche": "Public EV fast charging in the US",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/ev_try1.md",
   "docs/state/c930/reports/ev_try2.md",
@@ -439,68 +439,7 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-11-30",
-    "what": "Electrify America plans to go on building in its next decade: it adds about 700 chargers and 140 stations a year and expects a similar pace in 2027.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html"
-    ],
-    "said": "As we enter our next decade, we're building on that success with an established brand, a growing community of customers and a sustainable business that enables us to keep investing ... The company currently adds about 700 chargers and 140 new stations each year and anticipates a similar pace of expansion in 2027.",
-    "publisher": "Electrify America (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "what": "Electrify America said it would try out new chargers of up to 800 kW in the field in 2027 and open an indoor station with 20 chargers in Brooklyn, New York, its first flagship on the East Coast, early in that year.",
-   "kind": "construction, first operation or restart step",
-   "rank": 2,
-   "parties": "Electrify America",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html",
-     "title": "Electrify America Unveils Plans for Continued Growth, New Flagship Station and Next-Generation Chargers",
-     "page_age": "",
-     "passages": [
-      "The company will open its first East Coast flagship, an indoor large-format station with 20 chargers, in Brooklyn, New York, in early 2027. Electrify America is also planning for its next generation of charging hardware, which it will pilot in the field in 2027. ... the company anticipates the hardware will be capable of peak charging speeds up to 800 kW."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, ev_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "The company will open its first East Coast flagship, an indoor large-format station with 20 chargers, in Brooklyn, New York, in early 2027. Electrify America is also planning for its next generation of charging hardware, which it will pilot in the field in 2027. ... the company anticipates the hardware will be capable of peak charging speeds up to 800 kW.",
-   "checked": {
-    "by": "second reader, ev_v2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-30",
-    "what": "Both are plans for 2027. New stations are to be larger, with 10 or more chargers; the largest so far, in Orlando, has 24.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html"
-    ],
-    "said": "A key focus will be the deployment of large-format charging stations with 10 or more chargers. ... Electrify America recently opened its latest large-format station in Orlando with 24 chargers, the largest on its network to date.",
-    "publisher": "Electrify America (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -793,6 +732,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "The Senate Appropriations Committee's text of the 2027 transportation spending bill would move USD 1,071,937,936 of unspent money of the infrastructure law's charger program (NEVI) to other highway programs.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Senate Appropriations Committee; Federal Highway Administration",
+   "sources": [
+    {
+     "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thudfy2027.pdf",
+     "title": "Transportation, Housing and Urban Development, and Related Agencies Appropriations Act, 2027, Senate committee text",
+     "page_age": "",
+     "passages": [
+      "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_w1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading",
+   "checked": {
+    "by": "second reader, ev_w1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "The bill is not law: a stopgap law pays for the agencies without a full-year budget through 19 March 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+    ],
+    "said": "provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_w1",
      "day": "2026-12-22"
     }
    }
@@ -1401,55 +1389,6 @@
    }
   },
   {
-   "date": "2026-10-12",
-   "what": "US electric vehicle sales were 262,649 in the third quarter of 2026, 39.5% below the third quarter of 2025, the best quarter ever, and 6.4% of all new vehicle sales against more than 10% a year earlier, Cox Automotive reported.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "Cox Automotive; Kelley Blue Book",
-   "sources": [
-    {
-     "url": "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/",
-     "title": "EV Sales in the U.S. Continue to Rise: Q3 2026 Hits Highest Volume in a Year",
-     "page_age": "",
-     "passages": [
-      "262,649 EVs were sold in Q3, up 6.1% from the second quarter ... EV sales in Q3 were down 39.5% from a year ago, but that decline was widely expected, as Q3 2025 was the best quarter ever for EV sales in the United States ... EV sales in Q3 accounted for approximately 6.4% of all new-vehicle sales, an increase from 5.8% in Q2 and the strongest share since Q3 2025, when EV share moved above 10% for the first time ever."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, ev_v4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "262,649 EVs were sold in Q3, up 6.1% from the second quarter ... EV sales in Q3 were down 39.5% from a year ago, but that decline was widely expected, as Q3 2025 was the best quarter ever for EV sales in the United States ... EV sales in Q3 accounted for approximately 6.4% of all new-vehicle sales, an increase from 5.8% in Q2 and the strongest share since Q3 2025, when EV share moved above 10% for the first time ever.",
-   "checked": {
-    "by": "second reader, ev_v4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-17",
-    "what": "Sales in November 2026 were 76,285, down 0.2% from a year earlier and 6.3% of new vehicle sales, after October had brought the first gain on a year earlier of 2026; sales of used electric vehicles rose 56.3%, to 40,349.",
-    "pages": [
-     "https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/"
-    ],
-    "said": "New EV sales totaled an estimated 76,285 units in November, down 0.2% from a year earlier and 8% from the revised October total. The modest year-over-year decline followed an increase in October, the first annual gain of 2026. EVs accounted for 6.3% of new-vehicle sales in November ... Used EV sales totaled an estimated 40,349 units in November, up 56.3% year over year",
-    "publisher": "Cox Automotive",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, ev_v4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-10-01",
    "what": "The US Department of Agriculture's final rule for the Rural Energy for America Program (REAP) made electric vehicle chargers and charging stations ineligible.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1614,7 +1553,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_w1",
       "day": "2026-12-22"
      }
     }
@@ -1626,21 +1565,21 @@
    "read": "2026-12-22",
    "said": "$5,000,000,000, to remain available until expended for amounts made available for each of fiscal years 2022 through 2026, shall be to carry out a National Electric Vehicle Formula Program ... to provide funding to States to strategically deploy electric vehicle charging infrastructure",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_w1",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-10-29",
-    "what": "No later year had been funded: Rivian told its investors that the yearly sums to states end with fiscal year 2026 and that it is uncertain whether more will be allocated.",
+    "date": "2026-12-12",
+    "what": "The stopgap law signed on 12 December 2026 extends to 19 March 2027 the road and transit programs of divisions A, B and C of the infrastructure law. It does not list division J, where the charger program's money stands.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
     ],
-    "said": "NEVI funding allocations to states currently end after Fiscal Year 2026 and it is uncertain whether additional funding will be allocated.",
-    "publisher": "Rivian (SEC filing)",
+    "said": "The term ``covered law'' means any of the following: (A) Division A, division B, and division C of the Infrastructure Investment and Jobs Act (Public Law 117-58; 135 Stat. 429). ... The term ``extension end date'' means March 19, 2027. ... which would otherwise expire on or cease to apply after December 11, 2026, are incorporated by reference and shall continue in effect through the extension end date.",
+    "publisher": "US Government Publishing Office",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_w1",
      "day": "2026-12-22"
     }
    }
@@ -1838,6 +1777,55 @@
     "checked": {
      "by": "second reader, ev_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-02",
+   "what": "The stopgap budget law for 2027 (Public Law 119-103) set aside, while it runs, the words of the 2026 budget act that paid for other highway programs with unspent infrastructure-law money, the charger program's included. So the stopgap does not take that charging money a second time.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Congress; Federal Highway Administration",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+     "title": "Public Law 119-103, Continuing Appropriations and Extensions Act, 2027",
+     "page_age": "",
+     "passages": [
+      "Public Law 119-103 ... <<NOTE: Sept. 2, 2026 - [H.R. 6500]>> ... Notwithstanding section 101, the following language in title I of division D of Public Law 119-75 shall be applied as if it were struck: ... (2) ``of which $927,212,591'' and ``, and of which--'' in the matter preceding the first proviso and all that follows through the end of the first paragraph (5) under the heading ``Federal Highway Administration--Highway Infrastructure Programs''"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_w1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Public Law 119-103 ... <<NOTE: Sept. 2, 2026 - [H.R. 6500]>> ... Notwithstanding section 101, the following language in title I of division D of Public Law 119-75 shall be applied as if it were struck: ... (2) ``of which $927,212,591'' and ``, and of which--'' in the matter preceding the first proviso and all that follows through the end of the first paragraph (5) under the heading ``Federal Highway Administration--Highway Infrastructure Programs''",
+   "checked": {
+    "by": "second reader, ev_w1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "H.R. 1520, signed on 12 December 2026, carried the stopgap to 19 March 2027 and left that section as it was.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
+    ],
+    "said": "[H.R. 1520 Enrolled Bill (ENR)] ... Division A of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103) is amended-- (1) by striking the date specified in section 106(3) and inserting ``March 19, 2027''; (2) in section 130, ... (3) in section 157, ... (4) by inserting after section 157 the following new sections",
+    "publisher": "US Government Publishing Office",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_w1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2298,55 +2286,6 @@
    }
   },
   {
-   "date": "2026-06-24",
-   "what": "Terawatt Infrastructure entered into a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Terawatt Infrastructure; RBC Capital Markets; SMBC; UBS",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html",
-     "title": "Terawatt Infrastructure secures $300M in secured debt financing",
-     "page_age": "",
-     "passages": [
-      "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... SAN FRANCISCO, June 24, 2026 ... has entered into a five-year facility ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, ev_v9",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... SAN FRANCISCO, June 24, 2026 ... has entered into a five-year facility ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
-   "checked": {
-    "by": "second reader, ev_v9",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-11-12",
-    "what": "Terawatt announced four more depots and had nearly 30 sites in construction or development.",
-    "pages": [
-     "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots"
-    ],
-    "said": "today announced four new purpose-built charging depots ... These new sites join Terawatt’s network of nearly 30 charging depots in active construction or development across 16 markets throughout the U.S.",
-    "publisher": "Terawatt Infrastructure",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, ev_v9",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-06-05",
    "what": "The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bill, which would move unspent money of the infrastructure law's charger program (NEVI, paragraph (2) of its Highway Infrastructure Programs) to other uses: USD 1,000,000,000 to the Federal Aviation Administration and USD 900,000,000 to other highway and tribal road projects.",
    "kind": "law, tax guidance or tariff",
@@ -2364,7 +2303,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v10",
+      "by": "second reader, ev_w1",
       "day": "2026-12-22"
      }
     }
@@ -2376,21 +2315,21 @@
    "read": "2026-12-22",
    "said": "[H.R. 9170 Reported in House (RH)] ... June 5, 2026 Mr. Womack, from the Committee on Appropriations, reported the following bill ... employees of the Federal Aviation Administration (FAA) stationed at remote localities ... $1,000,000,000 shall be derived by transfer from the unobligated balances of amounts previously appropriated for apportionment in fiscal years 2022 through 2026 under paragraph (2) of the heading ``Highway Infrastructure Programs'' in division J of the Infrastructure Investment and Jobs Act ... $900,000,000 from amounts previously appropriated in paragraph (2) of such title VIII",
    "checked": {
-    "by": "second reader, ev_v10",
+    "by": "second reader, ev_w1",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-11-16",
-    "what": "The Senate committee's own text of the bill would move USD 1,071,937,936 of the same unspent money to other highway programs.",
+    "date": "2026-12-12",
+    "what": "Neither chamber's transportation bill for 2027 has become law: a stopgap law pays for the agencies without a full-year budget through 19 March 2027.",
     "pages": [
-     "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thudfy2027.pdf"
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
     ],
-    "said": "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading",
-    "publisher": "US Senate Committee on Appropriations",
+    "said": "provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027",
+    "publisher": "The White House",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v10",
+     "by": "second reader, ev_w1",
      "day": "2026-12-22"
     }
    }
@@ -2452,30 +2391,30 @@
    "parties": "Electric Era; Macquarie Asset Management; LG Energy Solution",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits-302778587.html",
+     "url": "https://electricera.tech/resources/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits",
      "title": "Electric Era Launches CoPower Platform to Unlock Data Center Revenue Growth Constrained by Grid Power Limits",
      "page_age": "",
      "passages": [
-      "Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... Macquarie Asset Management and Electric Era have entered into a non-binding term sheet for a potential construction financing facility to support the build-out of the CoPower systems"
+      "May 21, 2026 ... Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
-      "day": "2026-12-22"
+      "by": "second reader, ev terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... Macquarie Asset Management and Electric Era have entered into a non-binding term sheet for a potential construction financing facility to support the build-out of the CoPower systems",
+   "read": "2026-12-23",
+   "said": "May 21, 2026 ... Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform",
    "checked": {
-    "by": "second reader, ev_v4",
-    "day": "2026-12-22"
+    "by": "second reader, ev terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -2486,10 +2425,10 @@
     ],
     "said": "Fueling What's Next: United Dairy Farmers, Inc. Brings Level 3 EV Fast Charging Stations to Six Ohio Locations October 6, 2026",
     "publisher": "Electric Era",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, ev_v4",
-     "day": "2026-12-22"
+     "by": "second reader, ev terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3342,55 +3281,6 @@
    }
   },
   {
-   "date": "2026-01-13",
-   "what": "US electric vehicle sales in 2025 came in just short of the 1.30 million of 2024, about 2% lower, after a record third quarter and a fourth of 234,000, down 46% from the third and the lowest since the fourth quarter of 2022, once federal sales incentives had ended at the start of October, Cox Automotive reported.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "Cox Automotive; Kelley Blue Book",
-   "sources": [
-    {
-     "url": "https://www.coxautoinc.com/insights/q4-2025-ev-sales-report-commentary/",
-     "title": "Despite Q4 Collapse, 2025 EV Sales Decline Only 2% Versus 2024",
-     "page_age": "",
-     "passages": [
-      "Despite Q4 Collapse, 2025 EV Sales Decline Only 2% Versus 2024 ... With government-backed sales incentives revoked at the start of October, total EV sales in Q4 plunged to 234,000 units, down 46% compared to Q3 and 36% lower year over year. Sales in the final quarter of 2025 were at the lowest point since Q4 2022. ... Thanks in part to record volume in Q3, total EV sales last year came in just shy of 2024's 1.30 million."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, ev_v4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Despite Q4 Collapse, 2025 EV Sales Decline Only 2% Versus 2024 ... With government-backed sales incentives revoked at the start of October, total EV sales in Q4 plunged to 234,000 units, down 46% compared to Q3 and 36% lower year over year. Sales in the final quarter of 2025 were at the lowest point since Q4 2022. ... Thanks in part to record volume in Q3, total EV sales last year came in just shy of 2024's 1.30 million.",
-   "checked": {
-    "by": "second reader, ev_v4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-10-12",
-    "what": "Sales recovered to 262,649 in the third quarter of 2026, the most since the record third quarter of 2025, though 39.5% below that record.",
-    "pages": [
-     "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/"
-    ],
-    "said": "262,649 EVs were sold in Q3, up 6.1% from the second quarter and the highest quarterly total since the record-setting third quarter of 2025. EV sales in Q3 were down 39.5% from a year ago",
-    "publisher": "Cox Automotive",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, ev_v4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-01",
    "what": "The Washington State Department of Transportation awarded five companies USD 12.16 million of federal NEVI money for charging stations.",
    "kind": "loan, guarantee, award or programme",
@@ -3887,6 +3777,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-12 The last of the four cycles of Electrify America's: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): EVgo's third quarter told without the 29% rise in charging revenue (ev_try5 a)",
   "missing or stale (a reader's lead): Tesla's Supercharger for Business passing 600 stalls missing (ev_try5 a)",
   "missing or stale (a reader's lead): ChargePoint's first positive EBITDA quarter missing (ev_try5 a)",

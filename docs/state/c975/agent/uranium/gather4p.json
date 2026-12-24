@@ -1,0 +1,80 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "editor, uranium 4p",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Planned US enrichment, General Matter at Paducah, Kentucky: two halls",
+   "date": "2026-09-27",
+   "what": "Planned US enrichment, General Matter at Paducah, Kentucky: two halls that together could make several million SWU a year, the first to be commissioned in 2028 and the second in 2029. That timetable, in its report to the NRC, counts on having the license in 2027.",
+   "kind": "licence or permit",
+   "parties": "General Matter; US Nuclear Regulatory Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nrc.gov/docs/ML2627/ML26273A150.pdf",
+   "title": "General Matter, environmental report for the Paducah enrichment facility",
+   "said": "September 27, 2026 ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) ... 2027 - NRC license issuance ... 2028 - Commissioning of Production Hall A ... 2029 - Commissioning of Production Hall B",
+   "publisher": "General Matter (its report to the NRC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-29",
+    "what": "The NRC accepted the application for review and estimates that it will finish in April 2028, later than the timetable assumes. It says it cannot commit now to a shorter schedule, but that its staff will look for ways to speed up parts of the review if General Matter answers fully and in time and the NRC has the staff for it.",
+    "url": "https://www.nrc.gov/docs/ML2630/ML26300A017.pdf",
+    "publisher": "US Nuclear Regulatory Commission",
+    "said": "October 29, 2026 ... has determined that the application provides sufficient information to proceed with a detailed technical review ... the NRC staff cannot commit at this time to a schedule shorter than the estimated April 2028 completion date. However, provided that General Matter maintains this strong level of engagement, supplies timely and complete information, and NRC resources are available, the staff will pursue appropriate efficiencies and consider opportunities to expedite portions of the review."
+   }
+  },
+  {
+   "gap": "Silex Systems, which owns 51% of Global Laser Enrichment, put the",
+   "date": "2026-10-16",
+   "what": "Silex Systems, which owns 51% of Global Laser Enrichment, put the long-term contract price of enrichment at about USD 180 per SWU, to reckon what the planned Paducah plant might sell. It calls the sales an estimate. The chart of price trends in the same presentation credits UxC, a price publisher.",
+   "kind": "record or published count",
+   "parties": "Silex Systems",
+   "law": false,
+   "rank": 1,
+   "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+   "title": "Silex Systems, annual general meeting presentation of 16 October 2026",
+   "said": "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today’s long-term SWU price of US ~$180/SWU ... All estimates are subject to technology maturation outcomes, market conditions including market pricing ... Favourable Nuclear Fuel Market Price Trends ... Source: UxC",
+   "publisher": "Silex Systems",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is below the spot price, which Centrus reported at USD 203 per SWU on 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "As of September 30, 2026, spot prices remained steady at $203 per SWU.",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "Quantum Leap Energy, a subsidiary of ASP Isotopes, signed a binding agreement",
+   "date": "2026-10-15",
+   "what": "Quantum Leap Energy, a subsidiary of ASP Isotopes, signed a binding agreement with South Africa's state nuclear company Necsa for a joint venture, about 80% its own, to build a plant for HALEU at Pelindaba.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Quantum Leap Energy; ASP Isotopes; Necsa",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526422325/aspi-ex99_1.htm",
+   "title": "Quantum Leap Energy and Necsa Sign Binding Heads of Agreement to Establish Joint Venture for HALEU Production in South Africa",
+   "said": "October 15, 2026 ... has signed a Heads of Agreement (the \"Agreement\") with the Nuclear Energy Corporation of South Africa SOC Limited (\"Necsa\"). The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... QLE will hold approximately 80% of the ownership interest in the Joint Venture",
+   "publisher": "ASP Isotopes (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "TerraPower has two agreements to buy the HALEU of the planned plant: one for the first cores of its Natrium reactor in Wyoming, one for up to 150 metric tons over 10 years. It has also promised a loan towards the plant, on conditions; none of it had been drawn by 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "said": "conditional commitments from TerraPower ... No drawdowns have been requested as of September 30, 2026. ... have entered into two supply agreements for the HALEU expected to be produced at the Company’s uranium enrichment facility. The initial core supply agreement is intended to support the supply of the required first fuel cores for the initial loading of TerraPower’s Natrium project in Wyoming. The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm",
+   "why": "Centrus's own presentation of 7 December 2026, slide 19, a chart of SWU prices. It credits only 'Industry publications and Centrus estimates' and names no index; the page's text gives no date for the last prices. Centrus's quarterly report credits the same kind of chart to TradeTech, whose prices need permission, as UxC's do. The two prices are left out."
+  }
+ ]
+}

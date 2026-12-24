@@ -1,0 +1,14 @@
+{
+ "by": "second reader, rng 6b",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "Right as EPA's description of past prices; 'tied' must not be read as an act or rule of EPA, and footnote 46 names exceptions such as late 2016."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The figures are on the page, but 'It then left that band' is set over all of them, 2025 included, and the page says otherwise: shortly after EPA's proposal of December 2024 the D3 price dropped below the waiver credit plus D5 price, 'consistent with the historic trends'. It was above the two together only for a time in 2024, and in 2023 no waiver credits were offered, so there was no such band to leave."
+  }
+ }
+}

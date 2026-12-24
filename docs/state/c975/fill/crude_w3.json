@@ -1,0 +1,32 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "session 31008, the second readers' corrections of the look-again pass",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The Energy Department awarded contracts for more than 40 million barrels",
+   "date": "2026-10-29",
+   "what": "The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised. The oil is lent: more than 216 million barrels are to come back, beginning early in 2027.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "title": "Energy Department Awards Contracts from the Strategic Petroleum Reserve as Part of President Trump's Emergency Exchange",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve ... we have secured the return of more than 216 million barrels to the Reserve beginning early next year",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The reserve held 263,108 thousand barrels of crude oil on 11 December 2026, against 413,219 thousand on 26 December 2025, by the Energy Information Administration's weekly count.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "said": "2025-Dec 12/05 411,922 12/12 412,171 12/19 412,971 12/26 413,219 ... 2026-Dec 12/04 267,072 12/11 263,108",
+    "publisher": "US Energy Information Administration"
+   }
+  }
+ ]
+}

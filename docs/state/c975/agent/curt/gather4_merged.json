@@ -1,0 +1,18 @@
+{
+ "kept": 19,
+ "dropped": [
+  {
+   "id": "e9",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act, signed on 3 December 2026, in its section 2109 makes utilities under federal rate rules study tools that get more from a power line, such as ratings that follow the weather and power flow control, and use them in the projects the law covers when the benefit is above the cost.",
+   "mark": "wrong",
+   "why": "What section 2109 asks stands on the page, but the page is the enrolled bill, which does not say that it was signed or when; the signing on 3 December 2026 is on the White House's notice (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/)."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-03: Section 2214 of the same law gives the Interior and Agriculture Departments 180 days to write exemptions from full environmental review for work on lines within an existing right-of-way, new wires on old towers included, and for batteries on land already disturbed or developed.",
+   "mark": "wrong",
+   "why": "What section 2214 asks stands on the page, but the page is the enrolled bill, which does not say that it became law or give 3 December 2026; the White House's notice does (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/)."
+  }
+ ],
+ "pointers": []
+}

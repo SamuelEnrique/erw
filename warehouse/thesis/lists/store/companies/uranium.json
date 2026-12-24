@@ -3,7 +3,7 @@
  "key": "uranium",
  "niche": "Uranium and enrichment for US reactors",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/uranium_try1.md",
   "docs/state/c930/reports/uranium_try2.md",
@@ -183,10 +183,10 @@
     ],
     "said": "a joint venture business today owned by Silex (51%) and Cameco Corporation (49%)",
     "publisher": "Silex Systems",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -196,10 +196,10 @@
     ],
     "said": "Global Laser Enrichment (GLE) - Silex (51%) and Cameco (49%) ... call option for Cameco to acquire an additional 26% ... Option window: open until April 2028",
     "publisher": "Silex Systems",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -210,15 +210,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. It would start by enriching over 200,000 tonnes of the government's depleted stock; its technology is still to be shown at full scale.",
+    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. Cameco is to buy all the plant makes, under an agreement of September 2026. The technology is still to be shown at full scale.",
     "pages": [
      "https://www.silex.com.au/silex-technology/global-laser-enrichment/"
     ],
-    "said": "remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... acquisition of over 200,000 metric tonnes of depleted tails owned by the DOE, provides the feedstock ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment (i.e., Separative Work Units (SWU)) to produce LEU",
+    "said": "In September 2026, GLE and Cameco executed an exclusive Offtake Agreement under which Cameco will buy all of the future production of GLE’s planned Paducah Laser Enrichment Facility (PLEF) ... remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment",
     "publisher": "Silex Systems (its majority owner)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v5",
+     "by": "second reader, uranium 3",
      "day": "2026-12-22"
     },
     "as_of": "2026-11-30"
@@ -233,10 +233,10 @@
     ],
     "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth",
     "publisher": "Anti Fund (an investor)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -246,10 +246,10 @@
     ],
     "said": "Founders Fund continues to invest in revolutionary technologies ... Varda General Matter Impulse",
     "publisher": "Founders Fund",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -285,18 +285,18 @@
     }
    ],
    "role": {
-    "value": "Plans an enrichment plant at Paducah, Kentucky, on land leased from the Department of Energy, to make LEU and HALEU: two halls of several million SWU a year together, which its own timetable has starting up in 2028 and 2029. It applied to the NRC for a license in 2026, and that timetable counts on having it in 2027.",
+    "value": "Plans an enrichment plant at Paducah, Kentucky. Its NRC application of September 2026 does not yet cover HALEU, for which it means to submit an amendment in 2027. It says it will make LEU, LEU+ and HALEU by 2030, and that clearing, grading and utility work on the site has been under way for months.",
     "pages": [
-     "https://www.nrc.gov/docs/ML2627/ML26273A150.pdf"
+     "https://generalmatter.com/news/submitted-our-first-nrc-license/"
     ],
-    "said": "produce both LEU (up to 5 percent uranium-235 [U-235]) and HALEU (up to 20 percent U-235) ... As part of the lease signed in 2025, GeM entered into an agreement with DOE ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) that could be used in any combination of enrichment configurations ... 2026 - Submit NRC Part 70 license application • 2027 - NRC license issuance • 2028 - Initial Construction Completion • 2028 - Commissioning of Production Hall A • 2029 - Commissioning of Production Hall B",
-    "publisher": "General Matter (its environmental report to the NRC)",
+    "said": "September 28, 2026 ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU). ... This approach is how we will produce LEU, LEU+, and HALEU by 2030. ... Our pre-construction work in Paducah has been underway for months. With the authorization of the NRC and U.S. Department of Energy, our teams have undertaken clearing, soil improvement, grading, and utilities installation.",
+    "publisher": "General Matter",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v10",
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-27"
+    "as_of": "2026-09-28"
    }
   },
   {
@@ -334,20 +334,7 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Sells all the uranium hexafluoride made at the Metropolis, Illinois, conversion plant, the only one in the United States. In February 2026 the plant was projected to make more than 10 thousand tonnes of uranium hexafluoride in 2026, about 20% more than its planned output in 2024. Its NRC licence is valid until 2060.",
-    "pages": [
-     "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html"
-    ],
-    "said": "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States. ... ConverDyn, a partnership between Solstice and General Atomics, serves as the exclusive marketing agent for all UF₆ produced at the Metropolis Works facility, which holds a license from the U.S. Nuclear Regulatory Commission that is valid until 2060.",
-    "publisher": "Solstice Advanced Materials (release on PR Newswire)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v13",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-02-10"
-   }
+   "role": null
   },
   {
    "name": "Solstice Advanced Materials",
@@ -627,20 +614,7 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Owns the Lance uranium operation in Wyoming, which a cyber security incident reported on 23 November 2026 stopped. On 30 November it was preparing a staged restart: extraction within 3 to 5 days and full operations over the next 4 to 6 weeks, if the checks succeed. It kept its guidance of 500,000 to 600,000 pounds for 2027.",
-    "pages": [
-     "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf"
-    ],
-    "said": "its 100%-owned Lance Uranium Project in Wyoming, USA following the cyber security incident reported on 23 November 2026 ... is preparing to commence the staged start-up and re-commissioning of the Central Process Plant (CPP) and wellfield operations ... the Company expects to restart wellfield uranium extraction operations and the ion exchange uranium capture circuit within the next 3-5 days and progressively return to full operations over the next 4-6 weeks, subject to the successful completion of re-commissioning and operating system verification activities. ... previously stated production guidance for CY2027 of 500,000 - 600,000 pounds",
-    "publisher": "Peninsula Energy (ASX announcement)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v13",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-11-30"
-   }
+   "role": null
   },
   {
    "name": "Constellation Energy",
@@ -692,10 +666,10 @@
     ],
     "said": "Oklo Inc. (NYSE: OKLO)",
     "publisher": "Oklo",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "ticker": "NYSE: OKLO"
    },
@@ -710,18 +684,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Reactor developer that has signed contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries due from 2029, and pays in advance.",
+    "value": "Reactor developer that has contracts to buy HALEU from Centrus. One, of 30 September 2026, is for the reactors that are to serve Meta's data centers from Pike County, Ohio. Meta prepays for power, and a first sum of its money went straight to Centrus on 2 November 2026 as a credit towards fuel.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026073175/oklo_metasecurefuelfromc.htm"
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
     ],
-    "said": "Under the agreements, Oklo will make prepayments for future HALEU deliveries to support construction of new U.S. uranium enrichment capacity with Centrus. ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029.",
-    "publisher": "Oklo",
-    "read": "2026-12-21",
+    "said": "a prepayment agreement (the \"Prepayment Agreement\") with Meta Platforms, Inc. (\"Meta\") that advances plans to develop a 1.2 gigawatt power campus in Pike County, Ohio, to support Meta’s data centers. The Prepayment Agreement provides a framework for Meta to prepay for power ... On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions. On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-12"
+    "as_of": "2026-11-02"
    }
   },
   {
@@ -848,19 +822,7 @@
   },
   {
    "name": "FluxPoint Energy",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html"
-    ],
-    "said": "today announced the closing of its seed funding round",
-    "publisher": "FluxPoint Energy (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
-    }
-   },
+   "status": null,
    "owner": {
     "value": "Founded by Mike Chilton, its chief executive; its shareholders are not published",
     "pages": [
@@ -875,25 +837,11 @@
     },
     "as": "owner"
    },
-   "round": {
-    "value": "seed, not disclosed",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html"
-    ],
-    "said": "HOUSTON and MCLEAN, Va., Nov. 10, 2026 /PRNewswire/ -- FluxPoint Energy ... today announced the closing of its seed funding round.",
-    "publisher": "FluxPoint Energy (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
-    },
-    "date": "2026-11-10",
-    "kind": "seed",
-    "amount": "not disclosed",
-    "investors": "",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Plans a new US uranium conversion plant of 10,000 tonnes of uranium a year, with commercial operation targeted for 2031.",
@@ -1092,10 +1040,10 @@
     ],
     "said": "has upsized its oversubscribed private placement financing to more than US$150 million",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -1105,110 +1053,46 @@
     ],
     "said": "Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund ... As its largest shareholder, we are very pleased with the progress the team has made ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
+    "value": "private placement, more than USD 45 million of further commitments, which take the placement to more than USD 150 million",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1997377/000127956926001147/ex991.htm"
+     "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
     ],
-    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
+    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v5",
+     "by": "second reader, uranium 4b",
      "day": "2026-12-22"
     },
     "date": "2026-12-14",
     "kind": "private placement",
-    "amount": "more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
-    "investors": "IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+    "amount": "more than USD 45 million of further commitments, which take the placement to more than USD 150 million",
+    "investors": "Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "class": "investment"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Recovers uranium from abandoned mine waste under the only NRC licence for that work at many sites, and plans a uranium mill at Lisbon Valley, Utah, the first new conventional one in the United States in over four decades.",
+    "value": "Holds the only NRC license to recover uranium from abandoned mine waste at many sites. It plans a uranium mill at Lisbon Valley, Utah, on a BHP site that it does not own: it has a memorandum of understanding and access to the site, and is still weighing whether to buy it. Its memorandums are not binding.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
     ],
-    "said": "plans to develop its Critical Mineral Recycling Facility at the BHP-owned Lisbon Valley Mill site in San Juan County, Utah ... The proposed facility would be the first new conventional uranium processing facility in the United States in more than four decades ... DISA Uranium holds the only U.S. Nuclear Regulatory Commission (NRC) license to treat and recover AUM waste across multiple sites",
+    "said": "plans to develop its Critical Mineral Recycling Facility at the BHP-owned Lisbon Valley Mill site in San Juan County, Utah. Under a Memorandum of Understanding (MOU) and site access agreement with BHP Legacy Assets and Rio Algom Mining LLC, DISA Uranium is evaluating a potential acquisition and redevelopment of the site. ... DISA Uranium holds the only U.S. Nuclear Regulatory Commission (NRC) license to treat and recover AUM waste across multiple sites ... the non-binding nature of the MOUs",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-14"
-   }
-  },
-  {
-   "name": "Fluxnium",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html"
-    ],
-    "said": "today announced a $7 million seed round led by Congruent Ventures",
-    "publisher": "Fluxnium (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "Congruent Ventures, Constellation Technology Ventures and Active Impact Investments",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html"
-    ],
-    "said": "today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation (NASDAQ: CEG), the nation's largest producer of reliable and clean energy, and Active Impact Investments",
-    "publisher": "Fluxnium (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "seed, USD 7 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html"
-    ],
-    "said": "LOS ANGELES, Sept. 21, 2026 /PRNewswire/ -- Fluxnium, Inc. (Fluxnium), a pioneer of domestic uranium supply adsorbed from seawater, today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation (NASDAQ: CEG), the nation's largest producer of reliable and clean energy, and Active Impact Investments",
-    "publisher": "Fluxnium (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
-    },
-    "date": "2026-09-21",
-    "kind": "seed",
-    "amount": "USD 7 million",
-    "investors": "Congruent Ventures (lead), Constellation Technology Ventures, Active Impact Investments",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Is developing a new US supply of uranium drawn from seawater with its own adsorbent fibre; money from its seed round of September 2026 is to go to further development, pilot testing and scale-up.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html"
-    ],
-    "said": "Proceeds will go towards further development, pilot testing and scale-up of Fluxnium's technology platform. ... Fluxnium addresses this challenge through its proprietary high-surface-area fiber, recently developed with a leading U.S. national laboratory, that passively adsorbs uranium as seawater moves past it. ... Fluxnium is developing a new domestic and sustainable supply of uranium",
-    "publisher": "Fluxnium (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_mend",
-     "day": "2026-12-21"
-    },
-    "as_of": "2026-09-21"
    }
   },
   {
@@ -1630,23 +1514,10 @@
    },
    "round": null,
    "gaps": [
-    "round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
    ],
    "leads": [],
-   "role": {
-    "value": "Runs an electronic market where institutions trade and settle physical uranium: each of its digital receipts stands for one pound of uranium held in storage in North America. Its site is closed to persons in the United States and India.",
-    "pages": [
-     "https://www.uraniumdigital.com/"
-    ],
-    "said": "Uranium Digital is an institutional trading and settlement platform for physical uranium. ... Each receipt corresponds to one pound of physical uranium, stored at an accredited storage facility in North America. ... This site is not available to persons in Restricted Territories or to persons located in, or residents of, the United States or India.",
-    "publisher": "Uranium Digital",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v4",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-12-22"
-   }
+   "role": null
   },
   {
    "name": "NANO Nuclear Energy",
@@ -1694,14 +1565,14 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+     "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm"
     ],
-    "said": "the Sprott Physical Uranium Trust (“SPUT”) (TSX: U.UN, U.U)",
-    "publisher": "Sprott",
-    "read": "2026-12-22",
+    "said": "Sprott Physical Uranium Trust (“SPUT”) (TSX: U.UN, U.U)",
+    "publisher": "Sprott Inc. (SEC Form 6-K, Exhibit 99.1)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium_v10",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     },
     "ticker": "TSX: U.UN"
    },
@@ -1715,34 +1586,21 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "The largest fund that holds uranium itself: 81,697,348 pounds of U3O8 on 21 December 2026, stored with Cameco in Canada, ConverDyn in the United States and Orano in France.",
-    "pages": [
-     "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"
-    ],
-    "said": "Data last updated Monday, December 21, 2026 6:00 PM EST ... Total Pounds. of U308 held within Trust* 81,697,348 ... The Sprott Physical Uranium Trust invests and holds substantially all of its assets in uranium in the form of U3O8. ... The World's Largest Physical Uranium Fund* ... Storage Providers & Locations Cameco (Canada); ConverDyn (U.S.); Orano (France)",
-    "publisher": "Sprott",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v11",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-12-21"
-   }
+   "role": null
   },
   {
    "name": "IsoEnergy",
    "status": {
     "value": "Public",
     "pages": [
-     "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html"
+     "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation"
     ],
-    "said": "IsoEnergy Ltd. (\"IsoEnergy\") (NYSE American: ISOU) (TSX: ISO)",
-    "publisher": "IsoEnergy",
-    "read": "2026-12-22",
+    "said": "IsoEnergy Ltd. (“IsoEnergy”) (NYSE American: ISOU; TSX: ISO)",
+    "publisher": "IsoEnergy Ltd.",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium_v10",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     },
     "ticker": "NYSE American: ISOU"
    },
@@ -1759,14 +1617,14 @@
    "role": {
     "value": "Uranium company with resources in Canada, the United States and Australia. In August 2026 it put its past-producing Utah mines into DISA Uranium and invested USD 33 million there, for about 33% of that company.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html"
+     "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation"
     ],
-    "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis and is DISA Uranium's largest shareholder. ... mineral resources in top uranium mining jurisdictions of Canada, the U.S. and Australia",
-    "publisher": "IsoEnergy",
-    "read": "2026-12-22",
+    "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... IsoEnergy invested US$33 million in the Financing. ... a leading, globally diversified uranium company with substantial current and historical mineral resources in top uranium mining jurisdictions of Canada, the U.S. and Australia",
+    "publisher": "IsoEnergy Ltd.",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium_v10",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     },
     "as_of": "2026-08-19"
    }
@@ -1776,14 +1634,14 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+     "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm"
     ],
-    "said": "Dec. 18, 2026 ... Yellow Cake plc (\"Yellow Cake\") (AIM: YCA) are in advanced discussions",
-    "publisher": "Sprott",
-    "read": "2026-12-22",
+    "said": "Yellow Cake plc (“Yellow Cake”) (AIM: YCA)",
+    "publisher": "Sprott Inc. (SEC Form 6-K, Exhibit 99.1)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium_v14",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     },
     "ticker": "AIM: YCA"
    },
@@ -1810,6 +1668,189 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-11-24"
+   }
+  },
+  {
+   "name": "Anfield Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://anfieldenergy.com/anfield-energy-inc-provides-corporate-update-for-the-second-half-of-2026/"
+    ],
+    "said": "Anfield Energy Inc. (NASDAQ: AEC; TSX.V: AEC; FRANKFURT: 0AD)",
+    "publisher": "Anfield Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NASDAQ: AEC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Miner and mill owner: owns the Shootaring Canyon uranium mill in Utah and plans to produce uranium in early 2028",
+    "pages": [
+     "https://anfieldenergy.com/anfield-energy-inc-provides-corporate-update-for-the-second-half-of-2026/"
+    ],
+    "said": "Since that time, the Company has reviewed both documents and provided feedback to the State of Utah ... The Company continues to execute on its plan to reach uranium production in early 2028. ... leveraging the fully permitted Shootaring Canyon Mill in Utah alongside its high-quality uranium-vanadium assets in Utah and Colorado.",
+    "publisher": "Anfield Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-16"
+   }
+  },
+  {
+   "name": "BWX Technologies",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000051/bwxt-20260930.htm"
+    ],
+    "said": "Common Stock, $0.01 par value BWXT New York Stock Exchange",
+    "publisher": "BWX Technologies (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: BWXT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Holds a sole-source contract from the National Nuclear Security Administration, worth up to USD 1.5 billion as separate orders are placed, to license, build and run a pilot centrifuge enrichment plant for defence. Its uranium will not go to commercial nuclear power.",
+    "pages": [
+     "https://www.energy.gov/nnsa/articles/nnsa-selects-bwxt-duece-pilot-plant-award"
+    ],
+    "said": "sole-source contract to BWXT Enrichment Operations, LLC for the licensing, manufacturing development, facility construction, and operations of a Domestic Uranium Enrichment Centrifuge Experiment (DUECE) pilot plant. ... The pilot plant scope will take place through an Indefinite Delivery, Indefinite Quantity (IDIQ) contract vehicle valued at $1.5 billion, utilizing discrete task orders. ... The DUECE technology will not be used to produce enriched uranium for the commercial nuclear power industry.",
+    "publisher": "US National Nuclear Security Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-09-16"
+   }
+  },
+  {
+   "name": "TerraPower",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Bill Gates (founder), NVentures (NVIDIA's venture arm) and HD Hyundai",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "fundraise, terms not disclosed, USD 650 million",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "June 18, 2025 - TerraPower, a leading nuclear innovation company, announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai ... Further terms of the fundraise were not disclosed.",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2c",
+     "day": "2026-12-22"
+    },
+    "date": "2025-06-18",
+    "kind": "fundraise, terms not disclosed",
+    "amount": "USD 650 million",
+    "investors": "new investors, including NVentures (NVIDIA's venture arm), and current investors, including Bill Gates and HD Hyundai",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Reactor developer that needs HALEU for its first Natrium plant, in Wyoming. It has two agreements to buy it from the plant that ASP Isotopes plans in South Africa, one of them for up to 150 metric tons over ten years from 2028, and has promised that plant a conditional loan of USD 22.0 million, none of it drawn by 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm"
+    ],
+    "said": "conditional commitments from TerraPower to the Company through one of its wholly-owned U.S.-based subsidiaries (\"Borrower\") for a multiple advance term loan totaling $22.0 million for the purpose of partially funding the construction of a proposed new uranium enrichment facility in South Africa. ... No drawdowns have been requested as of September 30, 2026. ... The initial core supply agreement is intended to support the supply of the required first fuel cores for the initial loading of TerraPower's Natrium project in Wyoming. The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons of HALEU, commencing in 2028 through end of 2037.",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Raven-Flint Nuclear",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/"
+    ],
+    "said": "Raven-Flint Nuclear Corporation, a privately held nuclear technology company",
+    "publisher": "Raven-Flint Nuclear",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: its press release of 31 August 2026 and its home page name no owner or investor",
+    "round: its press release of 31 August 2026 and its home page name no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Is developing a way to convert uranium to UF6 without elemental fluorine. It plans a pilot plant, Torch, at Idaho National Laboratory for 500 tonnes of uranium a year, which it says is enough to fuel two large power reactors. It has made UF6 in its laboratory at Idaho Falls; the plant is not built.",
+    "pages": [
+     "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/"
+    ],
+    "said": "successful production of uranium hexafluoride (UF6) using its process that eliminates elemental fluorine ... The company plans to build Torch, a first-of-a-kind, pilot conversion facility on the INL site. ... will convert 500 tonnes of uranium per year into UF6 ... enough to fuel two large power reactors.",
+    "publisher": "Raven-Flint Nuclear",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-31"
    }
   }
  ],
@@ -2068,6 +2109,10 @@
   }
  ],
  "gaps": [
-  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+  "FluxPoint Energy: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "FluxPoint Energy: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Uranium Digital: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Raven-Flint Nuclear: owner: its press release of 31 August 2026 and its home page name no owner or investor",
+  "Raven-Flint Nuclear: round: its press release of 31 August 2026 and its home page name no round"
  ]
 }

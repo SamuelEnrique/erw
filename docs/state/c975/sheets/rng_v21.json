@@ -1,0 +1,19 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2022-10-17: bp agreed to buy Archaea Energy, a listed maker of RNG, for USD 26 a share in cash: a total enterprise value of about USD 4.1 billion, about USD 800 million of net debt included.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823766/000121390022064373/ea167189ex99-1_archaea.htm",
+   "said": "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"bp agreed to buy Archaea Energy, a listed maker of RNG, for USD 26 a share in cash: a total enterprise value of about USD 4.1 billion, about USD 800 million of net debt included.\" was followed on 2026-10-30: bp bought the business and now plans to sell it: on 30 October 2026 it said it had announced plans to market its Archaea business.",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426009265/a0767b.htm",
+   "said": "announced plans to market our North Sea and Archaea businesses"
+  }
+ ]
+}

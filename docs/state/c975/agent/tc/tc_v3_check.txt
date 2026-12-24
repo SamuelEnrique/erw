@@ -1,0 +1,20 @@
+clean
+LOOK AT
+- a constant: sum 'mwh': 8760, hours in a year
+- a constant: sum 'win18': 2027, the last year in which the plant may enter service
+- a constant: sum 'win18': 2026, the year of the deadline
+- a constant: sum 'win18': 12, December, the twelfth month
+- a constant: sum 'win18': 6, the six full months before July
+- a constant: sum 'win30': 2028, the last year in which the plant may enter service
+- a constant: sum 'win30': 2026, the year of the deadline
+- a constant: sum 'win30': 12, December, the twelfth month
+- a constant: sum 'win30': 6, the six full months before July
+- a constant: sum 'win42': 2029, the last year in which the plant may enter service
+- a constant: sum 'win42': 2026, the year of the deadline
+- a constant: sum 'win42': 12, December, the twelfth month
+- a constant: sum 'win42': 6, the six full months before July
+- a constant: sum 'win54': 2030, the last year in which the plant may enter service
+- a constant: sum 'win54': 2026, the year of the deadline
+- a constant: sum 'win54': 12, December, the twelfth month
+- a constant: sum 'win54': 6, the six full months before July
+- a constant: sum 'allow': 100, the MW of the example plant

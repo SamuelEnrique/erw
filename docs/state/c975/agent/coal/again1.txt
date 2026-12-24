@@ -1,0 +1,11 @@
+- event 2026-09-14 'EPA repealed most of the 2024 carbon limits on power plants, which it projects will save U': left open on 2026-10-02, 81 days ago; look for news of US Environmental Protection Agency since that day
+- event 2026-09-30 'Consumers Energy put the net cost of keeping Campbell open under the federal orders at USD': left open on 2026-10-27, 56 days ago; look for news of Consumers Energy since that day
+- event 2026-07 'A unit of American Electric Power agreed to buy the 710 MW Longview coal plant in West Vir': left open on 2026-10-28, 55 days ago; look for news of American Electric Power, Longview Power since that day
+- event 2026-08 'The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the ': left open on 2026-11-03, 49 days ago; look for news of Talen Energy, PJM since that day
+- event 2026-10-01 'The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its ': left open on 2026-11-03, 49 days ago; look for news of TransAlta since that day
+- event 2026-02-19 'EPA repealed the 2024 tightening of the mercury and air toxics limits for coal and oil pla': left open on 2026-11-09, 43 days ago; look for news of US Environmental Protection Agency since that day
+- event 2026-09 'Vistra retired its Coleto Creek plant in Texas as a coal plant and began to turn it into a': left open on 2026-11-09, 43 days ago; look for news of Vistra since that day
+- event 2026-11-13 'The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available': left open on 2026-11-13, 39 days ago; look for news of Consumers Energy, MISO since that day
+- ION Clean Energy: its latest round is of 2024-10-16, 26 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Chevron New Energies, Carbon Direct Capital)
+- Gecko Robotics: its latest round is of 2025-06, 18 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Cox Enterprises, USIT, XN, Founders Fund, YCombinator)
+- PHNX Materials: no round is held; look on the company's own news page, and the news page of each investor it names (KdT Ventures)

@@ -1,0 +1,1665 @@
+{
+ "version": 1,
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "built": "2026-12-23",
+ "built_from": [
+  "primary pages, each named in its cell"
+ ],
+ "companies": [
+  {
+   "name": "Valero Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm"
+    ],
+    "said": "Valero Energy Corporation (NYSE: VLO, \"Valero\")",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: VLO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs 14 refineries in the United States, Canada and the United Kingdom and sells in Latin America too. They made 1,162 thousand barrels a day of diesel and other distillates in the third quarter of 2026, and its US Gulf Coast plants earned a refining margin of USD 37.55 a barrel, against USD 12.21 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "sells its products primarily in the United States (U.S.), Canada, the United Kingdom (U.K.), Ireland, and Latin America. Valero operates 14 petroleum refineries located in the U.S., Canada, and the U.K. ... Distillates 1,162 1,201 1,146 1,130 ... U.S. Gulf Coast region (h) (k) ... Refining margin per barrel of throughput $ 37.55 $ 12.21 $ 26.32 $ 11.24",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Marathon Petroleum",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm"
+    ],
+    "said": "Marathon Petroleum Corp. (NYSE: MPC) today reported",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: MPC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Shipped 531 thousand barrels a day of refined products abroad in the third quarter of 2026, against 397 thousand a year before. Its refineries made 1,210 thousand barrels a day of distillates, against 1,103 thousand.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm"
+    ],
+    "said": "Distillates 1,210 1,103 1,122 1,083 ... Refined product export sales volumes (mbpd)(b) 531 397 444 394 ... Represents fully loaded refined product export cargoes for each time period.",
+    "publisher": "Marathon Petroleum (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Phillips 66",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm"
+    ],
+    "said": "Phillips 66 (NYSE: PSX) announced third-quarter earnings.",
+    "publisher": "Phillips 66",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: PSX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Turned 41% of what its refineries ran into distillates in the third quarter of 2026, a record for a third quarter. It kept a realized margin of USD 38.00 a barrel, against USD 24.08 in the second quarter.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm"
+    ],
+    "said": "Third-quarter record distillate yield of 41% ... Realized refining margins (dollars per barrel)2 $ 38.00 24.08",
+    "publisher": "Phillips 66",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Motiva Enterprises",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.motiva.com/about-us"
+    ],
+    "said": "We are wholly owned by Saudi Aramco.",
+    "publisher": "Motiva Enterprises",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Saudi Aramco",
+    "pages": [
+     "https://www.motiva.com/about-us"
+    ],
+    "said": "We are wholly owned by Saudi Aramco.",
+    "publisher": "Motiva Enterprises",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs the largest refinery in North America, at Port Arthur, Texas, with a throughput of 730,000 barrels a day, and markets its fuels throughout the Americas.",
+    "pages": [
+     "https://www.motiva.com/about-us"
+    ],
+    "said": "Motiva refines, distributes, and markets petroleum products throughout the Americas. Our Port Arthur Manufacturing Complex in Port Arthur, Texas is comprised of North America's largest refinery with a total throughput of 730,000 barrels a day",
+    "publisher": "Motiva Enterprises",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Citgo Petroleum",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.citgo.com/who-we-are/venezuela/"
+    ],
+    "said": "U.S.-based PDV Holding, a holding company incorporated in Delaware and headquartered in Texas, is the indirect sole stockholder of CITGO Petroleum Corporation",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "PDV Holding, which belongs to Petroleos de Venezuela (PDVSA), the Venezuelan state oil company",
+    "pages": [
+     "https://www.citgo.com/who-we-are/venezuela/"
+    ],
+    "said": "(PDVSA), the Venezuelan state oil company, owns 100% of the stock of PDV Holding. U.S.-based PDV Holding, a holding company incorporated in Delaware and headquartered in Texas, is the indirect sole stockholder of CITGO Petroleum Corporation",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs three refineries, at Lake Charles, Corpus Christi and Lemont, that can process up to 829,000 barrels a day. The one at Corpus Christi serves markets abroad as well as at home.",
+    "pages": [
+     "https://www.citgo.com/what-we-do/refineries/"
+    ],
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi ... Its prime position on the Calcasieu Ship Channel supports seamless distribution across the Gulf Coast and beyond. ... Its prime location near the Port of Corpus Christi supports streamlined distribution to domestic and global markets.",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "PBF Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "PBF Energy Inc. (NYSE:PBF) today reported",
+    "publisher": "PBF Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: PBF"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner with plants in California, Delaware, Louisiana, New Jersey and Ohio that ran 923.8 thousand barrels a day in the third quarter of 2026, at a gross refining margin of USD 34.56 a barrel without special items, against USD 9.00 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "operating, through its subsidiaries, oil refineries and related facilities in California, Delaware, Louisiana, New Jersey, and Ohio ... Crude oil and feedstocks throughput (bpd in thousands) 923.8 871.0 885.4 814.0 ... Gross refining margin, excluding special items, per barrel of throughput (Note 4, Note 10) $ 34.56 $ 9.00 $ 22.96 $ 7.89",
+    "publisher": "PBF Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "HF Sinclair",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "HF Sinclair Corporation (NYSE and NYSE Texas, Inc.: DINO)",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: DINO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner, 30% of whose sales of its own products are diesel. It earned an adjusted gross margin of USD 54.22 a barrel sold in the third quarter of 2026, against USD 19.16 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "Adjusted refinery gross margin was $54.22 per produced barrel sold, a 183% increase compared to $19.16 for the third quarter of 2025. ... Diesel fuels 30 % 32 % 30 % 33 %",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Chevron",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+    ],
+    "said": "Chevron Corporation (NYSE: CVX) reported earnings",
+    "publisher": "Chevron",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: CVX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its US refineries ran a record 1.09 million barrels a day of crude in the third quarter of 2026. Its US refining and fuel sales business earned USD 3,585 million, against USD 638 million a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+    ],
+    "said": "U.S. refinery crude unit throughput set a new record of 1.09 million barrels per day ... U.S. Downstream Unit 3Q 2026 2Q 2026 3Q 2025 YTD 2026 YTD 2025 Earnings / (Loss) $ MM $ 3,585 $ 2,411 $ 638",
+    "publisher": "Chevron",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   }
+  },
+  {
+   "name": "Colonial Pipeline",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001406234/000140623426000008/bipq32026ex991.htm"
+    ],
+    "said": "On July 31, 2025, Brookfield Infrastructure, alongside institutional partners (the \"Colonial consortium\"), completed the acquisition of Colonial Enterprises Inc. (\"Colonial\"), the largest refined products pipeline system in the U.S.",
+    "publisher": "Brookfield Infrastructure (third quarter 2026 report)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Brookfield Infrastructure and its institutional partners; the listed partnership's own share is 15%",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001406234/000140623426000008/bipq32026ex991.htm"
+    ],
+    "said": "On July 31, 2025, Brookfield Infrastructure, alongside institutional partners (the \"Colonial consortium\"), completed the acquisition of Colonial Enterprises Inc. (\"Colonial\"), the largest refined products pipeline system in the U.S. ... with the partnership having an effective 15% interest",
+    "publisher": "Brookfield Infrastructure (third quarter 2026 report)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "The largest pipeline system for refined fuels in the United States, about 5,500 miles from Texas to New York.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1406234/000117184325002037/exh_991.htm"
+    ],
+    "said": "Colonial is comprised of the largest refined products system in the U.S., spanning approximately 5,500 miles between Texas and New York.",
+    "publisher": "Brookfield Infrastructure",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-04-03",
+    "part": "Product pipelines"
+   }
+  },
+  {
+   "name": "Explorer Pipeline",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.expl.com/2205-2/"
+    ],
+    "said": "Explorer is owned by Shell Midstream Operating LLC, MPLX Operations LLC, ET CC Holdings LLC, and Phillips 66 Partners Holdings LLC.",
+    "publisher": "Explorer Pipeline",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Units of Shell, MPLX, Energy Transfer (ET CC Holdings) and Phillips 66",
+    "pages": [
+     "https://www.expl.com/2205-2/"
+    ],
+    "said": "Explorer is owned by Shell Midstream Operating LLC, MPLX Operations LLC, ET CC Holdings LLC, and Phillips 66 Partners Holdings LLC.",
+    "publisher": "Explorer Pipeline",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Carries refined fuels from the Gulf Coast to the Midwest on a line that can move 660 thousand barrels a day.",
+    "pages": [
+     "https://www.expl.com/"
+    ],
+    "said": "REFINED PRODUCTS PIPELINE TRANSPORTATION From the Gulf Coast to the Midwest ... 660K Barrels a Day Of Capacity",
+    "publisher": "Explorer Pipeline",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22",
+    "part": "Product pipelines"
+   }
+  },
+  {
+   "name": "Kinder Morgan",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx"
+    ],
+    "said": "Kinder Morgan, Inc. (NYSE: KMI)",
+    "publisher": "Phillips 66, Kinder Morgan and HF Sinclair",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its pipelines delivered 363 thousand barrels a day of diesel in the third quarter of 2026, against 373 thousand a year before. It also has terminals on the Houston Ship Channel, where a customer's refinery closed in 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm"
+    ],
+    "said": "Diesel fuel 363 373 354 359 ... partially offset by the effects of a customer's closure of its refinery in 2025 at our Houston Ship Channel facilities",
+    "publisher": "Kinder Morgan (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Product pipelines"
+   }
+  },
+  {
+   "name": "ONEOK",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm"
+    ],
+    "said": "Common stock, par value of $0.01 OKE New York Stock Exchange",
+    "publisher": "ONEOK (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: OKE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its refined fuel pipelines shipped 1,615 thousand barrels a day in the third quarter of 2026, against 1,526 thousand a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm"
+    ],
+    "said": "Refined Products volumes shipped (MBbl/d) 1,615 1,526 1,604 1,477",
+    "publisher": "ONEOK (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Product pipelines"
+   }
+  },
+  {
+   "name": "Enterprise Products Partners",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
+    ],
+    "said": "the common units of which are listed on the New York Stock Exchange (\"NYSE\") under the ticker symbol \"EPD.\"",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: EPD"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its marine terminals for refined products and petrochemicals handled 413 thousand barrels a day in the third quarter of 2026, against 347 thousand a year before. The refined products terminal at Beaumont, Texas, handled 62 thousand more than a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
+    ],
+    "said": "Marine terminal volumes, primarily refined products and petrochemicals (MBPD) 413 347 405 329 ... Refined products marine terminal volumes at Beaumont increased 62 MBPD quarter-to-quarter.",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Buckeye Partners",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.buckeye.com/who-we-are"
+    ],
+    "said": "are a private company with an aligned shareholder",
+    "publisher": "Buckeye Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "IFM Global Infrastructure Fund",
+    "pages": [
+     "https://www.buckeye.com/who-we-are"
+    ],
+    "said": "Buckeye Energy Holdings LLC (\"Buckeye\") is a wholly-owned investment of the IFM Global Infrastructure Fund.",
+    "publisher": "Buckeye Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns more than 130 terminals for petroleum products, with about 125 million barrels of tank space, and over 5,000 miles of US pipelines.",
+    "pages": [
+     "https://www.buckeye.com/who-we-are"
+    ],
+    "said": "our over 5,000 miles of domestic pipelines, more than 130 liquid petroleum products terminals and approximately 125 million barrels of tank capacity",
+    "publisher": "Buckeye Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "IMTT",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1289790/000115752320001625/a52353418.htm"
+    ],
+    "said": "completed the previously announced sale (the \"IMTT Transaction\") of all of the outstanding membership interests in Macquarie Terminal Holdings LLC (\"Terminal Holdings\"), which holds the Company's International-Matex Tank Terminals business (\"IMTT\"), to RS Ivy Holdco, Inc. (\"Purchaser\"), a Delaware corporation affiliated with Riverstone Holdings LLC",
+    "publisher": "Macquarie Infrastructure Corporation (8-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Riverstone Holdings, whose affiliate RS Ivy Holdco bought it in December 2020",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1289790/000115752320001625/a52353418.htm"
+    ],
+    "said": "On December 23, 2020 ... completed the previously announced sale (the \"IMTT Transaction\") of all of the outstanding membership interests in Macquarie Terminal Holdings LLC (\"Terminal Holdings\"), which holds the Company's International-Matex Tank Terminals business (\"IMTT\"), to RS Ivy Holdco, Inc. (\"Purchaser\"), a Delaware corporation affiliated with Riverstone Holdings LLC",
+    "publisher": "Macquarie Infrastructure Corporation (8-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs tank terminals that store fuels and other liquids for others. The one at St. Rose, Louisiana, on the Mississippi River, handles petroleum products and has five deepwater ship berths and 17 barge berths.",
+    "pages": [
+     "https://imtt.com/terminals/st-rose-la/"
+    ],
+    "said": "St. Rose, LA Bulk Liquid Handling in St. Rose, Louisiana Products Commodity and Specialty Chemicals Ethanol Petroleum Products ... Five deepwater ship berths ... 17 barge berths",
+    "publisher": "International-Matex Tank Terminals",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Sunoco LP",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/ex991sunocoandsunococorper.htm"
+    ],
+    "said": "Sunoco LP (TXSE: SUN)",
+    "publisher": "Sunoco LP",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "TXSE: SUN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns over 170 fuel terminals, which moved about 1.0 million barrels a day in the third quarter of 2026, and about 14,000 miles of pipeline.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/ex991sunocoandsunococorper.htm"
+    ],
+    "said": "The segment averaged throughput volumes of approximately 1.0 million barrels per day ... approximately 14,000 miles of pipeline and over 170 terminals",
+    "publisher": "Sunoco LP",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Trafigura",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+    ],
+    "said": "Founded over 30 years ago and owned by its employees",
+    "publisher": "Trafigura",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Its employees, more than 1,400 of whom are shareholders",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+    ],
+    "said": "Founded over 30 years ago and owned by its employees ... The Group employs approximately 14,500 people, of which more than 1,400 are shareholders",
+    "publisher": "Trafigura",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Traded 48.1 million tonnes of diesel, heating oil and jet fuel in the year to 30 September 2026, against 49.2 million the year before.",
+    "pages": [
+     "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf"
+    ],
+    "said": "Oil and Petroleum Products 368.2 volumes traded (mmt) 2026 2025 ... Middle distillates 48.1 49.2 ... Middle distillates includes gasoil and jet fuel.",
+    "publisher": "Trafigura (2026 annual report)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30",
+    "part": "Traders and fuel marketers"
+   }
+  },
+  {
+   "name": "Centalion",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://centalion.com/"
+    ],
+    "said": "Centalion is a privately-held partnership solely comprised of the company's employees.",
+    "publisher": "Centalion",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Its employees",
+    "pages": [
+     "https://centalion.com/"
+    ],
+    "said": "Centalion is a privately-held partnership solely comprised of the company's employees.",
+    "publisher": "Centalion",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its fuel traders, some of them in Houston, deal in diesel, gasoil and jet fuel. They move cargoes from places with too much, typically the United States and east of Suez, to Europe, South America and Africa.",
+    "pages": [
+     "https://centalion.com/moving-energy/trading/middle-distillates/"
+    ],
+    "said": "an active participant in the diesel, gasoil, and jet markets. ... with traders in Singapore, Dubai, Geneva and Houston ... moving cargoes from surplus areas, typically the U.S. and East of Suez, to deficit areas, typically throughout Europe, South America and Africa",
+    "publisher": "Centalion",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22",
+    "part": "Traders and fuel marketers"
+   }
+  },
+  {
+   "name": "Vitol",
+   "status": null,
+   "owner": {
+    "value": "Its employees",
+    "pages": [
+     "https://www.vitol.com/wp-content/uploads/2026/06/Vitol-ESG-report-2025.pdf"
+    ],
+    "said": "Vitol's employee ownership model aligns interests with ... employee shareholder representatives",
+    "publisher": "Vitol (ESG report 2025)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "status: No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
+    "round: Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Traded an average of 8 million barrels a day of crude oil and products in 2025, and holds shares in 1.2 million barrels a day of refining capacity.",
+    "pages": [
+     "https://www.vitol.com/vitol-2025-volumes-and-review/"
+    ],
+    "said": "traded an average of 8 million barrels per day (mbpd) of crude oil and products. It is invested in 1.2mbpd of refining capacity",
+    "publisher": "Vitol",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31",
+    "part": "Traders and fuel marketers"
+   }
+  },
+  {
+   "name": "Scorpio Tankers",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm"
+    ],
+    "said": "Scorpio Tankers Inc. (NYSE:STNG)",
+    "publisher": "Scorpio Tankers",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: STNG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns 72 tankers that carry refined fuels, 23 of them LR2, the large size, and 35 MR, the medium size. So far in the fourth quarter of 2026 the large ones earned about USD 176,000 a day on the spot market, with 71% of the days fixed, and the medium ones USD 58,000, with 80% fixed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm"
+    ],
+    "said": "LR2 $ 176,000 1,040 71 % ... MR $ 58,000 2,925 80 % ... Scorpio Tankers Inc. currently owns 72 product tankers (23 LR2 tankers, 35 MR tankers and 14 Handymax tankers)",
+    "publisher": "Scorpio Tankers",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-02"
+   }
+  },
+  {
+   "name": "Hafnia",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm"
+    ],
+    "said": "OSE ticker code: \"HAFNI\", NYSE ticker code: \"HAFN\"",
+    "publisher": "Hafnia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: HAFN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs a fleet of over 100 tankers for refined products. They earned an average of USD 36,298 a day in the first nine months of 2026 and USD 32,708 in the third quarter; 74% of the fourth quarter's days were booked at USD 55,148.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm"
+    ],
+    "said": "a leading product tanker company with a diversified and modern fleet of over 100 vessels ... resulting in an average TCE3 of USD 32,708 per day. ... 74% of total earning days of the fleet were covered for Q4 2026 at USD 55,148 per day as of 13 November 2026. ... resulting in an average TCE3 of USD 36,298 per day4.",
+    "publisher": "Hafnia",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-11-13"
+   }
+  },
+  {
+   "name": "TORM",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm"
+    ],
+    "said": "TORM plc (\"TORM\") (Nasdaq: TRMD or TRMD A)",
+    "publisher": "TORM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: TRMD"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Carries refined oil products on its own tankers. In the third quarter of 2026 the large ones (LR2) earned USD 52,575 a day and the medium ones (MR) USD 36,137. The fleet averaged USD 44,803 a day over nine months, against USD 28,151 a year before. For the fourth quarter it had covered 68% of the large ships' days at USD 112,150 and 49% of the medium ones' at USD 59,722 by 28 October.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1655891/000091957426007482/p15147800ex_99-1.htm"
+    ],
+    "said": "TORM achieved fleet-wide TCE rates of USD/day 40,102 on average (2025, same period: USD/day 31,012) ... Our vessel class LR2 achieved TCE rates of USD/day 52,575, the LR1 vessels achieved TCE rates of USD/day 38,667, and the MR vessels achieved TCE rates of USD/day 36,137. ... TCE per day (USD)* 40,102 31,012 9,090 44,803 28,151 ... As of 28 October 2026, TORM had covered 53% of the Q4 2026 earning days at an average rate of USD/day 78,419. By vessel class, coverage stood at 68% for LR2s at USD/day 112,150, 38% for LR1s at USD/day 106,271 and 49% for MRs at USD/day 59,722.",
+    "publisher": "TORM",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-11-04"
+   }
+  },
+  {
+   "name": "Ardmore Shipping",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm"
+    ],
+    "said": "Ardmore Shipping Corporation (NYSE: ASC)",
+    "publisher": "Ardmore Shipping",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: ASC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Had 24 tankers on 30 September 2026: 18 MR, a medium size that carries fuels, and six that carry fuels or chemicals. It handed one it had sold to the buyer in October. The MR ships earned USD 27,031 a day on the spot market in the third quarter of 2026 and USD 36,772 over nine months, against USD 23,422 a year before; the 45% of fourth quarter days fixed by 3 November were at about USD 57,600.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm"
+    ],
+    "said": "the Company agreed to the opportunistic sale of the Ardmore Endeavour (2013-built, STX, no scrubber) for $34.3 million. The vessel was delivered to the buyer in October 2026. ... As of September 30, 2026, the Company had 24 vessels in operation consisting of 18 owned Eco-Design MR tankers ranging in size from 49,400 deadweight tonnes (“dwt”) to 50,200 dwt and six owned Eco-Design IMO 2 product/chemical tankers ... Spot MR Tankers $27,031 $57,600 45% ... Spot TCE per day(2) 27,031 25,538 36,772 23,422",
+    "publisher": "Ardmore Shipping",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-11-03"
+   }
+  },
+  {
+   "name": "Vortexa",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley",
+    "publisher": "Vortexa",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf"
+    ],
+    "said": "January 8, 2024 ... the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, USD 34 million",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf"
+    ],
+    "said": "January 8, 2024 ... the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "date": "2024-01-08",
+    "kind": "Series C",
+    "amount": "USD 34 million",
+    "investors": "Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Tracks cargoes of crude oil, refined fuels and gas at sea and the ships that carry them, over USD 3 trillion of energy trade a year.",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "tracking over $3 trillion in waterborne energy trades each year ... the most complete view of global crude, refined products, LNG and freight movements",
+    "publisher": "Vortexa",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-14",
+    "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "Argus Media",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://find-and-update.company-information.service.gov.uk/company/01642534/persons-with-significant-control"
+    ],
+    "said": "ARGUS MEDIA LIMITED ... Fleet Bidco Limited ... A Private Company Limited By Shares ... Ownership of shares - 75% or more",
+    "publisher": "Companies House",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Controlled, by the UK company register, by Mark Adrian Binks, who holds 75% or more of the shares of Fleet Finco, the holding company; the other holders are not stated",
+    "pages": [
+     "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control"
+    ],
+    "said": "FLEET FINCO LIMITED ... Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares - 75% or more ... Ownership of voting rights - 75% or more",
+    "publisher": "Companies House",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells market intelligence on energy and commodities worldwide.",
+    "pages": [
+     "https://www.generalatlantic.com/investment/argus-media/"
+    ],
+    "said": "Argus Media is an independent provider of global energy and commodity market intelligence.",
+    "publisher": "General Atlantic",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "name": "Voyager Portal",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "31 July 2025 - Houston, TX - Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Motion Ventures, Phaze Ventures and ScOp Venture Capital",
+    "pages": [
+     "https://www.voyagerportal.com/company/"
+    ],
+    "said": "including Motion Ventures, Phaze Ventures, ScOp Venture Capital, and more.",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Strategic funding, not disclosed",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "31 July 2025 - Houston, TX - Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "date": "2025-07-31",
+    "kind": "Strategic funding",
+    "amount": "not disclosed",
+    "investors": "Motion Ventures",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Houston company that sells software to charterers, traders and brokers of bulk cargoes for running a voyage and settling the charges when a ship waits in port.",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "Houston, TX ... Voyager is a software platform that helps commodity charterers, traders and brokers manage complex maritime workflows by digitising and automating voyage operations and demurrage processes.",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-07-31",
+    "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "ExxonMobil",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
+    ],
+    "said": "ExxonMobil Holdings Corporation (NYSE:XOM)",
+    "publisher": "ExxonMobil",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: XOM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Ran its US Gulf Coast refineries at 100% of their crude oil capacity in the third quarter of 2026 and made the second most diesel there on record. The expansion of its Beaumont, Texas plant helped to raise its distillate output on that coast by about 40% since 2019.",
+    "pages": [
+     "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
+    ],
+    "said": "On the U.S. Gulf Coast, investments such as our Beaumont refinery expansion have contributed to an increase in our distillate production by approximately 40% since 2019. ... strong operational performance including 100% crude unit utilization at our U.S. Gulf Coast refineries and the second-highest U.S. Gulf Coast diesel production on record",
+    "publisher": "ExxonMobil",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "MPLX",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
+    ],
+    "said": "Common Units Representing Limited Partnership Interests MPLX New York Stock Exchange",
+    "publisher": "MPLX (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: MPLX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its pipelines for refined fuels moved 2,054 thousand barrels a day in the third quarter of 2026, for an average of USD 1.17 a barrel, against USD 1.09 a year before. Marathon Petroleum owns its general partner and about 64 percent of its units.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
+    ],
+    "said": "Product pipelines 2,054 2,055 2,040 2,056 ... Average tariff rates ($ per barrel)(1) ... Product pipelines 1.17 1.09 1.12 1.08 ... As of September 30, 2026, MPC owned our general partner and an approximate 64 percent limited partner interest in us.",
+    "publisher": "MPLX (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "CVR Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
+    ],
+    "said": "Common Stock, $0.01 par value per share CVI The New York Stock Exchange",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: CVI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner of about 384,000 barrels a day of crude oil, up from about 207,000 before it closed its purchase of Marathon Petroleum's St. Paul Park, Minnesota plant, of 105,000, and Mandan, North Dakota plant, of 72,000",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit991-acquisitionclos.htm"
+    ],
+    "said": "December 15, 2026 ... announced the completion of its previously announced acquisition ... the 105,000 barrel-per-day St. Paul Park refinery in Minnesota and the 72,000 barrel-per-day Mandan refinery in North Dakota. ... With the closing of the transaction, CVR Energy's crude oil throughput capacity increases from approximately 207,000 to approximately 384,000 barrels per day",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-15"
+   }
+  },
+  {
+   "name": "Amber Energy",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: amberenergy.com does not say it is private or unlisted",
+    "owner: its own pages say only \"a group of strategic U.S. energy investors\"",
+    "round: its own pages name no round of money"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Buyer whose bid for the parent of Citgo the federal court in Delaware chose more than a year ago; on 14 December 2026 it told the court that it was still seeking the US Treasury's approval, as it had for over a year",
+    "pages": [
+     "https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf"
+    ],
+    "said": "Filed 12/14/26 ... Attorneys for Amber Energy, Inc. ... resulted in the Court selecting Amber's fully financed, actionable bid more than a year ago. ... Amber has diligently and productively pursued OFAC approval for over a year",
+    "publisher": "Amber Energy (its brief to the US District Court for the District of Delaware; copy on the site of Gold Reserve, a party)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-14"
+   }
+  },
+  {
+   "name": "Kpler",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street"
+    ],
+    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Its founders and management, with Sixth Street and Insight Partners",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team.",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Purchase of shares (closed), over USD 1.5 billion",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team.",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    },
+    "date": "2026-11-20",
+    "kind": "Purchase of shares (closed)",
+    "amount": "over USD 1.5 billion",
+    "investors": "Sixth Street",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells data on physical trade in more than 40 markets, energy and shipping among them, from tracking cargoes and ships; it also runs MarineTraffic, a ship tracking platform.",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "Kpler is a leading intelligence platform for global physical trade ... With visibility across more than 40 markets, including energy, dry bulk, power, and maritime transport ... Kpler pioneered LNG cargo tracking and has since grown into a leading provider of trade intelligence across commodity and shipping markets. Through its two complementary platforms, Kpler and MarineTraffic",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-11-20"
+   }
+  },
+  {
+   "name": "S&P Global Energy (Platts)",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm"
+    ],
+    "said": "Common stock (par value $1.00 per share) SPGI New York Stock Exchange ... Our operations consist of four reportable segments: S&P Global Ratings (“Ratings”), S&P Dow Jones Indices (“Indices”), S&P Global Energy (“Energy”)",
+    "publisher": "S&P Global",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "ticker": "NYSE: SPGI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "The energy arm of S&P Global. Its Platts line publishes benchmark prices and price assessments for energy and commodity markets, and in November 2025 it bought the ship position (AIS) data business of ORBCOMM.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm"
+    ],
+    "said": "Energy is a leading independent provider of information and benchmark prices for the energy and commodity markets. ... Platts ... benchmark products, including price assessments, forward curves, global trading services, and related news and reports ... Automatic Identification System (AIS) data services business of ORBCOMM Inc. in September of 2026, March of 2026 and November of 2025, respectively",
+    "publisher": "S&P Global",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-09-30"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Port Arthur refinery (Motiva), Texas",
+   "counted": "730,000 barrels a day of throughput",
+   "owner": {
+    "value": "Motiva Enterprises, which belongs to Saudi Aramco",
+    "pages": [
+     "https://www.motiva.com/about-us"
+    ],
+    "said": "Our Port Arthur Manufacturing Complex in Port Arthur, Texas ... We are wholly owned by Saudi Aramco.",
+    "publisher": "Motiva Enterprises",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Lake Charles refinery, Louisiana",
+   "counted": "part of Citgo's 829,000 barrels a day",
+   "owner": {
+    "value": "Citgo Petroleum",
+    "pages": [
+     "https://www.citgo.com/what-we-do/refineries/"
+    ],
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Lemont refinery, Illinois",
+   "counted": "part of Citgo's 829,000 barrels a day",
+   "owner": {
+    "value": "Citgo Petroleum",
+    "pages": [
+     "https://www.citgo.com/what-we-do/refineries/"
+    ],
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Corpus Christi refinery, Texas",
+   "counted": "part of Citgo's 829,000 barrels a day",
+   "owner": {
+    "value": "Citgo Petroleum",
+    "pages": [
+     "https://www.citgo.com/what-we-do/refineries/"
+    ],
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+    "publisher": "Citgo Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Port Arthur refinery (Valero), Texas",
+   "counted": "the fire of 23 March 2026",
+   "owner": {
+    "value": "Valero Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "our Port Arthur Refinery experienced a fire in one of the refinery's distillate hydrotreater units",
+    "publisher": "Valero Energy (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Benicia refinery, California",
+   "counted": "closed in April 2026",
+   "owner": {
+    "value": "Valero Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "ceased operation of the fuel production units at our Benicia Refinery",
+    "publisher": "Valero Energy (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Former Houston refinery of LyondellBasell, Texas",
+   "counted": "165,000 barrels a day planned to restart by the end of 2027",
+   "owner": {
+    "value": "Valero Energy",
+    "pages": [
+     "https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-completes-sale-of-former-houston-refinery-site/"
+    ],
+    "said": "it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P., a wholly owned subsidiary of Valero Energy Corporation ... With closing complete, Valero has assumed ownership of the site",
+    "publisher": "LyondellBasell",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Martinez refinery, California",
+   "counted": "back to full operations in May 2026",
+   "owner": {
+    "value": "PBF Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "The Martinez refinery returned to full operations in May 2026. As previously disclosed, the company expects the fire-related cost of restoring the refinery to full operational status will largely be covered by insurance",
+    "publisher": "PBF Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Beaumont marine terminal, Texas",
+   "counted": "the gain of 62 thousand barrels a day",
+   "owner": {
+    "value": "Enterprise Products Partners",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+    ],
+    "said": "We own and operate marine terminals located on the Neches River near Beaumont, Texas that handle refined products along with crude oil. Our Beaumont facilities include five deep-water ship docks",
+    "publisher": "Enterprise Products Partners (10-K for 2025)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "St. Rose terminal, Louisiana",
+   "counted": "five deepwater ship berths",
+   "owner": {
+    "value": "IMTT",
+    "pages": [
+     "https://imtt.com/terminals/st-rose-la/"
+    ],
+    "said": "IMTT is a fully secure, 24-hour manned facility. Bulk Liquid Handling in St. Rose, Louisiana.",
+    "publisher": "International-Matex Tank Terminals",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  }
+ ],
+ "gaps": [
+  "Vitol: status: No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
+  "Vitol: round: Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
+  "Amber Energy: status: amberenergy.com does not say it is private or unlisted",
+  "Amber Energy: owner: its own pages say only \"a group of strategic U.S. energy investors\"",
+  "Amber Energy: round: its own pages name no round of money"
+ ]
+}

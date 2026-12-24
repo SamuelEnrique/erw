@@ -1,0 +1,18 @@
+{
+ "kept": 12,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.\" was followed on 2026-11-17: On 17 November 2026 the operator's board authorized it to send notices to build for select projects of the first portfolio planned with the new process, from its 2026 transmission plan and transition study.",
+   "mark": "wrong",
+   "why": "The page gives the board's step of 17 November 2026 but does not say that this is the first portfolio planned with the new process. That is true, by SPP's draft report linked from the page ('the first portfolio developed under the Consolidated Planning Process', spp.org/Documents/78379): add that report as the source, or leave the words out."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. A load that withdraws after the study has allotted it capacity gives up part of the security it had posted under ERCOT's Planning Guide for that capacity: 20% if it had still to be studied (section 9.2.1.2(1) of the guide), 50% if it is of the class in section 9.2.1.1(1)(f). One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.",
+   "mark": "wrong",
+   "why": "The claim says a load that withdraws after the study has allotted it capacity gives up part of its security, but by (h)(1)(B) of the rule two classes get all of it back, less what they owe: those of sections 9.2.1.1(1)(e) and 9.2.1.1(1)(g) of the guide. ERCOT's audit of 10 December 2026 counts 57 loads, 31,215 MW, in class (e) alone, against 14 in class (f). The 20%, the 50%, the security of the standard agreement and the forfeit are right. The second reader missed this in the first writing of the cell."
+  }
+ ],
+ "pointers": []
+}

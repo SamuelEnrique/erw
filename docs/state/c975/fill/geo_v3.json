@@ -1,0 +1,165 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "mender v3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Critical Energy",
+   "owner": {
+    "value": "Backed by MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
+    "as": "investors",
+    "url": "https://michaelpalank.substack.com/p/power-through-critical-energy",
+    "said": "Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
+    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)"
+   },
+   "round": {
+    "date": "2026-06-17",
+    "kind": "seed rounds, with a new debt facility",
+    "amount": "USD 22 million, debt included",
+    "investors": "MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
+    "url": "https://michaelpalank.substack.com/p/power-through-critical-energy",
+    "said": "Jun 17, 2026 ... Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
+    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Amazon",
+   "role": {
+    "value": "Will take geothermal power for its future data centers near Reno, Nevada: it is working with NV Energy to add 100 MW from Zanskar to the grid, and calls this its first data center powered in part by dedicated geothermal power.",
+    "as_of": "2026-05-08",
+    "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+    "said": "Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. ... This is Amazon\u2019s first data center powered in part by dedicated geothermal power",
+    "publisher": "Amazon"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "TerraWave Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds the date and the amount. The lead and the other investors: terrawave.energy (home, about and newsroom) shows its backers as pictures without names; up.partners/portfolio says it backs TerraWave since 2026 at the seed stage and names no lead or amount; its blog does not tell of it; squareonelabs.com, doral-energy.com and businesswire.com cannot be read; trustventures.com, ormat.com and ormatnewventures.com give almost no text; doral-tech.com/portfolio does not list it."
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-05-08",
+   "what": "Amazon said it is working with NV Energy to add 100 MW of geothermal power from Zanskar to the grid for its future data centers near Reno, Nevada, beside 600 MW of solar and 600 MW of batteries from Primergy, and that it pays all costs of powering its data centers, new generation included.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Amazon; NV Energy; Zanskar; Primergy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+   "title": "Amazon invests in new geothermal and solar projects to power future Nevada data centers",
+   "said": "May 8, 2026 8:00 AM ... Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. Amazon covers all costs associated with powering its data centers, including any new energy infrastructure and generation",
+   "publisher": "Amazon",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-01",
+    "what": "The Nevada commission's decision on NV Energy's resource plan was still to come in December 2026, and its decision on the utility's agreements with large customers in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/90144/000110465926133116/tm2630582-1_424b5.htm",
+    "said": "SUBJECT TO COMPLETION, DATED DECEMBER 1, 2026 ... executed large-load electric service agreements representing approximately 3.4 gigawatts (\u201cGW\u201d) of load. These agreements are subject to PUCN approval, and a PUCN decision on these agreements is anticipated in the first quarter of 2027, following a PUCN decision on the companies\u2019 joint integrated resource plan filing in December 2026.",
+    "publisher": "Sierra Pacific Power Company, doing business as NV Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-13",
+   "what": "The Sacramento Municipal Utility District (SMUD) and Calpine extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "SMUD; Calpine",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+   "title": "SMUD and Calpine extend geothermal power agreement",
+   "said": "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042.",
+   "publisher": "Sacramento Municipal Utility District",
+   "state": {
+    "is": "final",
+    "date": "2026-01-21",
+    "what": "The contract adds ten years to the original term and takes in 13 geothermal plants: 125 MW in 2028 and 2029, then 150 MW from 2030 through 2042.",
+    "url": "https://www.energy.ca.gov/filebrowser/download/9190?fid=9190",
+    "said": "The power purchase agreement (PPA) with Geysers Power Company LLC is being amended to extend the original term of the contract by ten years through December 31, 2042, and increase the contracted-for geothermal energy and capacity from 100 megawatts (MW) to 125 MW from 2028 through 2029, inclusive, and from 125 MW to 150 MW from 2030 through 2042, inclusive. The energy is procured from a portfolio of 13 geothermal generating facilities.",
+    "publisher": "California Energy Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07-04",
+   "what": "The One Big Beautiful Bill Act (Public Law 119-21) ended the federal clean electricity production credit, section 45Y, for wind and solar plants begun more than 12 months after the act and placed in service after 2027. It set no such end for other plants, geothermal among them, whose phase-out is counted from calendar year 2032.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Congress",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+   "title": "Public Law 119-21, section 70512",
+   "said": "Public Law 119-21 ... July 4, 2025 ... SEC. 70512. TERMINATION AND RESTRICTIONS ON CLEAN ELECTRICITY PRODUCTION CREDIT. ... Termination for Wind and Solar Facilities.--Section 45Y(d) is amended-- ... the term `applicable year' means calendar year 2032. ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... the term `applicable facility' means a qualified facility which-- ``(i) uses wind to produce electricity ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act.",
+   "publisher": "United States Congress (Government Publishing Office)",
+   "state": {
+    "is": "final",
+    "date": "2026-05-14",
+    "what": "Under both credits, for production (45Y) and for investment (48E), a project whose construction begins by the end of 2033 earns the full credit, one begun in 2034 earns 75%, one begun in 2035 earns 50%, and one begun in 2036 or later earns none.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+    "said": "Pursuant to recently enacted amendments to Internal Revenue Code Sections 45Y and 48E under the \u201cOne Big Beautiful Bill Act,\u201d projects that begin construction by the end of 2033 will receive the full tax credit; those beginning in 2034-2035 get a reduced credit of 75% and 50%, respectively; and projects that begin construction in 2036 or later lose the tax credits entirely.",
+    "publisher": "Fervo Energy (SEC filing)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://puc.nv.gov/",
+   "why": "its robots file disallows it (Nevada commission's docket on NV Energy's 2026 resource plan)"
+  },
+  {
+   "url": "https://www.zanskar.com/",
+   "why": "its robots file shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.squareonelabs.com/",
+   "why": "its robots file cannot be read (lead of TerraWave's round)"
+  },
+  {
+   "url": "https://doral-energy.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.humbaventures.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.clocktowerventures.com/portfolio",
+   "why": "its robots file cannot be read, HTTP 202"
+  },
+  {
+   "url": "https://www.susquehannasustainable.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index",
+   "why": "EDGAR's full text search: its robots file answers HTTP 403, so no Form D could be searched by name"
+  }
+ ],
+ "press_only": [
+  "TerraWave Energy: the round led by Square One Labs, with Ormat New Ventures, Trust Ventures, Doral Energy-Tech Ventures and UP.Partners: https://www.thinkgeoenergy.com/terrawave-raises-22m-to-fund-laser-drilling-technology-for-geothermal/",
+  "Critical Energy: that Susa Ventures and Upfront Ventures led, and the split of USD 19 million of seed equity and USD 3 million of venture debt from Silicon Valley Bank: https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/"
+ ],
+ "not_found_events": [
+  "The Nevada commission's decision of December 2026 on NV Energy's resource plan: puc.nv.gov cannot be read, and NV Energy's news page and its filings as read do not tell of it",
+  "SMUD's board papers of November and December 2025 with the contract's yearly cost: the addresses a search gives answer HTTP 404 since smud.org was rebuilt",
+  "The law's schedule on an IRS page: the IRS pages on 45Y and 48E still give the phase-out as it stood before the law (the later of 2032 or an emissions test); the instructions to Forms 7211 and 3468 and Notices 2025-42 and 2026-15 do not state it"
+ ]
+}

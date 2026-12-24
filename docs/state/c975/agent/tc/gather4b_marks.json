@@ -1,0 +1,34 @@
+{
+ "by": "second reader, tc 4b",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The page never says the seven units are gas units: it says 'seven additional generation units and three batteries' and names no fuel for them. Every other part of the claim is on the page. Entergy's quarterly report of 2 November 2026 calls them combined cycle combustion turbines, so either drop the word gas or cite that report for it."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The end of the lease stands: none of Fermi's later current reports to the SEC (23 November and 7 December 2026) speaks of a lease. The prepayment has moved on: Fermi's report of 23 November 2026 says it has been 'funded to the Company' (https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm), so 'agreed to prepay' is true of 12 November and should be followed by 'paid by 23 November'."
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The case did not happen on the day given: the guide gives 2021 as the approximate year of PPL's installation, and December 2022 is when the guide was published, which this page does not show (the OSTI record in e3.state does). Date the event 2021, or make the publication of the guide the event. The figures are all on the page."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

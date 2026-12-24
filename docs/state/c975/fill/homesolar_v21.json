@@ -1,0 +1,67 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "session 31008",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "EverBright",
+   "owner": {
+    "value": "NextEra Energy, Inc.",
+    "as": "owner",
+    "url": "https://www.nexteraenergy.com/privacy-policy.html",
+    "publisher": "NextEra Energy",
+    "said": "NextEra Energy, Inc. (NextEra Energy) and its family of companies ... Some of our subsidiaries, including Gexa Energy and its NextEra Energy Services affiliates, that provide retail electricity and related products and services outside of Florida, and EverBright, that delivers solar designs and services and provides financing options to homeowners and businesses throughout the United States"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [],
+ "press_only": [
+  {
+   "what": "SolSource Solutions closed USD 300 million of tax credit and warehouse financing for Propel, 1 October 2026; active in 13 states",
+   "url": "https://dealroom.co/news/158299-solsource-lands-300m-in-debt-to-fuel-seven-state-solar-push/"
+  },
+  {
+   "what": "Terra Energy's green loan from Breakwall Capital was USD 35 million and closed USD 105 million in all, with equity from ARC PE and Azora Capital and credit from Banesco and First Horizon, 29 January 2026",
+   "url": "https://www.nacleanenergy.com/solar/terra-energy-closes-series-of-fundings-with-green-loan-financing-from-breakwall-capital-to-expand-its-residential-solar-subscription-offering-to-key-us-markets"
+  },
+  {
+   "what": "Brookfield's third commitment to PosiGen, USD 200 million in December 2024, for USD 600 million in all since 2023; it is later than the round written in this fill",
+   "url": "https://www.canarymedia.com/articles/solar/posigen-wins-another-200m-for-lower-income-rooftop-solar"
+  },
+  {
+   "what": "TIP Solar ABS 2026-1 raised USD 179.7 million on 7,812 leases and power agreements that GoodLeap originated, February 2026",
+   "url": "https://asreport.americanbanker.com/news/tip-solar-raises-179-7-million-in-abs-from-residential-solar-ppa-leases"
+  },
+  {
+   "what": "California's SB 913 and SB 905 together allow virtual power plants across the state, reported 1 October 2026",
+   "url": "https://www.solarpowerworldonline.com/2026/10/california-governor-signs-bills-approving-virtual-power-plants/"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20260129715955/en/",
+   "why": "Terra Energy's own release of 29 January 2026; businesswire.com refuses automated reading"
+  },
+  {
+   "url": "https://www.globenewswire.com/",
+   "why": "SolSource's own release of 1 October 2026; globenewswire.com refuses automated reading"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "PosiGen's own release of 19 December 2024 on Brookfield's third commitment"
+  },
+  {
+   "url": "https://leginfo.legislature.ca.gov/",
+   "why": "the chaptered text of SB 913 and SB 905"
+  }
+ ]
+}

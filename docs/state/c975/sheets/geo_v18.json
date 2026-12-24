@@ -1,0 +1,97 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-29: An earthquake of magnitude 3.21 struck 15 km from Milford, Utah, the largest of three above magnitude 3 there in 2026, by the measurements of the University of Utah's seismic network. The others were 3.13 on 12 September and 3.12 on 7 November. The network measures earthquakes and does not say what caused these.",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+   "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"An earthquake of magnitude 3.21 struck 15 km from Milford, Utah, the largest of three above magnitude 3 there in 2026, by the measurements of the University of Utah's seismic network. The others were 3.13 on 12 September and 3.12 on 7 November. The network measures earthquakes and does not say what caused these.\" is still open as of 2026-12-14: Smaller earthquakes went on in December: the latest of magnitude 2 or more was 2.13 on 14 December 2026.",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2026-12-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+   "said": "2026-12-14T14:08:03.340Z | 38.493 | -112.899 | 2.84 | 2.13 ... 14 km NE of Milford, Utah | earthquake"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-21: The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more around Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time",
+   "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\""
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more around Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.\" is done, and nothing later changed it: In the whole of 2025 the same count was 14.",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-01-01&endtime=2026-01-01&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time",
+   "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 14 ... \"place\": \"15 km NE of Milford, Utah\""
+  },
+  {
+   "id": "e3",
+   "claim": "on 2025-01-24: The seismologists of Utah FORGE, the research site next to Fervo Energy's Cape Station, wrote that Cape Station's injections had brought more and larger earthquakes than their own, some above magnitude 2. They put the project's warning levels at magnitude 2 for amber and magnitude 3 for red.",
+   "url": "https://gdr.openei.org/files/1706/TLS_V2_final.pdf",
+   "said": "a commercial EGS facility is being established on leases adjacent to the Utah FORGE facility, Cape Station (Fervo). ... Operations at Cape Station have incorporated larger injected volumes and rates than have been pumped at Utah FORGE and the seismic response has been more significant--more seismic events and larger magnitudes, including M > 2 events (Figure 1). ... The Cape Station TLS uses an Amber threshold of M ≥ 2 and a Red threshold of M ≥ 3, but operational actions differ between operations."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The seismologists of Utah FORGE, the research site next to Fervo Energy's Cape Station, wrote that Cape Station's injections had brought more and larger earthquakes than their own, some above magnitude 2. They put the project's warning levels at magnitude 2 for amber and magnitude 3 for red.\" was followed on 2026-11-29: Three earthquakes above magnitude 3 were measured near Milford, Utah, in 2026: 3.13 on 12 September, 3.12 on 7 November and 3.21 on 29 November.",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+   "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-06: Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs. It said that a magnitude 3.1 earthquake had struck at Cape Station in September, and that Fervo's own rules call for a stop of at least 24 hours at that level.",
+   "url": "https://www.morpheus-research.com/fervo/",
+   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs. ... 24 days ago, Fervo’s Cape Station site experienced its first ever “Red Level” seismic event ... a 3.1 magnitude earthquake that should have triggered a complete operational shutdown for at least 24 hours and notifications to regulators, per Fervo’s safety protocols."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs. It said that a magnitude 3.1 earthquake had struck at Cape Station in September, and that Fervo's own rules call for a stop of at least 24 hours at that level.\" was followed on 2026-11-19: A securities class action was filed on 19 November 2026 by buyers of the shares sold in the public offering. The law firm that tells of it says the complaint counts the report among the disclosures after which the shares fell.",
+   "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
+   "said": "The federal securities class action was filed on November 19, 2026 ... According to the complaint, the truth emerged through a series of disclosures that drove FRVO stock down more than 71% below its $27.00 IPO price: October 6, 2026 Investigative Report: Short-seller and investigative research firm Morpheus Research published a report"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-10: Fervo Energy reported USD 1,916.5 million of unrestricted cash at 30 September 2026. Its capital spending was USD 656.0 million in the nine months to that day, against USD 305.2 million (computed) a year before, and it projected USD 450.0 million to USD 500.0 million more for the rest of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Unrestricted cash (in millions) $ 1,916.5 ... As of September 30, 2026, we project total capital expenditures for the remainder of 2026 of approximately $450.0 million to $500.0 million ... Capital expenditures incurred during the nine months ended September 30, 2026 were $656.0 million ... Nine Months Ended September 30, (Dollars in thousands) 2026 2025 ... Investing activities (656,022) (305,184) ... related entirely to capital expenditures",
+   "computed": [
+    {
+     "figure": "305.2",
+     "how": "305184 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Fervo Energy reported USD 1,916.5 million of unrestricted cash at 30 September 2026. Its capital spending was USD 656.0 million in the nine months to that day, against USD 305.2 million (computed) a year before, and it projected USD 450.0 million to USD 500.0 million more for the rest of 2026.\" was followed on 2026-12-16: The Department of Energy issued a conditional commitment for a loan of up to USD 4.8 billion for the expansions at Cape Station. The loan still depends on due diligence, final documents and other closing requirements.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm",
+   "said": "has issued a conditional commitment to Fervo for a loan of up to $4.8 billion ... The conditional commitment remains subject to satisfaction of customary conditions, including completion of due diligence, definitive documentation, and other closing requirements."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2024-02-12: Fervo Energy said that drilling costs fell from USD 9.4 million to USD 4.8 million a well across its first four horizontal wells at Cape Station, Utah. Its fastest well there took 21 days, 70% less than its first horizontal well at its Nevada pilot, Project Red, in 2022.",
+   "url": "https://www.dcvc.com/press-releases/fervo-energy-drilling-results-show-rapid-advancement-of-geothermal-performance/",
+   "said": "Fervo drilled its fastest Cape well in just 21 days, a 70% reduction in drilling time from Fervo’s first horizontal well drilled at Project Red in 2022. This increase in drilling efficiency has translated into significant cost reductions, with drilling costs across the first four horizontal wells at Cape falling from $9.4 million to $4.8 million per well."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Fervo Energy said that drilling costs fell from USD 9.4 million to USD 4.8 million a well across its first four horizontal wells at Cape Station, Utah. Its fastest well there took 21 days, 70% less than its first horizontal well at its Nevada pilot, Project Red, in 2022.\" was followed on 2026-05-12: The prospectus of its public offering said that drilling times fell by approximately 75% from 2022 to 2025, and drilling costs per foot by approximately 70%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "reducing drilling times by approximately 75% from 2022 to 2025 and lowering per-foot drilling costs by approximately 70% over the same period"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-08-12: Fervo Energy said it had drilled Sawtooth 7, a well of its new, longer design for the second phase of Cape Station, to a measured depth of nearly 19,500 feet in rock of 460 degrees Fahrenheit in 21 days, a company record.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026055942/exhibit991earningsrelease8.htm",
+   "said": "During the quarter, Fervo drilled Sawtooth 7, its ninth Fervo 3.0 well, reaching a measured depth of nearly 19,500 feet in a 460°F resource in just 21 days spud-to-total-depth, a new Company record for drilling pace on its most complex well design to date."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Fervo Energy said it had drilled Sawtooth 7, a well of its new, longer design for the second phase of Cape Station, to a measured depth of nearly 19,500 feet in rock of 460 degrees Fahrenheit in 21 days, a company record.\" is still open as of 2026-11-09: Drilling for the blocks that are to serve Google was approximately 18% complete.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "Cape Google 400, which is expected to fulfill Fervo’s approximately 400-megawatt power purchase agreement with Google ... In the subsurface, drilling for these GeoBlocks is approximately 18 percent complete."
+  }
+ ]
+}

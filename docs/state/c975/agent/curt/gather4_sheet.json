@@ -1,0 +1,145 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "ACES Delta: what it does in the niche: Develops the hydrogen plant and salt cavern stores at Delta, Utah, that turn renewable power into hydrogen and keep it as fuel for the Intermountain power plant (as of 2026-12-22)",
+   "url": "https://aces-delta.com/project/",
+   "said": "ACES I converts renewable energy from the Intermountain Power Agency (IPA) into hydrogen, stores it in a salt formation underground ideally suited for long-duration storage, and supplies it back to IPA's IPP when needed."
+  },
+  {
+   "id": "c1.status",
+   "claim": "ACES Delta: is Private, today",
+   "url": "https://aces-delta.com/newsroom/",
+   "said": "ACES Delta, LLC, a joint venture with Mitsubishi Power Americas, Inc."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "ACES Delta: is owned by Chevron, which bought a major interest in September 2023, and Mitsubishi Power, in a joint venture",
+   "url": "https://aces-delta.com/newsroom/",
+   "said": "ACES Delta is a joint effort between Chevron and Mitsubishi Power. ... Sep. 12, 2023 ... Chevron U.S.A. Inc., through its Chevron New Energies division, announced the acquisition of a major interest in ACES Delta, LLC, a joint venture with Mitsubishi Power Americas, Inc."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10: Berkeley Lab put the share of solar output curtailed in 2025 at 6.9% in Texas's ERCOT market and 3.8% in CAISO. It divides by all solar production, that of small distributed systems such as rooftops included, so the shares are lower than those of the large plants alone, and are not comparable with a share of plant output.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... The data shows ISO-wide solar curtailment relative to total solar production ... (sum of utility-scale and distributed solar)"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Berkeley Lab put the share of solar output curtailed in 2025 at 6.9% in Texas's ERCOT market and 3.8% in CAISO. It divides by all solar production, that of small distributed systems such as rooftops included, so the shares are lower than those of the large plants alone, and are not comparable with a share of plant output.\" is done, and nothing later changed it: For the value of solar power in Texas, Berkeley Lab takes curtailment plant by plant from the High Sustained Limit that plants report; for CAISO it spreads the operator's own count over the plants.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "Hourly curtailment data is either derived from plant-level reports (ERCOT: High Sustained Limit - MW) or allocated from ISO-level reports (CAISO and SPP)."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10: Berkeley Lab matched what U.S. solar plants earn with what they cost, by the year they opened. After tax credits, the energy and capacity value less the cost came to USD 0 per MWh for plants of 2023 and USD 3 for plants of 2024, on a national average.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits)."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Berkeley Lab matched what U.S. solar plants earn with what they cost, by the year they opened. After tax credits, the energy and capacity value less the cost came to USD 0 per MWh for plants of 2023 and USD 3 for plants of 2024, on a national average.\" is done, and nothing later changed it: It ran from minus USD 34 per MWh to USD 19 by region, and was positive in 13 of 25 areas in 2025.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "Net value ranges from -$34/MWh in NYISO to $19/MWh in SPP. 13 out of 25 BAs have positive net values in 2025."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10: The cost of the batteries built beside U.S. solar plants rose to USD 413 per kWh in 2025, all costs counted, Berkeley Lab reported.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "All-in battery CapEx increased to $413/kWh in 2025."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The cost of the batteries built beside U.S. solar plants rose to USD 413 per kWh in 2025, all costs counted, Berkeley Lab reported.\" is done, and nothing later changed it: The average pairing in 2025 stored 3.4 hours, and 48 new ones were built in the year.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "said": "Interest in pairing PV with batteries continued to grow in 2025 (48 new projects). ... greater storage:PV capacity ratio (0.67) and duration (3.4h)"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-16: Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares. The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.",
+   "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+   "said": "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares. The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.\" is still open as of 2026-12-17: It may sell up to USD 250 million of shares to one investor under a standing agreement. The share price was USD 0.35 on 4 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/form424b3.htm",
+   "said": "On December 4, 2026, the last reported sale price of our Common Stock as reported on Nasdaq was $0.35 per share. ... the Company has the right to issue and sell to the Selling Holder, from time to time, and the Selling Holder agreed to purchase from the Company, up to $250 million of the Company’s shares of Common Stock"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-16: Soluna Holdings lost USD 66,849 thousand in January to September 2026, its shareholders' part, against USD 38,894 thousand a year before.",
+   "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+   "said": "Net loss attributable to Soluna Holdings, Inc. $ (28,674) $ (23,956) $ (66,849) $ (38,894)"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Soluna Holdings lost USD 66,849 thousand in January to September 2026, its shareholders' part, against USD 38,894 thousand a year before.\" is done, and nothing later changed it: Its shares outstanding rose from 102,531,089 at the end of 2025 to 256,182,519 at the end of September 2026.",
+   "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+   "said": "256,387,010 shares issued and 256,182,519 shares outstanding as of September 30, 2026 and 102,617,684 shares issued and 102,531,089 shares outstanding as of December 31, 2025"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2023-02-24: The contract behind the USD 20.70 per MWh for curtailed wind power is older than Soluna's purchase of the farm. The Briscoe Wind Farm, then owned by others, agreed on 24 February 2023 to sell a growing part of its power to a cooperative, Golden Spread Electric, which pays the ERCOT price for energy and USD 20.70 per MWh for curtailed energy.",
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226028986/ex99-1.htm",
+   "said": "On February 24, 2023, the Company executed a Power Purchase Agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. ... The customer is invoiced monthly an amount equal to energy multiplied by the variable market rate as published by ERCOT and all curtailed energy multiplied by a rate of $20.70/MWh. ... During 2025 and 2024, the Company derived 71% and 66% of its revenues from its PPA."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The contract behind the USD 20.70 per MWh for curtailed wind power is older than Soluna's purchase of the farm. The Briscoe Wind Farm, then owned by others, agreed on 24 February 2023 to sell a growing part of its power to a cooperative, Golden Spread Electric, which pays the ERCOT price for energy and USD 20.70 per MWh for curtailed energy.\" was followed on 2026-11-16: The cooperative sells the power on, through a second one, to Soluna's Dorothy data centers. Since April 2026 Soluna owns the farm as well.",
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+   "said": "Since February 2023, Briscoe has sold electricity under a power purchase agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. (“GSEC”). GSEC resells this electricity to Lighthouse Electric Cooperative, Inc. (“LHEC”), which sells it to the Company’s Project Dorothy data centers"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2024-05: ERCOT's independent market monitor reported that full lines cut wind output in Texas by 4.2% in 2023, after 5% in 2022, and close to 3% of solar output in 2023, when solar plants made about 33,733 GWh.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf",
+   "said": "The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed to manage congestion caused by solar resources."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"ERCOT's independent market monitor reported that full lines cut wind output in Texas by 4.2% in 2023, after 5% in 2022, and close to 3% of solar output in 2023, when solar plants made about 33,733 GWh.\" was followed on 2025-05: In 2024 more than 4% of wind output and nearly 6% of solar output was curtailed.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf",
+   "said": "Wind generation grew by 3.9% from 2023 to 2024, with more than 4% of output curtailed due to congestion. Solar generation grew more sharply, increasing by 62% with nearly 6% of that output curtailed."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2023-05: ERCOT's independent market monitor reported that solar plants in Texas made 24,200 GWh in 2022 and that a further 9% was curtailed because of full lines.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2023/05/2022-State-of-the-Market-Report_Final_060623.pdf",
+   "said": "total solar production in 2022 was 24,200 GWh and an additional 9% was curtailed to manage congestion caused by solar resources."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"ERCOT's independent market monitor reported that solar plants in Texas made 24,200 GWh in 2022 and that a further 9% was curtailed because of full lines.\" was followed on 2024-05: The share fell to close to 3% in 2023.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf",
+   "said": "close to 3% of that production was curtailed to manage congestion caused by solar resources"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act, signed on 3 December 2026, in its section 2109 makes utilities under federal rate rules study tools that get more from a power line, such as ratings that follow the weather and power flow control, and use them in the projects the law covers when the benefit is above the cost.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2109. GRID-ENHANCING ADVANCED TRANSMISSION TECHNOLOGIES. ... (A) dynamic line rating; ... (B) advanced power flow control; ... the Commission shall require that public utilities-- ... evaluate their transmission systems to assess all technically achievable opportunities to deploy grid-enhancing advanced transmission technologies ... when carrying out covered projects, use grid-enhancing advanced transmission technologies ... whenever the benefits of doing so would exceed the costs."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The Bipartisan American Affordability and Jobs Act, signed on 3 December 2026, in its section 2109 makes utilities under federal rate rules study tools that get more from a power line, such as ratings that follow the weather and power flow control, and use them in the projects the law covers when the benefit is above the cost.\" is still open as of 2026-12-03: The Federal Energy Regulatory Commission has one year to issue the rule that carries it out, with a penalty for utilities that do not comply.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section. ... determine a penalty for any public utility that fails to deploy the relevant grid-enhancing advanced transmission technologies"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-03: Section 2214 of the same law gives the Interior and Agriculture Departments 180 days to write exemptions from full environmental review for work on lines within an existing right-of-way, new wires on old towers included, and for batteries on land already disturbed or developed.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2214. ELECTRIC GRID PROJECTS. ... Not later than 180 days after the date of enactment of this Act, to facilitate timely permitting, the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt 1 or more categorical exclusions ... within an existing right-of-way or on otherwise previously disturbed or developed land, including reconductoring and installation of grid- enhancing technologies. ... battery or other energy storage technology on previously disturbed or developed land."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Section 2214 of the same law gives the Interior and Agriculture Departments 180 days to write exemptions from full environmental review for work on lines within an existing right-of-way, new wires on old towers included, and for batteries on land already disturbed or developed.\" is still open as of 2026-12-03: The exemptions are still to be written.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "Construction, operation, upgrade, or decommissioning of a battery or other energy storage technology on previously disturbed or developed land."
+  }
+ ]
+}

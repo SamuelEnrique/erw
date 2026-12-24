@@ -1,0 +1,265 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "NV Energy: what it does in the niche: Nevada utility that buys geothermal power. It has contracts for 215.0 MW whose deliveries have not begun, 115.0 MW of it from Corsac Generating Station 2, estimated for February 2030. In its resource plan of May 2026 it put forward two more: a minimum of 50 MW and up to 150 MW from Ormat, and about 100 MW from Zanskar. (as of 2026-05)",
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "said": "PPAs (Pre-Commercial)3 Estimated COD Termination Date ... Corsac Generating Station 2 LLC 24-05041 Geothermal 115.0 2/1/2030 12/31/2045 Total 215.0 ... The portfolio will allow for a minimum of 50 MW and up to 150 MW of geothermal resources, with an expected COD of December 31, 2030. ... The portfolio is being developed by OKGP, LLC, an affiliate of Ormat Technologies ... The portfolio will allow for an expected 100 MW of geothermal resources ... The facilities are being developed by Overcall Energy LLC, a wholly owned affiliate of Zanskar Geothermal & Minerals, Inc"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Google: what it does in the niche: Has contracts for geothermal power for its data centers: 396 MW from Fervo's Cape Station in Utah, expected to come online in 2028, with an option on about 600 MW more, and 115 MW in Nevada through NV Energy, signed in June 2024. Fervo's pilot in Nevada has delivered power to the local grid, Google's data centers included, since 2023. (as of 2026-09-01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+   "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google ... expected to come online in 2028. ... Fervo will offer Google an option to expand its offtake by approximately 600 MW ... Project Red, Fervo’s commercial pilot project in Nevada that came online in 2023. That pilot delivers power to the local grid, including Google's data centers in the state. ... Fervo signed a 115 MW PPA with Google and NV Energy in June 2024"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Meta Platforms: what it does in the niche: Buyer: it has partnerships with Sage Geosystems and XGS Energy to develop next-generation geothermal power. (as of 2026-04)",
+   "url": "https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage/",
+   "said": "This includes partnerships with Sage Geosystems and XGS Energy to develop next-generation geothermal energy."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Sage Geosystems: what it does in the niche: Develops geothermal power and energy storage. Its first power plant, with Ormat in Nevada, is due to be completed in 2027, and it estimates 2030 for a project of 150 MW east of the Rockies, meant to support data centers. (as of 2026-12-22)",
+   "url": "https://www.sagegeosystems.com/projects",
+   "said": "2027 Sage's first commercial power generation facility ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027. First 150MW+ Power Generation Project Deploying geothermal power by partnering with Ormat to support data center operations"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Rodatherm Energy: what it does in the niche: Is building a closed-loop geothermal pilot near Milford, Utah, that circulates a refrigerant in place of water. The underground loop runs, but the pilot makes no electricity yet: its first is targeted for the first quarter of 2027. (as of 2026-12-18)",
+   "url": "https://rodatherm.com/rodatherm-achieves-major-geothermal-breakthrough-with-fully-operational-underground-waterless-geothermal-system/",
+   "said": "successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system. The underground geothermal loop is now fully operational ... with electrical power generation slated for Q1, 2027. ... Rodatherm is advancing toward its final pilot project milestone: generating electricity in Q1 2027 following the installation of a skid-mounted turboexpander."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Controlled Thermal Resources: its latest funding round is convertible notes outstanding, with agreements to turn them into shares when its merger with Plum Acquisition Corp. IV closes, approximately USD 245 million expected in all at the closing, 2026-10-01, from strategic investors, not named",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+   "said": "today announced a series of agreements between CTR and certain strategic investors ... The Company’s outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. Based on the recently signed agreements, at closing approximately $205 million is expected to convert to equity and approximately $40 million is expected to convert into the new planned PIPE structure."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Power Planet: what it does in the niche: Develops enhanced geothermal systems. Its projects include Star Peak, with first power targeted for the fourth quarter of 2027. (as of 2026-08-20)",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "with first power targeted for Q4 2027. ... Power Planet is a geothermal development company advancing enhanced geothermal system projects, including the Star Peak EGS Project."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Power Planet: is Private, today",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Power Planet: its named investors include Backed by EIG Geothermal Catalyst Partners, the only backer named on the page",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio."
+  },
+  {
+   "id": "c7.round",
+   "claim": "Power Planet: its latest funding round is development capital, the first investment of EIG's geothermal fund, not disclosed, 2026-08-20, from EIG Geothermal Catalyst Partners",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Baker Hughes: what it does in the niche: Supplies the turboexpanders and generators for five 60 MW plants, approximately 300 MW, of Phase II of Fervo's Cape Station in Utah, after earlier awards from Fervo for drilling and production technology. (as of 2025-09-02)",
+   "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-selected-fervo-energy-deliver-geothermal-power",
+   "said": "Once operational, the five Cape Phase II ORC plants will generate approximately 300 megawatts ... design and delivery of equipment for five 60-MWe ORC units, including the engineering, manufacturing, and supply of turboexpanders and the BRUSH™ Power Generation generator. ... follows previous awards from Fervo Energy for subsurface drilling and production technologies"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Baker Hughes: is Public, listed as Nasdaq: BKR, today",
+   "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-selected-fervo-energy-deliver-geothermal-power",
+   "said": "Baker Hughes (NASDAQ: BKR), an energy technology company"
+  },
+  {
+   "id": "c9.role",
+   "claim": "Turboden: what it does in the niche: Supplies the turbines that turn geothermal heat into power for Fervo: units for three 50 MW blocks at Cape Station in Utah, and a three-year framework agreement of April 2026 for up to 35 blocks, 1,750 MW. (as of 2026-04-07)",
+   "url": "https://www.turboden.com/company/media/press/press-releases/5004/fervo-energy-and-turboden-announce-new-17-gw-turbine-supply-framework-agreement",
+   "said": "today announced a three‑year framework agreement with Fervo Energy, a leader in next-generation geothermal development, to supply Organic Rankine cycle (ORC) units for up to 35 GeoBlocks totaling 1,750 MW ... This commitment builds on Turboden’s prior agreement with Fervo to supply ORC units for three 50 MW GeoBlocks at Fervo’s enhanced geothermal development in Utah, Cape Station."
+  },
+  {
+   "id": "c9.status",
+   "claim": "Turboden: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "Turboden (a wholly-owned subsidiary of Mitsubishi)"
+  },
+  {
+   "id": "c9.owner",
+   "claim": "Turboden: is owned by Mitsubishi Heavy Industries",
+   "url": "https://www.turboden.com/company/media/press/press-releases/5004/fervo-energy-and-turboden-announce-new-17-gw-turbine-supply-framework-agreement",
+   "said": "Turboden S.p.A. (a Mitsubishi Heavy Industries Group company)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-05-13: Google said that the Public Utilities Commission of Nevada had approved its agreement with NV Energy under the Clean Transition Tariff, which is to add 115 MW of enhanced geothermal power from Fervo Energy to Nevada's grid for Google's data centers there.",
+   "url": "https://blog.google/feed/nevada-clean-energy/",
+   "said": "May 13, 2025 The Public Utilities Commission of Nevada has approved our first-of-its-kind partnership with NV Energy to bring new, clean capacity to Nevada under the Clean Transition Tariff (CTT). ... Announced last year and approved today, our energy supply agreement will add 115 MW of new “around-the-clock” enhanced geothermal power to Nevada's grid. Developed by Fervo Energy and delivered by NV Energy, this clean power will support Google’s data centers"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Google said that the Public Utilities Commission of Nevada had approved its agreement with NV Energy under the Clean Transition Tariff, which is to add 115 MW of enhanced geothermal power from Fervo Energy to Nevada's grid for Google's data centers there.\" is still open as of 2026-05: The plant, Corsac Generating Station 2, is still in development: NV Energy estimates commercial operation on 1 February 2030, and the contract runs to the end of 2045.",
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "said": "Corsac Generating Station 2 LLC 24-05041 Geothermal 115.0 2/1/2030 12/31/2045 ... Projects in development include ... Corsac Generating Station 2, with an estimated COD of February 1, 2030"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2024-05-03: NV Energy signed a 15-year contract to buy the power of Corsac Generating Station 2, a 115 MW enhanced geothermal plant that a subsidiary of Fervo Energy is to build at Fernley, Nevada, for USD 107 per MWh.",
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/irp/IRP-Volume-26.pdf",
+   "said": "made and entered into as of May 3, 2024 ... Location: Fernley, Churchill County, NV ... Parent: Fervo Energy Company ... Off Taker Sierra Pacific Power Company, dba NV Energy ... shall continue for 15 Contract Years. Contract Capacity 115 MW of Geothermal ... Geothermal (Enhanced Geothermal System) ... Product Rate Geothermal: $107 per MWh"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"NV Energy signed a 15-year contract to buy the power of Corsac Generating Station 2, a 115 MW enhanced geothermal plant that a subsidiary of Fervo Energy is to build at Fernley, Nevada, for USD 107 per MWh.\" was followed on 2026-05: Nevada's commission has approved the contract, in Docket No. 24-05041, and commercial operation is estimated for 1 February 2030.",
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "said": "Corsac Generating Station 2, with an estimated COD of February 1, 2030 ... the Corsac Generating Station 2 PPA approved in Docket No. 24-05041"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-05: NV Energy asked Nevada's commission to approve three geothermal contracts at fixed prices: up to 150 MW from new Ormat plants at USD 107.00 per MWh, about 100 MW from new Zanskar plants at USD 105.00 per MWh, and Ormat's existing Blue Mountain plant, extended through 2046, at USD 105.00 per MWh.",
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "said": "for approval of their 2027-2046 Docket No. 26-05___ integrated resource plan ... a minimum of 50 MW and up to 150 MW of geothermal resources ... an affiliate of Ormat Technologies ... energy from each geothermal facility will be purchased at a fixed price of $107.00 per MWh. ... an extension of the term through 2046. ... NGP Blue Mountain I, LLC, which is affiliated with Ormat Technologies. ... all geothermal energy from the facility would be purchased at a rate of $105.00 per MWh. ... an expected 100 MW of geothermal resources ... a wholly owned affiliate of Zanskar ... energy from each facility will be purchased at a fixed price of $105.00 per MWh."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"NV Energy asked Nevada's commission to approve three geothermal contracts at fixed prices: up to 150 MW from new Ormat plants at USD 107.00 per MWh, about 100 MW from new Zanskar plants at USD 105.00 per MWh, and Ormat's existing Blue Mountain plant, extended through 2046, at USD 105.00 per MWh.\" is still open as of 2026-12-01: The commission's decision on the resource plan was still to come, in December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/90144/000110465926133116/tm2630582-1_424b5.htm",
+   "said": "SUBJECT TO COMPLETION, DATED DECEMBER 1, 2026 ... following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-06: Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.",
+   "url": "https://www.morpheus-research.com/fervo/",
+   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.\" was followed on 2026-11-10: Fervo's next quarterly report does not mention the short seller's report. It says that Fervo was not then a party to any material legal proceedings, and it names premature thermal decline of the wells among the risks to its output.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "We are not currently a party to any material legal proceedings. ... Our GeoBlocks may suffer an unexpected decline in the capacity of their respective geothermal wells ... If well performance degradation occurs due to any of (or a combination of) premature thermal decline, production rate decline, changes in injectivity"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-19: Fervo Energy was sued in a securities class action, Nikolov v. Fervo Energy Company, in the federal court for the Southern District of Texas, by buyers of its shares who allege that the documents of its public offering misled them on production temperatures, water loss, drilling costs and transmission capacity. The shares had closed as low as USD 7.79 on 5 November 2026, against an offering price of USD 27.00.",
+   "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
+   "said": "The federal securities class action was filed on November 19, 2026 ... Nikolov v. Fervo Energy Company, Case No. 4:26-cv-10141 (U.S. District Court for the Southern District of Texas) ... Fervo shares closed as low as $7.79 per share on November 5, 2026 ... representing a decline of more than 71% from the $27.00 IPO offering price. ... inconsistent production temperatures, premature thermal decline, and injected water loss rates substantially higher than required for commercial viability. ... drilling cost data inconsistent with pre-IPO trends ... material constraints on electricity transmission capacity"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Fervo Energy was sued in a securities class action, Nikolov v. Fervo Energy Company, in the federal court for the Southern District of Texas, by buyers of its shares who allege that the documents of its public offering misled them on production temperatures, water loss, drilling costs and transmission capacity. The shares had closed as low as USD 7.79 on 5 November 2026, against an offering price of USD 27.00.\" is still open as of 2026-12-17: The case is at its start: the deadline to ask to be lead plaintiff is 19 January 2027.",
+   "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
+   "said": "Dec. 17, 2026 ... The deadline to move the Court for appointment as Lead Plaintiff in Nikolov v. Fervo Energy Company is January 19, 2027."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-15: Shares of Fervo Energy were sold at USD 12.90 each, in a sale of 27,767 shares that an officer of the company made under a trading plan set in September.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079719/xslF345X06/wk-form4_1797455206.xml",
+   "said": "Class A Common Stock 12/15/2026 S(1) 27,767 D $12.90 ... The stock option exercise and the sale of shares reported herein were pursuant to a Rule 10b5-1 Trading Plan adopted by the Reporting Person on 9/3/2026."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Shares of Fervo Energy were sold at USD 12.90 each, in a sale of 27,767 shares that an officer of the company made under a trading plan set in September.\" is done, and nothing later changed it: The sale is done. The company's public offering in May 2026 was priced at USD 27.00 a share.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "initial public offering ... $27.00"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-17: Controlled Thermal Resources appointed BBVA to structure, arrange and syndicate about USD 420 million of debt for Stage 1 Power, a planned 50 MW geothermal plant at its Hell's Kitchen project in Imperial County, California, which it now targets for commercial operation in the first quarter of 2029.",
+   "url": "https://www.cthermal.com/latest-news/controlled-thermal-resources-appoints-bbva-to-lead-420-million-stage-1-power-project-debt-financing",
+   "said": "today announced that it has appointed BBVA, a leading global financial group, as financial advisor to assist in structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell’s Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility ... targeted for commercial operation in the first quarter of 2029."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Controlled Thermal Resources appointed BBVA to structure, arrange and syndicate about USD 420 million of debt for Stage 1 Power, a planned 50 MW geothermal plant at its Hell's Kitchen project in Imperial County, California, which it now targets for commercial operation in the first quarter of 2029.\" is still open as of 2026-11-17: The debt is still to be raised, and the plant's date has moved back: in its release of 1 October 2026 the company expected commercial operation in 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+   "said": "PRESS RELEASE, DATED OCTOBER 1, 2026 ... provides greater flexibility to complete project financing for Stage 1 ... CTR expects Stage 1 Power to achieve commercial operation in 2028"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2024-08-26: Meta and Sage Geosystems announced a partnership to deliver up to 150 MW of new geothermal power for Meta's data centers, with a first phase meant to run in 2027.",
+   "url": "https://about.fb.com/news/2024/08/new-geothermal-energy-project-to-support-our-data-centers/",
+   "said": "August 26, 2024 ... we announced a new partnership with Sage Geosystems to significantly expand the use of geothermal power in the US. ... The first phase of this project will aim to be online and operating in 2027. As part of this partnership with Sage, we’ll plan to deliver up to 150 MW of new geothermal baseload power to support our data center growth."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Meta and Sage Geosystems announced a partnership to deliver up to 150 MW of new geothermal power for Meta's data centers, with a first phase meant to run in 2027.\" is still open as of 2026-12-22: It is not built: Sage lists its project of 150 MW east of the Rockies with an estimated completion in 2030.",
+   "url": "https://www.sagegeosystems.com/projects",
+   "said": "East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2025-06: Meta announced a partnership with XGS Energy to support the development of a 150 MW advanced geothermal project in New Mexico.",
+   "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf",
+   "said": "In June 2025, Meta announced a new partnership with ... XGS Energy ... to support the development of a 150 MW ... advanced geothermal project in New Mexico"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Meta announced a partnership with XGS Energy to support the development of a 150 MW advanced geothermal project in New Mexico.\" is still open as of 2026-08: The project is still in development, and is expected to begin operations by 2030.",
+   "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf",
+   "said": "advanced geothermal project in New Mexico, expected ... to begin operations by 2030."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-18: Rodatherm Energy said that the underground loop of its geothermal pilot near Milford, Utah, is fully operational and circulates a refrigerant continuously. The pilot does not make electricity yet.",
+   "url": "https://rodatherm.com/rodatherm-achieves-major-geothermal-breakthrough-with-fully-operational-underground-waterless-geothermal-system/",
+   "said": "successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system. The underground geothermal loop is now fully operational, extracting heat from the Earth and cycling as designed. ... with electrical power generation slated for Q1, 2027."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Rodatherm Energy said that the underground loop of its geothermal pilot near Milford, Utah, is fully operational and circulates a refrigerant continuously. The pilot does not make electricity yet.\" is still open as of 2026-12-18: Electricity is targeted for the first quarter of 2027, once a turboexpander, the turbine, is installed.",
+   "url": "https://rodatherm.com/wp-json/wp/v2/posts?per_page=2",
+   "said": "2026-12-18T16:00:00 ... generating electricity in Q1 2027 following the installation of a skid-mounted turboexpander."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-08-20: Power Planet, a developer of enhanced geothermal systems, said that EIG Geothermal Catalyst Partners had made its first investment, in Power Planet: development capital, of an amount not given, for its Star Peak project and others.",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Power Planet, a developer of enhanced geothermal systems, said that EIG Geothermal Catalyst Partners had made its first investment, in Power Planet: development capital, of an amount not given, for its Star Peak project and others.\" is still open as of 2026-08-20: The investment is complete; the project is not built, and its first power is targeted for the fourth quarter of 2027.",
+   "url": "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/",
+   "said": "has completed its inaugural investment in the company ... with first power targeted for Q4 2027."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-06-08: Kaishan Group said that its US subsidiary Open Mountain Energy had agreed with Power Planet to develop an enhanced geothermal system at Star Peak in Pershing County, Nevada: first enough hot fluid for about 8 MW at the existing plant, which Open Mountain would buy at a base price of USD 40 per MWh, then a new plant of about 19.8 MW.",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-06-08/1225356398.PDF",
+   "said": "开山集团股份有限公司 ... Open Mountain Energy, LLC ... Power Planet, Inc. ... Pershing ... Star Peak ... 约8MW发电能力 ... 40美元/MWh ... 19.8MW"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Kaishan Group said that its US subsidiary Open Mountain Energy had agreed with Power Planet to develop an enhanced geothermal system at Star Peak in Pershing County, Nevada: first enough hot fluid for about 8 MW at the existing plant, which Open Mountain would buy at a base price of USD 40 per MWh, then a new plant of about 19.8 MW.\" is still open as of 2026-06-08: The work was at the stage of development and proof of the technology: the first well is to be started within 12 months of the signing.",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-06-08/1225356398.PDF",
+   "said": "应于协议签署后12个月内启动首口井钻探 ... 目前尚处于项目开发和技术验证阶段"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-09-02: Baker Hughes said that Fervo Energy had awarded it the equipment for five plants, approximately 300 MW, of Phase II of Cape Station in Utah: turboexpanders and generators for five units of 60 MW.",
+   "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-selected-fervo-energy-deliver-geothermal-power",
+   "said": "announced Tuesday an award from Fervo Energy Company, the leader in next-generation geothermal energy, to design and deliver equipment for five Organic Rankine Cycle (ORC) power plants at Fervo’s Cape Station power generation project near Milford, Utah, United States. Once operational, the five Cape Phase II ORC plants will generate approximately 300 megawatts of clean, reliable, and affordable power to the grid ... design and delivery of equipment for five 60-MWe ORC units, including the engineering, manufacturing, and supply of turboexpanders and the BRUSH™ Power Generation generator."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Baker Hughes said that Fervo Energy had awarded it the equipment for five plants, approximately 300 MW, of Phase II of Cape Station in Utah: turboexpanders and generators for five units of 60 MW.\" is still open as of 2026-11-09: Cape Station's blocks 2 to 11, 466 MW, were under construction.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-04-07: Turboden, of Mitsubishi Heavy Industries, announced a three-year framework agreement to supply Fervo Energy with turbine units for up to 35 plants of 50 MW, 1,750 MW in total.",
+   "url": "https://www.turboden.com/company/media/press/press-releases/5004/fervo-energy-and-turboden-announce-new-17-gw-turbine-supply-framework-agreement",
+   "said": "up to 35 GeoBlocks ... Fervo’s standardized 50 MW ORC power plants ... Turboden America LLC, subsidiary of the technology provider for power generation and heat electrification Turboden S.p.A. (a Mitsubishi Heavy Industries Group company), today announced a three‑year framework agreement with Fervo Energy, a leader in next-generation geothermal development, to supply Organic Rankine cycle (ORC) units for up to 35 GeoBlocks totaling 1,750 MW of carbon-free, dispatchable power capacity."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Turboden, of Mitsubishi Heavy Industries, announced a three-year framework agreement to supply Fervo Energy with turbine units for up to 35 plants of 50 MW, 1,750 MW in total.\" is still open as of 2026-05-14: A framework is not an order: Fervo counted 500 MW of turbines under binding contracts with Baker Hughes and Turboden, for the plants it is building, and the framework comes on top.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "We have already secured binding contracts for 500 megawatts of ORC turbine capacity through partnerships with Baker Hughes and Turboden (a wholly-owned subsidiary of Mitsubishi) for our projects under construction, and have further expanded this supply through a 1.7 gigawatt ORC turbine framework agreement with Turboden."
+  }
+ ]
+}

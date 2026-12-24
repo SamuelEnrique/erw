@@ -1,0 +1,18 @@
+{
+ "kept": 0,
+ "dropped": [
+  {
+   "id": "c1.round",
+   "claim": "TerraPower: its latest funding round is private equity raise, USD 650 million, 2025-06-18, from NVentures (NVIDIA's venture arm), with Bill Gates and HD Hyundai, who already held shares",
+   "mark": "wrong",
+   "why": "The sum, the day and the investors stand on the page, and no later round of the company's own was found, but the page never says equity or shares: it says \"fundraise\", \"round\" and \"capital raise\", names \"current investors\", and ends \"Further terms of the fundraise were not disclosed\". Written as \"fundraise, terms not disclosed\", with \"current investors\" for \"who already held shares\", the cell would be right."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, became law. Its section 1502 allows the building of a uranium enrichment plant to start before the NRC grants the licence, on the terms that hold for other fuel plants. The NRC can still refuse the licence, and has 180 days from the law's enactment to write the rules.",
+   "mark": "wrong",
+   "why": "The page is the enrolled bill: it holds section 1502, the power to refuse and the 180 days, but not that the bill became law nor the day, 2026-12-03, which stand on the White House page (that of e1.state). The claim is true across the two pages; either cite both, or let e1 say only the signing, from the White House page, and let e1.state carry section 1502, from the bill."
+  }
+ ],
+ "pointers": []
+}

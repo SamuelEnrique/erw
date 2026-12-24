@@ -1,0 +1,92 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "by": "filler, coal 3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Omnis Pleasants (Pleasants Power Station)",
+   "role": {
+    "value": "Company behind the 1,278 MW Pleasants coal plant in West Virginia, which employs nearly 140 people; it filed for Chapter 11 protection in July 2026.",
+    "part": "Independent coal plant owners",
+    "as_of": "2026-07-27",
+    "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+    "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant that provides critical generation capacity to the regional market, supports grid reliability and employs a dedicated workforce of nearly 140 West Virginians.",
+    "publisher": "Omnis Pleasants, LLC"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+    "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent",
+    "publisher": "Omnis Pleasants, LLC, first day presentation"
+   },
+   "owner": {
+    "value": "Quantum Pleasants, LLC",
+    "as": "owner",
+    "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+    "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent",
+    "publisher": "Omnis Pleasants, LLC, first day presentation"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "PHNX Materials",
+   "role": {
+    "value": "Start-up that refines landfilled coal ash into cement material and metals; it has a pilot plant in Ohio.",
+    "part": "Coal ash and plant site reuse",
+    "as_of": "2026-12-22",
+    "url": "https://www.phnxmaterials.com/",
+    "said": "we transform unusable landfilled coal ash into sustainable products. Join our journey as we leverage cutting-edge chemistry to create a cleaner planet by producing a green SCM, titanium, aluminum and rare-earth elements. ... from our pilot plant in Ohio to our labs in California",
+    "publisher": "PHNX Materials"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.phnxmaterials.com/",
+    "said": "$15M+ Total Funding Raised",
+    "publisher": "PHNX Materials"
+   },
+   "not_found": {
+    "round": "no primary page gives it: its own site states a total raised of more than USD 15 million with no round or date, and the portfolio pages of KdT Ventures and Overture give no amount or day"
+   },
+   "owner": {
+    "value": "KdT Ventures",
+    "as": "investors",
+    "url": "https://www.kdtvc.com/portfolio",
+    "said": "The KdT Ventures portfolio ... PHNX Materials",
+    "publisher": "KdT Ventures"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "url": "https://www.energy.gov/ceser/2025-doe-202c-orders",
+   "said": "On December 23, 2025, Department of Energy (DOE) issued emergency DOE Order No. 202-25-13, pursuant to section 202(c) of the Federal Power Act, to CenterPoint Energy and the Midcontinent Independent System Operator, Inc. (MISO). The order directs CenterPoint Energy and MISO to take all measures necessary to ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Ind. is available to operate. ... On December 23, 2025, Department of Energy (DOE) issued emergency DOE Order No. 202-25-12, pursuant to section 202(c) of the Federal Power Act, to Northern Indiana Public Service Company (NIPSCO) and the Midcontinent Independent System Operator, Inc. (MISO). The order directs NIPSCO and MISO to take all measures necessary to ensure that Units 17 and 18 at the Schahfer Generating Station in Wheatfield, Ind. are available to operate.",
+   "publisher": "US Department of Energy",
+   "gap": "The Department of Energy ordered two Indiana coal plants, Schahfer and",
+   "date": "2025-12-23",
+   "what": "The Department of Energy ordered Units 17 and 18 of the Schahfer coal plant and Unit 2 of the Culley coal plant, both in Indiana, to stay available to run.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "NIPSCO, CenterPoint Energy",
+   "law": "Federal Power Act, section 202(c)",
+   "rank": 1,
+   "title": "2025 DOE 202(c) Orders",
+   "state": {
+    "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+    "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-57 ... ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Indiana is available to operate ... On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-56 ... ensure that Units 17 and 18 at the R.M. Schahfer Generating Station in Wheatfield, Indiana are available to operate ... This order is in effect beginning on December 19, 2026, through March 18, 2027.",
+    "publisher": "US Department of Energy",
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "On 18 December 2026 the Department of Energy ordered Schahfer Units 17 and 18 and Culley Unit 2 to stay available again, from 19 December 2026 through 18 March 2027."
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": {
+  "event 2026-07-26, Omnis Pleasants, present state": "no primary page of the court's sale approval of November 2026 opens: the claims agent's docket and sale document pages load empty, Rockland Capital's news page and the newswire pages of Omnis Energy and Omnis Pleasants do not tell of it; only press reports do"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-10-23: GridTracker counted 8.00 GW of withdrawals in 38 projects in its issue of 23 October 2026, for early October.",
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
+   "said": "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"GridTracker counted 8.00 GW of withdrawals in 38 projects in its issue of 23 October 2026, for early October.\" was followed on 2026-11-05: GridTracker's issue of 5 November 2026 gives 16 GW of withdrawals for the period before 17 October.",
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+   "said": "Nov 05, 2026 ... about 36 GW withdrew between October 17 and 30 ... In the prior period, we saw 43 GW of additions and 16 GW of withdrawals"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06-17: Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.",
+   "url": "https://www.doi.gov/node/67131",
+   "said": "06/17/2026 ... Invenergy will voluntarily terminate its affiliates' four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.\" is done, and nothing later changed it: The department announced it as a settlement agreement.",
+   "url": "https://www.doi.gov/node/67131",
+   "said": "06/17/2026 ... the Department of the Interior announced a settlement agreement with affiliates of Invenergy"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-10: ERCOT left 373 projects, for 302.2 GW, out of Batch Zero in its conditional classification of 3 September 2026, its report of 10 December shows. A load that does not meet the criteria could be studied in a future interconnection process, depending on its compliance with ERCOT's future requirements.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+   "said": "(3) load that has not met the eligibility criteria to be included in Batch Zero but, depending the load's compliance with future ERCOT requirements, could be studied in a future interconnection process. ... Conditional Classification (Sept. 3,2026) ... Excluded from Batch Zero 373 302.2"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ERCOT left 373 projects, for 302.2 GW, out of Batch Zero in its conditional classification of 3 September 2026, its report of 10 December shows. A load that does not meet the criteria could be studied in a future interconnection process, depending on its compliance with ERCOT's future requirements.\" was followed on 2026-12-16: The excluded load stood at 321.2 GW in 406 projects in ERCOT's filing of 16 December 2026.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Filed Date - 2026-12-16 ... Excluded Load (321.2 GW, 406 projects)"
+  }
+ ]
+}

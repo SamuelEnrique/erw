@@ -1,0 +1,38 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "session 31008, the second reader's correction of homesolar_w1",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-11-27 A judge of Arizona's utility commission",
+   "date": "2026-11-27",
+   "what": "A judge of Arizona's utility commission recommended rejecting the plan of the utility Arizona Public Service to more than double its extra charge on homes with rooftop solar, says Vote Solar, a group that opposed the plan in the case.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Arizona Corporation Commission; Arizona Public Service; Vote Solar",
+   "law": false,
+   "rank": 2,
+   "url": "https://votesolar.org/aps-rate-case-draft-decision-proposes-rejecting-solar-fee-increase",
+   "title": "APS Rate Case Draft Decision Proposes Rejecting Solar Fee Increase",
+   "said": "In a recommended decision on Arizona Public Service’s (APS) latest rate case on November 27, an Administrative Law Judge of the Arizona Corporation Commission (ACC) recommended rejecting APS’s proposal to more than double the Grid Access Charge (GAC), marking another step toward ending the discriminatory charge imposed on Arizona customers with rooftop solar.",
+   "publisher": "Vote Solar, a party to the case",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "The commission approved the judge's order on 17 December 2026 with amendments, and the utility expects its new rates from 1 January 2027. Its filing of the vote does not say what the amended order did with the charge on solar homes.",
+    "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm",
+    "said": "On November 27, 2026, an Administrative Law Judge issued a Recommended Opinion and Order (the “2025 Rate Case ROO”), which was approved by the ACC on December 17, 2026 with various amendments. In summary, the 2025 Rate Case ROO, as amended and approved, included the following: ... APS expects the new rates to become effective on and after January 1, 2027.",
+    "publisher": "Pinnacle West Capital, parent of Arizona Public Service"
+   }
+  }
+ ],
+ "press_only": [
+  {
+   "what": "KJZZ, 21 December 2026: the commission rejected the increase of the charge and kept the existing charge, which a court order blocks and which the utility has appealed.",
+   "url": "https://www.kjzz.org/politics/2026-12-21/regulators-keep-extra-fee-on-aps-solar-customers-thats-blocked-by-court-order"
+  }
+ ]
+}

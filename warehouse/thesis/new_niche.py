@@ -124,6 +124,8 @@ def frame_faults(frame, cat, ft, today):
             wrong.append(f"{x['id']}: {e['n']} values, fewer than {ft.MIN_POINTS}")
         else:
             good.append(dict(x, table=e.get("table")))
+    # chain 975 (coal, 22 December: MISO's capacity margin came in as a series that bears on the niche): near ones are drawn too
+    wrong += [f"{x['id']}: a series near the niche that the catalog does not offer (a grid held for a license, or no such series)" for x in frame["near"] if x["id"] not in by_id]
     if not frame["question"].strip().endswith("?"):
         wrong.append("the question is not a question")
     if len(frame["parts"]) < 3:
@@ -173,11 +175,13 @@ def with_series(frame, fill):
     return dict(frame, series=kept + [x for x in fill.get("series") or [] if x["id"] in new])
 
 
-def fill_prompt(a, frame, n, missing, path):
+def fill_prompt(a, frame, n, missing, path, again=()):
     more = ("" if n == 1 else "\n## What the lists still lack\n\nThe first fill's right cells are kept. Write only these, each company or event whole (a "
             "company you mend is written again under its own name with the cells it lacks). A company that does not belong goes in \"drop\", a list "
             "of {\"name\", \"why\"}. A series whose title or words were wrong, or a better one of the list in frame/02_frame-the-niche.md, goes in "
-            "\"series\", each whole: {\"id\", \"title\", \"measure\", \"what\"}:\n\n" + "\n".join("- " + x for x in missing) + "\n")
+            "\"series\", each whole: {\"id\", \"title\", \"measure\", \"what\"}:\n\n" + "\n".join("- " + x for x in missing) + "\n"
+            + ("\n## What time may have overtaken\n\nThese cells are right for their day. Look once for a later page; write the cell again only when one tells more:\n\n"
+               + "\n".join("- " + x for x in again[:40]) + "\n" if again else ""))
     parts = "\n".join(f"- **{p['name']}**: {p['who']}" for p in frame["parts"])
     return (f"# Fill {n}: {a.niche} ({a.geo})\n\nWrite `{path}`. Follow `docs/state/c975/fill_instructions.md` and the form at the top of "
             f"`warehouse/thesis/fill.py`. Its head: key `{a.key}`, niche `{a.niche}`, geography `{a.geo}`.\n\n"
@@ -221,7 +225,7 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
     unknown = [t for t in tables if t not in held]
     if unknown or len(tables) > 8:
         raise si.Waiting(f"mend {w('frame')}/01_choose-the-tables.json: " + (f"no table named {', '.join(unknown)}" if unknown else "more than eight tables"))
-    frame = desk.answer("frame the niche", FRAME_SYSTEM, frame_message(a.niche, a.geo, cat, sr, today.isoformat(), tables, about), FRAME)
+    frame = desk.answer("frame the niche", FRAME_SYSTEM, frame_message(a.niche, a.geo, ft.offered(cat), sr, today.isoformat(), tables, about), FRAME)
     wrong, drawable = frame_faults(frame, cat, ft, today)
     if len(drawable) < ft.MIN_FIT:
         raise Refused(f"Thesis Builder does not write {a.niche!r}: {len(drawable)} current series of the warehouse measure its question ({frame['question']}), "
@@ -233,7 +237,7 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
     for n in range(1, ROUNDS + 1):
         path = w(f"fill{n}.json")
         if not os.path.exists(path):
-            write(w(f"fill{n}.md"), fill_prompt(a, frame, n, missing, path))
+            write(w(f"fill{n}.md"), fill_prompt(a, frame, n, missing, path, fl.look_again(comp, year, today) if comp else ()))
             raise si.Waiting(f"a filler writes {path} from {w(f'fill{n}.md')}")
         fill = load(path)
         fill.update(key=a.key, niche=a.niche, geography=a.geo)

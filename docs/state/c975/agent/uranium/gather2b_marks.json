@@ -1,0 +1,18 @@
+{
+ "by": "second reader, uranium 2b",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The sum, the day and the investors stand on the page, and no later round of the company's own was found, but the page never says equity or shares: it says \"fundraise\", \"round\" and \"capital raise\", names \"current investors\", and ends \"Further terms of the fundraise were not disclosed\". Written as \"fundraise, terms not disclosed\", with \"current investors\" for \"who already held shares\", the cell would be right."
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The page is the enrolled bill: it holds section 1502, the power to refuse and the 180 days, but not that the bill became law nor the day, 2026-12-03, which stand on the White House page (that of e1.state). The claim is true across the two pages; either cite both, or let e1 say only the signing, from the White House page, and let e1.state carry section 1502, from the bill."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The page holds the signing on Thursday, December 3, 2026; section 1502 itself stands on the bill's page, not on this one."
+  }
+ }
+}

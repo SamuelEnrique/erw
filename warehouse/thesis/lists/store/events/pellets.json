@@ -2310,16 +2310,16 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-01-01",
-    "what": "Member states may not grant or renew support for power from forest biomass in plants that make only electricity, outside coal regions in transition, plants that capture their carbon and the outermost regions; by 2027 the Commission is to report on whether to limit support further.",
+    "date": "2026-12-17",
+    "what": "The Commission published draft rules to tighten the certification that shows renewable fuels meet the directive's sustainability and greenhouse gas criteria, for suppliers outside the European Union as well as inside it. Comments are open until 28 January 2027, and the rules are to be adopted in 2027.",
     "pages": [
-     "https://eur-lex.europa.eu/eli/dir/2023/2413/oj/eng"
+     "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en"
     ],
-    "said": "Member States shall not grant new support or renew any support for the production of electricity from forest biomass in electricity-only installations, unless such electricity meets at least one of the following conditions ... territorial just transition plan ... biomass CO2 capture and storage ... outermost region ... By 2027, the Commission shall publish a report on the impact of the Member States’ support schemes for biomass ... and shall assess the possibility for further limitations regarding support schemes for forest biomass.",
-    "publisher": "European Union, Official Journal",
+    "said": "The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels. Verification of renewable fuels' compliance with sustainability and greenhouse gas emissions saving criteria is required under the Renewable Energy Directive (EU) 2018/2001. ... This will ensure a level playing field in certification not only among all EU countries, but also in non-EU countries that supply the EU market with raw materials and fuels. ... submit feedback on the draft text by 28 January 2027. This input will be taken into account by the Commission before the text is put to a vote in the relevant comitology committee and formally adopted in 2027.",
+    "publisher": "European Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_w1",
      "day": "2026-12-22"
     }
    }

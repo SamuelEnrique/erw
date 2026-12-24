@@ -1,0 +1,62 @@
+{
+ "by": "second reader, geo_v18",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "The magnitudes, days (the same in UTC and in Utah), distance and network are right, but no page says that the network does not say what caused these: the catalog page only gives no cause, and watchers.news of 24 November 2026 reports that ABC4, citing the University of Utah Seismograph Stations, linked the November swarm near Milford, with the 7 November earthquake as its largest, to commercial geothermal development. Right last sentence: 'The catalog entry gives no cause; press reports say the University of Utah's seismologists linked the November swarm near Milford to commercial geothermal development.' Or drop the sentence."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The state's own words hold (2.01 on 2 December, 2.2 on 11 December, 2.13 on 14 December, UTC); the event text it repeats needs the mend given at e1."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The count is 144 and the days and lowest magnitude are told; the box is not, but a circle of 25 or 30 km around Milford also gives 144 (50 km gives 152). Tighter words: 'within about 30 km of Milford, Utah'."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The same box gives 14 for 2025 (a circle of 25 or 30 km gives 13, so if e2 is reworded to a circle this figure must change with it)."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The day, 24 January 2025, and the authors are on the submission page gdr.openei.org/submissions/1706, not in the PDF."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "It does not say who measured, and by another network the list is not whole: watchers.news reports that Fervo's contracted network measured M3.11, M3.30 and M3.05 at Cape Station on 3, 12 and 15 September 2026, where the University of Utah gives 2.52, 3.13 and 2.63. Right sentence: 'The University of Utah's seismic network measured three earthquakes above magnitude 3 near Milford, Utah, in 2026: 3.13 on 12 September, 3.12 on 7 November and 3.21 on 29 November.'"
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The filing is signed 10 November 2026; its 'unrestricted cash' is cash and cash equivalents of 1,916,477 thousand, with 11.0 million of restricted cash apart."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "The 4.8 billion is 4.3 billion of principal and up to 500 million of capitalized interest."
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "One name only: the word Nevada is nowhere on the page, which says 'Project Red' without a place; the costs, the four wells, the 21 days and the 70% are right. Right sentence: 'Its fastest well there took 21 days, 70% less than its first horizontal well at Project Red, its earlier project, in 2022.'"
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

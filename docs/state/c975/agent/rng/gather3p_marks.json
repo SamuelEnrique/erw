@@ -1,0 +1,78 @@
+{
+ "by": "second reader, rng 3p",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "Something later bears on it: EPA's proposed rule in the Federal Register of 16 October 2026 (2026-21155) quotes this very sentence in its footnote 37 and proposes revised percentage standards for 2026 and 2027 because the 2025 exemptions came out higher; it is a proposal and not yet final, but 'nothing later changed it' does not give the state today."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The note on REC expense tied to Q1/Q2 45Z output stands under the table for the three and nine months ended 30 September 2025, so it speaks of the third quarter of 2025; the table for 2026 has a line 'Impairment, fair value changes and certain financing charges' with no such note, and the release says nothing of REC expense in 2026."
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "The release was published on 9 November 2026, but the quoted note belongs to its table for the third quarter of 2025, so the event it is said to complete, a cost carried in the third quarter of 2026, is not on the page."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

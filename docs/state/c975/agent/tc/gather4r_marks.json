@@ -1,0 +1,30 @@
+{
+ "by": "second reader, tc 4r",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.owner": {
+   "mark": "wrong",
+   "why": "The cell quotes the release of January 2022 correctly and gives its date, but a later one on Invenergy's own site has overtaken it: on 21 June 2023 it said that Blackstone's funds had completed a further investment of about USD 1 billion, almost USD 4 billion in all, and that 'ownership includes Blackstone, CDPQ and Invenergy management'. Blackstone is thus an owner and no longer one that 'agreed to invest'. The holding in both releases is in Invenergy Renewables Holdings LLC, which the cell should say. Cite https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/"
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "That the six orders went one to each electric market under FERC's authority stands in the Chairman's concurrence, printed with the order."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The dates are quoted correctly (put off on 14 August; responses due 16 November, answers 16 December 2026), but the order of 21 September that gives them is no longer the state. PJM filed its rule changes on 16 November 2026, as its notice of 18 November says, so the condition in the last sentence was met. The cell also gives PJM's case for an event about the California ISO, which had the same dates and filed on the same day: it told FERC that it believes its rules are just and reasonable without a service for a plant near, but not beside, a large load, and will look at one later (https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf, section E). That is the state of this event."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The four ways are quoted whole and in the order's own terms; the order recalls them from December 2025. FERC 'modified and sustained' its earlier orders and granted some requests for clarification, so 'stood by' is fair but leaves out the changes."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The same order notes that PJM and its transmission owners filed further rule changes touching such loads on 16 November 2026, which FERC will decide later."
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "key": "diesel",
+ "name": "US diesel exports",
+ "names": [
+  "diesel exports",
+  "distillate exports",
+  "US distillate fuel oil exports",
+  "Gulf Coast diesel exports",
+  "ultra-low sulfur diesel exports"
+ ],
+ "question": "How much diesel is the United States shipping abroad each week, and how much does it have left in its tanks at home?",
+ "built": "2026-12-22",
+ "own": [
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:WDIEXUS2|flow",
+   "title": "US exports of distillate fuel oil (diesel and heating oil), weekly (EIA)",
+   "measure": "distillate fuel oil exports, thousand barrels a day",
+   "what": "the distillate fuel oil, which is diesel and heating oil counted together, shipped out of the United States to all countries, averaged over the week, in thousand barrels a day; EIA's weekly figure is an estimate"
+  },
+  {
+   "id": "erw:eia_petroleum_stocks_weekly|eia:WDISTUS1|stocks",
+   "title": "US stocks of distillate fuel oil (diesel and heating oil), weekly (EIA)",
+   "measure": "distillate fuel oil stocks, thousand barrels",
+   "what": "the distillate fuel oil, which is diesel and heating oil counted together, held in the United States at the end of the week, in thousand barrels: what is on hand at home after the week's exports and home sales"
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:WDIIMUS2|flow",
+   "measure": "US imports of distillate fuel oil, weekly, thousand barrels a day",
+   "what": "US imports of distillate fuel oil, weekly, thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_retail_fuel_prices|eia:EMD_EPD2D_PTE_NUS_DPG|retail_price",
+   "measure": "the average US retail price of highway diesel, weekly, USD a gallon: what buyers at home pay",
+   "what": "the average US retail price of highway diesel, weekly, USD a gallon: what buyers at home pay"
+  },
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:W_NA_YUP_R30_PER|utilization",
+   "measure": "the share of Gulf Coast refining capacity in use, weekly, percent, all fuels",
+   "what": "the share of Gulf Coast refining capacity in use, weekly, percent, all fuels"
+  },
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:WCRRIUS2|crude_input",
+   "measure": "the crude oil US refiners put through their plants, weekly, thousand barrels a day, all fuels",
+   "what": "the crude oil US refiners put through their plants, weekly, thousand barrels a day, all fuels"
+  },
+  {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WRPEXUS2|flow",
+   "measure": "US exports of all petroleum products together, weekly, thousand barrels a day: wider than diesel",
+   "what": "US exports of all petroleum products together, weekly, thousand barrels a day: wider than diesel"
+  },
+  {
+   "id": "erw:wb_commodity_prices_monthly|wb_pink:crude_oil_brent|price",
+   "measure": "the world price of Brent crude oil, monthly, USD a barrel",
+   "what": "the world price of Brent crude oil, monthly, USD a barrel"
+  },
+  {
+   "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL|biofuels_plant_net_production",
+   "measure": "renewable diesel made at US biofuels plants, monthly, thousand barrels: a fuel that takes the place of petroleum diesel at home",
+   "what": "renewable diesel made at US biofuels plants, monthly, thousand barrels: a fuel that takes the place of petroleum diesel at home"
+  }
+ ]
+}

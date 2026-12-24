@@ -1,0 +1,101 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender, the look-again pass",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The last of the five fiscal years, 2022 to 2026, for which the infrastructure law of 2021 ",
+   "date": "2026-09-30",
+   "what": "The last of the five fiscal years, 2022 to 2026, for which the infrastructure law of 2021 gave states USD 5 billion in all for charging stations, the National Electric Vehicle Infrastructure (NEVI) formula program, came to its end.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Congress; Federal Highway Administration",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm",
+   "title": "Public Law 117-58, Infrastructure Investment and Jobs Act",
+   "said": "$5,000,000,000, to remain available until expended for amounts made available for each of fiscal years 2022 through 2026, shall be to carry out a National Electric Vehicle Formula Program ... to provide funding to States to strategically deploy electric vehicle charging infrastructure",
+   "publisher": "US Government Publishing Office",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "The stopgap law signed on 12 December 2026 extends to 19 March 2027 the road and transit programs of divisions A, B and C of the infrastructure law. It does not list division J, where the charger program's money stands.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+    "said": "The term ``covered law'' means any of the following: (A) Division A, division B, and division C of the Infrastructure Investment and Jobs Act (Public Law 117-58; 135 Stat. 429). ... The term ``extension end date'' means March 19, 2027. ... which would otherwise expire on or cease to apply after December 11, 2026, are incorporated by reference and shall continue in effect through the extension end date.",
+    "publisher": "US Government Publishing Office"
+   }
+  },
+  {
+   "gap": "The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bi",
+   "date": "2026-06-05",
+   "what": "The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bill, which would move unspent money of the infrastructure law's charger program (NEVI, paragraph (2) of its Highway Infrastructure Programs) to other uses: USD 1,000,000,000 to the Federal Aviation Administration and USD 900,000,000 to other highway and tribal road projects.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "House Appropriations Committee; Federal Highway Administration",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9170rh/html/BILLS-119hr9170rh.htm",
+   "title": "H.R. 9170, reported in House",
+   "said": "[H.R. 9170 Reported in House (RH)] ... June 5, 2026 Mr. Womack, from the Committee on Appropriations, reported the following bill ... employees of the Federal Aviation Administration (FAA) stationed at remote localities ... $1,000,000,000 shall be derived by transfer from the unobligated balances of amounts previously appropriated for apportionment in fiscal years 2022 through 2026 under paragraph (2) of the heading ``Highway Infrastructure Programs'' in division J of the Infrastructure Investment and Jobs Act ... $900,000,000 from amounts previously appropriated in paragraph (2) of such title VIII",
+   "publisher": "US Government Publishing Office",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "Neither chamber's transportation bill for 2027 has become law: a stopgap law pays for the agencies without a full-year budget through 19 March 2027.",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+    "said": "provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027",
+    "publisher": "The White House"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "The Senate Appropriations Committee's text of the 2027 transportation spending bill would move USD 1,071,937,936 of unspent money of the infrastructure law's charger program (NEVI) to other highway programs.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Senate Appropriations Committee; Federal Highway Administration",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thudfy2027.pdf",
+   "title": "Transportation, Housing and Urban Development, and Related Agencies Appropriations Act, 2027, Senate committee text",
+   "said": "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading",
+   "publisher": "US Senate Committee on Appropriations",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "The bill is not law: a stopgap law pays for the agencies without a full-year budget through 19 March 2027.",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+    "said": "provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027",
+    "publisher": "The White House"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-02",
+   "what": "The stopgap budget law for 2027 (Public Law 119-103) set aside, while it runs, the words of the 2026 budget act that paid for other highway programs with unspent infrastructure-law money, the charger program's included. So the stopgap does not take that charging money a second time.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Congress; Federal Highway Administration",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+   "title": "Public Law 119-103, Continuing Appropriations and Extensions Act, 2027",
+   "said": "Public Law 119-103 ... <<NOTE: Sept. 2, 2026 - [H.R. 6500]>> ... Notwithstanding section 101, the following language in title I of division D of Public Law 119-75 shall be applied as if it were struck: ... (2) ``of which $927,212,591'' and ``, and of which--'' in the matter preceding the first proviso and all that follows through the end of the first paragraph (5) under the heading ``Federal Highway Administration--Highway Infrastructure Programs''",
+   "publisher": "US Government Publishing Office",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "H.R. 1520, signed on 12 December 2026, carried the stopgap to 19 March 2027 and left that section as it was.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+    "said": "[H.R. 1520 Enrolled Bill (ENR)] ... Division A of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103) is amended-- (1) by striking the date specified in section 106(3) and inserting ``March 19, 2027''; (2) in section 130, ... (3) in section 157, ... (4) by inserting after section 157 the following new sections",
+    "publisher": "US Government Publishing Office"
+   }
+  }
+ ],
+ "not_found": [
+  "A decision of EVgo's special committee on LS Power's offer: EVgo's filings end on 17 November 2026 and LS Power's own news names none",
+  "A final rule or withdrawal of the Federal Highway Administration's proposal on US-made chargers: the Federal Register's own index holds no later document"
+ ],
+ "permission": [],
+ "press_only": []
+}

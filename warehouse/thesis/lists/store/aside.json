@@ -190,16 +190,8 @@
  "queue": {
   "companies": [
    {
-    "name": "Current Hydro",
-    "why": "its complaint is about one plant's place in line, not about leaving it (reader b of queue try 4)"
-   },
-   {
     "name": "Clearway Energy Group",
     "why": "its cited pages tell of plants it builds, not of leaving a queue (reader b of queue try 4)"
-   },
-   {
-    "name": "Lanyard Power Holdings",
-    "why": "its cited order is a review of its sellers' market rates; nothing ties it to a queue (both readers of queue try 5)"
    }
   ],
   "ranks": []
@@ -241,5 +233,75 @@
    ],
    "as": "which sell home batteries or electric panels, with solar or without it"
   }
+ },
+ "geo": {
+  "companies": [
+   {
+    "name": "Enel Green Power North America",
+    "why": "sold its US geothermal plants in January 2024 and owns none now (three readers of geothermal tries 3 and 4)"
+   }
+  ],
+  "ranks": [
+   {
+    "date": "2026-09-21",
+    "event": "The Department of Energy's list of its 21",
+    "rank": 3,
+    "why": "the same selection as the line of the same day that gives its money"
+   },
+   {
+    "date": "2026-11-17",
+    "event": "The Bureau of Land Management accepted winning bids totaling",
+    "rank": 3,
+    "why": "one state's auction, counted in the bureau's running total of the year's geothermal lease sales, which is told"
+   },
+   {
+    "date": "2026-10-28",
+    "event": "The Bureau of Land Management accepted winning bids on 16",
+    "rank": 3,
+    "why": "one state's auction, counted in the bureau's running total of the year's geothermal lease sales, which is told"
+   },
+   {
+    "date": "2026-10-20",
+    "event": "The Bureau of Land Management accepted winning bids on 60",
+    "rank": 3,
+    "why": "one state's auction, counted in the bureau's running total of the year's geothermal lease sales, which is told"
+   },
+   {
+    "date": "2026-06-16",
+    "event": "The Bureau of Land Management's New Mexico",
+    "rank": 3,
+    "why": "one state's auction, counted in the bureau's running total of the year's geothermal lease sales, which is told"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Shares of Fervo Energy were sold at USD 12.90",
+    "rank": 3,
+    "why": "an officer's planned sale, which gives a price of the day; no event of the niche"
+   },
+   {
+    "date": "2026-07-10",
+    "event": "The Department of the Interior cancelled Invenergy's two offshore wind",
+    "rank": 3,
+    "why": "the leases are for offshore wind; the settlement that turns the money to geothermal is its own line (the writer of geothermal try 5)"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "Fervo Energy said it holds approximately 300 MW",
+    "rank": 3,
+    "why": "overtaken: a release of 18 November 2026 tells of 105 MW more, 505 MW in all, from 2028, subject to approvals; only copies of it can be read, so it is no cell, and the older line is not offered as if it stood"
+   },
+   {
+    "date": "2026-08-19",
+    "event": "Sage Geosystems announced that it had placed its SMECI",
+    "rank": 3,
+    "why": "the same announcement as the other line of the day, which names the place"
+   },
+   {
+    "date": "2026-03-09",
+    "event": "Controlled Thermal Resources, developer of the Hell's Kitchen",
+    "rank": 3,
+    "why": "its value of USD 4.7 billion was overtaken on 6 July 2026, when the two companies cut the valuation of the merger; that event is told"
+   }
+  ]
  }
 }

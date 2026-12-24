@@ -1,0 +1,97 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Sage Geosystems: what it does in the niche: Develops geothermal power and energy storage. Its first commercial energy storage facility, 3 MW, is at San Miguel Electric Cooperative in Christine, Texas. Its first commercial power generation facility, with Ormat in Nevada, is due to be completed in 2027, and it estimates 2030 for a project of 150 MW east of the Rockies. (as of 2026-12-22)",
+   "url": "https://www.sagegeosystems.com/projects",
+   "said": "2027 Sage's first commercial power generation facility ... Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI) ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Invenergy: what it does in the niche: Has assembled nearly 20 geothermal projects in Idaho, Nevada, Utah, New Mexico and California, with more than 151,000 acres under lease. It plans enhanced geothermal systems, with wells more than 12,000 feet deep, and said in September 2026 that it had secured over 1 GW of interconnection queue positions that year. (as of 2026-09-24)",
+   "url": "https://invenergy.com/2026/09/24/tapping-the-earths-heat-a-qa-on-invenergys-geothermal-strategy-with-james-j-murphy/",
+   "said": "September 24, 2026 ... Our approach involves drilling wells more than 12,000 feet down into granite formations ... The industry calls this an “enhanced geothermal system,” or EGS ... Invenergy has assembled a portfolio of nearly 20 geothermal projects across Idaho, Nevada, Utah, New Mexico, and California, representing multiple gigawatts of potential generating capacity or enough to power millions of homes. We’re now one of the largest federal geothermal leaseholders in the country, with more than 151,000 acres under lease. This year alone, we secured over a gigawatt of interconnection queue positions."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Eavor: its named investors include Backed by OMV, which led its equity round of October 2023, with the Canada Growth Fund, Japan Energy Fund, Monaco Asset Management, Microsoft's Climate Innovation Fund, BDC, bp Ventures, Eversource Energy, Temasek and Vickers Venture Partners",
+   "url": "https://eavor.com/press-releases/capital-raise-of-182-million-confirms-eavor-as-the-leader-in-scalable-geothermal/",
+   "said": "The equity round was led by OMV AG, with participation from Canada Growth Fund (“CGF”), Japan Energy Fund, Monaco Asset Management and Microsoft’s Climate Innovation Fund. Existing investors BDC, bp Ventures, Eversource Energy, Temasek and Vickers Venture Partners contributed and supported the funding round, while Chubu Electric Power Co., Inc. completed the conversion of their debentures. ... Oct 25, 2023"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Southern California Edison: what it does in the niche: California utility with contracts to buy geothermal power from Fervo Energy. Fervo said in November 2026 that it was renegotiating the delivery timing of certain of its contracts for Phase II of Cape Station, in Utah, with delivery expected in the early 2030s. It did not name the buyers concerned. (as of 2026-11-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s. ... Under our PPAs, including those with Southern California Edison, we are required to deliver product from our interconnection point to designated delivery points on the applicable transmission system"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-30: Ormat Technologies announced that it had agreed to buy the Coso geothermal power complex in California, which had an average net output of 105 MW in 2025, for a base price of USD 290 million: USD 215 million at closing and three yearly payments of USD 25 million. Under a related agreement it is to buy two battery projects of 45 MW and 180 MWh, with geothermal leases that could support up to 470 MW of enhanced geothermal development, for USD 50 million. The two base prices come to USD 340 million (computed), before adjustments and before payments of USD 200,000 for each MW of qualifying enhanced geothermal capacity in operation by the end of 2035.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ora20261202_8k.htm",
+   "said": "it agreed to purchase from CGP the Coso geothermal power complex with an average net generating output of 105MW in 2025 ... two battery energy storage system (“BESS”) projects, Mordor I and II located in California with a total capacity of 45 MW/180 MWh, along with geothermal leases with the potential to support up to 470 MW of enhanced geothermal systems ... The base purchase price under the Geothermal PSA is $290 million ... a $215 million initial payment at closing, followed by three deferred payments of $25 million each ... contingent payments of $200,000 per MW of qualifying EGS capacity ... on or before December 31, 2035. The base purchase price under the BESS PSA is $50 million ... On November 30, 2026, the Company issued a press release announcing its entry into the transactions",
+   "computed": [
+    {
+     "figure": "340",
+     "how": "290 + 50"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Ormat Technologies announced that it had agreed to buy the Coso geothermal power complex in California, which had an average net output of 105 MW in 2025, for a base price of USD 290 million: USD 215 million at closing and three yearly payments of USD 25 million. Under a related agreement it is to buy two battery projects of 45 MW and 180 MWh, with geothermal leases that could support up to 470 MW of enhanced geothermal development, for USD 50 million. The two base prices come to USD 340 million (computed), before adjustments and before payments of USD 200,000 for each MW of qualifying enhanced geothermal capacity in operation by the end of 2035.\" is still open as of 2026-12-08: The purchases, signed on 25 November 2026, have not closed. They need regulatory approvals and must close together, and the agreements may be ended if closing has not occurred by 10 March 2027, subject to a possible 30-day extension.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm",
+   "said": "On November 25, 2026, the Company, through wholly-owned subsidiaries, entered into purchase and sale agreements to acquire the Coso geothermal power complex in California ... The acquisitions are subject to customary closing conditions, including regulatory approvals, and must close concurrently, with each closing conditioned on the other. The agreements may be terminated in certain circumstances, including if closing has not occurred by March 10, 2027, subject to a potential 30-day automatic extension for certain outstanding regulatory approvals or required consents."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-19: Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its approach to enhanced geothermal systems.",
+   "url": "https://www.sagegeosystems.com/newsroom?2a7ad679_page=3",
+   "said": "08.19.2026 Press Release Press Release 2026 Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its approach to enhanced geothermal systems.\" is done, and nothing later changed it: The facility, at San Miguel Electric Cooperative in Christine, Texas, is Sage's first commercial energy storage facility, of 3 MW.",
+   "url": "https://www.sagegeosystems.com/projects",
+   "said": "Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI)"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06-17: The Department of the Interior announced a settlement in which Invenergy will give up its affiliates' four offshore wind leases, in the New York Bight, off California and in the Gulf of Maine, totaling USD 765 million, and redirect that amount to other energy sources, including gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas and Missouri and geothermal projects in the Western United States. The Department gave no split between gas and geothermal.",
+   "url": "https://www.doi.gov/pressreleases/interior-announces-new-energy-agreement-strengthen-american-energy-security-and-lower",
+   "said": "06/17/2026 ... As part of the settlement agreement, Invenergy will voluntarily terminate its affiliates’ four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Department of the Interior announced a settlement in which Invenergy will give up its affiliates' four offshore wind leases, in the New York Bight, off California and in the Gulf of Maine, totaling USD 765 million, and redirect that amount to other energy sources, including gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas and Missouri and geothermal projects in the Western United States. The Department gave no split between gas and geothermal.\" is still open as of 2026-12-22: The New York Bight lease is to be cancelled only once Invenergy has shown that it made the necessary investments in conventional energy in the United States, under a settlement dated 12 June 2026.",
+   "url": "https://www.boem.gov/renewable-energy/state-activities/invenergy-ocs-0542",
+   "said": "In accordance with the settlement agreement between the United States and Invenergy Wind Offshore LLC, on June 12, 2026, the Department of the Interior will cancel and rescind Lease No. OCS-A 0542 upon demonstration that Invenergy has made the necessary investments in U.S. conventional energy development. ... Invenergy Wind Offshore, LLC was identified as the winner of Lease Area OCS-A 0542 (83,976 acres) located in federal waters approximately 69 miles offshore New York and 35 miles offshore New Jersey."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-05-12: Fervo Energy said in the prospectus of its public offering that its contracts for Phase II of Cape Station, with Southern California Edison and Clean Power Alliance, came to 384 MW together after both were expanded, while it held approximately 290 MW of interconnection and transmission rights, enough only for the original contracts. It would owe damages if Phase II did not start by 1 June 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "Prospectus dated May 12, 2026 ... for Cape Station Phase II, we currently have approximately 290 megawatts of interconnection and transmission rights. This capacity is sufficient to meet the obligations under our original PPAs with Southern California Edison (SCE) and Clean Power Alliance (CPA), but is insufficient to support the full 384 megawatts of combined contracted capacity with the subsequent expansions of the SCE and CPA PPAs. ... If we do not commence operations under our PPA on Cape Station Phase I (Unit 1) by October 1, 2026, Cape Station Phase I (Units 2-3) by January 1, 2027, and Cape Station Phase II by June 1, 2028, we will incur liquidated damages under the provisions of the applicable PPA."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Fervo Energy said in the prospectus of its public offering that its contracts for Phase II of Cape Station, with Southern California Edison and Clean Power Alliance, came to 384 MW together after both were expanded, while it held approximately 290 MW of interconnection and transmission rights, enough only for the original contracts. It would owe damages if Phase II did not start by 1 June 2028.\" was followed on 2026-11-10: Fervo said that it was renegotiating the delivery timing of certain of its Phase II contracts, with delivery expected in the early 2030s. It did not say which.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-02-19: The Energy Information Administration reported that Fervo Energy planned a further expansion of its Cape plant in Utah in 2028, after signing two contracts totaling 320 MW with Southern California Edison.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+   "said": "February 19, 2026 ... Fervo Energy’s Cape Generating Station under construction in Utah will be the first large-scale commercial-scale EGS generator in the United States. ... The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Energy Information Administration reported that Fervo Energy planned a further expansion of its Cape plant in Utah in 2028, after signing two contracts totaling 320 MW with Southern California Edison.\" was followed on 2026-05-12: Fervo's prospectus placed its contracts with Southern California Edison in Phase II of Cape Station, for which it did not hold enough transmission rights for the full amount.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "for Cape Station Phase II, we currently have approximately 290 megawatts of interconnection and transmission rights. This capacity is sufficient to meet the obligations under our original PPAs with Southern California Edison (SCE) and Clean Power Alliance (CPA), but is insufficient to support the full 384 megawatts of combined contracted capacity with the subsequent expansions of the SCE and CPA PPAs."
+  }
+ ]
+}

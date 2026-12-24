@@ -3,7 +3,7 @@
  "key": "homesolar",
  "niche": "Home solar after the federal tax credit",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its cell"
  ],
@@ -287,69 +287,18 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Funds home solar leases and power purchase agreements under its LightReach name, sold through more than 600 installers and partners; it raised over USD 1.2 billion for its 2024 and 2025 plans",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/palmetto-secures-1-2b-to-supercharge-us-residential-clean-energy-financing-302353891.html"
-    ],
-    "said": "it has raised over $1.2 billion in capital to support 2024 and 2025 Palmetto LightReach residential clean energy plans, in partnership with prominent financial institutions and corporate partners ... Palmetto's LightReach energy plans enable homeowners to install rooftop solar and storage systems with $0 upfront investment and stable monthly payments. ... any of Palmetto's network of over 600 small- and medium-sized businesses and enterprise partners. ... a Palmetto LightReach solar lease or PPA energy plan",
-    "publisher": "Palmetto",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
-    },
-    "as_of": "2025-01-17"
-   }
+   "role": null
   },
   {
    "name": "GoodLeap",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/goodleap-closes-800-million-investment-round-led-by-msd-partners-along-with-bdt-capital-partners-and-davidson-kempner-301398970.html"
-    ],
-    "said": "today announced an investment round of more than $800 million, placing its valuation at $12 billion. The round was led by MSD Partners, with funds managed by BDT Capital Partners, LLC, Davidson Kempner Capital Management LP and additional investors, including current shareholders. The secondary transaction brings a new set of investors",
-    "publisher": "GoodLeap",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "MSD Partners, BDT Capital Partners and Davidson Kempner",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/goodleap-closes-800-million-investment-round-led-by-msd-partners-along-with-bdt-capital-partners-and-davidson-kempner-301398970.html"
-    ],
-    "said": "today announced an investment round of more than $800 million, placing its valuation at $12 billion. The round was led by MSD Partners, with funds managed by BDT Capital Partners, LLC, Davidson Kempner Capital Management LP and additional investors, including current shareholders. The secondary transaction brings a new set of investors",
-    "publisher": "GoodLeap",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "secondary share sale, more than USD 800 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/goodleap-closes-800-million-investment-round-led-by-msd-partners-along-with-bdt-capital-partners-and-davidson-kempner-301398970.html"
-    ],
-    "said": "today announced an investment round of more than $800 million, placing its valuation at $12 billion. The round was led by MSD Partners, with funds managed by BDT Capital Partners, LLC, Davidson Kempner Capital Management LP and additional investors, including current shareholders. The secondary transaction brings a new set of investors",
-    "publisher": "GoodLeap",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
-    },
-    "date": "2021-10-13",
-    "kind": "secondary share sale",
-    "amount": "more than USD 800 million",
-    "investors": "MSD Partners (lead), BDT Capital Partners, Davidson Kempner Capital Management",
-    "class": "investment"
-   },
-   "gaps": [],
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Pays for home solar through contractors in two ways, by loans to homeowners and by leases and power purchase agreements; in December 2025 its partner Tactical Infrastructure Partners sold USD 140.2 million of notes backed only by those leases and agreements, the second such sale, and the two plan to put more than USD 1.5 billion into home solar and storage",
@@ -821,25 +770,10 @@
     },
     "as": "investors"
    },
-   "round": {
-    "value": "Series D, USD 200 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/climate-tech-saas-leader-aurora-solar-secures-200-million-in-series-d-to-further-the-digital-transformation-of-the-solar-ecosystem-301491593.html"
-    ],
-    "said": "SAN FRANCISCO, Feb. 28, 2022 /PRNewswire/ -- Aurora Solar, the industry's leading software platform for solar sales and design, announced it closed a $200 million Series D funding round co-led by current investors Coatue and Energize Ventures with participation from Fifth Wall, ICONIQ and new investors, Lux Capital and Emerson Collective.",
-    "publisher": "Aurora Solar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
-    },
-    "date": "2022-02-28",
-    "kind": "Series D",
-    "amount": "USD 200 million",
-    "investors": "Coatue and Energize Ventures (leads), Fifth Wall, ICONIQ, Lux Capital, Emerson Collective",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Software with which installers price and sell home solar; its 2026 survey put the share of solar projects in 2025 leased or sold by the power at 54 percent in California and 72 percent in New Jersey",
@@ -858,44 +792,32 @@
   },
   {
    "name": "OpenSolar",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701"
-    ],
-    "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors",
-    "publisher": "OpenSolar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
-    }
-   },
+   "status": null,
    "owner": {
     "value": "Titanium Ventures, Google and 2150 Sustainability Fund",
     "pages": [
-     "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701"
+     "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/"
     ],
     "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors",
     "publisher": "OpenSolar",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
    "round": {
     "value": "equity round, USD 20 million",
     "pages": [
-     "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701"
+     "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/"
     ],
-    "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors ... OpenSolar has now secured $20m in equity financing",
+    "said": "announced new equity financing from leading technology investors ... OpenSolar has now secured $20m in equity financing",
     "publisher": "OpenSolar",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
     "date": "2025-10-02",
     "kind": "equity round",
@@ -903,22 +825,23 @@
     "investors": "Titanium Ventures, Google, 2150 Sustainability Fund, others",
     "class": "equity round"
    },
-   "gaps": [],
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Free software with which more than 25,000 solar installers design and sell systems, in over 160 countries",
     "pages": [
-     "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701"
+     "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/"
     ],
     "said": "a software platform serving more than 25,000 solar installer businesses in over 160 countries",
     "publisher": "OpenSolar",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
-    "as_of": "2025-10-02",
-    "part": "Software and marketplaces"
+    "as_of": "2025-10-02"
    }
   },
   {
@@ -926,27 +849,27 @@
    "status": {
     "value": "Subsidiary",
     "pages": [
-     "https://www.energysage.com/press/schneider-electric-energysage-acquisition/"
+     "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action"
     ],
-    "said": "EnergySage announced today that Schneider Electric, the global leader in the digital transformation of energy management and automation, has purchased a controlling stake in EnergySage",
-    "publisher": "EnergySage",
-    "read": "2026-12-21",
+    "said": "EnergySage, a Schneider Electric company",
+    "publisher": "Schneider Electric",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     }
    },
    "owner": {
     "value": "Schneider Electric",
     "pages": [
-     "https://www.energysage.com/press/schneider-electric-energysage-acquisition/"
+     "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action"
     ],
-    "said": "Feb 17, 2022 ... EnergySage announced today that Schneider Electric, the global leader in the digital transformation of energy management and automation, has purchased a controlling stake in EnergySage",
-    "publisher": "EnergySage",
-    "read": "2026-12-22",
+    "said": "EnergySage, a Schneider Electric company",
+    "publisher": "Schneider Electric",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -959,17 +882,16 @@
    "role": {
     "value": "A marketplace where homeowners compare quotes from vetted solar installers",
     "pages": [
-     "https://www.energysage.com/about-us/"
+     "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action"
     ],
-    "said": "EnergySage connects you with top local installers and providers who compete to earn your business. You compare transparent, real quotes from the best installers, side by side, so you get the full picture before you decide",
-    "publisher": "EnergySage",
-    "read": "2026-12-21",
+    "said": "Customers looking to go solar use EnergySage to shop for products and hire vetted, local installers.",
+    "publisher": "Schneider Electric",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-12-21",
-    "part": "Software and marketplaces"
+    "as_of": "2023-06-14"
    }
   },
   {
@@ -1092,13 +1014,13 @@
    "owner": {
     "value": "NextEra Energy, Inc.",
     "pages": [
-     "https://www.kbra.com/publications/QXvjDLCs/kbra-assigns-ratings-to-everbright-solar-trust-2024-a"
+     "https://www.nexteraenergy.com/privacy-policy.html"
     ],
-    "said": "EverBright was founded and organized as a limited liability company in Delaware in 2021 and fully launched its receivables origination program in early 2022. The Company is a subsidiary of NextEra Energy, Inc",
-    "publisher": "KBRA, the agency that rates EverBright's notes",
+    "said": "NextEra Energy, Inc. (NextEra Energy) and its family of companies ... Some of our subsidiaries, including Gexa Energy and its NextEra Energy Services affiliates, that provide retail electricity and related products and services outside of Florida, and EverBright, that delivers solar designs and services and provides financing options to homeowners and businesses throughout the United States",
+    "publisher": "NextEra Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v21",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1285,27 +1207,27 @@
    "status": {
     "value": "Subsidiary",
     "pages": [
-     "https://www.prnewswire.com/news-releases/rec-group-publishes-comprehensive-esg-report-highlighting-significant-sustainability-milestones-302221150.html"
+     "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf"
     ],
-    "said": "As of December 2021, REC is part of Reliance Industries Limited, India's largest private sector company",
+    "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company",
     "publisher": "REC Group",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     }
    },
    "owner": {
     "value": "Reliance Industries Limited, of India",
     "pages": [
-     "https://www.prnewswire.com/news-releases/rec-group-publishes-comprehensive-esg-report-highlighting-significant-sustainability-milestones-302221150.html"
+     "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf"
     ],
-    "said": "As of December 2021, REC is part of Reliance Industries Limited, India's largest private sector company",
+    "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company",
     "publisher": "REC Group",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -1484,37 +1406,24 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/freedom-forever-ranks-no-3669-on-the-2025-inc-5000-list-of-americas-fastest-growing-private-companies-302528050.html"
+     "https://freedomforever.com/about/newsroom/"
     ],
-    "said": "Freedom Forever ranks No. 3669 on the 2025 Inc. 5000, its annual list of the fastest-growing private companies in America",
+    "said": "Freedom Forever Ranks No. 3669 on the 2025 Inc. 5000 List of America’s Fastest-Growing Private Companies",
     "publisher": "Freedom Forever",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
+     "by": "second reader, homesolar terms",
+     "day": "2026-12-23"
     }
    },
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
-    "round: no release, filing or docket entry read here tells of an outside round"
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
    ],
    "leads": [],
-   "role": {
-    "value": "A home solar installer that sold through independent dealers; by August 2025 it had put in over 150,000 systems and worked in 32 states",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/freedom-forever-ranks-no-3669-on-the-2025-inc-5000-list-of-americas-fastest-growing-private-companies-302528050.html"
-    ],
-    "said": "Now operating in 32 states, Freedom Forever has made the list for eight consecutive years ... Since it was founded in 2011, Freedom Forever has completed over 150,000 solar installations. ... Along with a growing network of independent dealers",
-    "publisher": "Freedom Forever",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
-    },
-    "as_of": "2025-08-12"
-   }
+   "role": null
   },
   {
    "name": "Base Power",
@@ -1697,40 +1606,12 @@
   {
    "name": "PosiGen",
    "status": null,
-   "owner": {
-    "value": "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital, Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html"
-    ],
-    "said": "Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing and will nominate two new directors to join PosiGen's Board of Directors. Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing.",
-    "publisher": "PosiGen",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v17",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "preferred equity, USD 100 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html"
-    ],
-    "said": "NEW ORLEANS, Jan. 5, 2022 ... is pleased to announce the close of a $100 million preferred equity financing. Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing ... Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing.",
-    "publisher": "PosiGen",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v16",
-     "day": "2026-12-22"
-    },
-    "date": "2022-01-05",
-    "kind": "preferred equity",
-    "amount": "USD 100 million",
-    "investors": "Magnetar Capital (lead), Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
-    "class": "investment"
-   },
+   "owner": null,
+   "round": null,
    "gaps": [
-    "status: its page of 2022 is too old and the court's docket does not say it"
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
    ],
    "leads": [],
    "role": {
@@ -1891,25 +1772,10 @@
     },
     "as": "investors"
    },
-   "round": {
-    "value": "commitment to buy the solar and battery projects it develops, USD 800 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html"
-    ],
-    "said": "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. ... this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell.",
-    "publisher": "Maxwell Power",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v16",
-     "day": "2026-12-22"
-    },
-    "date": "2026-10-01",
-    "kind": "commitment to buy the solar and battery projects it develops",
-    "amount": "USD 800 million",
-    "investors": "Fairtide Partners, whose commitments now total USD 1.8 billion",
-    "class": "investment"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Sells homes the power of solar and batteries it installs, watches and maintains, on contracts of 20 years that the household pays for at the start; it serves more than 20,000 homes and was formerly named HDM Renewable Finance",
@@ -1981,9 +1847,17 @@
  ],
  "plants": [],
  "gaps": [
-  "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
-  "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round",
-  "PosiGen: status: its page of 2022 is too old and the court's docket does not say it",
+  "GoodLeap: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "GoodLeap: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "GoodLeap: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Aurora Solar: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "OpenSolar: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Freedom Forever: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Freedom Forever: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "PosiGen: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "PosiGen: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "PosiGen: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Maxwell Power: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "SolSource Solutions: status: its own site (front page, installer page) and TriBeam Financial's news page do not say how the company is held",
   "SolSource Solutions: owner: its own site speaks of a renewable energy investment firm that supports it, without a name in its text",
   "SolSource Solutions: round: its own release of 1 October 2026 on USD 300 million of tax credit and warehouse financing stands on globenewswire.com, which refuses automated reading; its own site and TriBeam Financial's news page do not carry it, and no lender is named",

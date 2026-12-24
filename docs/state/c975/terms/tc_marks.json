@@ -1,0 +1,22 @@
+{
+ "by": "second reader, tc terms",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The page carries it. The state's date, 2026-07-07, is the agreement's and stands one day before the event's own date, 2026-07-08."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

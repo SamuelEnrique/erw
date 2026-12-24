@@ -1,0 +1,30 @@
+{
+ "kept": 34,
+ "dropped": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-15: The U.S. Department of Energy announced USD 19.1 million for four projects that use artificial intelligence, which it calls super intelligence, to speed up requests to connect to the grid: GridCARE gets USD 8 million, Google's Tapestry USD 5.8 million, GridStrong USD 2.8 million and New York University USD 2.5 million.",
+   "mark": "wrong",
+   "why": "The page lists only \"Tapestry: $5.8 million\" and names neither Google nor Alphabet, so \"Google's Tapestry\" is not on it; the date, the total and the four sums are as the page gives them."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2024-04-16: FERC's national rule sets a price for a place in the queue. In the version published on 16 April 2024, Order No. 2023-A, a plant of 200 MW or more pays a refundable study deposit of USD 250,000 and posts a readiness deposit of twice that, USD 750,000 at entry in all (computed). A grid operator that finishes a group study late pays USD 1,000 for each business day.",
+   "mark": "wrong",
+   "why": "The deposits and the USD 1,000 a day are on the page, but the total is not: the page puts what a 250 MW plant tenders to enter the queue at $755,000, with the non-refundable $5,000 application fee, not USD 750,000 in all."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"After the first study told developers what connecting would cost, 138 of the 167 requests in the Bonneville Power Administration's group renewed their papers to go on, over 80% of them in the last two days allowed.\" was followed on 2026-09: In central and southern Oregon alone 17 requests withdrew, and three were left, for 980 MW.",
+   "mark": "wrong",
+   "why": "The page is a September 2026 report on one cluster area (South 1) that lists 17 requests as withdrawn and 3 left with 980 MW, but gives no date for the withdrawals; BPA's February revision still had all 20, so some may be among the 29 of 167 that did not renew by the June count, and the page does not show that the 17 followed it."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-06: Texas signs agreements faster: requests made since 2010 took 24 months on average from request to signed agreement on its ERCOT grid, against 37 months in other regions for the same light form of connection, Berkeley Lab found.",
+   "mark": "wrong",
+   "why": "The 24 and 37 months are on the page, but not \"the same light form of connection\": it says ERCOT's connect and manage is similar in theory to ERIS but often differs in practice, and that ERCOT is outside FERC's ERIS rules."
+  }
+ ],
+ "pointers": []
+}

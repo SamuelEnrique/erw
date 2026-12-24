@@ -1,0 +1,3 @@
+clean
+LOOK AT
+- a constant: sum 'cwg': 5e+09, the project's value in USD, page S47

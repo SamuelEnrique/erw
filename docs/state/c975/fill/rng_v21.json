@@ -1,0 +1,46 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2022-10-17",
+   "what": "bp agreed to buy Archaea Energy, a listed maker of RNG, for USD 26 a share in cash: a total enterprise value of about USD 4.1 billion, about USD 800 million of net debt included.",
+   "kind": "acquisition or merger",
+   "parties": "bp; Archaea Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1823766/000121390022064373/ea167189ex99-1_archaea.htm",
+   "title": "Archaea Energy release, 17 October 2022",
+   "said": "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt.",
+   "publisher": "Archaea Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-30",
+    "what": "bp bought the business and now plans to sell it: on 30 October 2026 it said it had announced plans to market its Archaea business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426009265/a0767b.htm",
+    "publisher": "bp (SEC filing)",
+    "said": "announced plans to market our North Sea and Archaea businesses"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [
+  "Divert is the buyer of Anaergia's Charlotte and Rhode Island plants: Waste Dive, 19 October 2026. Anaergia's release does not name the buyer, and Divert's releases of 10 November and 15 December 2026 do not mention the plants.",
+  "Sevana paid USD 20 million for Rialto Bioenergy out of bankruptcy in 2024: Waste Dive, 7 October 2026.",
+  "California Bioenergy bought Sevana Bioenergy's stake in South Dakota Biogas LLC: Waste Dive, 7 October 2026; Biomass Magazine, 28 September 2026."
+ ],
+ "permission": [
+  "businesswire.com (Vision RNG and HASI, 16 October 2024): its robots file did not answer",
+  "s28.q4cdn.com (Anaergia's reports as PDF): its robots file answers 403",
+  "cummins.com: answers 403",
+  "rng database of Argonne National Laboratory (anl.gov): its robots file answers 403",
+  "calbioenergy.com PDF files (the release of September 2026)",
+  "bp.com and archaea.energy"
+ ]
+}

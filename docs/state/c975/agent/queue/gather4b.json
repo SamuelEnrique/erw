@@ -1,0 +1,69 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "gatherer, queue 4b",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Piq Energy",
+   "owner": {
+    "value": "Its named investors include Active Impact Investments, which lists it among its holdings",
+    "as": "investors",
+    "url": "https://www.activeimpactinvestments.com/portfolio",
+    "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers",
+    "publisher": "Active Impact Investments, an investor in Piq Energy"
+   },
+   "not_found": {
+    "role": "in the store already, from gather4",
+    "status": "in the store already, from gather4",
+    "round": "in the store already, from gather4"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "ThinkLabs AI came out of General Electric (GE). Its own",
+   "date": "2024-05-09",
+   "what": "ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.",
+   "kind": "private round or project finance",
+   "parties": "ThinkLabs AI; GE Vernova",
+   "law": false,
+   "rank": 2,
+   "url": "https://thinklabs.ai/news?58806ce6_page=3",
+   "title": "ThinkLabs AI, news",
+   "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova.",
+   "publisher": "ThinkLabs AI",
+   "state": {
+    "is": "followed",
+    "date": "2026-03-31",
+    "what": "It closed a USD 28 million Series A led by Energy Impact Partners, its news page reports under 31 March 2026.",
+    "url": "https://thinklabs.ai/news?58806ce6_page=2",
+    "said": "March 31, 2026 Nvidia-backed ThinkLabs AI raises $28 million to tackle a growing power grid crunch ThinkLabs AI, a startup building artificial intelligence models that simulate the behavior of the electric grid, announced today that it has closed a $28 million Series A financing round led by Energy Impact Partners (EIP)",
+    "publisher": "ThinkLabs AI"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-10",
+   "what": "CLAI Ventures invested in Piq Energy, whose software runs the grid studies needed to connect new projects, the company says on its news page. It gives no sum there.",
+   "kind": "private round or project finance",
+   "parties": "Piq Energy; CLAI Ventures",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.piqenergy.com/article",
+   "title": "Piq Energy, news",
+   "said": "Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures",
+   "publisher": "Piq Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-08-10",
+    "what": "The investment is made.",
+    "url": "https://www.piqenergy.com/article",
+    "said": "Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures",
+    "publisher": "Piq Energy"
+   }
+  }
+ ]
+}

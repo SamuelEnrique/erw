@@ -3,7 +3,7 @@
  "key": "crude",
  "niche": "US crude oil exports",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its cell"
  ],
@@ -13,14 +13,14 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html"
+     "https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm"
     ],
-    "said": "Enbridge Inc. (Enbridge or the Company) (TSX: ENB) (NYSE: ENB)",
-    "publisher": "Enbridge",
-    "read": "2026-12-21",
+    "said": "Common Shares ENB New York Stock Exchange",
+    "publisher": "Enbridge (10-Q)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
     },
     "ticker": "NYSE: ENB"
    },
@@ -76,19 +76,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns the Gateway terminal at Ingleside, Texas, whose two deep-water docks can load two very large crude carriers at once, with a permitted 1 million barrels a day.",
+    "value": "Owns the Gateway terminal at Ingleside, Texas, the second largest US crude export terminal by capacity. Its two deep-water docks can load two very large crude carriers at once, it has about 8.6 million barrels of storage, and it handled about 670,000 barrels a day in 2025.",
     "pages": [
-     "https://www.gibsonenergy.com/operations/south-texas-gateway-terminal/"
+     "https://www.gibsonenergy.com/wp-content/uploads/2026/02/GEI-2025-AIF-SEDAR.pdf"
     ],
-    "said": "With two deep-water docks that enable the simultaneous loading of two VLCCs (Very Large Crude Carriers) and a permitted throughput capacity of 1 mmbbl/d, STGT is the second largest U.S. crude oil export terminal by capacity",
-    "publisher": "Gibson Energy",
-    "read": "2026-12-21",
+    "said": "The Gateway Terminal includes approximately 8.6 million barrels of storage and has averaged approximately 670,000 barrels per day of throughput in 2025. With two deep-water docks that enable the simultaneous loading of VLCCs, the Gateway Terminal is the second largest U.S. crude oil export terminal by capacity.",
+    "publisher": "Gibson Energy (annual information form for 2025)",
+    "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Marine terminals"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -159,16 +158,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns the Nederland terminal in Texas, with over 30 million barrels of storage, three ship docks and three barge berths that can load crude for other countries, and a Houston terminal with five deep-water docks on the Ship Channel that can load Suezmax tankers.",
+    "value": "Owns the Nederland terminal in Texas, with over 30 million barrels of storage, three ship docks and three barge berths that can load crude for other countries, and a Houston terminal with five deep-water docks on the Ship Channel that can load Suezmax tankers. Its buying and selling of crude serves markets mainly in the US Midcontinent.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
     ],
-    "said": "The terminal currently has a total storage capacity of over 30 MMBbls ... The Nederland Terminal can deliver crude oil and other petroleum products via pipeline, barge and ship. The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... The Houston Terminal consists of storage tanks located on the Houston Ship Channel ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels",
-    "publisher": "Energy Transfer",
-    "read": "2026-12-22",
+    "said": "to service crude oil markets principally in the Midcontinent United States ... The terminal currently has a total storage capacity of over 30 MMBbls ... The Nederland Terminal can deliver crude oil and other petroleum products via pipeline, barge and ship. The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... The Houston Terminal consists of storage tanks located on the Houston Ship Channel ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels",
+    "publisher": "Energy Transfer (10-K)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude_v12",
-     "day": "2026-12-22"
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
     },
     "as_of": "2025-12-31"
    }
@@ -667,71 +666,6 @@
    }
   },
   {
-   "name": "Kpler",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
-    ],
-    "said": "Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders",
-    "publisher": "Kpler",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, crude 2",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "Its management, which holds the majority, with Sixth Street and Insight Partners as shareholders",
-    "pages": [
-     "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street"
-    ],
-    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
-    "publisher": "Sixth Street (release)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, crude_v1",
-     "day": "2026-12-22"
-    },
-    "as": "owner"
-   },
-   "round": {
-    "value": "Purchase of shares in the company by a new investor, over USD 1.5 billion",
-    "pages": [
-     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
-    ],
-    "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. ... The investment brings Sixth Street on board as a partner for Kpler's next phase of growth",
-    "publisher": "Kpler",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, crude_v2",
-     "day": "2026-12-22"
-    },
-    "date": "2026-11-20",
-    "kind": "Purchase of shares in the company by a new investor",
-    "amount": "over USD 1.5 billion",
-    "investors": "Sixth Street",
-    "class": "investment"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Sells data on the ships, cargoes and stocks of crude and other commodities, tracking crude exports by grade.",
-    "pages": [
-     "https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals"
-    ],
-    "said": "Leverage Kpler's coverage of 720+ grades to gain clarity into shifts in the global oil & chemicals markets.",
-    "publisher": "Kpler",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, crude 2",
-     "day": "2026-12-21"
-    },
-    "as_of": "2026-12-21",
-    "part": "Software, data and prices"
-   }
-  },
-  {
    "name": "Vortexa",
    "status": {
     "value": "Private",
@@ -865,27 +799,27 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.argusmedia.com/en/about-argus"
+     "https://find-and-update.company-information.service.gov.uk/company/01642534"
     ],
-    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
-    "publisher": "Argus Media",
-    "read": "2026-12-21",
+    "said": "Company status Active Company type Private limited Company",
+    "publisher": "Companies House (United Kingdom)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Adrian Binks, who leads it, as majority owner since 2024; General Atlantic holds a large minority and Argus management are also shareholders",
+    "value": "Adrian Binks, on the register since February 2024 as holder of 75% or more of Fleet Finco Limited. By the same register Fleet Finco stands at the head of the companies that hold Argus Media Limited: Fleet Midco, Fleet Midco I, Fleet Midco II and Fleet Bidco, each held by 75% or more by the one before it",
     "pages": [
-     "https://www.argusmedia.com/en/about-argus/media-centre/press-releases/argus-announces-strategic-agreement-to-support-next-phase-of-growth"
+     "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control"
     ],
-    "said": "Adrian Binks, who has built the Company since taking management control in 1984, will continue to lead Argus and as a result of the transaction, will become the majority owner of the Company ... General Atlantic will own a large minority of the Company, with Argus management also remaining as shareholders.",
-    "publisher": "Argus Media",
-    "read": "2026-12-22",
+    "said": "Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares - 75% or more",
+    "publisher": "Companies House (United Kingdom)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude_v1",
-     "day": "2026-12-22"
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -896,19 +830,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Publishes the prices US crude is sold on: its WTI assessments at Midland and Houston are physical benchmarks for US crude.",
+    "value": "Reports index prices of crude at Midland and Houston, which Enterprise Products Partners uses in its filings.",
     "pages": [
-     "https://www.argusmedia.com/en/commodities/crude"
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
     ],
-    "said": "For more than two decades Argus WTI assessments at Midland and Houston have been the standard physical benchmarks for US crude",
-    "publisher": "Argus Media",
-    "read": "2026-12-21",
+    "said": "Midland and Houston crude oil prices are based on commercial index prices as reported by Argus.",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-12-21",
-    "part": "Software, data and prices"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1735,6 +1668,210 @@
     },
     "as_of": "2026-11-20"
    }
+  },
+  {
+   "name": "S&P Global",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64040/000110465926129710/tm2629623d6_8k.htm"
+    ],
+    "said": "Common stock (par value $1.00 per share) SPGI New York Stock Exchange",
+    "publisher": "S&P Global (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: SPGI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Through Platts, is one of a handful of firms that assess the Dated Brent price. Since 2023 most assessments of Brent take in WTI priced at Midland, a US crude.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67544"
+    ],
+    "said": "Slow declines in production of these crude oil grades led most Brent price assessments to devise methods to incorporate West Texas Intermediate (WTI), priced at Midland in the United States, into the basket of Brent crude oil grades in 2023. ... A handful of firms produce price assessments of the Dated Brent price, including S&P Platts, Argus, and Reuters.",
+    "publisher": "EIA",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-04-24"
+   }
+  },
+  {
+   "name": "Wink to Webster Pipeline LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "indirect equity interests in unconsolidated entities including, but not limited to, BridgeTex Pipeline Company, LLC, Capline Pipeline Company LLC, Diamond Pipeline LLC, Eagle Ford Pipeline LLC, Eagle Ford Terminals Corpus Christi LLC, Saddlehorn Pipeline Company, LLC, White Cliffs Pipeline, L.L.C. and Wink to Webster Pipeline LLC.",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "A joint venture; Plains All American Pipeline holds about 17% of it, and other partners the rest",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own an approximate 17% interest in the entity that owns the Wink to Webster Pipeline ... Wink to Webster Pipeline LLC (3) Crude Oil Pipeline 17% ... UJIs that are indirectly owned by us through joint ventures (e.g., Wink to Webster, Saddlehorn and Red River joint ventures)",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2b",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "round: no round applies, it is a joint venture; the check takes that only with the status cell, which the store holds already"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Owns most of the Wink to Webster pipeline, which takes crude from the Permian Basin to the Houston and Galveston markets, about 1.5 million barrels a day in all.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "which in turn owns 100% of certain segments of the W2W Pipeline and a 71% UJI in the segment from Midland, Texas to Webster, Texas. The W2W Pipeline originates in the Permian Basin in West Texas and transports crude oil to multiple destinations in the Houston and Galveston market areas. The pipeline system provides approximately 1.5 million barrels per day of crude oil capacity",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Blue Marlin Offshore Port LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Energy Transfer",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Plans a crude export port about 99 miles off Cameron Parish, Louisiana, that would load very large crude carriers one at a time, up to about 2 million barrels a day.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14336.htm"
+    ],
+    "said": "approximately 99 statute miles off the coast of Cameron Parish, Louisiana ... would allow for up to one Very Large Crude Carrier (VLCC) or other crude oil carrier to moor ... The maximum volume of loading VLCCs or other crude oil carriers would be approximately 2 million barrels per day, 365 days per year.",
+    "publisher": "Maritime Administration and US Coast Guard (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-07-16"
+   }
+  },
+  {
+   "name": "Kpler",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment. ... Kpler remains independent",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Sixth Street, Insight Partners, the founders François Cazor and Jean Maynier, and the management team",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment.",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Purchase of shares by a new investor, over USD 1.5bn",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
+    },
+    "date": "2026-11-20",
+    "kind": "Purchase of shares by a new investor",
+    "amount": "over USD 1.5bn",
+    "investors": "Sixth Street",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells data and analysis on physical trade, energy included, and tracks ships; it bought the vessel tracker MarineTraffic in 2023.",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "Kpler, a leading provider of global physical trade intelligence data and analytics ... developing new solutions for customers across energy, trading, insurance, maritime, logistics, the public sector, and beyond. ... including MarineTraffic, the globally recognised vessel tracking platform acquired in 2023.",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, crude 4p",
+     "day": "2026-12-23"
+    },
+    "as_of": "2026-11-20"
+   }
   }
  ],
  "plants": [
@@ -1939,6 +2076,7 @@
  ],
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
-  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest"
+  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest",
+  "Wink to Webster Pipeline LLC: round: no round applies, it is a joint venture; the check takes that only with the status cell, which the store holds already"
  ]
 }

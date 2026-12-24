@@ -1,0 +1,279 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "mender of the try 24 pass (geo_v24)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Controlled Thermal Resources",
+   "role": {
+    "value": "Plans the Hell's Kitchen plant at the Salton Sea in California: a first stage of 50 MW targeted for the first quarter of 2029, then 600 MW more. It is arranging about USD 420 million of debt for the first stage. It has agreed to go public by merging with Plum Acquisition Corp. IV, and the merger has not closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+    "publisher": "Controlled Thermal Resources (SEC filing)",
+    "as_of": "2026-11-17",
+    "said": "structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell's Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility on the northern extension of the Salton Sea Known Geothermal Resource Area ... targeted for commercial operation in the first quarter of 2029. Stage 1 Power is planned to be followed by a further 600 MW ... CTR advances its proposed business combination with Plum Acquisition Corp. IV (Nasdaq: PLMK) ... The proposed business combination is subject to shareholder approval, regulatory approvals and other customary closing conditions."
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "The store's cell stands. The convertible notes of about USD 245 million may be later, but the filings of Plum Acquisition Corp. IV (CIK 2030482: releases of 9 March and 1 October 2026, 8-Ks of 12 March, 19 May, 10 July and 20 August, 10-Q of 16 November) give neither the day the notes were issued nor the names of the holders, only that strategic investors hold them. The registration statement that would tell it is not filed yet."
+   }
+  },
+  {
+   "name": "Ormat Technologies",
+   "role": {
+    "value": "Owns and runs geothermal plants in the United States and abroad: its geothermal and solar portfolio is 1,358 MW of a 1,853 MW total that includes storage. It is preparing two enhanced geothermal pilots with SLB and Sage, and it is negotiating contracts to sell power from Dixie Valley, Nevada, its first planned commercial enhanced geothermal project.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2026-11-04",
+    "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage ... Ormat is negotiating PPAs for Dixie Valley, Nevada, its first planned commercial EGS project ... Ormat's current total generating portfolio is 1,853MW with a 1,358MW geothermal and solar generation portfolio that is spread globally in the U.S., Kenya, Guatemala, Indonesia, Honduras, Guadeloupe, and Dominica, and a 495MW energy storage portfolio that is located in the U.S."
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Endurance Energy",
+   "role": {
+    "value": "Develops geothermal power systems that sit on the seafloor, from Seattle. It has a test plant and no commercial one: the test plant made more power than it used for 8.7 seconds in September 2026, off the Oregon coast. Its first commercial project is in Tonga, with first power targeted for 2027.",
+    "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+    "publisher": "Endurance Energy",
+    "as_of": "2026-10-19",
+    "said": "During a three-week deployment at Axial Seamount, 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... For 8.7 seconds, the system generated more electricity than it consumed ... Adélie was a test article, not a commercial-scale power plant. ... Endurance's first commercial project is in development in the Kingdom of Tonga, targeting first power in 2027. ... Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems."
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+    "publisher": "Endurance Energy",
+    "said": "Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems. ... The company has raised $63M to date, including a $54M Series A led by Founders Fund."
+   },
+   "owner": {
+    "value": "Backed by Founders Fund, Construct Capital, Point72 and Riot, among the investors in its Series A",
+    "as": "investors",
+    "url": "https://www.constructcap.com/articles/investing-in-endurance-the-ocean-floor-is-the-next-energy-frontier",
+    "publisher": "Construct Capital (investor)",
+    "said": "Construct Capital is an early stage venture capital firm ... we're proud to announce our investment in their Series A alongside Founders Fund, Point72, Riot, and others."
+   },
+   "round": {
+    "date": "2026-06",
+    "kind": "Series A",
+    "amount": "USD 54 million",
+    "investors": "Founders Fund (lead)",
+    "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+    "publisher": "Endurance Energy",
+    "said": "The company has raised $63M to date, including a $54M Series A led by Founders Fund."
+   },
+   "not_found": {}
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Fervo Energy and Google signed a Geothermal Framework Agreement of 3 GW to advance and structure potential power purchases for current and planned data centers.",
+   "date": "2026-03-19",
+   "what": "Fervo Energy and Google signed a Geothermal Framework Agreement of up to 3 GW for current and planned data centers. It is non-binding and does not oblige Google to buy power: Fervo must propose projects of at least 1 GW within two years, and Google may reject any of them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fervo Energy; Google",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "title": "Fervo Energy prospectus, 12 May 2026 (Form 424B4)",
+   "publisher": "Fervo Energy (SEC filing)",
+   "said": "“GFA” means the Geothermal Framework Agreement, dated March 19, 2026, with Google Energy LLC. ... to advance and structure potential power offtake opportunities for current and planned data centers ... The GFA is a non-binding agreement, and does not obligate Google to purchase power from us. ... we have committed to propose geothermal development projects representing at least one gigawatt of geothermal capacity to Google within two years and up to three gigawatts over the term of the agreement. ... Google has the sole and unilateral right to accept or reject any proposed project for any reason or no reason",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "It runs through 2033 and has no qualifying project yet: the 600 MW expansion offered to Google at Cape Station, if Google accepts it, would be the first.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+    "publisher": "Fervo Energy",
+    "said": "The 600-megawatt expansion, if accepted by Google, would be the first qualifying project under the Geothermal Framework Agreement that Fervo executed in March 2026, which establishes a development framework for up to 3 gigawatts of geothermal capacity through 2033."
+   }
+  },
+  {
+   "gap": "NV Energy asked Nevada's commission to approve three geothermal contracts at fixed prices: up to 150 MW from new Ormat plants",
+   "date": "2026-05",
+   "what": "NV Energy asked Nevada's commission to approve three geothermal contracts at fixed prices: up to 150 MW from new Ormat plants at USD 107.00 per MWh, about 100 MW from new Zanskar plants at USD 105.00 per MWh, and Ormat's existing Blue Mountain plant, extended through 2046, at USD 105.00 per MWh. The two contracts for new plants each serve one large customer, Callisto Enterprises for Ormat's and Amazon for Zanskar's, and NV Energy proposes to recover their costs through the contracts tied to those customers.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "NV Energy; Ormat Technologies; Zanskar; Callisto Enterprises; Amazon; Public Utilities Commission of Nevada",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "title": "NV Energy's 2026 resource plan, volume 8, supply plan",
+   "publisher": "NV Energy",
+   "said": "customer agreement with Callisto Enterprises, LLC ... up to 150 MW of geothermal resources ... an affiliate of Ormat Technologies ... purchased at a fixed price of $107.00 per MWh. ... All costs associated with the customer agreement are proposed to be recovered through the sleeved PPA associated with the customer agreement. ... an extension of the term through 2046. ... NGP Blue Mountain I, LLC ... purchased at a rate of $105.00 per MWh. ... an expected 100 MW of geothermal resources ... brought forward by the sleeved PPA counterparty, Amazon , as a dedicated resource to serve their load. ... a wholly owned affiliate of Zanskar ... purchased at a fixed price of $105.00 per MWh. ... All costs associated with the customer agreement are proposed to be recovered through the sleeved PPA.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-01",
+    "what": "The commission's decision on the resource plan was still to come, in December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/90144/000110465926133116/tm2630582-1_424b5.htm",
+    "publisher": "Sierra Pacific Power Company, doing business as NV Energy (SEC filing)",
+    "said": "SUBJECT TO COMPLETION, DATED DECEMBER 1, 2026 ... following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-11",
+   "what": "A California Court of Appeal ruled that Imperial County must revise its environmental review of Controlled Thermal Resources' Hell's Kitchen geothermal and lithium project, on water and air. It found that the county had consulted the affected tribes as state law requires.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Controlled Thermal Resources; Imperial County; Comite Civico del Valle; Earthworks",
+   "law": false,
+   "rank": 1,
+   "url": "https://earthworks.org/releases/appeals-court-decision-marks-a-win-for-public-health-air-and-water-in-imperial-valley/",
+   "title": "Appeals Court Decision Marks a Win for Public Health, Air and Water in Imperial Valley",
+   "publisher": "Earthworks (a party that brought the case)",
+   "said": "August 12, 2026 ... California Court of Appeal requires revisions to review of water and air impacts of the Hell’s Kitchen lithium project ... A California Court of Appeal decision issued Tuesday requires Imperial County, California to revise its environmental review of Controlled Thermal Resources’ proposed Hell’s Kitchen geothermal and lithium project. ... Comite Civico del Valle and Earthworks filed suit ... The court also found that Imperial County followed the requirements under state law to consult with affected California Indian Tribes.",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-12",
+    "what": "The case may go back to the county's Superior Court, whose earlier ruling the appeal reversed in key parts.",
+    "url": "https://earthworks.org/releases/appeals-court-decision-marks-a-win-for-public-health-air-and-water-in-imperial-valley/",
+    "publisher": "Earthworks (a party that brought the case)",
+    "said": "August 12, 2026 ... The case may now go back to the California Superior Court. ... The Court of Appeal reversed key elements of the Imperial County Superior Court’s previous ruling on the matter."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-06",
+   "what": "Controlled Thermal Resources and Plum Acquisition Corp. IV cut the valuation used to set the price of their merger from USD 4,500,000,000 to USD 3,150,000,000, and moved the last day to close from 31 December 2026 to 30 April 2027.",
+   "kind": "listing or filing to list",
+   "parties": "Controlled Thermal Resources; Plum Acquisition Corp. IV",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026077229/ea0297595-8k425_plum4.htm",
+   "title": "Plum Acquisition Corp. IV, Form 8-K of 10 July 2026",
+   "publisher": "Plum Acquisition Corp. IV (SEC filing)",
+   "said": "On July 6, 2026, Plum IV, the Company and Merger Sub entered into a second amendment to the Business Combination Agreement ... (iv) extend the date by which the closing must occur from December 31, 2026 to April 30, 2027; (v) reduce the valuation used to calculate the merger consideration from $4,500,000,000 to $3,150,000,000",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-17",
+    "what": "The merger has not closed. It still needs the approval of shareholders and regulators.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+    "publisher": "Controlled Thermal Resources (SEC filing)",
+    "said": "17 November 2026 ... The proposed business combination is subject to shareholder approval, regulatory approvals and other customary closing conditions."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "Ormat Technologies said its land for enhanced geothermal systems had grown to approximately 170,000 acres, which it estimates could support 5 to 6 GW, against the 3 to 4 GW it had estimated at its Investor Day. It is negotiating power contracts for Dixie Valley, Nevada, its first planned commercial project of this kind.",
+   "kind": "record or published count",
+   "parties": "Ormat Technologies",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+   "title": "Ormat Technologies, third quarter 2026 results (Exhibit 99.1 of Form 8-K)",
+   "publisher": "Ormat Technologies (SEC filing)",
+   "said": "Ormat is negotiating PPAs for Dixie Valley, Nevada, its first planned commercial EGS project ... Since its Investor Day, Ormat has significantly expanded its EGS land position, from approximately 70,000 acres to approximately 170,000 acres. ... Ormat estimates that this expanded land position could support approximately 5 to 6 GW of potential future EGS development, compared with the approximately 3 to 4 GW estimate presented at Investor Day.",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "Its two pilots, with SLB and with Sage, had not started drilling: that was expected in late 2026 or early 2027. Its targets for 2030 leave out any contribution from enhanced geothermal systems.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "said": "by the end of 2030. These targets exclude potential contributions from EGS. ... Ormat continues to advance the two EGS pilot programs with SLB and Sage, with drilling expected to commence late 2026 or early 2027 in both locations."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-19",
+   "what": "Endurance Energy said its test plant on an underwater volcano 300 miles off the Oregon coast made more electricity than it used for 8.7 seconds on 27 September, with a peak of 16.5 kW net, from the heat of a natural vent. It also completed a 52-foot well, which was too restrictive to run the plant.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Endurance Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+   "title": "Endurance Energy Drills World's First Subsea Geothermal Well and Runs First Net-Positive Power Plant",
+   "publisher": "Endurance Energy",
+   "said": "SEATTLE, Oct. 19, 2026 ... 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... completed a 52-foot (16-meter) geothermal well. ... Connected to a nearby natural vent ... For 8.7 seconds, the system generated more electricity than it consumed ... a peak of 16.5 kilowatts net. ... The newly drilled well delivered hot fluid but was too restrictive to run the plant.",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-19",
+    "what": "An upgraded test plant is to be deployed this winter. The first commercial project, in Tonga, targets first power in 2027.",
+    "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+    "publisher": "Endurance Energy",
+    "said": "This winter, Endurance will deploy Gentoo, a refurbished and upgraded version of Adélie ... Endurance's first commercial project is in development in the Kingdom of Tonga, targeting first power in 2027."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-11",
+   "what": "Endurance Energy, a Seattle developer of geothermal power from the seafloor, raised a Series A round from Founders Fund, Construct Capital, Point72, Riot and others.",
+   "kind": "private round or project finance",
+   "parties": "Endurance Energy; Founders Fund; Construct Capital; Point72; Riot",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.constructcap.com/articles/investing-in-endurance-the-ocean-floor-is-the-next-energy-frontier",
+   "title": "Investing in Endurance: The Ocean Floor Is the Next Energy Frontier",
+   "publisher": "Construct Capital (investor)",
+   "said": "6.11.2026 ... Investing in Endurance: The Ocean Floor Is the Next Energy Frontier ... we're proud to announce our investment in their Series A alongside Founders Fund, Point72, Riot, and others. ... most of the planet's accessible geothermal energy sits under the ocean",
+   "state": {
+    "is": "final",
+    "date": "2026-10-19",
+    "what": "Founders Fund led the round, which came to USD 54 million. The company has raised USD 63 million in all.",
+    "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
+    "publisher": "Endurance Energy",
+    "said": "The company has raised $63M to date, including a $54M Series A led by Founders Fund."
+   }
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Ormat's targets for enhanced geothermal, told at its Investor Day of 8 September 2026: 100 MW at work in 2030 to 2031 and 1 GW by 2033 to 2035, led by Dixie Valley at 280 MW in 3 stages (25 MW in 2029 to 2030, 75 MW in 2030 to 2031, 180 MW in 2032). Ormat's own slides hold it, on a host that refuses (see permission).",
+   "url": "https://www.thinkgeoenergy.com/ormat-egs-1gw-dixie-valley/"
+  },
+  {
+   "what": "BHE Renewables' 86 MW, 10-year contracts with Imperial Irrigation District: 44 MW from Salton Sea 4 and 42 MW from Leathers, from 1 January 2027.",
+   "url": "https://www.thinkgeoenergy.com/california-utility-signs-86-mw-geothermal-ppa-with-bhe-renewables/"
+  },
+  {
+   "what": "XGS Energy started drilling an exploration well in Socorro County, New Mexico, to a target depth of 7,500 feet (told 17 December 2026).",
+   "url": "https://www.thinkgeoenergy.com/xgs-energy-commences-drilling-of-exploratory-geothermal-well-in-new-mexico/"
+  },
+  {
+   "what": "First Round Capital, Voyager Ventures and Ascend in Endurance Energy's Series A (named by the press; Felicis tells its own part at https://www.felicis.com/blog/the-third-way-to-power-ai-endurance-ocean-datacenter).",
+   "url": "https://techcrunch.com/2026/06/11/endurance-energy-raises-54m-to-harness-a-massive-untapped-energy-source/"
+  }
+ ],
+ "not_found": [
+  "Controlled Thermal Resources' convertible notes: the days they were issued and the names of their holders. Plum Acquisition Corp. IV's filings to 27 November 2026 say only that strategic investors hold them.",
+  "The Court of Appeal's own opinion (D085747) and a page of the county or of Controlled Thermal Resources on the ruling: the courts' hosts refuse, and the company's news list has nothing on it. The event rests on the release of Earthworks, a party.",
+  "Whether Sage Geosystems' facility at San Miguel Electric Cooperative sells power: Sage's projects, technology, company and newsroom pages do not say. They call it an energy storage facility.",
+  "BHE Renewables' own page on the Imperial Irrigation District contracts: its news page and Berkshire Hathaway Energy's 10-Q of 30 September 2026 do not tell them.",
+  "XGS Energy's own page on the drilling of its New Mexico well, and a release of the governor's office on it: neither newsroom shows one.",
+  "The day of ARPA-E's announcement of USD 30 million for superhot rock on the agency's own page. The store holds the event as of 2026-11, and XGS Energy's own release on its award is dated 12 November 2026.",
+  "The Nevada commission's decision on NV Energy's 2026 resource plan, due in December 2026."
+ ],
+ "permission": [
+  {
+   "url": "https://s1.q4cdn.com/231465352/files/content_files/Ormat-AD-2026-for-printing-final.pdf",
+   "why": "its robots file answers 403: Ormat's Investor Day slides of 8 September 2026"
+  },
+  {
+   "url": "https://www.courts.ca.gov/opinions/archive/D085747.PDF",
+   "why": "its robots file answers 403: the Court of Appeal's opinion"
+  },
+  {
+   "url": "https://appellatecases.courtinfo.ca.gov/",
+   "why": "its robots file shuts ClaudeBot out by name: the docket of D085747"
+  },
+  {
+   "url": "https://www.enduranceenergy.com",
+   "why": "its robots file disallows it: Endurance Energy's own site"
+  },
+  {
+   "url": "https://www.sanmiguelelectric.com/",
+   "why": "its robots file disallows it"
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/new-imperial-irrigation-district-agreements-include-86-megawatts-geothermal-energy",
+   "why": "403: the American Public Power Association on the 86 MW"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261112615377/en/XGS-Energy-Selected-by-U.S.-Department-of-Energy-to-Advance-Superhot-Geothermal-Technologies",
+   "why": "the host refuses (listed): releases of XGS Energy and Sage Geosystems"
+  }
+ ]
+}

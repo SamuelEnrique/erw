@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/packets/final/curt.md",
   "docs/state/c930/reports/curt_try1.md",
@@ -162,6 +162,55 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "what": "Texas's administrative law judges recommended for a second time that the state deny the 765-kilovolt line that Oncor and LCRA Transmission Services want to build together to West Texas. They found neither a proven need for reliability nor an estimate of what this line would save consumers in congestion costs. The two builders had argued that it would also cut the curtailment of renewable power from the Permian Basin; the judges called that a purely economic benefit and no independent basis for need.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "State Office of Administrative Hearings; Oncor; LCRA Transmission Services; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/59182_652_1711201.PDF",
+     "title": "Supplemental Proposal for Decision on Remand, Dockets 59182 and 59475",
+     "page_age": "",
+     "passages": [
+      "December 17, 2026 ... Oncor Electric Delivery Company LLC (Oncor) and LCRA Transmission Services Corporation (together, Applicants) filed joint applications ... (1) a proposed Big Hill-to-Sand Lake 765-kilovolt (kV) transmission line ... recommending that the applications for the Project be denied (the Original PFD) ... will also reduce the need to curtail exports of cost-effective renewable energy from the Permian Basin ... The export and curtailment reductions the Applicants cite are purely economic benefits ... not an independent basis for need ... the record contains neither a demonstrated project-specific reliability need nor a project-specific estimate of congestion cost savings for consumers. ... continue to recommend that the applications in Docket Nos. 59182 and 59475 be denied."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "December 17, 2026 ... Oncor Electric Delivery Company LLC (Oncor) and LCRA Transmission Services Corporation (together, Applicants) filed joint applications ... (1) a proposed Big Hill-to-Sand Lake 765-kilovolt (kV) transmission line ... recommending that the applications for the Project be denied (the Original PFD) ... will also reduce the need to curtail exports of cost-effective renewable energy from the Permian Basin ... The export and curtailment reductions the Applicants cite are purely economic benefits ... not an independent basis for need ... the record contains neither a demonstrated project-specific reliability need nor a project-specific estimate of congestion cost savings for consumers. ... continue to recommend that the applications in Docket Nos. 59182 and 59475 be denied.",
+   "checked": {
+    "by": "second reader, curt 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The commission is to decide at a future open meeting. Parties may file exceptions until 5 January 2027 and replies until 12 January 2027.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59182_657_1711361.PDF"
+    ],
+    "said": "DATE: 17 December 2026 Please be advised that the supplemental proposal for decision in the above styled docket issued on December 17, 2026. will be considered by commissioners at a future open meeting. ... Deadline for Filing Exceptions To Proposal for Decision: January 5,2027 Deadline for Filing Replies to Exceptions: January 12, 2027",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4s",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-15",
    "what": "Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, a USD 149.4 million tax equity bridge loan, a USD 174.8 million tax credit bridge loan and a USD 39.5 million letter of credit facility.",
    "kind": "private round or project finance",
@@ -212,7 +261,7 @@
   },
   {
    "date": "2026-12-11",
-   "what": "Soluna Holdings (49%) and Applied Digital (51%) closed a joint venture for a data center near Silverton, Texas, to be powered in part by the Briscoe Wind Farm; ChronoScale, majority-owned by Applied Digital, leased its 52.8 MW of computing capacity for 10 years for about USD 1.053 billion in base rent.",
+   "what": "Soluna Holdings (49%) and Applied Digital (51%) closed a joint venture for a data center near Silverton, Texas, to be powered in part by the Briscoe Wind Farm. ChronoScale, majority-owned by Applied Digital, leased its 52.8 MW of computing capacity for 10 years for about USD 1.053 billion in base rent and is expected to serve a large U.S. cloud company, not named, from it.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Soluna Holdings; Applied Digital; ChronoScale",
@@ -222,26 +271,26 @@
      "title": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center",
      "page_age": "",
      "passages": [
-      "Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale ... data center near Silverton, Texas. ... with a total contract value of approximately $1.053 billion in base rent over the initial term. ChronoScale ... majority-owned by Applied ... 10-year triple-net lease for 52.8 MW of critical IT capacity ... The facility is expected to draw power from Briscoe Wind and the grid."
+      "Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale ... data center near Silverton, Texas. ... with a total contract value of approximately $1.053 billion in base rent over the initial term. ... majority-owned by Applied, is expected to use the facility to serve a U.S. hyperscaler running NVIDIA systems. ... 10-year triple-net lease for 52.8 MW of critical IT capacity ... The facility is expected to draw power from Briscoe Wind and the grid."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale ... data center near Silverton, Texas. ... with a total contract value of approximately $1.053 billion in base rent over the initial term. ChronoScale ... majority-owned by Applied ... 10-year triple-net lease for 52.8 MW of critical IT capacity ... The facility is expected to draw power from Briscoe Wind and the grid.",
+   "read": "2026-12-22",
+   "said": "Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale ... data center near Silverton, Texas. ... with a total contract value of approximately $1.053 billion in base rent over the initial term. ... majority-owned by Applied, is expected to use the facility to serve a U.S. hyperscaler running NVIDIA systems. ... 10-year triple-net lease for 52.8 MW of critical IT capacity ... The facility is expected to draw power from Briscoe Wind and the grid.",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -250,12 +299,12 @@
     "pages": [
      "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
     ],
-    "said": "Crews broke ground in October, and construction of the first building's shell is nearly complete ... This is the first phase of Dorothy 3, a campus planned for up to 300 MW of capacity.",
+    "said": "Crews broke ground in October, and construction of the first building’s shell is nearly complete ... This is the first phase of Dorothy 3, a campus planned for up to 300 MW of capacity.",
     "publisher": "Soluna Holdings",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -323,45 +372,45 @@
       "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt 4b",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt 4b",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
-    "date": "2026-12-03",
-    "what": "It is law. Its section 1402 lets the applicant for a federal permit of any listed kind of energy project, wind, solar, storage and transmission among them, sue in a federal district court over denials in bad faith or long delays that are part of a pattern of disparate treatment, and its new section 229 of the Federal Power Act bars passing the retail incremental cost of serving data centers to other customers.",
+    "date": "",
+    "what": "The text of the act, as enrolled: section 1402 lets the applicant for a federal permit of a listed kind of project, wind and solar among them, sue in a federal district court over denials in bad faith that are part of a pattern of disparate treatment. New section 229 of the Federal Power Act bars passing the retail incremental cost of serving data centers to other customers. Section 2109 makes public utilities use tools that get more from a power line, such as dynamic line ratings and power flow control, in the projects it covers whenever the benefit exceeds the cost; the federal commission has 1 year from enactment to issue the rule. Section 2214 gives the Interior and Agriculture Departments 180 days from enactment to write or adopt exclusions from full environmental review for grid work within an existing right-of-way and for batteries on land already disturbed or developed.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "SEC. 1402. ENSURING FAIRNESS FOR SPECIFIC TYPES OF COVERED PROJECTS. ... electricity from onshore wind. ... electricity from solar. ... An energy storage project. ... An onshore electricity transmission project. ... The applicant seeking a Federal authorization or permit for a specific type of covered project may bring an action in a United States district court ... denied in bad faith as part of a pattern of disparate treatment by the Federal Government ... unreasonably delayed as part of a pattern ... SEC. 229. RATEPAYER PROTECTION WITH RESPECT TO DATA CENTERS. ... No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+    "said": "SEC. 1402. ... onshore wind. ... electricity from solar. ... may bring an action in a United States district court ... denied in bad faith as part of a pattern of disparate treatment ... SEC. 229. ... DATA CENTERS. ... No portion of the retail incremental cost may be allocated to ... any customer other than a computational load owner ... SEC. 2109. ... dynamic line rating; ... advanced power flow control; ... public utilities-- ... when carrying out covered projects, use ... whenever the benefits of doing so would exceed the costs. ... Not later than 1 year after the date of enactment ... the Commission shall issue an order or rule ... SEC. 2214. ... Not later than 180 days ... the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt ... categorical exclusions ... within an existing right-of-way ... battery ... on previously disturbed or developed land.",
     "publisher": "Congress, by the Government Publishing Office",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt 4b",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-12-03",
-   "what": "Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital is to receive USD 10 million and minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
+   "what": "Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital gets USD 10 million, USD 4.0 million of it at closing, and gives up its stakes in the two sites for minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
    "kind": "agreement with a buyer or a supplier",
-   "rank": 3,
+   "rank": 2,
    "parties": "Soluna Holdings; Spring Lane Capital",
    "sources": [
     {
@@ -369,13 +418,13 @@
      "title": "Soluna Unlocks Power for AI in Spring Lane Restructuring",
      "page_age": "",
      "passages": [
-      "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2."
+      "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna’s equity partner at both bitcoin sites, will receive $10 million ... $4.0 million was paid at closing and $6.0 million by Dec. 15, 2026. ... Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied, in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt 3b",
       "day": "2026-12-22"
      }
     }
@@ -385,23 +434,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
+   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna’s equity partner at both bitcoin sites, will receive $10 million ... $4.0 million was paid at closing and $6.0 million by Dec. 15, 2026. ... Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied, in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt 3b",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-12-11",
-    "what": "The Dorothy 3 campus signed its first AI tenant, ChronoScale, on 11 December 2026; a request for a further 50 MW there is under study.",
+    "date": "2026-12-03",
+    "what": "Spring Lane receives its stakes only when each AI project is cleared to be built. Soluna now takes 75% of the free cash flow of the two Bitcoin sites, to recover USD 27.5 million it paid toward debt.",
     "pages": [
-     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+     "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/"
     ],
-    "said": "ALBANY, NY, December 11, 2026 ... The lease is the first with an AI tenant at Dorothy 3 ... Soluna's request for that additional 50 MW remains under study and advancing.",
+    "said": "Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied ... SLNH now receives 75% of the free cash flow from Bitcoin mining and hosting at D2 and K1 to recover the $27.5M it paid toward Generate debt in August and October 2026.",
     "publisher": "Soluna Holdings",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt 3b",
      "day": "2026-12-22"
     }
    }
@@ -603,6 +652,104 @@
    }
   },
   {
+   "date": "2026-12",
+   "what": "Wind plants made 116.0 billion kWh in Texas's ERCOT market in 2025 and solar plants 64.5 billion, out of 490.4 billion in all, the U.S. Energy Information Administration counts.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "U.S. Energy Information Administration; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/outlooks/steo/tables/pdf/7dtab.pdf",
+     "title": "Short-Term Energy Outlook, December 2026, Table 7d",
+     "page_age": "",
+     "passages": [
+      "U.S. Regional Electricity Generation, Electric Power Sector (billion kilowatthours) ... Texas (ERCOT) ... 111.6 123.7 140.6 114.5 114.4 129.0 157.9 119.1 116.2 131.8 154.4 124.7 490.4 520.4 527.1 ... 30.8 32.3 23.2 29.7 34.0 33.5 28.6 28.3 34.4 35.1 27.8 31.4 116.0 124.4 128.8 ... 11.8 18.0 20.5 14.1 15.5 20.3 25.9 17.4 19.7 27.3 34.1 22.4 64.5 79.2 103.5"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "U.S. Regional Electricity Generation, Electric Power Sector (billion kilowatthours) ... Texas (ERCOT) ... 111.6 123.7 140.6 114.5 114.4 129.0 157.9 119.1 116.2 131.8 154.4 124.7 490.4 520.4 527.1 ... 30.8 32.3 23.2 29.7 34.0 33.5 28.6 28.3 34.4 35.1 27.8 31.4 116.0 124.4 128.8 ... 11.8 18.0 20.5 14.1 15.5 20.3 25.9 17.4 19.7 27.3 34.1 22.4 64.5 79.2 103.5",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "For the whole of 2026 the agency expects 124.4 billion kWh of wind and 79.2 billion of solar there.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/7dtab.pdf"
+    ],
+    "said": "Texas (ERCOT) ... 116.0 124.4 128.8 ... 64.5 79.2 103.5",
+    "publisher": "U.S. Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Nasdaq told Soluna Holdings that its shares had closed below USD 1.00 for 30 business days in a row, which breaks the exchange's listing rule.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Soluna Holdings; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226054296/form8-k.htm",
+     "title": "Soluna Holdings, Form 8-K, November 2026",
+     "page_age": "",
+     "passages": [
+      "On November 19, 2026, Soluna Holdings, Inc. (the “Company”) received written notice (the “Notice”) from The Nasdaq Stock Market LLC ... had been below $1.00 per share for the previous 30 consecutive business days, and that the Company is therefore not in compliance"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On November 19, 2026, Soluna Holdings, Inc. (the “Company”) received written notice (the “Notice”) from The Nasdaq Stock Market LLC ... had been below $1.00 per share for the previous 30 consecutive business days, and that the Company is therefore not in compliance",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-19",
+    "what": "It has until 18 May 2027 to bring the price back; its shares trade as before until then.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000149315226054296/form8-k.htm"
+    ],
+    "said": "The Notice has no immediate effect on the listing or trading of the Common Stock ... until May 18, 2027, to regain compliance",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-17",
    "what": "Avantus announced 20-year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B in Kern County, California: 800 MW of solar and 3,200 MWh of battery storage together.",
    "kind": "agreement with a buyer or a supplier",
@@ -762,6 +909,251 @@
    }
   },
   {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings disclosed what its data centers beside the Briscoe Wind Farm in Texas pay for curtailed wind power: a fixed USD 20.70 per MWh whenever the wind farm cannot export or its local price is zero or below, and the local market price at other times.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Soluna Holdings; Briscoe Wind Farm; Lighthouse Electric Cooperative",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+     "title": "Soluna Holdings, Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "The PPA prices this electricity at the ERCOT settlement point price at Briscoe’s node, floored at zero. During curtailment intervals the price is a fixed $20.70 per MWh. Curtailment intervals are periods when exports are physically curtailed or Briscoe’s nodal price is zero or below."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The PPA prices this electricity at the ERCOT settlement point price at Briscoe’s node, floored at zero. During curtailment intervals the price is a fixed $20.70 per MWh. Curtailment intervals are periods when exports are physically curtailed or Briscoe’s nodal price is zero or below.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Since Soluna owns the wind farm too, it books the price as a payment inside one company and leaves it out of its accounts; the local cooperative that passes the power on charges a further USD 2.35 per MWh.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "LHEC charges the Company a fixed fee of $2.35 per MWh for its services ... the Company accounts for these sales as intra-entity transactions. It eliminates Briscoe’s PPA revenue and Project Dorothy’s related purchased power cost in consolidation",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings lost USD 2.0 million on its own Bitcoin mining in the first nine months of 2026, on revenue of USD 5.7 million, after USD 3.4 million of power and USD 2.7 million of wear on its machines (computed). The loss is counted before head-office costs.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+     "title": "Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Cost of revenue- depreciation and accretion expense 2,659 3,979 2,050 - 8,688 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832 Segment operating income (loss) $ (2,000)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Cost of revenue- depreciation and accretion expense 2,659 3,979 2,050 - 8,688 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832 Segment operating income (loss) $ (2,000)",
+   "checked": {
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "What a unit of Bitcoin computing earned in a day fell 37% in a year, from USD 55.96 to USD 35.06 on average in July to September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Average hashprice declined 37%, from $55.96 to $35.06, reflecting growth in average network difficulty and a decline in the average price of Bitcoin between the comparable periods.",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings took in USD 31.8 million from renting space and power to other Bitcoin miners in the first nine months of 2026, and had USD 2.4 million left after the costs of that business, USD 16.3 million of it power (computed).",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+     "title": "Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Total revenue from reportable segments $ 5,742 $ 31,790 $ 5,231 $ - $ 42,763 Less: Segment cost of revenue Utility costs 3,392 16,300 - - 19,692 ... Total segment cost of revenue 7,630 27,361 9,323 - 44,314 General and administrative expenses 112 2,052 681 1,987 4,832",
+   "checked": {
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "Approximately USD 870 thousand of the hosting revenue came once, from a contract that ended. Apart from hosting, payments for cutting use when the Texas grid operator asks brought USD 1,109 thousand in the nine months.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Demand response service revenue 251 389 1,109 1,057 ... including approximately $870 thousand of nonrecurring revenue from the KULR contract termination",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares: USD 151,204 thousand, net, on the open market (its ATM program) and USD 18,928 thousand, net, to an investor under a standing agreement (SEPA). The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Soluna Holdings; H.C. Wainwright; YA II PN (Yorkville)",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+     "title": "Soluna Reports Q3'26 Results",
+     "page_age": "",
+     "passages": [
+      "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments ... For the Nine Months Ended September 30, 2026 and 2025 ... (Dollars in thousands) ... Net proceeds from sale of common stock on SEPA 18,928 6,176 ... Net proceeds from sale of common stock on ATM 151,204 22,799"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments ... For the Nine Months Ended September 30, 2026 and 2025 ... (Dollars in thousands) ... Net proceeds from sale of common stock on SEPA 18,928 6,176 ... Net proceeds from sale of common stock on ATM 151,204 22,799",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "An agreement of 24 March 2026 lets it sell up to USD 250 million of shares in all, from time to time, to one investor. The share price was USD 0.35 on 4 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/form424b3.htm"
+    ],
+    "said": "On December 4, 2026, the last reported sale price of our Common Stock as reported on Nasdaq was $0.35 per share. ... On March 24, 2026 (the “Effective Date”), we entered into the SEPA with the Selling Holder. Pursuant to the terms of the SEPA, the Company has the right to issue and sell to the Selling Holder, from time to time, and the Selling Holder agreed to purchase from the Company, up to $250 million of the Company’s shares of Common Stock (the “Commitment Amount”).",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings lost USD 66,849 thousand in January to September 2026, its shareholders' part, against USD 38,894 thousand a year before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+     "title": "Soluna Reports Q3'26 Results",
+     "page_age": "",
+     "passages": [
+      "Net loss attributable to Soluna Holdings, Inc. $ (28,674) $ (23,956) $ (66,849) $ (38,894)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Net loss attributable to Soluna Holdings, Inc. $ (28,674) $ (23,956) $ (66,849) $ (38,894)",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "Its shares outstanding rose from 102,531,089 at the end of 2025 to 256,182,519 at the end of September 2026.",
+    "pages": [
+     "https://www.solunacomputing.com/news/q3-2026-results/"
+    ],
+    "said": "256,387,010 shares issued and 256,182,519 shares outstanding as of September 30, 2026 and 102,617,684 shares issued and 102,531,089 shares outstanding as of December 31, 2025",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-13",
    "what": "Black Hills Corporation closed its all-stock merger with NorthWestern Energy Group and took the name Bright Horizon Energy Corporation.",
    "kind": "acquisition or merger",
@@ -807,6 +1199,104 @@
     "checked": {
      "by": "second reader, curt_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Clearway Energy, one of the largest owners of U.S. wind and solar plants, counted 1,099 thousand MWh tied to curtailment in the first nine months of 2026, against 852 thousand a year before. That is about 6.1% (computed) of the 17,975 thousand MWh its wind, solar and storage plants generated or sold.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Clearway Energy, Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm",
+     "title": "Clearway Energy, Inc. Reports Third Quarter 2026 Financial Results",
+     "page_age": "",
+     "passages": [
+      "(MWh in thousands) ... Renewables & Storage generated/sold2 5,837 5,212 17,975 16,074 ... MWh generated/sold includes 72 and 62 MWh (in thousands) associated with curtailment activities for the three months ended September 30, 2026 and 2025, respectively, and 1,099 and 852 for the nine months ended September 30, 2026 and 2025, respectively."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "(MWh in thousands) ... Renewables & Storage generated/sold2 5,837 5,212 17,975 16,074 ... MWh generated/sold includes 72 and 62 MWh (in thousands) associated with curtailment activities for the three months ended September 30, 2026 and 2025, respectively, and 1,099 and 852 for the nine months ended September 30, 2026 and 2025, respectively.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "It includes the curtailed power in what it reports as generated or sold.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    ],
+    "said": "MWh generated/sold includes 72 and 62 MWh (in thousands) associated with curtailment activities",
+    "publisher": "Clearway Energy, Inc.",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "The approval of two of Oncor's 765-kilovolt lines for the Permian Basin in West Texas is not settled: Oncor told investors in its quarterly report that it is subject to motions for rehearing, which have been filed, and to appeals. In October the Public Utility Commission of Texas had given itself until 6 December 2026 to act on the motions, the longest the law allows.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Oncor; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1193311/000119331126000026/c311-20260930x10q.htm",
+     "title": "Oncor Electric Delivery, Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "In August 2026, the PUCT approved two PBRP 765-kV transmission line CCN applications filed by Oncor (PUCT Docket Nos. 59029 and 59315). The PUCT order in those dockets is subject to motions for rehearing, which have been filed, and appeals. In October, the PUCT ... extended its deadline to act on the motions for rehearing to December 6, 2026, the maximum extent allowed by law. ... Date: November 5, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4t",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "In August 2026, the PUCT approved two PBRP 765-kV transmission line CCN applications filed by Oncor (PUCT Docket Nos. 59029 and 59315). The PUCT order in those dockets is subject to motions for rehearing, which have been filed, and appeals. In October, the PUCT ... extended its deadline to act on the motions for rehearing to December 6, 2026, the maximum extent allowed by law. ... Date: November 5, 2026",
+   "checked": {
+    "by": "second reader, curt 4t",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "Great Southern Ranch, French Land & Cattle and Dr. Frank V. Terrell asked a district court in Travis County on 11 December 2026 to review the approval of one of the two, the line from Dinosaur to Longshore. By their petition, the commission said in a memorandum of 12 November that it had voted not to put the motions for rehearing on an agenda, and theirs was overruled by operation of law on 6 December, which opened the way to court.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59315_5875_1709062.PDF"
+    ],
+    "said": "1. On December 11, 2026, Plaintiffs filed Plaintiffs' Original Petition for Judicial Review (the \"Petition\") in a District Court of Travis County, Texas ... Great Southern Ranch, Inc. (\"GSR\"), Dr. Frank V. Terrell (\"Terrell\"), and French Land & Cattle Ltd ... Dinosaur Switch-Longshore Switch 765-kV Transmission Line Project ... On November 12, 2026, the Commission issued a memorandum (Item No. 5865) stating that the Commission voted not to add the motions for rehearing, including the Motion, to any open meeting agenda. ... a decision is final and appealable on the date the last timely motion for rehearing is overruled, by order or by operation of law. ... The 100th day after August 28,2026, is Sunday, December 6,2026. ... This Original Petition is timely because it is filed within 30 days after December 6, 2026.",
+    "publisher": "Great Southern Ranch, Frank V. Terrell and French Land & Cattle, filed with the Public Utility Commission of Texas",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4t",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1105,6 +1595,55 @@
    }
   },
   {
+   "date": "2026-10-15",
+   "what": "The Public Utility Commission of Texas approved a 180 MW data center of Silver Basin Digital Infrastructure behind the meter of Taygete II, a 204 MW solar plant in Pecos County, Texas. The data center must cut its use within 30 minutes when ERCOT orders it in a grid emergency.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; Silver Basin Digital Infrastructure; West Texas Solar Project II; ERCOT",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/59115_118_1693317.PDF",
+     "title": "Order in Docket No. 59115, Joint Application of West Texas Solar Project II LLC and Silver Basin Digital Infrastructure LLC",
+     "page_age": "",
+     "passages": [
+      "The Commission approves the net metering arrangement, subject to the conditions imposed by this Order. ... WTSP II, a power generation company, owns and operates Taygete II, a non-dispatchable 204 megawatt (MW) alternating current solar generating facility in Pecos County. ... Silver Basin has proposed a 180-MW load data-center (Silver Basin Load) to be co-located with Taygete II behind the Taygete II point of interconnection ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Commission approves the net metering arrangement, subject to the conditions imposed by this Order. ... WTSP II, a power generation company, owns and operates Taygete II, a non-dispatchable 204 megawatt (MW) alternating current solar generating facility in Pecos County. ... Silver Basin has proposed a 180-MW load data-center (Silver Basin Load) to be co-located with Taygete II behind the Taygete II point of interconnection ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-11",
+    "what": "The commission counted it among its decided cases in December 2026.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59399_106_1708981.PDF"
+    ],
+    "said": "the four net metering arrangements already approved by the Commission in Docket Nos. 58881, 58872, 59220; and 59115",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-08",
    "what": "Voltus, which pays businesses and homes to shift or cut their power use, raised a USD 225 million Series D led by Generation Investment Management with Activate Capital and Vitol.",
    "kind": "private round or project finance",
@@ -1313,6 +1852,153 @@
    }
   },
   {
+   "date": "2026-10-01",
+   "what": "California's utility commission set the market price of capacity at USD 10.11 per kW a month for 2026, down from USD 11.21 for 2025, and the extra price a renewable megawatt-hour earns at USD 30.88, down from USD 63.86. Both are averages of deals the state's power suppliers made.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Public Utilities Commission",
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/community-choice-aggregation-and-direct-access/2026-market-price-benchmarks.pdf",
+     "title": "Market Price Benchmark Calculations 2026",
+     "page_age": "",
+     "passages": [
+      "Table 1. 2026 Final Market Price Benchmarks Used in PCIA Calculations 2025 Final Market Price 2026 Final Market Price Benchmarks Benchmarks All IOUs All IOUs RA Adder ($/kW-month) $11.21 $10.11 RPS Adder ($/MWh) $63.86 $30.88 ... The Final RA Adder was calculated using the volume-weighted average of all IOU, CCA, and ESP RA market transactions ... The Final RPS Adder was calculated using the volume-weighted average of all eligible IOU, CCA, and ESP market transactions"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 1. 2026 Final Market Price Benchmarks Used in PCIA Calculations 2025 Final Market Price 2026 Final Market Price Benchmarks Benchmarks All IOUs All IOUs RA Adder ($/kW-month) $11.21 $10.11 RPS Adder ($/MWh) $63.86 $30.88 ... The Final RA Adder was calculated using the volume-weighted average of all IOU, CCA, and ESP RA market transactions ... The Final RPS Adder was calculated using the volume-weighted average of all eligible IOU, CCA, and ESP market transactions",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-01",
+    "what": "The renewable price counts only deals of under ten years, and is what the attribute adds to the price of the energy.",
+    "pages": [
+     "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/community-choice-aggregation-and-direct-access/2026-market-price-benchmarks.pdf"
+    ],
+    "said": "the estimated value (incremental to the Energy Index) of each unit of RPS-eligible energy that is attributable to its RPS eligibility ... are based on bundled, short-term (under ten years), index-plus",
+    "publisher": "California Public Utilities Commission, Energy Division",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "what": "For 2027, California's utility commission forecasts power in Southern California at USD 34.41 per MWh in the on-peak block and USD 44.89 in the off-peak block, so the off-peak block is the dearer one. It puts the extra price of a renewable megawatt-hour at USD 12.69, against USD 62.45 in its forecast for 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Public Utilities Commission; Southern California Edison; San Diego Gas & Electric",
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/community-choice-aggregation-and-direct-access/2026-market-price-benchmarks.pdf",
+     "title": "Market Price Benchmark Calculations 2026",
+     "page_age": "",
+     "passages": [
+      "Table 2. 2027 Forecast Market Price Benchmarks 2026 Forecast Market Price 2027 Forecast Market Price Benchmarks Benchmarks PG&E SCE SDG&E PG&E SCE SDG&E Energy Index On-Peak $50.20 $39.90 $39.90 $44.22 $34.41 $34.41 ($/MWh) Off-Peak $52.31 $48.48 $48.48 $46.59 $44.89 $44.89 ... $62.45 $12.69"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 2. 2027 Forecast Market Price Benchmarks 2026 Forecast Market Price 2027 Forecast Market Price Benchmarks Benchmarks PG&E SCE SDG&E PG&E SCE SDG&E Energy Index On-Peak $50.20 $39.90 $39.90 $44.22 $34.41 $34.41 ($/MWh) Off-Peak $52.31 $48.48 $48.48 $46.59 $44.89 $44.89 ... $62.45 $12.69",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-01",
+    "what": "The energy prices are averages of forward prices seen on each weekday of September 2026.",
+    "pages": [
+     "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/community-choice-aggregation-and-direct-access/2026-market-price-benchmarks.pdf"
+    ],
+    "said": "calculated on each individual non-holiday weekday from September 1, 2026 through September 30, 2026 (inclusive)",
+    "publisher": "California Public Utilities Commission, Energy Division",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Clean Power Alliance, a public power supplier in Southern California, launched a pilot that charges households 0 cents per kilowatt-hour for its power from 8 a.m. to 4 p.m. every day and 28 cents on average from 4 p.m. to 9 p.m. on weekdays. Edison's delivery charges and surcharges, about 27 cents on average, come on top.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Clean Power Alliance; Southern California Edison; UCLA",
+   "sources": [
+    {
+     "url": "https://cleanpoweralliance.org/TimeofUseSmartPilot/",
+     "title": "Time-of-Use SMART Pilot",
+     "page_age": "",
+     "passages": [
+      "0 cents /kWh No CPA generation charge from 8 a.m. to 4 p.m. every day* ... 28 cents /kWh Average CPA generation charge from 4 p.m. to 9 p.m. Monday - Friday* ... Does not include SCE delivery and surcharges which average about 27 cents per kilowatt-hour (kWh) as of June 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "0 cents /kWh No CPA generation charge from 8 a.m. to 4 p.m. every day* ... 28 cents /kWh Average CPA generation charge from 4 p.m. to 9 p.m. Monday - Friday* ... Does not include SCE delivery and surcharges which average about 27 cents per kilowatt-hour (kWh) as of June 2026.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "More than 4,000 households take part for two years, and none pays more over a year than under its old rate.",
+    "pages": [
+     "https://files.cleanpoweralliance.org/uploads/2026/10/Press-Release-Clean-Power-Alliance-Tests-Zero-Cost-Daytime-Electricity-10.1.2026.pdf"
+    ],
+    "said": "is launching a two-year pilot that will give more than 4,000 Southern California households a $0-per-kilowatt-hour generation rate from 8 a.m. to 4 p.m. each day. ... CPA will provide a bill credit for the difference at the end of each 12-month period.",
+    "publisher": "Clean Power Alliance",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10",
    "what": "CAISO's market monitor reported that prices were below zero in 22 percent of five-minute intervals in the day-ahead market's areas in April to June 2026, against 14 percent a year earlier, and that California's real-time power price averaged USD 16.76 per MWh, down 43 percent.",
    "kind": "record or published count",
@@ -1461,23 +2147,23 @@
   },
   {
    "date": "2026-10",
-   "what": "Wind plants in California made 31% more power in April to June 2026 than a year earlier, while solar made 2% less and hydropower 11% less, CAISO's market monitor reported.",
+   "what": "Wind power in what CAISO's market monitor calls the California region, the areas of CAISO, Los Angeles, Northern California's public utilities and Turlock, was 31% higher in April to June 2026 than a year earlier. The monitor puts part of the fall in gas use down to SunZia, which added about 3,500 MW of wind.",
    "kind": "record or published count",
    "rank": 2,
-   "parties": "California ISO, Department of Market Monitoring",
+   "parties": "California ISO, Department of Market Monitoring; Pattern Energy",
    "sources": [
     {
      "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
      "title": "2026 Second Quarter Report on Market Issues and Performance",
      "page_age": "",
      "passages": [
-      "Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent), while wind generation increased by about 1,050 MW (31 percent), year-over-year"
+      "wind generation increased by about 1,050 MW (31 percent), year-over-year ... in the California region ... California includes BANC, CAISO, LADWP, and TIDC. ... Natural gas generation decreased in all hours in the California region ... This was partially due to higher wind generation from the SunZia Wind and Transmission project which added approximately 3,500 MW of wind capacity."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v16",
+      "by": "second reader, curt 2",
       "day": "2026-12-22"
      }
     }
@@ -1487,24 +2173,416 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent), while wind generation increased by about 1,050 MW (31 percent), year-over-year",
+   "said": "wind generation increased by about 1,050 MW (31 percent), year-over-year ... in the California region ... California includes BANC, CAISO, LADWP, and TIDC. ... Natural gas generation decreased in all hours in the California region ... This was partially due to higher wind generation from the SunZia Wind and Transmission project which added approximately 3,500 MW of wind capacity.",
    "checked": {
-    "by": "second reader, curt_v16",
+    "by": "second reader, curt 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-11",
-    "what": "In July to September wind was up 25% on a year earlier and solar 6%.",
+    "what": "In July to September wind in the same region was up 25% on a year earlier, partly because of SunZia, now counted at about 3,650 MW.",
     "pages": [
      "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
     ],
-    "said": "Generation from solar resources made up 50 percent of all renewable output in the California region and increased by 440 MW (6 percent) compared to the third quarter of 2025. Wind generation increased by about 700 MW (25 percent), year-over-year.",
+    "said": "Wind generation increased by about 700 MW (25 percent), year-over-year. ... Wind generation increased in all hours, partially due to the SunZia Wind and Transmission project which added approximately 3,650 MW of wind capacity.",
     "publisher": "California ISO, Department of Market Monitoring",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v16",
+     "by": "second reader, curt 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "A megawatt-hour from a large U.S. solar plant cost USD 61 to make in 2025 without tax credits and USD 41 with them, Berkeley Lab reported. It was worth USD 41 in the wholesale energy and capacity markets on a national average, and least in Texas's ERCOT market, at USD 23.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "The generation-weighted LCOE from utility-scale PV has increased by 24% since 2022 to $61/MWh (without tax credits) or $41/MWh (with tax credits) in 2025. ... The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis as gas prices rose. ... ERCOT had the lowest standalone solar value at $23/MWh"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The generation-weighted LCOE from utility-scale PV has increased by 24% since 2022 to $61/MWh (without tax credits) or $41/MWh (with tax credits) in 2025. ... The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis as gas prices rose. ... ERCOT had the lowest standalone solar value at $23/MWh",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Since 2022 long-term contracts for solar power in CAISO and the West outside it have mostly been signed at USD 25 to USD 35 per MWh.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Since 2022, PPA prices have typically landed between $25-35/MWh in CAISO and the non-ISO West",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Adding a battery to a U.S. solar plant can lift the wholesale value of its power from USD 37 to USD 79 per MWh, if the battery is always run at the best hours, Berkeley Lab found for 2025. Solar and battery together cost USD 95 per MWh without tax credits and USD 63 with them.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "PV+battery projects had an LCOE of $95/MWh without and $63/MWh with tax credits ... In 2025, idealized operation of installed co-located PV ... batteries could increase the national generation- ... weighted average wholesale market value from $37/MWh for standalone solar to $79/MWh for PV+battery projects."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "PV+battery projects had an LCOE of $95/MWh without and $63/MWh with tax credits ... In 2025, idealized operation of installed co-located PV ... batteries could increase the national generation- ... weighted average wholesale market value from $37/MWh for standalone solar to $79/MWh for PV+battery projects.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Of the USD 79, USD 43 is pay for being there at peak times, 2.8 times what solar alone gets for that, USD 28 is energy and USD 7 is grid services.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "to $79/MWh for PV+battery projects. This increase was driven primarily by capacity value ($43/MWh, or 2.8 times that of standalone solar), followed by energy value ($28/MWh, or 1.3 times standalone solar value) and ancillary services value ($7/MWh).",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Berkeley Lab put the share of solar output curtailed in 2025 at 6.9% in Texas's ERCOT market and 3.8% in CAISO. It divides by all solar production, that of small distributed systems such as rooftops included, so the shares are lower than those of the large plants alone, and are not comparable with a share of plant output.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... The data shows ISO-wide solar curtailment relative to total solar production ... (sum of utility-scale and distributed solar)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... The data shows ISO-wide solar curtailment relative to total solar production ... (sum of utility-scale and distributed solar)",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "For the value of solar power in Texas, Berkeley Lab takes curtailment plant by plant from the High Sustained Limit that plants report; for CAISO it spreads the operator's own count over the plants.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Hourly curtailment data is either derived from plant-level reports (ERCOT: High Sustained Limit - MW) or allocated from ISO-level reports (CAISO and SPP).",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Hydropower in the Pacific Northwest was 20 percent higher in April to June 2026 than a year earlier, by about 3,230 MW, CAISO's market monitor reported. What the region sent its neighbors on net rose by roughly 2,380 MW, largely due to that water.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+     "title": "2026 Second Quarter Report on Market Issues and Performance",
+     "page_age": "",
+     "passages": [
+      "In the Pacific Northwest, hydroelectric generation in the second quarter of 2026 increased 3,230 (20 percent) compared to the same quarter of 2025, and increased 4,560 MW (32 percent) compared to the second quarter of 2024. ... Net interchange after dynamic transfers decreased (i.e., net exports increased) in the Pacific Northwest by roughly 2,380 MW (397 percent). ... The increase in net exports in the Pacific Northwest was largely due to increases in hydroelectric generation during all hours in the region."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In the Pacific Northwest, hydroelectric generation in the second quarter of 2026 increased 3,230 (20 percent) compared to the same quarter of 2025, and increased 4,560 MW (32 percent) compared to the second quarter of 2024. ... Net interchange after dynamic transfers decreased (i.e., net exports increased) in the Pacific Northwest by roughly 2,380 MW (397 percent). ... The increase in net exports in the Pacific Northwest was largely due to increases in hydroelectric generation during all hours in the region.",
+   "checked": {
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September hydropower there was still 10 percent higher than a year earlier, by 1,430 MW, and what the region sent out on net was up by roughly 1,300 MW.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "hydroelectric generation represented 84 percent of all renewable generation in the Pacific Northwest, with an increase of 1,430 MW (10 percent) from the same quarter of the previous year. ... Net interchange after dynamic transfers decreased (i.e., net exports increased) in the Intermountain West and Pacific Northwest by roughly 50 MW (38 percent) and 1,300 MW (148 percent), respectively.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "The California region, which counts Los Angeles and two other areas beside CAISO's, took in approximately 950 MW more from its neighbors on net in April to June 2026 than a year earlier, 53 percent more, CAISO's market monitor reported. Within the region hydropower fell by about 450 MW, or 11 percent, and solar output by 170 MW, or 2 percent; the monitor calls these two figures, in its section on renewable power, preliminary. Output from natural gas fell in all hours, and average demand by 1.1 percent.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+     "title": "2026 Second Quarter Report on Market Issues and Performance",
+     "page_age": "",
+     "passages": [
+      "Average load in California decreased by 1.1 percent ... Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent) ... Figures and data provided in this section are preliminary and may be subject to change. ... California includes BANC, CAISO, LADWP, and TIDC. ... Natural gas generation decreased in all hours in the California region ... net interchange after dynamic transfers (red line) increased in California, the Desert Southwest, and the Intermountain West by approximately 950 MW (53 percent)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Average load in California decreased by 1.1 percent ... Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent) ... Figures and data provided in this section are preliminary and may be subject to change. ... California includes BANC, CAISO, LADWP, and TIDC. ... Natural gas generation decreased in all hours in the California region ... net interchange after dynamic transfers (red line) increased in California, the Desert Southwest, and the Intermountain West by approximately 950 MW (53 percent)",
+   "checked": {
+    "by": "second reader, curt 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September the same measure was up by only approximately 30 MW, or 1 percent.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "In comparing the third quarters of 2025 and 2026, net interchange after dynamic transfers (red line) increased in California and the Desert Southwest by approximately 30 MW (1 percent) and 250 MW (29 percent), respectively.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4pb",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Berkeley Lab set its estimate of the wholesale value of U.S. solar plants without batteries, for energy and capacity, against their cost, by the year they opened. After tax credits, value less cost came to USD 0 per MWh for plants of 2023 and USD 3 for plants of 2024, on a national average.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits). ... We estimate the wholesale market value for each utility-scale PV project larger than 1 MW"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits). ... We estimate the wholesale market value for each utility-scale PV project larger than 1 MW",
+   "checked": {
+    "by": "second reader, curt 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The lab has only preliminary data for the cost of plants opened in 2024 and 2025, and says that its findings may shift.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "LCOE estimates depicted here do not include tax credit benefits. Only preliminary data is available for new solar projects coming online in 2024 and 2025. Findings may shift as more final EIA Capex and project-specific performance data become available.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4pb",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "The cost of the batteries built beside U.S. solar plants rose to USD 413 per kWh in 2025, all costs counted, Berkeley Lab reported.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "All-in battery CapEx increased to $413/kWh in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "All-in battery CapEx increased to $413/kWh in 2025.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The average pairing in 2025 stored 3.4 hours, and 48 new ones were built in the year.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Interest in pairing PV with batteries continued to grow in 2025 (48 new projects). ... greater storage:PV capacity ratio (0.67) and duration (3.4h)",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "By Berkeley Lab's model of each plant, West Texas accounted for approximately half of the solar energy curtailed on the Texas grid, ERCOT, in 2025, down from about two-thirds in 2024, as the cuts spread to the grid's South and North zones.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) ... West Texas accounted for approximately half of modeled plant-level curtailed energy in 2025, down from about two-thirds in 2024 as curtailment became more geographically dispersed across the South and North zones."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) ... West Texas accounted for approximately half of modeled plant-level curtailed energy in 2025, down from about two-thirds in 2024 as curtailment became more geographically dispersed across the South and North zones.",
+   "checked": {
+    "by": "second reader, curt 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Within West Texas, the lab says, the Panhandle, where lines limit what can be sent out, and other areas rich in renewable power have low or negative local prices.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Within West Texas, the export-constrained Panhandle and other renewable-rich areas experience low or negative local prices.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4pb",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1553,6 +2631,104 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, curt_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Governor Newsom signed bills that speed solar building in California. Assembly Bill 1156 opens farmland short of water to solar plants, Assembly Bill 550 eases wildlife permits, and Senate Bill 868 frees small plug-in solar panels for renters.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Governor Gavin Newsom; California Legislature",
+   "sources": [
+    {
+     "url": "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/",
+     "title": "Governor Gavin Newsom signs landmark solar package",
+     "page_age": "",
+     "passages": [
+      "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). The new laws will help turn water-constrained farmland into a source of clean power, prevent avoidable delays for responsibly permitted renewable-energy projects, and expand access to small plug-in solar systems for renters and homeowners."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). The new laws will help turn water-constrained farmland into a source of clean power, prevent avoidable delays for responsibly permitted renewable-energy projects, and expand access to small plug-in solar systems for renters and homeowners.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The bills are signed.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/"
+    ],
+    "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener).",
+    "publisher": "Office of Governor Gavin Newsom",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "what": "Investinor, a shareholder of Heimdall Power, reported on 23 September 2026 that the maker of power line sensors took in NOK 79.2 million of new capital in the first half of the year, of which Investinor gave NOK 15.0 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Heimdall Power; Investinor",
+   "sources": [
+    {
+     "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+     "title": "Investinor, half-year report, first half of 2026 (in Norwegian)",
+     "page_age": "",
+     "passages": [
+      "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_w3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+   "checked": {
+    "by": "second reader, curt_w3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The money was paid in by the end of June 2026.",
+    "pages": [
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
+    ],
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_w3",
      "day": "2026-12-22"
     }
    }
@@ -1706,9 +2882,9 @@
   },
   {
    "date": "2026-09-16",
-   "what": "Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.",
+   "what": "Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan, closed in four deals between April and July 2026. Two of them, USD 536 million and USD 258 million, pay for five batteries in Texas alone; USD 294 million pays for two in Michigan; USD 281 million covers two in Texas and one in Michigan.",
    "kind": "private round or project finance",
-   "rank": 1,
+   "rank": 2,
    "parties": "Jupiter Power; HSBC; SMBC; AB CarVal; Nuveen; ING Capital; Societe Generale; MUFG",
    "sources": [
     {
@@ -1716,13 +2892,13 @@
      "title": "Jupiter Power Secures $1.4 Billion in Project Financing for Ten Utility-Scale Battery Energy Storage Projects",
      "page_age": "",
      "passages": [
-      "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026"
+      "$1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... a $536 million senior secured facility ... This will finance the construction of three other Texas projects ... a $281 million senior secured note issuance ... Tidwell Prairie I and St. Gall II in Texas, and Tibbits in Michigan. ... a $294 million financing package ... Grand Basin and Voyager I, a two-project BESS portfolio in Michigan ... a $258 million senior secured facility ... in April to finance the development and construction of Callisto II and Pamela Heights I, two Texas projects"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v14",
+      "by": "second reader, curt 3",
       "day": "2026-12-22"
      }
     }
@@ -1732,23 +2908,72 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026",
+   "said": "$1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... a $536 million senior secured facility ... This will finance the construction of three other Texas projects ... a $281 million senior secured note issuance ... Tidwell Prairie I and St. Gall II in Texas, and Tibbits in Michigan. ... a $294 million financing package ... Grand Basin and Voyager I, a two-project BESS portfolio in Michigan ... a $258 million senior secured facility ... in April to finance the development and construction of Callisto II and Pamela Heights I, two Texas projects",
    "checked": {
-    "by": "second reader, curt_v14",
+    "by": "second reader, curt 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-07",
-    "what": "The largest of the four, USD 536 million lent by HSBC and SMBC, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch. Another, of USD 281 million, joins an issue of notes, which AB CarVal and Nuveen bought, with a letter of credit facility. ING Capital and Societe Generale lent USD 294 million, and Societe Generale and MUFG arranged USD 258 million.",
+    "what": "All four deals had closed by July 2026. The ten batteries come to 1,500 MW and 3,600 MWh.",
     "pages": [
      "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/"
     ],
-    "said": "a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders. ... a $281 million senior secured note issuance and Letter of Credit Facility ... AB CarVal and Nuveen served as note purchasers ... a $294 million financing package ... ING Capital and Societe Generale served as lenders. ... a $258 million senior secured facility ... Societe Generale and MUFG served as Coordinating Lead Arrangers.",
+    "said": "totaling 1,500 MW / 3,600 MWh of capacity. ... Closing between April and July 2026",
     "publisher": "Jupiter Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v14",
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "what": "ERCOT conditionally classed Soluna's 100 MW Dorothy campus as base load in its Batch Zero study, after the 166 MW at Kati, so that 266 MW of the company's Texas connections are to be kept and spared further study.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "ERCOT; Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/soluna-secures-conditional-base-load-position-for-project-dorothys-100-mw-in-ercot-batch-zero/",
+     "title": "Soluna Secures Conditional Base Load Position for Project Dorothy's 100 MW in ERCOT Batch Zero",
+     "page_age": "",
+     "passages": [
+      "ERCOT has conditionally classified its 100 MW Project Dorothy campus as Base Load in Batch Zero. The classification follows last week’s conditional Base Load position for the full 166 MW at Project Kati. ... 266 megawatts across both of our Texas campuses is now conditionally classified as base load ... A Base Load classification preserves a project’s interconnection capacity based on prior study work and exempts it from further reliability evaluation or megawatt allocation within the study."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "ERCOT has conditionally classified its 100 MW Project Dorothy campus as Base Load in Batch Zero. The classification follows last week’s conditional Base Load position for the full 166 MW at Project Kati. ... 266 megawatts across both of our Texas campuses is now conditionally classified as base load ... A Base Load classification preserves a project’s interconnection capacity based on prior study work and exempts it from further reliability evaluation or megawatt allocation within the study.",
+   "checked": {
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The class still waited on ERCOT's checks in mid-November, and a request for 50 MW more at Dorothy was under study.",
+    "pages": [
+     "https://www.solunacomputing.com/news/q3-2026-results/"
+    ],
+    "said": "These classifications preserve existing capacity and exempt it from further reliability evaluation and megawatt allocation in the Batch Zero study, pending completion of ERCOT’s verification process. An additional 50 MW request at Dorothy is under study.",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
      "day": "2026-12-22"
     }
    }
@@ -1852,6 +3077,55 @@
    }
   },
   {
+   "date": "2026-09-04",
+   "what": "The Internal Revenue Service set the 2026 federal clean electricity production credit, for newer plants, at 0.6 cents per kilowatt-hour, or 3.1 cents for plants that meet the terms of the higher rate. It is paid on power sold, used or stored.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf",
+     "title": "Federal Register, 4 September 2026: Clean Electricity Production Credit for Calendar Year 2026",
+     "page_age": "",
+     "passages": [
+      "Clean Electricity Production Credit for ... Calendar Year 2026 ... 45Y(a)(2)(A) is 0.6 cents (or $0.006). For ... sales, consumption, or storage of ... in section 45Y(a)(2)(B) is 3.1 cents (or"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Clean Electricity Production Credit for ... Calendar Year 2026 ... 45Y(a)(2)(A) is 0.6 cents (or $0.006). For ... sales, consumption, or storage of ... in section 45Y(a)(2)(B) is 3.1 cents (or",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-04",
+    "what": "The amounts apply to power of calendar year 2026.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf"
+    ],
+    "said": "Clean Electricity Production Credit for ... Calendar Year 2026",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-03",
    "what": "Work was opened at Ely, Nevada, on SWIP-North, a 285-mile, 500-kilovolt line that will link Idaho and Nevada to the CAISO system.",
    "kind": "construction, first operation or restart step",
@@ -1951,7 +3225,7 @@
   },
   {
    "date": "2026-08-27",
-   "what": "CAISO's updated transmission plan models 4,634 GWh of wind and solar power curtailed in 2035, 2.10% of what the plants could make, mainly where the lines are congested.",
+   "what": "CAISO's updated transmission plan models 4,634 GWh of wind and solar power curtailed in 2035, 2.10% of what the plants could make. Of that, 1,315 GWh is in the plan's offshore wind zone at Diablo Canyon, 9.30% of what that wind could make; without it the figure is 3,319 GWh (computed).",
    "kind": "record or published count",
    "rank": 1,
    "parties": "California ISO",
@@ -1961,13 +3235,13 @@
      "title": "2025-2026 Transmission Plan, updated 27 August 2026",
      "page_age": "",
      "passages": [
-      "Table 4-2 shows wind and solar generation curtailment in the ISO system in the base portfolio PCM cases. ... Renewable curtailment in this planning cycle's PCM results was mainly observed in the areas where transmission congestion occurred. ... Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%"
+      "Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... OSW-Diablo Canyon 12,819 1,315 14,134 9.30% 12,273 1,861 14,134 13.17% ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v16",
+      "by": "second reader, curt 3",
       "day": "2026-12-22"
      }
     }
@@ -1977,23 +3251,72 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Table 4-2 shows wind and solar generation curtailment in the ISO system in the base portfolio PCM cases. ... Renewable curtailment in this planning cycle's PCM results was mainly observed in the areas where transmission congestion occurred. ... Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
+   "said": "Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... OSW-Diablo Canyon 12,819 1,315 14,134 9.30% 12,273 1,861 14,134 13.17% ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
    "checked": {
-    "by": "second reader, curt_v16",
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-27",
+    "what": "For 2040 the same plan models 18,177 GWh cut, 6.15%, of which 6,658 GWh is in the Fresno area.",
+    "pages": [
+     "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf"
+    ],
+    "said": "PG&E Fresno 20,773 843 21,616 3.90% 39,586 6,658 46,244 14.40% ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "what": "IREN, whose data centers include Childress in Texas, told that it had begun to take out its Bitcoin machines to make room for AI. Its programs to cut use when the grid needs it brought USD 10.4 million in the year to June 2026, against USD 7.7 million the year before (computed).",
+   "kind": "other",
+   "rank": 2,
+   "parties": "IREN",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+     "title": "Form 10-K for the year ended June 30, 2026",
+     "page_age": "",
+     "passages": [
+      "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... Childress, Texas, United States 750MW ... a $2.7 million increase in demand response program income at the Group’s site at Childress. ... Demand response program income $ 10,407 $ 7,715 $ 1,566"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... Childress, Texas, United States 750MW ... a $2.7 million increase in demand response program income at the Group’s site at Childress. ... Demand response program income $ 10,407 $ 7,715 $ 1,566",
+   "checked": {
+    "by": "second reader, curt 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-12",
-    "what": "CAISO's own counts for January to November 2026 already add up to more than that: over five and a half thousand GWh, nine years before the year the plan models.",
+    "date": "2026-11-05",
+    "what": "In July to September 2026 the company's other operating income fell to USD 2 million from USD 4 million a year earlier, mainly because Childress earned less from those programs.",
     "pages": [
-     "https://www.caiso.com/documents/key-statistics-nov-2026.pdf"
+     "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
     ],
-    "said": "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
-    "publisher": "California ISO",
+    "said": "Other operating income for the three months ended September 30, 2026 and 2025 was $2 million and $4 million, respectively. The decrease was primarily due to lower demand response program income at our site at Childress during the three months ended September 30, 2026.",
+    "publisher": "IREN",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v16",
+     "by": "second reader, curt 3",
      "day": "2026-12-22"
     }
    }
@@ -2538,6 +3861,55 @@
    }
   },
   {
+   "date": "2026-08",
+   "what": "The Public Utility Commission of Texas approved two of Oncor's 765-kilovolt power lines to the Permian Basin in West Texas, part of a plan of such lines across ERCOT.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; Oncor",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1193311/000119331126000026/c311-20260930x10q.htm",
+     "title": "Oncor Electric Delivery, Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "Texas 765-kV Strategic Transmission Expansion Plan developed by ERCOT, which includes the PBRP, as well as additional transmission projects outside of the Permian Basin ... In August 2026, the PUCT approved two PBRP 765-kV transmission line CCN applications filed by Oncor (PUCT Docket Nos. 59029 and 59315)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Texas 765-kV Strategic Transmission Expansion Plan developed by ERCOT, which includes the PBRP, as well as additional transmission projects outside of the Permian Basin ... In August 2026, the PUCT approved two PBRP 765-kV transmission line CCN applications filed by Oncor (PUCT Docket Nos. 59029 and 59315).",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "For one of the two, the line from Longshore to Drill Hole, the commission voted not to take up the motion for rehearing of Delaware Basin Midstream and American Stewards of Liberty.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59029_534_1701836.PDF"
+    ],
+    "said": "Longshore Switch - Drill Hole Switch 765 kV Transmission Line Project ... DATE: 12 November 2026 ... The Commission voted to not add the motion for rehearing of the Commission's Order for Movant' s - Delaware Basin Midstream LLC and American Stewards of Liberty to any open meeting agenda.",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-30",
    "what": "CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
    "kind": "record or published count",
@@ -2637,7 +4009,7 @@
   },
   {
    "date": "2026-07-24",
-   "what": "The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of 265 MW approved in April 2026: together about twice what the plant can make. It ruled under section 39.169 of the Texas Utilities Code, which Senate Bill 6 added in 2025. Each must cut its load within 30 minutes when ERCOT orders it to avoid or ease a grid emergency.",
+   "what": "The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of about 265 MW approved in April 2026. A second wind farm of 260 MW is planned behind the same meter, with power due from 15 May 2027, but the approval does not wait for it. Each data center must cut its load within 30 minutes when ERCOT orders it in a grid emergency.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Public Utility Commission of Texas; Crusoe Energy Systems; Ensign Infrastructure; FGE Goodnight I; ERCOT",
@@ -2647,13 +4019,13 @@
      "title": "Order in Docket No. 59220, Application of Crusoe Energy Systems LLC, FGE Goodnight I, LLC and Ensign Infrastructure LLC for Approval of a Net Metering Arrangement",
      "page_age": "",
      "passages": [
-      "for approval of a net metering arrangement under PURA1 § 39.169. ... The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency"
+      "The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex ... Crusoe is developing a second AI data-center, with a 260-MW load ... The currently-estimated energization date for GOODNIT2 is May 15,2027. It will be a 260-MW wind generating facility. GOODNIT2 will also interconnect behind the existing point of interconnection for GOODNIT1 ... the addition of the Crusoe Load Two is not contingent on the energization of GOODNIT2 ... within 30 minutes of ERCOT's instruction"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt 2",
       "day": "2026-12-22"
      }
     }
@@ -2663,9 +4035,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "for approval of a net metering arrangement under PURA1 § 39.169. ... The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency",
+   "said": "The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex ... Crusoe is developing a second AI data-center, with a 260-MW load ... The currently-estimated energization date for GOODNIT2 is May 15,2027. It will be a 260-MW wind generating facility. GOODNIT2 will also interconnect behind the existing point of interconnection for GOODNIT1 ... the addition of the Crusoe Load Two is not contingent on the energization of GOODNIT2 ... within 30 minutes of ERCOT's instruction",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt 2",
     "day": "2026-12-22"
    },
    "state": {
@@ -2675,11 +4047,11 @@
     "pages": [
      "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF"
     ],
-    "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... IN THE DISTRICT COURT OF ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal.",
-    "publisher": "Public Utility Commission of Texas (a party's filing)",
+    "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal.",
+    "publisher": "Public Utility Commission of Texas (a filing by Ensign Infrastructure)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt 2",
      "day": "2026-12-22"
     }
    }
@@ -2792,6 +4164,55 @@
     "checked": {
      "by": "second reader, curt_evmend",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "what": "Pattern Energy agreed to sell 600 MW of its SunZia wind power to Salt River Project, a public utility in central Arizona: 400 MW from the fall of 2026, rising to 600 MW by the summer of 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Pattern Energy; Salt River Project",
+   "sources": [
+    {
+     "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+     "title": "Salt River Project to add 600 MW of wind energy to Arizona grid from Pattern Energy's SunZia project",
+     "page_age": "",
+     "passages": [
+      "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_w3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
+   "checked": {
+    "by": "second reader, curt_w3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "On 8 July 2026 both steps were still ahead: 400 MW from the fall of 2026 and 600 MW by the summer of 2027. No later page read says whether the first deliveries have begun.",
+    "pages": [
+     "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/"
+    ],
+    "said": "SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_w3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2992,6 +4413,55 @@
    }
   },
   {
+   "date": "2026-06-18",
+   "what": "Community power suppliers in California buy part of SunZia's wind power. Ava Community Energy put its share at over 250 MW, and Clean Power Alliance called itself the largest buyer in California.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Pattern Energy; Ava Community Energy; Clean Power Alliance",
+   "sources": [
+    {
+     "url": "https://patternenergy.com/sunzia-comes-online/",
+     "title": "SunZia comes online",
+     "page_age": "",
+     "passages": [
+      "said Howard Chang, CEO of Ava Community Energy. “SunZia adds over 250 MW of wind power to our portfolio ... “As the SunZia’s first major customer and largest energy purchaser in California, Clean Power Alliance is proud"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "said Howard Chang, CEO of Ava Community Energy. “SunZia adds over 250 MW of wind power to our portfolio ... “As the SunZia’s first major customer and largest energy purchaser in California, Clean Power Alliance is proud",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-18",
+    "what": "The wind farm and its line are generating and delivering power.",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/"
+    ],
+    "said": "The approximately 3,650-megawatt (MW) wind project and 550-mile high-voltage direct current (HVDC) transmission line that comprise SunZia are generating and delivering affordable, American-made energy from New Mexico to Arizona and to customers across the western grid.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-06-17",
    "what": "The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -3006,35 +4476,23 @@
       "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt terms",
+      "day": "2026-12-23"
      }
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/burgum-doi-will-fight-judges-ruling-lifting-renewable-energy-blockade/",
-     "title": "Burgum: DOI will fight judge’s ruling lifting renewable energy blockade",
-     "page_age": "",
-     "passages": [
-      "Interior Secretary Doug Burgum said Wednesday that the administration will **appeal a federal judge’s ruling blocking his department from enforcing a ...",
-      "The Interior Secretary’s comments dim the chances of bipartisan permitting reform in Congress. The Interior Secretary’s comments dim the chances of bipartisan permitting reform in Congress. Burgum: DOI will fight judge’s ruling lifting renewable energy blockade The Interior Secretary’s comments dim"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-23",
    "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal.",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -3045,16 +4503,65 @@
     ],
     "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit.",
     "publisher": "Congressional Research Service (copy at everycrsreport.com)",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt terms",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06-17",
+   "what": "The 150 MW Briscoe Wind Farm in Briscoe County, Texas, running since 13 November 2015, took in USD 8,950,927 in 2025. Running and maintaining it cost USD 7,024,449, rent USD 695,668, property taxes USD 340,901 and general costs USD 210,157, which left USD 679,752 (computed) before depreciation and interest. After both it lost USD 14,773,838. Its federal tax credits for wind power passed to its members of that time, 99% to Class A and 1% to Class B; they sold the whole farm to Soluna Holdings on 1 April 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Briscoe Wind Farm; Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226028986/ex99-1.htm",
+     "title": "Briscoe Wind Farm, LLC, audited financial statements, 2025 and 2024",
+     "page_age": "",
+     "passages": [
+      "Total revenue 8,950,927 7,971,788 Operating expenses Operations and maintenance 7,024,449 5,010,134 Depreciation and accretion 7,190,751 7,177,291 Rent 695,668 651,727 Property taxes 340,901 451,653 General and administrative 210,157 319,976 ... Net loss $ (14,773,838 ) $ (14,973,110 ) ... On April 1, 2026, subsequent to the balance sheet date of December 31, 2025, the members of the Company completed the sale of 100% of the Company’s membership interests to Soluna Holdings, Inc. ... Briscoe County, Texas with an aggregate generation capacity of approximately 150 megawatts ... occurred on November 13, 2015. ... Included in the items passed through are the Production Tax Credits (“PTCs”), which are federal incentives ... The Company allocates PTCs 99% to its Class A members and 1% to its Class B member."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Total revenue 8,950,927 7,971,788 Operating expenses Operations and maintenance 7,024,449 5,010,134 Depreciation and accretion 7,190,751 7,177,291 Rent 695,668 651,727 Property taxes 340,901 451,653 General and administrative 210,157 319,976 ... Net loss $ (14,773,838 ) $ (14,973,110 ) ... On April 1, 2026, subsequent to the balance sheet date of December 31, 2025, the members of the Company completed the sale of 100% of the Company’s membership interests to Soluna Holdings, Inc. ... Briscoe County, Texas with an aggregate generation capacity of approximately 150 megawatts ... occurred on November 13, 2015. ... Included in the items passed through are the Production Tax Credits (“PTCs”), which are federal incentives ... The Company allocates PTCs 99% to its Class A members and 1% to its Class B member.",
+   "checked": {
+    "by": "second reader, curt 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "In its first six months under Soluna, April to September 2026, the farm brought in USD 960 thousand from outside the company and cost USD 7,273 thousand to run, before depreciation.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Wind energy generation revenue 594 - 960 - ... Cost of wind energy generation revenue, exclusive of depreciation 5,020 - 7,273 - ... On April 1, 2026, the Company acquired 100% of the membership interests in Briscoe Wind Farm, LLC",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4pb",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2026-06-16",
-   "what": "The U.S. Energy Information Administration reported that solar plants in CAISO made more power than natural gas in the first five months of 2026: solar was up 21% from the same months of 2024 and gas down 60%, while imports doubled as cheap power from new plants nearby came to market.",
+   "what": "The U.S. Energy Information Administration reported that solar plants in CAISO made more power than natural gas in the first five months of 2026: solar was up 21% from the same months of 2024 and gas down 60%, while imports doubled as cheap power from new plants nearby came to market. The capacity of large solar plants in CAISO grew 19% from April 2024 to April 2026, to 25 GW.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "U.S. Energy Information Administration; California ISO",
@@ -3064,14 +4571,14 @@
      "title": "Solar generation in CAISO surpassed natural gas in the first five months of 2026",
      "page_age": "",
      "passages": [
-      "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import."
+      "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... From April 2024 to April 2026, utility-scale solar capacity increased 19% to 25 gigawatts (GW) ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v16",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     },
     {
@@ -3092,13 +4599,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import.",
+   "read": "2026-12-23",
+   "said": "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... From April 2024 to April 2026, utility-scale solar capacity increased 19% to 25 gigawatts (GW) ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import.",
    "checked": {
-    "by": "second reader, curt_v16",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -3109,9 +4616,107 @@
     ],
     "said": "For Immediate Release: August 7, 2026 ... its solar use, which has surpassed natural gas use for the first half of 2026",
     "publisher": "California Energy Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06-06",
+   "what": "A federal court in Washington threw out the tax agency's Notice 2025-42 in full. The notice had ended an old way for wind plants, and solar plants above 1.5 MW, to show for the last tax credits that building had begun: spending 5% of the cost before the deadline.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "U.S. District Court for the District of Columbia; Internal Revenue Service; Oregon Environmental Council; Natural Resources Defense Council",
+   "sources": [
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2026/06/oregon-envtl-council-v.-internal-revenue-serv.pdf",
+     "title": "Oregon Environmental Council v. Internal Revenue Service, Civil Action No. 25-4400, memorandum opinion of June 6, 2026",
+     "page_age": "",
+     "passages": [
+      "UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ... MEMORANDUM OPINION (June 6, 2026) ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... five percent or more of the total cost of the facility ... Under the Notice, the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ... MEMORANDUM OPINION (June 6, 2026) ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... five percent or more of the total cost of the facility ... Under the Notice, the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts.",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-06",
+    "what": "The court also denied the agency's motion in part and sent the notice back to it.",
+    "pages": [
+     "https://earthjustice.org/wp-content/uploads/2026/06/oregon-envtl-council-v.-internal-revenue-serv.pdf"
+    ],
+    "said": "GRANT IN PART and DENY IN PART the Defendants’ [35] Motion, VACATE the Notice at issue, and REMAND to the agency.",
+    "publisher": "U.S. District Court for the District of Columbia (copy on the site of Earthjustice)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v16",
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-01",
+   "what": "The Internal Revenue Service set the 2026 federal tax credit for power from wind plants placed in service before 2022 at 3.1 cents per kilowatt-hour sold, about USD 31 per MWh (computed). A plant earns it only on power it sells.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-01/pdf/2026-10906.pdf",
+     "title": "Federal Register, 1 June 2026: renewable electricity production credit, inflation adjustment factor and reference price for 2026",
+     "page_age": "",
+     "passages": [
+      "2026 determined under section 45(a) is ... 3.1 cents per kilowatt hour on the sale ... of electricity produced in any qualified ... facility placed in service before January ... 1, 2022, from the qualified energy ... resources of wind, closed-loop biomass"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "2026 determined under section 45(a) is ... 3.1 cents per kilowatt hour on the sale ... of electricity produced in any qualified ... facility placed in service before January ... 1, 2022, from the qualified energy ... resources of wind, closed-loop biomass",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-01",
+    "what": "The reference price of wind power for 2026 is 3.17 cents per kilowatt-hour, too low to reduce the credit.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-06-01/pdf/2026-10906.pdf"
+    ],
+    "said": "2026 reference price for electricity ... produced from wind (3.17 cents per ... kilowatt hour) does not exceed 8 cents",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
      "day": "2026-12-22"
     }
    }
@@ -3210,6 +4815,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Cuts to wind and solar output across CAISO's Western real-time market, which reaches well beyond California, rose by about 22 percent in 2025, CAISO's market monitor reported. About 4,780 GWh, 89 percent of the total, was cut because plants' own bids said they would rather stop than sell at the going price.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2025-annual-report-on-market-issues-and-performance.pdf",
+     "title": "2025 Annual Report on Market Issues and Performance",
+     "page_age": "",
+     "passages": [
+      "Total downward dispatch of wind and solar resources increased by about 22 percent in 2025 compared to 2024. Downward dispatch of economic bids accounted for about 4,780 GWh (89 percent) of total curtailment, while curtailment of self-schedules accounted for about 480 GWh (9 percent)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Total downward dispatch of wind and solar resources increased by about 22 percent in 2025 compared to 2024. Downward dispatch of economic bids accounted for about 4,780 GWh (89 percent) of total curtailment, while curtailment of self-schedules accounted for about 480 GWh (9 percent)",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Plants that had not offered a price to stop were cut by about 480 GWh.",
+    "pages": [
+     "https://www.caiso.com/documents/2025-annual-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "curtailment of self-schedules accounted for about 480 GWh (9 percent)",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The U.S. Department of Energy finished the environmental review it needs before it can guarantee a loan for Hydrostor's Willow Rock storage project in Kern County, California, and found no significant impact.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "U.S. Department of Energy; Hydrostor",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/node/4859268",
+     "title": "DOE/EA-2326: Environmental Assessment and Finding of No Significant Impact (June 2026)",
+     "page_age": "",
+     "passages": [
+      "issued an environmental assessment (EA) and Finding of No Significant Impact (FONSI) for Willow Rock Energy Storage Center (DOE/EA-2326). The EA assesses the environmental impacts of providing potential financial assistance (a federal loan guarantee) ... in Kern County, California. ... (June 2026)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "issued an environmental assessment (EA) and Finding of No Significant Impact (FONSI) for Willow Rock Energy Storage Center (DOE/EA-2326). The EA assesses the environmental impacts of providing potential financial assistance (a federal loan guarantee) ... in Kern County, California. ... (June 2026)",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-01",
+    "what": "The guarantee is not decided: the department says the review is not to be read as a recommendation on it.",
+    "pages": [
+     "https://www.energy.gov/node/4859246"
+    ],
+    "said": "should not be construed as recommending a decision about the issuance of a loan or loan guarantee. ... This was last updated July 1, 2026.",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
      "day": "2026-12-22"
     }
    }
@@ -3423,51 +5126,51 @@
    }
   },
   {
-   "date": "2026-05-15",
-   "what": "GridCARE, which finds spare grid capacity for data centers, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures.",
+   "date": "2026-05-13",
+   "what": "Hydrostor said that the Canada Growth Fund had earlier made available to it a convertible loan facility of USD 50 million, to pay part of the development costs of its Canadian projects.",
    "kind": "private round or project finance",
    "rank": 2,
-   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "parties": "Hydrostor; Canada Growth Fund",
    "sources": [
     {
-     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
-     "title": "FEV participates in GridCARE’s $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "url": "https://hydrostor.ca/hydrostor-announces-development-of-advanced-compressed-air-energy-storage-project-in-greater-napanee-ontario/",
+     "title": "Hydrostor Announces Development of Advanced Compressed Air Energy Storage Project in Greater Napanee, Ontario",
      "page_age": "",
      "passages": [
-      "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures"
+      "13 May, 2026 ... a previously announced investment from the Canada Growth Fund, who have made available a $50 million USD convertible development expenditure loan facility to fund a portion of development costs for Hydrostor’s Canadian projects."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures",
+   "read": "2026-12-23",
+   "said": "13 May, 2026 ... a previously announced investment from the Canada Growth Fund, who have made available a $50 million USD convertible development expenditure loan facility to fund a portion of development costs for Hydrostor’s Canadian projects.",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
-    "is": "final",
-    "date": "2026-05-15",
-    "what": "The round is closed.",
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "Hydrostor's USD 230 million of August 2026 includes a convertible note committed earlier by the Canada Growth Fund and two others. The release does not say how large the note is.",
     "pages": [
-     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+     "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/"
     ],
-    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
-    "publisher": "Future Energy Ventures, an investor in the round",
-    "read": "2026-12-21",
+    "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”)",
+    "publisher": "Hydrostor",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3633,6 +5336,55 @@
   },
   {
    "date": "2026-05",
+   "what": "GridCARE, which finds spare grid capacity for data centers, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "sources": [
+    {
+     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+     "title": "FEV participates in GridCARE’s $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "page_age": "",
+     "passages": [
+      "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures",
+   "checked": {
+    "by": "second reader, curt 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
    "what": "ERCOT's independent market monitor reported that 4.7% of wind generation and about 6% of solar generation in Texas's ERCOT market was curtailed in 2025 because of congestion on the lines. Solar plants were paid USD 21 per MWh on average for what they sold and wind plants USD 19.",
    "kind": "record or published count",
    "rank": 1,
@@ -3774,6 +5526,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "The yearly cost of full power lines in Texas's ERCOT market rose by 26% in the day-ahead market and 32% in real time in 2025, after three years of decline, its independent market monitor reported. In West Texas, lines have not kept up with new wind and solar plants or with demand in the Permian Basin.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+     "title": "2025 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "The annual cost of congestion in the day-ahead and real-time markets increased by 26% and 32%, respectively in 2025, reversing the previous 3-year trend of declining annual congestion costs. ... Higher congestion in the West Zone, where transmission projects have not kept pace with the large increase in renewables in the Panhandle and growing demand in the Permian Basin."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The annual cost of congestion in the day-ahead and real-time markets increased by 26% and 32%, respectively in 2025, reversing the previous 3-year trend of declining annual congestion costs. ... Higher congestion in the West Zone, where transmission projects have not kept pace with the large increase in renewables in the Panhandle and growing demand in the Permian Basin.",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The West Zone had the highest average power price of the year, for the second year in a row.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    ],
+    "said": "This led the West Zone to exhibit the highest annual average zonal energy prices for the second year in a row.",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
      "day": "2026-12-22"
     }
    }
@@ -3998,51 +5799,51 @@
    }
   },
   {
-   "date": "2026-04-02",
-   "what": "Soluna Holdings, which runs data centers on surplus wind power, bought the 150 MW Briscoe Wind Farm in West Texas, beside its Project Dorothy campus, for USD 53.0 million, paid with cash and USD 12.5 million of debt from Generate Capital.",
-   "kind": "acquisition or merger",
-   "rank": 1,
-   "parties": "Soluna Holdings; Generate Capital",
+   "date": "2026-04-21",
+   "what": "Silicon Valley Power, the city utility of Santa Clara, California, and Emerald AI announced a pilot in which data centers cut their use on the utility's signal in the hours of peak load, to free room on the grid for more of them.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Silicon Valley Power; Emerald AI; NVIDIA",
    "sources": [
     {
-     "url": "https://www.solunacomputing.com/news/soluna-acquires-briscoe-wind/",
-     "title": "Soluna Closes $53M Briscoe Wind Farm Acquisition; Achieves Vertical Integration",
+     "url": "https://emerald.ai/blog/silicon-valley-power-and-emerald-ai-launch-pilot-to-demonstrate-flexible-data-centers-in-santa-clara",
+     "title": "Silicon Valley Power and Emerald AI Launch Pilot to Demonstrate Flexible Data Centers in Santa Clara and Unlock Power Capacity for AI",
      "page_age": "",
      "passages": [
-      "today announced that it has closed the acquisition of the 150 MW Briscoe Wind Farm in West Texas for a total purchase price of $53.0 million. The transaction was financed through cash on the balance sheet and debt. ... $12.5M Debt (Generate Capital) + Cash (balance sheet)"
+      "April 21, 2026 - Silicon Valley Power (SVP), the municipally owned utility of the City of Santa Clara, and Emerald AI today announced a pilot program ... the data center will precisely respond to SVP signals to support the grid during periods of peak load, while protecting AI workload performance. By proving that advanced computing facilities can dynamically adjust their power usage, the pilot aims to unlock additional capacity across SVP's network."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced that it has closed the acquisition of the 150 MW Briscoe Wind Farm in West Texas for a total purchase price of $53.0 million. The transaction was financed through cash on the balance sheet and debt. ... $12.5M Debt (Generate Capital) + Cash (balance sheet)",
+   "read": "2026-12-22",
+   "said": "April 21, 2026 - Silicon Valley Power (SVP), the municipally owned utility of the City of Santa Clara, and Emerald AI today announced a pilot program ... the data center will precisely respond to SVP signals to support the grid during periods of peak load, while protecting AI workload performance. By proving that advanced computing facilities can dynamically adjust their power usage, the pilot aims to unlock additional capacity across SVP's network.",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-11-16",
-    "what": "Soluna has repaid the Generate Capital debt; unplanned turbine repairs at the wind farm cost it USD 3.0 million in the third quarter.",
+    "date": "2026-08-25",
+    "what": "By August 2026 the utility had a program that gives a data center more access to the grid in exchange for flexible use it can check and call on.",
     "pages": [
-     "https://www.solunacomputing.com/news/q3-2026-results/"
+     "https://emerald.ai/blog/emerald-ai-raises-150-million-series-a"
     ],
-    "said": "despite $3.0 million in unplanned turbine repair expenses and related downtime at the Briscoe Wind Farm. ... fully repaid our Generate Capital debt",
-    "publisher": "Soluna Holdings",
-    "read": "2026-12-21",
+    "said": "Emerald AI partnered with Silicon Valley Power to launch its first-in-the-nation Flexible Load Interconnection Program, which grants data centers expanded grid access in exchange for verified, dispatchable flexibility.",
+    "publisher": "Emerald AI",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -4091,6 +5892,119 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-02",
+   "what": "On buying the Briscoe Wind Farm, Soluna Holdings projected adjusted EBITDA, a measure of earnings, of USD 6 million to USD 11 million from it in the first twelve months. It put the farm's yearly rate of revenue at USD 20.0 million to USD 24.4 million.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Soluna Holdings; Briscoe Wind Farm",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/soluna-acquires-briscoe-wind/",
+     "title": "Soluna Closes $53M Briscoe Wind Farm Acquisition; Achieves Vertical Integration",
+     "page_age": "",
+     "passages": [
+      "For the first twelve months of ownership, the wind farm is projected to have an earnings power of between $6 million and $11 million in Adjusted EBITDA, depending on prevailing power market conditions. Annualized revenue contribution is projected at $20.0 million to $24.4 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "For the first twelve months of ownership, the wind farm is projected to have an earnings power of between $6 million and $11 million in Adjusted EBITDA, depending on prevailing power market conditions. Annualized revenue contribution is projected at $20.0 million to $24.4 million.",
+   "checked": {
+    "by": "second reader, curt 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "In its first six months the farm took in approximately USD 5.2 million, of which USD 4.3 million was power sold to Soluna's own data centers.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Briscoe's gross revenue was approximately $2.7 million and $5.2 million for the three and nine months ended September 30, 2026. Of these amounts, approximately $2.1 million and $4.3 million were PPA sales delivered to our Dorothy sites, which are eliminated in consolidation",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Soluna Holdings, which runs data centers on surplus wind power, bought the wind farm of approximately 150 MW beside them in West Texas, Briscoe, for a base price of approximately USD 53.0 million, with a loan commitment of USD 12.5 million from Generate Lending.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Soluna Holdings; Briscoe Wind Farm",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+     "title": "Soluna Holdings, Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "On April 1, 2026, the Company acquired 100% of the membership interests in Briscoe Wind Farm, LLC ... the Company amended its existing Credit Agreement with Generate Lending, LLC to establish a new Tranche C Loan Commitment of $12.5 million (the “Tranche C Loan”) to finance the acquisition ... approximately 150 MW wind generation project in Briscoe and Floyd Counties, Texas, adjacent to our Dorothy campus. The base purchase price was approximately $53.0 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.solunacomputing.com/news/soluna-acquires-briscoe-wind/",
+     "title": "Soluna Closes $53M Briscoe Wind Farm Acquisition; Achieves Vertical Integration",
+     "page_age": "",
+     "passages": [
+      "today announced that it has closed the acquisition of the 150 MW Briscoe Wind Farm in West Texas for a total purchase price of $53.0 million. The transaction was financed through cash on the balance sheet and debt. ... $12.5M Debt (Generate Capital) + Cash (balance sheet)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On April 1, 2026, the Company acquired 100% of the membership interests in Briscoe Wind Farm, LLC ... the Company amended its existing Credit Agreement with Generate Lending, LLC to establish a new Tranche C Loan Commitment of $12.5 million (the “Tranche C Loan”) to finance the acquisition ... approximately 150 MW wind generation project in Briscoe and Floyd Counties, Texas, adjacent to our Dorothy campus. The base purchase price was approximately $53.0 million.",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "Soluna has repaid the Generate Capital debt; unplanned turbine repairs at the wind farm cost it USD 3.0 million in the third quarter.",
+    "pages": [
+     "https://www.solunacomputing.com/news/q3-2026-results/"
+    ],
+    "said": "despite $3.0 million in unplanned turbine repair expenses and related downtime at the Briscoe Wind Farm. ... fully repaid our Generate Capital debt",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
      "day": "2026-12-22"
     }
    }
@@ -4160,6 +6074,55 @@
    }
   },
   {
+   "date": "2026-04",
+   "what": "CAISO began importing power from SunZia, the new wind project in New Mexico, in April 2026, the U.S. Energy Information Administration reported.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California ISO; Pattern Energy; U.S. Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67784",
+     "title": "Solar generation in CAISO surpassed natural gas in the first five months of 2026",
+     "page_age": "",
+     "passages": [
+      "June 16, 2026 ... CAISO began importing from the new SunZia wind project in New Mexico starting April of this year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 16, 2026 ... CAISO began importing from the new SunZia wind project in New Mexico starting April of this year.",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "CAISO's market monitor gives SunZia as part of the reason why wind output in the California region was higher in July to September 2026 than a year earlier.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "Wind generation increased in all hours, partially due to the SunZia Wind and Transmission project",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-31",
    "what": "Emerald AI, whose software makes the power use of data centers flexible, raised USD 25 million in a strategic round from Nvidia and others.",
    "kind": "private round or project finance",
@@ -4205,6 +6168,55 @@
     "checked": {
      "by": "second reader, curt_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-26",
+   "what": "The Public Utility Commission of Texas adopted rule 25.205, which sets how a plan to put a large user behind the meter of an existing power plant is reviewed under section 39.169 of the state's utilities law.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/services/comm/mkt_notices/M-F073126-01",
+     "title": "ERCOT market notice M-F073126-01",
+     "page_age": "",
+     "passages": [
+      "On March 26, 2026, the Public Utility Commission of Texas adopted 16 Texas Admin. Code Section 25.205 (Net Metering Rule), which formally establishes the procedure for review of a net metering arrangement under PURA Section 39.169."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On March 26, 2026, the Public Utility Commission of Texas adopted 16 Texas Admin. Code Section 25.205 (Net Metering Rule), which formally establishes the procedure for review of a net metering arrangement under PURA Section 39.169.",
+   "checked": {
+    "by": "second reader, curt 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-26",
+    "what": "Under the rule ERCOT has 120 days to study a plan, and the commission has 60 days after ERCOT files its results to approve it, set conditions or refuse it.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/58479_66_1611465.PDF"
+    ],
+    "said": "adopts new 16 Texas Administrative Code (TAC) §25.205, relating to Net Metering Arrangements Involving a Large Load Customer ... implements Public Utility Regulatory Act (PURA) §39.169, as enacted by Senate Bill (SB) 6 ... to complete its study of a proposed net metering arrangement within 120 days and the procedural steps for the commission to approve, with or without conditions, or deny a proposed net metering arrangement within 60 days after ERCOT files its study results",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2b",
+     "day": "2026-12-22"
     }
    }
   },
@@ -4302,6 +6314,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-18",
+   "what": "Wind and solar reached 86.77% of the power in use on ERCOT's grid, a record at that date, at 10:33 on 18 March 2026: they made 43,399 MW while 2,148 MW more was being cut.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/04/13/8-System-Operations-Update.pdf",
+     "title": "Item 8: System Operations Update, Board of Directors Meeting, April 20-21, 2026",
+     "page_age": "",
+     "passages": [
+      "The renewable penetration record of 86.77% was set on 3/18/26 at 10:33 (yellow line). Renewable generation at the time of the record was 43,399 MW and Wind/Solar curtailment was 2,148 MW."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The renewable penetration record of 86.77% was set on 3/18/26 at 10:33 (yellow line). Renewable generation at the time of the record was 43,399 MW and Wind/Solar curtailment was 2,148 MW.",
+   "checked": {
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-20",
+    "what": "The first page of the same paper gives the cut as 2,231 MW, so the two pages differ by 83 MW (computed).",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/04/13/8-System-Operations-Update.pdf"
+    ],
+    "said": "Renewable generation was recorded as 43,399 MW and wind/solar curtailment Board of Directors Meeting was 2,231 MW. ... Wind/Solar curtailment was 2,148 MW.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
      "day": "2026-12-22"
     }
    }
@@ -4635,6 +6696,55 @@
    }
   },
   {
+   "date": "2026-02-27",
+   "what": "The ACES project in Delta, Utah, which is to turn renewable power into hydrogen for storage and later use, is nearing completion, its supplier HydrogenPro said: 220 MW of electrolyzers, whose 40 units have all been run at full load, and two salt caverns that hold 150 GWh each.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "ACES Delta; Chevron New Energies; Mitsubishi Power; HydrogenPro; Intermountain Power Agency",
+   "sources": [
+    {
+     "url": "https://storage.mfn.se/839fffca-e7c5-413d-a297-f95c8cbd7e0d/220-mw-project-nearing-completion-will-secure-renewable-power-supply-to-california.pdf",
+     "title": "220 MW project nearing completion, will secure renewable power supply to California",
+     "page_age": "",
+     "passages": [
+      "The 220 MW ACES project in Utah, US, where HydrogenPro is exclusive supplier of electrolyzers, is nearing completion. This project is one of the world’s largest renewable hydrogen projects ... All 40 HydrogenPro electrolyzers have operated at 100% load across all units. ... stored in two huge salt caverns, each with a capacity of 150 gigawatt hours (GWh) of energy for dispatch back to the grid when needed."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "The 220 MW ACES project in Utah, US, where HydrogenPro is exclusive supplier of electrolyzers, is nearing completion. This project is one of the world’s largest renewable hydrogen projects ... All 40 HydrogenPro electrolyzers have operated at 100% load across all units. ... stored in two huge salt caverns, each with a capacity of 150 gigawatt hours (GWh) of energy for dispatch back to the grid when needed.",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-18",
+    "what": "On 18 May 2026 the plant had not yet reached substantial completion, which had been expected shortly before March 2025, a resolution of the Intermountain Power Agency says. The agency's budget, not the project, bills USD 115,879,000 of fixed hydrogen costs, to the hydrogen's buyer, the Los Angeles Department of Water and Power (LADWP).",
+    "pages": [
+     "https://www.utah.gov/pmn/files/1492089.pdf"
+    ],
+    "said": "all of the purchasers that are part of the hydrogen project which is LADWP. ... $115,879,000 in Fixed Hydrogen Costs for Conversion and Storage Capacity will be invoiced only to the Hydrogen Purchasers ... ACES I was required to commence making quarterly loan payments to the DOE in March 2025, shortly after the time that the ACES Facility was expected to be substantially complete ... Resolution No. IPA-2026-015 May 18, 2026 ... to date, the ACES Facility has not yet reached substantial completion",
+    "publisher": "Intermountain Power Agency",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-02-26",
    "what": "The California Public Utilities Commission adopted Decision 26-02-057, which orders retail electricity providers to procure 2,000 MW of net qualifying capacity by 2030, another 2,000 MW by 2031 and another 2,000 MW by 2032.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -4728,6 +6838,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v11",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-24",
+   "what": "Google and Xcel Energy agreed to add 1,400 MW of wind, 200 MW of solar and 300 MW of Form Energy's iron-air batteries to Xcel's grid for a new Google data center in Pine Island, Minnesota. Google pays all the costs of its electric service.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Google; Xcel Energy; Form Energy",
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
+     "title": "Google is coming to Minnesota and advancing clean energy goals",
+     "page_age": "",
+     "passages": [
+      "Pine Island, Minnesota will be the future home of a Google data center. ... Google will pay all costs associated with our electric service. ... The agreement includes adding an additional 1,400 megawatts (MW) of wind, 200 MW of solar and 300 MW of iron-air battery storage from Form Energy to Xcel’s grid"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Pine Island, Minnesota will be the future home of a Google data center. ... Google will pay all costs associated with our electric service. ... The agreement includes adding an additional 1,400 megawatts (MW) of wind, 200 MW of solar and 300 MW of iron-air battery storage from Form Energy to Xcel’s grid",
+   "checked": {
+    "by": "second reader, curt 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "The agreement needs the approval of Minnesota's utility commission. The state's Attorney General asked it not to approve until the risks to other customers are smaller, and said Xcel has not shown that Google will pay all the costs of the data center.",
+    "pages": [
+     "https://ag.state.mn.us/Office/Communications/2026/10/01_XCEL-Energy.asp"
+    ],
+    "said": "in response to Xcel Energy’s request to approve agreement for electric service to Pine Island data center ... Xcel has not shown that Google will pay all costs attributable to the data center during the ESA term. ... argues the PUC should not approve the ESA unless and until these risks are more fully mitigated",
+    "publisher": "Office of Minnesota Attorney General Keith Ellison",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
      "day": "2026-12-22"
     }
    }
@@ -4954,36 +7113,36 @@
   },
   {
    "date": "2025-12-22",
-   "what": "Alphabet agreed to buy Intersect for USD 4.75 billion in cash plus the assumption of debt, leaving out Intersect's operating assets in Texas and its operating and in-development assets in California.",
+   "what": "Alphabet agreed to buy Intersect for USD 4.75 billion in cash plus the assumption of debt. It left out Intersect's operating plants in Texas and its operating and planned ones in California, which stay an independent company backed by TPG Rise Climate, Climate Adaptive Infrastructure and Greenbelt Capital Partners.",
    "kind": "acquisition or merger",
    "rank": 1,
-   "parties": "Alphabet; Google; Intersect",
+   "parties": "Alphabet; Google; Intersect; TPG Rise Climate; Climate Adaptive Infrastructure; Greenbelt Capital Partners",
    "sources": [
     {
      "url": "https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx",
      "title": "Alphabet Announces Agreement to Acquire Intersect to Advance U.S. Energy Innovation",
      "page_age": "",
      "passages": [
-      "December 22, 2025 - Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition."
+      "Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition. Those assets continue to operate as an independent company, supported by existing investors TPG Rise Climate, Climate Adaptive Infrastructure, and Greenbelt Capital Partners."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt 3",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "December 22, 2025 - Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition.",
+   "read": "2026-12-22",
+   "said": "Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition. Those assets continue to operate as an independent company, supported by existing investors TPG Rise Climate, Climate Adaptive Infrastructure, and Greenbelt Capital Partners.",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt 3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -4994,10 +7153,10 @@
     ],
     "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments.",
     "publisher": "Alphabet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -5047,6 +7206,153 @@
     "checked": {
      "by": "second reader, curt_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-07-15",
+   "what": "South Dakota's utility commission approved a rate of Otter Tail Power made for heat batteries, Thermal Market Energy Pricing: for new thermal storage plants of at least 25 MW. Only the part of a plant's use that can be cut, its non-firm load, is tied to, and limited by, the output of a given wind or solar plant.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "South Dakota Public Utilities Commission; Otter Tail Power",
+   "sources": [
+    {
+     "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-017/EL25-017TariffRev.pdf",
+     "title": "Order Approving Tariff Revisions, Docket EL25-017",
+     "page_age": "",
+     "passages": [
+      "Otter Tail's proposed voluntary Thermal Market Energy Pricing (TMEP) tariff ... the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Otter Tail's proposed voluntary Thermal Market Energy Pricing (TMEP) tariff ... the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025.",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-19",
+    "what": "Antora and POET commissioned the 5 GWh heat battery at Big Stone City, which charges in periods of surplus local power under such a rate.",
+    "pages": [
+     "https://www.antora.com/insights/big-stone-release"
+    ],
+    "said": "announced the commissioning of Antora's 5 gigawatt-hour, multi-day thermal energy storage system at POET's Big Stone City, South Dakota bioprocessing facility. ... the rate allows the system to selectively and rapidly charge during periods of surplus local energy production",
+    "publisher": "Antora Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2025-07-15",
+   "what": "The heat battery at the POET ethanol plant in Big Stone City, South Dakota, is estimated to draw up to 155,000 kW from the grid. The state's utility commission approved its power supply agreement with Otter Tail Power. It runs 20 years: the firm part of its use is on the ordinary rate for large customers, the non-firm part on the new Thermal Market Energy Pricing. The key terms that depart from the standard are confidential.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "South Dakota Public Utilities Commission; Otter Tail Power; Antora Energy; POET",
+   "sources": [
+    {
+     "url": "https://puc.sd.gov/commission/dockets/electric/2025/el25-015/EL25-015ServiceAgreement.pdf",
+     "title": "Order Granting Approval of an Electric Service Agreement with Deviations, Docket EL25-015",
+     "page_age": "",
+     "passages": [
+      "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... with a 20-year term ... the customer would take service of its firm load via the Large General Service Tariff Section 10.04, and its non-firm load via the Company's new Thermal Market Energy Pricing Rider. Key deviations of the proposed ESA have been filed as confidential. ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... with a 20-year term ... the customer would take service of its firm load via the Large General Service Tariff Section 10.04, and its non-firm load via the Company's new Thermal Market Energy Pricing Rider. Key deviations of the proposed ESA have been filed as confidential. ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-07-15",
+    "what": "The agreement took effect on 1 August 2025.",
+    "pages": [
+     "https://puc.sd.gov/commission/dockets/electric/2025/el25-015/EL25-015ServiceAgreement.pdf"
+    ],
+    "said": "approved, effective August 1, 2025",
+    "publisher": "South Dakota Public Utilities Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2025-06-20",
+   "what": "The Governor of Texas signed Senate Bill 6, sent to him on 1 June 2025, and it took effect the same day.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Governor of Texas; Texas Legislature",
+   "sources": [
+    {
+     "url": "https://capitol.texas.gov/billlookup/Actions.aspx?Bill=SB6&LegSess=89R",
+     "title": "SB 6, 89th Legislature, actions",
+     "page_age": "",
+     "passages": [
+      "SB 6 by King ... Effective immediately ... 06/20/2025 ... Signed by the Governor ... 06/20/2025 ... Sent to the Governor ... 06/01/2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SB 6 by King ... Effective immediately ... 06/20/2025 ... Signed by the Governor ... 06/20/2025 ... Sent to the Governor ... 06/01/2025",
+   "checked": {
+    "by": "second reader, curt 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The utility commission has used it five times by 11 December 2026: twice for the Goodnight wind farm, once for a solar plant, once for Freestone Power Generation and last for the Comanche Peak nuclear plant.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59399_106_1708981.PDF"
+    ],
+    "said": "The six conditions proposed by ERCOT in this matter are consistent with the conditions the Commission has approved in the four other net metering cases that have proceeded to a final decision. ... Docket No. 58881, Order at Ordering Paragraph 1 (Apr. 23, 2026); Application of Freestone Power Generation, LLC ... Docket No. 58872, Order at Ordering Paragraph 1 (May 7, 2026) ... Order at Ordering Paragraph 1 (July 24, 2026); and Joint Application of West Texas Solar ... The Commission approves the proposed net metering arrangement in this proceeding",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -5291,6 +7597,153 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-05",
+   "what": "ERCOT's independent market monitor reported that full lines cut wind output in Texas by 4.2% in 2023, after 5% in 2022, and close to 3% of solar output in 2023, when solar plants made about 33,733 GWh.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf",
+     "title": "2023 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed to manage congestion caused by solar resources."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed to manage congestion caused by solar resources.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-05",
+    "what": "In 2024 more than 4% of wind output and nearly 6% of solar output was curtailed.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf"
+    ],
+    "said": "Wind generation grew by 3.9% from 2023 to 2024, with more than 4% of output curtailed due to congestion. Solar generation grew more sharply, increasing by 62% with nearly 6% of that output curtailed.",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-05",
+   "what": "ERCOT's independent market monitor reported that solar plants in Texas made 24,200 GWh in 2022 and that a further 9% was curtailed because of full lines.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2023/05/2022-State-of-the-Market-Report_Final_060623.pdf",
+     "title": "2022 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "total solar production in 2022 was 24,200 GWh and an additional 9% was curtailed to manage congestion caused by solar resources."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "total solar production in 2022 was 24,200 GWh and an additional 9% was curtailed to manage congestion caused by solar resources.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-05",
+    "what": "The share fell to close to 3% in 2023.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf"
+    ],
+    "said": "close to 3% of that production was curtailed to manage congestion caused by solar resources",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-02-24",
+   "what": "The contract behind the USD 20.70 per MWh for curtailed wind power is older than Soluna's purchase of the farm. The Briscoe Wind Farm, then owned by others, agreed on 24 February 2023 to sell a growing part of its power to a cooperative, Golden Spread Electric, which pays the ERCOT price for energy and USD 20.70 per MWh for curtailed energy.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Briscoe Wind Farm; Golden Spread Electric Cooperative",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226028986/ex99-1.htm",
+     "title": "Briscoe Wind Farm, LLC, audited financial statements, 2025 and 2024",
+     "page_age": "",
+     "passages": [
+      "On February 24, 2023, the Company executed a Power Purchase Agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. ... The customer is invoiced monthly an amount equal to energy multiplied by the variable market rate as published by ERCOT and all curtailed energy multiplied by a rate of $20.70/MWh. ... During 2025 and 2024, the Company derived 71% and 66% of its revenues from its PPA."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On February 24, 2023, the Company executed a Power Purchase Agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. ... The customer is invoiced monthly an amount equal to energy multiplied by the variable market rate as published by ERCOT and all curtailed energy multiplied by a rate of $20.70/MWh. ... During 2025 and 2024, the Company derived 71% and 66% of its revenues from its PPA.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The cooperative sells the power on, through a second one, to Soluna's Dorothy data centers. Since April 2026 Soluna owns the farm as well.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Since February 2023, Briscoe has sold electricity under a power purchase agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. (“GSEC”). GSEC resells this electricity to Lighthouse Electric Cooperative, Inc. (“LHEC”), which sells it to the Company’s Project Dorothy data centers",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
      "day": "2026-12-22"
     }
    }

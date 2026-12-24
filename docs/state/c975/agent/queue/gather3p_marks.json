@@ -1,0 +1,114 @@
+{
+ "by": "second reader, queue 3p",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "Note: \"the shares are not published\" is the filler's reading; the page gives no shares and says nothing of who else owns the company."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Note: the complaint is the states' account; its section on this deal is headed \"The First Settlement Agreements\"."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The day is wrong, by the complaint's own slip (\"Two days after announcing the Invenergy deal\"). The Interior Department's release is dated 29 June 2026, and it gives the sum: a lease valued at USD 129 million, a partial reimbursement, which Duke Energy will reinvest in generating capacity for its customers in the Carolinas (https://www.doi.gov/node/67266)."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Note: the state's own sentence is on the page. The event it stands on has a wrong day: 29 June 2026, see e2."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The claim has the Southwest Power Pool's study group itself leave on seeing its results. The page says that a number of its projects dropped once they saw their study results, not the whole group. The rest of the cell agrees with the page."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Note: the issues between agree: 1.96 to 2.01 TW from late August to mid November."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Note: that the charge is published before each year's requests stands in a commissioner's concurrence, not in the order's own findings; for the first window the charge comes after the window has opened, as the claim's last sentence implies."
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "The board's step of 17 November is on the page, but it is not what followed the event, which ends on the first charge being still to come. The operator's own page for the process now lists \"GRID-C_Official_Rates_Posting\" among its documents (https://www.spp.org/engineering/consolidated-planning-process/), so the first charge has been posted, and by the order the first window closes 60 days after that. The state should say so; the day of the posting is not on that page, and the rates file could not be read."
+  },
+  "e8": {
+   "mark": "right",
+   "why": "Note: the page has more: for groups after the transition one, an exit after the Phase Two study agreement and before the facilities study costs twice the Phase Two deposit, the cap is higher, and there are further grounds on which nothing is owed."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Note: that the charge starts only with the facilities study agreement for this group stands in the rate schedules, the page of e8."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "The event names two means, and only one of them is from studies of 2018 to 2024: the USD 219 per kW of projects lately withdrawn. The USD 213 per kW is of gas projects that completed their studies in 2011 to 2017, so \"the means are of the costs quoted in studies of 2018 to 2024\" does not hold."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

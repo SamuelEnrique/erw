@@ -1,0 +1,75 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-01-13",
+   "what": "The Sacramento Municipal Utility District (SMUD) and Calpine announced that they had extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "SMUD; Calpine",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+   "title": "SMUD and Calpine extend geothermal power agreement",
+   "said": "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042.",
+   "publisher": "Sacramento Municipal Utility District",
+   "state": {
+    "is": "final",
+    "date": "2026-01-13",
+    "what": "The agreement is reached: SMUD's purchase rises in steps from 100 MW to 150 MW, and the contract runs through 2042.",
+    "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+    "publisher": "Sacramento Municipal Utility District",
+    "said": "SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://puc.nv.gov/",
+   "why": "its robots file disallows it (Nevada commission's docket on NV Energy's 2026 resource plan)"
+  },
+  {
+   "url": "https://www.zanskar.com/",
+   "why": "its robots file shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.squareonelabs.com/",
+   "why": "its robots file cannot be read (lead of TerraWave's round)"
+  },
+  {
+   "url": "https://doral-energy.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.humbaventures.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.clocktowerventures.com/portfolio",
+   "why": "its robots file cannot be read, HTTP 202"
+  },
+  {
+   "url": "https://www.susquehannasustainable.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index",
+   "why": "EDGAR's full text search: its robots file answers HTTP 403, so no Form D could be searched by name"
+  }
+ ],
+ "press_only": [
+  "TerraWave Energy: the round led by Square One Labs, with Ormat New Ventures, Trust Ventures, Doral Energy-Tech Ventures and UP.Partners: https://www.thinkgeoenergy.com/terrawave-raises-22m-to-fund-laser-drilling-technology-for-geothermal/",
+  "Critical Energy: that Susa Ventures and Upfront Ventures led, and the split of USD 19 million of seed equity and USD 3 million of venture debt from Silicon Valley Bank: https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/"
+ ],
+ "not_found_events": [
+  "The Nevada commission's decision of December 2026 on NV Energy's resource plan: puc.nv.gov cannot be read, and NV Energy's news page and its filings as read do not tell of it",
+  "SMUD's board papers of November and December 2025 with the contract's yearly cost: the addresses a search gives answer HTTP 404 since smud.org was rebuilt",
+  "The law's schedule on an IRS page: the IRS pages on 45Y and 48E still give the phase-out as it stood before the law (the later of 2032 or an emissions test); the instructions to Forms 7211 and 3468 and Notices 2025-42 and 2026-15 do not state it"
+ ]
+}

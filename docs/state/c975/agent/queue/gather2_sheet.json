@@ -1,0 +1,349 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "E Source: what it does in the niche: Serves utilities. In August 2026 it bought Aneden Consulting, to strengthen what it offers utilities, developers and hyperscalers (the largest data center companies) in interconnection due diligence and compliance work. (as of 2026-08-24)",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... This acquisition strengthens E Source's ability to guide utilities, developers and hyperscalers through interconnection due diligence and compliance work ... Aneden will be part of E Source's growing Grid Engineering and Interconnection solution area."
+  },
+  {
+   "id": "c1.status",
+   "claim": "E Source: is Private, today",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "E Source: is owned by Align Capital Partners",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Aneden Consulting: what it does in the niche: A power systems engineering firm founded in 2017 that works on interconnection for grid operators, transmission owners, independent power producers and renewable developers. (as of 2026-08-26)",
+   "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
+   "said": "Founded in 2017, Aneden Consulting is a power systems engineering firm serving transmission asset owners, independent system operators, regional transmission organizations, independent power producers, and renewable energy developers across the United States and Canada."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Aneden Consulting: is Subsidiary, today",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "E Source (the \"Company\") has acquired Aneden Consulting"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Aneden Consulting: is owned by E Source, which bought it in August 2026",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Critical Loop: what it does in the niche: A neighbor of the niche: it sets up batteries, generation and its own power controller at industrial sites, so that they can run or expand while the grid connection is still years away. (as of 2026-04-13)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. Critical Loop's approach couples flexible interconnection with microgrids to close that gap to days or weeks. The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Critical Loop: is Private, today",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Critical Loop: its named investors include Conifer Infrastructure Partners and Hanover (leads of the Series A), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Critical Loop: its latest funding round is Series A, USD 26 million, 2026-04-13, from Conifer Infrastructure Partners and Hanover (leads), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "LOS ANGELES, California (April 13, 2026) ... Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Halcyon: what it does in the niche: A neighbor of the niche: it turns the filings of utility regulators and other public energy documents into data that can be searched, for developers, utilities and investors. (as of 2026-03-16)",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "These documents contain insights that are mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale. ... the platform transforms previously unstructured text into searchable, traceable, and analysis-ready d"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Halcyon: is Private, today",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Halcyon: its named investors include Energize Capital (lead of the Series A), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Halcyon: its latest funding round is Series A, USD 21 million, 2026-03-16, from Energize Capital (lead), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-06-06: A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. The notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "Filed 06/06/26 ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration ... Second, a taxpayer can establish eligibility by \"pay[ing] or incur[ring] . . . five percent or more of the total cost of the facility\" before the statutory deadline. ... The Notice's elimination of the Five Percent Safe Harbor is a significant change in the IRS's position"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. The notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.\" is done, and nothing later changed it: The ruling is made. The IRS must take up the faults the court found, and the court said that it may then adopt new guidance.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "on remand, the Defendants will be required to address the deficiencies the Court has identified. In doing so, they may decide to adopt new substantive guidance on the meaning of \"beginning of construction,\""
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-07-04: The construction deadline that Public Law 119-21 set for wind and solar projects passed. A project that had not begun construction by 4 July 2026 earns the clean electricity credits only if it is in service by the end of 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "Under current law, two significant tax credits for new clean energy projects are available only for projects that either begin construction on or before July 4, 2026, or are completed and placed in service on or before December 31, 2027. See 26 U.S.C. §§ 45Y, 48E (as amended by Pub. L. No. 119-21"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The construction deadline that Public Law 119-21 set for wind and solar projects passed. A project that had not begun construction by 4 July 2026 earns the clean electricity credits only if it is in service by the end of 2027.\" is done, and nothing later changed it: The deadline is in the statute and stands. What counts as starting is less settled: the IRS notice that had narrowed it was vacated by a federal court on 6 June 2026, four weeks before the deadline.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "Filed 06/06/26 ... the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-13: FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.",
+   "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.\" was followed on 2026-06-29: The first window for new projects under the process opened in April 2026. In June the operator said that a committee would take up the transition study in October, after which the charges could be published.",
+   "url": "https://blog.spp.org/post/grid-c-key-to-success-of-spp-s-consolidated-planning-progress",
+   "said": "The first CPP window for new project applications was opened in April ... is expected to take up the 2026 ITP and CPP transition study portfolio at its October meeting. This will be another key step in advancing CPP implementation and will allow the publishing of the GRID-C rates."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late, and a fee known in advance. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months. Each organization is then to publish a fixed fee per megawatt for each planned connection point, study projects with a single decision point and security that is not refunded, and charge those that withdraw once their full cost is known enough to deter speculative projects. The new process must be filed within two years of the act. FERC may find that an organization's present process already complies.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... shall issue a rule requiring each Transmission Organization to file ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects ... filed with the Commission not later than 2 years after the date of enactment ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late, and a fee known in advance. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months. Each organization is then to publish a fixed fee per megawatt for each planned connection point, study projects with a single decision point and security that is not refunded, and charge those that withdraw once their full cost is known enough to deter speculative projects. The new process must be filed within two years of the act. FERC may find that an organization's present process already complies.\" is done, and nothing later changed it: The President signed the Act into law on 3 December 2026.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-12-03: Congress told FERC to start a rulemaking within one year that has transmission providers share and use, where fitting, computing tools such as automation and artificial intelligence to assess connection requests and speed up the studies. It is section 2110 of the act that also orders withdrawal penalties.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Congress told FERC to start a rulemaking within one year that has transmission providers share and use, where fitting, computing tools such as automation and artificial intelligence to assess connection requests and speed up the studies. It is section 2110 of the act that also orders withdrawal penalties.\" is done, and nothing later changed it: The President signed the Act into law on 3 December 2026.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-08-27: GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.",
+   "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
+   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.\" was followed on 2026-11-18: Part of Bonneville's exit was undone in the data. GridTracker reported on 18 November 2026 that 32 Bonneville requests had returned to active status. It gave no reason in that line.",
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "said": "Nov 18, 2026 ... The non-CAISO West's active queue grew to about 466 GW (accounts for 32 BPA requests returning to active status in the data)"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-09-01: BPA said that the first phase of its transition study needs no second round. It had taken until 14 August 2026, more than four weeks longer than expected, to check the papers in which customers show again that they are ready to go on.",
+   "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20260901-schedule-adjustment-for-issuance-of-updated-large-generator-interconnect",
+   "said": "a Cluster Re-Study of the Phase One Cluster Study is not needed. ... due to the high volume and complexity of the customer redemonstration cures and validations, this work was not completed until Aug. 14, more than four weeks later than expected."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"BPA said that the first phase of its transition study needs no second round. It had taken until 14 August 2026, more than four weeks longer than expected, to check the papers in which customers show again that they are ready to go on.\" was followed on 2026-12-02: The transition group is now in the second phase of its study.",
+   "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+   "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-07-14: Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. Those that began operating had waited a median of 4.8 years, down from 5.5.\" was followed on 2026-12-02: The queue stood at about 2.00 TW in 8,771 projects on 2 December 2026, a little under the 2.01 TW of the issue before. Withdrawals in the period were 7.1 GW in 42 projects.",
+   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+   "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-08-12: The national interconnection queue passed 2 terawatts (TW) again, but because of a listing and not of new growth: PJM's first cycle under its reformed process entered GridTracker's data at once. The total stood at 2.01 TW in 9,068 projects, against 1.79 TW in 8,335 two weeks before.",
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
+   "said": "Aug 12, 2026 ... With PJM's first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The national interconnection queue passed 2 terawatts (TW) again, but because of a listing and not of new growth: PJM's first cycle under its reformed process entered GridTracker's data at once. The total stood at 2.01 TW in 9,068 projects, against 1.79 TW in 8,335 two weeks before.\" was followed on 2026-12-02: The total has hardly moved since: about 2.00 TW in 8,771 projects on 2 December 2026.",
+   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+   "said": "Dec 02, 2026 ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-08-24: E Source, a utilities company owned by Align Capital Partners, bought Aneden Consulting, an engineering firm for grid connection studies and compliance founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... As interconnection queues continue to grow nationwide amid surging power demand, Aneden Consulting's deep technical expertise has become increasingly valuable to utilities and developers alike. Founded in 2017"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"E Source, a utilities company owned by Align Capital Partners, bought Aneden Consulting, an engineering firm for grid connection studies and compliance founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.\" is done, and nothing later changed it: The purchase is done: Aneden's law firm reported on 26 August 2026 that it had acted for it.",
+   "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
+   "said": "08/26/2026 ... Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-09-24: FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01. The case turned on the corrected computer model of the plant, which showed that only its 300 MW of fuel cells would be stable, and not its nuclear and gas units. FERC found that an applicant has only one chance to correct the faults PJM first finds.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Cycle 01 ... entitle the Applicant to only one opportunity to cure PJM's initial deficiency notice ... PJM found that Oklo's cure model only demonstrated that the 300 MW IBR (fuel cell) portion of the 750 MW facility would be stable, rather than showing that the entire 750 MW Project, including the nuclear and natural gas units would be stable."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01. The case turned on the corrected computer model of the plant, which showed that only its 300 MW of fuel cells would be stable, and not its nuclear and gas units. FERC found that an applicant has only one chance to correct the faults PJM first finds.\" was followed on 2026-11-06: Oklo told its investors of the loss in its report for the third quarter of 2026. It calls the project an early-stage one in Virginia, separate from its application for a campus in Ohio.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+   "said": "We have experienced an adverse outcome in this process. FERC denied our complaint challenging PJM Interconnection, L.L.C.'s (\"PJM\") withdrawal of an interconnection request for an early-stage potential project in Virginia. That proceeding concerned a request separate from the Ohio campus application. ... Date: November 6, 2026"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-02: Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones. PacifiCorp's projects weigh most in these means. The quote is not the developer's final cost: the part for the wider network, 85% of the total in those years, is often paid back over up to 20 years, but only to a project that is built.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "(e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects. ... PAC statistics heavily influence the ... rising from 35% in ... the 2000s to 85% in"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones. PacifiCorp's projects weigh most in these means. The quote is not the developer's final cost: the part for the wider network, 85% of the total in those years, is often paid back over up to 20 years, but only to a project that is built.\" is done, and nothing later changed it: The report stands as published. The areas differ widely: for projects with completed studies the recent mean was lowest at Bonneville, USD 56 per kW, and highest at Duke Energy Carolinas, USD 497.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "Recent average interconnection costs ... for complete projects are lowest in BPA ($56/kW) and highest in DEC ($497/kW)."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-06-12: CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.",
+   "url": "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf",
+   "said": "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.\" was followed on 2025-07-29: CAISO's report to FERC of 29 July 2025 counts the same 145 projects (computed) as qualified: 96 deliverable, 1 merchant deliverable, 39 energy only and 9 energy only without repayment.",
+   "url": "https://www.caiso.com/documents/jul-29-2025-informational-report-on-cluster-15-interconnection-process-enhancements-2023-er24-2671.pdf",
+   "said": "2. Qualifying Generating Facilities Deliverable: 96 Merchant Deliverable: 1 Energy Only: 39 Energy Only Non-Reimbursable: 9",
+   "computed": [
+    {
+     "figure": "145",
+     "how": "96 + 1 + 39 + 9"
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-06: In Texas a generator does not pay for the wider grid upgrades its connection calls for, Berkeley Lab noted. ERCOT's approach, known as connect and manage, differs from other regions, and the lab calls it one likely reason why more requests there reach a signed agreement.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"In Texas a generator does not pay for the wider grid upgrades its connection calls for, Berkeley Lab noted. ERCOT's approach, known as connect and manage, differs from other regions, and the lab calls it one likely reason why more requests there reach a signed agreement.\" is still open as of 2026-06: The approach is still in use, by the same report.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "ERCOT maintains its unique \"Connect and Manage\" model of interconnection, and continues to refine and automate study processes"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2025-10-01: BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request, or if the project's own upgrade cost rose by more than 40% between study reports, or by more than 100% from the last cluster report to the facilities study. BPA may also waive the charge for good cause.",
+   "url": "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Transmission-Rate-Schedules-and-GRSPs.pdf",
+   "said": "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs ... in the most recent Facilities Study report issued to the Interconnection Customer prior to withdrawal increased by more than 100 percent ... BPA may, in its sole discretion, waive or reduce a GIW Charge if requested by the Interconnection Customer for good cause shown."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request, or if the project's own upgrade cost rose by more than 40% between study reports, or by more than 100% from the last cluster report to the facilities study. BPA may also waive the charge for good cause.\" is still open as of 2026-12-02: The transition group has not reached the stage at which the charge starts: it is still in Phase Two of its study.",
+   "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+   "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-10-21: PacifiCorp's window for its Cluster 6 closed. By GridTracker's report of 18 November 2026 the group held 100 active requests for about 15 GW, and 19 more, for roughly 1.9 GW, had withdrawn before they even appeared in the queue data. It is smaller than the clusters before it.",
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "said": "Nov 18, 2026 ... This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp's previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"PacifiCorp's window for its Cluster 6 closed. By GridTracker's report of 18 November 2026 the group held 100 active requests for about 15 GW, and 19 more, for roughly 1.9 GW, had withdrawn before they even appeared in the queue data. It is smaller than the clusters before it.\" is still open as of 2026-11-18: The cluster was in PacifiCorp's queue, as GridTracker's report of 18 November 2026 shows.",
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "said": "Nov 18, 2026 ... PacifiCorp posted requests from their generator interconnection Cluster 6. This cluster includes 100 active requests"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It counts as a large load one of 75 megawatts (MW) or more. For Batch Zero the rule names no amount of security per MW: it works on what a load posted under ERCOT's Planning Guide. A load that had still to be studied and withdraws after it was allotted capacity gives up 20% of the security on that capacity, and one that ERCOT had classed as committed by its security gives up 50%. A load that neither withdraws in time nor signs an agreement may lose it all.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "equal to or exceeds 75 MW ... effective 10/08/2026 (P-58481) ... (h) Batch zero load. (1) Financial security posted under ERCOT Planning Guide Section 9 ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It counts as a large load one of 75 megawatts (MW) or more. For Batch Zero the rule names no amount of security per MW: it works on what a load posted under ERCOT's Planning Guide. A load that had still to be studied and withdraws after it was allotted capacity gives up 20% of the security on that capacity, and one that ERCOT had classed as committed by its security gives up 50%. A load that neither withdraws in time nor signs an agreement may lose it all.\" is still open as of 2026-12-16: Leaving before the study costs less: loads may withdraw or shrink until 29 January 2027 and get the security on what they give up back, less what they owe. ERCOT's schedule puts the last day to commit after the study at 7 December 2027.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Filed Date - 2026-12-16 ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-09-19: ERCOT's question sheet for loads still to be studied in Batch Zero puts the security each must have posted at USD 50,000 per MW of its peak demand.",
+   "url": "https://www.ercot.com/files/docs/2026/09/18/RFI_Verification_Studied_Question_Reference_19092026.pdf",
+   "said": "Published 9/19/2026 ... it posted financial security for system upgrades equal to $50,000 per MW of its peak Demand in its most recent Load Commissioning Plan (LCP), as required by Planning Guide Section 9.2.1.2(1)(c)."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"ERCOT's question sheet for loads still to be studied in Batch Zero puts the security each must have posted at USD 50,000 per MW of its peak demand.\" was followed on 2026-12-17: After the check 136 loads of this kind qualified, asking for 107,296 MW, and 6 were disqualified.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "December 17, 2026 ... Studied: 136 (40%) ... Studied: 107,296 (60%) ... Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied)"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-09-19: For loads that count as committed because of the security they posted, ERCOT's question sheet shows no single price per MW. The local grid company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was needed.",
+   "url": "https://www.ercot.com/files/docs/2026/09/18/RFI_Verification_F_Question_Reference_19092026.pdf",
+   "said": "(2) Legacy LLIS-based cost estimate: the amount was based on the cost estimate for Transmission Facility improvements identified in the LLIS report that would not be required but for the ILLE's Large Load; or $50,000 per MW peak Demand if those improvements were identified but not costed; or $0 if no such improvements were identified."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"For loads that count as committed because of the security they posted, ERCOT's question sheet shows no single price per MW. The local grid company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was needed.\" was followed on 2026-12-10: ERCOT's audit qualified 14 loads of this kind, for 6,183 MW, and disqualified none.",
+   "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+   "said": "Base load - 9.2.1.1(1)(f) 14 6,183 0 0"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-04-13: Critical Loop, which puts batteries, generation and controls at industrial sites that wait for a grid connection, raised a USD 26 million Series A led by Conifer Infrastructure Partners and Hanover. Its equity and debt to date come to USD 49 million.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "LOS ANGELES, California (April 13, 2026) ... today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover ... The raise brings total committed equity and debt funding to date for the company to $49 million ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Critical Loop, which puts batteries, generation and controls at industrial sites that wait for a grid connection, raised a USD 26 million Series A led by Conifer Infrastructure Partners and Hanover. Its equity and debt to date come to USD 49 million.\" is done, and nothing later changed it: The round was announced as raised.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Critical Loop Raises $26M Series A to Accelerate Grid Interconnection"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-03-16: Halcyon, which turns utility regulators' filings into searchable data for energy developers and investors, raised a USD 21 million Series A led by Energize Capital.",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Halcyon, which turns utility regulators' filings into searchable data for energy developers and investors, raised a USD 21 million Series A led by Energize Capital.\" is done, and nothing later changed it: The lead investor announced the round as made; one of its partners joins the board.",
+   "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+   "said": "Energize partner Tyler Lancaster will join the Halcyon board"
+  }
+ ]
+}

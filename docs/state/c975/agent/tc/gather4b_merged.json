@@ -1,0 +1,18 @@
+{
+ "kept": 4,
+ "dropped": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-16: Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.",
+   "mark": "wrong",
+   "why": "The page never says the seven units are gas units: it says 'seven additional generation units and three batteries' and names no fuel for them. Every other part of the claim is on the page. Entergy's quarterly report of 2 November 2026 calls them combined cycle combustion turbines, so either drop the word gas or cite that report for it."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2022-12: PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all, in a case that Idaho National Laboratory's guide dates to about 2021. Rewiring was estimated at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile.",
+   "mark": "wrong",
+   "why": "The case did not happen on the day given: the guide gives 2021 as the approximate year of PPL's installation, and December 2022 is when the guide was published, which this page does not show (the OSTI record in e3.state does). Date the event 2021, or make the publication of the guide the event. The figures are all on the page."
+  }
+ ],
+ "pointers": []
+}

@@ -1,0 +1,43 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "LandGate: is Subsidiary, today",
+   "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+   "said": "today announced the acquisition of LandGate."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "LandGate: is owned by Wood Mackenzie, which announced the purchase on 24 June 2026",
+   "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+   "said": "Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-09-28: PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "prior to Phase I of the corresponding Cycle, and only valid New Service Requests will proceed past the Application Phase ... Cycle 01 Phase I System Impact Study ... PJM asserts that Phase I already began as of September 28, 2026"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.\" is still open as of 2026-12-17: The phase is not finished: PJM moved the posting of its results to 26 March 2027.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "Cycle 01 Phase I System Impact Study results, with the modified Cycle 01 schedule reflecting a new date of Friday, March 26, 2027"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06-24: Wood Mackenzie, the energy data and research company, bought LandGate, whose data on land and grid capacity developers use to choose sites. The price was not disclosed.",
+   "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+   "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Wood Mackenzie, the energy data and research company, bought LandGate, whose data on land and grid capacity developers use to choose sites. The price was not disclosed.\" is done, and nothing later changed it: Wood Mackenzie says in its release that it has acquired LandGate.",
+   "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+   "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels"
+  }
+ ]
+}

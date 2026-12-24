@@ -1,0 +1,31 @@
+clean
+LOOK AT
+- a constant: sum 'yrs': 12, months in a year
+- a constant: sum 'bill_w': 100, MW, the size of the example project
+- a constant: sum 'bill_w': 1000, kW in a MW
+- a constant: sum 'bill_w': 1e+06, dollars in a million
+- a constant: sum 'net_w': 100, percent
+- a constant: sum 'f5_w': 100, percent
+- a constant: sum 'f10_w': 100, percent
+- a constant: sum 'f20_w': 100, percent
+- a constant: sum 'bill_a': 100, MW, the size of the example project
+- a constant: sum 'bill_a': 1000, kW in a MW
+- a constant: sum 'bill_a': 1e+06, dollars in a million
+- a constant: sum 'net_a': 100, percent
+- a constant: sum 'f5_a': 100, percent
+- a constant: sum 'f10_a': 100, percent
+- a constant: sum 'f20_a': 100, percent
+- a constant: sum 'bill_c': 100, MW, the size of the example project
+- a constant: sum 'bill_c': 1000, kW in a MW
+- a constant: sum 'bill_c': 1e+06, dollars in a million
+- a constant: sum 'net_c': 100, percent
+- a constant: sum 'f5_c': 100, percent
+- a constant: sum 'f10_c': 100, percent
+- a constant: sum 'f20_c': 100, percent
+- a constant: sum 'auc': 100, MW, the size of the example project
+- a constant: sum 'auc': 1e+06, dollars in a million
+- a constant: sum 'bzsec': 1e+09, dollars in a billion
+- a constant: sum 'bzl': 100, percent
+- a constant: sum 'f20kw': 1e+06, dollars in a million
+- a constant: sum 'f20kw': 100, MW, the size of the example project
+- a constant: sum 'f20kw': 1000, kW in a MW

@@ -1,0 +1,102 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "gatherer, curt 4pb",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The California region, which counts Los Angeles and two other areas",
+   "date": "2026-10",
+   "what": "The California region, which counts Los Angeles and two other areas beside CAISO's, took in approximately 950 MW more from its neighbors on net in April to June 2026 than a year earlier, 53 percent more, CAISO's market monitor reported. Within the region hydropower fell by about 450 MW, or 11 percent, and solar output by 170 MW, or 2 percent; the monitor calls these two figures, in its section on renewable power, preliminary. Output from natural gas fell in all hours, and average demand by 1.1 percent.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "title": "2026 Second Quarter Report on Market Issues and Performance",
+   "said": "Average load in California decreased by 1.1 percent ... Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent) ... Figures and data provided in this section are preliminary and may be subject to change. ... California includes BANC, CAISO, LADWP, and TIDC. ... Natural gas generation decreased in all hours in the California region ... net interchange after dynamic transfers (red line) increased in California, the Desert Southwest, and the Intermountain West by approximately 950 MW (53 percent)",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September the same measure was up by only approximately 30 MW, or 1 percent.",
+    "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+    "said": "In comparing the third quarters of 2025 and 2026, net interchange after dynamic transfers (red line) increased in California and the Desert Southwest by approximately 30 MW (1 percent) and 250 MW (29 percent), respectively.",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "The 150 MW Briscoe Wind Farm in West Texas, running since",
+   "date": "2026-06-17",
+   "what": "The 150 MW Briscoe Wind Farm in Briscoe County, Texas, running since 13 November 2015, took in USD 8,950,927 in 2025. Running and maintaining it cost USD 7,024,449, rent USD 695,668, property taxes USD 340,901 and general costs USD 210,157, which left USD 679,752 (computed) before depreciation and interest. After both it lost USD 14,773,838. Its federal tax credits for wind power passed to its members of that time, 99% to Class A and 1% to Class B; they sold the whole farm to Soluna Holdings on 1 April 2026.",
+   "kind": "record or published count",
+   "parties": "Briscoe Wind Farm; Soluna Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226028986/ex99-1.htm",
+   "title": "Briscoe Wind Farm, LLC, audited financial statements, 2025 and 2024",
+   "said": "Total revenue 8,950,927 7,971,788 Operating expenses Operations and maintenance 7,024,449 5,010,134 Depreciation and accretion 7,190,751 7,177,291 Rent 695,668 651,727 Property taxes 340,901 451,653 General and administrative 210,157 319,976 ... Net loss $ (14,773,838 ) $ (14,973,110 ) ... On April 1, 2026, subsequent to the balance sheet date of December 31, 2025, the members of the Company completed the sale of 100% of the Company’s membership interests to Soluna Holdings, Inc. ... Briscoe County, Texas with an aggregate generation capacity of approximately 150 megawatts ... occurred on November 13, 2015. ... Included in the items passed through are the Production Tax Credits (“PTCs”), which are federal incentives ... The Company allocates PTCs 99% to its Class A members and 1% to its Class B member.",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "In its first six months under Soluna, April to September 2026, the farm brought in USD 960 thousand from outside the company and cost USD 7,273 thousand to run, before depreciation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Wind energy generation revenue 594 - 960 - ... Cost of wind energy generation revenue, exclusive of depreciation 5,020 - 7,273 - ... On April 1, 2026, the Company acquired 100% of the membership interests in Briscoe Wind Farm, LLC",
+    "publisher": "Soluna Holdings"
+   },
+   "computed": [
+    {
+     "figure": "679,752",
+     "how": "8,950,927 - 7,024,449 - 695,668 - 340,901 - 210,157"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "By Berkeley Lab's model of each plant, West Texas accounted for approximately half of the solar energy curtailed on the Texas grid, ERCOT, in 2025, down from about two-thirds in 2024, as the cuts spread to the grid's South and North zones.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 2,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "title": "Utility-Scale Solar, 2026 Edition",
+   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) ... West Texas accounted for approximately half of modeled plant-level curtailed energy in 2025, down from about two-thirds in 2024 as curtailment became more geographically dispersed across the South and North zones.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Within West Texas, the lab says, the Panhandle, where lines limit what can be sent out, and other areas rich in renewable power have low or negative local prices.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+    "said": "Within West Texas, the export-constrained Panhandle and other renewable-rich areas experience low or negative local prices.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "Berkeley Lab matched what U.S. solar plants earn with what they",
+   "date": "2026-10",
+   "what": "Berkeley Lab set its estimate of the wholesale value of U.S. solar plants without batteries, for energy and capacity, against their cost, by the year they opened. After tax credits, value less cost came to USD 0 per MWh for plants of 2023 and USD 3 for plants of 2024, on a national average.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "title": "Utility-Scale Solar, 2026 Edition",
+   "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits). ... We estimate the wholesale market value for each utility-scale PV project larger than 1 MW",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The lab has only preliminary data for the cost of plants opened in 2024 and 2025, and says that its findings may shift.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+    "said": "LCOE estimates depicted here do not include tax credit benefits. Only preliminary data is available for new solar projects coming online in 2024 and 2025. Findings may shift as more final EIA Capex and project-specific performance data become available.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  }
+ ],
+ "permission": []
+}

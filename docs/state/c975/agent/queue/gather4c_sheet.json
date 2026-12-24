@@ -1,0 +1,25 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments, which lists it in its portfolio",
+   "url": "https://www.activeimpactinvestments.com/portfolio",
+   "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-08-10: CLAI Ventures' investment in Piq Energy was announced on 10 August 2026, in an article by CLAI Ventures that Piq's news page lists. The page gives no sum for it, and the only funding round it lists is the USD 5 million seed round announced on 8 July 2026.",
+   "url": "https://www.piqenergy.com/article",
+   "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"CLAI Ventures' investment in Piq Energy was announced on 10 August 2026, in an article by CLAI Ventures that Piq's news page lists. The page gives no sum for it, and the only funding round it lists is the USD 5 million seed round announced on 8 July 2026.\" is done, and nothing later changed it: The announcement stands on the news page, and no later round is listed there.",
+   "url": "https://www.piqenergy.com/article",
+   "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement"
+  }
+ ]
+}

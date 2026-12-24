@@ -1,0 +1,21 @@
+clean
+LOOK AT
+- a constant: sum 'days_orders': 16, days from 12 to 28 February 2027
+- a constant: sum 'days_orders': 31, days of March 2027
+- a constant: sum 'craig_cf': 6552, hours of January to September
+- a constant: sum 'camp_cf26': 7296, hours of January to October
+- a constant: sum 'camp_cf25': 7296, hours of January to October
+- a constant: sum 'cul_max': 7296, hours of January to October
+- a constant: sum 'sch_q1': 90, days of the first quarter
+- a constant: sum 'sch_q2': 91, days of the second quarter
+- a constant: sum 'sch_q3': 92, days of the third quarter
+- a constant: sum 'camp_lo': 518, days from 1 May 2025 to 30 September 2026
+- a constant: sum 'camp_hi': 488, days from 31 May 2025 to 30 September 2026
+- a constant: sum 'cen_total': 9.6, USD million, half of the claim: the USD 9,600,000 of S41
+- a constant: sum 'mer_c2027': 365, days of 2027
+- a constant: sum 'mer_c2028': 366, days of 2028
+- a constant: sum 'mer_c2029': 365, days of 2029
+- a constant: sum 'mer_c2030': 365, days of 2030
+- a constant: sum 'fed4': 78, USD million, Warrior Run, the USD 78,000,000 of S38
+- a constant: sum 'fed4': 89, USD million, the Alaska design, the USD 89,000,000 of S38
+- a constant: sum 'fed4': 35, USD million, Ghent, the USD 35,000,000 of S53

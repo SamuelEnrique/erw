@@ -1,0 +1,91 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "gatherer, tc 4b",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "PowerWorld",
+   "role": {
+    "value": "Makes Simulator, a program that solves power flows for systems of up to 500,000 buses, and sells it from a public price list that starts at USD 11,000",
+    "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+    "said": "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package.",
+    "publisher": "PowerWorld Corporation",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "its home and price pages, read 22 December 2026: none is given",
+    "owner": "its home and price pages, read 22 December 2026: none is given",
+    "round": "its home and price pages, read 22 December 2026: none is given"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Louisiana's utility commission approved seven gas units of about 5,300 MW and",
+   "date": "2026-12-16",
+   "what": "Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Louisiana Public Service Commission; Entergy Louisiana; Meta",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+   "title": "Meta's data center in Richland Parish brings $4B in customer benefits",
+   "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity",
+   "publisher": "Entergy",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The approval is given. Meta is bound to minimum bills for 20 years, so that its payments exceed the cost of the added supply.",
+    "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+    "said": "The agreement also includes minimum bill obligations for 20 years to ensure that revenue received from Meta will exceed the cost of incremental resources needed to serve the project during the term of the Meta contract. ... The Commission’s action approves seven additional generation units and three batteries",
+    "publisher": "Entergy"
+   }
+  },
+  {
+   "gap": "Fermi America signed the first binding lease at Project Matador, its data center",
+   "date": "2026-08-10",
+   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; TensorWave",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/correction-from-source-fermi-announces-binding-lease-agreement-with-tensorwave-1205913",
+   "title": "Fermi Announces Binding Lease Agreement with TensorWave (correction from source)",
+   "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
+   "publisher": "Fermi America",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "The lease is over: Fermi said that it and TensorWave had terminated it. Another customer, which Fermi does not name, agreed to prepay USD 200 million toward a first 600 MW but had not signed a lease.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+    "said": "DALLAS, November 12, 2026 ... an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... $200 million prepayment agreement: Provides for substantial upfront customer funding in connection with the proposed 600 MW development. ... The parties continue to work toward a definitive long-term lease ... The customer’s identity remains confidential. ... Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026.",
+    "publisher": "Fermi America"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2022-12",
+   "what": "PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all, in a case that Idaho National Laboratory's guide dates to about 2021. Rewiring was estimated at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile.",
+   "kind": "record or published count",
+   "parties": "PPL; Ampacimon; Idaho National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf",
+   "title": "A Guide to Case Studies of Grid Enhancing Technologies",
+   "said": "DLR Ampacimon w/PPL ... 2021 ... Deployed 18 sensors across 3 circuits of 230 kV line. ... Pennsylvania ... Reconductor costs were estimated at $0.5 million/mile, double circuit costs were estimated at $2-3 million/mile. The DLR installation is under $1million in total cost.",
+   "publisher": "Idaho National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2022-12",
+    "what": "The guide that records the case was published in December 2022.",
+    "url": "https://www.osti.gov/api/v1/records?title=Case%20Studies%20Grid%20Enhancing%20Technologies",
+    "said": "\"title\": \"A Guide to Case Studies of Grid Enhancing Technologies\", \"contract_number\": \"AC07-05ID14517; \", \"publication_date\": \"2022-12-01T00:00:00Z\"",
+    "publisher": "Department of Energy, Office of Scientific and Technical Information"
+   }
+  }
+ ],
+ "permission": []
+}

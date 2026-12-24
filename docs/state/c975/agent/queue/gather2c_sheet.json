@@ -1,0 +1,31 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-03-13: FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.",
+   "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.\" was followed on 2026-11-17: On 17 November 2026 the operator's board authorized it to send notices to build for select projects in the portfolio of its 2026 transmission plan and its transition study for the new process.",
+   "url": "https://www.spp.org/engineering/transmission-planning/integrated-transmission-planning/",
+   "said": "SPP's 2026 ITP and CPP Transition Study ... At its Nov. 17, 2026 meeting, the board authorized SPP to issue notification to construct (NTC) letters for select projects in the approved portfolio."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. What a load that leaves after the study loses of the security it posted depends on its class in ERCOT's Planning Guide. Those of section 9.2.1.2(1), still to be studied, lose 20% of the security on the capacity allotted to them, and those of section 9.2.1.1(1)(f) lose 50%. Those of sections 9.2.1.1(1)(e) and 9.2.1.1(1)(g) get all of it back, less what they owe, as does a load still to be studied that is allotted nothing. One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "equal to or exceeds 75 MW ... effective 10/08/2026 (P-58481) ... greater of: (I) $50,000 per MW of the contracted peak demand; or (II) the costs allocated to the large load customer for system upgrades as a result of a batch zero interconnection study ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... Section 9.2.1.1(1)(g) ... Section 9.2.1.2(1) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT ... Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security ... A batch zero load must execute a SLLIA"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. What a load that leaves after the study loses of the security it posted depends on its class in ERCOT's Planning Guide. Those of section 9.2.1.2(1), still to be studied, lose 20% of the security on the capacity allotted to them, and those of section 9.2.1.1(1)(f) lose 50%. Those of sections 9.2.1.1(1)(e) and 9.2.1.1(1)(g) get all of it back, less what they owe, as does a load still to be studied that is allotted nothing. One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.\" is still open as of 2026-12-16: Leaving before the study costs less: loads may withdraw or shrink until 29 January 2027 and get the security on what they give up back, less what they owe. ERCOT's schedule puts the last day to commit after the study at 7 December 2027.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Filed Date - 2026-12-16 ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline"
+  }
+ ]
+}

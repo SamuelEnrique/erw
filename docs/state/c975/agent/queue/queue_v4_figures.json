@@ -1,0 +1,3170 @@
+{
+ "tables": [
+  {
+   "name": "mwin",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_mw"
+  },
+  {
+   "name": "wd",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "cohort_withdrawn_mw_pct"
+  },
+  {
+   "name": "op",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "cohort_operating_mw_pct"
+  },
+  {
+   "name": "dated",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "withdrawn_dated_mw"
+  },
+  {
+   "name": "implied",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "withdrawn_implied_mw"
+  },
+  {
+   "name": "entered",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "entered_mw"
+  },
+  {
+   "name": "online",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "online_mw"
+  },
+  {
+   "name": "active",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "active_year_end_mw"
+  },
+  {
+   "name": "susp",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "suspended_year_end_mw"
+  },
+  {
+   "name": "usin1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "uswd1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "usop1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_operating_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "usact",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_active_mw"
+  },
+  {
+   "name": "erin1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "erwd1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "erop1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_operating_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "erin",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_mw"
+  },
+  {
+   "name": "erwd",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_withdrawn_mw_pct"
+  },
+  {
+   "name": "eract",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:ercot:all",
+   "variable": "cohort_active_mw"
+  },
+  {
+   "name": "cain1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "cawd1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "caop1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_operating_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "cain",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_mw"
+  },
+  {
+   "name": "cawd",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_withdrawn_mw_pct"
+  },
+  {
+   "name": "caact",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_active_mw"
+  },
+  {
+   "name": "wein1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:west:all",
+   "variable": "cohort_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "wewd1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:west:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "weop1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:west:all",
+   "variable": "cohort_operating_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "wein",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:west:all",
+   "variable": "cohort_mw"
+  },
+  {
+   "name": "wewd",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:west:all",
+   "variable": "cohort_withdrawn_mw_pct"
+  },
+  {
+   "name": "weact",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:west:all",
+   "variable": "cohort_active_mw"
+  },
+  {
+   "name": "sein1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "sewd1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "seop1118",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_operating_mw",
+   "from": "2011-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "sein",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_mw"
+  },
+  {
+   "name": "sewd",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_withdrawn_mw_pct"
+  },
+  {
+   "name": "seact",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:southeast:all",
+   "variable": "cohort_active_mw"
+  },
+  {
+   "name": "usin0318",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_mw",
+   "from": "2003-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "uswd0318",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_withdrawn_mw",
+   "from": "2003-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "usop0318",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "all",
+   "how": "sum",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "cohort_operating_mw",
+   "from": "2003-01-01",
+   "to": "2018-12-31"
+  },
+  {
+   "name": "careq",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_requests"
+  },
+  {
+   "name": "careqw",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_withdrawn_requests"
+  },
+  {
+   "name": "careqa",
+   "t": "T1",
+   "table": "queue_outcomes_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:caiso:all",
+   "variable": "cohort_active_requests"
+  },
+  {
+   "name": "in_all",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_all",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_all",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_all",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_all",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:all",
+   "variable": "past_mw"
+  },
+  {
+   "name": "in_gas",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:gas",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_gas",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:gas",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_gas",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:gas",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_gas",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:gas",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_gas",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:gas",
+   "variable": "past_mw"
+  },
+  {
+   "name": "in_solar",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:solar",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_solar",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_solar",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_solar",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_solar",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:solar",
+   "variable": "past_mw"
+  },
+  {
+   "name": "in_solarbattery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:solar_battery",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_solarbattery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar_battery",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_solarbattery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar_battery",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_solarbattery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:solar_battery",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_solarbattery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:solar_battery",
+   "variable": "past_mw"
+  },
+  {
+   "name": "in_battery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:battery",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_battery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:battery",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_battery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:battery",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_battery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:battery",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_battery",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:battery",
+   "variable": "past_mw"
+  },
+  {
+   "name": "in_wind",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:wind",
+   "variable": "mw_entered"
+  },
+  {
+   "name": "pw_wind",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:wind",
+   "variable": "past_mw_withdrawn_share_pct"
+  },
+  {
+   "name": "po_wind",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:wind",
+   "variable": "past_mw_operating_share_pct"
+  },
+  {
+   "name": "pa_wind",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:wind",
+   "variable": "past_mw_open_share_pct"
+  },
+  {
+   "name": "pm_wind",
+   "t": "T2",
+   "table": "interconnection_queue_summary",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "queue:us:wind",
+   "variable": "past_mw"
+  },
+  {
+   "name": "dur",
+   "t": "T3",
+   "table": "interconnection_durations_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "lbnl_durations:us",
+   "variable": "median_months"
+  },
+  {
+   "name": "r2a",
+   "t": "T4",
+   "table": "interconnection_phases_annual",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "queue:us:all",
+   "variable": "request_to_agreement_median_months"
+  },
+  {
+   "name": "iash",
+   "t": "T9",
+   "table": "interconnection_agreements_by_grid",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "interconnection_agreements:us",
+   "variable": "signed_share_pct"
+  },
+  {
+   "name": "iamw",
+   "t": "T9",
+   "table": "interconnection_agreements_by_grid",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "interconnection_agreements:us",
+   "variable": "mw_signed"
+  },
+  {
+   "name": "iaact",
+   "t": "T9",
+   "table": "interconnection_agreements_by_grid",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "interconnection_agreements:us",
+   "variable": "active_mw"
+  },
+  {
+   "name": "iasig",
+   "t": "T9",
+   "table": "interconnection_agreements_by_grid",
+   "by": "year",
+   "how": "value",
+   "times": 0.001,
+   "entity": "interconnection_agreements:us",
+   "variable": "mw_signed"
+  },
+  {
+   "name": "ca26n",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "ca26",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "cabn",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "fuel_technology": "Storage",
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "cab",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "fuel_technology": "Storage",
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "casn",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "fuel_technology": [
+     "Photovoltaic + Storage",
+     "Storage + Photovoltaic"
+    ],
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "cas",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "fuel_technology": [
+     "Photovoltaic + Storage",
+     "Storage + Photovoltaic"
+    ],
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "cawi",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "fuel_technology": "Wind Turbine",
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "caon",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "state": [
+     "AZ",
+     "NV",
+     "MX"
+    ],
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "cao_",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "state": [
+     "AZ",
+     "NV",
+     "MX"
+    ],
+    "withdrawn_date": [
+     "2026-01-07",
+     "2026-01-14",
+     "2026-02-04",
+     "2026-02-09",
+     "2026-02-13",
+     "2026-03-04",
+     "2026-03-09",
+     "2026-03-24",
+     "2026-04-07",
+     "2026-04-20",
+     "2026-04-23",
+     "2026-04-27",
+     "2026-05-13",
+     "2026-05-14",
+     "2026-05-21",
+     "2026-05-26",
+     "2026-05-27",
+     "2026-05-28",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-19",
+     "2026-06-26",
+     "2026-07-01",
+     "2026-07-13",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-29",
+     "2026-08-12",
+     "2026-08-25",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-10-06",
+     "2026-11-09",
+     "2026-12-08",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "name": "caan",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "status": "active"
+   }
+  },
+  {
+   "name": "caa",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "status": "active"
+   }
+  },
+  {
+   "name": "cawn",
+   "t": "T10",
+   "table": "caiso_interconnection_queue",
+   "by": "all",
+   "how": "count",
+   "times": 1,
+   "column": "capacity_mw",
+   "where": {
+    "status": "withdrawn"
+   }
+  },
+  {
+   "name": "cay",
+   "t": "T11",
+   "table": "iso_queue_snapshot_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "iso_queue:caiso",
+   "variable": "withdrawn_count"
+  },
+  {
+   "name": "caym",
+   "t": "T11",
+   "table": "iso_queue_snapshot_summary",
+   "by": "year",
+   "how": "value",
+   "times": 1,
+   "entity": "iso_queue:caiso",
+   "variable": "withdrawn_mw"
+  },
+  {
+   "name": "cayall",
+   "t": "T11",
+   "table": "iso_queue_snapshot_summary",
+   "by": "all",
+   "how": "sum",
+   "times": 1,
+   "entity": "iso_queue:caiso",
+   "variable": "withdrawn_count",
+   "to": "2025-12-31"
+  }
+ ],
+ "sums": [
+  {
+   "name": "outper",
+   "figure": "14",
+   "what": "GW withdrawn in 2025 for each GW that reached operation in the year",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "implied",
+     "2025"
+    ],
+    "b": [
+     "online",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "netfall",
+   "figure": "153",
+   "what": "GW by which withdrawals exceeded new requests in 2025",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "implied",
+     "2025"
+    ],
+    "b": [
+     "entered",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "allin",
+   "figure": "3,007",
+   "what": "GW in the queue at some time in 2025: active and suspended at the end of 2024, and the year's new requests",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "active",
+     "2024"
+    ],
+    "b": [
+     "susp",
+     "2024"
+    ],
+    "c": [
+     "entered",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "close25b",
+   "figure": "2,199",
+   "what": "GW active and suspended at the end of 2025, as the table gives the two",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "active",
+     "2025"
+    ],
+    "b": [
+     "susp",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "shout",
+   "figure": "25",
+   "what": "percent of all that was in the queue in 2025 that withdrew in the year",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "implied",
+     "2025"
+    ],
+    "b": [
+     "allin"
+    ]
+   }
+  },
+  {
+   "name": "shon",
+   "figure": "1.7",
+   "what": "percent of all that was in the queue in 2025 that reached operation in the year",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "online",
+     "2025"
+    ],
+    "b": [
+     "allin"
+    ]
+   }
+  },
+  {
+   "name": "shstay",
+   "figure": "73",
+   "what": "percent of all that was in the queue in 2025 that was still active or suspended at its end",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "close25b"
+    ],
+    "b": [
+     "allin"
+    ]
+   }
+  },
+  {
+   "name": "datedsh",
+   "figure": "57",
+   "what": "percent of the lab's estimate for 2025 that carries a withdrawal date",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "dated",
+     "2025"
+    ],
+    "b": [
+     "implied",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "w0318",
+   "figure": "76.6",
+   "what": "percent of the capacity that entered from 2003 to 2018 and had withdrawn by the end of 2025",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "uswd0318",
+     "all"
+    ],
+    "b": [
+     "usin0318",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "o0318",
+   "figure": "15.5",
+   "what": "percent of the capacity that entered from 2003 to 2018 and was operating at the end of 2025",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "usop0318",
+     "all"
+    ],
+    "b": [
+     "usin0318",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "usw",
+   "figure": "70.2",
+   "what": "percent withdrawn of the capacity that entered from 2011 to 2018, the United States",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "uswd1118",
+     "all"
+    ],
+    "b": [
+     "usin1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "uso",
+   "figure": "16.8",
+   "what": "percent operating of the capacity that entered from 2011 to 2018, the United States",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "usop1118",
+     "all"
+    ],
+    "b": [
+     "usin1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "erw",
+   "figure": "52.7",
+   "what": "percent withdrawn of the capacity that entered from 2011 to 2018, ERCOT",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "erwd1118",
+     "all"
+    ],
+    "b": [
+     "erin1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "ero",
+   "figure": "29.7",
+   "what": "percent operating of the capacity that entered from 2011 to 2018, ERCOT",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "erop1118",
+     "all"
+    ],
+    "b": [
+     "erin1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "caw",
+   "figure": "75.8",
+   "what": "percent withdrawn of the capacity that entered from 2011 to 2018, CAISO",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "cawd1118",
+     "all"
+    ],
+    "b": [
+     "cain1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cao",
+   "figure": "9.2",
+   "what": "percent operating of the capacity that entered from 2011 to 2018, CAISO",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "caop1118",
+     "all"
+    ],
+    "b": [
+     "cain1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "wew",
+   "figure": "67.1",
+   "what": "percent withdrawn of the capacity that entered from 2011 to 2018, the West outside CAISO",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "wewd1118",
+     "all"
+    ],
+    "b": [
+     "wein1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "weo",
+   "figure": "11.7",
+   "what": "percent operating of the capacity that entered from 2011 to 2018, the West outside CAISO",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "weop1118",
+     "all"
+    ],
+    "b": [
+     "wein1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sew",
+   "figure": "76.6",
+   "what": "percent withdrawn of the capacity that entered from 2011 to 2018, the Southeast",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "sewd1118",
+     "all"
+    ],
+    "b": [
+     "sein1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "seo",
+   "figure": "17.2",
+   "what": "percent operating of the capacity that entered from 2011 to 2018, the Southeast",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "seop1118",
+     "all"
+    ],
+    "b": [
+     "sein1118",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "gas2x",
+   "figure": "2.0",
+   "what": "times the gas capacity that entered in 2025 stood to that of 2024",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "in_gas",
+     "2025"
+    ],
+    "b": [
+     "in_gas",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "gassh",
+   "figure": "28",
+   "what": "percent of the capacity that entered in 2025 that was gas",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "in_gas",
+     "2025"
+    ],
+    "b": [
+     "in_all",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "solsto",
+   "figure": "90",
+   "what": "percent of the dated 2025 withdrawals, of the five kinds the lab lists, that were solar, batteries or both",
+   "how": "100*(a+b+c)/(a+b+c+d+e)",
+   "in": {
+    "a": [
+     1080,
+     "S43"
+    ],
+    "b": [
+     642,
+     "S43"
+    ],
+    "c": [
+     416,
+     "S43"
+    ],
+    "d": [
+     192,
+     "S43"
+    ],
+    "e": [
+     54,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "solwind",
+   "figure": "993",
+   "what": "GW of solar and wind active at the end of 2025",
+   "how": "a+b",
+   "in": {
+    "a": [
+     773,
+     "S43"
+    ],
+    "b": [
+     220,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "solwindsh",
+   "figure": "48",
+   "what": "percent of the active queue that was solar or wind at the end of 2025",
+   "how": "100*(a+b)/c",
+   "in": {
+    "a": [
+     773,
+     "S43"
+    ],
+    "b": [
+     220,
+     "S43"
+    ],
+    "c": [
+     2061,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "tworun",
+   "figure": "105",
+   "what": "GW, two years at the pace of 2025, all kinds of plant (a run-rate)",
+   "how": "2*a",
+   "in": {
+    "a": [
+     "online",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "tworunsh",
+   "figure": "11",
+   "what": "percent, two years at the pace of 2025 against the solar and wind capacity active",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "tworun"
+    ],
+    "b": [
+     "solwind"
+    ]
+   }
+  },
+  {
+   "name": "yrs",
+   "figure": "5.1",
+   "what": "years from request to operation, the median of the projects that began operating in 2025",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "dur",
+     "2025"
+    ],
+    "b": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "times",
+   "figure": "3.5",
+   "what": "times the mean quote of withdrawn projects stood to that of completed ones",
+   "how": "a/b",
+   "in": {
+    "a": [
+     671,
+     "S65"
+    ],
+    "b": [
+     194,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "bill_w",
+   "figure": "67.1",
+   "what": "USD million, whole connection cost of a 100 MW project at the mean quote of withdrawn projects",
+   "how": "q*h*w/m",
+   "in": {
+    "q": [
+     671,
+     "S65"
+    ],
+    "h": [
+     100,
+     "MW, the size of the example project"
+    ],
+    "w": [
+     1000,
+     "kW in a MW"
+    ],
+    "m": [
+     1000000,
+     "dollars in a million"
+    ]
+   }
+  },
+  {
+   "name": "net_w",
+   "figure": "57.0",
+   "what": "USD million, the network part of that connection cost at the 85% that network upgrades are of all quotes",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "bill_w"
+    ],
+    "p": [
+     85,
+     "S65"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f5_w",
+   "figure": "2.9",
+   "what": "USD million, 5% of the network part at that quote (withdrawn)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_w"
+    ],
+    "p": [
+     5,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f10_w",
+   "figure": "5.7",
+   "what": "USD million, 10% of the network part at that quote (withdrawn)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_w"
+    ],
+    "p": [
+     10,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f20_w",
+   "figure": "11.4",
+   "what": "USD million, 20% of the network part at that quote (withdrawn)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_w"
+    ],
+    "p": [
+     20,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "bill_a",
+   "figure": "29.4",
+   "what": "USD million, whole connection cost of a 100 MW project at the mean quote of active projects",
+   "how": "q*h*w/m",
+   "in": {
+    "q": [
+     294,
+     "S65"
+    ],
+    "h": [
+     100,
+     "MW, the size of the example project"
+    ],
+    "w": [
+     1000,
+     "kW in a MW"
+    ],
+    "m": [
+     1000000,
+     "dollars in a million"
+    ]
+   }
+  },
+  {
+   "name": "net_a",
+   "figure": "25.0",
+   "what": "USD million, the network part of that connection cost at the 85% that network upgrades are of all quotes",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "bill_a"
+    ],
+    "p": [
+     85,
+     "S65"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f5_a",
+   "figure": "1.2",
+   "what": "USD million, 5% of the network part at that quote (active)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_a"
+    ],
+    "p": [
+     5,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f10_a",
+   "figure": "2.5",
+   "what": "USD million, 10% of the network part at that quote (active)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_a"
+    ],
+    "p": [
+     10,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f20_a",
+   "figure": "5.0",
+   "what": "USD million, 20% of the network part at that quote (active)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_a"
+    ],
+    "p": [
+     20,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "bill_c",
+   "figure": "19.4",
+   "what": "USD million, whole connection cost of a 100 MW project at the mean quote of completed projects",
+   "how": "q*h*w/m",
+   "in": {
+    "q": [
+     194,
+     "S65"
+    ],
+    "h": [
+     100,
+     "MW, the size of the example project"
+    ],
+    "w": [
+     1000,
+     "kW in a MW"
+    ],
+    "m": [
+     1000000,
+     "dollars in a million"
+    ]
+   }
+  },
+  {
+   "name": "net_c",
+   "figure": "16.5",
+   "what": "USD million, the network part of that connection cost at the 85% that network upgrades are of all quotes",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "bill_c"
+    ],
+    "p": [
+     85,
+     "S65"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f5_c",
+   "figure": "0.8",
+   "what": "USD million, 5% of the network part at that quote (completed)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_c"
+    ],
+    "p": [
+     5,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f10_c",
+   "figure": "1.6",
+   "what": "USD million, 10% of the network part at that quote (completed)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_c"
+    ],
+    "p": [
+     10,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "f20_c",
+   "figure": "3.3",
+   "what": "USD million, 20% of the network part at that quote (completed)",
+   "how": "b*p/c",
+   "in": {
+    "b": [
+     "net_c"
+    ],
+    "p": [
+     20,
+     "S30"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "bpb",
+   "figure": "296",
+   "what": "USD per kW, BPA's request G0826 in February 2026",
+   "how": "a*1000000/(b*1000)",
+   "in": {
+    "a": [
+     83,
+     "S66"
+    ],
+    "b": [
+     280,
+     "S66"
+    ]
+   }
+  },
+  {
+   "name": "bpa",
+   "figure": "5,500",
+   "what": "USD per kW, the same request in September 2026",
+   "how": "a*1000000/(b*1000)",
+   "in": {
+    "a": [
+     1540,
+     "S67"
+    ],
+    "b": [
+     280,
+     "S67"
+    ]
+   }
+  },
+  {
+   "name": "bpno",
+   "figure": "29",
+   "what": "requests that filed no papers to stay in BPA's group",
+   "how": "a-b",
+   "in": {
+    "a": [
+     167,
+     "S64"
+    ],
+    "b": [
+     138,
+     "S64"
+    ]
+   }
+  },
+  {
+   "name": "bpemp",
+   "figure": "9,160",
+   "what": "MW of the two BPA areas that are now empty, as first studied",
+   "how": "a+b",
+   "in": {
+    "a": [
+     6460,
+     "S63"
+    ],
+    "b": [
+     2700,
+     "S63"
+    ]
+   }
+  },
+  {
+   "name": "bpemps",
+   "figure": "15",
+   "what": "percent of the group's first capacity that stood in those two areas",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "bpemp"
+    ],
+    "b": [
+     60499,
+     "S63"
+    ]
+   }
+  },
+  {
+   "name": "bzfall",
+   "figure": "14.2",
+   "what": "GW by which Batch Zero fell from September to December 2026",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     194.3,
+     "S8"
+    ],
+    "b": [
+     180072,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "rwe",
+   "figure": "700",
+   "what": "MW of the five removals RWE contested",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     149,
+     "S2"
+    ],
+    "b": [
+     51,
+     "S2"
+    ],
+    "c": [
+     200,
+     "S2"
+    ],
+    "d": [
+     200,
+     "S2"
+    ],
+    "e": [
+     100,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "vc",
+   "figure": "97",
+   "what": "USD million in the three venture rounds that state an amount",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     5,
+     "S35"
+    ],
+    "b": [
+     28,
+     "S61"
+    ],
+    "c": [
+     64,
+     "S52"
+    ]
+   }
+  },
+  {
+   "name": "caout",
+   "figure": "396",
+   "what": "requests of California's 2023 class gone before its study began",
+   "how": "a-b",
+   "in": {
+    "a": [
+     541,
+     "S119"
+    ],
+    "b": [
+     145,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "caleft",
+   "figure": "85",
+   "what": "of the 145 studied, those left at the end of September 2026 if every later withdrawal is from this group",
+   "how": "a-b-c-d",
+   "in": {
+    "a": [
+     145,
+     "S119"
+    ],
+    "b": [
+     37,
+     "S27"
+    ],
+    "c": [
+     8,
+     "S27"
+    ],
+    "d": [
+     15,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "caleftp",
+   "figure": "16",
+   "what": "percent of the 541 requests",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "caleft"
+    ],
+    "b": [
+     541,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "bzsec",
+   "figure": "5.4",
+   "what": "USD billion, security of the loads still to be studied at the required rate",
+   "how": "a*b/m",
+   "in": {
+    "a": [
+     107296,
+     "S107"
+    ],
+    "b": [
+     50000,
+     "S106"
+    ],
+    "m": [
+     1000000000,
+     "dollars in a billion"
+    ]
+   }
+  },
+  {
+   "name": "bzl",
+   "figure": "10,000",
+   "what": "USD per MW, 20% of that security",
+   "how": "a*p/c",
+   "in": {
+    "a": [
+     50000,
+     "S106"
+    ],
+    "p": [
+     20,
+     "S21"
+    ],
+    "c": [
+     100,
+     "percent"
+    ]
+   }
+  },
+  {
+   "name": "iashw",
+   "figure": "25",
+   "what": "percent of the capacity still in the queue, active or suspended, in the lab's project file that had a signed agreement at the end of 2025",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "iasig",
+     "2025"
+    ],
+    "b": [
+     "iaact",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "canot",
+   "figure": "286",
+   "what": "California requests of 2023 not filed again",
+   "how": "a-b",
+   "in": {
+    "a": [
+     541,
+     "S119"
+    ],
+    "b": [
+     255,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "cascore",
+   "figure": "78",
+   "what": "of those filed again, those that did not pass the scoring",
+   "how": "a-b",
+   "in": {
+    "a": [
+     255,
+     "S119"
+    ],
+    "b": [
+     177,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "caaft",
+   "figure": "32",
+   "what": "of those that passed the scoring, those that did not go on to study",
+   "how": "a-b",
+   "in": {
+    "a": [
+     177,
+     "S119"
+    ],
+    "b": [
+     145,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "rwel",
+   "figure": "1.23",
+   "what": "USD billion, the three RWE leases",
+   "how": "(a+b+c)/m",
+   "in": {
+    "a": [
+     1100000000,
+     "S122"
+    ],
+    "b": [
+     121307692,
+     "S122"
+    ],
+    "c": [
+     4307692,
+     "S122"
+    ],
+    "m": [
+     1000000000,
+     "dollars in a billion"
+    ]
+   }
+  },
+  {
+   "name": "bzrun",
+   "figure": "24.5",
+   "what": "GW of base loads that already run",
+   "how": "(a+b)/1000",
+   "in": {
+    "a": [
+     9022,
+     "S8"
+    ],
+    "b": [
+     15496,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bznot",
+   "figure": "48.3",
+   "what": "GW of base loads that do not yet run",
+   "how": "(a+b+c+d+e)/1000",
+   "in": {
+    "a": [
+     6604,
+     "S8"
+    ],
+    "b": [
+     3056,
+     "S8"
+    ],
+    "c": [
+     31215,
+     "S8"
+    ],
+    "d": [
+     6183,
+     "S8"
+    ],
+    "e": [
+     1200,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bznotn",
+   "figure": "98",
+   "what": "base loads that do not yet run",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     17,
+     "S8"
+    ],
+    "b": [
+     9,
+     "S8"
+    ],
+    "c": [
+     57,
+     "S8"
+    ],
+    "d": [
+     14,
+     "S8"
+    ],
+    "e": [
+     1,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bzbase",
+   "figure": "208",
+   "what": "base loads, which need no further study",
+   "how": "a-b",
+   "in": {
+    "a": [
+     344,
+     "S8"
+    ],
+    "b": [
+     136,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bzfree",
+   "figure": "58",
+   "what": "base loads of the two classes that get all their security back, less what they owe",
+   "how": "a+b",
+   "in": {
+    "a": [
+     57,
+     "S8"
+    ],
+    "b": [
+     1,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bzfreegw",
+   "figure": "32.4",
+   "what": "GW of those two classes",
+   "how": "(a+b)/1000",
+   "in": {
+    "a": [
+     31215,
+     "S8"
+    ],
+    "b": [
+     1200,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "vcall",
+   "figure": "144",
+   "what": "USD million in the three rounds and those of the two neighbors",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "vc"
+    ],
+    "b": [
+     26,
+     "S115"
+    ],
+    "c": [
+     21,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "gcall",
+   "figure": "44",
+   "what": "percent of that total that went to GridCARE",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     64,
+     "S52"
+    ],
+    "b": [
+     "vcall"
+    ]
+   }
+  },
+  {
+   "name": "ca52",
+   "figure": "52",
+   "what": "projects withdrawn from CAISO's older groups in 2026, the five periods added",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     9,
+     "S138"
+    ],
+    "b": [
+     9,
+     "S138"
+    ],
+    "c": [
+     12,
+     "S138"
+    ],
+    "d": [
+     7,
+     "S138"
+    ],
+    "e": [
+     15,
+     "S138"
+    ]
+   }
+  },
+  {
+   "name": "camw",
+   "figure": "13,879",
+   "what": "MW of those projects, the five periods added",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     1509,
+     "S138"
+    ],
+    "b": [
+     2625,
+     "S138"
+    ],
+    "c": [
+     3070,
+     "S138"
+    ],
+    "d": [
+     1865,
+     "S138"
+    ],
+    "e": [
+     4810,
+     "S138"
+    ]
+   }
+  },
+  {
+   "name": "camwt",
+   "figure": "13,879",
+   "what": "the same, from the ERW table row by row",
+   "how": "a",
+   "in": {
+    "a": [
+     "ca26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cabat",
+   "figure": "7,804",
+   "what": "MW of the 37 projects of batteries alone",
+   "how": "a",
+   "in": {
+    "a": [
+     "cab",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "casol",
+   "figure": "5,475",
+   "what": "MW of the 13 projects of solar with batteries",
+   "how": "a",
+   "in": {
+    "a": [
+     "cas",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "cawin",
+   "figure": "600",
+   "what": "MW of the two wind farms",
+   "how": "a",
+   "in": {
+    "a": [
+     "cawi",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "caout26",
+   "figure": "3,195",
+   "what": "MW of the four projects outside California",
+   "how": "a",
+   "in": {
+    "a": [
+     "cao_",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "casig",
+   "figure": "4,395",
+   "what": "MW of the 15 projects that the report marks as having an executed agreement",
+   "how": "a+b+c+d+e+f+g+h+i+j+k+l+m+n+o",
+   "in": {
+    "a": [
+     500,
+     "S138"
+    ],
+    "b": [
+     400,
+     "S138"
+    ],
+    "c": [
+     400,
+     "S138"
+    ],
+    "d": [
+     400,
+     "S138"
+    ],
+    "e": [
+     400,
+     "S138"
+    ],
+    "f": [
+     360,
+     "S138"
+    ],
+    "g": [
+     350,
+     "S138"
+    ],
+    "h": [
+     300,
+     "S138"
+    ],
+    "i": [
+     250,
+     "S138"
+    ],
+    "j": [
+     250,
+     "S138"
+    ],
+    "k": [
+     220,
+     "S138"
+    ],
+    "l": [
+     200,
+     "S138"
+    ],
+    "m": [
+     200,
+     "S138"
+    ],
+    "n": [
+     100,
+     "S138"
+    ],
+    "o": [
+     65,
+     "S138"
+    ]
+   }
+  },
+  {
+   "name": "caact26",
+   "figure": "73,350",
+   "what": "MW still active in those groups",
+   "how": "a",
+   "in": {
+    "a": [
+     "caa",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "caund",
+   "figure": "39",
+   "what": "withdrawn projects of those groups without a date: all withdrawn, less those dated to 2025, less those of 2026",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     "cawn",
+     "all"
+    ],
+    "b": [
+     "cayall",
+     "all"
+    ],
+    "c": [
+     "ca26n",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "bpw",
+   "figure": "92",
+   "what": "requests withdrawn in eight areas of BPA's group",
+   "how": "a+b+c+d+e+f+g+h",
+   "in": {
+    "a": [
+     14,
+     "S142"
+    ],
+    "b": [
+     9,
+     "S143"
+    ],
+    "c": [
+     8,
+     "S144"
+    ],
+    "d": [
+     4,
+     "S145"
+    ],
+    "e": [
+     3,
+     "S146"
+    ],
+    "f": [
+     17,
+     "S67"
+    ],
+    "g": [
+     29,
+     "S63"
+    ],
+    "h": [
+     8,
+     "S63"
+    ]
+   }
+  },
+  {
+   "name": "bpr",
+   "figure": "72",
+   "what": "requests that remain in those areas",
+   "how": "a+b+c+d+e+f",
+   "in": {
+    "a": [
+     21,
+     "S142"
+    ],
+    "b": [
+     15,
+     "S143"
+    ],
+    "c": [
+     15,
+     "S144"
+    ],
+    "d": [
+     14,
+     "S145"
+    ],
+    "e": [
+     4,
+     "S146"
+    ],
+    "f": [
+     3,
+     "S67"
+    ]
+   }
+  },
+  {
+   "name": "bprm",
+   "figure": "24,416",
+   "what": "MW that remain in those areas",
+   "how": "a+b+c+d+e+f",
+   "in": {
+    "a": [
+     6850,
+     "S142"
+    ],
+    "b": [
+     4877,
+     "S143"
+    ],
+    "c": [
+     6736,
+     "S144"
+    ],
+    "d": [
+     4123,
+     "S145"
+    ],
+    "e": [
+     850,
+     "S146"
+    ],
+    "f": [
+     980,
+     "S67"
+    ]
+   }
+  },
+  {
+   "name": "bpo",
+   "figure": "3",
+   "what": "requests in the other three areas",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     167,
+     "S63"
+    ],
+    "b": [
+     "bpw"
+    ],
+    "c": [
+     "bpr"
+    ]
+   }
+  },
+  {
+   "name": "bph",
+   "figure": "55",
+   "what": "percent of the group that had left",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "bpw"
+    ],
+    "b": [
+     167,
+     "S63"
+    ]
+   }
+  },
+  {
+   "name": "bp37",
+   "figure": "37",
+   "what": "requests of the two empty areas, as first studied",
+   "how": "a+b",
+   "in": {
+    "a": [
+     29,
+     "S63"
+    ],
+    "b": [
+     8,
+     "S63"
+    ]
+   }
+  },
+  {
+   "name": "bp5",
+   "figure": "6,500",
+   "what": "MW of the five largest requests",
+   "how": "a*b",
+   "in": {
+    "a": [
+     5,
+     "requests, G1051 to G1055"
+    ],
+    "b": [
+     1300,
+     "S148"
+    ]
+   }
+  },
+  {
+   "name": "osum",
+   "figure": "3.93",
+   "what": "USD billion, the sums of the table of lease agreements",
+   "how": "(a+b+c+d+e)/1000+f",
+   "in": {
+    "a": [
+     928,
+     "S127"
+    ],
+    "b": [
+     765,
+     "S128"
+    ],
+    "c": [
+     120,
+     "S128"
+    ],
+    "d": [
+     765,
+     "S126"
+    ],
+    "e": [
+     129,
+     "S133"
+    ],
+    "f": [
+     "rwel"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "FERC's notice gives the title and the dates and not the terms, and no page",
+   "why": "searched the whole text of every cited page for the docket and the plan's name: S141 alone, FERC's notice of the filing, which has no terms and no answer. No order was found at some twenty addresses of ferc.gov, whose news pages answer 403",
+   "words": [
+    "ER26-3813",
+    "Legacy Queue Acceleration",
+    "Queue Acceleration Proposal",
+    "Legacy Queue"
+   ],
+   "seen": {
+    "S141": "the notice of the filing itself: its title, day and docket, with neither terms nor an answer"
+   }
+  },
+  {
+   "said": "So this report does not say whether the plan took effect, or what it",
+   "why": "the same search: S141 alone, and it is the notice of the filing",
+   "words": [
+    "ER26-3813",
+    "Legacy Queue"
+   ],
+   "seen": {
+    "S141": "the notice of the filing: the day asked for, 19 October 2026, and no order"
+   }
+  },
+  {
+   "said": "The three suits are open on the pages cited, so none of the three contested",
+   "why": "read S123, S127 and S129 (two complaints of 22 September 2026 and a release of 15 December 2026): each asks a court to undo a cancellation; no cited page tells a ruling on them",
+   "words": [
+    "court vacated the settlement",
+    "lease cancellation was vacated",
+    "dismissed the complaint",
+    "granted summary judgment",
+    "leases were reinstated"
+   ]
+  },
+  {
+   "said": "Projects that began construction by 4 July 2026 are not bound by the 2027 date",
+   "why": "searched the whole text of every cited page for construction begun: company fleets and offshore farms, the rule itself and a scoring sheet, no count of the queue's solar and wind that had begun",
+   "words": [
+    "had begun construction",
+    "began construction",
+    "started construction",
+    "safe harbored"
+   ],
+   "seen": {
+    "S140": "AES on the tax law and its own projects, no count for the queue",
+    "S114": "the court on the statute's earlier terms, no count of projects"
+   }
+  },
+  {
+   "said": "None of these pages gives a figure for a valuation or a purchase price; GridCARE's",
+   "why": "searched the whole pages of the rounds and purchases named in section 8 and every other cited page",
+   "words": [
+    "valuation",
+    "purchase price",
+    "post-money",
+    "enterprise value"
+   ],
+   "seen": {
+    "S52": "a step-up in valuation, in words and without a figure, as the sentence says",
+    "S61": "a median valuation of a sample of Series A rounds, not that of ThinkLabs",
+    "S140": "AES's tax and asset accounting",
+    "S105": "Oklo's accounting and a purchase of its own, not a company of this niche",
+    "S127": "the price that the developer paid for the federal leases",
+    "S129": "the price that the developer paid for the federal lease",
+    "S87": "valuation as a service that PowerGEM sells"
+   }
+  },
+  {
+   "said": "- **The size of the market.** A yearly total of what developers forfeit, write off",
+   "why": "searched the whole text of every cited page: single cases and rules only, and AES's write-offs, which section 4 tells",
+   "words": [
+    "forfeited deposits",
+    "forfeit",
+    "write-off",
+    "written off",
+    "market size",
+    "total addressable"
+   ],
+   "seen": {
+    "S2": "RWE's own deposits, at risk in one case",
+    "S140": "AES's write-off of projects, told in section 4, which does not split off queue deposits",
+    "S41": "queue positions, not money",
+    "S55": "the deposits of two projects, told in section 3",
+    "S58": "the deposit of one project",
+    "S117": "the rule on security in one region"
+   }
+  },
+  {
+   "said": "That is more requests than CAISO counts and far less capacity, and no source cited",
+   "why": "searched the whole pages of S27, S43 and S119 and every other cited page for either count beside the other: none joins them",
+   "words": [
+    "594 requests",
+    "252.3 GW",
+    "541 requests"
+   ]
+  },
+  {
+   "said": "GridUnity, PowerWorld and SunEnergy1 (below) name their founders and not",
+   "why": "searched the whole pages that tell of them (S20, S71, S72, S84, S102, S47, S55) for owner, shareholders, investors, backed by: founders and subsidiaries only",
+   "words": [
+    "shareholders of GridUnity",
+    "GridUnity is owned",
+    "owns PowerWorld",
+    "PowerWorld is owned",
+    "SunEnergy1 is owned",
+    "owns SunEnergy1"
+   ]
+  },
+  {
+   "said": "The filing does not split off projects that left a queue, or their deposits",
+   "why": "searched S140 whole for interconnection queue, queue position, interconnection deposit: no hit",
+   "words": [
+    "left the interconnection queue",
+    "interconnection deposits",
+    "forfeited interconnection"
+   ]
+  },
+  {
+   "said": "The report names projects and not the companies behind them",
+   "why": "S138's columns are the project's name, queue position, dates, status, fuel, MW, place, station and agreement; it has none for the developer",
+   "words": [
+    "Jove Solar LLC",
+    "developer of Jove Solar",
+    "Ranegras PVS, LLC"
+   ]
+  },
+  {
+   "said": "BPA gives their queue numbers and not their developers",
+   "why": "read the lines on G1051 to G1055 in S66, S67 and S148 whole: number, MW, place and cost, no name",
+   "words": [
+    "G1051 developer",
+    "developer of G1051"
+   ]
+  },
+  {
+   "said": "Tools have few public prices. Cleanview lists its data on grid projects at USD 9,000 a year [S132]; the makers",
+   "why": "searched every cited page for price, pricing, license fee, subscription: Pearl Street quotes on request and Nira speaks of a subscription without a price; S132 alone gives one, for data",
+   "words": [
+    "license fee",
+    "per seat",
+    "subscription costs",
+    "priced at"
+   ]
+  }
+ ]
+}

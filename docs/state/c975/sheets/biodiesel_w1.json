@@ -1,0 +1,31 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-09-24: EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make 324 thousand barrels a day on 1 January 2026, and 45 biodiesel plants able to make 128 thousand.",
+   "url": "https://www.eia.gov/biofuels/capacity/",
+   "said": "With Data for January 1, 2026 Release Date: September 24, 2026 ... PAD District Fuel Ethanol Biodiesel Renewable Diesel Fuel and Other Biofuels Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) ... U.S. Total 189 1,202 45 128 19 324"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make 324 thousand barrels a day on 1 January 2026, and 45 biodiesel plants able to make 128 thousand.\" is still open as of 2026-11-23: Clean Fuels Alliance America, the producers' association, said US biodiesel plants ran at more than 90 percent of capacity in October 2026 and made more than 154 million gallons that month.",
+   "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+   "said": "Nov 23, 2026 ... U.S. companies produced more than 154 million gallons of biodiesel in October ... meaning the biodiesel industry ran at more than 90% of operable capacity."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-09-08: The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for fuel made in 2025.",
+   "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+   "said": "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for fuel made in 2025.\" is still open as of 2026-11-25: The Department of Energy has since put out the September 2026 version of the emissions model that the credit uses, and has amended it. On 25 November 2026 its page still gave that amended version as the latest.",
+   "url": "https://www.energy.gov/cmei/greet",
+   "said": "45ZCF-GREET has been specifically designed to determine emissions rates under the Clean Fuel Production Credit, Section 45Z of the Internal Revenue Code. ... Download the latest version of the model: 45ZCF-GREET. ... The 45ZCF-GREET (Rev. September 2026, amended) user manual ... This was last updated November 25, 2026."
+  }
+ ]
+}

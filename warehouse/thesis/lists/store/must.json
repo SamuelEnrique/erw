@@ -76,7 +76,7 @@
   },
   {
    "date": "2026-08-12",
-   "event": "A federal appeals court vacated the record of decision"
+   "event": "A federal appeals court vacated the decision by which"
   },
   {
    "date": "2026-12-08",
@@ -95,8 +95,8 @@
    "event": "The Maritime Administration designated"
   },
   {
-   "date": "2026-10-20",
-   "event": "The Japan Bank for International Cooperation"
+   "date": "2026-04-17",
+   "event": "The Japan Bank for International Cooperation, Japan's state bank,"
   },
   {
    "date": "2026-06-17",
@@ -146,7 +146,7 @@
   },
   {
    "date": "2026-11-16",
-   "event": "Montauk Renewables reported its third quarter without the going"
+   "event": "Montauk Renewables' report for the third quarter says that"
   },
   {
    "date": "2026-12-16",
@@ -505,8 +505,8 @@
    "event": "The Regional Organization for Western Energy"
   },
   {
-   "date": "2026-04-02",
-   "event": "Soluna Holdings, which runs data centers"
+   "date": "2026-04-01",
+   "event": "Soluna Holdings, which runs data centers on surplus wind"
   },
   {
    "date": "2026-10-29",
@@ -655,6 +655,72 @@
   {
    "date": "2026-09-01",
    "event": "Calumet set out a smaller plan"
+  }
+ ],
+ "geo": [
+  {
+   "date": "2026-11-29",
+   "event": "An earthquake of magnitude 3.21 struck 15 km from Milford, Utah, the l"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The President signed into law"
+  },
+  {
+   "date": "2026-11-17",
+   "event": "Quaise Energy agreed to supply Google"
+  },
+  {
+   "date": "2026-10-06",
+   "event": "Morpheus Research"
+  },
+  {
+   "date": "2026-09-01",
+   "event": "Fervo Energy and Google announced a 396 MW"
+  },
+  {
+   "date": "2026-05-12",
+   "event": "Fervo Energy priced its initial public offering"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Amazon said it is working with NV Energy"
+  },
+  {
+   "date": "2026-01-13",
+   "event": "The Sacramento Municipal Utility District"
+  },
+  {
+   "date": "2026-06",
+   "event": "California's utilities commission reported the average cost of geother"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "The Bureau of Land Management reported USD 42.4 million"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "The federal earthquake catalog counts 144"
+  },
+  {
+   "date": "2026-07-06",
+   "event": "Controlled Thermal Resources and Plum Acquisition Corp. IV cut the valuation"
+  },
+  {
+   "date": "2026-06-17",
+   "event": "The Department of the Interior announced a settlement in which Invenergy"
+  },
+  {
+   "date": "2026-11-19",
+   "event": "Fervo Energy was sued in a securities class action"
+  },
+  {
+   "date": "2026-02-17",
+   "event": "Ormat Technologies signed a portfolio agreement with NV Energy"
+  },
+  {
+   "date": "2026-03-19",
+   "event": "Fervo Energy and Google signed a Geothermal Framework Agreement"
   }
  ]
 }

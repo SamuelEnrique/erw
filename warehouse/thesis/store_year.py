@@ -94,6 +94,11 @@ def stands(e):
     """Where a matter that moved on, or is still open, stands now, with its day when the sentence gives none; "" else."""
     s = e.get("state") or {}
     t = plain(s.get("what"))
+    if s.get("is") == "final" and e.get("law") and t:
+        # chain 975 (the writer of geothermal try 3: "H.R. 2347 says only 'reforms federal permitting'", its terms for geothermal in the
+        # state of the same event): what a finished law or order sets, when it brings figures its line does not
+        figures_ = lambda x: set(re.findall(r"(?<![\w.])\d[\d,.]*(?:%|(?=\b))", re.sub(r"\b(?:\d{1,2} )?(?:" + "|".join(MONTHS) + r")(?: \d{4})?\b", " ", str(x)))) - {str(y) for y in range(1990, 2100)}      # noqa: E731
+        return "" if len(figures_(t) - figures_(e.get("what"))) < 2 else t if t.endswith((".", "!", "?")) else t + "."
     if s.get("is") not in ("followed", "still open") or not t:
         return ""
     if not re.search(r"\b(?:19|20)\d\d\b|\b(?:" + "|".join(MONTHS) + r")\b", t) and in_words(s.get("date")) and s["date"] != e.get("date"):
@@ -207,7 +212,10 @@ def policy(changed, actions, fact, by_src, log, most=14):
         now = stands(y)
         title = plain(y["what"]) if line.startswith(plain(y["what"])) else line      # as the number check left it
         who = agency(y, title, str(page.get("title") or "").split(":")[0]) or ("Congress" if re.search(r"\b(?:Act|Public Law|H\.R\.|bill)\b", title) else "")
-        if not who or share(fact or "", title) >= 0.6:
+        # (geothermal try 3: the credit's end for wind and solar in the paragraph, and its years for geothermal nowhere: the act's own line
+        # stands, and the paragraph that names the same law goes)
+        sets_ = (y.get("state") or {}).get("is") == "final" and now and re.search(r"\bPublic Law \d+-\d+|\bH\.R\. ?\d+", title)
+        if not who or share(fact or "", title) >= 0.6 and not sets_:
             keep.append(x)      # nobody's act, or what the Policy paragraph tells already
             continue
         why = still_worth("" if told(title, now) or not line.endswith(now) else now, title)

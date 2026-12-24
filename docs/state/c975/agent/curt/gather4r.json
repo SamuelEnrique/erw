@@ -1,0 +1,41 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "editor, curt 4r",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Rondo Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+    "said": "June 19, 2024 ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB). ... to have H&M as an investor and member of our Strategic Investor Advisory Board",
+    "publisher": "Rondo Energy"
+   },
+   "owner": {
+    "value": "Breakthrough Energy Ventures, Energy Impact Partners, SCG, Titan, Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr",
+    "as": "investors",
+    "url": "https://www.rondo.com/news-press/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization",
+    "said": "August 16, 2023 ... The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and Titan, industrial leaders including Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr.",
+    "publisher": "Rondo Energy"
+   },
+   "round": {
+    "value": "Strategic investment by H&M Group, June 2024, amount not disclosed",
+    "date": "2024-06-19",
+    "kind": "Strategic investment",
+    "amount": "not disclosed",
+    "investors": "H&M Group",
+    "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+    "said": "June 19, 2024 H&M Group invests in Rondo Energy to further strengthen their climate strategy ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB).",
+    "publisher": "Rondo Energy"
+   },
+   "not_found": {
+    "role": "not looked for again: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

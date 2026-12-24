@@ -1,0 +1,42 @@
+{
+ "by": "second reader, uranium 4b",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "These are commitments; the page names the risk that they do not close."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Urenco's undated pages on enrichment and on its Dutch site still say construction of the new hall at Almelo is progressing."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The page does say 'a further 1.5 million SWU', but Urenco's own release of 20 October 2025 says the two stages at Almelo are about 750,000 SWU each and 'in total' about 1.5 million, the first being the hall the event says is built; 'a further 1.5 million' beside that hall counts the first stage twice. Say 'adding about 1.5 million SWU a year in all at Almelo'; the rest of the cell is right."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The American Nuclear Society's report of 7 December 2026, on DISA's news page, adds that the arrangement gives DISA the option of acquiring the site."
+  }
+ }
+}

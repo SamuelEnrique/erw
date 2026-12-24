@@ -1,0 +1,105 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "question": "How much diesel is the United States shipping abroad each week, and how much does it have left in its tanks at home?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Phillips 66: what it does in the niche: Turned 41% of what its refineries ran into distillates in the third quarter of 2026, a record for a third quarter. It kept a realized margin of USD 38.00 a barrel, against USD 24.08 in the second quarter. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm",
+   "said": "Third-quarter record distillate yield of 41% ... Realized refining margins (dollars per barrel)2 $ 38.00 24.08"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Phillips 66: is Public, listed as NYSE: PSX, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm",
+   "said": "Phillips 66 (NYSE: PSX) announced third-quarter earnings."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Centalion: what it does in the niche: Its fuel traders, some of them in Houston, deal in diesel, gasoil and jet fuel. They move cargoes from places with too much, typically the United States and east of Suez, to Europe, South America and Africa. (as of 2026-12-22)",
+   "url": "https://centalion.com/moving-energy/trading/middle-distillates/",
+   "said": "an active participant in the diesel, gasoil, and jet markets. ... with traders in Singapore, Dubai, Geneva and Houston ... moving cargoes from surplus areas, typically the U.S. and East of Suez, to deficit areas, typically throughout Europe, South America and Africa"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Centalion: is Private, today",
+   "url": "https://centalion.com/",
+   "said": "Centalion is a privately-held partnership solely comprised of the company's employees."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Centalion: is owned by Its employees",
+   "url": "https://centalion.com/",
+   "said": "Centalion is a privately-held partnership solely comprised of the company's employees."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Vitol: is Private, today",
+   "url": "https://www.vitol.com/wp-content/uploads/2026/06/Vitol-ESG-report-2025.pdf",
+   "said": "Vitol's employee ownership model aligns interests with ... employee shareholder representatives"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Vitol: is owned by Its employees",
+   "url": "https://www.vitol.com/wp-content/uploads/2026/06/Vitol-ESG-report-2025.pdf",
+   "said": "Vitol's employee ownership model aligns interests with ... employee shareholder representatives"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Former Houston refinery of LyondellBasell, Texas: is owned by Valero Energy",
+   "url": "https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-completes-sale-of-former-houston-refinery-site/",
+   "said": "it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P., a wholly owned subsidiary of Valero Energy Corporation ... With closing complete, Valero has assumed ownership of the site"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-30: Valero agreed to buy the shut Houston refinery of LyondellBasell for USD 320.5 million and plans to restart 165,000 barrels a day of it by the end of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+   "said": "from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") for a purchase price of $320.5 million, subject to closing adjustments. ... Valero currently expects to initially restart 165,000 BPD of light sweet crude processing capacity by year-end 2027."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Valero agreed to buy the shut Houston refinery of LyondellBasell for USD 320.5 million and plans to restart 165,000 barrels a day of it by the end of 2027.\" was followed on 2026-12-04: The sale closed at USD 320.5 million, and Valero now owns the site.",
+   "url": "https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-completes-sale-of-former-houston-refinery-site/",
+   "said": "Dec. 04, 2026 (GLOBE NEWSWIRE) -- LyondellBasell (NYSE: LYB) today announced it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P. ... for a total purchase price of $320.5 million. With closing complete, Valero has assumed ownership of the site"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-11: Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. The project is worth about USD 5.0 billion.",
+   "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
+   "said": "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. The project is worth about USD 5.0 billion.\" was followed on 2026-11-16: The Bureau of Land Management began the environmental review the pipeline needs to cross public land in Arizona and New Mexico, and took comments until 17 December.",
+   "url": "https://www.blm.gov/press-release/blm-initiates-environmental-review-proposed-western-gateway-fuel-pipeline",
+   "said": "Nov 16, 2026 ... initiating the development of an environmental impact statement to evaluate the proposed Western Gateway Pipeline. The new-build, 887-mile fuel pipeline and ancillary facilities would run from Texas to Arizona, crossing public lands in Arizona and New Mexico. ... Comments will be accepted until Dec. 17, 2026."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-09: The US Trade Representative put off for two more months, until 10 January 2027, the fees on ships in its case against China's shipping and shipbuilding. The delay took effect on 9 November 2026.",
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "said": "Notice of Modification of Section 301 ... Action: China's Targeting of the ... suspended for two months, until ... January 10, 2027. ... Therefore, effective on November 9, ... further suspending the responsive ... required to pay the fees on maritime ... transport services under Annexes I, II"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The US Trade Representative put off for two more months, until 10 January 2027, the fees on ships in its case against China's shipping and shipbuilding. The delay took effect on 9 November 2026.\" is still open as of 2026-11-10: The fees stay off through 9 January 2027.",
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "said": "72608 Federal Register/Vol. 91, No. 216/Tuesday, November 10, 2026 ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-02: The employees who own the trading house Gunvor voted to rename it Centalion and said it would move its head office from Cyprus to Singapore. A management buyout of the company was completed in December 2025.",
+   "url": "https://centalion.com/news/gunvor-becomes-centalion/",
+   "said": "The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... 2 October 2026 ... following the completion of the December 2025 management buyout"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The employees who own the trading house Gunvor voted to rename it Centalion and said it would move its head office from Cyprus to Singapore. A management buyout of the company was completed in December 2025.\" is still open as of 2026-12-22: The name has changed. The company still says it intends to move.",
+   "url": "https://centalion.com/",
+   "said": "We also intend to relocate our parent holding company from Cyprus to Singapore."
+  }
+ ],
+ "series": []
+}

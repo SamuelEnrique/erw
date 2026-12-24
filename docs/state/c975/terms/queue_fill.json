@@ -1,0 +1,74 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "chain 975, queue terms",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "LandGate",
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+    "said": "today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie"
+   },
+   "owner": {
+    "value": "Wood Mackenzie, which announced the purchase on 24 June 2026",
+    "as": "owner",
+    "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+    "said": "Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie"
+   },
+   "not_found": {
+    "role": "as the store holds it; not looked for again",
+    "round": "as the store holds it; not looked for again"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-09-28 PJM began the first study phase of Cycle 1, the first cycle of its reformed inte",
+   "date": "2026-09-28",
+   "what": "PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.",
+   "kind": "market design or grid operator's rule",
+   "parties": "PJM Interconnection; GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "prior to Phase I of the corresponding Cycle, and only valid New Service Requests will proceed past the Application Phase ... Cycle 01 Phase I System Impact Study ... PJM asserts that Phase I already began as of September 28, 2026",
+   "publisher": "RWE Americas, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-106-000",
+   "title": "RWE Americas, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-106-000",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The phase is not finished: PJM moved the posting of its results to 26 March 2027.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+    "said": "Cycle 01 Phase I System Impact Study results, with the modified Cycle 01 schedule reflecting a new date of Friday, March 26, 2027",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "2026-06-24 Wood Mackenzie, the energy data and research company, bought LandGate, whose dat",
+   "date": "2026-06-24",
+   "what": "Wood Mackenzie, the energy data and research company, bought LandGate, whose data on land and grid capacity developers use to choose sites. The price was not disclosed.",
+   "kind": "acquisition or merger",
+   "parties": "Wood Mackenzie; LandGate",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+   "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels",
+   "publisher": "Wood Mackenzie",
+   "title": "Wood Mackenzie acquires LandGate to deliver connected intelligence for the new era of US power markets",
+   "state": {
+    "is": "final",
+    "date": "2026-06-24",
+    "what": "Wood Mackenzie says in its release that it has acquired LandGate.",
+    "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+    "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels",
+    "publisher": "Wood Mackenzie"
+   }
+  }
+ ]
+}

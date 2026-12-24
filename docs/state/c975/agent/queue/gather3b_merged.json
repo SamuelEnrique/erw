@@ -1,0 +1,12 @@
+{
+ "kept": 5,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.\" is done, and nothing later changed it: The department announced it as a settlement agreement.",
+   "mark": "wrong",
+   "why": "\"Nothing later changed it\" does not hold. The leases were then cancelled: the Interior Department's letter on Invenergy's Gulf of Maine lease OCS-A 0567 gives 6 July 2026 as the agreement's effective date and cancels the lease (https://www.boem.gov/renewable-energy/state-activities/cancellation-letter-ocs-0567). On 22 September 2026 New York and seven other states sued in the federal court in Maine to have the cancellations of three of the leases (OCS-A 0542, 0562 and 0567) set aside (https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf). The state should be \"followed on 2026-09-22\"."
+  }
+ ],
+ "pointers": []
+}

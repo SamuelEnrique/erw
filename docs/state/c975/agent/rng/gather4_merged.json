@@ -1,0 +1,42 @@
+{
+ "kept": 20,
+ "dropped": [
+  {
+   "id": "e2",
+   "claim": "on 2026-11-30: Some D3 RINs of 2025 were left over once companies had met that year's requirement. EPA's file of November 2026 shows 134,372,940 of them separated from their gas and not retired: 133,980,518 free and 392,422 locked (the sum computed). Another 1,070,894,246 had been separated and then retired.",
+   "mark": "wrong",
+   "why": "The figures are in the file, but it does not say that they were left over 'once companies had met that year's requirement': it counts D3 RINs of 2025 that were separated and not yet retired in EPA's November 2026 data, before any part of the 2025 requirement put off to 2026, and says nothing of who had met it."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-05: Clean Energy Fuels sold the investment tax credit of its South Fork dairy plant in Texas for USD 23.6 million, at a cost of USD 1.5 million for the sale. It also passed USD 4.0 million on to an outside holder in the South Fork entity. The credit can be taken back until October 2030, and the company is insured against that.",
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-05: In its first nine months of 2026 the South Fork dairy plant in Texas brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). Of the USD 7.7 million, USD 6.9 million was booked in the third quarter.",
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-05: Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, its own plant in Texas, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11-16: Montauk Renewables counts on three things to get through the next year: a twelve-month pause of its loan's covenant tests, more borrowing from the same lender, and new money from shareholders for its swine waste plant in Turkey, North Carolina. None is signed. It held USD 12,449 thousand of free cash on 30 September 2026.",
+   "mark": "wrong",
+   "why": "The page says the opposite of 'None is signed' for two of the three: 'we have a signed non-binding term sheet with the Lender' for the covenant pause and the added debt; what is not signed is the binding amendment, and the shareholder money is still in discussion with the board."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-11-16: Montauk Renewables says its next three landfill RNG projects are delayed, and why. Bowerman still lacks state approval for its gas connection, and the landfill's owner wants the plant elsewhere. At Tulsa Montauk is rethinking where to connect. At Rumpke the landfill asked for a new design that can also compress gas and fill vehicles, and its own work on the gas wells is expected to run late.",
+   "mark": "wrong",
+   "why": "The last clause is not what the page says: it names 'an expected delay from the landfill with respect to our planned wellfield infrastructure', so the wellfield infrastructure is Montauk's plan and the delay the landfill's, and it does not speak of the landfill's own work on the gas wells."
+  }
+ ],
+ "pointers": []
+}

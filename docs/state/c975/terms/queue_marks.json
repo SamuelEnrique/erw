@@ -1,0 +1,30 @@
+{
+ "by": "second reader, queue terms",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "not found",
+   "why": "The page names no withdrawals just before the phase, no last day to leave without penalty, no GridTracker and no gas, and does not call the process reformed. It carries: PJM says that the first study phase (Phase I) of Cycle 1 began on 2026-09-28."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

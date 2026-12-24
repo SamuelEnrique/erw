@@ -394,7 +394,7 @@ class AskPage(unittest.TestCase):
         class Src:
             def texts_of(self, ids):
                 t = {"S1": ["Meta's nuclear partnerships total a combined 4 GW"], "S2": ["The company raised $150 million in a Series C."],
-                     "S3": ["a conditional commitment of USD 4.2 billion"], "S4": ["a loan of 1,200 million dollars"]}
+                     "S3": ["a conditional commitment of USD 4.2 billion"], "S4": ["a loan of 1,200 million dollars"], "S5": ["up to $6,300,000 for well design"]}
                 return [x for i in ids for x in t.get(i, [])]
         logs = []
         self.assertEqual(R.tb.amount_in_currency(Src(), {"company": "Meta", "amount": "estimate: 4 billion", "currency": "USD", "sources": ["S1"]}, logs.append),
@@ -404,6 +404,9 @@ class AskPage(unittest.TestCase):
             self.assertEqual(R.tb.amount_in_currency(Src(), {"company": "X", "amount": amount, "currency": "USD", "sources": ids}, logs.append), amount)
         self.assertEqual(len(logs), 1)
         self.assertEqual(R.tb.amount_in_currency(Src(), {"company": "X", "amount": "4.2 billion", "currency": "USD", "sources": ["S1"]}, logs.append), "not disclosed")
+        # chain 975 (geothermal try 3): the sum the page writes out whole
+        self.assertEqual(R.tb.amount_in_currency(Src(), {"company": "X", "amount": "6.3 million", "currency": "USD", "sources": ["S5"]}, logs.append), "6.3 million")
+        self.assertEqual(R.tb.amount_in_currency(Src(), {"company": "X", "amount": "6.3 billion", "currency": "USD", "sources": ["S5"]}, logs.append), "not disclosed")
         self.assertEqual(src("warehouse", "thesis", "run.py").count('x["amount"] = tb.amount_in_currency(r, x, log)'), 2)
 
     def test_one_measure_is_drawn_once(self):

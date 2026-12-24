@@ -4,6 +4,25 @@ Named by the fillers and second readers. Each refused an automated reader by its
 fetched from it. A page a person opens by hand may still be used, and a site's owner may be asked.
 No connection at all: proezaventures.com, sqmlithiumventures.com.
 
+- kpler.com (its terms bar an automated reader and any reuse without written consent)
+- prnewswire.com (its terms bar an automated reader: terms_read.md)
+- substack.com (its terms bar an automated reader: terms_read.md)
+- newsletter.interconnection.fyi (its terms bar an automated reader: terms_read.md)
+- newsletter.mcj.vc (its terms bar an automated reader: terms_read.md)
+- argusmedia.com (its terms bar an automated reader: terms_read.md)
+- energysage.com (its terms bar an automated reader: terms_read.md)
+- sprott.com (its terms bar an automated reader: terms_read.md)
+- asx.com.au (its terms bar an automated reader: terms_read.md)
+- landgate.com (its terms bar an automated reader: terms_read.md)
+- natlawreview.com (its terms bar an automated reader: terms_read.md)
+- coxautoinc.com (its terms bar an automated reader: terms_read.md)
+- sparkcommodities.com (its terms bar an automated reader: terms_read.md)
+- ice.com (its terms bar an automated reader: terms_read.md)
+- latitudemedia.com (its terms bar an automated reader: terms_read.md)
+- crux.com (its terms bar an automated reader: terms_read.md)
+- offshore-mag.com (its terms bar an automated reader: terms_read.md)
+- rtoinsider.com (its terms bar an automated reader: terms_read.md)
+- uraniumdigital.com (its terms bar an automated reader: terms_read.md)
 - businesswire.com
 - globenewswire.com
 - fervoenergy.com
@@ -31,7 +50,7 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - energytransfer.com
 - qatarenergy.qa
 - sempra.com
-- eur-lex.europa.eu
+- eur-lex.europa.eu (an earlier fetch was refused; its robots file, read on 22 December, allows the pages of a law at a delay of 10 seconds, and they answer)
 - consilium.europa.eu
 - capestation.com
 - atlantica.com
@@ -104,3 +123,9 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - regulations.gov
 - renewbrook.com
 - emma.msrb.org
+- finviz.com, webull.com, greenstocknews.com (copies of releases whose own host refuses; Fervo and Longroad of 18 November 2026, TerraWave of 3 December 2026)
+- www.courts.ca.gov, www4.courts.ca.gov: the opinions' PDF files (their robots file answers 403); courts.ca.gov's own opinion pages are read
+- motion.vc (its terms bar robots; one page was opened on 23 December before they were read, and nothing of it is used)
+- sixthstreet.com: its terms ask consent for commercial use of its text; short passages on Kpler's round are quoted, for Samuel (question 6)
+- eib.org: reuse of its pages needs the bank's consent; its release of 26 June 2024 on Rondo Energy is not used
+- ifc.org, disclosures.ifc.org: the World Bank Group's terms allow non-commercial use only; its page on Rondo Energy is not used

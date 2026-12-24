@@ -1,0 +1,12 @@
+clean
+LOOK AT
+- a constant: sum 'mwh': 8760, hours in a year
+- a constant: sum 'allow': 100, the MW of the example plant
+- a constant: sum 'win12': 2027, the last year in which the plant may enter service
+- a constant: sum 'win12': 2026, the year of this report, written on 22 December
+- a constant: sum 'win24': 2028, the last year in which the plant may enter service
+- a constant: sum 'win24': 2026, the year of this report, written on 22 December
+- a constant: sum 'win36': 2029, the last year in which the plant may enter service
+- a constant: sum 'win36': 2026, the year of this report, written on 22 December
+- a constant: sum 'win48': 2030, the last year in which the plant may enter service
+- a constant: sum 'win48': 2026, the year of this report, written on 22 December

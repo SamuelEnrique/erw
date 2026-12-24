@@ -63,6 +63,7 @@ class AFigureWorkedOutOnThePage(unittest.TestCase):
     def test_a_sum_is_done_again_and_only_from_the_page_s_numbers(self):
         said = "Total revenue from contracts with customers 5,872 3,996 ... 158.2 thousand MMBtu ... 25,923 ... 20,639"
         errors = []
+        self.assertEqual(FL.worked([{"figure": "5", "how": "158.2 * 10000 / (33 * 8760)"}], said + " 33", "e1", []), {"5"})  # the hours of a year
         self.assertEqual(FL.worked([{"figure": "37", "how": "5872 / 158.2"}, {"figure": "33", "how": "(25,923 - 20,639) / 158.2"}], said, "e1", errors), {"37", "33"})
         self.assertEqual(errors, [])
         for bad in ({"figure": "38", "how": "5872 / 158.2"}, {"figure": "37", "how": "5800 / 158.2"}, {"figure": "37", "how": "__import__('os')"}, {"figure": "x", "how": "5872 / 158.2"}, {"figure": "1", "how": "5872 / (158.2 - 158.2)"}):
