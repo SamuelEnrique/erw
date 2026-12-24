@@ -1,0 +1,121 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-22: ERCOT set an interim plan for cutting large loads off the grid when their backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator. When it ends the cut, the loads \"may resume consumption from the grid\".",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "any Large Load customer with backup generation sufficient to serve at least 50% of the customer's load ... When ERCOT has declared an EEA Level 2, and available market services other than frequency responsive services have been deployed, ERCOT may direct Transmission Operators (TO) with BSCLs via hotline call to curtail those BSCLs within 30 minutes of the instruction to the TO. At this time, all BSCLs will be simultaneously deployed if ERCOT issues such a directive. ... to achieve full curtailment no later than 30 minutes from the time of ERCOT's instruction to the TO. ... ERCOT will notify TOs that curtailment is released, and BSCLs may resume consumption from the grid."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"ERCOT set an interim plan for cutting large loads off the grid when their backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator. When it ends the cut, the loads \"may resume consumption from the grid\".\" is still open as of 2026-12-22: It holds until ERCOT's rules are revised. The list of loads, which only transmission operators see, is renewed every Wednesday, each load on it must be told, and ERCOT takes the plan up at a workshop on 13 January 2027.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "available only to TOs on the ERCOT Market Information System (MIS). The BSCL Curtailment Plan will be updated every Wednesday ... TOs must notify each BSCL identified ... intended to be only used until those Protocol revisions are implemented. ERCOT will provide more information about this interim BSCL curtailment procedure at the January 13, 2027 SB6 Large Load Curtailment Workshop."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-17: ERCOT's schedule for its first joint study of large loads opens a comment period on \"any no-regrets projects\" with the study report on 8 October 2027. It puts the loads' deadline to commit on 7 December 2027, the final transmission plan on 6 March 2028 and the recommendation of the transmission projects for approval, at a board meeting, in April 2028.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "Oct. 8, 2027 Batch Zero study report posted Refinement prep begins; RPG comment period for any no-regrets projects ... Dec. 7, 2027 Large Load commitment deadline ... Mar. 6, 2028 Refinement done; final transmission plan published ... April 2028 Transmission projects recommended for approval Regular ERCOT Board meeting, or a Special Board meeting"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"ERCOT's schedule for its first joint study of large loads opens a comment period on \"any no-regrets projects\" with the study report on 8 October 2027. It puts the loads' deadline to commit on 7 December 2027, the final transmission plan on 6 March 2028 and the recommendation of the transmission projects for approval, at a board meeting, in April 2028.\" is still open as of 2026-12-17: The schedule assumes that contested cases are resolved by 31 March 2027; the plan is to be out ahead of the board's meeting of 10 and 11 April 2028.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "The schedule assumes contested cases resolve by March 31, 2027 ... The final transmission plan publishes March 6, 2028, ahead of ERCOT Board action at April 10-11, 2028 meeting."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-01: Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "GESA is a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services. This acquisition scales the Company's in-house capabilities across the full life of a generation asset ... The fair value of the total purchase consideration transferred was $263.1 million ... Issuance of 2,880,682 Class A common stock (the \"GESA equity consideration\") 211.5"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.\" was followed on 2026-09-30: Through the firm, its quarterly report says, Solaris also installs, starts up, runs, maintains and repairs plants for third parties.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Through GESA, acquired on July 1, 2026, the Company provides installation and commissioning, operations and maintenance, and repair and field services to third parties."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-03-13: Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 turbines, for the turbines alone. It paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills to Baker Hughes at closing; on 30 September 2026 it still owed USD 364.9 million to Baker Hughes and up to USD 130.2 million to Colusa: about USD 626 million in all (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "acquired from Colusa Power Infrastructure Partners, LLC (“Colusa”) all contractual rights to receive 30 NovaLT16 gas turbine generator units ... the Company paid Colusa $66.9 million as consideration for the assignment of its contractual delivery rights and paid Baker Hughes $64.3 million in satisfaction of overdue milestone invoices and suspension-related costs ... the Company has a non-cancellable purchase obligation of $364.9 million payable to Baker Hughes as manufacturing and delivery milestones are achieved. ... the Company is obligated to pay Colusa up to $130.2 million in the aggregate as additional consideration for the assignment of turbine delivery rights",
+   "computed": [
+    {
+     "figure": "626",
+     "how": "66.9 + 64.3 + 364.9 + 130.2"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 turbines, for the turbines alone. It paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills to Baker Hughes at closing; on 30 September 2026 it still owed USD 364.9 million to Baker Hughes and up to USD 130.2 million to Colusa: about USD 626 million in all (computed).\" is still open as of 2026-09-30: Two units came in September 2026 and the rest come through September 2029. Solaris may end the contract only on set defaults of the supplier, among them a unit still undelivered once Baker Hughes' damages for delay have reached their maximum.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029. ... The Company’s termination rights under the Turbine Supply Contract arise only upon specified supplier default events, including Baker Hughes’ failure to deliver a unit after accrual of maximum delay liquidated damages."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-06-26: Fermi bought three used GE 6B gas turbines and one used steam turbine for USD 18 million, not counting about USD 18.8 million of refurbishment it still expected. They are for a plant of up to 180 MW, for which new heat recovery and emission equipment and the building work cost more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025094424/ea0252333-11.htm",
+   "said": "On June 26, 2025 ... Fermi closed on the acquisition of three pre-owned GE 6B frame class gas turbines and one associated used steam turbine ... The purchase price for the used equipment was $18 million (not including approximately $18.8 million of expected refurbishment costs), and we have budgeted for additional significant costs associated with the acquisition of new HRSGs and selective catalytic reduction systems (“SCRs”), asset refurbishments and upgrades, and project development and construction of what we expect to become up to 180 MW"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Fermi bought three used GE 6B gas turbines and one used steam turbine for USD 18 million, not counting about USD 18.8 million of refurbishment it still expected. They are for a plant of up to 180 MW, for which new heat recovery and emission equipment and the building work cost more.\" was followed on 2026-11-12: Fermi's slides of November 2026 count all three gas turbines and their three generators on site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "said": "Stats shown are as of October 31, 2026 ... GE 6Bs ALL ONSITE 100% O N S I T E 6 of 6 units onsite Fleet delivered Turbines 3/3 Generators 3/3"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-08: The insurance broker Howden says it works with insurers to build \"more targeted solutions\" for risks of delay that have long been hard to insure, such as a delay without physical damage and gaps in contractors' liability.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "“We then work with insurers to build more targeted solutions for risks that have historically been hard to place ... non-damage delay exposures, contractor liability gaps, developer compensation"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The insurance broker Howden says it works with insurers to build \"more targeted solutions\" for risks of delay that have long been hard to insure, such as a delay without physical damage and gaps in contractors' liability.\" is still open as of 2026-12-08: It is a broker's account of its own work, and the page names no such policy, insurer or price. The usual cover for a late start, it says, generally needs insured physical damage.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "traditional delay-in-start-up (DSU) insurance, which generally requires insured physical damage to trigger coverage"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04-23: The Texas commission approved the first Crusoe data center at the Goodnight wind plant in Armstrong County, of 265 MW, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "GOODNIT1, a generating facility in Armstrong County ... Crusoe will construct a 265-MW AI data-center complex ... In Docket No. 58881, the Commission approved the net metering arrangement, with the following conditions. ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA): (a) Crusoe and Ensign must ensure that Ensign fully curtails its consumption in the manner directed by ERCOT ... Docket No. 58881, Order (Apr. 23, 2026)."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Texas commission approved the first Crusoe data center at the Goodnight wind plant in Armstrong County, of 265 MW, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.\" was followed on 2026-07-24: The commission put the same duty on the second Crusoe data center there, of 260 MW, in its order of 24 July 2026.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "a second AI data-center, with a 260-MW load ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-24: AiPermit's page offers software that drafts air permit applications, runs air models and checks an application before it is filed, always with a person's review. Datacenters are one of the trades it says it serves, for backup generator permits, minor source findings and rollouts over many sites.",
+   "url": "https://aipermint-landing.pages.dev/",
+   "said": "AiPermit helps draft permit applications, runs modeling calculations, and conducts QC checks before submission ... always with human review. ... Who We Serve ... Data Centers Fast-growth infrastructure permitting. Typical work • Backup generator (emergency engine) permits • Minor source and synthetic minor determinations • Multi-site permit rollouts on tight timelines"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"AiPermit's page offers software that drafts air permit applications, runs air models and checks an application before it is filed, always with a person's review. Datacenters are one of the trades it says it serves, for backup generator permits, minor source findings and rollouts over many sites.\" is still open as of 2026-12-24: The undated page, read on 24 December 2026, asks for pilots and names no customer; its own figures rest on internal work and early pilot data.",
+   "url": "https://aipermint-landing.pages.dev/",
+   "said": "Request a Pilot ... Illustrative benchmarks based on internal workflows and early pilot data."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2025-12-31: CoreWeave's committed contracts with its customers had a weighted-average duration of about five years at the end of 2025, by its annual report.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+   "said": "As of December 31, 2025, our committed contracts had a weighted-average contract duration of approximately five years."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"CoreWeave's committed contracts with its customers had a weighted-average duration of about five years at the end of 2025, by its annual report.\" was followed on 2026-09-30: Its report for the third quarter of 2026 gives no average. It had USD 132.3 billion of contracted work still to deliver, 36% of it expected as revenue in the first 24 months, 38% in months 25 to 48 and the rest by month 86.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+   "said": "As of September 30, 2026, the Company had $132.3 billion of unsatisfied RPO, of which 36% was expected to be recognized over the initial 24 months ending September 30, 2028, 38% between months 25 and 48, and the remaining balance recognized between months 49 and 86."
+  }
+ ]
+}

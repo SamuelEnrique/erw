@@ -31,3 +31,10 @@ All 28 points of `aipower_v3_proof.md` are to be mended, and its own words may b
     No finding, no limit of a figure and no "against" is cut to make room.
 11. `thesis_charts.py` in line and run: `aipower_2026_three_sums.csv` gets a column for the way of counting (lost, put off); `aipower_2026_problems.csv`, `_returns`, `_mwh`, `_investors` and `_promises` follow the mends. Leave `docs/state/c998/brief.md` to the editor.
 12. `aipower_v3_proof_done.md` answers each of the 28 points in one line: mended where, or why not.
+13. **What `gather3p` brought** (18 cells, all right after a second round):
+    - CoreWeave's committed contracts ran about five years on average at 31 December 2025, by its annual report; the sum of point 1 may use five years and cite it. It does not say whether that is the full term or the time left.
+    - ERCOT had not yet identified any load that meets its test. ERCOT's notice says only "curtail" and "may resume consumption from the grid"; it is **Senate Bill 6** that lets a site deploy its own plant instead [S512]. Tell each as its own page does.
+    - The Texas commission approved a **net metering arrangement** in both Crusoe orders, not the data centers.
+    - Solaris' USD 364.9 and up to 130.2 million fall due as units are delivered: about USD 626 million if all 30 come. Section 9 says "may owe it 130.2 million more": say when.
+    - Fermi's used turbines: USD 18 million and about 18.8 of refurbishment, for three gas turbines and a steam turbine. The plan was up to 180 MW; its slides of November 2026 rate the three at 116 MW. A price of one deal, not a market's.
+    - AiPermit names no customer.

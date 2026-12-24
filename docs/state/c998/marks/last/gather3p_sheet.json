@@ -1,0 +1,53 @@
+{
+ "part": "gather3p, changed",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"ERCOT set an interim plan for cutting large loads off the grid when their backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator. When it ends the cut, the loads \"may resume consumption from the grid\".\" is still open as of 2026-12-22: It holds until ERCOT's rules are revised. ERCOT had not yet identified any load that meets the test. The list, which only transmission operators see, is to be renewed every Wednesday, each load put on it must be told, and ERCOT takes the plan up at a workshop on 13 January 2027.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "ERCOT has not yet identified any Large Load customers that meet the backup generation criteria ... available only to TOs on the ERCOT Market Information System (MIS). The BSCL Curtailment Plan will be updated every Wednesday ... TOs must notify each BSCL identified ... intended to be only used until those Protocol revisions are implemented. ERCOT will provide more information about this interim BSCL curtailment procedure at the January 13, 2027 SB6 Large Load Curtailment Workshop."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-03-13: Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 gas turbine generator units. At closing it paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills and suspension costs to Baker Hughes. It took on USD 364.9 million payable to Baker Hughes by milestones and up to USD 130.2 million to Colusa, due only as each unit is delivered and accepted: about USD 626 million if all 30 come (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "acquired from Colusa Power Infrastructure Partners, LLC (“Colusa”) all contractual rights to receive 30 NovaLT16 gas turbine generator units ... the Company paid Colusa $66.9 million as consideration for the assignment of its contractual delivery rights and paid Baker Hughes $64.3 million in satisfaction of overdue milestone invoices and suspension-related costs ... the Company has a non-cancellable purchase obligation of $364.9 million payable to Baker Hughes as manufacturing and delivery milestones are achieved. ... the Company is obligated to pay Colusa up to $130.2 million in the aggregate as additional consideration for the assignment of turbine delivery rights",
+   "computed": [
+    {
+     "figure": "626",
+     "how": "66.9 + 64.3 + 364.9 + 130.2"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 gas turbine generator units. At closing it paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills and suspension costs to Baker Hughes. It took on USD 364.9 million payable to Baker Hughes by milestones and up to USD 130.2 million to Colusa, due only as each unit is delivered and accepted: about USD 626 million if all 30 come (computed).\" is still open as of 2026-09-30: Two units came in September 2026 and the rest come through September 2029. Solaris may end the contract only on set defaults of the supplier, among them a unit still undelivered once Baker Hughes' damages for delay have reached their maximum.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029. ... The Company’s termination rights under the Turbine Supply Contract arise only upon specified supplier default events, including Baker Hughes’ failure to deliver a unit after accrual of maximum delay liquidated damages."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-06-26: Fermi bought three used GE 6B gas turbines with their generators and one used steam turbine, with related equipment, for USD 18 million, not counting about USD 18.8 million of refurbishment it still expected. It then planned a plant of up to 180 MW, for which new heat recovery and emission equipment and the building work would cost more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025094424/ea0252333-11.htm",
+   "said": "On June 26, 2025 ... Fermi closed on the acquisition of three pre-owned GE 6B frame class gas turbines and one associated used steam turbine ... The purchase price for the used equipment was $18 million (not including approximately $18.8 million of expected refurbishment costs), and we have budgeted for additional significant costs associated with the acquisition of new HRSGs and selective catalytic reduction systems (“SCRs”), asset refurbishments and upgrades, and project development and construction of what we expect to become up to 180 MW"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Fermi bought three used GE 6B gas turbines with their generators and one used steam turbine, with related equipment, for USD 18 million, not counting about USD 18.8 million of refurbishment it still expected. It then planned a plant of up to 180 MW, for which new heat recovery and emission equipment and the building work would cost more.\" was followed on 2026-11-12: Fermi's slides of November 2026 count all three gas turbines and their three generators on site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "said": "Stats shown are as of October 31, 2026 ... GE 6Bs ALL ONSITE 100% O N S I T E 6 of 6 units onsite Fleet delivered Turbines 3/3 Generators 3/3"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04-23: The Texas commission approved the arrangement by which the first Crusoe data center, of 265 MW, is to share the grid connection of the Goodnight wind plant in Armstrong County, on the condition that, once running, it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "GOODNIT1, a generating facility in Armstrong County ... Crusoe will construct a 265-MW AI data-center complex ... In Docket No. 58881, the Commission approved the net metering arrangement, with the following conditions. ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA): (a) Crusoe and Ensign must ensure that Ensign fully curtails its consumption in the manner directed by ERCOT ... Docket No. 58881, Order (Apr. 23, 2026)."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Texas commission approved the arrangement by which the first Crusoe data center, of 265 MW, is to share the grid connection of the Goodnight wind plant in Armstrong County, on the condition that, once running, it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.\" was followed on 2026-07-24: The commission put the same duty on the second Crusoe data center there, of 260 MW, in its order of 24 July 2026.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "a second AI data-center, with a 260-MW load ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT"
+  }
+ ]
+}

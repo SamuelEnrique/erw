@@ -1,0 +1,78 @@
+{
+ "by": "second reader, aipower 3p",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "The notice does not say whether a load may run on its own plant during the cut; it says only 'curtail' and, after release, 'may resume consumption from the grid'. It also says ERCOT has not yet identified any load that meets the 50% test: say so beside it."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "It speaks of a list with loads on it, but the notice says 'ERCOT has not yet identified any Large Load customers that meet the backup generation criteria'. Should read: 'It holds until ERCOT's rules are revised. ERCOT had not yet identified any load that meets the test. The list, which only transmission operators see, is to be renewed every Wednesday, each load put on it must be told, and ERCOT takes the plan up at a workshop on 13 January 2027.'"
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The slides add that cases still contested by early April 2027 will likely move the schedule."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "USD 211.5 million of the 263.1 was Class A shares. The page says the purchase 'scales' the company's in-house capabilities, so it had some before; it does not say the work was bought in until then."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "USD 364.9 million is not what was still owed on 30 September 2026: Solaris's reports for 31 March, 30 June and 30 September 2026 all print the same 364.9 and 130.2, so it is the sum taken on, not a balance after two deliveries. The Colusa money is due only per unit delivered and accepted, and 'for the turbines alone' is not on the page, which says 'gas turbine generator units'. Should read: 'Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 gas turbine generator units. At closing it paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills and suspension costs to Baker Hughes. It took on USD 364.9 million payable to Baker Hughes by milestones and up to USD 130.2 million to Colusa, due only as each unit is delivered and accepted: about USD 626 million if all 30 come (computed).'"
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The page: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm , note 18."
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "'They are for a plant of up to 180 MW' was the plan in the 2025 prospectus and is not the state today: Fermi's slides of 12 November 2026 give the three units 116 MW in simple cycle and 'N/A' in combined cycle. Should read: 'Fermi bought three used GE 6B gas turbines with their generators and one used steam turbine, with related equipment, for USD 18 million, not counting about USD 18.8 million of refurbishment it still expected. It then planned a plant of up to 180 MW, for which new heat recovery and emission equipment and the building work would cost more.'"
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "True as far as it goes; the slides call the page of site figures a draft. Two later facts belong beside it: the same slides rate the three units at 116 MW, simple cycle only; and the seller, Bayonne Plant Holding, sued on 29 June 2026 for at least USD 8.5 million over the removal of the equipment and the restoring of its site, which Fermi contests (10-Q for 30 September 2026: https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm )."
+  },
+  "e6": {
+   "mark": "right",
+   "why": "The words are those of Howden's head of construction, in a press release of Foresight, which sells delay software."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The commission did not approve the data center; the order says it 'approved the net metering arrangement' between the wind plant and the load, which was still to be built. Should read: 'The Texas commission approved the arrangement by which the first Crusoe data center, of 265 MW, is to share the grid connection of the Goodnight wind plant in Armstrong County, on the condition that, once running, it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.' The day, 23 April 2026, and the condition stand in the later order."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The day is hand-written and cannot be read in the order's text; the commission's docket stamps the order 7/24/2026 (https://interchange.puc.texas.gov/search/documents/?controlNumber=59220&itemNumber=69 ). This order too approves a net metering arrangement, not the data center itself."
+  },
+  "e8": {
+   "mark": "right",
+   "why": "'Always with human review' stands under the drafting tool; for the rest the page says the customer's engineer signs off. The page does not say it has a datacenter customer, and the claim must not be read so."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "No customer is named anywhere on the page, for datacenters or any other trade."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "It covers committed (take-or-pay) contracts only, as of 31 December 2025. The report does not say what the average is weighted by, nor whether it is the full term or the time left; elsewhere it says the first term is generally one to six years. Do not call it the time left."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "The report was searched whole for an average or a duration of contracts: none. The contracted work is net of estimated reductions."
+  }
+ }
+}

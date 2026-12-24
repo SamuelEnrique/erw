@@ -1,0 +1,34 @@
+{
+ "by": "second reader, aipower 3p last",
+ "day": "2026-12-24",
+ "marks": {
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "USD 364.9 million is a sum the filing gives as of 30 September 2026; the filings for March and June 2026 give the same figure, so it is what was taken on. The sum of the four parts is 626.2."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The filing also calls the obligation to Baker Hughes non-cancellable."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The generators and the related equipment are in the notes to the accounts ('gas turbine generators ... together with related ancillary systems and equipment')."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "The slides are dated 12 November 2026 and count the units as of 31 October 2026; they do not say where the used steam turbine is."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The page cited is the order in the second case, Docket No. 59220, which quotes the first order's condition and gives its day in a footnote."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The day of signing is not legible in the page's text; the commission's filing record stamps the order 24 July 2026 (docket 59220, item 69)."
+  }
+ }
+}
