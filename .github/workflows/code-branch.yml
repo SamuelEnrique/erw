@@ -18,7 +18,7 @@ concurrency:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     outputs:
       main: ${{ steps.base.outputs.main }}
     steps:
@@ -50,8 +50,11 @@ jobs:
           git merge --no-edit --quiet origin/main || { echo "::error::the branch does not merge cleanly with main $(git rev-parse --short origin/main)"; exit 1; }
       # Session 3712: the whole suite on that clean checkout (no secret in this step's environment), each failing test
       # named in the log and in the run's summary (scripts/suite_gate.py)
+      # Session 30087 (chain 970): the same tests, four batches at a time on the runner's four processors. One process took 18 to
+      # 36 minutes, and on 23 December 2026 the job reached its 45 minutes after every test had passed, the site's build half done.
+      # A batch that fails beside others is run again by itself, and that run counts (scripts/suite_batches.py)
       - name: Tests (tests/), on the branch merged with main
-        run: python scripts/suite_gate.py --summary "$GITHUB_STEP_SUMMARY"
+        run: python scripts/suite_gate.py --batch 40 --jobs 4 --summary "$GITHUB_STEP_SUMMARY"
       - name: Site build and check-routes
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -80,7 +83,7 @@ jobs:
   merge:
     needs: checks
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -110,7 +113,7 @@ jobs:
           git checkout --quiet -B gate "origin/$branch"
           git merge --no-edit --quiet origin/main || { echo "::error::the branch no longer merges cleanly with main $now"; exit 1; }
           python -m pip install --quiet --upgrade pip && python -m pip install --quiet -r requirements.txt
-          python scripts/suite_gate.py --summary "$GITHUB_STEP_SUMMARY"
+          python scripts/suite_gate.py --batch 40 --jobs 4 --summary "$GITHUB_STEP_SUMMARY"
       - name: Open the pull request and merge it
         env:
           GH_TOKEN: ${{ github.token }}
