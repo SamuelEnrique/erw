@@ -1,0 +1,591 @@
+{
+ "by": "filler, aipower s_startups",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Mainspring Energy",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "Datacenters need power now, but a new grid connection takes five to eight years and large gas turbines are sold out to the end of the decade.",
+    "url": "https://www.dcvc.com/news-insights/when-the-incumbent-joins-the-insurgent-former-cummins-ceo-takes-the-helm-at-mainspring/",
+    "said": "Meanwhile new grid connections take five to eight years, and large gas turbines are back-ordered to the end of the decade.",
+    "publisher": "DCVC",
+    "as_of": "2026-07-16"
+   },
+   "solution": {
+    "value": "A generator with no turbine and no spinning part, built in a factory. It runs on natural gas today and can switch to hydrogen or ammonia. One unit gives 250 kW and is about the size of a parking space; many stand side by side.",
+    "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
+    "said": "This insight enabled Mainspring to build linear generators — no turbines, no spinning — that use compression rather than combustion. Each unit, roughly the size of a parking space, generates 250 kilowatts. They’re modular by design ... allow these generators to seamlessly switch between any gaseous fuel — natural gas, propane, biogas, hydrogen, ammonia",
+    "publisher": "DCVC",
+    "as_of": "2025-11-04"
+   },
+   "founders": {
+    "value": "Shannon Miller, Matt Svrcek and Adam Simpson",
+    "url": "https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf",
+    "said": "It was founded in the summer of 2010 by Shannon Miller, Matt Svrcek, and Adam Simpson.",
+    "publisher": "California Energy Commission",
+    "as_of": "2024-05"
+   },
+   "raised": {
+    "value": "$258 million in its Series F, led by General Catalyst. A later post of another investor, DCVC, gives the round a larger size.",
+    "url": "https://www.generalcatalyst.com/stories/our-investment-in-mainspring",
+    "said": "whose $258M Series F we are thrilled to have led, joined by many of the world’s leading energy investors",
+    "publisher": "General Catalyst",
+    "as_of": "2025-04-14"
+   },
+   "founded": {
+    "value": "2010",
+    "url": "https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf",
+    "said": "It was founded in the summer of 2010 by Shannon Miller, Matt Svrcek, and Adam Simpson.",
+    "publisher": "California Energy Commission",
+    "as_of": "2024-05"
+   },
+   "place": {
+    "value": "Menlo Park, California",
+    "url": "https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf",
+    "said": "Mainspring Energy, the prime recipient for this project, is a private company located in Menlo Park, California.",
+    "publisher": "California Energy Commission",
+    "as_of": "2024-05"
+   },
+   "background": {
+    "value": "The chief executive, Tom Linebarger, ran the engine maker Cummins for a decade. Miller, who led the firm until then, is its president.",
+    "url": "https://www.dcvc.com/news-insights/when-the-incumbent-joins-the-insurgent-former-cummins-ceo-takes-the-helm-at-mainspring/",
+    "said": "Tom Linebarger ran Cummins for a decade ... Recently, Mainspring Energy named Tom its new CEO. ... Shannon Miller built Mainspring’s technology from the ground up and led it as CEO. She now steps into the President role",
+    "publisher": "DCVC",
+    "as_of": "2026-07-16"
+   },
+   "buys": {
+    "value": "More production capacity and more projects",
+    "url": "https://www.generalcatalyst.com/stories/our-investment-in-mainspring",
+    "said": "using the capital from this round to expand its existing production capacity and scale its commercial impact",
+    "publisher": "General Catalyst",
+    "as_of": "2025-04-14"
+   },
+   "now": {
+    "value": "A utility agency in Utah has chosen it for a plant of 48 MW, to start in 2027. No page that may be read names a datacenter where its units run.",
+    "url": "https://www.dcvc.com/news-insights/when-the-incumbent-joins-the-insurgent-former-cummins-ceo-takes-the-helm-at-mainspring/",
+    "said": "The Utah Municipal Power Agency selected Mainspring for a 48-megawatt project in central Utah, a utility-scale asset that will dispatch into the day-ahead market when it comes online in 2027.",
+    "publisher": "DCVC",
+    "as_of": "2026-07-16"
+   },
+   "stage": {
+    "value": "Series F",
+    "url": "https://www.generalcatalyst.com/stories/our-investment-in-mainspring",
+    "said": "whose $258M Series F we are thrilled to have led",
+    "publisher": "General Catalyst",
+    "as_of": "2025-04-14"
+   },
+   "not_found": {
+    "people": "General Catalyst, DCVC, the reports and filings at the California Energy Commission, its Form D of 2021"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Datacenters wait years for a grid connection, because a utility must hold enough capacity for their full demand at every hour.",
+    "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
+    "said": "Data center builders and operators face multi-year waits for grid interconnections ... Utilities treat data centers as “firm” customers — reserving capacity to guarantee 100 percent of contracted peak demand at all times",
+    "publisher": "DCVC",
+    "as_of": "2026-08-25"
+   },
+   "solution": {
+    "value": "Software, Emerald Conductor, that lowers a datacenter's power use when the grid is strained: it slows, pauses or moves computing work, or draws on batteries at the site. In exchange the datacenter can be connected sooner.",
+    "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
+    "said": "the Emerald Conductor platform can reduce power demand in response to grid signals by shifting computational workloads temporally — throttling or pausing workloads within service level agreement (SLA) guardrails — or spatially through geoshifting to networked facilities (amazing!). Conductor also enables resource flexibility by dispatching battery power or other onsite energy resources as needed ... grants data centers expanded grid access in exchange for verified, dispatchable flexibility",
+    "publisher": "DCVC",
+    "as_of": "2026-08-25"
+   },
+   "founders": {
+    "value": "Varun Sivaram",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "Emerald AI was founded by CEO Dr. Varun Sivaram in 2024",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "raised": {
+    "value": "$150 million in its Series A, co-led by Energize Capital and DCVC",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "Energize Capital is proud to co-lead the $150M Series A investment in Emerald AI, the software platform transforming AI data centers into flexible assets for the power grid. DCVC joins the round as our co-lead",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "people": {
+    "value": "Over 35",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "has grown to over 35 employees across the U.S.",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "founded": {
+    "value": "2024",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "Emerald AI was founded by CEO Dr. Varun Sivaram in 2024",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "place": {
+    "value": "Washington, DC",
+    "url": "https://salesforceventures.com/perspectives/welcome-emerald-ai/",
+    "said": "Location: Washington, DC",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2025-10-29"
+   },
+   "background": {
+    "value": "Sivaram was chief strategy and innovation officer of the wind company Ørsted and technology chief of ReNew Power. The chief scientist, Ayse Coskun, is a professor who studies how datacenters can follow the grid.",
+    "url": "https://salesforceventures.com/perspectives/welcome-emerald-ai/",
+    "said": "Varun went on to serve as CTO at ReNew Power, teach as faculty at Columbia University, and, most recently, serve as Chief Strategy and Innovation Officer at Ørsted. ... Professor Ayse Coskun, Emerald AI’s Chief Scientist, is the leading academic authority on orchestrating data center power demand",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2025-10-29"
+   },
+   "buys": {
+    "value": "More deployments, more engineers and sales staff, and programs with utilities",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "This capital infusion allows Emerald AI to grow its commercial deployments, expand its engineering, research, and commercial teams, and advance the utility programs",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "now": {
+    "value": "After tests at five datacenters it is at work on its first whole datacenter, which the page does not name. A program with the utility Silicon Valley Power has begun.",
+    "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
+    "said": "Emerald AI sprinted through its five demonstrations in under two years, and is now pushing past the demo phase into commercial scaling with its first full-facility deployment. ... Emerald AI partnered with Silicon Valley Power to launch the nation’s first Flexible Load Interconnection Program",
+    "publisher": "DCVC",
+    "as_of": "2026-08-25"
+   },
+   "stage": {
+    "value": "Series A",
+    "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+    "said": "Energize Capital is proud to co-lead the $150M Series A investment in Emerald AI",
+    "publisher": "Energize Capital",
+    "as_of": "2026-08-25"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Torus",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Power is the main brake on new AI computing, and new plants and large campuses take years. Yet many business sites do not use all the power their connection allows.",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "in weeks, instead of the years it takes to build a traditional hyperscale campus. ... Securing the power to meet AI demand is the biggest bottleneck today ... The grid has unused capacity at many sites today, and Torus systems make that capacity usable.",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "solution": {
+    "value": "Small datacenters of 1 to 20 MW, built in a factory and set down where a site has power to spare. Flywheels and batteries beside them cover the peaks, so more computing fits on the same connection.",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "Foundry is prefabricated and modular, at 1–20 MW per site, with no building construction required. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection.",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "founders": {
+    "value": "Nate Walkingshaw and Gilbert Lee",
+    "url": "https://www.originventures.com/blog/a-new-spin-on-energy-storage-origin-ventures-invests-in-torus",
+    "said": "Torus was co-founded by Nate Walkingshaw and Gilbert Lee, two former executives at Pluralsight",
+    "publisher": "Origin Ventures",
+    "as_of": "2026-12-24"
+   },
+   "raised": {
+    "value": "$500 million in growth capital, led by Magnetar",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "Torus announced $500 million in growth capital led by Magnetar.",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "people": {
+    "value": "Nearly 400",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "manufactured in Utah by Torus's team of nearly 400 employees at GigaOne",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "place": {
+    "value": "Salt Lake City, Utah",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "Headquartered in Salt Lake City, Torus has earned",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "background": {
+    "value": "Both founders were executives of the software firm Pluralsight. Walkingshaw earlier built a medical device company that Stryker bought.",
+    "url": "https://www.originventures.com/blog/a-new-spin-on-energy-storage-origin-ventures-invests-in-torus",
+    "said": "two former executives at Pluralsight – a software developer that went public in 2018 with a market cap of $3.3B. Walkingshaw also previously developed a medical device company acquired by Stryker in 2009.",
+    "publisher": "Origin Ventures",
+    "as_of": "2026-12-24"
+   },
+   "buys": {
+    "value": "A larger factory, and more storage and datacenter units in place",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States.",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "now": {
+    "value": "Its storage systems work at business sites in Utah. Its first datacenter units are out, with Hydra Host as a first customer; the release names no site.",
+    "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+    "said": "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider. ... Torus Foundry has thousands of GPUs deployed today",
+    "publisher": "Magnetar, with the release of Torus",
+    "as_of": "2026-11-11"
+   },
+   "not_found": {
+    "founded": "Origin Ventures, Magnetar, two pages and the board paper of Utah's development office, its filing with the Public Service Commission of Utah, the minutes of the Milford city council"
+   }
+  },
+  {
+   "name": "Antora Energy",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenters and factories need power around the clock, and new gas plants and grid connections take five to seven years.",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "new gas plants and grid interconnections routinely take 5-7 years to come online. In short, growing demand across AI infrastructure, industry, and transportation is bottlenecked by a lack of reliable, around-the-clock power.",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "solution": {
+    "value": "A battery that stores cheap electricity as heat in blocks of solid carbon and gives it back around the clock, as steam for a factory or as electricity for the grid and datacenters.",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "Antora Energy builds thermal batteries that store low-cost, intermittent electricity as heat in solid carbon blocks that are heated to more than 2,000°C. The batteries release that energy around the clock, which is delivered either as steam for industrial processes or as electricity for the grid and data centers.",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "founders": {
+    "value": "Andrew Ponec, Justin Briggs and David Bierman",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "Antora was founded in 2018 by Andrew Ponec (CEO), Justin Briggs (COO), and David Bierman (CCO)",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "raised": {
+    "value": "$150 million in its Series B, led by Decarbonization Partners, and $50 million before it. A Series C followed; no page that may be read gives its size.",
+    "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
+    "said": "a $50M raise from Breakthrough Energy Ventures and Lowercarbon Capital, a $14.5M ARPA-E award, $150M in Series B funding led by Decarbonization Partners",
+    "publisher": "Activate",
+    "as_of": "2026-05-25"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "Antora was founded in 2018 by Andrew Ponec (CEO)",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "place": {
+    "value": "San Jose, California",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "Location: San Jose, CA",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "background": {
+    "value": "Ponec built a power electronics company and sold it to SunPower. Briggs holds a doctorate in applied physics from Stanford, Bierman one in mechanical engineering from MIT.",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "Ponec built and sold a power electronics company to SunPower; Briggs holds a PhD in applied physics from Stanford focused on high-temperature materials; and Bierman earned a PhD in mechanical engineering at MIT",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "now": {
+    "value": "Its first large system, of 5 GWh, delivers energy to a biofuel plant of POET in Big Stone City, South Dakota. No page names a datacenter that uses one.",
+    "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
+    "said": "Antora commissioned the system at POET's biofuels facility in Big Stone City, South Dakota—one of the largest energy storage projects in the world. The five gigawatt-hour, multi-day thermal battery went from an empty lot to a fully operating production system in under 12 months",
+    "publisher": "Activate",
+    "as_of": "2026-05-25"
+   },
+   "stage": {
+    "value": "Series C",
+    "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+    "said": "We’re thrilled to join Antora’s Series C.",
+    "publisher": "Salesforce Ventures",
+    "as_of": "2026-07-30"
+   },
+   "not_found": {
+    "people": "Salesforce Ventures, Activate, Lowercarbon; Activate counts the jobs the first project supported, not the firm's own people"
+   }
+  },
+  {
+   "name": "Heron Power",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Every large project needs transformers to reach the grid. The old kind takes up to 24 months to arrive and costs far more than in 2020.",
+    "url": "https://capricornllc.com/news/heron-power-raises-38m-series-a-led-by-capricorn-investment-group/",
+    "said": "transformers have become a critical bottleneck: lead times stretch up to 24 months, U.S. manufacturing meets less than 20% of demand, and prices have spiked 60-80% since 2020.",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2025-05-29"
+   },
+   "solution": {
+    "value": "Heron Link, a transformer made of power electronics instead of steel and oil. It ties batteries, solar plants and AI computers to the grid with fewer pieces of equipment.",
+    "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+    "said": "Heron Link streamlines the connection of low voltage DC technologies like solar, batteries, and AI compute to medium voltage AC grids, without the use of bulky, expensive, and long lead time transformers. ... Heron Link eliminates entire tiers of legacy electrical gear for data center, solar, and energy storage projects",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2026-02-18"
+   },
+   "founders": {
+    "value": "Drew Baglino",
+    "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+    "said": "said Drew Baglino, Founder and CEO of Heron Power.",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2026-02-18"
+   },
+   "raised": {
+    "value": "$140 million in its Series B, co-led by Andreessen Horowitz and Breakthrough Energy Ventures",
+    "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+    "said": "today announced the closing of $140 million in Series B financing co-led by Andreessen Horowitz’s (a16z) American Dynamism Fund and Breakthrough Energy Ventures",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2026-02-18"
+   },
+   "founded": {
+    "value": "2024",
+    "url": "https://www.treasurer.ca.gov/sites/default/files/caeatfa/2026-09-15-CAEATFA-4A15-Heron-Power-Electronics-Company.pdf",
+    "said": "formed in Delaware as a corporation in 2024.",
+    "publisher": "California State Treasurer (CAEATFA)",
+    "as_of": "2026-09-15"
+   },
+   "place": {
+    "value": "Scotts Valley, California",
+    "url": "https://www.treasurer.ca.gov/sites/default/files/caeatfa/2026-09-15-CAEATFA-4A15-Heron-Power-Electronics-Company.pdf",
+    "said": "Headquartered in Scotts Valley, Santa Cruz County, California",
+    "publisher": "California State Treasurer (CAEATFA)",
+    "as_of": "2026-09-15"
+   },
+   "background": {
+    "value": "Baglino set up Tesla's energy engineering group in 2014 and led the launch of its large battery, Megapack.",
+    "url": "https://a16z.com/american-dynamism-50-2026/",
+    "said": "Founder Drew Baglino formed Tesla's energy engineering organization in 2014 and oversaw Megapack's launch and production ramp.",
+    "publisher": "Andreessen Horowitz",
+    "as_of": "2026"
+   },
+   "buys": {
+    "value": "A factory in the United States able to make 40 GW of transformers",
+    "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+    "said": "With this financing, Heron Power will build a 40-gigawatt, highly automated U.S. manufacturing facility for Heron Link",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2026-02-18"
+   },
+   "now": {
+    "value": "It has leased a factory in Morgan Hill, California. Prototypes from the pilot line are planned for the spring of 2027 and full-scale production from the end of 2027.",
+    "url": "https://www.treasurer.ca.gov/sites/default/files/caeatfa/2026-09-15-CAEATFA-4A15-Heron-Power-Electronics-Company.pdf",
+    "said": "The Applicant has executed a lease for its manufacturing facility in Morgan Hill. ... Pilot line commissioning and prototype builds will begin in Q2 2027 ... Initial full-scale production will begin ramping in Q4 2027",
+    "publisher": "California State Treasurer (CAEATFA)",
+    "as_of": "2026-09-15"
+   },
+   "stage": {
+    "value": "Series B",
+    "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+    "said": "today announced the closing of $140 million in Series B financing",
+    "publisher": "Capricorn Investment Group, with the release of Heron Power",
+    "as_of": "2026-02-18"
+   },
+   "not_found": {
+    "people": "Capricorn, Andreessen Horowitz, the paper of the California State Treasurer, which counts only the jobs planned at the factory"
+   }
+  },
+  {
+   "name": "ThinkLabs AI",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "AI datacenters threaten to overwhelm old power grids, and one study of the grid takes a utility about six months.",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "ThinkLabs is powering up at a critical moment as AI data centres threaten to overwhelm North America's aging power grid infrastructure. ... The technology compresses work that would typically take six months and hundreds of thousands of dollars into hours of computing time.",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "solution": {
+    "value": "Software that builds a working copy of a utility's grid and tests it against overloads and new datacenters. A study of months becomes one of less than a day.",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "ThinkLabs' platform builds a \"digital twin\" of a power grid — a detailed simulation that stress-tests the system against extreme scenarios, from overloads to surging data centre demand. ... \"We're turning a quarter-million-dollar study that will typically take six months to perform into less than a day of analysis",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "founders": {
+    "value": "Joshua Wong",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "Founded in 2024 by Waterloo Engineering alum Joshua Wong",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "raised": {
+    "value": "$39 million in its Series A, led by Energy Impact Partners. The page is a Canadian university's and does not say which dollar.",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "has secured $39-million to scale its physics-informed artificial intelligence platform for electric utility companies. ... The Series A funding round was led by Energy Impact Partners",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "founded": {
+    "value": "2024",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "Founded in 2024 by Waterloo Engineering alum Joshua Wong",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "place": {
+    "value": "Toronto, Ontario",
+    "url": "https://www.activeimpactinvestments.com/thinklabs",
+    "said": "Toronto, ON",
+    "publisher": "Active Impact Investments",
+    "as_of": "2026-12-24"
+   },
+   "background": {
+    "value": "Wong ran the smart grid work of the utility Toronto Hydro, then founded Opus One, grid software that GE bought. ThinkLabs came out of GE Vernova.",
+    "url": "https://www.blackhornvc.com/news-and-posts/modernizing-the-electrical-grid-for-a-new-energy-era-our-investment-in-think-labs",
+    "said": "The genesis of ThinkLabs comes from within GE Vernova ... He was the former Head of Smart Grid at electric utility Toronto Hydro, and founded and exited Opus One (which built a enterprise-grade Distributed Energy Resource Management Solutions) to GE.",
+    "publisher": "Blackhorn Ventures",
+    "as_of": "2026-12-24"
+   },
+   "now": {
+    "value": "Microsoft tells of simulations that cover over 100 circuits in under five minutes. No page that may be read names a utility that uses the software.",
+    "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/",
+    "said": "ThinkLabs’ solutions can simulate multi-year 8760 (hourly for the year) power flow analysis on over 100 distribution circuits in under five minutes",
+    "publisher": "Microsoft",
+    "as_of": "2025-07-28"
+   },
+   "stage": {
+    "value": "Series A",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+    "said": "The Series A funding round was led by Energy Impact Partners",
+    "publisher": "University of Waterloo",
+    "as_of": "2026-04-01"
+   },
+   "not_found": {
+    "people": "University of Waterloo, Blackhorn, Active Impact, GE Vernova, Microsoft"
+   }
+  },
+  {
+   "name": "Aston Power",
+   "part": "Buyers and builders",
+   "problem": {
+    "value": "Large datacenters need power without a pause, and a grid connection now takes 5 to 10 years.",
+    "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+    "said": "creating a surge in demand for hyperscale data centers that require hundreds of megawatts to gigawatts of power with zero tolerance for downtime. While traditional grid interconnection timelines now stretch between 5-10 years",
+    "publisher": "TDK Ventures",
+    "as_of": "2026-06-16"
+   },
+   "solution": {
+    "value": "A private utility for one large user. It joins gas generators at the site, renewable plants elsewhere, batteries and whatever the public grid can spare, and sells the sum as one guaranteed supply.",
+    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+    "said": "Aston assembles power from multiple sources: on-site gas generation, stranded off-site renewables, battery storage, and available non-firm public utility power, delivering it as a single, firm, guaranteed service through one connection point.",
+    "publisher": "JLL Spark",
+    "as_of": "2026-06-18"
+   },
+   "founders": {
+    "value": "Greg Robinson and Ed McKenzie",
+    "url": "https://buildingventures.com/investments/our-investment-in-aston-power/",
+    "said": "CEO Greg Robinson and CTO Ed McKenzie co-founded Aston Power in North Carolina in 2022",
+    "publisher": "Building Ventures",
+    "as_of": "2026-06-15"
+   },
+   "raised": {
+    "value": "$20 million in its Series A, co-led by Building Ventures and TDK Ventures. The page also tells of $1.5 billion that an institution has committed for its projects; that is not money in the firm.",
+    "url": "https://buildingventures.com/investments/our-investment-in-aston-power/",
+    "said": "has already secured $1.5 billion in committed project financing from an institutional investor ... we’re thrilled to co-lead in Aston Power’s $20 million Series A round, along with our friends at TDK Ventures",
+    "publisher": "Building Ventures",
+    "as_of": "2026-06-15"
+   },
+   "founded": {
+    "value": "2022",
+    "url": "https://buildingventures.com/companies/aston-power/",
+    "said": "Founded in 2022 and headquartered in Raleigh, NC",
+    "publisher": "Building Ventures",
+    "as_of": "2026-12-24"
+   },
+   "place": {
+    "value": "Raleigh, North Carolina",
+    "url": "https://buildingventures.com/companies/aston-power/",
+    "said": "Founded in 2022 and headquartered in Raleigh, NC",
+    "publisher": "Building Ventures",
+    "as_of": "2026-12-24"
+   },
+   "background": {
+    "value": "Robinson founded Drift, a licensed seller of power.",
+    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+    "said": "CEO Greg Robinson founded Drift as a FERC-licensed retail power company",
+    "publisher": "JLL Spark",
+    "as_of": "2026-06-18"
+   },
+   "now": {
+    "value": "Four sites in development, near Albuquerque, Phoenix, Dallas and Denver. No page names a customer or a site in service.",
+    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+    "said": "The company has four sites in development totaling 2+ GW power capacity across Albuquerque, Phoenix, Dallas, and Denver",
+    "publisher": "JLL Spark",
+    "as_of": "2026-06-18"
+   },
+   "stage": {
+    "value": "Series A",
+    "url": "https://buildingventures.com/companies/aston-power/",
+    "said": "Series A 2026",
+    "publisher": "Building Ventures",
+    "as_of": "2026-12-24"
+   },
+   "not_found": {
+    "people": "Building Ventures, TDK Ventures, JLL Spark"
+   }
+  },
+  {
+   "name": "Parallax",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "A grid connection takes years, and the makers of gas turbines are sold out into the 2030s.",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "With grid connections taking years and existing turbine manufacturers sold out into the 2030s",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "solution": {
+    "value": "A new gas turbine of 10 MW, drawn from nothing for datacenters, to stand on the campus and run day and night.",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "Parallax is designing a 10 MW turbine from a clean sheet to deliver firm, 24/7 power directly at data center campuses.",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "founders": {
+    "value": "Carl Schoeller",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "Carl Schoeller is the Founder and CEO of Parallax.",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "raised": {
+    "value": "$117 million, from Greylock, General Catalyst, Eclipse, Lux Capital, Founders Fund and others",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund.",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "place": {
+    "value": "San Francisco, California",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "a San Francisco-based startup building gas turbines for AI data centers",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "background": {
+    "value": "Schoeller is a mechanical engineer from Stanford. He founded Theseus, a maker of defense hardware, and before that worked at Tesla and Apple.",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "A Stanford-trained mechanical engineer and serial hardware founder, he previously founded Theseus, a hardware defense company. Before that, he worked at Tesla and Apple",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "now": {
+    "value": "The turbine is being designed. The page tells of no unit built and no customer.",
+    "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+    "said": "Parallax is designing a 10 MW turbine from a clean sheet",
+    "publisher": "Penn State, Center for Gas Turbine Research",
+    "as_of": "2026-11-15"
+   },
+   "not_found": {
+    "people": "Penn State's page; General Catalyst, Lux Capital and Founders Fund list nothing our reader can see",
+    "founded": "Penn State's page; General Catalyst, Lux Capital and Founders Fund list nothing our reader can see"
+   }
+  },
+  {
+   "name": "Verse",
+   "part": "Site finders and grid connection",
+   "mend": true,
+   "stage": {
+    "value": "Series B",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "in Verse’s oversubscribed $54 million Series B",
+    "publisher": "Norrsken VC",
+    "as_of": "2026-06-18"
+   }
+  }
+ ]
+}

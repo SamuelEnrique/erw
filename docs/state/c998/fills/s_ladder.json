@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Mainspring Energy",
+  "rung": "runs elsewhere",
+  "why": "Its investor tells of units that power a charging site for electric trucks, and of hundreds of units in the field. Its letter to a California agency counts datacenters among those it serves or plans to serve, but no page that may be read names one where a unit runs.",
+  "source": null,
+  "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
+  "said": "When Prologis needed to power EV chargers for 96 electric trucks at the Los Angeles and Long Beach ports, the utility timeline stretched three years. Mainspring delivered power in nine months. The generators run on natural gas today",
+  "as_of": "2025-11-04",
+  "customer": "Prologis; Utah Municipal Power Agency (chosen, to start in 2027)",
+  "customer_is": "buys; chosen for a plant not yet running; neither a datacenter",
+  "url_customer": "https://www.dcvc.com/news-insights/when-the-incumbent-joins-the-insurgent-former-cummins-ceo-takes-the-helm-at-mainspring/",
+  "said_customer": "The Utah Municipal Power Agency selected Mainspring for a 48-megawatt project in central Utah, a utility-scale asset that will dispatch into the day-ahead market when it comes online in 2027."
+ },
+ {
+  "name": "Parallax",
+  "rung": "plan",
+  "why": "The page says the turbine is being designed. It tells of no unit built and of no customer.",
+  "source": null,
+  "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+  "said": "Parallax is designing a 10 MW turbine from a clean sheet to deliver firm, 24/7 power directly at data center campuses.",
+  "as_of": "2026-11-15",
+  "customer": "none named",
+  "customer_is": "none named"
+ },
+ {
+  "name": "Antora Energy",
+  "rung": "runs elsewhere",
+  "why": "Its first large system works at a biofuel plant in South Dakota. No page that may be read names a datacenter that has bought one.",
+  "source": null,
+  "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
+  "said": "Antora commissioned the system at POET's biofuels facility in Big Stone City, South Dakota—one of the largest energy storage projects in the world. The five gigawatt-hour, multi-day thermal battery went from an empty lot to a fully operating production system in under 12 months",
+  "as_of": "2026-05-25",
+  "customer": "POET",
+  "customer_is": "buys, not a datacenter",
+  "url_customer": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+  "said_customer": "The 5GWh system went from an empty lot to delivering 24/7 energy to ethanol producer POET in under a year."
+ },
+ {
+  "name": "Heron Power",
+  "rung": "reserved or intended",
+  "why": "Its investor says it is to install its transformers at a battery site of RWE in West Texas. The factory is leased and not yet built out, so nothing sold can be running. No page that may be read tells of a datacenter's order.",
+  "source": null,
+  "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
+  "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE.",
+  "as_of": "2026-10-07",
+  "customer": "RWE (intended)",
+  "customer_is": "intended, not a datacenter",
+  "url_customer": "https://www.treasurer.ca.gov/sites/default/files/caeatfa/2026-09-15-CAEATFA-4A15-Heron-Power-Electronics-Company.pdf",
+  "said_customer": "Pilot line commissioning and prototype builds will begin in Q2 2027 ... Initial full-scale production will begin ramping in Q4 2027"
+ },
+ {
+  "name": "Torus",
+  "rung": "runs elsewhere",
+  "why": "Its storage systems work at business sites in Utah, by its own filing with the state. Its release says that thousands of AI chips are deployed in its datacenter units; it names no site and does not say that they run, so the lower rung is taken.",
+  "source": null,
+  "url": "https://pscdocs.utah.gov/electric/26docs/2603530/346330RplyCmntsTorus8-4-2026.pdf",
+  "said": "with systems deployed at commercial, institutional, and critical-infrastructure sites across the state, including systems enrolled in Rocky Mountain Power's Wattsmart programs",
+  "as_of": "2026-08-04",
+  "customer": "Hydra Host (first customer for the datacenter units)",
+  "customer_is": "buys; no site named",
+  "url_customer": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+  "said_customer": "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider. ... Torus Foundry has thousands of GPUs deployed today",
+  "used_at": "business and public sites in Utah"
+ },
+ {
+  "name": "Aston Power",
+  "rung": "plan",
+  "why": "The pages tell of sites in development. They name no customer and no site in service.",
+  "source": null,
+  "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+  "said": "The company has four sites in development totaling 2+ GW power capacity across Albuquerque, Phoenix, Dallas, and Denver",
+  "as_of": "2026-06-18",
+  "customer": "none named",
+  "customer_is": "none named"
+ },
+ {
+  "name": "Emerald AI",
+  "rung": "runs at a datacenter",
+  "why": "Its founder says that the software is in commercial use at the scale of a whole datacenter; the page does not name the place. The five demonstrations before it were tests. It is software: it lowers the power a site uses and supplies none.",
+  "source": null,
+  "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
+  "said": "“Today that technology runs commercially at full data center scale, and this financing lets us take it everywhere AI is built.” ... is now pushing past the demo phase into commercial scaling with its first full-facility deployment.",
+  "as_of": "2026-08-25",
+  "customer": "none named",
+  "customer_is": "customers told of, none named; Silicon Valley Power, a utility, is a partner",
+  "used_at": "one whole datacenter, not named"
+ },
+ {
+  "name": "ThinkLabs AI",
+  "rung": "prototype or test",
+  "why": "Microsoft tells of simulations shown to utilities. No page that may be read names a utility that uses the software; Edison International, the parent of a utility, is an investor.",
+  "source": null,
+  "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/",
+  "said": "Josh Wong, CEO of ThinkLabs AI, showcased how his team is pushing the boundaries of grid planning through physics-informed, AI-powered grid simulations.",
+  "as_of": "2025-07-28",
+  "customer": "none named",
+  "customer_is": "none named"
+ }
+]

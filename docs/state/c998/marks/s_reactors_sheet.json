@@ -1,0 +1,383 @@
+{
+ "part": "s_reactors",
+ "cells": [
+  {
+   "id": "k1.problem",
+   "claim": "Radiant: the problem it says it solves: Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel",
+   "url": "https://a16z.com/announcement/investing-in-radiant/",
+   "said": "retire a global reliance on diesel generators and the extraordinarily expensive, dangerous, and complex network of logistics that keeps diesel generators around the world fueled and operational."
+  },
+  {
+   "id": "k4.founders",
+   "claim": "Blue Energy: its founders: Jake Jurewicz and Matt Slotkin",
+   "url": "https://engineventures.com/companies/blue-energy",
+   "said": "says Jurewicz, Founder and CEO of Blue Energy. ... says Matt Slotkin, Founder and COO."
+  },
+  {
+   "id": "k2.problem",
+   "claim": "Aalo Atomics: the problem it says it solves: Datacenters need steady power that can be added quickly, and supply has not kept up",
+   "url": "https://finestructure.vc/portfolio",
+   "said": "the need for baseload, modular, and rapidly dispatchable electrical power has outpaced current supply."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Aalo Atomics: is Private, today",
+   "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+   "said": "Aalo is venture-backed"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Aalo Atomics: its named investors include 50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean and Nucleation Capital, among others",
+   "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+   "said": "Aalo is venture-backed ... Major Investors: 50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean, Nucleation Capital, and more"
+  },
+  {
+   "id": "k2.solution",
+   "claim": "Aalo Atomics: what it sells or builds: The Aalo Pod, a 50 MW plant of five factory-built 10 MW sodium-cooled reactors",
+   "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+   "said": "The company’s 50 MWe Aalo Pod configuration ... comprising five modular 10 MWe sodium-cooled reactors"
+  },
+  {
+   "id": "k2.founded",
+   "claim": "Aalo Atomics: the year it was founded: 2022, as the national laboratory's directory lists it",
+   "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+   "said": "AALO ATOMICS Aalo is building the first nuclear reactor designed specifically for the data center era. ... Founded: 2022 Principal/CEO: Matt Loszak"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Crusoe and Blue Energy announced a plan to power a Crusoe datacenter campus in Calhoun County, Texas, with gas as early as 2028 and nuclear by 2031, from a plant of up to 1.5 GW.\" was followed on 2026-10-22: MIT's newsroom puts Blue Energy's first Texas plant two years later for gas: 1 GW from two turbines in 2030, and up to five reactors beginning in 2032. It does not name Crusoe.",
+   "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+   "said": "Blue Energy’s first power plant in Texas will provide 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five small modular reactors beginning in 2032."
+  },
+  {
+   "id": "k4.problem",
+   "claim": "Blue Energy: the problem it says it solves: Nuclear plants are slow and costly because of the building work, not the reactor",
+   "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+   "said": "“The nuclear problem is a construction problem,” says Blue Energy founder and CEO Jake Jurewicz ... We don’t have enough nuclear power because we’re really bad at building it."
+  },
+  {
+   "id": "k4.solution",
+   "claim": "Blue Energy: what it sells or builds: Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned at 2.5 GW in Victoria, Texas",
+   "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+   "said": "The company plans to prefabricate huge blocks of its nuclear plants at shipyards ... then ship the blocks on barges to the site of the plant for final assembly. ... designing its early plants to run on gas initially before adding nuclear reactors ... a 2.5 gigawatt hybrid nuclear power plant in Victoria, Texas"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2025-08-14: Equinix announced a preorder agreement to buy 20 of Radiant's Kaleidos microreactors.",
+   "url": "https://newsroom.equinix.com/2025-08-14-Equinix-Collaborates-with-Leading-Alternative-Energy-Providers-to-Power-AI-Ready-Data-Center-Growth",
+   "said": "Today Equinix announced a preorder agreement for the purchase of 20 of Radiant's Kaleidos microreactors."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Equinix announced a preorder agreement to buy 20 of Radiant's Kaleidos microreactors.\" is still open as of 2025-08-14: A preorder; no open page read tells of a unit delivered.",
+   "url": "https://newsroom.equinix.com/2025-08-14-Equinix-Collaborates-with-Leading-Alternative-Energy-Providers-to-Power-AI-Ready-Data-Center-Growth",
+   "said": "Today Equinix announced a preorder agreement for the purchase of 20 of Radiant's Kaleidos microreactors."
+  },
+  {
+   "id": "k3.founders",
+   "claim": "Last Energy: its founders: Bret Kugelmass",
+   "url": "https://rellis.tamus.edu/2025/10/15/last-energy-texas-am-collaborate-to-launch-microreactor-pilot-at-texas-am-rellis/",
+   "said": "said Bret Kugelmass, Founder and CEO of Last Energy."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-10: The Department of Energy approved the documented safety analysis of Last Energy's 5 MW pilot reactor at Texas A&M-RELLIS, the last safety analysis in its process.",
+   "url": "https://stories.tamu.edu/stories/the-future-of-nuclear-energy-can-be-found-at-texas-am-rellis/",
+   "said": "a 5-megawatt nuclear reactor made by Last Energy. ... In early October, the U.S. Department of Energy approved Last Energy’s Documented Safety Analysis (DSA) for the pilot reactor. The DSA is the final and most comprehensive safety analysis in the DOE authorization process."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Department of Energy approved the documented safety analysis of Last Energy's 5 MW pilot reactor at Texas A&M-RELLIS, the last safety analysis in its process.\" is still open as of 2026-12-24: The university's page, read on this day and itself undated, says the reactor is being built, first for low-power criticality and only in later phases to make electricity.",
+   "url": "https://stories.tamu.edu/stories/the-future-of-nuclear-energy-can-be-found-at-texas-am-rellis/",
+   "said": "The reactor is being built first to demonstrate safe, low-power criticality and then, in later phases, its ability to generate electricity for the grid."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-10-30: Crusoe and Blue Energy announced a plan to power a Crusoe datacenter campus in Calhoun County, Texas, with gas as early as 2028 and nuclear by 2031, from a plant of up to 1.5 GW.",
+   "url": "https://www.crusoe.ai/resources/newsroom/blue-energy-and-crusoe-partner-to-develop-nuclear-powered-ai-data-center",
+   "said": "Blue Energy secured a site to design, develop, and operate an advanced nuclear power plant of up to 1.5 gigawatts (GW) ... supplying power to a Crusoe-developed AI factory campus as early as 2028, transitioning to expected nuclear generation by 2031. ... The 1,600-acre Crusoe campus located in Calhoun County"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Radiant's Kaleidos reactor went critical at Idaho National Laboratory with its commercial core and full fuel load, the sixth reactor authorized by the Department of Energy to do so.\" is still open as of 2026-12-22: It was a step at zero power: 1 MW and then full power are still to come, and the first deployment is planned for 2028.",
+   "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2",
+   "said": "Radiant took their full-scale reactor to zero power criticality. ... Next, they will take this same machine past zero power critical up to 1 MW, then to full power ... first deployment in 2028."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The US Army awarded Radiant USD 750 million to provide 15 microreactors, first delivery in 2028, by its investor DCVC's account: USD 50 million a reactor (computed).\" was followed on 2026-12-22: DCVC puts Radiant's contracts to deliver reactors to the Air Force, Army and Navy at USD 950 million together.",
+   "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2",
+   "said": "They secured $950 million in contracts to deliver microreactors to the Air Force, Army, and Navy"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-08-26: The US Army awarded Radiant USD 750 million to provide 15 microreactors, first delivery in 2028, by its investor DCVC's account: USD 50 million a reactor (computed).",
+   "url": "https://www.dcvc.com/news-insights/radiant-receives-750-million-army-award/",
+   "said": "Radiant was just awarded $750 million to provide 15 microreactors to the U.S. Army, with first delivery in 2028.",
+   "computed": [
+    {
+     "figure": "50",
+     "how": "750 / 15"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-16: Radiant's Kaleidos reactor went critical at Idaho National Laboratory with its commercial core and full fuel load, the sixth reactor authorized by the Department of Energy to do so.",
+   "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+   "said": "Radiant successfully achieved criticality with its Kaleidos microreactor at the Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory (INL). ... The achievement marks the sixth DOE-authorized advanced reactor to achieve the criticality milestone. ... using its commercial reactor core and full fuel load."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-08-05: Oklo's Groves isotope test reactor in Lockhart, Texas, went critical, the fifth reactor authorized by the Department of Energy to do so this summer.",
+   "url": "https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality",
+   "said": "Last night, as part of the U.S. Department of Energy (DOE) Reactor Pilot Program, Oklo’s Groves Isotope Test Reactor successfully achieved criticality. The experiment took place at the company’s facility in Lockhart, Texas. Groves is the fifth DOE-authorized advanced reactor to achieve criticality this summer"
+  },
+  {
+   "id": "k2.place",
+   "claim": "Aalo Atomics: where its head office is: Austin, Texas",
+   "url": "https://www.energy.gov/ne/articles/us-department-energy-identifies-tentative-site-aalo-atomics-experimental-microreactor",
+   "said": "The Austin, Texas-based company"
+  },
+  {
+   "id": "k1.founders",
+   "claim": "Radiant: its founders: Doug Bernauer and Bob Urberger",
+   "url": "https://www.felicis.com/portfolio",
+   "said": "Micro nuclear reactors Founders Doug Bernauer and Bob Urberger"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Blue Energy: what it does in the niche: Plans a 2.5 GW gas-plus-nuclear plant in Victoria, Texas: gas turbines in 2030, reactors from 2032 (as of 2026-08-13)",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+   "said": "to deploy a 2.5 GW gas-plus-nuclear power plant in Texas. ... using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-13: Blue Energy and GE Vernova Hitachi signed an agreement for the next phase of a 2.5 GW plant in Victoria, Texas: about 1 GW from two gas turbines for a nearby datacenter in 2030, then 1.5 GW from up to five reactors beginning in 2032. The final investment decision is due in 2027.",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+   "said": "to deploy a 2.5 GW gas-plus-nuclear power plant in Texas. ... subject to a final investment decision in 2027. ... Blue Energy will initially power a nearby data center with approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032."
+  },
+  {
+   "id": "k4.founded",
+   "claim": "Blue Energy: the year it was founded: 2023",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+   "said": "Founded in 2023, Blue Energy"
+  },
+  {
+   "id": "k4.place",
+   "claim": "Blue Energy: where its head office is: Chevy Chase, Maryland, by the dateline of its joint release (as of 2026-08-13)",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+   "said": "CHEVY CHASE, Maryland and WILMINGTON, North Carolina (August 13, 2026)"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Blue Energy: is Private, today",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review",
+   "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Blue Energy: its named investors include VXI Capital, Engine Ventures, At One Ventures and Tamarack Global",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review",
+   "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Last Energy: is Private, today",
+   "url": "https://www.gigafund.com",
+   "said": "a board observer at Last Energy"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Last Energy: its named investors include Gigafund, which sits on its board, among others the page does not name",
+   "url": "https://www.gigafund.com",
+   "said": "Luke also sits on the boards of Last Energy"
+  },
+  {
+   "id": "k3.problem",
+   "claim": "Last Energy: the problem it says it solves: The world's growing need for energy, met without adding to climate change",
+   "url": "https://www.gigafund.com",
+   "said": "Last Energy is creating clean, low-cost nuclear power to meet the world's growing energy demands and reverse the effects of climate change."
+  },
+  {
+   "id": "k2.founders",
+   "claim": "Aalo Atomics: its founders: Matt Loszak and Yasir Arafat",
+   "url": "https://www.harpoon.vc/company/aalo-atomics",
+   "said": "Founders: Matt Loszak CEO, Aalo Yasir Arafat CTO, Aalo"
+  },
+  {
+   "id": "c1.role",
+   "claim": "Aalo Atomics: what it does in the niche: Develops a sodium-cooled reactor of about 10 MW; only a test assembly without coolant or output has gone critical, and a full power test is planned for 2027 (as of 2026-07)",
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "said": "Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output). ... Full power test in 2027 (30 MW-thermal = ~10MW electric"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-07-04: Aalo Atomics' test assembly went critical at Idaho National Laboratory at less than 10 watts, dry, with no sodium coolant and no electrical output.",
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "said": "July 4, 2026 - Criticality Achieved Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output)."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Aalo Atomics' test assembly went critical at Idaho National Laboratory at less than 10 watts, dry, with no sodium coolant and no electrical output.\" is still open as of 2026-07: The same slides plan a full power test of about 10 MW in 2027 and a first commercial pod in 2028.",
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "said": "Full power test in 2027 (30 MW-thermal = ~10MW electric ... First commercial pod (multiple reactors) in partnership with GE Vernova and Urenco - 2028"
+  },
+  {
+   "id": "k3.place",
+   "claim": "Last Energy: where its head office is: Austin, Texas, the address it gives the NRC; no open page says head office (as of 2026-07)",
+   "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+   "said": "Last Energy 4201 S Congress Ave Ste 323 Austin, TX 78745"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Blue Energy and GE Vernova Hitachi signed an agreement for the next phase of a 2.5 GW plant in Victoria, Texas: about 1 GW from two gas turbines for a nearby datacenter in 2030, then 1.5 GW from up to five reactors beginning in 2032. The final investment decision is due in 2027.\" is still open as of 2026-11-18: The NRC is reviewing only a limited work authorization for a first 300 MW reactor, with its final safety evaluation targeted for October 2027.",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/blue-energy-center-port-victoria-nuclear-unit-1",
+   "said": "is currently engaged in review activities for the limited work authorization application from Blue Energy Global, Inc. ... 300 MWe ... Final Safety Evaluation updated and issued. October 2027 - T ... Page Last Reviewed/Updated Wednesday, November 18, 2026"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Last Energy: what it does in the niche: Develops the PWR-20, a 20 MW reactor; the NRC is reviewing its application for limited early work at a site in Caldwell County, Texas (as of 2026-11-24)",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas",
+   "said": "currently reviewing Last Energy, Inc.’s application for a Limited Work Authorization (LWA) for its proposed PWR-20 small modular reactor at the Caldwell Site in Caldwell County, Texas. ... 20 MWe (nominal)"
+  },
+  {
+   "id": "k3.solution",
+   "claim": "Last Energy: what it sells or builds: The PWR-20, a pressurized water reactor of 20 MW in a sealed steel containment",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas",
+   "said": "Hermetically sealed steel containment. ... 20 MWe (nominal)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Radiant: what it does in the niche: Develops Kaleidos, a microreactor of about 1 MW in one shipping container; NRC pre-application talks since October 2022 (as of 2026-12-24)",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+   "said": "pre-application activities with Radiant Industries, Inc. (Radiant), starting in October 2022. ... a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container."
+  },
+  {
+   "id": "k1.solution",
+   "claim": "Radiant: what it sells or builds: Kaleidos, a transportable reactor of about 1 MW, wholly contained in one shipping container",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+   "said": "a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container."
+  },
+  {
+   "id": "k1.place",
+   "claim": "Radiant: where its head office is: El Segundo, California",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+   "said": "Radiant is an El Segundo, CA company"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11-09: The NRC issued a construction permit for the Long Mott plant in Calhoun County, Texas, four X-energy Xe-100 reactors that will mainly make steam for a Dow site.",
+   "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-083.pdf",
+   "said": "has issued a construction permit for the Long Mott Generating Station in Calhoun County, Texas ... Designed to include four X-energy Xe-100 reactors, the facility will primarily generate high-temperature steam for industrial use at the Dow Seadrift Operations site."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Radiant: is Private, today",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Radiant: its named investors include Draper Associates and Boost VC (leads of the Series D) and earlier investors the page does not name",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Radiant: its latest funding round is Series D, more than USD 300 million, 2025-12-17, from Draper Associates, Boost VC",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2025-12-17: Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.\" is done, and nothing later changed it: The round has closed; no open page read tells more of it.",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors."
+  },
+  {
+   "id": "k1.raised",
+   "claim": "Radiant: the money it says it has raised: More than USD 300 million, its Series D, by its law firm's account; no open page gives a total (as of 2025-12-17)",
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09-30: Oklo signed a supply agreement with Centrus for enriched fuel for the reactors it plans for Meta, subject to conditions.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+   "said": "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Oklo signed a supply agreement with Centrus for enriched fuel for the reactors it plans for Meta, subject to conditions.\" was followed on 2026-11-02: A first sum from Meta left escrow and went straight to Centrus as a credit towards fuel.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+   "said": "On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Oklo's Groves isotope test reactor in Lockhart, Texas, went critical, the fifth reactor authorized by the Department of Energy to do so this summer.\" is still open as of 2026-11: Oklo's quarterly report calls it a low-power test reactor: it is no power plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+   "said": "The Groves Isotope Test Reactor is a low-power test reactor"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Deep Fission: what it does in the niche: Develops a small reactor to be placed in boreholes about one mile down, first at an industrial park in Parsons, Kansas (as of 2026-10-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+   "said": "developing a small modular reactor based on established pressurized water reactor technology, with novel emplacement in deep boreholes approximately one mile below the Earth’s surface. ... at the Great Plains Industrial Park in Parsons, Kansas."
+  },
+  {
+   "id": "c6.status",
+   "claim": "Deep Fission: is Public, listed as Nasdaq: FISN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+   "said": "our common stock is listed on The Nasdaq Global Market under the symbol “FISN,”"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-16: Deep Fission signed a master energy purchase agreement with the Great Plains Development Authority for a planned plant at an industrial park in Parsons, Kansas; the buyer has no minimum to purchase.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+   "said": "On October 16, 2026, the Company entered into a Master Energy Purchase Agreement (the “Agreement”) with the Great Plains Development Authority relating to a planned commercial nuclear power project at the Great Plains Industrial Park in Parsons, Kansas. The Agreement is subject to regulatory approvals and other conditions to commercial operation, and electricity purchases will depend on actual tenant demand, with no minimum purchase obligation."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Deep Fission signed a master energy purchase agreement with the Great Plains Development Authority for a planned plant at an industrial park in Parsons, Kansas; the buyer has no minimum to purchase.\" is still open as of 2026-11-04: The first phase, 150 MW, is targeted for commercial operation in September 2028; no reactor of the firm runs yet.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+   "said": "which covers an initial phase of 150 MW at the Great Plains Industrial Park targeted for commercial operation in September 2028."
+  },
+  {
+   "id": "c5.role",
+   "claim": "X-energy: what it does in the niche: Designs the Xe-100, an 80 MW reactor; none has been delivered and no customer has taken a final investment decision (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "said": "The Xe-100 reactor is designed to generate 80 megawatts of electric power ... We have not yet delivered the Xe-100 or any other reactor to customers and have not achieved final investment decisions for the purchase or deployment of any of our reactors"
+  },
+  {
+   "id": "c5.status",
+   "claim": "X-energy: is Public, listed as Nasdaq: XE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "said": "Class A common stock, par value $0.0001 per share XE The Nasdaq Stock Market LLC"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-08: X-energy and American Electric Power entered into a joint development agreement for feasibility work on a 12-reactor, 960 MW plant in Sullivan County, Indiana.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "said": "In August 2026, we entered into a Joint Development Agreement with AEP to advance feasibility work for a proposed 12-unit, 960 MWe Xe-100 project at an AEP-owned site in Sullivan County, Indiana. AEP and Amazon entered into a related Funding and Development Agreement."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"X-energy and American Electric Power entered into a joint development agreement for feasibility work on a 12-reactor, 960 MW plant in Sullivan County, Indiana.\" is still open as of 2026-11-12: No customer of X-energy had taken a final investment decision on any of its reactors by this quarterly report.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "said": "have not achieved final investment decisions for the purchase or deployment of any of our reactors"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The NRC issued a construction permit for the Long Mott plant in Calhoun County, Texas, four X-energy Xe-100 reactors that will mainly make steam for a Dow site.\" is still open as of 2026-11-12: Dow has not decided to build: full nuclear construction waits for its final investment decision, and operation is expected in the early 2030s.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "said": "its commercial operations date is expected to be in the early 2030s. However, the decision of when to begin full-scale nuclear construction is Dow’s decision and is expected to commence following Dow’s final investment decision."
+  }
+ ]
+}

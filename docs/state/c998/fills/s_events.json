@@ -49,7 +49,7 @@
    "state": {
     "is": "followed",
     "date": "2026-10-27",
-    "what": "A follow-on order added 620 MW, and a long-term service agreement was signed for the first 500 MW.",
+    "what": "INNIO's results of this day report a follow-on order of 620 MW from the same customer and a long-term service agreement for the first 500 MW.",
     "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
     "said": "620 MW follow-on order - adding to the 1.1 GW booked in Q2 2026 - and a long-term lifecycle service agreement for the first 500 MW of previously ordered capacity, including major overhauls extending into a second engine lifetime",
     "publisher": "INNIO"
@@ -79,7 +79,7 @@
   {
    "gap": "Oracle and BorderPlex said Project Jupiter, an AI campus in Doña Ana County",
    "date": "2026-07-28",
-   "what": "Project Jupiter's own website says that the New Mexico campus will run on a fuel cell system behind the meter, that Oracle will pay for the project's power costs, and that the only tie to the grid will supply the office building and the first ramp and commissioning of equipment. The page is Oracle's statement, current as of 28 July 2026.",
+   "what": "Project Jupiter's own website says that the New Mexico campus will run on a fuel cell system behind the meter, that Oracle will pay for the project's power costs, and that the only tie to the grid will supply the office building and the first ramp and commissioning of equipment, and could give limited backup power in an emergency. The page is Oracle's statement, current as of 28 July 2026.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "Oracle; Project Jupiter",
    "law": false,

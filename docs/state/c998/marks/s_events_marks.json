@@ -1,0 +1,110 @@
+{
+ "by": "second reader, aipower s_events",
+ "day": "2026-12-24",
+ "marks": {
+  "e12": {
+   "mark": "right",
+   "why": "The page of 15 April 2026 says so; it is the maker's own claim, and no customer or data center is named."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "The list marks permit application drafting as available to consultants and facilities, and the NSR and PSD test as soon."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "The company page lists the USD 750 million Series G under 12 August 2026."
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The list shows the headline, FT, 9 October 2024, and names no investor in it."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42056): The page is Oracle's word and says these things, but its next sentence gives the grid tie a third use, which the cell leaves out while saying what the only tie will do. The end of the first sentence should read: and that the only tie to the grid will supply the office building and the first ramp and commissioning of equipment, and could give limited backup power in an emergency."
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The page itself shows no date, so it cannot carry 'newer', and the day given is only the day it was read; the report came out in December 2026 and its figures are on an open page. It should read: was followed on 2026-12-09: A new STL Partners report, paid for by Foresight Works, says a 120-day delay at an illustrative 60 MW site could bring USD 86 million of compensation owed to tenants, of which the developer might recover only USD 6 to 12 million from contractors. Page: https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/"
+  },
+  "e8": {
+   "mark": "right",
+   "why": "The release of 27 March 2025 gives USD 14.2 million, 60 MW, 17.1% and 12.6% at three months."
+  },
+  "e6": {
+   "mark": "right",
+   "why": "VoltaGrid's release of 10 November 2025 names them so; Goldman Sachs is left lead of the notes. It also names other arrangers, which 'among' allows."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "The release says closed, USD 2.0 billion of notes due 2030 and a USD 3.0 billion revolving loan; one look found new shares sold in 2026 and no change to this debt."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "The page says cleaner backup power than diesel generators and gives no count of turbines running."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The page dated 5 August 2025 says so. Note: it says 'ultimately' of the backup part, so it does not say what the turbines do until then; a second date on the page, 23 November 2026, may be that of a later edit."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The county's page says so in these words. It sums up the commitments of the first agreements, so its natural gas generation may be the older plan; it has no word on fuel cells."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "The law firm's page says so, under March 2026; it names no other investor and no lead."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "The page lists the investment as made."
+  },
+  "e11": {
+   "mark": "right",
+   "why": "The page says so and names EdgeTunePower with a laboratory of its own; it is the seller's own page."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "The page says the National Laboratory of the Rockies tested the control software of Verrus's design; it speaks of islanded running only in general and names no gigawatt plant."
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The registration statement filed on 30 September 2025 says so."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The filing says such delays may hold back the first blocks of power. Note: Fermi's annual report of 30 March 2026 repeats the passage word for word, so the date could be moved to it."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The slide of 28 July 2026 says so and names no customer, no place and no year. It is an order, not a slot."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The results of 27 October 2026 say so; 1.1 + 0.62 = 1.72, and no customer is named. It is the day INNIO told investors, not the day of the order, which was announced on 22 October."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42056): The facts are right but the day is that of the quarterly results, not of the order, which INNIO had announced on 22 October 2026 and booked in September. It should read: was followed on 2026-10-27: INNIO's results of this day report a follow-on order of 620 MW from the same customer and a long-term service agreement for the first 500 MW."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The results say so: an order, with delivery by 2028."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The slides of the same day say leading developer and operator of mega-scale data center campuses, on order, and give no year for it."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The slides say containerized J624 engines, delivered by 2028, and give no day of running."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The prospectus says so: USD 1.5 billion paid on 17 August 2026 at 90% of the offering price, and another USD 1.5 billion at the full price at closing, in non-voting Class N shares."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "Both wait on the offering in the prospectus of 19 November 2026, the latest on SB Energy's filing list."
+  }
+ }
+}

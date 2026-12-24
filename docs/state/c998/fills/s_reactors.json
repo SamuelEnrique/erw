@@ -1,0 +1,503 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower s_reactors",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "Aalo Atomics",
+   "role": {
+    "value": "Develops a sodium-cooled reactor of about 10 MW; only a test assembly without coolant or output has gone critical, and a full power test is planned for 2027",
+    "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+    "said": "Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output). ... Full power test in 2027 (30 MW-thermal = ~10MW electric",
+    "publisher": "U.S. Department of Energy (its slides of July 2026, in the NRC's public record)",
+    "as_of": "2026-07",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+    "said": "Aalo is venture-backed",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)"
+   },
+   "owner": {
+    "value": "50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean and Nucleation Capital, among others",
+    "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+    "said": "Aalo is venture-backed ... Major Investors: 50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean, Nucleation Capital, and more",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "told only in a press headline that its investor's page lists"
+   }
+  },
+  {
+   "name": "Radiant",
+   "role": {
+    "value": "Develops Kaleidos, a microreactor of about 1 MW in one shipping container; NRC pre-application talks since October 2022",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+    "said": "pre-application activities with Radiant Industries, Inc. (Radiant), starting in October 2022. ... a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container.",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "as_of": "2026-12-24",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "said": "has successfully closed a Series D financing raising more than $300 million",
+    "publisher": "Orrick"
+   },
+   "owner": {
+    "value": "Draper Associates and Boost VC (leads of the Series D) and earlier investors the page does not name",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "said": "The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
+    "publisher": "Orrick",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-12-17",
+    "kind": "Series D",
+    "amount": "more than USD 300 million",
+    "investors": "Draper Associates, Boost VC",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC",
+    "publisher": "Orrick"
+   }
+  },
+  {
+   "name": "Last Energy",
+   "role": {
+    "value": "Develops the PWR-20, a 20 MW reactor; the NRC is reviewing its application for limited early work at a site in Caldwell County, Texas",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas",
+    "said": "currently reviewing Last Energy, Inc.’s application for a Limited Work Authorization (LWA) for its proposed PWR-20 small modular reactor at the Caldwell Site in Caldwell County, Texas. ... 20 MWe (nominal)",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "as_of": "2026-11-24",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.gigafund.com",
+    "said": "a board observer at Last Energy",
+    "publisher": "Gigafund"
+   },
+   "owner": {
+    "value": "Gigafund, which sits on its board, among others the page does not name",
+    "url": "https://www.gigafund.com",
+    "said": "Luke also sits on the boards of Last Energy",
+    "publisher": "Gigafund",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "Gigafund, Texas A&M, NRC and DOE pages; its own site, its last lead investor and the release wires are closed to automated readers"
+   }
+  },
+  {
+   "name": "Blue Energy",
+   "role": {
+    "value": "Plans a 2.5 GW gas-plus-nuclear plant in Victoria, Texas: gas turbines in 2030, reactors from 2032",
+    "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+    "said": "to deploy a 2.5 GW gas-plus-nuclear power plant in Texas. ... using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032.",
+    "publisher": "GE Vernova",
+    "as_of": "2026-08-13",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review",
+    "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global.",
+    "publisher": "GE Vernova"
+   },
+   "owner": {
+    "value": "VXI Capital, Engine Ventures, At One Ventures and Tamarack Global",
+    "url": "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review",
+    "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global.",
+    "publisher": "GE Vernova",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "told only in a press headline that its investor's page lists"
+   }
+  },
+  {
+   "name": "X-energy",
+   "role": {
+    "value": "Designs the Xe-100, an 80 MW reactor; none has been delivered and no customer has taken a final investment decision",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "The Xe-100 reactor is designed to generate 80 megawatts of electric power ... We have not yet delivered the Xe-100 or any other reactor to customers and have not achieved final investment decisions for the purchase or deployment of any of our reactors",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
+    "as_of": "2026-09-30",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "Class A common stock, par value $0.0001 per share XE The Nasdaq Stock Market LLC",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
+    "ticker": "Nasdaq: XE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Deep Fission",
+   "role": {
+    "value": "Develops a small reactor to be placed in boreholes about one mile down, first at an industrial park in Parsons, Kansas",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+    "said": "developing a small modular reactor based on established pressurized water reactor technology, with novel emplacement in deep boreholes approximately one mile below the Earth’s surface. ... at the Great Plains Industrial Park in Parsons, Kansas.",
+    "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
+    "as_of": "2026-10-16",
+    "part": "Small reactors"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+    "said": "our common stock is listed on The Nasdaq Global Market under the symbol “FISN,”",
+    "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
+    "ticker": "Nasdaq: FISN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Blue Energy and Crusoe announced power for a Crusoe datacenter",
+   "date": "2025-10-30",
+   "what": "Crusoe and Blue Energy announced a plan to power a Crusoe datacenter campus in Calhoun County, Texas, with gas as early as 2028 and nuclear by 2031, from a plant of up to 1.5 GW.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Blue Energy; Crusoe",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/blue-energy-and-crusoe-partner-to-develop-nuclear-powered-ai-data-center",
+   "title": "Blue Energy and Crusoe partner to develop advanced nuclear-powered AI data center project in Port of Victoria Texas",
+   "said": "Blue Energy secured a site to design, develop, and operate an advanced nuclear power plant of up to 1.5 gigawatts (GW) ... supplying power to a Crusoe-developed AI factory campus as early as 2028, transitioning to expected nuclear generation by 2031. ... The 1,600-acre Crusoe campus located in Calhoun County",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-22",
+    "what": "MIT's newsroom puts Blue Energy's first Texas plant two years later for gas: 1 GW from two turbines in 2030, and up to five reactors beginning in 2032. It does not name Crusoe.",
+    "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+    "said": "Blue Energy’s first power plant in Texas will provide 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five small modular reactors beginning in 2032.",
+    "publisher": "MIT News"
+   }
+  },
+  {
+   "gap": "Blue Energy said its Texas plant will first power",
+   "date": "2026-08-13",
+   "what": "Blue Energy and GE Vernova Hitachi signed an agreement for the next phase of a 2.5 GW plant in Victoria, Texas: about 1 GW from two gas turbines for a nearby datacenter in 2030, then 1.5 GW from up to five reactors beginning in 2032. The final investment decision is due in 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Blue Energy; GE Vernova Hitachi Nuclear Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+   "title": "Blue Energy, GE Vernova Hitachi Sign Agreement to Launch Next Phase of Texas Gas-Plus-Nuclear Project",
+   "said": "to deploy a 2.5 GW gas-plus-nuclear power plant in Texas. ... subject to a final investment decision in 2027. ... Blue Energy will initially power a nearby data center with approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032.",
+   "publisher": "GE Vernova",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-18",
+    "what": "The NRC is reviewing only a limited work authorization for a first 300 MW reactor, with its final safety evaluation targeted for October 2027.",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/blue-energy-center-port-victoria-nuclear-unit-1",
+    "said": "is currently engaged in review activities for the limited work authorization application from Blue Energy Global, Inc. ... 300 MWe ... Final Safety Evaluation updated and issued. October 2027 - T ... Page Last Reviewed/Updated Wednesday, November 18, 2026",
+    "publisher": "U.S. Nuclear Regulatory Commission"
+   }
+  },
+  {
+   "gap": "Radiant raised more than USD 300 million in a round",
+   "date": "2025-12-17",
+   "what": "Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.",
+   "kind": "private round or project finance",
+   "parties": "Radiant; Draper Associates; Boost VC",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+   "title": "Radiant Closes Over $300 Million in Series D Funding",
+   "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
+   "publisher": "Orrick",
+   "state": {
+    "is": "final",
+    "date": "2025-12-17",
+    "what": "The round has closed; no open page read tells more of it.",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
+    "publisher": "Orrick"
+   }
+  },
+  {
+   "gap": "Radiant's Kaleidos reactor went critical at Idaho National",
+   "date": "2026-12-16",
+   "what": "Radiant's Kaleidos reactor went critical at Idaho National Laboratory with its commercial core and full fuel load, the sixth reactor authorized by the Department of Energy to do so.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Radiant; U.S. Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+   "title": "Department of Energy's Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality",
+   "said": "Radiant successfully achieved criticality with its Kaleidos microreactor at the Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory (INL). ... The achievement marks the sixth DOE-authorized advanced reactor to achieve the criticality milestone. ... using its commercial reactor core and full fuel load.",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "It was a step at zero power: 1 MW and then full power are still to come, and the first deployment is planned for 2028.",
+    "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2",
+    "said": "Radiant took their full-scale reactor to zero power criticality. ... Next, they will take this same machine past zero power critical up to 1 MW, then to full power ... first deployment in 2028.",
+    "publisher": "DCVC"
+   }
+  },
+  {
+   "gap": "The US Army signed a binding agreement of up to",
+   "date": "2026-08-26",
+   "what": "The US Army awarded Radiant USD 750 million to provide 15 microreactors, first delivery in 2028, by its investor DCVC's account: USD 50 million a reactor (computed).",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "U.S. Army; Radiant",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.dcvc.com/news-insights/radiant-receives-750-million-army-award/",
+   "title": "Radiant receives $750 million Army award",
+   "said": "Radiant was just awarded $750 million to provide 15 microreactors to the U.S. Army, with first delivery in 2028.",
+   "publisher": "DCVC",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-22",
+    "what": "DCVC puts Radiant's contracts to deliver reactors to the Air Force, Army and Navy at USD 950 million together.",
+    "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2",
+    "said": "They secured $950 million in contracts to deliver microreactors to the Air Force, Army, and Navy",
+    "publisher": "DCVC"
+   },
+   "computed": [
+    {
+     "figure": "50",
+     "how": "750 / 15"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2025-08-14",
+   "what": "Equinix announced a preorder agreement to buy 20 of Radiant's Kaleidos microreactors.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Equinix; Radiant",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsroom.equinix.com/2025-08-14-Equinix-Collaborates-with-Leading-Alternative-Energy-Providers-to-Power-AI-Ready-Data-Center-Growth",
+   "title": "Equinix Collaborates with Leading Alternative Energy Providers to Power AI-Ready Data Center Growth",
+   "said": "Today Equinix announced a preorder agreement for the purchase of 20 of Radiant's Kaleidos microreactors.",
+   "publisher": "Equinix",
+   "state": {
+    "is": "still open",
+    "date": "2025-08-14",
+    "what": "A preorder; no open page read tells of a unit delivered.",
+    "url": "https://newsroom.equinix.com/2025-08-14-Equinix-Collaborates-with-Leading-Alternative-Energy-Providers-to-Power-AI-Ready-Data-Center-Growth",
+    "said": "Today Equinix announced a preorder agreement for the purchase of 20 of Radiant's Kaleidos microreactors.",
+    "publisher": "Equinix"
+   }
+  },
+  {
+   "gap": "The Department of Energy approved the safety analysis of Last",
+   "date": "2026-10",
+   "what": "The Department of Energy approved the documented safety analysis of Last Energy's 5 MW pilot reactor at Texas A&M-RELLIS, the last safety analysis in its process.",
+   "kind": "licence or permit",
+   "parties": "U.S. Department of Energy; Last Energy",
+   "law": true,
+   "rank": 2,
+   "url": "https://stories.tamu.edu/stories/the-future-of-nuclear-energy-can-be-found-at-texas-am-rellis/",
+   "title": "The future of nuclear energy can be found at Texas A&M-RELLIS",
+   "said": "a 5-megawatt nuclear reactor made by Last Energy. ... In early October, the U.S. Department of Energy approved Last Energy’s Documented Safety Analysis (DSA) for the pilot reactor. The DSA is the final and most comprehensive safety analysis in the DOE authorization process.",
+   "publisher": "Texas A&M University",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "The university's page, read on this day and itself undated, says the reactor is being built, first for low-power criticality and only in later phases to make electricity.",
+    "url": "https://stories.tamu.edu/stories/the-future-of-nuclear-energy-can-be-found-at-texas-am-rellis/",
+    "said": "The reactor is being built first to demonstrate safe, low-power criticality and then, in later phases, its ability to generate electricity for the grid.",
+    "publisher": "Texas A&M University"
+   }
+  },
+  {
+   "gap": "Aalo Atomics' test reactor went critical in Idaho at",
+   "date": "2026-07-04",
+   "what": "Aalo Atomics' test assembly went critical at Idaho National Laboratory at less than 10 watts, dry, with no sodium coolant and no electrical output.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Aalo Atomics; U.S. Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "title": "Office of Nuclear Energy Reactor Pilot Program Update",
+   "said": "July 4, 2026 – Criticality Achieved Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output).",
+   "publisher": "U.S. Department of Energy (its slides of July 2026, in the NRC's public record)",
+   "state": {
+    "is": "still open",
+    "date": "2026-07",
+    "what": "The same slides plan a full power test of about 10 MW in 2027 and a first commercial pod in 2028.",
+    "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+    "said": "Full power test in 2027 (30 MW-thermal = ~10MW electric ... First commercial pod (multiple reactors) in partnership with GE Vernova and Urenco – 2028",
+    "publisher": "U.S. Department of Energy (its slides of July 2026, in the NRC's public record)"
+   }
+  },
+  {
+   "gap": "X-energy and American Electric Power announced a joint development",
+   "date": "2026-08",
+   "what": "X-energy and American Electric Power entered into a joint development agreement for feasibility work on a 12-reactor, 960 MW plant in Sullivan County, Indiana.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "X-energy; American Electric Power; Amazon",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "title": "Form 10-Q, quarter ended 30 September 2026",
+   "said": "In August 2026, we entered into a Joint Development Agreement with AEP to advance feasibility work for a proposed 12-unit, 960 MWe Xe-100 project at an AEP-owned site in Sullivan County, Indiana. AEP and Amazon entered into a related Funding and Development Agreement.",
+   "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "No customer of X-energy had taken a final investment decision on any of its reactors by this quarterly report.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "have not achieved final investment decisions for the purchase or deployment of any of our reactors",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)"
+   }
+  },
+  {
+   "gap": "The NRC issued a construction permit for the Long",
+   "date": "2026-11-09",
+   "what": "The NRC issued a construction permit for the Long Mott plant in Calhoun County, Texas, four X-energy Xe-100 reactors that will mainly make steam for a Dow site.",
+   "kind": "licence or permit",
+   "parties": "U.S. Nuclear Regulatory Commission; Long Mott Energy; Dow; X-energy",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-083.pdf",
+   "title": "NRC Issues First Construction Permit in Nearly 60 Years for High-Temperature Gas-Cooled Reactor",
+   "said": "has issued a construction permit for the Long Mott Generating Station in Calhoun County, Texas ... Designed to include four X-energy Xe-100 reactors, the facility will primarily generate high-temperature steam for industrial use at the Dow Seadrift Operations site.",
+   "publisher": "U.S. Nuclear Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "Dow has not decided to build: full nuclear construction waits for its final investment decision, and operation is expected in the early 2030s.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "its commercial operations date is expected to be in the early 2030s. However, the decision of when to begin full-scale nuclear construction is Dow’s decision and is expected to commence following Dow’s final investment decision.",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)"
+   }
+  },
+  {
+   "gap": "Deep Fission announced a 25-year power sale it calls",
+   "date": "2026-10-16",
+   "what": "Deep Fission signed a master energy purchase agreement with the Great Plains Development Authority for a planned plant at an industrial park in Parsons, Kansas; the buyer has no minimum to purchase.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Deep Fission; Great Plains Development Authority",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+   "title": "Form 10-Q, quarter ended 30 September 2026",
+   "said": "On October 16, 2026, the Company entered into a Master Energy Purchase Agreement (the “Agreement”) with the Great Plains Development Authority relating to a planned commercial nuclear power project at the Great Plains Industrial Park in Parsons, Kansas. The Agreement is subject to regulatory approvals and other conditions to commercial operation, and electricity purchases will depend on actual tenant demand, with no minimum purchase obligation.",
+   "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The first phase, 150 MW, is targeted for commercial operation in September 2028; no reactor of the firm runs yet.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+    "said": "which covers an initial phase of 150 MW at the Great Plains Industrial Park targeted for commercial operation in September 2028.",
+    "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)"
+   }
+  },
+  {
+   "gap": "Oklo signed contracts with Centrus for enough enriched fuel",
+   "date": "2026-09-30",
+   "what": "Oklo signed a supply agreement with Centrus for enriched fuel for the reactors it plans for Meta, subject to conditions.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Oklo; Centrus Energy; Meta",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+   "title": "Form 10-Q, quarter ended 30 September 2026",
+   "said": "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions.",
+   "publisher": "Oklo (its 10-Q for the third quarter of 2026)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-02",
+    "what": "A first sum from Meta left escrow and went straight to Centrus as a credit towards fuel.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+    "said": "On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+    "publisher": "Oklo (its 10-Q for the third quarter of 2026)"
+   }
+  },
+  {
+   "gap": "Oklo's Groves test reactor in Lockhart, Texas, went critical",
+   "date": "2026-08-05",
+   "what": "Oklo's Groves isotope test reactor in Lockhart, Texas, went critical, the fifth reactor authorized by the Department of Energy to do so this summer.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Oklo; U.S. Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality",
+   "title": "Office of Nuclear Energy Celebrates Fifth Advanced Reactor Criticality",
+   "said": "Last night, as part of the U.S. Department of Energy (DOE) Reactor Pilot Program, Oklo’s Groves Isotope Test Reactor successfully achieved criticality. The experiment took place at the company’s facility in Lockhart, Texas. Groves is the fifth DOE-authorized advanced reactor to achieve criticality this summer",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "Oklo's quarterly report calls it a low-power test reactor: it is no power plant.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+    "said": "The Groves Isotope Test Reactor is a low-power test reactor",
+    "publisher": "Oklo (its 10-Q for the third quarter of 2026)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-up-to-345-million-in-advanced-nuclear-awards",
+   "why": "robots.txt shuts claudebot out by name; it holds the Texas awards to Blue Energy, Last Energy and Aalo"
+  },
+  {
+   "url": "https://www.tn.gov/ecd/news/2025/10/13/radiant-selects-tennessee-to-build-world-s-first-mass-produced-nuclear-generator-factory.html",
+   "why": "robots.txt cannot be read (URLError)"
+  },
+  {
+   "url": "https://www.tract.com/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://www.war.gov/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://energy.mit.edu/news-events/news/jake-jurewicz-14-sm-15-slashing-cost-nuclear-power",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.centrusenergy.com/",
+   "why": "its terms bar any robot or automatic device"
+  },
+  {
+   "url": "https://www.vistracorp.com/",
+   "why": "its terms bar automated software"
+  },
+  {
+   "url": "https://nucleationcapital.com/",
+   "why": "its terms bar automated data collection"
+  },
+  {
+   "url": "https://jobs.hitachi-ventures.com/",
+   "why": "the terms of its host, consider.com, bar any robot"
+  },
+  {
+   "url": "https://kindredventures.com/",
+   "why": "robots.txt shuts claudebot out by name"
+  },
+  {
+   "url": "https://50y.com/",
+   "why": "robots.txt shuts claudebot out by name"
+  }
+ ]
+}

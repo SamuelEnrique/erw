@@ -1,0 +1,156 @@
+{
+ "by": "filler, aipower s_reactors cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Radiant",
+   "part": "Small reactors",
+   "problem": {
+    "value": "Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel",
+    "url": "https://a16z.com/announcement/investing-in-radiant/",
+    "said": "retire a global reliance on diesel generators and the extraordinarily expensive, dangerous, and complex network of logistics that keeps diesel generators around the world fueled and operational.",
+    "publisher": "Andreessen Horowitz"
+   },
+   "solution": {
+    "value": "Kaleidos, a transportable reactor of about 1 MW, wholly contained in one shipping container",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+    "said": "a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container.",
+    "publisher": "U.S. Nuclear Regulatory Commission"
+   },
+   "founders": {
+    "value": "Doug Bernauer and Bob Urberger",
+    "url": "https://www.felicis.com/portfolio",
+    "said": "Micro nuclear reactors Founders Doug Bernauer and Bob Urberger",
+    "publisher": "Felicis"
+   },
+   "place": {
+    "value": "El Segundo, California",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+    "said": "Radiant is an El Segundo, CA company",
+    "publisher": "U.S. Nuclear Regulatory Commission"
+   },
+   "not_found": {
+    "people": "only on slides stamped as proprietary, not to be distributed",
+    "founded": "only on slides stamped as proprietary, not to be distributed"
+   },
+   "raised": {
+    "value": "More than USD 300 million, its Series D, by its law firm's account; no open page gives a total",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "said": "has successfully closed a Series D financing raising more than $300 million",
+    "publisher": "Orrick",
+    "as_of": "2025-12-17"
+   }
+  },
+  {
+   "name": "Aalo Atomics",
+   "part": "Small reactors",
+   "problem": {
+    "value": "Datacenters need steady power that can be added quickly, and supply has not kept up",
+    "url": "https://finestructure.vc/portfolio",
+    "said": "the need for baseload, modular, and rapidly dispatchable electrical power has outpaced current supply.",
+    "publisher": "Fine Structure Ventures"
+   },
+   "solution": {
+    "value": "The Aalo Pod, a 50 MW plant of five factory-built 10 MW sodium-cooled reactors",
+    "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+    "said": "The company’s 50 MWe Aalo Pod configuration ... comprising five modular 10 MWe sodium-cooled reactors",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)"
+   },
+   "founders": {
+    "value": "Matt Loszak and Yasir Arafat",
+    "url": "https://www.harpoon.vc/company/aalo-atomics",
+    "said": "Founders: Matt Loszak CEO, Aalo Yasir Arafat CTO, Aalo",
+    "publisher": "Harpoon Ventures"
+   },
+   "founded": {
+    "value": "2022, as the national laboratory's directory lists it",
+    "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+    "said": "AALO ATOMICS Aalo is building the first nuclear reactor designed specifically for the data center era. ... Founded: 2022 Principal/CEO: Matt Loszak",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)"
+   },
+   "place": {
+    "value": "Austin, Texas",
+    "url": "https://www.energy.gov/ne/articles/us-department-energy-identifies-tentative-site-aalo-atomics-experimental-microreactor",
+    "said": "The Austin, Texas-based company",
+    "publisher": "U.S. Department of Energy"
+   },
+   "not_found": {
+    "people": "its own site is closed; DOE, NRC and GAIN pages, and the pages of Harpoon, Fine Structure and Crosscut",
+    "raised": "told only in a press headline that its investor's page lists"
+   }
+  },
+  {
+   "name": "Last Energy",
+   "part": "Small reactors",
+   "problem": {
+    "value": "The world's growing need for energy, met without adding to climate change",
+    "url": "https://www.gigafund.com",
+    "said": "Last Energy is creating clean, low-cost nuclear power to meet the world's growing energy demands and reverse the effects of climate change.",
+    "publisher": "Gigafund"
+   },
+   "solution": {
+    "value": "The PWR-20, a pressurized water reactor of 20 MW in a sealed steel containment",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas",
+    "said": "Hermetically sealed steel containment. ... 20 MWe (nominal)",
+    "publisher": "U.S. Nuclear Regulatory Commission"
+   },
+   "founders": {
+    "value": "Bret Kugelmass",
+    "url": "https://rellis.tamus.edu/2025/10/15/last-energy-texas-am-collaborate-to-launch-microreactor-pilot-at-texas-am-rellis/",
+    "said": "said Bret Kugelmass, Founder and CEO of Last Energy.",
+    "publisher": "Texas A&M-RELLIS"
+   },
+   "place": {
+    "value": "Austin, Texas, the address it gives the NRC; no open page says head office",
+    "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+    "said": "Last Energy 4201 S Congress Ave Ste 323 Austin, TX 78745",
+    "publisher": "Last Energy (its regulatory engagement plan, in the NRC's public record)",
+    "as_of": "2026-07"
+   },
+   "not_found": {
+    "raised": "its own site is closed; Gigafund, Texas A&M, NRC and DOE pages; the lead of its last round and the release wires are closed",
+    "people": "its own site is closed; Texas A&M, NRC and Gigafund pages",
+    "founded": "its own site is closed; Texas A&M, NRC and Gigafund pages; the GAIN directory does not list it"
+   }
+  },
+  {
+   "name": "Blue Energy",
+   "part": "Small reactors",
+   "problem": {
+    "value": "Nuclear plants are slow and costly because of the building work, not the reactor",
+    "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+    "said": "“The nuclear problem is a construction problem,” says Blue Energy founder and CEO Jake Jurewicz ... We don’t have enough nuclear power because we’re really bad at building it.",
+    "publisher": "MIT News"
+   },
+   "solution": {
+    "value": "Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned at 2.5 GW in Victoria, Texas",
+    "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+    "said": "The company plans to prefabricate huge blocks of its nuclear plants at shipyards ... then ship the blocks on barges to the site of the plant for final assembly. ... designing its early plants to run on gas initially before adding nuclear reactors ... a 2.5 gigawatt hybrid nuclear power plant in Victoria, Texas",
+    "publisher": "MIT News"
+   },
+   "founders": {
+    "value": "Jake Jurewicz and Matt Slotkin",
+    "url": "https://engineventures.com/companies/blue-energy",
+    "said": "says Jurewicz, Founder and CEO of Blue Energy. ... says Matt Slotkin, Founder and COO.",
+    "publisher": "Engine Ventures"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+    "said": "Founded in 2023, Blue Energy",
+    "publisher": "GE Vernova"
+   },
+   "place": {
+    "value": "Chevy Chase, Maryland, by the dateline of its joint release",
+    "url": "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project",
+    "said": "CHEVY CHASE, Maryland and WILMINGTON, North Carolina (August 13, 2026)",
+    "publisher": "GE Vernova",
+    "as_of": "2026-08-13"
+   },
+   "not_found": {
+    "people": "its own site is closed; GE Vernova, Crusoe, MIT News, NRC, Engine Ventures and At One Ventures pages",
+    "raised": "told only in a press headline that its investor's page lists"
+   }
+  }
+ ]
+}
