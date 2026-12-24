@@ -14,12 +14,17 @@ export function News({ children, name, className }: { children: ReactNode; name:
   return <div className={`np ${className ? `${className} ` : ""}${serif.variable} ${sans.variable} ${mono.variable}`} data-design={name}>{children}</div>;
 }
 
-export function Plate({ title, unit, source, children, id, label, head }: { head?: boolean; title: ReactNode; unit?: ReactNode; source?: ReactNode; children: ReactNode; id?: string; label?: string }) {
+/** What each color and outline of a drawing stands for: a swatch and its words, never a sentence about colors. */
+export const Key = ({ of }: { of?: string[][] }) => (of?.length ? <p className="key marks">{of.map(([mark, say]) => <span key={mark + say}><i data-mark={mark} aria-hidden="true" />{say}</span>)}</p> : null);
+
+/** `colors` is the drawing's own words: its `legend`, when it has one, is drawn under the unit. */
+export function Plate({ title, unit, source, children, id, label, head, colors }: { colors?: { unit?: string; legend?: string[][] }; head?: boolean; title: ReactNode; unit?: ReactNode; source?: ReactNode; children: ReactNode; id?: string; label?: string }) {
   return (
     <figure className="plate" data-plate={id} aria-label={label}>
       <figcaption>
         {head ? <h2 className="plate-title">{title}</h2> : <p className="plate-title">{title}</p>}
         {unit ? <p className="plate-unit">{unit}</p> : null}
+        <Key of={colors?.legend} />
       </figcaption>
       <div style={{ marginTop: 14 }}>{children}</div>
       {source ? <p className="plate-src">{source}</p> : null}

@@ -6,7 +6,7 @@
 // page they had until Samuel says otherwise.
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { News, Plate } from "@/components/news/News";
+import { Key, News, Plate } from "@/components/news/News";
 import { type Leg, Gap, Years } from "./Drawings";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
@@ -101,7 +101,7 @@ export function Landing({ children }: { children: ReactNode }) {
       <section className="band flagged" aria-label={g.title}>
         <Flag to={SECOND} title={`${w.sample.second}: ${g.title}`} state={`${two.written}, ${two.count} sources`} says={x.state} />
         <div className="cols c-75">
-          <article className="tale plain-tale"><p className="its-name"><Link href={SECOND}>{x.names.niche}</Link></p><h3><Link href={SECOND}>{x.one}</Link></h3><p className="plate-unit">{x.oneUnit}</p><div className="tale-draw"><OneCompany w={g} slim /></div><p className="plate-src"><T keep s={x.sources.niche} base={SECOND} /></p></article>
+          <article className="tale plain-tale"><p className="its-name"><Link href={SECOND}>{x.names.niche}</Link></p><h3><Link href={SECOND}>{x.one}</Link></h3><Key of={g.niche.one.legend} /><div className="tale-draw"><OneCompany w={g} slim /></div><p className="plate-src"><T keep s={x.sources.niche} base={SECOND} /></p></article>
           <div>
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("first")}>{x.names.first}</Link></p><h3><Link href={geo("first")}>{g.first.head}</Link></h3>
               <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: early(g)[0] }, (_, i) => <i key={i} data-on={i < early(g)[1] ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>

@@ -48,7 +48,7 @@ export function Niche({ r, w }: P) {
           foot={<section aria-label={n.investor.title} className="investor"><h2 className="kicker">{n.investor.title}</h2>
             <dl>{n.investor.rows.map(([k, big, v]) => <div key={k}><dt>{k}</dt><dd><b className={/\d/.test(big) ? "fig" : undefined}>{big}</b> <span><T s={v} /></span></dd></div>)}</dl></section>} />
       </figure>
-      <Band><h2 className="head">{n.keeps.head}</h2><div style={{ marginTop: 20 }}><Plate id="keeps" title={n.keeps.title} unit={n.keeps.unit} source={<T keep s={n.keeps.source} />}><Keeps w={n.keeps} all={D.prices(r).europe.find((q) => q.x === "September")!.v!} dock={D.prices(r).dock.find((q) => q.x === "September")!.v!} /></Plate></div>
+      <Band><h2 className="head">{n.keeps.head}</h2><div style={{ marginTop: 20 }}><Plate id="keeps" title={n.keeps.title} unit={n.keeps.unit} colors={n.keeps} source={<T keep s={n.keeps.source} />}><Keeps w={n.keeps} all={D.prices(r).europe.find((q) => q.x === "September")!.v!} dock={D.prices(r).dock.find((q) => q.x === "September")!.v!} /></Plate></div>
         <div className="cols ruled c-66" style={{ marginTop: 34 }}>{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
       <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T keep s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
       <Band><nav aria-label="Inside this thesis"><h2 className="kicker">Inside this thesis</h2>
@@ -71,19 +71,19 @@ export function Trends({ r, w }: P) {
   return (
     <>
       <Opening head={t.head} deck={t.deck} />
-      <Plate id="gap" head title={t.price.title} unit={t.price.unit} source={<T keep s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} after={t.price.after} events={t.price.events} /></Plate>
+      <Plate id="gap" head title={t.price.title} unit={t.price.unit} colors={t.price} source={<T keep s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} after={t.price.after} events={t.price.events} /></Plate>
       <div className="cols c-66 under">{t.price.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
-      <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T keep s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
+      <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} colors={t.capacity} source={<T keep s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
       <Band>
         <Wide {...t.terminals} />
-        <Plate id="terminals" title={t.terminals.title} unit={t.terminals.unit} source={<T keep s={t.terminals.source} />}><Rise of={D.terminals(r)} /></Plate>
+        <Plate id="terminals" title={t.terminals.title} unit={t.terminals.unit} colors={t.terminals} source={<T keep s={t.terminals.source} />}><Rise of={D.terminals(r)} /></Plate>
         <p className="plate-title" style={{ marginTop: 30 }}>{t.terminals.years.title}</p><p className="plate-unit" style={{ marginBottom: 14 }}>{t.terminals.years.unit}</p>
         <Terminals of={D.terminals(r)} />
       </Band>
       <Band>
         <div className="cols ruled c-66">
-          <div><Story head={t.qatar.head} text={t.qatar.text} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} source={<T keep s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
-          <div><Story head={t.share.head} text={t.share.text} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} source={<T keep s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
+          <div><Story head={t.qatar.head} text={t.qatar.text} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} colors={t.qatar} source={<T keep s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
+          <div><Story head={t.share.head} text={t.share.text} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} colors={t.share} source={<T keep s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
         </div>
       </Band>
       <Band>
@@ -108,16 +108,16 @@ export function Unit({ r, w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="years" head title={u.years.title} unit={u.years.unit} source={<T keep s={u.years.source} />}><Years {...u.years.v} words={u.years} /></Plate>
+      <Plate id="years" head title={u.years.title} unit={u.years.unit} colors={u.years} source={<T keep s={u.years.source} />}><Years {...u.years.v} words={u.years} /></Plate>
       <div className="cols c-66 under">{u.against.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
-      <Band><div className="cols c-57"><Story {...u.fee} /><Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T keep s={u.fees.source} />}><Wall rows={u.fees.rows} /></Plate></div></Band>
+      <Band><div className="cols c-57"><Story {...u.fee} /><Plate id="fees" title={u.fees.title} unit={u.fees.unit} colors={u.fees} source={<T keep s={u.fees.source} />}><Wall rows={u.fees.rows} /></Plate></div></Band>
       <Band><div className="cols ruled c-66">
-        <div><Story head={u.income.head} text={u.income.text} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T keep s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
+        <div><Story head={u.income.head} text={u.income.text} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} colors={u.income} source={<T keep s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
         <div><Story head={u.cost.head} text={u.cost.text} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={<T s={u.cost.unit} />} source={<T keep s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
       </div></Band>
       <Band>
         <Wide {...u.sales} />
-        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T keep s={u.sales.source} />}><Sales rows={D.agreements(r)} lead="QatarEnergy" /></Plate>
+        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} colors={u.sales} source={<T keep s={u.sales.source} />}><Sales rows={D.agreements(r)} lead="QatarEnergy" /></Plate>
       </Band>
     </>
   );
@@ -132,15 +132,15 @@ export function Capital({ r, w }: P) {
       <Plate id="split" head title={c.split.title} unit={<T s={c.split.unit} />} source={<T keep s={c.split.source} />}><Split parts={c.split.parts} inside /></Plate>
       <Band>
         <Wide {...c.deals} />
-        <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
+        <Plate id="rates" title={c.rates.title} unit={c.rates.unit} colors={c.rates} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
       </Band>
       <Band>
         <Wide head={c.deals.listHead} text={c.deals.listText} />
-        <Plate id="deals" title={c.deals.title} unit={c.deals.unit} source={<T keep s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
+        <Plate id="deals" title={c.deals.title} unit={c.deals.unit} colors={c.deals} source={<T keep s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
       </Band>
       <Band>
         <Wide {...c.owners} />
-        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} source={<T keep s={c.owners.source} />}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
+        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} colors={c.owners} source={<T keep s={c.owners.source} />}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
       </Band>
     </>
   );
@@ -152,8 +152,8 @@ export function Companies({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" inside reach={{ n: 2, say: c.strip.reach }} /></Plate>
-      <Band><h2 className="head">{c.scale.head}</h2><div style={{ marginTop: 18 }}><Plate id="capacities" title={c.scale.title} unit={c.scale.unit} source={<><T keep s={c.scale.source} /> <a href="#capital">{c.scale.owners}</a></>}><CompanyLedger groups={groups} /></Plate></div></Band>
+      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} colors={c.strip} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" inside reach={{ n: 2, say: c.strip.reach }} /></Plate>
+      <Band><h2 className="head">{c.scale.head}</h2><div style={{ marginTop: 18 }}><Plate id="capacities" title={c.scale.title} unit={c.scale.unit} colors={c.scale} source={<><T keep s={c.scale.source} /> <a href="#capital">{c.scale.owners}</a></>}><CompanyLedger groups={groups} /></Plate></div></Band>
       <Band>
         <h2 className="head" style={{ marginBottom: 20 }}>{c.suppliers.head}</h2>
         <div className="cols ruled c-3333">{D.suppliers(r).map((q) => <article key={q[0]}><h3 className="smallhead">{plain(q[0]).replace(/ (Energy Inc\.|N\.V\.|Company)$/, "")}</h3><p className="note" style={{ margin: "3px 0 8px" }}>{plain(q[1]).replace(/ \((.*)\)$/, ", $1")}</p><p style={{ fontSize: 14, lineHeight: 1.5 }}><T s={q[2]} /></p></article>)}</div>
@@ -173,7 +173,7 @@ export function Unknown({ r, w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="calendar" head title={u.calendar.title} unit={u.calendar.unit}><Calendar of={u.calendar.of} /></Plate>
+      <Plate id="calendar" head title={u.calendar.title} unit={u.calendar.unit} colors={u.calendar}><Calendar of={u.calendar.of} /></Plate>
       <Band>
         <div className="cols c-66" style={{ rowGap: 0 }}>{D.listOf(r, 10, "ol").map((x, i) => { const [head, text] = u.open[i] ?? [null, null]; return (
           <article key={i} className={i > 1 ? "rule-hair" : ""} style={{ padding: "16px 0 22px" }}>

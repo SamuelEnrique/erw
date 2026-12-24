@@ -461,7 +461,21 @@
       "listHead": "Eight of the ten issues of notes and term loans replaced older debt or preferred units",
       "listText": "The ten raised USD 15.125 billion [a], beside USD 25.15 billion lent to build the four decided projects [a]. Another USD 5.0 billion is in lines a company draws when it needs them [a].",
       "title": "The financings since December 2025, by what each was for",
-      "unit": "USD billion. Black is closed, an outline is not, and gray stands outside the sums.",
+      "unit": "USD billion.",
+      "legend": [
+        [
+          "ink",
+          "Closed"
+        ],
+        [
+          "line",
+          "Not closed"
+        ],
+        [
+          "gray",
+          "Left out of the sums"
+        ]
+      ],
       "source": "Source: the companies' filings and releases.",
       "groups": [
         {
@@ -948,7 +962,21 @@
     "deck": "Sixteen companies and plants are on this page. Seven run or are starting up, five are being built, and four are planned, stopped or undecided.",
     "scale": {
       "title": "What each company or plant runs, builds and plans",
-      "unit": "Million tonnes of LNG a year. Black runs today, red is being built, an outline is only planned.",
+      "unit": "Million tonnes of LNG a year.",
+      "legend": [
+        [
+          "ink",
+          "Runs today"
+        ],
+        [
+          "red",
+          "Being built"
+        ],
+        [
+          "line",
+          "Only planned"
+        ]
+      ],
       "source": "Sources: the marks in each row. Venture Global's running plants are at nameplate, CP2 at peak. Golden Pass is converted from 0.80 Bcf/d a train, at EIA's 40 Mt/y for 5.2 Bcf/d [a, T3, S84]. We found no size for Cove Point or Lake Charles.",
       "head": "Five newcomers are building, and have shipped nothing yet",
       "owners": "Who owns each plant is drawn under The capital."
