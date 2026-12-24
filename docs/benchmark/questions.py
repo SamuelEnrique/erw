@@ -5,6 +5,10 @@ when one is missing), d.h the hours of whole local days (it stops when one is mi
 import gzip, os
 import numpy as np, pandas as pd
 
+# Chain 997, 24 December 2026: days the live set holds and the publisher leaves blank. The warehouse repeats Friday 4 September's price on Labor Day;
+# EIA's daily pages have no price that day, and EIA's own September averages (WTI 97.31, Henry Hub 2.95) come out only without it.
+BLANK = {"eia_fuel_spot_prices": [("eia:wti_cushing", "2026-09-07"), ("eia:henry_hub", "2026-09-07")]}
+
 class Data:
     def __init__(self, folder, before=False): self.f, self.before, self.c, self.used, self.first = folder, before, {}, {}, []
     def _t(self, t):
@@ -12,6 +16,7 @@ class Data:
             d = pd.read_csv(f"{self.f}/live/{t}.csv.gz", dtype=str, keep_default_na=False)
             if "value" in d:
                 d["value"] = d["value"].astype(float); d["day"] = d.ts_utc.str[:10]
+                for e, b in BLANK.get(t, []): d = d[~((d.entity == e) & (d.day == b))]
                 p = f"{self.f}/revs/{t}.csv"
                 if self.before and os.path.exists(p):
                     r = pd.read_csv(p, dtype={"_run_id": str}).sort_values("_run_id", kind="stable"); r["day"] = r.ts_utc.str[:10]

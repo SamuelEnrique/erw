@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-24T09:12Z",
+ "computed": "2026-12-24T09:17Z",
  "keys": {
   "r01": {
    "group": "recent",
@@ -1987,7 +1987,7 @@
   },
   "j21": {
    "group": "join",
-   "key": 4.00136,
+   "key": 4.0,
    "unit": "USD/MMBtu",
    "tolerance": 0.02,
    "sources": [
@@ -2024,7 +2024,7 @@
   },
   "j22": {
    "group": "join",
-   "key": 2.63512,
+   "key": 2.6339,
    "unit": "ratio",
    "tolerance": 0.0132,
    "sources": [
@@ -2135,9 +2135,9 @@
   },
   "j25": {
    "group": "join",
-   "key": 4.99818,
+   "key": 5.2081,
    "unit": "USD/bbl",
-   "tolerance": 0.025,
+   "tolerance": 0.026,
    "sources": [
     {
      "table": "eia_crude_first_purchase_prices",

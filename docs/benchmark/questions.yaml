@@ -984,7 +984,7 @@ questions:
   group: join
   asker: trader
   question: "How much higher was the price of LNG exported from Sabine Pass than the average Henry Hub spot price in September 2026, treating a thousand cubic feet as one million Btu?"
-  expected: [4.00136]
+  expected: [4.0]
   text: []
   unit: "USD/MMBtu"
   tolerance: 0.02
@@ -998,7 +998,7 @@ questions:
   group: join
   asker: trader
   question: "How many times the average Henry Hub spot price was the price of LNG exported from Cove Point in September 2026, treating a thousand cubic feet as one million Btu?"
-  expected: [2.63512]
+  expected: [2.6339]
   text: []
   unit: "ratio"
   tolerance: 0.0132
@@ -1040,10 +1040,10 @@ questions:
   group: join
   asker: trader
   question: "How far below the average WTI spot price was the first purchase price of North Dakota crude in September 2026? Give a negative number if it was above."
-  expected: [4.99818]
+  expected: [5.2081]
   text: []
   unit: "USD/bbl"
-  tolerance: 0.025
+  tolerance: 0.026
   tables: ["eia_crude_first_purchase_prices", "eia_fuel_spot_prices"]
   publishers: ["EIA"]
   license: public
