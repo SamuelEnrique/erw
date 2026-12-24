@@ -44,3 +44,35 @@ print(f"owed to a tenant for lateness, by the illustration: USD {OWED:.2f} milli
 for name, (lo, hi) in {**RATIOS, **MADE_LARGER}.items():
     print(f"   {name[:58]}: ratio {lo:.2f} to {hi:.2f}; months of rent {months(COST[0], lo, RENT[1]):.0f} to {months(COST[1], hi, RENT[0]):.0f}; months of what is owed {COST[0] * lo / OWED:.0f} to {COST[1] * hi / OWED:.0f}; "
           f"of both {COST[0] * lo / (OWED + RENT[1] / 12):.0f} to {COST[1] * hi / (OWED + RENT[0] / 12):.0f}")
+
+# the proof of version 3, point 5: every party counted both ways, so that no gap between parties is a gap between methods
+PLANS = RATIOS["two campuses' own plans, plant for each MW of computing (S220, S410)"]
+DEAR = RATIOS["overhead times the plans' installed over served (S202, S100)"]
+print("the same delay counted two ways, 10 percent a year; 'never' where moving the whole contract costs less than the plant")
+
+
+def both(name, low, high, term):
+    """low and high: what a megawatt of computing brings a year, USD million; term: years of the contract that is moved."""
+    for label, (lo, hi) in (("campuses' plans", PLANS), ("dear case", DEAR)):
+        off = [delay_that_pays(COST[0], lo, high, .10, term), delay_that_pays(COST[1], hi, low, .10, term)]
+        print(f"   {name}, {label}: lost {months(COST[0], lo, high):.1f} to {months(COST[1], hi, low):.1f}; put off ({term} years) " + " to ".join("never" if x is None else f"{x:.1f}" for x in off))
+
+
+both("landlord's rent", *RENT, 15)
+for m, s in (("revenue", 1.0), ("adjusted EBITDA", 2256 / 3661), ("adjusted operating income", 379 / 3661)):
+    for term in (3, 5, 6):
+        both(f"seller's {m}", REV * s, REV * s, term)
+
+
+def owed_and_put_off(cost, ratio, rent, rate=.10):
+    """Months at which what is owed (cash, by the month) plus the rent put off reach the plant's cost; both in value on the day the plant would start."""
+    r, need, x = math.log(1 + rate), cost * ratio, 0.0
+    whole = rent * (1 - math.exp(-r * 15)) / r
+    while OWED * 12 * (1 - math.exp(-r * x / 12)) / r + whole * (1 - math.exp(-r * x / 12)) < need:
+        x += .01
+    return x
+
+
+for label, (lo, hi) in (("campuses' plans", PLANS), ("dear case", DEAR)):
+    print(f"   landlord who owes a date, with the rent put off, {label}: {owed_and_put_off(COST[0], lo, RENT[1]):.1f} to {owed_and_put_off(COST[1], hi, RENT[0]):.1f}")
+print(f"   highest rent over its own 20 years: {delay_that_pays(COST[0], PLANS[0], RENT[1], .10, 20):.1f} months")
