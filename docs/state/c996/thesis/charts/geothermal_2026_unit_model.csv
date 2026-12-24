@@ -1,0 +1,17 @@
+# A worked illustration of one kilowatt of enhanced geothermal plant under stated assumptions, each cited; not a forecast and not Fervo Energy's own figures except where a row says so.
+# Every row is recomputed by sums.py; the thesis's appendix shows the arithmetic.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,at_usd_7000_per_kw,at_usd_5500_per_kw,unit,assumption_and_source
+cost,7000.0,5500.0,USD per kW,reported for the first three blocks; targeted for the eight blocks for Google [S14]
+revenue at the floor price,791.0,791.0,USD per kW a year,"USD 4.7 billion of contracted revenue added, over 396 MW and 15 years, if all of it is the Google contract's [S14]"
+operating cost,160.0,160.0,USD per kW a year,the prospectus's illustrative project [S201]; the modelled baseline has 189.9 to 203.2 [T3]
+"left before credits, debt and tax",631.0,631.0,USD per kW a year,revenue less operating cost
+the same as a yield on cost,9.0,11.5,per cent a year,left before credits / cost
+production credit,218.0,218.0,"USD per kW a year, for ten years","USD 30 per MWh at a capacity factor of 83%, both from the prospectus's illustration [S201]; ten years by section 45Y [S333]"
+yield on cost with the production credit,12.1,15.4,"per cent a year, in the ten credit years",(left + credit) / cost
+"or the investment credit, once",2100.0,1650.0,USD per kW,"30% of the investment at the alternative rate of section 48E [S335], if the whole cost qualifies and the credit is sold at face; Fervo took and sold investment credits at Cape Station [S202]"
+yield on cost net of the investment credit,12.9,16.4,per cent a year,left / (cost less the credit)
+"federal loan, eligible project costs",4300.0,4300.0,USD per kW,"USD 4,300 million for 1 GW [S1]; conditional, not closed; its rate is not published"
+the same as a share of cost,61.4,78.2,per cent,"4,300 / cost"
+"cost of Fervo's one project loan, for comparison",6.9445,6.9445,per cent a year,"SOFR margin of 3.0% on the Project Granite term loans, with SOFR swapped at 3.9445% from 1 January 2027 [S202]"
+redrilling and well replacement,not published,not published,,not published; Fervo expects a useful life of at least 30 years [S201]

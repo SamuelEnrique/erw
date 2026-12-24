@@ -1,33 +1,37 @@
-# Venture equity with a sum in USD on an open page, and Form D offerings, by company, on the whole gathered history.
-# From charts/geothermal_2026_rounds_class.csv. A company with 0 has no such round on a page read, which is not the same as no money.
+# The first tier by company, on the whole gathered history, with public awards and selections beside it.
+# From geothermal_2026_rounds_class.csv. A company with 0 has no such round on a page read, which is not the same as no money.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-company,segment,scope,venture_equity_usd_million,rounds_counted,venture_rounds_with_no_usd_sum,form_d_usd_million,latest_round_or_offering
-Zanskar,Find the resource,core,145.0,2,1,0.0,2026-01
-Ignis Energy,Find the resource,core,13.6,1,0,0.0,2025-06-10
-TLS Geothermics,Find the resource,edge,0.0,0,2,0.0,2016
-GA Drilling,Drill and measure,core,0.0,0,0,0.0,
-Hephae Energy Technology,Drill and measure,core,0.0,0,0,24.1,2026-06-30
-Eden GeoPower,Drill and measure,core,12.0,1,0,0.0,2023-10
-Ozark Integrated Circuits,Drill and measure,edge,0.0,0,0,0.0,
-Teverra,Drill and measure,edge,0.0,0,0,0.0,
-Fervo Energy,Build and run the wells: enhanced,core,830.3,2,0,164.5,2025-12
-400C Energy,Build and run the wells: enhanced,edge,0.0,0,0,0.0,
-AlterG Resources,Build and run the wells: enhanced,edge,0.0,0,0,0.0,
-Mazama Energy,Build and run the wells: superhot,core,135.0,1,0,0.0,2026-09-17
-Quaise Energy,Build and run the wells: superhot,core,56.0,2,0,0.0,2026-08-27
-XGS Energy,Build and run the wells: closed loop,core,0.0,0,2,0.0,2026-02
-Eavor Technologies,Build and run the wells: closed loop,core,40.0,1,0,0.0,2021-02-16
-Rodatherm Energy,Build and run the wells: closed loop,core,38.0,1,0,0.0,2025-09-17
-GreenFire Energy,Build and run the wells: closed loop,core,0.0,0,1,0.0,2022-03-01
-Critical Energy,Convert and store,core,0.0,0,0,0.0,
-Sage Geosystems,Convert and store,core,109.0,2,0,0.0,2026-01-21
-Quidnet Energy,Convert and store,edge,0.0,0,0,0.0,
-Gradient Geothermal,Reuse old wells,edge,0.0,0,0,0.0,
-Geothermix,Reuse old wells,edge,0.0,0,0,0.0,
-ICE Thermal Harvesting,Reuse old wells,edge,0.0,0,1,0.0,2021-03-15
-CeraPhi Energy,Reuse old wells,edge,0.0,0,1,0.0,2022
-Controlled Thermal Resources,Minerals beside power,edge,0.0,0,0,0.0,
-Bedrock Energy,Heat for buildings,edge,44.5,3,0,5.3,2026-11-16
-Dandelion Energy,Heat for buildings,edge,0.0,0,0,133.4,2022-07-20
-Darcy Solutions,Heat for buildings,edge,0.0,0,0,0.0,
-Dig Energy,Heat for buildings,edge,0.0,0,0,0.0,
+company,segment,scope,first_tier_usd_million,rounds_and_offerings_counted,venture_rounds_with_no_usd_sum,of_which_venture_equity,of_which_form_d,public_awards_usd_million
+Zanskar,Find the resource,core,145.0,2,1,145.0,0.0,0.0
+Ignis Energy,Find the resource,core,13.6,1,0,13.6,0.0,0.0
+TLS Geothermics,Find the resource,edge,0.0,0,3,0.0,0.0,0.0
+GA Drilling,"Drill, complete and measure",core,52.1,2,0,52.1,0.0,0.0
+Hephae Energy Technology,"Drill, complete and measure",core,17.8,2,0,0.0,17.8,0.0
+Eden GeoPower,"Drill, complete and measure",core,12.0,1,0,12.0,0.0,8.7
+TerraFerno,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,0.0
+TerraWave Energy,"Drill, complete and measure",edge,22.0,1,0,22.0,0.0,0.0
+Ozark Integrated Circuits,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,1.1
+Teverra,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,0.0
+Fervo Energy,Build and run the wells: enhanced,core,1012.6,5,0,1012.6,0.0,0.0
+400C Energy,Build and run the wells: enhanced,edge,0.0,0,0,0.0,0.0,7.8
+AlterG Resources,Build and run the wells: enhanced,edge,0.0,0,0,0.0,0.0,0.0
+Criterion Energy Partners,Build and run the wells: design not stated,edge,0.0,0,0,0.0,0.0,0.0
+Mazama Energy,Build and run the wells: superhot,core,135.0,1,0,135.0,0.0,0.0
+Quaise Energy,Build and run the wells: superhot,core,200.3,2,0,21.0,179.3,0.0
+XGS Energy,Build and run the wells: closed loop,core,20.0,1,2,20.0,0.0,0.0
+Eavor Technologies,Build and run the wells: closed loop,core,40.0,1,1,40.0,0.0,0.0
+Rodatherm Energy,Build and run the wells: closed loop,core,38.0,1,0,38.0,0.0,0.0
+GreenFire Energy,Build and run the wells: closed loop,core,0.0,0,1,0.0,0.0,0.0
+Critical Energy,Convert and store,core,0.0,0,0,0.0,0.0,0.0
+Sage Geosystems,Convert and store,core,109.0,2,0,109.0,0.0,0.0
+Quidnet Energy,Convert and store,edge,20.0,2,0,20.0,0.0,10.0
+Gradient Geothermal,Reuse old wells,edge,0.0,0,0,0.0,0.0,2.5
+Geothermix,Reuse old wells,edge,0.0,0,0,0.0,0.0,2.5
+ICE Thermal Harvesting,Reuse old wells,edge,0.0,0,1,0.0,0.0,1.7
+CeraPhi Energy,Reuse old wells,edge,0.0,0,1,0.0,0.0,0.0
+Controlled Thermal Resources,Minerals beside power,edge,100.0,1,0,100.0,0.0,0.0
+EnergySource Minerals,Minerals beside power,edge,0.0,0,0,0.0,0.0,0.0
+Bedrock Energy,Heat for buildings,edge,44.5,3,0,44.5,0.0,0.0
+Dandelion Energy,Heat for buildings,edge,133.4,6,0,0.0,133.4,0.0
+Darcy Solutions,Heat for buildings,edge,15.0,1,0,15.0,0.0,5.0
+Dig Energy,Heat for buildings,edge,0.0,0,0,0.0,0.0,0.0

@@ -1,33 +1,37 @@
-# Place and year founded of the 29 companies, and what a page says each came out of.
-# From the checked startup records of 24 December 2026; an empty year is not given on the pages read.
+# Place and year founded of the 33 companies, and what a page says its founders did before or what it came out of.
+# From the checked startup records and the checked facts of 24 December 2026; an empty year is not given on the pages read.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-company,scope,place,place_group,founded,came_out_of,source_of_origin
-Zanskar,core,"Salt Lake City, Utah",Utah,2018,not given on its pages,
-Ignis Energy,core,"Houston, Texas",Texas,2021,not given on its pages,
-TLS Geothermics,edge,"Reno, Nevada (US subsidiary of a French company)",one company in the state,2012,not given on its pages,
-GA Drilling,core,"Bratislava, Slovakia",outside the US,2008,not given on its pages,
-Hephae Energy Technology,core,"Spring, Texas",Texas,2020,not given on its pages,
-Eden GeoPower,core,"Somerville, Massachusetts",one company in the state,2017,not given on its pages,
-Ozark Integrated Circuits,edge,"Fayetteville, Arkansas",one company in the state,2011,not given on its pages,
-Teverra,edge,Atlanta,one company in the state,,formerly named Petrolern,S248
-Fervo Energy,core,"Houston, Texas",Texas,2017,not given on its pages,
-400C Energy,edge,"Denver, Colorado",Colorado,,not given on its pages,
-AlterG Resources,edge,"Salt Lake City, Utah",Utah,,"a team drawn from oil and gas, geothermal development and capital formation",S303
-Mazama Energy,core,not given,not given,,incubated by Khosla Ventures,S213
-Quaise Energy,core,"Houston, Texas",Texas,2018,spun out of the MIT Plasma Science and Fusion Center,S216
-XGS Energy,core,"Palo Alto, California",California,,not given on its pages,
-Eavor Technologies,core,"Calgary, Alberta, Canada",outside the US,2017,not given on its pages,
-Rodatherm Energy,core,"Calgary, Alberta, and Salt Lake City, Utah",two countries,,not given on its pages,
-GreenFire Energy,core,"Oklahoma City, Oklahoma",one company in the state,2014,not given on its pages,
-Critical Energy,core,not given,not given,2024,not given on its pages,
-Sage Geosystems,core,"Houston, Texas",Texas,2020,not given on its pages,
-Quidnet Energy,edge,"Houston, Texas",Texas,,not given on its pages,
-Gradient Geothermal,edge,"Denver, Colorado",Colorado,,formed from Transitional Energy and X Machina Sustainable Technologies,S276
-Geothermix,edge,"Austin, Texas",Texas,,not given on its pages,
-ICE Thermal Harvesting,edge,"Houston, Texas",Texas,2021,not given on its pages,
-CeraPhi Energy,edge,"Great Yarmouth, United Kingdom",outside the US,2020,not given on its pages,
-Controlled Thermal Resources,edge,"Imperial, California",California,,not given on its pages,
-Bedrock Energy,edge,"Austin, Texas",Texas,2022,not given on its pages,
-Dandelion Energy,edge,"Mount Kisco, New York",one company in the state,2017,"left X, Alphabet's laboratory, as an independent company",S266
-Darcy Solutions,edge,"New Brighton, Minnesota",one company in the state,2018,"a University of Minnesota spin-out, established by geologists","S273, S274"
-Dig Energy,edge,not given,not given,,not given on its pages,
+company,scope,place,place_group,founded,earlier_work_or_origin,origin_group,source_of_origin
+Zanskar,core,"Salt Lake City, Utah",Utah,2018,not given on the pages read,not given,
+Ignis Energy,core,"Houston, Texas",Texas,2021,"oil and gas services: its chief executive, Richard Calleri, is also chief executive of Geolog; its chief operating officer, Marcus Oesterberg, joined Baker Hughes in 1995 (neither is called a founder)",oil and gas,S341
+TLS Geothermics,edge,"Reno, Nevada (US subsidiary of a French company)",one company in the state,2012,not given on the pages read,not given,
+GA Drilling,core,"Bratislava, Slovakia; an office in Houston",outside the US,2008,energy and IT: Igor Kocis is called a serial entrepreneur in energy and IT,other,S240
+Hephae Energy Technology,core,"Spring, Texas",Texas,2020,not given on the pages read,not given,
+Eden GeoPower,core,"Somerville, Massachusetts",one company in the state,2017,a university: started by Paris Smalls in 2017 while a doctoral student at MIT,university,S245
+TerraFerno,edge,"Calgary, Alberta, Canada",outside the US,2024,not given on the pages read,not given,
+TerraWave Energy,edge,not given; its terms name an Israeli company,not given,2024,not given on the pages read,not given,
+Ozark Integrated Circuits,edge,"Fayetteville, Arkansas",one company in the state,2011,not given on the pages read,not given,
+Teverra,edge,Atlanta,one company in the state,,"oil and gas: Hamed Soroush held positions at Dong Energy, Shell, Weatherford, Senergy, GMI and CSIRO; the company was formerly named Petrolern",oil and gas,"S251, S252"
+Fervo Energy,core,"Houston, Texas",Texas,2017,"oil and gas, and the national laboratories: Tim Latimer was a drilling engineer at BHP Billiton; Jack Norbeck worked at Lawrence Berkeley National Laboratory, the U.S. Geological Survey and Idaho National Laboratory",oil and gas; national laboratory,S201
+400C Energy,edge,"Denver, Colorado",Colorado,,not given on the pages read,not given,
+AlterG Resources,edge,"Salt Lake City, Utah",Utah,,"a team drawn from oil and gas, geothermal development and capital formation",oil and gas,S308
+Criterion Energy Partners,edge,not given,not given,,not given on the pages read,not given,
+Mazama Energy,core,not settled by the pages read,not given,,a venture firm: incubated by Khosla Ventures,venture firm,S215
+Quaise Energy,core,"Houston, Texas",Texas,2018,a university: spun out of the MIT Plasma Science and Fusion Center,university,S218
+XGS Energy,core,"Palo Alto, California",California,,not given on the pages read,not given,
+Eavor Technologies,core,"Calgary, Alberta, Canada",outside the US,2017,not given on the pages read,not given,
+Rodatherm Energy,core,"Calgary, Alberta, and Salt Lake City, Utah",two countries,,"oil and gas: Curtis Cook spent three decades building oil and gas companies and founded Vesta Energy, a Canadian shale oil company",oil and gas,S229
+GreenFire Energy,core,"Oklahoma City, Oklahoma",one company in the state,2014,not given on the pages read,not given,
+Critical Energy,core,not given on a page open to us,not given,2024,"aerospace: Spencer Jackson spent seven years at SpaceX on the Falcon Heavy, Starship and Raptor engine programmes",aerospace,S291
+Sage Geosystems,core,"Houston, Texas",Texas,2020,not given on the pages read,not given,
+Quidnet Energy,edge,"Houston, Texas",Texas,,not given on the pages read,not given,
+Gradient Geothermal,edge,"Denver, Colorado",Colorado,,formed from Transitional Energy and X Machina Sustainable Technologies,other,S280
+Geothermix,edge,"Austin, Texas",Texas,,not given on the pages read,not given,
+ICE Thermal Harvesting,edge,"Houston, Texas",Texas,2021,not given on the pages read,not given,
+CeraPhi Energy,edge,"Great Yarmouth, United Kingdom",outside the US,2020,not given on the pages read,not given,
+Controlled Thermal Resources,edge,"Imperial, California",California,,not given on the pages read,not given,
+EnergySource Minerals,edge,"Carlsbad, California",California,,not given on the pages read,not given,
+Bedrock Energy,edge,"Austin, Texas",Texas,2022,not given on the pages read,not given,
+Dandelion Energy,edge,"Mount Kisco, New York",one company in the state,2017,"a corporate laboratory: left X, Alphabet's laboratory, as an independent company",corporate laboratory,S270
+Darcy Solutions,edge,"New Brighton, Minnesota",one company in the state,2018,"a university: a University of Minnesota spin-out, established by geologists",university,"S277, S278"
+Dig Energy,edge,not given,not given,,not given on the pages read,not given,

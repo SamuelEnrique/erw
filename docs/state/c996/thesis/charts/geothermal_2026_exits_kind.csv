@@ -1,0 +1,10 @@
+# Exits and purchases in and around the niche, by kind: a listing, a merger with a listed shell, a sale of technology, sales of old plants, a purchase of an operator, an investor's sale of a stake.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+kind,what,when,price_or_terms,where_it_stands,source
+a listing,Fervo Energy's initial public offering on Nasdaq,completed 14 May 2026,"80,500,000 shares at USD 27.00; holders of about 99.0% of the stock and options locked up until 9 November 2026",the share closed at USD 11.38 on 9 November 2026 and at USD 17.64 on 23 December 2026,"S202, S106"
+"a listing by merger, agreed","Controlled Thermal Resources with Plum Acquisition Corp. IV, a listed shell",agreed 9 March 2026,no sum raised given,not closed; the shell's deadline is 16 January 2027,"S283, S138"
+a sale of technology,"Quidnet Energy's storage technology, acquired by Hunt Consolidated",undated note on its home page,no price given,"done, by the company's own page",S300
+a sale of old plants,"the Coso complex, 105 MW of average output, from affiliates of Atlantica Sustainable Infrastructure to Ormat Technologies",agreed 30 November 2026,"base price USD 340 million: USD 265 million at closing and three yearly payments of USD 25 million; USD 200,000 for each MW of enhanced capacity built on the leases by the end of 2035",not closed; expected toward the end of the first quarter of 2027,S7
+a sale of an old plant,"the Blue Mountain plant, 20 MW, from Cyrq Energy to Ormat Technologies",closed 18 June 2025,total consideration USD 88.7 million,closed,S51
+a purchase of an operator,"Calpine, which runs The Geysers, by Constellation",completed 7 January 2026,price not read for this thesis,closed,S57
+an investor's sale of a stake,Helmerich & Payne liquidated one of its geothermal equity investments,its year to 30 September 2025,USD 27.1 million; the company is not named,done,S330
