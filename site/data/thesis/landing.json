@@ -5,8 +5,9 @@
  "sample": {
   "open": "Open the thesis",
   "from": "From the thesis's page on the trends",
-  "second": "In draft",
-  "holds": "33 companies, who funded them, and what a kilowatt costs"
+  "second": "A thesis in draft",
+  "finished": "A finished thesis",
+  "inside": "Inside the thesis"
  },
  "contents": {
   "kicker": "What is in the thesis",
@@ -15,14 +16,16 @@
    "unit": "Peak capacity in Bcf/d, as the plants under way open",
    "today": "Running or starting up",
    "built": "Being built",
-   "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; our sums [a]."
+   "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; our sums [a].",
+   "by": "by 2027",
+   "after": "after"
   },
   "capital": {
    "unit": "USD billion: Commonwealth, Delfin's first vessel and the Sabine Pass expansion"
   },
   "unit": {
-   "head": "Rio Grande's contracts add up to its cost in the eleventh year",
-   "unit": "USD billion, before running costs, interest and tax"
+   "head": "Before interest and running costs, Rio Grande's fees match its cost in the eleventh year",
+   "unit": "USD billion, before tax"
   },
   "unknown": {
    "first": [
@@ -47,15 +50,22 @@
     1,
     1,
     0
-   ]
+   ],
+   "show": [
+    4,
+    1,
+    0
+   ],
+   "due": "Due",
+   "rest": "All six beliefs, with the record on each"
   }
  },
  "niches": {
   "kicker": "The niches",
   "head": "What it can be asked for",
-  "deck": "A niche is a part of the energy system small enough for one thesis to cover. The tool refuses a whole sector, because a thesis on all of solar says nothing about any part of it. Two of these are written. The tool is not open to visitors yet.",
-  "written": "Finished",
-  "draft": "In draft",
+  "deck": "The tool is not open to visitors yet. It takes a niche, a part of the energy system small enough for one thesis to cover, and refuses a whole sector. One is finished and one is in draft; these are others it is built for.",
+  "written": "finished",
+  "draft": "in draft",
   "twice": [
    "AI software that maps hidden geothermal resources"
   ]
@@ -69,14 +79,14 @@
    ],
    [
     "Who checked them",
-    "Six AI agents that had no part in writing the first thesis read it, each alone. One put about 45 facts against their pages and another read 44 of the pages; none of the six found a row wrong. That is not every line. The second is a draft, and its reading is not finished."
+    "Six AI agents that had no part in writing the first thesis read it, each alone. One put about 45 facts against their pages, another read 44 of the pages, and none of the six found a row wrong. That is not every line. The second is a draft, and its reading is not finished."
    ],
    [
     "What it does not do",
     "It recommends nothing and ranks no company. Where a source is wrong the thesis is wrong with it, so every claim keeps its link."
    ],
    [
-    "Who is behind it",
+    "Where it comes from",
     "The Energy Research Warehouse, a public record of US energy prices, flows, projects, deals and policy. The tables a thesis draws on are the warehouse's copies of public ones, and each names its publisher."
    ]
   ],
@@ -92,19 +102,14 @@
  },
  "trail": {
   "kicker": "How every figure is traced",
-  "head": "The gap, followed back to the two rows it came from",
-  "deck": "Each of the two prices was read on a public page, and the thesis keeps its address. A figure worked out here is shown with its sum.",
-  "is": "USD per MMBtu, the gap in September",
+  "head": "Follow the red line",
+  "deck": "It runs from the gap to the two figures the gap is made of, each in the row it was read from.",
   "europe": {
-   "name": "Gas in Europe, September 2026",
-   "read": "Read as published"
+   "read": "as published"
   },
   "dock": {
-   "name": "A cargo at Sabine Pass's dock, September 2026",
-   "read": "Read per thousand cubic feet, then divided by the heat in them"
+   "read": "per thousand cubic feet"
   },
-  "row": "The row",
-  "line": "Where it was read",
   "missing": "A figure nobody publishes is not estimated. The thesis says so, and lists it on a page of its own.",
   "opens": {
    "T6": "The workbook of monthly prices is linked from this page.",
@@ -116,19 +121,23 @@
  "second": {
   "state": "Its facts are still being checked, so read its figures as provisional.",
   "names": {
-   "cost": "The cost",
-   "exit": "The exit",
-   "investors": "The investors",
-   "first": "First check"
+   "niche": "The niche",
+   "first": "First check",
+   "cost": "The cost"
   },
   "open": "Open the draft",
   "one": "Fervo Energy has most of the year's money and most of the contracts",
   "sources": {
    "cost": "Fervo [S14]; the Department of Energy [S324]",
-   "exit": "Fervo's prospectus and report [S201, S202]; closes [S106]; our divisions [a]",
-   "investors": "Nabors Industries, in four companies [S207, S220, S244, S297]",
-   "first": "Each company's own pages; our count [a]"
-  }
+   "first": "Each company's own pages; our count [a]",
+   "niche": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the companies' own pages; our calculations [a]. Zanskar's 100 MW of contracts await Nevada's commission [S42]."
+  },
+  "oneUnit": "Red is Fervo, black is what runs",
+  "fourteen": "Fourteen companies, three of them marked",
+  "pair": [
+   "Expected by Fervo, USD per kilowatt",
+   "Estimated by the Department of Energy for 2023"
+  ]
  },
  "not_advice": "It does not tell you to invest."
 }

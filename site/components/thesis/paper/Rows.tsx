@@ -109,6 +109,19 @@ export function Split({ parts, name = "split", base, within }: { within?: boolea
   );
 }
 
+type Keep = { title: string; unit: string; dock: string; gap: string; under: string; rows: { name: string; v: number; hi?: number; say: string }[] };
+/** The price abroad on one ruler, cut where the cargo left the dock; under it, on the same scale, what a plant got for as much gas. */
+export function Keeps({ w, all, dock }: { w: Keep; all: number; dock: number }) {
+  const pc = (v: number) => `${(100 * v) / all}%`;
+  return (
+    <div data-scale="keeps">
+      <div className="keep-bar"><div data-bar={dock} style={{ width: pc(dock) }}><b className="fig">{dock.toFixed(2)}</b><span>{w.dock}</span></div><div data-bar={Number((all - dock).toFixed(2))} style={{ width: pc(all - dock) }}><b className="fig">{(all - dock).toFixed(2)}</b><span>{w.gap}</span></div></div>
+      <p className="keep-under">{w.under}</p>
+      {w.rows.map((r) => <div key={r.name} className="keep-row" data-far={r.v > all / 2 ? 1 : undefined}><p><b className="fig">{r.say}</b> {r.name}</p><div className="keep-line"><i style={{ width: pc(r.v) }} data-bar={r.v} />{r.hi ? <i style={{ width: pc(r.hi - r.v) }} data-open="1" /> : null}</div></div>)}
+    </div>
+  );
+}
+
 export type Deal = { n: number; kind: string; who: string; amount: string; v: number; date: string; source: string };
 /** USD billion, its points under one another: a figure of two places leaves the third's room empty. */
 const Billions = ({ v }: { v: number }) => { const s = v.toFixed(3); return <>{s.replace(/0$/, "")}{s.endsWith("0") ? <span aria-hidden="true" style={{ visibility: "hidden" }}>0</span> : null}</>; };
@@ -118,13 +131,13 @@ export function Deals({ groups, deals }: { groups: { name: string; rows: number[
   // a cell of two debts and two sums is read in pairs, each sum with its own terms
   const terms = (d: Deal) => { const a = d.amount.split("; "), q = d.kind.split("; "); return a.length > 1 && a.length === q.length ? a.map((m, i) => `${m.replace(/\.0 /, " ")}: ${q[i].charAt(0).toLowerCase() + q[i].slice(1)}`).join("; ") : plainSum.test(d.amount) ? d.kind : `${d.kind}: ${d.amount}`; }, near = (d: Deal) => ({ "about ": "about ", "more than ": "over " })[plainSum.exec(d.amount)?.[1] ?? ""] ?? "";
   return (
-    <Fold n={deals.length} rest={groups.reduce((a, g) => a + Math.max(0, g.rows.length - 2), 0)} className="deals" what="financings"><table className="stack" data-scale="deals">
+    <Fold n={deals.length} rest={groups.slice(1).reduce((a, g) => a + Math.max(0, g.rows.length - 2), 0)} className="deals" what="financings"><table className="stack" data-scale="deals">
       <thead><tr><th scope="col" style={{ width: "25.8%" }}>Who</th><th scope="col" style={{ width: "25.8%" }}>What it was, and its terms</th><th scope="col" className="num" style={{ width: "8.6%" }}>USD billion</th><th scope="col" style={{ width: "19%" }}><span className="sr">Drawn</span></th><th scope="col">Date</th></tr></thead>
-      {groups.map((g) => (
+      {groups.map((g, k) => { const left = k ? g.rows.map((n) => deals.find((d) => d.n === n)!).sort((a, b) => b.v - a.v).slice(2) : []; return (
         <tbody key={g.name}>
           <tr className="group"><th scope="rowgroup" colSpan={2} data-half="1">{g.name}</th><td className="num" data-half="2">{g.sum ? <><Billions v={Number(g.sum)} /><span className="hang"><Marks ids={["a"]} /></span></> : null}</td><td /><td /></tr>
           {g.rows.map((n) => deals.find((d) => d.n === n)!).sort((a, b) => b.v - a.v).map((d, i) => (
-            <tr key={d.n} data-deep={i > 1 ? 1 : undefined}>
+            <tr key={d.n} data-deep={k && i > 1 ? 1 : undefined}>
               <th scope="row" data-half="1">{curly(d.who)}</th>
               <td>{curly(terms(d))}<T s={` ${d.source}`} /><span className="narrow-only">{day(d.date)}</span></td>
               <td className="num" data-half="2">{near(d) ? <span className="near">{near(d)}</span> : null}<Billions v={d.v} /></td>
@@ -132,8 +145,8 @@ export function Deals({ groups, deals }: { groups: { name: string; rows: number[
               <td className="wide-only" style={{ color: "var(--grey)" }}>{day(d.date)}</td>
             </tr>
           ))}
-        </tbody>
-      ))}
+          {left.length ? <tr className="and-more"><td colSpan={5}>and {left.length} more, <span className="fig">{Number(left.reduce((a, d) => a + d.v, 0).toFixed(3))}</span></td></tr> : null}
+        </tbody>); })}
     </table></Fold>
   );
 }
@@ -159,7 +172,7 @@ export function Owners({ plants, kinds }: { plants: Plant[]; kinds: string[][] }
               const inside = kind !== "mixed" && fits(name, v);
               return <div key={String(name)} data-bar={v} style={{ ...KIND[String(kind)], width: `${v}%`, padding: inside ? "0 9px" : 0 }} title={`${name}, ${word[String(kind)].toLowerCase()}: ${says}`}>{inside ? <><span>{name}</span><span><Fig s={SHARE.test(String(says)) ? String(says) : says === "the rest" ? "" : `${/^at least/.test(String(says)) ? "at least " : ""}${Number(v)}%`} /></span></> : no(name) && Number(v) > 3 ? <span className="fig own-no">{no(name)}</span> : null}</div>; })}</div>
             <p className="own-list">{p.parts.map(([name, v, kind, says]) => { const inside = kind !== "mixed" && fits(name, v) && (SHARE.test(String(says)) || /^(the rest|at least)/.test(String(says)));
-              return <span key={String(name)} data-in={inside ? 1 : 0}><span className="swatch" style={KIND[String(kind)]} /><span>{no(name) && Number(v) > 3 ? <span className="fig">{no(name)} </span> : null}{name}, <Fig s={String(says)} /></span></span>; })}</p>
+              return <span key={String(name)} data-in={inside ? 1 : 0}><span className="swatch" style={KIND[String(kind)]} /><span>{no(name) && Number(v) > 3 ? <span className="fig fig-no">{no(name)} </span> : null}{name}, <Fig s={String(says)} /></span></span>; })}</p>
           </div>
         </div></Fragment>); })}</Fold>
     </div>
@@ -194,6 +207,22 @@ export function Capacities({ groups }: { groups: { name: string; say?: string; o
           <p><FigT s={c.says} /></p></div></div>
       ))}</div>
     ))}</div>
+  );
+}
+/** Every company in one ruled list: its name, its size on one scale, what it has and what comes next. */
+export function CompanyLedger({ groups }: { groups: { name: string; of: Company[]; planned?: boolean }[] }) {
+  const size = (c: Company) => (c.runs ?? 0) + (c.builds ?? 0) + (c.plans ?? 0), all = groups.flatMap((g) => g.of), top = Math.max(...all.map(size));
+  return (
+    <Fold n={all.length} rest={all.length - 2} what="companies" className="co-ledger"><div data-scale="capacities">{groups.map((g) => (
+      <section key={g.name} aria-label={g.name}><h3 className="subhead">{g.name}</h3>
+        {[...g.of].sort((a, b) => (b.runs ?? 0) - (a.runs ?? 0) || size(b) - size(a)).map((c) => (
+          <article key={c.name} className="co-line" data-lead={c.lead ? 1 : undefined}>
+            <div><h4>{c.name}</h4><p className="note">{c.kind}</p></div>
+            <div>{size(c) ? <div className="cap-bars" style={{ width: `${(100 * size(c)) / top}%` }}>{c.runs ? <Bar v={c.runs} top={size(c)} h={18} /> : null}{c.builds ? <Bar v={c.builds} top={size(c)} h={18} c={g.planned ? "open" : "cardinal"} /> : null}{c.plans ? <Bar v={c.plans} top={size(c)} h={18} c="open" end /> : null}</div> : null}
+              <p className="co-says">{c.says ? <FigT s={c.says} /> : null}</p></div>
+            <div data-deep={c.lead ? undefined : 1}><p><T s={c.line} /></p>{c.fields.map(([k, v]) => <p key={k}><span className="grey">{k}:</span> <T s={v} /></p>)}</div>
+          </article>))}
+      </section>))}</div></Fold>
   );
 }
 /** One company in full. A young company brings its problem, solution, founders, raised, people, founded and place; a
@@ -253,7 +282,7 @@ export function Beliefs({ of }: { of: Belief[] }) {
 }
 
 export type Due = { from: string; to: string; when: string; text: string; kind: string };
-const OPENS: [string, string] = ["var(--ink)", "A plant opens, or returns"], DECIDES: [string, string] = ["var(--cardinal)", "A company decides, or a court hears"];
+const OPENS: [string, string] = ["var(--ink)", "A plant opens, or returns"], DECIDES: [string, string] = ["open", "A company decides, or a court hears"];
 const WHAT: Record<string, [string, string]> = { plant: OPENS, world: OPENS, decision: DECIDES, court: DECIDES };
 /** The calendar of answers: the question at the left, its months at the right. 2027 and the years after it are two panels, each
  * with its own scale and its own head. On a phone the months stand under the question, with the same heads once above. */
@@ -264,7 +293,7 @@ export function Calendar({ of, open }: { of: Due[]; open?: boolean }) {
   const lines = [...quarters.slice(1), ...years.slice(1)].map((q) => q[1]);
   return (
     <div className="cal">
-      {open ? null : <p className="key">{[OPENS, DECIDES].map(([c, name]) => <span key={name}><span className="swatch" style={{ background: c }} />{name}</span>)}</p>}
+      {open ? null : <p className="key">{[OPENS, DECIDES].map(([c, name]) => <span key={name}><span className="swatch" style={c === "open" ? { background: "#fff", border: "1.5px solid var(--ink)" } : { background: c }} />{name}</span>)}</p>}
       <div className="cal-row cal-heads" aria-hidden="true"><span /><div>
         <b style={{ left: 0 }}>2027</b><b className="wide-only" style={{ left: `${B0}%` }}>2028 to 2031</b>
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
@@ -272,7 +301,7 @@ export function Calendar({ of, open }: { of: Due[]; open?: boolean }) {
       {of.map((q, i) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
         <div key={q.text} className="cal-row">
           <p><b>{q.when}</b><span><T s={q.text} /><span className="sr">, {WHAT[q.kind][1].toLowerCase()}</span></span></p>
-          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : { background: WHAT[q.kind][0] }) }} /></div>
+          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : WHAT[q.kind][0] === "open" ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: WHAT[q.kind][0] }) }} /></div>
         </div>); })}
     </div>
   );

@@ -530,3 +530,49 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np .hero.first-drawn { display: flex; flex-direction: column; gap: 0; } .np .hero.first-drawn > div:first-child { display: contents; } .np .hero.first-drawn > [data-plate] { order: 1; margin-top: 26px; } .np .hero.first-drawn .sides { order: 2; }
   .np .ledger .grp { display: block; border-top: 2px solid var(--ink); padding: 8px 0 2px; margin-top: 18px; } .np .ledger .grp th { font-family: var(--font-serif); font-size: 19px; font-weight: 640; } .np .ledger td[data-in] { display: none; } .np .ledger .grp + tr { border-top: 0; }
 }
+
+/* ---- pass 5 (session 44032): who keeps the gap; the companies in one ruled list; what an investor asks at reading size */
+.np .keep-bar { display: flex; margin-top: 14px; } .np .keep-bar > div { background: var(--ink); color: #FFFFFF; padding: 13px 14px 12px; min-width: 0; box-sizing: border-box; } .np .keep-bar > div + div { background: var(--cardinal); border-left: 2px solid #FFFFFF; }
+.np .keep-bar b { display: block; font-weight: 400; font-size: 40px; line-height: 1; letter-spacing: -0.05em; color: #FFFFFF; } .np .keep-bar span { display: block; font-size: 14px; line-height: 1.35; margin-top: 7px; color: #FFFFFF; }
+.np .keep-under { font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 26px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.np .keep-row { padding: 9px 0 11px; border-bottom: 1px solid var(--hair); font-size: 14px; line-height: 1.4; } .np .keep-row p b { font-weight: 400; font-size: 17px; margin-right: 8px; }
+.np .keep-line { display: flex; height: 12px; margin-top: 6px; } .np .keep-line i { background: var(--ink); height: 12px; box-sizing: border-box; } .np .keep-row[data-far] .keep-line i { background: var(--cardinal); } .np .keep-row[data-far] b { color: var(--cardinal); } .np .keep-row .keep-line i[data-open] { background: #FFFFFF; border: 1.5px solid var(--cardinal); border-left: 0; }
+.np .co-ledger section + section { margin-top: 34px; } .np .co-ledger h3 { padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.np .co-line { display: grid; grid-template-columns: 210px minmax(0, 5fr) minmax(0, 7fr); gap: 0 36px; padding: 13px 0 14px; border-bottom: 1px solid var(--hair); }
+.np .co-line h4 { font-family: var(--font-serif); font-size: 19px; font-weight: 650; line-height: 1.22; margin: 0; } .np .co-line[data-lead] h4 { font-size: 23px; }
+.np .co-line > div + div { font-size: 14px; line-height: 1.5; } .np .co-line .cap-bars { margin-top: 5px; } .np .co-says { font-size: 13px; line-height: 1.4; margin-top: 5px; } .np .co-line .grey { color: var(--grey); } .np .co-line > div:last-child p + p { margin-top: 3px; }
+.np .own-no { text-align: left; padding-left: 9px; }
+.np .plate-src a[href="#capital"] { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 900px) { .np [data-plate="split"] .split-under p:last-child { text-align: right; } }
+@media (max-width: 899px) {
+  .np .keep-bar b { font-size: 27px; } .np .keep-bar > div { padding: 10px 9px; } .np .keep-bar span { font-size: 13px; }
+  .np .co-line { grid-template-columns: minmax(0, 1fr); gap: 6px; } .np .own-no, .np .own-list .fig-no { display: none; }
+}
+.np .stair .investor dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; } .np .investor dd b { font-weight: 650; } .np .investor dd b.fig { font-weight: 500; color: var(--ink); }
+.np .co-says { font-family: var(--font-sans); }
+.np .stair .investor dt { float: left; margin-right: 10px; font-weight: 400; color: var(--grey); line-height: 25px; } .np .stair .investor dd b { font-size: 17px; line-height: 25px; } .np .stair .investor dd span { display: block; } .np .stair .investor dd b.fig { letter-spacing: -0.03em; } .np .stair .investor dd span > * { display: inline; }
+
+/* ---- the landing page, pass 5 (session 44033): the red line from the gap to the two cells it was read from */
+.np .redline { position: relative; } .np .trace-leg { position: relative; border-top: 1px solid var(--hair); }
+.np .trace-line { position: absolute; width: 2px; background: var(--cardinal); } .np .trace-ring { position: absolute; height: 48px; border: 2px solid var(--cardinal); box-sizing: border-box; pointer-events: none; }
+.np .trace-what { padding: 11px 0 12px; font-size: 14px; line-height: 1.4; box-sizing: border-box; } .np .trace-what b { display: block; font-weight: 600; } .np .trace-what > .note { display: block; } .np .trace-where { display: block; margin-top: 6px; }
+.np .redline .its-line { font-size: 13px; line-height: 1.45; grid-template-columns: 28px minmax(0, 1fr); } .np .redline .its-line .fig { font-size: 13px; } .np .redline .its-line + .its-line { margin-top: 4px; }
+.np .redline table { position: absolute; border-collapse: collapse; table-layout: fixed; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); } .np .redline th { font-size: 12px; font-weight: 400; color: var(--grey); padding: 5px 0 0; text-align: center; border: 0; } .np .redline td { font-size: 15px; padding: 1px 0 5px; text-align: center; border: 0; letter-spacing: -0.03em; } .np .redline th:last-child, .np .redline td:last-child { color: var(--cardinal); font-weight: 600; }
+.np .trace-read { position: absolute; font-size: 13px; line-height: 1.45; } .np .trace-read .fig { white-space: nowrap; }
+.np .follow { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--ink); } .np .follow .body { margin-top: 8px; } .np .trace-list { padding-top: 12px; border-top: 1px solid var(--hair); } .np .trace-list > div + div { margin-top: 8px; }
+@media (max-width: 899px) { .np .front > .follow, .np .front > div > .follow { order: 3; margin-top: 26px; } }
+.np .tale .its-name a, .np .flagged .its-name a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: 3px; } .np .tale .its-name a:hover { text-decoration-color: var(--ink); }
+.np .flag h2 { font-size: 30px; } .np .six.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.np .plain-tale { border-top: 0; padding: 0 0 26px; } .np .plain-tale + .plain-tale { border-top: 1px solid var(--hair); padding-top: 14px; } .np .plain-tale::before { display: none; }
+.np .fourteen { display: flex; gap: 5px; margin: 12px 0 0; } .np .fourteen i { flex: 1; height: 26px; background: var(--pale); } .np .fourteen i[data-on] { background: var(--cardinal); }
+.np .pair { margin-top: 10px; font-size: 14px; } .np .pair p { display: flex; justify-content: space-between; padding: 6px 0 4px; } .np .pair [data-c] { height: 18px; background: var(--cardinal); } .np .pair [data-c="pale"] { background: var(--pale); }
+@media (min-width: 900px) { .np .tale .split { height: 104px; } .np .tale[data-wide="4"] .split { height: 176px; } .np .front .deck { max-width: 36ch; } }
+.np .way-in { margin-top: 26px; } .np .way-in ul { list-style: none; margin: 6px 0 0; padding: 0; border-top: 1px solid var(--hair); } .np .way-in li { border-bottom: 1px solid var(--hair); font-size: 15px; } .np .way-in a { display: block; padding: 7px 0 8px; text-decoration: none; } .np .way-in a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 899px) { .np .way-in { display: none; } }
+.np .tale .six.three li { grid-template-columns: minmax(0, 1fr); } .np .tale .six.three li::before { display: none; }
+.np .open.second { background: #FFFFFF; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+@media (min-width: 900px) { .np .tale .split .part { height: 100%; box-sizing: border-box; } .np .tale[data-wide="4"] .split { height: 200px; } }
+/* a drawing is as wide as its box once the page has measured it; until then it may not push a phone sideways */
+.np .plate svg, .np .tale svg { max-width: 100%; }
+/* the server draws the stair for a desk; a phone shows its words in order and keeps the room until its own drawing is made */
+@media (max-width: 899px) { .np .stair .lead-slot { position: static; width: auto; margin-bottom: 22px; } .np .stair .cap-slot { margin-left: 0; min-height: 0; } .np .stair svg { visibility: hidden; height: 440px; } .np .stair .foot-slot { position: static; } .np .stair .foot-slot .investor { margin-top: 26px; } }

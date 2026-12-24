@@ -35,3 +35,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 12:39 UTC. s44029: look_pages.md with fifteen before and after stills; a chosen button is white on ink everywhere
 - 12:46 UTC. s44030: the browser check passes for both theses at both widths; a long card of sources stays on the screen
 - 12:50 UTC. s44031: LNG pass 4 written up; the page for Samuel begun; pass 5's three readers started 12:48 on the LNG report and the landing page
+- 13:07 UTC. s44032 LNG report pass 5: the ruler of who keeps the 18.78, the companies as one ledger; s44033 landing page pass 5: the red line runs from the gap to the two cells it was read from; the server's desk drawing no longer shows on a phone before the script runs; paper_check passes for both theses at both widths

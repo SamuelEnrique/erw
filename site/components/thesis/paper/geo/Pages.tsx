@@ -30,8 +30,10 @@ const headOf = (w: G, k: string) => (w as unknown as Record<string, { head: stri
 export function OneCompany({ w, slim }: { w: G; slim?: boolean }) {
   const n = w.niche, inYear = data.capital_category.filter((q) => q.in_niche_total === "yes"), held = data.contracts_buyers.filter((q) => q.in_niche_sum === "yes"), fervo = (q: { who?: string; seller?: string }) => (q.who ?? q.seller ?? "").startsWith("Fervo");
   const nums = [[board("private rounds"), board("of it Fervo")], [sum(inYear.map((q) => q.usd_million)), sum(inYear.filter(fervo).map((q) => q.usd_million))], [sum(held.map((q) => Number(q.mw))), sum(held.filter(fervo).map((q) => Number(q.mw)))]];
-  return <OneOf slim={slim} name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) }))} />;
+  return <OneOf slim={slim} name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ i, title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) })).filter((q) => !slim || q.i > 0)} />;
 }
+/** For the landing page: the expected cost beside the federal estimate of 2023, and the fourteen young companies with the three that name a customer. */
+export const costPair = (): [number, number] => [data.cost_kw[0].usd_per_kw, data.cost_kw[4].usd_per_kw];
 export function Niche({ w }: P) {
   const n = w.niche;
   return (

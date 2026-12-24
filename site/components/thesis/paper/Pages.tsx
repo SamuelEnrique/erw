@@ -8,7 +8,7 @@ import { plain, type ReportText } from "@/lib/thesis/reportmd";
 import * as D from "@/lib/thesis/paper";
 import type words from "@/data/thesis/us-lng-export-terminals.pages.json";
 import { Cost, Fleet, Gap, Loadings, Rates, Rise, Share, Terminals, Volume, Wall, Years } from "./Drawings";
-import { Beliefs, Calendar, Capacities, CompanyTable, Deals, Income, Marked, Owners, Profile, Sales, Sold, Split, T, curly, type Company } from "./Rows";
+import { Beliefs, Calendar, CompanyLedger, Deals, Income, Keeps, Marked, Owners, Sales, Sold, Split, T, curly, type Company } from "./Rows";
 import { Fold } from "./Fold";
 
 export type W = typeof words;
@@ -46,14 +46,15 @@ export function Niche({ r, w }: P) {
           lead={n.deck.map((q) => <p key={q} className="deck"><T s={q} /></p>)}
           source={<p className="plate-src"><T keep s={n.hero.source} /></p>}
           foot={<section aria-label={n.investor.title} className="investor"><h2 className="kicker">{n.investor.title}</h2>
-            <dl>{n.investor.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><T s={v} /></dd></div>)}</dl></section>} />
+            <dl>{n.investor.rows.map(([k, big, v]) => <div key={k}><dt>{k}</dt><dd><b className={/\d/.test(big) ? "fig" : undefined}>{big}</b> <span><T s={v} /></span></dd></div>)}</dl></section>} />
       </figure>
-      <Band><div className="cols ruled c-66">{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
+      <Band><h2 className="head">{n.keeps.head}</h2><div style={{ marginTop: 20 }}><Plate id="keeps" title={n.keeps.title} unit={n.keeps.unit} source={<T keep s={n.keeps.source} />}><Keeps w={n.keeps} all={D.prices(r).europe.find((q) => q.x === "September")!.v!} dock={D.prices(r).dock.find((q) => q.x === "September")!.v!} /></Plate></div>
+        <div className="cols ruled c-66" style={{ marginTop: 34 }}>{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
       <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T keep s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
       <Band><nav aria-label="Inside this report"><h2 className="kicker">Inside this report</h2>
         <ul className="inside">{n.inside.map((i) => <li key={i.to}><a href={`#${i.to}`}><span className="to">{i.name}</span><span className="t">{i.text}</span></a></li>)}</ul></nav></Band>
       <Band><h2 className="kicker">Words used here</h2>
-        <dl className="gloss">{[...n.words, ["What the report covers", n.covers]].map(([k, v]) => <div key={k}><dt>{k}.</dt> <dd><T s={v} /></dd></div>)}</dl></Band>
+        <dl className="gloss">{n.words.map(([k, v]) => <div key={k}><dt>{k}.</dt> <dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 14 }}><T s={n.covers} /></p></Band>
     </>
   );
 }
@@ -70,7 +71,7 @@ export function Trends({ r, w }: P) {
   return (
     <>
       <Opening head={t.head} deck={t.deck} />
-      <Plate id="gap" head title={t.price.title} unit={t.price.unit} source={<T keep s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} events={t.price.events} /></Plate>
+      <Plate id="gap" head title={t.price.title} unit={t.price.unit} source={<T keep s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} after={t.price.after} events={t.price.events} /></Plate>
       <div className="cols c-66 under">{t.price.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
       <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T keep s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
       <Band>
@@ -94,7 +95,7 @@ export function Trends({ r, w }: P) {
         <h2 className="subhead" style={{ marginBottom: 12 }}>{t.year.head}</h2>
         <Fold n={D.listOf(r, 9, "ol").length} className="year" what="events">{byDate(D.listOf(r, 9, "ol")).map((x, i) => {
           const first = x[0]?.t === "text" ? x[0].s : "", at = first.indexOf(": "), own = (t.year.say as Record<string, string>)[first.slice(at + 2).replace(/ \($/, "")];
-          return <p key={i}><span className="no">{curly(first.slice(0, at)).replace(/ 2026$/, "")}</span><span>{own ? <>{own}<Marked x={x.filter((q) => q.t === "mark")} /></> : <Marked x={[{ t: "text", s: first.charAt(at + 2).toUpperCase() + first.slice(at + 3) }, ...x.slice(1)]} />}</span></p>;
+          return <p key={i}><span className="no">{curly(first.slice(0, at)).replace(/ 2026$/, "").replace(/^2026$/, "The whole year")}</span><span>{own ? <>{own}<Marked x={x.filter((q) => q.t === "mark")} /></> : <Marked x={[{ t: "text", s: first.charAt(at + 2).toUpperCase() + first.slice(at + 3) }, ...x.slice(1)]} />}</span></p>;
         })}</Fold>
       </Band>
     </>
@@ -145,17 +146,15 @@ export function Capital({ r, w }: P) {
 
 /* ---- the companies: every one on one scale, the two that ship most in full, the rest a row each */
 export function Companies({ r, w }: P) {
-  const c = w.companies, groups = c.groups as { name: string; planned?: boolean; of: Company[] }[], lead = groups.flatMap((g) => g.of).filter((q) => q.lead);
+  const c = w.companies, groups = c.groups as { name: string; planned?: boolean; of: Company[] }[];
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" /></Plate>
-      <Band><Plate id="capacities" head title={c.scale.title} unit={c.scale.unit} source={<T keep s={c.scale.source} />}><Capacities groups={groups} /></Plate></Band>
-      <Band><div className="cols ruled c-66">{lead.map((q) => <Profile key={q.name} c={q} />)}</div></Band>
-      {groups.map((g) => <section key={g.name} style={{ marginTop: 44 }}><CompanyTable name={g.name} of={g.of.filter((q) => !q.lead)} /></section>)}
+      <Band><h2 className="head">{c.scale.head}</h2><div style={{ marginTop: 18 }}><Plate id="capacities" title={c.scale.title} unit={c.scale.unit} source={<><T keep s={c.scale.source} /> <a href="#capital">{c.scale.owners}</a></>}><CompanyLedger groups={groups} /></Plate></div></Band>
       <Band>
         <h2 className="head" style={{ marginBottom: 20 }}>{c.suppliers.head}</h2>
-        <div className="cols ruled c-3333">{D.suppliers(r).map((q) => <article key={q[0]}><h3 className="smallhead">{plain(q[0])}</h3><p className="note" style={{ margin: "3px 0 8px" }}>{plain(q[1])}</p><p style={{ fontSize: 14, lineHeight: 1.5 }}><T s={q[2]} /></p></article>)}</div>
+        <div className="cols ruled c-3333">{D.suppliers(r).map((q) => <article key={q[0]}><h3 className="smallhead">{plain(q[0]).replace(/ (Energy Inc\.|N\.V\.|Company)$/, "")}</h3><p className="note" style={{ margin: "3px 0 8px" }}>{plain(q[1]).replace(/ \((.*)\)$/, ", $1")}</p><p style={{ fontSize: 14, lineHeight: 1.5 }}><T s={q[2]} /></p></article>)}</div>
       </Band>
     </>
   );

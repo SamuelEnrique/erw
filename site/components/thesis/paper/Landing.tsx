@@ -7,10 +7,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { News, Plate } from "@/components/news/News";
-import { Gap, Years } from "./Drawings";
+import { type Leg, Gap, Years } from "./Drawings";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
-import { OneCompany } from "./geo/Pages";
+import { OneCompany, costPair } from "./geo/Pages";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import sampleWords from "@/data/thesis/us-lng-export-terminals.pages.json";
 import words from "@/data/thesis/landing.json";
@@ -28,7 +28,6 @@ const low = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + 
 const Flag = ({ to, title, state, says }: { to: string; title: string; state: string; says: string }) => <header className="flag"><h2><Link href={to}>{title}</Link></h2><p className="state">{state}</p><p className="note">{says}</p></header>;
 /** a sector's place in the index: "the grid" stands under G */
 const sector = (s: string) => s.replace(/^the /, "").toLowerCase();
-const GOV: [string, string][] = [["sec.gov", "are company filings at the Securities and Exchange Commission"], ["energy.gov", "are the Department of Energy's"], ["eia.gov", "the Energy Information Administration's"]];
 /** the publisher and the series behind a table's line, in words */
 const SAYS: Record<string, string> = { T4: "Energy Information Administration, price of LNG exports by point of exit", T6: "International Monetary Fund, Primary Commodity Price System", T8: "Energy Information Administration, heat content of natural gas" };
 /** where a visitor finds the figure itself, when the thesis's line gives the address of a neighbouring table */
@@ -43,30 +42,16 @@ function publishers(r: ReportText) {
   return { all: lines.length, rest: lines.filter((l) => !siteOf(urlOf(l)).endsWith(".gov")).length, gov: [...by].filter(([s]) => s.endsWith(".gov")).reduce((a, [, n]) => a + n, 0), at: (s: string) => by.get(s) ?? 0 };
 }
 
-/** One figure of the chart followed back: the sum, the two figures under it, each one's line in the sources and the row it was read from. */
-function Trail({ w, r }: { w: typeof words; r: ReportText }) {
+/** The two figures of the gap, each with its line in the sources and the row it was read from. */
+function trace({ w, r }: { w: typeof words; r: ReportText }): Leg[] {
   const line = (id: string) => { const l = r.sources.flatMap((g) => g.lines).find((q) => q.id === id); if (!l) throw new Error(`no source ${id}`); return l; };
-  const t = w.trail, P = D.prices(r), at = (p: { x: string; v: number | null }[], m: string) => p.find((q) => q.x === m)!.v!, eu = at(P.europe, "September"), dock = at(P.dock, "September"), raw = rows.dock.months[3][1] as number, heat = rows.dock.heat;
+  const t = w.trail, P = D.prices(r), at = (p: { x: string; v: number | null }[], m: string) => p.find((q) => q.x === m)!.v!, dock = at(P.dock, "September"), raw = rows.dock.months[3][1] as number, heat = rows.dock.heat;
   if ((raw / heat).toFixed(2) !== dock.toFixed(2)) throw new Error("the trail's row does not give the thesis's figure");
-  const Leg = ({ v, name, read, sum, ids, series, unit, months }: { v: number; name: string; read: string; sum?: string; ids: string[]; series: string; unit: string; months: [string, number][] }) => (
-    <div className="leg">
-      <div><p className="leg-v fig">{v.toFixed(2)}</p><p className="leg-name">{name}</p></div>
-      <div><p className="note">{t.line}</p>{ids.map((id) => <p key={id} className="its-line"><Link href={`${SAMPLE}#${id}`} className="fig">{shown(id)}</Link><span><a href={PAGE[id] ?? urlOf(line(id))} target="_blank" rel="noopener noreferrer">{SAYS[id]}</a>. {t.opens[id as keyof typeof t.opens]}</span></p>)}</div>
-      <div><p className="note">{t.row}</p>
-        <table className="its-row"><caption>{series}<span>{unit}</span></caption><thead><tr>{months.map(([m]) => <th key={m} scope="col">{m}</th>)}</tr></thead><tbody><tr>{months.map(([m, x], i) => <td key={m} className="fig" data-ring={i === months.length - 1 ? 1 : undefined}>{x.toFixed(2)}</td>)}</tr></tbody></table>
-        <p className="note" style={{ marginTop: 8 }}>{read}{sum ? <>: <span className="fig" style={{ whiteSpace: "nowrap" }}>{sum}</span></> : "."}</p></div>
-    </div>);
-  return (
-    <section className="band trail-band" aria-label={t.kicker}>
-      <div className="cols c-75"><h2 className="head">{t.head}</h2><p className="body beside">{t.deck}</p></div>
-      <div className="trail">
-        <p className="trail-sum"><b className="fig">{(eu - dock).toFixed(2)}</b><span className="fig">{eu.toFixed(2)} − {dock.toFixed(2)}</span><span>{t.is}</span></p>
-        <Leg v={eu} name={t.europe.name} read={t.europe.read} ids={["T6"]} series={rows.europe.series} unit={rows.europe.unit} months={rows.europe.months.map((m) => [m, at(P.europe, m)])} />
-        <Leg v={dock} name={t.dock.name} read={t.dock.read} sum={`${raw.toFixed(2)} ÷ ${heat} = ${(raw / heat).toFixed(2)}`} ids={["T4", rows.dock.heatSource]} series={rows.dock.series} unit={rows.dock.unit} months={rows.dock.months as [string, number][]} />
-      </div>
-      <p className="body" style={{ marginTop: 22 }}>{t.missing}</p>
-    </section>
-  );
+  const where = (id: string) => <span className="its-line" key={id}><Link href={`${SAMPLE}#${id}`} className="fig">{shown(id)}</Link><span><a href={PAGE[id] ?? urlOf(line(id))} target="_blank" rel="noopener noreferrer">{SAYS[id]}</a>. {t.opens[id as keyof typeof t.opens]}</span></span>;
+  return [
+    { name: rows.europe.series, unit: rows.europe.unit, where: where("T6"), cells: rows.europe.months.map((m): [string, string] => [m, at(P.europe, m).toFixed(2)]), read: t.europe.read },
+    { name: rows.dock.series, unit: rows.dock.unit, where: <>{where("T4")}{where(rows.dock.heatSource)}</>, cells: rows.dock.months.map((m): [string, string] => [String(m[0]), Number(m[1]).toFixed(2)]), read: <>{t.dock.read} <span className="fig">÷ {heat} = {(raw / heat).toFixed(2)}</span></> },
+  ];
 }
 
 /** One page of the sample as a story on a front page: its name, its headline, its own drawing. */
@@ -78,8 +63,7 @@ export function Landing({ children }: { children: ReactNode }) {
   const name = Object.fromEntries(s.niche.inside.map((i) => [i.to, i.name])), to = (page: string) => `${SAMPLE}#${page}`, c = w.contents;
   const years = [2027, 2028, 2029, 2030, 2031].map((year) => ({ year, v: b.due.filter((q) => q.year === year).reduce((a, q) => a + q.v, 0) })), seen = new Set<string>(w.niches.twice);
   const g = curlyAll(geoWords), two = readThesis(geoKept.md), geo = (page: string) => `${SECOND}#${page}`, x = w.second;
-  const named = GOV.reduce((a, [site]) => a + p.at(site), 0);
-  const facts = `Of the first thesis's ${p.all} sources, ${p.at(GOV[0][0])} ${GOV[0][1]}; ${p.at(GOV[1][0])} ${GOV[1][1]}, ${p.at(GOV[2][0])} ${GOV[2][1]} and ${p.gov - named} other federal agencies'. The other ${p.rest} are companies' own pages, international bodies and the trade press. ${words.not.numbers}`.replace(/'/g, String.fromCharCode(0x2019));
+  const facts = `${p.gov} of the first thesis's ${p.all} sources are company filings with the SEC or federal agencies' own pages. The other ${p.rest} are companies' pages, international bodies and the trade press. ${words.not.numbers}`.replace(/'/g, String.fromCharCode(0x2019));
   return (
     <News name="thesis-front">
       <header className="mast">
@@ -93,35 +77,41 @@ export function Landing({ children }: { children: ReactNode }) {
             <p className="deck">{w.deck}</p><p className="deck" style={{ marginTop: 14 }}>{w.not_advice}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
             <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources</p>
-            <p className="also"><Link href={SECOND}>{g.title}</Link><span className="note">{w.sample.second}: {w.sample.holds}</span></p>
+            <nav className="way-in" aria-label={w.sample.inside}><p className="note">{w.sample.inside}</p><ul>{s.niche.inside.map((i) => <li key={i.to}><Link href={to(i.to)}>{i.name}</Link></li>)}</ul></nav>
+            <div className="follow" id="traced"><h2 className="subhead">{w.trail.head}</h2><p className="body">{w.trail.deck}</p><p className="body">{w.trail.missing}</p></div>
           </div>
-          <Plate id="front-gap" head title={w.front.title} unit={w.front.unit} source={<><Link href={to("trends")}>{w.sample.from}</Link>. <T keep s={s.trends.price.source.replace(" The events: the year’s list below.", "")} base={SAMPLE} /></>}><Gap {...D.prices(r)} gapWord={s.trends.price.gap} closes={s.trends.price.closes} /></Plate>
+          <Plate id="front-gap" head title={w.front.title} unit={w.front.unit} source={<><Link href={to("trends")}>{w.sample.from}</Link>. <T keep s={s.trends.price.source.replace(" The events: the year’s list below.", "")} base={SAMPLE} /></>}><Gap {...D.prices(r)} gapWord={s.trends.price.gap} closes={s.trends.price.closes} after={s.trends.price.after} legs={trace({ w, r })} /></Plate>
         </div>
       </div>
-      <div id="traced"><Trail w={w} r={r} /></div>
       <section className="band flagged" aria-label={plain(r.title)}>
-        <Flag to={SAMPLE} title={plain(r.title)} state={`${w.niches.written}, ${r.written}, ${r.count} sources`} says={c.dagger} />
+        <Flag to={SAMPLE} title={`${w.sample.finished}: ${plain(r.title)}`} state={`${r.written}, ${r.count} sources`} says={c.dagger} />
         <div className="tales">
           <Tale wide={7} to={to("niche")} name={c.niche.page} head={s.niche.head} unit={c.niche.unit} src={c.niche.source}><Steps today={b.running + b.starting} years={years} words={c.niche} /></Tale>
           <Tale wide={5} to={to("capital")} name={name.capital} head={s.capital.head} unit={c.capital.unit} src={s.capital.split.source}><Split name="tale capital" parts={s.capital.split.parts} base={SAMPLE} /></Tale>
           <Tale wide={4} to={to("unit")} name={name.unit} head={c.unit.head} unit={c.unit.unit} src={s.unit.years.source}><Years {...s.unit.years.v} words={s.unit.years} /></Tale>
           <Tale wide={4} to={to("companies")} name={name.companies} head={s.companies.head} unit={c.companies.unit} src={s.companies.strip.source}><Split name="tale companies" parts={s.companies.strip.parts} base={SAMPLE} within /></Tale>
           <Tale wide={4} to={to("unknown")} name={name.unknown} head={s.unknown.head}><ul className="due">{s.unknown.calendar.of.filter((q) => c.unknown.first.includes(q.when)).map((q) => <li key={q.text}><b>{q.when}</b><T s={q.text} base={SAMPLE} /></li>)}</ul><p className="note" style={{ marginTop: 10 }}><Link href={to("unknown")}>{c.unknown.rest}</Link></p></Tale>
-          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six">{s.believe.of.map((q, i) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div></dl></li>)}</ol></Tale>
+          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six three">{s.believe.of.map((q, i) => ({ ...q, i })).filter((q) => c.believe.show.includes(q.i)).sort((q, z) => c.believe.show.indexOf(q.i) - c.believe.show.indexOf(z.i)).map(({ i, ...q }) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div><div><dt>{c.believe.due}</dt><dd><T s={q.due} base={SAMPLE} /></dd></div></dl></li>)}</ol><p className="note" style={{ marginTop: 8 }}><Link href={to("believe")}>{c.believe.rest}</Link></p></Tale>
         </div>
       </section>
       <section className="band flagged" aria-label={g.title}>
-        <Flag to={SECOND} title={g.title} state={`${w.niches.draft}, ${two.written}, ${two.count} sources`} says={x.state} />
+        <Flag to={SECOND} title={`${w.sample.second}: ${g.title}`} state={`${two.written}, ${two.count} sources`} says={x.state} />
         <div className="cols c-75">
-          <Plate id="second" title={x.one} source={<T keep s={g.niche.one.source} base={SECOND} />}><OneCompany w={g} slim /></Plate>
-          <div className="heads">{(["cost", "exit", "investors", "first"] as const).map((k) => <p key={k}><span className="its-name">{x.names[k]}</span><Link href={geo(k)}>{g[k].head}</Link><span className="note"><T keep s={x.sources[k]} base={SECOND} /></span></p>)}<p className="to-it"><Link href={SECOND}>{x.open}</Link></p></div>
+          <article className="tale plain-tale"><p className="its-name"><Link href={SECOND}>{x.names.niche}</Link></p><h3><Link href={SECOND}>{x.one}</Link></h3><p className="plate-unit">{x.oneUnit}</p><div className="tale-draw"><OneCompany w={g} slim /></div><p className="plate-src"><T keep s={x.sources.niche} base={SECOND} /></p></article>
+          <div>
+            <article className="tale plain-tale"><p className="its-name"><Link href={geo("first")}>{x.names.first}</Link></p><h3><Link href={geo("first")}>{g.first.head}</Link></h3>
+              <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: 14 }, (_, i) => <i key={i} data-on={i < 3 ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>
+            <article className="tale plain-tale"><p className="its-name"><Link href={geo("cost")}>{x.names.cost}</Link></p><h3><Link href={geo("cost")}>{g.cost.head}</Link></h3>
+              <div className="pair">{costPair().map((v, i) => <div key={v}><p>{x.pair[i]}<span className="fig">{v.toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * v) / Math.max(...costPair())}%` }} data-c={i ? "pale" : "red"} /></div>)}</div><p className="plate-src"><T keep s={x.sources.cost} base={SECOND} /></p></article>
+            <p style={{ marginTop: 4 }}><Link href={SECOND} className="open second">{x.open}</Link></p>
+          </div>
         </div>
       </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
         <div className="cols c-75" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
         <div className="index">{[...TABLE].sort((x, y) => sector(x.label).localeCompare(sector(y.label))).map((t) => {
-          const own = WRITTEN[t.id], rest = t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q)));
-          return <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3><p>{own ? <><Link href={own.to}>{own.niche}</Link> <i>{own.to === SAMPLE ? "finished" : "in draft"}</i>; </> : null}{rest.map((q, i) => (i || own ? low(q) : q)).join("; ")}</p></section>; })}</div>
+          const own = WRITTEN[t.id], rest = t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).slice(0, 2);
+          return <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3><p>{own ? <><Link href={own.to}>{own.niche}</Link> <i>{own.to === SAMPLE ? w.niches.written : w.niches.draft}</i>; </> : null}{rest.map((q, i) => (i || own ? low(q) : q)).join("; ")}</p></section>; })}</div>
       </section>
       <section className="band" aria-label={w.not.kicker}>
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>

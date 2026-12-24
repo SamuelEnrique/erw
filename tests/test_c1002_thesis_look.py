@@ -32,6 +32,7 @@ WORKED = {
     "42.7": 31.0 + 11.7,                    # Venture Global's two expansions
     "6.2": 3.25 + 1.75 + 1.2,               # Cheniere's and its partnership's loan and notes
     "13.35": 8.6 + 1.75 + 0.75 + 2.25,      # Venture Global's project loan, Calcasieu's loan and notes, its own notes
+    "18.78": 25.49 - 6.71,                 # Europe's price in September less a cargo's at Sabine Pass's dock
     "5.34": 7.95 - 2.61,                    # the owners' part of three costs, less what is published
     "50.6": 48.6 + 2,                       # Cheniere's units and its general partner's interest
     "23.38": 18.5 + 4.88,                   # Delfin Midstream's two holdings
