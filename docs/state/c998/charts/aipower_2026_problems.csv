@@ -1,5 +1,5 @@
 # Seven problems around an on-site plant for which two to seven searches each on 24 December 2026 found no young firm selling the whole answer; established firms sell parts of most; the last two columns before the source are the report's readings, not advice
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4_after.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
 # S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
@@ -29,7 +29,7 @@
 # S611: https://www.sec.gov/Archives/edgar/data/2071778/000121390025093848/ea0252333-09.htm
 # S615: https://stlpartners.com/press/delays-in-data-centre-construction/
 problem,who_names_it,sold_today,young_firms_found,what_is_missing,a_new_firm_would_need,no_company_in_it_if,source
-Worth and state of used machines,Solaris may struggle to place Stateline's turbines if the lease ends early,ReflowX lists 34 turbines,ReflowX,a public record of prices; an independent guarantee of condition,"fired hours from owners, a repair shop, capital","new machines arrive on time, or makers buy back their own","S504, S465, S587"
+Worth and state of used machines,Solaris may struggle to place Stateline's turbines if the lease ends early,ReflowX has 34 listings,ReflowX,a public record of prices; an independent guarantee of condition,"fired hours from owners, a repair shop, capital","new machines arrive on time, or makers buy back their own","S504, S465, S587"
 Cover for a late grid or plant,"STL Partners, a research firm, puts a typical late 60 MW site at up to USD 14.2 million a month to its developer",Marsh and Munich Re cover what contractors owe; Descartes natural disasters; Arbol a government halt,"Foresight and nPlan forecast schedules; Corgi, an insurer, sells cover for delay, by Coverager, October 2026","cover for a late utility, turbine or pipe when nothing is broken",an insurer's balance sheet; a record of dates promised and met,"makers' damages for lateness, as in Solaris' contract with Baker Hughes, grow to cover it","S615, S538, S539, S507, S477, S607, S467, S59"
 Proving a plant of several makers' machines,"RTDS, which sells grid simulators, says faults between makers can be hard to find; Fermi told investors many vendors make building and start-up harder to coordinate",RTDS and EdgeTunePower test controls in a laboratory; Emerson sells the controls,"Aston Power and Critical Loop, for their own plants",a whole gas plant off the grid shown to be tested so,the makers' machine models,one seller supplies the whole plant,"S594, S611, S466, S494, S316"
 People to run it,INNIO warns that too few technicians could delay deliveries,"the makers, and Solaris' new service arm; Mitsubishi Power is building a school",Mechademy in part,a young firm that trains or supplies crews,technicians the makers accept,upkeep comes bundled with the machines,"S496, S59, S471"

@@ -1,0 +1,46 @@
+{
+ "by": "second reader, aipower after",
+ "day": "2026-12-24",
+ "marks": {
+  "k1": {
+   "mark": "wrong",
+   "why": "The June figures all stand on the page, but the closing words are out of date. Hallador's release of 9 November 2026 (https://www.sec.gov/Archives/edgar/data/0000788965/000162828026072319/hnrg-20261109xexx991.htm) says: 'In October 2026, Hallador took title to the turbine equipment under its $350 million asset purchase agreement with Energy World Corporation Ltd.' It adds that the equipment has left the Philippines for the United States and that the remaining $265 million was put into escrow, released on milestones."
+  },
+  "k2": {
+   "mark": "right",
+   "why": "The page is of 18 November 2026; the directive had no fixed end date, and permitting has since resumed (k3)."
+  },
+  "k3": {
+   "mark": "right",
+   "why": "The page: 'On November 16, TCEQ issued an air permit for a data center and a gas-fired power plant associated with it.' It resumed before ERCOT's audit was complete."
+  },
+  "k4": {
+   "mark": "right",
+   "why": "The notice asks three things: Planning Guide Section 9.6 completed, classed as Base Load not Subject to Additional Study, and the Batch Zero eligibility verification passed. It resumes processing requests; it approves none by itself."
+  },
+  "k5": {
+   "mark": "right",
+   "why": "Said by the chief executive in the release of 3 December 2026."
+  },
+  "k6": {
+   "mark": "right",
+   "why": "Said on the third quarter call, of the PROPWR business."
+  },
+  "k7": {
+   "mark": "right",
+   "why": "Both are named Senior Unsecured Notes. The debt table shows the 2031 notes at 1,300 on 30 September 2026; the 2032 notes, 1,250, were issued in October and stand in the pro forma column. The page shows neither as repaid."
+  },
+  "k8": {
+   "mark": "right",
+   "why": "The page names NVIDIA, EPRI, Oracle, Nebius, National Grid 'and other regional utilities and grid operators'. The deployment is, in its words, 'the first commercial, multi-megawatt deployment of NVIDIA DSX Flex, with Emerald Conductor integration', so it is the first of NVIDIA's product."
+  },
+  "k9": {
+   "mark": "right",
+   "why": "Counted again: 30 shown; 19 used whole sets with a price beside the TM2500; 15 under 0.35; the other four 0.56, 0.60, 0.69 and 0.97; the lowest 0.015; one for 60 hertz, 930,850 over 3.5 MW, 0.27. The LM6000 core engines, the spare parts and the three new machines are rightly left out. The 9HA.01, at 0.16, is listed as used but has never run."
+  },
+  "k10": {
+   "mark": "right",
+   "why": "The release of 9 December 2026: an equity round led by CIV, inside $465 million of new financing. The page writes only 'Spark'."
+  }
+ }
+}

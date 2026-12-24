@@ -1,5 +1,5 @@
-# What turbines, used or of an age the page leaves open, and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
+# What turbines, used, never fired or of an age the page leaves open, and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4_after.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
 # S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
@@ -7,9 +7,12 @@
 # S576: https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm
 # S587: https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf
 # S588: https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf
+# S662: https://www.sec.gov/Archives/edgar/data/788965/000110465926069138/hnrg-20260530xex99d1.htm
+# S663: https://www.sec.gov/Archives/edgar/data/788965/000162828026072319/hnrg-20261109xexx991.htm
 what_was_sold,mw,usd_million,usd_million_per_mw_low,usd_million_per_mw_high,kind,what_to_know,source
 "14 used mobile turbines, New Fortress to Puerto Rico's power authority, March 2024",410,306.6,0.75,0.75,paid,"sold where they stood, with switchgear and water plants; by August 2026 four ran and eight were in forced outage","S587, S588"
+"Siemens gas turbines never fired, with generators and a steam turbine, then in the Philippines, Energy World to Hallador, agreed June 2026",460,350,0.76,0.76,paid,"title taken in October 2026, the last 265 in escrow, to be released on milestones; about 100 more to move and refurbish; a substantial discount, says Hallador, in part because it stood in the Philippines","S662, S663"
 "Seven turbines, private parties to Solaris",200,163.0,0.82,0.82,at most,"new or used is left open; machines alone, before moving and the rest of a plant",S59
 "Two turbines, a private party to Solaris",66,114.0,1.73,1.73,at most,the same,S112
 "Four working gas plants in Ontario, by Hut 8",310,75.4,0.24,0.24,paid,a firm with plants and sites,S576
-"One used mobile turbine of 2025, on ReflowX",31 to 34,50.88,1.50,1.64,asked,"asked, not sold",S465
+"One used mobile turbine of 2025, on ReflowX",31 to 34,50.88,1.50,1.64,asked,"asked, not sold; among 30 of 34 listings, 19 other used sets ask 0.01 to 0.97, 15 of them under 0.35, but 18 are for 50 hertz and the US grid runs at 60",S465

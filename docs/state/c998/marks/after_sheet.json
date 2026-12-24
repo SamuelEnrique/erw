@@ -3,7 +3,7 @@
  "cells": [
   {
    "id": "k1",
-   "claim": "Hallador agreed on or about 1 June 2026 to buy about 460 MW of Siemens gas turbines, generators, a steam turbine and ancillary equipment, never fired, from Energy World Corporation for USD 350 million, about USD 760 a kilowatt; moving, refurbishment, insurance and logistics come to about USD 100 million more. A signed agreement; the page does not say it has closed.",
+   "claim": "Hallador agreed on or about 1 June 2026 to buy about 460 MW of Siemens gas turbines, generators, a steam turbine and ancillary equipment, never fired, from Energy World Corporation for USD 350 million, about USD 760 a kilowatt; moving, refurbishment, insurance and logistics come to about USD 100 million more. Hallador took title to the equipment in October 2026; it is on its way to the United States, and the remaining USD 265 million is in escrow, released on milestones. Hallador says it bought at a substantial discount, in part because the equipment stood in the Philippines.",
    "url": "https://www.sec.gov/Archives/edgar/data/788965/000110465926069138/hnrg-20260530xex99d1.htm",
    "said": "to acquire approximately 460 MW of Siemens gas turbines, generators, a steam turbine, and ancillary equipment for a total purchase price of $350 million, or approximately $760/kW"
   },
@@ -60,6 +60,12 @@
    "claim": "Spark took part in Giga Energy's round of 9 December 2026",
    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
    "said": "with participation from Spark, Lowercarbon Capital"
+  },
+  {
+   "id": "k1b",
+   "claim": "Hallador took title to the equipment in October 2026; it is on its way to the United States, and the remaining USD 265 million is in escrow, released on milestones. Hallador says it bought at a substantial discount, in part because the equipment stood in the Philippines.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072319/hnrg-20261109xexx991.htm",
+   "said": "In October 2026, Hallador took title to the turbine equipment under its $350 million asset purchase agreement with Energy World Corporation Ltd."
   }
  ]
 }

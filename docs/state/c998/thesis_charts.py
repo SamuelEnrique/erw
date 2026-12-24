@@ -1,4 +1,4 @@
-"""The data files a designer draws from, for the visuals of aipower_v4.md that charts.py does not cover.
+"""The data files a designer draws from, for the visuals of aipower_v4_after.md that charts.py does not cover.
 
 Each file is read out of the report's own table, so its figures are the report's. Run after the report is built:
     python docs/state/c998/thesis_charts.py
@@ -7,7 +7,7 @@ import csv, io, json, pathlib, re
 
 HERE = pathlib.Path(__file__).resolve().parent
 A = HERE / "agent" / "aipower"
-V4 = (A / "aipower_v4.md").read_text(encoding="utf-8")
+V4 = (A / "aipower_v4_after.md").read_text(encoding="utf-8")
 PAIRS = (A / "funders4.md").read_text(encoding="utf-8")      # the investors in two companies, which version 4 leaves to the data file
 V2 = (A / "aipower_v2.md").read_text(encoding="utf-8")      # only for the classes of ERCOT's study, which version 4 tells in a paragraph
 SRC = json.loads((A / "sources4.json").read_text(encoding="utf-8"))
@@ -37,7 +37,7 @@ def clean(s):
     return re.sub(r"\s*\[a\]", "", s).replace("*", "").strip()
 
 
-def write(word, what, head, rows, version="aipower_v4.md"):
+def write(word, what, head, rows, version="aipower_v4_after.md"):
     ids = sorted({i for r in rows for c in r for i in re.findall(r"\b[ST]\d+\b", str(c))}, key=lambda x: (x[0], int(x[1:])))
     out = io.StringIO()
     out.write(f"# {what}\n# written {DAY} by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/{version}\n")
@@ -146,14 +146,20 @@ for share, *cells in t:
 write("worth", "Months from the order until the grid arrives at which a landlord's earlier rent pays for a gas plant, by the share of its cost that comes back on that day; the shares are cases and not forecasts; worked out in the report",
       ["percent_of_cost_back", "as_told", "case", "months_low", "months_high", "source"], rows)
 
+# 3.1 the same by how long the plant takes to build
+_, t = table("Months from the order until rent covers a bare plant that is worth nothing at the end")
+rows = [[build, whose, *re.findall(r"\d+", cell), src] for build, whose, cell, src in t]
+write("build", "Months from the order until a landlord's earlier rent covers a bare gas plant that is worth nothing at the end, by how long the plant takes to build; worked out in the report",
+      ["building_takes", "whose_time", "months_low", "months_high", "source"], rows)
+
 # 3.2 what used machines have fetched
 _, t = table("What such machines have fetched")
 rows = []
 for what, size, per, know, src in t:
-    m = re.match(r"(?:over )?([\d,]+(?: to [\d,]+)?) MW, ([\d,.]+)$", size)
+    m = re.match(r"(?:over |about )?([\d,]+(?: to [\d,]+)?) MW, ([\d,.]+)$", size)
     lo, _, hi = clean(per).replace("at most ", "").partition(" to ")
     rows.append([what, m[1], m[2], lo, hi or lo, "asked" if "asked" in know else "at most" if "most" in per else "paid", know, src])
-write("used", "What turbines, used or of an age the page leaves open, and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size",
+write("used", "What turbines, used, never fired or of an age the page leaves open, and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size",
       ["what_was_sold", "mw", "usd_million", "usd_million_per_mw_low", "usd_million_per_mw_high", "kind", "what_to_know", "source"], rows)
 
 # 3.3 a megawatt-hour, all in

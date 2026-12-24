@@ -1,5 +1,5 @@
 # The report's 34 startups by how far each has got by its own pages; an order of progress and not of merit
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4_after.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S13: https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
@@ -71,7 +71,7 @@
 # S660: https://www.gigaenergy.com/news/introducing-gigabase
 how_far,company,what_it_sells,customer_it_names,last_round_usd,where_it_stands,a_hard_question,source
 Runs at a datacenter,Crusoe,"builds datacenters from the power up, and rents the computing","Cognition, Figure, Perplexity","Series F, 3,900 million, first closing","1 GW of datacenters runs, over 6 contracted",How much of the 6 has its power secured?,S117
-Runs at a datacenter,Emerald AI,software that lowers computing when the grid is full,-,"Series A, 150 million","in commercial use at the scale of a whole datacenter, by its founder's word",What does a site earn for bending?,"S643, S644"
+Runs at a datacenter,Emerald AI,software that lowers computing when the grid is full,"partner: NVIDIA; shown with Oracle, Nebius, National Grid, by its investor","Series A, 150 million","in commercial use at the scale of a whole datacenter, by its founder's word",What does a site earn for bending?,"S643, S644"
 Runs at a datacenter,Giga,factory-built datacenters on land with power,-,"465 million, debt and equity","175 to 258 MW of sites running: its pages disagree, and none says any is for AI; its AI site is due in spring 2027","How much is debt, and secured on what?","S660, S43, S42, S24"
 Runs at a datacenter,Redwood,storage built from used car batteries,Crusoe,"Series E, 425 million","12 MW run, with seven months of record",How many used packs can it get a year?,"S13, S248"
 Runs at a datacenter,Skeleton,supercapacitors for racks whose load swings,-,"nine digits, led by Siemens",says units stand in AI datacenters,"Which datacenter, and how many megawatts?","S350, S97"
@@ -90,7 +90,7 @@ Runs elsewhere,Reverion,500 kW fuel cell plants that also run in reverse,-,"Seri
 Runs elsewhere,Rune,small datacenters wired to solar plants,-,"a round, by the press","over 40,000 hours run, by its page, which leaves the site open; 80 MW or more contracted",What runs the computers at night?,S438
 Runs elsewhere,Torus,datacenter units on existing buildings' spare grid,Hydra Host,"500 million, ""growth capital""","storage works at business sites in Utah, by its state filing; thousands of chips deployed, by its release",How much of the 500 is debt?,"S659, S634"
 Runs elsewhere,Verse,runs a site's batteries to flex its load,-,"Series B, 54 million",large firms use its contract software,How many datacenters have signed?,S183
-"Sold, not yet running",Boom,42 MW gas turbine that keeps its power in heat,"Crusoe, 29 ordered; it has left, by the press","Series B, 300 million",first core built; deliveries aimed at mid-2027,Who takes the first turbine?,"S270, S82"
+"Sold, not yet running",Boom,42 MW gas turbine that keeps its power in heat,"none told now; Crusoe's order of 29 ended, by the press","Series B, 300 million",first core built; deliveries aimed at mid-2027,Who takes the first turbine?,"S270, S82"
 "Sold, not yet running",Equiptra,resale of surplus transformers and breakers,-,-,over 100 million of deals closed,How many came after the firm was formed?,"S439, S451"
 "Sold, not yet running",Form,iron-air batteries of up to 100 hours,"Crusoe, reserved; Great River Energy, pilot","Series G, 750 million",12 GWh reserved from 2027,What has Crusoe paid to hold it?,"S222, S137"
 Reserved or intended,Arbor,gas turbine that holds back its carbon,GridMarket,"a round, by the press","up to 5 GW, by an investor's page",What may GridMarket cancel?,"S290, S291"

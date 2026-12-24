@@ -4,17 +4,17 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (14:53 UTC, 24 December) version 4 (`agent/aipower/aipower_v4.md`) cites no page of a closed host and has its proof's 32 points. A second proof, of the changed lines alone, found 17 more (`aipower_v4_proof2.md`); the writer is mending them by `answer4_second.md`. Until that is done, do not show it.
-Next: that mend checked (`course.sh`, `closed.py scan` over report, figures and charts, counts against their tables); three last readers with `reader_brief.md`; the designer's brief in line (investors, NVIDIA, rounds and share change with the mend); the review page. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
+**If this window stops here:** (15:09 UTC, 24 December) nothing is left to do: all parts are done and pushed. The page for Samuel is `docs/reviews/review-2026-12-24-thesis-aipower.md`. The report to open is `docs/state/c998/agent/aipower/aipower_v4_after.md`; the one that was scored is `aipower_v4.md`. Versions 1 to 3 may not be shown: they cite hosts closed by their terms.
+What a next session could do, on Samuel's word only: his five rulings on the review page; the gas price connector run again before the report is shown.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | four gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, then 159 and 19 of cards with a ladder of 34 startups, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; version 4 written, proofed, mended, its changed lines proofed again; the last mend is under way |
-| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; each time new readers and new faults |
-| E | The designer's brief | written, `docs/state/c998/brief.md`; to be brought into line with the last version |
-| | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
+| C | The thesis by the course, done | versions 1, 2 and 3 written, proofed and mended; version 4 written, proofed, mended, its changed lines proofed again; mended again; after the last readers a corrected copy, checked line by line and scored by nobody |
+| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; version 4: 7, 7.5, 7, all three would show it; each time new readers. No fifth pass |
+| E | The designer's brief | done, `docs/state/c998/brief.md`, in line with the corrected copy, as are the chart files |
+| | `docs/reviews/review-2026-12-24-thesis-aipower.md` | done |
 
 ## Decisions made without a person
 
@@ -47,3 +47,6 @@ Next: that mend checked (`course.sh`, `closed.py scan` over report, figures and 
 - Of the swap's 203 cells (26 events' and 4 of Bryant Ranch, 62 of reactors, 24 pairs, 75 of startups' cards, 12 of the ladder), 177 were marked right at the first reading and 26 were refused; two of those left the store, the rest were written again by the second reader's words or marked again.
 - The closed list took in chain 975's class A and refused hosts and chain 996's list (39 names more): nothing in the store, the cards, the pairs or the ladder stood on them.
 - Version 4 changed so much in its mend that its changed lines had a proof of their own before the last readers. It found 17 points, the first two in the investors' table: 14 pairs stood on pages already cited and had not been gathered. 13 were marked right and are in; one was refused (a fund's name is no proof of who stands behind it).
+- The last readers' faults were put right in a copy and not in version 4, so that the scores stay with the text that was scored (chain 975 did the same). Ten new cells were marked by a second reader: nine right, one brought up to date (Hallador owns the machines since October).
+- A reader asked for Giga under Spark Capital. This session added it and took it out again: Giga's page says "Spark" only, and the investors' file had left the pair out for that reason.
+- The failure at the VA2 plant is told from the press in one sentence, with paper and month and no figure.

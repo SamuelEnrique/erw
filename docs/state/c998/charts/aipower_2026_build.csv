@@ -1,0 +1,10 @@
+# Months from the order until a landlord's earlier rent covers a bare gas plant that is worth nothing at the end, by how long the plant takes to build; worked out in the report
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4_after.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
+# S565: https://www.wartsila.com/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599
+# S596: https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus
+building_takes,whose_time,months_low,months_high,source
+12 to 18 months,"small engines, ERock",25,50,S190
+24 months,"a case, for an order now",37,56,S596
+about 42 months,"Wärtsilä's 790 MW, second quarter of 2026 to late 2029",55,74,S565
