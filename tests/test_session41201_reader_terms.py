@@ -111,6 +111,11 @@ class Reader(unittest.TestCase):
         self.assertTrue(RP.read("https://www.agency.gov/p", get=web)["ok"])
         self.assertEqual(web.asked, ["https://www.agency.gov/robots.txt", "https://www.agency.gov/p"])
 
+    def test_a_us_name_anyone_can_register_is_looked_up(self):
+        self.assertTrue(RP.PUBLIC_RECORDS.search("www.tceq.state.tx.us"))
+        for h in ("shop.us", "www.plantnews.us", "notgov.com"):
+            self.assertIsNone(RP.PUBLIC_RECORDS.search(h), h)
+
     def test_the_list_is_whole(self):
         with open(RP.CLOSED_FILE, encoding="utf-8", newline="") as f:
             rows = list(csv.DictReader(f))

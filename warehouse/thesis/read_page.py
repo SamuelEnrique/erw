@@ -66,7 +66,7 @@ USUAL_TERMS = ("/terms", "/terms-of-use", "/terms-of-service", "/terms-and-condi
 TERMS_LINK = re.compile(r"\bterms\b|\blegal\b|conditions|disclaimer|user-?agreement|use-policy|\btos\b", re.I)
 TERMS_SPEAK = re.compile(r"\brobots?\b|spider|\bscrap(?:e|es|ing|er|ers)\b|crawl|\bautomated\b|automatic (?:device|means|process)|data[- ]?min(?:e|ing)|"
                          r"harvest|\bbots?\b|artificial intelligence|machine learning|language model|systematic(?:ally)?\b", re.I)
-PUBLIC_RECORDS = re.compile(r"(?:\.gov|\.mil|\.us|\.gov\.[a-z]{2}|\.europa\.eu)$")
+PUBLIC_RECORDS = re.compile(r"(?:\.gov|\.mil|\.[a-z]{2}\.us|\.gov\.[a-z]{2}|\.europa\.eu)$")
 _listed = {}
 
 
