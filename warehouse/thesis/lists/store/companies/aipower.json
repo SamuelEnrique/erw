@@ -4092,6 +4092,356 @@
     "as_of": "2026-07-30",
     "part": "Batteries at the site"
    }
+  },
+  {
+   "name": "Parallax",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
+    ],
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Eclipse, Lux Capital, Founders Fund, Valor, Greylock, General Catalyst",
+    "pages": [
+     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
+    ],
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, told on the day the firm first showed itself, USD 75 million, after a seed round of USD 42 million",
+    "pages": [
+     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
+    ],
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "date": "2026-09-24",
+    "kind": "Series A, told on the day the firm first showed itself",
+    "amount": "USD 75 million, after a seed round of USD 42 million",
+    "investors": "Greylock and General Catalyst led",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Developing a gas generator of about 10 MW made without exotic alloys, for AI campuses; none runs yet, and the first shipments are planned for 2028.",
+    "pages": [
+     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
+    ],
+    "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-24"
+   }
+  },
+  {
+   "name": "Mechademy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.silvertonpartners.com/portfolio"
+    ],
+    "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica.",
+    "publisher": "Silverton Partners (its portfolio page)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Silverton Partners",
+    "pages": [
+     "https://www.silvertonpartners.com/portfolio"
+    ],
+    "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica.",
+    "publisher": "Silverton Partners (its portfolio page)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: its home and about pages; Silverton's list gives no sum and no day; csl-ventures.com could not be read"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Watches gas turbines and engines from afar and tells their owners what is failing; its page names oil, gas and power plants and no datacenter.",
+    "pages": [
+     "https://www.mechademy.com/"
+    ],
+    "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Amphiform",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.new.ox.ac.uk/node/4010"
+    ],
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "General Catalyst, Main Object, Thomas Wolf, Charlie Songhurst",
+    "pages": [
+     "https://www.new.ox.ac.uk/node/4010"
+    ],
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "pre-seed, USD 5.5 million",
+    "pages": [
+     "https://www.new.ox.ac.uk/node/4010"
+    ],
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "date": "2026-05-14",
+    "kind": "pre-seed",
+    "amount": "USD 5.5 million",
+    "investors": "General Catalyst led, with Main Object, Thomas Wolf and Charlie Songhurst",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Developing a fuel cell with a catalyst grown one atomic layer at a time, first for AI data centers; it is at the laboratory stage.",
+    "pages": [
+     "https://www.new.ox.ac.uk/node/4010"
+    ],
+    "said": "hybrid materials, assembled atomic layer by atomic layer ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives. This is where Amphiform will deploy first. ... currently building its research lab in Oxford",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "Exowatt",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.atomic.vc/"
+    ],
+    "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist",
+    "pages": [
+     "https://www.atomic.vc/"
+    ],
+    "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: Atomic's page names the investors and gives no round; exowatt.com shuts our reader out; only the press gives sums"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Makes a factory-built unit that stores the sun's heat and gives electricity day and night, so that a data center can stand where the grid does not reach.",
+    "pages": [
+     "https://www.atomic.vc/"
+    ],
+    "said": "Exowatt’s P3 is a modular, factory-built in the U.S. power unit that captures the sun’s heat, stores it in a thermal battery, and delivers electricity on demand, 24 hours a day. Its software runs thousands of units as a single power plant, so data centers can deploy anywhere, even where the grid can’t reach.",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Rune",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.rune.energy/"
+    ],
+    "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund, Vestas Ventures",
+    "pages": [
+     "https://www.rune.energy/"
+    ],
+    "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: rune.energy and Lowercarbon's page name investors and give no round; only the press tells the Series A"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Places small data centers at solar plants, wired to the plant's own direct current; it says 80 MW or more is under contract and names no customer.",
+    "pages": [
+     "https://www.rune.energy/"
+    ],
+    "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. ... Contracted power 80 MW+",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Equiptra",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its home, about and contact pages do not say who owns it",
+    "owner: its home, about and contact pages name no investor",
+    "round: its home, about and contact pages; only the press tells of a seed round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Runs a resale platform for surplus high-voltage transformers and circuit breakers; it does not list turbines or engines.",
+    "pages": [
+     "https://www.equiptra.com/about"
+    ],
+    "said": "Equiptra is a transaction platform for verified buyers and sellers of surplus and in-process energy equipment, starting with high voltage transformers and circuit breakers. We source real inventory from equipment owners, verify every listing and every counterparty, build the data rooms, and manage the transaction from listing to close.",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Fluxco",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.congruentvc.com/portfolio/fluxco"
+    ],
+    "said": "FluxCo is building a marketplace for power distribution equipment",
+    "publisher": "Congruent Ventures (its portfolio page)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Congruent Ventures",
+    "pages": [
+     "https://www.congruentvc.com/portfolio/fluxco"
+    ],
+    "said": "FluxCo is building a marketplace for power distribution equipment",
+    "publisher": "Congruent Ventures (its portfolio page)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Runs a marketplace that links buyers of transformers to more than 150 makers around the world.",
+    "pages": [
+     "https://fluxco.com/"
+    ],
+    "said": "We connect customers to a network of 150+ OEMs around the world",
+    "publisher": "Fluxco",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
   }
  ],
  "plants": [
@@ -4181,6 +4531,13 @@
   "Splight: round: splight.com has no newsroom; the release of August 2025 is only on prnewswire.com, shut to us; bluebearcap.com lists the company with no round; noa.vc and edpventures.com gave no text on 24 December 2026",
   "ON.energy: status: no page read says whether it is private: its home, team, financing and press pages",
   "ON.energy: owner: its home, team, financing and press pages name no investor; its team page (24 December 2026) names its founders and no investor",
-  "ON.energy: round: its press and financing pages give project finance only, no equity round"
+  "ON.energy: round: its press and financing pages give project finance only, no equity round",
+  "Mechademy: round: its home and about pages; Silverton's list gives no sum and no day; csl-ventures.com could not be read",
+  "Exowatt: round: Atomic's page names the investors and gives no round; exowatt.com shuts our reader out; only the press gives sums",
+  "Rune: round: rune.energy and Lowercarbon's page name investors and give no round; only the press tells the Series A",
+  "Equiptra: status: its home, about and contact pages do not say who owns it",
+  "Equiptra: owner: its home, about and contact pages name no investor",
+  "Equiptra: round: its home, about and contact pages; only the press tells of a seed round",
+  "Fluxco: round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round"
  ]
 }

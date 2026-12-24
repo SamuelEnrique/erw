@@ -1,0 +1,294 @@
+{
+ "by": "second reader, aipower p2_permits",
+ "day": "2026-12-24",
+ "marks": {
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The final permit file itself cannot be opened (its host's robots file refuses), so the day of issue is not known; comments closed 13 November 2026, so it was issued after that."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": "By the notice's footnotes, which date the application July 2025; the notice gives no day."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The installation dates stand in the court's section 'Factual Allegations', taken from the complaint (Doc. 1 at 21) and assumed true at this stage: they are the suing groups' account and the cell must say so. The agency's letter was also conditional (mobile, and meant to stay less than twelve months). Say: by the complaint, xAI and MZX Tech put the turbines in between 1 August and 18 December 2025."
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "The count of at least twenty-seven turbines on 7 April 2026 is the complaint's, not the court's. And the cell leaves out the holding: on 30 October 2026 the court found, on the facts as alleged, that the turbines are not mobile sources, that the state's letter is not consistent with Mississippi's own plan, and that the plant was not and is not exempt from a permit."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": "The slide says the second half of 2026: put it in the cell."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "By the law's words. Two conditions worth adding: the seller registers with the commission, and the contract itself goes to the commission for approval."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "The bill's page gives only 'private use electrical networks'; the words 'not be deemed a public utility' stand in its text, https://legis.la.gov/Legis/ViewDocument.aspx?d=1457588 (as introduced; amended since)."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": "The act covers new data centers, crypto mines and AI facilities adding 75 MW or more after 1 July 2026."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "About 8 months rests on the groups' July 2025. Groups appealed the permit on 9 April 2026 (selc.org): worth adding."
+  },
+  "e12": {
+   "mark": "wrong",
+   "why": "The filing of 24 March 2026 did not stand: this page says Will-Power withdrew it at the 7 April 2026 conference and filed an amended application on 7 May 2026. 'First' is the applicant's own word. Say: Will-Power filed on 24 March 2026, withdrew, and filed again on 7 May 2026; it calls itself the first to file such a contract."
+  },
+  "e12.state": {
+   "mark": "wrong",
+   "why": "The page's headline is left out: on 24 November 2026 the state's Division of Public Utilities recommended approval, with conditions. The clock is wrong too: by the commission's order of 10 April 2026 the first filing is deemed withdrawn and the law's 60 days do not start until the amended application; on 8 July 2026 it said it would take no further action until a party asks, all parties having agreed to wait until the applicant completes its filing; the last exhibits came 23 November and reply comments 8 December 2026. The docket page lists no decision on 24 December 2026."
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "wrong",
+   "why": "Not the latest: on 17 December 2026 Blue Energy said first gas power in 2028 and first nuclear power in 2030, so the gas date is again the one told in October 2025. Give the August word (2030 and 2032) and then the December one."
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The page is the applicant's own brief; the state's page confirms it: 'New Source Review Application (received 4/27/26)', https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/ . Better to cite that."
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "Notice of 21 December 2026 speaks of a public hearing still to come."
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "The law says more on who may use it: the microgrid's plant must be 'dedicated to primarily serving the persons connected either directly or indirectly through business affiliates to the construction and installation' of the microgrid. The cell reads as if any person could buy from any third party's plant of 20 MW. Add that limit."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "wrong",
+   "why": "Out of date though the page is unchanged: Nscale said on 9 December 2026 that it was beginning a managed ramp-down of work at Monarch while project finance is not secured, expected in the first quarter of 2027 (its statement quoted at https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ ), and the Microsoft letter of intent reportedly fell through over the summer, with Anthropic taking about 460 MW (https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/ ). Press, not filings."
+  },
+  "e31": {
+   "mark": "right",
+   "why": "Right as announced on that day; see e31.state for what followed."
+  },
+  "e35": {
+   "mark": "right",
+   "why": "Right as announced on that day; see e35.state."
+  },
+  "e35.state": {
+   "mark": "wrong",
+   "why": "Something later did change it: work is being paused since 9 December 2026 for want of finance, and Microsoft, whose 1.35 GW is the lower half of the ratio, reportedly walked away in the summer of 2026; Anthropic is reported for about 460 MW. Keep the pair only as the plan of March 2026."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "wrong",
+   "why": "The governor signed it: the Oklahoma Senate's release of 15 May 2025 says Governor Stitt signed Senate Bill 480 on Wednesday (14 May 2025), to take effect 1 July 2025: https://accessible.oksenate.gov/press-releases/governor-signs-senator-greens-behind-meter-bill-boost-economic-development . The state is done, not open."
+  },
+  "e36": {
+   "mark": "right",
+   "why": "The page's 5 GW is delivered by gas, batteries and up to 750 MW of solar together, and 7.65 GW is what is permitted, not what will be built."
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": "The page adds that more than half of Microsoft's capacity there is expected by the end of 2026, and that Bloom's generation is already online."
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": "The page does not say when it began to run."
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": "The prospectus is dated 30 September 2025. Its 1.1 GW includes about 200 MW from the grid."
+  },
+  "e25.state": {
+   "mark": "wrong",
+   "why": "600 MW reserved at the end of 2027 is right, but 'about half as much' divides unlike by unlike: the first 1.1 GW included about 200 MW from the grid (the prospectus says so), while 600 MW is its own power only; the same slide shows a further 325 MW available in 2027, up to 925 MW if all is contracted. Own power against own power is about 900 against 600, two thirds."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "True as far as it goes, but the same page tells a later step: on 27 March 2026 a local group asked a Travis County court to undo the 25 February 2026 order and send the permit back; the case is pending with no substantive step since 14 May 2026. Say: issued 25 February 2026, just under 7 months after it was received, and challenged in court since 27 March 2026."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "Between 5 and 6 months, since the notice gives only the month."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "22 January 2025 is the date of an amendment, and the route is a standard permit. The Texas agency's own turbine list (version 2026.10.7) gives permit 177263, Abilene DC 1, LLC, code S, 360 MW: first received 15 August 2024 and issued 21 August 2024 (6 days); amendment received 11 January 2025 and issued 22 January 2025 (11 days). The page cited gives only the latest issuance date."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "Right as dated, 15 October 2025; whether the federal operating permit has since been issued was not found. The month-count and route of the permit under it are mended in e4."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The page is only the agenda. The commissioners approved the permits that day, 16 December 2026, 14 months after receipt, by Energy News Beat of 17 December 2026 (citing the Houston Chronicle, with Chevron's statement welcoming the decision): https://energynewsbeat.co/ai/texas-approves-air-permits-for-chevrons-kilby-gas-plant-to-power-a-microsoft-data-center-off-the-grid/ ; no page of the agency with the vote was found."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "True but not whole: the draft's second branch covers up to four customers with at least 100 MW together, and an alternate version limits it to new demand. No later version found."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

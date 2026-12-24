@@ -1,0 +1,120 @@
+{
+ "kept": 145,
+ "dropped": [
+  {
+   "id": "e7.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain. Blackstone's credit arm gives 59% of the capital for 49% of the venture; its USD 4.4 billion share of growth spending puts the five at about USD 9.0 billion (computed).\" is done, and nothing later changed it: Williams may buy the partner out after the seventh year; its illustration has the price falling from 2.3 times yearly EBITDA in year 8 to nothing in year 11.",
+   "mark": "wrong",
+   "why": "The multiple is not of the venture's yearly EBITDA: the footnote says it is the implied repurchase price divided by the 'JV partner proportional EBITDA', the partner's own share. Read as written the cell about doubles the price. The seventh year (July 2033), 2.3x in year 8 and 0.0x in year 11 stand. Mend: '... falling from 2.3 times the partner's own share of yearly EBITDA in year 8 to nothing in year 11'."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-24: Oracle says its Abilene, Texas AI data center is connected directly to the ERCOT grid and that the GE Vernova gas turbines on the campus are for backup power.",
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The facts themselves stand on the page (direct to the ERCOT grid; GE Vernova gas turbines for backup power). Mend: date it 2026-01 and write 'as of January 2026'."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-12-24: Oracle says its data center campus in Shackelford County, Texas, 10 buildings on 1,200 acres, will rely on its own on-site power system, a microgrid of reciprocating engines.",
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The facts themselves stand on the page (its own on-site power system, a microgrid of reciprocating engines, 10 buildings on 1,200 acres). Mend: date it 2026-01 and write 'as of January 2026'."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-08-27: Mississippi's environmental commission had before it an agreed order under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.",
+   "mark": "wrong",
+   "why": "The order was not pending before the commission: item 13 of the agenda says staff 'has issued 42 agreed Orders since the last report, and they should be added to the minutes', and MZX's, No. 7739 26, is number 41 on that list (the Memphis Flyer reported it as made by 3 August 2026). With the two columns pulled apart the rest stands: up to 69 temporary turbines since mid-2025, each to stop by its retirement date in Appendix A, none added after 15 July 2026, the 41 permanent turbines delayed by the supply chain. The page also says 13 of the 14 SMT-130 turbines may run past their 12-month limit, through 31 December 2026. Mend: 'Mississippi's environmental agency reported to its commission an agreed order it had issued, under which ...'."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-11-20: The Texas environmental agency's staff advised that air permits be issued for the Kilby gas plant of Chevron's venture Energy Forge One, about 2,869 MW from 46 turbines (computed), 13 months after the application of October 2025.",
+   "mark": "wrong",
+   "why": "The date and the 13 months are wrong. 20 November 2026 is only the date of the cover memo that filed the backup papers for the commissioners' meeting. The staff's preliminary decision and draft permit were noticed on 15 April 2026 (TCEQ notice 181895-napd-english.pdf; published 23 April, as this file's technical review also records), about six months after the application of 17 October 2025. The 2,869 MW and 46 turbines stand. The file does not name Chevron. Mend: 'on 2026-04-15: ... staff gave notice of its preliminary decision that the permits be issued ..., six months after the application of 17 October 2025'."
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"TeraWulf's rents due on data center leases already begun rise from USD 141,925 thousand in 2029 to USD 146,183 thousand in 2030, a step of 3.0% (computed).\" is done, and nothing later changed it: The report says its later leases to Fluidstack carry yearly or contractual rent steps too, without giving their size.",
+   "mark": "wrong",
+   "why": "The two passages do not carry it. The 'annual escalation' is said only of additional base rent for tenant-requested scope changes on certain Fluidstack leases amended in July 2026. The '25-year sublease with contractual rent escalators' is the Abernathy joint venture's, whose 50.1% stake TeraWulf agreed in July 2026 to sell for about USD 530 million, so it is not a later lease of TeraWulf's. Mend: 'The report says the extra rent on some amended Fluidstack leases also rises yearly, without giving the size'."
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"Texas received Fermi America's application for the major source air permit of Project Matador on 1 August 2025.\" was followed on 2026-02-25: The commission issued the permits for the west campus on 25 February 2026, just under 7 months after it received the application.",
+   "mark": "wrong",
+   "why": "True as far as it goes, but the same page tells a later step: on 27 March 2026 a local group asked a Travis County court to undo the 25 February 2026 order and send the permit back; the case is pending with no substantive step since 14 May 2026. Say: issued 25 February 2026, just under 7 months after it was received, and challenged in court since 27 March 2026."
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"Texas received the application for the air permit of the Kilby gas plant, filed by Energy Forge One, on 17 October 2025.\" is still open as of 2026-12-16: It came before the commissioners on 16 December 2026, 14 months after it was received; no record of the vote was found on the agency's pages.",
+   "mark": "wrong",
+   "why": "The page is only the agenda. The commissioners approved the permits that day, 16 December 2026, 14 months after receipt, by Energy News Beat of 17 December 2026 (citing the Houston Chronicle, with Chevron's statement welcoming the decision): https://energynewsbeat.co/ai/texas-approves-air-permits-for-chevrons-kilby-gas-plant-to-power-a-microsoft-data-center-off-the-grid/ ; no page of the agency with the vote was found."
+  },
+  {
+   "id": "e35",
+   "claim": "on 2025-01-22: Texas issued a construction air permit, below the federal major source kind, for the gas turbines of the Longhorn datacenter near Abilene on 22 January 2025.",
+   "mark": "wrong",
+   "why": "22 January 2025 is the date of an amendment, and the route is a standard permit. The Texas agency's own turbine list (version 2026.10.7) gives permit 177263, Abilene DC 1, LLC, code S, 360 MW: first received 15 August 2024 and issued 21 August 2024 (6 days); amendment received 11 January 2025 and issued 22 January 2025 (11 days). The page cited gives only the latest issuance date."
+  },
+  {
+   "id": "e37",
+   "claim": "on 2025-08-01: xAI and its unit MZX Tech put gas turbines on the Southaven site between 1 August and 18 December 2025 without an air permit; Mississippi's agency had written that mobile turbines on site for less than 12 months are exempt.",
+   "mark": "wrong",
+   "why": "The installation dates stand in the court's section 'Factual Allegations', taken from the complaint (Doc. 1 at 21) and assumed true at this stage: they are the suing groups' account and the cell must say so. The agency's letter was also conditional (mobile, and meant to stay less than twelve months). Say: by the complaint, xAI and MZX Tech put the turbines in between 1 August and 18 December 2025."
+  },
+  {
+   "id": "e43",
+   "claim": "on 2026-03-24: Williams' unit Will-Power UT asked Utah to approve the first contract filed under its law on closed private generation, for Project Aquila, which will have no link to the utility's grid and no backup from it.",
+   "mark": "wrong",
+   "why": "The filing of 24 March 2026 did not stand: this page says Will-Power withdrew it at the 7 April 2026 conference and filed an amended application on 7 May 2026. 'First' is the applicant's own word. Say: Will-Power filed on 24 March 2026, withdrew, and filed again on 7 May 2026; it calls itself the first to file such a contract."
+  },
+  {
+   "id": "e43.state",
+   "claim": "the event \"Williams' unit Will-Power UT asked Utah to approve the first contract filed under its law on closed private generation, for Project Aquila, which will have no link to the utility's grid and no backup from it.\" is still open as of 2026-11-24: The state's advocate, 8 months after the filing, reminded the commission that the law asks for a limited and expedited review; no order was found by 24 December 2026.",
+   "mark": "wrong",
+   "why": "The page's headline is left out: on 24 November 2026 the state's Division of Public Utilities recommended approval, with conditions. The clock is wrong too: by the commission's order of 10 April 2026 the first filing is deemed withdrawn and the law's 60 days do not start until the amended application; on 8 July 2026 it said it would take no further action until a party asks, all parties having agreed to wait until the applicant completes its filing; the last exhibits came 23 November and reply comments 8 December 2026. The docket page lists no decision on 24 December 2026."
+  },
+  {
+   "id": "e45",
+   "claim": "on 2025-07-01: New Mexico lets a person in the state take its power from a qualified microgrid of at least twenty megawatts that can run apart from the grid, provided it also signs a service agreement with the public utility; by 2045 what the microgrid sells must be net-zero carbon.",
+   "mark": "wrong",
+   "why": "The law says more on who may use it: the microgrid's plant must be 'dedicated to primarily serving the persons connected either directly or indirectly through business affiliates to the construction and installation' of the microgrid. The cell reads as if any person could buy from any third party's plant of 20 MW. Add that limit."
+  },
+  {
+   "id": "e50.state",
+   "claim": "the event \"Oklahoma's legislature gave final passage to Senate Bill 480, which lets private industry build and run its own power plants behind the meter.\" is still open as of 2025-05-08: It was on its way to the governor that day; whether he signed it was not found on a page we may read.",
+   "mark": "wrong",
+   "why": "The governor signed it: the Oklahoma Senate's release of 15 May 2025 says Governor Stitt signed Senate Bill 480 on Wednesday (14 May 2025), to take effect 1 July 2025: https://accessible.oksenate.gov/press-releases/governor-signs-senator-greens-behind-meter-bill-boost-economic-development . The state is done, not open."
+  },
+  {
+   "id": "e56.state",
+   "claim": "the event \"Fermi America's share prospectus planned at least 1.1 GW of power running at Project Matador by the end of 2026.\" was followed on 2026-11-12: Its slides of November 2026 plan 600 MW of its own power at the end of 2027, a year later and about half as much.",
+   "mark": "wrong",
+   "why": "600 MW reserved at the end of 2027 is right, but 'about half as much' divides unlike by unlike: the first 1.1 GW included about 200 MW from the grid (the prospectus says so), while 600 MW is its own power only; the same slide shows a further 325 MW available in 2027, up to 925 MW if all is contracted. Own power against own power is about 900 against 600, two thirds."
+  },
+  {
+   "id": "e58.state",
+   "claim": "the event \"Crusoe said Blue Energy would supply a campus in Calhoun County, Texas, as early as 2028 with gas, and with nuclear power by 2031.\" was followed on 2026-08-13: Blue Energy, whose plant it is, put about 1 gigawatt of gas power for a nearby data center in 2030 and reactors from 2032.",
+   "mark": "wrong",
+   "why": "Not the latest: on 17 December 2026 Blue Energy said first gas power in 2028 and first nuclear power in 2030, so the gas date is again the one told in October 2025. Give the August word (2030 and 2032) and then the December one."
+  },
+  {
+   "id": "e62.state",
+   "claim": "the event \"Nscale announced a letter of intent with Microsoft for up to 1.35 GW of AI computing at its Monarch campus in West Virginia, to come in tranches from late 2027, on two gigawatts of Caterpillar gas engines by the first half of 2028.\" is still open as of 2026-12-24: Nscale's site, read on 24 December 2026, still aims at delivery by early 2028 and says nothing of a pause.",
+   "mark": "wrong",
+   "why": "Out of date though the page is unchanged: Nscale said on 9 December 2026 that it was beginning a managed ramp-down of work at Monarch while project finance is not secured, expected in the first quarter of 2027 (its statement quoted at https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ ), and the Microsoft letter of intent reportedly fell through over the summer, with Anthropic taking about 460 MW (https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/ ). Press, not filings."
+  },
+  {
+   "id": "e66.state",
+   "claim": "the event \"Nscale's Monarch plan sets two gigawatts of gas engines against up to 1.35 GW of AI computing.\" is done, and nothing later changed it: Nscale's Monarch plan sets two gigawatts of gas engines against up to 1.35 GW of AI computing.",
+   "mark": "wrong",
+   "why": "Something later did change it: work is being paused since 9 December 2026 for want of finance, and Microsoft, whose 1.35 GW is the lower half of the ratio, reportedly walked away in the summer of 2026; Anthropic is reported for about 460 MW. Keep the pair only as the plan of March 2026."
+  },
+  {
+   "id": "e70.state",
+   "claim": "the event \"Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.\" is still open as of 2026-10-22: The first firing was expected before Thanksgiving; the company's newsroom, read on 24 December 2026, shows no release after this one, so whether it was fired is not told.",
+   "mark": "wrong",
+   "why": "The turbine core was fired for the first time on Saturday 21 November 2026 at the Colorado Air and Space Port (AVweb, 23 November 2026, https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/), so 'whether it was fired is not told' is no longer so; still open are the further core tests, the whole engine, and the first deliveries, targeted for mid-2027."
+  }
+ ],
+ "pointers": []
+}

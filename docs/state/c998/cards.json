@@ -62,6 +62,29 @@
      "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Brad Hartwig, the founder, worked on propulsion at SpaceX and Kitty Hawk; Andres Garcia-Clark, the technology chief, was a lead turbomachinery engineer at SpaceX.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "BRAD HARTWIG CEO & FOUNDER Brad has half a decade of experience in engineering complex propulsion systems, at SpaceX, Kitty Hawk, and USC’s Rocket Propulsion Lab. ANDRES GARCIA-CLARK CTO Andres was a lead turbomachinery engineer for propulsion at SpaceX for 5 years following 12 years working on GE Turbine modules.",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Its investor Voyager's page, undated, repeats a news summary that GridMarket ordered turbines for up to 5 gigawatts for data centers; no page of either company could be read.",
+    "url": "https://www.voyagervc.com/portfolio",
+    "said": "Arbor's rocket-derived Halcyon turbines secured a multibillion-dollar order from GridMarket to supply up to 5 gigawatts of power for data centers, burning biomass or natural gas with carbon capture.",
+    "publisher": "Voyager, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   },
   {
@@ -136,6 +159,18 @@
      "by": "second reader, aipower gas_young",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "To deliver both its engine and its airliner, in its chief executive's words.",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "With this financing and our first order for Superpower, Boom is funded to deliver both our engine and our airliner.",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-12-09"
    }
   },
   {
@@ -210,6 +245,208 @@
      "by": "second reader, aipower mend_A",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Tom Linebarger, its chief executive and not a founder, was chairman and chief executive of Cummins, the engine maker.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-appoints-tom-linebarger-ceo-shannon-miller-president",
+    "said": "former Chairman and CEO of Cummins, Inc.",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-10"
+   },
+   "buys": {
+    "value": "To expand its linear generator business: that is what its page says of the Series F, the last round a page of its own tells.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "Mainspring Energy Inc. announced today that it has secured $258 Million in a Series F financing round to expand the company’s linear generator power business",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-04-14"
+   },
+   "now": {
+    "value": "American Electric Power, a utility, bought a first 190 MW, for delivery from 2027, under an agreement for up to 1.6 GW through 2034.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+    "said": "to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027.",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-13"
+   }
+  },
+  {
+   "name": "Mechademy",
+   "part": "On-site gas generation",
+   "not_given": {
+    "raised": "its home and about pages tell no round; its investor Silverton's list marks a seed round and gives no sum; only the press tells a Series A",
+    "people": "its home and about pages",
+    "founded": "its home and about pages, and Silverton's list"
+   },
+   "problem": {
+    "value": "Turbines and engines fail with no spare beside them, and each stop costs dear.",
+    "url": "https://www.mechademy.com/",
+    "said": "early detection alerts to enhance the performance and reliability of your unspared equipment in the oil and gas industry and avoid unplanned downtime losses",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "Software and a staffed watch room that read the sensors of gas turbines and engines and say what is failing and what to do. Its page speaks of oil, gas and power plants and names no datacenter.",
+    "url": "https://www.mechademy.com/",
+    "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founders": {
+    "value": "Ruzbeh Homji and Manav Bhargava",
+    "url": "https://www.mechademy.com/about",
+    "said": "Ruzbeh Homji Founder & CEO ... Manav Bhargava Co-Founder & COO",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Houston, Texas, as its investor lists it",
+    "url": "https://www.silvertonpartners.com/portfolio",
+    "said": "turning machine intelligence into measurable reliability and performance. Houston, TX",
+    "publisher": "Silverton Partners, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors.",
+    "url": "https://www.mechademy.com/about",
+    "said": "with over 14 years’ experience with Chevron Corporation as a turbomachinery specialist in the LNG Center of excellence",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "It says it watches more than 1 gigawatt of machines.",
+    "url": "https://www.mechademy.com/",
+    "said": "> 1 gigawatt Driver Power monitored, analyzed, and maintained by the Remote Monitoring Lab in Turbomechanica",
+    "publisher": "Mechademy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Parallax",
+   "part": "On-site gas generation",
+   "not_given": {
+    "people": "its investor Eclipse's page gives no count; no site of its own was found (two likely addresses did not answer)"
+   },
+   "problem": {
+    "value": "Gas turbines are the fastest source of firm power, and nobody can get one in the time AI campuses need.",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "gas turbines are the fastest deployable source of firm, dispatchable power. Unfortunately, you can’t get one on the timeline the AI buildout is actually moving.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-24"
+   },
+   "solution": {
+    "value": "A new gas generator of about 10 MW, designed without the exotic alloys and blades that hold back the big makers. None runs yet: the first shipments are planned for 2028.",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-24"
+   },
+   "founders": {
+    "value": "Carl Schoeller",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax CEO and Founder Carl Schoeller",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 117 million: a seed round of USD 42 million and a Series A of USD 75 million",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-24"
+   },
+   "founded": {
+    "value": "2026",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Founded in early 2026 by serial hardware entrepreneur Carl Schoeller",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "California; the page names no city",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax is currently building its manufacturing headquarters in California.",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Building its factory; it aimed to have a first prototype turning by the end of the year.",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax aims to have its first prototype up and spinning by the end of the year",
+    "publisher": "Eclipse, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-24"
    }
   },
   {
@@ -282,6 +519,93 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To put its on-site power plants to work faster, for data centers, microgrids and industry.",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Proceeds of the capital raise will be used to accelerate deployment of VoltaGrid's behind-the-meter power generation solutions for data centers, microgrids, and industrial applications.",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-11"
+   }
+  },
+  {
+   "name": "Amphiform",
+   "part": "Fuel cells",
+   "not_given": {
+    "people": "its home page and New College's page give no count"
+   },
+   "problem": {
+    "value": "Most of the costly catalyst in a fuel cell does no work, so fuel cells are heavy and weak; and AI data centers are being built faster than the grid can grow.",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "Today’s fuel cells are heavy and underpowered. ... Most of the “deep” expensive catalyst is never used. ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-14"
+   },
+   "founders": {
+    "value": "Grisha Sheldunov",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 5.5 million, a pre-seed round",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-14"
+   },
+   "founded": {
+    "value": "2026",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Oxford, England",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "Sheldunov's Oxford-based startup",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Its founder was a master's student at New College, Oxford.",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
     }
    }
@@ -367,6 +691,30 @@
      "by": "second reader, aipower mend_C",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "A new plant in Germany able to make 250 megawatts a year, and the scaling of the technology.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "The capital will fund the further scaling of the technology, a new production site in Germany with 250 megawatts of annual manufacturing capacity and up to 800 jobs.",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-29"
+   },
+   "now": {
+    "value": "Seven of its power plants are in regular operation at customers' sites; the page names no datacenter among them.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Seven power plants are already in regular operation at customer sites.",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-29"
    }
   },
   {
@@ -431,6 +779,30 @@
      "by": "second reader, aipower mend_C",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "To go from prototypes to its first paid pilot projects.",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects.",
+    "publisher": "Energy Capital Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-26"
+   },
+   "now": {
+    "value": "Named an advisory board of seven; no customer is named.",
+    "url": "https://www.teragenenergy.com/news/seven-members-join-teragen-energys-advisory-board",
+    "said": "Seven Members Join Teragen Energy’s Advisory Board",
+    "publisher": "Teragen Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-15"
    }
   },
   {
@@ -475,6 +847,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24"
+   },
+   "background": {
+    "value": "Brian Dow, the chief executive, whom the page does not call a founder, led Tesla's large battery products and was engineering chief at Generac.",
+    "url": "https://www.amperesand.io/about",
+    "said": "Brian Dow Chief Executive Officer Led Tesla's Powerpack and Megapack product lines ... Previously SVP Engineering at Generac",
+    "publisher": "Amperesand",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -539,6 +922,41 @@
      "by": "second reader, aipower funders",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014.",
+    "url": "https://www.antora.com/company",
+    "said": "Prior to founding Antora, Andrew founded the solar energy company Dragonfly Systems. Dragonfly developed and commercialized novel power electronics for utility-scale solar power plants, and was acquired by SunPower in 2014.",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "Large projects across the country and a second American factory hub.",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "The round will accelerate the deployment of large-scale projects across the country, enable Antora to expand production and establish a second U.S. manufacturing hub, and further strengthen the company’s domestic supply chain.",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-07-30"
+   },
+   "now": {
+    "value": "Announced a 5.8 gigawatt-hour heat battery at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter.",
+    "url": "https://www.antora.com/insights/pratt",
+    "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas.",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-01"
    }
   },
   {
@@ -593,6 +1011,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-04-13"
+   },
+   "background": {
+    "value": "Bala Ramamurthy led development of the crewed Falcon 9 rocket at SpaceX; Andrew Grinalds began at Andreessen Horowitz; Lydia Maher worked at Palantir.",
+    "url": "https://www.criticalloop.com/team",
+    "said": "Bala served as a key leader at SpaceX, where he led the development of the human-rated Falcon 9 rocket ... Andrew started his career on the deal team at Andreessen Horowitz ... Prior to founding Critical Loop, she led high-impact initiatives at Palantir",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -677,6 +1106,85 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Haroon Inam was technology chief of Smart Wires, a grid equipment firm, through its listing.",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "Haroon Inam Co-Founder & Chief Executive Officer As Smart Wires CTO built product from zero to $60M+ rev & IPO",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Showed a skid-mounted power unit for modular datacenters, built from one solid-state transformer block; no order is named.",
+    "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+    "said": "A new solid-state transformer building block and real-time power-fabric software connect a single SST cell to a complete, skid-mounted power solution for modular datacenters.",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-13"
+   }
+  },
+  {
+   "name": "Exowatt",
+   "part": "Batteries at the site",
+   "not_given": {
+    "raised": "Atomic's page names investors and gives no sum; exowatt.com shuts our reader out; no Form D was found; only the press gives its rounds",
+    "people": "Atomic's page gives no count; exowatt.com shuts our reader out",
+    "founded": "Atomic's page gives no year; exowatt.com shuts our reader out",
+    "place": "Atomic's page says its chief executive moved to Miami to build it, and names no head office"
+   },
+   "problem": {
+    "value": "AI needs power that is firm and clean, also where the grid cannot reach.",
+    "url": "https://www.atomic.vc/",
+    "said": "We created Exowatt to power the AI era with firm, clean energy. ... so data centers can deploy anywhere, even where the grid can’t reach.",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "A factory-built unit that gathers the sun's heat, stores it in a heat battery and gives electricity day and night; software runs thousands of units as one plant.",
+    "url": "https://www.atomic.vc/",
+    "said": "Exowatt’s P3 is a modular, factory-built in the U.S. power unit that captures the sun’s heat, stores it in a thermal battery, and delivers electricity on demand, 24 hours a day. Its software runs thousands of units as a single power plant",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founders": {
+    "value": "Hannan Parvizian, with the fund Atomic",
+    "url": "https://www.atomic.vc/",
+    "said": "Hannan Parvizian, Co-Founder and CEO of Exowatt ... Hannan moved to Miami from the Bay Area to build Exowatt with Atomic.",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Hannan Parvizian worked at Tesla, General Electric and Siemens, and founded and sold Volansi, a maker of delivery drones.",
+    "url": "https://www.atomic.vc/",
+    "said": "having worked at Tesla, General Electric, and Siemens. Previously, Hannan founded and sold a company specializing in advanced delivery drones, Volansi.",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -741,6 +1249,17 @@
      "by": "second reader, aipower round 2",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Mateo Jaramillo ran Tesla's drivetrain business and led the creation of its energy storage group.",
+    "url": "https://engineventures.com/companies/form-energy",
+    "said": "Mateo Jaramillo-a former Tesla executive who initially ran the company’s drivetrain business before leading the creation of Tesla’s Energy Storage group.",
+    "publisher": "Engine Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -748,8 +1267,7 @@
    "part": "Batteries at the site",
    "not_given": {
     "people": "its site and news pages",
-    "founded": "its site and news pages, and a16z's page on the round",
-    "place": "its releases are sent from Scotts Valley, California, but no page read says where the head office is"
+    "founded": "its site and news pages, and a16z's page on the round"
    },
    "problem": {
     "value": "Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
@@ -795,6 +1313,40 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-09-10"
+   },
+   "place": {
+    "value": "Scotts Valley, California",
+    "url": "https://heronpower.com/company/about",
+    "said": "Scotts Valley ... Headquarters ... Our engineering and commercial home base, where we prototype and test our products.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024.",
+    "url": "https://heronpower.com/company/about",
+    "said": "Drew Baglino is founder and CEO of Heron. He spent 18 years at Tesla ... As SVP of Powertrain and Energy from 2019 to 2024",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028.",
+    "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
+    "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement. Heron will build the units at Heron Factory One in Morgan Hill, California, with deliveries planned to begin in 2028.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-12"
    }
   },
   {
@@ -912,6 +1464,41 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Landon Mossburg ran Northvolt in North America; Liam O'Connor was operations chief at Zipline, the drone delivery firm.",
+    "url": "https://peakenergy.com/company/about",
+    "said": "Landon is Co-Founder and CEO of Peak. He previously spent five years at Northvolt as President of North America and Chief Automation Officer ... Liam O'Connor ... He previously served as COO at Zipline, where he led global operations and scaled the world’s largest autonomous drone delivery network.",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "More factory capacity, for commercial deliveries that begin in 2027, and a pilot.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "The additional capital will accelerate manufacturing capacity to meet growing customer demand and support commercial deployments beginning in 2027. ... The new investment will accelerate the company's manufacturing buildout and support a pilot project",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-24"
+   },
+   "now": {
+    "value": "It says it holds more than USD 2.5 billion of customer agreements.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "With more than $2.5 billion in customer agreements and growing commercial momentum",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-24"
    }
   },
   {
@@ -976,6 +1563,18 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "To speed up its energy storage business and strengthen its recycling and minerals business.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+    "said": "This capital will accelerate our energy storage platform while continuing to strengthen our integrated recycling and critical minerals business.",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-01-28"
    }
   },
   {
@@ -1040,6 +1639,30 @@
      "by": "second reader, aipower mend_B",
      "day": "2026-12-24"
     }
+   },
+   "priced": {
+    "value": "More than USD 1 billion, by the investment that Siemens led",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "today announced a strategic investment from Siemens, bringing Skeleton’s valuation to more than $1 billion.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-14"
+   },
+   "buys": {
+    "value": "More making and research in the United States, for the largest datacenter owners.",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "The investment will primarily accelerate the expansion of Skeleton’s US manufacturing footprint and R&D activities in Silicon Valley to meet growing demand from hyperscalers for AI data-center power systems.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-14"
    }
   },
   {
@@ -1084,6 +1707,18 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-09"
+   },
+   "priced": {
+    "value": "USD 1 billion, by the Series A: a press headline that its own news page lists, not a figure in its own words",
+    "url": "https://www.tar.com/news",
+    "said": "TAR raises $120m at a $1bn valuation to build off-grid power for AI",
+    "publisher": "TAR, listing a press headline",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   },
   {
@@ -1168,6 +1803,30 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "priced": {
+    "value": "USD 600,000,000, the value of the shares its owners are to get in the merger that would list it",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "the value of the aggregate consideration to be paid to Legacy ZincFive Securityholders will be $600,000,000",
+    "publisher": "ZincFive's merger prospectus, SEC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-08"
+   },
+   "now": {
+    "value": "The vote on the merger that would list it is set for 28 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "will be held on December 28, 2026, at 12:00 p.m., Eastern Time",
+    "publisher": "ZincFive's merger prospectus, SEC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-08"
    }
   },
   {
@@ -1252,6 +1911,29 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci.",
+    "url": "https://www.aalo.com/company",
+    "said": "Matt Loszak CEO & Cofounder Nuclear engineering & physics degree, founded Humi with a 9-figure exit, YC alum. Yasir Arafat CTO, President, & Cofounder Former Lead of INL’s MARVEL, founded Westinghouse eVinci, 10 years on AP1000 R&D.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027.",
+    "url": "https://www.aalo.com/post/aalo-achieves-first-criticality",
+    "said": "On July 4, 2026 at 12:20 a.m. MT, we brought a commercial-scale advanced reactor to criticality ... The new reactor will produce 10 MWe of electricity and power an on-site data center in 2027.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-07-04"
    }
   },
   {
@@ -1326,6 +2008,29 @@
      "by": "second reader, aipower mend_C",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier.",
+    "url": "https://www.blueenergy.co/about",
+    "said": "He previously co-founded Entropy Power, a developer of behind-the-meter co-located industrial loads at wholesale generators ... Matt previously co-founded Vowel, a venture-backed AI/video company acquired by Zapier.",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December.",
+    "url": "https://www.blueenergy.co/news/blue-energy-becomes-first-gas-to-nuclear-platform-accepted-into-institute-of-nuclear-power-operations",
+    "said": "First gas power is expected in 2028 and first nuclear power in 2030.",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-17"
    }
   },
   {
@@ -1390,6 +2095,18 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "Its full-power test at Idaho National Laboratory is now targeted for 2028, a year later than its release of October said.",
+    "url": "https://www.deployable.energy/blog/post/deployable-energy-selected-for-7-87-million-texas-advanced-nuclear-energy-grant",
+    "said": "its selection to conduct a full-power reactor demonstration at Idaho National Laboratory’s Demonstration of Microreactor Experiments (DOME) facility, targeted for 2028.",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-11"
    }
   },
   {
@@ -1474,6 +2191,18 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "Reserved factory slots at Omterra, once Siemens Energy, for the steam turbine of its Hermes 2 plant in Oak Ridge, Tennessee.",
+    "url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
+    "said": "the signing of a slot reservation agreement with Omterra, (formerly Siemens Energy) that reserves engineering and manufacturing capacity for Kairos Power’s Hermes 2 plant in Oak Ridge, Tennessee.",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-17"
    }
   },
   {
@@ -1546,6 +2275,41 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017.",
+    "url": "https://www.lastenergy.com/about",
+    "said": "2017 Bret Kugelmass founded the Energy Impact Center (EIC), a research institute with a mission to identify the most scalable path to unlocking affordable clean energy.",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To see its pilot reactor for the Department of Energy through, and then to sell power plants.",
+    "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+    "said": "We believe this financing will fully capitalize us through our DOE pilot project and position us to transition into commercialization of our production power plants",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-12-16"
+   },
+   "now": {
+    "value": "Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County.",
+    "url": "https://www.lastenergy.com/news-press/last-energy-awarded-up-to-7-87-million-through-texas-advanced-nuclear-development-fund",
+    "said": "it has been selected for a grant of up to $7.87 million in the first round of Texas Advanced Nuclear Development Fund (TANDF) awards. ... will support pre-construction activity for a proposed project in Caldwell County, Texas.",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-10"
    }
   },
   {
@@ -1601,14 +2365,15 @@
    },
    "place": {
     "value": "El Segundo, California",
-    "url": "https://www.radiantnuclear.com/careers",
-    "said": "in El Segundo, California",
+    "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+    "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California",
     "publisher": "Radiant",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower reactors",
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
-    }
+    },
+    "as_of": "2026-11-19"
    },
    "solution": {
     "value": "Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck",
@@ -1620,6 +2385,30 @@
      "by": "second reader, aipower mend_C",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "To get ready to sell, as it prepares to break ground on its R-50 factory in Oak Ridge, Tennessee.",
+    "url": "https://radiantnuclear.com/news/series-d-announcement",
+    "said": "will support the scaling of commercialization efforts as Radiant prepares to break ground early next year on its recently announced R-50 factory in Oak Ridge, Tennessee.",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-12-17"
+   },
+   "now": {
+    "value": "Its Kaleidos reactor went critical at Idaho National Laboratory; a run of 150 hours at full power comes next, and customer deliveries are planned for 2028.",
+    "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+    "said": "The same unit that achieved criticality will be taken to full power and run for 150 hours without operator intervention, with customer deliveries planned in 2028 ... its Kaleidos microreactor has achieved first criticality at the National Reactor Innovation Center’s Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory (INL).",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-16"
    }
   },
   {
@@ -1758,6 +2547,41 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Isaiah, its founder, built and sold several industrial and car technology firms before; the page names none.",
+    "url": "https://www.valaratomics.com/mission",
+    "said": "Isaiah previously built and exited multiple companies across industrial technology and automotive sectors.",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To go from showing that one reactor works to making them in fleets.",
+    "url": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia",
+    "said": "Valar will transition from demonstrating the operability of an integrated reactor system to producing fleets of them en masse.",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-04"
+   },
+   "now": {
+    "value": "The Department of Energy cleared Ward 250 for unrestricted operation within its safety basis, and its electricity runs an AI model on one desktop computer: a demonstration, not a datacenter.",
+    "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+    "said": "Valar Atomics has received authorization from the U.S. Department of Energy to conduct unrestricted operations within the reactor’s approved safety basis. ... Electricity generated by Ward 250 is now powering NVIDIA’s open-source Nemotron 3.5 Lightning large language model, hosted locally on an NVIDIA DGX Spark",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-17"
    }
   },
   {
@@ -1801,6 +2625,29 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Astrid Atkinson was a senior director of software engineering at Google.",
+    "url": "https://www.camus.energy/company",
+    "said": "Astrid Atkinson CEO ... Prior to founding Camus, she was a Senior Director of Software Engineering at Google.",
+    "publisher": "Camus Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "PPL, a utility company, widened its work with Camus to flexible grid connections, for data centers among others.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "announced an expansion of its partnership with PPL Corporation (NYSE: PPL), a leading U.S. energy company, to include flexible interconnection capabilities designed to help utilities accommodate growing electricity demand, including from data centers",
+    "publisher": "Camus Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-15"
    }
   },
   {
@@ -1865,6 +2712,17 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "A letter of intent, not a contract, for a first datacenter of 750 MW in West Texas, with gas engines reserved from a maker it does not name.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "the Company has entered into a letter of intent for a 750 MW Phase I data center campus. CDP has reserved supply of reciprocating engine generation capacity and services from a leading OEM",
+    "publisher": "Empery Digital, an investor in the company, SEC filing",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -1919,6 +2777,154 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-08-25"
+   },
+   "priced": {
+    "value": "USD 1.05 billion, by its Series A",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "at a valuation of $1.05 billion",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-25"
+   },
+   "background": {
+    "value": "Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post.",
+    "url": "https://www.emerald.ai/company",
+    "said": "Dr. Varun Sivaram CEO and Founder A former Fortune 500 C-suite energy executive, senior U.S. diplomat, Rhodes Scholar, physicist",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To put its software to work worldwide with AI firms, datacenter operators and utilities.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "The company will use the new capital to scale commercial deployments worldwide with its customers, which include leading AI firms, data center operators, and electric power utilities.",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-25"
+   }
+  },
+  {
+   "name": "Equiptra",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "raised": "its home, about and contact pages name no round and no investor; only the press tells of a seed round",
+    "people": "its home and about pages",
+    "place": "its home, about and contact pages name no city"
+   },
+   "problem": {
+    "value": "New high-voltage transformers and breakers take years to build, while finished ones stand idle in other firms' yards.",
+    "url": "https://www.equiptra.com/about",
+    "said": "new high voltage transformers and breakers take years to build while finished equipment sits idle.",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "A resale platform for surplus transformers and circuit breakers: it checks the machine, the papers and both parties, and runs the sale to its close. It does not list turbines or engines.",
+    "url": "https://www.equiptra.com/about",
+    "said": "Equiptra is a transaction platform for verified buyers and sellers of surplus and in-process energy equipment, starting with high voltage transformers and circuit breakers. We source real inventory from equipment owners, verify every listing and every counterparty, build the data rooms, and manage the transaction from listing to close.",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founders": {
+    "value": "Evan McCausland and Ben Combs",
+    "url": "https://www.equiptra.com/about",
+    "said": "Evan McCausland Co-founder ... Ben Combs Co-founder",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2026",
+    "url": "https://www.equiptra.com/about",
+    "said": "Prior to forming Equiptra in 2026",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Evan McCausland spent 7 years at Ørsted, where he sold surplus transformers; Ben Combs was a vice president at Hexagon Energy and before that at Ørsted.",
+    "url": "https://www.equiptra.com/about",
+    "said": "Evan previously spent 7 years at Ørsted ... divestment of onshore solar projects and 29 surplus high voltage transformers and circuit breakers. ... Ben was the Vice President of Project Execution at Hexagon Energy ... Before that, he served as Senior Director of Engineering at Ørsted Onshore",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming.",
+    "url": "https://www.equiptra.com/",
+    "said": "$100M+ in transactions closed in the last 18 months",
+    "publisher": "Equiptra",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Fluxco",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "founders": "its home and careers pages and its investor Congruent's page call nobody a founder",
+    "raised": "its own pages and Congruent's page give no sum; only the press tells of a seed round",
+    "people": "its home and careers pages",
+    "founded": "its home and careers pages and Congruent's page",
+    "place": "its careers page lists its jobs in Austin, Texas, and calls no place the head office"
+   },
+   "problem": {
+    "value": "Transformers are one of the biggest bottlenecks of the grid.",
+    "url": "https://fluxco.com/careers",
+    "said": "Transformer supply is one of the biggest bottlenecks on the grid today, and we help customers get through it.",
+    "publisher": "Fluxco",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "A marketplace that links buyers of transformers to more than 150 makers around the world.",
+    "url": "https://fluxco.com/",
+    "said": "We connect customers to a network of 150+ OEMs around the world",
+    "publisher": "Fluxco",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   },
   {
@@ -2002,6 +3008,41 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "Brent Whitehead and Matt Lohstroh were students at Texas A&M when they welded their first data centers in 2019.",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "In 2019, Brent Whitehead and Matt Lohstroh were Texas A&M students welding their first data centers.",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To develop and build its own AI data centers and to make more of its factory-built parts. The page does not say how much of the money is equity.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "With this new funding, Giga will accelerate the development and construction of its AI data center portfolio and scale manufacturing capacity of its factory-built infrastructure lines.",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-09"
+   },
+   "now": {
+    "value": "A 10-year lease of USD 1 billion on Project Clay, a 60 MW datacenter in Hunt County, Texas, due in spring 2027.",
+    "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
+    "said": "Giga Energy Inks 10-Year, $1B Lease on Project Clay, a 60MW AI Data Center in Hunt County, TX ... The data center campus will be ready for service in spring 2027.",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-17"
    }
   },
   {
@@ -2067,6 +3108,30 @@
      "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
+   },
+   "buys": {
+    "value": "To make faster grid power for AI a trade of its own, by growing its Energize software.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "The new capital will establish Power Acceleration as a new category for delivering power to the Al economy, anchored by continued expansion of GridCARE Energize™",
+    "publisher": "Future Energy Ventures, an investor in the company, carrying its release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-15"
+   },
+   "now": {
+    "value": "With Portland General Electric it opened a path to over 400 MW in Hillsboro, Oregon, the first 80 MW due in 2026; no page read says that it arrived.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market - unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026.",
+    "publisher": "Future Energy Ventures, an investor in the company, carrying its release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-15"
    }
   },
   {
@@ -2131,6 +3196,17 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   },
+   "background": {
+    "value": "James McWalter was the first employee of an AI startup that Google bought; Charles Bai led AI efficiency at Meta.",
+    "url": "https://www.paces.com/about",
+    "said": "Our founders, James McWalter and Charles Bai, have built multiple data-intensive software companies. James was employee #1 at a Google-acquired AI startup, Charles led AI efficiency and sustainability at Meta.",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -2174,13 +3250,24 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "It says its software runs on 4 GW of generation in commercial use; the page does not say how much of that is in the United States.",
+    "url": "https://www.splight.com/",
+    "said": "4 GW Generation capacity with Splight DCM deployed in live commercial environments",
+    "publisher": "Splight",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   },
   {
    "name": "ThinkLabs AI",
    "part": "Site finders and grid connection",
    "not_given": {
-    "raised": "its news page links the 2026 Series A only to the press and to globenewswire.com, shut to us; energyimpactpartners.com shuts our reader out",
     "people": "home, news and careers pages",
     "place": "home, news and careers pages"
    },
@@ -2229,15 +3316,39 @@
     }
    },
    "raised": {
-    "value": "USD 28 million Series A, led by Energy Impact Partners; its page gives no day",
+    "value": "USD 28 million, its Series A",
     "url": "https://thinklabs.ai/about",
     "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
     "publisher": "ThinkLabs AI",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower 1p",
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "background": {
+    "value": "Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova.",
+    "url": "https://thinklabs.ai/",
+    "said": "Josh founded ThinkLabs after more than 20 years in clean tech and grid modernization. He previously founded and led Opus One Solutions, rated the #1 grid DERMS by Guidehouse, and served as General Manager of Grid Orchestration at GE Vernova.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "With Duquesne Light it screened connection requests on 6 feeders; the step from base case to screened violations took under 60 seconds.",
+    "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+    "said": "6 DLC feeders in Phase 1 ... violations in under 60 seconds.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-17"
    }
   },
   {
@@ -2289,6 +3400,29 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-18"
+   },
+   "background": {
+    "value": "Seyed Madaeni was digital chief at Fluence, the battery firm, and before that chief executive of AMS.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "Before founding Verse, he was Chief Digital Officer at Fluence ... Before that, he was CEO of AMS",
+    "publisher": "Norrsken VC, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To develop its product, bring on more than 100 sites within 12 months and manage more batteries.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "The funding will support continued product development and deployment as the company scales to meet growing demand, onboard more than 100 additional sites over the next 12 months, and expand the battery capacity managed through its platform.",
+    "publisher": "Norrsken VC, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
     },
     "as_of": "2026-06-18"
@@ -2376,6 +3510,141 @@
      "by": "second reader, aipower gas_young",
      "day": "2026-12-24"
     }
+   },
+   "priced": {
+    "value": "USD 30.9 billion after the money, by the first closing of its Series F",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-17"
+   },
+   "background": {
+    "value": "Chase Lochmiller was a partner at Polychain Capital, a crypto fund; Cully Cavness was a finance vice president at an oil company.",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "CHASE LOCHMILLER CEO & CO-FOUNDER Chase was previously a GP at Polychain Capital ... CULLY CAVNESS PRESIDENT & CO-FOUNDER Cully was previously VP of Finance at an oil exploration and production company.",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To grow the work it has and to build AI datacenters of its own.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "the additional capital will help Crusoe scale its existing programs and support the build out of its own AI factories",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-17"
+   },
+   "now": {
+    "value": "It says it has more than 6 GW under contract and over 40 GW in its pipeline, on the day it told that its Wyoming site was sold.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+    "said": "With more than 6 GW contracted and over 40 GW in our pipeline",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-06"
+   }
+  },
+  {
+   "name": "Rune",
+   "part": "Buyers and builders",
+   "not_given": {
+    "raised": "its home page and Lowercarbon's page name investors and give no sum; only the press tells the Series A",
+    "people": "its home and careers pages and Lowercarbon's page"
+   },
+   "problem": {
+    "value": "Solar and wind farms make power that the grid cannot take, while computing needs more and more of it.",
+    "url": "https://lowercarbon.com/company/rune-energy/",
+    "said": "Solar and wind farms make more energy than the grid can handle. This surplus just goes to waste, even as the energy needs of computing are blowing up.",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Small data centers placed at solar plants and wired to the plant's own direct current, so that they need no transformer.",
+    "url": "https://www.rune.energy/",
+    "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. ... Native 1500V DC on the plant bus ... Power electronics stack, skip transformers",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founders": {
+    "value": "William Layden and Varun Palivela",
+    "url": "https://lowercarbon.com/company/rune-energy/",
+    "said": "WILLIAM LAYDEN CO-FOUNDER & CEO ... VARUN PALIVELA CO-FOUNDER & CTO",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://lowercarbon.com/company/rune-energy/",
+    "said": "Founded: 2023",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Mountain View, California",
+    "url": "https://www.rune.energy/",
+    "said": "480 Ellis St, Mountain View, CA 94043",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "background": {
+    "value": "William Layden led SoftBank Energy's work on datacenters run on clean power; Varun Palivela designed chips at Qualcomm, Nuvia and Arm.",
+    "url": "https://lowercarbon.com/company/rune-energy/",
+    "said": "Prior to Rune, William led development of SoftBank Energy’s clean power data center model ... leading firms including Qualcomm, Nuvia, and Arm",
+    "publisher": "Lowercarbon Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    }
+   },
+   "now": {
+    "value": "Its page says 80 MW or more of power is under contract, and names no customer or site.",
+    "url": "https://www.rune.energy/",
+    "said": "Contracted power 80 MW+",
+    "publisher": "Rune",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   }
  ]

@@ -19,7 +19,7 @@ permit,state,route,received,issued,days,company,county,turbine,units,mw
 176995,issued,standard,2024-07-24,2024-07-31,7,Engie North America Inc.,Nueces,Siemens SGT6-8000H,3,930
 177232,issued,standard,2024-08-15,2024-08-19,4,Fort Worth Power Core LLC,Tarrant,SGT-800,1,62
 177380,issued,major source review,2024-08-29,2025-10-29,426,"SL Energy Power Plant I, LLC",Lee,SGT6-9000HL,2,1240.2
-177473,issued,case by case,2024-09-09,2025-03-17,189,"Entergy Texas, Inc.",Liberty,Mitsubishi MHI 501JAC,1,460
+177473,issued,major source review,2024-09-09,2025-03-17,189,"Entergy Texas, Inc.",Liberty,Mitsubishi MHI 501JAC,1,460
 177533,issued,standard,2024-09-13,2024-09-19,6,Fort Worth Power Core LLC,Tarrant,SGT-800,1,62
 177854,issued,standard,2024-10-10,2024-11-04,25,Wattbridge Texas LLC,Galveston,GE LM6000,8,400
 178462,issued,major source review,2024-12-03,2025-09-24,295,"Luminant Generation Company, LLC",Ward,GE H-Class 7HA.03,2,833

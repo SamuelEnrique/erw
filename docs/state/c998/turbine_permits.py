@@ -6,8 +6,10 @@
 LIST.xlsx is https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx (version 2026.10.7, fetched once on 24 December 2026; robots.txt allows the path, and the
 agency's linking policy calls its content public domain and asks to be acknowledged). It lists turbine projects of 20 MW or more that make electricity, for any use: utilities and plants
 that sell to the grid stand in it beside datacenters'. Reciprocating engines are not in it.
-Route: "standard" where the list marks S; "major source review" where it gives a PSD number; "case by case" where it gives neither or only a nonattainment number.
-Days: issue date less the date received. A row whose dates are not plain dates (renewals, amendments, splits) has no days and is left out of every median, and the count of such rows is printed.
+Route: "standard" where the list marks S; "major source review" where it gives a PSD number or a nonattainment
+number (N#); "case by case" where it gives neither.
+The list is not complete: Fermi America's Project Matador (issued 25 February 2026, 208 days after it was received) and Pacifico's GW Ranch are not on it.
+Days: issue date less the date received, which is not the whole wait: preparing the application comes before, and a received date can be set again. A row whose dates are not plain dates (renewals, amendments, splits) has no days and is left out of every median, and the count of such rows is printed.
 Among those rows is one datacenter's: Abilene DC 1, LLC, 360 MW, standard, received 15 August 2024 and issued 21 August 2024 (6 days), amended in January 2025 (11 days).
 A permit that stands in both the pending and the issued sheet counts as issued."""
 import csv
@@ -33,7 +35,7 @@ def rows(path):
             no = clean(r[0])
             if not no[:1].isdigit():
                 continue
-            route = "standard" if clean(r[2]) == "S" else "major source review" if clean(r[1]) else "case by case"
+            route = "standard" if clean(r[2]) == "S" else "major source review" if clean(r[1]) or clean(r[2]).startswith("N") else "case by case"
             rec, iss = r[3], r[4]
             plain = isinstance(rec, dt.datetime) and (isinstance(iss, dt.datetime) or state == "pending")
             yield {"permit": no, "state": state, "route": route, "received": rec.date() if isinstance(rec, dt.datetime) else None, "issued": iss.date() if isinstance(iss, dt.datetime) else None,

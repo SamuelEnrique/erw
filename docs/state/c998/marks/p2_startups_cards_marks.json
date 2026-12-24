@@ -1,0 +1,462 @@
+{
+ "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+ "day": "2026-12-24",
+ "marks": {
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.now": {
+   "mark": "right",
+   "why": "right as far as it goes, but the same page says Antora already commissioned a 5 GWh system in Big Stone City, South Dakota, this year: a running unit, which the cell should say"
+  },
+  "k23.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k33.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k33.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k21.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.now": {
+   "mark": "right",
+   "why": "right; the factory is a chosen building under renovation, mass production planned for late 2027"
+  },
+  "k41.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k23.buys": {
+   "mark": "right",
+   "why": "right for its day; the page's 'early next year' is early 2026, and the release of 2026-11-19 has hundreds of contractors on the Oak Ridge site"
+  },
+  "k35.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.buys": {
+   "mark": "right",
+   "why": "right; the page's title also names the purchase of Propell, and USD 225 million of the USD 1 billion buys shares from existing holders"
+  },
+  "k25.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.solution": {
+   "mark": "wrong",
+   "why": "the page gives no stage at all: the words laboratory, prototype and test are nowhere on it, so 'at the laboratory stage' is the writer's inference; the page says only 'Up to 85% cheaper, through more efficient use of catalyst' and shows no test, product or customer behind it (it also names ethanol as a fuel)"
+  },
+  "k15.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.now": {
+   "mark": "right",
+   "why": "right; the release of 9 December, read, says first power by 2030 and first nuclear power by 2032"
+  },
+  "k34.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k27.now": {
+   "mark": "right",
+   "why": "right; the October release says 2027, read. The page also says a first criticality in June 2026"
+  },
+  "k17.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k28.now": {
+   "mark": "right",
+   "why": "right; the page adds that the supply agreement is still being negotiated and that ground was broken in April 2026"
+  },
+  "k26.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": "right as worded; Latitude Media speaks of a later Series G of about USD 250 million, to expand factory capacity, seen in a search result and not opened; the company's newsroom shows no release of it"
+  },
+  "k36.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k38.now": {
+   "mark": "right",
+   "why": "right; the page is of 2026-07-21, and one search found no signed lease since"
+  },
+  "k20.now": {
+   "mark": "wrong",
+   "why": "the page says pilot facility, not pilot plant, and its own page on it (tar.com/terminal-one) says Terminal One near Odessa is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; no running power plant is claimed. The home page also calls its deployment ongoing, and The Next Web (2026-09-10) reports a project of several hundred megawatts for a data center customer in Texas it does not name"
+  },
+  "k8.background": {
+   "mark": "wrong",
+   "why": "the page gives Joshua Persky over 20 years in product engineering, prototyping and manufacturing scale-up, and says he has built multiple fuel cell products; it does not say he made fuel cell products for over 20 years"
+  },
+  "k24.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "wrong",
+   "why": "The page says only that the firm is 'currently building its research lab in Oxford'; it does not say that no unit is sold. Write: building its research laboratory in Oxford; the page names no customer and no unit."
+  },
+  "k39.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.now": {
+   "mark": "right",
+   "why": "Right of its own page, which also claims 40,000+ fleet operating hours; SiliconANGLE (16 September 2026) says a unit stands at a 200 MW solar plant in Texas."
+  },
+  "k2.now": {
+   "mark": "wrong",
+   "why": "A later page answers it: the first firing of the core took place on 21 November 2026 (AVweb, 23 November 2026, https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/). It is a test of a prototype core; the whole engine is still to be built and tested, and first deliveries are targeted for mid-2027."
+  },
+  "k31.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k40.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k41.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k41.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k13.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k13.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k40.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k25.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k19.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k34.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.now": {
+   "mark": "wrong",
+   "why": "The page does not call it the firm's first large unit, and 25 MW is the whole temporary supply, not a unit: about 9 MW comes from the grid (7 firm, 2 flexible), batteries of 12 MW and 60 MWh and onsite generation give the rest. Write: it is deploying an 18-month hybrid supply of 25 MW, grid power included, at an industrial campus in Southern California for a manufacturer with an early 2027 deadline."
+  },
+  "k41.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k17.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.now": {
+   "mark": "right",
+   "why": "Right; Giga is the owner that leases it out, to an undisclosed AI cloud provider, and it broke ground in July 2026."
+  },
+  "k26.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k26.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k18.now": {
+   "mark": "wrong",
+   "why": "The page does not say 'of the first': commissioning of the 5 GW across several campuses 'will commence in 2026 and extend into 2027'. Write: start-up was to begin in 2026 and run into 2027; no page read says that it has begun."
+  },
+  "k23.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.now": {
+   "mark": "wrong",
+   "why": "The 99.2% is a figure of March 2026 ('In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months'), not of 16 December 2026, the day of the page. Write: by March 2026 it had been available 99.2% of the time over its first seven months."
+  },
+  "k37.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k20.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.background": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

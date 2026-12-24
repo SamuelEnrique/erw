@@ -1,0 +1,690 @@
+{
+ "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "Right. The slide puts about USD 500 million in the table against USD 408 million owed on 30 September 2026."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Right, though the page calls it Atlas's first behind-the-meter project and names neither the 120 MW nor the buyer; the match with the April contract is by its being the first such project and by its timing."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "The multiple is not of the venture's yearly EBITDA: the footnote says it is the implied repurchase price divided by the 'JV partner proportional EBITDA', the partner's own share. Read as written the cell about doubles the price. The seventh year (July 2033), 2.3x in year 8 and 0.0x in year 11 stand. Mend: '... falling from 2.3 times the partner's own share of yearly EBITDA in year 8 to nothing in year 11'."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "Right as of its date. Liberty's releases for the second and third quarters of 2026 do not mention Vantage or the 400 MW."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "Right as of its date. Liberty's releases for the second and third quarters of 2026 do not mention the 330 MW, and no page read says the final contract was signed."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "Right by the page. The press, citing the Financial Times, names Anthropic and 1.7 GW of Caterpillar generators; that was seen in search results only, not opened."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The facts themselves stand on the page (direct to the ERCOT grid; GE Vernova gas turbines for backup power). Mend: date it 2026-01 and write 'as of January 2026'."
+  },
+  "e14.state": {
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The 75% delivered line stands on the page with no date of its own. Mend: 'Oracle's undated page, whose footer says January 2026, says 75% of the capacity was delivered'; do not call it the state on 24 December 2026."
+  },
+  "e15": {
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The facts themselves stand on the page (its own on-site power system, a microgrid of reciprocating engines, 10 buildings on 1,200 acres). Mend: date it 2026-01 and write 'as of January 2026'."
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "The page's own footer says all its information is current as of January 2026 and that Oracle does not update it, so it does not speak for 24 December 2026. The page does speak in the future and gives no megawatts, but it does carry a date, January 2026. Mend: 'as of January 2026 the page spoke of the campus and its power in the future and gave no megawatts and no start date'."
+  },
+  "e16": {
+   "mark": "right",
+   "why": "Right. The notice gives the Abilene address; that it is the data center comes from the agency's list, 'Longhorn Data Center'."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "Right. The same page puts the plant at up to 140 MW, where the board's release says 120 MW."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "Right. One search found no decision; the board's release of 19 November 2026 approves another PowerConneX plant, Ashville, 800 MW, and does not name this one."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": "Right. The day, 17 August, comes from the file's name (8.17); the sheet carries no date and sits in the city's October 2026 folder."
+  },
+  "e22": {
+   "mark": "wrong",
+   "why": "The order was not pending before the commission: item 13 of the agenda says staff 'has issued 42 agreed Orders since the last report, and they should be added to the minutes', and MZX's, No. 7739 26, is number 41 on that list (the Memphis Flyer reported it as made by 3 August 2026). With the two columns pulled apart the rest stands: up to 69 temporary turbines since mid-2025, each to stop by its retirement date in Appendix A, none added after 15 July 2026, the 41 permanent turbines delayed by the supply chain. The page also says 13 of the 14 SMT-130 turbines may run past their 12-month limit, through 31 December 2026. Mend: 'Mississippi's environmental agency reported to its commission an agreed order it had issued, under which ...'."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": "Right as the brief words it. The brief sets the 'nearly 24 months' against an exemption for turbines on site 'less than twelve months', so it reads as the whole stay, not 24 months from September 2026; better to write 'nearly 24 months in all'."
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": "Right. The same passage says SpaceX is in talks to settle the matters through a single agreed order."
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": "Right. The draft adds that the guarantee ends if OpenAI reaches a set credit rating."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "wrong",
+   "why": "The date and the 13 months are wrong. 20 November 2026 is only the date of the cover memo that filed the backup papers for the commissioners' meeting. The staff's preliminary decision and draft permit were noticed on 15 April 2026 (TCEQ notice 181895-napd-english.pdf; published 23 April, as this file's technical review also records), about six months after the application of 17 October 2025. The 2,869 MW and 46 turbines stand. The file does not name Chevron. Mend: 'on 2026-04-15: ... staff gave notice of its preliminary decision that the permits be issued ..., six months after the application of 17 October 2025'."
+  },
+  "e26.state": {
+   "mark": "wrong",
+   "why": "No longer open: the commissioners approved the air permits on 16 December 2026, 14 months after the application (Energy News Beat, 17 December 2026, citing the Houston Chronicle and quoting Chevron's vice president of power solutions: https://energynewsbeat.co/ai/texas-approves-air-permits-for-chevrons-kilby-gas-plant-to-power-a-microsoft-data-center-off-the-grid/; Construction Review says the same). Chevron still speaks of advancing 'toward a final investment decision'."
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "wrong",
+   "why": "The two passages do not carry it. The 'annual escalation' is said only of additional base rent for tenant-requested scope changes on certain Fluidstack leases amended in July 2026. The '25-year sublease with contractual rent escalators' is the Abernathy joint venture's, whose 50.1% stake TeraWulf agreed in July 2026 to sell for about USD 530 million, so it is not a later lease of TeraWulf's. Mend: 'The report says the extra rent on some amended Fluidstack leases also rises yearly, without giving the size'."
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "wrong",
+   "why": "True as far as it goes, but the same page tells a later step: on 27 March 2026 a local group asked a Travis County court to undo the 25 February 2026 order and send the permit back; the case is pending with no substantive step since 14 May 2026. Say: issued 25 February 2026, just under 7 months after it was received, and challenged in court since 27 March 2026."
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "wrong",
+   "why": "The page is only the agenda. The commissioners approved the permits that day, 16 December 2026, 14 months after receipt, by Energy News Beat of 17 December 2026 (citing the Houston Chronicle, with Chevron's statement welcoming the decision): https://energynewsbeat.co/ai/texas-approves-air-permits-for-chevrons-kilby-gas-plant-to-power-a-microsoft-data-center-off-the-grid/ ; no page of the agency with the vote was found."
+  },
+  "e35": {
+   "mark": "wrong",
+   "why": "22 January 2025 is the date of an amendment, and the route is a standard permit. The Texas agency's own turbine list (version 2026.10.7) gives permit 177263, Abilene DC 1, LLC, code S, 360 MW: first received 15 August 2024 and issued 21 August 2024 (6 days); amendment received 11 January 2025 and issued 22 January 2025 (11 days). The page cited gives only the latest issuance date."
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": "Right as dated, 15 October 2025; whether the federal operating permit has since been issued was not found. The month-count and route of the permit under it are mended in e4."
+  },
+  "e36": {
+   "mark": "right",
+   "why": "By the notice's footnotes, which date the application July 2025; the notice gives no day."
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": "About 8 months rests on the groups' July 2025. Groups appealed the permit on 9 April 2026 (selc.org): worth adding."
+  },
+  "e37": {
+   "mark": "wrong",
+   "why": "The installation dates stand in the court's section 'Factual Allegations', taken from the complaint (Doc. 1 at 21) and assumed true at this stage: they are the suing groups' account and the cell must say so. The agency's letter was also conditional (mobile, and meant to stay less than twelve months). Say: by the complaint, xAI and MZX Tech put the turbines in between 1 August and 18 December 2025."
+  },
+  "e37.state": {
+   "mark": "wrong",
+   "why": "The count of at least twenty-seven turbines on 7 April 2026 is the complaint's, not the court's. And the cell leaves out the holding: on 30 October 2026 the court found, on the facts as alleged, that the turbines are not mobile sources, that the state's letter is not consistent with Mississippi's own plan, and that the plant was not and is not exempt from a permit."
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": "Between 5 and 6 months, since the notice gives only the month."
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": "The final permit file itself cannot be opened (its host's robots file refuses), so the day of issue is not known; comments closed 13 November 2026, so it was issued after that."
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": "The page is the applicant's own brief; the state's page confirms it: 'New Source Review Application (received 4/27/26)', https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/ . Better to cite that."
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": "Notice of 21 December 2026 speaks of a public hearing still to come."
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43": {
+   "mark": "wrong",
+   "why": "The filing of 24 March 2026 did not stand: this page says Will-Power withdrew it at the 7 April 2026 conference and filed an amended application on 7 May 2026. 'First' is the applicant's own word. Say: Will-Power filed on 24 March 2026, withdrew, and filed again on 7 May 2026; it calls itself the first to file such a contract."
+  },
+  "e43.state": {
+   "mark": "wrong",
+   "why": "The page's headline is left out: on 24 November 2026 the state's Division of Public Utilities recommended approval, with conditions. The clock is wrong too: by the commission's order of 10 April 2026 the first filing is deemed withdrawn and the law's 60 days do not start until the amended application; on 8 July 2026 it said it would take no further action until a party asks, all parties having agreed to wait until the applicant completes its filing; the last exhibits came 23 November and reply comments 8 December 2026. The docket page lists no decision on 24 December 2026."
+  },
+  "e44": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45": {
+   "mark": "wrong",
+   "why": "The law says more on who may use it: the microgrid's plant must be 'dedicated to primarily serving the persons connected either directly or indirectly through business affiliates to the construction and installation' of the microgrid. The cell reads as if any person could buy from any third party's plant of 20 MW. Add that limit."
+  },
+  "e45.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e46": {
+   "mark": "right",
+   "why": "By the law's words. Two conditions worth adding: the seller registers with the commission, and the contract itself goes to the commission for approval."
+  },
+  "e46.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48.state": {
+   "mark": "right",
+   "why": "True but not whole: the draft's second branch covers up to four customers with at least 100 MW together, and an alternate version limits it to new demand. No later version found."
+  },
+  "e49": {
+   "mark": "right",
+   "why": "The bill's page gives only 'private use electrical networks'; the words 'not be deemed a public utility' stand in its text, https://legis.la.gov/Legis/ViewDocument.aspx?d=1457588 (as introduced; amended since)."
+  },
+  "e49.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50.state": {
+   "mark": "wrong",
+   "why": "The governor signed it: the Oklahoma Senate's release of 15 May 2025 says Governor Stitt signed Senate Bill 480 on Wednesday (14 May 2025), to take effect 1 July 2025: https://accessible.oksenate.gov/press-releases/governor-signs-senator-greens-behind-meter-bill-boost-economic-development . The state is done, not open."
+  },
+  "e51": {
+   "mark": "right",
+   "why": "The act covers new data centers, crypto mines and AI facilities adding 75 MW or more after 1 July 2026."
+  },
+  "e51.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e53": {
+   "mark": "right",
+   "why": ""
+  },
+  "e53.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e54": {
+   "mark": "right",
+   "why": ""
+  },
+  "e54.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e55": {
+   "mark": "right",
+   "why": ""
+  },
+  "e55.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e56": {
+   "mark": "right",
+   "why": "The prospectus is dated 30 September 2025. Its 1.1 GW includes about 200 MW from the grid."
+  },
+  "e56.state": {
+   "mark": "wrong",
+   "why": "600 MW reserved at the end of 2027 is right, but 'about half as much' divides unlike by unlike: the first 1.1 GW included about 200 MW from the grid (the prospectus says so), while 600 MW is its own power only; the same slide shows a further 325 MW available in 2027, up to 925 MW if all is contracted. Own power against own power is about 900 against 600, two thirds."
+  },
+  "e57": {
+   "mark": "right",
+   "why": ""
+  },
+  "e57.state": {
+   "mark": "right",
+   "why": "The page adds that more than half of Microsoft's capacity there is expected by the end of 2026, and that Bloom's generation is already online."
+  },
+  "e58": {
+   "mark": "right",
+   "why": ""
+  },
+  "e58.state": {
+   "mark": "wrong",
+   "why": "Not the latest: on 17 December 2026 Blue Energy said first gas power in 2028 and first nuclear power in 2030, so the gas date is again the one told in October 2025. Give the August word (2030 and 2032) and then the December one."
+  },
+  "e59": {
+   "mark": "right",
+   "why": ""
+  },
+  "e59.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e60": {
+   "mark": "right",
+   "why": ""
+  },
+  "e60.state": {
+   "mark": "right",
+   "why": "The page does not say when it began to run."
+  },
+  "e61": {
+   "mark": "right",
+   "why": ""
+  },
+  "e61.state": {
+   "mark": "right",
+   "why": "The slide says the second half of 2026: put it in the cell."
+  },
+  "e62": {
+   "mark": "right",
+   "why": "Right as announced on that day; see e31.state for what followed."
+  },
+  "e62.state": {
+   "mark": "wrong",
+   "why": "Out of date though the page is unchanged: Nscale said on 9 December 2026 that it was beginning a managed ramp-down of work at Monarch while project finance is not secured, expected in the first quarter of 2027 (its statement quoted at https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ ), and the Microsoft letter of intent reportedly fell through over the summer, with Anthropic taking about 460 MW (https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/ ). Press, not filings."
+  },
+  "e63": {
+   "mark": "right",
+   "why": ""
+  },
+  "e63.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e64": {
+   "mark": "right",
+   "why": ""
+  },
+  "e64.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e65": {
+   "mark": "right",
+   "why": ""
+  },
+  "e65.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e66": {
+   "mark": "right",
+   "why": "Right as announced on that day; see e35.state."
+  },
+  "e66.state": {
+   "mark": "wrong",
+   "why": "Something later did change it: work is being paused since 9 December 2026 for want of finance, and Microsoft, whose 1.35 GW is the lower half of the ratio, reportedly walked away in the summer of 2026; Anthropic is reported for about 460 MW. Keep the pair only as the plan of March 2026."
+  },
+  "e67": {
+   "mark": "right",
+   "why": "The page's 5 GW is delivered by gas, batteries and up to 750 MW of solar together, and 7.65 GW is what is permitted, not what will be built."
+  },
+  "e67.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e68": {
+   "mark": "right",
+   "why": ""
+  },
+  "e68.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e69": {
+   "mark": "right",
+   "why": ""
+  },
+  "e69.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e70": {
+   "mark": "right",
+   "why": ""
+  },
+  "e70.state": {
+   "mark": "wrong",
+   "why": "The turbine core was fired for the first time on Saturday 21 November 2026 at the Colorado Air and Space Port (AVweb, 23 November 2026, https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/), so 'whether it was fired is not told' is no longer so; still open are the further core tests, the whole engine, and the first deliveries, targeted for mid-2027."
+  },
+  "e71": {
+   "mark": "right",
+   "why": ""
+  },
+  "e71.state": {
+   "mark": "right",
+   "why": "Right of the company's page. Traded.co, citing Bisnow, gives USD 155 million of equity and USD 310 million of debt (https://traded.co/vc/articles/giga-energy-raises-465m-series-b-including-155m-in-equity-led-by-civ/)."
+  },
+  "e72": {
+   "mark": "right",
+   "why": ""
+  },
+  "e72.state": {
+   "mark": "right",
+   "why": "right; since then the test unit reached first criticality at Idaho National Laboratory (release of 2026-12-16), deliveries still planned for 2028"
+  },
+  "e73": {
+   "mark": "right",
+   "why": ""
+  },
+  "e73.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e74": {
+   "mark": "right",
+   "why": ""
+  },
+  "e74.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

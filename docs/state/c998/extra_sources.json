@@ -18,10 +18,10 @@
    "CODES: Permit information - N# = Nonattainment area permit; S = Standard Permit"
   ],
   "claims": [
-   "Counted by docs/state/c998/turbine_permits.py from the list's own dates, plants for any use: of the turbine permits issued in Texas from 2024 to 7 October 2026 with plain dates, 32 standard ones took a median of 19.5 days (2 to 44), 14 that went through major source review took a median of 342 (212 to 883), and 5 case by case took a median of 162 (18 to 293).",
+   "Counted by docs/state/c998/turbine_permits.py from the dates on the agency's list, plants for any use: of the permits on it issued from 2024 to 7 October 2026, 32 standard ones were issued a median of 19.5 days after they were received (2 to 44), 15 that went through major source review a median of 328 days (189 to 883), and 4 case by case a median of 159 (18 to 293). Counted again by a second reader with other code.",
    "One developer, Fort Worth Power Core, holds 14 of the 32 standard permits; the other 18 took a median of 16 days (2 to 37).",
-   "On 7 October 2026 eleven standard applications were pending, for a median of 37 days (14 to 103); no standard application received after 10 July 2026 had been issued, and the last standard permit was issued on 29 July 2026. The list gives no reason.",
-   "The list holds turbines only, not reciprocating engines, and does not say what each plant is for. A permit is not a plant."
+   "On 7 October 2026 eleven standard applications were pending, for a median of 37 days (14 to 103); no standard application received after 10 July 2026 had been issued, and the last standard permit was issued on 29 July 2026. The list gives no reason: a governor's letter of 21 September 2026 paused datacenter work, 54 days later, and only four of the eleven had by 7 October waited longer than the longest standard permit took.",
+   "The list holds turbines at projects of 20 MW or more, not reciprocating engines, and does not say what each plant is for. It is not complete: Project Matador (208 days, major source) and GW Ranch are not on it. Received to issued is not the whole wait, and a permit is not a plant. The list is of 7 October 2026: review of datacenters' permits has since resumed."
   ]
  }
 ]
