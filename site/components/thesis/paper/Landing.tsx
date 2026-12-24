@@ -27,7 +27,7 @@ const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generat
 const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" } };
 const low = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 /** The head of a thesis's part of the page: its name, how far it is, and what a reader needs before its figures. */
-const Flag = ({ to, title, state, says }: { to: string; title: string; state: string; says: string }) => <header className="flag"><h2><Link href={to}>{title}</Link></h2><p className="state">{state}</p><p className="note">{says}</p></header>;
+const Flag = ({ to, title, state, says }: { to: string; title: string; state: string; says: string }) => <header className="flag"><h2><Link href={to}>{title.split(/(?<=:) /).map((q) => <span key={q} className="turn-here">{q} </span>)}</Link></h2><p className="state">{state}</p><p className="note">{says}</p></header>;
 /** a sector's place in the index: "the grid" stands under G */
 const sector = (s: string) => s.replace(/^the /, "").toLowerCase();
 /** the publisher and the series behind a table's line, in words */
@@ -78,7 +78,8 @@ export function Landing({ children }: { children: ReactNode }) {
           <div>
             <p className="deck">{w.deck}</p><p className="deck" style={{ marginTop: 14 }}>{w.not_advice}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
-            <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources</p>
+            <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources. {w.sample.closed}</p>
+            <p className="note also-draft">{w.sample.also[0]} <Link href={SECOND}>{g.title}</Link>{w.sample.also[1]}</p>
             <nav className="way-in" aria-label={w.sample.inside}><p className="note">{w.sample.inside}</p><ul>{s.niche.inside.map((i) => <li key={i.to}><Link href={to(i.to)}>{i.name}</Link></li>)}</ul></nav>
             <div className="follow" id="traced"><h2 className="subhead">{w.trail.head}</h2><p className="body">{w.trail.deck}</p><p className="body">{w.trail.missing}</p></div>
           </div>
@@ -95,6 +96,7 @@ export function Landing({ children }: { children: ReactNode }) {
           <Tale wide={4} to={to("unknown")} name={name.unknown} head={s.unknown.head}><ul className="due">{s.unknown.calendar.of.filter((q) => c.unknown.first.includes(q.when)).map((q) => <li key={q.text}><b>{q.when}</b><T s={q.text} base={SAMPLE} /></li>)}</ul><p className="note" style={{ marginTop: 10 }}><Link href={to("unknown")}>{c.unknown.rest}</Link></p></Tale>
           <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six three">{s.believe.of.map((q, i) => ({ ...q, i })).filter((q) => c.believe.show.includes(q.i)).sort((q, z) => c.believe.show.indexOf(q.i) - c.believe.show.indexOf(z.i)).map(({ i, ...q }) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div><div><dt>{c.believe.due}</dt><dd><T s={q.due[0].toUpperCase() + q.due.slice(1)} base={SAMPLE} /></dd></div></dl></li>)}</ol><p className="note" style={{ marginTop: 8 }}><Link href={to("believe")}>{c.believe.rest}</Link></p></Tale>
         </div>
+        <p><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
       </section>
       <section className="band flagged" aria-label={g.title}>
         <Flag to={SECOND} title={`${w.sample.second}: ${g.title}`} state={`${two.written}, ${two.count} sources`} says={x.state} />
@@ -114,13 +116,12 @@ export function Landing({ children }: { children: ReactNode }) {
       <section className="band" id="niches" aria-label={w.niches.kicker}>
         <div className="cols c-75" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
         <div className="index">{[...TABLE].sort((x, y) => sector(x.label).localeCompare(sector(y.label))).map((t) => {
-          const own = WRITTEN[t.id], rest = t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).slice(0, 2);
+          const own = WRITTEN[t.id], rest = t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).slice(0, w.niches.most);
           return <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3><p>{own ? <><Link href={own.to}>{own.niche}</Link> <i>{own.to === SAMPLE ? w.niches.written : w.niches.draft}</i>; </> : null}{rest.map((q, i) => (i || own ? low(q) : q)).join("; ")}</p></section>; })}</div>
       </section>
       <section className="band" aria-label={w.not.kicker}>
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>
-        <dl className="limits">{w.not.of.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className="body">{t ?? facts}</dd></div>)}</dl>
-        <p className="end"><Link href={SAMPLE} className="open">{w.sample.open}</Link><span className="note">{w.end}</span></p>
+        <dl className="cols c-57 rely">{w.not.of.map((side, i) => <div key={i}>{side.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className={i ? "body" : "deck"}>{t ?? facts}</dd></div>)}</div>)}</dl>
       </section>
       <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</section>
     </News>

@@ -614,3 +614,18 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .under-it { margin-top: 12px; max-width: 42em; } .np .belief[data-key] h3 { color: var(--cardinal); } .np .co-place, .np .ledger td { hyphens: manual; }
 /* session 44041: the sum a visitor can change, on the front page */
 .np .try-it { margin-top: 34px; border-top: 1px solid var(--hair); padding-top: 12px; } .np .try-it h3 { max-width: 26em; } .np .try-it > .body { margin: 8px 0 20px; max-width: 40em; }
+
+/* chain 1002 (session 44043): the front page after its sixth reading */
+.np .slide-mark { grid-column: 1 / -1; position: relative; display: block; height: 22px; margin-top: -4px; font-size: 13px; color: var(--cardinal); --x: calc(6px + (100% - 12px) * var(--at)); padding-left: calc(var(--x) + 8px); white-space: nowrap; }
+.np .slide-mark[data-left] { padding-left: 0; padding-right: calc(100% - var(--x) + 8px); text-align: right; } .np .slide-mark i { position: absolute; left: calc(var(--x) - 1px); top: -15px; height: 34px; border-left: 2px solid var(--cardinal); pointer-events: none; }
+.np .rely { margin: 0; } .np .rely dt { font-family: var(--font-serif); } .np .rely dd { margin: 6px 0 0; } .np .rely > div > div + div { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--hair); }
+.np .flagged .flag h2 { font-size: 34px; line-height: 1.1; } .np .pair p { gap: 0 16px; } .np .also-draft { margin-top: 6px; } .np .way-in a { text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: 3px; } .np .way-in a:hover { text-decoration-color: var(--cardinal); }
+@media (min-width: 900px) { .np .front > div:has(> .follow) { display: flex; flex-direction: column; } .np .front > div > .follow { margin-top: auto; } .np .flag .turn-here { display: inline; } }
+@media (max-width: 899px) { .np .cols > .tale { grid-column: 1; } .np .flagged .flag h2 { font-size: 29px; } .np .front > div > p.also-draft { margin: -20px 0 26px !important; } .np .terms[data-slim] .answer { position: static; } }
+
+/* chain 1002 (session 44043): the gas report after its sixth reading */
+.np .split-reach { font-size: 15px; font-weight: 600; margin: 20px 0 5px !important; } .np .split-reach::after { content: ""; display: block; height: 7px; margin-top: 5px; border: 1.5px solid var(--ink); border-bottom: 0; }
+.np .belief .when { font-size: 14px; line-height: 1.45; margin-top: 8px; } .np .belief .when[data-soon] { font-weight: 600; color: var(--cardinal); } .np .belief .on { font-size: 14px; line-height: 1.45; margin-top: 10px; } .np .belief .on b { font-weight: 600; }
+.np .cal-row[data-lead] p b { color: var(--cardinal); }
+@media (min-width: 900px) { .np .split[data-inside] .part { height: 96px; } .np .split-under[data-inside] { display: none; } .np .split[data-inside] .part > p { padding: 10px 12px; font-size: 14px; } .np .split[data-inside] .part > p .fig { font-size: 22px; margin-top: 2px; } .np .split[data-inside] a { color: inherit; } }
+@media (max-width: 899px) { .np .split[data-inside] .part > p { display: none; } .np .split[data-inside] .part { height: 62px; } }

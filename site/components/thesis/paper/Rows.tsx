@@ -98,12 +98,13 @@ export function Income({ rows }: { rows: { name: string; v: number; say: string 
 
 const PART: Record<string, CSSProperties> = { grey: { background: "var(--grey)" }, ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-ink": { background: "#FFFFFF", border: "1.5px solid var(--ink)", borderLeft: 0 }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
 /** One bar cut in parts, each named under itself; on a phone, in a list under the bar. */
-export function Split({ parts, name = "split", base, within }: { within?: boolean; base?: string; parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
+export function Split({ parts, name = "split", base, within, inside, reach }: { inside?: boolean; reach?: { n: number; say: string }; within?: boolean; base?: string; parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
   const all = parts.reduce((a, p) => a + p.value, 0), w = (v: number) => `${(100 * v) / all}%`;
   return (
     <div>
-      <div className="split" data-scale={name}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && !p.color.startsWith("open") ? { borderLeft: "2px solid #FFFFFF" } : null), ...(within ? { color: p.color === "quiet" ? "var(--ink)" : "#FFFFFF" } : null) }}>{within ? <p><b>{p.name}</b><span className="fig">{p.says}</span></p> : null}</div>)}</div>
-      {within ? null : <><div className="split-under">{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} base={base} /></p>)}</div>
+      {reach ? <p className="split-reach" style={{ width: w(parts.slice(0, reach.n).reduce((a, p) => a + p.value, 0)) }}><Fig s={reach.say} /></p> : null}
+      <div className="split" data-scale={name} data-inside={inside ? 1 : undefined}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && !p.color.startsWith("open") ? { borderLeft: "2px solid #FFFFFF" } : null), ...(within || inside ? { color: p.color === "quiet" || p.color.startsWith("open") ? "var(--ink)" : "#FFFFFF" } : null) }}>{within || inside ? <p><b>{p.name}</b><span className="fig">{inside ? <FigT s={p.says} base={base} /> : p.says}</span></p> : null}</div>)}</div>
+      {within ? null : <><div className="split-under" data-inside={inside ? 1 : undefined}>{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} base={base} /></p>)}</div>
       <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? `1.5px solid var(--${p.color.slice(5)})` : undefined }} /><b>{p.name}</b><span><FigT s={p.says} base={base} /></span></p>)}</div></>}
     </div>
   );
@@ -213,13 +214,13 @@ export function Capacities({ groups }: { groups: { name: string; say?: string; o
 export function CompanyLedger({ groups }: { groups: { name: string; of: Company[]; planned?: boolean }[] }) {
   const size = (c: Company) => (c.runs ?? 0) + (c.builds ?? 0) + (c.plans ?? 0), all = groups.flatMap((g) => g.of), top = Math.max(...all.map(size));
   return (
-    <Fold n={all.length} rest={all.length - 2} what="companies" className="co-ledger"><div data-scale="capacities">{groups.map((g) => (
+    <Fold n={all.length} rest={all.length - 2} what="companies" say={`Show the notes on the other ${all.length - 2} companies`} className="co-ledger"><div data-scale="capacities">{groups.map((g) => (
       <section key={g.name} aria-label={g.name}><h3 className="subhead">{g.name}</h3>
         {[...g.of].sort((a, b) => (b.runs ?? 0) - (a.runs ?? 0) || size(b) - size(a)).map((c) => (
           <article key={c.name} className="co-line" data-lead={c.lead ? 1 : undefined}>
             <div><h4>{c.name}</h4><p className="note">{c.kind}</p></div>
             <div>{size(c) ? <div className="cap-bars" style={{ width: `${(100 * size(c)) / top}%` }}>{c.runs ? <Bar v={c.runs} top={size(c)} h={18} /> : null}{c.builds ? <Bar v={c.builds} top={size(c)} h={18} c={g.planned ? "open" : "cardinal"} /> : null}{c.plans ? <Bar v={c.plans} top={size(c)} h={18} c="open" end /> : null}</div> : null}
-              <p className="co-says">{c.says ? <FigT s={c.says} /> : null}</p></div>
+              <p className="co-says">{c.says ? <FigT s={c.says} /> : <span className="grey">no size found</span>}</p></div>
             <div data-deep={c.lead ? undefined : 1}><p><T s={c.line} /></p>{c.fields.map(([k, v]) => <p key={k}><span className="grey">{k}:</span> <T s={v} /></p>)}</div>
           </article>))}
       </section>))}</div></Fold>
@@ -256,13 +257,13 @@ export function CompanyTable({ name, of }: { name: string; of: Company[] }) {
 
 type Bars = { name: string; v: number; say: string; color: string; more?: { v: number; color: string }[] }[];
 export function Measure({ rows, of, name, filled }: { rows: Bars; of?: number; name: string; filled?: boolean }) {
-  const top = of ?? Math.max(...rows.map((r) => r.v));
+  const top = of ?? Math.max(...rows.map((r) => r.v + (r.more ?? []).reduce((a, q) => a + q.v, 0)));
   return <div data-scale={name}>{rows.map((r) => <div key={r.name} style={{ paddingBottom: 9 }}>
     <p style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 10, fontSize: 13, lineHeight: 1.35, paddingBottom: 3 }}><span>{r.name}</span><span style={{ whiteSpace: "nowrap" }}><Fig s={r.say} /></span></p>
     <div className={`track${of ? " whole" : ""}`} data-filled={filled ? 1 : undefined}><Bar v={r.v} top={top} c={r.color} h={16} />{r.more?.map((q) => <Bar key={q.v} v={q.v} top={top} c={q.color} h={16} end />)}</div>
   </div>)}</div>;
 }
-export type Belief = { claim: string; for: string[]; against: string[]; due: string; draw: { title: string; of?: number; rows: Bars } };
+export type Belief = { claim: string; for: string[]; against: string[]; due: string; soon?: boolean; on?: string; draw: { title: string; of?: number; rows: Bars } };
 /** The beliefs as one ruled table: the belief and its date, for, against, and the one measure it turns on. */
 export function Beliefs({ of }: { of: Belief[] }) {
   const list = (name: string, s: string[]): ReactNode => <div><p className="only">{name}</p><ul>{s.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>;
@@ -271,7 +272,7 @@ export function Beliefs({ of }: { of: Belief[] }) {
       <div className="belief heads" aria-hidden="true" data-heads="1"><span>The belief, and when its answer is due</span><span>What the record shows for it</span><span>What it shows against it</span><span>What it turns on</span></div>
       {of.map((b, i) => (
         <section key={b.claim} className="belief" aria-label={b.claim}>
-          <div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{b.claim}</h2><p className="due"><b>Due:</b> <T s={b.due} /></p></div>
+          <div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{b.claim}</h2><p className="when" data-soon={b.soon ? 1 : undefined}>Due <T s={b.due} /></p>{b.on ? <p className="on"><b>Who stands on it.</b> <T s={b.on} /></p> : null}</div>
           {list("What the record shows for it", b.for)}
           {list("What it shows against it", b.against)}
           <figure><figcaption className="note" style={{ paddingBottom: 7 }}>{b.draw.title}</figcaption><Measure {...b.draw} name={`belief ${i + 1}`} />
@@ -281,7 +282,7 @@ export function Beliefs({ of }: { of: Belief[] }) {
   );
 }
 
-export type Due = { from: string; to: string; when: string; text: string; kind: string };
+export type Due = { lead?: boolean; from: string; to: string; when: string; text: string; kind: string };
 const OPENS: [string, string] = ["var(--ink)", "A plant opens, or returns"], DECIDES: [string, string] = ["open", "A company decides, or a court hears"];
 const WHAT: Record<string, [string, string]> = { plant: OPENS, world: OPENS, decision: DECIDES, court: DECIDES };
 /** The calendar of answers: the question at the left, its months at the right. 2027 and the years after it are two panels, each
@@ -299,9 +300,9 @@ export function Calendar({ of, open }: { of: Due[]; open?: boolean }) {
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
         <i style={{ left: 0, width: `${A}%` }} /><i style={{ left: `${B0}%`, right: 0 }} /></div></div>
       {of.map((q, i) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
-        <div key={q.text} className="cal-row">
+        <div key={q.text} className="cal-row" data-lead={q.lead ? 1 : undefined}>
           <p><b>{q.when}</b><span><T s={q.text} /><span className="sr">, {WHAT[q.kind][1].toLowerCase()}</span></span></p>
-          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : WHAT[q.kind][0] === "open" ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: WHAT[q.kind][0] }) }} /></div>
+          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : q.lead ? { background: "var(--cardinal)" } : WHAT[q.kind][0] === "open" ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: WHAT[q.kind][0] }) }} /></div>
         </div>); })}
     </div>
   );

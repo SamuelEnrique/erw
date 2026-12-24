@@ -129,7 +129,7 @@ export function Capital({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="split" head title={c.split.title} unit={<T s={c.split.unit} />} source={<T keep s={c.split.source} />}><Split parts={c.split.parts} /></Plate>
+      <Plate id="split" head title={c.split.title} unit={<T s={c.split.unit} />} source={<T keep s={c.split.source} />}><Split parts={c.split.parts} inside /></Plate>
       <Band>
         <Wide {...c.deals} />
         <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
@@ -150,7 +150,7 @@ export function Companies({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" /></Plate>
+      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" inside reach={{ n: 2, say: c.strip.reach }} /></Plate>
       <Band><h2 className="head">{c.scale.head}</h2><div style={{ marginTop: 18 }}><Plate id="capacities" title={c.scale.title} unit={c.scale.unit} source={<><T keep s={c.scale.source} /> <a href="#capital">{c.scale.owners}</a></>}><CompanyLedger groups={groups} /></Plate></div></Band>
       <Band>
         <h2 className="head" style={{ marginBottom: 20 }}>{c.suppliers.head}</h2>

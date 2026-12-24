@@ -4,12 +4,12 @@
 import { useState, type ReactNode } from "react";
 
 /** A phone shows the first five; where the list marks the rows it hides itself (data-deep), `rest` is how many. */
-export function Fold({ children, n, what, className, rest }: { children: ReactNode; n: number; what: string; className?: string; rest?: number }) {
+export function Fold({ children, n, what, className, rest, say }: { say?: string; children: ReactNode; n: number; what: string; className?: string; rest?: number }) {
   const [open, setOpen] = useState(false), more = rest ?? n - 5;
   return (
     <>
       <div className={className} data-fold={open || more < 1 ? undefined : rest === undefined ? 1 : 2}>{children}</div>
-      {open || more < 1 ? null : <button type="button" className="more" onClick={() => setOpen(true)}>{more === 1 ? `Show one more` : `Show the other ${more} ${what}`}</button>}
+      {open || more < 1 ? null : <button type="button" className="more" onClick={() => setOpen(true)}>{say ? say : more === 1 ? `Show one more` : `Show the other ${more} ${what}`}</button>}
     </>
   );
 }
