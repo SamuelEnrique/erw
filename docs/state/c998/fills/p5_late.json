@@ -1,0 +1,684 @@
+{
+ "part": "p5_late",
+ "by": "gatherer, p5_late",
+ "day": "2026-12-24",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "New Jersey fined DataOne, the developer of Nebius' site in Vineland, USD 1.07 million on 22 September 2026: at an inspection on 29 July 2026 the state saw 62 large natural-gas generators installed and running without the permits it requires. The governor called it the largest fine on a datacenter in the state's history.",
+   "url": "https://www.nj.gov/governor/news/2026/20260922a.shtml",
+   "title": "Governor Sherrill's statement on the USD 1.07 million fine against a Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-09-22",
+   "said": "following a July 29 inspection of the Vineland facility, during which DEP observed 62 large natural-gas generators that were installed and operating without required DEP permits"
+  },
+  {
+   "id": "e2",
+   "claim": "The case was settled by 21 December 2026 in a consent order: DataOne pays a fine of USD 486,000 and, by the governor's release, a further USD 1.45 million for environmental projects, nearly USD 2 million in all. This closes the notice of September with its first penalty of USD 1.07 million.",
+   "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+   "title": "Governor Sherrill: nearly USD 2 million from DataOne for violations at its Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-12-21",
+   "said": "DataOne will pay an additional $1.45 million to fund environmental mitigation projects across New Jersey's communities, as well as a settled fine of $486,000"
+  },
+  {
+   "id": "e3",
+   "claim": "By the consent order DataOne must stop 16 of the 58 gas generators then at the Vineland site by 1 January 2027, and all 58 must stop and be removed by 16 April 2027 (the release says 'April 16'; the year follows from the first date).",
+   "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+   "title": "Governor Sherrill: nearly USD 2 million from DataOne for violations at its Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-12-21",
+   "said": "stop operations on 16 of the 58 generators it currently has at the site by January 1, 2027 ... By April 16, all 58 generators must stop operations and be removed from the site"
+  },
+  {
+   "id": "e4",
+   "claim": "A generator at Vineland that runs past its date costs DataOne USD 4,000 a day after 1 January 2027 for the first 16, and up to USD 10,000 a day for each one after 16 April 2027.",
+   "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+   "title": "Governor Sherrill: nearly USD 2 million from DataOne for violations at its Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-12-21",
+   "said": "additional fines of $4,000 per day per operating generator ... After this date, the additional penalties will go up to $10,000 per day per generator"
+  },
+  {
+   "id": "e5",
+   "claim": "Nebius told its shareholders in November 2026 that DataOne began late in the third quarter to retire some of the site's temporary generation, and that this decision reset the dates of the remaining parts of its New Jersey site. The letter names neither the fine nor the missing permits.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "title": "Nebius: letter to shareholders, third quarter 2026 (the report's S203)",
+   "publisher": "Nebius Group, by the SEC",
+   "date": "2026-11-12",
+   "said": "In late Q3, DataOne started to retire some of the site's temporary generation ahead of the move to permanent power. That decision reset the schedule for the remaining tranches."
+  },
+  {
+   "id": "e6",
+   "claim": "Nebius expected in November 2026 to have delivered more than half of the New Jersey capacity contracted with Microsoft by the end of 2026, with the rest in the second quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "title": "Nebius: letter to shareholders, third quarter 2026 (the report's S203)",
+   "publisher": "Nebius Group, by the SEC",
+   "date": "2026-11-12",
+   "said": "we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27"
+  },
+  {
+   "id": "e7",
+   "claim": "Bloom's fuel cells were already producing at Nebius' New Jersey site in November 2026, by Nebius' word, and are meant to be its main source of power; it gives no megawatts for what runs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "title": "Nebius: letter to shareholders, third quarter 2026 (the report's S203)",
+   "publisher": "Nebius Group, by the SEC",
+   "date": "2026-11-12",
+   "said": "Bloom generation is already online and we are now scaling this capacity, expecting to deliver additional capacity over the next few weeks"
+  },
+  {
+   "id": "e8",
+   "claim": "Socrates North in New Albany, Ohio, was partly running on 1 December 2026, by Epoch AI's reading of thermal drone pictures: four turbines at work, about 73 MW by their nameplates, about 36 percent of the plant's 200 MW. Epoch projects all of it about three months later; its owner Williams had expected service later in the fourth quarter.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "title": "Meta Prometheus, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-12-14, the page's last update",
+   "said": "thermal drone footage from RAAD on 2026-12-01 shows 3 Solar Titan 130 and 1 Solar Titan 250 turbines running (~73 MW of nameplate capacity, about 36% of the plant's 200 MW rating)"
+  },
+  {
+   "id": "e9",
+   "claim": "Socrates South in New Albany, Ohio, had about 139 MW of turbines at work on 31 August 2026, some 69 percent of its 200 MW, by Epoch AI's reading of infrared drone video; the same page cites Williams' filing for the start of service in late July 2026.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "title": "Meta Prometheus, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-12-14, the page's last update",
+   "said": "The video suggests that ~139 MW of nameplate turbine capacity is operating at the Socrates South power plant (about 69% of the plant's 200 MW rating)"
+  },
+  {
+   "id": "e10",
+   "claim": "Epoch AI estimates, and does not claim to have seen, that Socrates South was fully at work by 30 November 2026.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "title": "Meta Prometheus, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-12-14, the page's last update",
+   "said": "We estimate Socrates South is fully operational, enabling Buildings 11-12."
+  },
+  {
+   "id": "e11",
+   "claim": "Epoch AI estimates that EdgeConneX's first off-grid building in New Albany ran by 30 November 2026 on the 120 MW gas plant PowerConneX I; the ground is the plant's schedule, first engines in September 2026, not a picture. All engines are scheduled for February 2027.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "title": "Meta Prometheus, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-12-14, the page's last update",
+   "said": "is operational on its off-grid 120 MW PowerConneX 1 gas plant, based on the plant's first engine set being scheduled for September 2026 ... the plant is not scheduled to have all its engines running until February 2027"
+  },
+  {
+   "id": "e12",
+   "claim": "PowerConneX II, the second off-grid gas plant of EdgeConneX in New Albany, 216 MW, is planned: all its engines are due to run by June 2027, by the schedule Epoch AI cites.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "title": "Meta Prometheus, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-12-14, the page's last update",
+   "said": "operational on the off-grid 216 MW PowerConneX II plant, based on its announced schedule. All its engines are due to be running by June 2027"
+  },
+  {
+   "id": "e13",
+   "claim": "At Abilene, Texas, Epoch AI saw the on-site gas plant look complete on its picture of 24 March 2026, after five turbines in place and five being built in September 2025. That is a sight of machines in place, not of machines running.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+   "title": "OpenAI Stargate Abilene, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-11-01, the page's last update",
+   "said": "five gas turbines are in place with five more turbines still under construction ... The on-site power plant to the right of Building 2 looks complete."
+  },
+  {
+   "id": "e14",
+   "claim": "Epoch AI put Nebius' Vineland site at 50 MW of computing load in July 2026, by satellite pictures of its chillers; the page says nothing of the generators or of the fuel cells, and has not been updated since August.",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/microsoft-nebius-new-jersey",
+   "title": "Microsoft-Nebius New Jersey, AI data centers directory",
+   "publisher": "Epoch AI (Creative Commons Attribution)",
+   "date": "2026-08-04, the page's last update",
+   "said": "several additional air-cooled chillers have appeared on the ground, though they do not yet appear to be connected or operating. We therefore keep IT capacity at 50 MW."
+  },
+  {
+   "id": "e15",
+   "claim": "Nscale said on 12 November 2026 that it had no binding commitment for any of the financing its contracts with Anthropic at Monarch need; it must use best efforts to find it within a set period, whose length the filing does not give.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "title": "Nscale plc: Amendment No. 1 to Form S-1 (the report's S410)",
+   "publisher": "Nscale, by the SEC",
+   "date": "2026-11-12",
+   "said": "as of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements, and all such financings remain in process"
+  },
+  {
+   "id": "e16",
+   "claim": "Nscale expected the first building at Monarch to cost about USD 10 to 10.5 billion in datacenter and power, of which about USD 1 billion was spent by 30 September 2026, and computers of about USD 21 to 22 billion beside that.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "title": "Nscale plc: Amendment No. 1 to Form S-1 (the report's S410)",
+   "publisher": "Nscale, by the SEC",
+   "date": "2026-11-12",
+   "said": "approximately $10 billion to $10.5 billion for Building 1. Of this amount, approximately $1 billion had been incurred as of September 30, 2026"
+  },
+  {
+   "id": "e17",
+   "claim": "On 24 December 2026 Nscale's own page on its sites still gave early 2028 as the target for Monarch's first 1.35 GW of computing, and said nothing of a pause.",
+   "url": "https://www.nscale.com/ai-infrastructure",
+   "title": "AI infrastructure: Monarch Compute Campus",
+   "publisher": "Nscale",
+   "date": "open; read 2026-12-24",
+   "said": "Phase 1 is engineered to host 1.35GW of AI computing capacity, with delivery targeted by early 2028."
+  },
+  {
+   "id": "e18",
+   "claim": "On 18 June 2026 the Federal Energy Regulatory Commission opened six cases, one for each regional grid operator under its jurisdiction, on how large loads and loads beside a plant are connected. Its preliminary view is that their present rules appear unjust and unreasonable; it is not a final finding.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-07/061826Meeting.pdf",
+   "title": "Transcript of the open meeting of 18 June 2026",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-06-18",
+   "said": "cause Orders tailored to each of the six RTOs and ISOs under ... our jurisdiction. We're finding that those existing tariffs ... appear to unjust and unreasonable"
+  },
+  {
+   "id": "e19",
+   "claim": "On a load beside a plant, the commission's orders of 18 June 2026 make the regional operators show that they have clear rules, or write them, for siting a load with a generator and for power made behind the meter; the sixth operator's rules for this are in a case of their own.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-07/061826Meeting.pdf",
+   "title": "Transcript of the open meeting of 18 June 2026",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-06-18",
+   "said": "we are requiring the markets to either ... demonstrate or create clear rules to guide co-location and ... the use of behind-the-meter generation"
+  },
+  {
+   "id": "e20",
+   "claim": "The June orders also ask for a lighter grid study where a new plant serves a large load beside it or close by: a path that a site with its own plant could use when it asks for the grid. It is a preliminary finding, to be settled region by region.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-07/061826Meeting.pdf",
+   "title": "Transcript of the open meeting of 18 June 2026",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-06-18",
+   "said": "each RTO/ISO may need to create a ... pathway for generating facilities that plan to serve ... electrically proximate large loads or large co-located loads ... to be studied on a more limited basis"
+  },
+  {
+   "id": "e21",
+   "claim": "The regional operators had 60 days from the June orders, to 17 August 2026 (computed), to defend their rules or propose new ones, and could ask within 45 days for a pause of all or part of the order.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-07/061826Meeting.pdf",
+   "title": "Transcript of the open meeting of 18 June 2026",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-06-18",
+   "said": "respond within 60 days of the date of the Order ... request an abeyance of ... all or part of the Order, including the deadline to respond ... within 45 days of the date of the Order"
+  },
+  {
+   "id": "e22",
+   "claim": "The June orders cover only the regions with a regional operator, nearly two-thirds of the load under the commission's rates; for the rest of the country the commission left its rulemaking docket open and invited utilities to file proposals.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-07/061826Meeting.pdf",
+   "title": "Transcript of the open meeting of 18 June 2026",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-06-18",
+   "said": "covering nearly two-thirds of electricity loads ... served pursuant to Commission jurisdictional rates ... the Commission is leaving open the ... ANOPR docket for further potential action"
+  },
+  {
+   "id": "e23",
+   "claim": "The commission still lists a national rule on connecting large loads, docket RM26-4, among its possible rulemakings, and says of every date in that list that it is a goal, not a commitment. No date of a final rule was found.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16616.pdf",
+   "title": "Federal Energy Regulatory Commission: Regulatory Agenda, 91 FR 53150",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-08-14",
+   "said": "Interconnection of Large Loads to the Interstate Transmission System"
+  },
+  {
+   "id": "e24",
+   "claim": "One answer to the June orders has a date in 2027: California's grid operator filed its new rules for large loads on 16 November 2026 and asked that they take effect on 16 February 2027. They are filed, not approved.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23607.pdf",
+   "title": "Combined Notice of Filings #1, docket ER27-506-000",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-11-19",
+   "said": "Description: Compliance filing: 2026- ... 11-16 Large Loads Tariff Amendment to ... be effective 2/16/2027."
+  },
+  {
+   "id": "e25",
+   "claim": "On 17 December 2026 the federal energy commission approved Transwestern's Green Chile pipeline, the gas supply of Project Jupiter: 17.77 miles of 24-inch pipe in Dona Ana County, New Mexico, able to deliver 400,000 dekatherms a day. It is approved, not built.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Transwestern Pipeline Company, Order Issuing Certificate, docket CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "will be capable of delivering 400,000 dekatherms per day (Dth/d) of natural gas to Green Chile Ventures, LLC (Green Chile Ventures) for the generation of electricity for a super intelligence (SI) data center campus"
+  },
+  {
+   "id": "e26",
+   "claim": "Jupiter's gas line must be built and ready for service within one year of the order, by 17 December 2027 (computed).",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Transwestern Pipeline Company, Order Issuing Certificate, docket CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "completion of construction of the proposed facilities and making them available for service within one year of the date of this order"
+  },
+  {
+   "id": "e27",
+   "claim": "Transwestern puts the cost of Jupiter's gas line at about USD 60.2 million; the project's own gas buyer has taken all of its capacity for 17.5 years.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Transwestern Pipeline Company, Order Issuing Certificate, docket CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "Transwestern estimates the total cost of the project to be approximately $60,200,000. ... for a primary term of 17.5 years commencing on the in-service date of the project"
+  },
+  {
+   "id": "e28",
+   "claim": "The line was asked for on 29 January 2026 and approved on 17 December, nearly eleven months later (computed): protests, one of them by the commission's own staff, took it off the automatic path, and the state's land office had denied it a way across state land, so it was re-routed.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Transwestern Pipeline Company, Order Issuing Certificate, docket CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "concerns regarding the project crossing state land are moot because Transwestern revised its proposed pipeline route such that it would not cross New Mexico state land"
+  },
+  {
+   "id": "e29",
+   "claim": "The older STL Partners figure the report cites, up to USD 14.2 million a month for a late 60 MW site in the United States, is of 27 March 2025.",
+   "url": "https://stlpartners.com/press/delays-in-data-centre-construction/",
+   "title": "Delays in data centre construction cost developers nearly USD15mn per month (the report's S615)",
+   "publisher": "STL Partners",
+   "date": "2025-03-27",
+   "said": "This calculation is based on a typical 60 MW data centre in the US."
+  },
+  {
+   "id": "e30",
+   "claim": "STL Partners' newer study is of 17 November 2026 on its own page (the trade press told of it in December): on a 60 MW site four months late the developer is left with USD 74 to 80 million it owes and cannot recover from its contractor. The study was made with the support of Foresight Works, which sells software for construction schedules.",
+   "url": "https://stlpartners.com/press/data-centre-developers-carry-90-of-the-liability-when-builds-run-late/",
+   "title": "Data centre developers carry 90% of the liability when builds run late",
+   "publisher": "STL Partners",
+   "date": "2026-11-17",
+   "said": "on a 60MW build, a four-month delay implies a shortfall of USD74 million to USD80 million. The report, produced with the support of Foresight Works and with input from Howden"
+  },
+  {
+   "id": "e31",
+   "claim": "Four in five (79 percent) of 99 leaders in datacenter finance, risk and development told STL Partners in 2026 that contracts and insurance together cover less than half of what a delay exposes them to; 39 percent had bought cover for a delayed start on their last project.",
+   "url": "https://stlpartners.com/press/data-centre-developers-carry-90-of-the-liability-when-builds-run-late/",
+   "title": "Data centre developers carry 90% of the liability when builds run late",
+   "publisher": "STL Partners",
+   "date": "2026-11-17",
+   "said": "Only 39% of respondents bought delay-in-start-up cover on their last project, and four in five respondents (79%) say contracts and insurance together cover less than half of their delay exposure."
+  },
+  {
+   "id": "e32",
+   "claim": "Little of what a late developer owes its tenants is paid in cash today, STL Partners found: tenants tend to trade credits for lower rent on later leases.",
+   "url": "https://stlpartners.com/press/data-centre-developers-carry-90-of-the-liability-when-builds-run-late/",
+   "title": "Data centre developers carry 90% of the liability when builds run late",
+   "publisher": "STL Partners",
+   "date": "2026-11-17",
+   "said": "tenants tend to trade credits for lower rent on later leases, so the developer still pays, later and out of sight"
+  },
+  {
+   "id": "e33",
+   "claim": "Wärtsilä, a maker of large gas engines, told investors on 3 November 2026 that a new customer now faces delivery in 2030 or later. This is later than the 2028 of its orders already signed.",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/cmd/w%C3%A4rtsil%C3%A4-cmd-2026-anders-lindberg.pdf?sfvrsn=18e7c942_4",
+   "title": "Capital Markets Day 2026, presentation of Anders Lindberg",
+   "publisher": "Wärtsilä",
+   "date": "2026-11-03",
+   "said": "New customers are currently facing delivery ... availability in 2030 and beyond"
+  },
+  {
+   "id": "e34",
+   "claim": "Wärtsilä's published order book for 2028 and 2029 leaves out capacity it has already promised or is holding for live offers; an offer usually holds for 60 to 90 days.",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/cmd/w%C3%A4rtsil%C3%A4-cmd-2026-anders-lindberg.pdf?sfvrsn=18e7c942_4",
+   "title": "Capital Markets Day 2026, presentation of Anders Lindberg",
+   "publisher": "Wärtsilä",
+   "date": "2026-11-03",
+   "said": "including signed orders pending down payment or notice to ... proceed, as well as capacity held for active quotations with a typical validity time of 60-90 days"
+  },
+  {
+   "id": "e35",
+   "claim": "An order Liberty Energy signed with Wärtsilä on 22 June 2026, for about USD 332.6 million of engines and plant equipment for datacenter and other power projects, is to be delivered from 2029 through 2030.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000034/lbrt-20260622.htm",
+   "title": "Liberty Energy Form 8-K: supply contract for power generation equipment",
+   "publisher": "Liberty Energy, by the SEC",
+   "date": "2026-06-25",
+   "said": "Delivery milestones, performance testing, and takeover of the Equipment are expected to occur beginning in 2029 through 2030."
+  },
+  {
+   "id": "e36",
+   "claim": "GE Vernova said on 3 December 2026 that it is selling a number of gas turbine slots for 2030 and 2031 and several for 2032, and that it expects to be sold out through 2032 by the end of 2027.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "title": "GE Vernova at the Goldman Sachs Industrials and Materials Conference, transcript",
+   "publisher": "GE Vernova",
+   "date": "2026-12-03",
+   "said": "we're sitting here selling a number of slots for really '30 and '31 and multiple slots into '32 at this point ... we'll be sold out through '32 by the end of next year"
+  },
+  {
+   "id": "e37",
+   "claim": "GE Vernova's customers pay on average 20 percent of a gas turbine contract six years before delivery, its chief executive said on 3 December 2026.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "title": "GE Vernova at the Goldman Sachs Industrials and Materials Conference, transcript",
+   "publisher": "GE Vernova",
+   "date": "2026-12-03",
+   "said": "customers paying on average 20% of the Gas contract 6 years before delivery is a lot"
+  },
+  {
+   "id": "e38",
+   "claim": "On its smaller aeroderivative turbines GE Vernova said on 28 October 2026 that it is sold out far ahead, without giving a year, and that it uses them in partnerships where the customer also buys large turbines and grid equipment.",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "title": "GE Vernova third quarter 2026 webcast, transcript",
+   "publisher": "GE Vernova",
+   "date": "2026-10-28",
+   "said": "we're now going out so far in the future before we have availability, right. Because we're sold out so far. ... using the aeroderivatives in strategic partnerships where we also secure heavy duty and Electrification equipment combined"
+  },
+  {
+   "id": "e39",
+   "claim": "GE Vernova has a little under 8 GW of turbines on contract for one SoftBank site in Ohio, more than half of the price already paid; shipments rise materially only in 2028 and 2029, by its word of 3 December 2026.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "title": "GE Vernova at the Goldman Sachs Industrials and Materials Conference, transcript",
+   "publisher": "GE Vernova",
+   "date": "2026-12-03",
+   "said": "Our SoftBank contract is a little bit less than 8 gigawatts in contracted demand. It is all for one project site in Ohio. ... Equipment shipments don't really start to ramp up materially until '28 and '29"
+  },
+  {
+   "id": "e40",
+   "claim": "Caterpillar held firm orders of about USD 78.1 billion across all its businesses at 30 September 2026, of which about USD 32.6 billion was not expected to be filled within twelve months; the largest rise was in power and energy. The filing gives no delivery date for a new engine or turbine.",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm",
+   "title": "Caterpillar Form 10-Q for the quarter to 30 September 2026",
+   "publisher": "Caterpillar, by the SEC",
+   "date": "2026-11-04",
+   "said": "Of the total backlog at September 30, 2026, approximately $32.6 billion was not expected to be filled in the following twelve months."
+  },
+  {
+   "id": "e41",
+   "claim": "Baker Hughes took an order in the third quarter of 2026 for 18 of its Frame 5 gas turbine sets, about 500 MW, for datacenter projects of a US energy company. The release names neither the customer nor a delivery date.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "title": "Baker Hughes third quarter 2026 results",
+   "publisher": "Baker Hughes, by the SEC",
+   "date": "2026-10-27",
+   "said": "Baker Hughes will provide 18 Frame 5 gas turbine generator packages with BRUSH™ Power Generation generators technology to support data center projects for a U.S. energy company."
+  },
+  {
+   "id": "e42",
+   "claim": "Oracle had USD 263 billion of further lease commitments at 30 November 2026, substantially all for datacenters, that had not begun; they are expected to begin between its third fiscal quarter of 2027 and its fiscal year 2029. The filing does not name Project Jupiter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "title": "Oracle Form 10-Q for the quarter to 30 November 2026",
+   "publisher": "Oracle, by the SEC",
+   "date": "2026-12-15",
+   "said": "we had $263 billion of additional lease commitments, substantially all related to data center arrangements, that are generally expected to commence between the third quarter of fiscal 2027 and fiscal 2029"
+  },
+  {
+   "id": "e43",
+   "claim": "Liberty Energy agreed with a leading AI lab, which it does not name, and an infrastructure platform to develop 1.2 GW of power at datacenter campuses, with a significant prepayment of capacity fees. The sum of the prepayment is not given. It is a development agreement; the first supply contract, about 500 MW, was aimed for December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "title": "Liberty Energy third quarter 2026 results (the report's S85)",
+   "publisher": "Liberty Energy, by the SEC",
+   "date": "2026-10-21",
+   "said": "for 1.2 GW of integrated power services at data center campuses. The agreement includes a significant prepayment of capacity fees and targeted execution of the first energy service agreement (\"ESA\") contract for approximately 500 megawatts (\"MW\") by December 2026."
+  },
+  {
+   "id": "e44",
+   "claim": "The 1.2 GW Liberty has agreed for an AI lab is to start in steps from the fourth quarter of 2027 to the first quarter of 2029: planned, not ordered or running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "title": "Liberty Energy third quarter 2026 results (the report's S85)",
+   "publisher": "Liberty Energy, by the SEC",
+   "date": "2026-10-21",
+   "said": "The agreement also establishes a phased energization schedule from Q4 2027 through Q1 2029"
+  },
+  {
+   "id": "e45",
+   "claim": "Williams gives no separate cost for Argo. With Argo it is investing about USD 17 billion in over 5 GW of power projects.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "title": "Williams expands power platform with 2.5-gigawatt project (the report's S34)",
+   "publisher": "Williams",
+   "date": "2026-12-02",
+   "said": "With Project Argo, Williams is now investing approximately $17 billion to execute over 5 gigawatts of projects across its power business."
+  },
+  {
+   "id": "e46",
+   "claim": "Argo's cost can only be inferred: about USD 8 billion, or USD 3.2 million a megawatt (computed). Williams said in July 2026 that USD 4.4 billion was 49 percent of the expected growth spending on its first five projects, so about USD 9.0 billion in all; taken from the USD 17 billion of December that leaves about 8.0 for Argo's 2,500 MW. This holds only if both sums count alike and the five have not grown dearer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "title": "Williams announces USD 5.34 billion investment in Power Innovation joint venture from Blackstone",
+   "publisher": "Williams, by the SEC",
+   "date": "2026-07-13",
+   "said": "The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to"
+  },
+  {
+   "id": "e47",
+   "claim": "In the sale of 49 percent of Williams' first five power projects, Blackstone and its partners bring 59 percent of the expected project capital, capitalized interest left out, for 49 percent of the venture: they pay more than their share.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "title": "Williams power joint venture slides (the report's S165)",
+   "publisher": "Williams, by the SEC",
+   "date": "2026-07-13",
+   "said": "provides 59% of expected Power Innovation JV project capital, excluding capitalized interest, in exchange for 49% ownership interest"
+  },
+  {
+   "id": "e48",
+   "claim": "Williams calls the extra it receives in that sale a 10 percent promote, and puts the partners' money, USD 5.34 billion, at a cost of about 6.35 percent; so the 6.35 percent is what the partners aim at, not what the plants earn.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "title": "Williams power joint venture slides (the report's S165)",
+   "publisher": "Williams, by the SEC",
+   "date": "2026-07-13",
+   "said": "10% promote further lifts already compelling returns on the 5 WMB Power Innovation projects underway"
+  },
+  {
+   "id": "e49",
+   "claim": "Cash from the five projects is shared 51 to 49; what the partners receive above their target return pays down their investment, and Williams may buy them out between years 7 and 14 at the balance then left.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "title": "Williams announces USD 5.34 billion investment in Power Innovation joint venture from Blackstone",
+   "publisher": "Williams, by the SEC",
+   "date": "2026-07-13",
+   "said": "distributions that exceed Blackstone's targeted return will serve to reduce their investment balance. In addition, Williams has a buyout right between years 7 and 14 valued at the Blackstone outstanding investment balance amount"
+  },
+  {
+   "id": "e50",
+   "claim": "Brookfield raised its partnership with Bloom Energy to finance on-site power for AI from USD 5 billion to USD 25 billion in 2026. It is a framework for financing, not money spent.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326005272/exh_991.htm",
+   "title": "Brookfield Asset Management: second quarter 2026 results",
+   "publisher": "Brookfield Asset Management, by the SEC",
+   "date": "2026-08-05",
+   "said": "Expanded our strategic partnership with Bloom Energy from $5 billion to $25 billion to finance rapidly deployable power solutions for AI infrastructure."
+  },
+  {
+   "id": "e51",
+   "claim": "Bloom paid USD 50 million in May 2026 for an option on a project, held by Oracle before, and passed it in July to a Brookfield vehicle, which paid the sum back in the third quarter. The filing does not name the project.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "title": "Bloom Energy Form 10-Q for the quarter to 30 September 2026",
+   "publisher": "Bloom Energy, by the SEC",
+   "date": "2026-10-22",
+   "said": "the rights were assigned in July 2026 to a Brookfield Asset Management (\"Brookfield\") vehicle ... could have been put back to the original holder, Oracle"
+  },
+  {
+   "id": "e52",
+   "claim": "SB Energy's public offering had not taken place by its latest draft prospectus, 19 November 2026: the price range and the number of shares are still blank, and no later filing stood on the SEC's list on 24 December 2026. The draft does not say that the offering was put off.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy: Form S-1/A, draft prospectus (the report's S134)",
+   "publisher": "SB Energy, by the SEC",
+   "date": "2026-11-19",
+   "said": "Subject to Completion. Dated November 19, 2026. ... It is currently estimated that the initial public offering price per share of our common stock will be between $ and $ ."
+  }
+ ],
+ "table": [
+  {
+   "maker": "Wärtsilä",
+   "machine": "medium-speed gas engines",
+   "what it says of the next free slot": "new customers face delivery in 2030 and beyond",
+   "said on": "2026-11-03",
+   "cells": [
+    "e33",
+    "e34"
+   ]
+  },
+  {
+   "maker": "Wärtsilä, an order signed",
+   "machine": "gas engines for Liberty Energy, about USD 332.6 million",
+   "what it says of the next free slot": "ordered June 2026, delivered and taken over from 2029 through 2030",
+   "said on": "2026-06-25",
+   "cells": [
+    "e35"
+   ]
+  },
+  {
+   "maker": "GE Vernova",
+   "machine": "gas turbines (it does not split them by size)",
+   "what it says of the next free slot": "sells slots for 2030 and 2031, several for 2032; expects to be sold out through 2032 by the end of 2027; about 20 percent paid six years ahead",
+   "said on": "2026-12-03",
+   "cells": [
+    "e36",
+    "e37"
+   ]
+  },
+  {
+   "maker": "GE Vernova",
+   "machine": "aeroderivative (smaller) turbines",
+   "what it says of the next free slot": "sold out far ahead, no year given",
+   "said on": "2026-10-28",
+   "cells": [
+    "e38"
+   ]
+  },
+  {
+   "maker": "Caterpillar",
+   "machine": "gas engines; turbines of its firm Solar",
+   "what it says of the next free slot": "no date in its filing; USD 32.6 billion of USD 78.1 billion of orders, all businesses, fall later than twelve months",
+   "said on": "2026-11-04",
+   "cells": [
+    "e40"
+   ]
+  },
+  {
+   "maker": "Baker Hughes",
+   "machine": "Frame 5 turbine sets, 18 for about 500 MW",
+   "what it says of the next free slot": "no date given",
+   "said on": "2026-10-27",
+   "cells": [
+    "e41"
+   ]
+  }
+ ],
+ "hosts": [
+  {
+   "host": "epoch.ai",
+   "verdict": "open",
+   "terms": "https://epoch.ai/data/data-centers-documentation",
+   "words": "no word on automated readers; 'Epoch's data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license.' No separate terms page was found"
+  },
+  {
+   "host": "stlpartners.com",
+   "verdict": "open",
+   "terms": "https://stlpartners.com/terms-and-conditions/",
+   "words": "no word on automated readers; but content is 'solely for the personal use of the User' who 'shall not sub-license, distribute, sell, supply, modify, adapt, amend, incorporate' it. A strict reading would close it, and S615 with it: the lead's call"
+  },
+  {
+   "host": "gevernova.com",
+   "verdict": "open",
+   "terms": "https://www.gevernova.com/terms",
+   "words": "no word on automated readers; content for 'personal and non-commercial use', other use of the content barred"
+  },
+  {
+   "host": "wartsila.com",
+   "verdict": "open",
+   "terms": "https://www.wartsila.com/legal-privacy",
+   "words": "no word on automated readers; reproduction of the contents without written permission is barred, extracts for personal use and information allowed"
+  },
+  {
+   "host": "nscale.com",
+   "verdict": "open",
+   "terms": "https://www.nscale.com/policies/terms-conditions",
+   "words": "no word on automated readers; its property may not be reproduced or redistributed"
+  },
+  {
+   "host": "williams.com",
+   "verdict": "open",
+   "terms": "https://www.williams.com/vendor-terms-conditions/",
+   "words": "no word (the page read is its vendors' terms; no terms of use of the site found)"
+  },
+  {
+   "host": "omterra.com",
+   "verdict": "open",
+   "terms": "https://www.omterra.com/global/en/home/general/terms-of-use.html",
+   "words": "Siemens Energy's new name and host. No word on automated readers, but contents may not be 'copied, reproduced, sold, rented, used' without permission. Nothing used"
+  },
+  {
+   "host": "assets.omterra.com",
+   "verdict": "closed",
+   "terms": "",
+   "words": "its robots file answers 403, so none of its papers was read"
+  },
+  {
+   "host": "s25.q4cdn.com",
+   "verdict": "closed",
+   "terms": "",
+   "words": "holds Caterpillar's call transcripts; its robots file answers 403"
+  },
+  {
+   "host": "d1io3yog0oux5.cloudfront.net",
+   "verdict": "closed",
+   "terms": "",
+   "words": "holds Cummins' presentations; its robots file answers 403"
+  },
+  {
+   "host": "brookfield.com",
+   "verdict": "closed",
+   "terms": "https://www.brookfield.com/terms-use",
+   "words": "bars to 'access, copy or download the Website or Content using automated methods, including, but not limited to, \"AI agents\", \"web scraping\"'; binds bam.brookfield.com too"
+  },
+  {
+   "host": "blueowl.com",
+   "verdict": "closed",
+   "terms": "https://www.blueowl.com/terms-service",
+   "words": "'any access to the Sites by automated inquiry devices, robots, or repetitive data gathering and extraction tools ... is expressly prohibited'"
+  },
+  {
+   "host": "investors.caterpillar.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found; www.caterpillar.com's robots file timed out. Nothing used"
+  },
+  {
+   "host": "projectjupitertogether.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found. Slip: three of its pages were read before this check. Nothing used"
+  },
+  {
+   "host": "bloomenergy.com",
+   "verdict": "open",
+   "terms": "https://www.bloomenergy.com/terms-of-use",
+   "words": "no word; its news pages answered 503 and were not read"
+  },
+  {
+   "host": "howdengroup.com",
+   "verdict": "open",
+   "terms": "https://www.howdengroup.com/us-en/terms-and-conditions",
+   "words": "no word; nothing on the study found. Nothing used"
+  },
+  {
+   "host": "vinelandcity.org",
+   "verdict": "government",
+   "terms": "https://www.vinelandcity.org/legal/",
+   "words": "no word"
+  },
+  {
+   "host": "cummins.com",
+   "verdict": "open",
+   "terms": "https://www.cummins.com/en-na/privacy-and-legal",
+   "words": "no word on automated readers of the site. Nothing used"
+  },
+  {
+   "host": "bakerhughes.com",
+   "verdict": "open",
+   "terms": "https://www.bakerhughes.com/terms",
+   "words": "no word on automated readers. Nothing used"
+  },
+  {
+   "host": "proenergyservices.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found. Nothing used"
+  },
+  {
+   "host": "nj.gov, ferc.gov, govinfo.gov, federalregister.gov, sec.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "ferc.gov's news pages answered 403 and were left; its two PDF files opened"
+  }
+ ],
+ "not_found": [
+  "Oracle's force majeure notice on Project Jupiter: not in Oracle's 10-Q of 15 December 2026 (the words 'force majeure', 'Jupiter' and 'New Mexico' do not occur), nor in its results release of 14 December, nor in Blue Owl's 10-Q of 30 October or its results release of 29 October. oracle.com and blueowl.com are closed. No open primary page has it.",
+  "The city's two stop-construction orders at Vineland: vinelandcity.org's front and news pages have no word of them. Only the press.",
+  "The consent order itself and the state environment department's release of September (dep.nj.gov): the pages came back without text to the reader. The governor's two releases stand in for them.",
+  "Nscale on the ramp-down of December 2026 or on when financing closes: no release in its newsroom list, no word in its release of 9 December on Anyscale, and no SEC filing after 12 November 2026. Only the press.",
+  "Another site of the report's section 2 that Epoch AI shows running on its own power: none beyond New Albany. Epoch's directory has no entry for Vantage VA2, Stateline, GW Ranch, McCloud or Project Jupiter. COLOSSUS was left to another gatherer.",
+  "A dated decision the federal commission owes on large loads in 2027: none published. The June deadlines were all in 2026.",
+  "Bloom, Siemens Energy (now Omterra), Cummins, ProEnergy: no statement of November or December 2026 on the next free slot on an open page. Siemens Energy's call transcript exists on a host that refuses the reader. INNIO's papers of 27 October give no later date than the report has.",
+  "Caterpillar's next free date for an engine or a turbine: said on its call of 29 October 2026, whose transcript stands on a host that refuses the reader; its 10-Q has no date.",
+  "A first supply contract between Liberty and the AI lab: no SEC filing of one by 24 December 2026 (its December 8-Ks are under item 5.04, on employee plans). Its 10-Q of 22 October does not mention the 1.2 GW agreement.",
+  "A cost for Argo in any Williams filing or release: none.",
+  "Bloom's own filing of the framework's rise to USD 25 billion: its 10-Qs speak of the ventures with Brookfield without the sum. Brookfield's filing has the sum, not the day; 30 June is the press's date.",
+  "Any SEC filing in which SB Energy says its offering was put off: none."
+ ],
+ "press_only": [
+  "Bloomberg, Reuters and TechCrunch, September 2026: Oracle sent the developer of Project Jupiter, a Blue Owl unit, a force majeure notice over delays in securing power, and said that such notices are common and the project remains on schedule.",
+  "WHYY, 2026 (by the second reader of the report, not opened here): the city of Vineland issued stop-construction orders at the DataOne site in August, one of them over the Bloom units.",
+  "Construction Dive and TechCrunch, December 2026: Nscale began to ramp down work at Monarch on 9 December until project financing closes, which it hopes for early in 2027, and says it is not selling the site.",
+  "Turbomachinery Magazine, November 2026: Caterpillar's chief executive said on the October call that it takes orders for large engines and for turbines several years out, turbines further than engines.",
+  "Reuters, by The Star, September 2026 (by the third reader of the report, not opened here): SB Energy's public offering was put off.",
+  "Trade press, July 2026: Brookfield and Bloom announced the larger framework on 30 June 2026.",
+  "Oil and Gas Journal, December 2026 (by the third reader, not opened here): a bank's analysts have put a cost on Argo alone."
+ ]
+}

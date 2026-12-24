@@ -14,6 +14,9 @@ sys.path.insert(0, HERE)
 import closed  # noqa: E402  (the hosts whose terms bar automated readers)
 
 
+LEFT = {"l36"}      # left out though right: a host whose terms ask consent for any reuse of its words; l23 carries the same facts
+
+
 def load(p):
     with open(p, encoding="utf-8") as f:
         return json.load(f)
@@ -34,8 +37,17 @@ def main(parts):
                 "Each line was marked by a second reader against its page. The id stands in `sources5.json`.", ""], 0
     for p in parts:
         fill = load(os.path.join(HERE, "fills", p + ".json"))
-        marks = load(os.path.join(HERE, "marks", p + "_marks.json"))["marks"]
+        mk = load(os.path.join(HERE, "marks", p + "_marks.json"))
+        marks = mk["marks"]
         gone = []
+        # the second reader's words on the part's table: a row takes its new words, matched by the row's first key; a fix that finds no row stops the run
+        for x in [] if fill.get("table_done") else mk.get("table_fixes") or []:
+            k = next(iter(fill["table"][0]))
+            row = [r for r in fill["table"] if isinstance(x, dict) and r[k] == x.get(k)]
+            if not row or not isinstance(x.get("change"), dict):
+                print(f"{p}: a table fix to put in by hand (docs/state/c998/fills/{p}.json): {json.dumps(x, ensure_ascii=False)[:300]}")
+                return 1
+            row[0].update(x["change"])
         out += [f"## {p}", ""]
         for c in fill["cells"]:
             m = marks.get(c["id"])
@@ -44,7 +56,7 @@ def main(parts):
                 return 1
             claim = c["claim"] if m["mark"] == "right" else m.get("right_claim")
             url = m.get("right_url") or c["url"]
-            if not claim or closed.shut(url):
+            if not claim or closed.shut(url) or c["id"] in LEFT:
                 gone.append(c["id"])
                 continue
             k = by.get(url.rstrip("/"))

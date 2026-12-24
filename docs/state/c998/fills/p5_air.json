@@ -489,12 +489,21 @@
    "publisher": "Texas Commission on Environmental Quality",
    "date": "2007-05-16",
    "said": "No owner or operator of an electric generating unit shall begin construction and/or operation without first obtaining written approval from the executive director."
+  },
+  {
+   "id": "a55",
+   "claim": "Mississippi amended its order with xAI's MZX Tech (agenda of 24 September 2026): two temporary turbines due out in May 2026 were to go in August 2026, and two due out in August in May.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/0842448d-c369-45da-ab36-69ebc497800d",
+   "title": "Mississippi Environmental Quality Permit Board, agenda, 24 September 2026",
+   "publisher": "State of Mississippi",
+   "date": "2026-09-24",
+   "said": "Two turbines scheduled to be removed in May 2026 will be removed in August 2026"
   }
  ],
  "table": [
   {
    "rule": "Federal turbine standard, temporary class (40 CFR 60, subparts KKKK and KKKKa)",
-   "asks": "up to 850 million Btu an hour a turbine; 25 ppm nitrogen oxides on gas; maker's guarantee and a test in five years on file",
+   "asks": "up to 850 million Btu an hour a turbine; nitrogen oxides at 25 ppm on gas, 74 on other fuels; for that limit, the maker's guarantee and a test in the prior five years on file",
    "temporary_stay": "24 months from first operation; a swap or a move on site does not restart it; past that, never temporary",
    "in_force_since": "15 January 2026, corrected 17 August 2026; challenged in court, not stayed as far as found",
    "cells": [
@@ -509,7 +518,7 @@
   },
   {
    "rule": "Federal turbine standard, all other new turbines (subpart KKKKa)",
-   "asks": "limits by size and use; begun after 13 December 2024",
+   "asks": "10 million Btu an hour or more, begun after 13 December 2024; limits by size and use",
    "temporary_stay": "none",
    "in_force_since": "15 January 2026; three points to be reconsidered",
    "cells": [
@@ -520,7 +529,7 @@
   {
    "rule": "Nonroad engine definition (40 CFR 1068.30)",
    "asks": "a portable engine under no stationary standard",
-   "temporary_stay": "12 months at one place, replacements counted; engines, not turbines",
+   "temporary_stay": "12 months at one place, or a shorter time at a seasonal source, replacements counted; EPA has historically not regulated turbines as nonroad engines",
    "in_force_since": "in force in the edition of 1 July 2025",
    "cells": [
     "a14",
@@ -541,7 +550,7 @@
   },
   {
    "rule": "Federal review of large new sources (40 CFR 52.21)",
-   "asks": "a permit before construction at 250 tons a year of a pollutant, 100 for listed kinds, counted at full capacity and over the whole site",
+   "asks": "in areas that meet the air standards, a permit before construction at 250 tons a year of a pollutant, 100 for listed kinds, counted at full capacity less enforceable limits and over the whole site",
    "temporary_stay": "no exemption found; emissions of up to 24 months may be left out of the modeling",
    "in_force_since": "in force in the edition of 1 July 2025",
    "cells": [
@@ -564,9 +573,9 @@
    ]
   },
   {
-   "rule": "Emergency engines (subparts IIII and JJJJ)",
+   "rule": "Emergency engines (40 CFR 60, subparts IIII and JJJJ; 40 CFR 63, subpart ZZZZ, for the 2013 allowance and the remand)",
    "asks": "no limit in an emergency; 100 hours a year for tests, 50 of them for narrow other use",
-   "temporary_stay": "a certified gas engine standing in for another: less than one year",
+   "temporary_stay": "a gas engine certified to nonroad standards, standing in for another: less than one year",
    "in_force_since": "in force; the 2013 allowance for emergency demand response vacated in 2015; the 50 hours under review",
    "cells": [
     "a33",
@@ -578,17 +587,19 @@
    ]
   },
   {
-   "rule": "The states: Mississippi's letter and order; Texas' portable rule",
-   "asks": "Mississippi: turbines on trailers, exempt as mobile. Texas: a portable plant must stay under the major source thresholds",
-   "temporary_stay": "Mississippi: 12 months, 13 turbines let run to 31 December 2026. Texas: no limit named for a portable facility",
-   "in_force_since": "Mississippi: letter of 29 July 2025, its reading not followed by a federal court on 30 October 2026, suit open. Texas: 3 March 2010",
+   "rule": "The states: Mississippi's letter and order; Texas",
+   "asks": "Mississippi: turbines on trailers, exempt as mobile. Texas: portable, emergency or standby engines and turbines are permitted by rule without registration",
+   "temporary_stay": "Mississippi: 12 months, then an order with xAI's MZX Tech let 13 turbines run to 31 December 2026. Texas: that a portable plant may not be a major source is Mr. Casar's reading only",
+   "in_force_since": "Mississippi: letter of 29 July 2025, its reading not followed by a federal court on 30 October 2026, suit open; order issued by 27 August 2026, amended by 24 September 2026. The Bishop, Texas, file is pending, by Public Citizen's account",
    "cells": [
     "a42",
     "a43",
     "a45",
-    "a47",
-    "a48",
-    "a49"
+    "a46",
+    "a49",
+    "a51",
+    "a52",
+    "a55"
    ]
   }
  ],
@@ -707,5 +718,6 @@
   "Axios, September 2026: the administration was moving to ease air rules for datacenters, the dispute being in part whether portable turbines may count as nonroad (by search result, not opened).",
   "Tom's Hardware and TechRadar, about January 2026: EPA's rule was told as closing the local loophole that had let xAI run turbines without permits (by search result, not opened).",
   "News From The States, 2026: an EPA official said that the agency does not leave it to states to decide whether temporary turbines need permits (by search result, not opened)."
- ]
+ ],
+ "table_done": "the second reader's table fixes are put in (session 42103)"
 }

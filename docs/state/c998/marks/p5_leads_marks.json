@@ -1,0 +1,251 @@
+{
+ "by": "second reader, p5_leads",
+ "day": "2026-12-24",
+ "marks": {
+  "l1": {
+   "mark": "right",
+   "why": "The release on the page, datelined 13 August 2026, says it closed USD 11 million, co-led by Spero Ventures and MassMutual Ventures. The page's own posting day is 10 September 2026."
+  },
+  "l2": {
+   "mark": "right",
+   "why": "The page says led by General Catalyst, co-led by Main Object, of this pre-seed round, on 14 May 2026."
+  },
+  "l3": {
+   "mark": "right",
+   "why": "The page says co-led by BEVC and Energy Capital Ventures, of this pre-seed round, on 26 August 2026."
+  },
+  "l4": {
+   "mark": "right",
+   "why": "The page says this round was led by Navitas Capital; date and sum stand. Paces' own news page, read today, tells no later round. TERMS: clause 3.1 bars \"Data mining or large scale extraction of data for use in Customer portals or internal or external tools\". It stands in a customer agreement about the Services, among the things a Customer will not do. One press release read once by a program is not large scale extraction, and the terms name no robot, crawler or automated access, so the page does not fall under the words as I read them. Two doubts for a person: \"data mining\" is not defined, and the words \"internal or external tools\" would reach a repeated or wide reading of the site."
+  },
+  "l5": {
+   "mark": "right",
+   "why": "The page says led by Piva Capital and Clean Energy Ventures, of this Series B, on 15 September 2026."
+  },
+  "l6": {
+   "mark": "right",
+   "why": "The page says led by Conifer Infrastructure Partners and Hanover, of this Series A, on 13 April 2026. The company's news page shows no later round."
+  },
+  "l7": {
+   "mark": "wrong",
+   "why": "The page does bear a sum and a day. Its Updates list sets MaC's announcement at 18 June 2026 (06.18.26) and, the same day, links a TechCrunch headline, \"SpaceX alum nabs $22M\". It is right that no round and no lead are named.",
+   "right_claim": "Critical Energy's own home page says, under 18 June 2026, that MaC Venture Capital announced an investment in it, and lists the same day a TechCrunch headline that it took in USD 22 million; the page names neither the round nor who led."
+  },
+  "l8": {
+   "mark": "right",
+   "why": "The page says Building Ventures co-leads this Series A with TDK Ventures, with JLL taking part. It shows 15 June 2026 and a second day, 3 August 2026, most likely its last change."
+  },
+  "l9": {
+   "mark": "wrong",
+   "why": "The claim says that only the headline names John Doerr as a leader. The opening line under it says it too: \"The oversubscribed round led by Sutter Hill Ventures and John Doerr\". Only the body of the release says led by Sutter Hill Ventures and that the round \"also includes John Doerr\".",
+   "right_claim": "GridCARE closed a USD 64 million Series A, told on 15 May 2026, led by Sutter Hill Ventures; the page's headline and opening line name John Doerr as a leader beside it, while the body of the release says only that the round also includes him."
+  },
+  "l10": {
+   "mark": "right",
+   "why": "The exhibit says the Series A capital raise was led by Hood River Capital Management, was approximately USD 70 million, and that Empery signed and closed its USD 20 million on 20 July 2026. The release itself is of 21 July."
+  },
+  "l11": {
+   "mark": "right",
+   "why": "The page says led by Energy Impact Partners, of this Series A; it writes $39M and $39-million and names no currency; GE Vernova is a returning investor."
+  },
+  "l12": {
+   "mark": "right",
+   "why": "The page says led by Engine Ventures, the same month as Heron's February 2026 round. Two notes: another item on the same page (2 March 2026, on Darcy Partners' review) puts the same Series A in 2025, though the company told of it on 18 February 2026; and /page/3 is a list whose contents move. The article has its own address, read today with the same words: https://www.dgmatrix.com/news-and-media/news/solid-state-transformers-could-reshape-ai-infrastructure/1223 (dated 17 June 2026). Better to cite that."
+  },
+  "l13": {
+   "mark": "right",
+   "why": "The page says led by Bessemer Venture Partners, of this Series B, on 18 June 2026."
+  },
+  "l14": {
+   "mark": "right",
+   "why": "The page says Investment: Seed, 2025, and nothing of a lead."
+  },
+  "l15": {
+   "mark": "wrong",
+   "why": "The lead rests on a link's address, which is no statement by the page. The visible headline ends at \"Led by ...\". The link also goes to citybiz.co, a closed host. No open page naming the lead was found: Silverton's front page and Mechademy's home page do not say it.",
+   "right_claim": "Mechademy raised USD 9.5 million in a Series A, by a headline on the press list of Silverton Partners; the headline is cut off before it names who led, and the list gives no day."
+  },
+  "l16": {
+   "mark": "right",
+   "why": "The page says \"$120M Series A led by Spark Capital\" and labels Spark \"Series A lead\"; the three others are labelled only \"Investor\"; no day."
+  },
+  "l17": {
+   "mark": "right",
+   "why": "The page says led by Left Lane Capital, of this Series A, on 10 December 2026."
+  },
+  "l18": {
+   "mark": "right",
+   "why": "The text says the latest round was led by Paradigm and that USD 130 million is the total over pre-seed and seed rounds; no day. The page's headline reads as if Paradigm led all USD 130 million; the claim rightly follows the text."
+  },
+  "l19": {
+   "mark": "right",
+   "why": "The page, posted 15 November 2026, says it has raised USD 117 million from investors including the five named, and nothing of rounds or a lead."
+  },
+  "l20": {
+   "mark": "right",
+   "why": "The page says led by General Motors Ventures, of this Series B, on 21 October 2026. Later: enlarged to USD 157 million on 24 November 2026 (S39 has it)."
+  },
+  "l21": {
+   "mark": "right",
+   "why": "The page says co-led by a16z's American Dynamism Fund and Breakthrough Energy Ventures, of this Series B, on 18 February 2026."
+  },
+  "l22": {
+   "mark": "right",
+   "why": "The page says led by Capricorn's Technology Impact Fund, of this Series A, on 29 May 2025."
+  },
+  "l23": {
+   "mark": "wrong",
+   "why": "The page gives its day: \"Aug 25th, 2026\", above the title. The rest is right: Energize co-leads, DCVC is the co-lead, the others are not named.",
+   "right_claim": "Emerald AI's USD 150 million Series A was co-led by Energize Capital and DCVC, by Energize's page of 25 August 2026, which names none of the others that joined."
+  },
+  "l24": {
+   "mark": "right",
+   "why": "The page says led by Kembara, of this Series B; dateline 29 September 2026 (the page itself is stamped 28 September). Note: the address given for its terms, reverion.com/terms, only sends the reader to the home page; no terms were read, so the host's verdict should be \"none shown\", not \"open\"."
+  },
+  "l25": {
+   "mark": "right",
+   "why": "The page says closed USD 550 million in Series C funding, in a list of what was done in July 2026, and names no lead. The page's own day is 3 August 2026."
+  },
+  "l26": {
+   "mark": "right",
+   "why": "The page, of 14 April 2025, says General Catalyst led this Series F."
+  },
+  "l27": {
+   "mark": "right",
+   "why": "The page says led by Darsana Capital Partners and calls it the Series B, on 9 December 2025. The company's newsroom tells no later round."
+  },
+  "l28": {
+   "mark": "right",
+   "why": "The counsel's page says led by T. Rowe Price, of this Series G; 7 August 2026 is that page's day, as the claim says."
+  },
+  "l29": {
+   "mark": "right",
+   "why": "The page says the round was led by Magnetar, with the four named; it calls it growth capital and does not split it; Snyderman's title is as told."
+  },
+  "l30": {
+   "mark": "wrong",
+   "why": "The page gives a day without a year: \"Jun 13\". The lead, the sum and the names are right.",
+   "right_claim": "Torus's Series A of USD 67 million was led by Origin Ventures; Epic Ventures, Pelion, ICONIQ and Zions Bank were among those that joined. The page is dated 13 June, without a year."
+  },
+  "l31": {
+   "mark": "right",
+   "why": "The prospectus defines \"Lead Purchaser\" as Alyeska Master Fund, L.P. and says the investors have agreed to buy at the Closing for USD 106.5 million, under an agreement of 11 June 2026. It is agreed, not closed: the shareholders vote on 28 December 2026. The filing never says that Alyeska led the round, nor how much it buys. Worth adding: certain investors pay by cancelling their bridge notes, so the USD 106.5 million is not all new money and must not be added to the USD 34.5 million of l32; and it depends on at least USD 100 million of available cash at the closing."
+  },
+  "l32": {
+   "mark": "wrong",
+   "why": "The definition names no lead, but the same prospectus does, in its account of the merger's background (page 180): \"General Ventures, the lead investor of the Bridge Financing\". The claim leaves the reader with no lead where the filing gives one. The part's not_found line on this is wrong too.",
+   "right_claim": "ZincFive's USD 34.5 million of bridge notes were sold in several closings from 23 April 2026; its prospectus calls General Ventures the lead investor of that bridge financing."
+  },
+  "l33": {
+   "mark": "right",
+   "why": "The page says \"This 9-digit investment round led by Siemens\" (the chief executive's words), 14 October 2026; no exact sum, no other investor."
+  },
+  "l34": {
+   "mark": "wrong",
+   "why": "The page's figures stand, but 2.8 GW is a ceiling (\"up to\"), so the rest is a ceiling too: up to 1.6 GW, not 1.6 GW. No later contracted share was found on an open page.",
+   "right_claim": "Oracle intends to buy up to 2.8 GW of Bloom's fuel cells under a master agreement told on 13 April 2026; 1.2 GW of it is contracted and being deployed into 2027, so up to 1.6 GW (computed) is intended only."
+  },
+  "l35": {
+   "mark": "right",
+   "why": "Bloom's release says an agreement to deploy 900 MW across multiple datacenter projects, globally, first shipments in 2027; it gives no price, site or firmly bought share."
+  },
+  "l36": {
+   "mark": "right",
+   "why": "The page, of 25 August 2026, says DCVC Energy + Climate is co-leading this USD 150 million Series A. TERMS: dcvc.com says its content \"should not be used, modified or reproduced without our prior written consent\". That does not bar automated readers, so the cell stands by the rule. But luxcapital.com and navitascap.com were taken as closed for the same kind of words; the three should be judged alike. If dcvc.com is closed, l23 carries the same facts."
+  }
+ },
+ "table_fixes": [
+  {
+   "company": "Critical Energy",
+   "cells": [
+    "l7"
+   ],
+   "change": {
+    "month": "2026-06, the day on its home page of one investor's announcement",
+    "sum": "USD 22 million, by a press headline its home page lists; what it covers is not said there"
+   },
+   "why": "The home page gives both."
+  },
+  {
+   "company": "Mechademy",
+   "cells": [
+    "l15"
+   ],
+   "change": {
+    "led_by": "not told on an open page"
+   },
+   "why": "A link's address is no statement; the visible headline is cut off before the name."
+  },
+  {
+   "company": "GridCARE",
+   "cells": [
+    "l9"
+   ],
+   "change": {
+    "led_by": "Sutter Hill Ventures; John Doerr by the headline and opening line only",
+    "joined": "National Grid Partners, Future Energy Ventures"
+   },
+   "why": "Emerson Collective and Stanford University are on the page but not in the cell's claim or passage. Keep them only if l9 is widened to name them."
+  },
+  {
+   "company": "ZincFive",
+   "cells": [
+    "l31",
+    "l32"
+   ],
+   "change": {
+    "sum": "USD 106.5 million, part of it paid by cancelling bridge notes",
+    "led_by": "Alyeska Master Fund, named Lead Purchaser; the filing does not say it led"
+   },
+   "why": "The sum is not all new money. The bridge notes deserve their own row: bridge notes, from 2026-04, USD 34.5 million, led by General Ventures (l32 as mended)."
+  },
+  {
+   "company": "Rune",
+   "cells": [
+    "l14"
+   ],
+   "change": {
+    "round": "seed of 2025; a later round is told by the press only",
+    "month": "2025, no month"
+   },
+   "why": "The row says round A, and its one cell tells only of a 2025 seed."
+  },
+  {
+   "company": "Arbor Energy",
+   "cells": [],
+   "change": {
+    "cells": [
+     "S381"
+    ]
+   },
+   "why": "The row has no cell, so its round A rests on nothing in this part. S381, on a host this part lists as not closed, is titled \"Arbor Lands $55 Million Series A\" and names Lowercarbon Capital and Voyager Ventures as co-leads. Either use it for sum and leads, named as a newspaper's word, or say \"by a newspaper only\" in every field; \"not told on an open page\" is not right for the sum."
+  },
+  {
+   "company": "Peak Energy",
+   "cells": [
+    "l20"
+   ],
+   "change": {
+    "cells": [
+     "l20",
+     "S39"
+    ]
+   },
+   "why": "The USD 157 million and the USD 25 million of debt rest on S39, not on l20. S39's stored passage says both; only the cells list lacks it."
+  },
+  {
+   "company": "Antora Energy",
+   "cells": [
+    "l25"
+   ],
+   "change": {
+    "cells": [
+     "l25",
+     "S627"
+    ]
+   },
+   "why": "Salesforce Ventures as a joiner rests on S627, not on l25. S627's page, read today, says it joined the Series C; only the cells list lacks it."
+  }
+ ],
+ "table_note": "The other 23 rows say no more than their cells."
+}

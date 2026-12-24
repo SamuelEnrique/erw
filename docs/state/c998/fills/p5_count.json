@@ -1,0 +1,366 @@
+{
+ "part": "p5_count",
+ "by": "gatherer, p5_count",
+ "day": "2026-12-24",
+ "cells": [
+  {
+   "id": "n1",
+   "claim": "EIA's yearly census of power plants does not ask a plant that has no tie to the grid: the instructions to Form EIA-860 require an existing plant to answer only if it has 1 megawatt or more in all and its generators, or the facility they stand in, are connected to the local or regional grid. A datacenter's plant that runs as an island is therefore outside the federal count by rule.",
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "title": "Instructions to Form EIA-860 (EIA-860 instructions.pdf, inside the zip of the final 2025 data)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-09-10, the data's release; form approved to 2029-07-31",
+   "said": "Existing plants are required to respond to the EIA-860 if: ... The plant's total generator nameplate capacity is 1 Megawatt (MW) or greater and ... The plant's generator(s), or the facility in which the generator(s) resides, are connected to the local or regional electric power grid and have the ability to draw power from or deliver power to the grid"
+  },
+  {
+   "id": "n2",
+   "claim": "The same instructions count a planned plant only if it will be tied to the grid and is expected to run within five years (ten for coal and nuclear), and the yearly answers tell the state of the machines on 31 December, handed in by the end of February.",
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "title": "Instructions to Form EIA-860 (EIA-860 instructions.pdf, inside the zip of the final 2025 data)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-09-10, the data's release",
+   "said": "The plant's proposed generator(s), or the facility in which the proposed generator(s) resides, will be connected to the local or regional electric power grid ... For existing equipment the filing should reflect the status of that equipment as of December 31 of the reporting year."
+  },
+  {
+   "id": "n3",
+   "claim": "In EIA's final file for 2025, 16 of 17,349 plants give data processing and hosting (code 518) as their main purpose, and none of the 16 has a gas turbine, gas engine or fuel cell in service: what can still be operated is 131.8 MW at 10 plants, of which 83.0 MW solar, 26.3 MW standby oil engines and 22.5 MW a biomass plant out of service (computed by p5_count.py; the code is the respondent's own choice).",
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "title": "Form EIA-860, final 2025 data (zip of workbooks), sheets Plant and Generator",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-09-10, state of 2025-12-31",
+   "said": "Primary Purpose (NAICS Code) 518 ... Status SB, Petroleum Liquids; Status OP, Solar Photovoltaic; Status OS, Wood/Wood Waste Biomass (column heads and codes of the file; the count is ours)"
+  },
+  {
+   "id": "n4",
+   "claim": "Looked for by name instead, the same file shows nine fuel cell plants in service at datacenters, 26.5 MW in all: eight of Equinix (22.9 MW) and one of CoreSite (3.6 MW), in California, Massachusetts and New York; no gas turbine or gas engine in service was found under a datacenter's name (computed by p5_count.py; plants whose name does not tell are missed).",
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "title": "Form EIA-860, final 2025 data (zip of workbooks), sheets Plant and Generator",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-09-10, state of 2025-12-31",
+   "said": "Equinix Caspian Dr. Fuel Cell; Equinix Great Oaks Blvd. Fuel Cell; Equinix Lundy Ave. Fuel Cell; Equinix - Billerica; Equinix - Elmsford; CoreSite - Somerville (plant names in the file; the count is ours)"
+  },
+  {
+   "id": "n5",
+   "claim": "Those nine fuel cell plants made about 183,000 MWh in 2025, or 20.9 MW on average over the year, so they ran most of the time beside the grid (computed from Form EIA-923, final 2025).",
+   "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+   "title": "Form EIA-923, final 2025 data, page 1 (read in the ERW table eia923_plant_fuel_monthly)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2025, the whole year",
+   "said": "Net generation by plant, prime mover FC: Equinix Caspian Dr. Fuel Cell, Equinix Lundy Ave. Fuel Cell, CoreSite - Somerville and six others (plant names in the file; the sum is ours)"
+  },
+  {
+   "id": "n6",
+   "claim": "Backup stands apart in the same file: by code or by name, 103 standby oil engines at 11 datacenter or office computing plants, 246.4 MW in all, most of them CoreSite's and one other owner's in Santa Clara, California (computed by p5_count.py); EIA itself says many such engines are missing.",
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "title": "Form EIA-860, final 2025 data (zip of workbooks), sheets Plant and Generator",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-09-10, state of 2025-12-31",
+   "said": "SC 1 Data Center, Phase 2; CoreSite Real Estate 3032 Coronado, L.P.; West Group Data Center; Status SB, Petroleum Liquids (names and codes in the file; the count is ours)"
+  },
+  {
+   "id": "n7",
+   "claim": "EIA's monthly list for November 2026 shows no more in service at datacenters found by code or name than the yearly file (nine fuel cell plants, 26.5 MW), but three fuel cell plants more than half built, 806.2 MW together: Cheyenne, Wyoming (702 MW), Hilliard, Ohio (79.2 MW) and Cologix at South Charleston, West Virginia (25 MW), each with February 2027 as its start (sum computed).",
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
+   "title": "Preliminary Monthly Electric Generator Inventory, November 2026 (read in the ERW tables eia860m_operating_generators and eia860m_planned_generators)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-12-22",
+   "said": "Tallgrass - Cheyenne, WY, 702; AEP - Hilliard, OH, 79.2; Cologix - South Charleston, WV, 25; Under construction, more than 50 percent complete (rows of the list)"
+  },
+  {
+   "id": "n8",
+   "claim": "The same monthly list carries a plant for one computing center in South Carolina, Valara's MOC-1 in Spartanburg, as planned only: 456.5 MW of gas turbines in 35 units, which the list still marks as not yet begun with regulators, though the state has permitted the plant (sum computed).",
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
+   "title": "Preliminary Monthly Electric Generator Inventory, November 2026 (read in the ERW table eia860m_planned_generators)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-12-22",
+   "said": "MOC-1 High Performance Compute Center, Valara Holdings, LLC, Spartanburg; Planned for installation, but regulatory approvals not initiated (rows of the list)"
+  },
+  {
+   "id": "n9",
+   "claim": "In March 2026 EIA said it had begun a yearly survey of the states' air permits for generators, Form EIA-860S, because many backup generators above 1 megawatt are left out of its census or reported unevenly; it expects 56 respondents, and its approval ran to 31 August 2026 with three more years asked for.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04458.pdf",
+   "title": "Agency Information Collection Proposed Extension: EIA-860S, State Level Generator Air Permit Inventory Report",
+   "publisher": "U.S. Energy Information Administration, in the Federal Register",
+   "date": "2026-03-06",
+   "said": "approval granted by OMB is through ... August 31, 2026. This approval allows ... EIA to conduct the EIA-860S for up to"
+  },
+  {
+   "id": "n10",
+   "claim": "The federal energy commission's staff wrote in March 2026 that datacenters increasingly seek power made on site, but gave no count of it; its totals of generation leave out plants behind the meter.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-03/26_State-of-the-Market_0324_1430.pdf",
+   "title": "2025 State of the Markets, staff report",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-03-24",
+   "said": "data centers are increasingly pursuing arrangements to power their operations with onsite generation"
+  },
+  {
+   "id": "n11",
+   "claim": "Cleanview, a firm that sells a tracker of such plants, counted about 2 GW running behind the meter at four datacenter projects in the United States as of mid-2026, 2.2 percent of the roughly 90 GW it had found at 59 datacenters; 1.2 percent was being built, 36 percent permitted and the rest only announced. It is Cleanview's own count, from permits, filings and satellite pictures.",
+   "url": "https://cleanview.co/reports/behind-the-meter-data-centers",
+   "title": "Bypassing the Grid: How Data Center Developers Are Building Their Own Power Plants",
+   "publisher": "Cleanview (sells the tracker; no terms of use shown on its site)",
+   "date": "open; its count is as of mid-2026",
+   "said": "As of mid-2026, approximately 2 GW of behind-the-meter generation capacity is online across four projects. The vast majority of that belongs to xAI."
+  },
+  {
+   "id": "n12",
+   "claim": "Cleanview put the gas turbines running at COLOSSUS and COLOSSUS II together at 1,498 MW in its count of mid-2026, most of the 2 GW it found running in the country.",
+   "url": "https://cleanview.co/reports/behind-the-meter-data-centers",
+   "title": "Bypassing the Grid: How Data Center Developers Are Building Their Own Power Plants",
+   "publisher": "Cleanview (sells the tracker; no terms of use shown on its site)",
+   "date": "open; its count is as of mid-2026",
+   "said": "Colossus 1 and 2 outside Memphis account for 1,498 MW of operating gas turbine capacity"
+  },
+  {
+   "id": "n13",
+   "claim": "On 24 December 2026 Cleanview's tracker page showed 183 plants and 159 GW from announced to operating, and, for the eight largest makers of machines, 3,676 MW operating and 7,277 MW under construction (both sums computed from the page's chart). These are the machines' ratings, temporary ones included, not what the datacenters draw; the page gives no number of plants that run.",
+   "url": "https://cleanview.co/products/behind-the-meter-tracker",
+   "title": "Behind-the-Meter Data Center Tracker",
+   "publisher": "Cleanview (sells the tracker; no terms of use shown on its site)",
+   "date": "open; read 2026-12-24",
+   "said": "GE Vernova Operating 812.128 ... Caterpillar Operating 164.896 ... INNIO Jenbacher Operating 559.934 ... Solar Turbines Operating 1,451.15 ... Mitsubishi Power Operating 558.6"
+  },
+  {
+   "id": "n14",
+   "claim": "Cleanview calls a plant operating when it is generating power for its data center, temporary bridge power included, and counts gas plants behind the meter, on site and tied to the grid, or off site and dedicated to a named campus: a wider net than power made on site.",
+   "url": "https://cleanview.co/data-dictionary",
+   "title": "Data dictionary",
+   "publisher": "Cleanview (sells the tracker; no terms of use shown on its site)",
+   "date": "open; read 2026-12-24",
+   "said": "Generating power for its data center, including temporary bridge power."
+  },
+  {
+   "id": "n15",
+   "claim": "The Environmental Integrity Project, a group critical of such plants, counted 130 proposed gas plants dedicated to datacenters in the United States on 16 November 2026, 191 GW together, up from 74 on 30 April. It counts plans, not what runs.",
+   "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/",
+   "title": "AI Boom Drives 76% Increase in Proposed Gas Power Plants for Data Centers Since April",
+   "publisher": "Environmental Integrity Project",
+   "date": "2026-12-16",
+   "said": "The most recent count of projects, tallied as of November 16, could generate 191 gigawatts of electricity"
+  },
+  {
+   "id": "n16",
+   "claim": "Global Energy Monitor counted 189 GW of gas plants being developed in the United States to power datacenters directly in August 2026, of which 16.9 GW was under construction; its article gives no figure for what already runs.",
+   "url": "https://globalenergymonitor.org/research/us-gas-power-proposals-tied-data-centers-nearly-double-six-months",
+   "title": "U.S. gas power proposals tied to data centers nearly double in six months",
+   "publisher": "Global Energy Monitor",
+   "date": "2026-08",
+   "said": "reaching 52 GW, of which 16.9 GW is for projects intended to directly power data centers."
+  },
+  {
+   "id": "n17",
+   "claim": "A report that Earthjustice published put fuel cells powering datacenters in the United States at about 150 MW as of mid-2026, against 7.4 GW proposed or being developed; it is the authors' estimate, and most of the cells are Bloom's.",
+   "url": "https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf",
+   "title": "The AI Gas Rush: Risks and Implications of Bring Your Own Power",
+   "publisher": "Earthjustice, which opposes such plants",
+   "date": "2026-10",
+   "said": "the U.S. has ~150 MW of fuel cells powering data centers and 7.4 GW proposed or under development"
+  },
+  {
+   "id": "n18",
+   "claim": "On 7 April 2026 at least 27 temporary gas turbines with at least 495 MW stood at xAI's Southaven, Mississippi plant for COLOSSUS II, by the complaint as a federal court set it out on 30 October 2026; the size of the 59 machines of September 2026 is not in it.",
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Order on the motion to dismiss, NAACP v. X.AI Corp., No. 3:26-cv-00074",
+   "publisher": "U.S. District Court, Northern District of Mississippi (copy at Earthjustice)",
+   "date": "2026-10-30",
+   "said": "As of April 7, 2026, there were at least twenty-seven gas-fired combustion turbines on site ... The turbines have a combined generating capacity of at least 495 megawatts"
+  },
+  {
+   "id": "n19",
+   "claim": "SpaceX says no temporary turbine is left in Tennessee: at COLOSSUS in Memphis all were removed or turned into permanent ones under the county health department's permit. Its fact sheet of August 2026 gives no megawatts.",
+   "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
+   "title": "SpaceXAI in Memphis: fact sheet",
+   "publisher": "SpaceX, on the City of Memphis' site",
+   "date": "2026-08-17",
+   "said": "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department."
+  },
+  {
+   "id": "n20",
+   "claim": "Global Energy Monitor lists the gas plant at COLOSSUS in Memphis as operating with 247.5 MW and says the county's permit of July 2025 covers up to 15 turbines of about 247.2 MW, valid through January 2027. It is a wiki's reading of the permit, whose own address at the county is dead.",
+   "url": "https://www.gem.wiki/Colossus_1_power_station",
+   "title": "Colossus 1 power station",
+   "publisher": "Global Energy Monitor",
+   "date": "open; read 2026-12-24",
+   "said": "granted an air permit in July 2025 for up to 15 turbines generating about 247.2 MW, valid through January 2027"
+  },
+  {
+   "id": "n21",
+   "claim": "SpaceX told investors in June 2026 that COLOSSUS and COLOSSUS II were brought online almost entirely on power made on site, and that COLOSSUS II is to run mainly on its own gas plant with more grid power added over time; the prospectus gives about 1.0 GW of compute for the two and no megawatts for the plants.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "title": "SpaceX prospectus, Form 424(b)(4)",
+   "publisher": "Space Exploration Technologies Corp.",
+   "date": "2026-06-12",
+   "said": "COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves."
+  },
+  {
+   "id": "n22",
+   "claim": "The first Abilene, Texas campus holds a state air permit for 10 gas turbines, 360 MW, issued to Abilene DC 1, LLC in August 2024 and amended in January 2025: permitted size, not proof of what runs.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "title": "Issued Air Permits for Gas Turbines with Electric Output, version 2026.10.7",
+   "publisher": "Texas Commission on Environmental Quality",
+   "date": "2026-10-07",
+   "said": "177263 ... Abilene DC 1, LLC ... Abilene ... Taylor ... Titan 350, GELM2500 ... 10 ... 34-38 ... 360 (row of the list)"
+  },
+  {
+   "id": "n23",
+   "claim": "SpaceX had three gas turbine permits pending in Texas on 7 October 2026: 274.94 MW and 31.14 MW at Brownsville, Cameron County, and 149 MW at Bastrop, each asked for in September 2026. The state's list does not say what the power is for, and none is marked as a datacenter's.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "title": "Pending Air Permits for Gas Turbines with Electric Output, version 2026.10.7",
+   "publisher": "Texas Commission on Environmental Quality",
+   "date": "2026-10-07",
+   "said": "185303 ... Space Exploration Technologies Corp ... Brownsville ... Cameron ... 274.94; 185386 ... 31.14; 185366 ... Bastrop ... 149 (rows of the list)"
+  },
+  {
+   "id": "n24",
+   "claim": "The Texas agency mailed the notice of its preliminary decision on VoltaGrid's major-source air permit for the Frontier campus in Shackelford County on 22 September 2026, by Public Citizen's reading of the agency's records; the paper gives no megawatts and ends before any permit was issued.",
+   "url": "https://www.citizen.org/wp-content/uploads/Summary_-Data-Center-Permits-Issued-by-TCEQ-After-9_21_2026.pdf",
+   "title": "Summary: Data Center Permits Issued by TCEQ After 9/21/2026",
+   "publisher": "Public Citizen, which opposes such permits",
+   "date": "open; events to 2026-10-16",
+   "said": "On September 22, the TCEQ mailed NAPDs for three major-source air quality permits: ... VoltaGrid in Abilene, TX (Shackleford County) - Vantage Frontier Data Center Campus"
+  }
+ ],
+ "hosts": [
+  {
+   "host": "eia.gov",
+   "verdict": "government",
+   "terms": "https://www.eia.gov/robots.txt",
+   "words": "robots file allows /electricity/; it shuts /survey, so the form's instructions were read from the copy inside EIA's own data zip"
+  },
+  {
+   "host": "govinfo.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "no word"
+  },
+  {
+   "host": "ferc.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "no word"
+  },
+  {
+   "host": "sec.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "no word"
+  },
+  {
+   "host": "tceq.texas.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "www2.tceq.texas.gov (permit status search) is shut by its robots file and was not read"
+  },
+  {
+   "host": "memphistn.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "one page about xAI shuts claudebot by robots file and was not read; the fact sheet's path is allowed"
+  },
+  {
+   "host": "shelbytnhealth.com",
+   "verdict": "government",
+   "terms": "",
+   "words": "no word"
+  },
+  {
+   "host": "cleanview.co",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page: front page, its links and the usual addresses tried (404); robots file allows all but account pages"
+  },
+  {
+   "host": "newsletter.cleanview.co",
+   "verdict": "closed",
+   "terms": "",
+   "words": "runs on Substack, whose terms close it; not opened"
+  },
+  {
+   "host": "earthjustice.org",
+   "verdict": "none shown",
+   "terms": "https://earthjustice.org/site_info/privacy",
+   "words": "no word; no page of terms of use found (the checker matched only a page on legal help); already in the store"
+  },
+  {
+   "host": "environmentalintegrity.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no page of terms of use found (the checker matched only a news page)"
+  },
+  {
+   "host": "citizen.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no page of terms of use found (the checker matched only a news page)"
+  },
+  {
+   "host": "globalenergymonitor.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found; 'All Rights Reserved' in the foot"
+  },
+  {
+   "host": "gem.wiki",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found; content under Creative Commons Attribution-NonCommercial-ShareAlike"
+  },
+  {
+   "host": "memphischamber.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "already in the store; read again, holds no megawatts"
+  },
+  {
+   "host": "nam.org",
+   "verdict": "closed",
+   "terms": "https://nam.org/terms-conditions/",
+   "words": "you may not use any data mining, robots, or similar data gathering and extraction tools to extract for re-use of any substantial parts of this Site"
+  },
+  {
+   "host": "contrary.com",
+   "verdict": "closed",
+   "terms": "https://contrary.com/tos-privacy",
+   "words": "You may not crawl, scrape, or spider any portion of the Services (through use of manual or automated means)"
+  },
+  {
+   "host": "publicpower.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "refused our reader (HTTP 403)"
+  },
+  {
+   "host": "tva.com",
+   "verdict": "government",
+   "terms": "",
+   "words": "its robots file could not be read (HTTP 403), so nothing was opened"
+  },
+  {
+   "host": "datacenters.lbl.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "robots file asks 90 seconds between requests; the reader refuses it"
+  }
+ ],
+ "not_found": [
+  "An honest national count of what runs: no government has one. EIA's census leaves out by rule every plant with no tie to the grid and every plant under 1 MW, lets the respondent choose its purpose code, and EIA admits gaps in backup; the federal energy commission's staff gives none; no page of a national laboratory, EPRI, the Department of Energy or EPA with such a count came up in the searches, and Berkeley Lab's datacenter site could not be opened, so its report of June 2026 was not read.",
+  "The only national count of what runs is a seller's: Cleanview, about 2 GW at four projects in mid-2026, and 3,676 MW of machines by its tracker on 24 December 2026 (eight largest makers, sum computed). Its site shows no terms. Its list of plants is paid for, so the count could not be checked plant by plant; the two figures use different nets and dates and are no growth rate.",
+  "Best lower bound from open pages, site by site (computed): 714 MW = Southaven at least 495 (7 April 2026, the complaint's figure in a court order) + Vantage VA2 132 (the report Earthjustice published) + Equinix about 75 (February 2025, Bloom's word) + Crusoe's modular datacenters 12 (Redwood's word). With Socrates South, which runs and is approved for 200, it is 914 MW. The dates differ, so it is a floor of what is documented, not a total for one day. Left out because no open page of a government or the firm gives their running size: COLOSSUS (247 by a wiki), Abilene (360 permitted, backup by the builder's word), ProPetro's site (60 contracted), Nebius' first units.",
+  "The federal floor alone is 26.5 MW: nine fuel cell plants found by name in EIA's file. It must not be added to the 714, since eight of the nine are Equinix's. EIA's file shows 22.9 MW under Equinix's name against about 75 MW by Bloom's word: either sites under 1 MW, or other names, or gaps.",
+  "Results of EIA's new survey of state air permits (EIA-860S): no page or file of it was found on eia.gov.",
+  "Why EIA's list lacks Socrates South, which runs: the rule on grid ties would explain it, if the plant has no tie, as the report says. EIA does not say so of this plant.",
+  "COLOSSUS in Memphis: the county health department's permit is at no address we could find; the department's site links to nothing on it, and a search limited to county, state, EPA and SEC hosts found none. A copy stands on a private weblog (512pixels.net), not opened.",
+  "COLOSSUS II / Southaven: megawatts of the 59 machines of September 2026 were not found on any page; the agreed order with the state agency is gone from Earthjustice's address (HTTP 410). Cleanview's 1,498 MW for both sites is the only later figure.",
+  "The Tennessee Valley Authority's connection of COLOSSUS II in November 2026: nothing on the authority's own site could be opened (HTTP 403) and a search limited to its hosts found no page. SpaceX's 10-Q for the third quarter of 2026 has no word on it.",
+  "Frontier, Shackelford County: the agency's notices for permit 182467 come up in search but their addresses answer 404, and its status search is shut to robots. No government page read gives the 2,582 MW or the issue date. The plant is of engines, so it is not in the agency's turbine list.",
+  "A newer Texas turbine list: none. The file at the same address is still version 2026.10.7 (last changed 12 October 2026).",
+  "SpaceX at Starbase: only pending permits stand in that list; nothing says that turbines run there, and nothing ties them to a datacenter.",
+  "The dataset behind the report Earthjustice published, which may hold a status for each plant, was not opened: its address leads to a host the reader refuses."
+ ],
+ "press_only": [
+  "Colossus II's grid connection: WSMV (Nashville), November 2026, reports that the Memphis datacenter was connected to the Tennessee Valley Authority's grid; other outlets repeat Elon Musk's word on its size. Seen in a search only.",
+  "Frontier: constructionreviewonline.com and baxtel.com, November 2026, report that the Texas agency issued VoltaGrid's permit for a much larger plant than first authorized. Seen in a search only.",
+  "COLOSSUS: TechCrunch, July 2025, reports the county's permit for 15 turbines with their megawatts. Seen in a search only.",
+  "BloombergNEF's count of on-site gas power running at datacenters worldwide is reported by Bloomberg, March 2026. Seen in a search only; the host is closed."
+ ]
+}

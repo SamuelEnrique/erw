@@ -1,0 +1,288 @@
+{
+ "by": "second reader, p5_air",
+ "day": "2026-12-24",
+ "marks": {
+  "a1": {
+   "mark": "wrong",
+   "why": "The rule text says 'equal to or greater than' 10 million Btu an hour (section 60.4305a(a)); 'above' is less than the rule reaches.",
+   "right_claim": "In force: EPA's turbine standard of January 2026 (40 CFR part 60, subpart KKKKa) took effect on 15 January 2026 and reaches turbines of 10 million Btu an hour of heat input or more whose construction, modification or reconstruction began after 13 December 2024."
+  },
+  "a2": {
+   "mark": "right",
+   "why": "Section 60.4331a(a) as corrected says it; the correction is effective 17 August 2026 and calls the class optional. The same class stands in subpart KKKK."
+  },
+  "a3": {
+   "mark": "wrong",
+   "why": "The sum holds (74.7 and 94.7 MW), but which machines fall in or out is the gatherer's inference: the page names none, and the January rule names two aircraft-derived designs above the line.",
+   "right_claim": "The temporary class stops at 850 million Btu an hour of heat input a turbine, EPA's upper limit for a medium-size turbine: about 75 to 95 MW at 30 to 38 percent efficiency (computed: 850 times the efficiency, over 3.412)."
+  },
+  "a4": {
+   "mark": "right",
+   "why": "Table 1 as corrected: 25 ppm on natural gas, 74 ppm on other fuels, both at 15 percent oxygen, for turbines of 850 million Btu an hour or less."
+  },
+  "a5": {
+   "mark": "wrong",
+   "why": "More than the rule: the papers show compliance with the nitrogen oxides limit only; sulfur dioxide is shown under section 60.4372a.",
+   "right_claim": "A temporary turbine shows compliance with the nitrogen oxides limit by papers kept on site: the maker's emissions guarantee, and at least one performance test in the prior five years."
+  },
+  "a6": {
+   "mark": "right",
+   "why": "The preamble says it in these words."
+  },
+  "a7": {
+   "mark": "right",
+   "why": "Section 60.4331a(e)(1) to (3): replacement counted, a move within the site for the same job does not restart the period, and the period runs from first operation whether or not the turbine runs throughout. The August correction keeps this."
+  },
+  "a8": {
+   "mark": "right",
+   "why": "The preamble says the class can ease permitting, that turbines below the title V line stay under minor source review, and that temporary turbines may be, or be part of, a major source."
+  },
+  "a9": {
+   "mark": "wrong",
+   "why": "More than the rule: EPA did not extend the exemption to large, heavily used turbines under subpart KKKKa, major or not. That EPA will look at it again is not on this page (it is a12's).",
+   "right_claim": "In force: the January 2026 rule frees small, medium and large but little-used turbines that are not major sources, or located at one, from the federal operating permit (title V); large turbines in heavy use are left out, and construction permits still apply."
+  },
+  "a10": {
+   "mark": "right",
+   "why": "The case number and the pending litigation are in the enclosure. It carries no date itself; EPA's page dates the decision 2 December 2026."
+  },
+  "a11": {
+   "mark": "right",
+   "why": "The signed notice denies reconsideration of the temporary class. It is a prepublication version."
+  },
+  "a12": {
+   "mark": "right",
+   "why": "Three narrow objections, the title V exemption among them; the rule stays in effect on them."
+  },
+  "a13": {
+   "mark": "wrong",
+   "why": "The page names no Southaven, only the xAI facilities in Mississippi and in Tennessee, near Memphis; and what it calls untypical is the limits based on catalytic controls at machines installed for the long term.",
+   "right_claim": "EPA wrote in its December 2026 decision that the catalytic controls at xAI's facilities in Mississippi and Tennessee went with new source review permits for turbines that would remain in place, and so did not look representative of typical temporary use."
+  },
+  "a14": {
+   "mark": "right",
+   "why": "Paragraphs (1)(iii) and (2)(iii) of the definition, edition of 7-1-25."
+  },
+  "a15": {
+   "mark": "right",
+   "why": "Paragraph (2)(iii) says it."
+  },
+  "a16": {
+   "mark": "wrong",
+   "why": "The last clause is an inference this page does not make: the definition names no turbine there. EPA says it in the January 2026 preamble, which a17's right claim now carries.",
+   "right_claim": "The nonroad definition shuts out any engine regulated by a federal new source performance standard, save engines that would otherwise qualify and were certified under one by choice."
+  },
+  "a17": {
+   "mark": "wrong",
+   "why": "'Never' is more than the page. The words, at 91 FR 1926 to 1927: 'could in theory be regulated as nonroad engines. Historically, however, the EPA has not regulated combustion turbines, even those that may be portable, as nonroad engines, but rather as stationary sources.'",
+   "right_claim": "EPA wrote in January 2026 that turbines 'could in theory' be regulated as nonroad engines, but that historically it has not regulated them so, even portable ones, but as stationary sources; turbines under its stationary standard are thus shut out of the nonroad definition."
+  },
+  "a18": {
+   "mark": "right",
+   "why": "The preamble says it; the turbine must also meet the nonroad definition. EPA says such turbines are under no title II standards."
+  },
+  "a19": {
+   "mark": "right",
+   "why": "The list of 24 December 2026 shows the RIN, the title, proposed rule stage, pending, received 10/15/2026."
+  },
+  "a20": {
+   "mark": "right",
+   "why": "The preamble says it, of an exemption without a workable framework under title II."
+  },
+  "a21": {
+   "mark": "right",
+   "why": "52.21(b)(1)(i)(A) and (B) and (Z) say it."
+  },
+  "a22": {
+   "mark": "right",
+   "why": "52.21(b)(4) says it; its word is \"federally enforceable\"."
+  },
+  "a23": {
+   "mark": "right",
+   "why": "52.21(b)(6)(i) says it."
+  },
+  "a24": {
+   "mark": "wrong",
+   "why": "The sum holds (620 million Btu an hour; 54.5 and 69.1 MW), but the claim leaves out that the 250-ton line is for areas that meet the air standards and plants of no listed kind.",
+   "right_claim": "At the temporary turbine's limit on gas of 0.092 pounds of nitrogen oxides a million Btu, about 620 million Btu an hour burned all year makes 250 tons: some 55 to 69 MW at 30 to 38 percent efficiency (computed: 250 times 2,000, over 0.092, over 8,760 hours). Where the major source line is 250 tons, a larger plant needs better controls or an enforceable limit on hours to stay under it."
+  },
+  "a25": {
+   "mark": "right",
+   "why": "The preamble says temporary emissions can be left out of the air quality analysis and ties this to the 24 months; it speaks of parts of the permit review, not of the permit."
+  },
+  "a26": {
+   "mark": "right",
+   "why": "Proposed rule, printed 13 May 2026, comments by 29 June 2026."
+  },
+  "a27": {
+   "mark": "right",
+   "why": "The proposed definition frees only pads without design elements made for emitting equipment. The turbine is our example of such equipment."
+  },
+  "a28": {
+   "mark": "right",
+   "why": "The proposal says both."
+  },
+  "a29": {
+   "mark": "right",
+   "why": "EPA's list shows a proposed rule of 13 May 2026 (91 FR 26958) and no final one."
+  },
+  "a30": {
+   "mark": "right",
+   "why": "The letter of 2 September 2025 says it is within the county's discretion, for stage 1 only."
+  },
+  "a31": {
+   "mark": "right",
+   "why": "The page says it."
+  },
+  "a32": {
+   "mark": "right",
+   "why": "The memorandum says all of it."
+  },
+  "a33": {
+   "mark": "right",
+   "why": "60.4211(f)(1) to (3) say it."
+  },
+  "a34": {
+   "mark": "right",
+   "why": "60.4243(d)(1) to (3) say it."
+  },
+  "a35": {
+   "mark": "wrong",
+   "why": "The reading about a site that waits for the grid is the gatherer's inference, not the page's.",
+   "right_claim": "A diesel engine run outside those hours is no longer an emergency engine under subpart IIII and must meet every requirement for a non-emergency engine."
+  },
+  "a36": {
+   "mark": "right",
+   "why": "60.4230(f) says it."
+  },
+  "a37": {
+   "mark": "right",
+   "why": "The fact sheet of 1 May 2025 says it, with four further conditions."
+  },
+  "a38": {
+   "mark": "wrong",
+   "why": "The page has no word of East Kentucky Power Cooperative. The rule it applies is the hazardous air pollutant rule for engines, at smaller (area) sources only.",
+   "right_claim": "On 24 June 2026 EPA told NRG Energy that its demand response program meets the 50-hour rule for emergency engines (40 CFR part 63, subpart ZZZZ), at smaller sources of hazardous air pollutants only. The letter does not speak of datacenters."
+  },
+  "a39": {
+   "mark": "right",
+   "why": "The letter's footnote 2 says it, of the hazardous air pollutant rule for engines (40 CFR 63 subpart ZZZZ)."
+  },
+  "a40": {
+   "mark": "right",
+   "why": "The letter says it; the rule in question is 40 CFR 63.6640(f)(4)(ii)."
+  },
+  "a41": {
+   "mark": "right",
+   "why": "The page says it, of stationary emergency engines, and names data centers in the orders."
+  },
+  "a42": {
+   "mark": "right",
+   "why": "The opinion quotes the answer of July 29 (2025)."
+  },
+  "a43": {
+   "mark": "right",
+   "why": "The opinion says it, taking the allegations as true; the motion to dismiss was denied."
+  },
+  "a44": {
+   "mark": "right",
+   "why": "Footnote 17 says it."
+  },
+  "a45": {
+   "mark": "right",
+   "why": "The agenda says it, of orders the staff had issued since the last report; so the order was in force by 27 August 2026. No state page read tells of a further extension."
+  },
+  "a46": {
+   "mark": "right",
+   "why": "The agenda says all three. Later: an amendment, on the agenda of 24 September 2026, changed the retirement dates of four turbines."
+  },
+  "a47": {
+   "mark": "wrong",
+   "why": "read round a refusal: EPA's 2021 snapshot host refused this reader by name and the rule was then read on www.epa.gov. No Texas state host gave the text: tceq.texas.gov answers 404 for its copy and links to an outside archive, and the Secretary of State's page gives no text."
+  },
+  "a48": {
+   "mark": "wrong",
+   "why": "read round a refusal: the same page as a47. No Texas state host gave the text."
+  },
+  "a49": {
+   "mark": "wrong",
+   "why": "'Draft' is Public Citizen's word, and Mr. Casar's letter on the same host differs: he calls what was mailed on 11 December the notice of receipt of the application and intent to obtain a permit, dated 1 December. No state paper on the pending file was read, and the claim does not say so.",
+   "right_claim": "Pending, by Public Citizen, which opposes it: a Texas air permit for 129 turbines near Bishop, sought by Recycled Resources and by its account paid for by SpaceX, went to public notice on 11 December 2026 with a portable designation that, it says, would let the plant move to any site in Texas. No state paper on the pending file was read."
+  },
+  "a50": {
+   "mark": "wrong",
+   "why": "More than the page: it does not say 'at each place'. It says the applicant represents the plant as temporary, which would let it remain two years once relocated.",
+   "right_claim": "By Public Citizen's account of December 2026, the applicant for the 129 turbines near Bishop, Texas, calls them temporary, which would let the plant stay two years once relocated, under the new federal rules."
+  },
+  "a51": {
+   "mark": "right",
+   "why": "The letter says all of it. It is Mr. Casar's reading, not the agency's."
+  },
+  "a52": {
+   "mark": "right",
+   "why": "The agency's page says it, with the general conditions of 30 TAC 106.4 beside those of 106.511."
+  },
+  "a53": {
+   "mark": "right",
+   "why": "The page's second screening question limits it to spark-ignited engines on natural gas; the rule package is dated 30 January 2025."
+  },
+  "a54": {
+   "mark": "right",
+   "why": "Paragraphs (3)(C), (3)(E) and (4)(E) say it. The agency's page still offers this permit on 24 December 2026."
+  },
+  "a55": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'later')"
+  }
+ },
+ "table_fixes": [
+  {
+   "row": 1,
+   "rule": "Federal turbine standard, temporary class",
+   "change": "asks: write 'up to 850 million Btu an hour a turbine; nitrogen oxides at 25 ppm on gas, 74 on other fuels; for that limit, the maker's guarantee and a test in the prior five years on file'. The rest stands."
+  },
+  {
+   "row": 2,
+   "rule": "Federal turbine standard, all other new turbines",
+   "change": "asks: write '10 million Btu an hour or more, begun after 13 December 2024; limits by size and use'. in_force_since stands."
+  },
+  {
+   "row": 3,
+   "rule": "Nonroad engine definition",
+   "change": "temporary_stay: write '12 months at one place, or a shorter time at a seasonal source, replacements counted; EPA has historically not regulated turbines as nonroad engines'. Do not write 'never'."
+  },
+  {
+   "row": 4,
+   "rule": "EPA's Nonroad Combustion Turbines Rule",
+   "change": "none"
+  },
+  {
+   "row": 5,
+   "rule": "Federal review of large new sources",
+   "change": "asks: write 'in areas that meet the air standards, a permit before construction at 250 tons a year of a pollutant, 100 for listed kinds, counted at full capacity less enforceable limits and over the whole site'. The rest stands."
+  },
+  {
+   "row": 6,
+   "rule": "Begin actual construction",
+   "change": "none"
+  },
+  {
+   "row": 7,
+   "rule": "Emergency engines",
+   "change": "temporary_stay: write 'a gas engine certified to nonroad standards, standing in for another: less than one year'. in_force_since: the 2013 allowance that the letter tells of, and the remand, are of 40 CFR part 63, subpart ZZZZ; name it beside subparts IIII and JJJJ."
+  },
+  {
+   "row": 8,
+   "rule": "The states",
+   "change": "Take out the Texas portable rule (a47 and a48 are wrong): no 'no limit named', no '3 March 2010'. Take a47 and a48 out of cells. What may stand for Texas: portable, emergency or standby engines and turbines are permitted by rule without registration (a52), and the claim that a portable plant may not be a major source as Mr. Casar's reading only (a51). Mississippi: add a46 to cells and write 'order with xAI's MZX Tech, issued by 27 August 2026, amended by 24 September 2026'. The Bishop file stays 'pending, by Public Citizen's account'."
+  }
+ ],
+ "later": [
+  {
+   "claim": "Mississippi amended its order with xAI's MZX Tech (agenda of 24 September 2026): two temporary turbines due out in May 2026 were to go in August 2026, and two due out in August in May.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/0842448d-c369-45da-ab36-69ebc497800d",
+   "date": "2026-09-24",
+   "said": "Two turbines scheduled to be removed in May 2026 will be removed in August 2026"
+  }
+ ]
+}

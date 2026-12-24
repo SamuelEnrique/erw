@@ -1,0 +1,346 @@
+{
+ "by": "second reader, p5_states",
+ "day": "2026-12-24",
+ "marks": {
+  "s1": {
+   "mark": "right",
+   "why": "The state's page says it in those words; the claim says it is the state's summary, of an enacted law."
+  },
+  "s2": {
+   "mark": "right",
+   "why": "Said on the page, as a condition of certification."
+  },
+  "s3": {
+   "mark": "wrong",
+   "why": "The page speaks of 'eligible facilities', and the state's own PDF of 'an eligible plant or facility choosing to locate and operate within a microgrid district'. Neither says this is the power plant; it reads as naturally of the business that locates there. 'A plant' in this paper means a power plant, so the claim says more than the page.",
+   "right_claim": "In West Virginia an eligible facility that locates in a certified microgrid district is not required to connect with or use any public electric utility, by the state's own summary of House Bill 2014 of 2025."
+  },
+  "s4": {
+   "mark": "right",
+   "why": "Said on the page and in the PDF."
+  },
+  "s5": {
+   "mark": "right",
+   "why": "The PDF says it: 120 days, good-faith efforts to negotiate supply, and both exemptions. The day 2026-04 comes from the address only."
+  },
+  "s6": {
+   "mark": "right",
+   "why": "The governor's statement is dated 12 April 2025 and says the legislature passed it that day. Later step missing from the store: he signed it on 30 April 2025 (see add_cells)."
+  },
+  "s7": {
+   "mark": "right",
+   "why": "R.S. 45:121(a) says it, history line 1970 and 1982. The use may also be at another place if the utilities agree to carry the power."
+  },
+  "s8": {
+   "mark": "right",
+   "why": "The section says it; own use, part use with the rest sold to an electric public utility, and sale of all to one are the only three exemptions. The inference is called one."
+  },
+  "s9": {
+   "mark": "wrong",
+   "why": "The record page says only 'Provides for private use electrical networks'; that a third party's plant could sell without being a utility stands in the bill's text, another page (the one of s10). The status and the day are right.",
+   "right_claim": "Louisiana's Senate Bill 490 of 2026, on private use electrical networks, is not shown as passed by the Senate: the last step on its record is a return to the Senate calendar on 18 May 2026."
+  },
+  "s10": {
+   "mark": "right",
+   "why": "Paragraph A(3) of the engrossed text says it. Floor amendments of 21 April and 18 May came after this text; the claim says 'as engrossed in April 2026'."
+  },
+  "s11": {
+   "mark": "right",
+   "why": "Minutes, Ex. 5: deferred, notice of comment period, consideration at the March 2027 session. A rule not adopted, and the claim says so."
+  },
+  "s12": {
+   "mark": "right",
+   "why": "NRS 704.021(13) says it, 'only with regard to those operations which consist of providing electric service'. It is tied to use by a datacenter, not to who owns the plant and not to a fuel."
+  },
+  "s13": {
+   "mark": "wrong",
+   "why": "The definition is quoted rightly, but the inference is undone one chapter on, in the same publisher's code: NRS 704B.300(3) says a licensed provider that sells to an eligible customer under chapter 704B 'does not become and shall not be deemed to be a public utility solely because of that transaction'. Eligible customers include commercial users of 1 MW or more on average (704B.080), new ones too, and the commission must approve the purchase (704B.310).",
+   "right_claim": "In Nevada any plant that furnishes power to other persons, private corporations included, is a public utility unless exempted, under NRS 704.020(2); that a third party's gas plant selling to a datacenter falls inside, unless the sale is licensed and approved under chapter 704B, is inferred from that definition."
+  },
+  "s14": {
+   "mark": "right",
+   "why": "NRS 704.021(11) says it; one more condition stands there: the system may not be part of a larger one that gathers renewable power for use elsewhere."
+  },
+  "s15": {
+   "mark": "right",
+   "why": "Section 56-265.1(b)(2) says it, for that chapter."
+  },
+  "s16": {
+   "mark": "right",
+   "why": "The definition and the twelve exemptions were read: none names a sale of gas-fired power to a datacenter. Exemption (3) is near it: a central plant on the premises that gives a building's tenants power with heating and cooling, not charged separately or by meter. The table should name it."
+  },
+  "s17": {
+   "mark": "right",
+   "why": "Section 56-577(A)(3) says it. Three notes: the page's title is 'Retail competition in electric generation service; limitations; Commission authority; exemptions', not the title in the cell; the demand must have been reached in the last calendar year, so a new site has none; the page says Phase I and Phase II utilities, not 'the two large'."
+  },
+  "s18": {
+   "mark": "wrong",
+   "why": "The section asks a third finding where a rate-regulated utility builds: that the plant is required by the public convenience and necessity (D, ii). The claim speaks of 'a power plant' without that limit. The title in the cell is also not the page's, which is 'Transmission and distribution of electric energy'.",
+   "right_claim": "In Virginia the State Corporation Commission permits the building of a power plant that is not a rate-regulated utility's once it finds no material harm to the reliability of regulated utilities and nothing contrary to the public interest, under Code section 56-580(D); the section names no exemption for a plant built for own use."
+  },
+  "s19": {
+   "mark": "wrong",
+   "why": "The section asks more than no tie to the grid: the firm must work independently of existing utilities, stand on or cross no public road or right-of-way, and cross no state line; and the exemption is for one that begins operations on or after 1 August 2025. Alone, the claim is too wide.",
+   "right_claim": "In New Hampshire a firm that generates and sells electricity to consumers is not a public utility if it has no tie to the existing grid, not even for backup, works independently of existing utilities, crosses no public road or state line, and began operating on or after 1 August 2025, under RSA 374:3-c."
+  },
+  "s20": {
+   "mark": "right",
+   "why": "Paragraph III says it, 'immediately'. Standing within a public right-of-way ends it too."
+  },
+  "s21": {
+   "mark": "wrong",
+   "why": "The page gives the 30 MW line, but nothing on off-grid providers; that they stay under RSA 162-H is in RSA 374:3-c, paragraph II, another page. True, but not on this one (see add_cells).",
+   "right_claim": "In New Hampshire a power plant able to run at 30 MW or more is an energy facility under the state's siting law, RSA 162-H:2."
+  },
+  "s22": {
+   "mark": "right",
+   "why": "RSA 362:2 says it; the inference is called one."
+  },
+  "s23": {
+   "mark": "right",
+   "why": "Section 102, public utility, (2)(i), says it, of a firm not otherwise a public utility."
+  },
+  "s24": {
+   "mark": "right",
+   "why": "Section 102, (2)(v), says it: the owner must both hold and manage the internal distribution system."
+  },
+  "s25": {
+   "mark": "right",
+   "why": "The comments say it and cite Drexelbrook (Pa. 1965). It is the commission's view told to FERC, not a ruling, and the claim says so."
+  },
+  "s26": {
+   "mark": "right",
+   "why": "Said on page 4 of the comments, of declaratory orders."
+  },
+  "s27": {
+   "mark": "right",
+   "why": "The text says it, of chapter 1 of title 37."
+  },
+  "s28": {
+   "mark": "right",
+   "why": "The next sentence of the same item says it."
+  },
+  "s29": {
+   "mark": "right",
+   "why": "The bill as sent to the governor says it. The same words stand in Senate Bill 2601 of 2024, which brings the section forward as code."
+  },
+  "s30": {
+   "mark": "wrong",
+   "why": "The second half is wrong on the page's own words. The certificate section says 'to or for the public', but the definition on the same page, 77-3-3(d)(i), reads 'to or for the public, whether an individual person or an entity or a collection of persons or entities, for compensation'. So one buyer can be the public. Senate Bill 2601 of 2024 brings those words forward as code.",
+   "right_claim": "In Mississippi a firm that furnishes electricity for pay to the public, 'whether an individual person or an entity', is a public utility under Code section 77-3-3(d)(i), and a plant generating for sale to or for the public needs a certificate first under section 77-3-11(2), as the legislature sent the text to the governor in 2023; that a third party's plant selling to one datacenter falls inside is inferred."
+  },
+  "s31": {
+   "mark": "right",
+   "why": "IC 8-1-8.5-7(1) says it, with the further words 'and not for the primary purpose' of sale to or for the public."
+  },
+  "s32": {
+   "mark": "right",
+   "why": "The last paragraph of the same section says it."
+  },
+  "s33": {
+   "mark": "right",
+   "why": "IC 8-1-2.3-4(a) says it, as long as the supplier keeps giving adequate service."
+  },
+  "s34": {
+   "mark": "wrong",
+   "why": "The single-host case holds only for a qualifying facility under the federal Public Utility Regulatory Policies Act of 1978, which the claim leaves out; and it covers an adjoining site too, if the commission so finds. This is the very case the table leans on for a third party.",
+   "right_claim": "Indiana law recognizes a private generation project: a cogeneration plant of 80 MW or more used mainly by its owner, or one that is a qualifying facility under the federal act of 1978 and mainly serves a single host on the same site, under IC 8-1-2.4-2 in the 2026 code; the chapter does not say its owner is no public utility."
+  },
+  "s35": {
+   "mark": "wrong",
+   "why": "In the text the words 'except for private use' stand in the first part of the sentence, on plant for telephone and telegraph messages and pipelines; the part on power follows with no such words: 'and all companies for the production, transmission, delivery or furnishing of heat, light, water or power'. That private use takes an own power plant outside is a reading, not the text.",
+   "right_claim": "In Kansas the definition of a public utility leaves out equipment held for private use, but its part on companies producing power does not repeat those words, under K.S.A. 66-104(a); that a datacenter's own plant for itself falls outside is inferred."
+  },
+  "s36": {
+   "mark": "right",
+   "why": "K.S.A. 66-104(e) says it; the commission keeps its say over wire stringing."
+  },
+  "s37": {
+   "mark": "right",
+   "why": "The section says it and the bar on a third party is called inferred. K.S.A. 66-1,170 defines the consuming facility as one using power from 'a central station service', which leaves a site with its own plant open to argument."
+  },
+  "s38": {
+   "mark": "right",
+   "why": "The House research staff's page says both sentences."
+  },
+  "s39": {
+   "mark": "wrong",
+   "why": "The page tells of 'a ceremonial signing' at which the governor and a representative took part. It does not give the day he signed the bill into law.",
+   "right_claim": "Oklahoma's governor took part in a ceremonial signing of Senate Bill 480, on private power generation behind the meter, told on 5 June 2025; the page does not give the day it was signed into law."
+  },
+  "s40": {
+   "mark": "right",
+   "why": "The staff paper says it. It adds that the statute does not require the large load to supply its own power."
+  },
+  "s41": {
+   "mark": "right",
+   "why": "The commission's page says it, of loads added after 1 July 2026; it names cryptocurrency mines and AI computing sites beside datacenters."
+  },
+  "s42": {
+   "mark": "right",
+   "why": "The index says it, for information only by its own words. The host's terms: the page named is a list of legal references, not terms; the site's disclaimer page answers HTTP 403 to the reader, so its terms are unread. No bar was found."
+  },
+  "s43": {
+   "mark": "right",
+   "why": "The draft's recital says it, and the claim says it is a draft and that the act was not read."
+  }
+ },
+ "table_fixes": [
+  {
+   "state": "West Virginia",
+   "column": "no_grid_tie",
+   "words": "yes: a facility in such a district need not connect with any public utility",
+   "why": "s3 as corrected."
+  },
+  {
+   "state": "West Virginia",
+   "column": "third_party",
+   "words": "yes, inside a microgrid district the state has certified: over 70% of the district's power goes to high-impact datacenters, 10% at most to the wholesale market",
+   "why": "'its power' could be read as the state's or the plant's."
+  },
+  {
+   "state": "West Virginia",
+   "column": "in_force",
+   "words": "passed 12 April 2025, signed 30 April 2025; the day it took force was not read. Read in the state's own summary, not in the act",
+   "why": "The governor's page of 30 April 2025, in add_cells."
+  },
+  {
+   "state": "New Hampshire",
+   "column": "third_party",
+   "words": "yes, if it has no tie to the grid, works independently of the utilities, crosses no public road or state line, and began operating on or after 1 August 2025; a plant of 30 MW or more is still under the siting law",
+   "why": "s19 as corrected; the siting tail rests on the added cell from RSA 374:3-c."
+  },
+  {
+   "state": "Nevada",
+   "column": "third_party",
+   "words": "with the commission's approval, a licensed seller may supply a customer of 1 MW or more and is no public utility for that sale alone; without it, a gas plant selling to a datacenter looks to be one (inferred). A renewable plant on the site may sell to that one customer, up to 150% of its yearly need",
+   "why": "'No exemption for a gas plant' is wrong: NRS 704B.300 gives one, and 704.021(13) names no fuel. Rests on s13 as corrected and the added cell."
+  },
+  {
+   "state": "Virginia",
+   "column": "third_party",
+   "words": "a plant making power for sale is a public utility, and no exemption names a datacenter's supplier (inferred); one does cover a central plant that gives a building's tenants power with heating and cooling, unmetered. A customer of the two large utilities that passed 5 MW in the last calendar year may buy from a licensed supplier",
+   "why": "Exemption (3) stands a few lines down; the 5 MW route has limits the cell dropped."
+  },
+  {
+   "state": "Louisiana",
+   "column": "own_plant",
+   "words": "yes, if electricity is not its main business and it uses all the power itself, or part of it and sells the rest to a utility",
+   "why": "The words of (a) and (b)."
+  },
+  {
+   "state": "Louisiana",
+   "column": "in_force",
+   "words": "own use: in the code, last amended in 1982. Third party: neither bill nor rule in force",
+   "why": "'Last amended' alone does not say it is in force."
+  },
+  {
+   "state": "Pennsylvania",
+   "column": "third_party",
+   "words": "it looks to fall outside when it serves a defined, limited group and not the public (inferred from the commission's view of April 2025; it had then ruled on no such plant). A building's owner may supply its occupants over wires it owns and manages",
+   "why": "'Likely' is an inference and must be called one."
+  },
+  {
+   "state": "Kansas",
+   "column": "own_plant",
+   "words": "it looks to fall outside: the law excepts private use, but not in its words on power (inferred)",
+   "why": "'Yes: private use is outside the law' is more than the text; s35 as corrected."
+  },
+  {
+   "state": "Kansas",
+   "column": "in_force",
+   "words": "in the code: the definition as last amended on 1 July 2024, the sole right to retail service as last amended in 2002",
+   "why": "'Since 1 July 2024' reads as if the law began then."
+  },
+  {
+   "state": "Indiana",
+   "column": "third_party",
+   "words": "not told outright; the local supplier has the sole right to retail service in its area, which may bar the sale (inferred). A cogeneration plant of 80 MW or more, qualifying under a federal act of 1978 and serving mainly one host on the site, is recognized",
+   "why": "s34 as corrected."
+  },
+  {
+   "state": "Wyoming",
+   "column": "own_plant",
+   "words": "yes, for itself and its tenants, if not sold to others, nor sold to the tenants by the meter or directly",
+   "why": "s28 is the limit the cell dropped."
+  },
+  {
+   "state": "Wyoming",
+   "column": "third_party",
+   "words": "the exemption covers no sale to others; whether one datacenter counts as the public is not told. A bill to exempt a sale to one customer failed at introduction on 11 February 2026",
+   "why": "The first two parts stand; the third is later news, in add_cells."
+  },
+  {
+   "state": "Mississippi",
+   "column": "own_plant",
+   "words": "yes, for itself, its employees and tenants, if not resold by the meter; a plant mainly for own use needs no certificate, but must be reported to the commission before building",
+   "why": "First part right; the second is section 77-3-14(6), in add_cells. May be left out."
+  },
+  {
+   "state": "Mississippi",
+   "column": "third_party",
+   "words": "it looks to be a public utility needing a certificate (inferred): the law counts a sale to a single entity as a sale to the public",
+   "why": "The cell says 'not told'; section 77-3-3(d)(i) tells it. The worst fault in the table."
+  },
+  {
+   "state": "Oklahoma",
+   "column": "own_plant",
+   "words": "yes, for certain firms making power on their own premises; which firms was not read",
+   "why": "The House staff's page says 'certain companies and individuals'."
+  },
+  {
+   "state": "Oklahoma",
+   "column": "in_force",
+   "words": "a ceremonial signing was told on 5 June 2025; the days it was signed into law and took force were not read. Read in the state's summaries, not in the act",
+   "why": "s39 as corrected."
+  }
+ ],
+ "table_note": "Every column not named here stands: it says no more than its cells, and 'not told' is used where the text is silent.",
+ "add_cells_note": "Found by the second reader and read on the page; no one else has marked them.",
+ "add_cells": [
+  {
+   "claim": "West Virginia's governor signed House Bill 2014, the Power Generation and Consumption Act, on 30 April 2025.",
+   "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop",
+   "publisher": "Office of the Governor, West Virginia",
+   "date": "2025-04-30",
+   "said": "Today, Governor Patrick Morrisey signed House Bill 2014, the Power Generation and Consumption Act"
+  },
+  {
+   "claim": "In New Hampshire an off-grid provider stays subject to the state's siting law, RSA 162-H, under RSA 374:3-c.",
+   "url": "https://gc.nh.gov/rsa/html/XXXIV/374/374-3-c.htm",
+   "publisher": "New Hampshire General Court",
+   "date": "2025-08-01",
+   "said": "Each off-grid electricity provider shall remain subject to all other applicable laws and regulations, such as municipal and state highway safety regulations, and RSA 162-H"
+  },
+  {
+   "claim": "In Nevada a licensed provider that sells power to an eligible customer, such as a business averaging 1 MW or more, under chapter 704B and with the commission's approval, is not a public utility solely because of that sale, under NRS 704B.300.",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-704B.html",
+   "publisher": "Nevada Legislature",
+   "date": "2026-04-15",
+   "said": "Does not become and shall not be deemed to be a public utility solely because of that transaction"
+  },
+  {
+   "claim": "Louisiana's Senate Bill 490 of 2026, as engrossed and not shown as passed, would have kept a private use electrical network from being a public utility even when an unaffiliated third party owns or runs it under contract.",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1462829",
+   "publisher": "Louisiana State Legislature",
+   "date": "2026-04-20",
+   "said": "A private use electrical network shall not be deemed a public utility."
+  },
+  {
+   "claim": "Wyoming's House Bill 139 of 2026, which would have exempted certain retail electric sales from regulation, failed at introduction on 11 February 2026, by 31 votes to 30.",
+   "url": "https://wyoleg.gov/2026/Digest/HB0139.pdf",
+   "publisher": "Wyoming Legislature",
+   "date": "2026-02-11",
+   "said": "H Failed Introduction 31-30-1-0-0",
+   "note": "31 ayes and 30 nays: it had the larger count and still failed. That it covered a sale to one customer is in the bill's text, https://wyoleg.gov/2026/Introduced/HB0139.pdf"
+  },
+  {
+   "claim": "In Mississippi a person who builds a power plant primarily for its own use is exempt from the certificate of section 77-3-14 but must report it to the commission before building, under section 77-3-14(6), as a 2024 bill brought the section forward.",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1664SG.pdf",
+   "publisher": "Mississippi Legislature",
+   "date": "2024",
+   "said": "primarily for that person's own use and not for the primary",
+   "note": "The PDF prints line numbers inside the sentence. Senate Bill 2367 of 2025 brings the same words forward."
+  }
+ ]
+}
