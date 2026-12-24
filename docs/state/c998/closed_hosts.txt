@@ -98,3 +98,23 @@ xgsenergy.com
 zanskar.com
 utilitydive.com
 thenextweb.com
+# Found closed by the fifth pass (sessions 42101 and 42102); the words stand in fills/p5_*.json, "hosts"
+edf.org
+nttdata.com
+nexteraenergy.com
+proximoinfra.com
+iconiqcapital.com
+generalatlantic.com
+paradigm.xyz
+luxcapital.com
+navitascap.com
+mercomindia.com
+energydigital.com
+theaiinsider.tech
+dealroom.co
+svb.com
+greylock.com
+speroventures.com
+citybiz.co
+techcrunch.com
+fenwick.com
