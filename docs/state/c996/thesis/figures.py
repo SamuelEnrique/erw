@@ -250,7 +250,7 @@ class Fig:
         fig, H = self.fig, self.H
         if ":" in kind:
             mark, col = kind.split(":")
-            fig.add_artist(Line2D([(x + 0.11) / W], [y / H], marker={"sq": "s", "circ": "o"}[mark],
+            fig.add_artist(Line2D([(x + 0.11) / W], [y / H], marker={"sq": "s", "circ": "o", "diam": "D"}[mark],
                                   color=COL[col], markersize=8, linestyle="", transform=fig.transFigure))
         else:
             fig.add_artist(Rectangle((x / W, (y - 0.065) / H), 0.22 / W, 0.13 / H,
@@ -302,6 +302,9 @@ def draw_hbars(F, ax, rows, xmax, label_in=M, bar_h=0.20, top=0.0):
     first_bar, last_bar = None, None
     for r in rows:
         if r.get("header"):
+            if first_bar is not None:  # the zero line stops at a group's title
+                ax.plot([0, 0], [last_bar - 0.16, first_bar + 0.16], color=INK, lw=0.8, zorder=4)
+                first_bar = None
             ax.text(label_in / W, y - 0.33, r["header"], transform=tr, va="center",
                     fontsize=TEXT, fontweight="bold", color=INK, clip_on=False)
             y -= 0.50
@@ -444,32 +447,48 @@ def map_boxes(name, headline):
 @figure(4, "additions_annual",
         "Contracts run ahead of plant: 1,204 MW under contract against 1,453.2 MW started in the 25 years to 2025")
 def additions_annual(name, headline):
-    rows, comments = read(name, ["year", "added_nameplate_mw", "units", "table"])
+    rows, comments = read(name, ["year", "added_nameplate_mw", "units", "table",
+                                 "under_contract_to_named_buyers_mw", "under_contract_sources"])
     full = [r for r in rows if r["year"].strip().isdigit()]
     part = [r for r in rows if not r["year"].strip().isdigit()]
     total = sum(num(r, "added_nameplate_mw") for r in full)
     units = sum(int(num(r, "units")) for r in full)
     best = max(full, key=lambda r: num(r, "added_nameplate_mw"))
-    check(round(total, 1) == 1453.2 and len(full) == 25, "1,453.2 MW in 25 years")
+    contract = {num(r, "under_contract_to_named_buyers_mw") for r in rows}
+    check(round(total, 1) == 1453.2 and len(full) == 25 and contract == {1204.0}, "1,204 against 1,453.2 MW in 25 years")
+    under = contract.pop()
+    totals = [
+        {"label": ["Started in the %d years, %s to %s (%d units)" % (len(full), full[0]["year"], full[-1]["year"], units)],
+         "segs": [(total, "grey")], "text": "{:,.1f} MW".format(total)},
+        {"label": ["Under contract to named buyers (one sum, not a year's)"],
+         "segs": [(under, "card")], "text": "{:,.0f} MW".format(under), "text_color": CARD},
+    ]
+    strip = rows_height(totals)
     F = Fig(name, headline,
-            "Geothermal generating units started in the United States, nameplate MW a year, %s to %s: %s MW in %d units. "
-            "The megawatts under contract are on page 16 and not in this file"
-            % (full[0]["year"], full[-1]["year"], "{:,.1f}".format(total), units),
-            source("ERW tables geothermal_additions_annual and eia860m_operating_generators (%s), from EIA-860M"
-                   % ", ".join(ids(r["table"] for r in rows)), name), 3.9,
-            key=[("card", "the largest year on record"), ("grey", "a whole year"),
+            "Megawatts under contract to named buyers in December 2026, beside the nameplate megawatts of the geothermal "
+            "units started in the United States, in all and year by year, %s to %s" % (full[0]["year"], full[-1]["year"]),
+            source("ERW tables geothermal_additions_annual and eia860m_operating_generators (%s), from EIA-860M, and for "
+                   "the contracts %s" % (", ".join(ids(r["table"] for r in rows)),
+                                         ", ".join(ids(r["under_contract_sources"] for r in rows))), name),
+            strip + 0.55 + 3.6,
+            key=[("card", "under contract to named buyers"), ("grey", "started: the 25 years, or a whole year"),
                  ("hatch", "the year under way: %s" % ", ".join(r["year"] for r in part))])
-    ax = F.axes(left=0.85, right=0.45, bottom=0.55, top=0.25)
+    axt = F.axes(left=4.75, right=1.35, bottom=F.body - strip)
+    axt.set_ylim(0, strip)
+    draw_hbars(F, axt, totals, max(total, under))
+    ax = F.axes(left=0.85, right=0.45, bottom=0.55, top=strip + 0.55)
+    F.fig.text(M / W, (F.foot + F.body - strip - 0.3) / F.H, "The megawatts started, year by year", va="center",
+               fontsize=TEXT, fontweight="bold", color=INK)
     ticks = [0, 50, 100, 150, 200]
     for t in ticks:
         ax.axhline(t, color=INK if t == 0 else RULE, lw=0.8, zorder=3 if t == 0 else 0)
     for i, r in enumerate(rows):
         v = num(r, "added_nameplate_mw")
-        kind = "hatch" if r in part else ("card" if r is best else "grey")
+        kind = "hatch" if r in part else "grey"
         ax.bar(i, v, width=0.72, zorder=2, **style(kind))
         if r is best:
             ax.annotate("%s MW in %s, the largest year" % (r["added_nameplate_mw"], r["year"]), (i + 0.36, v),
-                        xytext=(0, 5), textcoords="offset points", ha="right", fontsize=TEXT, color=CARD)
+                        xytext=(0, 5), textcoords="offset points", ha="right", fontsize=TEXT, color=INK)
         else:
             ax.annotate("%.0f" % v, (i, v), xytext=(0, 3), textcoords="offset points", ha="center",
                         fontsize=SMALL, color=CAP)
@@ -487,7 +506,12 @@ def additions_annual(name, headline):
 
 @figure(5, "wells_tests", "The wells have begun to report: five published flow tests, the longest 37 days")
 def wells_tests(name, headline):
-    rows, _ = read(name, ["site", "who_ran_and_reports_it", "when", "days", "flow", "temperature", "result", "source"])
+    rows, _ = read(name, ["site", "who_ran_and_reports_it", "when", "days", "flow", "temperature", "result", "source",
+                          "one_of_the_five_flow_tests"])
+    five = [r for r in rows if r["one_of_the_five_flow_tests"] == "yes"]
+    rest = [r for r in rows if r["one_of_the_five_flow_tests"] != "yes"]
+    check(len(five) == 5, "five flow tests")
+    rows = five + rest
     parsed = []
     for r in rows:
         d = r["days"].strip()
@@ -497,10 +521,12 @@ def wells_tests(name, headline):
             parsed.append((float(d.split()[0]) / 24.0, d))
         else:
             parsed.append((num(r, "days"), "%s days" % d))
-    longest = max(v for v, _ in parsed if v is not None)
+    longest = max(v for v, _ in parsed[:len(five)] if v is not None)
     check(longest == 37.0, "the longest test, 37 days")
-    bars = []
+    bars = [{"header": "The %d flow tests of the headline: a flow on the page" % len(five)}]
     for r, (v, label) in zip(rows, parsed):
+        if rest and r is rest[0]:
+            bars.append({"header": "The file's %d other rows: no flow on the page, so not counted as tests" % len(rest)})
         flow = "flow not given" if r["flow"].strip() == "not given" else r["flow"]
         temp = "temperature not given" if r["temperature"].strip() == "not given" else r["temperature"]
         said = "; ".join(x for x in (flow, temp, r["result"]) if x.strip())
@@ -509,8 +535,8 @@ def wells_tests(name, headline):
                      "segs": [(v, "card" if v == longest else "grey")] if v else [],
                      "text": label, "text_color": INK if v else CAP})
     F = Fig(name, headline,
-            "Days of flow in each published test of an engineered well in the United States, 2023 to 2026, with who reports it. "
-            "A row with no count of days on its page has no bar",
+            "Days of flow in each published test of an engineered well in the United States, 2023 to 2026, with who reports "
+            "it. A row with no count of days on its page has no bar",
             source(", ".join(ids(r["source"] for r in rows)), name), rows_height(bars),
             key=[("card", "the longest test"), ("grey", "another test with a count of days")])
     draw_hbars(F, F.axes(left=5.95, right=1.25), bars, 37.0)
@@ -545,7 +571,9 @@ def fervo_value(name, headline):
 
 @figure(7, "capital_category", "The capital of twelve months: USD 3,221.4 million, 80.6% of it Fervo's")
 def capital_category(name, headline):
-    rows, _ = read(name, ["category", "who", "usd_million", "date", "source", "in_niche_total"])
+    rows, _ = read(name, ["category", "who", "usd_million", "date", "source", "in_niche_total", "in_the_page_table"])
+    rows = [r for r in rows if r["in_the_page_table"] == "yes"]
+    check(len(rows) == 12, "the 12 rows of the page's table")
     inn = [r for r in rows if r["in_niche_total"] == "yes"]
     out = [r for r in rows if r["in_niche_total"] != "yes"]
     total = sum(num(r, "usd_million") for r in inn)
@@ -556,7 +584,7 @@ def capital_category(name, headline):
         bars.append({"label": wrapc(r["who"], 50), "sub": ["%s, %s" % (r["category"], r["date"])],
                      "segs": [(num(r, "usd_million"), "card" if r["who"].startswith("Fervo Energy") else "grey")],
                      "text": money(num(r, "usd_million"))})
-    bars.append({"header": "Shown in the file, not in the total"})
+    bars.append({"header": "On the page, not in the total"})
     for r in out:
         bars.append({"label": wrapc(r["who"], 50), "sub": ["%s, %s" % (r["category"], r["date"])],
                      "segs": [(num(r, "usd_million"), "hatch")], "text": money(num(r, "usd_million")),
@@ -565,7 +593,7 @@ def capital_category(name, headline):
             "Money raised or committed from 24 December 2025 to 24 December 2026, USD million, each sum as its page gives it",
             source(", ".join(ids(r["source"] for r in rows)), name), rows_height(bars),
             key=[("card", "Fervo Energy, in the total"), ("grey", "another company, in the total"),
-                 ("hatch", "not in the total: not closed, a selection, or outside the niche")])
+                 ("hatch", "not in the total: a commitment not closed")])
     draw_hbars(F, F.axes(left=4.85, right=0.85), bars, max(num(r, "usd_million") for r in rows))
     F.save()
 
@@ -576,12 +604,12 @@ def capital_category(name, headline):
         "Private rounds: USD 2,210.9 million in the first tier, USD 586.5 million of it in 2026")
 def rounds_year(name, headline):
     cols = ["year", "first_tier_usd_million", "of_which_fervo_usd_million", "without_fervo_usd_million",
-            "with_the_reported_tier_usd_million"]
+            "with_the_reported_tier_usd_million", "first_tier_usd_million_to_three_decimals", "in_the_page_table"]
     rows, _ = read(name, cols)
-    total = sum(num(r, "first_tier_usd_million") for r in rows)
+    total = sum(num(r, "first_tier_usd_million_to_three_decimals") for r in rows)
     y26 = one(rows, "year", "2026")
-    check(num(y26, "first_tier_usd_million") == 586.5 and abs(total - 2210.9) < 0.3, "586.5 in 2026 of 2,210.9")
-    drawn = [r for r in rows if num(r, "first_tier_usd_million") > 0 or num(r, "with_the_reported_tier_usd_million") > 0]
+    check(num(y26, "first_tier_usd_million") == 586.5 and round(total, 1) == 2210.9, "586.5 in 2026 of 2,210.9")
+    drawn = [r for r in rows if r["in_the_page_table"] == "yes"]
     years = [r for r in drawn if r["year"].strip().isdigit()]
     F = Fig(name, headline,
             "Venture equity rounds and Form D offerings with a sum in US dollars, USD million by year, %s to %s, and the "
@@ -626,28 +654,49 @@ def rounds_year(name, headline):
         "The investors: 12 names in two or more companies in the first tier, and a drilling contractor in four")
 def investors_multi(name, headline):
     cols = ["investor", "companies", "of_them_by_a_round_page", "of_them_by_its_own_list", "which_companies",
-            "kind_of_money", "sources"]
+            "kind_of_money", "sources", "two_or_more_in_the_first_tier", "companies_with_the_reported_tier",
+            "added_by_report", "reported_sources", "oil_and_gas_name"]
     rows, _ = read(name, cols)
     nabors = one(rows, "investor", "Nabors Industries")
-    check(int(num(nabors, "companies")) == 4 and len(rows) == 12
+    first = [r for r in rows if r["two_or_more_in_the_first_tier"] == "yes"]
+    later = [r for r in rows if r["two_or_more_in_the_first_tier"] != "yes"]
+    check(int(num(nabors, "companies")) == 4 and len(first) == 12 and nabors["oil_and_gas_name"] == "yes"
           and nabors["kind_of_money"].startswith("a drilling contractor"), "12 names; Nabors Industries in four")
-    bars = []
-    for r in sorted(rows, key=lambda r: -num(r, "companies")):
+    bars = [{"header": "In two or more companies in the first tier: %d names" % len(first)}]
+    oil = []
+    for r in first + later:
+        if later and r is later[0]:
+            bars.append({"header": "In two or more only with the reported tier: %d names" % len(later)})
         n = int(num(r, "companies"))
+        rep = int(num(r, "companies_with_the_reported_tier"))
         hot = r is nabors
-        names = r["which_companies"].replace(";", ",")
-        bars.append({"label": [r["investor"]],
-                     "sub": wrapc(names, 60) if n <= 4 else ["%d companies, each in the file" % n],
+        sub = wrapc(r["which_companies"].replace(";", ","), 60) if n <= 4 else ["%d companies, each in the file" % n]
+        if r["added_by_report"].strip():
+            sub += wrapc("reported: also %s [%s]" % (r["added_by_report"].replace(";", ","), r["reported_sources"]), 60)
+        oil.append(r["oil_and_gas_name"] == "yes")
+        bars.append({"label": [r["investor"] + (", an oil and gas name" if oil[-1] else "")], "sub": sub,
                      "segs": [(num(r, "of_them_by_a_round_page"), "card" if hot else "grey"),
-                              (num(r, "of_them_by_its_own_list"), "lgrey")],
-                     "text": str(n), "text_color": CARD if hot else INK})
+                              (num(r, "of_them_by_its_own_list"), "lgrey"), (max(rep - n, 0), "reported")],
+                     "text": str(n) + (", %d reported" % rep if rep > n else ""),
+                     "text_color": CARD if hot else INK, "oil": oil[-1]})
     F = Fig(name, headline,
-            "Companies of the thesis in which each investor or funder is named, count, first tier only: this file "
-            "holds no reported tier",
-            source(", ".join(ids(r["sources"] for r in rows)), name), rows_height(bars),
-            key=[("card", "the drilling contractor of the headline"), ("grey", "named on a round's own page"),
-                 ("lgrey", "listed on the investor's own portfolio page or the agency's own list")])
-    draw_hbars(F, F.axes(left=5.1, right=0.6), bars, 16.0)
+            "Companies of the thesis in which each investor or funder is named, count, in the order of the page's table",
+            source(", ".join(ids([r["sources"] for r in rows] + [r["reported_sources"] for r in rows])), name),
+            rows_height(bars),
+            key=[("card", "the drilling contractor of the headline"), ("grey", "first tier: named on a round's own page"),
+                 ("lgrey", "first tier: on the investor's own portfolio page or the agency's own list"),
+                 ("reported", "added by what named papers reported"), ("diam:ink", "an oil and gas name")])
+    ax = F.axes(left=5.1, right=1.2)
+    draw_hbars(F, ax, bars, 16.0)
+    y = F.body
+    for r in bars:
+        if r.get("header"):
+            y -= 0.50
+            continue
+        if r["oil"]:
+            ax.plot([-0.42], [y - 0.19], marker="D", markersize=7, color=INK, clip_on=False, zorder=5)
+        extra = len(r["label"]) - 1 + len(r.get("sub", []))
+        y -= 0.37 + 0.215 * extra + (0.05 if extra else 0)
     F.save()
 
 
@@ -694,25 +743,26 @@ def firstcheck_table(name, headline):
 @figure(11, "tools_wells",
         "Tools against wells: the developers' wells run from 177 to 400 C, the toolmakers' ratings from 210 to 800 C")
 def tools_wells(name, headline):
-    cols = ["kind", "company_or_site", "item", "temperature_low_c", "temperature_high_c", "source"]
+    cols = ["kind", "company_or_site", "item", "temperature_low_c", "temperature_high_c", "source",
+            "rating_the_headline_reads_c"]
     rows, _ = read(name, cols)
     wells = [r for r in rows if r["kind"] == "well"]
     tools = [r for r in rows if r["kind"] == "tool"]
     w_lo = min(num(r, "temperature_low_c") for r in wells)
     w_hi = max(num(r, "temperature_high_c") for r in wells)
-    t_hi = max(num(r, "temperature_high_c") for r in tools)
-    check((w_lo, w_hi, t_hi) == (177.0, 400.0, 800.0) and any(num(r, "temperature_low_c") == 210 for r in tools),
-          "177 to 400 and 210 to 800")
+    reads = [num(r, "rating_the_headline_reads_c") for r in tools]
+    check((w_lo, w_hi, min(reads), max(reads)) == (177.0, 400.0, 210.0, 800.0), "177 to 400 and 210 to 800")
     pitch = 0.56
     body = 0.5 + pitch * len(rows) + 2 * 0.42 + 0.1
     F = Fig(name, headline,
             "Temperature in degrees Celsius: the wells as their pages give them (a range where a page gives one), "
-            "and the ratings the toolmakers give",
+            "and for each tool the rating its page names for a hot well today, on the whole range the page gives",
             source(", ".join(ids(r["source"] for r in rows)), name), body,
-            key=[("card", "a well"), ("ink", "a tool's rating"),
+            key=[("card", "a well"), ("circ:ink", "a tool's rating, as the headline reads it"),
+                 ("lgrey", "the whole range a tool's page gives"),
                  ("band", "the span of the wells, %d to %d C" % (w_lo, w_hi))])
-    ax = F.axes(left=4.0, right=0.3)
-    ax.set_xlim(-200, 1010)
+    ax = F.axes(left=3.7, right=0.3)
+    ax.set_xlim(-200, 1260)
     ax.set_ylim(0, body)
     ax.set_yticks([])
     ticks = [0, 200, 400, 600, 800]
@@ -732,13 +782,18 @@ def tools_wells(name, headline):
             yc = y - 0.2
             ax.text(M / W, yc, r["company_or_site"], transform=tr, va="center", fontsize=TEXT, clip_on=False)
             ax.text(M / W, yc - 0.22, r["item"], transform=tr, va="center", fontsize=SMALL, color=CAP, clip_on=False)
+            read_c = num(r, "rating_the_headline_reads_c", blank_ok=True)
             if hi > lo:
-                ax.barh(yc, hi - lo, left=lo, height=0.14, zorder=3, facecolor=COL[kind], edgecolor="white", linewidth=0.8)
+                ax.barh(yc, hi - lo, left=lo, height=0.14, zorder=3, edgecolor="white", linewidth=0.8,
+                        facecolor=COL[kind] if read_c is None else LGREY)
                 label = "%d to %d C" % (lo, hi)
             else:
                 ax.plot([lo], [yc], marker="o", markersize=9, color=COL[kind], zorder=3)
                 label = "%d C" % lo
-            ax.annotate(label, (hi, yc), xytext=(9, 0), textcoords="offset points", va="center",
+            if read_c is not None:
+                ax.plot([read_c], [yc], marker="o", markersize=9, color=INK, zorder=4)
+                label = "%d C" % read_c + (", of %d to %d" % (lo, hi) if hi > lo else "")
+            ax.annotate(label, (max(hi, read_c or hi), yc), xytext=(9, 0), textcoords="offset points", va="center",
                         fontsize=TEXT, color=COL[kind], zorder=4)
             y -= pitch
     F.save()
