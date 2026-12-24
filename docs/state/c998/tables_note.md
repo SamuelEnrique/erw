@@ -16,3 +16,7 @@ For the writer. Every figure here is read again through `warehouse/thesis/tab.py
 | State laws on large loads, 27 rows | `state_large_load_laws` | each row's own address |
 
 EIA's list holds plants of one megawatt or more that report to it. A turbine rented for a site, or a plant that has not filed, is not in it: a name's absence is not proof that nothing stands there.
+
+Data files made from these tables by `docs/state/c998/charts.py`: `docs/state/c998/charts/aipower_2026_texas_approved.csv`, `aipower_2026_grid_wait.csv`, `aipower_2026_fuel_cells.csv`.
+Two things they show that no company page says: ERCOT's approved figure stood still at 9,456 MW in every report from August to November 2026 while the draw rose to 5,115 MW; and EIA lists
+the 702 MW Cheyenne plant for February 2027, more than half built, while the store has the date its owner, AEP, gives. Set the two dates side by side and say whose each is.

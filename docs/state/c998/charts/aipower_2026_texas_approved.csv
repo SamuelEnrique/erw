@@ -1,0 +1,54 @@
+# Large load in ERCOT: megawatts approved to energize, and the most those loads were seen to draw, by report
+# written 2026-12-24 by docs/state/c998/charts.py
+# table ercot_large_load_status
+# Energy Research Warehouse (ERW): ERCOT's Large Load Interconnection Status Update, the figures each report states in words (session 106)
+# Shape: series (docs/datastandard.md v0). One row per figure and report; ts_utc is the day on the report's first page. Variables: approved_to_energize_mw (MW that have received ERCOT's Approval to Energize), observed_nonsimultaneous_peak_mw (the sum of each approved load's own highest hour in the month: what ERCOT believes is operational), observed_simultaneous_peak_mw (the highest hour of the lo
+# An approved pull (session 106): ceiling 20,000 rows. 12 reports, 2025-05-28 to 2026-06-19.
+# Retrieved: 20261211T182010Z (UTC) by warehouse/connectors/ercot_large_load_status.py
+day,measure,mw
+2025-05-28,approved to energize,6874
+2025-05-28,highest draw together,3441
+2025-05-28,"highest draw, each load's own peak added",3489
+2025-07-30,approved to energize,7150
+2025-07-30,highest draw together,3632
+2025-07-30,"highest draw, each load's own peak added",3820
+2025-08-27,approved to energize,7502
+2025-08-27,highest draw together,3733
+2025-08-27,"highest draw, each load's own peak added",3694
+2025-10-17,approved to energize,7502
+2025-10-17,highest draw together,3800
+2025-10-17,"highest draw, each load's own peak added",4126
+2025-11-19,approved to energize,7502
+2025-11-19,highest draw together,3795
+2025-11-19,"highest draw, each load's own peak added",4185
+2026-01-21,approved to energize,8786
+2026-01-21,highest draw together,3765
+2026-01-21,"highest draw, each load's own peak added",3977
+2026-02-25,approved to energize,8876
+2026-02-25,highest draw together,3846
+2026-02-25,"highest draw, each load's own peak added",3998
+2026-03-13,approved to energize,9042
+2026-03-13,highest draw together,3801
+2026-03-13,"highest draw, each load's own peak added",3883
+2026-03-26,approved to energize,9042
+2026-03-26,highest draw together,3522
+2026-03-26,"highest draw, each load's own peak added",4004
+2026-04-24,approved to energize,9042
+2026-04-24,highest draw together,3701
+2026-04-24,"highest draw, each load's own peak added",4008
+2026-05-21,approved to energize,9062
+2026-05-21,highest draw together,3701
+2026-05-21,"highest draw, each load's own peak added",3900
+2026-06-19,approved to energize,8927
+2026-06-19,highest draw together,3675
+2026-06-19,"highest draw, each load's own peak added",3900
+2026-07-16,approved to energize,8926
+2026-07-16,"highest draw, each load's own peak added",3966
+2026-08-17,approved to energize,9456
+2026-08-17,"highest draw, each load's own peak added",4370
+2026-09-16,approved to energize,9456
+2026-09-16,"highest draw, each load's own peak added",4316
+2026-10-16,approved to energize,9456
+2026-10-16,"highest draw, each load's own peak added",4132
+2026-11-17,approved to energize,9456
+2026-11-17,"highest draw, each load's own peak added",5115
