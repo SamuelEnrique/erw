@@ -1,0 +1,220 @@
+{
+ "by": "filler, aipower gas_young cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "VoltaGrid",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "Data centers wait for a grid connection, or are built in phases, and need firm power before the grid can give it.",
+    "url": "https://voltagrid.com/data-centers",
+    "said": "For data centers facing phased expansion, waiting for grid connections, or requiring a permanent on-site solution, VoltaGrid's natural gas-powered microgrids deliver consistent firm energy.",
+    "publisher": "VoltaGrid"
+   },
+   "solution": {
+    "value": "Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
+    "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+    "said": "The J624 series is integrated into VoltaGrid's proprietary QPac™ platform. The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States.",
+    "publisher": "VoltaGrid"
+   },
+   "founders": {
+    "value": "Nathan Ough",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Nathan Ough, Founder and Chief Executive Officer of VoltaGrid",
+    "publisher": "VoltaGrid"
+   },
+   "raised": {
+    "value": "Latest round: USD 1.0 billion from Blackstone funds and Halliburton, signed and not yet closed on that day, of which USD 775 million is new capital",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. ... Both transactions are subject to customary closing conditions",
+    "publisher": "VoltaGrid",
+    "as_of": "2026-05-11"
+   },
+   "founded": {
+    "value": "2020",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Founded in 2020 and headquartered in Houston, Texas",
+    "publisher": "VoltaGrid"
+   },
+   "place": {
+    "value": "Houston, Texas",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Founded in 2020 and headquartered in Houston, Texas",
+    "publisher": "VoltaGrid"
+   },
+   "not_found": {
+    "people": "team, directors, careers and news pages; only Propell's own staff is counted"
+   }
+  },
+  {
+   "name": "Boom Supersonic",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "AI data centers cannot get electricity fast enough, and the usual jet-derived turbines are sold out and lose power in the heat.",
+    "url": "https://boomsupersonic.com/news/ai-needs-more-power",
+    "said": "GPU racks are idling because they can't get power. ... The \"blade servers\" of the energy world are old tech and they're sold out. ... These turbines begin losing power at about 50°F and by the time it's 110°",
+    "publisher": "Boom Supersonic"
+   },
+   "solution": {
+    "value": "Superpower, a 42 MW natural gas turbine on trailers, meant to go from delivery to power in days; first deliveries are planned for 2027.",
+    "url": "https://boomsupersonic.com/superpower",
+    "said": "Superpower: 42 MW. On a trailer. ... Superpower goes from delivery to power in days. ... 2027 First customer deliveries",
+    "publisher": "Boom Supersonic"
+   },
+   "founders": {
+    "value": "Blake Scholl",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "said Blake Scholl, founder and CEO of Boom Supersonic",
+    "publisher": "Boom Supersonic"
+   },
+   "raised": {
+    "value": "Latest round: USD 300 million Series B, led by Darsana Capital Partners",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator. ... The Series B funding round, led by Darsana Capital",
+    "publisher": "Boom Supersonic",
+    "as_of": "2025-12-09"
+   },
+   "founded": {
+    "value": "2014",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "Founded in 2014, Boom is based in Denver",
+    "publisher": "Boom Supersonic"
+   },
+   "place": {
+    "value": "Denver, Colorado",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "Founded in 2014, Boom is based in Denver, Colorado.",
+    "publisher": "Boom Supersonic"
+   },
+   "not_found": {
+    "people": "company, newsroom and press kit pages; only the 500 jobs its factory is to create are counted"
+   }
+  },
+  {
+   "name": "Mainspring Energy",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "Data centers wait years for grid connections and substation upgrades before they can add capacity.",
+    "url": "https://www.mainspringenergy.com/solutions/data-center",
+    "said": "This allows new facilities and expansions to add capacity without waiting for delayed grid interconnections or substation upgrades.",
+    "publisher": "Mainspring Energy"
+   },
+   "solution": {
+    "value": "Factory-built linear generators that switch among fuels and scale from 250 kW to more than 100 MW.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "including the ability to dynamically switch among fuels. ... They are scalable from a single unit to a grid-level array, delivering from 250 kW to 100+ MW of power in any increment needed. The product is easily manufacturable",
+    "publisher": "Mainspring Energy"
+   },
+   "founders": {
+    "value": "Shannon Miller; Adam Simpson",
+    "url": "https://www.mainspringenergy.com/company",
+    "said": "Shannon Miller President & Founder ... Adam Simpson Chief Commercial Officer & Founder",
+    "publisher": "Mainspring Energy"
+   },
+   "raised": {
+    "value": "In total, more than USD 800 million",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "With this latest round of financing, Mainspring has secured more than $800 million in financing",
+    "publisher": "Mainspring Energy",
+    "as_of": "2025-04-14"
+   },
+   "founded": {
+    "value": "2010",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-appoints-tom-linebarger-ceo-shannon-miller-president",
+    "said": "since co-founding the company in 2010",
+    "publisher": "Mainspring Energy"
+   },
+   "place": {
+    "value": "Menlo Park, California",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+    "said": "MENLO PARK, Calif. - Oct. 13, 2026 - Mainspring Energy, Inc.",
+    "publisher": "Mainspring Energy"
+   },
+   "not_found": {
+    "people": "home, about or company, newsroom and careers pages"
+   }
+  },
+  {
+   "name": "Arbor Energy",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "Data centers need more power than the grid can cleanly deliver, and gas turbines are back-ordered for years.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "In the sprint to scale AI, data centers are guzzling more power than the grid can cleanly deliver. ... these plants rely on turbines that are already back-ordered for years.",
+    "publisher": "Lowercarbon Capital, an investor in Arbor"
+   },
+   "solution": {
+    "value": "3D-printed turbines, drawn from rocket engines, that burn natural gas with oxygen and hold back the carbon dioxide.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "Their next-gen system burns natural gas with supercritical oxygen ... Arbor's team of ex-SpaceX turbomachinery and propulsion engineers are bringing techniques from the cutting-edge of rocket design ... manufacturing 3D-printed oxy-combustion turbines",
+    "publisher": "Lowercarbon Capital, an investor in Arbor"
+   },
+   "founders": {
+    "value": "Brad Hartwig",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "BRAD HARTWIG CEO & FOUNDER",
+    "publisher": "Lowercarbon Capital, an investor in Arbor"
+   },
+   "place": {
+    "value": "El Segundo, California",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "HQ: El Segundo, CA",
+    "publisher": "Lowercarbon Capital, an investor in Arbor"
+   },
+   "not_found": {
+    "raised": "arbor.co cannot be read; the investors' pages (Lowercarbon, Voyager, Gigascale) give no amount",
+    "people": "arbor.co cannot be read",
+    "founded": "two investors disagree: Lowercarbon's page says 2021, Voyager's says 2022"
+   }
+  },
+  {
+   "name": "Crusoe",
+   "part": "Buyers and builders",
+   "problem": {
+    "value": "Data center developers choose a site first and then find that power holds them back.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "Conventional data center developers treat power as a constraint to navigate after site selection. Crusoe starts there instead, originating and managing power directly at the source",
+    "publisher": "Crusoe"
+   },
+   "solution": {
+    "value": "Builds AI data centers around power it originates itself, and rents computing on them: over 6 GW contracted, 1 GW operating.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "6GW+ of gross contracted capacity across data centers and cloud, including 1 GW of gross capacity delivered and operational today. ... Crusoe starts there instead, originating and managing power directly at the source",
+    "publisher": "Crusoe"
+   },
+   "founders": {
+    "value": "Chase Lochmiller; Cully Cavness",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "CHASE LOCHMILLER CEO & CO-FOUNDER ... CULLY CAVNESS PRESIDENT & CO-FOUNDER",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe"
+   },
+   "raised": {
+    "value": "Latest round: USD 3.9 billion Series F, anticipated, at its initial closing",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation.",
+    "publisher": "Crusoe",
+    "as_of": "2026-09-17"
+   },
+   "people": {
+    "value": "Over 1,800",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "a workforce over 1,800 strong across five countries",
+    "publisher": "Crusoe",
+    "as_of": "2026-09-17"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "Founded: 2018",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe"
+   },
+   "place": {
+    "value": "Denver, Colorado",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "HQ: Denver, CO",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe"
+   },
+   "not_found": {}
+  }
+ ]
+}

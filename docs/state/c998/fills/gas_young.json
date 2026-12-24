@@ -1,0 +1,843 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower gas_young",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "VoltaGrid",
+   "role": {
+    "value": "Provides power generation at the customer's site to data centers and industry, and says its order book is about 7.5 GW between now and 2030.",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "The transaction is expected to materially reduce execution risk across VoltaGrid's ~7.5 GW order book between now and 2030 by strengthening supply chain access and control. ... VoltaGrid provides behind-the-meter generation, portable power, CNG fuel supply, infrastructure, and energy management services to data centers, AI infrastructure, utilities, and industrial customers across North America and beyond.",
+    "publisher": "VoltaGrid",
+    "part": "On-site gas generation",
+    "as_of": "2026-05-11"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors.",
+    "publisher": "VoltaGrid"
+   },
+   "owner": {
+    "value": "funds managed by Blackstone Tactical Opportunities; Halliburton (investment signed, closing then pending)",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors.",
+    "publisher": "VoltaGrid",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-05-11",
+    "kind": "strategic equity investment, signed that day and expected to close in mid-2026",
+    "amount": "USD 1.0 billion, of which USD 775 million is new capital and USD 225 million a purchase from existing investors",
+    "investors": "funds managed by Blackstone Tactical Opportunities; Halliburton",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. ... Both transactions are subject to customary closing conditions and are expected to close in mid-2026.",
+    "publisher": "VoltaGrid"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Boom Supersonic",
+   "role": {
+    "value": "Developing Superpower, a 42 MW natural gas turbine for AI data centers built on its supersonic jet engine; none is delivered yet, and first customer deliveries are targeted for mid-2027.",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "The campus will produce Superpower, Boom's 42-megawatt natural gas turbine for AI data centers, with first customer deliveries targeted for mid-2027 and annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029.",
+    "publisher": "Boom Supersonic",
+    "part": "On-site gas generation",
+    "as_of": "2026-10-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator.",
+    "publisher": "Boom Supersonic"
+   },
+   "owner": {
+    "value": "Darsana Capital Partners; Altimeter Capital; ARK Invest; Bessemer Venture Partners; Robinhood Ventures; Y Combinator",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator.",
+    "publisher": "Boom Supersonic",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-12-09",
+    "kind": "Series B",
+    "amount": "USD 300 million",
+    "investors": "Darsana Capital Partners (lead); Altimeter Capital; ARK Invest; Bessemer Venture Partners; Robinhood Ventures; Y Combinator",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator. ... The Series B funding round, led by Darsana Capital, fully funds Symphony engine development",
+    "publisher": "Boom Supersonic"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Mainspring Energy",
+   "role": {
+    "value": "Makes linear generators that run on natural gas and other fuels, for data centers, utilities and businesses; it says it has more than a gigawatt in advanced development and field operations, the two counted together.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+    "said": "Mainspring Energy manufactures and delivers fuel-flexible, low-emissions local power solutions ... The company began commercial shipments of its Mainspring Linear Generators in 2020 and today has more than a gigawatt in advanced development and field operations for leading Fortune 500 companies, data centers, and utilities. ... Flexible onsite generation for data centers, utility, industrial & enterprise applications.",
+    "publisher": "Mainspring Energy",
+    "part": "On-site gas generation",
+    "as_of": "2026-10-13"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "it has secured $258 Million in a Series F financing round to expand the company's linear generator power business and operations",
+    "publisher": "Mainspring Energy"
+   },
+   "owner": {
+    "value": "Khosla Ventures; General Catalyst; Gates Frontier Fund; Lightrock; Princeville Capital; ClearSky; Amazon Climate Pledge; NextEra Energy; American Electric Power; Chevron; DCVC; Alantra",
+    "url": "https://www.mainspringenergy.com/company",
+    "said": "Backed by world's top energy investors. Khosla Ventures General Catalyst Gates Frontier Fund Lightrock Princeville Capital ClearSky Amazon Climate Pledge NextEra Energy American Electric Power Chevron DCVC Alantra",
+    "publisher": "Mainspring Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-04-14",
+    "kind": "Series F",
+    "amount": "USD 258 million",
+    "investors": "General Catalyst (lead); Amazon's Climate Pledge Fund; DCVC; Temasek; Marunouchi Innovation Partners; M&G Investments; Pictet Group; Lightrock; LGT Bank; Khosla Ventures; Gates Frontier",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "it has secured $258 Million in a Series F financing round to expand the company's linear generator power business and operations ... Global investment and transformation company General Catalyst led the raise, joined by Amazon's Climate Pledge Fund, DCVC, Temasek, Marunouchi Innovation Partners, M&G Investments, Pictet Group, and Mainspring's earlier investors including Lightrock and LGT Bank, Khosla Ventures, and Gates Frontier, among others.",
+    "publisher": "Mainspring Energy"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Arbor Energy",
+   "role": {
+    "value": "Developing modular, 3D-printed turbines that burn natural gas with oxygen and hold back the carbon dioxide, meant as round-the-clock power for data centers.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "Their next-gen system burns natural gas with supercritical oxygen ... The output is a pure stream of CO₂ that directly powers a turbine before it's stored ... The team is hyper-focused on manufacturing 3D-printed oxy-combustion turbines ready to supply baseload power turbines right when data centers need them most.",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "part": "On-site gas generation",
+    "as_of": "2026-12-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.voyagervc.com/portfolio",
+    "said": "Arbor Power-dense, modular gas turbines for zero-emissions baseload power https://www.arbor.co First Investment: Series A",
+    "publisher": "Voyager Ventures, an investor in Arbor"
+   },
+   "owner": {
+    "value": "Voyager Ventures",
+    "url": "https://www.voyagervc.com/portfolio",
+    "said": "Arbor Power-dense, modular gas turbines for zero-emissions baseload power https://www.arbor.co First Investment: Series A",
+    "publisher": "Voyager Ventures",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "arbor.co and gridmarket.com cannot be read (robots file answers 403); its release of the round stands on a wire shut to us; the investors' pages (Voyager, Lowercarbon, Gigascale) give no amount or day"
+   }
+  },
+  {
+   "name": "ERock",
+   "role": {
+    "value": "Makes, installs and runs natural gas generators as bridge, backup and dispatchable power; it says it can deliver in less than six months and typically commissions a full project 12 to 18 months from contract signing.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+    "said": "consisting of an installed base of approximately 1,000 MW and Contracted Power System Sales Backlog of approximately $1.3 billion as of March 31, 2026, we believe we are one of the most established, proven providers of bridge, backup and dispatchable power applications ... the capability to deliver in less than six months, with full project commissioning typically achieved within 12 to 18 months from contract signing",
+    "publisher": "ERock, Inc., prospectus filed with the SEC",
+    "part": "On-site gas generation",
+    "as_of": "2026-06-09"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm",
+    "said": "ERock, Inc. (NYSE: EROC) (\"ERock\" or the \"Company\"), a leading provider of utility-grade onsite power solutions",
+    "publisher": "ERock, Inc., Form 8-K exhibit 99.1",
+    "ticker": "NYSE: EROC"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "PROENERGY",
+   "role": {
+    "value": "Manufactures packaged 50 MW gas turbine generator sets (the PE6000) in Sedalia, Missouri; Crusoe has contracted for 13 of them for coming hyperscale data centers.",
+    "url": "https://www.proenergyservices.com/2026/04/proenergy-to-deliver-major-generating-equipment-to-power-crusoe-ai-factories/",
+    "said": "SEDALIA, MO, April 16, 2026 ... The solution features 13 PE6000 aeroderivative gas turbine generator sets, each capable of generating 50 MW. Crusoe will install the equipment to power upcoming hyperscale datacenter projects. ... equipment for Crusoe's hyperscale AI factories will be test-fit and quality-checked at the Sedalia manufacturing facility",
+    "publisher": "PROENERGY",
+    "part": "On-site gas generation",
+    "as_of": "2026-04-16"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.proenergyservices.com/meet-the-pros/about-us/",
+    "said": "Owner of a majority interest in PROENERGY, Energy Capital Partners (ECP) is a leading investor focused on critical energy infrastructure",
+    "publisher": "PROENERGY"
+   },
+   "owner": {
+    "value": "Energy Capital Partners (majority interest)",
+    "url": "https://www.proenergyservices.com/meet-the-pros/about-us/",
+    "said": "Owner of a majority interest in PROENERGY, Energy Capital Partners (ECP) is a leading investor focused on critical energy infrastructure",
+    "publisher": "PROENERGY",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Pacifico Energy",
+   "role": {
+    "value": "Developing GW Ranch in Pecos County, Texas, an off-grid gas, battery and solar campus for hyperscale data centers: 7.65 GW of gas is permitted, and a first phase of 1 GW is planned.",
+    "url": "https://www.pacificoenergy.com/post/pacifico-energy-secures-7-65-gw-power-generation-permit-for-gw-ranch-project",
+    "said": "GW Ranch has received its Texas Commission on Environmental Quality (TCEQ) air permit for 7.65 GW of gas-fired power generation ... Total Gross Capacity: 7.65 GW (Gas) + 1.8 GW (Battery Energy Storage) + 750 MWac (Solar) Location: Pecos County, Texas ... Phase 1 Gross Capacity: 1 GW Phase 1 First Power: H1-2027",
+    "publisher": "Pacifico Energy",
+    "part": "On-site gas generation",
+    "as_of": "2026-01-26"
+   },
+   "not_found": {
+    "status": "its home, news and GW Ranch pages do not say whether it is privately held",
+    "owner": "the same pages name no owner",
+    "round": "the GW Ranch page says 'USD 5 billion plus raised' with no day, kind or backer"
+   }
+  },
+  {
+   "name": "Joulent",
+   "role": {
+    "value": "Developing Project Kilby in West Texas with Chevron, half each: 2.67 GW of gas power beside a data center campus that Microsoft operates, under a 20-year power purchase agreement, with first power targeted for 2028.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+    "said": "NGV's investment will enable the development of Joulent's foundational project, Project Kilby (\"Kilby\"), in a 50/50 partnership with Chevron Corporation. Kilby is a 2.67 GW co-located power facility in West Texas that will provide dedicated electricity to a Microsoft-operated data centre campus under a 20-year power purchase agreement. Development of the project is at an advanced stage with secured critical equipment including GE Vernova turbines and reserved EPC capacity, and it is targeting first power delivery in 2028.",
+    "publisher": "National Grid plc, Form 6-K",
+    "part": "On-site gas generation",
+    "as_of": "2026-07-01"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+    "said": "National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\"), as part of a broader strategic partnership. ... We are building an independent company designed for speed, scale and execution",
+    "publisher": "National Grid plc, Form 6-K"
+   },
+   "owner": {
+    "value": "National Grid Ventures (35% interest, agreed on 1 July 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+    "said": "01 July 2026 ... National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\"), as part of a broader strategic partnership.",
+    "publisher": "National Grid plc, Form 6-K",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-07-01",
+    "kind": "strategic investment for a 35% interest, agreed",
+    "amount": "USD 1.75 billion",
+    "investors": "National Grid Ventures",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+    "said": "National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\"), as part of a broader strategic partnership.",
+    "publisher": "National Grid plc, Form 6-K"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Crusoe",
+   "role": {
+    "value": "Builds and runs AI data centers and develops its own power plants for them; it says it has over 6 GW of gross contracted capacity and 1 GW delivered and operating.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "6GW+ of gross contracted capacity across data centers and cloud, including 1 GW of gross capacity delivered and operational today. ... Behind it is an energy strategy powered by Crusoe's in-house power plant development capabilities paired with partnerships spanning grid, battery, nuclear, thermal and renewable energy providers.",
+    "publisher": "Crusoe",
+    "part": "Buyers and builders",
+    "as_of": "2026-09-17"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe"
+   },
+   "owner": {
+    "value": "Atreides Management; Mubadala Capital; Valor Equity Partners; Founders Fund; GIC; NVIDIA; Qatar Investment Authority; Radical Ventures; TPG",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-09-17",
+    "kind": "Series F, initial closing",
+    "amount": "USD 3.9 billion anticipated, at USD 30.9 billion post-money",
+    "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads); Founders Fund; GIC; NVIDIA; Qatar Investment Authority; Radical Ventures; TPG",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Joule Capital Partners",
+   "role": {
+    "value": "Agreed in August 2025 with Caterpillar and its dealer Wheeler to power its planned data center campus in Utah with a fleet of Caterpillar G3520K gas generator sets: four gigawatts of total energy, heat and cooling included.",
+    "url": "https://investors.caterpillar.com/news/news-details/2025/Joule-Caterpillar-and-Wheeler-Announce-an-Agreement-to-Power-Americas-Growing-Data-Center-Energy-Needs/default.aspx",
+    "said": "Joule Capital Partners, Caterpillar Inc. (NYSE: CAT), and Wheeler Machinery Co. today announced an agreement to power Joule's High Performance Compute Data Center Campus in Utah. ... This initiative will provide four gigawatts of total energy ... The project will deliver groundbreaking prime power and integrated combined cooling heat and power (CCHP) solutions with a by-design liquid cooling architecture. Powered by a fleet of Caterpillar's latest G3520K generator sets",
+    "publisher": "Caterpillar",
+    "part": "On-site gas generation",
+    "as_of": "2025-08-07"
+   },
+   "not_found": {
+    "status": "no page of its own could be read",
+    "owner": "no page of its own could be read",
+    "round": "only the press and data vendors tell of a Series B; no page of the company or an investor was found"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-12-09",
+   "what": "Boom Supersonic announced Superpower, a 42 MW natural gas turbine for data centers, with a first order from Crusoe for 29 units, 1.21 GW, and a backlog of more than USD 1.25 billion: about USD 1.03 million a megawatt (computed) if the whole backlog is that order.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Boom Supersonic; Crusoe",
+   "law": false,
+   "rank": 1,
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "title": "Boom Supersonic to Power AI Data Centers with Superpower Natural Gas Turbines; Adds $300 Million in New Funding",
+   "said": "Boom secures 1.21 gigawatt order from Crusoe for 29 Superpower units ... today announced a backlog of more than $1.25 billion for its Superpower turbine and revealed its launch customer, Crusoe. ... Superpower is a 42 megawatt natural gas turbine ... With this financing and our first order for Superpower, Boom is funded to deliver both our engine and our airliner. ... Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "No Superpower turbine is delivered yet; Boom targets first customer deliveries for mid-2027, in a release that names no customer.",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "The campus will produce Superpower, Boom's 42-megawatt natural gas turbine for AI data centers, with first customer deliveries targeted for mid-2027 and annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029.",
+    "publisher": "Boom Supersonic"
+   },
+   "computed": [
+    {
+     "figure": "1.03",
+     "how": "1.25 / 1.21"
+    }
+   ],
+   "note": "Press of 25 September 2026 (TechCrunch) reports that Crusoe and Boom ended this order. No primary page that we may read says so. Do not tell this order as standing."
+  },
+  {
+   "gap": "",
+   "date": "2025-12-09",
+   "what": "Boom Supersonic closed a USD 300 million Series B led by Darsana Capital Partners, announced with its data center turbine.",
+   "kind": "private round or project finance",
+   "parties": "Boom Supersonic; Darsana Capital Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "title": "Boom Supersonic to Power AI Data Centers with Superpower Natural Gas Turbines; Adds $300 Million in New Funding",
+   "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator. ... The Series B funding round, led by Darsana Capital",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "final",
+    "date": "2025-12-09",
+    "what": "The round was closed when it was announced.",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners",
+    "publisher": "Boom Supersonic"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-12",
+   "what": "VoltaGrid and Halliburton secured the manufacturing of 400 MW of modular natural gas power systems for data centers in the Eastern Hemisphere, for delivery in 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "VoltaGrid; Halliburton",
+   "law": false,
+   "rank": 3,
+   "url": "https://voltagrid.com/voltagrid-and-halliburton-make-400-mw-power-commitment-to-accelerate-data-center-growth-in-the-eastern-hemisphere",
+   "title": "Voltagrid and Halliburton Make 400 MW Power Commitment to Accelerate Data Center Growth in the Eastern Hemisphere",
+   "said": "The companies have secured manufacturing for 400 megawatts (MW) of modular natural gas power systems for delivery in 2028 to support the development of data centers across the Eastern Hemisphere.",
+   "publisher": "VoltaGrid",
+   "state": {
+    "is": "still open",
+    "date": "2025-12-12",
+    "what": "Delivery is set for 2028.",
+    "url": "https://voltagrid.com/voltagrid-and-halliburton-make-400-mw-power-commitment-to-accelerate-data-center-growth-in-the-eastern-hemisphere",
+    "said": "secured manufacturing for 400 megawatts (MW) of modular natural gas power systems for delivery in 2028",
+    "publisher": "VoltaGrid"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-26",
+   "what": "Pacifico Energy received a Texas air permit for 7.65 GW of gas-fired generation at GW Ranch in Pecos County, an off-grid campus for data centers, and said its turbines were secured.",
+   "kind": "licence or permit",
+   "parties": "Pacifico Energy; Texas Commission on Environmental Quality",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.pacificoenergy.com/post/pacifico-energy-secures-7-65-gw-power-generation-permit-for-gw-ranch-project",
+   "title": "Pacifico Energy Secures 7.65 GW Power Generation Permit for GW Ranch Project",
+   "said": "GW Ranch has received its Texas Commission on Environmental Quality (TCEQ) air permit for 7.65 GW of gas-fired power generation, the largest permit granted in the United States of America. ... With all site delineations complete, permits in-hand, and turbines secured, GW Ranch will provide customers with power in the first half of 2027 ... Location: Pecos County, Texas",
+   "publisher": "Pacifico Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "The project's page, undated and read that day, still plans first power for the first quarter of 2027, 1 GW online in 2028 and over 5 GW in 2031; it names no customer.",
+    "url": "https://www.pacificoenergy.com/gw-ranch",
+    "said": "Enables a rapid development timeline: Q1 2027 first power. 1GW online in 2028 and 5+GW capacity in 2031",
+    "publisher": "Pacifico Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-09",
+   "what": "Utah Municipal Power Agency chose Mainspring's linear generators for a 48 MW plant in central Utah, a utility's plant and not a data center's, due to operate in 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Mainspring Energy; Utah Municipal Power Agency",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.mainspringenergy.com/news/utah-municipal-power-agency-selects-mainspring-for-48-mw-local-power-generation-project",
+   "title": "Utah Municipal Power Agency Selects Mainspring for 48 MW Local Power Generation Project",
+   "said": "today announced UMPA's selection of Mainspring Linear Generators to supply 48 MW of new dispatchable local generation capacity. The greenfield project, scheduled to begin operation in central Utah in 2027, will cost-effectively deliver significant new capacity to UMPA's member cities.",
+   "publisher": "Mainspring Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-09",
+    "what": "Operation is scheduled to begin in 2027.",
+    "url": "https://www.mainspringenergy.com/news/utah-municipal-power-agency-selects-mainspring-for-48-mw-local-power-generation-project",
+    "said": "The greenfield project, scheduled to begin operation in central Utah in 2027",
+    "publisher": "Mainspring Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-11",
+   "what": "VoltaGrid ordered 1.5 GW of on-site generation from INNIO for data centers, 300 Jenbacher gas engines packaged into 25 MW units, for delivery by 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "VoltaGrid; INNIO",
+   "law": false,
+   "rank": 1,
+   "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+   "title": "VoltaGrid Orders 1.5 GW for Behind-the-Meter Power Generation from INNIO",
+   "said": "VoltaGrid and INNIO have signed an agreement to supply 1.5 gigawatts (GW) of behind-the-meter power generation infrastructure, including 300 Jenbacher gas engines ... The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States. Delivery is scheduled by 2028.",
+   "publisher": "VoltaGrid",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-11",
+    "what": "Delivery is scheduled by 2028.",
+    "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+    "said": "Delivery is scheduled by 2028.",
+    "publisher": "VoltaGrid"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-24",
+   "what": "Baker Hughes won an award for 25 electric generators to go with Boom's turbines, which brings Boom's firm generator orders to 31 units and 1.3 GW, delivered from mid 2026 through 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Boom Supersonic; Baker Hughes; Crusoe",
+   "law": false,
+   "rank": 2,
+   "url": "https://boomsupersonic.com/news/baker-hughes-generator-order",
+   "title": "Baker Hughes Secures 1.21 Gigawatt Generator Order to Power Boom Supersonic's AI Data Center Solution",
+   "said": "announced Tuesday an award to supply 25 BRUSH™ Power Generation electric generators ... Including six generators already on order, Boom has now placed firm orders for 31 generators totaling 1.3GW, with deliveries starting mid 2026 through 2028.",
+   "publisher": "Boom Supersonic, carrying Baker Hughes's release",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-24",
+    "what": "Deliveries run from mid 2026 through 2028.",
+    "url": "https://boomsupersonic.com/news/baker-hughes-generator-order",
+    "said": "Boom has now placed firm orders for 31 generators totaling 1.3GW, with deliveries starting mid 2026 through 2028.",
+    "publisher": "Boom Supersonic, carrying Baker Hughes's release"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-25",
+   "what": "VoltaGrid ordered 35 more synchronous condensers with flywheels from ABB, machines that steady the voltage of its data center plants; no price was given.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "VoltaGrid; ABB",
+   "law": false,
+   "rank": 3,
+   "url": "https://voltagrid.com/voltagrid-and-abb-extend-collaboration-on-data-center-power-infrastructure",
+   "title": "VoltaGrid and ABB extend collaboration on data center power infrastructure",
+   "said": "ABB will supply 35 additional synchronous condensers with flywheel technology and eHouses for major power generation projects globally for VoltaGrid ... The agreement, signed on March 25, 2026 in Houston at the global energy conference CERAWeek ... The orders will be booked in the second quarter of 2026. Financial details were not disclosed.",
+   "publisher": "VoltaGrid",
+   "state": {
+    "is": "still open",
+    "date": "2026-03-26",
+    "what": "The orders were to be booked in the second quarter of 2026.",
+    "url": "https://voltagrid.com/voltagrid-and-abb-extend-collaboration-on-data-center-power-infrastructure",
+    "said": "March 26, 2026 ... The orders will be booked in the second quarter of 2026.",
+    "publisher": "VoltaGrid"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-16",
+   "what": "Crusoe contracted with PROENERGY for 13 gas turbine generator sets of 50 MW each, 650 MW together (computed), for coming hyperscale data centers.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "PROENERGY; Crusoe",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.proenergyservices.com/2026/04/proenergy-to-deliver-major-generating-equipment-to-power-crusoe-ai-factories/",
+   "title": "PROENERGY To Deliver Major Generating Equipment To Power Crusoe AI Factories",
+   "said": "PROENERGY announced today a contract to deliver a manufactured equipment solution for Crusoe, a vertically integrated AI infrastructure provider. The solution features 13 PE6000 aeroderivative gas turbine generator sets, each capable of generating 50 MW. Crusoe will install the equipment to power upcoming hyperscale datacenter projects.",
+   "publisher": "PROENERGY",
+   "state": {
+    "is": "still open",
+    "date": "2026-04-16",
+    "what": "The equipment is for data center projects still to come; the release gives no delivery date.",
+    "url": "https://www.proenergyservices.com/2026/04/proenergy-to-deliver-major-generating-equipment-to-power-crusoe-ai-factories/",
+    "said": "Crusoe will install the equipment to power upcoming hyperscale datacenter projects.",
+    "publisher": "PROENERGY"
+   },
+   "computed": [
+    {
+     "figure": "650",
+     "how": "13 * 50"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-05-11",
+   "what": "VoltaGrid signed agreements for a USD 1.0 billion equity investment from Blackstone funds and Halliburton, USD 775 million of it new capital, and agreed to buy its supplier Propell.",
+   "kind": "private round or project finance",
+   "parties": "VoltaGrid; Blackstone; Halliburton; Propell Energy Technology",
+   "law": false,
+   "rank": 1,
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "title": "VoltaGrid Announces $1 Billion Strategic Equity Investment from Blackstone and Halliburton to Fund Growth and Acquisition of Propell",
+   "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. ... VoltaGrid has signed a definitive agreement to acquire Propell Energy Technology Ltd. and its affiliates (collectively, \"Propell\"), a key VoltaGrid supplier.",
+   "publisher": "VoltaGrid",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-11",
+    "what": "Both deals were still subject to closing conditions, and were expected to close in mid-2026.",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Both transactions are subject to customary closing conditions and are expected to close in mid-2026.",
+    "publisher": "VoltaGrid"
+   },
+   "note": "A press site (citybiz.co) carries a later release that the equity closed at USD 1.575 billion, USD 800 million of it secondary. No primary page that we may read says so."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-09",
+   "what": "ERock's prospectus disclosed a price: 813 generators, 366 MW, sold to a regional electric utility for USD 290 million under an agreement signed in October 2025, about USD 0.79 million a megawatt for the generators (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "title": "ERock, Inc., prospectus dated June 9, 2026 (Rule 424(b)(4))",
+   "said": "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue.",
+   "publisher": "ERock, Inc., prospectus filed with the SEC",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-09",
+    "what": "The plant is to give prime power to a data center campus until a new substation is finished, then peaking power to the utility.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+    "said": "We are partnering with a regional electric utility that is working to serve a data center campus targeting a total compute capacity of over 1 GW. ... Our power system will operate as a front-of-the-meter power plant, providing prime power until a new substation can be completed.",
+    "publisher": "ERock, Inc., prospectus filed with the SEC"
+   },
+   "computed": [
+    {
+     "figure": "0.79",
+     "how": "290 / 366"
+    }
+   ],
+   "note": "The prospectus does not name the utility; the megawatts are those of El Paso Electric's McCloud plant for Meta."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-11",
+   "what": "ERock completed its initial public offering of about 27.9 million shares and raised about USD 400 million in gross proceeds.",
+   "kind": "listing or filing to list",
+   "parties": "ERock",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm",
+   "title": "ERock Reports Second Quarter 2026 Results",
+   "said": "Successfully completed an initial public offering of approximately 27.9 million shares of Class A common stock on June 11, 2026, raising approximately $400 million in gross proceeds to the Company.",
+   "publisher": "ERock, Inc., Form 8-K exhibit 99.1",
+   "state": {
+    "is": "final",
+    "date": "2026-06-11",
+    "what": "The offering was completed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm",
+    "said": "Successfully completed an initial public offering of approximately 27.9 million shares of Class A common stock on June 11, 2026",
+    "publisher": "ERock, Inc., Form 8-K exhibit 99.1"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-18",
+   "what": "The City of El Paso opposed El Paso Electric's 366 MW gas plant for Meta's data center, which it put at USD 551.8 million, about USD 1.51 million a megawatt (computed), and said no competitive bids were sought.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "City of El Paso; El Paso Electric; Meta; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.06.18-NEWS-RELEASE_City-Opposes-Proposed-McCloud-Generation-CCN-Cites-Deficient-Analysis-and-Risks-to-Ratepayers.pdf",
+   "title": "City Opposes Proposed McCloud Generation CCN, Cites Deficient Analysis and Risks to Ratepayers",
+   "said": "The proposed $551.8 million, 366-megawatt natural gas facility is intended to serve the Wurldwide (Meta) data center during a bridge period of up to five years. ... No competitive procurement. El Paso Electric did not seek competitive bids or evaluate alternatives",
+   "publisher": "City of El Paso",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-03",
+    "what": "The Public Utility Commission of Texas approved the plant, with Meta to bear its full cost.",
+    "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+    "said": "El Paso Electric (EPE) has received approval from the Public Utility Commission of Texas to build the 366-megawatt McCloud Generation Facility ... with Meta responsible for the full cost of the plant and the infrastructure needed to serve its data center.",
+    "publisher": "El Paso Electric"
+   },
+   "computed": [
+    {
+     "figure": "1.51",
+     "how": "551.8 / 366"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-07-01",
+   "what": "National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft-operated campus in West Texas.",
+   "kind": "private round or project finance",
+   "parties": "Joulent; National Grid Ventures; Chevron; Microsoft",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+   "title": "National Grid Ventures to invest $1.75 billion in Joulent",
+   "said": "National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\"), as part of a broader strategic partnership. ... NGV's investment will enable the development of Joulent's foundational project, Project Kilby (\"Kilby\"), in a 50/50 partnership with Chevron Corporation. Kilby is a 2.67 GW co-located power facility in West Texas that will provide dedicated electricity to a Microsoft-operated data centre campus under a 20-year power purchase agreement. ... Development of the project is at an advanced stage with secured critical equipment including GE Vernova turbines",
+   "publisher": "National Grid plc, Form 6-K",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-01",
+    "what": "The final investment decision was expected by the end of 2026, and first power is targeted for 2028.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+    "said": "it is targeting first power delivery in 2028. ... with the Final Investment Decision expected by the end of 2026",
+    "publisher": "National Grid plc, Form 6-K"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-11",
+   "what": "ERock said it had received a 470 MW equipment purchase order from Anthropic, which took its contracted backlog to about USD 1.7 billion and its production commitments into 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "ERock; Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm",
+   "title": "ERock Reports Second Quarter 2026 Results",
+   "said": "HOUSTON - August 11, 2026 ... Contracted Power System Sales Backlog increased to approximately $1.7 billion, up 10x year-over-year ... Executed a 470 MW equipment purchase order with Anthropic, further validating ERock's position as a leading provider of utility-grade onsite power solutions for AI infrastructure and extending production commitments into 2028.",
+   "publisher": "ERock, Inc., Form 8-K exhibit 99.1",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-11",
+    "what": "Production for the order runs into 2028; the release names no site and no price.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm",
+    "said": "extending production commitments into 2028",
+    "publisher": "ERock, Inc., Form 8-K exhibit 99.1"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-17",
+   "what": "Crusoe announced the initial closing of an anticipated USD 3.9 billion Series F at a USD 30.9 billion post-money valuation.",
+   "kind": "private round or project finance",
+   "parties": "Crusoe; Atreides Management; Mubadala Capital; Valor Equity Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "title": "Crusoe Raises $3.9 Billion Series F for its Vertically-Integrated AI Infrastructure Platform",
+   "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-17",
+    "what": "That was the initial closing of the round.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-13",
+   "what": "American Electric Power agreed to take up to 1.6 GW of Mainspring's linear generators through 2034; its first purchase is 190 MW, for delivery beginning in 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Mainspring Energy; American Electric Power",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+   "title": "Mainspring Energy Signs Landmark 1.6 GW Agreement with AEP for Reliable, Affordable Power Capacity",
+   "said": "Mainspring Energy, Inc. has signed a landmark sales agreement with American Electric Power (AEP), one of North America's largest electric utilities, to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027.",
+   "publisher": "Mainspring Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "190 MW is bought and the rest is up to AEP's later purchases, through 2034.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+    "said": "to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW)",
+    "publisher": "Mainspring Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Boom Supersonic",
+   "law": false,
+   "rank": 2,
+   "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+   "title": "Boom Supersonic Completes First Turbine Core, Unveils 2GW Superpower Superfactory, Launches World's Most Advanced All-Digital Casting Platform",
+   "said": "CENTENNIAL, Colo., October 22, 2026 - Boom Supersonic today unveiled its first complete supersonic turbine core ... annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029. ... the Superpower Superfactory represents a $150 million investment in new manufacturing capacity.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The first firing of the core was expected before Thanksgiving, and the factory is expected to be fully operational by early 2027.",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "The next major milestone-firing the turbine for the first time-is expected before Thanksgiving. ... The factory is already making parts and is expected to be fully operational by early 2027.",
+    "publisher": "Boom Supersonic"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-06",
+   "what": "Google acquired Crusoe's data center site in southeast Wyoming, for which Crusoe had arranged approvals and a power plan of fuel cells, grid power and natural gas turbines.",
+   "kind": "acquisition or merger",
+   "parties": "Crusoe; Google; Tallgrass Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+   "title": "Crusoe Announces Wyoming Data Center Campus Update",
+   "said": "DENVER - November 6, 2026 - Crusoe, the AI factory company, today announced its site in southeast Wyoming has been acquired by Google. The transaction marks the completion of Crusoe's engagement in pre-development work on the Wyoming project ... combining fuel cells, grid power, and natural gas turbines",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "final",
+    "date": "2026-11-06",
+    "what": "The site has been acquired, and Crusoe's work on it is complete.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+    "said": "its site in southeast Wyoming has been acquired by Google. The transaction marks the completion of Crusoe's engagement in pre-development work on the Wyoming project",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "ERock reported 1,104 MW installed at the end of September 2026, a backlog of about USD 1.6 billion, and a new Houston factory that is to lift its capacity to 2.1 GW a year in 2028.",
+   "kind": "record or published count",
+   "parties": "ERock",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm",
+   "title": "ERock Reports Third Quarter 2026 Results",
+   "said": "Expanding manufacturing capacity by 900 MW/year with the new Atlas facility, bringing run-rate capacity to 2.1 gigawatts (GW) per year in 2028. ... We are expanding our manufacturing capacity by 900 MW per year with a new facility in Houston (Atlas). ... Contracted Power System Sales Backlog ~$1.6bn ... Installed Base (MW) 1,104",
+   "publisher": "ERock, Inc., Form 8-K exhibit 99.1",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "More than USD 300 million of orders came after the quarter closed; the added capacity is planned for 2028.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm",
+    "said": "bringing run-rate capacity to 2.1 gigawatts (GW) per year in 2028. ... Added power system sales bookings of over $300 million after quarter close, pushing backlog to a new record.",
+    "publisher": "ERock, Inc., Form 8-K exhibit 99.1"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-02",
+   "what": "Vistra, Diamondback and Helix formed a venture to power an AI campus near Midland, Texas, with 486 MW of modular gas generation and storage at about USD 2.3 billion, about USD 4.73 million a megawatt (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Vistra; Diamondback Energy; Helix Digital Infrastructure; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+   "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+   "said": "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection.",
+   "publisher": "Vistra",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "Commercial operation is targeted to begin in the fourth quarter of 2027, with power ramping through the second quarter of 2028.",
+    "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+    "said": "targeting to begin commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028",
+    "publisher": "Vistra"
+   },
+   "computed": [
+    {
+     "figure": "4.73",
+     "how": "2.3 * 1000 / 486"
+    }
+   ],
+   "note": "The USD 2.3 billion is the partners' whole first phase, storage included, not the generators alone."
+  },
+  {
+   "gap": "",
+   "date": "2026-12-03",
+   "what": "ERock agreed to deliver and install generators for 486 MW of load at the AI campus on Bryant Ranch near Midland, Texas, for the venture of Vistra, Diamondback and Helix.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "ERock; Vistra; Diamondback Energy; Helix Digital Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://erock.com/newsroom/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus/",
+   "title": "ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+   "said": "today announced an agreement with a joint venture of Vistra (NYSE: VST), Diamondback (NASDAQ: FANG) and Helix Digital Infrastructure for the delivery and installation of ERock generators to support 486 megawatts (MW) of load for an AI data center campus at Bryant Ranch near Midland, Texas. This agreement includes generators that were in the backlog at the end of the third quarter",
+   "publisher": "ERock",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The generators are to give bridge power, with a possible later move to backup; part of them were already in ERock's backlog.",
+    "url": "https://erock.com/newsroom/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus/",
+    "said": "ERock generators will deliver bridge power to a West Texas AI data center campus, with a potential later transition to a backup and dispatchable role ... This agreement includes generators that were in the backlog at the end of the third quarter",
+    "publisher": "ERock"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-03",
+   "what": "The Public Utility Commission of Texas approved El Paso Electric's 366 MW McCloud gas plant for Meta's data center in El Paso, with Meta to bear its full cost; ERock is to run its generators.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Public Utility Commission of Texas; El Paso Electric; Meta; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+   "title": "Texas Regulators Approve El Paso Electric's McCloud Generation Facility",
+   "said": "El Paso Electric (EPE) has received approval from the Public Utility Commission of Texas to build the 366-megawatt McCloud Generation Facility ... The facility will serve Meta's data center in Northeast El Paso, with Meta responsible for the full cost of the plant and the infrastructure needed to serve its data center. ... said John Carrington, CEO of ERock. \"That starts with creating local construction jobs and continues with the people who will operate and maintain the generators that provide bridge power to the data center.\"",
+   "publisher": "El Paso Electric",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The plant is approved and is expected to begin operating in 2027.",
+    "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+    "said": "The McCloud facility will be built next to Meta's data center and is expected to begin operating in 2027.",
+    "publisher": "El Paso Electric"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.arbor.co/",
+   "why": "robots file answers HTTP 403"
+  },
+  {
+   "url": "https://www.gridmarket.com/",
+   "why": "robots file answers HTTP 403 (buyer in Arbor's 5 GW agreement of March 2026)"
+  },
+  {
+   "url": "https://www.blackstone.com/news/press/",
+   "why": "robots file answers HTTP 403"
+  },
+  {
+   "url": "https://www.chevron.com/newsroom",
+   "why": "robots file answers HTTP 403 (its 20-year agreement with Microsoft, June 2026)"
+  },
+  {
+   "url": "https://greylock.com/",
+   "why": "robots file shuts ClaudeBot out by name (an investor in Parallax)"
+  },
+  {
+   "url": "https://www.exowatt.com/news",
+   "why": "robots file shuts ClaudeBot out by name"
+  },
+  {
+   "url": "https://www.nationalgrid.com/national-grid-ventures-invest-175bn-accelerate-power-solutions-us-data-centers-and-ai",
+   "why": "HTTP 403; the same announcement was read as a Form 6-K"
+  }
+ ]
+}
