@@ -12,8 +12,10 @@ export type Terms = {
 };
 /** USD 4.7 billion of contracted revenue over 396 MW and 15 years [S14] */
 export const REVENUE = 4.7e9 / (396000 * 15);
+/** the megawatt-hours one kilowatt makes in a year at an 83% capacity factor [S201] */
+export const HOURS = 0.83 * 8.76;
 /** USD 30 per MWh at an 83% capacity factor, for ten years [S201, S333] */
-export const PRODUCTION = 30 * 0.83 * 8.76;
+export const PRODUCTION = 30 * HOURS;
 /** the part of the cost the investment credit gives back once [S335] */
 export const INVESTMENT = 0.3;
 

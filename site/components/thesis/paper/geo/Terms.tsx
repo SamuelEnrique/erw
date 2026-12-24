@@ -3,13 +3,13 @@
 // lib/thesis/kilowatt.ts, which a test holds to the thesis's own 24 cases; nothing set here is kept or sent.
 import { useState, type CSSProperties } from "react";
 import { useWidth } from "@/components/svgchart";
-import { REVENUE, back, costFor, flows, running, yearly, type Terms } from "@/lib/thesis/kilowatt";
+import { HOURS, REVENUE, back, costFor, flows, running, yearly, type Terms } from "@/lib/thesis/kilowatt";
 
 const INK = "var(--ink)", RED = "var(--cardinal)", HAIR = "var(--hair)", MINUS = String.fromCharCode(8722);
 const HALO = { paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 } as const;
 const START: Terms = { cost: 7000, revenue: REVENUE, run: 160, fall: 0, years: 15, credit: "none", again: 0 };
 const n0 = (v: number) => `${v < 0 ? MINUS : ""}${Math.round(Math.abs(v)).toLocaleString("en-US")}`, pct = (v: number) => `${v <= -0.05 ? MINUS : ""}${Math.abs(v).toFixed(1)}%`;
-export type TermsWords = { cost: string; run: string; fall: string; again: string; years: string; credit: string; credits: [string, string, string]; answer: string; never: string; back: string; notBack: string; loan: string; noCost: string; reset: string; start: string; axis: string; spent: string };
+export type TermsWords = { price: string; own: string; cost: string; run: string; fall: string; again: string; years: string; credit: string; credits: [string, string, string]; answer: string; never: string; back: string; notBack: string; loan: string; noCost: string; reset: string; start: string; axis: string; spent: string };
 
 function Slide({ name, value, say, min, max, step, set }: { name: string; value: number; say: string; min: number; max: number; step: number; set: (v: number) => void }) {
   return <label className="slide"><span>{name}</span><output className="n">{say}</output><input type="range" min={min} max={max} step={step} value={value} aria-valuetext={say} onChange={(e) => set(Number(e.target.value))} style={{ "--at": `${(100 * (value - min)) / (max - min)}%` } as CSSProperties} /></label>;
@@ -29,7 +29,7 @@ function Curve({ q, words }: { q: Terms; words: TermsWords }) {
       {[0, 5, 10, 15, 20, 25, 30].map((t) => <text key={t} x={X(t)} y={H - 6} textAnchor="middle" className="n g" style={{ fontSize: 12 }}>{t}</text>)}
       <path d={s.map((v, i) => `${i ? "L" : "M"}${X(i)},${Y(v)}`).join("")} fill="none" stroke={RED} strokeWidth="3" />
       <circle cx={X(0)} cy={Y(s[0])} r="5" fill={RED} /><text x={X(0) + 12} y={Y(s[0]) + 14} style={{ ...HALO, fill: RED }}>{words.spent} <tspan className="n">{n0(-s[0])}</tspan></text>
-      {paid === null ? null : <><circle cx={X(paid)} cy={Y(0)} r="6" fill="#fff" stroke={INK} strokeWidth="1.8" /><text x={Math.max(X(paid) - 10, 140)} y={Y(0) - 12} textAnchor="end" className="b" style={HALO}>{words.back} <tspan className="n">{paid.toFixed(1)}</tspan></text></>}
+      {paid === null ? null : <><circle cx={X(paid)} cy={Y(0)} r="6" fill="#fff" stroke={INK} strokeWidth="1.8" /><text x={X(paid) < 160 ? X(paid) + 8 : X(paid) - 10} y={X(paid) < 160 ? Y(0) + 21 : Y(0) - 12} textAnchor={X(paid) < 160 ? "start" : "end"} className="b" style={HALO}>{words.back} <tspan className="n">{paid.toFixed(1)}</tspan></text></>}
       <circle cx={X(q.years)} cy={Y(end)} r="5" fill={RED} /><text x={X(q.years) + (right ? -10 : 12)} y={Y(end) + (right ? -8 : 5)} textAnchor={right ? "end" : "start"} className="n" style={{ ...HALO, fill: RED, fontSize: 17 }}>{end > 0 ? "+" : ""}{n0(end)}</text>
     </svg></div>
   );
@@ -42,6 +42,7 @@ export function TermsOf({ words, loan }: { words: TermsWords; loan: number }) {
     <div className="cols c-57 terms">
       <div>
         <Slide name={words.cost} value={q.cost} say={`USD ${n0(q.cost)}`} min={3000} max={9000} step={100} set={(cost) => put({ cost })} />
+        <Slide name={words.price} value={Math.round((10 * q.revenue) / HOURS) / 10} say={`USD ${(q.revenue / HOURS).toFixed(1)}`} min={60} max={130} step={0.2} set={(v) => put({ revenue: Math.abs(v * HOURS - REVENUE) < 0.5 ? REVENUE : v * HOURS })} />
         <Slide name={words.run} value={q.run} say={`USD ${n0(q.run)}`} min={100} max={450} step={5} set={(run) => put({ run })} />
         <Slide name={words.fall} value={q.fall * 100} say={`${(q.fall * 100).toFixed(1)}%`} min={0} max={5} step={0.5} set={(v) => put({ fall: v / 100 })} />
         <Slide name={words.again} value={q.again * 100} say={`${Math.round(q.again * 100)}%`} min={0} max={50} step={5} set={(v) => put({ again: v / 100 })} />
@@ -52,7 +53,7 @@ export function TermsOf({ words, loan }: { words: TermsWords; loan: number }) {
         <p className="answer" aria-live="polite"><b className="n">{r === null ? words.never : pct(r)}</b><span>{words.answer.replace("{n}", String(q.years))} {most === null ? words.noCost : words.loan.replace("{r}", pct(loan)).replace("{c}", n0(Math.round(most / 10) * 10))}</span></p>
         <p className="note" style={{ marginBottom: 6 }}>{words.axis}</p>
         <Curve q={q} words={words} />
-        <p className="reset">{moved ? <button type="button" onClick={() => setQ(START)}>{words.reset}</button> : <span className="note">{words.start}</span>}</p>
+        <p className="reset">{moved ? <><span className="note">{words.own.replace("{r}", pct(yearly(flows(START))!))} </span><button type="button" onClick={() => setQ(START)}>{words.reset}</button></> : <span className="note">{words.start}</span>}</p>
       </div>
     </div>
   );

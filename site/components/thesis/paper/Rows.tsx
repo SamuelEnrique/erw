@@ -9,7 +9,7 @@ import { Fold } from "./Fold";
 /** The apostrophes and quotation marks a page is set with. The full text keeps the report's own characters. */
 /** a number is not parted from its unit, its month or its currency at the end of a line */
 const BIND = /(USD|\d(?= (?:MW|GW|ft|per|million|billion|January|February|March|April|May|June|July|August|September|October|November|December)\b)) /g;
-export const curly = (s: string) => s.replace(/(^|[\s(])"/g, "$1“").replace(/"/g, "”").replace(/(^|[\s(])'(?=\D)/g, "$1‘").replace(/'/g, "’").replace(BIND, `$1${String.fromCharCode(160)}`);
+export const curly = (s: string) => s.replace(/(^|[\s(])"/g, "$1“").replace(/"/g, "”").replace(/(^|[\s(])'(?=\D)/g, "$1‘").replace(/'/g, "’").replace(BIND, `$1${String.fromCharCode(160)}`).replace(/\bSeries (?=[A-E]\b)/g, `Series${String.fromCharCode(160)}`);
 export function curlyAll<V>(v: V): V {
   if (typeof v === "string") return curly(v) as V;
   if (Array.isArray(v)) return v.map(curlyAll) as V;

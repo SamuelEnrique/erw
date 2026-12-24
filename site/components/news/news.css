@@ -604,3 +604,10 @@ body:has(.np) > main { max-width: none; padding: 0; }
   /* on a phone the answer stays in sight while the terms under it are moved */
   .np .terms > :nth-child(2) { display: contents; } .np .terms { row-gap: 0; } .np .answer { order: -1; position: sticky; top: 50px; z-index: 3; background: #FFFFFF; gap: 0 14px; padding: 6px 0 9px; border-bottom: 1px solid var(--ink); } .np .answer b { font-size: 42px; } .np .answer span { font-size: 13px; line-height: 1.4; }
   .np .terms > :first-child > :first-child { border-top: 0; } .np .terms > div > .note { padding-top: 18px; } .np .choice label { min-height: 44px; } .np .slide input { height: 40px; } }
+
+/* chain 1002 (session 44037): a deck under its drawing, a sum as a short bar in a table, heads of groups at every width */
+.np .deck.after { margin-top: 24px; max-width: 34em; } .np .ledger [data-in] { display: none; } .np .mbar .note { white-space: nowrap; }
+.np .mbar { display: flex; align-items: center; gap: 9px; min-width: 190px; } .np .mbar i { display: block; height: 14px; background: var(--ink); flex: none; } .np .mbar i[data-open] { background: #FFFFFF; border: 1.5px solid var(--ink); } .np .mbar b { font-weight: 400; } .np .ledger .stage { display: block; font-weight: 400; }
+.np .ledger .grp { display: table-row; } .np .ledger .grp th { font-family: var(--font-serif); font-size: 18px; font-weight: 640; padding: 24px 0 8px; border-top: 0; border-bottom: 1px solid var(--ink); } .np .ledger tbody > .grp:first-child th { padding-top: 12px; } .np .ledger .grp + tr > * { border-top: 0; }
+.np .ledger tr[id] { scroll-margin-top: 70px; } .np .inside .t { text-wrap: balance; }
+@media (max-width: 899px) { .np .deck.after { margin-top: 18px; } .np .mbar { min-width: 0; padding: 3px 0; } .np .mbar i { height: 11px; } .np .ledger .grp { display: block; } .np .ledger .grp th { padding: 8px 0 2px; border-bottom: 0; } }
