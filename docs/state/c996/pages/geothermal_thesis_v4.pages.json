@@ -697,7 +697,7 @@
    "head": "Fervo's cash is USD 745.5 million short of what it is building, or USD 231.9 million over, by how much is already paid for",
    "text": [
     "It had 466 MW under construction and USD 1,916.5 million of cash on 30 September 2026 [S202]. Whole, those megawatts cost USD 2,662.0 million, with 66 at the cost it expects and 400 at the cost it aims for: 745.5 more than the cash [a, S14]. Of the 1,054 MW it has sold, 588 are contracted beyond these blocks, and neither bound holds them [a].",
-    "That bound assumes nothing spent. If all USD 977.4 million of plant not yet in service is on the 466 MW, an assumption, USD 1,684.6 million is left to spend and the cash exceeds it by 231.9 [a, S202]. Supplier contracts of USD 658.7 million were outstanding that day [S202]. At the USD 450 to 500 million it expects to spend in the fourth quarter, the cash is 3.8 to 4.3 quarters of spending [a, S14]."
+    "That bound assumes nothing spent. If all USD 977.4 million of plant not yet in service is on the 466 MW, an assumption, USD 1,684.6 million is left to spend and the cash exceeds it by 231.9 [a, S202]. Supplier contracts of USD 658.7 million were outstanding that day [S202]. At the USD 450 to 500 million it expects to spend in the fourth quarter, the cash is 3.8 to 4.3 quarters of spending [a, S14]. The first part of the federal loan, if it closes, is larger than the first bound by USD 1,004.5 million [a, S148]."
    ],
    "title": "The megawatts being built, and the money at hand",
    "unit": "USD million, on one scale.",
@@ -1333,7 +1333,7 @@
    "head": "The market has valued all of Fervo at USD 7,939.7 million, then 2,298.2 million, and now 5,204.2 million",
    "text": [
     "At USD 17.64, net of cash and with its debt and project interests added, Fervo's business is valued at USD 3,824.6 million, or USD 3,629 for each kilowatt under contract, nearly all of them still to be built [a, S202]. Coso, an old field that runs, is being sold for USD 3,238 for each kilowatt of its average output [a, S7].",
-    "Seven days are in the price. The share closed at USD 13.50 on 15 December 2026 and at 16.55 on 16 December, the day Fervo announced the federal loan's conditional commitment: 22.6% in a day [a, S106, S1]. From 15 to 23 December the value of all shares rose by USD 1,221.4 million [a]. The price already holds a loan that has not closed."
+    "Seven days are in the price. The share closed at USD 13.50 on 15 December 2026 and at 16.55 on 16 December, the day Fervo announced the federal loan's conditional commitment: 22.6% in a day [a, S106, S1]. From 15 to 23 December the value of all shares rose by USD 1,221.4 million [a]. The loan has not closed."
    ],
    "title": "The value of all Fervo's shares, price by price",
    "unit": "USD million: all shares times one price. These are our calculations, not valuations anyone stated.",
@@ -1962,7 +1962,7 @@
     "Cash",
     "USD million",
     "1,916.5",
-    "948.0"
+    "940.9"
    ],
    [
     "megawatts operating",
@@ -1986,7 +1986,7 @@
     "12.3"
    ]
   ],
-  "source": "Sources: Ormat [S21, S51, S3]; Fervo [S202, S106]; our calculations [a]. Fervo's shares are at the close of 23 December 2026, Ormat's at its sale of shares in December. The cash line counts that sale's gross proceeds; the value of Ormat's business takes cash of USD 940.9 million, with the net proceeds. On share value alone Ormat is at USD 4.26 million a megawatt and 9.0 times.",
+  "source": "Sources: Ormat [S21, S51, S3]; Fervo [S202, S106]; our calculations [a]. Fervo's shares are at the close of 23 December 2026, Ormat's at its sale of shares in December. Ormat's cash holds that sale's net proceeds [S3]. On share value alone Ormat is at USD 4.26 million a megawatt and 9.0 times.",
   "sales": {
    "head": "A plant that runs has sold for less than a new one is expected to cost",
    "text": [
@@ -2126,7 +2126,7 @@
   }
  },
  "conditions": {
-  "head": "A toolmaker's line earns USD 5.3 million to 84.4 million a year at the wells the pages count, and the leader's kilowatt costs USD 9,129 to 10,629 all in",
+  "head": "A toolmaker's line earns USD 1.1 million to 84.4 million a year with every well won, and the leader's kilowatt costs USD 9,129 to 10,629 all in",
   "deck": [
    "This page takes no side, forecasts nothing and sets no price. It turns each belief into a link: where it stands today, the case for, the case against and the date that tells.",
    "Every assumption of ours is called one and shown at two or three values."
@@ -2455,6 +2455,6 @@
    ],
    "source": "Sources: the rounds [S336, S216, S210, S228]; the Department of Energy [S324]; a laboratory's model [S361]; our calculations [a]."
   },
-  "close": "A supplier's line is small at the country's recent count of wells and grows only with the leader's book or a second developer's. A developer's arithmetic turns on cost, decline and the rate. The page says where each stands, not which way it will fall."
+  "close": "A supplier's line is small at the country's recent count of wells and grows only with the leader's book or a second developer's. A developer's arithmetic turns on cost, decline and the rate. The leader's share rose 22.6% the day its loan was committed, and the loan has not closed [a, S106, S1]."
  }
 }

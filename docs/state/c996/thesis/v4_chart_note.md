@@ -14,7 +14,7 @@
 - 15 `plant_sales`: price a kW of the five sales, with price over EBITDA now under each name. Cardinal: lowest and highest.
 - 17 `unit_model`: dot plot of the six cases, from version 4's file. Cardinal: the two returns of the headline.
 - 19 `conditions_kind` (new): three panels of wells a year by five price lines, bars nested by share won. Cardinal: the headline's 5.3 and 84.4.
-- No page: `fervo_gap` (extra): cash against three whole costs of the 466 MW, the cost left, and the loan and supplier commitments hatched. Page 7's figure line does not show it; an editor may set it there.
+- 7 `fervo_gap` (drawn as an extra; page 7's second figure line since the mend): cash against three whole costs of the 466 MW, the cost left, and the loan and supplier commitments hatched. Cardinal: the cash, with a line down through the costs.
 
 ## Where a file and its page disagree, or a column is missing
 
@@ -33,3 +33,8 @@
 - "Grid lines horizontal only": vertical reference lines on pages 11, 17, 19 and on `fervo_gap`.
 - One thing in cardinal: pages 6, 12, 15, 17 and 19 mark two or three, as their headlines name them.
 - No hover card, no keyboard path, no table under the chart, no redraw for a phone; pages 10, 11 and 14 are tall.
+
+## After the editor's mend (20:34 UTC)
+
+- `figures.py` exits 0 on the mended files: 18 figures, 18 figure lines checked. The section above is the first pass; its items 1, 2, 3, 4 (the flag), 6, 7 and 8 are mended in the files. Redrawn in a new form: `conditions_kind` (the page's four lines by `in_the_page_table`; cardinal on 1.1 and 84.4; the sizes 13.6, 29.2 and 47.9 as blue lines in each panel, named under the chart), `plant_sales` (the five sales solid; the two rows that are not sales hatched under their own heading, the incumbent's with "USD 5.84 million a megawatt; value over EBITDA: 12.3 times"), `unit_model` (5.545% solid and 6.944% dashed, blue, named on each panel), `rounds_year` (the outline for every year from `whole_row_with_the_reported_tier_usd_million`). On the new columns, look unchanged: `map_boxes` (`company_names`, one file again), `investors_multi` (`public_funder`), `tools_ratings` (all 15 rows drawn, the 4 not in the page's table named so). `fervo_gap` is now registered on page 7.
+- Still at odds, none of it a wrong number: page 9's "106 names" is not in `investors_multi.csv`, so that figure's headline keeps the 12 and the four; page 8's yearly labels add to 2,255.8 and 1,875.9 against 2,255.9 and 1,876.0 (the file's head says why); page 19's figure is named `conditions_kind` and drawn from `conditions_sums.csv`, and its headline's second half (USD 9,129 to 10,629 a kilowatt), though in that file, is not drawn; page 7's first figure carries only the first half of its headline, the second half is `fervo_gap`.

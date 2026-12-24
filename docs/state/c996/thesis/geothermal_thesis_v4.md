@@ -173,7 +173,7 @@ Data: `charts/geothermal_2026_fervo_value.csv`
 
 **Value of the business against what is built.** Shares at USD 17.64, plus debt of USD 317.5 million (the principal drawn, not a carrying value), plus the two project preferred interests at the USD 219.5 million the balance sheet carries, less cash of USD 1,916.5 million, give USD 3,824.6 million†, or USD 3,629† per kW under contract (shares of 5 November, balance sheet of 30 September 2026) [S202]. The preferred interests were sold for USD 175.0 million and are carried USD 44.5 million† higher, USD 39.5 million† of it from income attributed to one of them and remeasurements in the nine months to September 2026 [S202]; at the sum paid in, the value is USD 3,780.2 million†.
 
-**Seven days are in the price.** The share closed at USD 13.50 on 15 December 2026 and USD 16.55 on 16 December, the day the company announced the federal loan's conditional commitment: 22.6%† in a day [S106, S1]. From 15 to 23 December the value of all shares rose by USD 1,221.4 million†: the price on page 1 already holds a loan that has not closed.
+**Seven days are in the price.** The share closed at USD 13.50 on 15 December 2026 and USD 16.55 on 16 December, the day the company announced the federal loan's conditional commitment: 22.6%† in a day [S106, S1]. From 15 to 23 December the value of all shares rose by USD 1,221.4 million†; the loan has not closed.
 
 **Litigation, dated.** After the short seller's report of 6 October 2026 (page 5) [S23], a plaintiffs' law firm's page describes a class action, Nikolov v. Fervo, filed in November 2026 in the Southern District of Texas [S17]; the quarterly report for 30 September 2026 says the company is party to no material legal proceedings [S202].
 
@@ -206,6 +206,8 @@ Data: `charts/geothermal_2026_capital_category.csv`
 Listed shares were 67.5%† of the niche's twelve months, private rounds and offerings 18.2%† (USD 586.5 million†; USD 687.9 million with the reported tier, reported) and project debt 14.3%† (USD 461.4 million†). The largest sum on the page is not in the total: the Department of Energy's conditional commitment to lend Fervo up to USD 4,800 million, which is 1.49 times† everything the niche raised. Fervo's filing gives it as USD 4.3 billion for eligible project costs and about USD 500 million of interest capitalised during construction, in two parts: USD 1.75 billion of costs for the first 400 MW and USD 2.55 billion for a further 600 MW, which the company must elect by 30 September 2027 and which needs a power contract the Department approves [S148, S1].
 
 **The funding gap, as a subtraction.** Fervo had 466 MW under construction and USD 1,916.5 million of cash on 30 September 2026 [S202]. The whole cost of 466 MW is USD 2,563.0 million† at USD 5,500 per kW and USD 3,262.0 million† at USD 7,000, the two costs the company expects [S14]. With 66 MW at the higher figure and 400 MW at the lower, a split made here, it is USD 2,662.0 million†, which is USD 745.5 million† more than the cash (file `charts/geothermal_2026_fervo_gap.csv`). That bound assumes nothing spent; the balance sheet gives the other. Property, plant and equipment stood at USD 1,491.7 million on 30 September 2026, with construction in progress inside it, and USD 514.3 million of it had been placed in service for the first block [S202]. If all of the remaining USD 977.4 million† is already spent on the 466 MW (an assumption: the filing does not split it), USD 1,684.6 million† is left to spend and the cash exceeds it by USD 231.9 million†. So the gap lies between USD 745.5 million† short and USD 231.9 million† over, and neither bound holds the 588 MW† contracted beyond these blocks. Binding supplier contracts of USD 658.7 million were outstanding that day [S202], and the company now expects to spend USD 700 to 750 million in the second half of 2026, against USD 850 to 900 million before [S14]. At the USD 450 to 500 million the company expects to spend in the fourth quarter, the cash is 3.8 to 4.3 quarters† of spending [S14]. The first part of the federal loan, if it closes, is larger than the first bound by USD 1,004.5 million†.
+
+![Fervo's cash against the cost of its 466 MW under construction](figures/geothermal_2026_fervo_gap.png)
 
 **Fervo's first-tier figure, reconciled** (every layer of its capital is in the file `charts/geothermal_2026_fervo_stack.csv`). USD 1,012.6 million† is Series A to C at carrying value (USD 182.3 million†) plus the gross proceeds of the Series D (USD 368.3 million) and Series E (USD 462.0 million), USD 830.3 million† together [S201]. The prospectus's own round figure, about USD 1.2 billion of corporate-level capital at the end of 2025, comes without its parts [S201]. The first tier is USD 187.4 million† under it, and on it Fervo's share of the core would be 58.2%†; a paper reported the company's own count as about USD 1.5 billion since 2017 (reported [R27]).
 
@@ -606,7 +608,7 @@ Coso's output is 77.8%† of its net capacity, and its power is sold under three
 | gross margin of the electricity business | 25.7 | not given | per cent |
 | value of all shares | 5,784.7 | 5,204.2 | USD million |
 | debt and project preferred interests | 3,086.1 | 536.9 | USD million |
-| cash | 948.0 | 1,916.5 | USD million |
+| cash (Ormat's with its December net proceeds) | 940.9 | 1,916.5 | USD million |
 | value of the business | 7,929.9 | 3,824.6 | USD million |
 | value of all shares a megawatt operating | 4.26 | 144.56 | USD million a MW |
 | value of all shares over a year's adjusted EBITDA | 9.0 | not given | times |
@@ -741,10 +743,10 @@ Data: `charts/geothermal_2026_beliefs_table.csv`
 
 Sources: [S1, S14, S23, S38, S104, S138, S148, S201, S202, S216, S220, S317, S320, S323, S324, S327, S329, S330, S331, S332, T2].
 
-## Page 19. The conditions as numbers: a supplier's line is USD 5.3 million† to USD 84.4 million† a year at the wells the pages count, and the leader's business costs USD 9,129† to 10,629† a kilowatt all in
+## Page 19. The conditions as numbers: a supplier's line is USD 1.1 million† to USD 84.4 million† a year with every well won, and the leader's business costs USD 9,129† to 10,629† a kilowatt all in
 ![The conditions as numbers: a supplier's yearly revenue by wells a year, what a well pays the line and the share of wells won](figures/geothermal_2026_conditions_kind.png)
 
-This page takes no side, forecasts nothing and sets no price. It turns the beliefs of page 18 into links: where each stands today, the case for, the case against, and the date that tells. Every assumption of ours is called one and shown at two or three values; every sum is in `sums.py` and the appendix.
+This page takes no side, forecasts nothing and sets no price. It turns the beliefs of page 18 into links: where each stands today, the case for, the case against, and the date that tells. Every assumption of ours is called one and shown at two or three values; every sum is in `sums.py` and the appendix. The table is the file `charts/geothermal_2026_conditions_kind.csv`.
 
 | Kind of company | Link | Beliefs | Where it stands today | The case for | The case against | The date that tells |
 |---|---|---|---|---|---|---|
@@ -757,7 +759,7 @@ This page takes no side, forecasts nothing and sets no price. It turns the belie
 | developer, plant running | money and wires for what is contracted | D4, D6 | cash USD 1,916.5 million; supplier commitments USD 658.7 million; a conditional federal loan of up to USD 4.8 billion | on one reading the cash exceeds what is left to spend on 466 MW by USD 231.9 million | on the other it is USD 745.5 million short; 588 MW more are contracted; rights for about 300 MW of Google's 396 | the loan's closing, which has no date; 30 September 2027 to elect its second part |
 | developer, before its first plant | first wells, first power, and a way out | D5, D7 | a reservoir at 629 F, a first well still drilling, a pilot loop, a first storage facility | four developers other than the leader raised USD 526.3 million in 2026 | no power yet from these designs in the United States; one listing, and a shell merger waiting since March 2026 | 16 January 2027, the shell's deadline; first quarter of 2027, Rodatherm's first power |
 
-Data: `charts/geothermal_2026_conditions_kind.csv`
+Data: `charts/geothermal_2026_conditions_sums.csv`
 
 **A supplier, as a product of three numbers.** Revenue a year is wells a year, times what one well pays the line, times the share of wells won. Wells: 21 a year is the country's recent count [S367]; 40 and 105.5 are Google's 80 wells and the leader's 211 contracted wells drilled over two years, an assumption of ours. What a well pays: no company of this thesis publishes a price, so each line is a federal model's default or an assumed bit price [S361, S365, S324]. Share: 100%, 30% and 10% are assumptions of ours.
 
@@ -787,7 +789,7 @@ As a decline: at the federal loan's rate over 30 years, a kilowatt of USD 5,500 
 
 **A developer before its first plant, in wells.** At USD 5 million and USD 16.4 million a well (neither its own cost), its last dated round pays for: Quaise 35.9 and 10.9†; Mazama 27.0 and 8.2†; Sage 19.4 and 5.9†; Rodatherm 7.6 and 2.3†.
 
-**For someone deciding.** A supplier's line is small at the country's recent count of wells and grows only with the leader's book or a second developer's; a developer's arithmetic turns on cost, decline and the rate; the leader's price already holds a loan that has not closed. The page says where each stands, not which way it will fall.
+**For someone deciding.** A supplier's line is small at the country's recent count of wells and grows only with the leader's book or a second developer's; a developer's arithmetic turns on cost, decline and the rate; the leader's share rose 22.6%† the day its loan was committed (page 6), and the loan has not closed.
 
 For a maker of surface units and for an explorer the links are an order and a field found; neither is on a page open to us [S292].
 
@@ -1059,7 +1061,7 @@ Every figure marked † above, with its arithmetic. `sums.py` prints each from t
 - **The funding gap, second bound:** 1,491.7 - 514.3 = 977.4; 2,662.0 - 977.4 = 1,684.6; 1,916.5 - 1,684.6 = 231.9; 1,054 - 466 = 588 MW; 139.0 / 100.0 = 1.39; 122.0 / 75.0 = 1.63.
 - **Raising again:** with the reported tier 8 of 13; GA Drilling 30 March 2022 to 7 March 2026 = 48 months; median 26.5 months (reported).
 - **A well by line:** 5.22 + 2.61 + 2.91 = 10.7%; 38.37 + 19.86 = 58.2%; 5.22 + 2.61 = 7.83%. Six Cape wells: (633.45 + 471.59 + 395.71 + 346.45 + 394.08 + 357.36) / 6 = 433 a foot; x 11,211 ft = 4.9 million; x 13,949 ft = 6.0 million. Wells in a block: 8 x 5 / (50 x 7.0) = 11.4%; 10 x 5 / (50 x 5.5) = 18.2%. Two routes: 871 / 400 = 2.2; 1,109 / 320 = 3.5. 396 / 8 = 49.5 MW.
-- **A supplier as a product:** wells a year 21; 80 / 2 = 40; 211 / 2 = 105.5. A well pays: 500 x 24 x 21 = 252,000; 500 x 24 x 35 = 420,000; 7.83% x 5,000,000 = 391,500; 16 x 50,000 = 800,000; one logging service 50,000. Revenue = wells x USD a well x share: from 21 x 252,000 = 5.3 million to 105.5 x 800,000 = 84.4 million at every well won. Medians: Series A 13.6, Series B 29.2; purchases 3.4, 25.0, 32.7, 47.9, 50.7, 74.3, 179.0, median 47.9; 47.9 million / 252,000 = 190 wells; 3.3 x 365 / 120 = 10.0, 74.3 / 10.0 = 7.4.
+- **A supplier as a product:** wells a year 21; 80 / 2 = 40; 211 / 2 = 105.5. A well pays: 500 x 24 x 21 = 252,000; 500 x 24 x 35 = 420,000; 7.83% x 5,000,000 = 391,500; 16 x 50,000 = 800,000; one logging service 50,000, so 21 x 50,000 = 1.1 million (1.05), the lowest line of the page's table with every well won. Revenue = wells x USD a well x share: from 21 x 252,000 = 5.3 million to 105.5 x 800,000 = 84.4 million at every well won. Medians: Series A 13.6, Series B 29.2; purchases 3.4, 25.0, 32.7, 47.9, 50.7, 74.3, 179.0, median 47.9; 47.9 million / 252,000 = 190 wells; 3.3 x 365 / 120 = 10.0, 74.3 / 10.0 = 7.4.
 - **What a kilowatt may cost:** 631 a year x the annuity factor (1 - (1 + r)^-n) / r: at 5.545% over 15 years 6,317, over 30 years 9,129; with the credit of 218 for ten years 7,958 and 10,770; at 6.94%, 5,770 and 7,877; at 10%, 4,801 and 5,951. Yearly fall of revenue at which the present value at the loan's rate over 30 years equals cost, by bisection: at 5,500, 3.99% (with the credit 6.98%); at 7,000, 2.04% (4.20%).
 - **Build period, credit beside the loan, sizing:** cost spent evenly over 2 and 3 years before revenue, 15 years: at 7,000, 3.8% and 3.5%; at 5,500, 7.1% and 6.7% (against 4.0% and 7.7%). Owner's money with the loan and the production credit: at 7,000, 11.3% over 15 years and 15.2% over 30; at 5,500, 33.8% and 34.4%. Cover: 791 - 1.40 x 429.7 = 190; 791 - 429.7 = 362. Debt at cover 1.40: 631 / 1.40 x (4,300 / 429.7) = 4,512; (0.9 x 791 - 160) / 1.40 x the same = 3,947; (0.9 x 791 - 160) / 429.7 = 1.28. Ormat: 519 x (1 - 0.257) = 386.
 - **A last round in wells, at 5.0 and at 16.4 million a well:** Zanskar 115.0 / 5.0 = 23.0, / 16.4 = 7.0; Ignis 13.6 / 5.0 = 2.7, / 16.4 = 0.8; Mazama 135.0 / 5.0 = 27.0, / 16.4 = 8.2; Quaise 179.3 / 5.0 = 35.9, / 16.4 = 10.9; XGS 13.0 / 5.0 = 2.6, / 16.4 = 0.8; Eavor 40.0 / 5.0 = 8.0, / 16.4 = 2.4; Rodatherm 38.0 / 5.0 = 7.6, / 16.4 = 2.3; Sage 97.0 / 5.0 = 19.4, / 16.4 = 5.9.

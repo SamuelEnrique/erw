@@ -1,7 +1,7 @@
 # The 36 companies of the thesis: primary box in the chain, a secondary box where the company sits in two, core or edge with the reason, and private money in both tiers.
 # Scope: a company whose product or project makes geothermal power from a resource that conventional practice could not find or use, or a tool, service or plant such a project buys. Core: that, with work in the United States, private money on a page read, and a dated page read that is no older than four years. Edge: one test fails.
 # first_tier_usd_million: venture equity and Form D offerings with a sum in USD on the round's own page or filing, each dollar once. with_the_reported_tier: the same with what named papers reported taken in (geothermal_2026_rounds_reported.csv); a reported figure is the paper's.
-# Version 4: edge_kind is 'another business' (the product is outside the scope sentence) or 'in scope, not proven' (one of the three tests fails; failing_test names it).
+# Version 4: edge_kind is 'another business' (the product is outside the scope sentence) or 'in scope, not proven' (one of the three tests fails; failing_test names it). Rows rounded apart: a company's sum is rounded on its own, so a box's companies can add to 0.1 more or less than the box's figure in geothermal_2026_map_boxes.csv.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,segment,scope,why_at_the_edge,card,secondary_segment,first_tier_usd_million,with_the_reported_tier_usd_million,basis,edge_kind,failing_test
 Zanskar,Find the resource,core,,full,Build and run the wells,157.0,157.0,pages open to us,,

@@ -29,8 +29,9 @@ File: `geothermal_thesis_v4.pages.json`, built by `runs/c996/pages4/build_pages4
 - `cost.rows`: the laboratory's four modeled costs and the Department's two estimates stand only in `geothermal_2026_cost_kw.csv`; the references no longer list T3, so the source line cites no id for them. `wells.dug`, `wells.ladder`: 58 and 35 days and the depths stand only in `geothermal_2026_wells_ladder.csv`. `capital.stack`: the repaid loan's sum is in the data file only, so the text gives no figure.
 - Composite reported figures (53.0%, 687.9, 163.1, sixteen names) carry the word reported and no single R id, as the thesis prints them.
 
-## For the thesis's editor
-- Page 15's table gives Ormat's cash as 948.0 (gross proceeds), its prose and appendix 940.9 (net). The pages print 948.0 in the row and say in the source line that the value of the business takes 940.9.
+## After the editor's mend of version 4 (same day)
+- `compare`: Ormat's cash is the one figure 940.9, with the December net proceeds; the source line's sentence on 948.0 is gone. `exit.value.text`: "The loan has not closed" in place of a reading of the price.
+- `conditions`: the headline is "USD 1.1 million to 84.4 million a year with every well won"; `close` gives the share's 22.6% rise on the day of the loan's commitment. `capital.gap`: checked against page 7, now also a figure there; it gains the 1,004.5 of the loan's first part.
 
 ## What the site would have to draw that it does not draw yet
 - The `conditions` page (a table of eight links and four small figures); `first.teams`, `first.leads`, `compare.basis`; the four new rows of `compare.rows`, if its keys are matched by name; an empty `wells.lines`.

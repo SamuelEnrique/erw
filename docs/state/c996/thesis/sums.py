@@ -2769,12 +2769,26 @@ def build_v4():
 
     def yrow(r):
         d = yw.get(r["year"], {"all": 0.0, "fervo": 0.0, "core": 0.0, "n": 0})
-        return [round(d["all"], 1), d["n"], round(d["fervo"], 1), round(d["all"] - d["fervo"], 1), round(d["core"], 1), round(d["core"] - d["fervo"], 1)]
+        return [round(d["all"], 1), d["n"], round(d["fervo"], 1), round(d["all"] - d["fervo"], 1), round(d["core"], 1), round(d["core"] - d["fervo"], 1),
+                round(d["all"] + F["years_rep"].get(r["year"], 0.0) - F["years"].get(r["year"], 0.0), 1)]
     _addcols("rounds_year", ["whole_row_first_tier_usd_million", "whole_row_rows", "whole_row_fervo_usd_million", "whole_row_without_fervo_usd_million",
-                             "whole_row_core_usd_million", "whole_row_core_without_fervo_usd_million"], yrow,
-             "Version 4: the whole_row columns count each row whole in one year, so that the sums and the count of rows are on one basis; the older columns split Fervo Energy's Series B and C between a year and 'undated'.")
+                             "whole_row_core_usd_million", "whole_row_core_without_fervo_usd_million", "whole_row_with_the_reported_tier_usd_million"], yrow,
+             "Version 4: the whole_row columns count each row whole in one year, so that the sums and the count of rows are on one basis; the older columns split Fervo Energy's Series B and C between a year and 'undated'. whole_row_with_the_reported_tier_usd_million is the reported tier on the whole-row basis, the column the page's table prints; with_the_reported_tier_usd_million stays on the older basis, and both add to the same total. Rows rounded apart: the years add to within 0.1 of the totals 2,255.9 and 1,876.0.")
     _addcols("map_segments", ["edge_kind", "failing_test"], lambda r: [edge_kind(r["company"]), EDGE_TEST.get(r["company"], "the product is outside the scope sentence" if edge_kind(r["company"]) else "")],
-             "Version 4: edge_kind is 'another business' (the product is outside the scope sentence) or 'in scope, not proven' (one of the three tests fails; failing_test names it).")
+             "Version 4: edge_kind is 'another business' (the product is outside the scope sentence) or 'in scope, not proven' (one of the three tests fails; failing_test names it). Rows rounded apart: a company's sum is rounded on its own, so a box's companies can add to 0.1 more or less than the box's figure in geothermal_2026_map_boxes.csv.")
+    _segs = read("map_segments")
+
+    def boxnames(r):
+        return ["; ".join("%s (%s)" % (x["company"], "core" if x["scope"] == "core" else "edge") for x in _segs if seg_short(x["segment"]) == r["segment"])]
+    _addcols("map_boxes", ["company_names"], boxnames,
+             "Version 4: company_names lists each box's companies, core or edge marked, so that the map is drawn from this file alone. Rows rounded apart: the companies' own rounded sums in geothermal_2026_map_segments.csv can add to 0.1 more or less than a box's figure here.")
+    assert sum(len(r["company_names"].split("; ")) for r in read("map_boxes")) == len(SEG), "map boxes do not hold every company"
+    # 6. a public funder, yes or no
+    _addcols("investors_multi", ["public_funder"], lambda r: ["yes" if r["investor"] in ("US Department of Energy", "ARPA-E") else "no"],
+             "Version 4: public_funder is yes for a government department or agency, no for every other name.")
+    # 8. the two loan rates beside the returns
+    _addcols("unit_model", ["federal_loan_rate_percent", "project_loan_rate_percent"], lambda r: [float("%.3f" % F["loan_rate"]), float("%.3f" % F["granite_rate"])],
+             "Version 4: the two loan rates of the page, the same in every row, so that a figure can carry them as lines: the federal loan's rate as worked there and the rate of Fervo's one project loan once SOFR is swapped.")
     _addcols("companies_leftout", ["money_reported", "reported_source", "toolmaker_stopped_or_turned"],
              lambda r: list(LEFT_MONEY.get(r["company"], ("", ""))) + ["yes" if r["company"] in STOPPED else ""],
              "Version 4: money_reported is what a named paper reported (the reported tier); toolmaker_stopped_or_turned marks a drilling toolmaker that has stopped or turned to another trade.")
@@ -2789,8 +2803,8 @@ def build_v4():
         return ["a maker's statement of a ceiling or a design aim, not a record of service", rec.get(r["company_or_site"], "")]
     _addcols("tools_wells", ["what_the_figure_is", "field_record_on_a_page_read"], trow,
              "Version 4: a tool's figure is a ceiling or a design aim that its maker states; a well's is measured or targeted. The column rating_the_headline_reads_c is kept as version 3 wrote it; geothermal_2026_tools_ratings.csv is the fuller table.")
-    write("tools_ratings", ["kind", "who", "item", "temperature_c", "as_the_page_words_it", "what_the_figure_is", "field_record_on_a_page_read", "source"],
-          [list(x) for x in RATINGS],
+    write("tools_ratings", ["kind", "who", "item", "temperature_c", "as_the_page_words_it", "what_the_figure_is", "field_record_on_a_page_read", "source", "in_the_page_table"],
+          [list(x) + ["no" if (x[0] == "federal ask" or x[1].startswith(("Oak Ridge", "Schlumberger", "open-hole"))) else "yes"] for x in RATINGS],
           ["Ratings and measured temperatures side by side: the level standard tools reach, what incumbents stated, what the federal test site asked for, what the toolmakers of this thesis state, and what wells have measured.",
            "A rating is its maker's statement of a ceiling; none of the startups' rows has a run in a geothermal well on a page open to us. Sources by id in geothermal_2026_sources_list.csv."])
     write("wellcost_line", ["line", "share_of_well_cost_percent", "kind_of_cost", "usd_million"], [[n, s, k, round(u, 3)] for n, s, k, u in G["well_lines"]],
@@ -2818,9 +2832,51 @@ def build_v4():
         rows.append(["listed developer", label, "", "%d years" % years, c, "", "" if a is None else round(a, 1), "return in per cent a year without credit; with the credit %s; this is arithmetic, not a value of the shares" % ("" if b is None else "%.1f" % b)])
     for n, day, usd, w5, w16 in G["round_in_wells"]:
         rows.append(["developer before its first plant", n + ", last dated round " + day, "", "wells at USD 5 million / at USD 16.4 million a well", usd, "", round(w5, 1), "the second count %.1f" % w16])
-    write("conditions_sums", ["kind_of_company", "line", "wells_a_year", "price_line_or_basis", "usd_a_well_or_usd_per_kw_or_usd_million", "share_percent", "result", "how"], rows,
+    rows.append(["size set beside the supplier's grid", "the median Series A counted in this thesis", "", "a round", "", "", round(G["med_a"], 1), "USD million; page 8"])
+    rows.append(["size set beside the supplier's grid", "the median Series B counted in this thesis", "", "a round", "", "", round(G["med_b"], 1), "USD million; page 8"])
+    rows.append(["size set beside the supplier's grid", "the median of seven purchases of drilling technology companies by two rig contractors, 2017 to 2019", "", "a purchase", "", "", round(G["purch"][1], 1), "USD million"])
+
+    def inpage(r):
+        if r[0] == "supplier":
+            if "35 days" in r[3]:
+                return "no"
+            return "yes" if (int(r[5]) == 100 or (abs(float(r[2]) - 40.0) < 0.01 and int(r[5]) in (10, 30))) else "no"
+        if r[0] == "developer" and r[1].startswith("cost of a kilowatt"):
+            return "yes"
+        if r[0] == "developer before its first plant" and r[1].startswith("XGS"):
+            return "no"
+        return "prose"
+
+    def srcof(r):
+        if r[0] == "supplier":
+            return "S367 (21 wells a year); S361, S365, S324 (what a well pays the line); the other wells a year and every share are assumptions of ours"
+        if r[0] == "developer":
+            return "geothermal_2026_unit_model.csv (the yearly cash of page 17); S14"
+        if r[0] == "listed developer":
+            return "S202, S106, S14"
+        if r[0] == "developer before its first plant":
+            return "geothermal_2026_rounds_class.csv; S324, S361"
+        return "S376, S377, S378" if "purchases" in r[1] else "geothermal_2026_rounds_stage.csv"
+    rows = [r + [inpage(r), srcof(r)] for r in rows]
+    write("conditions_sums", ["kind_of_company", "line", "wells_a_year", "price_line_or_basis", "usd_a_well_or_usd_per_kw_or_usd_million", "share_percent", "result", "how", "in_the_page_table", "source"], rows,
           ["The sums behind the page 'the conditions as numbers'. Every wells-a-year figure but the first, every share and the 10% rate are assumptions of ours, shown at two or three values.",
-           "Supplier rows: result is USD million of revenue a year. No row is a forecast or a value of any company."])
+           "Supplier rows: result is USD million of revenue a year. No row is a forecast or a value of any company.",
+           "in_the_page_table: yes, a cell of one of the page's two tables (the supplier's grid has four price lines; the line 'the same for 35 days' is in this file only); prose, in a sentence of the page; no, in this file only. The three sizes the page sets beside the grid are the last three rows."])
+    # 7. the two listed companies beside the five sales, each marked as not a sale
+    rs = read("plant_sales")
+    head = list(rs[0].keys())
+    out = [[r[k] for k in head] + ["a sale"] for r in rs]
+    out.append(["Ormat Technologies, the listed incumbent: the value of its business", "shares at the December 2026 sale's price; balance sheet of 30 September 2026", "listed; not a sale",
+                round(G["ormat_ev"], 1), 1358.0, round(G["ormat_ev_mw"] * 1000), round(G["ormat_ev_ebitda"], 1),
+                "megawatts operating, geothermal and solar, 4 November 2026; 495 MW of storage and a products business beside them",
+                "shares plus debt less cash, worked out here: USD %.2f million a megawatt; EBITDA is the middle of its guidance for 2026" % G["ormat_ev_mw"], "S51, S3, S21",
+                "a listed company's value of the business, not a sale"])
+    out.append(["Fervo Energy, the listed leader: the value of its business", "shares of 23 December 2026; balance sheet of 30 September 2026", "listed; not a sale",
+                round(G["fervo_ev"], 1), 1054.0, round(G["fervo_ev_kw"]), "",
+                "megawatts under contract, 36 MW of them operating",
+                "shares plus debt and preferred interests less cash, worked out here; no EBITDA on a page", "S202, S106, S14",
+                "a listed company's value of the business, not a sale"])
+    write("plant_sales", head + ["kind_of_row"], out, _notes("plant_sales") + ["Version 4 adds kind_of_row and two rows that are not sales: the value of the business of the listed incumbent and of the listed leader, each with its basis, so that the page's figure can show them beside the five sales."])
     # the incumbent beside the developer, on enterprise value
     rs = read("ormat_fervo")
     head = list(rs[0].keys())
@@ -2830,6 +2886,9 @@ def build_v4():
         if r["line"].startswith("debt and project"):
             row[1] = round(G["ormat_debt"], 1)
             row[4] = "Ormat: the seven debt lines of its balance sheet of 30 September 2026, without its financing liability of USD 206.6 million [S51]; Fervo: debt drawn of USD 317.5 million and two project preferred interests carried at USD 219.5 million, 30 September 2026 [S202]"
+        if r["line"] == "cash":
+            row[1] = round(G["ormat_cash"], 1)
+            row[4] = "Ormat: USD 348.0 million at 30 September 2026 plus the net proceeds of USD 592.9 million of the December sale, the figure its value of the business uses [S51, S3]; Fervo: 30 September 2026 [S202]"
         if r["line"] == "value of the business":
             row[1] = round(G["ormat_ev"], 1)
             row[4] = "shares plus debt and preferred interests less cash, worked out here; Ormat's cash here is USD 348.0 million plus the net proceeds of USD 592.9 million of the December sale [S51, S3]"

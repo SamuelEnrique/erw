@@ -1,6 +1,6 @@
 # Version 4 of the geothermal thesis: the editor's note (24 December 2026)
 
-Files: `geothermal_thesis_v4.md` (20 pages; 16,980 words before the references by the check's count, which leaves out source brackets and table rules); `sums.py` (extended; `--write` rebuilds 55 data files); `v4_added.md` (A1 to A4). Version 3's file and `charts_v3/` are as they were.
+Files: `geothermal_thesis_v4.md` (20 pages; 16,979 words before the references by the check's count, which leaves out source brackets and table rules); `sums.py` (extended; `--write` rebuilds 55 data files); `v4_added.md` (A1 to A4). Version 3's file and `charts_v3/` are as they were.
 
 ## 1. The known faults, in the order of part 2 of the directions (13 mended, 1 in part)
 
@@ -49,21 +49,22 @@ Files: `geothermal_thesis_v4.md` (20 pages; 16,980 words before the references b
 - For the 17,000 words: the kinds table and the memo table live in their files; the supplier's for and against moved into page 19's rows; the cards lost their money line (the table above them holds it) and their product, status and founders lines were cut by hand to words of the same rows; four sources are no longer cited (172 now).
 - "works above 210 C" still stands in three data files as the investor's page's own words, attributed.
 
-## 4. What only the press or a closed host tells
+**4. What only the press or a closed host tells.** Quaise's round names and leads; the investors of Hephae, GA Drilling, TerraFerno and TerraWave; Critical Energy's raise [R24]; Mantle Energy's seed [R28]; all of Endurance Energy; Fervo's first trading day [R25]; the second unit's synchronisation [R26]; Hephae's "up to 210 C" [R4]. The sites of Fervo, Zanskar, Quaise, Mazama, XGS Energy, GreenFire and Hephae bar automated reading and were not opened.
 
-Quaise's round names and leads; the investors of Hephae, GA Drilling, TerraFerno and TerraWave; Critical Energy's raise [R24]; Mantle Energy's seed [R28]; all of Endurance Energy; Fervo's first trading day [R25]; the second unit's synchronisation [R26]; Hephae's "up to 210 C" [R4]. The sites of Fervo, Zanskar, Quaise, Mazama, XGS Energy, GreenFire and Hephae bar automated reading and were not opened.
+**5. What no page gives.** A reservoir's output over years; the state's well record for Project Red; any contract price; a drilled well's cost by line; a price, unit of sale or paying geothermal customer for any toolmaker; a run of a startup's product in a geothermal well; wells by year for one developer; construction in progress as its own figure; the loan's base rate and closing date; a valuation of any private round; a geothermal tool company bought at a stated price.
 
-## 5. What no page gives
+## 6. The checks, run last and again after part 7, each with its own exit code
 
-A reservoir's output over years; the state's well record for Project Red; any contract price; a drilled well's cost by line; a price, unit of sale or paying geothermal customer for any toolmaker; a run of a startup's product in a geothermal well; wells by year for one developer; construction in progress as its own figure; the loan's base rate and closing date; a valuation of any private round; a geothermal tool company bought at a stated price.
-
-## 6. The checks, run last, each with its own exit code
-
-- `sums.py --write`: exit 0. `sums.py`: exit 0, every worked figure printed, the version 4 part included.
-- Assembly: exit 0; 172 sources and 23 papers cited, each id listed and each listed id cited; no placeholder left.
+- `sums.py --write`: exit 0. `sums.py`: exit 0, every worked figure printed. Assembly: exit 0; 172 sources and 23 papers, each id cited and listed; no placeholder left. The checker: exit 0, no failure.
 - Counts: 36 companies, 14 core, 22 edge (11 and 11); 36 map rows against 14 cards and 22 edge rows; first tier 2,255.9 in the file and in `sums.py`.
-- Dagger figures: 302 in the body, none missing from the appendix; page 1's 15 all found below; page 19's 27 all in the appendix.
+- Dagger figures: 303 in the body, none missing from the appendix; page 1's 15 all found below; page 19's 28 all in the appendix.
 - Reported figures outside a marked place: 0. Em dashes: 0. Barred words: 0, in the thesis and in every data file.
-- Words 16,980 of 17,000; pages 20 of 21; no card over 140 words; 55 of 55 older data files keep every column in order.
-- Figure lines: 17 (15 kept by file name, their words set to this version's headlines so that no old count stands; page 11's renamed; page 19's new; the last page's moved with its page).
-- Could not do: draw the two new figures (a chart maker follows); a table of leads; a table of the structured capital.
+- Words 16,979 of 17,000; pages 20 of 21; no card over 140 words; every older data file keeps every column in order.
+- Figure lines: 18 (15 kept by file name, their words set to this version's headlines; page 11's renamed; page 19's new; the last page's moved; page 7's second added in part 7). Could not do: a table of leads; a table of the structured capital.
+
+## 7. After the chart maker and the pages writer (ten points, all done; no web, no new fact)
+
+- Text changed on pages 6, 7, 15 and 19. Page 6 ends "the loan has not closed" after the cited rise. Page 7 has a second figure line, `figures/geothermal_2026_fervo_gap.png`, under the funding gap, whose paragraph names `fervo_gap.csv`. Page 15's cash row is 940.9, the figure the sum uses, and says it holds the December net proceeds. Page 19's headline is "USD 1.1 million to USD 84.4 million a year with every well won", true of all four lines of its table; its "Data:" line names `conditions_sums.csv` (the grid) and the sentence above the table names `conditions_kind.csv` (one file a "Data:" line, as on every page); its "For someone deciding" gives the 22.6% rise of page 6 in place of the reading.
+- Page 8 needed no change: its table is on the whole-row basis, where 123.3, 282.6 and 35.2 are right, and its last row already says "rows rounded apart". `rounds_year.csv` gains `whole_row_with_the_reported_tier_usd_million` with those figures; the old column stays on the older basis (121.3, 280.0, 39.7); both add to 2,390.5 within rounding.
+- Other files, each with new columns at the right or new rows, none renamed or removed: `map_boxes.csv` (`company_names`, core and edge marked; it and `map_segments.csv` say "rows rounded apart" for 1,528.8 against 1,528.9); `tools_ratings.csv` (`in_the_page_table`, 11 yes of 15); `conditions_sums.csv` (`in_the_page_table`, `source`, three rows for the sizes 13.6, 29.2 and 47.9); `investors_multi.csv` (`public_funder`); `unit_model.csv` (`federal_loan_rate_percent` 5.545, `project_loan_rate_percent` 6.944); `plant_sales.csv` (`kind_of_row`, and two rows that are not sales: Ormat 7,929.9, USD 5,839 a kW, 12.3 times; Fervo 3,824.6, USD 3,629 a kW under contract); `ormat_fervo.csv` (cash 940.9 with its basis).
+- To draw again: `geothermal_2026_conditions_kind.png` (headline, sizes), `geothermal_2026_plant_sales.png` (the two listed rows), `geothermal_2026_unit_model.png` (loan rates), and, if their makers use the new columns, `map_boxes`, `tools_ratings`, `investors_multi` and `rounds_year`.
