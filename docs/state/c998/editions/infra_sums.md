@@ -1,6 +1,6 @@
 # The sums of the edition `infra.md`, so that each can be done again
 
-Money in USD million unless told. Rates are yearly and effective, from monthly cash flows. IRR is the rate at which the cash flows are worth zero on the day of the first one.
+Money in USD million unless told. Rates are yearly and effective, from monthly cash flows, but for section 4, which takes yearly ones. IRR is the rate at which the cash flows are worth zero on the day of the first one.
 
 ## 1. Socrates South, the owner's return [S65, S285]
 
@@ -18,29 +18,33 @@ Inputs, S65: payments due 51 (rest of 2026), 205 a year for 2027 to 2031, 942 af
 
 Told in whole numbers: nothing for running costs, 15 to 18, 16 to 19 and 18 to 21; a tenth, 13 to 15, 14 to 16 and 16 to 18; a quarter, 8 to 10, 10 to 12 and 12 to 14.
 
+- Cost paid over 24 months instead of 14: 13.7 before running costs (told as 14), 11.4 with a tenth. So the low figure is not a floor.
+- Cost back in 1,000 / 184.5 = 5.4 years with a tenth, 6.5 with a quarter; none of these waits is discounted.
 - Contract of 7 years, 10 percent for running costs: 6.5 to 7.8. Of 5 years: minus 2.5 to minus 3.1.
 - The rounding of the billion: at a cost of 950, 16.4 to 19.5 before running costs and 13.8 to 16.2 with a tenth; at 1,050, 13.9 to 16.3 and 11.4 to 13.3. So 50 either way moves it by 1.1 to 1.7 points.
-- The fixed payments booked, 35, are 35 / 205 x 365 = 62 days at the full rate; late July to 30 September is 61 to 70 days.
+- Not used in the edition: the fixed payments booked, 35, are 35 / 205 x 365 = 62 days at the full rate; late July to 30 September is 61 to 70 days. A lease's fixed income may be booked evenly whatever is at work, so it does not show what is paid for.
 - Left out: tax, debt, engine cores, rent for land, insurance if not in the running costs, any rise in payments.
 
-## 2. The running cost cases
+## 2. The running cost cases, both assumptions
 
 - A tenth. EIA's figures for gas engines [S513]: USD 39.57 a kilowatt a year and USD 6.40 a megawatt-hour. At 200 MW all year: 7.9 + 11.2 = 19.1, or 9.3 percent of 205. At 278 MW (half of the 556 of S65): 11.0 + 15.6 = 26.6, or 13.0 percent. Socrates South may use other machines, and its usage charges may already pay for part of this.
 - A quarter. Kodiak, third quarter of 2026 [S172]: 10.404 to run a power fleet that took in 41.955, or 24.8 percent.
 
 ## 3. What a short bridge must charge
 
-A level yearly payment that returns the cost at 10 percent over n years, nothing left: 0.10 / (1 - 1.10^-n). Three years 0.4021, five 0.2638, ten 0.1627. Three over ten: 2.47, about 2.5. Five over ten: 1.62, about 1.6. The plant's price drops out.
+A level yearly payment that returns the cost at 10 percent over n years, nothing left: 0.10 / (1 - 1.10^-n). Three years 0.4021, five 0.2638, ten 0.1627. Three over ten: 2.47, about 2.5. Five over ten: 1.62 (not used). The plant's price drops out. With half of the cost back at the end of either contract, (1 - 0.5 x 1.10^-n) times the same: three years 0.2511, ten 0.1314, so 1.91, about 1.9.
 
 ## 4. Solaris' sample over ten years [S38]
 
-600 at the start; EBITDA of 2,025 over 15 years, 135 a year; 850 of spending in all, so 250 after the start, taken as 125 in years 5 and 10. Fifteen years: 18.3. Ten years without the second overhaul: 15.7; with it: 14.3.
+600 at the start; EBITDA of 2,025 over 15 years, 135 a year; 850 of spending in all, so 250 after the start, taken as 125 in years 5 and 10. Fifteen years: 18.3. Ten years without the second overhaul: 15.7; with it: 14.3. The payments are taken at each year's end; taken monthly the same three are 20.8, 18.0 and 16.6, so the yearly ones, which come out inside Solaris' own 18 to 20, are used. Not to be set beside section 1, which is monthly.
 
-## 5. Stateline's loan terms on Socrates South's payments [S59, S65]
+## 5. Stateline's loan terms on Socrates South's payments: taken out
 
-Loan of 80 percent of 1,000 = 800, at 9.85 percent a year (0.8208 percent a month), 72 months, 20 percent of the loan (160) due at the end. Level payment 13.12 a month, 157.5 a year. 205 / 157.5 = 1.30 times, against the 1.35 that Stateline's own covenant asks of fixed charges. No lender has offered these terms to Socrates South.
+The sum (1.30 times against a covenant of 1.35) put a loan on machines under a seven-year contract upon a plant and pipeline under a ten-year one. No lender has offered it, and the edition no longer prints it.
 
-## 6. A buyer who leaves [S112, S65]
+## 6. A buyer who leaves [S112, S65], an example
+
+In the table of signed terms, 15 contracts; what a leaving buyer owes is not disclosed for ten: Apollo, Neo, Socrates the Younger, Argo, Solaris' October contract, Liberty, Kodiak, Kilby, Cheyenne, McCloud.
 
 Solaris' term, half of the revenue left, not discounted, put on 205 a year for ten years. Cash back if the buyer leaves after t years: 205t + 0.5 x 205 x (10 - t) = 1,025 + 102.5t, always over 1,000, before running costs.
 
@@ -52,7 +56,7 @@ From the report, annex A. Plant 1.4 to 2.00 a megawatt (S73's low end, S38's fir
 
 ## 8. The Williams sale [S165, S170]
 
-5,340 / 4,400 = 1.21. It agrees with 59 / 49 = 1.20.
+5,340 / 4,400 = 1.21. It agrees with 59 / 49 = 1.20. The rest, 5,340 - 4,400 = 940, is the release's "approximately $0.9 billion of additional consideration to Williams".
 
 ## 9. Prices a megawatt
 
