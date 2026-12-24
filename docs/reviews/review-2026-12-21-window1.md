@@ -278,3 +278,7 @@ Each can be undone with one commit, or as said.
 74. **The Thesis Builder's list of series is written again** (16,260 series, from 16,082 on 4 December). GitHub's runner reads this list and not the tables. The
     old one still offered 29 series chain 825 had withdrawn because they disagree with Berkeley Lab's published median, and it lacked eleven tables. A test
     now holds the list to the rules. No model was called. Landing 78 (session 30096). Undone by one revert.
+75. **A test run by name finds its neighbours** (session 30097, landing 76). My own fault of landing 70: thirty and more tests are run by name each day, and one import
+    in them stopped it. GitHub's run of 24 December put the price board back to the day before. One new file mends every such run, and a test holds it.
+76. **The nightly run of 24 December is started again by hand.** The restart at 18:28 UTC killed it before its first write. Started before landing 76 it would have
+    put its page files back, so it waits for that landing and for the curtailment table's correction, and starts by 03:00 UTC to end before GitHub's run at 14:00.

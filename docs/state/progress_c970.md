@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 72 (the last at 08:21 UTC, 24 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 74 (the last at 09:19 UTC, 24 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 73 to 78** (76: 30094, the siting files published each night; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 75 to 78** (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -382,3 +382,13 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   own tool (27 checks), the pictures read; a visitor meets the in-review page and no word of the report.
 - 08:35 Landing 78 (30096, decision 74) readied on `task/c970-land-78`, on 77. `energy_projects`' metadata lines need no landing: GitHub's run of 23 December
   wrote them. The driver runs to 77: `drive2.sh <L> <G> 78` when it ends.
+
+## 24 December, a fresh window from 18:38 UTC
+
+- 18:38 Taken over. Landing 74 is live (09:19), 0 differences. **75 was gated clean at 09:44 and never pushed:** the driver stopped at 10:06 on drive C under 14 GB.
+  Its gate is void since GitHub's push of 17:31. This chain's three finished gate folders are removed: 18 GB free. 75 is gated again from 18:47, the driver runs to 78.
+- 18:40 **The machine was restarted from the Start menu at 18:28 and the nightly run of 17:00 UTC died in its first step,** the sync, before any table was written.
+  It is to be started again tonight, after the mend below is live and chain 997's table writes are done, by 03:00 UTC (decision 76).
+- 18:50 **GitHub's daily run put the price board back:** session 30079 (landing 70) made `tests.test_session132` import a neighbour that a run by name does not
+  find. The nightly run names its tests the same way, so its groups would have been put back too. 30097 mends it, in landing 76 (decision 75).
+- 18:46 Chain 997 sends its rows with the write commands; this window runs them. SPP's curtailment first, then the Labor Day price.
