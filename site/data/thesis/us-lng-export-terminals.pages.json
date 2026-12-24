@@ -1,7 +1,7 @@
 {
  "about": "Chain 1002 (session 44000): the words of the composed pages of /thesis/us-lng-export-terminals. Written from docs/state/c995/agent/lng_agent4.md and nothing else; a mark in square brackets is the report's own source number, and [a] is a figure the report worked out. tests/test_c1002_thesis_look.py holds every figure here to the report's text. A figure drawn in a chart is not here: the charts read the report's tables (lib/thesis/paper.ts), except the shares under owners, which the report gives in sentences.",
  "niche": {
-  "head": "The United States is building nearly a second LNG fleet, and most of it opens after 2027",
+  "head": "The US is nearly doubling its LNG capacity. Most of the new plants open after 2027",
   "deck": [
    "The closing of the Strait of Hormuz took over 10 Bcf/d off the market at its largest [S83]. The plants being built come to 17.65 [T3], and EIA expects them to lift US exports by only 1.5 in 2027 [S6]."
   ],
