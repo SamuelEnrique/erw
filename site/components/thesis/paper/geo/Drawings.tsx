@@ -75,7 +75,7 @@ export function Wells({ of, words }: { of: Well[]; words: { ground: string; feet
       {[0, 5000, 10000, 15000, 20000].map((t) => <g key={t}>{of.map((q, i) => <line key={q.what} x1={t * S} x2={t * S} y1={24 + i * line + 31} y2={24 + i * line + 48} stroke={QUIET} />)}<text x={t * S} y={11} textAnchor={t === 0 ? "start" : t === top ? "end" : "middle"} className="n g">{n0(t)}</text></g>)}
       {of.map((q, i) => { const y = 24 + i * line; return <g key={q.what}><text x={0} y={y + 12} className="b" style={HALO}>{q.who}</text><text x={0} y={y + 28} style={HALO}>{q.what}</text>
         <rect x={0} y={y + 35} width={q.ft * S} height={9} fill={q.hot > 500 ? RED : INK} />{q.plan ? <rect x={q.ft * S + 1} y={y + 35.6} width={5280 * S} height={7.8} fill="#fff" stroke={RED} strokeWidth="1.3" /> : null}<text x={0} y={y + 60} style={{ fontSize: 12, ...HALO }}><tspan className="n">{n0(q.ft)}</tspan> ft, {q.temp}{q.days ? `, ${q.days}` : ""}</text></g>; })}
-    </svg><p className="blank-note"><b>{words.none.join(", ")}.</b> {words.blank}</p></div>;
+    </svg>{words.none.length ? <p className="blank-note"><b>{words.none.join(", ")}.</b> {words.blank}</p> : null}</div>;
   }
   const L = 122, T = 74, D = 540, H = D + 30 + words.none.length * 34, S = (D - T - 40) / top, slot = (W - L) / of.length, Y = (v: number) => T + v * S;
   return (

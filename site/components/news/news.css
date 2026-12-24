@@ -138,8 +138,8 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .plate-unit { font-size: 13px; line-height: 1.42; color: var(--grey); margin-top: 2px; max-width: 72ch; }
 .np .plate-src { font-size: 13px; line-height: 1.5; color: var(--grey); margin-top: 11px; max-width: 62ch; }
 .np .plate svg { display: block; overflow: visible; max-width: 100%; }
-.np .plate svg text { font-family: var(--font-sans); font-size: 13px; fill: var(--ink); }
-.np .plate svg .n { font-family: var(--font-mono); letter-spacing: -0.02em; font-weight: 400; }
+.np .plate svg text, .np .tale svg text { font-family: var(--font-sans); font-size: 13px; fill: var(--ink); }
+.np .plate svg .n, .np .tale svg .n { font-family: var(--font-mono); letter-spacing: -0.02em; font-weight: 400; }
 .np .plate svg .g { fill: var(--grey); }
 .np .plate svg .b { font-weight: 600; }
 .np .plate svg .s { font-family: var(--font-serif); }

@@ -167,5 +167,34 @@ console.log(JSON.stringify({{ b, exports: v.exports.at(-1).v, deals: d.length, l
         self.assertEqual((v["top"], v["net"]), (7.47, 1.69))
 
 
+class LandingPage(unittest.TestCase):
+    """the landing page types no figure that the sample, the trail's rows or the readers' record does not hold"""
+
+    def setUp(self):
+        self.words = json.loads(read(SITE / "data" / "thesis" / "landing.json"))
+        self.rows = json.loads(read(SITE / "data" / "thesis" / "trace_rows.json"))
+
+    def test_the_trail_sums(self):
+        text = read(REPORT)
+        dock, heat = dict(self.rows["dock"]["months"])["September"], self.rows["dock"]["heat"]
+        self.assertEqual(f"{dock / heat:.2f}", "6.71")
+        self.assertEqual(f"{25.49 - 6.71:.2f}", "18.78")
+        for f in ("25.49", "6.71", "1.036"):
+            self.assertIn(f, text)
+        self.assertIn(self.rows["dock"]["heatSource"], text)
+
+    def test_every_figure_has_a_home(self):
+        held = read(REPORT) + read(SITE / "data" / "thesis" / "next-generation-geothermal.json")
+        record = read(ROOT / "docs" / "state" / "c1002" / "lng_readers_record.md")
+        years = {"2026", "2027", "24", "22"}
+        for at, s in strings({k: v for k, v in self.words.items() if k != "about"}):
+            for f in figures(s) - years:
+                self.assertTrue(f in held or re.search(rf"\b{re.escape(f)}\b", record), f"{at}: {f}")
+
+    def test_no_testimonial_or_logo(self):
+        page = read(PAPER / "Landing.tsx")
+        self.assertNotRegex(page, r"<img|<Image|<blockquote")
+
+
 if __name__ == "__main__":
     unittest.main()

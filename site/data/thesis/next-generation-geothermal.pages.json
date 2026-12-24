@@ -2,10 +2,10 @@
  "about": "Chain 1002 (session 44013): the words of the composed pages of the geothermal thesis (docs/state/c996/thesis/). Every figure stands in the thesis's text, and a figure with a mark stands in a line that carries the mark (tests/test_c1002_geothermal.py). The cards, the beliefs, the tables and the open questions are drawn from the thesis itself.",
  "title": "Next-generation geothermal",
  "niche": {
-  "head": "New geothermal has raised its money, and no page we could open says how the rock performs",
+  "head": "Fervo Energy is most of new geothermal, and 36 of its 1,054 MW are running",
   "deck": [
    "Companies that make power where there is hot rock and no natural reservoir, by engineering the wells, and the companies whose surveys, tools and plants those wells need.",
-   "Fervo Energy is most of it, by any of the three counts here."
+   "By three counts out of three, most of it is one company."
   ],
   "one": {
    "title": "How much of the niche is Fervo Energy",
@@ -199,8 +199,8 @@
   }
  },
  "wells": {
-  "head": "Each well is reported deeper, hotter or faster. Three things are missing under every one",
-  "deck": "Every figure is the driller's own. Fervo's and Mazama's own sites are closed to automated readers, so a test reported only there is missing here.",
+  "head": "Fervo and Mazama report hotter rock and faster drilling",
+  "deck": "Every figure is the driller's own. Tests of flow and of heat over time have been published, by Fervo and by Utah's test site. They are being checked and are not in this draft.",
   "title": "The wells whose depth is published",
   "unit": "Feet down from the ground. Red is rock above 500°F; 629°F is the 331°C of the other pages. The outline is the mile Mazama still means to drill. Sawtooth 7 is the length of its hole; the first two are vertical depths.",
   "ground": "Ground",
@@ -211,12 +211,8 @@
    "Drilling speed is the claim with the most evidence, and the life of the reservoir the one with the least. A first meeting asks three things: the flow of a well, its decline in a year, and who measured them."
   ],
   "more": "Two more wells give a temperature and no depth: Quaise Energy's in Oregon, 265 to 365°C at the bottom, drilling in August 2026 [S218, S215], and GreenFire Energy's in California, a target of 204°C, still to be drilled [S215].",
-  "none": [
-   "Flow",
-   "Decline in a year",
-   "Water lost"
-  ],
-  "blank": "On no page we could open"
+  "none": [],
+  "blank": ""
  },
  "trends": {
   "head": "Contracts now equal four fifths of all the geothermal the country built in 25 years",
@@ -516,8 +512,8 @@
   }
  },
  "believe": {
-  "head": "Eight things have to be true, and the first is the one the pages say least about",
-  "deck": "Four of the eight have a test with a date by the end of 2027.",
+  "head": "Eight things have to be true. Four have a test with a date by the end of 2027",
+  "deck": "Each has what supports it, what stands against it, and what would settle it.",
   "cols": [
    "The belief",
    "What supports it",
@@ -618,7 +614,7 @@
     ]
    ],
    "none": [
-    "No page gives a well's flow, its temperature over time or its decline.",
+    "No page read for this draft gives a well's flow or its decline. Tests have been published, and are being checked.",
     "No round's page gives a valuation.",
     "No contract states a price."
    ]
