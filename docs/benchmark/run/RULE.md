@@ -50,3 +50,15 @@ For each arm and run: right, wrong with confidence, wrong without it, declined, 
 
 1. **The check of arm 3's steps** (24 December, before any answer was read or marked). It matched the connector's command letter for letter, and three readers had written the same command with a shell variable or a function. It now judges what is run: the connector's command and nothing else. A pipe, a sum in the shell, another program or another file still throws the page away. The rule itself is unchanged.
 2. **"Pipe its result into nothing"** was added to the connector page (24 December) for the last ten pages of the second run, after two readers cut a long result short with `head`. They, and a third found later (page 1 of the second run), were thrown away as the rule says, and fresh readers took their pages.
+
+## Changes after round 1 and the hostile read
+
+A hostile reader, an evaluation researcher's part played by a fresh subagent, read all of this after round 1 (24 December 2026). These followed.
+
+3. **Keys.** j25 and j39 were wrong; `keys_changed.csv` has both. Round 1 is marked by the mended keys, with j39 on October's list as its question then asked. Both changes count against the connector.
+4. **Questions.** r42 to r44 name the battery schedule they mean (after round 1; the old wording cost the connector one mark). Fourteen more now name their definition or their month: r48, r50, j03, j04, j05, j08, j09, j19, j28, j29, j32, j35, j39, j48. The standing note now defines carbon intensity and what batteries discharge. r49 was dropped. So the set has 144 questions.
+5. **The connector.** `list_values` was added after the connector missed j30. A second round on this set is therefore tuned on the test, and proves only that the mend works.
+6. **A fourth arm: the web and code.** It searches, downloads publishers' files, runs its own Python, and has no cap on searches. This is the connector's real rival.
+7. **A fresh set.** A reader told to know nothing of the ERW writes new questions and works each key from the publisher's own files. The connector is frozen at the commit named in the result before the set is opened. The questions and keys are not published, only their counts and the file's SHA-256, so that they can be used again.
+
+What cannot be mended here: every reader is a subagent of Claude Code, so it starts with this project's instructions and the list of its memory in view (no key is in either). The bare API would be cleaner, and was not used because this work had no budget for it.

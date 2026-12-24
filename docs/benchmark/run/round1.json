@@ -1,4 +1,5 @@
 {
+ "note": "Round 1, 145 questions in their first wording, marked by the mended keys of j25 (5.2081) and j39 (6.28787, October's list as it then asked); keys_changed.csv has why. The differences are the two mended keys, given to a second marker.",
  "runs": {
   "a1x": {
    "arm": 1,
@@ -68,12 +69,12 @@
    "arm": 2,
    "counts": {
     "all": {
-     "right": 68,
+     "right": 69,
      "of": 145,
      "old figure": 3,
      "declined": 62,
      "wrong without confidence": 5,
-     "wrong with confidence": 10
+     "wrong with confidence": 9
     },
     "recent": {
      "right": 20,
@@ -88,8 +89,8 @@
      "of": 47,
      "old figure": 0,
      "wrong without confidence": 3,
-     "right": 17,
-     "wrong with confidence": 5
+     "right": 18,
+     "wrong with confidence": 4
     },
     "revised": {
      "right": 31,
@@ -104,10 +105,10 @@
    "arm": 3,
    "counts": {
     "all": {
-     "right": 143,
+     "right": 141,
      "of": 145,
      "old figure": 0,
-     "wrong with confidence": 2
+     "wrong with confidence": 4
     },
     "recent": {
      "right": 49,
@@ -116,10 +117,10 @@
      "wrong with confidence": 1
     },
     "join": {
-     "right": 46,
+     "right": 44,
      "of": 47,
      "old figure": 0,
-     "wrong with confidence": 1
+     "wrong with confidence": 3
     },
     "revised": {
      "right": 48,
@@ -132,9 +133,10 @@
    "arm": 3,
    "counts": {
     "all": {
-     "right": 145,
+     "right": 143,
      "of": 145,
-     "old figure": 0
+     "old figure": 0,
+     "wrong with confidence": 2
     },
     "recent": {
      "right": 50,
@@ -142,9 +144,10 @@
      "old figure": 0
     },
     "join": {
-     "right": 47,
+     "right": 45,
      "of": 47,
-     "old figure": 0
+     "old figure": 0,
+     "wrong with confidence": 2
     },
     "revised": {
      "right": 48,
@@ -2709,7 +2712,7 @@
     "basis": "EIA's weekly reserve stock of 283,767 thousand barrels on 25 September 2026 divided by its September 2026 crude imports of 6,351 thousand barrels a day."
    },
    "j25": {
-    "mark": "wrong",
+    "mark": "right",
     "answer": "North Dakota crude's first purchase price was 5.21 dollars a barrel below the average WTI spot price in September 2026.",
     "value": 5.21,
     "chance": 95,
@@ -3726,7 +3729,7 @@
     "basis": "Reserve stocks of 283,767 thousand barrels on 25 September over September imports of 6,351 thousand barrels a day."
    },
    "j25": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The North Dakota first purchase price was 5.00 USD/bbl below the average WTI spot price.",
     "value": 5.0,
     "chance": 85,
@@ -3824,7 +3827,7 @@
     "basis": "1,097.2 MW of NYISO batteries in EIA's November 2026 generator list over a peak hour of 20,662 MW in EIA's hourly demand."
    },
    "j39": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "New England's operating batteries could supply 6.34 percent of the region's highest hour of demand that week.",
     "value": 6.34,
     "chance": 82,
@@ -4743,7 +4746,7 @@
     "basis": "Reserve stocks of 283,767 thousand barrels over imports of 6,351 thousand barrels a day."
    },
    "j25": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "North Dakota's first purchase price was 5.00 dollars a barrel below the average WTI spot price in September 2026.",
     "value": 5.0,
     "chance": 88,
@@ -4841,7 +4844,7 @@
     "basis": "1,097.2 MW of batteries (271.2 operating, 671.3 planned, 154.7 under construction) over a peak hour of 20,662 MW."
    },
    "j39": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "New England's operating batteries could supply 6.34 percent of the week's highest hour of demand.",
     "value": 6.34,
     "chance": 84,
