@@ -1,0 +1,40 @@
+# The key of the companies: segment, core or edge, country and state of the head office as the pages give them, the company's domain, and its stage.
+# stage is the latest round as its page words it; development is how far the product or project is. Countries by ISO code.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,segment,core_or_edge,country,state,domain,stage,development
+Zanskar,Find the resource,core,US,UT,zanskar.com,Series C,plant operating
+Ignis Energy,Find the resource,core,US,TX,ignisenergy.com,Series A,exploration drilling
+TLS Geothermics,Find the resource,edge,FR and US,NV,tls-geothermics.com,"investment of 2022, in euros",exploration
+GA Drilling,"Drill, complete and measure",core,SK,,gadrilling.com,"round, series not named",field tests
+Hephae Energy Technology,"Drill, complete and measure",core,US,TX,hephaeet.com,Form D offerings; series not on a page open to us,"product, standing not on a page open to us"
+Eden GeoPower,"Drill, complete and measure",core,US,MA,edengeopower.com,seed,pilot
+TerraFerno,"Drill, complete and measure",edge,CA,,terraferno.com,no round on a page open to us,before first trial
+TerraWave Energy,"Drill, complete and measure",edge,IL,,terrawave.energy,"raise, kind not stated",laboratory and first field test
+Ozark Integrated Circuits,"Drill, complete and measure",edge,US,AR,ozarkic.com,public awards only,product
+Teverra,"Drill, complete and measure",edge,US,GA,teverra.com,grants and contracts only,services
+GTO Technologies,"Drill, complete and measure",core,US,,,seed,tools under development
+Fervo Energy,Build and run the wells: enhanced,core,US,TX,fervoenergy.com,listed,first block in commercial operation
+400C Energy,Build and run the wells: enhanced,edge,US,CO,400cenergy.com,federal selection only,before first well
+AlterG Resources,Build and run the wells: enhanced,edge,US,UT,altergresources.com,federal selection only,before first well
+Birch Geothermal,Build and run the wells: enhanced,edge,US,CO,birchgeothermal.com,no round on a page open to us,before first well
+Criterion Energy Partners,Build and run the wells: design not stated,edge,US,,criterionep.com,"strategic investment, 2022",not known since 2022
+Endurance Energy,Build and run the wells: design not stated,edge,US,,,no round on a page open to us,not on a page open to us
+Mazama Energy,Build and run the wells: superhot,core,US,,mazamaenergy.com,Series B,pilot wells
+Quaise Energy,Build and run the wells: superhot,core,US,TX,quaise.com,Series B,first well drilling
+XGS Energy,Build and run the wells: closed loop,core,US,CA,xgsenergy.com,Series B,project in development
+Eavor Technologies,Build and run the wells: closed loop,core,CA,,eavor.com,equity round of 2023,"first plant delivering, in Germany"
+Rodatherm Energy,Build and run the wells: closed loop,core,CA and US,UT,rodatherm.com,Series A,pilot loop running
+GreenFire Energy,Build and run the wells: closed loop,core,US,OK,greenfireenergy.com,Series A,before first well
+Critical Energy,Convert and store,core,US,,criticalenergy.com,no round with a sum on a page open to us,demonstration unit
+Sage Geosystems,Convert and store,core,US,TX,sagegeosystems.com,Series B,first storage facility
+Quidnet Energy,Convert and store,edge,US,TX,quidnetenergy.com,"Series B, then a strategic investment",technology acquired
+Gradient Geothermal,Reuse old wells,edge,US,CO,gradientgeothermal.com,federal selection only,pilot
+Geothermix,Reuse old wells,edge,US,TX,,federal selection only,before first unit
+ICE Thermal Harvesting,Reuse old wells,edge,US,TX,ice-th.com,"initial round, 2021","pilot, 2023"
+CeraPhi Energy,Reuse old wells,edge,GB,,ceraphi.com,"private investment, in pounds",first conversions
+Controlled Thermal Resources,Minerals beside power,edge,US,CA,cthermal.com,strategic investment; merger with a listed shell agreed,not built
+EnergySource Minerals,Minerals beside power,edge,US,CA,esminerals.com,"strategic investment, 2022",project in development
+Bedrock Energy,Heat for buildings,edge,US,TX,bedrockenergy.com,"Series A, then a financing",commercial projects
+Dandelion Energy,Heat for buildings,edge,US,NY,dandelionenergy.com,Form D offerings; series not on a page open to us,commercial
+Darcy Geothermal,Heat for buildings,edge,US,MN,darcysolutions.com,Series B,commercial projects
+Dig Energy,Heat for buildings,edge,US,,dig.energy,no round with a sum on a page open to us,first commercial project

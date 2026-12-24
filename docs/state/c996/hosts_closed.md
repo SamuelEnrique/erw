@@ -32,6 +32,25 @@ gatherers' notes (`store/g1_note.md` to `g4_note.md`, `a_notes.md`).
 | hephaeet.com, brightcoreenergy.com, safar.partners | the robots file answers HTTP 202 | g1, g2, g3 |
 | sec.gov `cgi-bin/browse-edgar` (the company look-up) | disallowed; filings are reached through `data.sec.gov/submissions/` | g1, g2, g3 |
 
+## Found closed in the second window (passes 4 to 8, from 18:40 UTC on 24 December)
+
+| Host | What closes it | Found by |
+|---|---|---|
+| omm.com | the robots file answers HTTP 403 | g12 |
+| eigpartners.com | the robots file answers HTTP 202 | g12 |
+| heatmap.news | shuts anthropic-ai out by name | g12 |
+| worldoil.com | shuts ClaudeBot out by name | g12, and a reader of pass 3 |
+| api.www.sbir.gov | the robots file answers HTTP 403 | g13 |
+| nrel.gov | the robots file cannot be read | g13 |
+| techcrunch.com, thenextweb.com, techtimes.com, betakit.com, builtin.com, utahbusiness.com, venturecapitaljournal.com (pei.group), blog.humbaventures.com | papers and one firm's Substack found closed by the first window's gatherers of the press tier (their notes: `store/g9_reported.md`, `store/g11_facts.md`, `store/g12_facts.md`) | g9, g11, g12 |
+| energytech.com (endeavorbusinessmedia.com) | its terms could not be found, so no article was opened | g12 |
+| 400cenergy.com `/media` | the company's own page, but its items are a closed paper's pieces under that paper's name: not used | g13 |
+
+Hosts that publish no terms of use at all (teverra.com, terraferno.com, ozarkic.com, birchgeothermal.com,
+altergresources.com, criticalenergy.com, 400cenergy.com, ugv.co), or only a privacy policy (gadrilling.com,
+edengeopower.com), were read after their robots files, at most three pages each: there are no terms to bar it.
+Whether "terms read before any page" means such a host is not read at all is for Samuel's ruling.
+
 ## What this costs the thesis
 
 All three newswires are closed, and so are the own sites of Fervo Energy, Zanskar, Quaise Energy, Mazama Energy,

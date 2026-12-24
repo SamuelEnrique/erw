@@ -1,0 +1,12 @@
+# Requests for a grid connection whose type is geothermal alone, in the West and CAISO, by the year they entered, as each stood at the end of 2025.
+# Still open is active, suspended or of unknown status. One operating request of 13.0 MW has no year of entry and is left out.
+# Of the 2025 requests, 19 for 3293.6 MW are at NV Energy.
+# Source: ERW table lbnl_interconnection_queue (T2), Berkeley Lab and GridTracker, Queued Up: 2026 Edition (CC BY 4.0), https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+entered,requests,mw_requested,mw_operating,mw_withdrawn,mw_still_open,requests_operating,requests_withdrawn
+2001 to 2005,12,1072.0,25.0,1047.0,0,2,10
+2006 to 2010,49,2433.0,61.3,2333.2,38.5,3,45
+2011 to 2015,29,1141.3,53.8,1029.6,58.0,5,22
+2016 to 2020,25,892.0,230.5,369.2,292.3,5,12
+2021 to 2024,34,2657.6,0,1628.3,1029.3,0,19
+2025,26,3451.2,0,20.0,3431.2,0,1

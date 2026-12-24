@@ -1,0 +1,41 @@
+# The 36 companies of the thesis: primary box in the chain, a secondary box where the company sits in two, core or edge with the reason, and private money in both tiers.
+# Scope: a company whose product or project makes geothermal power from a resource that conventional practice could not find or use, or a tool, service or plant such a project buys. Core: that, with work in the United States, private money on a page read, and a dated page read that is no older than four years. Edge: one test fails.
+# first_tier_usd_million: venture equity and Form D offerings with a sum in USD on the round's own page or filing, each dollar once. with_the_reported_tier: the same with what named papers reported taken in (geothermal_2026_rounds_reported.csv); a reported figure is the paper's.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,segment,scope,why_at_the_edge,card,secondary_segment,first_tier_usd_million,with_the_reported_tier_usd_million,basis
+Zanskar,Find the resource,core,,full,Build and run the wells,157.0,157.0,pages open to our reader
+Ignis Energy,Find the resource,core,,full,,13.6,13.6,pages open to our reader
+TLS Geothermics,Find the resource,edge,French parent; money in euros; no private money in USD on a page read,one row,,0,0,pages open to our reader
+GA Drilling,"Drill, complete and measure",core,,full,,32.7,32.7,pages open to our reader
+Hephae Energy Technology,"Drill, complete and measure",core,,full,,17.8,17.8,pages open to our reader
+Eden GeoPower,"Drill, complete and measure",core,,full,,12.0,12.0,pages open to our reader
+TerraFerno,"Drill, complete and measure",edge,"Canadian; no US office, project or customer on a page read",one row,,0,0,pages open to our reader
+TerraWave Energy,"Drill, complete and measure",edge,an Israeli company by its site's terms; no US office or project on a page read,one row,,22.0,22.0,pages open to our reader
+Ozark Integrated Circuits,"Drill, complete and measure",edge,public awards only; no private money on a page read,one row,,0,0,pages open to our reader
+Teverra,"Drill, complete and measure",edge,grants and contracts only; no private money on a page read,one row,Find the resource,0,0,pages open to our reader
+GTO Technologies,"Drill, complete and measure",core,,full,,5.0,5.0,pages open to our reader
+Fervo Energy,Build and run the wells: enhanced,core,,full,,1012.6,1020.5,pages open to our reader
+400C Energy,Build and run the wells: enhanced,edge,a federal selection only; no private money on a page read,one row,"Drill, complete and measure",0,0,pages open to our reader
+AlterG Resources,Build and run the wells: enhanced,edge,a federal selection only; no investor named on a page read,one row,,0,0,pages open to our reader
+Birch Geothermal,Build and run the wells: enhanced,edge,"no project, well or round on its own site; an investor's portfolio page links to it without a sum",one row,,0,0,pages open to our reader
+Criterion Energy Partners,Build and run the wells: design not stated,edge,"fails the third test: the one page read is its investor's release of March 2022, and its own site does not answer",one row,,0,0,pages open to our reader
+Endurance Energy,Build and run the wells: design not stated,edge,"by report only: its own site is closed to our reader by its robots file, and no primary page opened",one row,,0,63.0,by report only
+Mazama Energy,Build and run the wells: superhot,core,,full,,135.0,135.0,pages open to our reader
+Quaise Energy,Build and run the wells: superhot,core,,full,"Drill, complete and measure",270.3,271.0,pages open to our reader
+XGS Energy,Build and run the wells: closed loop,core,,full,,33.0,56.7,pages open to our reader
+Eavor Technologies,Build and run the wells: closed loop,core,,full,,40.0,40.0,pages open to our reader
+Rodatherm Energy,Build and run the wells: closed loop,core,,full,,38.0,38.0,pages open to our reader
+GreenFire Energy,Build and run the wells: closed loop,core,,full,Reuse old wells,0,0,pages open to our reader
+Critical Energy,Convert and store,core,,full,,0,22.0,pages open to our reader
+Sage Geosystems,Convert and store,core,,full,Build and run the wells,109.0,126.0,pages open to our reader
+Quidnet Energy,Convert and store,edge,"stores pressure, not heat; Hunt Consolidated has acquired its technology",one row,,20.0,20.0,pages open to our reader
+Gradient Geothermal,Reuse old wells,edge,heat from oil and gas wells; a federal selection only,one row,,0,0,pages open to our reader
+Geothermix,Reuse old wells,edge,heat from oil and gas wells; a federal selection only; no site of its own found,one row,,0,0,pages open to our reader
+ICE Thermal Harvesting,Reuse old wells,edge,heat from oil and gas wells; no item on its news page after October 2023,one row,,0,0,pages open to our reader
+CeraPhi Energy,Reuse old wells,edge,"British; heat, not power; US work is unnamed consulting",one row,,0,0,pages open to our reader
+Controlled Thermal Resources,Minerals beside power,edge,a conventional hydrothermal field; lithium beside power,one row,Build and run the wells,100.0,100.0,pages open to our reader
+EnergySource Minerals,Minerals beside power,edge,lithium from the brine of an existing plant; no venture round on a page read,one row,,0,0,pages open to our reader
+Bedrock Energy,Heat for buildings,edge,"ground-source heat, not power",one row,"Drill, complete and measure",44.5,44.5,pages open to our reader
+Dandelion Energy,Heat for buildings,edge,"ground-source heat, not power",one row,,133.4,133.7,pages open to our reader
+Darcy Geothermal,Heat for buildings,edge,"ground-source heat, not power",one row,,15.0,15.0,pages open to our reader
+Dig Energy,Heat for buildings,edge,"ground-source heat, not power",one row,"Drill, complete and measure",0,0,pages open to our reader

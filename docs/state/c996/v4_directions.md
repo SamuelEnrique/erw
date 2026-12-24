@@ -141,3 +141,41 @@ chain's import reads the old names). Run every check of the briefs last, and add
 page is in `sums.py` and the appendix; no sentence of it advises, ranks or forecasts; every assumption of ours is
 shown at two values or more; page 1 against the pages below. After you, a chart maker draws the figures again
 from your files and a second reader opens every fact you add yourself.
+
+## 7. After the gather (written 19:15 UTC, when the rows were marked)
+
+The new rows are in two files of their own, beside the older ones, which stand unchanged:
+`store/facts_checked_p4.md` (78 rows: L1 to L26 less three, N1 to N63 less eight) and
+`store/reported_checked_p4.md` (W1). Give each page you cite from them a source id after the last S id in use.
+
+- **Refused rows** (listed at the end of `facts_checked_p4.md` with the second reader's words): L2, L6, L12, N3,
+  N22, N32, N42, N56. Each was refused for one word, one label or one condition, and every figure in each stood.
+  A refused row may come back only as the second reader worded it, as a row of `thesis/v4_added.md`, where a
+  fresh reader marks it again. L2 (Ormat's long-term debt lines) and N22 (wells a year) carry sums the thesis
+  needs: bring both back so. N36, N37 and N38 are not marked and are not used: they are a closed paper's pieces
+  as a company reprints them.
+- **Ormat's enterprise value** rests on L1 and, once marked, L2 written again; the December raise is L3 (shares
+  times a price, and net proceeds: the page states no gross sum).
+- **Dandelion's Series C** is L18. Its host forbids posting its content elsewhere: cite the page and state the
+  fact in our words; copy no sentence of it.
+- **Dig Energy:** the year is 2025 (L19, L20). Its seed is on the investor's index as a title only.
+- **Exchange rates:** L21 to L26 (the Canadian dollar on three days; yearly averages for the euro in 2016 and
+  2022 and the pound in 2022). The memo column uses these and no other; a yearly average is called one.
+- **Not found on any page open to us, and to be said so once where it matters:** Fervo's reply to the short
+  seller (no filing holds one; the papers that carry it are closed); construction in progress as a separate
+  figure (the balance sheet folds it into plant, L7; USD 514.3 million was placed in service, L8; supplier
+  commitments are L9); an itemisation of the USD 1.2 billion (L10); wells by year for one developer; rounds of
+  Mazama, Zanskar, Critical Energy and TerraFerno on a primary page; a tool's price, unit of sale or named paying
+  customer for any of the ten toolmakers; the dollar cost of a real well by service line; a small-business award
+  list by company; a geothermal tool company bought at a stated price.
+- **What the N rows do give the tools page and the conditions page:** a modelled well's cost by line (N1, N2,
+  and N3 once written again: casing and cement about 40% to 58%, bits, the bottom hole assembly, mud and logging
+  together about 12% to 17%, steering tools priced by the hour, the rig by the day); the two accounts of where a
+  well's money goes, which disagree and belong side by side (the laboratories: materials are half or more and
+  faster drilling leaves them untouched; Fervo's staff: drilling time is most of the cost); cost a foot, depth
+  and days of eight Fervo wells (N11), from which a cost a well is a worked figure; wells a year in the whole
+  country (N22 once written again, N23); what standard tools were rated to (N26 to N31); research projects that
+  name toolmakers and oilfield majors (N33, N45 to N55); and seven purchases of oilfield tool, software and
+  equipment companies by drilling contractors with their prices and one revenue figure (N57 to N63). The
+  gatherer's own sums under its tables in `store/g13_facts.md` are a start, not a source: rework each in
+  `sums.py` from the rows.

@@ -1,0 +1,19 @@
+# Fervo Energy's capital in one table: corporate equity by series, corporate debt, project equity, project debt, public money and the federal loan that is not closed.
+# Carrying values are the prospectus's, net of issue costs. The federal loan is a conditional commitment and is not money raised.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+layer,item,usd_million,where_it_stands,source
+corporate equity,"Series A and A-1 preferred stock, carrying value",13.147,converted into Class A shares at the offering,S201
+corporate equity,"Series B preferred stock, carrying value",28.324,converted,S201
+corporate equity,"Series C preferred stock, carrying value",140.786,converted,S201
+corporate equity,"Series D preferred stock, carrying value (gross proceeds USD 368.3 million; D-2 and D-4 came from a note and a SAFE)",379.243,converted,S201
+corporate equity,"Series E-1 preferred stock, carrying value (gross proceeds USD 462.0 million)",461.442,converted,S201
+corporate equity,"Series E-2, on Centaurus Capital's exercise of its warrant, cash paid",18.75,exercised 13 May 2026; no warrants remain,S202
+corporate equity,"initial public offering, gross (net USD 2,031.2 million)",2173.5,completed 14 May 2026,S202
+corporate debt,"Mercuria credit facility, commitment (USD 30.0 million drawn)",100.0,matures 20 November 2027,S202
+project equity,"Catalyst, preferred units of Cape Phase I (distributions owed about USD 139.0 million through 2041)",100.0,outstanding,"S201, S202"
+project equity,"Centaurus, junior preferred units of Cape Phase I (distributions owed about USD 122.0 million, then a royalty of USD 5.00 per MWh)",75.0,outstanding,"S201, S202"
+project debt,XRC facility,145.6,repaid in April 2026,S202
+project debt,"Project Granite facility, commitments (USD 287.5 million of loans and USD 17.9 million of letters of credit drawn; USD 82.7 million and USD 33.4 million undrawn)",421.4,SOFR plus 3.0%; matures 31 March 2031,S202
+public money,"Department of Energy grant, reimbursement-type",23.1,term to 31 July 2027,S202
+public money,"two Department of Energy selections, about this sum in all",20.0,no agreement signed on 30 September 2026,S202
+"federal loan, not closed","conditional commitment: USD 4,300 million for eligible project costs and up to USD 500 million for capitalised interest",4800.0,conditional; the agency's own page gives USD 4.3 billion,"S1, S2"
