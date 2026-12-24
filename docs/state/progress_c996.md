@@ -7,25 +7,26 @@ stop. Branch `wip/c996-thesis-best` only, worktree `erw-c996`, from `origin/wip/
 install, no build. Model spend: USD 0 (no model API; the gatherers, the writer and the readers are agents of this
 session). To push: `bash docs/state/c996/push.sh` from the worktree's root (held_public over `docs/` first).
 
-**If this window stops here:** (09:54 UTC, 24 December) Part A is written. The gather for part B is done and
-committed: `docs/state/c996/store/startups_checked.md` (and `.json`) holds 29 companies, 103 pages, every cell read
-on its page and marked right by a second reader. The writer of the thesis has been at work since 09:54 under
-`docs/state/c996/writer_brief.md`; it commits nothing. If the window stops, look for
-`docs/state/c996/thesis/geothermal_thesis_v1.md`, `thesis/charts/`, `thesis/sums.py` and `thesis/v1_note.md`: a
-finished thesis has a references part and a note beside it and may be committed as it stands; a half-written one is
-started again from the brief (the prompt is the one in the decisions below: the brief, then the six things to read).
-After the writer: three readers, each alone, under `docs/state/c996/reader_brief.md` (a seed climate investor, a
-growth infrastructure investor, an analyst who builds market maps), verdicts to `docs/state/c996/readers/`; then an
-editor's pass from their three verdicts and three new readers, twice at most; then the designer's brief and the page
-for Samuel.
+**If this window stops here:** (10:34 UTC, 24 December) Part A is written. Version 1 of the thesis is written and
+committed: `docs/state/c996/thesis/geothermal_thesis_v1.md` (16 pages, 29 company cards, 134 sources), its 20 data
+files in `thesis/charts/`, `thesis/sums.py` and `thesis/v1_note.md`. Pass 1 is being read since 10:34 by three
+readers, each alone, under `docs/state/c996/reader_brief.md`: their verdicts go to
+`docs/state/c996/readers/p1_seed.md`, `p1_growth.md` and `p1_map.md` (none commits; a finished verdict has seven
+parts and a score and may be committed as it stands; a missing one is asked again of a new reader). A second reader
+(r6) is marking the 14 facts the writer added from pages it opened itself (`thesis/v1_added.md`, marks to
+`thesis/v1_added_marks.md`); a row not marked right is mended or taken out in version 2. Next: an editor under
+`docs/state/c996/editor_brief.md` makes `geothermal_thesis_v2.md` from the three verdicts and r6's marks, a second
+reader marks `thesis/v2_added.md`, three new readers read version 2 (`p2_*.md`); then the same once more for
+version 3 at most; then `docs/state/c996/designer_brief.md` and the page for Samuel,
+`docs/reviews/review-2026-12-23-thesis-best.md`.
 
 ## The parts
 
 | Part | What | Where it ends | State |
 |---|---|---|---|
 | A | Five to eight published theses of venture firms read for their form; one page on what a thesis has that a market report lacks | `docs/state/c996/a_thesis_form.md` | written: eight theses of seven firms (Obvious Ventures, Union Square Ventures twice, Salesforce Ventures, DCVC, Extantia, B Capital, MVP Ventures); four firms not read (one robots file names Anthropic's agents, three sets of terms bar automated readers); notes and the hosts table in `a_notes.md` |
-| B | The geothermal thesis: the niche on one page, trends with chart data, capital, the firms that fund it, twenty startups or more with profiles, incumbents and buyers, what an investor would have to believe, what is not known, references | `docs/state/c996/thesis/` | the gather is done: 29 companies; 281 cells written by four gatherers and a mender, every one marked by a second reader (259 right, 22 wrong); 177 profile cells and 62 rounds stand in `store/startups_checked.md` after the join, which also drops what rests on a host closed by its terms. The writer started 09:54 |
-| C | Three passes at most; after each, a seed climate investor, a growth infrastructure investor and a market-map analyst, each alone | `docs/state/c996/readers/` | not started |
+| B | The geothermal thesis: the niche on one page, trends with chart data, capital, the firms that fund it, twenty startups or more with profiles, incumbents and buyers, what an investor would have to believe, what is not known, references | `docs/state/c996/thesis/` | the gather is done: 29 companies; 281 cells written by four gatherers and a mender, every one marked by a second reader (259 right, 22 wrong); 177 profile cells and 62 rounds stand in `store/startups_checked.md` after the join, which also drops what rests on a host closed by its terms. Version 1 written 10:30: 16 pages, 10,703 words before the references, 29 cards (14 core, 15 at the edge), 134 sources, 20 data files, 25 sums |
+| C | Three passes at most; after each, a seed climate investor, a growth infrastructure investor and a market-map analyst, each alone | `docs/state/c996/readers/` | pass 1 being read since 10:34 |
 | D | The designer's brief: the one visual of each part, with its data file | `docs/state/c996/designer_brief.md` | not started |
 | Page | For Samuel | `docs/reviews/review-2026-12-23-thesis-best.md` | not started |
 
@@ -55,3 +56,4 @@ for Samuel.
 | 09:11 | 40004 | Part A done: `a_thesis_form.md` (eight theses, five rules for ours) and `a_notes.md`. Three things not meant, for the page's head: `read_page.py` does not apply a crawl delay that stands before the first user-agent line of a robots file (obvious.com asks 10 seconds; the first two requests there may have been closer); on primary.vc the first page read was the thesis itself and its terms, read second, bar automated readers (nothing of it was used); and whether describing the form of pages whose terms limit use to personal information is within those terms is Samuel's to rule |
 | 09:38 | 40008 | The gather is in: four fills, 29 companies, 250 cells, every fill clean by the check (`store/g1_fill.json` to `g4_fill.json`, notes beside them). Second readers on g1, g2 and g3: 194 right, 15 wrong, none not found (`*_marks.json`, `*_checked.json`). A second reader on g4 and a mender of the 15 refused cells started. Found by reading terms: six company sites, a trade site the old store cites 20 times and all three newswires are closed to the reader (`docs/state/c996/hosts_closed.md`); the thesis cites none of them. Lapses the gatherers reported, for the page's head: before a caution sent at 09:12, several commands asked two or more pages of one host within seconds; two first pages (quaise.com, mazamaenergy.com) were read in the same command as the terms that bar them (nothing of either is used) |
 | 09:54 | 40011 | Second readers on g4 (38 right, 3 wrong) and on the mender's 31 cells (27 right, 4 wrong, left out). `store_build.py` joined the five checked files into `store/startups_checked.md` and `.json`: 29 companies, 177 profile cells, 62 rounds, 103 pages with source ids S201 to S303. The writer started under `writer_brief.md`, with the list of closed hosts |
+| 10:34 | 40013 | Version 1 of the thesis written by one writer in 37 minutes (294 thousand tokens): `thesis/geothermal_thesis_v1.md`, 16 pages, 10,703 words before the references, 29 cards, 134 sources, 20 data files, `sums.py` (exit 0, 25 sums). Checked here: no em dash, no closed host cited. The writer added 14 facts from pages it opened itself (Fervo's price a share by round from its prospectus, its shares outstanding, two closes of its stock): listed in `thesis/v1_added.md` for a second reader. The editor's brief and the brief of the second reader of added facts written. Three readers of pass 1 and the second reader r6 started at 10:34 |
