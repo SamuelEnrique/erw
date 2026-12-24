@@ -15,6 +15,8 @@ if git diff origin/main...HEAD -- docs warehouse/thesis | grep -E '^\+' | grep -
 mkdir -p runs/c998
 # what this branch can publish: docs/, the store's lists, and runs/ when it changes a tracked file there (the pages saved under runs/ are ignored by git and never pushed)
 TOPS=docs,warehouse/thesis/lists; [ -n "$(git diff --name-only 2ed7bd480b HEAD -- runs)" ] && TOPS=$TOPS,runs
-"$PY" docs/state/c975/held_fast.py --tables "$T" --tops "$TOPS" > runs/c998/held.out 2>&1 || { cat runs/c998/held.out | cut -c1-300 | head -20; exit 1; }
+# the same check with its work shared out further when memory allows (eight took about 4 GB at the peak, 40 s against 57); other windows share this machine
+W=4; [ "$(awk '/MemFree/{print $2}' /proc/meminfo)" -gt 7000000 ] && W=8
+"$PY" docs/state/c975/held_fast.py --workers $W --tables "$T" --tops "$TOPS" > runs/c998/held.out 2>&1 || { cat runs/c998/held.out | cut -c1-300 | head -20; exit 1; }
 tail -n 1 runs/c998/held.out
 git push -q origin "$HEAD0:refs/heads/wip/c998-thesis-aipower" && echo "pushed ${HEAD0:0:10} $(date -u +%H:%M)"
