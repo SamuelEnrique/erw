@@ -20,7 +20,7 @@ const sum = (v: number[]) => Math.round(v.reduce((a, b) => a + b, 0) * 10) / 10;
 export const slug = (n: string) => `co-${n.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 const board = (what: string) => { const q = data.niche_scoreboard.find((x) => x.what.startsWith(what)); if (!q) throw new Error(`the scoreboard has no ${what}`); return Number(q.value); };
 export const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-const degrees = (x: string) => x.replace(/ (\d+) C\b/g, " $1°C").replace(/(\d) °C/g, "$1°C").replace(/(\d+)°C/g, `$1${String.fromCharCode(0x2060)}°C`).replace(/\bmetre/g, "meter");
+const degrees = (x: string) => x.replace(/ (\d+) C\b/g, " $1°C").replace(/(\d) °C/g, "$1°C").replace(/(\d+)°C/g, `$1${String.fromCharCode(0x2060)}°C`).replace(/\bmetre/g, "meter").replace(/\bre-entry/g, `re-${String.fromCharCode(0x2060)}entry`).replace(/ for wells above 210\D*C\b/, "");
 /** the thesis marks its own sums with a dagger in the line; the pages set it as every other mark */
 const dagger = (x: string) => x.replace(/† ?\[(?=[ST]\d)/g, " [a, ").replace(/†/g, " [a]");
 const Co = ({ n }: { n: string }) => <a href={`#${slug(n)}`}>{n}</a>;

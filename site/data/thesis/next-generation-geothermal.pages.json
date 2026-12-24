@@ -739,11 +739,15 @@
    },
    "Birch Geothermal": {
     "Product": "Enhanced geothermal built around flow control and intelligent wells [S349, S350]"
+   },
+   "Hephae Energy Technology": {
+    "Product": "Measurement while drilling in hot wells: rated to 210°C by a press report [R4], and for above it by its investor's page [S241]. It aims for 300°C."
    }
   },
   "far": {
    "Dig Energy": "First commercial project, Boston",
-   "Endurance Energy": "A test unit made power for nearly 30 seconds, by press reports"
+   "Endurance Energy": "A test unit made power for nearly 30 seconds, by press reports",
+   "Hephae Energy Technology": "A measuring tool rated to 210°C, by a press report"
   }
  },
  "buyers": {
@@ -1489,7 +1493,7 @@
     ],
     [
      "At Fervo's target",
-     "Its value for each kilowatt under contract, then the plant"
+     "Its value, then the plant"
     ],
     [
      "At its expected cost",

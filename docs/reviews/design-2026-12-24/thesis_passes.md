@@ -314,3 +314,31 @@ Also mended: three pages open on the drawing, with the paragraph under it; the w
 says; the years on Map have totals; the phone names every well in the heat chart; the words about page numbers and middle columns this edition does
 not have are gone; the loan is drawn twice, not three times; two headlines of one mould are rewritten; the calendar has the day a full
 year of output could exist. Not mended: no person's name is on the report, and whether it should weigh the beliefs is Samuel's.
+
+## The geothermal thesis, pass 6
+
+Scores: venture partner 7 of 10; design director 8 at the desk and 7.8 on a phone; machine-made reader 7.5 (`readers/g6_*.md`).
+
+Before the mends, one thing no reader of the design could know: chain 996 stopped at 13:41 UTC and listed fourteen faults in the thesis itself.
+Those that stood on these pages are corrected here, from the same sources, and the full text is left as its editor wrote it:
+
+- A tool's rating of 210°C was drawn as the point where the tool starts. It is read as a limit now, the two pages that word it differently are both cited,
+  and the headline is turned round: the rock that has made Fervo's power needs no tool rated past 210°C.
+- A plant at USD 5,500 a kilowatt does clear the project loan without a credit (7.7% against 6.9%). Return is built on that.
+- A well's part of the cost is given both ways the Department of Energy gives it: USD 320 to 400 million, or 871 to 1,109 million, for Google's wells.
+- The counts under 2021 and 2022 say which of Fervo's rounds they leave out; the map says each sum is a minimum; a date that is probably a year late is
+  out; Ormat's debt is said to be missing.
+
+The three worst, and what was done (stills before: `stills/geothermal/pass7-*.jpg`; after: `pass8-*.jpg`):
+
+1. **Return joined one project's cost to another's price.** The headline now says which cost clears the loan: 5,500 does, 7,000 needs the credit. The
+   text gives the price of the earlier contracts by the same sum (USD 100.3 against 108.8), so a reader can set both.
+2. **Two words were printed over the next column on First check, and figures lay across the lines they are read against.** The words are gone; a
+   figure that would cross a line stands under its dot, on both drawings and at both widths.
+3. **Labels in one mould.** The partner's, the director's and the third reader's lists share it: some 37 labels began with "What". Most now name the thing
+   (Market value, Product, Customer, For, Against, The test).
+
+Also mended: Houston is a row of its own, in red, because the headline is about it; the rows of Beliefs that the headline names are red; Coso has one size on both
+pages; the three ways in are on one measure, with Fervo's value for each contracted kilowatt and then the plant on top of it; both names of the Investors headline
+are red; five of the fifteen core companies give no founder's name, by the profiles themselves. Left for Samuel: whether the pages should say what a check
+returns or what must be true at the present price, which chain 996 also asks.

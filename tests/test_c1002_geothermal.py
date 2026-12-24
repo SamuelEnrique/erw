@@ -117,7 +117,10 @@ class TheDrawings(unittest.TestCase):
         sale, run, credit = PAGES["return"]["year"]["sums"]
         self.assertIn(f"USD {sale}† per kW a year", MD); self.assertIn(f"USD {run} per kW a year", MD); self.assertIn(f"USD {credit}† per kW a year", MD); self.assertIn(f"USD {sale - run}† a year", MD)
         self.assertEqual((DATA["unit_cover"][0]["cover_in_year_1"], DATA["unit_cover"][0]["cover_in_year_15_if_revenue_falls_2_percent_a_year"], DATA["unit_cover"][1]["rate_percent"]), (1.47, 1.02, 6.944))
-        self.assertEqual((len(PAGES["return"]["loan"]["rows"]), len(PAGES["compare"]["sales"]["names"])), (len(DATA["unit_cover"]), len(DATA["plant_sales"]) + 2))
+        self.assertEqual((len(PAGES["return"]["loan"]["rows"]), len(PAGES["compare"]["sales"]["names"])), (len(DATA["unit_cover"]), len(DATA["plant_sales"]) + 4))
+        # the value of Fervo for each contracted kilowatt, as the thesis works it: shares, less cash, plus debt and project interests
+        cash, debt, preferred, mw = PAGES["compare"]["sales"]["net"]
+        self.assertAlmostEqual((DATA["fervo_value"][-1]["value_usd_million"] - cash + debt + preferred) / mw, 3.63, delta=0.005)
 
     @unittest.skipUnless(shutil.which("node"), "no node on this machine")
     def test_the_sum_a_reader_can_change_is_the_thesis_s(self):
