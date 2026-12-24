@@ -77,6 +77,11 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 .m-abroad { stroke: #6FB1C9; stroke-opacity: 0.2; }
 .m-gives { fill: #F7F3EA; stroke: #2E2D29; stroke-width: 2; }
 .m-takes { fill: #2E2D29; stroke: #F7F3EA; stroke-width: 2.4; }
+.f-hit { position: absolute; width: 40px; height: 40px; margin: -20px 0 0 -20px; } .front .f-hit:hover { text-decoration: none; } .f-hit:hover .f-name { text-decoration: underline; text-underline-offset: 3px; } .f-hit .f-name { left: 20px; top: 20px; }
+.m-hit { fill: none; stroke: transparent; stroke-width: 20; pointer-events: stroke; cursor: crosshair; }
+.f-tip { position: absolute; z-index: 2; width: max-content; max-width: 230px; background: var(--paper); color: var(--ink); font-size: 13px; line-height: 1.4; padding: 8px 11px 9px; pointer-events: none; transform: translate(18px, calc(-100% - 16px)); }
+.f-tip b { display: block; font: 600 16px/1.2 var(--serif); letter-spacing: -0.01em; } .f-tip span { display: block; }
+.f-tip.t-left { transform: translate(calc(-100% - 18px), calc(-100% - 16px)); } .f-tip.t-under { transform: translate(18px, 16px); } .f-tip.t-left.t-under { transform: translate(calc(-100% - 18px), 16px); }
 .f-name[data-r="NE"] { transform: translate(-62%, calc(-100% - var(--r) - 6px)); } .f-name[data-r="NY"] { transform: translate(calc(-100% - var(--r) - 5px), -60%); }
 .f-name { position: absolute; font-size: 13px; line-height: 1; font-weight: 500; white-space: nowrap; pointer-events: none; text-shadow: 0 0 3px #2E2D29, 0 0 3px #2E2D29; }
 .f-r { transform: translate(calc(var(--r) + 6px), -50%); }

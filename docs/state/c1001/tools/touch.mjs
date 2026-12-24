@@ -1,0 +1,44 @@
+// Chain 1001 (session 43000): the front page's answers, tried as a reader tries them: a mouse and the keyboard at 1440, a finger at 390.
+//
+//   node docs/state/c1001/tools/touch.mjs <out folder>
+//
+// Each trial says what it did and what the page answered; a trial with no answer is a fault and the exit code is 1.
+import fs from "node:fs";
+import path from "node:path";
+import { createHash } from "node:crypto";
+import { fileURLToPath, pathToFileURL } from "node:url";
+const here = path.dirname(fileURLToPath(import.meta.url));
+const { withBrowser, sleep, env } = await import(pathToFileURL(path.resolve(here, "..", "..", "..", "..", "site", "scripts", "browser.mjs")).href);
+const out = path.resolve(process.argv[2]), URL0 = "http://localhost:3985/design/front"; fs.mkdirSync(out, { recursive: true });
+let bad = 0;
+await withBrowser(async (h) => {
+  await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*"] });
+  for (const [name, value] of [["erw_internal", createHash("sha256").update(`erw-internal-view:${env("INTERNAL_COSTS_TOKEN")}`).digest("hex")], ["erw_view", "internal"]]) await h.send("Network.setCookie", { name, value, url: "http://localhost:3985" });
+  await h.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });   // the hour stands, so an answer can be compared
+  const say = (what, ok, got) => { if (!ok) bad += 1; console.log(`${ok ? "ok  " : "FAIL"} ${what}: ${String(got).replace(/\s+/g, " ").slice(0, 170)}`); };
+  const text = (q) => h.evaluate(`document.querySelector(${JSON.stringify(q)})?.innerText ?? ""`);
+  const mid = (q) => h.evaluate(`(() => { const e = document.querySelector(${JSON.stringify(q)}); e.scrollIntoView({ block: 'center', behavior: 'instant' }); const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; })()`);
+  const shot = async (n) => fs.writeFileSync(path.join(out, n), Buffer.from((await h.send("Page.captureScreenshot", { format: "png" })).data, "base64"));
+  const mouse = async (x, y) => { await h.send("Input.dispatchMouseEvent", { type: "mouseMoved", x: x - 3, y: y - 3 }); await h.send("Input.dispatchMouseEvent", { type: "mouseMoved", x, y }); await sleep(180); };
+  const key = async (k) => { await h.send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code: k }); await h.send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code: k }); await sleep(120); };
+  const load = async (w, H) => { await h.send("Emulation.setDeviceMetricsOverride", { width: w, height: H, deviceScaleFactor: 1, mobile: w < 600 }); await h.go(URL0); await h.wait("!!document.querySelector('.front')", 20000, "the page"); await sleep(1500); };
+
+  await load(1440, 900);
+  { const [x, y] = await mid('a[aria-label^="California"]'); await mouse(x, y); const t = await text(".f-tip"); say("hover California", /GW in use/.test(t) && /net/.test(t), t); await shot("hover_region.png");
+    say("its page", (await h.evaluate(`document.querySelector('a[aria-label^="California"]').getAttribute('href')`)) === "/grid?grid=caiso", await h.evaluate(`document.querySelector('a[aria-label^="California"]').href`)); }
+  { const p = await h.evaluate(`(() => { const e = document.querySelector('[data-l="CAL-SW"]'), q = e.getPointAtLength(e.getTotalLength() / 2), m = e.getScreenCTM(); return [q.x * m.a + m.e, q.y * m.d + m.f]; })()`); await mouse(p[0], p[1]); const t = await text(".f-tip"); say("hover the line", / to /.test(t) && /MW this hour/.test(t), t); await shot("hover_line.png"); }
+  { await mouse(5, 5); const a = await text(".f-now"); await h.evaluate("document.querySelector('.f-scrub button').focus()"); await key("ArrowRight"); const b = await text(".f-now"); say("arrow key on the panel", a !== b, `${a} then ${b}`); }
+  { const [x, y] = await mid(".f-board li:nth-child(3)"); await mouse(x, y); const t = await text(".f-board li:nth-child(3) .b-range"); say("hover a price", /60-day low/.test(t) && /60-day high/.test(t), t); await shot("hover_price.png"); }
+  { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await mouse(x + 40, y); const b = await text(".f-read"); say("hover the year", a !== b, b); await shot("hover_year.png"); }
+  { const [x, y] = await mid(".f-stack"); await mouse(x, y); const t = await text(".f-day table caption"); say("hover the day", /to/.test(t), t); }
+
+  await h.send("Emulation.setTouchEmulationEnabled", { enabled: true }); await load(390, 844);
+  const tap = async (x, y) => { await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] }); await sleep(60); await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await sleep(700); };
+  { const [x, y] = await mid('a[aria-label^="Texas"]'); await tap(x, y); const t = await text(".f-tip"); say("tap Texas", /GW in use/.test(t), t); say("the page stayed", (await h.evaluate("location.pathname")) === "/design/front", await h.evaluate("location.pathname")); await shot("tap_region.png"); }
+  { const [x, y] = await mid(".f-board li:nth-child(6)"); await tap(x, y); const t = await text(".f-board li:nth-child(6) .b-range"); say("tap a price", /60-day low/.test(t), t); await shot("tap_price.png"); }
+  { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await tap(x, y); const b = await text(".f-read"); say("tap the year", a !== b, b); }
+  { const [x, y] = await mid(".f-track"); const a = await text(".f-now"); await tap(x + 60, y); say("tap the week", a !== (await text(".f-now")), await text(".f-now")); }
+  if (h.errors?.length) { bad += 1; console.log("page errors:", [...new Set(h.errors)].slice(0, 4).join("\n")); }
+  return 0;
+}, { width: 1440, height: 900 });
+process.exitCode = bad ? 1 : 0; setTimeout(() => process.exit(process.exitCode), 600);
