@@ -66,6 +66,22 @@ class SppTotal(InAFolder):
         self.assertEqual([x for x in before if float(before[x]["value"]) != float(after[x]["value"])], [k])
         self.assertEqual(cu.spp_retotal(self.log, "R"), 0)  # a second run changes nothing
 
+    def test_the_hourly_table_is_added_again_the_same_way(self):
+        p = os.path.join(self.tmp.name, "spp_curtailment_hourly.csv")
+        rows = day("spp:SPP", "2025-01-01", 50.0, 1.0, 0.0, 51.0) + day("spp:SPP", "2026-04-06", 100.0, 7.0, 40.0, 147.0)
+        with open(p, "w", encoding="utf-8", newline="") as f:
+            f.write("# A table\n# Retrieved: before\n")
+            pd.DataFrame(rows, columns=ip.SERIES_COLS).to_csv(f, index=False)
+        self.assertEqual(sh.main(["--retotal", "--out-dir", self.tmp.name]), 0)
+        got = read(p)
+        self.assertEqual(float(got[("spp:SPP", "curtailed_wind_mwh", "2026-04-06T00:00:00Z")]["value"]), 107.0)
+        self.assertEqual(float(got[("spp:SPP", "curtailed_wind_mwh", "2025-01-01T00:00:00Z")]["value"]), 51.0)
+        self.assertEqual(len(got), len(rows))
+        with open(p, encoding="utf-8") as f:
+            text = f.read()
+        self.assertIn("# A table", text)
+        self.assertNotIn("Retrieved: before", text)
+
     def test_retotal_stops_where_a_part_is_missing(self):
         rows = [r for r in day("spp:SPP", "2024-04-06", 100.0, 7.0, 40.0, 147.0) if r["variable"] != "curtailed_wind_manual_mwh"]
         p = os.path.join(self.tmp.name, "spp_curtailment_daily.csv")
