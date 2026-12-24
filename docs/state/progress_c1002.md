@@ -4,7 +4,7 @@ Energy Research Warehouse (ERW). Personal laptop, unattended, started 24 Decembe
 Branch `wip/c1002-thesis-look` only, from `origin/wip/c985-report` at `e501c7b403`. Nothing lands. Model spend USD 0.
 Sessions 44000 to 44999: no session report, prompt or branch carries one of these numbers (checked 08:55 UTC).
 
-**If this window stops here:** everything done is on `origin/wip/c1002-thesis-look`; take the first open line under "To do".
+**If this window stops here:** everything done is on `origin/wip/c1002-thesis-look`; read `docs/reviews/review-2026-12-24-thesis-look.md` first, then the last lines of the log below. Nothing lands without Samuel.
 
 ## State at the start
 
@@ -41,3 +41,5 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 13:55 UTC. s44037 and s44038 (13:55): geothermal pass 5 read, mended and written up (stills pass7); pass 6's three readers at work on films q1 (readers/g6_*.md). Neither c1001-front nor a newer thesis on c996 since version 3's mends.
 - 14:06 UTC. s44040 (14:07): geothermal pass 6 mended and written up; the thesis's own known faults (chain 996 stopped 13:41, fourteen listed) kept off the pages.
 - 14:24 UTC. s44043 (14:25 UTC): pass 6 of the landing page (7.5, 8.4 and 7.3, 7.5) and of the LNG report (7.5, 8.0 and 7.5, 7.5), their three worst mended and written up with stills; two wrong counts of mine corrected (ten dates in 2027, five investment firms).
+- 15:59 UTC. s44045 to s44052 (14:26 to 16:00 UTC): the tool pages read twice by three fresh readers and mended through a fourth pass (choices behind one bar on a phone, held chart scales, one form of tab, the map before its totals); stills in stills/look-latest; docs/state/c1002/tools/choices_check.mjs passes. The production compile passes; the first full build stopped in the type check at the 2.6 GB cap I had set, and is running again with 4.2 GB. The quick type check used all day covers only the thesis pages, not Look.tsx and Choices.tsx: the full build is their first.
+- 16:04 UTC. The full site build passes (exit 0, type check included, 957 pages) at 16:02 UTC; the browser checks ran again on the built site.
