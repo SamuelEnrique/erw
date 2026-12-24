@@ -215,3 +215,21 @@
 /* the phone's price board: a hub's name takes two lines, so its price and day are in sight */
 @media (max-width: 899px) { .np.look [data-board] table :is(tbody th[scope="row"], thead th:first-child) { max-width: 148px; min-width: 148px; white-space: normal; width: 148px; } .np.look [data-board] table tbody th[scope="row"] > button { line-height: 1.25; } }
 @media (min-width: 900px) { .np[data-design="look-companies"] .brand-a td:nth-child(4) { white-space: nowrap; } }
+/* ==== session 44064: a sixth pass, from two more readers (readers/t4_*.md) ==== */
+/* ---- two grids were one red on Storage: the tool draws New England in the color of gas, which is the tool's own red. No gas is drawn on that page */
+.np[data-design="look-storage"] .brand-a { --color-fuel-gas: #620059; }
+/* ---- a small line of prices is ink, and its last day is the red point; a question to start from is ink like every other link */
+.np.look [data-board] :is([data-top-spark], td) svg polyline { stroke: var(--ink); } .np.look .brand-a [data-ask-starters] button, .np.look .brand-a button.text-left.underline { --color-accent: var(--ink); text-underline-offset: 3px; }
+/* ---- a column's rule ends with what it holds; a note keeps the measure of a note, also inside a wide table's frame */
+@media (min-width: 1024px) { .np.look .brand-a aside.min-w-0 { align-self: start; } }
+.np.look .brand-a .overflow-x-auto > p { left: 0; max-width: min(74ch, 100%); position: sticky; }
+/* ---- one rule and not two under the price board's title, which has its whole row; a head does not break at its hyphen; no corner is round */
+.np[data-design="look-prices"] .brand-a header:has(> h1) { border-bottom: 0; } .np[data-design="look-prices"] .brand-a header > h1 + p { max-width: none; } @media (min-width: 900px) { .np[data-design="look-prices"] .brand-a header > h1 + p { white-space: nowrap; } }
+.np.look [data-board] thead th:is(:nth-child(9), :nth-child(10)) { min-width: 66px; } .np.look .brand-a :is(button, select, input) { border-radius: 0; }
+.np.look .brand-a input[type="radio"] { border-radius: 50%; }
+@media (max-width: 899px) {
+  /* a bar that slides has its track, so it is not taken for a rule; a first column of words leaves room for the figures */
+  .np.look .brand-a :is(.overflow-x-auto, figure[data-scroll-focus], figure[data-look="year-bars"]) { scrollbar-color: var(--grey) var(--hair); scrollbar-width: thin; }
+  .np[data-design="look-datacenters"] .brand-a .overflow-x-auto table tr > :first-child { max-width: 190px; min-width: 0; white-space: normal; width: 190px; }
+  .np:is([data-design="look-policy"], [data-design="look-prices"]) .brand-a button.border { min-height: 32px; }
+}
