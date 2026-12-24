@@ -9,7 +9,7 @@ Three new verdicts, each 6.5 (`aipower_v3_a.md` seed, `_b.md` growth, `_c.md` la
 | the sum gives the plant no value when the grid arrives (seed; growth, blocks) | the editor's | `docs/state/c998/headline_sums.py`, last lines: nothing, a fifth, half or four fifths back; what the pages bear on it: `fills/p4_leases.md`, table 3 |
 | who bears a late grid turns on one clause (seed) | the store's | the clauses of the leases that are filed, `fills/p4_leases.md`, tables 1 and 2 |
 | Fermi: the hyperscaler's letter and the lease that ended are left out (growth, blocks; lab) | the writing's | S309 and S47 were in the store; now the 10-Q and the 8-K too |
-| "largest at one datacenter" is wrong: Frontier, GW Ranch (lab, blocks) | the store's | GW Ranch's permit by its own page; Frontier's permit stands only in the press, the state's record did not answer (error 522, three tries on the day) |
+| "largest at one datacenter" is wrong: Frontier, GW Ranch (lab, blocks) | the store's | GW Ranch's permit by its own page; Frontier's permit stands only in the press, the state's record did not answer (error 522, on two tries the same day) |
 | for whom GW Ranch is built (lab, blocks) | the store's | the state's building register names Amazon Data Services as owner of a building in the county; that it takes the ranch's power is the press's |
 | the filed price of Socrates South (growth) | the store's | the 10-Q's note on leases; `docs/state/c998/mwh_sums.py`, last lines, on both measures of the plant |
 | Solaris' third contract; the sample without its option | the writing's; neither | S112; the slide prints totals only, so the ten-year return is a reckoning and is called one |
