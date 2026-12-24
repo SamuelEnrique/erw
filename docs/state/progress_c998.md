@@ -4,7 +4,7 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (11:24 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5. Pass 2 is gathered, marked by second readers and in the store (391 sources, 454 with the startups' and the investors' pages). Version 2
+**If this window stops here:** (11:23 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5. Pass 2 is gathered, marked by second readers and in the store (391 sources, 454 with the startups' and the investors' pages). Version 2
 is being written: the tasks are `docs/state/c998/agent/aipower/mend2.md` and `docs/state/c998/mend2_extra.md`, the report `docs/state/c998/agent/aipower/aipower_v2.md`. When it is there: `bash docs/state/c998/course.sh` (check, then proof), and after the proof
 the three readers again (`reader_c.py 2` makes the third copy). Do not run `store.sh` again.
 
