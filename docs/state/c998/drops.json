@@ -52,5 +52,17 @@
   "date": "2026-11-06",
   "what": "Google acquired Crusoe's data center site in southeast Wyoming, for which Crusoe had arranged approvals and a power plan of fuel cells, grid power and natural gas turbines.",
   "why": "fuelcells tells it"
+ },
+ {
+  "part": "p4_running",
+  "date": "2026-04-23",
+  "what": "Wärtsilä took an order for 42 gas engines, a 790 MW off-grid plant for a new data center being built in Texas. It does not name the buyer.",
+  "why": "p4_orders tells it with the days of delivery and of full running"
+ },
+ {
+  "part": "p4_leases",
+  "date": "2026-08-09",
+  "what": "Fermi America signed a lease with a subsidiary of TensorWave for a data center to be built at Project Matador.",
+  "why": "p4_orders tells it with how it ended"
  }
 ]

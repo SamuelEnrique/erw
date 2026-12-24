@@ -96,3 +96,9 @@ for label, (lo, hi) in (("campuses' plans", PLANS), ("dear case", DEAR)):
         print(f"   {label}, {share:.0%} back: {a:.1f} to {b:.1f}; from the order {a + 12:.0f} to {b + 18:.0f}")
 print("seller of computing, five-year contract put off, half back: "
       + "; ".join(f"{m} {delay_with_worth(COST[0], PLANS[0], REV * s, .5, 5):.1f} to {delay_with_worth(COST[1], PLANS[1], REV * s, .5, 5):.1f}" for m, s in (("revenue", 1.0), ("adjusted EBITDA", 2256 / 3661), ("adjusted operating income", 379 / 3661))))
+
+# the one signed price of used mobile turbines on the pages read (New Fortress to Puerto Rico's power authority, March 2024): 0.88 million a MW on about 350 MW, 0.75 on the maker's 410; over the store's sample cost of a new plant, 2.0
+for price in (.75, .88):
+    share = price / 2.0
+    a, b = delay_with_worth(COST[0], PLANS[0], RENT[1], share), delay_with_worth(COST[1], PLANS[1], RENT[0], share)
+    print(f"landlord, rent put off, {share:.0%} back (USD {price} million a MW, the Puerto Rico price): {a:.1f} to {b:.1f} months; from the order {a + 12:.0f} to {b + 18:.0f}")
