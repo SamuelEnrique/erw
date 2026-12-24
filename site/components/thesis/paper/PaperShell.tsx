@@ -48,15 +48,17 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
   };
   const show = (m: HTMLElement, pin = false) => {
     if (closing.current) clearTimeout(closing.current);
+    root.current?.querySelectorAll('[aria-describedby="source-card"]').forEach((q) => q.removeAttribute("aria-describedby"));
     const r = m.getBoundingClientRect(), up = r.bottom + 60 + 44 * m.dataset.src!.split(" ").length > innerHeight && r.top > innerHeight / 2;
     m.setAttribute("aria-describedby", "source-card");
     setCard({ id: m.dataset.src!, x: Math.max(12, Math.min(r.left - 12, document.documentElement.clientWidth - 372)), y: up ? innerHeight - r.top + 6 : r.bottom + 6, up, pin });
   };
+  const drop = () => { root.current?.querySelectorAll('[aria-describedby="source-card"]').forEach((m) => m.removeAttribute("aria-describedby")); setCard(null); };
   const near = (t: EventTarget) => {
     const m = (t as Element).closest?.<HTMLElement>("[data-src]");
     if ((t as Element).closest?.(".card-src")) { if (closing.current) clearTimeout(closing.current); return; }
     if (m) { if (!(card?.pin && card.id === m.dataset.src)) show(m); return; }
-    if (card && !card.pin) { if (closing.current) clearTimeout(closing.current); closing.current = setTimeout(() => setCard(null), 180); }
+    if (card && !card.pin) { if (closing.current) clearTimeout(closing.current); closing.current = setTimeout(drop, 180); }
   };
   const keys = (e: KeyboardEvent) => {
     const i = pages.findIndex((p) => p.key === page), next = (i + 1) % pages.length, back = (i + pages.length - 1) % pages.length;
@@ -71,10 +73,11 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
     bar.current?.querySelectorAll<HTMLElement>('[role="tab"]')[to]?.focus({ preventScroll: true });
   };
   useEffect(() => {
-    const off = () => setCard(null), esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape") { if ((document.activeElement as Element | null)?.closest?.(".card-src")) opener.current?.focus(); setCard(null); setMenu(false); } };
+    let focused = 0;
+    const off = () => { if (performance.now() - focused > 250) setCard(null); }, seen = () => { focused = performance.now(); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape") { if ((document.activeElement as Element | null)?.closest?.(".card-src")) opener.current?.focus(); setCard(null); if (bar.current?.parentElement?.dataset.open && bar.current.contains(document.activeElement)) bar.current.parentElement.querySelector<HTMLElement>(".pages-open")?.focus(); setMenu(false); } };
     const out = (e: globalThis.PointerEvent) => { if (!(e.target as Element).closest?.(".card-src, [data-src]")) setCard(null); };
-    addEventListener("scroll", off, { passive: true }); addEventListener("keydown", esc); addEventListener("pointerdown", out);
-    return () => { removeEventListener("scroll", off); removeEventListener("keydown", esc); removeEventListener("pointerdown", out); };
+    addEventListener("focusin", seen); addEventListener("scroll", off, { passive: true }); addEventListener("keydown", esc); addEventListener("pointerdown", out);
+    return () => { removeEventListener("focusin", seen); removeEventListener("scroll", off); removeEventListener("keydown", esc); removeEventListener("pointerdown", out); };
   }, []);
   return (
     <div ref={root} onClick={click} onPointerOver={(e: PointerEvent) => { if (e.pointerType !== "touch") near(e.target); }} onPointerLeave={() => { if (!card?.pin) setCard(null); }}
@@ -89,14 +92,15 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
         <div key={p.key} id={`panel-${p.key}`} role="tabpanel" aria-labelledby={`tab-${p.key}`} hidden={p.key !== page}>
           {p.body}
           <div className="turn">
-            <p className="note">{p.key === "sources" ? "" : dagger}</p>
+            <p className="note">{i ? "" : dagger}</p>
             {pages[i + 1] ? <a className="next" href={`#${pages[i + 1].key}`}>Next: {pages[i + 1].label}</a> : <a className="next" href={`#${pages[0].key}`}>Back to {pages[0].label.toLowerCase()}</a>}
           </div>
         </div>
       ))}
       {page === "sources" && source && from ? <button type="button" onClick={() => history.back()} className="goback">Back to {from.toLowerCase()}</button> : null}
-      {card ? <div role={card.pin ? "dialog" : "tooltip"} aria-label={card.pin ? "The sources of this claim" : undefined} id="source-card" className="card-src" style={{ left: card.x, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}>
-        {card.id === "a" ? <p>Worked out in the report from the figures it cites.</p> : card.id.split(" ").map((id) => <p key={id}><a href={`#${id}`} data-line={id} className="fig" style={{ color: "var(--cardinal)", marginRight: 8 }}>{id.replace(/^S/, "")}</a>{lines[id]}</p>)}
+      {card ? <div role={card.pin ? "dialog" : "tooltip"} aria-label={card.pin ? "The sources of this claim" : undefined} id="source-card" className="card-src" style={{ left: card.x, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}
+        onKeyDown={(e) => { if (e.key !== "Tab") return; const all = [...e.currentTarget.querySelectorAll("a")], end = e.shiftKey ? all[0] : all[all.length - 1]; if (document.activeElement === end && opener.current) { opener.current.focus(); setCard(null); if (e.shiftKey) e.preventDefault(); } }}>
+        {card.id === "a" ? <p>Our own sum, from the figures cited beside it.</p> : card.id.split(" ").map((id) => <p key={id}><a href={`#${id}`} data-line={id}><span className="fig">{id.replace(/^S/, "")}</span>{lines[id]}</a></p>)}
       </div> : null}
     </div>
   );

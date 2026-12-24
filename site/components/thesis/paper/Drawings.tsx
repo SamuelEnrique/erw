@@ -7,7 +7,7 @@ import { useState, type KeyboardEvent, type PointerEvent, type ReactNode } from 
 import { useWidth } from "@/components/svgchart";
 import type { Point } from "@/lib/thesis/paper";
 
-const INK = "var(--ink)", RED = "var(--cardinal)", FOG = "var(--fog)", GREY = "var(--grey)", HAIR = "var(--hair)", QUIET = "var(--quiet)", PALE = "#CDC7BB";
+const INK = "var(--ink)", RED = "var(--cardinal)", FOG = "var(--fog)", GREY = "var(--grey)", HAIR = "var(--hair)", QUIET = "var(--quiet)", PALE = "var(--pale)";
 const wide = (s: string, size = 13) => s.length * size * 0.54;
 /** y positions pushed apart so that no two names touch, in order from the top */
 function apart(ys: number[], gap: number, lo: number, hi: number): number[] {
@@ -25,11 +25,11 @@ const Mixed = ({ s }: { s: string }) => <>{s.split(/(\d[\d.,]*%?)/).map((q, i) =
 const HALO = { paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 } as const;
 /** The fleet as a stair: today's bar, then each year's plants standing on what came before. What the Strait took stands beside
  * today on the same scale. On a phone the stair lies on its side. */
-export function Fleet({ running, starting, due, words, lead, foot, caption }: { lead?: ReactNode; foot?: ReactNode; caption?: ReactNode; running: number; starting: number; due: { year: number; project: string; v: number }[]; words: Words }) {
-  const [box, W] = useWidth<HTMLDivElement>(812);
+export function Fleet({ running, starting, due, words, lead, foot, caption, source }: { source?: ReactNode; lead?: ReactNode; foot?: ReactNode; caption?: ReactNode; running: number; starting: number; due: { year: number; project: string; v: number }[]; words: Words }) {
+  const [box, W] = useWidth<HTMLDivElement>(1240);
   const today = running + starting, years = [2027, 2028, 2029, 2030, 2031], small = W < 620, f = (v: number) => v.toFixed(2);
   const say = `Bcf/d. ${words.running} ${f(running)}; ${words.starting} ${f(starting)}; ${due.map((q) => `${q.year}: ${short(q.project)} ${f(q.v)}`).join("; ")}. ${words.top}. ${words.lost} ${words.lostNote}.`;
-  const withSlots = (drawing: ReactNode) => <><div ref={box}>{lead ? <div className="lead-slot">{lead}</div> : null}{caption ? <div className="cap-slot">{caption}</div> : null}{drawing}</div>{foot ? <div className="foot-slot">{foot}</div> : null}</>;
+  const withSlots = (drawing: ReactNode) => <><div ref={box}>{lead ? <div className="lead-slot">{lead}</div> : null}{caption ? <div className="cap-slot">{caption}</div> : null}{drawing}</div>{source}{foot ? <div className="foot-slot">{foot}</div> : null}</>;
   if (W >= 1000) {
     // the stair at full width: the words stand in the two corners it leaves empty (news.css .lead-slot, .foot-slot)
     const S = 14, top = 78, base = top + 41 * S, Y = (v: number) => base - v * S, bw = 100, first = Math.round(W * 0.484), step = (W - bw - first) / 4, tw = 120, sx = Math.round(W * 0.172);
@@ -59,7 +59,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
           <rect x={first + 0.8} y={Y(today) + 20} width={bw - 1.6} height={words.rise.v * S} fill="#fff" stroke={RED} strokeWidth="1.6" /><text x={first + bw + 12} y={Y(today) + 35}>{words.rise.say}</text>
           <line x1={0} x2={tw} y1={base} y2={base} stroke={INK} />
         </svg>
-        {foot ? <div className="foot-slot" style={{ left: Math.round((W + 40) / 3), top: Y(today) + 70 }}>{foot}</div> : null}</div>
+        {foot ? <div className="foot-slot" style={{ left: Math.round((W + 40) / 3), top: Y(today) + 70 }}>{foot}</div> : null}</div>{source}
       </div>
     );
   }
@@ -196,7 +196,7 @@ export function Terminals({ of }: { of: { name: string; years: Point[]; nine: [P
         <div key={t.name} style={{ borderTop: `1px solid ${HAIR}`, paddingTop: 8 }}>
           <p style={{ fontWeight: 600, fontSize: 14, lineHeight: 1.25, minHeight: per === 2 ? undefined : 35 }}>{t.name}</p><p style={{ fontSize: 13 }}><span className="fig" style={{ color: big ? RED : undefined }}>{t.rise.v! > 0 ? "+" : ""}{t.rise.say}</span></p>
           <svg width={w} height={H} role="img" aria-label={`${t.name}, Bcf a year: ${t.years.map((y) => `${y.x} ${y.say}`).join("; ")}. January to September: ${t.nine[0].say} in 2025, ${t.nine[1].say} in 2026`}>
-            {t.years.map((y, i) => (y.v === null ? null : col(y.v, slot * i, PALE, y.x)))}{col(t.nine[0].v!, slot * t.years.length + 8, QUIET, "a")}{col(t.nine[1].v!, slot * (t.years.length + 1) + 8, big ? RED : INK, "b")}
+            {t.years.map((y, i) => (y.v === null ? null : col(y.v, slot * i, QUIET, y.x)))}{col(t.nine[0].v!, slot * t.years.length + 8, QUIET, "a")}{col(t.nine[1].v!, slot * (t.years.length + 1) + 8, big ? RED : INK, "b")}
             <line x1={0} x2={slot * t.years.length} y1={H - 20} y2={H - 20} stroke={INK} /><line x1={slot * t.years.length + 8} x2={w} y1={H - 20} y2={H - 20} stroke={INK} />
             <text x={0} y={H - 5} className="g" style={{ fontSize: 12 }}>2019 to 2025</text><text x={w} y={H - 5} textAnchor="end" className="g" style={{ fontSize: 12 }}>Jan to Sep</text>
           </svg>
@@ -281,7 +281,7 @@ export function Cost({ of }: { of: { name: string; ranges: { lo: number; hi: num
 export function Rates({ of: rows, above }: { of: { name: string; of: { lo: number; hi: number; say: string }[] }[]; above?: { name: string; v: number } }) {
   const two = (s: string) => s.replace(/(\.\d\d)0\b/g, "$1"), of = [...rows.map((p) => ({ ...p, of: p.of.map((g) => ({ ...g, say: two(g.say) })) })), ...(above ? [{ name: above.name, of: [{ lo: above.v, hi: above.v, say: above.v.toFixed(2) }] }] : [])];
   const [box, W] = useWidth<HTMLDivElement>(1240);
-  const small = W < 700, L = small ? 0 : 330, R = above ? (small ? 92 : 150) : 24, lo = 5, hi = 7.25, line = small ? 52 : 34, H = 26 + of.length * line, far = W - (small ? 54 : 84), X = (v: number) => (v > hi ? far : L + ((W - L - R) * (v - lo)) / (hi - lo)), brk = (X(hi) + far) / 2;
+  const small = W < 700, L = small ? 0 : 330, R = above ? (small ? 104 : 150) : 24, lo = 5, hi = 7.25, line = small ? 52 : 34, H = 26 + of.length * line, far = W - (small ? 54 : 84), X = (v: number) => (v > hi ? far : L + ((W - L - R) * (v - lo)) / (hi - lo)), brk = (X(hi) + far) / 2;
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`Percent a year: ${of.map((p) => `${p.name} ${p.of.map((g) => g.say).join(", ")}`).join("; ")}`}>
       {[5, 5.5, 6, 6.5, 7].map((t) => <g key={t}><line x1={X(t)} x2={X(t)} y1={18} y2={H} stroke={HAIR} /><text x={X(t)} y={11} textAnchor={t === 5 && small ? "start" : "middle"} className="n g">{t.toFixed(1)}</text></g>)}
@@ -301,7 +301,7 @@ export function Years({ cost, fee, n, words }: { cost: number; fee: number; n: n
   return (
     <div ref={box}><svg width={W} height={y2 + h + 30 + note.length * 17 + 14} role="img" aria-label={`USD billion. ${words.cost} ${cost}. ${words.fees} ${n} years of ${fee.toFixed(1)}, ${(fee * n).toFixed(0)} in all. ${words.cross}`}>
       <text x={0} y={y1 - 9} className="b">{words.cost}</text><rect x={0} y={y1} width={x} height={h} fill={INK} /><text x={x - 10} y={y1 + h / 2 + 8} textAnchor="end" className="n" style={{ fontSize: small ? 20 : 26, fill: "#fff" }}>{cost}</text>
-      {Array.from({ length: n }, (_, i) => <g key={i}><rect x={i * fee * S} y={y2} width={fee * S - 2} height={h} fill={i < half ? RED : "#fff"} stroke={RED} strokeWidth={i < half ? 0 : 1.4} />
+      {Array.from({ length: n }, (_, i) => <g key={i}><rect x={i * fee * S} y={y2} width={fee * S - 2} height={h} fill={RED} opacity={i < half ? 1 : 0.42} />
         {!small || [0, 4, 9, 14, 19].includes(i) ? <text x={(i + 0.5) * fee * S - 1} y={y2 + h + 17} textAnchor="middle" className="n g" style={{ fontSize: 12 }}>{i + 1}</text> : null}</g>)}
       {small ? null : <text x={(fee * S - 2) / 2} y={y2 + h / 2 + 5} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: 14 }}>{fee.toFixed(1)}</text>}
       <line x1={x} x2={x} y1={y1 + h} y2={y2 + h} stroke={INK} strokeWidth="1.5" />

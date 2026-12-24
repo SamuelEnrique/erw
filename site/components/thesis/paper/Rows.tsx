@@ -92,13 +92,13 @@ export function Income({ rows }: { rows: { name: string; v: number; say: string 
     ); })}</div>;
 }
 
-const PART: Record<string, CSSProperties> = { ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "#CDC7BB" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
+const PART: Record<string, CSSProperties> = { ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
 /** One bar cut in parts, each named under itself; on a phone, in a list under the bar. */
 export function Split({ parts, name = "split" }: { parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
   const all = parts.reduce((a, p) => a + p.value, 0), w = (v: number) => `${(100 * v) / all}%`;
   return (
     <div>
-      <div className="split" data-scale={name}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && parts[i - 1].color === p.color ? { borderLeft: "2px solid #FFFFFF" } : null) }} />)}</div>
+      <div className="split" data-scale={name}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && !p.color.startsWith("open") ? { borderLeft: "2px solid #FFFFFF" } : null) }} />)}</div>
       <div className="split-under">{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} /></p>)}</div>
       <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? "1.5px solid var(--cardinal)" : undefined }} /><b>{p.name}</b><span><FigT s={p.says} /></span></p>)}</div>
     </div>
@@ -120,7 +120,7 @@ export function Deals({ groups, deals }: { groups: { name: string; rows: number[
           {g.rows.map((n) => deals.find((d) => d.n === n)!).sort((a, b) => b.v - a.v).map((d, i) => (
             <tr key={d.n} data-deep={i > 1 ? 1 : undefined}>
               <th scope="row" data-half="1">{curly(d.who)}</th>
-              <td style={{ color: "var(--grey)" }}>{curly(d.kind)}{simple(d.amount) ? "" : `: ${curly(d.amount)}`}<T s={` ${d.source}`} /><span className="narrow-only">{day(d.date)}</span></td>
+              <td>{curly(d.kind)}{simple(d.amount) ? "" : `: ${curly(d.amount)}`}<T s={` ${d.source}`} /><span className="narrow-only">{day(d.date)}</span></td>
               <td className="num" data-half="2"><Billions v={d.v} /></td>
               <td><div className="track"><Bar v={d.v} top={top} c={g.color} /></div></td>
               <td className="wide-only" style={{ color: "var(--grey)" }}>{day(d.date)}</td>
@@ -134,8 +134,8 @@ export function Deals({ groups, deals }: { groups: { name: string; rows: number[
 }
 
 const KIND: Record<string, CSSProperties> = {
-  company: { background: "var(--ink)", color: "#FFFFFF" }, named: { background: "var(--cardinal)", color: "#FFFFFF" }, mixed: { background: "repeating-linear-gradient(135deg, var(--cardinal) 0 5px, #CDC7BB 5px 10px)" },
-  fund: { background: "#DDD7CB", color: "var(--ink)" }, state: { background: "#DDD7CB", color: "var(--ink)" }, buyer: { background: "#DDD7CB", color: "var(--ink)" }, open: { background: "#FFFFFF", color: "var(--ink)", border: "1px solid var(--quiet)" },
+  company: { background: "var(--ink)", color: "#FFFFFF" }, named: { background: "var(--cardinal)", color: "#FFFFFF" }, mixed: { background: "repeating-linear-gradient(135deg, var(--cardinal) 0 5px, var(--pale) 5px 10px)" },
+  fund: { background: "var(--stone)", color: "var(--ink)" }, state: { background: "var(--stone)", color: "var(--ink)" }, buyer: { background: "var(--stone)", color: "var(--ink)" }, open: { background: "#FFFFFF", color: "var(--ink)", border: "1px solid var(--quiet)" },
 };
 const SHARE = /^(about )?[\d.]+%$/, fits = (name: string | number, v: string | number) => String(name).length * 6.7 + 58 < Number(v) * 8.9;
 const OTHER = new Set(["fund", "state", "buyer"]);
@@ -183,7 +183,7 @@ export function Capacities({ groups }: { groups: { name: string; say?: string; o
   const size = (c: Company) => (c.runs ?? 0) + (c.builds ?? 0) + (c.plans ?? 0), top = Math.max(...groups.flatMap((g) => g.of).map(size));
   return (
     <div data-scale="capacities">{groups.map((g) => (
-      <div key={g.name}><p className="cap-group">{g.name}</p>{g.of.filter(size).sort((a, b) => size(b) - size(a)).map((c) => (
+      <div key={g.name}><p className="cap-group">{g.name}</p>{g.of.filter(size).sort((a, b) => (b.runs ?? 0) - (a.runs ?? 0) || size(b) - size(a)).map((c) => (
         <div key={c.name} className="cap"><p>{c.name}</p>
           <div className="cap-line"><div className="cap-bars" style={{ width: `${(62 * size(c)) / top}%` }}>{c.runs ? <Bar v={c.runs} top={size(c)} h={16} /> : null}{c.builds ? <Bar v={c.builds} top={size(c)} h={16} c={g.planned ? "open" : "cardinal"} /> : null}{c.plans ? <Bar v={c.plans} top={size(c)} h={16} c="open" end /> : null}</div>
           <p><FigT s={c.says} /></p></div></div>
@@ -197,7 +197,7 @@ export function Profile({ c }: { c: Company }) {
   const facts: [string, string | undefined][] = [["Founders", c.founders], ["Raised", c.raised], ["People", c.people], ["Founded", c.founded], ["Place", c.place], ...c.fields.map((f): [string, string] => [f[0], f[1]])];
   return (
     <article className="lead-co">
-      <h3>{c.name}</h3><p className="note" style={{ marginTop: 4 }}>{c.kind}</p>
+      <h2>{c.name}</h2><p className="note" style={{ marginTop: 4 }}>{c.kind}</p>
       <p className="body" style={{ marginTop: 12 }}><T s={c.line} /></p>
       {c.problem ? <p className="body" style={{ marginTop: 8 }}><b>Problem.</b> <T s={c.problem} /></p> : null}
       {c.solution ? <p className="body" style={{ marginTop: 8 }}><b>Solution.</b> <T s={c.solution} /></p> : null}

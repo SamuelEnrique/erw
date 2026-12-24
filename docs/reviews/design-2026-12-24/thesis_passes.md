@@ -57,3 +57,27 @@ Also mended: belief 4 is on one basis (what a tonne costs against what a tonne's
 scale; what Venture Global and Cheniere raised is the sum of the report's own rows; the agreements are one row a buyer; the
 eight projects the four firms share stand apart from the rest; the calendar has its key, and a phone keeps the calendar; the
 year's events are in the order they happened.
+
+## Pass 3
+
+Stills read: `stills/pass3/`. Scores: venture partner 6 of 10; design director 7.5 at the desk and 8 on a phone; machine-made
+reader 6 of 10 (the drawings 7 to 8, the words bring it down); Impeccable 26 of 36, its audit 14 of 20, nothing of the first rank.
+
+The three worst, and what was done (stills after: `stills/pass4/`):
+
+1. **A drawing that misled.** QatarEnergy's bar was drawn on a scale five times the other buyers'. All eighteen buyers now stand
+   on one scale in one ruled list, and the browser check holds them to it. With it, the 13% loan, which the page left to a note,
+   is drawn past a break in the scale.
+2. **Words about the report in place of words about the niche.** Seventeen lines said what "the report" does, or explained the
+   drawing beside them. They are gone; the key to the marks stands once, on the first page; the lines of "Inside this report" are
+   the pages' own headlines.
+3. **Marks read as part of the figure before them.** "2048" with source 18 beside it read as 204818. A mark now stands off by
+   three pixels, raised by the same amount everywhere, and grey is kept for marks and captions.
+
+Also mended: the Strait's loss stands on today's line, beside what is being built; the owners' names stand inside the bars, and
+the plants are counted right (seven, not eight); no black part touches a red one; the years of fees after the cost is met are
+pale, since they are signed and not open; the calendar has two colors in place of four; a closed bracket; Tab past a source's
+card returns to the sentence; the card's whole line is the link; a phone shows the chart's source under the chart.
+
+Not done, on purpose: the audit's first fault is that the page prints badly. These reports are view only, so no print layout was
+made. It is a question for Samuel's ruling.

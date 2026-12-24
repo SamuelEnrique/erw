@@ -5,7 +5,7 @@
  * figures. No card, no round corner, no shadow, no gradient. The spec: docs/design/front_spec.md on wip/c1001-front. The 12
  * October rules in docs/brand.md do not bind this look.
  * One law of color for every drawing (session 44004): ink is what runs, is signed or is closed; cardinal is the one thing the
- * headline is about; stone is context; an outline is not built, not closed or not published. Teal and plum only where a
+ * headline is about; stone is context; an outline is what is not firm: not built, not closed, not published, or forecast. Teal and plum only where a
  * drawing sorts by kind, beside a key.
  */
 .np {
@@ -18,6 +18,8 @@
   --grey: #6B675F;       /* captions: 5.6 to 1 on white */
   --hair: #CFCAC0;       /* a hairline between rows */
   --quiet: #958F83;      /* a drawn thing that is only context: 3.2 to 1 on white */
+  --pale: #CDC7BB;       /* a large thing that is only context, with its figure beside it */
+  --stone: #DDD7CB;      /* a part with its name inside */
   --color-paper: #F7F3EA;
   --color-ink: #2E2D29;
   --color-accent: #8C1515;
@@ -66,11 +68,11 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np b, .np strong { font-weight: 600; }
 
 /* a mark: the source's own number, raised by the same part of a line whatever the size of the words it follows */
-.np .mark { font-family: var(--font-sans); font-size: 12px; line-height: 0; vertical-align: baseline; position: relative; top: -5px; margin-left: 1px; color: var(--grey); white-space: nowrap; font-weight: 400; letter-spacing: 0; font-variant-caps: normal; }
-.np .note .mark, .np .plate-src .mark, .np .plate-unit .mark, .np td .mark, .np dd .mark { top: -4px; }
+.np .mark { font-family: var(--font-sans); font-size: 12px; line-height: 0; vertical-align: baseline; position: relative; top: -5px; margin-left: 3px; color: var(--grey); white-space: nowrap; font-weight: 400; letter-spacing: 0; font-variant-caps: normal; }
+.np .note .mark, .np .plate-src .mark, .np .plate-unit .mark, .np td .mark, .np dd .mark { top: -5px; }
 .np .deck .mark { top: -7px; }
 .np .mark > * + * { margin-left: 4px; }
-.np .mark a, .np .mark button { color: var(--grey); text-decoration: none; padding: 6px 0; font: inherit; background: none; border: 0; cursor: pointer; }
+.np .mark a, .np .mark button { color: var(--grey); text-decoration: none; padding: 6px 0; font: inherit; line-height: 1; background: none; border: 0; cursor: pointer; }
 .np .mark a:hover, .np .mark a:focus-visible, .np .mark button:hover, .np .mark button:focus-visible { color: var(--cardinal); text-decoration: underline; }
 
 /* ---- the paper: rules, and one grid of twelve tracks for every band */
@@ -134,7 +136,7 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .plate { border-top: 1px solid var(--ink); padding-top: 9px; }
 .np .plate-title { font-weight: 600; font-size: 17px; line-height: 1.32; max-width: 96ch; text-wrap: pretty; }
 .np .plate-unit { font-size: 13px; line-height: 1.42; color: var(--grey); margin-top: 2px; max-width: 72ch; }
-.np .plate-src { font-size: 13px; line-height: 1.5; color: var(--grey); margin-top: 11px; max-width: 72ch; }
+.np .plate-src { font-size: 13px; line-height: 1.5; color: var(--grey); margin-top: 11px; max-width: 62ch; }
 .np .plate svg { display: block; overflow: visible; max-width: 100%; }
 .np .plate svg text { font-family: var(--font-sans); font-size: 13px; fill: var(--ink); }
 .np .plate svg .n { font-family: var(--font-mono); letter-spacing: -0.02em; font-weight: 400; }
@@ -214,7 +216,7 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .own-bar { display: flex; gap: 1.5px; }
 .np .own-bar > div { height: 32px; min-width: 2px; box-sizing: border-box; display: flex; align-items: center; gap: 7px; overflow: hidden; font-size: 13px; line-height: 1.1; white-space: nowrap; forced-color-adjust: none; print-color-adjust: exact; }
 .np .own-list { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; font-size: 13px; }
-.np .own-list span { display: inline-flex; align-items: center; gap: 6px; }
+.np .own-list > span { display: inline-flex; align-items: center; gap: 6px; }
 .np .key { display: flex; flex-wrap: wrap; gap: 5px 20px; font-size: 13px; line-height: 1.4; padding-bottom: 12px; }
 .np .key > span { display: inline-flex; align-items: center; gap: 7px; }
 @media (min-width: 900px) { .np .own-list span[data-in="1"] { display: none; } }
@@ -224,7 +226,7 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .cap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; padding: 6px 0; border-top: 1px solid var(--hair); font-size: 14px; line-height: 1.35; align-items: center; }
 .np .cap > :nth-child(1) { grid-column: span 2; font-weight: 600; } .np .cap > :nth-child(2) { grid-column: span 6; } .np .cap > :nth-child(3) { grid-column: span 4; }
 .np .cap-group { font-size: 13px; color: var(--grey); padding: 14px 0 5px; }
-.np .lead-co h3 { font-size: 32px; font-weight: 650; line-height: 1.1; letter-spacing: -0.012em; }
+.np .lead-co h2 { font-size: 32px; font-weight: 650; line-height: 1.1; letter-spacing: -0.012em; }
 .np .facts { margin: 12px 0 0; font-size: 14px; line-height: 1.45; }
 .np .facts > div { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 0 14px; padding: 6px 0; border-top: 1px solid var(--hair); }
 .np .facts dt { color: var(--grey); } .np .facts dd { margin: 0; }
@@ -390,3 +392,8 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np [data-fold="2"] [data-deep] { display: none; } .np [data-fold="2"] .and-more { display: block; } .np .and-more td { color: var(--grey); font-size: 13px; }
 }
 .np .cap > :nth-child(1), .np .cap > :nth-child(2) { grid-column: auto; }
+.np h2.plate-title { font-family: var(--font-sans); letter-spacing: 0; }
+.np .card-src a { display: grid; grid-template-columns: 34px minmax(0, 1fr); text-decoration: none; padding: 5px 0; } .np .card-src a .fig { color: var(--cardinal); } .np .card-src a:hover { text-decoration: underline; text-decoration-color: var(--cardinal); }
+.np .cap-bars .bar + .bar:not([data-c^="open"]), .np .sale .bar + .bar:not([data-c^="open"]) { border-left: 2px solid #FFFFFF; }
+.np .src [data-lit], .np li[data-lit] { box-shadow: inset 3px 0 0 var(--cardinal); }
+@media (max-width: 899px) { .np .mark > * + * { margin-left: 8px; } .np .mark button { padding: 8px 0; margin-block: -8px; } }

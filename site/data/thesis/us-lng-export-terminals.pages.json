@@ -27,7 +27,7 @@
    {
     "kicker": "The shock",
     "head": "Qatar loads about two cargoes a day. Before the war it was three",
-    "text": "The Strait closed to LNG ships on 28 February 2026 and in late November was still \"effectively shut\" [S83, S154]. Qatar's cargoes leave on ships that switch off their tracking signals: about two a day in December, against three before the war [S154, S161]. Two of its trains were damaged in March; QatarEnergy puts the repair at about three years [S163]."
+    "text": "The Strait closed to LNG ships on 28 February 2026 and in late November was still \"effectively shut\" [S83, S154]. Qatar's cargoes leave on ships that switch off their tracking signals [S154, S161]. Two of its trains were damaged in March; QatarEnergy puts the repair at about three years [S163]."
    },
    {
     "kicker": "The price",
@@ -37,7 +37,7 @@
    {
     "kicker": "The contracts",
     "head": "Three plants still being built have sold about four fifths of their output",
-    "text": "Rio Grande has sold 25.3 of its 30 Mt/y before its first train has run [S25]. What stays unsold is where the money moves. Buyers sign for twenty years; none of the 20 agreements the report lists publishes its fee [a]."
+    "text": "Rio Grande expects its first LNG in the second quarter of 2027 [S25, S6]. Buyers sign for twenty years; none of the 20 agreements since December 2025 publishes its fee [a]."
    }
   ],
   "sold": {
@@ -130,7 +130,7 @@
    "rows": [
     [
      "Sold",
-     "Rio Grande has sold 25.3 of its 30 Mt/y [S25], Port Arthur's first phase about 10.5 of 13 [S109], Commonwealth about 8 of 9.5 [S158]."
+     "About four fifths of what three plants still being built will make [S25, S109, S158]."
     ],
     [
      "Left",
@@ -151,7 +151,7 @@
  "trends": {
   "kicker": "The trends",
   "head": "The price of gas abroad rose. The price at the American dock did not follow",
-  "deck": "In September gas cost USD 25.49 per MMBtu in Europe, and a cargo left Sabine Pass at 6.71 [T4, T6]. The difference, before the voyage is paid for, went to whoever held the cargo.",
+  "deck": "In September gas cost USD 25.49 per MMBtu in Europe, and a cargo left Sabine Pass at 6.71 [T4, T6]. The voyage comes out of the 18.78 between them.",
   "capacity": {
    "kicker": "Trend 1: volume",
    "head": "Exports rise when a plant opens",
@@ -168,7 +168,7 @@
    "head": "Europe's price more than doubled after February, while cargoes left Sabine Pass at between USD 6 and 7",
    "text": [
     "From March to September cargoes left Sabine Pass at a declared USD 6.02 to 6.81 per MMBtu, while Europe moved between 15.09 and 25.49 and then reached 28.42 in November [T4, T6].",
-    "That is the buyer who took it at the dock, or a seller with something left unsold. A plant with every cargo sold saw none of it."
+    "Whoever held the cargo kept the difference: the buyer who took it at the dock, or a seller with something left unsold. A plant with every cargo sold saw none of it."
    ],
    "title": "What a cargo fetched at Sabine Pass's dock in 2026, and what gas cost in Europe, Asia and at Henry Hub",
    "unit": "USD per MMBtu, monthly averages. EIA's declared prices end in September.",
@@ -185,7 +185,7 @@
    ],
    "title": "Where the rise of January to September 2026 came from, by terminal",
    "unit": "Bcf, January to September 2026 less the same months of 2025. The country's rise was 822.3; the terminals' own columns add up to 809.3 after Freeport's fall.",
-   "source": "Source: EIA exports by terminal [T4]; the changes are worked out in the report [a].",
+   "source": "Source: EIA exports by terminal [T4]; the changes are our sums [a].",
    "years": {
     "title": "What each terminal ships: a year, and January to September",
     "unit": "Bcf, one scale. The pair at the right is January to September of 2025 and of 2026; the figure is the change between them."

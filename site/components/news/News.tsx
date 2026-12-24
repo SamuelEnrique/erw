@@ -14,11 +14,11 @@ export function News({ children, name }: { children: ReactNode; name: string }) 
   return <div className={`np ${serif.variable} ${sans.variable} ${mono.variable}`} data-design={name}>{children}</div>;
 }
 
-export function Plate({ title, unit, source, children, id, label }: { title: ReactNode; unit?: ReactNode; source?: ReactNode; children: ReactNode; id?: string; label?: string }) {
+export function Plate({ title, unit, source, children, id, label, head }: { head?: boolean; title: ReactNode; unit?: ReactNode; source?: ReactNode; children: ReactNode; id?: string; label?: string }) {
   return (
     <figure className="plate" data-plate={id} aria-label={label}>
       <figcaption>
-        <p className="plate-title">{title}</p>
+        {head ? <h2 className="plate-title">{title}</h2> : <p className="plate-title">{title}</p>}
         {unit ? <p className="plate-unit">{unit}</p> : null}
       </figcaption>
       <div style={{ marginTop: 14 }}>{children}</div>
