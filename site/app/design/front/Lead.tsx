@@ -73,7 +73,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   const place = useCallback((p: number) => { pos.current = p; head.current?.setAttribute("transform", `translate(${X(p)} 0)`); setH(Math.min(n - 1, Math.round(p))); }, [X, n]);
   const stop = useCallback(() => { play.current = false; setPlaying(false); }, []);
-  const go = useCallback(() => { setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); pos.current = 0; } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n]);   // play lets go of what a finger was on
+  const go = useCallback(() => { setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); place(0); } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n, place]);   // play lets go of what a finger was on
 
   const back = useCallback(() => { stop(); setOn(null); whole.current = true; setAvg(true); rouse.current(); }, [stop, setOn]);   // the week's average again
 
@@ -115,9 +115,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const list = document.querySelector(".f-rank"); if (!list) return;
     const of = (e: Event) => { const b = (e.target as Element).closest?.("[data-pair]"); const i = b ? links.findIndex((l) => `${l.a}-${l.b}` === b.getAttribute("data-pair")) : -1; return i < 0 ? null : { l: i }; };
     let pinned = false, still = 0;   // a click holds the line until the reader goes elsewhere
-    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch" && performance.now() > still) { const o = of(e); if (o) { pinned = false; setOn(o); } } }, hide = () => { if (!pinned) setOn(null); }, leave = () => { pinned = false; setOn(null); };
+    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch" && performance.now() > still) { const o = of(e); if (o) { pinned = false; setOn(o); } } }, hide = () => { if (!pinned) setOn(null); }, leave = () => { pinned = false; if (performance.now() - wired.current > 700) setOn(null); };   // a tap on a line also takes the focus from the list: the line keeps its note
     const press = (e: Event) => { const o = of(e); if (!o) return; stop(); setOn(o); pinned = true;
-      const m = canvas.current!.getBoundingClientRect(); if (m.bottom < 80 || m.top > innerHeight - 160) { const over = canvas.current!.parentElement!; still = performance.now() + 900; over.style.pointerEvents = "none"; setTimeout(() => { over.style.pointerEvents = ""; }, 900);   // the page moves under a still mouse: that is no new choice
+      const m = canvas.current!.getBoundingClientRect(); const l = links[o.l], ends = [l.from[1], l.to[1]].map((y) => m.top + ((y - TOP) / H) * m.height); if (Math.min(...ends) < 20 || Math.max(...ends) > innerHeight - 20) { const over = canvas.current!.parentElement!; still = performance.now() + 900; over.style.pointerEvents = "none"; setTimeout(() => { over.style.pointerEvents = ""; }, 900);   // the page moves under a still mouse: that is no new choice
         canvas.current!.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); } };
     list.addEventListener("pointerover", show); list.addEventListener("focusin", show); list.addEventListener("pointerleave", hide); list.addEventListener("focusout", leave); list.addEventListener("click", press);
     return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", leave); list.removeEventListener("click", press); };
@@ -125,7 +125,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   // a note opened by a finger closes with a tap anywhere else (a scroll ends in pointercancel, so it leaves the note), and any note with Escape
   useEffect(() => {
-    const off = (e: globalThis.PointerEvent) => { if (lit.current && e.pointerType === "touch" && !(e.target as Element).closest?.(".f-hit, .m-field, .m-hit, [data-pair]")) setOn(null); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape" && lit.current) setOn(null); };
+    const off = (e: globalThis.PointerEvent) => { if (lit.current && e.pointerType === "touch" && !(e.target as Element).closest?.(".f-hit, .m-field, .m-hit, .t-tap, [data-pair]")) setOn(null); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape" && lit.current) setOn(null); };
     document.addEventListener("pointerup", off); document.addEventListener("keydown", esc);
     return () => { document.removeEventListener("pointerup", off); document.removeEventListener("keydown", esc); };
   }, [setOn]);
@@ -147,7 +147,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     if (!on) return null;
     if ("r" in on) {
       const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = net(r);   // the net is over every hour, as the flows are; a share of its use is given only where that use is held for every hour
-      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${avg ? " on average" : ""}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d && (!avg || held.length === n) ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
+      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${avg ? " on average" : ""}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d && (!avg || held.length === n) && Math.abs(v) / d >= 0.005 ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
     }
     const l = links[on.l], v = flow(on.l), a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, Math.abs(q ?? 0)), 0);
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
@@ -177,9 +177,10 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       <figcaption className="f-lead-top">
         <h2 id="lead-title">{title}<sup><a href="#note-2" aria-label="Note 2">2</a></sup></h2>
         <div><p className="f-now" aria-live="off">{avg ? "The week\u2019s average" : <><span>{c.day},</span> <span>{c.hour} Eastern</span></>}</p>
-        <button type="button" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
-          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">{playing ? <path d="M5 3h3.5v14H5zM11.500 3H15v14h-3.500z" /> : <path d="M5 2.500 17 10 5 17.500z" />}</svg>{avg && <span>Play the week</span>}
-        </button>{!avg && <button type="button" className="f-avg" onClick={(e) => { (e.currentTarget.previousElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); back(); }}><span>Average</span></button>}</div>
+        {!avg && <button type="button" className="f-avg" onClick={(e) => { (e.currentTarget.nextElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); back(); }}><span>Average</span></button>}
+        <button type="button" className="f-play" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">{playing ? <path d="M5 3h3.5v14H5zM11.500 3H15v14h-3.500z" /> : <path d="M5 2.500 17 10 5 17.500z" />}</svg><span>{playing ? "Pause" : avg ? "Play the week" : "Play"}</span>
+        </button></div>
       </figcaption>
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${avg ? "the week's average" : `${c.day}, ${c.hour} Eastern`}`}>
@@ -202,9 +203,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           </g>
           {regions.map((r) => { const v = net(r), rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
-        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(net(r)) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
+        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(net(r)) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (!finger.current && o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
-        {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more">{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
+        {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more">{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><a className="t-tap" tabIndex={-1} href={regions.find((r) => r.id === on.r)!.href}>Open its page</a></em>}</p>}
       </div>
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
       <ul className="sr-only" aria-label={avg ? "Every exchange, the week's average" : "Every exchange, this hour"}>{playing ? null : links.map((l, i) => { const v = flow(i); return <li key={i}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}, {gw(v)} gigawatts</li>; })}</ul>

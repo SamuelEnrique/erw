@@ -538,3 +538,36 @@ Not done: the first exchange's cardinal bar (the spec; a fifth reader wants it g
 touch or arrow keys; the Ask field's 34px height.
 
 Before: `stills/p17_1440.jpg`, `stills/p17_390.jpg`. After: `stills/p18_1440.jpg`, `stills/p18_390.jpg`.
+
+## Pass 19 (sessions 43000)
+
+Five readers on pass 18: the four of every pass, and a fact checker given nothing but the words, who checked about 130 sentences and labels and 230 figures.
+
+Verdicts. Graphics editor: **no**, for one reason: under one day's power price stood the change of a seven-day mean, and the cell did not say so ("fix that label
+and I run it today"). Venture partner: yes, nothing new. Designer: seven faults and one of taste. Impeccable review: 29 of 40, all its points about behavior.
+
+What a reader sees:
+
+1. A power price's change now reads "7-day mean ▼ 6.6%". Under the mouse the two ringed points of the sixty days carry their dates.
+2. The Southwest is cardinal in the yearly bars and in the list below them: one color, one meaning, and the spec's first bar in cardinal is kept.
+3. The notes stand in three columns, none split, with the table names in one line under them.
+4. Play keeps its place and says "Pause" and then "Play"; "Average" stands to its left. Before, a second press in the same spot threw the hour away.
+5. On a phone a region's note has a real link, "Open its page". Its old words, "Tap again for its page", closed the note when they were tapped.
+6. Storage and the day's table end level with the chart, and "GW" stands above the 500.
+
+What the fact checker found false or too wide, all mended:
+
+- Storage was called "batteries and pumped water": a part of it, 2.9 of 16 GW in the peak hour, is storage EIA gives no type.
+- "Texas" in the demand and forecast lines is ERCOT's grid, and "California" in the curtailment line is CAISO's. Both now say "main grid", and note 6 says it too.
+- Grid conditions gave the day its file was built, 23 December, for data whose demand ends on 21 December.
+- Policy's records are nearly all federal (45 of 1,647 are not), and many are final or withdrawn, so "what the regulators are deciding" was wrong.
+- What AI uses counts company fleets as well as queries and training runs. Power prices are the newest price and 30 days, not "hour by hour".
+- "A generator paid to have its power taken": the data shows a price below zero, not who paid. Now "a generator selling at that price".
+
+What would have turned false: "the year's highest", "limits in 2026" and the cold spell without a year, on 1 January; "its usual 4.1 to 5.1", which was the whole range of the
+earlier years and now says so.
+
+Not changed, for Samuel: "655 tables, 196,227,956 rows" is the spec's file and counts the whole warehouse; the checker counts 538 tables and 171,872,057 rows once those marked internal
+are left out.
+
+Before: `stills/p18_1440.jpg`, `stills/p18_390.jpg`. After: `stills/p19_1440.jpg`, `stills/p19_390.jpg`.
