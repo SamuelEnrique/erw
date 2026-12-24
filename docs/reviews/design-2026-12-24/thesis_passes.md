@@ -407,3 +407,8 @@ Also mended: a button for the geothermal draft beside the red one; the two belie
 companies, and geothermal's profiles are closed to a name and a sum until asked (five screens and not eight); a tap on a dagger opens its note.
 
 Not mended, with the reason: no name or address on the landing page (Samuel's to give); Beliefs is the second page of LNG and the fourteenth of geothermal (the order is the brief's); the year's events stay open at the desk, where three columns read as a chronicle; the gray lines that explain a chart's colors are still short and dry.
+
+### The words that sounded like a machine (session 44055, 16:29 to 16:40 UTC)
+
+The machine-made reader's strongest open complaint was the gray line under nearly every geothermal chart ("Red is Fervo. Filled is money, the outline is power still to come, and black is what runs"). Seventeen charts there, and two of LNG's, have a key of
+swatches in its place; six more label themselves, so the sentence is simply gone. Seven headlines that broke on a full stop are one sentence each. Nine beliefs that were notes ("Contracts carry dates and damages") are sentences, each with the marks it had.
