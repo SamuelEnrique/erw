@@ -64,6 +64,7 @@ def main(n):
             cell = [x.strip() for x in line.strip().strip("|").split("|")]
             if len(cell) >= 6 and cell[4].startswith("http"):
                 inv, comp, when, what, url, said = cell[0], cell[1], cell[2], cell[3], cell[4], " | ".join(cell[5:]).strip('"')
+                inv = re.sub(r" \([^)]*\)$", "", inv)      # an arm in brackets counts with its house: NVIDIA (NVentures), MCJ (MCJ Collective)
                 host = re.sub(r"^www\.", "", url.split("/")[2])
                 rows.append((inv, comp, when, what, cite(url, host, said, f"{inv} in {comp}: {when}, {what}"), said))
                 seen.setdefault(inv, set()).add(comp)

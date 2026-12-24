@@ -4,13 +4,13 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 
 ## On-site gas generation
 
-### Arbor Energy (4 of 7)
+### Arbor Energy (5 of 7)
 - problem: Data centers need more power than the grid can cleanly deliver, and gas turbines are back-ordered for years. [S290] page's words: "In the sprint to scale AI, data centers are guzzling more power than the grid can cleanly deliver. ... these plants rely on turbines that are already back-ordered for years."
 - solution: 3D-printed turbines, drawn from rocket engines, that burn natural gas with oxygen and hold back the carbon dioxide. [S290] page's words: "Their next-gen system burns natural gas with supercritical oxygen ... Arbor's team of ex-SpaceX turbomachinery and propulsion engineers are bringing techniques from the cutting-edge of rocket design ... manufacturing 3D-printed oxy-combustion turbines"
 - founders: Brad Hartwig [S290] page's words: "BRAD HARTWIG CEO & FOUNDER"
 - raised: -
 - people: -
-- founded: -
+- founded: 2021 [S290] page's words: "Founded: 2021 HQ: El Segundo, CA"
 - place: El Segundo, California [S290] page's words: "HQ: El Segundo, CA"
 
 ### Boom Supersonic (6 of 7)
@@ -282,14 +282,14 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - founded: 2019 [S43] page's words: "Founded 2019"
 - place: Houston, Texas [S43] page's words: "Headquarters Houston, TX"
 
-### GridCARE (4 of 7)
+### GridCARE (5 of 7)
 - problem: New sites such as AI data centers wait six to 10 years for power, though most of the grid's capacity stands unused most of the time. [S201] page's words: "delivering power to new large-scale projects, such as Al factories, takes six to 10 years and costs hundreds of millions of dollars in upgrades, paid for by customers."
 - solution: Software that models the grid and finds capacity the usual connection study misses, which it says cuts the wait from years to months. [S201] page's words: "to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months"
 - founders: Amit Narayan and Ram Rajagopal, each named as a co-founder [S201] page's words: "said Amit Narayan, co-founder and CEO of GridCARE. ... said Ram Rajagopal, co-founder and CTO of GridCARE"
 - raised: USD 64 million in its latest round, a Series A (as of 2026-05-15) [S201] page's words: "today announced the closing of its $64 million oversubscribed Series A financing"
 - people: -
 - founded: -
-- place: -
+- place: Redwood City, California (its release's dateline) [S201] page's words: "REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced"
 
 ### Paces (5 of 7)
 - problem: Grid limits, permits and gaps in infrastructure slow most data center projects down. [S369] page's words: "Grid constraints, permitting blockers, and infrastructure gaps slow most projects down."
@@ -309,11 +309,11 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - founded: -
 - place: San Francisco, California [S305] page's words: "Splight is based in San Francisco, California."
 
-### ThinkLabs AI (4 of 7)
+### ThinkLabs AI (5 of 7)
 - problem: Every project that wants to connect to the grid waits for a study, and the requests keep growing. [S10] page's words: "Every project that wants to connect to the grid has to wait for an interconnection study. And the requests keep growing."
 - solution: A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute. [S371] page's words: "We develop AI digital twins and agents for utilities and grid operators to manage an increasingly complex electric system. ... One-click automated interconnection study in < 1 min vs. months of manual analyses"
 - founders: Josh Wong [S371] page's words: "Josh Wong Founder and CEO"
-- raised: -
+- raised: USD 28 million Series A, led by Energy Impact Partners; its page gives no day [S372] page's words: "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
 - people: -
 - founded: 2024 [S372] page's words: "He founded ThinkLabs in 2024 to close the widening gap between how fast the grid is changing and how fast the engineers responsible for it can keep up"
 - place: -

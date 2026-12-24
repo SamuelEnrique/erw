@@ -107,6 +107,104 @@
    }
   },
   {
+   "date": "2026-12-24",
+   "what": "ThinkLabs AI's own page, undated and read that day, says Energy Impact Partners led its USD 28 million Series A, with NVentures, NVIDIA's venture arm, and Edison International taking part.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "ThinkLabs AI; Energy Impact Partners; NVentures (NVIDIA); Edison International",
+   "sources": [
+    {
+     "url": "https://thinklabs.ai/about",
+     "title": "ThinkLabs AI: about",
+     "page_age": "",
+     "passages": [
+      "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "ThinkLabs AI's own page, undated and read that day, says Energy Impact Partners led its USD 28 million Series A, with NVentures, NVIDIA's venture arm, and Edison International taking part.",
+    "pages": [
+     "https://thinklabs.ai/about"
+    ],
+    "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Lowercarbon Capital's page on Arbor Energy, undated and read that day, says the firm was founded in 2021.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Arbor Energy; Lowercarbon Capital",
+   "sources": [
+    {
+     "url": "https://lowercarbon.com/company/arbor/",
+     "title": "Arbor, on the site of its investor Lowercarbon Capital",
+     "page_age": "",
+     "passages": [
+      "Arbor Slashing CO2 Founded: 2021 HQ: El Segundo, CA"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Arbor Slashing CO2 Founded: 2021 HQ: El Segundo, CA",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Lowercarbon Capital's page on Arbor Energy, undated and read that day, says the firm was founded in 2021.",
+    "pages": [
+     "https://lowercarbon.com/company/arbor/"
+    ],
+    "said": "Arbor Slashing CO2 Founded: 2021 HQ: El Segundo, CA",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
    "date": "2026-12-22",
    "what": "PowerCell signed a definitive collaboration agreement with Bosch on fuel cells for stationary power, data centers among the uses; Bosch gets more licence rights, for about SEK 56.5 million that PowerCell books in the fourth quarter of 2026.",
    "kind": "agreement with a buyer or a supplier",
@@ -646,6 +744,104 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "what": "ERCOT's schedule for its first joint study of large loads puts the loads' deadline to commit on 7 December 2027, the final transmission plan on 6 March 2028 and the recommendation of the transmission projects for approval, at a board meeting, in April 2028.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+     "title": "Batch Zero Verification Results and Study Schedule, PUC Open Meeting",
+     "page_age": "",
+     "passages": [
+      "Dec. 7, 2027 Large Load commitment deadline ... Mar. 6, 2028 Refinement done; final transmission plan published ... April 2028 Transmission projects recommended for approval Regular ERCOT Board meeting, or a Special Board meeting"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": true,
+   "read": "2026-12-24",
+   "said": "Dec. 7, 2027 Large Load commitment deadline ... Mar. 6, 2028 Refinement done; final transmission plan published ... April 2028 Transmission projects recommended for approval Regular ERCOT Board meeting, or a Special Board meeting",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The schedule assumes that contested cases are resolved by 31 March 2027; the plan is to be out ahead of the board's meeting of 10 and 11 April 2028.",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf"
+    ],
+    "said": "The schedule assumes contested cases resolve by March 31, 2027 ... The final transmission plan publishes March 6, 2028, ahead of ERCOT Board action at April 10-11, 2028 meeting.",
+    "publisher": "ERCOT",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "what": "ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while studied load fell from 125.4 GW in 158 projects to 107.3 GW in 136.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+     "title": "Batch Zero Verification Results and Study Schedule, PUC Open Meeting",
+     "page_age": "",
+     "passages": [
+      "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (66.4 GW, 204 projects) (72.8 GW, 208 projects) ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1pb",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": true,
+   "read": "2026-12-24",
+   "said": "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (66.4 GW, 204 projects) (72.8 GW, 208 projects) ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects)",
+   "checked": {
+    "by": "second reader, aipower 1pb",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while studied load fell from 125.4 GW in 158 projects to 107.3 GW in 136.",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf"
+    ],
+    "said": "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (66.4 GW, 204 projects) (72.8 GW, 208 projects) ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects)",
+    "publisher": "ERCOT",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1pb",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
    "date": "2026-12-16",
    "what": "Redwood Materials said makers of complete storage systems are sold out, some into 2028 or 2029.",
    "kind": "other",
@@ -827,6 +1023,55 @@
    },
    "state": {
     "is": "not known"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Redwood Materials' look back at 2026 names NVentures beside Google as an investor in its USD 425 million Series E.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Redwood Materials; NVentures; Google",
+   "sources": [
+    {
+     "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+     "title": "Redwood technology is the unlock for the future of energy",
+     "page_age": "",
+     "passages": [
+      "Here are a few key moments from 2026 ... Series E closes at $425M, with Google and NVentures ... Google and NVentures both saw the opportunity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Here are a few key moments from 2026 ... Series E closes at $425M, with Google and NVentures ... Google and NVentures both saw the opportunity",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Redwood Materials' look back at 2026 names NVentures beside Google as an investor in its USD 425 million Series E.",
+    "pages": [
+     "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/"
+    ],
+    "said": "Here are a few key moments from 2026 ... Series E closes at $425M, with Google and NVentures ... Google and NVentures both saw the opportunity",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -1777,7 +2022,7 @@
   },
   {
    "date": "2026-12-02",
-   "what": "Vistra, Diamondback and Helix formed a venture to power an AI campus near Midland, Texas, with 486 MW of modular gas generation and added storage. The three together expect to invest about USD 2.3 billion in the first phase, about USD 4.73 million a megawatt of gas generation (computed) with the storage in the price.",
+   "what": "Vistra, Diamondback and Helix formed a venture to power an AI campus near Midland, Texas, with 486 MW of modular gas generation and added storage, ahead of a grid connection of up to 800 MW that could come as early as 2029. The three together expect to invest about USD 2.3 billion in the first phase, about USD 4.73 million a megawatt of gas generation (computed) with the storage in the price.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Vistra; Diamondback Energy; Helix Digital Infrastructure; ERock",
@@ -1787,13 +2032,13 @@
      "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
      "page_age": "",
      "passages": [
-      "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection."
+      "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... A grid connection of up to 800 MW could follow as early as 2029 ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1p",
       "day": "2026-12-24"
      }
     }
@@ -1803,23 +2048,72 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection.",
+   "said": "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... A grid connection of up to 800 MW could follow as early as 2029 ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection.",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1p",
     "day": "2026-12-24"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-02",
-    "what": "Commercial operation is targeted to begin in the fourth quarter of 2027, with power ramping through the second quarter of 2028.",
+    "what": "Commercial operation is targeted to begin in the fourth quarter of 2027, with power ramping through the second quarter of 2028; a grid connection of up to 800 MW could follow as early as 2029, subject among other things to ERCOT's Batch Zero study.",
     "pages": [
      "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas"
     ],
-    "said": "targeting to begin commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028",
+    "said": "targeting to begin commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028. A grid connection of up to 800 MW could follow as early as 2029, with all timing subject to customary development, permitting, construction, and commercial conditions, including completion of ERCOT's Batch Zero study process.",
     "publisher": "Vistra",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "what": "Helix Digital Infrastructure, a partner in the Bryant Ranch power venture, names NVIDIA, KKR, the Kuwait Investment Authority, Samsung and Vistra among its anchor investors.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Helix Digital Infrastructure; NVIDIA; KKR; Kuwait Investment Authority; Samsung; Vistra",
+   "sources": [
+    {
+     "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+     "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+     "page_age": "",
+     "passages": [
+      "Founded with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra, the company has access to a long-duration, multi-billion-dollar pool of capital. NVIDIA is Helix's cornerstone strategic technology partner"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Founded with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra, the company has access to a long-duration, multi-billion-dollar pool of capital. NVIDIA is Helix's cornerstone strategic technology partner",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-02",
+    "what": "Helix Digital Infrastructure, a partner in the Bryant Ranch power venture, names NVIDIA, KKR, the Kuwait Investment Authority, Samsung and Vistra among its anchor investors.",
+    "pages": [
+     "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas"
+    ],
+    "said": "Founded with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra, the company has access to a long-duration, multi-billion-dollar pool of capital. NVIDIA is Helix's cornerstone strategic technology partner",
+    "publisher": "Vistra (its investor site)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }
@@ -2512,7 +2806,7 @@
   },
   {
    "date": "2026-11-12",
-   "what": "Fermi America put the cost to build a megawatt of gross power, from market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center.",
+   "what": "Fermi America put the cost to build a megawatt of gross power, from 45 market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center. It counts 1.37 megawatts of gross power for each megawatt of critical IT load, the average of recent deals.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Fermi America",
@@ -2522,13 +2816,13 @@
      "title": "Fermi Inc. investor presentation, 12 November 2026",
      "page_age": "",
      "passages": [
-      "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... Ranges are based on recent market deals and industry benchmarks ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey"
+      "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... recent market deals and industry benchmarks for 45 deals announced between July 2024 and mid-October 2025 ... All figures in gross power terms (per MW / kW of total facility power); inputs quoted per kW of critical IT converted at 1.37× gross-to-IT, the average of recent market deals. ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1p",
       "day": "2026-12-24"
      }
     }
@@ -2538,23 +2832,23 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... Ranges are based on recent market deals and industry benchmarks ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey",
+   "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... recent market deals and industry benchmarks for 45 deals announced between July 2024 and mid-October 2025 ... All figures in gross power terms (per MW / kW of total facility power); inputs quoted per kW of critical IT converted at 1.37× gross-to-IT, the average of recent market deals. ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1p",
     "day": "2026-12-24"
    },
    "state": {
     "is": "final",
-    "date": "",
-    "what": "Fermi America put the cost to build a megawatt of gross power, from market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center.",
+    "date": "2026-11-12",
+    "what": "Fermi America put the cost to build a megawatt of gross power, from 45 market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center. It counts 1.37 megawatts of gross power for each megawatt of critical IT load, the average of recent deals.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm"
     ],
-    "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... Ranges are based on recent market deals and industry benchmarks ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey",
-    "publisher": "Fermi Inc. (SEC filing)",
+    "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... recent market deals and industry benchmarks for 45 deals announced between July 2024 and mid-October 2025 ... All figures in gross power terms (per MW / kW of total facility power); inputs quoted per kW of critical IT converted at 1.37× gross-to-IT, the average of recent market deals. ... $3.9-5.1M/MW Powered Land+ $5.1-6.6M/MW Powered Shell $12.1-15.0M/MW Turnkey",
+    "publisher": "Fermi Inc.",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }
@@ -2751,6 +3045,55 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Nebius said it expects to have delivered more than half of the New Jersey capacity contracted with Microsoft by the end of 2026, with the rest now set for the second quarter of 2027. Bloom's fuel cells are to be the site's main power source, and the first of them are running.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Nebius; Microsoft; Bloom Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+     "title": "Nebius letter to shareholders, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "In New Jersey, we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27. ... We are progressing well with our deployment of Bloom fuel cells as the main power source. Bloom generation is already online"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "In New Jersey, we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27. ... We are progressing well with our deployment of Bloom fuel cells as the main power source. Bloom generation is already online",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "The remaining tranches were still to be delivered, in the second quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
+    ],
+    "said": "with the remaining tranches now scheduled for 2Q27",
+    "publisher": "Nebius",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }
@@ -3688,7 +4031,7 @@
   },
   {
    "date": "2026-10-28",
-   "what": "GE Vernova said it sold several turbine slots for delivery in 2032, and that its 2026 gas orders are priced about 50% higher per kilowatt than its 2025 orders.",
+   "what": "GE Vernova said it sold several turbine slots for delivery in 2032, and that it expects its full-year 2026 gas orders to be priced about 50% higher per kilowatt than its 2025 orders. Third quarter orders were priced more than 20% above those of the fourth quarter of 2025, on dearer turbines and a greater mix of aeroderivatives; it expects a lower price per kilowatt in the fourth quarter of 2026, with fewer of those.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "GE Vernova",
@@ -3698,13 +4041,13 @@
      "title": "GE Vernova third quarter 2026 results call, transcript",
      "page_age": "",
      "passages": [
-      "This quarter, we sold multiple slots for 2032 delivery as the demand environment remains strong and customers secure turbines further into the future. ... Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders."
+      "This quarter, we sold multiple slots for 2032 delivery ... On the equipment side, 3Q orders were priced more than 20% above 4Q 2025 equipment orders based on higher priced turbines and a greater mix of aeroderivatives. Given our view of SRA conversions, we expect Gas equipment orders to have a price per kW in 4Q that is lower than 3Q due to fewer aeroderivatives and relatively more 50Hz units. Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1pb",
       "day": "2026-12-24"
      }
     }
@@ -3714,9 +4057,9 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "This quarter, we sold multiple slots for 2032 delivery as the demand environment remains strong and customers secure turbines further into the future. ... Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders.",
+   "said": "This quarter, we sold multiple slots for 2032 delivery ... On the equipment side, 3Q orders were priced more than 20% above 4Q 2025 equipment orders based on higher priced turbines and a greater mix of aeroderivatives. Given our view of SRA conversions, we expect Gas equipment orders to have a price per kW in 4Q that is lower than 3Q due to fewer aeroderivatives and relatively more 50Hz units. Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders.",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1pb",
     "day": "2026-12-24"
    },
    "state": {
@@ -3730,7 +4073,7 @@
     "publisher": "GE Vernova",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1pb",
      "day": "2026-12-24"
     }
    }
@@ -6431,6 +6774,55 @@
    }
   },
   {
+   "date": "2026-08-31",
+   "what": "Applied Digital also runs two sites for crypto mining customers, 106 MW in Jamestown and 180 MW in Ellendale, North Dakota, both at full capacity.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Applied Digital",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "title": "Applied Digital Form 10-Q for the quarter ended 31 August 2026",
+     "page_age": "",
+     "passages": [
+      "Our Data Center Hosting Business provides energized infrastructure services to crypto mining customers. ... As of August 31, 2026, our 106 MW facility in Jamestown, North Dakota and our 180 MW facility in Ellendale, North Dakota continue to operate at full capacity."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Our Data Center Hosting Business provides energized infrastructure services to crypto mining customers. ... As of August 31, 2026, our 106 MW facility in Jamestown, North Dakota and our 180 MW facility in Ellendale, North Dakota continue to operate at full capacity.",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-31",
+    "what": "Applied Digital also runs two sites for crypto mining customers, 106 MW in Jamestown and 180 MW in Ellendale, North Dakota, both at full capacity.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm"
+    ],
+    "said": "Our Data Center Hosting Business provides energized infrastructure services to crypto mining customers. ... As of August 31, 2026, our 106 MW facility in Jamestown, North Dakota and our 180 MW facility in Ellendale, North Dakota continue to operate at full capacity.",
+    "publisher": "Applied Digital (its 10-Q)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
    "date": "2026-08-26",
    "what": "Teragen Energy closed a USD 6 million pre-seed round for a new solid oxide fuel cell aimed at datacenters, industry and utilities.",
    "kind": "private round or project finance",
@@ -8881,6 +9273,55 @@
    }
   },
   {
+   "date": "2026-06-12",
+   "what": "SpaceX's prospectus says COLOSSUS is designed to buy power from the grid as it is available, and to rely on its own plant and batteries at the site when grid power is curtailed.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "SpaceX (owner of xAI)",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+     "title": "SpaceX prospectus, Form 424B4, 12 June 2026",
+     "page_age": "",
+     "passages": [
+      "At COLOSSUS, our grid power capabilities are designed to purchase power from the grid as available, and to rely on our behind-the-meter, self-generated power and Megapack installations when grid power is curtailed."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "At COLOSSUS, our grid power capabilities are designed to purchase power from the grid as available, and to rely on our behind-the-meter, self-generated power and Megapack installations when grid power is curtailed.",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-12",
+    "what": "SpaceX's prospectus says COLOSSUS is designed to buy power from the grid as it is available, and to rely on its own plant and batteries at the site when grid power is curtailed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    ],
+    "said": "At COLOSSUS, our grid power capabilities are designed to purchase power from the grid as available, and to rely on our behind-the-meter, self-generated power and Megapack installations when grid power is curtailed.",
+    "publisher": "SpaceX (its prospectus)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
    "date": "2026-06-11",
    "what": "ERock completed its initial public offering of about 27.9 million shares and raised about USD 400 million in gross proceeds.",
    "kind": "listing or filing to list",
@@ -8980,7 +9421,7 @@
   },
   {
    "date": "2026-06-10",
-   "what": "ERock's prospectus says it has delivered generators in as little as six months and that a whole project typically runs 12 to 18 months after signing; once the grid arrives, the units are meant to stay as backup and as capacity that can be called on.",
+   "what": "ERock's prospectus says it has delivered generators in as little as six months and that a whole project is typically commissioned 12 to 18 months after signing; its risk section says 12 to 18 months or more from contract to installation. Once the grid arrives, the units are meant to stay as backup and as capacity that can be called on.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "ERock",
@@ -8990,13 +9431,13 @@
      "title": "ERock prospectus, Form 424B4, 10 June 2026",
      "page_age": "",
      "passages": [
-      "serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing."
+      "it typically takes between 12 to 18 months or more from contract execution to installation, and these installation cycles are subject to a number of significant risks, some of which are outside of our control ... serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower 1",
+      "by": "second reader, aipower 1p",
       "day": "2026-12-24"
      }
     }
@@ -9006,23 +9447,23 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing.",
+   "said": "it typically takes between 12 to 18 months or more from contract execution to installation, and these installation cycles are subject to a number of significant risks, some of which are outside of our control ... serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing.",
    "checked": {
-    "by": "second reader, aipower 1",
+    "by": "second reader, aipower 1p",
     "day": "2026-12-24"
    },
    "state": {
     "is": "final",
     "date": "2026-06-10",
-    "what": "The company's own account of its speed and of the units' second life.",
+    "what": "ERock's prospectus says it has delivered generators in as little as six months and that a whole project is typically commissioned 12 to 18 months after signing; its risk section says 12 to 18 months or more from contract to installation. Once the grid arrives, the units are meant to stay as backup and as capacity that can be called on.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm"
     ],
-    "said": "serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing.",
+    "said": "it typically takes between 12 to 18 months or more from contract execution to installation, and these installation cycles are subject to a number of significant risks, some of which are outside of our control ... serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing.",
     "publisher": "ERock (its prospectus)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower 1",
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }
@@ -9077,24 +9518,24 @@
    }
   },
   {
-   "date": "2026-06-09",
-   "what": "ERock's prospectus disclosed a price: 813 generators, 366 MW, sold to a regional electric utility for USD 290 million under a generator purchase agreement of October 2025, about USD 0.79 million a megawatt (computed) for the generators, not the utility's whole plant.",
+   "date": "2026-06-10",
+   "what": "ERock's prospectus says it is partnering with El Paso Electric on the 366 MW McCloud plant for Meta's campus in El Paso, 163 units due to run from mid-2027 as bridge power. Once the utility's new substation is energized, all of Meta's power is to come from it, and the plant is to become a grid-tied plant that can be called on.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
-   "parties": "ERock",
+   "parties": "ERock; El Paso Electric; Meta",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
-     "title": "ERock, Inc., prospectus dated June 9, 2026 (Rule 424(b)(4))",
+     "title": "ERock prospectus, Form 424B4, 10 June 2026",
      "page_age": "",
      "passages": [
-      "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue."
+      "we are partnering with El Paso Electric (“EPE”) to provide 366 MW of onsite generating capacity (the “McCloud Generation Facility”) ... The McCloud Generation Facility will comprise 163 modular RockBlocks with an initial commercial operation date targeted for mid-2027 ... Once the McCloud East substation is energized by EPE, all energy consumed by Meta will be delivered from this substation, and the McCloud Generation Facility is slated to change its operation to be a grid-tied dispatchable generation facility, subject to customary regulatory review"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1p",
       "day": "2026-12-24"
      }
     }
@@ -9104,9 +9545,9 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue.",
+   "said": "we are partnering with El Paso Electric (“EPE”) to provide 366 MW of onsite generating capacity (the “McCloud Generation Facility”) ... The McCloud Generation Facility will comprise 163 modular RockBlocks with an initial commercial operation date targeted for mid-2027 ... Once the McCloud East substation is energized by EPE, all energy consumed by Meta will be delivered from this substation, and the McCloud Generation Facility is slated to change its operation to be a grid-tied dispatchable generation facility, subject to customary regulatory review",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1p",
     "day": "2026-12-24"
    },
    "state": {
@@ -9120,7 +9561,56 @@
     "publisher": "ERock, Inc., release filed with the SEC",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-06-09",
+   "what": "ERock's prospectus disclosed a price: 813 generators, 366 MW, sold to a regional electric utility for USD 290 million under a generator purchase agreement of October 2025, about USD 0.79 million a megawatt (computed) for the generators, not the utility's whole plant. They are to give prime power to a datacenter campus until a new substation is done, then serve the utility at peaks.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "ERock",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+     "title": "ERock prospectus, Form 424B4, 10 June 2026",
+     "page_age": "",
+     "passages": [
+      "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue. Our power system will operate as a front-of-the-meter power plant, providing prime power until a new substation can be completed. Once the site has firm utility power, the ERock power system is expected to transition to serve as peaking capacity for the regional electric utility"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 1p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": false,
+   "read": "2026-12-24",
+   "said": "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue. Our power system will operate as a front-of-the-meter power plant, providing prime power until a new substation can be completed. Once the site has firm utility power, the ERock power system is expected to transition to serve as peaking capacity for the regional electric utility",
+   "checked": {
+    "by": "second reader, aipower 1p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "ERock said construction of El Paso Electric's 366 MW plant for Meta's campus had begun on schedule and was on track for completion in mid-2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm"
+    ],
+    "said": "Began construction on schedule for the 366 megawatt (MW) El Paso Electric generation facility, supporting Meta's data center campus. ... that project remains on track for completion in mid-2027.",
+    "publisher": "ERock, Inc., release filed with the SEC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }
@@ -9617,7 +10107,7 @@
   },
   {
    "date": "2026-05-15",
-   "what": "GridCARE closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers.",
+   "what": "GridCARE, of Redwood City, California, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers. The round is of May 2026: the page is an investor's repost of the release, dated 15 May.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners",
@@ -9627,13 +10117,13 @@
      "title": "FEV participates in GridCARE's $64M Series A",
      "page_age": "",
      "passages": [
-      "FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr"
+      "Series A led by Sutter Hill Ventures and John Doerr 15.05.2026 Share: FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. ... REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... to identify capacity that traditional interconnection processes cannot see"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1pb",
       "day": "2026-12-24"
      }
     }
@@ -9643,23 +10133,23 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr",
+   "said": "Series A led by Sutter Hill Ventures and John Doerr 15.05.2026 Share: FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. ... REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... to identify capacity that traditional interconnection processes cannot see",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1pb",
     "day": "2026-12-24"
    },
    "state": {
     "is": "final",
-    "date": "",
-    "what": "GridCARE closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers.",
+    "date": "2026-05-15",
+    "what": "GridCARE, of Redwood City, California, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers. The round is of May 2026: the page is an investor's repost of the release, dated 15 May.",
     "pages": [
      "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
     ],
-    "said": "FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr",
-    "publisher": "Future Energy Ventures",
+    "said": "Series A led by Sutter Hill Ventures and John Doerr 15.05.2026 Share: FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. ... REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... to identify capacity that traditional interconnection processes cannot see",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1pb",
      "day": "2026-12-24"
     }
    }
@@ -10548,23 +11038,23 @@
   },
   {
    "date": "2026-03-27",
-   "what": "Crusoe announced a second Abilene, Texas campus, for Microsoft, with a 900 MW on-site power plant and batteries.",
+   "what": "Crusoe announced a second Abilene, Texas campus, for Microsoft, with a 900 MW on-site power plant and batteries for two buildings of 336 MW of critical IT load each: about 1.34 megawatts of plant for each megawatt of computing (computed).",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Crusoe; Microsoft",
    "sources": [
     {
      "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
-     "title": "Crusoe announces new 900 MW AI factory campus in Abilene",
+     "title": "Crusoe announces new 900 MW AI factory campus in Abilene, Texas, to support Microsoft AI infrastructure",
      "page_age": "",
      "passages": [
-      "Land clearing and site preparation for the new campus are already underway, with the first building expected to be energized in mid-2027 ... The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system"
+      "The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system ... Each of the two new buildings is designed to deliver 336 MW of critical IT load"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-24",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+      "by": "second reader, aipower 1p",
       "day": "2026-12-24"
      }
     }
@@ -10574,9 +11064,9 @@
    "day": "2026-12-24",
    "law": false,
    "read": "2026-12-24",
-   "said": "Land clearing and site preparation for the new campus are already underway, with the first building expected to be energized in mid-2027 ... The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system",
+   "said": "The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system ... Each of the two new buildings is designed to deliver 336 MW of critical IT load",
    "checked": {
-    "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+    "by": "second reader, aipower 1p",
     "day": "2026-12-24"
    },
    "state": {
@@ -10590,7 +11080,7 @@
     "publisher": "Crusoe",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }

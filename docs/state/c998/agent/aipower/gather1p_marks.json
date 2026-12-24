@@ -1,0 +1,142 @@
+{
+ "by": "second reader, aipower 1p",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "The prospectus is dated 9 June 2026 (e3 uses that day, e1 and e2 the 10th)."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The change to a grid-tied plant is 'subject to customary regulatory review'."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "290 / 366 = 0.79; the page calls it a generator purchase agreement, 'representing $290 million in revenue'."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The prospectus does not name the 'regional electric utility'; that it is El Paso Electric rests on the same 366 MW and the same new substation, not on a sentence."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "2,300 / 486 = 4.73; the USD 2.3 billion is an expected total for the first phase, and the release does not split it between generation, storage and anything else."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The slide's basis is 'recent market deals and industry benchmarks for 45 deals', July 2024 to mid-October 2025 in the note and 2026 in the heading; it warns the rates may not hold for large behind-the-meter projects."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "900 / 672 = 1.34; gross plant over critical IT load."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Nine months old; one search on 24 December 2026 found no later status."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "The article is undated in the text read; Redwood's news list dates it 16 December 2026."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "ERCOT's slide gives the four pairs of figures as claimed, but nowhere says that base load 'needs no further study', nor speaks of load that 'waits'; it speaks of Base Load and Studied Load, and says base load that meets the energization conditions may go on to energize. Mend: strike 'which needs no further study' and write 'studied load' for 'load that waits for the study'."
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "ERCOT's slide gives the four pairs of figures as claimed, but nowhere says that base load 'needs no further study', nor speaks of load that 'waits'; it speaks of Base Load and Studied Load, and says base load that meets the energization conditions may go on to energize. The state repeats the same words. Mend: as in e11."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "wrong",
+   "why": "The page gives the 50% as a forecast for the whole year: 'Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders'; the claim says the 2026 orders 'are priced' so. The rest stands. Mend: 'it expects its full-year 2026 gas orders to be priced about 50% higher per kilowatt than its 2025 orders'."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "'By the end of next year', said on 3 December 2026, is the end of 2027; a forecast by the chief executive, Scott Strazik."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "wrong",
+   "why": "The day is wrong: 15 May 2026 is the day of the investor's repost. SiliconANGLE, read (updated Friday 15 May 2026), says GridCARE announced the deal 'on Thursday', which is 14 May. The sum, the leads and Redwood City stand. Mend: date it 2026-05-14 and cite siliconangle.com/2026/05/15/gridcare-raises-64m-speed-ai-data-center-projects/ for the day."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "kept": 30,
+ "dropped": [
+  {
+   "id": "e11",
+   "claim": "on 2026-12-17: ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load, which needs no further study, rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while load that waits for the study fell from 125.4 GW in 158 projects to 107.3 GW in 136.",
+   "mark": "wrong",
+   "why": "ERCOT's slide gives the four pairs of figures as claimed, but nowhere says that base load 'needs no further study', nor speaks of load that 'waits'; it speaks of Base Load and Studied Load, and says base load that meets the energization conditions may go on to energize. Mend: strike 'which needs no further study' and write 'studied load' for 'load that waits for the study'."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-10-28: GE Vernova said it sold several turbine slots for delivery in 2032, and that its 2026 gas orders are priced about 50% higher per kilowatt than its 2025 orders. Third quarter orders were priced more than 20% above those of the fourth quarter of 2025, on dearer turbines and a greater mix of aeroderivatives; it expects a lower price per kilowatt in the fourth quarter of 2026, with fewer of those.",
+   "mark": "wrong",
+   "why": "The page gives the 50% as a forecast for the whole year: 'Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders'; the claim says the 2026 orders 'are priced' so. The rest stands. Mend: 'it expects its full-year 2026 gas orders to be priced about 50% higher per kilowatt than its 2025 orders'."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-05-15: GridCARE closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers; its release is dated from Redwood City, California.",
+   "mark": "wrong",
+   "why": "The day is wrong: 15 May 2026 is the day of the investor's repost. SiliconANGLE, read (updated Friday 15 May 2026), says GridCARE announced the deal 'on Thursday', which is 14 May. The sum, the leads and Redwood City stand. Mend: date it 2026-05-14 and cite siliconangle.com/2026/05/15/gridcare-raises-64m-speed-ai-data-center-projects/ for the day."
+  }
+ ],
+ "pointers": []
+}

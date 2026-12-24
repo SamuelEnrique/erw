@@ -1,0 +1,43 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-17: ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while studied load fell from 125.4 GW in 158 projects to 107.3 GW in 136.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (66.4 GW, 204 projects) (72.8 GW, 208 projects) ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects)"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while studied load fell from 125.4 GW in 158 projects to 107.3 GW in 136.\" is done, and nothing later changed it: ERCOT's slide headed \"Base Load Up, Studied Load Down\" says base load rose from 66.4 GW in 204 projects on 3 September 2026 to 72.8 GW in 208 on 10 December, while studied load fell from 125.4 GW in 158 projects to 107.3 GW in 136.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (66.4 GW, 204 projects) (72.8 GW, 208 projects) ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects)"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-28: GE Vernova said it sold several turbine slots for delivery in 2032, and that it expects its full-year 2026 gas orders to be priced about 50% higher per kilowatt than its 2025 orders. Third quarter orders were priced more than 20% above those of the fourth quarter of 2025, on dearer turbines and a greater mix of aeroderivatives; it expects a lower price per kilowatt in the fourth quarter of 2026, with fewer of those.",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "said": "This quarter, we sold multiple slots for 2032 delivery ... On the equipment side, 3Q orders were priced more than 20% above 4Q 2025 equipment orders based on higher priced turbines and a greater mix of aeroderivatives. Given our view of SRA conversions, we expect Gas equipment orders to have a price per kW in 4Q that is lower than 3Q due to fewer aeroderivatives and relatively more 50Hz units. Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"GE Vernova said it sold several turbine slots for delivery in 2032, and that it expects its full-year 2026 gas orders to be priced about 50% higher per kilowatt than its 2025 orders. Third quarter orders were priced more than 20% above those of the fourth quarter of 2025, on dearer turbines and a greater mix of aeroderivatives; it expects a lower price per kilowatt in the fourth quarter of 2026, with fewer of those.\" was followed on 2026-12-03: Its chief executive said it is selling slots for 2030 and 2031 and several for 2032, and will be sold out through 2032 by the end of 2027.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "we're sitting here selling a number of slots for really '30 and '31 and multiple slots into '32 at this point. ... we’ll be sold out through '32 by the end of next year"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-05-15: GridCARE, of Redwood City, California, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers. The round is of May 2026: the page is an investor's repost of the release, dated 15 May.",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "Series A led by Sutter Hill Ventures and John Doerr 15.05.2026 Share: FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. ... REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... to identify capacity that traditional interconnection processes cannot see"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"GridCARE, of Redwood City, California, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers. The round is of May 2026: the page is an investor's repost of the release, dated 15 May.\" is done, and nothing later changed it: GridCARE, of Redwood City, California, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers. The round is of May 2026: the page is an investor's repost of the release, dated 15 May.",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "Series A led by Sutter Hill Ventures and John Doerr 15.05.2026 Share: FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. ... REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... to identify capacity that traditional interconnection processes cannot see"
+  }
+ ]
+}

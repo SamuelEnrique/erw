@@ -51,6 +51,17 @@
      "by": "second reader, aipower gas_young",
      "day": "2026-12-24"
     }
+   },
+   "founded": {
+    "value": "2021",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "Founded: 2021 HQ: El Segundo, CA",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -2045,6 +2056,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-05-15"
+   },
+   "place": {
+    "value": "Redwood City, California (its release's dateline)",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "REDWOOD CITY, CA - GridCARE, the pioneer of Power Acceleration for Al, today announced",
+    "publisher": "Future Energy Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -2203,6 +2225,17 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower round 2",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 28 million Series A, led by Energy Impact Partners; its page gives no day",
+    "url": "https://thinklabs.ai/about",
+    "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 1p",
      "day": "2026-12-24"
     }
    }

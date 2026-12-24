@@ -2,12 +2,15 @@
 
 | Investor | Companies here | Company | Round and date | Part | Source | Page's words |
 |---|---|---|---|---|---|---|
-| NVIDIA | 6 | Cloverleaf | minority investment, sum not given, 2026-08-21 | the only investor named | S132 | NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories |
-| NVIDIA | 6 | Crusoe | Series F, initial closing, 2026-09-17 | took part | S117 | alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA |
-| NVIDIA | 6 | Emerald AI | Series A, 2026-08-25 | took part | S130 | leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens |
-| NVIDIA | 6 | Lancium | strategic investment, sum not given, 2026-08-24 | the only investor named | S131 | NVIDIA has made a strategic investment in Lancium |
-| NVIDIA | 6 | SB Energy | USD 1.5 billion prepaid on 2026-08-17; USD 1.5 billion more agreed the same day; shares only if the public offering closes (open at 2026-11-19) | sole buyer in both agreements | S134 | NVIDIA has also prepaid $1.5 billion to purchase shares of our Class N common stock |
-| NVIDIA | 6 | Verse | Series B, 2026-06-16 | took part | S306 | as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more |
+| NVIDIA | 9 | Cloverleaf | minority investment, sum not given, 2026-08-21 | the only investor named | S132 | NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories |
+| NVIDIA | 9 | Crusoe | Series F, initial closing, 2026-09-17 | took part | S117 | alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA |
+| NVIDIA | 9 | Emerald AI | Series A, 2026-08-25 | took part | S130 | leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens |
+| NVIDIA | 9 | Lancium | strategic investment, sum not given, 2026-08-24 | the only investor named | S131 | NVIDIA has made a strategic investment in Lancium |
+| NVIDIA | 9 | Redwood Materials | Series E, closed 2026-01, as its page of 2026-12-16 tells it | took part | S13 | Series E closes at $425M, with Google and NVentures |
+| NVIDIA | 9 | SB Energy | USD 1.5 billion prepaid on 2026-08-17; USD 1.5 billion more agreed the same day; shares only if the public offering closes (open at 2026-11-19) | sole buyer in both agreements | S134 | NVIDIA has also prepaid $1.5 billion to purchase shares of our Class N common stock |
+| NVIDIA | 9 | TerraPower | USD 650 million raise, 2025-06-18 | took part | S322 | new investors, including NVentures, the venture capital arm of NVIDIA |
+| NVIDIA | 9 | ThinkLabs AI | Series A, USD 28 million; its page gives no day | took part | S372 | with participation from NVentures, NVIDIA's venture capital arm, and Edison International |
+| NVIDIA | 9 | Verse | Series B, 2026-06-16 | took part | S306 | as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more |
 | Lowercarbon Capital | 5 | Antora | Series C, 2026-07-30 | took part | S151 | Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital |
 | Lowercarbon Capital | 5 | Arbor | Series A, 2025-10 | co-led | S381 | The round was co-led by Lowercarbon Capital and Voyager Ventures |
 | Lowercarbon Capital | 5 | Crusoe | Series E, initial closing, 2025-10-24 | took part | S374 | Long Journey Ventures, Lowercarbon Capital, M37 Management, MCJ, NVIDIA |
@@ -26,20 +29,23 @@
 | Emerson Collective | 3 | Antora | Series B, 2024-02-22 | took part | S384 | Emerson Collective, GS Futures, The Nature Conservancy |
 | Emerson Collective | 3 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Marunouchi Innovation Partners, Emerson Collective, The Olayan Group |
 | Emerson Collective | 3 | GridCARE | Series A, 2026-05-15 | took part | S201 | Emerson Collective; Stanford University |
+| Energy Impact Partners | 3 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Radical Ventures, Energy Impact Partners, Lowercarbon Capital |
+| Energy Impact Partners | 3 | Reverion | Series B, 2026-09-28 | took part | S110 | alongside existing backers Extantia, Energy Impact Partners, UVC Partners |
+| Energy Impact Partners | 3 | ThinkLabs AI | Series A, USD 28 million; its page gives no day | led | S372 | Energy Impact Partners led our $28 million Series A |
 | Gigascale Capital | 3 | Arbor | Series A, 2025-10 | took part | S381 | additional participation from Marathon Petroleum Corp. and Gigascale Capital |
 | Gigascale Capital | 3 | Heron Power | not said (page of 2026-06-01) | backer, round not said | S194 | Now he’s building them for the grid at Heron Power |
 | Gigascale Capital | 3 | Radiant | not said (page of 2026-06-01) | backer, round not said | S194 | Radiant is working toward commercial deployment of nuclear microreactors |
 | John Doerr | 3 | Antora | Series C, 2026-07-30 | took part | S151 | new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr |
 | John Doerr | 3 | Emerald AI | Series A, 2026-08-25 | took part | S130 | the Temerty Group, John Doerr, Tom Steyer |
 | John Doerr | 3 | GridCARE | Series A, 2026-05-15 | co-led by the page's headline; its body says Sutter Hill led and he took part | S201 | The oversubscribed round led by Sutter Hill Ventures and John Doerr |
-| MCJ (MCJ Collective) | 3 | Aalo | Series B, 2025-08-19 | took part | S375 | Alumni Ventures, MCJ, Gaingels |
-| MCJ (MCJ Collective) | 3 | Crusoe | Series E, initial closing, 2025-10-24 | took part | S374 | M37 Management, MCJ, NVIDIA |
-| MCJ (MCJ Collective) | 3 | Paces | Series A, 2024-07-24 | took part | S308 | participation from Suffolk Technologies and MCJ Collective |
+| MCJ | 3 | Aalo | Series B, 2025-08-19 | took part | S375 | Alumni Ventures, MCJ, Gaingels |
+| MCJ | 3 | Crusoe | Series E, initial closing, 2025-10-24 | took part | S374 | M37 Management, MCJ, NVIDIA |
+| MCJ | 3 | Paces | Series A, 2024-07-24 | took part | S308 | participation from Suffolk Technologies and MCJ Collective |
 | Salesforce Ventures | 3 | Antora | Series C, 2026-07-30 | took part | S151 | new investors including Ribbit Capital, Salesforce Ventures, Activate Capital |
 | Salesforce Ventures | 3 | Crusoe | Series E, initial closing, 2025-10-24 | took part | S374 | Radical Ventures, Ribbit Capital, Salesforce Ventures |
 | Salesforce Ventures | 3 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Aramco Ventures, Salesforce Ventures, GE Vernova, RWE |
-| ARK (ARK Invest; ARK Venture Fund) | 2 | Boom | Series B, 2025-12-09 | took part | S270 | with participation from Altimeter Capital, ARK Invest |
-| ARK (ARK Invest; ARK Venture Fund) | 2 | Radiant | Series D, 2025-12-17 | took part | S264 | additional investment from Founders Fund, ARK Venture Fund |
+| ARK | 2 | Boom | Series B, 2025-12-09 | took part | S270 | with participation from Altimeter Capital, ARK Invest |
+| ARK | 2 | Radiant | Series D, 2025-12-17 | took part | S264 | additional investment from Founders Fund, ARK Venture Fund |
 | Activate Capital | 2 | Antora | Series C, 2026-07-30 | took part | S151 | new investors including Ribbit Capital, Salesforce Ventures, Activate Capital |
 | Activate Capital | 2 | Crusoe | Series E, initial closing, 2025-10-24 | took part | S374 | with participation from 137 Ventures, 1789 Capital, Activate Capital |
 | Altimeter Capital | 2 | Boom | Series B, 2025-12-09 | took part | S270 | with participation from Altimeter Capital, ARK Invest |
@@ -57,8 +63,6 @@
 | Eclipse | 2 | Antora | Series C, 2026-07-30 | co-led | S151 | The oversubscribed round was co-led by G2 Venture Partners and Eclipse |
 | Eclipse | 2 | Peak Energy | Series B, 2026-10-21, expanded 2026-11-24 | took part | S378 | with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation, and LG Technology Ventures |
 | Eclipse | 2 | Peak Energy | seed, day not given (before the Series A of 2024-07) | led | S379 | Eclipse was also a significant participant after leading the company’s seed round |
-| Energy Impact Partners | 2 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Radical Ventures, Energy Impact Partners, Lowercarbon Capital |
-| Energy Impact Partners | 2 | Reverion | Series B, 2026-09-28 | took part | S110 | alongside existing backers Extantia, Energy Impact Partners, UVC Partners |
 | Engine Ventures | 2 | Blue Energy | USD 380 million financing, 2026-04-21 | took part | S214 | led by VXI Capital with significant backing from Engine Ventures |
 | Engine Ventures | 2 | DG Matrix | Series A, 2026-02 | led | S246 | DG Matrix closed a $60 million Series A the same month, led by Engine Ventures |
 | Founders Fund | 2 | Crusoe | Series D, 2024-12-12 | led | S380 | The investment was led by Founders Fund |
@@ -66,10 +70,10 @@
 | Founders Fund | 2 | Radiant | Series D, 2025-12-17 | took part | S264 | Radiant also received additional investment from Founders Fund, ARK Venture Fund, Chevron Technology Ventures, and others |
 | Marunouchi Innovation Partners | 2 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Lowercarbon Capital, Marunouchi Innovation Partners, Emerson Collective |
 | Marunouchi Innovation Partners | 2 | Mainspring | Series F, 2025-04-14 | took part | S288 | DCVC, Temasek, Marunouchi Innovation Partners, M&G Investments |
-| Point72 (Point72; Point72 Ventures) | 2 | Antares | Series C, 2026-07-27 | took part | S153 | with participation from Point72 Ventures, Shine Capital |
-| Point72 (Point72; Point72 Ventures) | 2 | Valar Atomics | Series B, 2026-08-04 | took part | S147 | HOF Capital, Point72, Riot Ventures |
-| RWE (RWE; RWE Generation) | 2 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Salesforce Ventures, GE Vernova, RWE |
-| RWE (RWE; RWE Generation) | 2 | Reverion | Series B, second closing, 2026-12-17 | took part | S9 | Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors |
+| Point72 | 2 | Antares | Series C, 2026-07-27 | took part | S153 | with participation from Point72 Ventures, Shine Capital |
+| Point72 | 2 | Valar Atomics | Series B, 2026-08-04 | took part | S147 | HOF Capital, Point72, Riot Ventures |
+| RWE | 2 | Emerald AI | Series A, 2026-08-25 | took part | S130 | Salesforce Ventures, GE Vernova, RWE |
+| RWE | 2 | Reverion | Series B, second closing, 2026-12-17 | took part | S9 | Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors |
 | Radical Ventures | 2 | Crusoe | Series F, initial closing, 2026-09-17 | took part | S117 | Qatar Investment Authority (QIA), Radical Ventures, and TPG |
 | Radical Ventures | 2 | Emerald AI | Series A, 2026-08-25 | took part | S130 | In-Q-Tel (IQT), Radical Ventures, Energy Impact Partners |
 | Ribbit Capital | 2 | Antora | Series C, 2026-07-30 | took part | S151 | new investors including Ribbit Capital, Salesforce Ventures, Activate Capital |
@@ -95,6 +99,5 @@
 | Chevron | 1 | Mainspring | not said | backer, round not said | S289 | NextEra Energy American Electric Power Chevron DCVC Alantra |
 | Chevron Technology Ventures | 1 | Radiant | Series C, 2024-11-14 | took part | S376 | welcomed new investors Felicis, Washington Harbour Partners LP, and Chevron Technology Ventures |
 | Chevron Technology Ventures | 1 | Radiant | Series D, 2025-12-17 | took part | S264 | Radiant also received additional investment from Founders Fund, ARK Venture Fund, Chevron Technology Ventures, and others |
-| NVIDIA (NVentures) | 1 | TerraPower | USD 650 million raise, 2025-06-18 | took part | S322 | new investors, including NVentures, the venture capital arm of NVIDIA |
-| Paradigm (one company only) | 1 | Antares | Series C, 2026-07-27 | co-led | S153 | co-led by Paradigm and Caffeinated Capital |
-| Paradigm (one company only) | 1 | Antares | Series D, 2026-12-14 | led (the equity) | S20 | Paradigm led the equity round |
+| Paradigm | 1 | Antares | Series C, 2026-07-27 | co-led | S153 | co-led by Paradigm and Caffeinated Capital |
+| Paradigm | 1 | Antares | Series D, 2026-12-14 | led (the equity) | S20 | Paradigm led the equity round |

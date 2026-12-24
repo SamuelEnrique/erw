@@ -1,0 +1,30 @@
+{
+ "by": "second reader, aipower 1pb",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "A forecast by the chief executive on 3 December 2026."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Judged against the page it cites, which is dated 15 May 2026, and the cell says that is the repost's day. The announcement itself was on Thursday 14 May by SiliconANGLE, so the date field should be shown as 'May 2026', never as the day of closing."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
