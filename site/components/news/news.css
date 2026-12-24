@@ -643,3 +643,14 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .marks [data-mark="red"] { background: var(--cardinal); } .np .marks [data-mark="pale"] { background: var(--pale); } .np .marks [data-mark="fog"] { background: var(--fog); } .np .marks [data-mark="gray"] { background: var(--grey); }
 .np .marks [data-mark="line"] { background: #FFFFFF; border: 1.5px solid var(--ink); } .np .marks [data-mark="red-line"] { background: #FFFFFF; border: 1.5px solid var(--cardinal); } .np .marks [data-mark="dash"] { background: #FFFFFF; border: 1.5px dashed var(--ink); }
 .np .marks [data-mark="dot"] { border-radius: 50%; width: 11px; height: 11px; } .np .marks [data-mark="ring"] { background: #FFFFFF; border: 1.5px solid var(--ink); border-radius: 50%; width: 11px; height: 11px; } .np .marks [data-mark="red-ring"] { background: #FFFFFF; border: 2px solid var(--cardinal); border-radius: 50%; width: 11px; height: 11px; }
+/* ---- pass 8 of the geothermal pages (session 44059) */
+.np .marks [data-mark="pink"] { background: #D9B3B3; }
+.np .span15 u { border: 1.5px solid var(--cardinal); border-left: 0; inset: 0 auto 0 0; position: absolute; text-decoration: none; } .np .span15 p { gap: 0 16px; } .np .span15 .ran { color: var(--cardinal); }
+.np .two-tests { margin-bottom: 40px; } .np .two-tests .span15 { margin: 12px 0 0; } .np .two-tests .smallhead { margin: 0; }
+.np .belief:not([data-key]) .n { color: var(--ink); }
+.np .under-sixteen { display: grid; font-size: 14px; gap: 0 5px; line-height: 1.45; margin-top: 8px; } .np .under-sixteen > :first-child { color: var(--cardinal); font-weight: 600; }
+.np [data-plate="sixteen"] .of-sixteen { margin: 4px 0 0; } .np .contracts > .smallhead { padding: 22px 0 8px; } .np .contracts > .smallhead:first-child { padding-top: 0; }
+.np .first-table { border-top: 1px solid var(--ink); padding-top: 14px; }
+.np .co-card .co-src .mark, .np .co-card .co-src .mark * { font-size: inherit; line-height: inherit; position: static; top: auto; vertical-align: baseline; }
+@media (max-width: 899px) { .np .span15 p:has(.ran) { display: grid; grid-template-columns: 1fr auto; } .np .span15 .ran { grid-column: 1 / -1; order: 3; } }
+.np [data-plate="sixteen"] { margin-bottom: 34px; } @media (min-width: 900px) { .np .span15 p:has(.ran) { justify-content: flex-start; gap: 0 28px; } .np .span15 p:has(.ran) > :last-child { margin-left: auto; text-align: right; } }

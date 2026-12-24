@@ -11,8 +11,9 @@ import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/next-generation-geothermal.json";
 import data from "@/data/thesis/next-generation-geothermal.data.json";
 import words from "@/data/thesis/next-generation-geothermal.pages.json";
+import titles from "@/data/thesis/next-generation-geothermal.sources.json";
 import { COOKIE } from "@/lib/release";
-import { inline, readThesis, type Section } from "@/lib/thesis/reportmd";
+import { inline, readThesis, sourceLine, type Section } from "@/lib/thesis/reportmd";
 import { internalOk } from "@/lib/thesis/server";
 
 // Chain 1002 (session 44013): the geothermal thesis of chain 996 as composed pages. Its text stands whole, word for word, as the last
@@ -42,7 +43,11 @@ export default async function ReportPage() {
   const r = readThesis(kept.md);
   // what the profiles and the data files cite and the text does not: each line comes from the files' own list of sources, in a group of its own
   const cited = new Set(r.sources.flatMap((g) => g.lines.map((l) => l.id))), also = new Set(JSON.stringify([data.startups_card, data.cost_kw, data.origins_place]).match(/\b[STR]\d+\b/g));
-  r.sources.push({ title: "Cited in the profiles and data files only", lines: data.sources_list.filter((q) => also.has(q.id) && !cited.has(q.id)).map((q) => ({ id: q.id, x: inline(`${q.publisher}, ${q.title}, ${q.date}. ${q.address}`), plain: `${q.publisher}. ${q.title}. ${q.date}` })) });
+  r.sources.push({ title: "Cited in the profiles and data files only", lines: data.sources_list.filter((q) => also.has(q.id) && !cited.has(q.id)).map((q) => ({ id: q.id, x: inline(`${q.publisher}, ${q.title}, ${q.date}. ${q.address}`), plain: `${q.publisher}, ${q.title}, ${q.date}` })) });
+  // a table that only the files cite still stands with the tables, and every line is one a reader can use
+  const own = r.sources[0], rest = r.sources[r.sources.length - 1], known = titles.titles as Record<string, string>;
+  own.lines = [...own.lines, ...rest.lines.filter((l) => l.id[0] === "T")].sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1))); rest.lines = rest.lines.filter((l) => l.id[0] !== "T");
+  for (const g of r.sources) for (const l of g.lines) l.plain = known[l.id] ?? sourceLine(l.plain);
   const p = { r, w: curlyAll(words) };
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },

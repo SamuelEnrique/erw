@@ -10,7 +10,7 @@ import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import words from "@/data/thesis/us-lng-export-terminals.pages.json";
 import { COOKIE } from "@/lib/release";
-import { plain, readReport, type Section } from "@/lib/thesis/reportmd";
+import { plain, readReport, sourceLine, type Section } from "@/lib/thesis/reportmd";
 import { internalOk } from "@/lib/thesis/server";
 
 // Chain 985 (session 33065) made this page as tabs of the report's text. Chain 1002 (session 44000), Samuel's word of 22 and
@@ -42,6 +42,7 @@ function Text({ s }: { s: Section }) {
 export default async function ReportPage() {
   if (!(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();
   const r = readReport(kept.md), p = { r, w: curlyAll(words) };
+  for (const g of r.sources) for (const l of g.lines) l.plain = sourceLine(l.plain);
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
     { key: "believe", label: "What you would have to believe", body: <Believe {...p} /> },

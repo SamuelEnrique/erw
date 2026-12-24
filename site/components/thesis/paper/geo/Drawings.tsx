@@ -3,7 +3,7 @@
 // its page says; values come in from the thesis's own data files (data/thesis/next-generation-geothermal.data.json). One law of
 // color: cardinal is the one thing the headline is about, ink what runs, is signed or is closed, stone the context, an outline
 // what is not firm. Under 640 px a drawing is another one, not the same one smaller.
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { useWidth } from "@/components/svgchart";
 
 const INK = "var(--ink)", RED = "var(--cardinal)", HAIR = "var(--hair)", QUIET = "var(--quiet)", PALE = "var(--pale)";
@@ -118,7 +118,7 @@ export function Money({ parts, loan, words }: { parts: { name: string; v: number
       <text x={0} y={16} className="b" style={{ fontSize: small ? 13 : 15 }}>{words.raised}</text><text x={all * S} y={17} textAnchor="end" className="n" style={{ fontSize: small ? 16 : 24 }}>{small ? "" : n1(all)}</text>{small ? <text x={W} y={17} textAnchor="end" className="n" style={{ fontSize: 16 }}>{n1(all)}</text> : null}
       {cut.map((p) => <rect key={p.name} x={p.x} y={26} width={Math.max(1.5, p.v * S - 1.5)} height={h} fill={col[p.c]} />)}
       {small ? cut.map((p, i) => <g key={p.name}><text x={0} y={26 + h + 22 + i * 20} style={{ fill: p.c === "red" ? RED : INK }}>{p.name}</text><text x={W} y={26 + h + 22 + i * 20} textAnchor="end" className="n">{n1(p.v)}</text></g>)
-        : cut.map((p) => (p.v * S > 70 ? <g key={p.name}><text x={p.x} y={26 + h + 19} className="b" style={{ fill: p.c === "red" ? RED : INK }}>{p.name}</text><text x={p.x} y={26 + h + 36} className="n">{n1(p.v)}</text></g> : <text key={p.name} x={p.x + (p.v * S) / 2 + 3} y={17} textAnchor="end">{p.name} <tspan className="n">{n1(p.v)}</tspan></text>))}
+        : cut.map((p) => (p.v * S > 70 ? <g key={p.name}><text x={p.x} y={26 + h + 19} className="b" style={{ fill: p.c === "red" ? RED : INK }}>{p.name}</text><text x={p.x} y={26 + h + 36} className="n">{n1(p.v)}</text></g> : <g key={p.name}><line x1={p.x + (p.v * S) / 2} x2={p.x + (p.v * S) / 2} y1={26 + h} y2={26 + h + 44} stroke={INK} /><text x={p.x + (p.v * S) / 2 - 7} y={26 + h + 54} textAnchor="end">{p.name} <tspan className="n">{n1(p.v)}</tspan></text></g>))}
       <rect x={0.8} y={y2 + 0.8} width={loan.v * S - 1.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" strokeDasharray="6 4" /><text x={small ? 0 : 14} y={small ? y2 - 9 : y2 + 36} className="b" style={{ fontSize: small ? 13 : 15 }}>{small ? words.loanShort : words.loan}</text><text x={14} y={y2 + (small ? 33 : 57)}>{words.loanNote}</text><text x={small ? W : W - 12} y={small ? y2 - 9 : y2 + 50} textAnchor="end" className="n" style={{ fontSize: small ? 16 : 24 }}><tspan style={{ fontSize: 13 }}>up to </tspan>{n0(loan.v)}</text>
     </svg></div>
   );
@@ -199,16 +199,16 @@ export function Stack({ of, also }: { also: string; of: { layer: string; parts: 
 }
 
 /* ---- the money by place in the chain and by year: a square's area is its sum */
-export function Grid({ rows, cols, all, lead, none, undated, total }: { total: number; rows: { name: string; v: number[]; all: number }[]; cols: string[]; all: string; lead: string; none: string; undated: string[] }) {
+export function Grid({ rows, cols, all, lead, none, undated, total, hot }: { hot: string[]; total: number; rows: { name: string; v: number[]; all: number }[]; cols: string[]; all: string; lead?: string; none: string; undated: string[] }) {
   const foot = cols.map((_, i) => rows.reduce((a, q) => a + q.v[i], 0)), whole = total;
   const [box, W] = useWidth<HTMLDivElement>(1240), small = W < 700, L = small ? 0 : 214, R = small ? 62 : 96, slot = (W - L - R) / cols.length, top = Math.max(...rows.flatMap((q) => q.v)), K = Math.min(small ? slot - 2 : slot - 14, 92) / Math.sqrt(top), tall = (q: { v: number[] }) => Math.max(small ? 46 : 38, Math.sqrt(Math.max(...q.v)) * K + (small ? 46 : 16)), Y1 = small ? 36 : 26;
   let y = Y1; const at = rows.map((q) => { const o = y; y += tall(q); return o; });
   return <div ref={box}><svg width={W} height={y + (small ? 54 : 34)} role="img" aria-label={[...rows, { name: all, v: foot, all: whole }].map((q) => `${q.name}: ${q.v.map((v, i) => (v ? `${cols[i]} ${n1(v)}` : "")).filter(Boolean).join(", ") || "none"}, all ${n1(q.all)}`).join("; ")}>
-    {cols.map((c, i) => <text key={c} x={L + slot * (i + 0.5)} y={14} textAnchor="middle" className="g" style={{ fontSize: 12 }}>{small ? (i === cols.length - 1 ? undated.map((u, k) => <tspan key={u} x={L + slot * (i + 0.5)} dy={k ? 14 : 0}>{u}</tspan>) : c.replace(/^to 20/, "to ’").replace(/^20/, "’")) : c}</text>)}<text x={W} y={14} textAnchor="end" className="g" style={{ fontSize: 12 }}>{all}</text>
+    {cols.map((c, i) => <text key={c} x={L + slot * (i + 0.5)} y={14} textAnchor="middle" className={hot.includes(c) ? "b" : "g"} style={{ fontSize: 12, fill: hot.includes(c) ? RED : undefined }}>{small ? (i === cols.length - 1 ? undated.map((u, k) => <tspan key={u} x={L + slot * (i + 0.5)} dy={k ? 14 : 0}>{u}</tspan>) : c.replace(/^to 20/, "to ’").replace(/^20/, "’")) : c}</text>)}<text x={W} y={14} textAnchor="end" className="g" style={{ fontSize: 12 }}>{all}</text>
     {rows.map((q, r) => { const o = at[r], h = tall(q), red = q.name === lead, mid = small ? o + 22 + (h - 44) / 2 : o + h / 2; return <g key={q.name}><line x1={0} x2={W} y1={o} y2={o} stroke={r ? HAIR : INK} /><text x={0} y={small ? o + 15 : mid + 5} className="b" style={{ fill: red ? RED : INK }}>{q.name}</text>
       {q.v.map((v, i) => { const s = Math.sqrt(v) * K, x = L + slot * (i + 0.5), box2 = !small && s > 44; return v ? <g key={cols[i]}><rect x={x - s / 2} y={mid - s / 2} width={s} height={s} fill={red ? RED : INK} />{small ? <text x={x} y={o + h - 7} textAnchor="middle" className="n" style={{ fontSize: 12, fill: red ? RED : INK }}>{v < 10 ? n1(v) : n0(Math.round(v))}</text> : <text x={box2 ? x : x + s / 2 + 5} y={mid + 5} textAnchor={box2 ? "middle" : "start"} className="n" style={{ fontSize: 13, fill: box2 ? "#fff" : INK }}>{n1(v)}</text>}</g> : null; })}
       <text x={W} y={small ? o + 15 : mid + 5} textAnchor="end" className={q.all ? "n" : "g"} style={{ fontSize: q.all ? 15 : 13, fill: red ? RED : q.all ? INK : undefined }}>{q.all ? n1(q.all) : none}</text></g>; })}
-    <line x1={0} x2={W} y1={y} y2={y} stroke={INK} /><text x={0} y={small ? y + 17 : y + 23} className="b">{all}</text>{foot.map((v, i) => <text key={cols[i]} x={L + slot * (i + 0.5)} y={small ? y + 40 : y + 23} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 15 }}>{small ? n0(Math.round(v)) : n1(v)}</text>)}<text x={W} y={small ? y + 17 : y + 23} textAnchor="end" className="n" style={{ fontSize: 15 }}>{n1(whole)}</text></svg></div>;
+    <line x1={0} x2={W} y1={y} y2={y} stroke={INK} /><text x={0} y={small ? y + 17 : y + 23} className="b">{all}</text>{foot.map((v, i) => <text key={cols[i]} x={L + slot * (i + 0.5)} y={small ? y + 40 : y + 23} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 15, fill: hot.includes(cols[i]) ? RED : INK }}>{small ? n0(Math.round(v)) : n1(v)}</text>)}<text x={W} y={small ? y + 17 : y + 23} textAnchor="end" className="n" style={{ fontSize: 15 }}>{n1(whole)}</text></svg></div>;
 }
 
 /* ---- wells, one line each */
@@ -229,9 +229,9 @@ export function Prices({ of }: { of: { name: string; lo: number; hi: number; c: 
 }
 
 /* ---- the contracts: solid where a contract stands, an outline where it does not */
-export function Contracts({ of, lead }: { of: { seller: string; buyer: string; mw: number; firm: boolean; runs?: number; says: ReactNode; upto?: string }[]; lead: string }) {
+export function Contracts({ of, lead, groups }: { groups: string[]; of: { seller: string; buyer: string; mw: number; firm: boolean; runs?: number; says: ReactNode; upto?: string }[]; lead: string }) {
   const top = Math.max(...of.map((q) => q.mw));
-  return <div data-scale="contracts" className="contracts">{of.map((q) => { const red = q.buyer.replace(/^NV Energy, for /, "") === lead; return <div key={q.seller + q.buyer + q.mw}><p><b>{q.seller}</b> to {q.buyer}</p><p className="fig v">{q.upto ? <span className="near">{q.upto} </span> : null}{n0(q.mw)}</p><div className="track"><div className="bar" data-c={red ? "open-cardinal" : "open"} data-dash={q.firm ? undefined : 1} data-bar={q.mw} style={{ width: `${(100 * q.mw) / top}%`, height: 20 }}>{q.runs ? <i style={{ width: `${(100 * q.runs) / q.mw}%` }} /> : null}</div></div><p className="note">{q.says}</p></div>; })}</div>;
+  return <div data-scale="contracts" className="contracts">{of.map((q, i) => { const red = q.buyer.replace(/^NV Energy, for /, "") === lead; return <Fragment key={q.seller + q.buyer + q.mw}>{q.firm !== of[i - 1]?.firm ? <h3 className="smallhead">{groups[q.firm ? 0 : 1]}</h3> : null}<div><p><b>{q.seller}</b> to {q.buyer}</p><p className="fig v">{q.upto ? <span className="near">{q.upto} </span> : null}{n0(q.mw)}</p><div className="track"><div className="bar" data-c={red ? "open-cardinal" : "open"} data-dash={q.firm ? undefined : 1} data-bar={q.mw} style={{ width: `${(100 * q.mw) / top}%`, height: 20 }}>{q.runs ? <i style={{ width: `${(100 * q.runs) / q.mw}%` }} /> : null}</div></div><p className="note">{q.says}</p></div></Fragment>; })}</div>;
 }
 
 /* ---- a case at a time, each a line from a first figure to a second, against what they have to beat */
