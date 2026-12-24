@@ -4,8 +4,8 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (12:18 UTC, 24 December) version 2 was read by three new strangers: 6.5, 6.5, 6.5. Pass 3 is gathered in four parts, marked by second readers and in the store (453 sources before the startups' pages; 206 of 206 cells kept). Version 3 is being written: the tasks are
-`docs/state/c998/agent/aipower/mend3.md` and `docs/state/c998/mend3_extra.md`, the report `docs/state/c998/agent/aipower/aipower_v3.md`. When it is there: `bash docs/state/c998/course.sh` (check, then proof), and after the proof three fresh readers (`reader_c.py 3` makes the third copy). Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
+**If this window stops here:** (12:55 UTC, 24 December) version 3 is written, checked and proofed (28 points, 14 of fact). The facts its proof found missing are marked and in the store (456 sources, 529 with the startups' and investors' pages). The writer is mending it by `docs/state/c998/agent/aipower/answer3.md` and `docs/state/c998/answer3_extra.md`;
+when `aipower_v3_proof_done.md` stands beside it, run `bash docs/state/c998/course.sh`, then give it to three fresh readers (`reader_c.py 3` makes the third copy). Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
 
 | Part | What | State |
 |---|---|---|
@@ -32,3 +32,6 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - Three pushes between 11:23 and 11:44 were refused by the check for long dashes (they stood in quoted passages), and this session took them for done: it had piped `push.sh` into `tail`, which hides the exit code (rule 7). The push of 11:49 carried all of it. `push.sh` is now run into a file and its exit code read.
 - Drive C read 4.9 GB free at 11:23, under the floor of 5, and 7.9 at 11:35, 8.1 at 11:49: a dip of the paging file, seen only afterwards in the log of a push. The floor is read before each new round of agents.
 - The second three readers found that three of version 2's "no firm found" lines were wrong (whole-plant software, used generators, air-permit software), and the second reader of pass 3 found two more of the same kind before they were printed. A "none found" now carries how it was looked for.
+- Drive C read 4.9 GB free from 12:50 to 12:53 UTC, under the floor of 5, and 8.0 again at 12:54. No agent was started in between. The cause was not found: the landing copies I first suspected had finished hours before.
+- One cell (the first Crusoe order's state) was joined as right at 12:50 from a marks file its reader was still writing; the reader then marked it wrong, since the duty is under appeal. It was written again, marked again and the store rebuilt before the writer began. Marks files are now read when their reader has reported.
+- The proof of version 3 found that the thesis' main table counted one party's delay as put off and the others' as lost. Every party is now counted both ways (`headline_sums.py`).

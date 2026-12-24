@@ -15168,16 +15168,16 @@
    },
    "state": {
     "is": "followed",
-    "date": "2026-07-24",
-    "what": "The commission put the same duty on the second Crusoe data center there, of 260 MW, in its order of 24 July 2026.",
+    "date": "2026-10-19",
+    "what": "The commission put the same duty on the second Crusoe data center there, of 260 MW, on 24 July 2026, and on 19 October 2026 Ensign, which is to run that second one, gave notice that it had asked a Travis County court to reverse three of that order's conditions, the duty to cut among them.",
     "pages": [
-     "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF"
+     "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF"
     ],
-    "said": "a second AI data-center, with a 260-MW load ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT",
-    "publisher": "Public Utility Commission of Texas",
+    "said": "October 19, 2026 ... Ensign seeks judicial review of a final order issued by the Public Utility Commission of Texas (the \"PUC\" or \"Commission\") on July 24,2026 ... a net metering arrangement between a 260 megawatt (\"MW\") artificial-intelligence (\"AI\") data-center complex developed by Crusoe ... Ensign will be the ultimate electricity customer at the site and will operate the load. ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal.",
+    "publisher": "Ensign Infrastructure, filing with the Public Utility Commission of Texas",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower 3p (two readers, the changed cells marked again)",
+     "by": "second reader, aipower 3p last",
      "day": "2026-12-24"
     }
    }

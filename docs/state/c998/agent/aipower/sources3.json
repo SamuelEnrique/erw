@@ -3701,17 +3701,15 @@
  "S487": {
   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
   "title": "Order, Docket No. 59220",
-  "publisher": "Public Utility Commission of Texas",
+  "publisher": "",
   "read": "2026-12-24",
   "said": [
    "Ensign and Crusoe contend that if the Crusoe Two Load (which is 260 MW) is also obligated to curtail, it would result in a total curtailment of 525.5 MW even though the underlying generation facility at issue in the net metering arrangement call generate only up to 265.5 MW. ... 3. Goodnight owns and operates GOODNIT1, a stand-alone 265.5-MW wind generation resource in Armstrong County. ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT ... The Commission approves the proposed net metering arrangement in this proceeding, with the following conditions.",
-   "GOODNIT1, a generating facility in Armstrong County ... Crusoe will construct a 265-MW AI data-center complex ... In Docket No. 58881, the Commission approved the net metering arrangement, with the following conditions. ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA): (a) Crusoe and Ensign must ensure that Ensign fully curtails its consumption in the manner directed by ERCOT ... Docket No. 58881, Order (Apr. 23, 2026).",
-   "a second AI data-center, with a 260-MW load ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT"
+   "GOODNIT1, a generating facility in Armstrong County ... Crusoe will construct a 265-MW AI data-center complex ... In Docket No. 58881, the Commission approved the net metering arrangement, with the following conditions. ... within 30 minutes of ERCOT's instruction ... is necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA): (a) Crusoe and Ensign must ensure that Ensign fully curtails its consumption in the manner directed by ERCOT ... Docket No. 58881, Order (Apr. 23, 2026)."
   ],
   "claims": [
    "The Texas commission let a second Crusoe data center, of 260 MW, share the connection of the 265.5 MW Goodnight wind plant in Armstrong County, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction. The applicants had objected that both centers together would then give up 525.5 MW, against a plant of 265.5.",
-   "The Texas commission approved the arrangement by which the first Crusoe data center, of 265 MW, is to share the grid connection of the Goodnight wind plant in Armstrong County, on the condition that, once running, it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency.",
-   "The commission put the same duty on the second Crusoe data center there, of 260 MW, in its order of 24 July 2026."
+   "The Texas commission approved the arrangement by which the first Crusoe data center, of 265 MW, is to share the grid connection of the Goodnight wind plant in Armstrong County, on the condition that, once running, it cut its use in full within 30 minutes of ERCOT's instruction, given to avoid or ease an actual or expected emergency."
   ]
  },
  "S488": {
@@ -3720,10 +3718,12 @@
   "publisher": "Ensign Infrastructure, filing with the Public Utility Commission of Texas",
   "read": "2026-12-24",
   "said": [
-   "October 19, 2026 ... Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 ... TRAVIS COUNTY, TEXAS ... Ensign requests that the Court reverse or remand the Commission' s findings, conclusions, and ordering paragraphs relating to Condition 1 (imposing a full curtailment obligation on Crusoe Two"
+   "October 19, 2026 ... Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 ... TRAVIS COUNTY, TEXAS ... Ensign requests that the Court reverse or remand the Commission' s findings, conclusions, and ordering paragraphs relating to Condition 1 (imposing a full curtailment obligation on Crusoe Two",
+   "October 19, 2026 ... Ensign seeks judicial review of a final order issued by the Public Utility Commission of Texas (the \"PUC\" or \"Commission\") on July 24,2026 ... a net metering arrangement between a 260 megawatt (\"MW\") artificial-intelligence (\"AI\") data-center complex developed by Crusoe ... Ensign will be the ultimate electricity customer at the site and will operate the load. ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal."
   ],
   "claims": [
-   "Ensign, which is to run the data center, told the commission that it has asked a Travis County court to reverse or send back parts of the order, the duty to cut in full among them."
+   "Ensign, which is to run the data center, told the commission that it has asked a Travis County court to reverse or send back parts of the order, the duty to cut in full among them.",
+   "The commission put the same duty on the second Crusoe data center there, of 260 MW, on 24 July 2026, and on 19 October 2026 Ensign, which is to run that second one, gave notice that it had asked a Travis County court to reverse three of that order's conditions, the duty to cut among them."
   ]
  },
  "S154": {

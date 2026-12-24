@@ -8,7 +8,7 @@
   },
   "e4": {
    "mark": "right",
-   "why": "USD 364.9 million is a sum the filing gives as of 30 September 2026; the filings for March and June 2026 give the same figure, so it is what was taken on. The sum of the four parts is 626.2."
+   "why": "The four parts sum to 626.3. The filing gives the USD 364.9 million as of 30 September 2026; the filings for March and June 2026 give the same figure."
   },
   "e4.state": {
    "mark": "right",
@@ -27,8 +27,8 @@
    "why": "The page cited is the order in the second case, Docket No. 59220, which quotes the first order's condition and gives its day in a footnote."
   },
   "e7.state": {
-   "mark": "right",
-   "why": "The day of signing is not legible in the page's text; the commission's filing record stamps the order 24 July 2026 (docket 59220, item 69)."
+   "mark": "wrong",
+   "why": "The order of 24 July 2026 does put the same duty on the second data center (260 MW), but it is not the last word: Ensign, which is to run the site, gave notice on 19 October 2026 that it has asked a Travis County district court to review that order and reverse its Conditions 1, 2 and 3, the duty to cut among them (docket 59220, item 75, https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF). The commission had let Ensign's motion for rehearing fall on 31 August 2026 (item 74). No ruling is in the docket as read on 24 December 2026. The state should tell the appeal. The appeal is of the second order; I saw no notice of appeal in the first case's docket, 58881, whose last item is of 11 June 2026."
   }
  }
 }
