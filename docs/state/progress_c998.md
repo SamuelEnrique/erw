@@ -9,7 +9,7 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 
 | Part | What | State |
 |---|---|---|
-| A | The checked store | three gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
+| A | The checked store | four gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, then 159 and 19 of cards with a ladder of 34 startups, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
 | C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; the last pass being gathered |
 | D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; each time new readers and new faults |
@@ -35,3 +35,8 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - Drive C read 4.9 GB free from 12:50 to 12:53 UTC, under the floor of 5, and 8.0 again at 12:54. No agent was started in between. The cause was not found: the landing copies I first suspected had finished hours before.
 - One cell (the first Crusoe order's state) was joined as right at 12:50 from a marks file its reader was still writing; the reader then marked it wrong, since the duty is under appeal. It was written again, marked again and the store rebuilt before the writer began. Marks files are now read when their reader has reported.
 - The proof of version 3 found that the thesis' main table counted one party's delay as put off and the others' as lost. Every party is now counted both ways (`headline_sums.py`).
+- The third three readers found the main fault of three versions, and it was the editor's: the sum gave the plant no value on the day the grid arrives. The last version leads with that question.
+- The seed reader asked whom to meet and whom to pass on. That is advice, which the task bars. In its place each startup has a rung, from "plan" to "runs at a datacenter", set by a primary page and marked by a second reader (`docs/state/c998/ladder.py`). A press report never sets a rung; the row says that the press tells of another step.
+- Five cells were still wrong after the last round of marks (the used turbines of Puerto Rico and its state, a rung, the pause at Monarch, a row's second page). Three were written word for word as the second reader gave them and counted as right for that reason; the turbines' 410 MW were counted again by the editor from the contract's schedule. The pause at Monarch has no primary page and stays out.
+- The store had dated a fact sheet of SpaceXAI by the figures in its file name. Two readers saw it; the store now says that the sheet bears no date.
+- The state's records on two Texas plants did not answer (error 522, on two tries), and Siemens Energy's call papers were left unopened at a second address, because their first had refused the reader.
