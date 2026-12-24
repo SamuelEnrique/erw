@@ -1,4 +1,5 @@
 # Fervo Energy: cash against the whole cost of the megawatts under construction, USD million. A subtraction made here from cited figures; the money already spent on these megawatts is not on a page read, so the gap is an upper bound.
+# Version 4 adds what the balance sheet says of what is already spent: the gap lies between the two bounds.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 line,usd_million,how
 "cash and equivalents, 30 September 2026",1916.5,S202
@@ -7,3 +8,9 @@ line,usd_million,how
 "the same with 66 MW at USD 7,000 and 400 MW at USD 5,500",2662.0,"66 x 7,000 + 400 x 5,500"
 "whole cost less cash, at the mixed cost",745.5,an upper bound: what is already spent on these megawatts is not given
 "federal loan, eligible costs of its first part, if it closes",1750.0,S148
+"property, plant and equipment, net, 30 September 2026",1491.7,S202; construction in progress is inside it
+of it placed in service for the first block,514.3,S202
+"the rest, if all of it is on the 466 MW under construction",977.4,"1,491.7 - 514.3; an assumption: the filing does not split it"
+"whole cost less that, at the mixed cost",1684.6,"2,662.0 - 977.4"
+cash over that,231.9,"1,916.5 - 1,684.6: the other bound"
+supplier commitments under binding contracts,658.7,S202

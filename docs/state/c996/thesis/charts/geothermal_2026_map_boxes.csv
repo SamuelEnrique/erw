@@ -2,10 +2,10 @@
 # The picture of page 3 is drawn from this file.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 segment,companies,of_them_core,first_tier_core_usd_million,first_tier_all_usd_million,with_the_reported_tier_usd_million,share_of_first_tier_percent,incumbents_and_majors_in_the_box,source
-Find the resource,3,2,170.6,170.6,170.6,7.7,"Ormat Technologies, which explores for its own plants",S353
-"Drill, complete and measure",8,4,67.5,89.5,89.5,4.1,Helmerich & Payne and Nabors Industries (rigs); Liberty Energy (fracturing); Vallourec (pipe); Baker Hughes (drilling services),"S201, S212, S332"
-Build and run the wells,12,7,1528.8,1528.8,1624.2,69.2,"Ormat Technologies, with an agreement for up to 1 GW of next-generation power with Oriah Geothermal",S4
-Convert and store,3,2,109.0,129.0,168.0,5.8,Turboden and Baker Hughes (turbines); Ormat Technologies (power units and storage),"S201, S21"
+Find the resource,3,2,170.6,170.6,170.6,7.6,"Ormat Technologies, which explores for its own plants",S353
+"Drill, complete and measure",8,4,67.5,89.5,89.5,4.0,Helmerich & Payne and Nabors Industries (rigs); Liberty Energy (fracturing); Vallourec (pipe); Baker Hughes (drilling services),"S201, S212, S332"
+Build and run the wells,12,7,1528.8,1528.8,1624.2,67.8,"Ormat Technologies, with an agreement for up to 1 GW of next-generation power with Oriah Geothermal",S4
+Convert and store,3,1,109.0,129.0,168.0,5.7,Turboden and Baker Hughes (turbines); Ormat Technologies (power units and storage),"S201, S21"
 Reuse old wells,4,0,0,0,0,0.0,"the oil and gas operators that own the wells: Chord Energy, CNX Resources","S280, S289"
-Minerals beside power,2,0,0,100.0,100.0,4.5,"the plant operators at the Salton Sea, among them CalEnergy Operating",T4
-Heat for buildings,4,0,0,192.9,193.2,8.7,none named on the pages read,
+Minerals beside power,2,0,0,100.0,100.0,4.4,"the plant operators at the Salton Sea, among them CalEnergy Operating",T4
+Heat for buildings,4,0,0,237.9,238.2,10.5,none named on the pages read,

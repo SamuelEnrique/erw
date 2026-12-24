@@ -25,7 +25,7 @@ XGS Energy,Build and run the wells: closed loop,core,33.0,2,2,33.0,0.0,0.0
 Eavor Technologies,Build and run the wells: closed loop,core,40.0,1,1,40.0,0.0,0.0
 Rodatherm Energy,Build and run the wells: closed loop,core,38.0,1,0,38.0,0.0,0.0
 GreenFire Energy,Build and run the wells: closed loop,core,0.0,0,1,0.0,0.0,0.0
-Critical Energy,Convert and store,core,0.0,0,0,0.0,0.0,0.0
+Critical Energy,Convert and store,edge,0.0,0,0,0.0,0.0,0.0
 Sage Geosystems,Convert and store,core,109.0,2,0,109.0,0.0,0.0
 Quidnet Energy,Convert and store,edge,20.0,2,0,20.0,0.0,10.0
 Gradient Geothermal,Reuse old wells,edge,0.0,0,0,0.0,0.0,2.5
@@ -35,6 +35,6 @@ CeraPhi Energy,Reuse old wells,edge,0.0,0,1,0.0,0.0,0.0
 Controlled Thermal Resources,Minerals beside power,edge,100.0,1,0,100.0,0.0,0.0
 EnergySource Minerals,Minerals beside power,edge,0.0,0,0,0.0,0.0,0.0
 Bedrock Energy,Heat for buildings,edge,44.5,3,0,44.5,0.0,0.0
-Dandelion Energy,Heat for buildings,edge,133.4,6,0,0.0,133.4,0.0
+Dandelion Energy,Heat for buildings,edge,173.4,7,0,40.0,133.4,0.0
 Darcy Geothermal,Heat for buildings,edge,15.0,1,0,15.0,0.0,5.0
-Dig Energy,Heat for buildings,edge,0.0,0,0,0.0,0.0,0.0
+Dig Energy,Heat for buildings,edge,5.0,1,0,5.0,0.0,0.0

@@ -1,0 +1,11 @@
+# Purchases of drilling technology companies by two rig contractors, 2017 to 2019, from the buyers' annual reports. None was a geothermal company.
+# usd_million is the sum the filing gives first (cash, total consideration, fair value of stock or initial price); the note says which.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+buyer,company_bought,what_it_made,day,usd_million,note,source
+Helmerich & Payne,MOTIVE Drilling Technologies,a drilling technology company,2017-06-02,74.3,"cash net of closing adjustments, with up to USD 25.0 million more in earnout payments; revenue of USD 3.3 million and a net loss of USD 2.2 million in the rest of the buyer's fiscal year 2017",S376
+Helmerich & Payne,Magnetic Variation Services (MagVAR),not described in the passage read,2017-12-08,47.9,cash net of closing adjustments; restricted stock for managers valued at USD 13.1 million at grant beside it,S377
+Helmerich & Payne,Angus Jamieson Consulting,software-based training and consultancy in wellbore positioning,2018-11-01,3.4,total consideration,S377
+Helmerich & Payne,DrillScan Energy,"drilling engineering software, well engineering services and training",2019-08-21,32.7,"total consideration, USD 17.7 million of it contingent",S377
+Nabors Industries,Robotic Drilling Systems,automated tubular and tool handling equipment,2017-09,50.7,cash,S378
+Nabors Industries,Tesco,"top drives, automated pipe handling equipment and tubular services",2017-12,179.0,"all stock, at fair value; a listed company",S378
+Nabors Industries,PetroMar Technologies,logging-while-drilling downhole tools,2018-10,25.0,"initial price, with payments contingent on later results; developed technology recorded at USD 13.7 million",S378

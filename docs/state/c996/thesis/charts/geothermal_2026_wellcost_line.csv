@@ -1,0 +1,15 @@
+# The cost of one modelled geothermal well by line: Sandia National Laboratories' baseline vertical well to 5,000 m, report of September 2017 [S361]. A modelled well of USD 16,402,507 and 73.5 days, not a drilled one.
+# The lines shown are 92.90% of the well; usd_million is the share times the total.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,share_of_well_cost_percent,kind_of_cost,usd_million
+casing,38.37,material,6.294
+cement,19.86,material,3.258
+contingency,10.15,material,1.665
+drilling time,6.6,time,1.083
+bits,5.22,material,0.856
+tripping,3.78,time,0.62
+logging,2.91,time,0.477
+bottom hole assembly,2.61,material,0.428
+mud,1.62,material,0.266
+cementing time,1.29,time,0.212
+wellhead equipment,0.49,material,0.08

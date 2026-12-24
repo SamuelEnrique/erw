@@ -2,13 +2,13 @@
 # reported_only and also_took_part_in may rest on the reported tier; see geothermal_2026_rounds_investor.csv for the tier of each link.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 investor,rounds_led_or_co_led,by_the_round_page,reported_only,also_took_part_in
-Underground Ventures,2,,Hephae Energy Technology; TerraFerno,Critical Energy
+Underground Ventures,2,,Hephae Energy Technology; TerraFerno,Critical Energy; GA Drilling
 alfa8,2,Ignis Energy,TerraFerno,Hephae Energy Technology
 Baker Hughes,1,GreenFire Energy,,
 Evok Innovations,1,Rodatherm Energy,,
-Founders Fund,1,,Endurance Energy,
 Grantham Foundation,1,GTO Technologies,,Eden GeoPower; Hephae Energy Technology; Rodatherm Energy; TerraFerno
 Helmerich & Payne,1,Eden GeoPower,,GreenFire Energy
 Square One Labs,1,,TerraWave Energy,
 Susquehanna Sustainable Investments,1,,Hephae Energy Technology,TerraFerno
 TechEnergy Ventures,1,Eden GeoPower,,Rodatherm Energy
+TomEnterprise,1,,GA Drilling,

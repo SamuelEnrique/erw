@@ -5,6 +5,7 @@ stage,year,rounds,of_them_counted_with_a_sum,median_usd_million
 seed,2012,1,0,
 seed,2016,1,0,
 seed,2023,1,1,12.0
+seed,2025,1,1,5.0
 seed,2026,2,2,13.5
 Series A,2022,3,1,12.0
 Series A,2024,1,1,21.0
@@ -15,6 +16,7 @@ Series B,2020,1,1,10.0
 Series B,2024,1,1,30.0
 Series B,2026,4,2,116.0
 Series B,undated,2,2,21.7
+Series C,2024,1,1,40.0
 Series C,2026,1,1,115.0
 Series C,undated,1,1,140.8
 Series D and later,2024,1,1,368.3

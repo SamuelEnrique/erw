@@ -5,7 +5,7 @@ segment,companies,of_them_core,usd_to_2020,usd_2021,usd_2022,usd_2023,usd_2024,u
 Find the resource,3,2,0,0,12.0,0,30.0,13.6,115.0,0,170.6
 "Drill, complete and measure",8,4,0,0,8.0,12.0,8.0,0,36.2,25.3,89.5
 Build and run the wells,12,7,6.0,78.3,190.2,0,409.3,513.0,314.3,17.7,1528.8
-Convert and store,3,2,10.0,12.0,0,0,10.0,0,97.0,0,129.0
+Convert and store,3,1,10.0,12.0,0,0,10.0,0,97.0,0,129.0
 Reuse old wells,4,0,0,0,0,0,0,0,0,0,0.0
 Minerals beside power,2,0,0,0,0,100.0,0,0,0,0,100.0
-Heat for buildings,4,0,32.7,31.0,69.7,8.5,0,12.0,24.0,15.0,192.9
+Heat for buildings,4,0,32.7,31.0,69.7,8.5,40.0,17.0,24.0,15.0,237.9
