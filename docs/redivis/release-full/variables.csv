@@ -14615,7 +14615,7 @@ spp_as_quantities,quantity_mw_dam_uncup,series variable,MW of the uncertainty pr
 spp_curtailment_daily,entity,column,"The thing observed (a price node, a balancing authority, a plant, a country, a station)",none,,"Here: The balancing authority area: spp:SPP, or spp:SWPW (SPP's western area, in the files since SPP's western expansion); older files with no area column are SPP's. Type: text. values: spp:SPP, spp:SWPW (read 2026-11-20)."
 spp_curtailment_daily,variable,column,"What was measured (a price, a load, a count), in snake_case",none,,Type: text. values: see the table's variables (read 2026-11-20).
 spp_curtailment_daily,ts_utc,column,"The time of the observation, in UTC",none,,"Type: utc time. earliest 2014-03-01T00:00:00Z, latest 2026-11-15T00:00:00Z; 4642 distinct values (read 2026-11-20)."
-spp_curtailment_daily,value,column,"The number observed, in the row's unit",the row's unit column,,"Unit: the row's unit column. Type: number. lowest 0.0, highest 225848.743; more than 5000 distinct values (read 2026-11-20)."
+spp_curtailment_daily,value,column,"The number observed, in the row's unit",the row's unit column,,"Unit: the row's unit column. Type: number. lowest 0.0, highest 192243.262; more than 5000 distinct values (read 2026-11-20)."
 spp_curtailment_daily,unit,column,The unit of the row's value,none,,Type: text. values: MWh (read 2026-11-20).
 spp_curtailment_daily,freq,column,How long the interval of the row is,none,,Type: text. values: P1D (read 2026-11-20).
 spp_curtailment_daily,geo,column,"Where the thing is, as an ISO 3166-2 code (US-TX)",none,,Here: Not filled: no cell holds a value. Type: empty. no cell holds a value (read 2026-11-20).
@@ -14625,13 +14625,13 @@ spp_curtailment_daily,source,column,"The publisher and its report or product, as
 spp_curtailment_daily,source_url,column,The address of the exact document the row was read from,none,,"Type: text. for example https://portal.spp.org/file-browser-api/download/ver-curtailments?path=/2014/2014.zip, https://portal.spp.org/file-browser-api/download/ver-curtailments?path=/2015/2015.zip, https://portal.spp.org/file-browser-api/download/ver-curtailments?path=/2016/2016.zip; 695 distinct values (read 2026-11-20)."
 spp_curtailment_daily,retrieved_at,column,"When the ERW fetched the document, in UTC",none,,"Type: utc time. earliest 2026-09-27T08:42:33Z, latest 2026-11-16T14:50:06Z; 32 distinct values (read 2026-11-20)."
 spp_curtailment_daily,vintage,column,"When the publisher published the document the value came from, in UTC",none,,Here: Not filled: no cell holds a value. Type: empty. no cell holds a value (read 2026-11-20).
-spp_curtailment_daily,curtailed_solar_economic_mwh,series variable,"Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh",MWh,4899,
+spp_curtailment_daily,curtailed_solar_economic_mwh,series variable,"Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh",MWh,4899,
 spp_curtailment_daily,curtailed_solar_manual_mwh,series variable,"Solar energy curtailed by manual operator instruction in the day, MWh",MWh,4899,
-spp_curtailment_daily,curtailed_solar_mwh,series variable,"Solar energy curtailed in the day, the sum of redispatch, manual and economic, MWh",MWh,4899,
+spp_curtailment_daily,curtailed_solar_mwh,series variable,"Solar energy curtailed in the day, redispatch plus manual, MWh",MWh,4899,
 spp_curtailment_daily,curtailed_solar_redispatch_mwh,series variable,"Solar energy curtailed by redispatch (congestion) in the day, MWh (5-minute MW x 5/60, summed)",MWh,4899,
-spp_curtailment_daily,curtailed_wind_economic_mwh,series variable,"Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh",MWh,4899,
+spp_curtailment_daily,curtailed_wind_economic_mwh,series variable,"Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh",MWh,4899,
 spp_curtailment_daily,curtailed_wind_manual_mwh,series variable,"Wind energy curtailed by manual operator instruction in the day, MWh",MWh,4899,
-spp_curtailment_daily,curtailed_wind_mwh,series variable,"Wind energy curtailed in the day, the sum of redispatch, manual and economic, MWh",MWh,4899,
+spp_curtailment_daily,curtailed_wind_mwh,series variable,"Wind energy curtailed in the day, redispatch plus manual, MWh",MWh,4899,
 spp_curtailment_daily,curtailed_wind_redispatch_mwh,series variable,"Wind energy curtailed by redispatch (congestion) in the day, MWh (5-minute MW x 5/60, summed)",MWh,4899,
 spp_dam_cleared_energy,entity,column,"The thing observed (a price node, a balancing authority, a plant, a country, a station)",none,,"Here: spp:SPP, or spp:SWPW from 1 April 2026 when the file names two areas; before it one row an hour, written as spp:SPP. SPP's file does not spell out SWPW, which EIA's 930 reference tables name the Southwest Power Pool West Balancing Authority Area, active from 1 April 2026 (EIA930_Reference_Tables.xlsx sheet BAs, saved under warehouse/raw/eia930_reference, read 2026-11-20). Type: text. values: spp:SPP, spp:SWPW (read 2026-11-20)."
 spp_dam_cleared_energy,variable,column,"What was measured (a price, a load, a count), in snake_case",none,,Type: text. values: see the table's variables (read 2026-11-20).
