@@ -22,10 +22,13 @@ The question for all three: **would you pay for this, and what is missing?**
    `C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe C:/Users/Shared/Documents/erw-c998/warehouse/thesis/read_page.py URL`, whose refusals stand). Spend them on: the
    first page's findings; the startups' status, latest round and founders; the year's largest orders; anything called unknown, not given or the only one; and the events of the last 90
    days a person in your seat would know. Never pitchbook.com, crunchbase.com or a seller of market reports. Never misoenergy.org or scc.virginia.gov.
+   **Closed hosts.** The hosts in `C:/Users/Shared/Documents/erw-c998/docs/state/c998/closed_hosts.txt` bar automated readers in their terms of use, and so do prnewswire.com, businesswire.com, globenewswire.com,
+   substack.com, latitudemedia.com, datacenterdynamics.com, utilitydive.com, thenextweb.com and thinkgeoenergy.com. Read that list first. Open nothing on them, by any tool: read pages only with `read_page.py`, never with
+   a web fetch tool or a browser. What a search result shows of such a page you may use to doubt or confirm a claim; name it "by a search result, not opened".
 3. Redo four sums of your own choice.
 
 A dash in the startups' table means the company's own pages do not give that fact: that is the report's rule, not a fault, unless its own page does give it. The rounds only the press prices
-are told without a sum on purpose. A table of values stands in for its chart: judge whether the chart would earn its place.
+are told without a sum on purpose. So is a fact that stands only on a page the report may not open: say what you miss all the same, and score the report as it reaches you. A table of values stands in for its chart: judge whether the chart would earn its place.
 
 ## The verdict file
 
