@@ -1,0 +1,22 @@
+{
+ "by": "second reader, aipower 2p",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "It is a definition for the state's electric rules (section 25.5, item 42, J, i), and the page limits it to 'a person not otherwise an electric utility'. It says nothing of a datacenter or of a third party's plant."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The commission's own page lists the version in force since 1 January 2026 (01/01/26) as the current one on 24 December 2026: https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.5/"
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page says 'and/or': a unit may do both. The permit itself (effective 30 January 2025) sets the same two uses as its applicability and names no other: https://www.tceq.texas.gov/downloads/permitting/air/nsr/combustion/ngegu-standard-permit.pdf . That it is silent on a neighbor is not a ruling that such a sale is shut out."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The page stands today and links the permit of 30 January 2025; no later version is shown on it."
+  }
+ }
+}

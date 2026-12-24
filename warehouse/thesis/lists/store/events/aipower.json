@@ -450,6 +450,104 @@
    }
   },
   {
+   "date": "2026-12-24",
+   "what": "Texas does not count as an electric utility a person who supplies power only to itself, its employees or its tenants, as part of the job or the tenancy, if the power is not resold to or used by others.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; 16 TAC 25.5",
+   "sources": [
+    {
+     "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf",
+     "title": "Rule 25.5, definitions",
+     "page_age": "",
+     "passages": [
+      "a person not otherwise an electric utility who: (i) furnishes an electric service or commodity only to itself, its employees, or its tenants as an incident of employment or tenancy, if that service or commodity is not resold to or used by others"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 2p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": true,
+   "read": "2026-12-24",
+   "said": "a person not otherwise an electric utility who: (i) furnishes an electric service or commodity only to itself, its employees, or its tenants as an incident of employment or tenancy, if that service or commodity is not resold to or used by others",
+   "checked": {
+    "by": "second reader, aipower 2p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Texas does not count as an electric utility a person who supplies power only to itself, its employees or its tenants, as part of the job or the tenancy, if the power is not resold to or used by others.",
+    "pages": [
+     "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf"
+    ],
+    "said": "a person not otherwise an electric utility who: (i) furnishes an electric service or commodity only to itself, its employees, or its tenants as an incident of employment or tenancy, if that service or commodity is not resold to or used by others",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 2p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "what": "The Texas air agency's page on its standard permit for natural gas generating units, which covers spark-ignited engines, first asks whether the unit makes power for use by its owner or operator, or to be sold to the grid; it does not name a sale to a neighbor.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Texas Commission on Environmental Quality",
+   "sources": [
+    {
+     "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+     "title": "Air Quality Standard Permit for Natural Gas Electric Generating Units",
+     "page_age": "",
+     "passages": [
+      "Does your electric generating unit generate electricity for use by the owner or operator and/or to be sold to the electric grid? ... Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-24",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, aipower 2p",
+      "day": "2026-12-24"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-24",
+   "law": true,
+   "read": "2026-12-24",
+   "said": "Does your electric generating unit generate electricity for use by the owner or operator and/or to be sold to the electric grid? ... Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?",
+   "checked": {
+    "by": "second reader, aipower 2p",
+    "day": "2026-12-24"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "The Texas air agency's page on its standard permit for natural gas generating units, which covers spark-ignited engines, first asks whether the unit makes power for use by its owner or operator, or to be sold to the grid; it does not name a sale to a neighbor.",
+    "pages": [
+     "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp"
+    ],
+    "said": "Does your electric generating unit generate electricity for use by the owner or operator and/or to be sold to the electric grid? ... Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?",
+    "publisher": "Texas Commission on Environmental Quality",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower 2p",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
    "date": "2026-12-22",
    "what": "PowerCell signed a definitive collaboration agreement with Bosch on fuel cells for stationary power, data centers among the uses; Bosch gets more licence rights, for about SEK 56.5 million that PowerCell books in the fourth quarter of 2026.",
    "kind": "agreement with a buyer or a supplier",

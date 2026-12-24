@@ -1,0 +1,31 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-24: Texas does not count as an electric utility a person who supplies power only to itself, its employees or its tenants, as part of the job or the tenancy, if the power is not resold to or used by others.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf",
+   "said": "a person not otherwise an electric utility who: (i) furnishes an electric service or commodity only to itself, its employees, or its tenants as an incident of employment or tenancy, if that service or commodity is not resold to or used by others"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Texas does not count as an electric utility a person who supplies power only to itself, its employees or its tenants, as part of the job or the tenancy, if the power is not resold to or used by others.\" is done, and nothing later changed it: Texas does not count as an electric utility a person who supplies power only to itself, its employees or its tenants, as part of the job or the tenancy, if the power is not resold to or used by others.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf",
+   "said": "a person not otherwise an electric utility who: (i) furnishes an electric service or commodity only to itself, its employees, or its tenants as an incident of employment or tenancy, if that service or commodity is not resold to or used by others"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-24: The Texas air agency's page on its standard permit for natural gas generating units, which covers spark-ignited engines, first asks whether the unit makes power for use by its owner or operator, or to be sold to the grid; it does not name a sale to a neighbor.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+   "said": "Does your electric generating unit generate electricity for use by the owner or operator and/or to be sold to the electric grid? ... Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Texas air agency's page on its standard permit for natural gas generating units, which covers spark-ignited engines, first asks whether the unit makes power for use by its owner or operator, or to be sold to the grid; it does not name a sale to a neighbor.\" is done, and nothing later changed it: The Texas air agency's page on its standard permit for natural gas generating units, which covers spark-ignited engines, first asks whether the unit makes power for use by its owner or operator, or to be sold to the grid; it does not name a sale to a neighbor.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+   "said": "Does your electric generating unit generate electricity for use by the owner or operator and/or to be sold to the electric grid? ... Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?"
+  }
+ ]
+}
