@@ -27,10 +27,10 @@ const Co = ({ n }: { n: string }) => <a href={`#${slug(n)}`}>{n}</a>;
 const headOf = (w: G, k: string) => (w as unknown as Record<string, { head: string }>)[k].head;
 
 /** the three shares of the niche that are one company, for the first page and for the tool's own front page */
-export function OneCompany({ w }: { w: G }) {
+export function OneCompany({ w, slim }: { w: G; slim?: boolean }) {
   const n = w.niche, inYear = data.capital_category.filter((q) => q.in_niche_total === "yes"), held = data.contracts_buyers.filter((q) => q.in_niche_sum === "yes"), fervo = (q: { who?: string; seller?: string }) => (q.who ?? q.seller ?? "").startsWith("Fervo");
   const nums = [[board("venture equity"), board("of it Fervo")], [sum(inYear.map((q) => q.usd_million)), sum(inYear.filter(fervo).map((q) => q.usd_million))], [sum(held.map((q) => q.mw)), sum(held.filter(fervo).map((q) => q.mw))]];
-  return <OneOf name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) }))} />;
+  return <OneOf slim={slim} name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) }))} />;
 }
 export function Niche({ w }: P) {
   const n = w.niche;

@@ -23,7 +23,7 @@ const JOIN = String.fromCharCode(0x2060);   // holds a mark to the word before i
 /** The marks after a claim: a dagger for a figure worked out, one or two sources as links, more as a count that opens them
  * all (PaperShell). */
 function Marks({ ids, base }: { ids: string[]; base?: string }) {
-  const src = ids.filter((i) => /^[ST]\d+$/.test(i));
+  const src = ids.filter((i) => /^[ST]\d+$/.test(i)).sort((x, y) => x.charCodeAt(0) - y.charCodeAt(0) || Number(x.slice(1)) - Number(y.slice(1)));
   return (
     <span className="mark" data-marks="1">{JOIN}
       {ids.includes("a") ? <span data-src="a">†<span className="sr"> worked out from cited figures</span></span> : null}
@@ -96,7 +96,7 @@ export function Income({ rows }: { rows: { name: string; v: number; say: string 
     ); })}</div>;
 }
 
-const PART: Record<string, CSSProperties> = { grey: { background: "var(--grey)" }, ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
+const PART: Record<string, CSSProperties> = { grey: { background: "var(--grey)" }, ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-ink": { background: "#FFFFFF", border: "1.5px solid var(--ink)", borderLeft: 0 }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
 /** One bar cut in parts, each named under itself; on a phone, in a list under the bar. */
 export function Split({ parts, name = "split", base }: { base?: string; parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
   const all = parts.reduce((a, p) => a + p.value, 0), w = (v: number) => `${(100 * v) / all}%`;
@@ -104,7 +104,7 @@ export function Split({ parts, name = "split", base }: { base?: string; parts: {
     <div>
       <div className="split" data-scale={name}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && !p.color.startsWith("open") ? { borderLeft: "2px solid #FFFFFF" } : null) }} />)}</div>
       <div className="split-under">{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} base={base} /></p>)}</div>
-      <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? "1.5px solid var(--cardinal)" : undefined }} /><b>{p.name}</b><span><FigT s={p.says} base={base} /></span></p>)}</div>
+      <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? `1.5px solid var(--${p.color.slice(5)})` : undefined }} /><b>{p.name}</b><span><FigT s={p.says} base={base} /></span></p>)}</div>
     </div>
   );
 }

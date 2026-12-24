@@ -12,15 +12,15 @@ const n0 = (v: number) => v.toLocaleString("en-US"), n1 = (v: number) => v.toLoc
 function wrap(s: string, n: number): string[] { const out: string[] = []; for (const w of s.split(" ")) { const l = out[out.length - 1]; if (l !== undefined && l.length + 1 + w.length <= n) out[out.length - 1] = `${l} ${w}`; else out.push(w); } return out; }
 
 /* ---- one company's part of the niche: three sums, each drawn the full width, his part in red */
-export function OneOf({ rows, name, rest }: { name: string; rest: string; rows: { title: string; unit: string; all: number; one: number; runs?: number; says?: string }[] }) {
-  const [box, W] = useWidth<HTMLDivElement>(820), small = W < 620, h = small ? 54 : 76, line = h + (small ? 62 : 52);
+export function OneOf({ rows, name, rest, slim }: { slim?: boolean; name: string; rest: string; rows: { title: string; unit: string; all: number; one: number; runs?: number; says?: string }[] }) {
+  const [box, W] = useWidth<HTMLDivElement>(820), small = W < 620, h = slim ? 44 : small ? 54 : 76, line = h + (small ? 62 : 52);
   const say = (v: number) => (v % 1 ? n1(v) : n0(v));
   return (
     <div ref={box}><svg width={W} height={rows.length * line} role="img" aria-label={rows.map((r) => `${r.title}, ${r.unit}: ${name} ${say(r.one)} of ${say(r.all)}`).join("; ")}>
       {rows.map((r, i) => { const y = i * line + (small ? 38 : 24), w = (W * r.one) / r.all; return <g key={r.title}>
         <text x={0} y={i * line + 14} className="b" style={{ fontSize: 14 }}>{r.title}</text><text x={small ? 0 : W} y={i * line + (small ? 31 : 14)} textAnchor={small ? "start" : "end"} className="g">{r.unit.startsWith("USD") ? <>USD <tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> million</> : <><tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> {r.unit}</>}</text>
-        {r.runs ? <><rect x={0.8} y={y + 0.8} width={w - 2.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" /><rect x={0} y={y} width={(W * r.runs) / r.all} height={h} fill={RED} /></> : <rect x={0} y={y} width={w - 1} height={h} fill={RED} />}<rect x={w + 1} y={y} width={W - w - 1} height={h} fill={PALE} />
-        <text x={12 + (r.runs ? (W * r.runs) / r.all : 0)} y={y + h / 2 + (small ? 10 : 14)} className="n" style={{ fill: r.runs ? RED : "#fff", fontSize: small ? 30 : 42, letterSpacing: "-0.04em" }}>{((100 * r.one) / r.all).toFixed(1)}%</text>
+        {r.runs ? <><rect x={0.8} y={y + 0.8} width={w - 2.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" /><rect x={0} y={y} width={(W * r.runs) / r.all} height={h} fill={INK} /></> : <rect x={0} y={y} width={w - 1} height={h} fill={RED} />}<rect x={w + 1} y={y} width={W - w - 1} height={h} fill={PALE} />
+        <text x={12 + (r.runs ? (W * r.runs) / r.all : 0)} y={y + h / 2 + (small || slim ? 10 : 14)} className="n" style={{ fill: r.runs ? RED : "#fff", fontSize: small || slim ? 30 : 42, letterSpacing: "-0.04em" }}>{((100 * r.one) / r.all).toFixed(1)}%</text>
         <text x={w - 10} y={y + h - 11} textAnchor="end" style={{ fill: r.runs ? RED : "#fff" }}>{small ? "" : `${name} `}<tspan className="n">{say(r.one)}</tspan>{r.runs ? r.says : ""}</text>
         {W - w > 118 ? <text x={w + 11} y={y + h - 11}>{rest}</text> : null}</g>; })}
     </svg></div>

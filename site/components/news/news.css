@@ -480,3 +480,17 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .bar[data-dash] { background: none; box-shadow: none; border: 1.5px dashed var(--ink); } .np .bar[data-dash][data-c="open-cardinal"] { border-color: var(--cardinal); } .np .contracts .bar { position: relative; } .np .contracts .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink); }
 .np .co-card .facts { display: flex; flex-wrap: wrap; gap: 0 26px; border-top: 1px solid var(--hair); padding-top: 7px; } .np .co-card .facts > div { display: block; border: 0; padding: 0; font-size: 13px; } .np .co-card .facts dt { font-weight: 400; color: var(--grey); }
 @media (max-width: 899px) { .np .front > div > p { order: 1; } .np .belief.four:not(.heads) { padding: 20px 0 16px; } .np .glance tr { grid-template-columns: minmax(0, 1fr) auto; } .np .glance td.fig:nth-child(4):not(:empty) { display: block; grid-row: 1; grid-column: 2; } .np .glance td:nth-child(2) { grid-row: 2; grid-column: 1 / -1; text-align: left; } }
+
+/* the landing page, fourth draft */
+.np .steps-key { display: flex; gap: 20px; font-size: 13px; margin-top: 8px; } .np .steps-key i { display: inline-block; width: 11px; height: 11px; margin-right: 7px; background: var(--ink); } .np .steps-key i[data-c="open"] { background: none; box-shadow: inset 0 0 0 1.5px var(--cardinal); }
+.np .due b { color: var(--ink); } .np .its-row { table-layout: fixed; }
+.np .trail { border-left: 0; box-shadow: inset 2px 0 0 var(--cardinal); } .np .leg { padding-left: 0; } .np .leg > :first-child { padding-left: 24px; }
+.np .tale[data-wide="12"] .six { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 40px; } .np .tale[data-wide="12"] .six li { grid-template-columns: 24px minmax(0, 1fr); padding: 12px 0 16px; align-content: start; } .np .tale .six li::before { color: var(--grey); font-size: 20px; line-height: 1.24; }
+.np .six .claim { font-size: 20px; line-height: 1.24; font-weight: 600; text-wrap: balance; } .np .six dl { margin: 10px 0 0; grid-column: 1 / -1; font-family: var(--font-sans); font-size: 14px; line-height: 1.48; } .np .six dl > div { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 0; padding: 6px 0; border-top: 1px solid var(--hair); } .np .six dt { font-weight: 600; } .np .six dd { margin: 0; }
+.np .heads p .its-name { display: block; font-size: 14px; font-weight: 600; color: var(--cardinal); margin-bottom: 3px; }
+.np .done { list-style: none; margin: 0 0 26px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); } .np .done li { padding: 12px 0 14px; } .np .done a { font-family: var(--font-serif); font-size: 24px; line-height: 1.2; font-weight: 640; display: block; text-decoration-color: var(--cardinal); } .np .done span { font-size: 13px; color: var(--grey); display: block; margin-top: 4px; }
+@media (max-width: 899px) {
+  .np .leg > :first-child { padding-left: 0; } .np .leg { padding-left: 18px; } .np .tale[data-wide="12"] .six { display: block; } .np .done { display: block; } .np .done li + li { border-top: 1px solid var(--hair); }
+  .np .front { row-gap: 0; } .np .front .deck { margin: 0 0 14px; } .np .front > div > p:has(.open) { margin-top: 6px !important; } .np .front > div > p.note { margin: 10px 0 26px !important; }
+}
+.np .six dd, .np .due li { text-wrap: pretty; }

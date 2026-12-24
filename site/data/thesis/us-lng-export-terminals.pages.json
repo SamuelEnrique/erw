@@ -369,7 +369,7 @@
    "source": "Source: NextDecade, third quarter of 2026 [S25]; our sums [a].",
    "cost": "What the five trains cost",
    "fees": "What the contracts pay",
-   "cross": "In the eleventh year the fees equal the cost †",
+   "cross": "In the eleventh year the fees equal the cost †. The paler years come after it",
    "v": {
     "cost": 31.4,
     "fee": 3,
@@ -397,19 +397,19 @@
      "name": "Loans, 68%",
      "value": 16.55,
      "says": "16.55 [a]",
-     "color": "ink"
+     "color": "cardinal"
     },
     {
      "name": "Owners, published",
      "value": 2.61,
      "says": "2.61 [a]",
-     "color": "cardinal"
+     "color": "ink"
     },
     {
      "name": "Owners, not broken down",
      "value": 5.34,
      "says": "5.34 [a]",
-     "color": "open-cardinal"
+     "color": "open-ink"
     }
    ]
   },
@@ -430,7 +430,7 @@
       4
      ],
      "sum": "25.15",
-     "color": "ink"
+     "color": "cardinal"
     },
     {
      "name": "Notes and term loans, most to repay older debt",
@@ -464,7 +464,7 @@
       19
      ],
      "sum": "2.61",
-     "color": "cardinal"
+     "color": "ink"
     },
     {
      "name": "Agreed or arranged, not closed",

@@ -4,7 +4,7 @@
 // the page's own argument, so no two are the same kind of drawing.
 import { useWidth } from "@/components/svgchart";
 
-const INK = "var(--ink)", RED = "var(--cardinal)", HALO = { paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 } as const;
+const INK = "var(--ink)", RED = "var(--cardinal)";
 
 /** What the country can make, year by year, if everything being built is built: today's part under each year's. */
 export function Steps({ today, years, words }: { today: number; years: { year: number; v: number }[]; words: { today: string; built: string } }) {
@@ -15,12 +15,12 @@ export function Steps({ today, years, words }: { today: number; years: { year: n
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`Bcf/d. ${cols.map((c) => `${c.name} ${c.to.toFixed(2)}`).join("; ")}`}>
       {cols.map((c, i) => { const x = i * (w + gap); return (
         <g key={c.name}>
-          <rect x={x} y={Y(today)} width={w} height={Y(0) - Y(today)} fill={INK} data-v={today} />{i ? <rect x={x} y={Y(c.to)} width={w} height={Y(today) - Y(c.to) - 2} fill={RED} /> : null}
+          <rect x={x} y={Y(today)} width={w} height={Y(0) - Y(today)} fill={INK} data-v={today} />{i ? <rect x={x + 0.8} y={Y(c.to) + 0.8} width={w - 1.6} height={Y(today) - Y(c.to) - 0.8} fill="#fff" stroke={RED} strokeWidth="1.6" /> : null}
           <text x={x + w / 2} y={Y(c.to) - 7} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 14 }}>{c.to.toFixed(2)}</text>
           <text x={x + w / 2} y={H - 7} textAnchor="middle" className="g">{c.name}</text>
         </g>); })}
-      {small ? <text x={9} y={Y(0) - 10} style={{ fill: "#fff" }}>{words.today}</text> : [words.today.replace(/ or .*/, " or"), words.today.replace(/.* or /, "")].map((l, i) => <text key={l} x={9} y={Y(today) + 21 + i * 16} style={{ fill: "#fff" }}>{l}</text>)}
-      <text x={w + gap} y={Y(cols[1].to) - (small ? 24 : 30)} className="b" style={{ fill: RED, ...HALO }}>{words.built}</text>
-    </svg></div>
+      {small ? null : [words.today.replace(/ or .*/, " or"), words.today.replace(/.* or /, "")].map((l, i) => <text key={l} x={9} y={Y(today) + 21 + i * 16} style={{ fill: "#fff" }}>{l}</text>)}
+      {small ? null : <text x={W - w + 10} y={Y(top) + 22} style={{ fill: RED }}><tspan className="n">{(top - today).toFixed(2)}</tspan><tspan x={W - w + 10} dy="17">{words.built.charAt(0).toLowerCase() + words.built.slice(1)}</tspan></text>}
+    </svg>{small ? <p className="steps-key"><span><i data-c="ink" />{words.today}</span><span><i data-c="open" />{words.built}</span></p> : null}</div>
   );
 }

@@ -143,3 +143,22 @@ The three worst, and what was done (stills after: `stills/landing/pass3.jpg`):
 Also mended: the page of what is not known names four questions with their dates; a finding that repeated the first chart is gone;
 the six beliefs run the width of the page; the counts of sources add up; on a phone the sentence that says what this is comes
 before the button; the page is about a tenth shorter.
+
+## The landing page, pass 3
+
+Scores: venture partner 7 of 10; design director 7.5 at the desk and 6.5 on a phone; machine-made reader 7 (`readers/b3_*.md`).
+
+The three worst, and what was done (stills after: `stills/landing/pass4.jpg`):
+
+1. **What is being built was drawn as if it ran, and on a phone a label ran across three bars.** It is an outline now, with its own
+   figure, 17.65, inside the last bar; the phone has a key.
+2. **The niche list read as generated.** The two theses that exist stand first, above an index in the order of the alphabet, and a
+   niche that stood twice under two names stands once. Many entries are software: the list is the tool's own (`site/lib/thesis/niche.ts`)
+   and is for Samuel.
+3. **The beliefs had no evidence, though the headline says the record cuts both ways.** Each now has one line for and one against, from
+   the thesis, with its sources.
+
+Also mended: the lenders are in cardinal because the headline is about them, here and on the thesis's own page; the sources of a
+line stand in order; the page says why the numbers run past the count; 18.78 is said twice, not three times; the two rows line up; the
+draft's bars are lighter than the finished thesis's; a phone's first screen reaches the chart. Left for Samuel: how a visitor asks for
+a thesis, and who signs the page.

@@ -174,7 +174,6 @@ export function Gap({ dock, home, europe, asia, gapWord, closes, events = [] }: 
         <text x={X(last) + (small ? 7 : -9)} y={mid - (small ? 22 : 30)} textAnchor={small ? "start" : "end"} className="s" style={{ fontSize: small ? 13.5 : 18, fontWeight: 640 }}>{gapWord}</text>
         <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 1 : 2)} textAnchor={small ? "start" : "end"} className="n" style={{ fontSize: small ? 21 : 30, fill: RED }}>{(europe[last].v! - dock[last].v!).toFixed(2)}</text>
         <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 19 : 23)} textAnchor={small ? "start" : "end"} ><Mixed s={`${europe[last].say} less ${dock[last].say}`} /></text>
-        <circle cx={X(1)} cy={Y(europe[1].v!)} r="4" fill={RED} /><text x={X(1) - 4} y={Y(europe[1].v!) - 14} textAnchor="end" style={{ fill: RED, ...HALO }}>{small ? "" : "Europe "}<tspan className="n">{europe[1].say}</tspan></text>
         {S.map((s, k) => { const i = ends[k], q = s.p[i], x = k === 2 ? X(i) + 10 : W - R + 10, y = k === 2 ? Y(q.v!) + 5 : want[k] + 4.5; return <g key={s.name}><circle cx={X(i)} cy={Y(q.v!)} r={s.w > 2 ? 4 : 2.5} fill={s.c} />
           <text x={x} y={y} className={s.w > 2 ? "b" : ""} style={{ fill: s.c === QUIET ? GREY : s.c }}>{s.name} <tspan className="n" style={{ fontWeight: 400 }}>{q.say}</tspan></text></g>; })}
       </svg>

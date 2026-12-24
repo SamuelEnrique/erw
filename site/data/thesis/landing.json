@@ -5,7 +5,6 @@
  "sample": {
   "open": "Open the thesis",
   "from": "From the thesis's page on the trends",
-  "says": "Read here, in the browser.",
   "second": "In draft, 24 December 2026"
  },
  "contents": {
@@ -19,10 +18,11 @@
    "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; our sums [a]."
   },
   "capital": {
-   "unit": "USD billion, three projects"
+   "unit": "USD billion: Commonwealth, Delfin's first vessel and the Sabine Pass expansion"
   },
   "unit": {
-   "unit": "Rio Grande, USD billion, before running costs, interest and tax"
+   "head": "Rio Grande's contracts add up to its cost in the eleventh year",
+   "unit": "USD billion, before running costs, interest and tax"
   },
   "unknown": {
    "first": [
@@ -36,14 +36,21 @@
   "companies": {
    "unit": "Share of US LNG exports, January to September 2026"
   },
-  "dagger": "† worked out by us. The sum and its inputs are in the thesis, one press away."
+  "dagger": "† worked out by us, from inputs the thesis shows.",
+  "believe": {
+   "for": "For",
+   "against": "Against"
+  }
  },
  "niches": {
   "kicker": "The niches",
-  "head": "One thesis is finished and one is in draft. These are the niches on offer",
-  "deck": "A niche is a part of the energy system small enough for one thesis to cover. A whole sector is refused, because a thesis on all of solar says nothing about any part of it. The tool is not open to visitors yet.",
+  "head": "What it can be asked for",
+  "deck": "A niche is a part of the energy system small enough for one thesis to cover. The tool refuses a whole sector, because a thesis on all of solar says nothing about any part of it. The tool is not open to visitors yet.",
   "written": "Finished",
-  "draft": "Draft"
+  "draft": "In draft",
+  "twice": [
+   "AI software that maps hidden geothermal resources"
+  ]
  },
  "not": {
   "kicker": "Before you rely on it",
@@ -62,22 +69,23 @@
    ],
    [
     "Who is behind it",
-    "The Energy Research Warehouse, a public record of US energy prices, flows, projects, deals and policy. The tables a thesis draws on are the warehouse's own."
+    "The Energy Research Warehouse, a public record of US energy prices, flows, projects, deals and policy. The tables a thesis draws on are the warehouse's copies of public ones, and each names its publisher."
    ]
-  ]
+  ],
+  "numbers": "A source keeps the number it was first given, so the numbers run past the count where one was dropped."
  },
  "desk": {
   "kicker": "For the internal view",
   "head": "Ask for a report"
  },
  "front": {
-  "title": "In September gas cost 25.49 in Europe. A cargo left Sabine Pass at 6.71",
-  "unit": "USD per MMBtu, monthly averages of 2026. The gap is before the cost of the voyage and is not a plant's profit. EIA's declared prices end in September."
+  "title": "In September gas cost USD 25.49 in Europe. A cargo left Sabine Pass at USD 6.71",
+  "unit": "Per MMBtu, monthly averages of 2026. The gap is before the cost of the voyage and is not a plant's profit. EIA's declared prices end in September."
  },
  "trail": {
   "kicker": "How every figure is traced",
-  "head": "followed back to the two rows it came from",
-  "deck": "The gap is 25.49 less 6.71. Each of the two was read on a public page, and the thesis keeps its address. A figure worked out here keeps its sum.",
+  "head": "The gap, followed back to the two rows it came from",
+  "deck": "Each of the two prices was read on a public page, and the thesis keeps its address. A figure worked out here is shown with its sum.",
   "is": "USD per MMBtu, the gap in September",
   "europe": {
    "name": "Gas in Europe, September 2026",
@@ -99,14 +107,15 @@
  "end": "US LNG export terminals",
  "second": {
   "head": "In draft: next-generation geothermal",
-  "state": "Its facts are still being checked, so read its figures as provisional. It is here because it is a venture niche: young companies, priced rounds and one listing.",
+  "state": "Its facts are still being checked, so read its figures as provisional. The companies here are young, most of them privately held, and one listed this year.",
   "names": {
    "startups": "The startups",
    "cost": "The cost",
    "capital": "The capital",
    "investors": "The investors"
   },
-  "open": "Open the draft"
+  "open": "Open the draft",
+  "one": "Fervo Energy is more than half of the niche on all three counts"
  },
  "not_advice": "It does not tell you to invest."
 }
