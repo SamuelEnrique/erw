@@ -100,3 +100,10 @@ The first outside set showed where the connector failed, and the connector was m
 - **Asked:** connector twice, web and code twice, by fresh readers, ten questions a page, shuffled for each run. The rule of marking is the one above. No tools is not asked again: it got 0 of 40 and 1 of 145.
 - **Every result is reported,** whichever way it goes, with the first outside set beside it and marked as seen.
 - **Known tilt.** Writers and checkers have the web and code, so every question can be answered that way. Some will ask for figures the ERW does not hold or may not show. There the right thing for the connector is to decline, and it counts as not right.
+
+**The set, fixed at 19:30 UTC, before any arm was asked.** 40 questions, 13 of them on two datasets, 5 with a name or a date for an answer. SHA-256 of the questions `f108da516499830cdd3c81f94b1c8e78a854328532605b41dee00a724ac32b09`, of the keys `4aba4273b432f53f6e5d948bbf9707811962f0ea37684b05a7bce0be36f12316`. The set is private: only its counts and hashes are published.
+
+- A second reader, not shown the keys, got the writer's answer on all 40.
+- Changed before that: one question rested on an interface whose robots file bars all (the Bureau of Labor Statistics'), one could be guessed, two repeated a question of the first outside set. Each was replaced or turned round by its writer, and worked again by the second reader. Two more got clearer words.
+- One question asks for the same measure as one in the first set (what New York City's power price implies in heat rate), for another month. It stays.
+- Writers and readers sent about 16 requests to two interfaces closed to robots, the Bureau of Labor Statistics' and the Census Bureau's. No key rests on them.
