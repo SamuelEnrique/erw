@@ -1,0 +1,606 @@
+{
+ "by": "second reader, aipower sites",
+ "day": "2026-12-24",
+ "marks": {
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": "The page calls it a member of a startup program and does not say private; no listing found, and a Series A of USD 28 million was closed in spring 2026."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "Right for 25 August 2026; the investor's 10-Q of 6 November 2026 still describes the letter of intent as for a 750 MW first phase."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The page's sentence says the 1 GW connection is 'advancing through' ERCOT's review, but that sentence is undated (only the pad is dated 28 August 2026) and the section's heading reads 'ERCOT Approved'. Later: an agreement with the City of Turkey of up to USD 15.5 million, 9 October 2026."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": "Verrus's own page also says 'Verrus is a SIP company'; no share is given on either page."
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": "The page gives under 60 seconds for the step from base case to screened violations, not for all the requests together."
+  },
+  "e34": {
+   "mark": "wrong",
+   "why": "The page does not say 'each': it says requests on six feeders were screened over 8,760 hours and, apart, 'Base case to screened violations in under 60 seconds'; its own title says requests are screened 'in minutes, not hours'."
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "A later page changes it: Baxtel's page of Building 1 (https://baxtel.com/data-center/crusoe-project-hyper-childress-building-1, read 2026-12-24) says construction began in July 2026, is due to finish in February 2028, and that three buildings were registered with Texas in September 2026. No release of Crusoe or Lancium confirming the start was found."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": "The fact page says so word for word, but the firm's release of 17 November 2026 calls 258.5 MW 'completed and under development', not operational."
+  },
+  "e22.state": {
+   "mark": "wrong",
+   "why": "The firm's own release of 17 November 2026 (https://www.gigaenergy.com/news/giga-news-hunt-county-deal) gives 'more than 258.5 MW of critical IT capacity completed and under development', so the 258 MW does not stand undisturbed as operational. The fact page is dated only November 2026, so which came last is not known."
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": "The page is of 2024, but the firm's newsroom, last dated July 2026, shows no later round and none was found."
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": "Right as of its date; on 25 August 2026 the investor said the first phase was contemplated at 1.3 GW, while its 10-Q of 6 November 2026 still gives 750 MW under a letter of intent. No lease found."
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.solution": {
+   "mark": "right",
+   "why": "Right by the page of 21 July 2026; on 25 August 2026 the investor gave 1.3 GW for the first phase."
+  },
+  "k9.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The same page says the buyers took up in full, that same day, an option for USD 56.25 million more: total gross proceeds were USD 431.25 million, and the 10-Q of 12 November 2026 gives USD 431,250 thousand of the notes issued. USD 375 million is only the base amount."
+  },
+  "e9.state": {
+   "mark": "wrong",
+   "why": "It repeats USD 375 million as the final sum; the page and the 10-Q of 12 November 2026 give USD 431.25 million of 5.00% notes due 2031, the option having been taken up in full on 14 July 2026."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": "The page names industry benchmarks beside the market deals."
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": "The slide says 'reserved'; the 10-Q of the same day shows that the 600 MW rests on a non-binding letter of intent."
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": "No later filing on the deadline in the SEC's list to 21 December 2026; the 10-Q adds that an extension is being discussed."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

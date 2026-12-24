@@ -1,0 +1,290 @@
+{
+ "by": "second reader, aipower fuelcells",
+ "day": "2026-12-24",
+ "marks": {
+  "e1.state": {
+   "mark": "right",
+   "why": "AEP itself had named Google and the 702 MW on 14 October 2026, before Google's own post; the offtake conditions ran to December 2026 and no page read says they are met."
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The page says the project is 'supported by 20-year PPA with Google': it is the plant's power that is sold for 20 years, not the plant, and the page does not say AEP owns it; AEP owns about 92% of the project company, Basalt funds nearly 8% (powermag.com, 15 October 2026)."
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "Nothing later on the 300 MW on the company's release list to 22 December 2026."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "wrong",
+   "why": "Says more than its page: the round 'will fund' a new site of 250 MW a year, it is not being built. On 29 May 2026 Reverion was still searching for a site across Germany, and no page read says that one is chosen or that work has begun; the rest of the cell is right."
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "wrong",
+   "why": "The list is short: Reverion's own team page (reverion.com/en/team/) names five co-founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki."
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The developer's own release is dated 16 July 2026, a better day for the event than 20 July."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "The page does not call it a Boston company, it only dates the release from Boston; The Engine gives its headquarters as Southborough, Massachusetts. The rest of the cell is right ('Massachusetts startup' would stand)."
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "wrong",
+   "why": "The page gives only the dateline of a release, not a head office; The Engine, where the company is a resident, gives its headquarters as Southborough, Massachusetts (engine.xyz/resident-companies/teragen-energy)."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "Later, by search results only (the newspaper's page refuses us): the December hearing was vacated and no new date set; the permit is still pending."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "The page says Bloom generation is online at Nebius's New Jersey site, but it does not name this financing or its developer, and neither Bloom's account nor the 16 July 2026 release says which site the USD 1.7 billion pays for; the link is the cell's own."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Bloom said on its 22 October 2026 call that it is preparing for more than 5 GW a year, with no date given."
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "AEP does not own all of it: AEP named the owner on 14 October 2026 as Cheyenne Fuel Cell LLC, about 92% owned and controlled by AEP and nearly 8% by funds advised by Basalt Infrastructure Partners (powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/, 15 October 2026); the January filing cited is older than that and does not give the 702 MW."
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "Says more than its page: the 20 year sale was not firm. The next sentence of the filing reads 'The offtake arrangement is subject to certain conditions which AEP expects to be satisfied by second quarter 2026', and AEP later moved that date to December 2026 (powermag.com, 15 October 2026); only the cell purchase was unconditional."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

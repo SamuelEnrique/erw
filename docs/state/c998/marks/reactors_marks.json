@@ -1,0 +1,634 @@
+{
+ "by": "second reader, aipower reactors",
+ "day": "2026-12-24",
+ "marks": {
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The same round was still open and larger later: Radiant's release of 17 February 2026 (radiantnuclear.com/news/lockheed-strategic-investment) adds Lockheed Martin Ventures, 'further oversubscribing Radiant's current financing round', amount not given. The December 2025 state is not the latest."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "Something later did change it: on 17 February 2026 Radiant said Lockheed Martin Ventures had joined and further oversubscribed the same financing round."
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The company's own pages show later money: the home page gives $300M+ raised against $6M, $30M and $100M (136M) through the Series B, and its company page seats a managing director of Ontario Teachers' Pension Plan, who is not among the Series B names; Dealroom lists a round of May 2026 with that plan and Akka, amount not given. The 2025 Series B is the last round named, not the latest round."
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "The reactor that went critical is the Critical Test Reactor, which Aalo's technology page calls a zero-power reactor (100% complete); the full-power run still ahead is of Aalo-X, a second reactor of 10 MW at groundwork stage. The cell says 'the reactor' will be run at full power, as if it were one."
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "wrong",
+   "why": "The cited page says prefabricated offsite and delivered by barge; it does not say existing yards. Blue Energy's approach page and its April 2026 release do say it (existing shipyards and fab yards): true, but cite one of them or say offsite."
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "wrong",
+   "why": "The Department of Energy page gives no power for Kaleidos; the 1 MW is not on it. Radiant's own pages (careers, radiant-expands-manufacturing) give it: drop the figure or cite one of them. The rest of the sentence is right."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "wrong",
+   "why": "Something later followed: on 11 November 2026 Oklo said the Department of Energy had cleared Groves-1 for unrestricted operations and that it moves to a research, testing and training phase (oklo.com newsroom)."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.people": {
+   "mark": "wrong",
+   "why": "The page gives 70 full-time staff on 29 August 2024 and nothing about today; it is 28 months old and from before the $100 million Series C. No later count was found on the company's pages."
+  },
+  "k4.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "wrong",
+   "why": "The careers page says factory-built and transportable, and that Radiant manages fueling; it does not say the reactor is fueled in a factory. Radiant's release of 19 November 2026 (radiant-expands-manufacturing) does say it: true, but cite that page."
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "wrong",
+   "why": "The sentence stands in the risk factors, but the same report (filed 4 November 2026) records that on 16 October 2026 the company entered a Master Energy Purchase Agreement, which it calls binding, and the prospectus of 18 December 2026 no longer holds the sentence. 'No binding power sale yet' is not so today; what is so is that the buyer has no minimum to purchase."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "wrong",
+   "why": "The page says it was Amazon that 'made an equity investment in X-energy in 2024 and announced options to bring more than 5 GWe' online by 2039; the cell says X-energy announced them."
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "wrong",
+   "why": "Not a new round of TerraPower's: the same page says KHNP's investment 'will be through SK's previously announced $250 million investment into TerraPower', which the cell leaves out. The last raise by the company itself on its pages is the $650 million of 18 June 2025."
+  },
+  "k8.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.raised": {
+   "mark": "wrong",
+   "why": "The cited page of June 2025 holds the $650 million but nothing on Korea Hydro & Nuclear Power, and KHNP's money came through SK's earlier $250 million investment, not as a later sum of its own as the cell suggests."
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "wrong",
+   "why": "Announced, not signed, on 19 October: X-energy's own quarterly report says 'In August 2026, we entered into a Joint Development Agreement with AEP'. Write 'announced' in place of 'signed'."
+  },
+  "e23.state": {
+   "mark": "wrong",
+   "why": "'Done on that day' is not so of the signing: X-energy's quarterly report puts the agreement in August 2026, and 19 October is the day it was announced. Right once e23 says 'announced'."
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

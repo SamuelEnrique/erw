@@ -1,0 +1,458 @@
+{
+ "by": "second reader, aipower gas_listed",
+ "day": "2026-12-24",
+ "marks": {
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "wrong",
+   "why": "The two figures are not alike: USD 820 million is Solaris's own share, while the slide's about USD 1.8 billion (1,830+) includes the partner's 49.9% of Stateline, and logistics; the page gives about USD 1.7 billion (1,700+) net to Solaris."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "wrong",
+   "why": "600 / 300 is 2.0, but the slide's USD 600 million buys '300MW of generation with enhanced scope', which the same deck defines as balance of plant, batteries and capitalized engineering and construction; the cell leaves that out, and also that the USD 2,025 million of EBITDA is over 15 years with the 5-year option used."
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": "The 50% is the company's estimate for the full year 2026, and it says a greater mix of aeroderivatives is part of the higher price of the third quarter."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44.state": {
+   "mark": "right",
+   "why": "True of the contract that remains; the store lacks SoftBank's USD 3.7 billion writedown on cancelled power equipment orders, reported 11 and 12 November 2026."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The same page says Siemens Energy now trades under the brand Omterra; the listed parent is still legally Siemens Energy AG, ticker ENR."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "2.3 / 682 is 3.37, but the price buys more than megawatts and the cell does not say so: Williams' 10-Q of 2 November 2026 says Neo is power generation and associated gas pipeline infrastructure and that its megawatts leave out batteries, and New Project Media (newprojectmedia.com/?p=19368) reports a 260 MW battery in Neo's notice to the Ohio siting board; write 'with its pipelines and batteries'."
+  },
+  "p1": {
+   "mark": "right",
+   "why": "The other 49 percent, sold in July 2026 to a Blackstone-led group, is not in the cell and could be added."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Williams' release of the same day had the northern plant on track for service by mid-November; no page read confirms that it entered service."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "wrong",
+   "why": "4.4 / 0.49 is 9.0 and 9.0 / 2.6 is 3.45, but the cell does not say what the cost buys: it is the growth spending on five projects with their gas pipelines, and Williams' 10-Q of 2 November 2026 says its megawatts leave out batteries, which the Socrates sites have been amended to add (Williams' Socrates page); write 'pipelines and batteries included'."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": "The figure includes balance of plant and expected inflation."
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "No later page read shows the reservation changed; Liberty's 10-Q of October 2026 does not name Vantage."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": "No signing of the first 500 MW contract was found by 24 December 2026, in Liberty's filings list or by search."
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": "114.0 / 66 is 1.73; the page says over 66 MW, so this is a ceiling."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": "820 / 1,850 is 0.443, net over net."
+  },
+  "e25": {
+   "mark": "wrong",
+   "why": "5,000 / 3,300 is 1.5, but the cell does not say what the money buys: the page speaks of USD 5 billion in the power generation platform and says its scope takes in transformers, switchgear, batteries, energy management and natural gas infrastructure; write 'with plant equipment and batteries, not turbines alone'."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "wrong",
+   "why": "USD 131.2 million was not the price of the place in line: the page says Solaris paid Colusa USD 66.9 million for the rights and Baker Hughes USD 64.3 million for overdue invoices and suspension costs, and it still owes Baker Hughes USD 364.9 million and Colusa up to USD 130.2 million as the 30 units arrive, about USD 626 million in all (66.9 + 64.3 + 364.9 + 130.2)."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": "163.0 / 200 is 0.815; the page says over 200 MW, so this is a ceiling."
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "675 / 384 is 1.76; it is the price of a running business with its contracts, as the cell says."
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": "41,955 / 382 is 109.8, on megawatts at the quarter's end, some of them contracted and not yet earning, as the cell says."
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": "Atlas's own release names Barclays beside Goldman Sachs; the margin rises by 0.50% after six months."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "840 / 1,400 is 0.600; shipping and tariffs come on top."
+  },
+  "e21": {
+   "mark": "right",
+   "why": "273.0 / 328 is 0.832; the price also holds associated equipment."
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": "The loan matures 180 days after 22 October 2026, with one possible extension of 184 days."
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "278.3 / 240 is 1.16, but the page says it is the cost of the equipment, with about USD 53.7 million more for balance of plant and labor on a part of it; the cell says 'generation' and does not say that the rest of the plant is left out, as e9 and e21 do."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

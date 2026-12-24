@@ -1,0 +1,426 @@
+{
+ "by": "second reader, aipower gas_young",
+ "day": "2026-12-24",
+ "marks": {
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Right as an event of that day; the page says the units were for Crusoe, which left the Superpower order on 2026-09-25."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "Right as of its date. The page says the units were for Crusoe, which left the Superpower order on 2026-09-25; no page read says what became of the generator order."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": "One search on 2026-12-24 showed no later round."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Right as an event of that day; the order ended on 2026-09-25, see e1.state."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Right as of its date. In November Boom's CEO put the test of the complete turbine around mid-2027, the same time as the targeted first deliveries."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The order is no longer open: Boom's CEO said on 2026-09-25 that Crusoe and Boom are no longer launching the turbine together, and Crusoe's spokesman said \"the partnership isn't the right fit today\" (read at https://baxtel.com/news/crusoe-ends-1-25b-boom-supersonic-turbine-order-for-ai-data-centers, 2026-09-26, and https://www.techrepublic.com/article/news-crusoe-boom-turbine-deal/, 2026-09-28, both reporting TechCrunch); the cited release only names no customer."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "wrong",
+   "why": "Overtaken: the core was fired for the first time on 2026-11-21 (https://aerospaceglobalnews.com/news/boom-supersonic-symphony-engine-core-first-fire/, 2026-11-23), so the first firing is not still expected; the same page puts the test of the complete turbine around mid-2027. The factory part of the claim stands."
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": "Right as a dated agreement; https://www.datacenterfrontier.com/site-selection/article/55356709/utahs-4-gw-ai-campus-tests-the-limits-of-speed-to-power (2026-02-18) still describes the same plan."
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "Everything stands on the cited page except \"modular\", a word it does not hold; Voyager's portfolio page (https://www.voyagervc.com/portfolio) says \"modular gas turbines\". Drop the word or cite that page."
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Right as of its date; the second quarter has passed and VoltaGrid's news list has nothing later."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "No page read says the deal closed, though mid-2026 has passed (one search, VoltaGrid's news list, Halliburton's 10-Q for September 2026)."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "Right as of its date. No page read says either deal closed, though mid-2026 has passed (one search, VoltaGrid's news list, Halliburton's 10-Q for September 2026)."
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "wrong",
+   "why": "The approval, the 366 MW, Meta and the cost stand, but the page does not say ERock is to run the generators: it only quotes ERock's CEO on \"the people who will operate and maintain the generators\" and does not say whose they are. Drop the last clause, or say the generators are ERock's supply from ERock's own filings."
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": "Right; ERock's 2026-11-12 release adds that construction has begun, with completion on track for mid-2027."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": "From the dateline of the company's own release of 2026-10-13."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": "Mainspring's own news list has no later round. A search summary said Forge Global lists a Series G of USD 189 million dated 2026-07-15; the reader refuses that page, so it is not confirmed."
+  },
+  "k3.solution": {
+   "mark": "wrong",
+   "why": "The fuel switching and 250 kW to 100+ MW stand, but the cited page does not say \"factory-built\" (it says \"easily manufacturable\"); https://www.mainspringenergy.com/solutions/data-center does. Drop the word or cite that page."
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "wrong",
+   "why": "The page says \"without waiting for delayed grid interconnections or substation upgrades\" and that its own units are commissioned \"in months, not years\"; it does not say data centers wait years for the grid. Say \"delayed\" instead of \"years\"."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "One search on 2026-12-24 found no named customer."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": "The page is undated; one search showed no later change of owner."
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "Right; one search on 2026-12-24 showed no final investment decision yet."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "True on 2026-06-09 but later pages move it: ERock's 2026-11-12 release says construction of the 366 MW El Paso Electric plant has begun and is on track for completion in mid-2027 (https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm), and the Texas commission approved it on 2026-12-03 (event e23)."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
