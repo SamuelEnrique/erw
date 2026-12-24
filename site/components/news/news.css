@@ -611,3 +611,4 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .ledger .grp { display: table-row; } .np .ledger .grp th { font-family: var(--font-serif); font-size: 18px; font-weight: 640; padding: 24px 0 8px; border-top: 0; border-bottom: 1px solid var(--ink); } .np .ledger tbody > .grp:first-child th { padding-top: 12px; } .np .ledger .grp + tr > * { border-top: 0; }
 .np .ledger tr[id] { scroll-margin-top: 70px; } .np .inside .t { text-wrap: balance; }
 @media (max-width: 899px) { .np .deck.after { margin-top: 18px; } .np .mbar { min-width: 0; padding: 3px 0; } .np .mbar i { height: 11px; } .np .ledger .grp { display: block; } .np .ledger .grp th { padding: 8px 0 2px; border-bottom: 0; } }
+.np .under-it { margin-top: 12px; max-width: 42em; } .np .belief[data-key] h3 { color: var(--cardinal); } .np .co-place, .np .ledger td { hyphens: manual; }

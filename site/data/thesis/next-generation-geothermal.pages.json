@@ -8,7 +8,7 @@
    "Fervo Energy has more than half of the private money in the fifteen core companies, four fifths of the year's capital and seven eighths of the contracts."
   ],
   "one": {
-   "title": "How much of the niche is Fervo Energy",
+   "title": "Fervo Energy's share of the niche",
    "name": "Fervo",
    "rest": "all others",
    "rows": [
@@ -46,7 +46,7 @@
   "why": {
    "head": "The three big events of 2026 were all one company's",
    "text": "Fervo listed, put its first block into commercial operation and got a conditional federal loan of up to USD 4.8 billion, which is not closed [S202, S14, S1]. On 6 October Morpheus Research, which holds short positions in its shares, claimed that the heat at Fervo's pilot plant is falling by 24°F a year [S23]. A law firm's page describes a class action filed in November [S17]. Fervo's report for the quarter to 30 September says it is party to no material legal proceedings [S202].",
-   "title": "What was done in 2026, and two dates ahead",
+   "title": "The shifts of 2026, and two dates ahead",
    "unit": "In order, not to scale. A filled dot is done, an open one is due.",
    "dates": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "insideHead": "What the pages find",
+  "insideHead": "Inside",
   "inside": [
    [
     "map",
@@ -201,7 +201,7 @@
    "head": "Most of the money came in 2024, 2025 and 2026",
    "text": [
     "Those who sell the tools hold 4.1% of the whole, and 7.5% once Fervo's money is set aside [a]. Quaise builds its own way of drilling as well as plants: put with the toolmakers, it lifts them to 16.3% [a].",
-    "A company is missing here when its pages could not be read or show no work in the United States. Eighteen more were looked at and left out, each for a reason the full text gives."
+    "Every sum here is a minimum: a round with no published sum, or one in another currency, is in none of them. A company is missing here when its pages could not be read or show no work in the United States. Eighteen more were looked at and left out, each for a reason the full text gives."
    ],
    "title": "The same money, by year",
    "unit": "USD million. The area of a square is its sum. Red builds and runs the wells. Each sum is rounded by itself.",
@@ -310,12 +310,12 @@
    "head": "At Project Red, the company and a short seller disagree",
    "text": [
     "Morpheus Research says it holds a short position in Fervo's shares. Its report of 6 October 2026 is built on the state's record of the wells, which it obtained by a public records request [S23]. What it says stands here as its claim, not as a finding.",
-    "The state's own monthly record would settle it. The state's site turned our automated reader away, so we have not read that record."
+    "The state's own monthly record would settle it. We have not read it: the state's site is open to a person at a browser and not to our software."
    ],
    "cols": [
-    "What",
-    "What the short seller claims",
-    "What the company's own pages say"
+    "Subject",
+    "The short seller's claim",
+    "The company's own pages"
    ],
    "rows": [
     [
@@ -377,8 +377,8 @@
  "cost": {
   "head": "A new kilowatt is expected to cost USD 7,000, less than half the federal estimate for 2023",
   "deck": "That is Fervo's figure of 9 November 2026 for its first three blocks [S14]. By a short seller's report the company said 5,000 in October 2024 [S23]. Every lower figure here is a target, a model or an old plant.",
-  "title": "What a kilowatt costs, by who says so",
-  "unit": "USD per kW. Red is Fervo. Filled is expected or paid, an outline is a target, pale is an estimate or a model. Coso's is for each kilowatt of average output; by the size of the plants it is 1,483.",
+  "title": "The cost of a kilowatt, by who states it",
+  "unit": "USD per kW. Red is Fervo. Filled is expected or paid, an outline is a target, pale is an estimate or a model. Coso's is for each kilowatt of average output; by the net size of its nine units it is 2,519.",
   "rows": [
    [
     "Estimated by the Department of Energy",
@@ -484,18 +484,18 @@
     ]
    ]
   ],
-  "source": "Sources: Fervo [S14, S202]; the Department's report of March 2024 [S324]; the laboratory's baseline, in dollars of 2023 [T3]; Ormat on Coso and Blue Mountain [S7, S51]; our calculations [a].",
+  "source": "Sources: Fervo [S14, S202]; the Department's report of March 2024 [S324]; the laboratory's baseline, in dollars of 2023 [T3]; Ormat on Coso and Blue Mountain [S7, S51, S351]; our calculations [a].",
   "said": [
    [
-    "What the first block came to",
+    "The first block took more, with shared works in it",
     "Fervo moved about USD 514.3 million into plant for its first block, USD 15,585 for each of its 33 MW [a, S14]. It says that is not the block's own cost: works shared by all three blocks are in it, and interest."
    ],
    [
-    "Which way it has moved",
+    "The stated cost went up while the drilling got faster",
     "By the short seller's report, the cost Fervo gave went from USD 5,000 in October 2024 to USD 7,000 in 2026 [S23]. Over the same years the days to drill a well fell from 71 to under 20 [S323]."
    ],
    [
-    "What a well costs",
+    "A well's own cost is not published line by line",
     "No page splits a well's cost by line. The Department of Energy says under USD 5 million a well, and also that drilling is 40% or more of a project's cost, which would be more [S324]."
    ]
   ]
@@ -503,7 +503,7 @@
  "capital": {
   "head": "Fervo raised four of every five dollars of the year",
   "deck": "The 36 companies raised or committed USD 3,221.4 million in the twelve months, 80.6% of it Fervo's [a]. A federal loan to Fervo that has not closed would be 1.49 times all of it [a].",
-  "title": "What the 36 companies raised or committed, 24 December 2025 to 24 December 2026",
+  "title": "Raised or committed by the 36 companies, 24 December 2025 to 24 December 2026",
   "unit": "USD million, on one scale. Red is Fervo. Dashed is not closed.",
   "parts": [
    [
@@ -539,7 +539,7 @@
     "Each year is a minimum. Nine venture rounds give no sum in US dollars, and USD 58.0 million gives no date [a]. Fervo's Series B and C are placed by the first sales on its two filings [S203, S204]."
    ],
    "title": "Private money with a published sum, by year",
-   "unit": "USD million. Red is Fervo. The number under a year is its rounds and offerings.",
+   "unit": "USD million. Red is Fervo. The number under a year is its rounds and offerings; Fervo's Series B and C are in the bars of 2021 and 2022 and not in those two counts.",
    "one": "Fervo",
    "all": "Everyone else",
    "source": "Sources: the rounds' own pages and filings, on each company's profile; our calculations [a]."
@@ -584,7 +584,7 @@
    ],
    "title": "The megawatts being built, and the money at hand",
    "unit": "USD million, on one scale. Dashed is not closed.",
-   "cost": "What 466 MW cost whole",
+   "cost": "The full cost of 466 MW",
    "cash": "Fervo's cash",
    "gap": "not covered by the cash, at the most",
    "loan": "Federal loan, its first part, if it closes",
@@ -594,8 +594,8 @@
  "investors": {
   "head": "A drilling contractor and a foundation are each named in the rounds of four companies",
   "deck": "Nabors Industries, the contractor, is in Ignis, GA Drilling, Quaise and Sage [S207, S220, S244, S297]. GA Drilling and Quaise are building new ways to drill hard rock. By a press report it is in a fifth, Hephae [R4].",
-  "title": "Who stands behind two or more of the 36",
-  "unit": "Dark: a round's own page names the investor. Outlined: only the investor's list, a filing or a company's page does. Red is Nabors.",
+  "title": "The names behind two or more of the 36",
+  "unit": "Dark: a round's own page names the investor. Outlined: only the investor's list, a filing or a company's page does. Red are the two in the headline.",
   "kinds": {
    "US Department of Energy": "",
    "Nabors Industries": "A listed drilling contractor",
@@ -614,11 +614,11 @@
   "publicHead": "Public money: awards and selections",
   "text": [
    [
-    "What the rigs' owners paid",
+    "The rigs' owners paid in, and one sold",
     "Nabors put USD 10 million into Sage in 2021, 8 into GA Drilling in 2022 and 35 into Quaise in 2026 [S207, S244, S220]. Helmerich & Payne bought USD 18.2 million of stakes in five geothermal companies in its 2022 year, and in 2025 sold one for USD 27.1 million [S331, S330]."
    ],
    [
-    "How far oil and gas reaches",
+    "Oil and gas names stand behind a third of the companies",
     "Twelve of the 36 companies have an oil and gas name on a round's page [S201, S207]. Fervo's largest holder before it listed was Devon Energy, with 17.4% [S201]."
    ],
    [
@@ -632,13 +632,14 @@
   "head": "More of these companies are in Houston than in any other city",
   "deck": "Six give an address there, and three more are elsewhere in Texas. The old fleet is in the West: California and Nevada hold 93.3% of it [a, T4]. Of the 20 companies that give a founding year, sixteen date from 2017 on.",
   "title": "Where the companies are",
-  "unit": "Dark is the core of the niche, light its edge. Texas is in red.",
+  "unit": "Dark is the core of the niche, light its edge. Houston is in red.",
   "source": "Sources: each company's place is cited on its profile below.",
   "groups": {
    "one company in the state": "One each in seven states",
    "not given": "Place not published",
    "outside the US": "Outside the United States",
-   "two countries": "In two countries"
+   "two countries": "In two countries",
+   "Texas": "Elsewhere in Texas"
   },
   "from": {
    "head": "Where some of them came from",
@@ -683,7 +684,7 @@
   "cols": [
    "Company",
    "Place in the chain",
-   "How far it has got",
+   "Furthest project",
    "Last published round",
    "Private money",
    "Founded"
@@ -698,8 +699,8 @@
   },
   "edgeCols": [
    "Company",
-   "What it does",
-   "Why it is at the edge"
+   "Product",
+   "Reason it is at the edge"
   ],
   "shortNote": "Each fails one of the tests for the core, as far as its pages say. Their money is in the table above.",
   "why": {
@@ -739,12 +740,16 @@
    "Birch Geothermal": {
     "Product": "Enhanced geothermal built around flow control and intelligent wells [S349, S350]"
    }
+  },
+  "far": {
+   "Dig Energy": "First commercial project, Boston",
+   "Endurance Energy": "A test unit made power for nearly 30 seconds, by press reports"
   }
  },
  "buyers": {
   "head": "The largest single contract and the latest one are both Google's. None of the new ones states its price",
   "deck": "Google takes 446 of the 1,204 MW, before its part of Fervo's earlier contracts [a, S14, S144]. Meta stands behind two agreements that are not power contracts [S213, S136].",
-  "title": "Who has agreed to buy, and how firmly",
+  "title": "The contracts, by size and by how firm they are",
   "unit": "MW. Filled runs today. An outline is signed, or power the buyer says it is adding, and not built. A dashed outline is an option, a partnership or a memorandum. Red is Google alone; it also has a part of the 658, whose size is not published.",
   "says": [
    "15 years, take-or-pay, signed 26 August 2026. Four parts of 99 MW from 2028 [S14, S202]",
@@ -783,7 +788,7 @@
     "Fervo's contracted revenue rose by USD 4.7 billion with the Google contract [a, S14]. If all of that is Google's, then over 396 MW in every hour of fifteen years that is USD 90.3 per MWh, and the earlier contracts come to USD 83.3 [a, S14]. A plant that runs 83% of the time, as the prospectus illustrates, would have to be paid 108.8 and 100.3 [a, S201].",
     "Seven of the eight public geothermal contracts with a stated price pay USD 67.50 to 75 [S327]. These are averages over the term, with increases inside them, and not opening prices."
    ],
-   "title": "What a megawatt-hour of geothermal is sold for",
+   "title": "The price of a megawatt-hour of geothermal power",
    "unit": "USD per MWh. For Fervo's two, a bar runs from the price if the plant never stops to the price if it runs 83% of the time. Gray is a price someone stated or paid; the open dot is an assumption.",
    "rows": [
     [
@@ -839,23 +844,27 @@
    "source": "Sources: Fervo [S14, S201]; the national laboratory's list [S327]; the Department of Energy [S324]; Ormat on Coso [S7]; our calculations [a]."
   },
   "names": {
-   "1": "six earlier buyers"
+   "1": "six earlier buyers, six contracts together"
   }
  },
  "believe": {
   "head": "A developer's case breaks on the rock or the cost. A toolmaker's breaks on who buys the tools",
-  "deck": "A backer of a developer has seven things to believe, and a backer of a toolmaker five others. The second case can fail while the first holds, if the developer builds its own tools or buys from the oilfield majors.",
+  "deck": "A backer of a developer has seven things to believe, a backer of a toolmaker five others. The rows in red are the ones that break each case. A well that cools must be drilled again, and then the cost no longer falls.",
   "cols": [
    "The belief",
-   "What supports it",
-   "What stands against it",
-   "What would settle it"
+   "For",
+   "Against",
+   "The test"
   ],
   "chains": [
    "For a backer of a developer",
    "For a backer of a toolmaker"
   ],
-  "note": "On the first belief there is also the short seller's claim that Fervo's pilot is losing 24°F a year [S23]; it cites the State of Nevada's records, which we have not read. A well that cools must be drilled again, and then the cost no longer falls."
+  "keys": [
+   "D1",
+   "D2",
+   "V2"
+  ]
  },
  "unknown": {
   "head": "The first of thirteen dated answers is due on 1 January 2027: do Fervo's next two blocks run?",
@@ -956,14 +965,14 @@
    }
   ],
   "gave": {
-   "head": "What nobody publishes, as far as we found",
+   "head": "Nobody publishes these, as far as we found",
    "none": [
-    "Whether the heat lasts: an engineered reservoir's output over years",
+    "How long the heat lasts: an engineered reservoir's output over years",
     "The price in any new power contract",
     "The split of a well's cost by line",
     "The rate of the federal loan",
     "A valuation of any private round",
-    "What has been spent on the plants being built"
+    "The money already spent on the plants being built"
    ],
    "title": "Of the 15 full profiles, how many have no published answer",
    "rows": [
@@ -986,9 +995,9 @@
    ]
   },
   "shut": {
-   "head": "What we did not read",
+   "head": "Pages we could not read",
    "text": [
-    "Some companies' own sites and the large newswires bar automated readers, and we did not read them. For those companies the thesis rests on filings and on the pages of partners, investors and agencies. The State of Nevada's monthly record of Fervo's pilot is one of the things we could not open.",
+    "Some companies' own sites and the large newswires do not allow software to read them, and we did not. For those companies the thesis rests on filings and on the pages of partners, investors and agencies. The State of Nevada's monthly record of Fervo's pilot is one of the things we could not open.",
     "What only a newspaper reported is marked as such, cites the paper by an R number, and is in no total here: the names and leads of several rounds, Critical Energy's raise and everything about Endurance Energy."
    ]
   }
@@ -1001,9 +1010,9 @@
   "head": "The thesis in full, as it was written"
  },
  "exit": {
-  "head": "Every private round of Fervo is above cost again",
+  "head": "Fervo trades above every price a private round paid, and a third below its listing",
   "deck": "On 5 November, at the lowest close, the last round was below it. Fervo is the niche's one listing: 80,500,000 shares sold at USD 27.00, completed on 14 May 2026, and whoever bought there is still below cost [S202, S106].",
-  "title": "What one Fervo share cost, sale by sale, and what it trades at",
+  "title": "One Fervo share: its cost, sale by sale, and its price now",
   "unit": "USD a share. The private rounds are divided by 0.7194 for the reverse split that came with the offering, and the first three have no published date. Black is private, red is the market.",
   "source": "Sources: Fervo's prospectus [S201] and its report [S202]; closes [S106]; our calculations [a]. Five small series are left out.",
   "last": "The last private price",
@@ -1017,7 +1026,7 @@
     "At USD 17.64, net of cash and with its debt and project interests added, Fervo is priced at USD 3.63 million for each megawatt under contract, nearly all of them still to be built [a, S202]. Coso, an old field that runs, is being sold for 3.24 for each megawatt of its average output [a, S7].",
     "Its revenue in the quarter to 30 September 2026 was USD 116 thousand [S202]."
    ],
-   "title": "What all of Fervo's shares came to, price by price",
+   "title": "The value of all Fervo's shares, price by price",
    "unit": "USD million: all shares times one price. These are our calculations, not valuations anyone stated. Black is a private price, red the market's.",
    "rows": [
     "Before its Series D",
@@ -1045,7 +1054,7 @@
    "head": "We found no sale of a toolmaker yet",
    "title": "Every way out so far, listed or sold",
    "cols": [
-    "What was sold",
+    "Sold",
     "When",
     "For how much",
     "Where it stands"
@@ -1093,28 +1102,28 @@
  "first": {
   "head": "Of sixteen companies at or before a Series A, three name a customer, a partner or a pilot",
   "deck": "Six of them raised USD 108.4 million between them [a]. The other ten publish no private sum on a page of their own; the press reports one for two of those.",
-  "title": "What each of the sixteen sells, and to whom",
+  "title": "The sixteen: money, product and customer",
   "unit": "Money is private money in USD million, all years. A bar in outline is a sum only the press reports. What is not published is left out.",
   "cols": [
    "Company",
    "Private money",
-   "What it sells",
-   "To whom",
+   "Product",
+   "Customer",
    "Last round"
   ],
   "source": "Sources: each company's profile; the press on Critical Energy and Endurance Energy [R24, R22, R23].",
   "heat": {
-   "head": "The wells that have made power are cooler than most of these tools are built for",
+   "head": "The rock that has made Fervo's power needs no tool rated past 210°C. Three of these four toolmakers rate theirs higher",
    "text": [
-    "Fervo's two built sites are in rock at 177°C and 204°C [a, S201]. Hephae says its tools are for wells above 210°C [S241]. Sawtooth 7, Fervo's newest well, is in rock at 238°C, above that and below TerraFerno's 300°C [a, S38, S310].",
+    "Fervo's two built sites are in rock at 177°C and 204°C [a, S201]. Hephae's tool is rated up to 210°C, by a press report [R4]; its investor's page says it works above 210°C [S241]. We read the figure as a limit. Sawtooth 7, Fervo's newest well, is past it at 238°C, and short of TerraFerno's 300°C [a, S38, S310].",
     "The wells hot enough for the higher ratings are Quaise's and Mazama's, and neither has made power [S220, S216]. No page gives a tool's price, nor whether it is sold by the well, the run or the day."
    ],
    "title": "The heat of the rock, and the heat the tools are made for",
-   "unit": "Degrees Celsius. Red is Fervo. A bar is a range; an outline is a target or a plan.",
-   "guide": "210°C, where Hephae's tools start",
+   "unit": "Degrees Celsius. Red is Fervo. A tool's figure is the most it is rated for. A bar is a range; an outline is a target or a plan.",
+   "guide": "210°C, Hephae's rating today",
    "groups": [
     "The rock at the developers' wells",
-    "What the toolmakers say theirs are for"
+    "The toolmakers' ratings"
    ],
    "rock": [
     [
@@ -1124,12 +1133,12 @@
     ],
     [
      "Fervo",
-     "Project Red, about 350°F",
+     "Project Red",
      "177"
     ],
     [
      "Fervo",
-     "Cape Station, about 400°F",
+     "Cape Station",
      "204"
     ],
     [
@@ -1140,7 +1149,7 @@
     ],
     [
      "Fervo",
-     "Sawtooth 7, 460°F",
+     "Sawtooth 7",
      "238"
     ],
     [
@@ -1159,7 +1168,7 @@
     [
      "Hephae",
      "measuring while drilling",
-     "210 to 300",
+     "210, and 300 in time",
      "open"
     ],
     [
@@ -1178,13 +1187,13 @@
      "to 800"
     ]
    ],
-   "source": "Sources: the wells [S316, S317, S201, S323, S217, S38, S220, S216]; the tools [S241, S310, S261, S256]; Fahrenheit turned into Celsius by us [a]."
+   "source": "Sources: the wells [S316, S317, S201, S323, S217, S38, S220, S216]; the tools [S241, S310, S261, S256, R4]; Fahrenheit turned into Celsius by us [a]."
   },
   "wells": {
    "head": "One contract needs more than twice the wells the country drilled for geothermal in 2022",
    "text": [
     "Fervo plans 8 to 10 wells a block and eight blocks for Google [S201, S14]. It is the one developer with blocks under construction, so for now it is the market.",
-    "In rig time Google's contract is 1,344 to 1,680 days, and Fervo's whole book 3,380 to 7,385 [a, S38, S323]. If drilling is 40% of a project's cost, as the Department of Energy says, Google's wells come to USD 871 to 1,109 million [a, S324]. What part of that is tools, no page says."
+    "What a supplier could sell into has two sizes, and the Department of Energy gives both. At its USD 5 million a well at the most, Google's wells come to USD 320 to 400 million; at its 40% of a project's cost, to 871 to 1,109 million [a, S324]. What part of either is tools, no page says."
    ],
    "title": "Geothermal wells, drilled and needed",
    "unit": "One line is one well. Black is drilled. Red is needed in all at the least, pale at the most, over several years and with the wells already drilled.",
@@ -1213,10 +1222,10 @@
     "For oilfield services it names Liberty Energy, Helmerich & Payne and Vallourec, and for turbines Turboden and Baker Hughes [S201]. For most tools the second customer would be a developer in hotter rock, and none of those has made power yet."
    ],
    "cols": [
-    "What they supply",
-    "Who",
-    "What Fervo does now",
-    "Who a second customer would be"
+    "Supply",
+    "Companies here",
+    "Fervo's source now",
+    "A second customer"
    ],
    "rows": [
     [
@@ -1258,14 +1267,13 @@
   },
   "groups": [
    "They name one",
-   "They name none"
-  ],
-  "press": "press report"
+   "None named on a page of their own"
+  ]
  },
  "return": {
-  "head": "With the tax credit a plant returns 7.7% over its contract, and without it 4.0%. Fervo's project loan costs 6.9%",
-  "deck": "That is at USD 7,000 a kilowatt. At the 5,500 Fervo aims for, the credit makes it 12.1% [a]. The law of July 2025 ends these credits early only for wind and solar plants [S104]. This is a worked illustration under stated assumptions, not a forecast and not the company's figures.",
-  "title": "What one kilowatt returns a year on its whole cost, in six cases",
+  "head": "At USD 5,500 a kilowatt a plant earns more than its loan costs. At 7,000 it needs the tax credit",
+  "deck": "Fervo expects 7,000 for its first three blocks and aims for 5,500 at the ones for Google [S14]. Over a contract's 15 years they return 4.0% and 7.7% without the credit, 7.7% and 12.1% with it, and the project loan costs 6.9% [a, S202]. This is a worked illustration, not a forecast and not the company's figures.",
+  "title": "One kilowatt's return a year on its whole cost, in six cases",
   "unit": "Percent a year, before debt and tax, with nothing left at the end. A full dot is the contract's 15 years, an open one 30 years at the same revenue. Red costs USD 7,000 a kilowatt, black 5,500.",
   "mark": "Fervo's project loan, 6.9%",
   "lanes": [
@@ -1332,7 +1340,7 @@
     "The loan's eligible costs come to USD 4,300 a kilowatt. At its margin over the 10-year Treasury yield the payment is USD 429.7 a year, and the cash before debt covers it 1.47 times [a, S148, T6].",
     "If revenue fell 2% a year the cover would be 1.02 by year 15 [a]. A decline that size would use up the room within the term."
    ],
-   "title": "How many times the year's cash covers the payment",
+   "title": "The year's cash, as a multiple of the loan's payment",
    "unit": "Times. A full dot is year 1, an open one year 15 if revenue falls 2% a year. Red is the loan as described.",
    "ends": [
     "year 1",
@@ -1372,21 +1380,19 @@
    "head": "Not published, and assumed or left out",
    "of": [
     "How soon the wells cool and what drilling them again costs",
-    "The price in any new contract",
-    "The rate of the federal loan",
     "The measured output of a new plant"
    ]
   },
   "terms": {
    "head": "Change the terms",
    "text": [
-    "The same sum, run on this page. It opens at the cost Fervo expects for its first blocks, with no credit, over the contract's 15 years. No company page we read gives how fast its wells cool.",
-    "The price it opens at is Google's contract, if only the hours a plant runs are paid for: USD 108.8 a megawatt-hour [a, S14, S201]. Seven of the eight public contracts with a stated price pay 67.50 to 75 [S327]."
+    "The same sum, run on this page. It opens at the cost Fervo expects for its first blocks, with no credit. The law of July 2025 ends these credits early only for wind and solar plants [S104]. No company page we read gives how fast its wells cool.",
+    "The price it opens at is Google's contract, if only the hours a plant runs are paid for: USD 108.8 a megawatt-hour. Fervo's earlier contracts come to 100.3 by the same sum [a, S14, S201], and seven of the eight public ones with a stated price pay 67.50 to 75 [S327]."
    ],
    "words": {
-    "cost": "What a kilowatt costs to build",
-    "run": "What it costs to run, a year",
-    "fall": "How much revenue falls each year",
+    "cost": "Cost to build a kilowatt",
+    "run": "Cost to run it, a year",
+    "fall": "Revenue lost each year",
     "again": "Part of the cost spent again in year 10",
     "years": "Years it earns",
     "credit": "Tax credit",
@@ -1405,7 +1411,7 @@
     "start": "These are the thesis's own terms. Nothing you change is kept or sent.",
     "axis": "USD per kilowatt, all the cash added up year by year",
     "spent": "Paid out",
-    "price": "What a megawatt-hour sells for",
+    "price": "Price of a megawatt-hour",
     "own": "The thesis's own terms give {r}."
    }
   }
@@ -1418,7 +1424,7 @@
   "rows": [
    [
     "value of all shares",
-    "What all the shares come to",
+    "Market value",
     "USD million",
     "5,204.2",
     "5,784.7"
@@ -1432,7 +1438,7 @@
    ],
    [
     "megawatts operating",
-    "What runs",
+    "Capacity running",
     "MW",
     "36",
     "1,358"
@@ -1445,11 +1451,12 @@
     "Five prices can be read, all paid or agreed by Ormat, from USD 2,519 to 4,435 a kilowatt [a]. Two are the same sale, Coso, on two counts of its megawatts.",
     "Coso's price is 24.3 times the plants' EBITDA of 2025, which was 4.1% of the price [a, S7]. It also buys two battery projects and leases with room for up to 470 MW of enhanced plant [S7]."
    ],
-   "title": "What a kilowatt has been bought for, and what a new one costs",
-   "unit": "USD per kW. Filled black is closed, dashed is agreed. Red is Fervo's expected cost, and the red outline its target.",
+   "title": "Prices paid for a kilowatt, and the cost of a new one",
+   "unit": "USD per kW. Filled black is closed, dashed is agreed. Red is Fervo's expected cost, a red outline what is still to be built. Fervo's value is net of its cash, with debt and project interests added; the part already spent on plants is not published and would make its two bars shorter.",
    "groups": [
     "Paid or agreed for plants that run",
-    "Expected and targeted by Fervo for new ones"
+    "Expected and targeted by Fervo for new ones",
+    "Bought through Fervo's shares, then built"
    ],
    "names": [
     [
@@ -1479,16 +1486,30 @@
     [
      "The eight blocks for Google",
      "Target"
+    ],
+    [
+     "At Fervo's target",
+     "Its value for each kilowatt under contract, then the plant"
+    ],
+    [
+     "At its expected cost",
+     "The same"
     ]
    ],
-   "source": "Sources: Ormat on Coso, Blue Mountain and Puna [S7, S51, S353]; Coso's size, by its seller [S351]; Enel's plants [S352]; Fervo [S14]; our calculations [a]."
+   "source": "Sources: Ormat on Coso, Blue Mountain and Puna [S7, S51, S353]; Coso's size, by its seller [S351]; Enel's plants [S352]; Fervo [S14, S202, S106]; our calculations [a].",
+   "net": [
+    1916.5,
+    317.5,
+    219.5,
+    1054
+   ]
   },
   "ways": {
    "head": "Three ways in, side by side",
    "cols": [
     "",
     "The price to enter",
-    "What it has given so far",
+    "Given so far",
     "The open question"
    ],
    "rows": [
