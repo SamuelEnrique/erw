@@ -1,0 +1,711 @@
+{
+ "part": "p5_air",
+ "by": "gatherer, p5_air",
+ "day": "2026-12-24",
+ "note": "A reading of rules' texts, not legal advice. Computed figures are marked and rest on stated efficiencies.",
+ "cells": [
+  {
+   "id": "a1",
+   "claim": "In force: EPA's turbine standard of January 2026 (40 CFR part 60, subpart KKKKa) took effect on 15 January 2026 and reaches turbines above 10 million Btu an hour of heat input whose construction, modification or reconstruction began after 13 December 2024.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "are directly applicable to affected sources that began construction, modification, or reconstruction after December 13, 2024"
+  },
+  {
+   "id": "a2",
+   "claim": "In force: under the January 2026 standard, as corrected from 17 August 2026, the owner of a turbine of up to 850 million Btu an hour that stays at one location for up to 24 consecutive months may choose to be a temporary turbine and meet a lighter set of rules; the choice is optional.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14371.htm",
+   "title": "EPA: the same rule; Correction, 91 FR 43561",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-07-16",
+   "said": "at a single location for up to 24 consecutive months, may elect to be a temporary combustion turbine and comply with the requirements in paragraphs (b) through (e) of this section as an alternative"
+  },
+  {
+   "id": "a3",
+   "claim": "The temporary class stops at 850 million Btu an hour of heat input a turbine, about 75 to 95 MW at 30 to 38 percent efficiency (computed: 850 times the efficiency, over 3.412), so it takes in the small trailer and aircraft-engine machines and leaves out large frame turbines.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14371.htm",
+   "title": "EPA: the same rule; Correction, 91 FR 43561",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-07-16",
+   "said": "a small- or medium-size stationary combustion turbine (i.e., a combustion turbine with a base load rating less than or equal to 850 MMBtu/h)"
+  },
+  {
+   "id": "a4",
+   "claim": "A temporary turbine must hold nitrogen oxides to 25 parts per million on natural gas and 74 on other fuels.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14371.htm",
+   "title": "EPA: the same rule; Correction, 91 FR 43561",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-07-16",
+   "said": "Temporary turbines firing natural <=850 MMBtu/h......... 25 ppm at 15 percent N/A. gas. ... Temporary turbines firing non- <=850 MMBtu/h......... 74 ppm"
+  },
+  {
+   "id": "a5",
+   "claim": "A temporary turbine may show compliance with papers kept on site: the maker's emissions guarantee, and one performance test in the prior five years.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "Each such turbine has been performance tested at least once in the prior 5 years as meeting the NOX emissions standard in table 1 to this subpart."
+  },
+  {
+   "id": "a6",
+   "claim": "A turbine that stays longer than 24 months was never temporary in law: the full standard applies back to its first day, and any failure to meet it then is an enforceable violation.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "should a temporary combustion turbine remain in place for longer than 24 months, then it would not be considered temporary for any period of its operation"
+  },
+  {
+   "id": "a7",
+   "claim": "Swapping machines or moving one within a site does not restart the 24 months: a temporary turbine that replaces another for the same job inherits its clock, and the clock runs from first operation whether or not the turbine runs throughout.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "Any temporary combustion turbine that replaces a temporary combustion turbine at a location and performs the same or similar function will be included in calculating the consecutive time period."
+  },
+  {
+   "id": "a8",
+   "claim": "The 24 months are a federal performance standard, not a permit: EPA says the class can make permitting easier, while state minor source programs and federal review of large sources go on applying to turbines, temporary ones included.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "the EPA believes creating the subcategory for temporary combustion turbines in this action can facilitate actions that reduce the permitting burden faced both by sources and permitting authorities"
+  },
+  {
+   "id": "a9",
+   "claim": "In force, with EPA to look at it again: the January 2026 rule frees turbines that are not major sources, or located at one, from the federal operating permit (title V).",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "an exemption from title V permitting for combustion turbines that are not major sources or located at major sources under CAA section 502(a)"
+  },
+  {
+   "id": "a10",
+   "claim": "Challenged: the January 2026 turbine standard is before the federal appeals court in Washington as Sierra Club, No. 26-1055; EPA's paper of December 2026 speaks of that litigation as open.",
+   "url": "https://www.epa.gov/system/files/documents/2026-11/combustion-turbines-nsps-reconsideration-enclosure.pdf",
+   "title": "EPA's basis for denying, in part or in full, petitions for reconsideration of the turbine standard",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-12-02",
+   "said": "will sever and abate the litigation over the 2026 Final Rule in Sierra Club, No. 26-1055 (D.C. Cir.), with respect to this issue"
+  },
+  {
+   "id": "a11",
+   "claim": "On 2 December 2026 EPA refused to reopen the temporary turbine class, which Sierra Club and other groups had asked it to do.",
+   "url": "https://www.epa.gov/system/files/documents/2026-12/11542.2-01-oar-combustion-turbines-response-to-petitions-federal-register-notice-20261202_website.pdf",
+   "title": "EPA: notice of final action on petitions for reconsideration of the turbine standard, prepublication version",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-12-02",
+   "said": "establishment of and associated BSER determinations for a new subcategory of stationary temporary combustion turbines"
+  },
+  {
+   "id": "a12",
+   "claim": "EPA agreed on 2 December 2026 to reconsider three narrow points of the turbine standard, the title V exemption among them; the rule stays in effect meanwhile.",
+   "url": "https://www.epa.gov/system/files/documents/2026-12/11542.2-01-oar-combustion-turbines-response-to-petitions-federal-register-notice-20261202_website.pdf",
+   "title": "EPA: notice of final action on petitions for reconsideration of the turbine standard, prepublication version",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-12-02",
+   "said": "the final rule remains in effect with respect to these topics while the reconsideration is pending"
+  },
+  {
+   "id": "a13",
+   "claim": "EPA wrote in December 2026 that xAI's turbines at Southaven and Memphis were no typical case of temporary use: they were getting catalytic controls to meet new source review permits, as machines that would remain in place.",
+   "url": "https://www.epa.gov/system/files/documents/2026-11/combustion-turbines-nsps-reconsideration-enclosure.pdf",
+   "title": "EPA's basis for denying, in part or in full, petitions for reconsideration of the turbine standard",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-12-02",
+   "said": "The SCR was associated with meeting new source review permitting requirements with respect to turbines that would remain in place, and the sources were in the process of obtaining those permits."
+  },
+  {
+   "id": "a14",
+   "claim": "In force: a portable engine, one on wheels, skids or a trailer, counts as a nonroad engine and not as a stationary source only while it stays at one location 12 consecutive months or less, or a shorter time at a seasonal source.",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol37/pdf/CFR-2024-title40-vol37-part1068.pdf",
+   "title": "40 CFR part 1068, section 1068.30, definition of nonroad engine (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "will remain at a location for ... more than 12 consecutive months or a ... shorter period of time for an engine lo"
+  },
+  {
+   "id": "a15",
+   "claim": "The nonroad rule closes the swap: an engine that replaces another at a location for the same job is counted with it toward the 12 months.",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol37/pdf/CFR-2024-title40-vol37-part1068.pdf",
+   "title": "40 CFR part 1068, section 1068.30, definition of nonroad engine (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "engine (or engines) that replaces an en- ... gine at a location and that is intended ... to perform the same or similar func- ... tion as the engine replaced, include the"
+  },
+  {
+   "id": "a16",
+   "claim": "The nonroad definition shuts out any engine regulated by a federal new source performance standard, save engines that would otherwise qualify and were certified under one by choice; that is the clause that keeps turbines out.",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol37/pdf/CFR-2024-title40-vol37-part1068.pdf",
+   "title": "40 CFR part 1068, section 1068.30, definition of nonroad engine (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "The engine is regulated under 40 ... (or otherwise regulated by ... a federal New Source Performance ... Standard promulgated under section"
+  },
+  {
+   "id": "a17",
+   "claim": "EPA said in January 2026 that turbines could in theory be nonroad engines but that it has never treated them so, portable ones included.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "Historically, however, the EPA has not regulated combustion turbines, even those that may be portable, as nonroad engines, but rather ... as stationary sources."
+  },
+  {
+   "id": "a18",
+   "claim": "The January 2026 rule holds an exit for portable turbines that is not yet open: a turbine certified to nonroad emission standards would leave the stationary rules, but EPA has set no such standards.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "This provision will become operative if the EPA in the future adopts nonroad emission standards and certification requirements for portable combustion turbines."
+  },
+  {
+   "id": "a19",
+   "claim": "Proposed rule not yet public: a Nonroad Combustion Turbines Rule of EPA (RIN 2060-AX08) has been under White House review since 15 October 2026 and was still pending on 24 December 2026; the entry gives no text.",
+   "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
+   "title": "Executive Order Submissions Under Review, 24 December 2026",
+   "publisher": "Office of Information and Regulatory Affairs, White House budget office",
+   "date": "2026-12-24",
+   "said": "AGENCY: EPA-OAR RIN: 2060-AX08 Status: Pending Review TITLE:Nonroad Combustion Turbines Rule STAGE: Proposed Rule"
+  },
+  {
+   "id": "a20",
+   "claim": "EPA wrote in January 2026 that no nonroad standards apply to turbines used temporarily, so that freeing them from the stationary rule without new ones could leave them under no emission standard at all.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "could leave these engines subject to no emission standards at all"
+  },
+  {
+   "id": "a21",
+   "claim": "In force: in areas that meet the air standards, a new plant needs federal major source review before construction if it can emit 250 tons a year of a regulated pollutant, or 100 tons if it is of a listed kind, such as a fossil fuel-fired steam electric plant above 250 million Btu an hour.",
+   "url": "https://www.govinfo.gov/link/cfr/40/52?sectionnum=21&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 52.21, Prevention of significant deterioration of air quality (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "potential to emit, 250 tons per year or"
+  },
+  {
+   "id": "a22",
+   "claim": "The major source test counts what a plant could emit at full capacity, less only what its controls or limits on hours and fuel cut in an enforceable way, not what it plans to emit.",
+   "url": "https://www.govinfo.gov/link/cfr/40/52?sectionnum=21&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 52.21, Prevention of significant deterioration of air quality (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "Potential to emit means the max- ... physical ... and operational design."
+  },
+  {
+   "id": "a23",
+   "claim": "Units are counted together as one source when they share an industrial grouping, stand on contiguous or adjacent land and are under common control.",
+   "url": "https://www.govinfo.gov/link/cfr/40/52?sectionnum=21&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 52.21, Prevention of significant deterioration of air quality (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "same industrial grouping, are located ... on one or more contiguous or adjacent"
+  },
+  {
+   "id": "a24",
+   "claim": "At the temporary turbine's limit of 0.092 pounds of nitrogen oxides a million Btu, about 620 million Btu an hour burned all year makes 250 tons: some 55 to 69 MW at 30 to 38 percent efficiency (computed: 250 times 2,000, over 0.092, over 8,760 hours). A plant above that needs better controls or a limit on hours to stay under the major source line.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14371.htm",
+   "title": "EPA: the same rule; Correction, 91 FR 43561",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-07-16",
+   "said": "O2 or 40 ng/J (0.092 lb/MMBtu). Temporary turbines firing non-"
+  },
+  {
+   "id": "a25",
+   "claim": "In federal review of a large plant, emissions that last no more than 24 months may be left out of the air quality modeling; this eases one part of the review and is no exemption from the permit.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+   "title": "EPA final rule: New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines, 91 FR 1910",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-01-15",
+   "said": "Under the EPA's PSD regulations, temporary emissions can be excluded from the analysis of whether the emissions increases that would result from construction or modification of a major stationary source cause or contribute to a violation of air quality standards."
+  },
+  {
+   "id": "a26",
+   "claim": "Proposed, not in force: on 13 May 2026 EPA proposed to let owners build parts that do not emit, such as utility service, some concrete pads and office buildings, before a major source permit; comments closed on 29 June 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-13/html/2026-09524.htm",
+   "title": "EPA proposed rule: Revision to Begin Actual Construction in the New Source Review Preconstruction Permitting Program, 91 FR 26958",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-05-13",
+   "said": "clarifying and codifying that the latter can occur before an owner or operator obtains an NSR air permit"
+  },
+  {
+   "id": "a27",
+   "claim": "The May 2026 proposal would not free a pad or foundation shaped for a turbine: pads with piping, ductwork, wiring or anchor bolts made to serve emitting equipment stay barred until the permit.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-13/html/2026-09524.htm",
+   "title": "EPA proposed rule: Revision to Begin Actual Construction in the New Source Review Preconstruction Permitting Program, 91 FR 26958",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-05-13",
+   "said": "do not have design elements (e.g., piping, ductwork, wiring, anchor bolts) specifically and uniquely configured to serve or support any equipment"
+  },
+  {
+   "id": "a28",
+   "claim": "EPA's May 2026 proposal says that who builds before a permit does so at his own risk, and that such work cannot sway the permit's terms.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-13/html/2026-09524.htm",
+   "title": "EPA proposed rule: Revision to Begin Actual Construction in the New Source Review Preconstruction Permitting Program, 91 FR 26958",
+   "publisher": "Federal Register, by the US Government Publishing Office",
+   "date": "2026-05-13",
+   "said": "do so at their own economic risk that a permit may be denied or issued with unanticipated conditions"
+  },
+  {
+   "id": "a29",
+   "claim": "EPA's list of new source review actions, read on 24 December 2026, shows the construction rule as a proposed rule and no final one.",
+   "url": "https://www.epa.gov/nsr/nsr-regulatory-actions",
+   "title": "NSR Regulatory Actions",
+   "publisher": "US Environmental Protection Agency",
+   "date": "open",
+   "said": "Proposed Rule - Federal Register - May 13, 2026 (91 FR 26958)"
+  },
+  {
+   "id": "a30",
+   "claim": "Until a rule is final EPA advises case by case: in September 2025 it told Maricopa County, Arizona, that the county could let TSMC raise a building's core and shell before the permit, without any foundation or pipework of an emitting unit.",
+   "url": "https://www.epa.gov/system/files/documents/2025-09/tsmc-arizona-begin-actual-construction-epa-response-letter.pdf",
+   "title": "EPA letter to Maricopa County Air Quality Department on TSMC Arizona and beginning actual construction",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2025-09-02",
+   "said": "until that process is completed, the Agency may advise on these matters on a case-by-case basis"
+  },
+  {
+   "id": "a31",
+   "claim": "EPA's page for data centers says that state and local agencies issue most of their air permits, under programs that must meet federal minimums.",
+   "url": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers",
+   "title": "Clean Air Act Resources for Data Centers",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-10-01",
+   "said": "State and local air agencies issue most air permits for data centers, under programs approved as meeting minimum requirements established by the CAA and EPA regulations."
+  },
+  {
+   "id": "a32",
+   "claim": "EPA wrote on 16 July 2026 that the federal Acid Rain Program does not apply to a power plant with no connection to the grid; its example was some 500 MW of turbines and engines for one datacenter. The memo is no ruling on any plant, and a later grid connection may bring the program in.",
+   "url": "https://www.epa.gov/system/files/documents/2026-07/epa-issues-clarification-on-islanded-power-generators-and-acid-rain-program-provisions.pdf",
+   "title": "EPA memorandum: Clarification of Acid Rain Program Regulatory Provisions Concerning Islanded Power Generation Facilities",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-07-16",
+   "said": "the ARP does not apply to power generation facilities that are not connected in any way to the larger electricity grid"
+  },
+  {
+   "id": "a33",
+   "claim": "In force: an emergency diesel engine under subpart IIII may run without limit in an emergency and 100 hours a year for testing and upkeep; up to 50 of these may be other use, but not peak shaving or income from the grid, save a narrow local grid need.",
+   "url": "https://www.govinfo.gov/link/cfr/40/60?sectionnum=4211&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 60.4211, subpart IIII, compliance requirements for diesel engines (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "There is no time limit on the use ... of emergency stationary ICE in emer- ... gency situations."
+  },
+  {
+   "id": "a34",
+   "claim": "In force: subpart JJJJ sets the same hours for emergency gas engines: no limit in an emergency, 100 hours a year for testing and upkeep, up to 50 of them for other use.",
+   "url": "https://www.govinfo.gov/link/cfr/40/60?sectionnum=4243&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 60.4243, subpart JJJJ, compliance requirements for spark ignition engines (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "Emergency stationary ICE may be ... operated for up to 50 hours per calendar"
+  },
+  {
+   "id": "a35",
+   "claim": "An engine run outside those hours loses its emergency status and must meet every requirement for a non-emergency engine: in our reading, a site that waits for the grid cannot run on engines permitted as backup.",
+   "url": "https://www.govinfo.gov/link/cfr/40/60?sectionnum=4211&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 60.4211, subpart IIII, compliance requirements for diesel engines (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "the engine will not be considered an ... emergency engine under this subpart"
+  },
+  {
+   "id": "a36",
+   "claim": "In force: a gas engine that stands in for another at a stationary source for less than a year is freed from the rest of subpart JJJJ if it is certified to the nonroad standards for such an engine.",
+   "url": "https://www.govinfo.gov/link/cfr/40/60?sectionnum=4230&year=mostrecent&link-type=pdf",
+   "title": "40 CFR 60.4230, subpart JJJJ, spark ignition engines: who is subject (edition of 1 July 2025)",
+   "publisher": "Code of Federal Regulations, by the US Government Publishing Office",
+   "date": "2025-07-01",
+   "said": "acting as temporary replacement ... units and that are located at a sta- ... tionary source for less than 1 year"
+  },
+  {
+   "id": "a37",
+   "claim": "EPA said in May 2025 that backup engines may run up to 50 hours a year for pay when the local grid operator calls them to avert a voltage collapse or line overload; Duke Energy's program was its example.",
+   "url": "https://www.epa.gov/system/files/documents/2025-05/rice-memo-on-duke-energy-regulatory-interpretation-04_17_25.pdf",
+   "title": "EPA fact sheet: Use of Backup Generators to Maintain the Reliability of the Electric Grid",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2025-05-01",
+   "said": "emergency engines can operate for up to 50 hours per year in non-emergency situations to supply power as part of a financial arrangement with another entity if all of the following conditions are met"
+  },
+  {
+   "id": "a38",
+   "claim": "On 24 June 2026 EPA told NRG Energy that emergency engines in its demand response program comply with the 50-hour rule; it wrote the like to East Kentucky Power Cooperative that day. The letter does not speak of datacenters.",
+   "url": "https://www.epa.gov/system/files/documents/2026-08/nrg-energy-response_6-24-26.pdf",
+   "title": "EPA letter to NRG Energy on emergency engines in a demand response program",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-06-24",
+   "said": "Individual emergency engines participating in the Program cannot operate for emergency demand response purposes for more than 50 hours per calendar year."
+  },
+  {
+   "id": "a39",
+   "claim": "Vacated in 2015: a federal appeals court struck the older allowance of 100 hours a year for emergency demand response, which EPA had written in 2013.",
+   "url": "https://www.epa.gov/system/files/documents/2026-08/nrg-energy-response_6-24-26.pdf",
+   "title": "EPA letter to NRG Energy on emergency engines in a demand response program",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-06-24",
+   "said": "vacated those provisions in 2015"
+  },
+  {
+   "id": "a40",
+   "claim": "The 50-hour rule may change: EPA said in June 2026 that it is at work on a rule to answer a court's remand, and that its letter may then no longer hold.",
+   "url": "https://www.epa.gov/system/files/documents/2026-08/nrg-energy-response_6-24-26.pdf",
+   "title": "EPA letter to NRG Energy on emergency engines in a demand response program",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-06-24",
+   "said": "the Agency is engaged in a rulemaking to address the remand"
+  },
+  {
+   "id": "a41",
+   "claim": "EPA holds that hours run by backup engines, those of datacenters included, under the Energy Department's emergency orders of spring and summer 2026 are emergency use and do not count toward the 50 hours.",
+   "url": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers",
+   "title": "Clean Air Act Resources for Data Centers",
+   "publisher": "US Environmental Protection Agency",
+   "date": "2026-10-01",
+   "said": "any hours of engine operation pursuant to these emergency orders do not count toward the 50 hours"
+  },
+  {
+   "id": "a42",
+   "claim": "Mississippi's agency wrote on 29 July 2025 that xAI's turbines at Southaven were exempt from permits as long as each stayed on its trailer and was meant to remain under twelve months; the court quotes the letter.",
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Opinion and order, NAACP v. X.AI Corp., No. 3:26-cv-00074 (N.D. Miss.), as hosted by Earthjustice",
+   "publisher": "US District Court, Northern District of Mississippi",
+   "date": "2026-10-30",
+   "said": "contingent upon the two (2) denoted criteria remaining valid, MDEQ acknowledges that the referenced turbines are exempt from permitting requirements"
+  },
+  {
+   "id": "a43",
+   "claim": "On 30 October 2026 a federal court in Mississippi read federal law against that letter: trailer turbines above 10 million Btu an hour are stationary turbines under EPA's standard, so neither nonroad engines nor mobile sources. It ruled on the facts as alleged, on a motion to dismiss.",
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Opinion and order, NAACP v. X.AI Corp., No. 3:26-cv-00074 (N.D. Miss.), as hosted by Earthjustice",
+   "publisher": "US District Court, Northern District of Mississippi",
+   "date": "2026-10-30",
+   "said": "So, they are affected by section 111 of the Clean Air Act and are therefore not \"nonroad engines\" and not \"mobile sources.\""
+  },
+  {
+   "id": "a44",
+   "claim": "The Mississippi court could not see why time on site mattered: it called it unclear why the twelve months bear on whether a permit is needed.",
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Opinion and order, NAACP v. X.AI Corp., No. 3:26-cv-00074 (N.D. Miss.), as hosted by Earthjustice",
+   "publisher": "US District Court, Northern District of Mississippi",
+   "date": "2026-10-30",
+   "said": "It is unclear why the length of time the turbines remain on-site is relevant to permitting requirements."
+  },
+  {
+   "id": "a45",
+   "claim": "Mississippi's order with xAI's MZX Tech, on the commission's agenda of 27 August 2026, let 13 turbines run five months past their twelve-month limit, through 31 December 2026, because the permanent plant was late.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/608360f3-084a-4f1a-a529-341ebd81eea9",
+   "title": "Mississippi Commission on Environmental Quality, agenda, item 41, Order No. 7739 26 (MZX Tech)",
+   "publisher": "Mississippi Commission on Environmental Quality",
+   "date": "2026-08-27",
+   "said": "continue operating 13 of the 14 ... SMT-130 mobile temporary turbines through December 31, 2026"
+  },
+  {
+   "id": "a46",
+   "claim": "The same Mississippi order bars new mobile turbines at Southaven after 15 July 2026, sets each one's retirement date, and makes any that breaks its terms subject to stationary permits.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/608360f3-084a-4f1a-a529-341ebd81eea9",
+   "title": "Mississippi Commission on Environmental Quality, agenda, item 41, Order No. 7739 26 (MZX Tech)",
+   "publisher": "Mississippi Commission on Environmental Quality",
+   "date": "2026-08-27",
+   "said": "turbine will become subject to ... stationary permitting ... requirements"
+  },
+  {
+   "id": "a47",
+   "claim": "In Texas' rule as EPA approved it (30 TAC 116.20, in force since 3 March 2010), a portable facility, one whose permit lets it move, may not exceed the federal major source thresholds, nor stand at a site subject to federal review of large sources.",
+   "url": "https://www.epa.gov/sites/default/files/2017-07/documents/ch_116_sect_116.20.pdf",
+   "title": "Texas SIP: 30 TAC 116.20, Portable Facilities Definitions",
+   "publisher": "Texas Commission on Environmental Quality, as hosted by EPA",
+   "date": "2010-03-03",
+   "said": "To be a portable facility, the facility shall not exceed the major source thresholds stated in 40 Code of Federal Regulations (CFR) section51.166(b)(1)"
+  },
+  {
+   "id": "a48",
+   "claim": "The same Texas rule names no time limit for a portable facility; a temporary one, a separate class, stays at a site 180 consecutive days at most or serves a single project.",
+   "url": "https://www.epa.gov/sites/default/files/2017-07/documents/ch_116_sect_116.20.pdf",
+   "title": "Texas SIP: 30 TAC 116.20, Portable Facilities Definitions",
+   "publisher": "Texas Commission on Environmental Quality, as hosted by EPA",
+   "date": "2010-03-03",
+   "said": "A facility that will occupy a designated site for not more than 180 consecutive days or that will supply material"
+  },
+  {
+   "id": "a49",
+   "claim": "Pending, by Public Citizen, which opposes it: a draft Texas permit for 129 turbines near Bishop, sought by Recycled Resources and paid for by SpaceX, went to public notice on 11 December 2026 with a portable designation that could let the plant move to any site in Texas.",
+   "url": "https://www.citizen.org/news/tceq-laundering-spacex-gas-plant-permit-through-king-ranch/",
+   "title": "Public Citizen: TCEQ Laundering SpaceX Gas Plant Permit Through King Ranch",
+   "publisher": "Public Citizen, an advocacy group that opposes the permit",
+   "date": "2026-12-22",
+   "said": "because the TCEQ designated the permit as \"portable,\" it could be moved and used to power a data center facility anywhere in Texas"
+  },
+  {
+   "id": "a50",
+   "claim": "By Public Citizen's account of December 2026, the applicant for the 129 turbines near Bishop, Texas, relies on the new federal two years for temporary turbines at each place the plant moves to.",
+   "url": "https://www.citizen.org/news/tceq-laundering-spacex-gas-plant-permit-through-king-ranch/",
+   "title": "Public Citizen: TCEQ Laundering SpaceX Gas Plant Permit Through King Ranch",
+   "publisher": "Public Citizen, an advocacy group that opposes the permit",
+   "date": "2026-12-22",
+   "said": "allowing the plant to remain for two years, once relocated, under new federal rules that are the subject of active litigation"
+  },
+  {
+   "id": "a51",
+   "claim": "US Representative Greg Casar wrote to the Texas agency on 22 December 2026 that the Bishop turbines seek a federal major source permit, and so cannot be portable under the state's own rule; he asked for an answer by 4 January 2027.",
+   "url": "https://www.citizen.org/wp-content/uploads/GCasarTCEQLetter.pdf",
+   "title": "Letter of US Representative Greg Casar to the Texas Commission on Environmental Quality, as hosted by Public Citizen",
+   "publisher": "US Representative Greg Casar",
+   "date": "2026-12-22",
+   "said": "making the site ineligible for a portable designation"
+  },
+  {
+   "id": "a52",
+   "claim": "In force in Texas: engines and turbines that drive generators used only for portable, emergency or standby service are permitted by rule, without registration or fee, if they meet the rule's conditions.",
+   "url": "https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-w/portable_power.html",
+   "title": "Air permit by rule 106.511: Portable and Emergency Engines and Turbines",
+   "publisher": "Texas Commission on Environmental Quality",
+   "date": "open",
+   "said": "This PBR does not require you to register or pay a fee."
+  },
+  {
+   "id": "a53",
+   "claim": "Texas' newer standard permit for gas-fired generating units, of 30 January 2025, is for spark-ignited engines, not turbines.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+   "title": "Air Quality Standard Permit for Natural Gas Electric Generating Units",
+   "publisher": "Texas Commission on Environmental Quality",
+   "date": "open",
+   "said": "Is your electric generating unit a spark-ignited internal combustion engine firing natural gas?"
+  },
+  {
+   "id": "a54",
+   "claim": "Texas' standard permit for electric generating units, of 16 May 2007, takes turbines, but no work may begin before the agency's written approval, and units above 10 MW that run more than 300 hours a year must hold nitrogen oxides to 0.14 pounds a megawatt-hour.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/NewSourceReview/Combustion/egu_final_spermit.pdf",
+   "title": "Air Quality Standard Permit for Electric Generating Units, effective 16 May 2007",
+   "publisher": "Texas Commission on Environmental Quality",
+   "date": "2007-05-16",
+   "said": "No owner or operator of an electric generating unit shall begin construction and/or operation without first obtaining written approval from the executive director."
+  }
+ ],
+ "table": [
+  {
+   "rule": "Federal turbine standard, temporary class (40 CFR 60, subparts KKKK and KKKKa)",
+   "asks": "up to 850 million Btu an hour a turbine; 25 ppm nitrogen oxides on gas; maker's guarantee and a test in five years on file",
+   "temporary_stay": "24 months from first operation; a swap or a move on site does not restart it; past that, never temporary",
+   "in_force_since": "15 January 2026, corrected 17 August 2026; challenged in court, not stayed as far as found",
+   "cells": [
+    "a2",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a10",
+    "a11"
+   ]
+  },
+  {
+   "rule": "Federal turbine standard, all other new turbines (subpart KKKKa)",
+   "asks": "limits by size and use; begun after 13 December 2024",
+   "temporary_stay": "none",
+   "in_force_since": "15 January 2026; three points to be reconsidered",
+   "cells": [
+    "a1",
+    "a12"
+   ]
+  },
+  {
+   "rule": "Nonroad engine definition (40 CFR 1068.30)",
+   "asks": "a portable engine under no stationary standard",
+   "temporary_stay": "12 months at one place, replacements counted; engines, not turbines",
+   "in_force_since": "in force in the edition of 1 July 2025",
+   "cells": [
+    "a14",
+    "a15",
+    "a16",
+    "a17"
+   ]
+  },
+  {
+   "rule": "EPA's Nonroad Combustion Turbines Rule",
+   "asks": "text not public",
+   "temporary_stay": "open",
+   "in_force_since": "not in force: proposal at the White House since 15 October 2026",
+   "cells": [
+    "a18",
+    "a19"
+   ]
+  },
+  {
+   "rule": "Federal review of large new sources (40 CFR 52.21)",
+   "asks": "a permit before construction at 250 tons a year of a pollutant, 100 for listed kinds, counted at full capacity and over the whole site",
+   "temporary_stay": "no exemption found; emissions of up to 24 months may be left out of the modeling",
+   "in_force_since": "in force in the edition of 1 July 2025",
+   "cells": [
+    "a21",
+    "a22",
+    "a23",
+    "a25"
+   ]
+  },
+  {
+   "rule": "Begin actual construction",
+   "asks": "today no permanent work on an emitting unit before the permit; the proposal would free parts that do not emit",
+   "temporary_stay": "does not bear",
+   "in_force_since": "proposed 13 May 2026; no final rule by 24 December 2026",
+   "cells": [
+    "a26",
+    "a27",
+    "a29",
+    "a30"
+   ]
+  },
+  {
+   "rule": "Emergency engines (subparts IIII and JJJJ)",
+   "asks": "no limit in an emergency; 100 hours a year for tests, 50 of them for narrow other use",
+   "temporary_stay": "a certified gas engine standing in for another: less than one year",
+   "in_force_since": "in force; the 2013 allowance for emergency demand response vacated in 2015; the 50 hours under review",
+   "cells": [
+    "a33",
+    "a35",
+    "a34",
+    "a36",
+    "a39",
+    "a40"
+   ]
+  },
+  {
+   "rule": "The states: Mississippi's letter and order; Texas' portable rule",
+   "asks": "Mississippi: turbines on trailers, exempt as mobile. Texas: a portable plant must stay under the major source thresholds",
+   "temporary_stay": "Mississippi: 12 months, 13 turbines let run to 31 December 2026. Texas: no limit named for a portable facility",
+   "in_force_since": "Mississippi: letter of 29 July 2025, its reading not followed by a federal court on 30 October 2026, suit open. Texas: 3 March 2010",
+   "cells": [
+    "a42",
+    "a43",
+    "a45",
+    "a47",
+    "a48",
+    "a49"
+   ]
+  }
+ ],
+ "hosts": [
+  {
+   "host": "govinfo.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "epa.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "reginfo.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "ms.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "mdeq.ms.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "tceq.texas.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "federalregister.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "not read: the address leads to one its robots file disallows; the same notices were read on govinfo.gov"
+  },
+  {
+   "host": "ecfr.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "not read: the same; the yearly printed code was read on govinfo.gov"
+  },
+  {
+   "host": "public-inspection.federalregister.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "not read: its robots file answers HTTP 403"
+  },
+  {
+   "host": "19january2021snapshot.epa.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "not read: its robots file shuts claudebot out by name; the Texas rule was then read at www.epa.gov, which allows it"
+  },
+  {
+   "host": "earthjustice.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no word on the page the checker reached, which is no terms page; it was checked only after the court's opinion and one brief, the report's S68 and S69, had been read there"
+  },
+  {
+   "host": "citizen.org",
+   "verdict": "none shown",
+   "terms": "https://www.citizen.org/privacy-policy/",
+   "words": "no word; a privacy policy only, no terms page found"
+  },
+  {
+   "host": "frantzward.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found; one page read, no cell rests on it"
+  },
+  {
+   "host": "gtlaw.com",
+   "verdict": "open",
+   "terms": "https://www.gtlaw.com/en/general/footer/terms-of-use",
+   "words": "no word; one page read, no cell rests on it"
+  },
+  {
+   "host": "clarkhill.com",
+   "verdict": "open",
+   "terms": "https://www.clarkhill.com/policies-disclaimers/",
+   "words": "no word; one page read, no cell rests on it"
+  },
+  {
+   "host": "edf.org",
+   "verdict": "closed",
+   "terms": "https://www.edf.org/terms-of-use-disclosures",
+   "words": "You may not use or upload our Content into artificial intelligence tools or technologies such as large language models and generative AI."
+  }
+ ],
+ "not_found": [
+  "The text of the Nonroad Combustion Turbines Rule: the White House review list gives a title, a stage and a date only, and the rule is in no Unified Agenda under its number (reginfo.gov). What it would do, how long a turbine could stay and whether it would lift permits is not known.",
+  "A stay of the January 2026 turbine standard, or a ruling or argument date in Sierra Club, No. 26-1055: neither EPA's December papers nor the pages read tell of one. The court's own docket was not read, so no stay is not shown to be certain.",
+  "The Federal Register's printing of EPA's decision of 2 December 2026: EPA's page still shows the prepublication version on 22 December. The 60 days to sue over it run from the printing.",
+  "A final rule on beginning actual construction: not on EPA's list, nor among the rules under White House review on 24 December 2026, though EPA had meant to finish it in 2026.",
+  "An EPA letter or memorandum that tells a state whether trailer turbines need a permit, or that allows turbines as nonroad engines: none on EPA's datacenter page or by search. The statement stands in the January 2026 rule's preamble.",
+  "An EPA letter of 2025 or 2026 on demand response that names a datacenter's own engines: the letters are to Duke Energy, NRG Energy and East Kentucky Power Cooperative.",
+  "A draft Texas standard permit for portable turbines: none on the agency's combustion pages. What exists is a single applicant's draft permit near Bishop with a portable designation. The agency's own papers on it were not found on its open pages; its new file number is given by Mr. Casar only.",
+  "Mississippi's letter of 29 July 2025 on a state host: read as quoted in the federal court's opinion.",
+  "Whether xAI's 13 turbines will in fact stop on 31 December 2026: no state page tells of an extension or an end.",
+  "The Texas rule 116.20 in the state's own current code: read in the copy EPA approved, which Public Citizen quotes as current in December 2026.",
+  "Limits in areas that fail the air standards, where the major source line is 100 tons a year or lower, were not gathered."
+ ],
+ "press_only": [
+  "Axios, September 2026: the administration was moving to ease air rules for datacenters, the dispute being in part whether portable turbines may count as nonroad (by search result, not opened).",
+  "Tom's Hardware and TechRadar, about January 2026: EPA's rule was told as closing the local loophole that had let xAI run turbines without permits (by search result, not opened).",
+  "News From The States, 2026: an EPA official said that the agency does not leave it to states to decide whether temporary turbines need permits (by search result, not opened)."
+ ]
+}
