@@ -1,0 +1,494 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower mend_A",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "Arbor Energy",
+   "role": {
+    "value": "Developing 3D-printed turbines that burn natural gas with oxygen and hold back the carbon dioxide, meant as round-the-clock power for data centers.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "Their next-gen system burns natural gas with supercritical oxygen ... The output is a pure stream of CO₂ that directly powers a turbine before it's stored ... The team is hyper-focused on manufacturing 3D-printed oxy-combustion turbines ready to supply baseload power turbines right when data centers need them most.",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "part": "On-site gas generation",
+    "as_of": "2026-12-24"
+   },
+   "not_found": {
+    "status": "not changed by this mend: see gas_young",
+    "owner": "not changed by this mend: see gas_young",
+    "round": "not changed by this mend: see gas_young"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-12-09",
+   "what": "Boom Supersonic announced Superpower, a 42 MW natural gas turbine for data centers, with an order from Crusoe for 29 units, 1.21 GW, and a backlog of more than USD 1.25 billion for its turbines: about USD 1.03 million a megawatt (computed) for the turbines, not a whole plant, if all of that backlog is Crusoe's order.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Boom Supersonic; Crusoe",
+   "law": false,
+   "rank": 1,
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "title": "Boom Supersonic to Power AI Data Centers with Superpower Natural Gas Turbines; Adds $300 Million in New Funding",
+   "said": "Boom secures 1.21 gigawatt order from Crusoe for 29 Superpower units ... today announced a backlog of more than $1.25 billion for its Superpower turbine and revealed its launch customer, Crusoe. ... Superpower is a 42 megawatt natural gas turbine ... With this financing and our first order for Superpower, Boom is funded to deliver both our engine and our airliner. ... Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "final",
+    "date": "2025-12-09",
+    "what": "This is the order as Boom announced it on that day.",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "Boom secures 1.21 gigawatt order from Crusoe for 29 Superpower units ... Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers.",
+    "publisher": "Boom Supersonic"
+   },
+   "computed": [
+    {
+     "figure": "1.03",
+     "how": "1.25 / 1.21"
+    }
+   ],
+   "note": "The order's later state is on no readable primary page: the press of 25 to 28 September 2026 reports that Crusoe and Boom ended it. Boom's release of 22 October 2026 names no customer. Do not tell this order as standing.",
+   "replaces": "Boom Supersonic announced Superpower, a 42 MW natural gas turbine for data centers, with a first order from Crusoe for 29 units, 1.21 GW, and a backlog of more than USD 1.25 billion: about USD 1.03 million a megawatt (computed) if the whole backlog is that order."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Boom Supersonic",
+   "law": false,
+   "rank": 2,
+   "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+   "title": "Boom Supersonic Completes First Turbine Core, Unveils 2GW Superpower Superfactory, Launches World's Most Advanced All-Digital Casting Platform",
+   "said": "CENTENNIAL, Colo., October 22, 2026 - Boom Supersonic today unveiled its first complete supersonic turbine core ... annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029. ... the Superpower Superfactory represents a $150 million investment in new manufacturing capacity.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The factory was already making parts and was expected to be fully operational by early 2027.",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "The factory is already making parts and is expected to be fully operational by early 2027.",
+    "publisher": "Boom Supersonic"
+   },
+   "replaces": "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "note": "The press reports that the core was fired for the first time on 21 November 2026; Boom's news pages, read on 24 December 2026, do not carry it."
+  },
+  {
+   "gap": "",
+   "date": "2026-12-03",
+   "what": "The Public Utility Commission of Texas approved El Paso Electric's 366 MW McCloud gas plant for Meta's data center in El Paso, with Meta to bear the full cost of the plant.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Public Utility Commission of Texas; El Paso Electric; Meta",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+   "title": "Texas Regulators Approve El Paso Electric's McCloud Generation Facility",
+   "said": "El Paso Electric (EPE) has received approval from the Public Utility Commission of Texas to build the 366-megawatt McCloud Generation Facility ... The facility will serve Meta's data center in Northeast El Paso, with Meta responsible for the full cost of the plant and the infrastructure needed to serve its data center.",
+   "publisher": "El Paso Electric",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The plant is approved and is expected to begin operating in 2027.",
+    "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+    "said": "The McCloud facility will be built next to Meta's data center and is expected to begin operating in 2027.",
+    "publisher": "El Paso Electric"
+   },
+   "replaces": "The Public Utility Commission of Texas approved El Paso Electric's 366 MW McCloud gas plant for Meta's data center in El Paso, with Meta to bear its full cost; ERock is to run its generators."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-09",
+   "what": "ERock's prospectus disclosed a price: 813 generators, 366 MW, sold to a regional electric utility for USD 290 million under a generator purchase agreement of October 2025, about USD 0.79 million a megawatt (computed) for the generators, not the utility's whole plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "title": "ERock, Inc., prospectus dated June 9, 2026 (Rule 424(b)(4))",
+   "said": "Prospectus Dated June 9, 2026. ... in October 2025, we signed a generator purchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue.",
+   "publisher": "ERock, Inc., prospectus filed with the SEC",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "ERock said construction of El Paso Electric's 366 MW plant for Meta's campus had begun on schedule and was on track for completion in mid-2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm",
+    "said": "Began construction on schedule for the 366 megawatt (MW) El Paso Electric generation facility, supporting Meta's data center campus. ... that project remains on track for completion in mid-2027.",
+    "publisher": "ERock, Inc., release filed with the SEC"
+   },
+   "computed": [
+    {
+     "figure": "0.79",
+     "how": "290 / 366"
+    }
+   ],
+   "note": "The prospectus does not name the utility; the megawatts are those of El Paso Electric's McCloud plant for Meta, which the City of El Paso put at USD 551.8 million whole.",
+   "replaces": "ERock's prospectus disclosed a price: 813 generators, 366 MW, sold to a regional electric utility for USD 290 million under an agreement signed in October 2025, about USD 0.79 million a megawatt for the generators (computed)."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-18",
+   "what": "The City of El Paso opposed El Paso Electric's 366 MW gas plant for Meta's data center, which it put at USD 551.8 million for the whole plant, about USD 1.51 million a megawatt (computed), and said no competitive bids were sought.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "City of El Paso; El Paso Electric; Meta; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.06.18-NEWS-RELEASE_City-Opposes-Proposed-McCloud-Generation-CCN-Cites-Deficient-Analysis-and-Risks-to-Ratepayers.pdf",
+   "title": "City Opposes Proposed McCloud Generation CCN, Cites Deficient Analysis and Risks to Ratepayers",
+   "said": "The proposed $551.8 million, 366-megawatt natural gas facility is intended to serve the Wurldwide (Meta) data center during a bridge period of up to five years. ... No competitive procurement. El Paso Electric did not seek competitive bids or evaluate alternatives",
+   "publisher": "City of El Paso",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-03",
+    "what": "The Public Utility Commission of Texas approved the plant, with Meta to bear its full cost.",
+    "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+    "said": "El Paso Electric (EPE) has received approval from the Public Utility Commission of Texas to build the 366-megawatt McCloud Generation Facility ... with Meta responsible for the full cost of the plant and the infrastructure needed to serve its data center.",
+    "publisher": "El Paso Electric"
+   },
+   "computed": [
+    {
+     "figure": "1.51",
+     "how": "551.8 / 366"
+    }
+   ],
+   "replaces": "The City of El Paso opposed El Paso Electric's 366 MW gas plant for Meta's data center, which it put at USD 551.8 million, about USD 1.51 million a megawatt (computed), and said no competitive bids were sought."
+  },
+  {
+   "gap": "",
+   "date": "2026-12-02",
+   "what": "Vistra, Diamondback and Helix formed a venture to power an AI campus near Midland, Texas, with 486 MW of modular gas generation and added storage. The three together expect to invest about USD 2.3 billion in the first phase, about USD 4.73 million a megawatt of gas generation (computed) with the storage in the price.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Vistra; Diamondback Energy; Helix Digital Infrastructure; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+   "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+   "said": "today announced they have entered into a joint venture to create a multi-technology bridge-to-grid power solution to support a data center campus at Bryant Ranch near Midland, Texas ... anticipate investing a total of approximately $2.3 billion for the first phase of the project. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, to deliver power ahead of the potential grid connection.",
+   "publisher": "Vistra",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "Commercial operation is targeted to begin in the fourth quarter of 2027, with power ramping through the second quarter of 2028.",
+    "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+    "said": "targeting to begin commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028",
+    "publisher": "Vistra"
+   },
+   "computed": [
+    {
+     "figure": "4.73",
+     "how": "2.3 * 1000 / 486"
+    }
+   ],
+   "note": "The USD 2.3 billion is all partners' money for the whole first phase, storage included, not the generators alone; the page does not give the storage's size.",
+   "replaces": "Vistra, Diamondback and Helix formed a venture to power an AI campus near Midland, Texas, with 486 MW of modular gas generation and storage at about USD 2.3 billion, about USD 4.73 million a megawatt (computed)."
+  },
+  {
+   "gap": "",
+   "date": "2025-11",
+   "what": "Atlas Energy Solutions reserved about 240 MW of power generation equipment for about USD 278.3 million: about USD 1.16 million a megawatt (computed) for the equipment alone. An estimated USD 53.7 million more was committed for the rest of the plant and labor on a part of it.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Atlas Energy Solutions; Stonebriar",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "title": "Atlas Energy Solutions Form 10-Q for the third quarter of 2026",
+   "said": "In November 2025, we entered into the Reservation Agreement for the manufacture of approximately 240 MW of power generation equipment. The aggregate cost of such equipment is approximately $278.3 million. We expect deliveries to begin in late 2026. ... an engineering, procurement and construction agreement governing the terms of the manufacture, delivery and installation for a certain portion of the equipment, which provided for an additional estimated $53.7 million commitment for balance of plant and labor costs",
+   "publisher": "Atlas Energy Solutions",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-02",
+    "what": "Its first on-site project, in Socorro, Texas, is on track for the end of the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+    "said": "Our first behind-the-meter project in Socorro, Texas, remains on track to come online at the end of the first quarter of next year",
+    "publisher": "Atlas Energy Solutions"
+   },
+   "computed": [
+    {
+     "figure": "1.16",
+     "how": "278.3 / 240"
+    }
+   ],
+   "replaces": "Atlas Energy Solutions reserved about 240 MW of generation for about USD 278.3 million: about USD 1.16 million a megawatt (computed).",
+   "note": "Atlas assigned the reservation to Stonebriar, which leases the equipment back to it."
+  },
+  {
+   "gap": "",
+   "date": "2026-03-13",
+   "what": "Solaris took over Colusa Power's contract for 30 Baker Hughes NovaLT16 turbines, for the turbines alone. It paid USD 66.9 million to Colusa and USD 64.3 million of overdue bills to Baker Hughes at closing; on 30 September 2026 it still owed USD 364.9 million to Baker Hughes and up to USD 130.2 million to Colusa: about USD 626 million in all (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; Colusa Power Infrastructure Partners; Baker Hughes",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "said": "acquired from Colusa Power Infrastructure Partners, LLC (“Colusa”) all contractual rights to receive 30 NovaLT16 gas turbine generator units ... the Company paid Colusa $66.9 million as consideration for the assignment of its contractual delivery rights and paid Baker Hughes $64.3 million in satisfaction of overdue milestone invoices and suspension-related costs ... the Company has a non-cancellable purchase obligation of $364.9 million payable to Baker Hughes as manufacturing and delivery milestones are achieved. ... the Company is obligated to pay Colusa up to $130.2 million in the aggregate as additional consideration for the assignment of turbine delivery rights",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-06",
+    "what": "Two of the units were delivered in September 2026; the rest come through September 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+    "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029.",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "note": "The sum counts what was paid at closing and what was still owed on 30 September 2026; the filing does not say whether anything was paid to Baker Hughes in between. The filing gives no megawatts for the 30 units.",
+   "replaces": "Solaris bought another company's place in line: rights to 30 Baker Hughes NovaLT16 turbines from Colusa Power, paying USD 131.2 million at closing.",
+   "computed": [
+    {
+     "figure": "626",
+     "how": "66.9 + 64.3 + 364.9 + 130.2"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-05-04",
+   "what": "Williams reported a signed customer agreement for Neo, a power plant behind the meter of 682 MW costing USD 2.3 billion: about USD 3.37 million a megawatt (computed) for the whole project and all its owners, not for turbines alone.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Williams",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000015/wmb_20260331xer.htm",
+   "title": "Williams first quarter 2026 results",
+   "said": "Signed customer agreement on Neo, a $2.3 billion behind-the-meter power innovation project with 682 megawatts of installed capacity",
+   "publisher": "Williams",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-02",
+    "what": "Neo, in Ohio under a 12.5-year contract, is expected in service in the second half of 2028. It takes in power generation and its gas pipelines, Williams' megawatts leave out batteries, and Williams sold 49% of its five power projects in July 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "electricity generating capacity, excluding battery energy storage systems ... In July 2026, Williams sold a 49 percent noncontrolling interest in Pantheon, which owns five power projects ... Williams has agreed to provide committed power generation and associated gas pipeline infrastructure for four additional Power projects, Apollo, Aquila, Socrates the Younger, and Neo. ... The Neo project, in Ohio, has a term of 12.5 years, and Williams expects the ... project to be placed into service in the second half of 2028 and to provide 682 MW of capacity.",
+    "publisher": "Williams"
+   },
+   "computed": [
+    {
+     "figure": "3.37",
+     "how": "2.3 / 682 * 1000"
+    }
+   ],
+   "replaces": "Williams reported a signed customer agreement for Neo, a 682 MW plant behind the meter costing USD 2.3 billion: about USD 3.37 million a megawatt (computed).",
+   "note": "The project also has a 260 MW battery (Williams' letter to the Ohio Power Siting Board, 20 May 2026), which the 682 MW does not count. No page says how the USD 2.3 billion is split."
+  },
+  {
+   "gap": "",
+   "date": "2026-07-13",
+   "what": "Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion. Of that, USD 4.4 billion pays 49% of the projects' whole growth spending, which puts the spending of all owners at about USD 9.0 billion, or USD 3.45 million a megawatt (both computed) for whole projects, not turbines alone.",
+   "kind": "private round or project finance",
+   "parties": "Williams; Blackstone; Apollo; KKR",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "title": "Williams Announces $5.34 Billion Investment in Power Innovation Joint Venture from Blackstone",
+   "said": "Blackstone and its partners will provide Williams with $5.34 billion of committed capital in exchange for a 49% noncontrolling equity interest in the five Power Innovation projects. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams. ... With more than 2.6 gigawatts announced",
+   "publisher": "Williams",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-02",
+    "what": "USD 3.74 billion came in July and USD 1 billion in October 2026; the rest is expected through the first quarter of 2027. The projects take in power generation and its gas pipelines, and Williams' megawatts leave out batteries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "electricity generating capacity, excluding battery energy storage systems ... The initial contribution of $3.74 billion was received in July 2026 and the remaining committed capital is expected to be received through first quarter of 2027, including $1 billion received in October 2026. ... The project consists of the Socrates North and South power generation facilities and associated gas pipeline infrastructure ... Williams has agreed to provide committed power generation and associated gas pipeline infrastructure for four additional Power projects, Apollo, Aquila, Socrates the Younger, and Neo.",
+    "publisher": "Williams"
+   },
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    },
+    {
+     "figure": "3.45",
+     "how": "4.4 / 49 * 100 / 2.6"
+    }
+   ],
+   "note": "The release says more than 2.6 GW, so the price a megawatt is at most this. The other USD 0.9 billion is paid to Williams on top of the building cost.",
+   "replaces": "Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion. The part that pays for building, USD 4.4 billion for 49% of the cost, puts the five at about USD 9.0 billion, or USD 3.45 million a megawatt (both computed)."
+  },
+  {
+   "gap": "",
+   "date": "2026-09-22",
+   "what": "Solaris estimated USD 820 million of yearly adjusted EBITDA from about 1,850 MW under long-term contracts, the megawatts net of its partner's part: about USD 443 thousand earned a megawatt a year (computed).",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "said": "$820 million of estimated annual Adjusted EBITDA contribution from approximately 1,850 MW of net capacity under existing long-term contracts, assuming such contracts are not terminated or otherwise canceled during their stated terms",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The company then showed a potential of about USD 1,700 million a year net to itself, on 3.15 GW net, with capacity not yet contracted in it.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Contracted EBITDA + Illustrative Potential Annual Adjusted EBITDA at 3.6 GW Full Deployment ... Total Contracted + Power Annual EBITDA Power Services (2) Solutions (3) Corporate/G&A Annual Run-Rate on Open Run Rate + (2.75 GW Net to SEI) Adjusted EBITDA ~400 MW (4) Open Capacity EBITDA ... Solaris Adjusted EBITDA assumes midpoint of illustrative full 3.15 GW net deployment of ~$1,700mm Adjusted EBITDA contribution",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "computed": [
+    {
+     "figure": "443",
+     "how": "820 / 1,850 * 1000"
+    }
+   ],
+   "note": "Both are the company's own estimates at full deployment, not results. With the partner's part of Stateline the November figure is above USD 1,830 million; both November figures hold services and logistics too, so they are not like for like with the USD 820 million.",
+   "replaces": "Solaris estimated USD 820 million of yearly adjusted EBITDA from about 1,850 MW of net long-term contracts: about USD 443 thousand a megawatt a year (computed)."
+  },
+  {
+   "gap": "",
+   "date": "2026-09-22",
+   "what": "Solaris put its present and planned investment in power at about USD 5 billion, for more than 3,300 MW by the end of 2029: about USD 1.5 million a megawatt (computed). The money goes to its whole power platform, where it is adding transformers, switchgear and batteries, not to turbines alone.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "said": "has placed orders to bring its deployed capacity to over 3,300 MW by the end of 2029. ... We estimate that our current and planned investments in our power generation platform represent approximately $5 billion of aggregate capital ... Solaris is increasing the scope of services provided per project by investing in expanded balance-of-plant offerings, including transformers, switchgear, batteries, energy management systems and natural gas infrastructure",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The plan has grown to 3,600 MW with a wider scope.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Fully Funded Current Capital Plan: Growth to 3,600 MW and Contracted Enhanced Scope",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "computed": [
+    {
+     "figure": "1.5",
+     "how": "5 / 3,300 * 1000"
+    }
+   ],
+   "note": "Aggregate capital. The page does not say whether the partner's 49.9% of the Stateline venture is counted in the dollars or the megawatts.",
+   "replaces": "Solaris put its present and planned investment in power at about USD 5 billion, for more than 3,300 MW by the end of 2029: about USD 1.5 million a megawatt (computed)."
+  },
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "what": "Solaris showed the return it aims for on a sample 300 MW project: about USD 600 million for generation with balance of plant, batteries and engineering, which is USD 2.0 million a megawatt (computed). Over 15 years, a 5-year option included, it counts USD 850 million of capital, USD 2,025 million of EBITDA and an unlevered return of about 18 to 20%.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "title": "Solaris Energy Infrastructure investor presentation, November 2026",
+   "said": "~$600 million project including 300MW of generation with enhanced scope ... 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ... ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm ... Inclusive of enhanced scope under contract, which includes distribution-related balance of plant, battery energy storage systems, and capitalized engineering and construction.",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "A sample with hypothetical terms, as the slide says; no real project's return is given.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Note: Representative of hypothetical project terms and economics.",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "computed": [
+    {
+     "figure": "2.0",
+     "how": "600 / 300"
+    }
+   ],
+   "replaces": "Solaris showed the return it aims for on a sample 300 MW project: about USD 600 million to build, which is USD 2.0 million a megawatt (computed), USD 850 million of capital over its life, USD 2,025 million of EBITDA, and an unlevered return of about 18 to 20%.",
+   "note": "The meaning of enhanced scope is the same deck's, from its capital plan. The figures are for the whole project, with no partner's part taken out."
+  },
+  {
+   "gap": "",
+   "date": "2026-11-10",
+   "what": "SoftBank Group booked a loss of USD 3.73 billion for revising its plans to buy power equipment for U.S. AI data centers, a campus in Pike County, Ohio, among them. USD 2.85 billion of it is advance payments that are not refundable; its subsidiary had paid USD 9.48 billion for such equipment by the end of September 2026.",
+   "kind": "record or published count",
+   "parties": "SoftBank Group; Silver Bands 7",
+   "law": false,
+   "rank": 1,
+   "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+   "title": "SoftBank Group Corp. Consolidated Financial Report for the six-month period ended September 30, 2026",
+   "said": "Tokyo, November 10, 2026 ... power generation-related equipment to secure robust power supply infrastructure for AI data center projects in the U.S., including the PORTS-Pike Technology Campus in Pike County, Ohio. SB7's cumulative payments related to such procurement from the previous fiscal year through September 30, 2026, totaled ¥1,500,886 million ($9.48 billion). SB7 revised its equipment procurement strategy ... the Company recognized a loss of ¥597,248 million ($3.73 billion) ... This loss comprised ¥457,030 million ($2.85 billion) related to non-refundable advance payments made to secure manufacturing capacity and purchase equipment, and ¥140,218 million ($0.88 billion) related to contract modifications and settlements.",
+   "publisher": "SoftBank Group",
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "The loss is booked; rebates of up to USD 2.1 billion on later purchases, over 10 years and under conditions, are not counted in it.",
+    "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+    "said": "SB7 became entitled to receive rebates of up to $2.1 billion over the next 10 years on future equipment purchases, subject to certain conditions. As the amount of rebates could not be determined as of September 30, 2026, the Company did not recognize the rebate rights as an asset",
+    "publisher": "SoftBank Group"
+   },
+   "note": "The buyer is Silver Bands 7, a SoftBank subsidiary in which its Vision Fund 2 also invested. The report names no supplier and gives no megawatts."
+  },
+  {
+   "gap": "",
+   "date": "2025-07-22",
+   "what": "GE Vernova and Crusoe announced 29 LM2500XPRESS gas turbine packages for Crusoe's AI data centers, nearly 1 GW together: 10 ordered in December 2024 and 19 booked in June 2025. No price was given.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Crusoe; GE Vernova",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/ge-vernova-and-crusoe-announce-major-29-unit-gas-turbine-deal",
+   "title": "GE Vernova and Crusoe announce major 29-unit aeroderivative gas turbine deal to deliver power to AI data centers",
+   "said": "today announced a significant deal to deliver 29 units of GE Vernova’s breakthrough LM2500XPRESS aeroderivative gas turbine packages to Crusoe AI data centers. The announced order of 19 units, booked in June 2025, builds on the first series of 10 units Crusoe ordered in December 2024, and combined, is expected to provide nearly 1GW of electricity.",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "Crusoe's page on its Abilene, Texas campus, read that day, says GE Vernova turbines are installed there and will in the end be backup power; it does not say how many.",
+    "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
+    "said": "An inside look at the Abilene AI data center ... we've strategically installed advanced natural gas turbines from GE Vernova. Ultimately, this plant will be used for backup power for the data halls, rather than traditional, higher-emission diesel generators.",
+    "publisher": "Crusoe"
+   },
+   "note": "The Abilene page was first published on 5 August 2025 and carries the later date of 23 November 2026. No page read says how many of the 29 are delivered or running."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "Crusoe contracted for about 438 MW of gas engines from Bergen Engines, 47 units (computed), as continuous on-site power for several U.S. AI data centers, and signed a letter of intent for 310 MW more. No price was given.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Crusoe; Bergen Engines; Piller Power Systems",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/bergen-engines-signs-approx-750mw-u-s-power-agreement-with-crusoe-for-ai-data-centers",
+   "title": "Crusoe Partners with Bergen Engines in ~750MW U.S. Power Agreement for AI Data Centers",
+   "said": "The agreement includes approximately a 438MW contract and 310 MW letter of intent (LOI). ... Bergen’s natural gas gensets will provide continuous on-site baseload power generation capability ... Bergen will supply 27 x B36:45V20AG2 (12.5MWe) gensets alongside 20 x B36:45L9AG (5MWe) as part of the initial 438 MW contract. The 310 MW LOI includes additional units of the same platforms. The engines will be delivered to multiple Crusoe data center locations in the US, phased through 2027.",
+   "publisher": "Crusoe",
+   "computed": [
+    {
+     "figure": "47",
+     "how": "27 + 20"
+    }
+   ],
+   "state": {
+    "is": "still open",
+    "date": "2026-06-03",
+    "what": "Deliveries are to be phased through 2027; the 310 MW are a letter of intent, not an order.",
+    "url": "https://www.crusoe.ai/resources/newsroom/bergen-engines-signs-approx-750mw-u-s-power-agreement-with-crusoe-for-ai-data-centers",
+    "said": "The 310 MW LOI includes additional units of the same platforms. The engines will be delivered to multiple Crusoe data center locations in the US, phased through 2027.",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-20",
+   "what": "Williams' company Will-Power OH told the Ohio Power Siting Board that it would apply to build Neo in Licking County as a 500 MW simple-cycle gas plant with a 260 MW battery, all behind the meter.",
+   "kind": "licence or permit",
+   "parties": "Williams; Will-Power OH; Ohio Power Siting Board",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf",
+   "title": "Neo Power Generation Facility, Case No. 26-0627-EL-BGN, pre-application notification letter",
+   "said": "May 20, 2026 ... This letter serves as the Pre-Application Notification Letter to the Ohio Power Siting Board for Will-Power OH, LLC’s (“Applicant”) application ... Applicant intends to construct the Project in Jersey Township, Licking County, Ohio. The Project is a behind-the-meter power generation facility, which will consist of a 500 MW state-of-the art simple-cycle natural gas-fired electric generation facility and a 260 MW battery energy storage system.",
+   "publisher": "Williams",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-18",
+    "what": "The board set a local hearing for 6 October 2026 and an evidentiary hearing for 21 October 2026 on the plant, which would power an adjacent data center.",
+    "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+    "said": "The hearing is scheduled for: Oct. 6, 2026, at 5 p.m. ... The project would be in Jersey Township in Licking County and provide “behind-the-meter” power to an adjacent data center. ... An evidentiary hearing is scheduled for Oct. 21, 2026",
+    "publisher": "Ohio Power Siting Board"
+   },
+   "note": "Williams' investor pages count Neo at 682 MW of installed capacity; no page read explains the difference from 500 MW. No decision of the board was found by 24 December 2026."
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://investor.williams.com/",
+   "why": "robots file answers HTTP 403: the investor deck and call that would say what Neo's USD 2.3 billion covers"
+  }
+ ]
+}

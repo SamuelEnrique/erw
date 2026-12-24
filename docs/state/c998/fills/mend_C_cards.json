@@ -1,0 +1,97 @@
+{
+ "by": "filler, aipower mend_C cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Teragen Energy",
+   "part": "Fuel cells",
+   "place": {
+    "value": "Southborough, Massachusetts",
+    "url": "https://engine.xyz/resident-companies/teragen-energy",
+    "said": "Headquarters Southborough, MA",
+    "publisher": "The Engine"
+   },
+   "not_found": {
+    "problem": "not mended here: the part's own cell stands",
+    "solution": "not mended here: the part's own cell stands",
+    "founders": "not mended here: the part's own cell stands",
+    "raised": "not mended here: the part's own cell stands",
+    "people": "not mended here: the part's own cell stands",
+    "founded": "not mended here: the part's own cell stands"
+   }
+  },
+  {
+   "name": "Reverion",
+   "part": "Fuel cells",
+   "founders": {
+    "value": "Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki, co-founders",
+    "url": "https://reverion.com/en/team/",
+    "said": "Founding Team Stephan Herrmann Co-Founder & CEO Felix Fischer Co-Founder & COO Jeremias Weinrich Co-Founder & CPO Maximilian Hauck Co-Founder & CTO Luis Poblotzki Co-Founder & CDO",
+    "publisher": "Reverion"
+   },
+   "not_found": {
+    "problem": "not mended here: the part's own cell stands",
+    "solution": "not mended here: the part's own cell stands",
+    "raised": "not mended here: the part's own cell stands",
+    "people": "not mended here: the part's own cell stands",
+    "founded": "not mended here: the part's own cell stands",
+    "place": "not mended here: the part's own cell stands"
+   }
+  },
+  {
+   "name": "Radiant",
+   "part": "Small reactors",
+   "solution": {
+    "value": "Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck",
+    "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+    "said": "deliver the world’s first factory-built, truck-transportable 1 MW commercial nuclear microreactor at scale ... the ability to fuel reactors in a private facility to then be deployed to the customer site in a fueled, factory-sealed product.",
+    "publisher": "Radiant"
+   },
+   "not_found": {
+    "problem": "not mended here: the part's own cell stands",
+    "founders": "not mended here: the part's own cell stands",
+    "raised": "not mended here: the part's own cell stands",
+    "people": "not mended here: the part's own cell stands",
+    "founded": "not mended here: the part's own cell stands",
+    "place": "not mended here: the part's own cell stands"
+   }
+  },
+  {
+   "name": "Blue Energy",
+   "part": "Small reactors",
+   "solution": {
+    "value": "Nuclear plants built in large blocks at existing shipyards, brought by barge and put together at the site, which run on gas first and on reactors later; it offers first power in 3 years",
+    "url": "https://www.blueenergy.co/approach",
+    "said": "We manufacture nuclear plants at existing shipyards and fab yards. ... Our plants are delivered on barges in prefabricated megablocks and then assembled at the site in under a year. ... To reach first energization in three years and lower the cost of capital, our first-of-a-kind plants use a strategic gas-to-nuclear bridge. An initial natural gas phase provides immediate energy",
+    "publisher": "Blue Energy"
+   },
+   "not_found": {
+    "problem": "not mended here: the part's own cell stands",
+    "founders": "not mended here: the part's own cell stands",
+    "raised": "not mended here: the part's own cell stands",
+    "people": "not mended here: the part's own cell stands",
+    "founded": "not mended here: the part's own cell stands",
+    "place": "not mended here: the part's own cell stands"
+   }
+  },
+  {
+   "name": "TerraPower",
+   "part": "Small reactors",
+   "raised": {
+    "value": "USD 650 million, the last round its own pages give a sum for; no total is given",
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "said": "announced today the close of a $650 million fundraise.",
+    "publisher": "TerraPower",
+    "as_of": "2025-06-18"
+   },
+   "not_found": {
+    "problem": "not mended here: the part's own cell stands",
+    "solution": "not mended here: the part's own cell stands",
+    "founders": "not mended here: the part's own cell stands",
+    "people": "not mended here: the part's own cell stands",
+    "founded": "not mended here: the part's own cell stands",
+    "place": "not mended here: the part's own cell stands"
+   }
+  }
+ ]
+}

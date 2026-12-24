@@ -1,0 +1,468 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower mend_C",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "American Electric Power",
+   "role": {
+    "value": "Owns about 92 percent of, and controls, Cheyenne Fuel Cell LLC, whose planned 702 MW fuel cell plant in Wyoming is to sell its power to Google for 20 years; AEP puts its investment at about USD 4 billion and expects the plant to run in full by the end of 2028.",
+    "url": "https://www.aep.com/news/stories/view/12314/",
+    "said": "plans to invest approximately $4 billion to advance a new 702-megawatt fuel cell generation project near Cheyenne, Wyoming, under a long-term 20-year power purchase agreement (PPA) with Google ... Under the PPA, Google will acquire power from Cheyenne Fuel Cell, LLC, which is approximately 92% owned and controlled by AEP, and nearly 8% owned by funds advised by Basalt Infrastructure Partners, LLP. AEP and its partners plan to start construction in 2026, and the facility is expected to be fully operational by the end of 2028.",
+    "publisher": "American Electric Power",
+    "as_of": "2026-10-14",
+    "part": "Fuel cells"
+   }
+  },
+  {
+   "name": "Teragen Energy",
+   "role": {
+    "value": "Massachusetts startup, with its head office in Southborough, that makes solid oxide fuel cells for AI datacenters and other critical sites; it has shown its technology a first time and holds letters of intent from customers, not orders.",
+    "url": "https://engine.xyz/resident-companies/teragen-energy",
+    "said": "Southborough, MA ... Teragen Energy delivers advanced solid oxide fuel cells to serve the growing power demand in the AI era. ... creates streamlined power and energy solutions for AI data centers, mission-critical infrastructures, and other electrification customers ... Teragen has completed its initial technology demonstration, secured letters of intent from customers, and closed an oversubscribed pre-seed round.",
+    "publisher": "The Engine",
+    "as_of": "2026-12-24",
+    "part": "Fuel cells"
+   }
+  },
+  {
+   "name": "Reverion",
+   "role": {
+    "value": "German maker of 500 kW reversible solid oxide power plants that now aims at datacenters; seven commercial plants run, and its latest round is to pay for a new factory site in Germany for 250 MW a year.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "The capital will fund the further scaling of the technology, a new production site in Germany with 250 megawatts of annual manufacturing capacity ... Reverion positions itself as the answer to the rapidly growing power demand of data centers ... With seven commercial plants operating in the field and output per unit upgraded to 500 kW ... Solid oxide fuel cells are the most efficient way to convert gas into electricity ... Reverion builds reversible fuel cell power plants",
+    "publisher": "Reverion",
+    "as_of": "2026-09-29",
+    "part": "Fuel cells"
+   }
+  },
+  {
+   "name": "Aalo Atomics",
+   "round": {
+    "date": "2025",
+    "kind": "Series B, the last round its own pages name; they also say it has raised more than USD 300 million in all, more than its named rounds add up to, so money came in that they do not tell of",
+    "amount": "USD 100 million",
+    "investors": "",
+    "url": "https://www.aalo.com/",
+    "said": "$300M+ raised. ... Raises $6M Seed. ... $30M Series A. ... Raises $100M Series B.",
+    "publisher": "Aalo Atomics"
+   }
+  },
+  {
+   "name": "Radiant",
+   "round": {
+    "date": "2026-02-17",
+    "kind": "strategic investment that joined its open financing round",
+    "amount": "not disclosed",
+    "investors": "Lockheed Martin Ventures",
+    "url": "https://www.radiantnuclear.com/news/lockheed-strategic-investment",
+    "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant’s current financing round.",
+    "publisher": "Radiant"
+   }
+  },
+  {
+   "name": "TerraPower",
+   "round": {
+    "date": "2025-06-18",
+    "kind": "equity fundraise, the last its own pages give a sum for",
+    "amount": "USD 650 million",
+    "investors": "NVentures, Bill Gates and HD Hyundai among them",
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "said": "June 18, 2025 ... announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai",
+    "publisher": "TerraPower"
+   }
+  },
+  {
+   "name": "X-energy",
+   "role": {
+    "value": "Builds the Xe-100 reactor, sold in plants of several; Amazon, an investor in it since 2024, announced options for more than 5 GW of them by 2039, and the first of those plants, four reactors of 320 MW together with Energy Northwest, is expected to run in the early 2030s",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "Amazon made an equity investment in X-energy in 2024 and announced options to bring more than 5 GWe of new Xe-100 projects online across the U.S. by 2039. ... Amazon and Energy Northwest entered into a Carbon Free Development and Funding Agreement for an initial deployment of four reactors representing 320 MWe, with the potential to upsize the power capacity to 960 MWe. We expect operations of these reactors to commence in the early 2030s.",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
+    "part": "Small reactors",
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Deep Fission",
+   "role": {
+    "value": "Plans small reactors at the bottom of deep boreholes, first in Parsons, Kansas; on 16 October 2026 it signed a power sale with the owner of the industrial park there, which must buy no minimum and which still needs regulatory approvals",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+    "said": "On October 16, 2026, the Company entered into a Master Energy Purchase Agreement (the “Agreement”) with the Great Plains Development Authority relating to a planned commercial nuclear power project at the Great Plains Industrial Park in Parsons, Kansas. The Agreement is subject to regulatory approvals and other conditions to commercial operation, and electricity purchases will depend on actual tenant demand, with no minimum purchase obligation. ... installing and integrating a nuclear system",
+    "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
+    "part": "Small reactors",
+    "as_of": "2026-10-16"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Cheyenne fuel cell plant, Wyoming (702 MW, planned)",
+   "owner": "Cheyenne Fuel Cell LLC: about 92 percent American Electric Power, which controls it, and nearly 8 percent funds advised by Basalt Infrastructure Partners",
+   "url": "https://www.aep.com/news/stories/view/12314/",
+   "said": "702-megawatt fuel cell generation project near Cheyenne, Wyoming ... Under the PPA, Google will acquire power from Cheyenne Fuel Cell, LLC, which is approximately 92% owned and controlled by AEP, and nearly 8% owned by funds advised by Basalt Infrastructure Partners, LLP. AEP and its partners plan to start construction in 2026, and the facility is expected to be fully operational by the end of 2028.",
+   "publisher": "American Electric Power",
+   "counted": "announced: 702 MW, construction planned to start in 2026, in full operation by the end of 2028"
+  }
+ ],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-01-04",
+   "what": "An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion, without conditions, for a plant near Cheyenne, Wyoming, and agreed to sell all of the plant's output for 20 years to one unnamed investment grade customer, on conditions it then expected to be met by the second quarter of 2026; if they are not met, AEP is to be paid back all capital and costs.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "American Electric Power",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm",
+   "title": "Form 8-K, 4 January 2026",
+   "said": "On January 4, 2026, an unregulated subsidiary of AEP executed (i) an unconditional purchase agreement to acquire a substantial portion of its option for solid oxide fuel cells for the development and construction of a fuel cell generation facility for approximately $2.65 billion, and (ii) a 20 year offtake arrangement with a high investment grade third party customer for 100% of the output of the fuel cell generation facility expected to be located near Cheyenne, Wyoming. The offtake arrangement is subject to certain conditions which AEP expects to be satisfied by second quarter 2026. Should the conditions not be satisfied, AEP will be financially compensated for all capital and costs incurred.",
+   "publisher": "American Electric Power",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-30",
+    "what": "The deadline for the conditions was moved in June 2026 by agreement; if the revised ones are not met in December 2026, AEP is due more money for the delay. No later page read says that they are met.",
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000059/aep-20260630.htm",
+    "said": "The offtake arrangement remains subject to specified conditions, however, in June 2026, the deadline for those conditions was extended by mutual agreement of the parties. Should the revised conditions not be satisfied in December 2026, AEP will be entitled to additional consideration to account for the extended timeline.",
+    "publisher": "American Electric Power"
+   },
+   "replaces": "An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion for a plant near Cheyenne, Wyoming, and sold all of the plant's output for 20 years to one investment grade customer it did not name."
+  },
+  {
+   "gap": "",
+   "date": "2026-07-20",
+   "what": "Industrial Development Funding, Oaktree and Bloom put together USD 1.7 billion for fuel cells that power Nebius's AI build-out, with tax equity from Morgan Stanley and senior debt led by MUFG; this is the day of Bloom's account, not of the closing.",
+   "kind": "private round or project finance",
+   "parties": "Industrial Development Funding, Oaktree, Morgan Stanley, MUFG Bank, Bloom Energy",
+   "law": false,
+   "rank": 12,
+   "url": "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/",
+   "title": "Building AI Infrastructure Takes a Village",
+   "said": "The announced $1.7 billion project investment supports the deployment of Bloom fuel cell technology for Nebius’ AI infrastructure build-out. ... IDF is the project’s lead developer. Oaktree provides infrastructure capital. Morgan Stanley arranged the tax equity financing and served as the sole tax equity investor. MUFG Bank led the senior debt financing.",
+   "publisher": "Bloom Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-07-20",
+    "what": "The financing was announced; Bloom's page does not say which of Nebius's sites it pays for.",
+    "url": "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/",
+    "said": "The announced $1.7 billion project investment supports the deployment of Bloom fuel cell technology for Nebius’ AI infrastructure build-out.",
+    "publisher": "Bloom Energy"
+   },
+   "replaces": "Industrial Development Funding, Oaktree and Bloom put together USD 1.7 billion for fuel cells that power Nebius's AI build-out, with tax equity from Morgan Stanley and senior debt led by MUFG; this is the day of Bloom's account, not of the closing."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-14",
+   "what": "AEP named Google as the buyer of the Cheyenne plant's power for 20 years, and said the seller, Cheyenne Fuel Cell LLC, is about 92 percent its own and nearly 8 percent that of funds advised by Basalt Infrastructure Partners; it plans to invest about USD 4 billion in 702 MW, about USD 5.7 million a megawatt for the project (computed), to start building in 2026 and to run in full by the end of 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "American Electric Power, Google, Basalt Infrastructure Partners, Bloom Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.aep.com/news/stories/view/12314/",
+   "title": "AEP Advances Innovative Energy Solution for Google with 702MW of Bloom Fuel Cells",
+   "said": "plans to invest approximately $4 billion to advance a new 702-megawatt fuel cell generation project near Cheyenne, Wyoming, under a long-term 20-year power purchase agreement (PPA) with Google ... Under the PPA, Google will acquire power from Cheyenne Fuel Cell, LLC, which is approximately 92% owned and controlled by AEP, and nearly 8% owned by funds advised by Basalt Infrastructure Partners, LLP. AEP and its partners plan to start construction in 2026, and the facility is expected to be fully operational by the end of 2028.",
+   "publisher": "American Electric Power",
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "AEP still targets service by the end of 2028 at about USD 4 billion; the page does not say that building has begun.",
+    "url": "https://docs.aep.com/docs/investors/eventspresentationsandwebcasts/December_2026_Investor_Handout.pdf",
+    "said": "Wyoming fuel cell project supported by 20-year PPA with Google and targeted to be in-service by year- Infrastructure end 2028; total estimated capital of ~$4B",
+    "publisher": "American Electric Power"
+   },
+   "computed": [
+    {
+     "figure": "5.7",
+     "how": "4 * 1000 / 702"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Black Hills signed long-term agreements, to December 2048, to serve Google's planned Cheyenne datacenter from 2.7 GW of resources in all: up to 590 MW through the grid, and about 2.1 GW from other companies' plants through a private microgrid that Black Hills manages.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Black Hills Corporation, Google",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526449130/bkh-20260930.htm",
+   "title": "Black Hills 10-Q for the quarter ended 30 September 2026",
+   "said": "In September 2026, the Company entered into long-term agreements with Google and other third-party partners to serve a planned data center project to be constructed in Cheyenne, Wyoming. ... both of which extend through December 2048. The project is contracted to be served through a total resource mix of 2.7 GW, including reserve margins ... We expect to provide up to 590 MW of grid-connected energy service through company-owned generation and market energy. In addition, we expect to manage the output of approximately 2.1 GW of third-party contracted resources through a privately managed microgrid",
+   "publisher": "Black Hills Corporation",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The datacenter is expected to begin taking energy in late 2027 and to reach its peak load by the end of 2030.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526449130/bkh-20260930.htm",
+    "said": "is expected to begin taking energy service in late 2027 and ramp to the data center’s projected peak load by the end of 2030.",
+    "publisher": "Black Hills Corporation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-20",
+   "what": "PowerCell took a SEK 440 million order for 27 MW of hydrogen fuel cells, 20 MW of it rated power, from a US electric cooperative in the south, about SEK 16.3 million a megawatt installed (computed); it is to store solar power and is not for a datacenter.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "PowerCell, a US electric cooperative it does not name",
+   "law": false,
+   "rank": 14,
+   "url": "https://powercellgroup.com/press-releases/powercell-receives-sek-440-million-order-for-utility-scale-green-hydrogen-power-generation-installation-in-the-us/",
+   "title": "PowerCell receives SEK 440 million order for utility-scale green hydrogen power generation installation in the US",
+   "said": "signed an agreement worth SEK 440 million with an established U.S.-based electric cooperative for a utility-scale fuel cell installation in the southern United States. ... the installation will comprise 27 MW of installed fuel cell capacity and deliver 20 MW of rated power. Delivery is expected over 18–24 months. ... where excess solar-generated electricity is used to produce green hydrogen for long-duration energy storage.",
+   "publisher": "PowerCell",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "Delivery is expected over 18 to 24 months.",
+    "url": "https://powercellgroup.com/press-releases/powercell-receives-sek-440-million-order-for-utility-scale-green-hydrogen-power-generation-installation-in-the-us/",
+    "said": "Delivery is expected over 18–24 months.",
+    "publisher": "PowerCell"
+   },
+   "computed": [
+    {
+     "figure": "16.3",
+     "how": "440 / 27"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2025-12-17",
+   "what": "Radiant raised more than USD 300 million in a round led by Draper Associates and Boost VC.",
+   "kind": "private round or project finance",
+   "parties": "Radiant; Draper Associates; Boost VC",
+   "law": false,
+   "rank": 2,
+   "url": "https://radiantnuclear.com/news/series-d-announcement",
+   "title": "Radiant Series D announcement",
+   "said": "today announced that it has raised more than $300 million in a new round of funding. ... This new round, led by Draper Associates and Boost VC, ... Radiant also received additional investment from Founders Fund, ARK Venture Fund, Chevron Technology Ventures, and others.",
+   "publisher": "Radiant",
+   "state": {
+    "is": "followed",
+    "date": "2026-02-17",
+    "what": "Lockheed Martin Ventures joined the company's open financing round; the sum was not given.",
+    "url": "https://www.radiantnuclear.com/news/lockheed-strategic-investment",
+    "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant’s current financing round.",
+    "publisher": "Radiant"
+   },
+   "replaces": "Radiant raised more than USD 300 million in a round led by Draper Associates and Boost VC."
+  },
+  {
+   "gap": "",
+   "date": "2026-07-04",
+   "what": "Aalo Atomics' test reactor went critical in Idaho at less than 10 watts, dry, with no sodium coolant and no electrical output.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Aalo Atomics; U.S. Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "title": "Department of Energy slides on the reactor pilot programme",
+   "said": "July 4, 2026 - Criticality Achieved Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output).",
+   "publisher": "U.S. Department of Energy (slides kept by the NRC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "That test reactor is a zero-power one and is finished. The reactor that is to make electricity is a second one, Aalo-X, of 10 MW: the company's page, read on this day and itself undated, shows only its groundwork complete and puts it in the first quarter of 2027.",
+    "url": "https://www.aalo.com/technology",
+    "said": "First Nuclear Reactor 100% Complete The CTR is a zero-power reactor built at Idaho National Laboratory. ... First Power Plant Groundwork complete The first integrated power plant. Aalo-X brings everything together ... 10 MWe, full power, with a colocated data center. ... Aalo-X Q1 2027",
+    "publisher": "Aalo Atomics"
+   },
+   "replaces": "Aalo Atomics' test reactor went critical in Idaho at less than 10 watts, dry, with no sodium coolant and no electrical output."
+  },
+  {
+   "gap": "",
+   "date": "2026-08-05",
+   "what": "Oklo's Groves test reactor in Lockhart, Texas, went critical, the fifth under the Department of Energy's programme; the department calls it an isotope test reactor.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Oklo; U.S. Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality",
+   "title": "Office of Nuclear Energy celebrates fifth advanced reactor criticality",
+   "said": "Last night, as part of the U.S. Department of Energy (DOE) Reactor Pilot Program, Oklo’s Groves Isotope Test Reactor successfully achieved criticality. The experiment took place at the company’s facility in Lockhart, Texas. Groves is the fifth DOE-authorized advanced reactor to achieve criticality this summer",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-11",
+    "what": "The Department of Energy cleared it for unrestricted operations, and it moves to research, testing and training.",
+    "url": "https://oklo.com/newsroom/oklos-groves-1-to-begin-research-and-demonstration-phase-after-being-cleared-by-u-s-department-o",
+    "said": "today announced the U.S. Department of Energy (DOE) has cleared the final operations hold point for the Groves Isotope Test Reactor (Groves-1), allowing the facility to advance into its research, testing, and training phase. With the facility cleared for unrestricted operations, Oklo will test its capabilities relevant to future isotope reactors",
+    "publisher": "Oklo"
+   },
+   "replaces": "Oklo's Groves test reactor in Lockhart, Texas, went critical, the fifth under the Department of Energy's programme; the department calls it an isotope test reactor."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-19",
+   "what": "X-energy and American Electric Power announced a joint development agreement for feasibility work on a 960 MW plant in Indiana, with Amazon paying part of the development cost.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "X-energy; American Electric Power; Amazon",
+   "law": false,
+   "rank": 2,
+   "url": "https://x-energy.com/news/x-energy-amazon-american-electric-power-partner-to-bring-smr-project-to-indiana/",
+   "title": "X-energy, Amazon and American Electric Power partner on Indiana project",
+   "said": "today announced a Joint Development Agreement (“JDA”) to advance feasibility work for a proposed 960 MW Xe-100 small modular reactor (“SMR”) project in Indiana. Amazon.com, Inc. (Nasdaq: AMZN) (“Amazon”) will provide certain project development funding for the effort",
+   "publisher": "X-energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "X-energy's quarterly report dates the agreement itself to August 2026, and calls the arrangement preliminary and dependent on Amazon's money.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "In August 2026, we entered into a Joint Development Agreement with AEP to advance feasibility work for a proposed 12-unit, 960 MWe Xe-100 project at an AEP-owned site in Sullivan County, Indiana. ... Our development arrangements with American Electric Power (“AEP”) and Energy Northwest are preliminary and depend on certain development funding from Amazon, and there can be no assurance that the proposed projects will proceed",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)"
+   },
+   "replaces": "X-energy and American Electric Power signed a joint development agreement for feasibility work on a 960 MW plant in Indiana, with Amazon paying part of the development cost."
+  },
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "Radiant's Kaleidos reactor went critical at Idaho National Laboratory, the sixth reactor under the Department of Energy's programme to do so.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Radiant; U.S. Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+   "title": "Office of Nuclear Energy celebrates Radiant microreactor achieving criticality",
+   "said": "successfully achieved criticality with its Kaleidos microreactor at the Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory (INL). ... The achievement marks the sixth DOE-authorized advanced reactor to achieve the criticality milestone.",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "Full power and a run of 150 hours are still to come, with customer deliveries planned in 2028.",
+    "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+    "said": "The same unit that achieved criticality will be taken to full power and run for 150 hours without operator intervention, with customer deliveries planned in 2028",
+    "publisher": "Radiant"
+   },
+   "replaces": "Radiant's 1 MW Kaleidos reactor went critical at Idaho National Laboratory, the sixth reactor under the Department of Energy's programme to do so."
+  },
+  {
+   "gap": "",
+   "date": "2026-06-04",
+   "what": "Antares' Mark-0 assembly went critical at Idaho National Laboratory at less than 100 watts of heat, dry and with no coolant, so it made no useful power.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Antares; U.S. Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+   "title": "Department of Energy slides on the reactor pilot programme",
+   "said": "June 4, 2026 – Criticality Achieved Mark-0 Critical Assembly, <100 Watts thermal criticality (\"zero\"-power, dry- no coolant)",
+   "publisher": "U.S. Department of Energy (slides kept by the NRC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-07",
+    "what": "The test meant to make electricity, of a second reactor called Mark-1 (about 270 kW), was then planned for 2027.",
+    "url": "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf",
+    "said": "Mark-1 electricity producing nuclear test in 2027 to demonstrate integrated performance after completion of individual system and sub-system tests (1 MW-thermal = ~270 KW-electric)",
+    "publisher": "U.S. Department of Energy (slides kept by the NRC)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-20",
+   "what": "The US Navy chose Radiant to place its Kaleidos reactor at Naval Weapons Station Crane, Indiana; the release gives no number of units, price or date.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Radiant; U.S. Navy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.radiantnuclear.com/news/navy-selects-radiant",
+   "title": "US Navy Selects Radiant to Power Critical Infrastructure at Naval Weapons Station Crane",
+   "said": "today announced its selection by the Department of the Navy to deploy its Kaleidos microreactor at Naval Weapons Station Crane, Indiana.",
+   "publisher": "Radiant",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-20",
+    "what": "Design work, prototype tests, environmental review and site work come before it is placed.",
+    "url": "https://www.radiantnuclear.com/news/navy-selects-radiant",
+    "said": "The project will advance through design refinement, prototype testing, environmental review, site preparation and regulatory coordination before deployment.",
+    "publisher": "Radiant"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Oklo signed contracts with Centrus for enough enriched fuel to run up to five of its reactors for several years, paying ahead with the help of Meta's prepayment; deliveries are due to begin in 2029.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Oklo; Centrus Energy; Meta",
+   "law": false,
+   "rank": 1,
+   "url": "https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio",
+   "title": "Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio",
+   "said": "today announced it has signed multiple definitive, multi-year contracts with Centrus Energy Corp. (NYSE: LEU) ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus’ American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029. ... The HALEU purchase is supported by Meta’s prepayment for future Oklo power production",
+   "publisher": "Oklo",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "The money goes to new enrichment capacity that is still to be built.",
+    "url": "https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio",
+    "said": "Oklo will make prepayments for future HALEU deliveries to support construction of new U.S. uranium enrichment capacity with Centrus.",
+    "publisher": "Oklo"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "X-energy's quarterly report says it has given Amazon first call on its reactor manufacturing slots from 2031 to 2039 and its best price to any customer, while Amazon is not obliged to buy.",
+   "kind": "other",
+   "parties": "X-energy; Amazon",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "title": "X-energy 10-Q for the quarter ended 30 September 2026",
+   "said": "we have granted Amazon first-priority allocation of Xe-100 manufacturing queue slots across 2031 to 2039 to allocate to utilities and independent power producers ... While Amazon is not obligated to purchase, its rights could limit our ability to allocate capacity to other customers ... we are also obligated to offer Amazon the most favorable pricing and commercial terms available to any non-affiliate customer",
+   "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "The rights run on, and Amazon has not had to commit to any of the slots.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "may lead to underutilization or planning inefficiencies if Amazon delays or declines to exercise its allocated capacity.",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "NuScale answered an announcement by Romania's Nuclearelectrica on the reactor project planned at Doicesti: it said the Romanian side has not met several conditions of the investment decision, and asks for terms that would put too much risk on NuScale.",
+   "kind": "other",
+   "parties": "NuScale Power; Nuclearelectrica; RoPower",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status",
+   "title": "NuScale Power Comments on Doicești SMR Project Status",
+   "said": "SNN and RoPower have been unable to satisfy multiple Final Investment Decision (FID) conditions placed by the Romanian government necessary to move the project forward, including resolving outstanding site suitability issues related to natural hazard conditions at Doicești. SNN and RoPower’s proposed nonstandard commercial requirements would place substantial risk on NuScale without appropriate protection.",
+   "publisher": "NuScale Power",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "NuScale says it is still ready to go on, under terms that pay.",
+    "url": "https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status",
+    "said": "NuScale remains prepared to advance the project under commercially viable terms.",
+    "publisher": "NuScale Power"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "Deep Fission set up a programme to sell up to USD 100,000,000 of new shares on the market from time to time; it is a ceiling, not money raised.",
+   "kind": "private round or project finance",
+   "parties": "Deep Fission; R.F. Lafferty & Co.",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/tm2632162d1_8k.htm",
+   "title": "Deep Fission 8-K, 18 December 2026",
+   "said": "On December 18, 2026, Deep Fission, Inc. (the “Company”) entered into a Sales Agreement (the “Sales Agreement”) with R.F. Lafferty & Co., Inc., ... shares of the Company’s common stock, par value $0.0001 per share, having an aggregate offering price of up to $100,000,000",
+   "publisher": "Deep Fission",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "The company need not sell any of the shares.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/tm2632162d1_8k.htm",
+    "said": "The Company is not obligated to deliver any placement notice or to sell any Shares under the Sales Agreement",
+    "publisher": "Deep Fission"
+   }
+  }
+ ],
+ "permission": []
+}
