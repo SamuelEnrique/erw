@@ -1,12 +1,12 @@
 "use client";
 // Chain 1001 (session 43000): the price board's fourteen cells. Under the pointer, the finger or the keyboard a cell gives its range over
 // the sixty days before its own last value: the low and the high with their days, marked on the same line.
-import { useState } from "react";
+import { useState, type PointerEvent } from "react";
 import type { Row } from "./facts";
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const short = (t: string) => `${Number(t.slice(8, 10))} ${MON[Number(t.slice(5, 7)) - 1].slice(0, 3)}`;
-const UNIT: Record<string, string> = { "USD/MWh": "$ a MWh", "USD/MMBtu": "$ a million Btu", Bcf: "billion cubic feet", "USD/bbl": "$ a barrel", "USD/gal": "$ a gallon", "USD/t CO2e": "$ a ton", percent: "percent" };
+const UNIT: Record<string, string> = { "USD/MWh": "$ a MWh", "USD/MMBtu": "$ a million Btu", Bcf: "billion cubic feet", "USD/bbl": "$ a barrel", "USD/gal": "$ a gallon", "USD/t CO2e": "$ a metric ton", percent: "percent" };
 const fig = (v: number, whole: boolean) => (whole || Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : v.toFixed(2));
 
 function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolean) => void }) {
@@ -17,23 +17,27 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   const t0 = Date.parse(days[0]), t1 = Date.parse(days[days.length - 1]);
   const x = (i: number) => 3 + ((Date.parse(days[i]) - t0) / (t1 - t0)) * 93, y = (q: number) => 46 - ((q - lo) / (hi - lo || 1)) * 42, wk = Math.max(3, 96 - (7 * 864e5 * 93) / (t1 - t0));
   const months = Math.round((t1 - t0) / 864e5 / 30.4), span = months >= 11 && months <= 13 ? "1 year" : `${months} months`;
+  // under a mouse the line gives the value and the day beneath it
+  const [pick, setPick] = useState<number | null>(null);
+  const seek = (e: PointerEvent<SVGSVGElement>) => { if (e.pointerType === "touch") return; const b = e.currentTarget.getBoundingClientRect(), q = ((e.clientX - b.left) / b.width) * 100; setPick(days.reduce((m, _, i) => (Math.abs(x(i) - q) < Math.abs(x(m) - q) ? i : m), 0)); };
   const path = (a: number, b: number) => v.slice(a, b).map((q, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)},${y(q).toFixed(1)}`).join("");
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
       <h3><a href="/board">{r.name}</a></h3><p className="b-where">{r.where}</p>
       <p className="b-value">{fig(r.last.v, whole)}<time dateTime={r.last.t}>{short(r.last.t)}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}</p>
       <div className="b-line">
-      <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true">
+      <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true" onPointerMove={seek} onPointerLeave={() => setPick(null)}>
         <rect x={wk} y="0" width={100 - wk} height="50" />
         <path d={path(0, v.length)} className={open ? "b-far" : undefined} />
         {open && <><path d={path(k0, v.length)} /><circle cx={x(kl)} cy={y(v[kl])} r="2.6" className="b-end" /><circle cx={x(kh)} cy={y(v[kh])} r="2.6" className="b-end" /></>}
+        {pick !== null && <line x1={x(pick)} x2={x(pick)} y1="0" y2="50" />}
         <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
       </svg>
-        <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
-        <p className="b-span">{open ? <span>60 days, low <b>{fig(v[kl], whole)}</b> high <b>{fig(v[kh], whole)}</b></span> : <span>{span}</span>}</p>
+        <p className="b-ends"><span><i>high</i>{fig(open ? v[kh] : hi, whole)}</span><span><i>low</i>{fig(open ? v[kl] : lo, whole)}</span></p>
+        <p className="b-span"><span>{open ? "60 days" : span}</span>{open && pick !== null && <span>{short(days[pick])} <b>{fig(v[pick], whole)}</b></span>}</p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`} in a week</>}</span>
+          <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`} {r.unit === "USD/MWh" ? "week on week" : "in a week"}</>}</span>
         </p>
     </li>
   );

@@ -239,3 +239,34 @@ the nearest region's name. Both charts of the week mark midnight.
 A departure from the spec: the week no longer plays by itself. The dots run from the first second; the hours wait for the button.
 
 Not taken: datacenters as the lead; the mascot's removal; fewer tools on the page (the spec lists them): for Samuel.
+
+## Pass 9
+
+Before: `stills/p8_1440.jpg`, `stills/p8_390.jpg`. After: `stills/p9_1440.jpg`, `stills/p9_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | On the phone two oil prices run into their own labels; the map's color points at the Southwest while the story is about the Northwest | No: the colliding figures. "Fix those and I would run it" |
+| Venture partner | "Live" over prices nine days old; a lead with no consequence | Yes: "Stanford-built, sourced data on US power prices, flows and storage" |
+| Designer | The same two prices; notes that open with seven raw table names | (not asked) |
+| Impeccable critique | The lead misleads: it sets 19% against 2025's 32% alone, when the file holds seven years. 25 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+**A fault of ours in the story, from pass 7 to pass 8.** The deck compared the week with 2025 only and called it a change. The file it read holds
+2019 to 2025, and the share in those years was 25, 30, 32, 17, 15, 23 and 32 percent: 19% is ordinary, and 2025 was near the top. Nothing on the page was
+false; the comparison was picked. It is gone.
+
+Mended:
+
+1. **The story now rests on all eight years**, and is a better one: the share follows what the Northwest sends (0.1 to 5.7 gigawatts), while the
+   Southwest stays between 4.1 and 5.1. A chart of the eight years, both sources printed on each bar, takes the place of the red one; the
+   Northwest is poppy there and on the map. The page says "follows" only when the two series move together (a correlation above 0.9, tested in `facts.ts`).
+2. **The price board fits a phone**, and power's weekly move sets seven days against the seven before: Southern California reads 1.2% down, where one day against
+   another had said 30%. A mouse on a line reads the day and the value under it.
+3. **The notes are sentences**, with the table names at their end; hub codes moved out of the caption into note 4.
+
+Also: an arrowhead on every line; hours below zero in a lighter teal, so that they no longer sink into the dark reds; "Hold the dots" stops the map's movement; a finger that
+scrolls past a chart no longer changes it; a note on the map closes with a touch elsewhere or Escape; a region whose use is not held for every hour says how many
+hours its average rests on; each full play no longer leaves a second animation running.
+
+Not taken: "live" (it is in the ERW's own one-line description), the makers under the masthead and a datacenter figure on the first screen: for Samuel.
