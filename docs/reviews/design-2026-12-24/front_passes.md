@@ -391,3 +391,31 @@ Left as it is: at 1280 the Midwest's note still touches the edge of "Central" by
 985's `design_home_data.mjs` names its year by hand and will need a mend when December's prices are whole.
 
 Before: `stills/p12_1440.jpg`, `stills/p12_390.jpg`. After: `stills/p13_1440.jpg`, `stills/p13_390.jpg`.
+
+## Pass 14 (sessions 43000)
+
+Readers' verdicts on pass 13. Graphics editor: **yes**, for the first time ("nothing stops the page"), with refinements. Venture partner: yes; every item is
+one of Samuel's choices (who stands behind the page, the lead story, the word "live", 24 tools at one weight). Designer: the study's chart and its
+sentence giving two different hours for 2019. Impeccable review: 30 of 40.
+
+What a reader sees:
+
+1. The study's chart and its sentence now use one measure: the dearest hour was most often 4 pm in 2019 and 7 pm in 2025.
+2. The demand line's labels stand in a gutter of their own, so neither the line nor a day's rule crosses them. On a tablet or a phone one label stands, not three.
+3. The orange row under the six largest exchanges says "For comparison", since it is not the seventh largest.
+4. The board's sentence gives both oils over the same week: Brent from $101.36 to $83.33, US oil from $84.21 to $77.73. The editor asked whether Brent's fall was an
+   error: EIA's daily rows show it day by day, from $101.36 on 8 December to $84.37 on the 11th and $83.33 on the 15th. The page gives no reason, because none
+   of its files holds one.
+5. One settled fault is printed at the foot, in the confession's type, beside the counts.
+6. The price key is "Dollars a MWh", then plain numbers; the boxed hour is named; "Storage, filling" stands under its own shape; the bars' figures are centred.
+
+What was untrue: "All 1,114 of our prices ... each with its date and its range". Some rows are rates or volumes, and not every row has a range. Now "1,114 prices, rates and
+volumes on one screen, each with its date".
+
+Faults in use: on a phone, pass 13's longer notes were cut off after two lines (now the whole note shows; tried on the Northwest's, the longest). The code let a finger
+scrolling down the page change the day's table; now only a finger moving along the chart does (tried both ways on an emulated phone, not on a real one). The board's
+largest move is chosen among daily prices only, so a weekly credit price can never be dated as if it were oil's. Home, End, Up and Down work on the day's chart.
+
+Not done: the first bar stays cardinal, as the spec says. At 1280 the Midwest's note still touches "Central" by a few pixels (1 of 111 tried).
+
+Before: `stills/p13_1440.jpg`, `stills/p13_390.jpg`. After: `stills/p14_1440.jpg`, `stills/p14_390.jpg`.

@@ -75,7 +75,8 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const g = read("ev_prices.json").us.gas; put("/play/ev", `$${g.value.toFixed(2)}`, "a gallon, the country's average, against your own outlet", day(g.ts), "site/data/ev_prices.json"); }
 { const b = read("bill_rules.json"); put("/learn/bill", n0(Object.keys(b.bills).length), "sample bills, worked out from published tariffs", `rules of ${day(b.version.slice(0, 10))}`, "site/data/bill_rules.json"); }
 
-{ const f = read("data_faults.json"); index["/data/faults"] = { figure: n0(f.faults), what: "faults in published data", when: day(f.built.slice(0, 10)), file: "site/data/data_faults.json", fixed: f.by_resolution.fixed, held: f.by_resolution.held_for_approval, open: f.by_resolution.open }; }
+{ const f = read("data_faults.json"), one = f.rows.find((r) => r.id === "caiso_renewable_report_clock_change" && r.resolution === "fixed" && r.first === r.last);   // one settled fault, in the file's own title, for the foot of the page
+  index["/data/faults"] = { one: one ? { title: one.title, when: day(one.first) } : null, figure: n0(f.faults), what: "faults in published data", when: day(f.built.slice(0, 10)), file: "site/data/data_faults.json", fixed: f.by_resolution.fixed, held: f.by_resolution.held_for_approval, open: f.by_resolution.open }; }
 
 const out = { about: "Chain 1001's front page: each region's demand in the week the map plays, and one figure from each tool's own file. Written by docs/state/c1001/tools/front_data.mjs; no figure is typed.",
   built: new Date().toISOString().slice(0, 19) + "Z", demand_source: { table: "eia930_ba_demand_hourly", file: "site/data/predict/region-<code>.json, the column actual", built }, demand, index };

@@ -75,10 +75,10 @@ export const lead = (() => {
 const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "Low-carbon standard, weekly", "3-2-1 crack spread, Gulf Coast": "3-2-1 crack, Gulf Coast", "ERCOT hub average, day-ahead": "ERCOT average, day-ahead" };
 /** A power price moves by the day, so its week is the average of its last seven days against the seven before; null unless all fourteen are held. */
 const byWeek = (days: string[], v: number[]) => { const end = Date.parse(days[days.length - 1]), of = (a: number, b: number) => v.filter((_, i) => { const k = Math.round((end - Date.parse(days[i])) / 864e5); return k >= a && k < b; }), now = of(0, 7), was = of(7, 14); if (now.length < 7 || was.length < 7 || mean(was) <= 0) return null; const ch = mean(now) - mean(was); return { t: days[days.length - 8], v: mean(was), ch, pct: (100 * ch) / mean(was) }; };
-export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.unit === "USD/MWh" ? byWeek(r.days, r.v as number[]) : r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late) || b.last.t.localeCompare(a.last.t));   // the newest first; a late price does not lead
+export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, daily: r.freq === "D", late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.unit === "USD/MWh" ? byWeek(r.days, r.v as number[]) : r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late) || b.last.t.localeCompare(a.last.t));   // the newest first; a late price does not lead
 export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
-export const mover = board14.filter((r) => r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && !r.late && r.week).sort((a, b) => Math.abs(b.week!.pct) - Math.abs(a.week!.pct))[0];
+export const mover = board14.filter((r) => r.daily && r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && !r.late && r.week).sort((a, b) => Math.abs(b.week!.pct) - Math.abs(a.week!.pct))[0];
 export const boardBuilt = board.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
 export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name.startsWith("Power, ") ? `${r.name.slice(7).replace("The ", "")} power` : r.name.replace(/^(?!California)./, (c) => c.toLowerCase()), t: r.last.t }));
@@ -121,4 +121,4 @@ export const pictures = {
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
 export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string }>;
-export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number };
+export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string } | null };

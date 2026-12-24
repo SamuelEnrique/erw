@@ -26,7 +26,7 @@ await withBrowser(async (h) => {
     const tall = await h.evaluate("document.documentElement.scrollHeight");
     const shot = async (name, y, height) => { const r = await h.send("Page.captureScreenshot", { format: "png", captureBeyondViewport: true, clip: { x: 0, y, width: w, height, scale: 1 } }); fs.writeFileSync(path.join(out, name), Buffer.from(r.data, "base64")); };
     await shot(`${w}_top.png`, 0, H);
-    if (has("--cut")) await shot(`${w}_page.png`, 0, Math.min(tall, 9000)); else for (let y = 0, i = 1; y < tall; y += w < 600 ? 1700 : 1100, i += 1) await shot(`${w}_${i}.png`, y, Math.min(tall - y, w < 600 ? 1700 : 1100));
+    if (has("--cut")) await shot(`${w}_page.png`, 0, Math.min(tall, 9000)); else for (let y = 0, i = 1; y < tall - 4; y += w < 600 ? 1700 : 1100, i += 1) await shot(`${w}_${i}.png`, y, Math.min(tall - y, w < 600 ? 1700 : 1100));
     // --jpg <path without ending>: the whole page as one light picture, for the pass log
     if (has("--jpg")) { const j = await h.send("Page.captureScreenshot", { format: "jpeg", quality: 72, captureBeyondViewport: true, clip: { x: 0, y: 0, width: w, height: tall, scale: w < 600 ? 0.5 : 1 } }); fs.writeFileSync(`${val("--jpg")}_${w}.jpg`, Buffer.from(j.data, "base64")); }
     const r = await h.evaluate(`(() => { const root = document.querySelector('.front'), small = new Set(), out = []; const t = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);

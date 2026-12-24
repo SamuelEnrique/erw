@@ -37,11 +37,17 @@ await withBrowser(async (h) => {
 
   await h.send("Emulation.setTouchEmulationEnabled", { enabled: true }); await load(390, 844);
   const tap = async (x, y) => { await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] }); await sleep(60); await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await sleep(700); };
+  { const [x, y] = await mid('a[aria-label^="Northwest"]'); await tap(x, y);
+    const r = await h.evaluate("(() => { const e = document.querySelector('.f-tip'); return e ? [e.scrollHeight - e.clientHeight, e.textContent] : [99, 'none']; })()");
+    say("tap Northwest, the whole note shows", r[0] <= 1 && r[1].includes("From "), r[1]); await shot("tap_northwest.png"); }
   { const [x, y] = await mid('a[aria-label^="Texas"]'); await tap(x, y); const t = await text(".f-tip"); say("tap Texas", /GW in use/.test(t), t); say("the page stayed", (await h.evaluate("location.pathname")) === "/design/front", await h.evaluate("location.pathname")); await shot("tap_region.png"); }
   { const p = await h.evaluate("(() => { const e = document.querySelector('[data-l=\"CAL-SW\"]'), q = e.getPointAtLength(e.getTotalLength() / 2), m = e.getScreenCTM(); return [q.x * m.a + m.e, q.y * m.d + m.f]; })()"); await tap(p[0], p[1]); const t = await text(".f-tip"); say("tap the line", /MW (this hour|on average)/.test(t), t);
     const a = await text(".f-now"); await h.evaluate("document.querySelector('.f-lead-top button').click()"); await sleep(1500); say("play after a line was tapped", a !== (await text(".f-now")), `${a} then ${await text(".f-now")}`); }
   { const [x, y] = await mid(".f-board li:nth-child(6)"); await tap(x, y); const t = await text(".f-board li:nth-child(6) .b-line"); say("tap a price", /60-day range .* to /.test(t), t); await shot("tap_price.png"); }
   { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await tap(x, y); const b = await text(".f-read"); say("tap the year", a !== b, b); }
+  for (const [how, dx, dy] of [["down the page", 0, -30], ["along the chart", 25, 0]]) { const [x, y] = await mid(".f-stack"); const said = () => h.evaluate("document.querySelector('.f-day caption').textContent");
+    await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] }); for (let i = 1; i <= 4; i += 1) { await sleep(40); await h.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: x + i * dx, y: y + i * dy }] }); }
+    await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await sleep(500); const c = await said(); say("a finger " + how, dy ? c === "The whole day" : c !== "The whole day", c); }
   { const [x, y] = await mid(".f-track"); const a = await text(".f-now"); await tap(x + 60, y); say("tap the week", a !== (await text(".f-now")), await text(".f-now")); }
   if (h.errors?.length) { bad += 1; console.log("page errors:", [...new Set(h.errors)].slice(0, 4).join("\n")); }
   return 0;

@@ -7,15 +7,21 @@ import type { Mix, Year } from "./facts";
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 /** The price steps, low to high: the color, and the least price (USD per MWh) of the step above it. */
 export const STEPS: { to: number; color: string; words: string }[] = [
-  { to: 0, color: "#1E9183", words: "below zero" }, { to: 20, color: "#F1EADB", words: "$0 to 20" }, { to: 40, color: "#DDC79B", words: "20 to 40" },
-  { to: 80, color: "#E98300", words: "40 to 80" }, { to: 200, color: "#8C1515", words: "80 to 200" }, { to: Infinity, color: "#2E2D29", words: "$200 and up" },
+  { to: 0, color: "#1E9183", words: "under 0" }, { to: 20, color: "#F1EADB", words: "0 to 20" }, { to: 40, color: "#DDC79B", words: "20 to 40" },
+  { to: 80, color: "#E98300", words: "40 to 80" }, { to: 200, color: "#8C1515", words: "80 to 200" }, { to: Infinity, color: "#2E2D29", words: "200 up" },
 ];
 const NONE = -32768;
 const unpack = (b64: string) => { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i += 1) u[i] = s.charCodeAt(i); return new Int16Array(u.buffer); };
 const hourWords = (h: number) => `${h % 12 === 0 ? 12 : h % 12}\u00a0${h < 12 ? "am" : "pm"}`;
 const usd = (v: number) => `${v < 0 ? "\u2212" : ""}$${Math.abs(Math.round(v)).toLocaleString("en-US")}`;
 
+/** A finger that moves down the page is scrolling it; only one that moves along the picture reads it. */
+const useAlong = () => { const from = useRef<[number, number] | null>(null); return {
+  down: (e: PointerEvent) => { from.current = e.pointerType === "touch" ? [e.clientX, e.clientY] : null; },
+  along: (e: PointerEvent) => { if (e.pointerType !== "touch") return true; const a = from.current; if (!a) return false; const dx = Math.abs(e.clientX - a[0]), dy = Math.abs(e.clientY - a[1]); return dx > 8 && dx > dy; } }; };
+
 export function YearStrips({ years }: { years: Year[] }) {
+  const finger = useAlong();
   const data = useMemo(() => years.map((y) => unpack(y.data)), [years]);
   const [y0, m0] = [Number(years[0].from.slice(0, 4)), Number(years[0].from.slice(5, 7)) - 1];
   const dateOf = useCallback((d: number) => new Date(Date.UTC(y0, m0, 1 + d)), [y0, m0]);
@@ -34,14 +40,15 @@ export function YearStrips({ years }: { years: Year[] }) {
   const v = data[at.s][at.k], d = dateOf(Math.floor(at.k / 24)), h = at.k % 24, y = years[at.s];
   return (
     <div className="f-year">
+      <p className="f-unit">Dollars a MWh</p>
       <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} />{x.words}</li>)}</ul>
       <p className="f-read" aria-live="polite">
-        <b>{v === NONE ? "missing" : usd(v / 10)}</b> a MWh {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": the cheapest hour of its year."}
+        <b>{v === NONE ? "missing" : usd(v / 10)}</b> a MWh {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": the year\u2019s cheapest hour, boxed below."}
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">
           <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br">Dearest hour {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</span></em></h4>
-          <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={read(s)} onPointerDown={(e) => { if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onKeyDown={keys(s)}>
+          <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={(e) => { if (finger.along(e)) read(s)(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
             {at.s === s && <i data-rest={!touched || undefined} style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
           </div>
@@ -55,7 +62,7 @@ export function YearStrips({ years }: { years: Year[] }) {
 
 const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", storage: "#B07FAE", other: "#E4DFD3" };
 export function OneDay({ mix }: { mix: Mix }) {
-  const [at, setAt] = useState<number | null>(null);
+  const [at, setAt] = useState<number | null>(null), finger = useAlong(), chart = useRef<HTMLDivElement | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0));
   // what fills is drawn below zero, so the bands above it are each as tall as what they made
   const up = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + Math.max(0, s.mw[h]), 0)), top = Math.ceil(Math.max(...up) / 2e4) * 2e4, fill = mix.sources.find((s) => s.id === "storage")!, low = Math.floor(Math.min(0, ...fill.mw) / 2e4) * 2e4;
@@ -64,7 +71,7 @@ export function OneDay({ mix }: { mix: Mix }) {
   const base = tot.map(() => 0);
   const bands = mix.sources.map((s) => { const under = [...base]; s.mw.forEach((v, h) => { base[h] += Math.max(0, v); }); return { s, d: `M${under.map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${[...base].map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join("L")}Z` }; });
   const pick = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); setAt(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
-  const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === "Escape") { setAt(null); return; } const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); setAt((a) => Math.max(0, Math.min(n - 1, (a ?? 12) + d))); };
+  const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === "Escape") { setAt(null); return; } if (e.key === "Home" || e.key === "End") { e.preventDefault(); setAt(e.key === "Home" ? 0 : n - 1); return; } const d = e.key === "ArrowRight" || e.key === "ArrowUp" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowDown" ? -1 : 0; if (!d) return; e.preventDefault(); setAt((a) => Math.max(0, Math.min(n - 1, (a ?? 12) + d))); };
   const all = at === null ? mix.gwh : tot[at] / 1000;
   // a band's name stands on it where it is thick enough to hold one: the sun's at its own noon, the others' at two in the morning
   const names = mix.sources.map((s, i) => { const h = s.id === "solar" ? s.mw.indexOf(Math.max(...s.mw)) : s.id === "hydro" ? s.mw.indexOf(Math.max(...s.mw.slice(3, n - 3))) : 2, low = mix.sources.slice(0, i).reduce((a, q) => a + Math.max(0, q.mw[h]), 0); return { s, h, y: (100 * Y(low + s.mw[h] / 2)) / 260, tall: (s.mw[h] / (top - low)) * 460 }; }).filter((q) => q.tall > 15 && q.s.id !== "other");
@@ -72,7 +79,7 @@ export function OneDay({ mix }: { mix: Mix }) {
   const two = ["gas", "solar"].map((id) => mix.sources.find((s) => s.id === id)!), high = Math.max(...two.flatMap((s) => s.mw));
   return (<>
     <div className="f-day">
-      <div className="f-stack" role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={pick} onPointerDown={(e) => { if (e.pointerType !== "touch") pick(e); }} onPointerUp={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys}>
+      <div className="f-stack" ref={chart} role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={(e) => { if (finger.along(e)) pick(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") pick(e); }} onPointerUp={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
           {bands.map((b) => <path key={b.s.id} d={b.d} fill={FILL[b.s.id]} />)}
           <path d={`M0,${Y(0)}L${fill.mw.map((v, h) => `${X(h).toFixed(1)},${Y(Math.min(0, v)).toFixed(1)}`).join("L")}L400,${Y(0)}Z`} fill={FILL.storage} />
@@ -80,12 +87,12 @@ export function OneDay({ mix }: { mix: Mix }) {
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
         {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}`} style={{ left: `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
-        {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ right: `${100 - (100 * fill.mw.findIndex((v) => v < -4000)) / (n - 1)}%`, top: `calc(${(Y(0) / 260).toFixed(4)} * var(--tall) + 10px)` }}>Storage, filling</b>}
+        {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ left: `${(100 * fill.mw.indexOf(Math.min(...fill.mw))) / (n - 1)}%`, top: "calc(var(--tall) + 3px)" }}>Storage, filling</b>}
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{v / 1000}{i === marks.length - 1 && <><br />GW</>}</li>)}</ul>
         <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
       </div>
       <table>
-        <caption>{at === null ? "The whole day" : `${hourWords(at)} to ${hourWords((at + 1) % 24)}`}{at !== null && <button type="button" className="f-whole" onClick={() => setAt(null)}>The whole day</button>}</caption>
+        <caption>{at === null ? "The whole day" : `${hourWords(at)} to ${hourWords((at + 1) % 24)}`}{at !== null && <button type="button" className="f-whole" onClick={() => { setAt(null); chart.current?.focus({ preventScroll: true }); }}>The whole day</button>}</caption>
         <thead><tr><th scope="col">Source</th><th scope="col">{at === null ? "GWh" : "GW"}</th><th scope="col">Share</th></tr></thead>
         <tbody>{[...mix.sources].reverse().map((s) => { const v = at === null ? s.gwh : s.mw[at] / 1000; return <tr key={s.id}><th scope="row"><i style={{ background: FILL[s.id] }} />{s.name}</th><td>{Math.round(v).toLocaleString("en-US").replace("-", "\u2212")}</td><td>{Math.round((100 * v) / all).toString().replace(/^-0$/, "0").replace("-", "\u2212")}%</td></tr>; })}</tbody>
         <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td>100%</td></tr></tfoot>
