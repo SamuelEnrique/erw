@@ -84,3 +84,17 @@ primary.vc
 collabfund.com
 businesswire.com
 globenewswire.com
+# From chain 996's hosts_closed.md as it stood on 24 December 2026, evening (session 42100); utilitydive and thenextweb from this chain's reader brief
+afmc.af.mil
+anzupartners.com
+brightcoreenergy.com
+earthbridgeenergy.com
+energyimpactpartners.com
+greenfireenergy.com
+hephaeet.com
+medium.com
+safar.partners
+xgsenergy.com
+zanskar.com
+utilitydive.com
+thenextweb.com

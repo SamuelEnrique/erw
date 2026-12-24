@@ -4,8 +4,16 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (15:09 UTC, 24 December) nothing is left to do: all parts are done and pushed. The page for Samuel is `docs/reviews/review-2026-12-24-thesis-aipower.md`. The report to open is `docs/state/c998/agent/aipower/aipower_v4_after.md`; the one that was scored is `aipower_v4.md`. Versions 1 to 3 may not be shown: they cite hosts closed by their terms.
-What a next session could do, on Samuel's word only: his five rulings on the review page; the gas price connector run again before the report is shown.
+**Four more passes (Samuel's word, 24 December, evening; a fresh window, sessions 42100 to 42999).** Taken at 18:42 UTC.
+
+| Pass | What | State |
+|---|---|---|
+| 1 | Three fresh strangers score `aipower_v4_after.md` | running |
+| 2 | Three editions under eight pages from the one store (seed, infrastructure, AI lab), two strangers of its own kind each | waits for pass 3, so that the editions have its facts |
+| 3 | What was missing: a national count, federal air rules, more states, lead investors | gathering (`pass5_gather.md`), then a second reader (`pass5_mark.md`), then `p5_join.py` |
+| 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | not begun |
+
+**If this window stops here:** read the table above and the last commit's message; the files named there say what is next. The sections below are of the first window (sessions 42000 to 42065), whose work is done.
 
 | Part | What | State |
 |---|---|---|
