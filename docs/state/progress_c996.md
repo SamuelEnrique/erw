@@ -7,23 +7,19 @@ stop. Branch `wip/c996-thesis-best` only, worktree `erw-c996`, from `origin/wip/
 install, no build. Model spend: USD 0 (no model API; the gatherers, the writer and the readers are agents of this
 session). To push: `bash docs/state/c996/push.sh` from the worktree's root (held_public over `docs/` first).
 
-**If this window stops here:** (11:11 UTC, 24 December) Part A is written. Version 1 of the thesis is written and
-committed: `docs/state/c996/thesis/geothermal_thesis_v1.md` (16 pages, 29 company cards, 134 sources), its 20 data
-files in `thesis/charts/`, `thesis/sums.py` and `thesis/v1_note.md`. Pass 1 is read: three verdicts in
-`docs/state/c996/readers/p1_seed.md`, `p1_growth.md` and `p1_map.md`, each 5.5 and "yes if"; the second reader's
-marks of the writer's 14 added facts are in `thesis/v1_added_marks.md` (A4, A7, A11 and A14 to be mended in version
-2). The gather for version 2 is done, second-read and committed: the store built again
-(`store/startups_checked.md`, 33 companies, 67 rounds), `store/facts_checked.md` (183 facts of Fervo's filings, well
-tests, well costs, the Coso sale, tax credits) and `store/reported_checked.md` (32 rows of what the press reported,
-for a separate annex only). The editor of version 2 has been at work since 11:11 under
-`docs/state/c996/editor_brief.md` and `docs/state/c996/v2_directions.md`; it commits nothing. It writes
-`thesis/geothermal_thesis_v2.md`, `thesis/geothermal_thesis_v2_annex_reported.md`, the data files, `thesis/sums.py`,
-`thesis/v2_added.md` and `thesis/v2_note.md`: a version with its references and its note beside it is finished and
-may be committed; a half-written one is started again from the two briefs. Next: `sums.py` run here (exit 0), the
-checks for em dashes and closed hosts, a second reader on `thesis/v2_added.md` (`added_reader_brief.md`), three new
-readers of version 2 with its annex (`reader_brief.md`, verdicts `readers/p2_seed.md`, `p2_growth.md`,
-`p2_map.md`); then one more editor's pass to version 3 and three more readers at most; then
-`docs/state/c996/designer_brief.md` and the page for Samuel, `docs/reviews/review-2026-12-23-thesis-best.md`.
+**If this window stops here:** (11:50 UTC, 24 December) Part A is written. Two versions of the thesis are written
+and committed under `docs/state/c996/thesis/`: version 1 (`geothermal_thesis_v1.md`, read by three investors at 5.5
+each, verdicts `readers/p1_*.md`) and version 2 (`geothermal_thesis_v2.md`, 17 pages, 33 companies, 144 sources, 35
+data files in `thesis/charts/`, its annex of press-reported rounds `geothermal_thesis_v2_annex_reported.md`, its
+note `v2_note.md`, `sums.py` which writes every data file). The best version so far is version 2. Pass 2 is being
+read since 11:50 by three new readers, each alone (`reader_brief.md`): verdicts to `readers/p2_seed.md`,
+`p2_growth.md` and `p2_map.md`; a second reader (r12) is marking the seven facts of `thesis/v2_added.md` (marks to
+`thesis/v2_added_marks.md`). None of them commits; a finished verdict (seven parts and a score) may be committed
+as it stands, a missing one is asked again of a new reader. Next: one last editor's pass to version 3 from the
+three verdicts of pass 2 (`editor_brief.md`; a small gather first only if the three name facts on open pages), a
+second reader on its added facts, three new readers (`p3_*.md`): the third pass is the last. Then
+`docs/state/c996/designer_brief.md` (for each page the one visual and its data file) and the page for Samuel,
+`docs/reviews/review-2026-12-23-thesis-best.md`, and stop.
 
 ## The parts
 
@@ -31,7 +27,7 @@ readers of version 2 with its annex (`reader_brief.md`, verdicts `readers/p2_see
 |---|---|---|---|
 | A | Five to eight published theses of venture firms read for their form; one page on what a thesis has that a market report lacks | `docs/state/c996/a_thesis_form.md` | written: eight theses of seven firms (Obvious Ventures, Union Square Ventures twice, Salesforce Ventures, DCVC, Extantia, B Capital, MVP Ventures); four firms not read (one robots file names Anthropic's agents, three sets of terms bar automated readers); notes and the hosts table in `a_notes.md` |
 | B | The geothermal thesis: the niche on one page, trends with chart data, capital, the firms that fund it, twenty startups or more with profiles, incumbents and buyers, what an investor would have to believe, what is not known, references | `docs/state/c996/thesis/` | the gather is done: 29 companies; 281 cells written by four gatherers and a mender, every one marked by a second reader (259 right, 22 wrong); 177 profile cells and 62 rounds stand in `store/startups_checked.md` after the join, which also drops what rests on a host closed by its terms. Version 1 written 10:30: 16 pages, 10,703 words before the references, 29 cards (14 core, 15 at the edge), 134 sources, 20 data files, 25 sums |
-| C | Three passes at most; after each, a seed climate investor, a growth infrastructure investor and a market-map analyst, each alone | `docs/state/c996/readers/` | pass 1 read: 5.5 (seed), 5.5 (growth), 5.5 (map), each "yes if"; the gather for version 2 done and second-read; the editor of version 2 at work since 11:11 |
+| C | Three passes at most; after each, a seed climate investor, a growth infrastructure investor and a market-map analyst, each alone | `docs/state/c996/readers/` | pass 1 read: 5.5 (seed), 5.5 (growth), 5.5 (map), each "yes if"; version 2 written 11:49 after a second gather; pass 2 being read since 11:50 |
 | D | The designer's brief: the one visual of each part, with its data file | `docs/state/c996/designer_brief.md` | not started |
 | Page | For Samuel | `docs/reviews/review-2026-12-23-thesis-best.md` | not started |
 
@@ -67,3 +63,4 @@ readers of version 2 with its annex (`reader_brief.md`, verdicts `readers/p2_see
 | 10:34 | 40013 | Version 1 of the thesis written by one writer in 37 minutes (294 thousand tokens): `thesis/geothermal_thesis_v1.md`, 16 pages, 10,703 words before the references, 29 cards, 134 sources, 20 data files, `sums.py` (exit 0, 25 sums). Checked here: no em dash, no closed host cited. The writer added 14 facts from pages it opened itself (Fervo's price a share by round from its prospectus, its shares outstanding, two closes of its stock): listed in `thesis/v1_added.md` for a second reader. The editor's brief and the brief of the second reader of added facts written. Three readers of pass 1 and the second reader r6 started at 10:34 |
 | 10:43 | 40014 | Pass 1 read: the seed climate investor 5.5 ("yes if": USD 500 to 1,500 a report with the fixes), the growth infrastructure investor 5.5 ("yes if": USD 1,500 to 3,000 as it stands), the market-map analyst 5.5 ("yes if": USD 500 to 1,500 with its files). All three reworked the sums and every sum stood. What all three name: rounds and investors that stand on pages open to us were not gathered (Quidnet's Series B of 2020, Eavor's round of 2023, Fervo's Series A to C, GA Drilling's undated round, Darcy's), so the totals and the table of investors cannot be quoted; the press reports larger sums that the house rule keeps out; companies a reader expects are absent with no line why; and the argument stops short (no value of Fervo after each round, no yield net of cost and credit, no chain of beliefs for a first check into a supplier). The second reader of the writer's 14 added facts: 10 right, 3 wrong in wording (the split's day, the offering's day, a warrant since exercised), 1 on a data vendor's page. Four gatherers started at 10:43 for version 2: g5 (rounds of the 29), g6 (companies left out), g7 (Fervo's four filings, by the facts brief), g8 (well tests, what a well costs, the loan, founders' earlier work, exits) |
 | 11:11 | 40021 | The gather for version 2 is in, every row second-read. g5: 7 rounds on open primary pages (5 right; Quaise's Form D and one of XGS's refused for one word each, written again as facts). g6: 4 companies added (TerraFerno, TerraWave Energy, Criterion Energy Partners, EnergySource Minerals; 17 of 22 cells right), 8 looked at and left out with a line each. g7: 119 facts of Fervo's four SEC filings (114 right). g8: 72 facts of published well tests, well costs, the Coso sale, tax credits, the drilling contractors (68 right). g9: 33 rows of what the press reported, each read on the paper's own page after the paper's terms (32 right), for a separate annex only. The store built again: 33 companies, 192 profile cells, 67 rounds, 115 pages; `store/facts_checked.md` (183 facts) and `store/reported_checked.md` (32 rows). Decision: the thesis keeps the course's rule (no figure of the press); the press tier ships as a marked annex that Samuel can keep or drop. `v2_directions.md` written from what the three verdicts share. The editor of version 2 started at 11:11 |
+| 11:50 | 40022 | Version 2 written by one editor in 38 minutes (175 thousand tokens): `thesis/geothermal_thesis_v2.md`, 17 pages, 12,971 words before the references, 33 companies (20 full cards, 13 of three lines), 144 sources, 35 data files; the annex `thesis/geothermal_thesis_v2_annex_reported.md` (17 rows of what the press reported, totals both ways) apart. The first tier of private money went from USD 1,423.4 million in 16 rounds to USD 2,130.2 million in 35 rows, with every class defined; new: Fervo's value at eight dates, the first-check page, the unit model with credits and the loan, two chains of beliefs, seven published well tests, the Coso sale on its whole consideration. Checked here: `sums.py` exit 0, no em dash, no closed host cited. Seven facts added or brought back (`thesis/v2_added.md`) with a second reader (r12). Three new readers of pass 2 started at 11:50 |
