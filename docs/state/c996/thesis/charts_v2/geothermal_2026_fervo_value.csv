@@ -1,0 +1,12 @@
+# Fervo Energy: the value of all shares outstanding at the price of each round, worked out in this thesis from the share counts and prices of its filings.
+# The sums leave out options (45,047,677 before the split at a weighted average of about USD 1.75 on 29 April 2026), warrants and treasury shares; they are not valuations stated by the company or by any investor.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+when,shares_thousand,price_usd,value_usd_million,basis,source
+1 January 2024,113109,2.53,286.2,"shares before the split; the Series C-1 price, the last before the Series D",S201
+31 December 2024,235928,5.2812,1246.0,shares before the split; the Series D-3 price of December 2024,S201
+31 December 2025,293141,8.1716,2395.4,shares before the split; the Series E-1 price of December 2025,S201
+"before the offering, at USD 27.00",213562,27.0,5766.2,"shares after the split, without the offering's 80,500,000","S201, S202"
+"after the offering, at USD 27.00",294062,27.0,7939.7,"shares after the split, both classes, with the underwriters' option","S201, S202"
+lowest close of the period the data vendor's page shows (14 October to 23 December 2026) (2026-11-05),295021,7.79,2298.2,shares outstanding on 5 November 2026,"S202, S106"
+close on the day the lock-up ended (2026-11-09),295021,11.38,3357.3,shares outstanding on 5 November 2026,"S202, S106"
+close (2026-12-23),295021,17.64,5204.2,shares outstanding on 5 November 2026,"S202, S106"

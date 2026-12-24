@@ -1,0 +1,14 @@
+# Depth, temperature and drilling days that companies of the niche, the Department of Energy and the federal test site give for their wells.
+# Each company figure is the company's own, on the page of its source id.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company_or_site,well_or_project,year,depth_feet,kind_of_depth,temperature,days_to_depth,what_it_is,source
+Fervo Energy,"Project Red, Nevada: two horizontal wells",2022 to 2023,7500,vertical,about 350 F,71 and 58,built; online in 2023,"S201, S323"
+Fervo Energy,"Cape Station, Utah: first horizontal well",2023,9000,vertical,about 400 F,35,built,"S201, S323"
+Fervo Energy,Cape Station: later wells of Phase I,2024,9000,vertical,about 400 F,under 20,built; first block operating,"S201, S323"
+Fervo Energy,"Sawtooth 7, its 3.0 design",2026,19500,measured,460 F,21,drilled,S38
+Mazama Energy,"Newberry, Oregon, first well",2025,10350,not stated,629 F (331 C),,reservoir created,S216
+Mazama Energy,"Newberry, Project Athena",2026,10350,not stated,target 750 F (400 C),15,drilling on,S216
+Rodatherm Energy,"pilot near Milford, Utah",2026,9000,as deep as,not given,,"loop running, no power yet",S230
+Quaise Energy,"Project Obsidian, Oregon",2026,,,265 to 365 C at the bottom of the hole,,drilling,"S217, S220"
+GreenFire Energy,"Sierra Army Depot, California",2026,,,target 204 C,,"selected, to be drilled",S217
+"Utah FORGE, the federal test site in Utah",injection well 16A(78)-32,2020,8559,true vertical,not given in the passage read,,"test site, not a plant",S316

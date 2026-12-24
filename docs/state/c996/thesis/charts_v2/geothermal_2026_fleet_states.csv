@@ -1,0 +1,11 @@
+# Operating geothermal generators in the United States by state, net summer MW, as of November 2026.
+# Source: ERW table eia860m_operating_generators (T4), EIA-860M, https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+state,net_summer_mw,units
+CA,1877.9,76
+NV,653.5,60
+UT,100.7,6
+HI,43.0,12
+OR,19.5,4
+ID,10.7,1
+NM,8.6,5

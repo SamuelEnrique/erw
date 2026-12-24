@@ -1,0 +1,12 @@
+# The niche in nine numbers, each from a data file of this thesis, an ERW table or a cited page.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+what,value,unit,source
+"companies in the thesis, and of them core","33, 14",count,charts/geothermal_2026_map_segments.csv
+"private rounds and offerings with a sum in USD on an open page, all years",2130.2,USD million,charts/geothermal_2026_rounds_class.csv
+of it Fervo Energy,1012.6,USD million,charts/geothermal_2026_rounds_class.csv
+"raised or committed in the twelve months, the niche",3218.7,USD million,charts/geothermal_2026_capital_category.csv
+"under contract to named buyers, the niche",1204,MW,charts/geothermal_2026_contracts_buyers.csv
+in operation at Fervo Energy on 30 September 2026,36,MW,S202
+"geothermal units started in the United States, 2001 to 2025",1453.2,MW nameplate,T1
+expected cost of Fervo's first three blocks,7000,USD per kW,S14
+value of Fervo's shares at the close of 23 December 2026,5204.2,USD million,"S202, S106"
