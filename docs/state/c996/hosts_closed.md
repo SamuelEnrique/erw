@@ -53,6 +53,16 @@ gatherers' notes (`store/g1_note.md` to `g4_note.md`, `a_notes.md`).
 | axios.com | answers HTTP 403 to the reader | g15 |
 | capestation.com | Fervo's site for its plant (a search result shows pages on seismicity there). Held closed as the company's own site, since fervoenergy.com shuts the reader out by name; its own robots file was not asked. For Samuel's ruling | g16 |
 | the deal databases (cbinsights.com, dealroom.co, preqin.com, pitchbook.com, crunchbase.com, tracxn.com) | data vendors: not opened, not cited | g15's brief |
+| renewablesnow.com | its terms bar crawling, scraping, bots and the training of AI | a reader of pass 5, g19 |
+| interestingengineering.com | its terms bar automated means | g19 |
+| datacenterdynamics.com | its robots file shuts ClaudeBot out by name | g19 |
+| ktvz.com | its robots file shuts ClaudeBot out by name | g17 |
+| swri.org | its terms bar storing or reproducing without permission | g17 |
+| slb.com | its terms bar automated systems for commercial objectives | g17 |
+| yespress.io | a release service's page of Mazama Energy: held closed without asking, as the company's own site is closed | g17 |
+| idahopower.com | its terms bar scraping, robots and data mining | g18 |
+| tikr.com | its terms page could not be read, so nothing was opened | g18 |
+| nasdaq.com | its robots file timed out, so nothing was asked | g18 |
 
 Terms that allow reading and bar reproducing: goodwinlaw.com (g12), dcvc.com and justclimate.com (g15). Their
 pages were read; the fact stands in our words, the page's own words are copied into no file of this chain, and
