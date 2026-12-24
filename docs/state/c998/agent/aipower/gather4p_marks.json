@@ -1,0 +1,30 @@
+{
+ "by": "second reader, aipower 4p",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "its last sentence rewritten word for word as this reader gave it (session 42053): All but the last sentence holds. The release does not speak of loans, nor of an offer: 'The alliance also includes vendor equipment financing through Caterpillar Financial, subject to customary terms and conditions'. Write: 'The alliance also includes equipment financing through Caterpillar Financial, subject to customary terms.' The same words stand in the event that e1.state quotes."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Same firm (American Intelligence & Power Corporation), same campus and the same first 2 GW: the release gives the order to Monarch's 'initial phase', the filing speaks of 'an initial 2 GWs of gross power capacity'. The filing names Caterpillar as supplier of its gas generators but does not repeat the order's size, nor say that the date moved from 2027; that is read from the two pages side by side. Elsewhere it says 'up to 2 GW' by the first half of 2028. It is the newest filing on the firm's list. The marked sentence of e1 (loans) is quoted in this cell and should change with it."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page bears that a data center runs, or ran, on the plant: it 'was up and running quickly' and 'now benefits from a cleaner energy source'. It also says that, before VoltaGrid, the data center had turned to diesel generators from another vendor; 'first on compressed gas' is therefore true of the microgrid's fuel, not of the site's first power."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The same prospectus names the plant elsewhere: the 366 MW McCloud Generation Facility of El Paso Electric, for part of Meta's data center in El Paso, which it there calls 'onsite generating capacity' and 'bridge power'. The later turn to peak service is told as expected."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The release calls it 'the 366 megawatt (MW) El Paso Electric generation facility, supporting Meta's data center campus'. No newer report is on the firm's list of filings."
+  }
+ }
+}
