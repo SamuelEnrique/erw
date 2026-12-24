@@ -306,7 +306,8 @@ day-ahead tables running into tomorrow:
     by reason curtailed_<fuel>_{local,system}_mwh (2024 on), and
     {solar,wind}_generation_mwh. CAISO's figure.
   spp_curtailment_daily (spp:SPP, spp:SWPW, from 2014): curtailed_<fuel>_
-    {redispatch,manual,economic}_mwh and their sum curtailed_<fuel>_mwh. SPP's.
+    {redispatch,manual,economic}_mwh; the total curtailed_<fuel>_mwh is redispatch
+    plus manual (economic is a part of redispatch). SPP's.
   ercot_wind_solar_hsl_daily (ercot:system, from September 2026 only):
     <fuel>_generation_mwh, <fuel>_hsl_mwh, <fuel>_below_hsl_mwh. ERCOT
     publishes no curtailment: "below HSL" is the ERW's estimate; call it that.

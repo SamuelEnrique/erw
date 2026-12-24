@@ -11,7 +11,7 @@ Energy Research Warehouse (ERW), session 18. Tables: `caiso_curtailment_daily`, 
 | ISO | Table | What the number is | Whose number |
 |---|---|---|---|
 | CAISO | `caiso_curtailment_daily` | Wind and solar energy CAISO's market dispatch or operators cut, for local congestion or system-wide oversupply: economic bids dispatched down, self-schedules cut, and operator instructions | CAISO's |
-| SPP | `spp_curtailment_daily` | Wind and solar energy curtailed by redispatch (congestion), by manual operator curtailment, and "curtailed for energy" (economic dispatch), per balancing authority area | SPP's |
+| SPP | `spp_curtailment_daily` | Wind and solar energy curtailed by redispatch and by manual operator curtailment, per balancing authority area. "Curtailed for energy" (economic dispatch) is the part of redispatch SPP names, not a third kind | SPP's |
 | ERCOT | `ercot_wind_solar_hsl_daily` | Output below the High Sustained Limit (HSL): per hour, how far system-wide wind (or solar) output fell below the HSL the resources reported, summed over the day | the ERW's estimate, from ERCOT's figures |
 | MISO | none | MISO publishes no curtailment series. Its market reports list hourly wind output ("Historical Hourly Wind Data") and nothing curtailed (checked 2026-09-27). Its market monitor reports curtailment yearly, in prose | none |
 | NYISO, ISO-NE, PJM | none | Not checked in session 18 | none |
@@ -45,7 +45,16 @@ Energy Research Warehouse (ERW), session 18. Tables: `caiso_curtailment_daily`, 
 - A day is the Central (America/Chicago) date of each interval's start, from the file's GMT interval ending minus 5 minutes.
 - A BAA's day is written only with every 5-minute interval of it (288, 276 or 300).
 - **Entities:** `spp:SPP` and, since SPP's western expansion, `spp:SWPW`. Older files have no BAA column and are SPP's.
-- **Variables:** `curtailed_<fuel>_redispatch_mwh`, `curtailed_<fuel>_manual_mwh`, `curtailed_<fuel>_economic_mwh` (SPP's "curtailed for energy"), and their sum `curtailed_<fuel>_mwh`.
+- **Variables:** `curtailed_<fuel>_redispatch_mwh`, `curtailed_<fuel>_manual_mwh`, `curtailed_<fuel>_economic_mwh` (SPP's "curtailed for energy", a part of redispatch), and `curtailed_<fuel>_mwh`, redispatch plus manual.
+
+**Until 24 December 2026 the total was too high (session 41101).** It added "curtailed for energy" to redispatch and manual, though redispatch already holds it. Four grounds:
+
+- SPP's guide to its public files (17 September 2026) names two kinds of curtailment, redispatch and manual.
+- "Curtailed for energy" never exceeds redispatch, on any day held.
+- SPP's Market Monitoring Unit gives an average of 1,483 MW curtailed in 2024, which is 13.03 TWh. Redispatch and manual give 13.06 TWh; with "curtailed for energy" added again it was 15.65.
+- Chain 900 found the same definition right for `spp_curtailment_hourly` on 14 December 2026 (below).
+
+SPP first gave the column on 27 October 2022, and gave zeros from April to October 2026 as the ERW read those files. So the total was too high from 27 October 2022 to March 2026 and again from November 2026: by 1.99 TWh in 2023, 2.59 in 2024, 1.90 in 2025. The daily run adds the parts held again, with no request, and writes only a total that differs (`curtailment.py --retotal` does that alone). For 2025 the mended total, 1,324 MW, is still 4.2 percent under the monitor's 1,382; that gap is not explained (below).
 
 **No share.** The ERW holds no SPP wind and solar output for the same intervals and areas, so the page gives no share for SPP.
 
@@ -87,7 +96,7 @@ The sections above describe the tables as session 18 built them. Three of their 
 These paragraphs stood on the page until session 144. The face now keeps one line for each (`FACE` in `site/lib/freeenergy.ts`).
 
 - **CAISO.** CAISO's own figure: wind and solar output its market dispatch or operators cut, for local congestion or system-wide oversupply, including self-schedules cut. Output is the ISO's wind and solar production, which does not include the curtailed energy.
-- **SPP.** SPP's own figure: wind and solar curtailed by redispatch (congestion), by manual operator instruction, and "curtailed for energy" (economic dispatch), for the SPP balancing authority area. SPP's western area (SWPW) is in the table as its own entity. Until session 144 the ERW held no SPP wind and solar output for the same intervals and gave no share; it now builds one on EIA-930's hours (below). SWPW has no share: no hourly wind and solar output for it is held.
+- **SPP.** SPP's own figure: wind and solar curtailed by redispatch (congestion, and the part SPP names "curtailed for energy") and by manual operator instruction, for the SPP balancing authority area. SPP's western area (SWPW) is in the table as its own entity. Until session 144 the ERW held no SPP wind and solar output for the same intervals and gave no share; it now builds one on EIA-930's hours (below). SWPW has no share: no hourly wind and solar output for it is held.
 - **ERCOT.** ERCOT publishes no curtailment figure. This is the ERW's estimate: for each hour, how far system-wide wind and solar output fell below the High Sustained Limit (HSL) the resources reported, summed over the day. It includes curtailment and anything else that keeps output under the limit. The history starts in September 2026, when the ERW began reading ERCOT's reports, which it keeps for about a week.
 - **MISO.** MISO publishes no wind or solar curtailment series. Its market reports list hourly wind output ("Historical Hourly Wind Data") but no curtailed or dispatched-down energy (checked 2026-09-27, misoenergy.org market reports). MISO's independent market monitor reports curtailment once a year, in its State of the Market report, not as data. Since 4 October 2026 MISO is paused while its terms are reviewed ([`miso_pause.md`](miso_pause.md)): the page names it and shows no number of it.
 - **PJM.** Licensed source needed: the ERW shows no PJM figure without a license from PJM. No request was made.
