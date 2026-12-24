@@ -93,8 +93,8 @@ export function Trends({ r, w }: P) {
       <Band>
         <h2 className="subhead" style={{ marginBottom: 12 }}>{t.year.head}</h2>
         <Fold n={D.listOf(r, 9, "ol").length} className="year" what="events">{byDate(D.listOf(r, 9, "ol")).map((x, i) => {
-          const first = x[0]?.t === "text" ? x[0].s : "", at = first.indexOf(": ");
-          return <p key={i}><span className="no">{curly(first.slice(0, at)).replace(/ 2026$/, "")}</span><span>{curly(first.charAt(at + 2).toUpperCase() + first.slice(at + 3))}<Marked x={x.slice(1)} /></span></p>;
+          const first = x[0]?.t === "text" ? x[0].s : "", at = first.indexOf(": "), own = (t.year.say as Record<string, string>)[first.slice(at + 2).replace(/ \($/, "")];
+          return <p key={i}><span className="no">{curly(first.slice(0, at)).replace(/ 2026$/, "")}</span><span>{own ? <>{own}<Marked x={x.filter((q) => q.t === "mark")} /></> : <Marked x={[{ t: "text", s: first.charAt(at + 2).toUpperCase() + first.slice(at + 3) }, ...x.slice(1)]} />}</span></p>;
         })}</Fold>
       </Band>
     </>
@@ -131,13 +131,13 @@ export function Capital({ r, w }: P) {
       <Plate id="split" title={c.split.title} unit={<T s={c.split.unit} />} source={<T s={c.split.source} />}><Split parts={c.split.parts} /></Plate>
       <Band>
         <Wide {...c.deals} />
-        <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} /></Plate>
+        <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
         <div style={{ height: 40 }} />
         <Plate id="deals" title={c.deals.title} unit={c.deals.unit} source={<T s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
       </Band>
       <Band>
         <Wide {...c.owners} />
-        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} source={c.owners.source}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
+        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} source={<T s={c.owners.source} />}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
       </Band>
     </>
   );
@@ -174,15 +174,15 @@ export function Unknown({ r, w }: P) {
       <Opening head={u.head} deck={u.deck} />
       <Plate id="calendar" title={u.calendar.title} unit={u.calendar.unit}><Calendar of={u.calendar.of} /></Plate>
       <Band>
-        <div className="cols c-66" style={{ rowGap: 0 }}>{D.listOf(r, 10, "ol").map((x, i) => (
+        <div className="cols c-66" style={{ rowGap: 0 }}>{D.listOf(r, 10, "ol").map((x, i) => { const [head, text] = u.open[i] ?? [null, null]; return (
           <article key={i} className={i > 1 ? "rule-hair" : ""} style={{ padding: "16px 0 22px" }}>
-            <h2 className="subhead">{x[0].t === "bold" ? curly(x[0].s.replace(/\.$/, "")) : ""}</h2>
-            <p className="body" style={{ marginTop: 8 }}><Marked x={x.slice(1)} /></p>
-          </article>))}</div>
+            <h2 className="subhead">{head ?? (x[0].t === "bold" ? curly(x[0].s.replace(/\.$/, "")) : "")}</h2>
+            <p className="body" style={{ marginTop: 8 }}>{text ? <T s={text} /> : <Marked x={x.slice(1)} />}</p>
+          </article>); })}</div>
       </Band>
       <Band>
-        <h2 className="subhead" style={{ marginBottom: 12 }}>{u.left.head}</h2>
-        <ul className="year">{D.listOf(r, 11, "ul").map((x, i) => <li key={i}><Marked x={x} /></li>)}</ul>
+        <h2 className="head" style={{ marginBottom: 18 }}>{u.left.head}</h2>
+        <div className="cols ruled c-66">{[u.left.none, u.left.else].map((q) => <div key={q.name}><h3 className="smallhead">{q.name}</h3><ul className="plain">{q.of.map((x) => <li key={x}>{x}</li>)}</ul></div>)}</div>
       </Band>
     </>
   );

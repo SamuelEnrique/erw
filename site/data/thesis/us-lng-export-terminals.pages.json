@@ -7,14 +7,14 @@
   ],
   "hero": {
    "title": "US capacity to make LNG: running, starting up, and being built by the year it is due",
-   "unit": "Bcf/d, billion cubic feet of gas a day, at each plant's peak. The pale bar is what the closing of the Strait took off the market, on the same scale.",
+   "unit": "Bcf/d, billion cubic feet of gas a day, at each plant's peak. Everything drawn is on one scale.",
    "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; EIA on the Strait [S83]. The file still lists Corpus Christi Stage 3 as starting up; Cheniere completed it on 28 August [S50]. Golden Pass Train 2 has moved to 2027 [S173]. The Sabine Pass expansion was decided after the file and is not drawn [S10].",
    "running": "Running",
    "runningNote": "20 trains and groups of trains",
    "starting": "Starting up",
    "startingNote": "Corpus Christi Stage 3, Plaquemines, Golden Pass Train 1",
    "lost": "The Strait took",
-   "lostNote": "over 10, about 20% of the world's LNG",
+   "lostNote": "over 10 at its largest, about 20% of the world's LNG",
    "top": "38.71 if all is built",
    "whole": "all that runs or is starting up",
    "after": "opens after 2027",
@@ -26,7 +26,7 @@
   "stories": [
    {
     "kicker": "The shock",
-    "head": "Qatar loads about two cargoes a day, against three before the war",
+    "head": "Qatar loads about two cargoes a day. Before the war it was three",
     "text": "The Strait closed to LNG ships on 28 February 2026 and in late November was still \"effectively shut\" [S83, S154]. Qatar's cargoes leave on ships that switch off their tracking signals: about two a day in December, against three before the war [S154, S161]. Two of its trains were damaged in March; QatarEnergy puts the repair at about three years [S163]."
    },
    {
@@ -47,19 +47,19 @@
      "name": "Rio Grande",
      "sold": 25.3,
      "of": 30,
-     "says": "25.3 of 30 Mt/y [S25]"
+     "says": "84%, 25.3 of 30 Mt/y [S25]"
     },
     {
      "name": "Commonwealth",
      "sold": 8,
      "of": 9.5,
-     "says": "about 8 of 9.5 Mt/y [S158]"
+     "says": "about 84%, 8 of 9.5 Mt/y [S158]"
     },
     {
      "name": "Port Arthur, Phase 1",
      "sold": 10.5,
      "of": 13,
-     "says": "about 10.5 of 13 Mt/y [S109]"
+     "says": "about 81%, 10.5 of 13 Mt/y [S109]"
     },
     {
      "name": "Cheniere's two plants",
@@ -73,32 +73,32 @@
   "inside": [
    {
     "to": "believe",
-    "text": "Six things an investor would have to believe, with the record for and against each",
+    "text": "Six things an investor would have to believe, with the record on both sides of each",
     "name": "What you would have to believe"
    },
    {
     "to": "trends",
-    "text": "Prices abroad rose in 2026, and the price at the American dock did not follow",
+    "text": "The price of gas abroad rose. The price at the American dock did not follow",
     "name": "The trends"
    },
    {
     "to": "unit",
-    "text": "A plant costs about USD 1,000 to 1,370 a tonne to build, and its contracts pay USD 126 a year for each tonne sold",
+    "text": "A plant is paid by the tonne, for twenty years, at a fee agreed before it was built",
     "name": "What a plant earns"
    },
    {
     "to": "capital",
-    "text": "Owners put in a third of the year's decisions, and most of that is not published",
+    "text": "Loans paid two thirds of three new projects. Most of the rest is not published",
     "name": "The capital"
    },
    {
     "to": "companies",
-    "text": "Two companies ship 70% of US LNG, and five that ship none yet are building",
+    "text": "Two companies ship 70% of US LNG",
     "name": "The companies"
    },
    {
     "to": "unknown",
-    "text": "What nobody can say yet, and the month each answer is due",
+    "text": "Seven of the nine dated questions come due in 2027",
     "name": "Not known"
    }
   ],
@@ -146,12 +146,12 @@
     ]
    ]
   },
-  "marks": "Raised numbers are sources, and T is a table of data. Press one to read its line. A dagger is a figure worked out in the report from the figures it cites."
+  "marks": "Raised numbers are sources, and T is a table of data. Press one to read its line. † marks our own sum."
  },
  "trends": {
   "kicker": "The trends",
-  "head": "Exports and prices abroad rose in 2026, and the price at the American dock did not follow",
-  "deck": "In September gas cost USD 25.49 per MMBtu in Europe, and a cargo left Sabine Pass at 6.71 [T4, T6]. The difference went to whoever held the cargo.",
+  "head": "The price of gas abroad rose. The price at the American dock did not follow",
+  "deck": "In September gas cost USD 25.49 per MMBtu in Europe, and a cargo left Sabine Pass at 6.71 [T4, T6]. The difference, before the voyage is paid for, went to whoever held the cargo.",
   "capacity": {
    "kicker": "Trend 1: volume",
    "head": "Exports rise when a plant opens",
@@ -168,7 +168,7 @@
    "head": "Europe's price more than doubled after February, while cargoes left Sabine Pass at between USD 6 and 7",
    "text": [
     "From March to September cargoes left Sabine Pass at a declared USD 6.02 to 6.81 per MMBtu, while Europe moved between 15.09 and 25.49 and then reached 28.42 in November [T4, T6].",
-    "The gap does not go to the plant. It goes to whoever holds the cargo: the buyer who took it at the dock, or a seller with something left unsold."
+    "That is the buyer who took it at the dock, or a seller with something left unsold. A plant with every cargo sold saw none of it."
    ],
    "title": "What a cargo fetched at Sabine Pass's dock in 2026, and what gas cost in Europe, Asia and at Henry Hub",
    "unit": "USD per MMBtu, monthly averages. EIA's declared prices end in September.",
@@ -184,22 +184,22 @@
     "Cheniere's two terminals carried 41.2% of US LNG in those months and Venture Global's two 29.1%: together 70.3% [a, T1, T4]."
    ],
    "title": "Where the rise of January to September 2026 came from, by terminal",
-   "unit": "Bcf, against the same months of 2025. The country's rise was 822.3; the terminals' own columns add up to 809.3 after Freeport's fall.",
+   "unit": "Bcf, January to September 2026 less the same months of 2025. The country's rise was 822.3; the terminals' own columns add up to 809.3 after Freeport's fall.",
    "source": "Source: EIA exports by terminal [T4]; the changes are worked out in the report [a].",
    "years": {
-    "title": "What each has shipped a year, and in the nine months the rise is measured on",
-    "unit": "Bcf, one scale. The pair at the right is January to September of 2025 and of 2026, and the figure over each drawing is the change between them."
+    "title": "What each terminal ships: a year, and January to September",
+    "unit": "Bcf, one scale. The pair at the right is January to September of 2025 and of 2026; the figure is the change between them."
    }
   },
   "qatar": {
    "kicker": "Trend 4: the rival",
    "head": "Qatar is coming back through a strait that is still shut",
    "text": [
-    "Its cargoes leave on ships that switch off their tracking signals [S154]. In December it loaded about two a day, against three before the war [S161].",
+    "Its cargoes leave on ships that switch off their tracking signals [S154]. December's pace was about two a day, up from fewer than one in September [S161, S154].",
     "QatarEnergy says it can resume normal operations within a few weeks of a reopening [S163]."
    ],
    "title": "Cargoes Qatar loaded a day",
-   "unit": "By ship tracking. The counts are of a month; November's runs to the 27th.",
+   "unit": "Counted by ship tracking; November's count runs to the 27th.",
    "source": "Sources: The National, 27 November 2026 [S154]; December and before the war [S161]; a month's count is divided by its days [a].",
    "rows": [
     {
@@ -236,7 +236,7 @@
    "head": "Nearly a sixth of American gas now leaves as LNG",
    "text": [
     "The share was 5.4% in 2019 and 15.7% in January to July 2026 [a, T7].",
-    "What is under construction equals another 15.9% of this year's production [a, T3, T7]. EIA still forecasts Henry Hub at USD 2.91 in 2027, against 3.42 in 2026 [S6]."
+    "What is under construction equals another 15.9% of this year's production [a, T3, T7]. EIA still expects Henry Hub to fall, from USD 3.42 in 2026 to 2.91 in 2027 [S6]."
    ],
    "title": "LNG exports as a share of US dry gas production",
    "unit": "Percent. 2026 is January to July.",
@@ -244,7 +244,7 @@
   },
   "rules": {
    "kicker": "The rules",
-   "head": "Nine measures that decide who may ship, and from when",
+   "head": "Nine measures decide who may ship",
    "cols": [
     "Date",
     "Measure",
@@ -254,17 +254,20 @@
   },
   "year": {
    "kicker": "The year",
-   "head": "The year, event by event"
+   "head": "The year, event by event",
+   "say": {
+    "the Defense Production Act determination": "The President finds natural gas and LNG capacity essential to the national defense."
+   }
   }
  },
  "unit": {
   "kicker": "What a plant earns and costs",
   "head": "A plant is paid by the tonne, for twenty years, at a fee agreed before it was built",
-  "deck": "Contracts pay about USD 126 a year for each tonne sold, whether gas is dear or cheap [a, S25, S174]. The unsold cargo is another business altogether.",
+  "deck": "Rio Grande's contracts pay about USD 126 a year for each tonne sold, whether gas is dear or cheap [a, S25]. The unsold cargo is another business altogether.",
   "fees": {
    "title": "What a plant is paid to turn one MMBtu of gas into LNG",
-   "unit": "USD per MMBtu, the liquefaction fee. The first two bars have no width to read.",
-   "source": "Sources: NextDecade [S25]; Cheniere [S13]; Venture Global, 10 November 2026 [S19]. NextDecade's fee is worked out in the report from USD 3.0 billion a year on 23.75 Mt/y [a].",
+   "unit": "USD per MMBtu, the liquefaction fee",
+   "source": "Sources: NextDecade [S25]; Cheniere [S13]; Venture Global, 10 November 2026 [S19]. NextDecade's fee is our sum, from USD 3.0 billion a year on 23.75 Mt/y [a].",
    "rows": [
     {
      "name": "Rio Grande's 20-year contracts",
@@ -295,43 +298,43 @@
   },
   "income": {
    "kicker": "One terminal's accounts",
-   "head": "Of USD 7.47 taken in at Sabine Pass, USD 1.69 was left",
+   "head": "Sabine Pass took in USD 7.47 and kept 1.69",
    "text": "Cheniere Energy Partners owns the terminal. Its income statement for January to September 2026 is set here over the gas EIA counts as shipped in those months. The division is rough: USD 152 million of the revenue is not LNG [a, S115, T4].",
-   "title": "Where each dollar per MMBtu shipped went",
-   "unit": "USD per MMBtu, January to September 2026",
+   "title": "Where Sabine Pass's revenue went",
+   "unit": "USD per MMBtu shipped, January to September 2026",
    "source": "Source: Cheniere Energy Partners, third quarter of 2026 [S115], over EIA's count [T4]."
   },
   "cost": {
    "kicker": "The build",
    "head": "Most new plants cost about USD 1,000 to 1,370 a tonne of yearly capacity",
    "text": "The projects do not count the same things: some include interest and contingency, one is the sum raised, one is not broken down. CP2 sits inside the range on its peak output and well above it on its nameplate [S100].",
-   "title": "Whole cost of a tonne of yearly capacity, by project",
-   "unit": "USD per tonne a year. A bar is a range the report gives; an open mark is the same project counted another way. The second phase of Port Arthur pays USD 1.9 billion to the first for shared facilities [S18].",
-   "source": "Sources: company filings [S13, S18, S25, S66, S69, S80, S88, S100, S109]; divisions worked out in the report [a]."
+   "title": "What each project costs for a tonne of yearly capacity",
+   "unit": "USD per tonne a year. A bar is a range; an open mark counts the same project another way. The second phase of Port Arthur pays USD 1.9 billion to the first for shared facilities [S18].",
+   "source": "Sources: company filings [S13, S18, S25, S66, S69, S80, S88, S100, S109]; our divisions [a]."
   },
   "against": {
    "kicker": "Fee against cost",
    "head": "At Rio Grande a year of fees comes to 9.6% of the cost",
    "text": [
-    "USD 3.0 billion of fixed fees a year, from 79% of the capacity, stand against a cost of USD 31.4 billion [a, S25]. That is before operating costs, interest and tax.",
+    "The five trains cost USD 31.4 billion. Contracts for 23.75 of their 30 Mt/y bring a fixed USD 3.0 billion a year [a, S25], before operating costs, interest, tax and inflation.",
     "NextDecade owed USD 11.3 billion on 30 September 2026 [S25]. Cheniere states an unlevered return of about 10% on its Sabine Pass expansion [S13]."
    ]
   },
   "sales": {
    "kicker": "The buyers",
    "head": "QatarEnergy, whose own plant was hit, was the year's largest buyer of American LNG",
-   "text": "It signed for 4 Mt/y from Cheniere on 22 October and up to 3 from Woodside on 29 October: 7 of the 25.25 Mt/y in the 20 agreements the report lists [a, S26, S24]. None publishes its fee. The list may lack an agreement.",
-   "title": "Agreements of ten years or more signed in the twelve months, by buyer",
-   "unit": "Million tonnes a year, a segment a contract. An outline is an amount the contract calls \"up to\".",
-   "source": "Source: the sellers' and buyers' own pages and filings; each row's mark opens its page."
+   "text": "It signed for 4 Mt/y from Cheniere on 22 October and up to 3 from Woodside on 29 October: 7 of the 25.25 Mt/y in 20 agreements [a, S26, S24]. None publishes its fee. The list may lack an agreement.",
+   "title": "Agreements of ten years or more signed since December 2025, by buyer",
+   "unit": "Million tonnes a year, one scale, a segment a contract. An outline is an amount the contract calls \"up to\".",
+   "source": "Source: the sellers' and buyers' own pages and filings."
   },
   "years": {
    "title": "Twenty years of contract fees at Rio Grande against what its five trains cost",
    "unit": "USD billion, one scale. Each block is a year of fees.",
-   "source": "Source: NextDecade, third quarter of 2026 [S25]; cost, fees and the crossing are worked out in the report or here from its figures [a].",
+   "source": "Source: NextDecade, third quarter of 2026 [S25]; our sums [a].",
    "cost": "What the five trains cost",
-   "fees": "What the contracts pay, a block a year",
-   "cross": "In the eleventh year the fees equal the cost, before operating costs, interest, tax and inflation †",
+   "fees": "What the contracts pay",
+   "cross": "In the eleventh year the fees equal the cost †",
    "v": {
     "cost": 31.4,
     "fee": 3,
@@ -339,21 +342,21 @@
    }
   },
   "fee": {
-   "head": "The last unsold cargoes earned Venture Global more than three times the fee of the rest",
+   "head": "Venture Global expected its last unsold cargoes to earn more than three times the rest",
    "text": [
-    "It got USD 6.46 per MMBtu on the 99% of its 2026 cargoes it had sold, and expected 21.00 to 22.00 on the last 1% [S19]. In the drawing its year is as wide as its cargoes: a wall, and a needle.",
+    "It got USD 6.46 per MMBtu on the 99% of its 2026 cargoes it had sold, and expected 21.00 to 22.00 on the last 1% [S19]. The two bars at the right are as wide as those shares.",
     "Rio Grande's twenty-year contracts pay 2.43, which is the same fee as USD 126 a tonne [a, S25]."
    ]
   }
  },
  "capital": {
   "kicker": "Where the capital went",
-  "head": "Owners put in a third, and most of that is not published",
-  "deck": "Loans carried 68% of the three decided projects whose cost is known. Four projects were decided in the twelve months, and loans of USD 25.15 billion closed for them [a, S80, S69, S64, S14].",
+  "head": "Loans paid two thirds of three new projects. Most of the rest is not published",
+  "deck": "The three are Commonwealth, Delfin's first vessel and the Sabine Pass expansion. With CP2's second phase they are the year's four decisions, and loans of USD 25.15 billion closed for them [a, S80, S69, S64, S14].",
   "split": {
    "title": "Who paid for the three decided projects whose cost is known",
-   "unit": "USD billion of about 24.5: Commonwealth, Delfin's first vessel and the Sabine Pass expansion. The owners' two parts are 7.95 together [a].",
-   "source": "Source: the owners' and lenders' announcements [S69, S64, S13, S14, S133]; sums worked out in the report [a].",
+   "unit": "USD billion of about 24.5. The owners' two parts are 7.95 together [a].",
+   "source": "Source: the owners' and lenders' announcements [S69, S64, S13, S14, S133]; our sums [a].",
    "parts": [
     {
      "name": "Loans, 68%",
@@ -370,18 +373,18 @@
     {
      "name": "Owners, not published",
      "value": 5.34,
-     "says": "5.34, what is left over [a]",
+     "says": "5.34 [a]",
      "color": "open-cardinal"
     }
    ]
   },
   "deals": {
    "kicker": "The deals",
-   "head": "Most notes and term loans cost 5.25% to 7.05%, and one cost 13%",
+   "head": "Most notes and term loans cost 5.25% to 7.05%. One cost 13%",
    "text": "Bank margins are published for one of the four decision loans, Sabine Pass's: 1.375% over SOFR for five years and 1.625% after [S14]. NextDecade paid 13.00% on a term loan that stands above its construction loans [S20, S25].",
-   "title": "Every financing of the twelve months to December 2026, by what it was for",
+   "title": "The financings since December 2025, by what each was for",
    "unit": "USD billion, one scale",
-   "source": "Source: the companies' filings and releases; each row's mark opens its page.",
+   "source": "Source: the companies' filings and releases.",
    "groups": [
     {
      "name": "Loans to build the four decided projects",
@@ -452,17 +455,17 @@
   },
   "owners": {
    "kicker": "Who funds it",
-   "head": "KKR, Blackstone, Brookfield and Global Infrastructure Partners hold parts of eight projects",
+   "head": "Four investment firms hold parts of seven plants",
    "text": [
-    "KKR stands behind Cameron and both phases of Port Arthur. Blackstone holds a part of Sabine Pass, of Port Arthur's second phase and of Elba Island. Brookfield holds a part of Sabine Pass and of Cove Point. Global Infrastructure Partners, a subsidiary of BlackRock, holds a part of Rio Grande and of Delfin [S110, S115, S108, S119, S112, S64].",
-    "Global Infrastructure Partners' vehicles hold at least 46.12% of the economic interest in Trains 1 to 3 and held 50% of Trains 4 and 5 before 7.6% was sold to XRG [S112, S113, S114]; the rest is not laid out in one place. Venture Global builds CP2 and runs Plaquemines [S20]; the report gives no share for either."
+    "KKR controls Sempra Infrastructure, which holds half of Cameron and parts of both phases of Port Arthur. Blackstone holds a part of Sabine Pass, of Port Arthur's second phase and of Elba Island. Brookfield holds a part of Sabine Pass and of Cove Point. Global Infrastructure Partners, a subsidiary of BlackRock, holds a part of Rio Grande and of Delfin [S110, S115, S108, S119, S112, S64].",
+    "Global Infrastructure Partners' vehicles hold at least 46.12% of the economic interest in Trains 1 to 3 and held 50% of Trains 4 and 5 before 7.6% was sold to XRG [S112, S113, S114]; the rest is not laid out in one place. Venture Global builds CP2 and runs Plaquemines [S20]; no share is published for either in what we read."
    ],
    "title": "Who owns each plant",
    "unit": "Percent of the plant, or of the company that owns it",
    "kinds": [
     [
      "named",
-     "One of the four firms named above"
+     "Held or controlled by one of the four"
     ],
     [
      "mixed",
@@ -470,19 +473,11 @@
     ],
     [
      "company",
-     "Its operator or developer"
+     "The operator or developer"
     ],
     [
      "fund",
-     "an investment or pension fund"
-    ],
-    [
-     "state",
-     "a state's own company"
-    ],
-    [
-     "buyer",
-     "an energy, shipping or trading company"
+     "Another owner"
     ],
     [
      "open",
@@ -514,7 +509,7 @@
        "7.9%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Cameron",
@@ -522,7 +517,7 @@
      "marks": "[S109, S110]",
      "parts": [
       [
-       "Sempra Infrastructure (KKR)",
+       "Sempra Infrastructure, under KKR",
        50.2,
        "named",
        "50.2%"
@@ -530,23 +525,23 @@
       [
        "TotalEnergies",
        16.6,
-       "buyer",
+       "fund",
        "16.6%"
       ],
       [
        "Mitsui",
        16.6,
-       "buyer",
+       "fund",
        "16.6%"
       ],
       [
        "Japan LNG",
        16.6,
-       "buyer",
+       "fund",
        "16.6%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Cove Point",
@@ -566,7 +561,7 @@
        "25%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Elba Island",
@@ -592,7 +587,7 @@
        "25.5%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Rio Grande, Trains 1 to 3",
@@ -606,13 +601,13 @@
        "at least 46.12%"
       ],
       [
-       "Not laid out in one place",
+       "Other owners",
        53.88,
        "open",
        "the rest"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Port Arthur, Phase 1",
@@ -628,11 +623,11 @@
       [
        "ConocoPhillips",
        30,
-       "buyer",
+       "fund",
        "30%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Port Arthur, Phase 2",
@@ -640,7 +635,7 @@
      "marks": "[S18, S110]",
      "parts": [
       [
-       "Sempra Infrastructure (KKR)",
+       "Sempra Infrastructure, under KKR",
        50.1,
        "named",
        "50.1%"
@@ -658,7 +653,7 @@
        "9.9%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Delfin, first vessel",
@@ -686,17 +681,17 @@
       [
        "Mitsui O.S.K.",
        18.25,
-       "buyer",
+       "fund",
        "18.25%"
       ],
       [
        "Vitol",
        7.22,
-       "buyer",
+       "fund",
        "7.22%"
       ]
      ],
-     "of": "The eight"
+     "of": "The seven"
     },
     {
      "name": "Corpus Christi",
@@ -746,19 +741,19 @@
       [
        "JERA",
        21.9,
-       "buyer",
+       "fund",
        "about 21.9%"
       ],
       [
        "Osaka Gas",
        10.8,
-       "buyer",
+       "fund",
        "10.8%"
       ],
       [
        "JAPEX",
        3.8,
-       "buyer",
+       "fund",
        "about 3.8%"
       ]
      ],
@@ -772,13 +767,13 @@
       [
        "QatarEnergy",
        70,
-       "state",
+       "fund",
        "70%"
       ],
       [
        "ExxonMobil",
        30,
-       "buyer",
+       "fund",
        "30%"
       ]
      ],
@@ -818,7 +813,7 @@
       [
        "Mubadala Energy",
        24.1,
-       "state",
+       "fund",
        "24.1%"
       ],
       [
@@ -850,29 +845,33 @@
       [
        "State of Alaska",
        25,
-       "state",
+       "fund",
        "25%"
       ]
      ],
      "of": "The others"
     }
    ],
-   "source": "Source: each row's marks. CP2 and Plaquemines are not drawn, since the report does not hold their split."
+   "source": "CP2 and Plaquemines are left out: we found no split of their owners."
   },
   "rates": {
    "title": "The fixed rate each borrower agreed to pay",
-   "unit": "Percent a year. A dot is one note or loan, a line the range of several. NextDecade's 13.00% loan stands far to the right of this scale and is not drawn.",
-   "source": "Source: the companies' filings, as listed in the table below; its rows hold the marks. Loans priced on SOFR are not drawn."
+   "unit": "Percent a year. A dot is one note or loan, a line the range of several. The scale breaks before 13.",
+   "source": "Source: the filings marked in the table below, and Venture Global's and NextDecade's reports. Loans priced on SOFR are not drawn.",
+   "above": {
+    "name": "NextDecade, above its construction loans",
+    "v": 13
+   }
   }
  },
  "companies": {
   "kicker": "The companies",
-  "head": "Two companies ship 70% of US LNG, and five that ship none yet are building",
-  "deck": "These are owners of plants that cost billions, not young companies. For them the questions are what runs, what is being built, and who has bought it.",
+  "head": "Two companies ship 70% of US LNG",
+  "deck": "Cheniere ships the most. Venture Global and NextDecade are each building about 30 Mt/y, and four more companies that have shipped nothing are building too.",
   "scale": {
    "title": "What each company runs, builds and plans",
    "unit": "Million tonnes of LNG a year. Black runs today, red is being built, an outline is only planned.",
-   "source": "Sources: the marks beside each row. Venture Global's running plants are counted at nameplate, CP2 at peak. Golden Pass is turned from 0.80 Bcf/d a train at EIA's 40 Mt/y for 5.2 Bcf/d [a, T3, S84]. The sizes of Cove Point and Lake Charles are not in the report."
+   "source": "Sources: the marks in each row. Venture Global's running plants are at nameplate, CP2 at peak. Golden Pass is converted from 0.80 Bcf/d a train, at EIA's 40 Mt/y for 5.2 Bcf/d [a, T3, S84]. We found no size for Cove Point or Lake Charles."
   },
   "groups": [
    {
@@ -880,7 +879,7 @@
     "of": [
      {
       "name": "Cheniere Energy",
-      "kind": "Public, NYSE: LNG",
+      "kind": "Public (NYSE: LNG)",
       "line": "Runs Sabine Pass, the terminal that ships the most, and Corpus Christi, and has sold about 95% of their output through the mid-2030s [T4, S41].",
       "runs": 58,
       "builds": 12,
@@ -891,7 +890,7 @@
         "41.2% in January to September 2026 [a, T1, T4]"
        ],
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 6.2 billion with its partnership: a loan of 3.25 for the expansion, notes of 1.75 and of 1.2 [a, S14, S62, S21]"
        ],
        [
@@ -903,7 +902,7 @@
      },
      {
       "name": "Venture Global",
-      "kind": "Public, NYSE: VG",
+      "kind": "Public (NYSE: VG)",
       "line": "Sells new plants' cargoes on the market before their contracts begin. Customers sued; BP seeks USD 3.7 billion to more than 6.0 billion, heard in May 2027 [S20, S30].",
       "runs": 30,
       "builds": 29,
@@ -914,7 +913,7 @@
         "29.1% in January to September 2026 [a, T1, T4]"
        ],
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 13.35 billion for its plants: 8.6 for CP2, 2.5 at Calcasieu, 2.25 of notes [a, S80, S20]. A credit line of 3 and a ship loan of 1.5 come on top [S46, S20]"
        ],
        [
@@ -1000,14 +999,14 @@
     "of": [
      {
       "name": "NextDecade",
-      "kind": "Public, NASDAQ: NEXT",
+      "kind": "Public (NASDAQ: NEXT)",
       "line": "Builds five trains at Rio Grande, Texas. The first two were 79.7% complete in September 2026, for first LNG in the second quarter of 2027 [S25, S6].",
       "runs": 0,
       "builds": 30,
       "says": "30 being built, 25.3 of it sold [S25]",
       "fields": [
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 3.5 billion and 575.0 million of notes at Rio Grande; a USD 1.0 billion loan at a holding company, at 7.05% [S25, S59, S61]"
        ],
        [
@@ -1029,7 +1028,7 @@
       "says": "9.5 being built [S69]",
       "fields": [
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 9.75 billion of project loans; USD 1.2 billion from CPP Investments [S69, S70, S133]"
        ],
        [
@@ -1051,7 +1050,7 @@
         "Stonepeak owns 40% and agreed to provide USD 5.7 billion [S88, S124, S125]"
        ],
        [
-        "Sold in the year",
+        "Sold since December 2025",
         "Up to 3 Mt/y to QatarEnergy [S24]"
        ]
       ]
@@ -1062,14 +1061,14 @@
       "line": "Two phases in Texas, each about 13 Mt/y, for about USD 13 billion and about USD 14 billion [S18, S109].",
       "runs": 0,
       "builds": 26,
-      "says": "about 13 and about 13 being built [S18, S109]",
+      "says": "two phases of about 13 each, being built [S18, S109]",
       "fields": [
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 2.0 billion of notes at 6.43%, due 2048 [S18]"
        ],
        [
-        "Behind it",
+        "Controlled by",
         "KKR, which bought control of Sempra Infrastructure Partners with CPP Investments [S17, S110]"
        ]
       ]
@@ -1083,11 +1082,11 @@
       "says": "4.4 being built [S66]",
       "fields": [
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "About USD 3.55 billion of debt and 1.41 billion of equity [S64]"
        ],
        [
-        "Trouble",
+        "Setback",
         "Its pipeline ruptured in a test on 3 February 2026 [S91]"
        ]
       ]
@@ -1106,7 +1105,7 @@
       "says": "4 planned [S3]",
       "fields": [
        [
-        "Raised in the year",
+        "Raised since December 2025",
         "USD 500 million led by funds HPS manages, subject to closing; a USD 5.7 billion loan waits on the decision [S3]"
        ]
       ]
@@ -1147,13 +1146,13 @@
   "strip": {
    "title": "Who shipped US LNG, January to September 2026",
    "unit": "Percent of what left US terminals",
-   "source": "Source: EIA exports by terminal [T1, T4]; shares worked out in the report [a].",
+   "source": "Source: EIA exports by terminal [T1, T4]; our shares [a].",
    "parts": [
     {
      "name": "Cheniere",
      "value": 41.2,
      "says": "41.2%",
-     "color": "cardinal"
+     "color": "ink"
     },
     {
      "name": "Venture Global",
@@ -1173,7 +1172,7 @@
  "believe": {
   "kicker": "What you would have to believe",
   "head": "Six things an investor would have to believe, with the record on both sides of each",
-  "deck": "This report takes no side and recommends nothing. Each belief comes with what the record shows for it and against it, and the date its answer is due.",
+  "deck": "We take no side and recommend nothing. Each belief stands with what the record shows for it and against it, and the date its answer is due.",
   "of": [
    {
     "claim": "The gap in the world's supply lasts past 2027",
@@ -1187,18 +1186,18 @@
     ],
     "due": "Mid to late 2029, when Qatar's two damaged trains are due back [S160, S161]",
     "draw": {
-     "title": "Qatar's loadings in a month, million tonnes",
+     "title": "Cargoes Qatar loads in a day",
      "rows": [
       {
        "name": "Before the war",
-       "v": 6.5,
-       "say": "more than 6.5",
+       "v": 3,
+       "say": "3",
        "color": "ink"
       },
       {
-       "name": "November 2026, to the 27th",
-       "v": 3.3,
-       "say": "about 3.3 in 27 days",
+       "name": "December 2026",
+       "v": 2,
+       "say": "about 2",
        "color": "cardinal"
       }
      ]
@@ -1219,9 +1218,9 @@
      "title": "2027, Bcf/d",
      "rows": [
       {
-       "name": "Peak capacity due, by EIA's file, which has Golden Pass 2 in 2026",
-       "v": 7.02,
-       "say": "7.02",
+       "name": "Peak capacity due in 2027",
+       "v": 7.82,
+       "say": "7.82 †",
        "color": "ink"
       },
       {
@@ -1263,7 +1262,7 @@
     }
    },
    {
-    "claim": "A fee of USD 126 for each tonne sold carries a plant that costs USD 1,047 a tonne to build",
+    "claim": "Contracts on four fifths of a plant can carry all of it",
     "for": [
      "Rio Grande's fixed fees come to 9.6% of its cost a year, from 79% of its capacity [a, S25].",
      "Cheniere states about 10% unlevered on its own expansion [S13]."
@@ -1274,7 +1273,7 @@
     ],
     "due": "The first full year of a Rio Grande train",
     "draw": {
-     "title": "Rio Grande, USD per tonne of yearly capacity",
+     "title": "Rio Grande, USD for each tonne it can make in a year",
      "rows": [
       {
        "name": "What it costs to build",
@@ -1298,7 +1297,7 @@
     }
    },
    {
-    "claim": "Lenders go on carrying two dollars in three",
+    "claim": "Lenders keep paying two thirds of a project",
     "for": [
      "Loans were 68% of the three decisions with a known cost [a].",
      "CP2's second phase \"required no outside equity investment\" [S80]."
@@ -1309,24 +1308,25 @@
     ],
     "due": "The first quarter of 2027, Texas LNG's new date [S3]",
     "draw": {
-     "title": "The three decided projects whose cost is known, USD billion. Black is loans, red the owners' published part, the outline the rest",
-     "of": 24.5,
+     "title": "The three decided projects whose cost is known, USD billion",
      "rows": [
       {
-       "name": "Carried by loans",
+       "name": "Loans",
        "v": 16.55,
        "say": "16.55",
-       "color": "ink",
-       "more": [
-        {
-         "v": 2.61,
-         "color": "cardinal"
-        },
-        {
-         "v": 5.34,
-         "color": "open-cardinal"
-        }
-       ]
+       "color": "ink"
+      },
+      {
+       "name": "Owners, published",
+       "v": 2.61,
+       "say": "2.61",
+       "color": "cardinal"
+      },
+      {
+       "name": "Owners, not published",
+       "v": 5.34,
+       "say": "5.34",
+       "color": "open-cardinal"
       }
      ]
     }
@@ -1369,11 +1369,11 @@
  },
  "unknown": {
   "kicker": "What is not known",
-  "head": "Seven of the nine dated questions should be answered in 2027",
+  "head": "Seven of the nine dated questions come due in 2027",
   "deck": "The market's open questions, each with the date a company, a court or EIA gives for its answer.",
   "calendar": {
    "title": "When the open questions are due an answer",
-   "unit": "A bar covers the months the answer is due in. 2027 is drawn month by month, the four years after it on a shorter scale.",
+   "unit": "The bar covers the months given. 2027 is drawn by month, 2028 to 2031 on a shorter scale.",
    "source": "Sources: beside each line.",
    "of": [
     {
@@ -1439,12 +1439,55 @@
      "text": "Sabine Pass expansion's first phase, guaranteed completion [S10, S13]",
      "kind": "plant"
     }
-   ]
+   ],
+   "kinds": {
+    "plant": "open",
+    "world": "open",
+    "decision": "say",
+    "court": "say"
+   }
   },
   "left": {
-   "kicker": "What this report leaves out",
-   "head": "What we did not find, and where to look"
-  }
+   "head": "What we did not find",
+   "none": {
+    "name": "Not published, or not on the pages we read",
+    "of": [
+     "A return on equity for any plant",
+     "What a plant pays in tax, and the gas it uses",
+     "The fees in buyers' contracts, and whether those signed after February are higher",
+     "The whole cost of Plaquemines, Golden Pass and Texas LNG",
+     "The finances of Freeport, Cameron, Cove Point and Elba Island",
+     "What high prices took away from demand in 2026"
+    ]
+   },
+   "else": {
+    "name": "Published elsewhere, by those who track it",
+    "of": [
+     "Freight rates, so what a seller nets after the voyage",
+     "Forward prices of gas in Europe and Asia",
+     "The Strait's daily transits, which Kpler and LSEG track",
+     "Where each terminal's cargoes went",
+     "The share of Commonwealth's output sold at its decision"
+    ]
+   }
+  },
+  "open": [
+   [
+    "What unsold LNG earns when Qatar's trains and the new plants arrive together",
+    "In November 2026 the last unsold cargoes were expected to bring a fee of USD 21.00 to 22.00 per MMBtu. Long contracts pay 2.43, and Cheniere assumes 2.50 to 3.00 for what it has yet to sell [S19, S25, S13]. Rio Grande's unsold 4.7 Mt/y and everything Venture Global's new plants make before their contracts begin will be sold at the price of that day [a, S25, S20]."
+   ],
+   null,
+   null,
+   [
+    "Whether the plants due in 2027 open in 2027",
+    null
+   ],
+   [
+    "Which undecided projects go ahead",
+    "Developers of a further 13 Bcf/d aim to decide in 2026 to 2028, by ClearView's count [S162]. Texas LNG gives the first quarter of 2027, the CP2 and Plaquemines expansions early and mid-2027, Rio Grande's sixth train the second half [S3, S19, S1]. Alaska LNG has a South Korean investment announced, on terms still unsettled on 13 October [S38, S39]."
+   ],
+   null
+  ]
  },
  "sources": {
   "kicker": "Sources",

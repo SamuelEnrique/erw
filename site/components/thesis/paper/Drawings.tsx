@@ -20,6 +20,8 @@ function apart(ys: number[], gap: number, lo: number, hi: number): number[] {
 /* ---------------------------------------------------------------- the fleet and what is being built */
 const short = (p: string) => p.replace(/ Midscale Trains? .*/, "").replace(/ Trains? (\d)( and (\d))?$/, (_, a, __, b) => ` ${a}${b ? ` and ${b}` : ""}`).replace(" Phase ", " phase ").replace(/^Delfin FLNG 1$/, "Delfin").replace(/^Louisiana LNG phase 1$/, "Louisiana LNG");
 type Words = { whole: string; after: string; rise: { v: number; say: string }; top: string; running: string; runningNote: string; starting: string; startingNote: string; lost: string; lostNote: string };
+/** in a drawing too, figures in the figures' face and words in the text's */
+const Mixed = ({ s }: { s: string }) => <>{s.split(/(\d[\d.,]*%?)/).map((q, i) => <tspan key={i} className={i % 2 ? "n" : undefined}>{q}</tspan>)}</>;
 const HALO = { paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 } as const;
 /** The fleet as a stair: today's bar, then each year's plants standing on what came before. What the Strait took stands beside
  * today on the same scale. On a phone the stair lies on its side. */
@@ -30,7 +32,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
   const withSlots = (drawing: ReactNode) => <><div ref={box}>{lead ? <div className="lead-slot">{lead}</div> : null}{caption ? <div className="cap-slot">{caption}</div> : null}{drawing}</div>{foot ? <div className="foot-slot">{foot}</div> : null}</>;
   if (W >= 1000) {
     // the stair at full width: the words stand in the two corners it leaves empty (news.css .lead-slot, .foot-slot)
-    const S = 14, top = 78, base = top + 41 * S, Y = (v: number) => base - v * S, bw = 100, first = Math.round(W * 0.484), step = (W - bw - first) / 4, tw = 120;
+    const S = 14, top = 78, base = top + 41 * S, Y = (v: number) => base - v * S, bw = 100, first = Math.round(W * 0.484), step = (W - bw - first) / 4, tw = 120, sx = Math.round(W * 0.172);
     let at = today;
     const cols = years.map((year, i) => { const from = at, of = due.filter((q) => q.year === year).map((q) => { const b = { ...q, y1: at, y2: at + q.v }; at += q.v; return b; }); return { year, x: first + step * i, from, to: at, of }; });
     const late = cols.slice(1).reduce((a, q) => a + q.to - q.from, 0), all = at - today;
@@ -44,7 +46,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
           <text x={0} y={base + 19} className="b">Today</text>
           <line x1={0} x2={W} y1={Y(today)} y2={Y(today)} stroke={INK} strokeWidth="1.5" />
           <text x={tw + 12} y={Y(today) + 26} className="n" style={{ fontSize: 28 }}>{f(today)}</text>{wrap(words.whole, 34).map((l, i) => <text key={l} x={tw + 12} y={Y(today) + 45 + i * 16}>{l}</text>)}
-          <rect x={tw + 12} y={Y(10)} width={bw} height={10 * S} fill={PALE} /><text x={tw + bw + 22} y={Y(10) + 13} className="b">{words.lost}</text>{wrap(words.lostNote, 26).map((l, i) => <text key={l} x={tw + bw + 22} y={Y(10) + 30 + i * 16}>{l}</text>)}
+          <rect x={sx} y={Y(today + 10)} width={bw} height={10 * S} fill={PALE} /><text x={sx + bw + 12} y={Y(today + 10) + 13} className="b">{words.lost}</text>{wrap(words.lostNote, 17).map((l, i) => <text key={l} x={sx + bw + 12} y={Y(today + 10) + 30 + i * 16}>{l}</text>)}
           {cols.map((q, i) => { const end = i === 4, y0 = Y(q.from); return (
             <g key={q.year}>
               {i ? <line x1={cols[i - 1].x + bw} x2={q.x} y1={y0} y2={y0} stroke={INK} /> : null}
@@ -55,9 +57,9 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
           <text x={W} y={Y(at) - 34} textAnchor="end" className="b">{words.top}</text>
           <path d={`M${cols[1].x},${Y(today) - 46}v7H${W}v-7`} fill="none" stroke={INK} /><text x={cols[1].x} y={Y(today) - 20} ><tspan className="n" style={{ fontSize: 18, fill: RED }}>{f(late)}</tspan><tspan dx="8">{words.after}, {Math.round((100 * late) / all)}% of what is being built</tspan></text>
           <rect x={first + 0.8} y={Y(today) + 20} width={bw - 1.6} height={words.rise.v * S} fill="#fff" stroke={RED} strokeWidth="1.6" /><text x={first + bw + 12} y={Y(today) + 35}>{words.rise.say}</text>
-          <line x1={0} x2={tw + 12 + bw} y1={base} y2={base} stroke={INK} />
+          <line x1={0} x2={tw} y1={base} y2={base} stroke={INK} />
         </svg>
-        {foot ? <div className="foot-slot" style={{ left: first, top: Y(today) + 74 }}>{foot}</div> : null}</div>
+        {foot ? <div className="foot-slot" style={{ left: Math.round((W + 40) / 3), top: Y(today) + 70 }}>{foot}</div> : null}</div>
       </div>
     );
   }
@@ -67,7 +69,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
     const rows = due.map((q) => { const from = at; at += q.v; return { ...q, from }; });
     items.push(<g key="t"><text x={0} y={33} className="b">Today</text>
       <rect x={0} y={41} width={running * S} height={26} fill={INK} /><rect x={running * S + 1} y={41} width={starting * S - 1} height={26} fill={GREY} />
-      <text x={0} y={84}>{words.running} <tspan dx="5" className="n">{f(running)}</tspan></text><text x={running * S + 1} y={84}>{words.starting} <tspan dx="5" className="n">{f(starting)}</tspan></text></g>);
+      <text x={0} y={84} style={HALO}>{words.running} <tspan dx="5" className="n">{f(running)}</tspan></text><text x={running * S + 1} y={84} style={HALO}>{words.starting} <tspan dx="5" className="n">{f(starting)}</tspan></text></g>);
     rows.forEach((q, i) => {
       const head = q.year !== last; last = q.year;
       const x = q.from * S;
@@ -77,7 +79,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
       y += rows[i + 1]?.year !== q.year ? 34 : 24;
     });
     items.push(<g key="lost"><text x={at * S} y={y - 2} textAnchor="end" className="b">{words.top}</text><line x1={0} x2={W} y1={y + 8} y2={y + 8} stroke={INK} />
-      <text x={0} y={y + 28} className="b">{words.lost}</text><rect x={0.8} y={y + 36} width={10 * S} height={18} fill="none" stroke={INK} strokeWidth="0" /><rect x={0} y={y + 35} width={10 * S} height={20} fill={PALE} /><text x={10 * S + 8} y={y + 50}>{words.lostNote}</text>
+      <text x={0} y={y + 28} className="b">{words.lost}</text><rect x={0.8} y={y + 36} width={10 * S} height={18} fill="none" stroke={INK} strokeWidth="0" /><rect x={0} y={y + 35} width={10 * S} height={20} fill={PALE} />{wrap(words.lostNote, 34).map((l, i) => <text key={l} x={10 * S + 8} y={y + 45 + i * 16}>{l}</text>)}
       <text x={0} y={y + 82} className="b">Next year</text><rect x={0.8} y={y + 90} width={words.rise.v * S} height={18} fill="#fff" stroke={RED} strokeWidth="1.6" /><text x={words.rise.v * S + 9} y={y + 104}>{words.rise.say}</text></g>);
     return withSlots(<svg width={W} height={y + 112} role="img" aria-label={say}>{ticks.map((q) => <g key={q}><line x1={q * S} x2={q * S} y1={17} y2={y - 14} stroke={HAIR} /><text x={q * S} y={11} textAnchor={q === 40 ? "end" : "middle"} className="n g">{q}</text></g>)}{items}</svg>);
   }
@@ -134,13 +136,13 @@ export function Volume({ exports, running, withStarting }: { exports: Point[]; r
         <text x={slot * i + slot / 2} y={small ? H - 25 : H - 7} textAnchor="middle" className="g">{small ? `’${q.x.slice(2, 4)}` : q.x.slice(0, 4)}</text></g>)}
       <path d={step(running)} fill="none" stroke={INK} strokeWidth="2.5" />
       {running.map((q, i) => (!i || q.v !== running[i - 1].v ? <text key={q.x} x={slot * i + 4} y={Y(q.v!) - 7} className="n" style={HALO}>{q.say.split(" ")[0]}</text> : null))}
-      {withStarting.map((q, i) => (i > 4 && i < n - 1 && q.v !== withStarting[i - 1].v ? <text key={q.x} x={slot * (i + 1) - 4} y={Y(q.v!) - 7} textAnchor="end" className="n" style={HALO}>{q.say.split(" ")[0]}</text> : null))}
+      {withStarting.map((q, i) => (i > 4 && q.v !== withStarting[i - 1].v ? <text key={q.x} x={i === n - 1 ? W - 5 : slot * (i + 1) - 9} y={i === n - 1 ? Y(exports[i].v!) - 8 : Y(q.v!) - 7} textAnchor="end" className="n" style={HALO}>{i === n - 1 && !small ? "capacity " : ""}{q.say.split(" ")[0]}</text> : null))}
       <path d={step(withStarting)} fill="none" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" />
       {exports.map((q, i) => (i > n - 3 ? <g key={q.x} stroke="#fff">{[running, withStarting].map((p, k) => (p[i].v! < q.v! ? <line key={k} x1={slot * i + (slot - bw) / 2} x2={slot * i + (slot + bw) / 2} y1={Y(p[i].v!)} y2={Y(p[i].v!)} strokeWidth={k ? 1.5 : 2.5} strokeDasharray={k ? "4 3" : undefined} /> : null))}</g> : null))}
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
       <text x={slot * 3 - 9} y={Y(running[3].v!) - 12} textAnchor="end" className="b" style={HALO}>{small ? "Capacity running" : "Capacity of the trains listed as running"}</text>
       <text x={slot * 5 - 8} y={Y(withStarting[6].v!) - 2} textAnchor="end" style={HALO}>{small ? "with trains starting up" : "the same, with the trains starting up"}</text>
-      {small ? null : <path d={`M${slot * 5 - 4},${Y(withStarting[6].v!) - 6}L${slot * 6 - 8},${Y(withStarting[6].v!) - 6}`} stroke={QUIET} fill="none" />}
+      {small ? null : <path d={`M${slot * 5 - 4},${Y(withStarting[6].v!) - 6}L${slot * 6},${Y(withStarting[6].v!) - 6}`} stroke={QUIET} fill="none" />}
     </svg></div>
   );
 }
@@ -173,7 +175,7 @@ export function Gap({ dock, home, europe, asia, gapWord, closes }: { dock: Point
         <line x1={X(last)} x2={X(last)} y1={Y(europe[last].v!) + 5} y2={Y(dock[last].v!) - 5} stroke={INK} />
         <text x={X(last) + (small ? 7 : -9)} y={mid - (small ? 22 : 30)} textAnchor={small ? "start" : "end"} className="s" style={{ fontSize: small ? 13.5 : 18, fontWeight: 640 }}>{gapWord}</text>
         <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 1 : 2)} textAnchor={small ? "start" : "end"} className="n" style={{ fontSize: small ? 21 : 30, fill: RED }}>{(europe[last].v! - dock[last].v!).toFixed(2)}</text>
-        <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 19 : 23)} textAnchor={small ? "start" : "end"} className="n">{europe[last].say} against {dock[last].say}</text>
+        <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 19 : 23)} textAnchor={small ? "start" : "end"} ><Mixed s={`${europe[last].say} less ${dock[last].say}`} /></text>
         <circle cx={X(1)} cy={Y(europe[1].v!)} r="4" fill={RED} /><text x={X(1) - 4} y={Y(europe[1].v!) - 14} textAnchor="end" className="n" style={{ fill: RED, ...HALO }}>{europe[1].say}</text>
         {S.map((s, k) => { const i = ends[k], q = s.p[i], x = k === 2 ? X(i) + 10 : W - R + 10, y = k === 2 ? Y(q.v!) + 5 : want[k] + 4.5; return <g key={s.name}><circle cx={X(i)} cy={Y(q.v!)} r={s.w > 2 ? 4 : 2.5} fill={s.c} />
           <text x={x} y={y} className={s.w > 2 ? "b" : ""} style={{ fill: s.c === QUIET ? GREY : s.c }}>{s.name} <tspan className="n" style={{ fontWeight: 400 }}>{q.say}</tspan></text></g>; })}
@@ -211,7 +213,7 @@ export function Loadings({ rows, before }: { rows: { name: string; days?: number
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`${before.say}. ${rows.map((r) => `${r.name}: ${r.say}`).join("; ")}`}>
       {rows.map((r, i) => { const v = r.v ?? r.n! / r.days!; return <g key={r.name}>
         <rect x={slot * i + slot * 0.19} width={slot * 0.62} y={Y(v)} height={Y(0) - Y(v)} fill={r.v ? "#fff" : RED} stroke={RED} strokeWidth={r.v ? 1.6 : 0} />
-        <text x={slot * (i + 0.5)} y={Y(v) - 7} textAnchor="middle" className="n" style={HALO}>{r.v ? "about 2" : v.toFixed(1)}</text><text x={slot * (i + 0.5)} y={H - 25} textAnchor="middle" className="b">{r.name}</text><text x={slot * (i + 0.5)} y={H - 8} textAnchor="middle" className="g">{r.say}</text></g>; })}
+        <text x={slot * (i + 0.5)} y={Y(v) - 7} textAnchor="middle" className="n" style={HALO}>{r.v ? <Mixed s="about 2" /> : v.toFixed(1)}</text><text x={slot * (i + 0.5)} y={H - 25} textAnchor="middle" className="b">{r.name}</text><text x={slot * (i + 0.5)} y={H - 8} textAnchor="middle" className="g">{r.say}</text></g>; })}
       <line x1={0} x2={W} y1={Y(before.v)} y2={Y(before.v)} stroke={INK} strokeWidth="2" /><text x={0} y={Y(before.v) - 8} className="b">{before.say}</text>
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
     </svg></div>
@@ -228,11 +230,11 @@ export function Rise({ of }: { of: { name: string; rise: Point }[] }) {
   const rest = parts.slice(cut), fell = down.map((t) => `${t.name} fell ${t.rise.say.replace("-", "")}`).join("; ");
   return (
     <div ref={box}>
-      <svg width={W} height={small ? 74 : 92} role="img" aria-label={of.map((t) => `${t.name} ${t.rise.say}`).join("; ")}>
+      <svg width={W} height={small ? 66 : 108} role="img" aria-label={of.map((t) => `${t.name} ${t.rise.say}`).join("; ")}>
         {parts.map((p) => <g key={p.name}><rect x={p.at} width={Math.max(1, p.w - 1.5)} y={0} height={small ? 48 : 64} fill={p.i < 2 ? RED : QUIET} />
           {p.i < cut && p.w > 70 ? <><text x={p.at + (small ? 6 : 10)} y={small ? 20 : 25} className="b" style={{ fill: p.i < 2 ? "#fff" : INK }}>{p.name}</text><text x={p.at + (small ? 6 : 10)} y={small ? 39 : 49} className="n" style={{ fill: p.i < 2 ? "#fff" : INK, fontSize: small ? 16 : 20 }}>{p.rise.say}</text></> : null}</g>)}
-        {down.map((t) => <rect key={t.name} x={x + t.rise.v! * S - 1} width={-t.rise.v! * S} y={0.8} height={small ? 46.4 : 62.4} fill="#fff" stroke={QUIET} strokeWidth="1.6" />)}
-        {small ? null : <text x={W} y={84} textAnchor="end">{rest.map((p) => `${p.name} ${p.rise.say}`).join("; ")}; {fell}</text>}
+        {down.map((t) => <rect key={t.name} x={x + t.rise.v! * S} width={-t.rise.v! * S - 1.5} y={small ? 52 : 68} height={small ? 9 : 11} fill="#fff" stroke={INK} strokeWidth="1.4" />)}
+        {small ? null : <text x={W} y={98} textAnchor="end">{rest.map((p) => `${p.name} ${p.rise.say}`).join("; ")}; {fell}</text>}
       </svg>
       {small ? <p style={{ fontSize: 13, lineHeight: 1.45 }}>{parts.filter((p) => p.i >= cut || p.w <= 70).map((p) => `${p.name} ${p.rise.say}`).join("; ")}; {fell}</p> : null}
     </div>
@@ -269,19 +271,21 @@ export function Cost({ of }: { of: { name: string; ranges: { lo: number; hi: num
         {p.ranges.map((g, k) => {
           const y = p.y + (small ? 28 : 9) + k * line, one = g.hi === g.lo, x1 = X(g.lo), x2 = X(g.hi), say = `${one ? f(g.lo) : `${f(g.lo)} to ${f(g.hi)}`}${g.note ? ` ${g.note}` : ""}`, room = x2 + 12 + say.length * 7.6 < W;
           return <g key={k}>{one ? <circle cx={x1} cy={y} r="5.5" fill={k ? "#fff" : INK} stroke={INK} strokeWidth="1.6" /> : <rect x={x1} y={y - 5.5} width={x2 - x1} height="11" fill={k ? "#fff" : INK} stroke={INK} strokeWidth="1.6" />}
-            <text x={room ? x2 + 12 : x1 - 10} y={y + 4.5} textAnchor={room ? "start" : "end"} className="n" style={{ fontSize: 12.5, paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 }}>{say}</text></g>; })}
+            <text x={room ? x2 + 12 : x1 - 10} y={y + 4.5} textAnchor={room ? "start" : "end"} className="n" style={{ fontSize: 12.5, paintOrder: "stroke", stroke: "#fff", strokeWidth: 5 }}><Mixed s={say} /></text></g>; })}
       </g>)}
     </svg></div>
   );
 }
 
 /* ---------------------------------------------------------------- what the money cost: a dot a rate, by borrower */
-export function Rates({ of }: { of: { name: string; of: { lo: number; hi: number; say: string }[] }[] }) {
+export function Rates({ of: rows, above }: { of: { name: string; of: { lo: number; hi: number; say: string }[] }[]; above?: { name: string; v: number } }) {
+  const two = (s: string) => s.replace(/(\.\d\d)0\b/g, "$1"), of = [...rows.map((p) => ({ ...p, of: p.of.map((g) => ({ ...g, say: two(g.say) })) })), ...(above ? [{ name: above.name, of: [{ lo: above.v, hi: above.v, say: above.v.toFixed(2) }] }] : [])];
   const [box, W] = useWidth<HTMLDivElement>(1240);
-  const small = W < 700, L = small ? 0 : 330, R = 24, lo = 5, hi = 7.25, line = small ? 52 : 34, H = 26 + of.length * line, X = (v: number) => L + ((W - L - R) * (v - lo)) / (hi - lo);
+  const small = W < 700, L = small ? 0 : 330, R = above ? (small ? 92 : 150) : 24, lo = 5, hi = 7.25, line = small ? 52 : 34, H = 26 + of.length * line, far = W - (small ? 54 : 84), X = (v: number) => (v > hi ? far : L + ((W - L - R) * (v - lo)) / (hi - lo)), brk = (X(hi) + far) / 2;
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`Percent a year: ${of.map((p) => `${p.name} ${p.of.map((g) => g.say).join(", ")}`).join("; ")}`}>
       {[5, 5.5, 6, 6.5, 7].map((t) => <g key={t}><line x1={X(t)} x2={X(t)} y1={18} y2={H} stroke={HAIR} /><text x={X(t)} y={11} textAnchor={t === 5 && small ? "start" : "middle"} className="n g">{t.toFixed(1)}</text></g>)}
+      {above ? <g><line x1={far} x2={far} y1={18} y2={H} stroke={HAIR} /><text x={far} y={11} textAnchor="middle" className="n g">{above.v.toFixed(1)}</text><path d={`M${brk - 3},16l6,-9M${brk + 3},16l6,-9`} stroke={INK} /></g> : null}
       {of.map((p, i) => { const y = 26 + i * line, cy = y + (small ? 32 : line / 2); return <g key={p.name}>
         <line x1={0} x2={W} y1={y} y2={y} stroke={HAIR} /><text x={0} y={small ? y + 17 : cy + 4.5} className="b" style={HALO}>{p.name.replace(/'/g, "\u2019")}</text>
         {p.of.map((g, m) => { const next = p.of[m + 1], tight = next && X(next.lo) - X(g.hi) < 76; return <g key={g.say}>{g.hi > g.lo ? <line x1={X(g.lo)} x2={X(g.hi)} y1={cy} y2={cy} stroke={INK} strokeWidth="3" /> : null}{[g.lo, g.hi].map((v, q) => (q && g.hi === g.lo ? null : <circle key={q} cx={X(v)} cy={cy} r="5" fill={INK} />))}
@@ -300,9 +304,9 @@ export function Years({ cost, fee, n, words }: { cost: number; fee: number; n: n
       {Array.from({ length: n }, (_, i) => <g key={i}><rect x={i * fee * S} y={y2} width={fee * S - 2} height={h} fill={i < half ? RED : "#fff"} stroke={RED} strokeWidth={i < half ? 0 : 1.4} />
         {!small || [0, 4, 9, 14, 19].includes(i) ? <text x={(i + 0.5) * fee * S - 1} y={y2 + h + 17} textAnchor="middle" className="n g" style={{ fontSize: 12 }}>{i + 1}</text> : null}</g>)}
       {small ? null : <text x={(fee * S - 2) / 2} y={y2 + h / 2 + 5} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: 14 }}>{fee.toFixed(1)}</text>}
-      <line x1={x} x2={x} y1={y1 + h} y2={y2 + h + 26} stroke={INK} strokeWidth="1.5" />
+      <line x1={x} x2={x} y1={y1 + h} y2={y2 + h} stroke={INK} strokeWidth="1.5" />
       <text x={0} y={y2 - 9} className="b" style={HALO}>{words.fees}</text>
-      {note.map((l, i) => <text key={l} x={small ? W : x} y={y2 + h + 44 + i * 17} textAnchor={small ? "end" : "start"}>{l}</text>)}
+      {note.map((l, i) => <text key={l} x={small ? 0 : x} y={y2 + h + 40 + i * 17}>{l}</text>)}
     </svg></div>
   );
 }

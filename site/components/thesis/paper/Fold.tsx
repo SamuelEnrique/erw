@@ -3,13 +3,13 @@
 // tap. On a wide screen every row stands (news.css draws the button only under 900 px), and every row is in the page.
 import { useState, type ReactNode } from "react";
 
-/** `keep`: how many a phone shows; a table of groups marks the rows it hides itself (data-deep). */
-export function Fold({ children, n, what, className, keep = 5 }: { children: ReactNode; n: number; what: string; className?: string; keep?: number }) {
-  const [open, setOpen] = useState(false);
+/** A phone shows the first five; where the list marks the rows it hides itself (data-deep), `rest` is how many. */
+export function Fold({ children, n, what, className, rest }: { children: ReactNode; n: number; what: string; className?: string; rest?: number }) {
+  const [open, setOpen] = useState(false), more = rest ?? n - 5;
   return (
     <>
-      <div className={className} data-fold={open || n <= keep ? undefined : 1}>{children}</div>
-      {open || n <= keep ? null : <button type="button" className="more" onClick={() => setOpen(true)}>{keep === 5 ? `Show the other ${n - 5} ${what}` : `Show all ${n} ${what}`}</button>}
+      <div className={className} data-fold={open || more < 1 ? undefined : rest === undefined ? 1 : 2}>{children}</div>
+      {open || more < 1 ? null : <button type="button" className="more" onClick={() => setOpen(true)}>{more === 1 ? `Show one more` : `Show the other ${more} ${what}`}</button>}
     </>
   );
 }

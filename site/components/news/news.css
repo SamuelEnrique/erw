@@ -369,3 +369,24 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np .deals > :nth-child(n + 6) { display: revert; }
 }
 .np .stack tbody th + td + td .hang { left: auto; } .np .own-list { gap: 2px 22px; }
+
+/* ---- session 44008: the landing page's contents, a strip a page, and what it does not do as a ruled list */
+.np .contents { list-style: none; margin: 24px 0 0; padding: 0; border-top: 3px solid var(--ink); } .np .contents > li { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; padding: 18px 0 16px; border-bottom: 1px solid var(--hair); align-items: start; }
+.np .contents .its-name { grid-column: span 2; font-size: 14px; font-weight: 600; line-height: 1.35; padding-top: 3px; } .np .contents .its-name a { color: var(--cardinal); text-decoration: none; } .np .contents h3 { grid-column: span 5; font-size: 20px; line-height: 1.26; } .np .contents > li > div, .np .contents .six { grid-column: span 5; } .np .contents h3 a { text-decoration: none; } .np .contents a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.np .strip { display: flex; height: 22px; gap: 2px; margin-top: 4px; } .np .strip-says { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 7px; font-size: 13px; line-height: 1.4; } .np .strip-says .swatch { width: 10px; height: 10px; margin-right: 6px; }
+.np .six { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 28px; font-size: 13px; line-height: 1.38; } .np .six li { break-inside: avoid; padding: 0 0 7px; }
+.np .limits { margin: 0; border-top: 1px solid var(--ink); } .np .limits > div { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; padding: 16px 0; border-bottom: 1px solid var(--hair); } .np .limits dt { grid-column: span 5; } .np .limits dd { grid-column: span 7; margin: 0; }
+@media (max-width: 899px) { .np .contents > li, .np .limits > div { display: block; } .np .contents h3 { margin: 4px 0 10px; } .np .six { columns: 1; } .np .limits dd { margin-top: 6px; } }
+.np .strip-says b { color: inherit; font-weight: 500; } .np .limits dt { font-family: var(--font-serif); }
+
+/* ---- session 44008, after pass 3: one scale for the buyers, words at the end of their bars, a phone's lists shortened alike */
+.np .sales { columns: auto; display: block; } .np .sale { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; align-items: center; border-top: 1px solid var(--hair); padding: 7px 0; } .np .sale .who { grid-column: span 2; font-size: 14px; } .np .sale .note { grid-column: span 4; } .np .sale .v { grid-column: span 1; text-align: right; white-space: nowrap; font-size: 14px; } .np .sale .track { grid-column: span 5; }
+.np .cap { grid-template-columns: 213px minmax(0, 1fr); gap: 0; } .np .cap-line { display: flex; align-items: center; gap: 12px; } .np .cap-bars { display: flex; flex: none; } .np .cap-line p { font-size: 13px; line-height: 1.4; }
+.np .and-more { display: none; } .np .plain { list-style: none; margin: 8px 0 0; padding: 0; font-size: 15px; line-height: 1.45; } .np .plain li { border-top: 1px solid var(--hair); padding: 8px 0; }
+.np tr.group .num { font-size: 14px; }
+@media (max-width: 899px) {
+  .np .sale { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 9px 0; } .np .sale .who { grid-column: 1; } .np .sale .v { grid-column: 2; grid-row: 1; } .np .sale .note, .np .sale .track { grid-column: 1 / -1; }
+  .np .cap { display: block; padding: 8px 0; } .np .cap-line { display: block; } .np .cap-line p { margin-top: 4px; } .np .cap-bars { margin-top: 4px; }
+  .np [data-fold="2"] [data-deep] { display: none; } .np [data-fold="2"] .and-more { display: block; } .np .and-more td { color: var(--grey); font-size: 13px; }
+}
+.np .cap > :nth-child(1), .np .cap > :nth-child(2) { grid-column: auto; }

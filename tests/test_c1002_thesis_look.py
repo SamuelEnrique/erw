@@ -22,6 +22,9 @@ WORKED = {
     "38.71": 14.27 + 6.79 + 17.65,          # running, starting up and under construction, EIA's file
     "100": 3.0 * 1000 / 30,                 # Rio Grande's fees a year over all it can make, USD a tonne of capacity
     "2000": 3.0 * 1000 / 30 * 20,           # the same over the twenty years of its contracts
+    "84": round(100 * 25.3 / 30),                  # Rio Grande sold (Commonwealth's 8 of 9.5 rounds to the same)
+    "81": round(100 * 10.5 / 13),                  # Port Arthur's first phase, sold
+    "7.82": 7.02 + 0.80,                    # EIA's 2027 with Golden Pass Train 2, which has moved there
     "2.5": 13 - 10.5,                       # Port Arthur's first phase, less what is sold
     "1.5": 9.5 - 8,                         # Commonwealth, less what is sold
     "29.7": 100 - 41.2 - 29.1,              # everyone but Cheniere and Venture Global
