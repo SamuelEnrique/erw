@@ -63,12 +63,12 @@
    },
    "round": {
     "date": "2026-06-16",
-    "kind": "Series A",
-    "amount": "USD 20 million, a sum and a day that the company's own news page gives and this page does not",
-    "investors": "Building Ventures and TDK Ventures co-led, with JLL Spark",
-    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
-    "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures",
-    "publisher": "JLL Spark, an investor in the company"
+    "kind": "funding, no stage named on this page",
+    "amount": "USD 20 million",
+    "investors": "TDK Ventures and JLL",
+    "url": "https://www.astonpower.com/news",
+    "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million",
+    "publisher": "Aston Power"
    }
   },
   {
@@ -319,7 +319,7 @@
   },
   {
    "date": "2026-12-24",
-   "what": "On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, two of them without a generator (the GE engines are bare, the Siemens units come with a gearbox only), and USD 689 to 873 for two new builds dated 2027 from a Chinese maker (computed): asking prices, not sales, and a few of its many listings.",
+   "what": "On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings; the page does not say which of them come without a generator.",
    "kind": "record or published count",
    "parties": "ReflowX",
    "law": false,

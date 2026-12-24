@@ -1,0 +1,18 @@
+{
+ "by": "second reader, aipower last two",
+ "day": "2026-12-24",
+ "marks": {
+  "c2.round": {
+   "mark": "wrong",
+   "why": "Series A, the co-leads, JLL Spark and June 2026 are right, but 'not disclosed' is not: the JLL Spark page gives no amount, while Aston's own news page (https://www.astonpower.com/news, 16 June 2026) tells of new funding totaling USD 20 million, with TDK Ventures and JLL named. Write USD 20 million, or 'the investor's page gives no amount; the firm's own page says USD 20 million of new funding'."
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Redone: 266, 304, 252 and 246 USD a kilowatt for the four older listings, 689 and 873 for the two dated 2027; each price is per unit and divided by one unit's megawatts."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "The listing gives the scope as gas turbine, gearbox and lube oil system only, generators not included, and shows both units as available on 24 December 2026."
+  }
+ }
+}

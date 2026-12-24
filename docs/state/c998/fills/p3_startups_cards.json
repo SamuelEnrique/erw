@@ -125,6 +125,13 @@
    },
    "not_found": {
     "people": "its home, about and news pages give no count; the about page shows a team without a number"
+   },
+   "stage": {
+    "value": "Series A, co-led by Building Ventures and TDK Ventures",
+    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+    "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures",
+    "publisher": "JLL Spark, an investor in the company",
+    "as_of": "2026-06-18"
    }
   },
   {

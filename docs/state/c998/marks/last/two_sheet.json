@@ -1,0 +1,35 @@
+{
+ "part": "p3_startups",
+ "cells": [
+  {
+   "id": "c2.round",
+   "claim": "Aston Power: its latest funding round is Series A, not disclosed, 2026-06, from Building Ventures and TDK Ventures co-led, with JLL Spark",
+   "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+   "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-24: On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings; the page does not say which of them come without a generator.",
+   "url": "https://www.reflowx.com/",
+   "said": "Solar Centaur 40 Gas Turbine Package - 3.5 MW - 60 Hz - 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package - 16.4 MW - 50/60 Hz - 2027 Per unit$ 14,310,000 ... 3 x GE LM6000 PA Gas Turbine Core Engines - 42 MW each - 50 Hz - 1993-1995 Per unit$ 10,600,000 ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package - 30 MW - 50/60 Hz - 2027 Per unit$ 20,670,000",
+   "computed": [
+    {
+     "figure": "246",
+     "how": "8,374,000 / (34 * 1000)"
+    },
+    {
+     "figure": "304",
+     "how": "5,618,000 / (18.47 * 1000)"
+    },
+    {
+     "figure": "689",
+     "how": "20,670,000 / (30 * 1000)"
+    },
+    {
+     "figure": "873",
+     "how": "14,310,000 / (16.4 * 1000)"
+    }
+   ]
+  }
+ ]
+}

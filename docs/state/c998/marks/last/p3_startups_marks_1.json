@@ -1,0 +1,62 @@
+{
+ "by": "second reader, aipower last p3_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The two pages do not together say that the Series A was USD 20 million: JLL Spark's page (18 June 2026) names the Series A and its co-leads and gives no sum, while Aston's news page (16 June 2026) tells of \"New funding totaling $20 million\" from TDK Ventures and JLL and never calls it a Series A nor names Building Ventures; it should say: \"Series A, co-led by Building Ventures and TDK Ventures, with JLL Spark, sum not told on that page; Aston's own news page of 16 June 2026 tells of new funding totaling USD 20 million, without naming the round.\""
+  },
+  "k25.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k37.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The prices and the sums stand, but the home page does not say which listings lack a generator, nor that the 2027 maker is Chinese (only the single listings' pages do), and the Siemens units come with a gearbox and a lube oil system, not \"a gearbox only\"; it should say: \"asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, and USD 689 to 873 for two new builds dated 2027 (computed): asking prices, not sales\", with the missing generators and the Chinese maker told from the listings' own pages."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

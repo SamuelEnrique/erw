@@ -1,5 +1,5 @@
 {
- "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2",
+ "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
  "day": "2026-12-24",
  "marks": {
   "c4.status": {
@@ -11,12 +11,12 @@
    "why": ""
   },
   "c4.round": {
-   "mark": "wrong",
-   "why": "USD 130 million is the total over two rounds, not the latest round, whose size the page does not give, and 24 December 2026 is the day of reading, not of the round. Write: seed; the size of the round is not told (USD 130 million is the total raised); the page bears no day, and the news was out by 9 November 2026."
+   "mark": "right",
+   "why": ""
   },
   "e2": {
-   "mark": "wrong",
-   "why": "The event did not happen on 24 December 2026, the day of reading: the news was out on 9 November 2026 (RuntimeWire of that day, citing the Wall Street Journal; SuperbCrew, 11 November). Write it without a day, or as 'by 9 November 2026'; the words on the total and the value are right."
+   "mark": "right",
+   "why": ""
   },
   "e2.state": {
    "mark": "right",
@@ -100,11 +100,11 @@
   },
   "c2.owner": {
    "mark": "right",
-   "why": "Right; Building Ventures, a co-lead of the round, is missing (JLL Spark's page, 18 June 2026)."
+   "why": ""
   },
   "c2.round": {
-   "mark": "wrong",
-   "why": "The round has a stage, on an investor's own page: JLL Spark (18 June 2026, https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/) calls it Aston's Series A, co-led by Building Ventures and TDK Ventures, with JLL Spark taking part. Write: Series A, USD 20 million, 2026-06-16, from Building Ventures and TDK Ventures co-led, with JLL Spark."
+   "mark": "right",
+   "why": "The page says 'new funding totaling $20 million' and does not say whether all of it is equity."
   },
   "e3": {
    "mark": "right",
@@ -131,16 +131,16 @@
    "why": ""
   },
   "c7.role": {
-   "mark": "wrong",
-   "why": "The page does not say the units are container-sized: they are plants 'shipped in standard containers' and built from factory-assembled modules, and the 2.5 MW model covers 0.3 acres with its condensers. 'That heat' also has nothing before it to point to in this cell. Write: factory-built plants, shipped in standard containers, that make power from the waste heat of turbines, engines and fuel cells, those of data centers among them, and from geothermal heat."
+   "mark": "right",
+   "why": ""
   },
   "k7.problem": {
    "mark": "right",
    "why": ""
   },
   "k7.solution": {
-   "mark": "wrong",
-   "why": "The page does not say the units are container-sized: they are plants 'shipped in standard containers' and built from factory-assembled modules, and the 2.5 MW model covers 0.3 acres with its condensers. 'That heat' has nothing before it in this cell, and geothermal, the firm's other market, is left out. Write as for the role."
+   "mark": "right",
+   "why": ""
   },
   "e5": {
    "mark": "right",
@@ -181,10 +181,6 @@
   "k28.buys": {
    "mark": "right",
    "why": "Right, but it is an agreed strategic investment of up to USD 100 million, partly in services, not a closed round."
-  },
-  "k28.stage": {
-   "mark": "wrong",
-   "why": "No page calls it a corporate round. The page tells of a binding term sheet for a 'strategic investment' of up to USD 100 million, part of it engineering services in kind, subject to approvals. Write: no stage named; a strategic investment by Samsung C&T, agreed and not closed."
   },
   "k35.buys": {
    "mark": "right",
@@ -227,8 +223,8 @@
    "why": ""
   },
   "k37.stage": {
-   "mark": "wrong",
-   "why": "Series B is right, the day is not: the page is dated 16 June 2026, and 18 June is nowhere on it. Write: Series B (as of 2026-06-16)."
+   "mark": "right",
+   "why": ""
   },
   "k9.stage": {
    "mark": "right",
@@ -379,12 +375,12 @@
    "why": ""
   },
   "e6": {
-   "mark": "wrong",
-   "why": "Prices, years and sums are right, but not 'one of them a bare engine' as the only incomplete one: ReflowX's own listing says the two Siemens SGT-500 units, which set the USD 304 a kilowatt, come with gearbox and lube oil system only, 'generators are not included' (https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused). Write: two of the four without a generator (the GE engines bare, the Siemens units with gearbox only); the two of 2027 are new builds from a Chinese maker, 12 months from order."
+   "mark": "right",
+   "why": "Redone: 266, 304, 252 and 246 USD a kilowatt for the four older listings, 689 and 873 for the two dated 2027; each price is per unit and divided by one unit's megawatts."
   },
   "e6.state": {
    "mark": "right",
-   "why": ""
+   "why": "The listing gives the scope as gas turbine, gearbox and lube oil system only, generators not included, and shows both units as available on 24 December 2026."
   },
   "k5.problem": {
    "mark": "right",
@@ -396,15 +392,15 @@
   },
   "k5.now": {
    "mark": "right",
-   "why": "Both prices as on the page; the listing adds that the Siemens units come without generators, which is worth saying."
+   "why": ""
   },
   "c4.role": {
-   "mark": "wrong",
-   "why": "No Mavria page read says 'It does not make electricity': the page says it is a factory-built data center whose power, cooling, controls and IT pods are tested as one system, and that Mavria does not operate a cloud or sell compute. Write instead that the page tells of no power plant of its own."
+   "mark": "right",
+   "why": ""
   },
   "k4.solution": {
-   "mark": "wrong",
-   "why": "No Mavria page read says 'It does not make electricity': the page says it is a factory-built data center whose power, cooling, controls and IT pods are tested as one system, and that Mavria does not operate a cloud or sell compute. Write instead that the page tells of no power plant of its own."
+   "mark": "right",
+   "why": ""
   },
   "k4.now": {
    "mark": "right",
@@ -423,12 +419,8 @@
    "why": ""
   },
   "k25.buys": {
-   "mark": "wrong",
-   "why": "Aalo's home page (https://www.aalo.com/, read 2026-12-24) now says '$300M+ raised', while its named rounds are a $6M seed, a $30M Series A and the $100M Series B, and its page of 30 July 2026 still said 'over $136M': money came in after July 2026 that its pages do not name. The use told is that of the Series B of August 2025, so say 'what the Series B was for', not 'the last round'."
-  },
-  "k25.stage": {
-   "mark": "wrong",
-   "why": "Aalo's home page (https://www.aalo.com/, read 2026-12-24) now says '$300M+ raised', while its named rounds are a $6M seed, a $30M Series A and the $100M Series B, and its page of 30 July 2026 still said 'over $136M': money came in after July 2026 that its pages do not name. Series B (August 2025) is the last round it names, not shown to be its last round: say so, or 'not told'."
+   "mark": "right",
+   "why": ""
   },
   "k19.buys": {
    "mark": "right",
@@ -490,10 +482,6 @@
    "mark": "right",
    "why": ""
   },
-  "k27.stage": {
-   "mark": "wrong",
-   "why": "The page gives the round no stage and never calls it corporate: it says Solaris, a listed company, made an equity investment (a 'strategic investment'), with no sum. Write 'not told', and tell the strategic equity investment in words."
-  },
   "k33.stage": {
    "mark": "right",
    "why": ""
@@ -517,6 +505,10 @@
   "k30.buys": {
    "mark": "right",
    "why": "Korea Hydro & Nuclear Power joined as an investor on 20 January 2026; TerraPower's page gives no sum and does not call it a new round."
+  },
+  "k2.stage": {
+   "mark": "right",
+   "why": "June 2026 is when the round was told (the page is dated 18 June 2026); TDK Ventures' own page dates its investment March 2026."
   }
  }
 }
