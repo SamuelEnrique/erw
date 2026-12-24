@@ -1,6 +1,6 @@
-# The context benchmark: 145 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.
+# The context benchmark: 144 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.
 # preamble: given to every model with every question
-preamble: "The figures asked for are those of EIA, CAISO, ERCOT or SPP as they stood on 23 December 2026, after any revision, not as first published. US stocks, retail fuel prices and spot prices are EIA's. Carbon intensity is EIA's hourly estimate of CO2 emissions over megawatt-hours. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure."
+preamble: "The figures asked for are those of EIA, CAISO, ERCOT or SPP as they stood on 23 December 2026, after any revision, not as first published. US stocks, retail fuel prices and spot prices are EIA's. Carbon intensity of electricity used is EIA's hourly CO2 emissions from electricity consumed over EIA's reported hourly demand (EIA's own printed intensity divides by electricity consumed instead); of generation, CO2 emissions generated over net generation. What batteries discharge and take in is netted within each hour; ERCOT's is from EIA's hourly grid data. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure."
 questions:
 - id: r01
   group: recent
@@ -661,7 +661,7 @@ questions:
 - id: r48
   group: recent
   asker: investor
-  question: "Take each day's highest hour of demand between 5 and 9 pm Pacific on California's grid (CAISO). What was the largest share of that hour's demand met by batteries on any day from 1 to 13 December 2026, in percent?"
+  question: "Take each day's highest hour of demand (EIA's hourly demand for CAISO) between 5 and 9 pm Pacific. What was the largest share of that hour's demand met by batteries on any day from 1 to 13 December 2026, in percent?"
   expected: [29.6026]
   text: []
   unit: "pct"
@@ -672,24 +672,10 @@ questions:
   retrieved: "2026-12-23T19:20"
   stands_until: "2055-06-26"
   how: "caiso:ISO battery_share_pct, maximum of the days held"
-- id: r49
-  group: recent
-  asker: trader
-  question: "Between 1 and 13 December 2026, what was the most by which California's highest hour from 5 to 9 pm stood above its average demand from noon to 3 pm, in gigawatts?"
-  expected: [2.03467]
-  text: []
-  unit: "GW"
-  tolerance: 0.0102
-  tables: ["caiso_reliability_daily"]
-  publishers: ["CAISO", "EIA"]
-  license: public
-  retrieved: "2026-12-23T19:20"
-  stands_until: "2055-06-26"
-  how: "eia930:CISO evening_ramp_mw, maximum of the days held"
 - id: r50
   group: recent
   asker: lab energy team
-  question: "What was the highest hour of demand on California's grid (CAISO) from 6 to 12 December 2026, Pacific time, in gigawatts?"
+  question: "What was the highest hour of demand on California's grid (EIA's hourly demand for CAISO) from 6 to 12 December 2026, Pacific time, in gigawatts?"
   expected: [31.341]
   text: []
   unit: "GW"
@@ -731,7 +717,7 @@ questions:
 - id: j03
   group: join
   asker: investor
-  question: "What percentage of the electricity used on California's grid from 6 to 12 December 2026 (Pacific time) came out of batteries?"
+  question: "What percentage of the electricity used on California's grid (EIA's hourly demand for CAISO) from 6 to 12 December 2026 (Pacific time) came out of batteries?"
   expected: [7.67625]
   text: []
   unit: "pct"
@@ -745,7 +731,7 @@ questions:
 - id: j04
   group: join
   asker: investor
-  question: "How many full cycles a day did ERCOT's battery fleet average in November 2026, measuring discharge against the fleet's energy capacity at the end of October?"
+  question: "How many full cycles a day did ERCOT's battery fleet average in November 2026, measuring discharge against the fleet's energy capacity on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [0.731349]
   text: []
   unit: "cycles/day"
@@ -759,7 +745,7 @@ questions:
 - id: j05
   group: join
   asker: investor
-  question: "How many full cycles a day did California's (CAISO) battery fleet average from 1 to 14 December 2026, measuring discharge against the fleet's energy capacity at the end of October?"
+  question: "How many full cycles a day did California's (CAISO) battery fleet average from 1 to 14 December 2026, measuring discharge against the fleet's energy capacity on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [0.76905]
   text: []
   unit: "cycles/day"
@@ -801,7 +787,7 @@ questions:
 - id: j08
   group: join
   asker: investor
-  question: "California's operating batteries at the end of October 2026 could supply what percentage of the grid's highest hour of demand from 6 to 12 December 2026 (Pacific time), at full power?"
+  question: "CAISO's batteries on EIA's October 2026 list of operating generators, units out of service included, could supply what percentage of the grid's highest hour of demand (EIA's hourly demand for CAISO) from 6 to 12 December 2026 (Pacific time), at full power?"
   expected: [55.0956]
   text: []
   unit: "pct"
@@ -815,7 +801,7 @@ questions:
 - id: j09
   group: join
   asker: investor
-  question: "ERCOT's operating batteries at the end of October 2026 could supply what percentage of its highest hour of demand from 13 to 19 December 2026 (Central time), at full power?"
+  question: "ERCOT's batteries on EIA's October 2026 list of operating generators, units out of service included, could supply what percentage of its highest hour of demand from 13 to 19 December 2026 (Central time), at full power?"
   expected: [30.3481]
   text: []
   unit: "pct"
@@ -955,7 +941,7 @@ questions:
 - id: j19
   group: join
   asker: investor
-  question: "West Virginia's coal plants generated how many times the electricity sold in the state in January 2026?"
+  question: "Generation from coal in West Virginia, waste coal included, was how many times the electricity sold in the state in January 2026?"
   expected: [1.61063]
   text: []
   unit: "ratio"
@@ -1081,7 +1067,7 @@ questions:
 - id: j28
   group: join
   asker: developer
-  question: "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar operating in ERCOT at the end of October 2026?"
+  question: "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar there on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [4.15946]
   text: []
   unit: "ratio"
@@ -1095,7 +1081,7 @@ questions:
 - id: j29
   group: join
   asker: developer
-  question: "How many megawatts of batteries were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt operating at the end of October 2026?"
+  question: "How many megawatts of batteries were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of batteries there on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [7.773]
   text: []
   unit: "ratio"
@@ -1137,7 +1123,7 @@ questions:
 - id: j32
   group: join
   asker: investor
-  question: "Batteries in ERCOT that EIA lists as under construction, or built and not yet in service, equal what percentage of those operating there at the end of October 2026, by power?"
+  question: "Batteries in ERCOT that EIA's November 2026 inventory lists as under construction, or built and not yet in service, equal what percentage, by power, of those there on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [39.3652]
   text: []
   unit: "pct"
@@ -1179,7 +1165,7 @@ questions:
 - id: j35
   group: join
   asker: investor
-  question: "What was the average capacity factor of Texas wind in March 2026, against the nameplate capacity on EIA's October 2026 inventory (status OP) that entered service before March 2026?"
+  question: "What was the average capacity factor of Texas wind in March 2026, against the nameplate capacity on EIA's November 2026 inventory (status OP) that entered service before March 2026?"
   expected: [46.5981]
   text: []
   unit: "pct"
@@ -1235,7 +1221,7 @@ questions:
 - id: j39
   group: join
   asker: investor
-  question: "The batteries on New England's grid (ISO-NE) that EIA's October 2026 inventory lists as operating (status OP), at nameplate power, could supply what percentage of the region's highest hour of demand from 13 to 19 December 2026 (Eastern time), at full power?"
+  question: "The batteries on New England's grid (ISO-NE) that EIA's November 2026 inventory lists as operating (status OP), at nameplate power, could supply what percentage of the region's highest hour of demand from 13 to 19 December 2026 (Eastern time), at full power?"
   expected: [6.34257]
   text: []
   unit: "pct"
@@ -1319,7 +1305,7 @@ questions:
 - id: j48
   group: join
   asker: investor
-  question: "The solar energy California (CAISO) curtailed on an average day of November 2026 would have filled what percentage of its batteries, by the energy capacity operating at the end of October?"
+  question: "The solar energy California (CAISO) curtailed on an average day of November 2026 would have filled what percentage of its batteries, by the energy capacity on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [10.7472]
   text: []
   unit: "pct"

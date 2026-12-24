@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The context benchmark, chain 980 parts F and K: 145 questions, each key computed from the public live set, never typed. No model call.
+"""The context benchmark, chain 980 parts F and K, chain 997: 144 questions, each key computed from the public live set, never typed. No model call.
 
     python docs/benchmark/build.py --pull <folder>     reads the tables a visitor can read (Supabase REST, the anon key, reads only)
     python docs/benchmark/build.py <folder>            computes every key and writes questions.yaml and keys.json beside this file
@@ -53,11 +53,12 @@ def license_of(table, _c={}):
     return out
 
 PREAMBLE = ("The figures asked for are those of EIA, CAISO, ERCOT or SPP as they stood on {day}, after any revision, not as first published. US stocks, retail fuel prices and spot prices are EIA's. "
-            "Carbon intensity is EIA's hourly estimate of CO2 emissions over megawatt-hours. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure.")
+            "Carbon intensity of electricity used is EIA's hourly CO2 emissions from electricity consumed over EIA's reported hourly demand (EIA's own printed intensity divides by electricity consumed instead); of generation, CO2 emissions generated over net generation. "
+            "What batteries discharge and take in is netted within each hour; ERCOT's is from EIA's hourly grid data. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure.")
 def pd_day(keys): d = dt.date.fromisoformat(max(s["retrieved"] for k in keys.values() for s in k["sources"])[:10]); return f"{d.day} {d:%B %Y}"
 
 def main(argv):
-    from questions import Q, Data, TABLES
+    from questions import Q, Data, TABLES, MONTH
     check = "--check" in argv; args = [a for a in argv if not a.startswith("--")]; folder = args[0].rstrip("/")
     if "--pull" in argv: return pull(folder, TABLES)
     cat = {c["table_name"]: c for c in json.load(open(folder + "/catalogue.json", encoding="utf-8"))}
@@ -70,6 +71,7 @@ def main(argv):
         try: v = q["key"](now)
         except Exception as e: bad.append(f"{q['id']}: {type(e).__name__} {e}"); continue
         if set(now.used) != set(q["tables"]): bad.append(f"{q['id']}: names {sorted(q['tables'])}, reads {sorted(now.used)}")
+        if q["id"] in MONTH and now.used[MONTH[q["id"]][0]]["vintage"] != MONTH[q["id"]][1]: bad.append(f"{q['id']}: names the inventory of {MONTH[q['id']][1]}, the table holds {now.used[MONTH[q['id']][0]]['vintage']}")
         w = isinstance(v, str); k = {"group": q["group"], "key": v if w else float(f"{v:.6g}"), "unit": q["unit"]}
         # half a percent; a percentage always allows an answer given to one decimal; a difference or a preliminary total carries its own (tol)
         if not w: k["tolerance"] = q["tol"] or float(f"{max(abs(v) * .005, 10 ** -q['dp'] / 2, .05 if q['unit'] == 'pct' else 0):.3g}")

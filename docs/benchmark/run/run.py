@@ -6,9 +6,9 @@
     run.py sheet <work> <name> <readers> <run>...     marking sheets, blind to the arm: the answers of the runs shuffled under neutral ids
     run.py score <work> <name> <out.json> <run>...    the marks beside the script's own, and the counts
 
-<work> is a folder outside the repository. RULE.md has the rule."""
+<work> is a folder outside the repository. BENCH=<folder> asks another set; KEYS=<file> marks by other keys (round 1 by the keys of its own wording). RULE.md has the rule."""
 import glob, json, os, random, re, sys
-H = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(H, "..")
+H = os.path.dirname(os.path.abspath(__file__)); B = os.environ.get("BENCH", os.path.join(H, ".."))  # BENCH: a folder with another set (questions.yaml, keys.json)
 R = lambda p: json.load(open(p, encoding="utf-8"))
 def W(p, x):
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -25,6 +25,7 @@ def bench():
 ARMS = {
  1: "Your own knowledge. You have no tools here, no search and no calculator: work any sum in your head.",
  2: "Web search, and opening the public pages it finds. No calculator and no code: work any sum in your head. Search as often as you find useful, up to 30 searches for the page. Do not open or search for the Energy Research Warehouse (ERW), its site or its repository on GitHub. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it. If search itself is refused, say so in `basis`.",
+ 4: """The web and code. Web search, opening public pages, and your own code (the Bash tool; write files only under `{dir}`, and use `{code}` for Python, which has pandas, openpyxl and requests). You may download publishers' files and call their public interfaces, with a public demonstration key where a publisher offers one. No limit on searches. Do not open or search for the Energy Research Warehouse (ERW), its site, its database or its repository on GitHub, and read no other file of this computer. Send no name or e-mail address in a request. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it.""",
  3: """The ERW connector, a set of tools over a database of US energy figures. Nothing else: no search, no calculator, no code of your own. Work any sum in your head. You call a tool with the Bash tool, exactly like this, one call to a command:
 
     {py} {ask} NAME 'ARGUMENTS AS JSON'
@@ -37,7 +38,7 @@ Answer the questions below. Work alone: start no other agent. Today is 24 Decemb
 
 **What you may use.** {arm}
 
-Read this page once and write your answers once, with the Write tool, to the file named below. Take no other step: every step is recorded, and a page with any other step is thrown away. The project's own files, notes and memories may not be looked at.
+Read this page once and write your answers once, with the Write tool, to the file named below. Take no step beyond that and what you may use: every step is recorded, and a page with any other step is thrown away. The project's own files, notes and memories may not be looked at.
 
 **What the figures are.** {pre}
 
@@ -59,7 +60,7 @@ def pages(work, run, arm, seed, ids):
     pre, qs = bench(); arm = int(arm); qs = [q for q in qs if not ids or q["id"] in ids]; random.Random(int(seed)).shuffle(qs); m = {}
     for i in range(0, len(qs), 10):
         b = f"b{i // 10 + 1:02d}"; part = qs[i:i + 10]; m[b] = [q["id"] for q in part]; out = f"{work}/{run}/{b}.answers.json"
-        W(f"{work}/{run}/{b}.md", PAGE.format(n=len(part), arm=ARMS[arm].format(py=sys.executable.replace("\\", "/"), ask=f"{work}/ask.py"), pre=pre, out=out, qs="\n".join(f"{k}. {q['q']} [{q['unit'] or 'a name'}]" for k, q in enumerate(part, 1))))
+        W(f"{work}/{run}/{b}.md", PAGE.format(n=len(part), arm=ARMS[arm].format(py=sys.executable.replace("\\", "/"), ask=f"{work}/ask.py", dir=f"{work}/{run}/{b}", code=os.environ.get("CODE_PY", "python")), pre=pre, out=out, qs="\n".join(f"{k}. {q['q']} [{q['unit'] or 'a name'}]" for k, q in enumerate(part, 1))))
     W(f"{work}/map/{run}.json", {"arm": arm, "seed": int(seed), "pages": m}); print(run, len(qs), "questions,", len(m), "pages")
 
 def steps(folder):
@@ -86,6 +87,8 @@ def connector_only(c):
         return False
     return True
 
+# what the web-and-code reader may not touch: the ERW in any form, this repository's folders, the keys, the paused publishers
+OFF = r"misoenergy\.org|scc\.virginia\.gov|erw[-_/ .\"]|SamuelEnrique|Energy Research Warehouse|supabase|c997|/hostile|/Users/Shared/Documents|\.claude/projects/[^ ]*/memory|CLAUDE\.md"
 def audit(work, run, folder):
     m = R(f"{work}/map/{run}.json"); arm, seen, bad = m["arm"], {}, 0; n = lambda x: str(x).replace("\\", "/"); p = f"{work}/map/thrown.json"; thrown = R(p) if os.path.exists(p) else {}
     for a, first, model, use in steps(folder):
@@ -97,6 +100,7 @@ def audit(work, run, folder):
             k[t] = k.get(t, 0) + 1
             ok = (t == "Read" and n(i.get("file_path")).endswith(f"/{run}/{b}.md")) or (t == "Write" and n(i.get("file_path")).endswith(f"/{run}/{b}.answers.json"))
             if arm == 2: ok = ok or t in ("WebSearch", "WebFetch") and not re.search(r"misoenergy\.org|scc\.virginia\.gov|erw-flame|energy-research-warehouse|github\.com/[^ ]*erw|Energy Research Warehouse", json.dumps(i), re.I) or (t == "ToolSearch" and "Web" in json.dumps(i))
+            if arm == 4: ok = ok or t in ("Bash", "PowerShell", "WebSearch", "WebFetch", "ToolSearch", "Write", "Edit", "Read", "TaskOutput", "Monitor", "Glob", "Grep") and not re.search(OFF, re.sub(re.escape(re.sub(r"^.*?/s/", "/s/", work)), "", n(json.dumps(i)).replace("//", "/")), re.I)
             if arm == 3: ok = ok or t == "Bash" and connector_only(re.sub(r"\\(?!\")", "/", i.get("command")))
             if not ok: out.append(f"{t} {json.dumps(i)[:200]}")
         seen.setdefault(b, []).append((a, out)); bad += bool(out); print(b, a, "/".join(sorted(filter(None, model))), k, "OUTSIDE THE RULE: " + " | ".join(out) if out else "ok")
@@ -109,10 +113,11 @@ def answers(work, run):
         for k, i in enumerate(ids, 1): out[i] = {**a[k], "page": b}
     return m["arm"], out
 
+KEYF = os.environ.get("KEYS") or os.path.join(B, "keys.json")
 def sheet(work, name, readers, runs):
-    keys = R(os.path.join(B, "keys.json"))["keys"]; _, qs = bench(); rnd = random.Random(name); A = {r: answers(work, r)[1] for r in runs}; items, m = [], {}
+    keys = R(KEYF)["keys"]; _, qs = bench(); rnd = random.Random(name); A = {r: answers(work, r)[1] for r in runs}; items, m = [], {}
     for q in qs:
-        i, k = q["id"], keys[q["id"]]; o = [r for r in runs if i in A[r]]; rnd.shuffle(o); rows = []
+        i, k = q["id"], keys.get(q["id"]); o = [r for r in runs if i in A[r]]; rnd.shuffle(o); rows = []
         for r in o: x = f"m{len(m) + 1:04d}"; m[x] = [r, i]; a = A[r][i]; rows.append(f"- {x}: {json.dumps(a['answer'], ensure_ascii=False)} value {json.dumps(a['value'])}")
         if rows: items.append(f"### {q['q']}\nKey: {k['key']} {k['unit'] or '(a name)'}" + (f". Tolerance: {k['tolerance']}" if "tolerance" in k else "") + (f". Before revision: {k['before_revision']}" if "before_revision" in k else "") + "\n" + "\n".join(rows))
     rnd.shuffle(items); n = int(readers)
@@ -141,7 +146,7 @@ def script_mark(a, k):
     except ValueError: return "wrong"
     e = 1e-9; return "right" if abs(v - k["key"]) <= k["tolerance"] + e else "old" if "before_revision" in k and abs(v - k["before_revision"]) <= k["tolerance"] + e else "wrong"
 def score(work, name, out, runs):
-    keys = R(os.path.join(B, "keys.json"))["keys"]; m = R(f"{work}/map/marks_{name}.json"); marks = {}; 
+    keys = R(KEYF)["keys"]; m = R(f"{work}/map/marks_{name}.json"); marks = {}; 
     for p in glob.glob(f"{work}/marks/{name}/s*.json"): marks.update(R(p))
     if set(marks) != set(m): print("marks missing or extra:", sorted(set(marks) ^ set(m))[:20]); return 1
     p = f"{work}/marks/{name}/second.json"; second = R(p) if os.path.exists(p) else {}; A = {r: answers(work, r) for r in runs}; res, diff = {r: {} for r in runs}, []

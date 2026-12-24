@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-24T09:17Z",
+ "computed": "2026-12-24T09:28Z",
  "keys": {
   "r01": {
    "group": "recent",
@@ -1139,35 +1139,6 @@
    "key": 29.6026,
    "unit": "pct",
    "tolerance": 0.148,
-   "sources": [
-    {
-     "table": "caiso_reliability_daily",
-     "publishers": [
-      {
-       "publisher": "CAISO",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.caiso.com/privacy-terms-of-use"
-      },
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-23T19:20",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2055-06-26"
-  },
-  "r49": {
-   "group": "recent",
-   "key": 2.03467,
-   "unit": "GW",
-   "tolerance": 0.0102,
    "sources": [
     {
      "table": "caiso_reliability_daily",
