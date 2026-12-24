@@ -14,6 +14,8 @@ export const day = (iso: string) => `${Number(iso.slice(8, 10))} ${MON[Number(is
 export const dayYear = (iso: string) => `${day(iso)} ${iso.slice(0, 4)}`;
 export const month = (ym: string) => `${MON[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 export const weekday = (iso: string) => WEEK[new Date(`${iso.slice(0, 10)}T12:00:00Z`).getUTCDay()];
+/** Whole days from one date to another. */
+export const daysFrom = (a: string, b: string) => Math.round((Date.parse(b.slice(0, 10)) - Date.parse(a.slice(0, 10))) / 864e5);
 const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
 
 // ---- the map and its week
@@ -51,11 +53,12 @@ export const lead = (() => {
 })();
 
 // ---- the board
-export const board14 = board.rows.map((r) => ({ id: r.id, name: r.name, where: r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source }));
+const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly" };
+export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source }));
 export type Row = (typeof board14)[number];
 export const boardBuilt = board.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
-export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name, t: r.last.t }));
+export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name === "Power, Texas" ? "Texas power" : r.name.toLowerCase(), t: r.last.t }));
 
 // ---- the year of prices, sent to the page as tenths of a dollar in 16 bits
 const PLACE: Record<string, string> = { ercot: "North Texas", caiso: "Southern California", spp: "The northern Plains" };

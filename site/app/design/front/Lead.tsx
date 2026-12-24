@@ -31,6 +31,15 @@ type On = { r: string } | { l: number } | null;
 const touches = (l: Link, id: string) => l.a === id || l.b === id;
 const width = (mw: number) => 0.6 + (Math.abs(mw) / 1000) * 1.9;
 
+// a region's name on a phone, where the east is crowded
+const SHORT: Record<string, string> = { NE: "New Eng.", NY: "N.Y.", MIDA: "Mid-Atl.", CAR: "Carol.", TEN: "Tenn." };
+/** An arrowhead halfway along an arc, pointing the way the power runs. */
+function headOf(a: Arc, v: number) {
+  const k = Math.floor(a.len / 2), p = a.pts, turn = (Math.atan2(p[2 * k + 9] - p[2 * k - 7], p[2 * k + 8] - p[2 * k - 8]) * 180) / Math.PI + (v < 0 ? 180 : 0), s = 0.8 + Math.min(1, Math.abs(v) / 5000) * 0.75;
+  return `translate(${p[2 * k].toFixed(1)} ${p[2 * k + 1].toFixed(1)}) rotate(${turn.toFixed(1)}) scale(${s.toFixed(2)})`;
+}
+const KEY_MW = [1000, 3000, 6000];
+
 export function Lead({ outline, states, regions, links, hours, demand, start, first, title }: { outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
@@ -65,7 +74,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       links.forEach((l, i) => {
         const v = (l.mw[i0] ?? 0) * (1 - f) + (l.mw[i1] ?? 0) * f, m = Math.abs(v); if (m < 40) return;
         const a = arcs[i], r = (0.9 + Math.sqrt(m / 1000) * 1.15) * small, gap = GAP * small, dir = v > 0 ? 1 : -1;
-        if (!still.matches) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
+        if (play.current) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
         g.fillStyle = isFirst(l) ? "#F39A1F" : l.abroad ? "#6FB1C9" : "#F7F3EA";
         const o = lit.current; g.globalAlpha = !o || ("r" in o ? touches(l, o.r) : o.l === i) ? 1 : 0.16;
         g.beginPath();
@@ -79,7 +88,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const ro = new ResizeObserver(() => { size(); draw(performance.now()); }), io = new IntersectionObserver((e) => { seen = e[0].isIntersecting; wake(); });
     ro.observe(c); io.observe(c); still.addEventListener("change", wake); wake();
     // the week starts by itself, unless the reader has asked for less motion
-    const t = still.matches ? 0 : window.setTimeout(go, 900);
+    const t = still.matches ? 0 : window.setTimeout(go, 250);
     redraw.current = () => draw(performance.now());
     return () => { cancelAnimationFrame(frame); clearTimeout(t); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); redraw.current = () => {}; };
   }, [arcs, links, n, place, go, isFirst]);
@@ -109,7 +118,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     <figure className="f-lead-fig" aria-labelledby="lead-title" onKeyDown={keys} onPointerDownCapture={(e) => { finger.current = e.pointerType === "touch"; }}>
       <figcaption className="f-lead-top">
         <h2 id="lead-title">{title}</h2>
-        <p className="f-now" aria-live="off"><span>{c.day}</span> <span>{c.hour}</span></p>
+        <p className="f-now" aria-live="off"><span>{c.day},</span> <span>{c.hour} Eastern</span></p>
       </figcaption>
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of the thirteen EIA regions of the Lower 48 and the power crossing between them, ${c.day}, ${c.hour} Eastern`}>
@@ -119,9 +128,17 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <canvas ref={canvas} aria-hidden="true" />
         <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks" onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }}>
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={() => setOn({ l: i })} onPointerDown={() => setOn({ l: i })} />)}
-          {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={v >= 0 ? "m-gives" : "m-takes"} />; })}
+          {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 250 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
+          <g className="m-key" transform="translate(28 508)">
+            <text y="0">Gigawatts crossing</text>
+            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="24">{v / 1000}</text></g>)}
+            <text y="70">Net, in or out</text>
+            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="90" r={rad} />; })}
+          </g>
+          {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
-        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => setOn(null)} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{r.name}</span></a>; })}
+        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => setOn(null)} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
+        {!note && <p className="f-hint">Tap a region to read its hour. Tap it again for its page.</p>}
         {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role="status"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
       </div>
       <ul className="f-key">
@@ -129,6 +146,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li><i className="k-takes" />Takes in more than it sends out</li>
         <li><i className="k-first" />The week&rsquo;s largest exchange</li>
         <li><i className="k-abroad" />Canada and Mexico</li>
+        <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">
         <button type="button" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
