@@ -9,6 +9,10 @@ export const siteAddress = (): string => `https://${process.env.VERCEL_PROJECT_P
 /** The addresses of the release list that are open, in the list's order. */
 export const openPages = (): string[] => Object.keys(RELEASE).filter((p) => RELEASE[p] === "live");
 
+/** Whether the site is open: from the day the first page beyond the demos is. From that day a visitor may download a public table (Samuel's
+ *  yes of 22 December 2026, session 30076); until then the download answers the internal view alone. A held table is refused by name always. */
+export const siteOpen = (): boolean => openPages().some((p) => p !== "/demos" && !p.startsWith("/demos/"));
+
 /** robots.txt's rules: each open page, with its query and what stands open under it; nothing else. A line in review under an open page is
  *  shut again by its own line: the longest rule that fits an address decides (RFC 9309). The files a page is drawn with stay readable. */
 export function robotsRules(): { allow: string[]; disallow: string[] } {
