@@ -4,14 +4,14 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (14:32 UTC, 24 December) version 4 (`agent/aipower/aipower_v4.md`) may not be shown until its writer has mended it: 56 of its pages stood on hosts closed by their terms (`hosts_closed.md`). The store, the cards, the pairs and the ladder are clean and built again (`store4.md`, 556 sources with the cards; `closed.py scan` says 0; what left is in `swapped_out.json`). The writer works by `answer4_swap.md`, then the 32 points by `answer4_extra.md`.
-Next: the writer's mend checked (course check, `closed.py scan` over report and charts, `lost_lines.py`, held check); three last readers with the closed list; the designer's brief in line; the review page. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
+**If this window stops here:** (14:53 UTC, 24 December) version 4 (`agent/aipower/aipower_v4.md`) cites no page of a closed host and has its proof's 32 points. A second proof, of the changed lines alone, found 17 more (`aipower_v4_proof2.md`); the writer is mending them by `answer4_second.md`. Until that is done, do not show it.
+Next: that mend checked (`course.sh`, `closed.py scan` over report, figures and charts, counts against their tables); three last readers with `reader_brief.md`; the designer's brief in line (investors, NVIDIA, rounds and share change with the mend); the review page. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | four gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, then 159 and 19 of cards with a ladder of 34 startups, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; version 4 written and proofed, not mended |
+| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; version 4 written, proofed, mended, its changed lines proofed again; the last mend is under way |
 | D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; each time new readers and new faults |
 | E | The designer's brief | written, `docs/state/c998/brief.md`; to be brought into line with the last version |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
@@ -45,3 +45,5 @@ Next: the writer's mend checked (course check, `closed.py scan` over report and 
 - What counts as a primary page in the swap: not slides that carry the stamp "Do Not Distribute", even on a regulator's site; not a press article that an investor's site reprints; not a press headline that an investor's page lists; not a newswire's release reposted by another site. So Blue Energy's and Aalo's rounds have no sum in the store.
 - Project Jupiter's own site, where Oracle speaks, shows no terms and links to none of Oracle's: it stays, named as Oracle's word. For Samuel to rule.
 - Of the swap's 203 cells (26 events' and 4 of Bryant Ranch, 62 of reactors, 24 pairs, 75 of startups' cards, 12 of the ladder), 177 were marked right at the first reading and 26 were refused; two of those left the store, the rest were written again by the second reader's words or marked again.
+- The closed list took in chain 975's class A and refused hosts and chain 996's list (39 names more): nothing in the store, the cards, the pairs or the ladder stood on them.
+- Version 4 changed so much in its mend that its changed lines had a proof of their own before the last readers. It found 17 points, the first two in the investors' table: 14 pairs stood on pages already cited and had not been gathered. 13 were marked right and are in; one was refused (a fund's name is no proof of who stands behind it).
