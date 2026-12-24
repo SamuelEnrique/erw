@@ -54,7 +54,7 @@
 .np.look .brand-a input[type="range"]::-moz-range-thumb { width: 9px; height: 22px; background: var(--ink); border: 0; border-radius: 0; }
 .np.look .brand-a input[type="range"]:is(:hover, :focus-visible)::-webkit-slider-thumb { background: var(--cardinal); }
 .np.look .brand-a [data-field] { margin-bottom: 9px; } .np.look .brand-a [data-field] .font-mono { color: var(--ink); font-size: 15px; }
-.np.look .brand-a button.border { border: 1px solid var(--ink); background: #FFFFFF; color: var(--ink); } .np.look .brand-a button.border:hover { background: var(--ink); color: #FFFFFF; }
+.np.look .brand-a button.border:not(.bg-accent, .bg-ink) { border: 1px solid var(--ink); background: #FFFFFF; color: var(--ink); } .np.look .brand-a button.border:not(:disabled):hover { background: var(--ink); color: #FFFFFF; }
 /* the button that gives a figure's source: the small square the pages' words name, drawn in a hairline */
 .np.look .brand-a .tip > button { border: 1px solid var(--quiet); background: none; width: 16px; height: 16px; font-family: var(--font-serif); font-style: italic; font-weight: 600; font-size: 13px; color: var(--cardinal); }
 .np.look .brand-a [role="tooltip"] { background: #FFFFFF; border: 1px solid var(--ink); padding: 9px 12px; font-size: 13px; line-height: 1.45; }
@@ -94,8 +94,8 @@
 }
 /* ---- the price board: the tables' licenses stand at its foot */
 .np.look [data-board] > :has(> [data-licenses]) { order: 9; border-top: 1px solid var(--hair); margin-top: 24px; }
-/* ---- a tool's row of views drawn as buttons: ruled, and the open one in ink with a cardinal rule */
-.np.look .brand-a a.bg-accent[aria-current], .np.look .brand-a a[aria-current].text-white { background: none; color: var(--ink); font-weight: 600; border-color: transparent; border-bottom: 3px solid var(--cardinal); }
+/* ---- what is chosen in a row of buttons or links, and a tool's main action, stand white on ink, as the chart and table switch does */
+.np.look .brand-a :is(a.bg-accent, a[aria-current].text-white, button.bg-accent, button.bg-ink) { background: var(--ink); color: #FFFFFF; border-color: var(--ink); } .np.look .brand-a :is(a, button).border-accent, .np.look .brand-a :has(> :is(a, button).bg-accent) { border-color: var(--ink); }
 /* ---- a tool's answer in a sentence is a standfirst everywhere, and the bars by year scroll inside their own frame on a phone (on the live page the
    whole page moves sideways) */
 .np.look .brand-a p.font-serif.text-xl { font-weight: 400; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 62ch; }

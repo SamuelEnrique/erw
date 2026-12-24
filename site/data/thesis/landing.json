@@ -6,7 +6,7 @@
   "open": "Open the thesis",
   "from": "From the thesis's page on the trends",
   "second": "In draft",
-  "holds": "29 companies, who funded them, and what a kilowatt costs"
+  "holds": "33 companies, who funded them, and what a kilowatt costs"
  },
  "contents": {
   "kicker": "What is in the thesis",
@@ -116,18 +116,18 @@
  "second": {
   "state": "Its facts are still being checked, so read its figures as provisional.",
   "names": {
-   "startups": "The startups",
    "cost": "The cost",
-   "capital": "The capital",
-   "investors": "The investors"
+   "exit": "The exit",
+   "investors": "The investors",
+   "first": "First check"
   },
   "open": "Open the draft",
-  "one": "Fervo Energy is more than half of the niche on all three counts",
+  "one": "Fervo Energy has most of the year's money and most of the contracts",
   "sources": {
-   "cost": "Fervo [S14]; the laboratory's baseline [T3]; Ormat [S7]",
-   "capital": "Fervo [S201, S202]; the loan [S1, S2]; our sums [a]",
-   "investors": "Nabors Industries, in four companies [S206, S218, S240, S293]",
-   "startups": "The federal list of units [T4]; each company's page"
+   "cost": "Fervo [S14]; the Department of Energy [S324]",
+   "exit": "Fervo's prospectus and report [S201, S202]; closes [S106]; our divisions [a]",
+   "investors": "Nabors Industries, in four companies [S207, S220, S244, S297]",
+   "first": "Each company's own pages; our count [a]"
   }
  },
  "not_advice": "It does not tell you to invest."

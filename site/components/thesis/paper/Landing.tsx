@@ -114,7 +114,7 @@ export function Landing({ children }: { children: ReactNode }) {
         <Flag to={SECOND} title={g.title} state={`${w.niches.draft}, ${two.written}, ${two.count} sources`} says={x.state} />
         <div className="cols c-75">
           <Plate id="second" title={x.one} source={<T keep s={g.niche.one.source} base={SECOND} />}><OneCompany w={g} slim /></Plate>
-          <div className="heads">{(["cost", "capital", "investors", "startups"] as const).map((k) => <p key={k}><span className="its-name">{x.names[k]}</span><Link href={geo(k)}>{g[k].head}</Link><span className="note"><T keep s={x.sources[k]} base={SECOND} /></span></p>)}<p className="to-it"><Link href={SECOND}>{x.open}</Link></p></div>
+          <div className="heads">{(["cost", "exit", "investors", "first"] as const).map((k) => <p key={k}><span className="its-name">{x.names[k]}</span><Link href={geo(k)}>{g[k].head}</Link><span className="note"><T keep s={x.sources[k]} base={SECOND} /></span></p>)}<p className="to-it"><Link href={SECOND}>{x.open}</Link></p></div>
         </div>
       </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
