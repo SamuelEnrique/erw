@@ -18,14 +18,46 @@ CELLS = ("place", "founded", "founders", "problem", "solution", "people", "raise
 FIRST = 201
 
 
+# Hosts whose terms of use bar automated readers, as the gatherers read them on 24 December 2026 (their notes hold
+# the words). A robots file may allow what terms forbid, and a host's first page is read before its terms are seen:
+# a cell that rests on such a page is not kept.
+BARRED = ("dandelionenergy.com", "cthermal.com", "elementalimpact.com", "primary.vc", "bvp.com", "collabfund.com")
+
+
+def barred(url):
+    host = url.split("//", 1)[-1].split("/", 1)[0].lower()
+    return any(host == b or host.endswith("." + b) for b in BARRED)
+
+
 def main(paths):
-    startups, refused, dropped, permission = [], [], [], []
+    startups, refused, dropped, permission, by_name = [], [], [], [], {}
     for p in paths:
         with open(p, encoding="utf-8") as f:
             d = json.load(f)
         for s in d.get("startups", []):
-            s["gathered_in"] = os.path.basename(p)
-            startups.append(s)
+            for k in list(s["cells"]):
+                if barred(s["cells"][k]["url"]):
+                    refused.append({"id": f"{s['name']}|{k}", "mark": "not kept", "reason": "its page is on a host whose terms bar automated readers"})
+                    del s["cells"][k]
+                    s.setdefault("not_found", {})[k] = "the only page read is on a host whose terms bar automated readers"
+            kept = [r for r in s["rounds"] if not barred(r["url"])]
+            refused += [{"id": f"{s['name']}|round", "mark": "not kept", "reason": "its page is on a host whose terms bar automated readers"} for r in s["rounds"] if barred(r["url"])]
+            s["rounds"] = kept
+            old = by_name.get(s["name"])
+            if old is None:
+                s["gathered_in"] = os.path.basename(p)
+                by_name[s["name"]] = s
+                startups.append(s)
+                continue
+            # a later gatherer's rows for a company already gathered: its cells fill what is missing, its rounds are added
+            old["gathered_in"] += ", " + os.path.basename(p)
+            for k, c in s["cells"].items():
+                if k not in old["cells"]:
+                    old["cells"][k] = c
+                    (old.get("not_found") or {}).pop(k, None)
+            have = {(r.get("date", "")[:7], r.get("amount", "")) for r in old["rounds"]}
+            old["rounds"] += [r for r in s["rounds"] if (r.get("date", "")[:7], r.get("amount", "")) not in have]
+            old["rounds"].sort(key=lambda r: r.get("date", ""))
         refused += d.get("refused", [])
         dropped += d.get("dropped", [])
         permission += d.get("permission", [])

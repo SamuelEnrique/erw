@@ -1,0 +1,490 @@
+{
+ "key": "g2",
+ "by": "gatherer g2 of chain 996 (Claude)",
+ "day": "2026-12-24",
+ "startups": [
+  {
+   "name": "GA Drilling",
+   "in_niche": "Slovak maker of downhole tools for drilling hard, hot rock (NexTitan, NexTitan Pulse), venture backed (Nabors among its investors); it has an office in Houston, ran field tests in Houston in 2023 and is a partner on a well project in Utah selected by the US Department of Energy.",
+   "cells": {
+    "place": {
+     "value": "Bratislava, Slovakia (headquarters and technology center); offices in Houston (USA), Gloucester (UK) and Rio de Janeiro (Brazil)",
+     "url": "https://www.gadrilling.com/about-us",
+     "said": "Headquarters – Technology Center Bratislava, Slovakia Office Houston (USA) Office Gloucester (UK) Office Rio de Janeiro (Brazil)",
+     "publisher": "GA Drilling",
+     "as_of": "2026-12-24"
+    },
+    "founded": {
+     "value": "2008",
+     "url": "https://ugv.co/portfolio",
+     "said": "GA Drilling pioneers deep, hard-rock drilling technologies to improve drilling performance and simplify complex well structures. ... Founded 2008 Founders Igor Kocis, Tomas Kristofic (CTO), Dusan Kocis (COO), Ivan Kocis (CSO)",
+     "publisher": "Underground Ventures (an investor in GA Drilling)",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Igor Kočiš (founder, board member), Dušan Kočiš (co-founder, CEO and COO), Tomáš Krištofič (co-founder, CTO)",
+     "url": "https://www.gadrilling.com/about-us",
+     "said": "Dušan Kočiš Co-Founder / CEO / COO ... Igor Kočiš Founder / Board Member ... Tomáš Krištofič Co-Founder / CTO",
+     "publisher": "GA Drilling",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Hard, abrasive rock such as granite and basalt wears drill bits out quickly and sets off stick-slip vibration when more weight is put on the bit, so wells in hot hard rock drill slowly and cost too much for many geothermal projects.",
+     "url": "https://www.gadrilling.com/case-studies/proving-nextitan-technology-in-houston-field-tests",
+     "said": "Hard and abrasive formations like granite and basalt hold the key to scaling enhanced geothermal and super-hot rock projects. Yet these formations are notoriously difficult to drill. Conventional PDC bits wear out quickly, and attempts to drill with higher weight-on-bit trigger damaging torsional vibrations known as stick-slip. The result: slow penetration rates, excessive bit consumption, and drilling economics that make many geothermal projects unfeasible.",
+     "publisher": "GA Drilling",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "NexTitan, an autonomous downhole drive tool that sits in the bottom hole assembly and applies weight on bit at the bit under closed-loop control; in 2026 field tests in Norway it generated 32,000 lbf of downhole thrust and drilled 66 ft of 22,000 psi phyllite.",
+     "url": "https://www.gadrilling.com/news/ga-drilling-partners-400c-energy-doe-project-salt-cove",
+     "said": "Its NexTitan autonomous downhole drive tool sits in the bottom hole assembly and applies weight on bit at the drill bit, with closed-loop control that adjusts to downhole conditions in real time. In 2026 field tests in Norway, NexTitan generated 32,000 lbf of downhole thrust and drilled 66 ft of 22,000 psi phyllite.",
+     "publisher": "GA Drilling",
+     "as_of": "2026-11-11"
+    },
+    "people": {
+     "value": "a full-time team of over 50 engineers and researchers (as its investor's release said in March of that year; no later count found)",
+     "url": "https://investor.nabors.com/2022-03-30-Nabors-Invests-in-Ultra-Deep-Geothermal-Drilling-Technology-Innovator,-GA-Drilling",
+     "said": "The technology is the result of years of R&D, with 23 registered patents, supported by a full-time team of over 50 engineers and researchers",
+     "publisher": "Nabors Industries (joint release with GA Drilling)",
+     "as_of": "2022-03-30"
+    },
+    "status": {
+     "value": "NexTitan was validated in the field at the NORCE research facility in Norway in late February 2026 (32,000 lbf); the company then reported development work with a deepwater offshore operator and first commercial drilling engagements with prospective customers.",
+     "url": "https://www.gadrilling.com/case-studies/ga-drilling-secures-44-1-million-to-deploy-nextitan",
+     "said": "In late February 2026, GA Drilling completed a successful field deployment of NexTitan at the NORCE Research facility in Norway, delivering a validated output of 32,000 lbf under real downhole conditions ... With that validation now behind them, GA Drilling is advancing on two fronts: active development work with a key deepwater offshore operator, and first commercial drilling engagements with prospective customers.",
+     "publisher": "GA Drilling",
+     "as_of": "2026"
+    },
+    "us_work": {
+     "value": "Partner on Project Salt Cove, a well re-entry in Beaver County, Utah, led by 400C Energy and selected by the US Department of Energy for up to USD 7.8 million; the company says it has operations in the US.",
+     "url": "https://www.gadrilling.com/news/ga-drilling-partners-400c-energy-doe-project-salt-cove",
+     "said": "GA Drilling is a partner on Project Salt Cove, a geothermal project led by 400C Energy that the U.S. Department of Energy (DOE) has selected for up to $7.8 million in funding. The project will re-enter and deepen an existing geothermal well at Salt Cove in Beaver County, Utah. ... Headquartered in Slovakia with operations in the US, UK and Brazil",
+     "publisher": "GA Drilling",
+     "as_of": "2026-11-11"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-03-30",
+     "kind": "strategic investment",
+     "amount": "USD 8 million",
+     "investors": ["Nabors Industries"],
+     "lead": "",
+     "url": "https://investor.nabors.com/2022-03-30-Nabors-Invests-in-Ultra-Deep-Geothermal-Drilling-Technology-Innovator,-GA-Drilling",
+     "said": "Nabors Industries Ltd. ... adds to its clean energy portfolio with a USD $8 million investment in GA Drilling, a.s. ... This agreement complements the pre-series investment round recently concluded by GA Drilling, with the total value of those new investments exceeding USD $20 million.",
+     "publisher": "Nabors Industries"
+    },
+    {
+     "date": "2026",
+     "kind": "equity round, part new money and part conversion of a SAFE (the page names no investor and gives no day; it describes February 2026 as past and calls the round one of 2025)",
+     "amount": "USD 44.1 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.gadrilling.com/case-studies/ga-drilling-secures-44-1-million-to-deploy-nextitan",
+     "said": "GA Drilling has secured $44.1 million to take NexTitan, its downhole anchoring and drive system, into full-scale commercial deployment. ... $24.7m Fresh money $19.4m SAFE conversion ... In late February 2026, GA Drilling completed a successful field deployment of NexTitan at the NORCE Research facility in Norway ... At $44.1 million, this round ranks among the largest European funding rounds of 2025 in hardware and industrial technology.",
+     "publisher": "GA Drilling"
+    }
+   ],
+   "not_found": {
+    "raised_total": "no total on gadrilling.com (home, about, media, news, the round page); the 2024 first close of USD 15 million stands on globenewswire.com, whose robots file could not be read (HTTP 403), and the 2026 release on businesswire.com, whose robots file timed out"
+   }
+  },
+  {
+   "name": "Eden GeoPower",
+   "in_niche": "US company (Somerville, Massachusetts) whose product is a way to stimulate a reservoir with electricity in place of hydraulic fracturing, first aimed at enhanced geothermal systems; venture backed (seed round of 2023) with ARPA-E awards.",
+   "cells": {
+    "place": {
+     "value": "Somerville, Massachusetts (at Greentown Labs)",
+     "url": "https://www.edengeopower.com/about",
+     "said": "Eden is currently headquartered at GreenTown Labs in Somerville, Massachusetts, the largest clean technology incubator in the United States, and plans to expand to Saudi Arabia in the near future.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2026-12-24"
+    },
+    "founded": {
+     "value": "2017",
+     "url": "https://www.edengeopower.com/about",
+     "said": "He started Eden in the spring of 2017 to develop commercial solutions for sustainable reservoir stimulation.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Paris Smalls, co-founder and CEO (the pages read name no other founder)",
+     "url": "https://www.edengeopower.com/news-insights/eden-annnouces-3-8m-apra-e-opem-2021-award-to-develop-next-generation-geothermal-stimulation-technology",
+     "said": "said Paris Smalls, CEO and Co-Founder of Eden, and Lead Principal Investigator (PI) for the ARPA-E OPEN 2021 award.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2022-05-25"
+    },
+    "problem": {
+     "value": "Hydraulic fracturing, which worked in oil and gas, has mostly failed to stimulate geothermal reservoirs because of the extreme pressure and temperature downhole.",
+     "url": "https://www.edengeopower.com/news-insights/eden-annnouces-3-8m-apra-e-opem-2021-award-to-develop-next-generation-geothermal-stimulation-technology",
+     "said": "Current hydraulic fracturing techniques, which had tremendous success in the oil and gas industry, have been mostly unsuccessful in stimulating geothermal reservoirs due to the extreme pressure and temperature conditions downhole.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2022-05-25"
+    },
+    "solution": {
+     "value": "Electrical Reservoir Stimulation (ERS): high-voltage electricity, with reservoir monitoring, raises the permeability of rock while steering the direction of the fracture network.",
+     "url": "https://www.edengeopower.com/news-insights/eden-raises-12-million-seed-round-to-scale-next-generation-geologic-reservoir-permeability-enhancement-technology",
+     "said": "By using high-voltage electricity and advanced reservoir monitoring techniques, Eden increases rock permeability while controlling the direction of the generated fracture network, targeting specific subsurface areas more precisely.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2023-10"
+    },
+    "raised_total": {
+     "value": "USD 21.3 million to date, of which USD 9.2 million in non-dilutive grants (said with the seed round; no later total found)",
+     "url": "https://www.edengeopower.com/news-insights/eden-raises-12-million-seed-round-to-scale-next-generation-geologic-reservoir-permeability-enhancement-technology",
+     "said": "The company has raised $21.3M to date, including $9.2M in non-dilutive grants.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2023-10"
+    },
+    "status": {
+     "value": "Pilot stage: after a pilot test in Oman that the company says validated its technology, it was gearing up for additional pilots. Its site carries no later project news.",
+     "url": "https://www.edengeopower.com/news-insights/eden-raises-12-million-seed-round-to-scale-next-generation-geologic-reservoir-permeability-enhancement-technology",
+     "said": "After successfully validating its technology through a recent pilot test in Oman, the company is gearing up for additional pilots.",
+     "publisher": "Eden GeoPower",
+     "as_of": "2023-10"
+    },
+    "us_work": {
+     "value": "Based in Somerville, Massachusetts; an ARPA-E award of USD 3,796,672 for electro-hydraulic fracturing of enhanced geothermal systems, with MIT and Idaho National Laboratory as sub-recipients.",
+     "url": "https://www.edengeopower.com/news-insights/eden-annnouces-3-8m-apra-e-opem-2021-award-to-develop-next-generation-geothermal-stimulation-technology",
+     "said": "Sub-Recipients on Award: Massachusetts Institute of Technology (MIT) and IdahoNational Laboratory (INL) ... SOMERVILLE, MA – Eden, a geoscience technology development company, announced today that it has been selected to receive $3,796,672 in federal funding from the U.S. Department of Energy Advanced Research Projects Agency-Energy (ARPA-E) for a project titled “Electro-Hydraulic Fracturing of EnhancedGeothermal Systems.”",
+     "publisher": "Eden GeoPower",
+     "as_of": "2022-05-25"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-05-25",
+     "kind": "grant (ARPA-E OPEN 2021, selected)",
+     "amount": "USD 3,796,672",
+     "investors": ["ARPA-E"],
+     "lead": "",
+     "url": "https://www.edengeopower.com/news-insights/eden-annnouces-3-8m-apra-e-opem-2021-award-to-develop-next-generation-geothermal-stimulation-technology",
+     "said": "For immediate release: Wednesday, May 25, 2022 ... Eden, a geoscience technology development company, announced today that it has been selected to receive $3,796,672 in federal funding from the U.S. Department of Energy Advanced Research Projects Agency-Energy (ARPA-E) for a project titled “Electro-Hydraulic Fracturing of EnhancedGeothermal Systems.”",
+     "publisher": "Eden GeoPower"
+    },
+    {
+     "date": "2022-11",
+     "kind": "grant to a project team led by Idaho National Laboratory, of which Eden is a member (ARPA-E MINER, selected)",
+     "amount": "USD 3,517,450",
+     "investors": ["ARPA-E"],
+     "lead": "",
+     "url": "https://www.edengeopower.com/news-insights/edens-electrical-reservoir-stimulationtm-technology-selected-for-3-5m-arpa-e-miner-award",
+     "said": "announced today that it has been selected as part of a project team to receive $3,517,450 in federal funding from the U.S. Department of Energy Advanced Research Projects Agency-Energy (ARPA-E) for a project titled “Integrated Electro-Hydraulic Fracturing and Real-Time Monitoring for Carbon Negative In-Situ Mining”. ... This project is being led by Idaho National Labs, who has been working closely with Eden to develop the technology for hard rock permeability enhancement applications.",
+     "publisher": "Eden GeoPower"
+    },
+    {
+     "date": "2023-10",
+     "kind": "seed",
+     "amount": "USD 12 million",
+     "investors": ["TechEnergy Ventures", "Helmerich & Payne", "Grantham Foundation for the Protection of The Environment", "Anglo American", "Good Growth Capital", "Mass Ventures", "Portfolia Green & Sustainability Fund"],
+     "lead": "TechEnergy Ventures and Helmerich & Payne",
+     "url": "https://www.edengeopower.com/news-insights/eden-raises-12-million-seed-round-to-scale-next-generation-geologic-reservoir-permeability-enhancement-technology",
+     "said": "Eden, a leader in sustainable natural resource recovery, today announced that it has closed an oversubscribed $12M seed funding round. ... TechEnergy Ventures and Helmerich & Payne, Inc. (NYSE: HP) led the round, with participation from Grantham Foundation for the Protection of The Environment, Anglo American, Good Growth Capital, Mass Ventures, and Portfolia Green & Sustainability Fund.",
+     "publisher": "Eden GeoPower"
+    },
+    {
+     "date": "2024-02",
+     "kind": "grant (two ARPA-E awards for stimulated geologic hydrogen, selected)",
+     "amount": "USD 1,400,000",
+     "investors": ["ARPA-E"],
+     "lead": "",
+     "url": "https://www.edengeopower.com/news-insights/eden-announces-1-4-million-in-arpa-e-awards-to-develop-stimulated-geologic-hydrogen-technologies",
+     "said": "Eden, a leader in sustainable natural resource recovery, announced today that it has been selected to receive $1,400,000 in federal funding from the U.S. Department of Energy Advanced Research Projects Agency-Energy (ARPA-E) for two projects",
+     "publisher": "Eden GeoPower"
+    }
+   ],
+   "not_found": {
+    "people": "no count on edengeopower.com (home, about, news list, four releases)"
+   }
+  },
+  {
+   "name": "Teverra",
+   "in_niche": "US subsurface technology and advisory company for geothermal (resource assessment, engineering of enhanced geothermal systems, geomechanics, conversion of oil and gas wells, monitoring software), formerly named Petrolern, with a Department of Defense geothermal contract in Alaska. Its pages show federal grants and contracts and no venture round, so whether it counts as venture backed is for the editor to judge.",
+   "cells": {
+    "place": {
+     "value": "Atlanta (the page says Atlanta-based; it names no state)",
+     "url": "https://www.teverra.com/post/teverra-awarded-dod-contract-to-pioneer-geothermal-energy-development-at-ft-wainwright-alaska",
+     "said": "Teverra LLC, the Atlanta-based clean energy company, announces the award of a contract from the Defense Innovation Unit, part of the United States Department of Defense (DoD), for a groundbreaking geothermal development project at Fort Wainwright, Alaska.",
+     "publisher": "Teverra",
+     "as_of": "2023-10-01"
+    },
+    "founders": {
+     "value": "Dr. Hamed Soroush, founder and president",
+     "url": "https://www.teverra.com/team",
+     "said": "Hamed is the Founder & President of TEVERRA, providing strategic planning, leadership, and technical support for the development and commercialization of leading-edge and value-added technologies for subsurface energy production and storage.",
+     "publisher": "Teverra",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Geothermal developers have little data specific to their reservoirs, so the potential and the risks of a project underground are hard to judge.",
+     "url": "https://www.teverra.com/post/premier-corex-and-teverra-formerly-petrolern-announce-strategic-alliance",
+     "said": "As the market continues to expand to include geothermal energy, there is less specific data to support these new developments. Better understanding of the reservoirs to maximize their potential as well as the inherent risks within these projects is of paramount importance.",
+     "publisher": "Teverra",
+     "as_of": "2023-05-11"
+    },
+    "solution": {
+     "value": "Software, downhole tools and consulting for the subsurface, among them ResStor (subsurface thermal energy storage) and ConvertDeck (repurposing oil and gas wells for clean energy).",
+     "url": "https://www.teverra.com/",
+     "said": "TEVERRA team is actively advancing several technologies ranging from software to downhole tools, including our groundbreaking Hot and Cold ResStor (Subsurface Thermal Energy Storage) and ConvertDeck (Repurposes oil and gas wells for clean energy applications).",
+     "publisher": "Teverra",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "Holds a 5-year geothermal development project from the Department of Defense, won as one of the top 3 of 68 applicants, and has had SBIR grants from the Department of Energy and NSF since 2019.",
+     "url": "https://www.teverra.com/",
+     "said": "Supported by multi-million in SBIR grants from the Department of Energy (DOE) and NSF since 2019 ... securing a coveted 5-year geothermal development project from the Department of Defense (DOD), where TEVERRA emerged as one of the top 3 companies out of 68 applicants.",
+     "publisher": "Teverra",
+     "as_of": "2026-12-24"
+    },
+    "us_work": {
+     "value": "A contract from the Defense Innovation Unit of the Department of Defense for a geothermal development project at Fort Wainwright, Alaska.",
+     "url": "https://www.teverra.com/post/teverra-awarded-dod-contract-to-pioneer-geothermal-energy-development-at-ft-wainwright-alaska",
+     "said": "Teverra LLC, the Atlanta-based clean energy company, announces the award of a contract from the Defense Innovation Unit, part of the United States Department of Defense (DoD), for a groundbreaking geothermal development project at Fort Wainwright, Alaska.",
+     "publisher": "Teverra",
+     "as_of": "2023-10-01"
+    }
+   },
+   "rounds": [],
+   "not_found": {
+    "founded": "no founding year on teverra.com (home, team, news, three posts); the home page says only that SBIR grants began in 2019",
+    "people": "the team page shows eight names, which is not a count",
+    "raised_total": "the home page says multi-million in SBIR grants and gives no figure; no equity round on any page read; the one award with a figure is a Department of Energy prize of USD 150,000, under the USD 1 million line"
+   }
+  },
+  {
+   "name": "Ozark Integrated Circuits",
+   "in_niche": "US maker (Fayetteville, Arkansas) of electronics that work at 200 degrees C and above, with a Department of Energy geothermal award for a high-temperature flow instrument for reservoir monitoring. Its pages show grants and no venture round, so whether it counts as venture backed is for the editor to judge.",
+   "cells": {
+    "place": {
+     "value": "Fayetteville, Arkansas",
+     "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/3b2cea9",
+     "said": "the Geothermal Technologies Office (GTO) chose Ozark Integrated Circuits, Inc. (Fayetteville, AR) to receive $1.1 million",
+     "publisher": "US Department of Energy, Geothermal Technologies Office",
+     "as_of": "2024-09-03"
+    },
+    "founded": {
+     "value": "2011",
+     "url": "https://www.ozarkic.com/about-us/",
+     "said": "Ozark IC was founded in 2011 by Matt Francis and experts in design techniques, modeling and design tools for integrated circuits and systems on chip for extreme environments.",
+     "publisher": "Ozark Integrated Circuits",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "A. Matt Francis, founder, president and CEO (the page says he founded it with experts it does not name)",
+     "url": "https://www.ozarkic.com/about-us/",
+     "said": "Ozark IC was founded in 2011 by Matt Francis and experts in design techniques ... A. Matt Francis Founder, President & CEO",
+     "publisher": "Ozark Integrated Circuits",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Electronic components reach their limits at the temperatures of geothermal reservoirs, which holds back the tools that monitor and manage fracture zones.",
+     "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/3b2cea9",
+     "said": "Ozark’s project aims to mitigate the limitations of electronic components in high-temperature environments, specifically geothermal reservoirs, and increase the reliability and functionality of fracture zone management tools.",
+     "publisher": "US Department of Energy, Geothermal Technologies Office",
+     "as_of": "2024-09-03"
+    },
+    "solution": {
+     "value": "XNode, a series of single board computers that the company says work from -180 to 800 degrees C, each customized for data acquisition, actuation or closed loop control.",
+     "url": "https://www.ozarkic.com/news/",
+     "said": "learn about the company’s XNode ... a series of single board computers that can operate at temperatures ranging from -180oC to 800oC; each computer can be customized for data acquisition, actuation or closed loop control.",
+     "publisher": "Ozark Integrated Circuits",
+     "as_of": "2025-05"
+    },
+    "status": {
+     "value": "Chosen by the Geothermal Technologies Office of the Department of Energy on September 3, 2024 to receive USD 1.1 million, in Phase II of the small business research programs, for a high-temperature flow rate instrument for geothermal reservoir monitoring.",
+     "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/3b2cea9",
+     "said": "September 3, 2024 ... the Geothermal Technologies Office (GTO) chose Ozark Integrated Circuits, Inc. (Fayetteville, AR) to receive $1.1 million to advance their high-temperature flow rate instrument for geothermal reservoir monitoring. ... Today’s selections are for Phase II research and development under DOE’s Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs.",
+     "publisher": "US Department of Energy, Geothermal Technologies Office",
+     "as_of": "2024-09-03"
+    },
+    "us_work": {
+     "value": "A Department of Energy project, done from Fayetteville, Arkansas, on a high-temperature flow rate instrument for geothermal reservoir monitoring.",
+     "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/3b2cea9",
+     "said": "the Geothermal Technologies Office (GTO) chose Ozark Integrated Circuits, Inc. (Fayetteville, AR) to receive $1.1 million to advance their high-temperature flow rate instrument for geothermal reservoir monitoring.",
+     "publisher": "US Department of Energy, Geothermal Technologies Office",
+     "as_of": "2024-09-03"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2024-09-03",
+     "kind": "grant (Department of Energy SBIR/STTR Phase II, selected for award negotiation)",
+     "amount": "USD 1.1 million",
+     "investors": ["Geothermal Technologies Office"],
+     "lead": "",
+     "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/3b2cea9",
+     "said": "September 3, 2024 ... the Geothermal Technologies Office (GTO) chose Ozark Integrated Circuits, Inc. (Fayetteville, AR) to receive $1.1 million to advance their high-temperature flow rate instrument for geothermal reservoir monitoring.",
+     "publisher": "US Department of Energy, Geothermal Technologies Office"
+    }
+   ],
+   "not_found": {
+    "people": "no count on ozarkic.com (home, about, news, products, contact)",
+    "raised_total": "no total and no equity round on ozarkic.com (home, about, news)"
+   }
+  },
+  {
+   "name": "Dig Energy",
+   "in_niche": "Maker of a small water-jet drilling system for the boreholes of geothermal heating and cooling, venture backed (Azolla Ventures lists it in its portfolio; Avila VC writes of its investment). This is shallow ground-source work, not hot rock; it is kept because the thesis covers ground-source companies elsewhere. No page that could be read names its place or a US project, so the editor should confirm both before use.",
+   "cells": {
+    "founders": {
+     "value": "Dulcie Madden, co-founder and CEO; Thomas Lipoma, co-founder and CTO",
+     "url": "https://dig.energy/",
+     "said": "Dulcie Madden Co-Founder & CEO Thomas Lipoma Co-Founder & CTO",
+     "publisher": "Dig Energy",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Drilling the boreholes is expensive and disruptive, which is why geothermal heat pumps hold a tiny share of heating and cooling.",
+     "url": "https://www.avila.vc/news-insights/dig-energy",
+     "said": "Until now, installing geothermal systems has been a headache. Drilling is expensive, and disruptive ... That’s why geothermal heat pumps remain a tiny share of the market, despite their obvious benefits.",
+     "publisher": "Avila VC (an investor in Dig Energy)",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A water-jet drilling system that replaces large rigs with a smaller and cheaper one; its investor Avila VC says it cuts installation cost by 80% and footprint by 90%.",
+     "url": "https://www.avila.vc/news-insights/dig-energy",
+     "said": "Dig’s innovation is a deceptively simple new water-jet drilling system that replaces large, expensive rigs with a smaller, cheaper, faster, cleaner approach. It reduces installation costs by 80% and footprint by 90%.",
+     "publisher": "Avila VC (an investor in Dig Energy)",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "First commercial installation of geothermal heating and cooling completed; the company's news list dates its release 09|10|2026.",
+     "url": "https://dig.energy/",
+     "said": "09|10|2026 ... Dig Energy Completes its First Commercial Installation of Geothermal Heating and Cooling ... Business Wire",
+     "publisher": "Dig Energy",
+     "as_of": "2026-09-10"
+    }
+   },
+   "rounds": [],
+   "not_found": {
+    "place": "dig.energy (one page) names no place; the releases that would (prnewswire.com, businesswire.com) could not be read",
+    "founded": "not on dig.energy, nor on the two Avila VC pages or Azolla Ventures' portfolio page",
+    "people": "no count on dig.energy",
+    "raised_total": "no total on a page that could be read; the seed round of September 2025 (USD 5 million by the headline on dig.energy and on avila.vc) stands in a PR Newswire release the reader refuses (its terms need permission), and Avila VC's page of that title carries no year and no investor list, so no round is entered",
+    "us_work": "no page that could be read names a US site or customer; the Business Wire release on the first installation could not be read (robots file timed out, three tries)"
+   }
+  },
+  {
+   "name": "400C Energy",
+   "in_niche": "Added from reading (the Department of Energy's list of selected projects and GA Drilling's release). Denver developer of enhanced geothermal whose own product is a set of superhot stimulation and flow control tools, which it says it will provide to other power providers; a well project in Utah selected by the Department of Energy. It calls itself a developer, so the editor may place it with the developers; no venture round was found on its pages.",
+   "cells": {
+    "place": {
+     "value": "Denver, Colorado",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "400C Energy Inc. (Denver, Colorado)",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    },
+    "problem": {
+     "value": "Hot, dry rock has too little natural permeability and fluid flow for conventional geothermal extraction, so a reservoir has to be engineered in it.",
+     "url": "https://www.400cenergy.com/egs",
+     "said": "a type of geothermal energy technology that creates a geothermal reservoir in hot, dry rock formations where natural permeability and fluid flow are insufficient for conventional geothermal energy extraction.",
+     "publisher": "400C Energy",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A proprietary set of tools for superhot rock: calidus, a fracturing system rated to 600°C; isoflo, flow control and equalization; scoutAI, exploration software; hades, a proppant.",
+     "url": "https://www.400cenergy.com/tech",
+     "said": "calidus ... super-hot fracturing system rated to 600°C ... isoflo ... flow control and equalization using control devices integral to ... scoutAI ... AI-driven exploration and LCOE high-grading software spun-out from Stanford ... hades ... super-hot, ultra-strength, lightweight proppant",
+     "publisher": "400C Energy",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "Selected by the US Department of Energy, as the company announced on September 22, 2026, for up to USD 7.8 million to re-enter and deepen an existing geothermal well at Salt Cove, Beaver County, Utah.",
+     "url": "https://www.400cenergy.com/media",
+     "said": "September 22, 2026 ... 400C Energy, an enhanced geothermal systems (EGS) developer, today announced it has been selected by the U.S. Department of Energy's Hydrocarbons and Geothermal Energy Office up to $7.8 million in funding under the Pilots and Demonstrations: Next-Generation Field Tests and Drilling for New Resources program. The award will support the re-entry and deepening of an existing geothermal well at Salt Cove, Beaver County, Utah",
+     "publisher": "400C Energy",
+     "as_of": "2026-09-22"
+    },
+    "us_work": {
+     "value": "Salt Cove, Beaver County, Utah: an existing geothermal well that it will re-enter and deepen in a project selected by the Department of Energy.",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "400C Energy Inc. (Denver, Colorado) ... Re-enter and deepen an existing geothermal well in Beaver County, Utah, to determine whether the Salt Cove area contains an extension of the nearby Roosevelt Hot Springs hydrothermal system",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2026-09-22",
+     "kind": "grant (selected for award negotiation; the page says up to this sum)",
+     "amount": "up to USD 7.8 million",
+     "investors": ["U.S. Department of Energy"],
+     "lead": "",
+     "url": "https://www.400cenergy.com/media",
+     "said": "September 22, 2026 ... 400C Energy, an enhanced geothermal systems (EGS) developer, today announced it has been selected by the U.S. Department of Energy's Hydrocarbons and Geothermal Energy Office up to $7.8 million in funding under the Pilots and Demonstrations: Next-Generation Field Tests and Drilling for New Resources program.",
+     "publisher": "400C Energy"
+    }
+   ],
+   "not_found": {
+    "founded": "not on 400cenergy.com (home, egs, superhot, tech, media)",
+    "founders": "400cenergy.com names no person on the five pages read",
+    "people": "no count on 400cenergy.com",
+    "raised_total": "no total and no equity round on 400cenergy.com"
+   }
+  },
+  {
+   "name": "Hephae Energy Technology",
+   "in_niche": "Maker of measurement-while-drilling tools for superhot geothermal wells, venture backed (Underground Ventures and Nabors each list it among their ventures). Its own site was closed to the reader, so its place, its US work and its rounds are not borne by any page read here: the editor should get permission for the hosts listed, or confirm these, before use.",
+   "cells": {
+    "founded": {
+     "value": "2020",
+     "url": "https://ugv.co/portfolio",
+     "said": "Hephae pushes the temperature and depth boundaries of smart drilling by designing measurement-while-drilling (MWD) tools that reliably operate at temperatures above 210 °C, with a roadmap toward 300 °C. Founded 2020 Founders Steve Krase (CEO), John Clegg (CTO)",
+     "publisher": "Underground Ventures (an investor in Hephae)",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Steve Krase (CEO), John Clegg (CTO)",
+     "url": "https://ugv.co/portfolio",
+     "said": "Hephae’s technology stack enables smart drilling in superhot geothermal environments. ... Founders Steve Krase (CEO), John Clegg (CTO)",
+     "publisher": "Underground Ventures (an investor in Hephae)",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "The electronics and sensors of drilling tools have temperature limits, which keeps steered drilling out of the hottest rock.",
+     "url": "https://www.nabors.com/for-operators/energy-transition/geothermal/",
+     "said": "Hephae Commercializing technologies to push the temperature limits of electronics and sensors.",
+     "publisher": "Nabors Industries (an investor in Hephae)",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Measurement-while-drilling (MWD) tools that work at temperatures above 210 °C, with a roadmap toward 300 °C.",
+     "url": "https://ugv.co/portfolio",
+     "said": "Hephae pushes the temperature and depth boundaries of smart drilling by designing measurement-while-drilling (MWD) tools that reliably operate at temperatures above 210 °C, with a roadmap toward 300 °C.",
+     "publisher": "Underground Ventures (an investor in Hephae)",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [],
+   "not_found": {
+    "place": "hephaeet.com could not be read (its robots file answered HTTP 202, twice); the two investor pages read give no place",
+    "people": "no primary page that could be read gives a count",
+    "raised_total": "search results speak of a Series A of July 2026 and an earlier round of 2024, but no primary page that could be read carries them: the company's site is closed to the reader, no copy was found on a newswire, and Elemental Impact's terms bar automated readers",
+    "status": "no primary page that could be read gives its furthest product or project with a date",
+    "us_work": "no primary page that could be read names its US office or a US customer"
+   }
+  }
+ ],
+ "permission": [
+  {"url": "https://hephaeet.com/", "why": "the robots file could not be read (HTTP 202, two tries), so the reader fetched nothing; Hephae's place, status, US work and rounds wait on this host"},
+  {"url": "https://elementalimpact.com/companies/hephae/", "why": "the site's terms say a user will not access it through automated or non-human means and bar any spider, robot or scraper; one page and the terms were read, nothing after, and no cell uses the host"},
+  {"url": "https://www.prnewswire.com/news-releases/dig-energy-raises-5-million-to-advance-cost-competitive-geothermal-heating-and-cooling-302551116.html", "why": "the reader refuses the host: its terms need permission; Dig Energy's seed round and its investors stand here"},
+  {"url": "https://www.businesswire.com/news/home/20260312189265/en/", "why": "the robots file could not be read (timeout); GA Drilling's own release on its USD 44.1 million round, with the day and perhaps the investors"},
+  {"url": "https://www.businesswire.com/news/home/20260910917543/en/Dig-Energy-Completes-its-First-Commercial-Installation-of-Geothermal-Heating-and-Cooling", "why": "the robots file could not be read (timeout, two tries); Dig Energy's first installation, which would give its US work"},
+  {"url": "https://www.globenewswire.com/news-release/2024/04/18/2865467/0/en/GA-Drilling-Announces-First-Close-of-15M-to-Accelerate-the-Delivery-of-Deep-Geothermal-Energy.html", "why": "the robots file could not be read (HTTP 403); GA Drilling's first close of USD 15 million in April 2024"},
+  {"url": "https://medium.com/strada-global/new-funding-to-test-breakthrough-technology-for-geothermal-e0a4e49f54f", "why": "the robots file shuts claudebot out by name; Strada Global's own posts are on this host"},
+  {"url": "https://www.sec.gov/cgi-bin/browse-edgar?company=hephae&type=D&dateb=&owner=include&count=40", "why": "the robots file disallows the company lookup, so no filer number was found for Hephae or Dig Energy and no Form D was read"}
+ ],
+ "dropped": [
+  {"name": "Petrolern", "why": "not a second company: Teverra's own pages say Teverra was formerly Petrolern; it is filled under Teverra"},
+  {"name": "HyperSciences", "why": "hypersciences.com now leads to General Hypersonics, whose page is about rocketless launch for defense and space; it names tunneling once and no geothermal drilling product"},
+  {"name": "Strada Global", "why": "stradaglobal.com belongs to a payroll company of the same name; the drilling company's own posts are on medium.com, which shuts the reader out, and nothing read shows work in the United States"},
+  {"name": "Particle Drilling", "why": "particledrilling.com does not answer and no primary page was found that shows the company exists today"},
+  {"name": "Canopus Drilling Solutions", "why": "Dutch; its site shows pilots in Delft and in Switzerland and no work, office or customer in the United States"},
+  {"name": "Borobotics", "why": "Swiss (Winterthur); a drilling robot for ground-source heat pumps; its site and its investor's page show no work in the United States"},
+  {"name": "TerraWave Energy", "why": "found in reading (laser drilling for superhot rock, founded July 2024, a USD 22 million round by its newsroom's headlines): its terms name Terra Wave Energy Ltd. under the law of Israel, and no page of its own shows an office or project in the United States; its release stands only on hosts the reader may not use"},
+  {"name": "TerraFerno", "why": "found in reading (completion tools for 300 to 500 degrees C; in Underground Ventures' portfolio): its site shows no work in the United States, and the search results place it in Calgary"},
+  {"name": "Foro Energy", "why": "looked at as a possible addition: its site today is about laser tools for well decommissioning; not pursued"}
+ ]
+}
