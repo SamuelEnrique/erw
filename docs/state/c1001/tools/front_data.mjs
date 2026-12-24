@@ -35,7 +35,7 @@ const last = (o) => Object.keys(o).sort().at(-1), mean = (a) => a.reduce((x, y) 
 const index = {};
 const put = (href, figure, what, when, file) => { index[href] = { figure, what, when, file }; };
 
-{ const b = read("board.json"), rows = Object.values(b.rows).filter((r) => r.status === "ok"); put("/board", n0(rows.length), "prices, rates and spreads, each with its date", day(b.built.slice(0, 10)), "site/data/board.json"); }
+{ const b = read("board.json"), rows = Object.values(b.rows).filter((r) => r.status === "ok"); put("/board", n0(rows.length), "prices, rates and spreads, each with its date", day(rows.map((r) => r.last.t.slice(0, 10)).sort().at(-1)), "site/data/board.json"); }
 { const y = home.years.ercot, m = Math.max(...y.price.filter((v) => v !== null)), k = y.price.indexOf(m); const d = new Date(Date.UTC(2025, 11, 1) + k * 3600e3).toISOString();
   put("/prices", `$${n0(m)}`, "a MWh, the year's dearest hour in north Texas", day(d.slice(0, 10)), "site/data/design985/home.json (site/data/datacenter/ercot_2026.json)"); }
 { const s = read("supply.json").rows.find((r) => r.id === "eia-wcestus1"); put("/supply", `${n0(s.last.v)} million`, "barrels of crude oil in commercial tanks", day(s.last.t), "site/data/supply.json"); }
@@ -43,13 +43,13 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const c = read("seller/capture.json").grids.ercot.hubs[0].rt, ms = Object.keys(c.solar).sort().filter((m) => c.solar[m][0] === c.solar[m][1]), m = ms.at(-1), v = c.solar[m]; put("/cost-of-power/seller", `$${(v[4] / v[3]).toFixed(2)}`, "a MWh, what Texas solar was paid on average", month(m), "site/data/seller/capture.json"); }
 { const r = read("severance_rules.json").states.TX.products.oil.base[0]; put("/severance", `${(r.rate * 100).toFixed(1)}%`, "of the value of a barrel, Texas's base tax on oil", `since ${day(r.effective)}`, "site/data/severance_rules.json"); }
 
-{ const u = home.flows.us_demand, m = Math.max(...u), k = u.indexOf(m); put("/grid", `${n1(m / 1000)} GW`, "the most the Lower 48 used in any hour of the week", day(hours[k].slice(0, 10)), "site/data/design985/home.json (eia930_all_demand)"); }
+{ const u = home.flows.us_demand, m = Math.max(...u), k = u.indexOf(m); put("/grid", `${n1(m / 1000)} GW`, "the most the Lower 48 used in any hour of the week", day(new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(hours[k]))), "site/data/design985/home.json (eia930_all_demand)"); }
 { const c = read("conditions/index.json"), s = c.operators.filter((o) => o.strips.demand === "shown"); put("/conditions", n0(c.events.length), "tight spells to replay, from COVID-19 to this January's cold", day(c.built.slice(0, 10)), "site/data/conditions/index.json"); if (s.length < 3) throw new Error("conditions: fewer than three operators"); }
 { const c = read("conditions/congestion.json").constraints.spp, y = c.years.at(-1); put("/congestion", n0(c.constraints_by_year[y]), "lines and transformers that ran full on the Plains this year", `${y}, ${c.days_held[y]} days held`, "site/data/conditions/congestion.json"); }
 { const d = read("demand_growth.json"), a = d.areas.ERCO.years, y = String(d.last_year); put("/demand", `+${n1(100 * (a[y].avg_demand_mw / a["2019"].avg_demand_mw - 1))}%`, "growth in Texas's average demand since 2019", y, "site/data/demand_growth.json"); }
 { const f = JSON.parse(fs.readFileSync(path.join(PRED, "scores.json"), "utf-8")), c = f.rows_columns ?? f.columns; const at = (k) => c.indexOf(k);
   const r = f.rows.find((x) => x[at("place")] === "region-tex" && x[at("series")] === "demand" && x[at("method")] === "erw" && x[at("cut")] === "last_2_years");
-  if (r) put("/forecast", `${r[at("mape")].toFixed(1)}%`, "how far our day-ahead forecast of Texas demand misses, on average", `two years to ${day(f.built.slice(0, 10))}`, "site/data/predict/scores.json"); else console.log("forecast: no row; columns", c); }
+  if (r) put("/forecast", `${r[at("mape")].toFixed(1)}%`, "how far our day-ahead forecast of Texas demand misses, on average", `two years to ${day(f.span.demand.last_day)}`, "site/data/predict/scores.json"); else console.log("forecast: no row; columns", c); }
 { const c = read("curtailment/shares.json").grids.caiso, m = Array.isArray(c.months) ? c.months.at(-1) : last(c.months); console.log("curtailment month", JSON.stringify(m).slice(0, 200), JSON.stringify(c.months[m] ?? null).slice(0, 300)); }
 { const s = read("design985/infra.json").waste.share.caiso, y = "2026"; const ms = Object.keys(s).filter((m) => m.startsWith(y)).sort(); const cut = ms.reduce((a, m) => a + s[m][1], 0);
   put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off this year", `${month(ms[0])} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }

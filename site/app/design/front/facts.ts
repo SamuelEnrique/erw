@@ -68,7 +68,7 @@ export const lead = (() => {
     const last = old[0][1], moved = now.map((x) => ({ ...x, was: last.by[x.id] ?? 0 })).sort((p, q) => Math.abs(q.gw - q.was) - Math.abs(p.gw - p.was))[0], top = old.map(([, w]) => w.by[from.id] ?? 0);
     return { year: old[0][0], share: last.share, gw: last.gw, since: old[old.length - 1][0], moved: { name: nameOf(moved.id), gw: moved.gw, was: moved.was, whole: Math.abs(moved.gw - moved.was) > Math.abs(taker.gw - last.gw) / 2 && (moved.gw - moved.was) * (taker.gw - last.gw) > 0, id: moved.id }, main: { id: from.id, name: nameOf(from.id), gw: from.gw, lo: Math.min(...top), hi: Math.max(...top) } };
   })() : null;
-  return { taker, source, past, clock: zone[1], noons: local.flatMap((h, i) => (h === 12 ? [i] : [])), hard: by.indexOf(Math.max(...by)), soft: by.indexOf(Math.min(...by)) };
+  return { taker, source, past, clock: zone[1], nights: local.flatMap((h, i) => (h === 0 ? [i] : [])), hard: by.indexOf(Math.max(...by)), soft: by.indexOf(Math.min(...by)) };
 })();
 
 // ---- the board

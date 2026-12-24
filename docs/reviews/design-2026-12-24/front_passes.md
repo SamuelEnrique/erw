@@ -209,3 +209,33 @@ keyboard reaches its slider; one steady live region for a screen reader; a touch
 One face for figures now: the text face, tabular, in lists, tables and the clock; the serif for the large prices; mono for table names only (the spec says mono
 for figures; three designers in three passes read the mix as leftovers). Nuclear is the spec's plum. Not taken: datacenters as the lead, the audience in the
 masthead, the mascot's removal, dropping the kickers (the spec has them): for Samuel.
+
+## Pass 8
+
+Before: `stills/p7_1440.jpg`, `stills/p7_390.jpg`. After: `stills/p8_1440.jpg`, `stills/p8_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | The story says the Northwest sent power to California; the picture opens on an hour when it ran the other way | No: that, a price nobody pays called "What a datacenter pays", and a note that points to the wrong source |
+| Venture partner | Numbers without a consequence; the masthead names no reader | Yes: "the whole US power system on one sourced page" |
+| Designer | The twenty small entries still read as a filled template, the third pass running | (not asked) |
+| Impeccable critique | The map was silent to a screen reader while it played; four phrases would turn false. 26 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The map opens on the week's average**, with both of California's sources printed on their lines (4.7 and 1.2 gigawatts), so it shows what the story
+   says. "Play the week" starts the hours; at the end, or with "Average", it comes back. The land is one grey with fine borders.
+2. **The twenty entries are written by hand**, each a sentence whose point is the figure: "On 6 November the country had 414 million barrels of crude in
+   tanks. This says whether that is a lot." The figures and dates still come from each tool's own file. The first entry is "A datacenter's power".
+3. **The prices are drawn taller**, their last week shaded, each line saying whether it covers three months or a year.
+4. **The colophon has no hole**: notes in two columns, then the mascot beside its confession. The list once headed "Corrections" is headed for what it is,
+   "Faults in our sources".
+
+The masthead says who the page is for, and "Stanford" stands in the dateline as a newspaper prints its town. The story says "our tables do not say why".
+Faults found and mended: note 2 pointed at the wrong source; the forecast's record was dated by its build, not its last scored day (21 December, not the 23rd);
+the peak hour was dated in UTC; "last week" is now a calendar week; the map stayed lit when the mouse went out to sea; a phone aimed a tap on a line at
+the nearest region's name. Both charts of the week mark midnight.
+A departure from the spec: the week no longer plays by itself. The dots run from the first second; the hours wait for the button.
+
+Not taken: datacenters as the lead; the mascot's removal; fewer tools on the page (the spec lists them): for Samuel.
