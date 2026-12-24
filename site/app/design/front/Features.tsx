@@ -16,7 +16,7 @@ const hourWords = (h: number) => `${h % 12 === 0 ? 12 : h % 12}\u00a0${h < 12 ? 
 const usd = (v: number) => `${v < 0 ? "\u2212" : ""}$${Math.abs(Math.round(v)).toLocaleString("en-US")}`;
 
 /** A finger that moves down the page is scrolling it; only one that moves along the picture reads it. */
-const useAlong = () => { const from = useRef<[number, number] | null>(null); return {
+export const useAlong = () => { const from = useRef<[number, number] | null>(null); return {
   down: (e: PointerEvent) => { from.current = e.pointerType === "touch" ? [e.clientX, e.clientY] : null; },
   along: (e: PointerEvent) => { if (e.pointerType !== "touch") return true; const a = from.current; if (!a) return false; const dx = Math.abs(e.clientX - a[0]), dy = Math.abs(e.clientY - a[1]); return dx > 8 && dx > dy; } }; };
 
@@ -86,7 +86,7 @@ export function OneDay({ mix }: { mix: Mix }) {
           {marks.map((v) => <line key={v} x1="0" x2="400" y1={Y(v)} y2={Y(v)} className={v ? "s-grid" : "s-zero"} />)}
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
-        {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}`} style={{ left: `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
+        {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}${q.h === 2 ? " s-in" : ""}`} style={{ left: q.h === 2 ? "12px" : `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
         {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ left: `${(100 * fill.mw.indexOf(Math.min(...fill.mw))) / (n - 1)}%`, top: "calc(var(--tall) + 3px)" }}>Storage, filling</b>}
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{v / 1000}{i === marks.length - 1 && <><br />GW</>}</li>)}</ul>
         <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>

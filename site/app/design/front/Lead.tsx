@@ -3,6 +3,7 @@
 // Lower 48's demand under them as the line a reader drags to move the hour. The arcs, the regions and the words are SVG and HTML, drawn once
 // an hour; the dots alone are a canvas, drawn every frame. With reduced motion asked for nothing moves until the reader moves it.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from "react";
+import { useAlong } from "./Features";
 import type { Link, Region } from "./facts";
 
 const W = 975, TOP = -14, H = 632, HOUR_MS = 420, GAP = 15, SPEED = 30;   // the map's own units; 0.42 s an hour; dots 15 units apart, 30 units a second
@@ -48,7 +49,7 @@ const KEY_MW = [1000, 3000, 6000];
 export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story }: { story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
-  const lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
+  const swipe = useAlong(), lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
   const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); redraw.current(); }, []);
   const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
   const arcs = useMemo(() => links.map((l) => arcOf(l, regions.map((r) => [r.x, r.y]))), [links, regions]);
@@ -113,10 +114,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   useEffect(() => {
     const list = document.querySelector(".f-rank"); if (!list) return;
     const of = (e: Event) => { const b = (e.target as Element).closest?.("[data-pair]"); const i = b ? links.findIndex((l) => `${l.a}-${l.b}` === b.getAttribute("data-pair")) : -1; return i < 0 ? null : { l: i }; };
-    let pinned = false;   // a click holds the line until the reader goes elsewhere
-    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch") { const o = of(e); if (o) { pinned = false; setOn(o); } } }, hide = () => { if (!pinned) setOn(null); }, leave = () => { pinned = false; setOn(null); };
+    let pinned = false, still = 0;   // a click holds the line until the reader goes elsewhere
+    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch" && performance.now() > still) { const o = of(e); if (o) { pinned = false; setOn(o); } } }, hide = () => { if (!pinned) setOn(null); }, leave = () => { pinned = false; setOn(null); };
     const press = (e: Event) => { const o = of(e); if (!o) return; stop(); setOn(o); pinned = true;
-      const m = canvas.current!.getBoundingClientRect(); if (m.bottom < 80 || m.top > innerHeight - 160) canvas.current!.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); };
+      const m = canvas.current!.getBoundingClientRect(); if (m.bottom < 80 || m.top > innerHeight - 160) { const over = canvas.current!.parentElement!; still = performance.now() + 900; over.style.pointerEvents = "none"; setTimeout(() => { over.style.pointerEvents = ""; }, 900);   // the page moves under a still mouse: that is no new choice
+        canvas.current!.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); } };
     list.addEventListener("pointerover", show); list.addEventListener("focusin", show); list.addEventListener("pointerleave", hide); list.addEventListener("focusout", leave); list.addEventListener("click", press);
     return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", leave); list.removeEventListener("click", press); };
   }, [links, setOn, stop]);
@@ -140,7 +142,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   // ---- what the pointer, the finger or the keyboard is on
   const name = (id: string) => regions.find((r) => r.id === id)?.name ?? (id === "CAN" ? "Canada" : "Mexico");
   /** Who a region trades with, largest first: what it sends and what it takes, each at least 100 megawatts. */
-  const trade = (id: string) => { const all = links.flatMap((l, i) => { if (!touches(l, id)) return []; const v = flow(i) * (l.a === id ? 1 : -1); return Math.abs(v) < 100 ? [] : [{ who: name(l.a === id ? l.b : l.a), v }]; }).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)), list = (s: typeof all) => s.slice(0, 3).map((q) => `${q.who.replace(/ /g, "\u00a0")}\u00a0${gw(q.v)}`).join(", "); const out = all.filter((q) => q.v > 0), into = all.filter((q) => q.v < 0); return [out.length ? `To ${list(out)}` : "", into.length ? `From ${list(into)}` : ""].filter(Boolean); };
+  const trade = (id: string) => { const all = links.flatMap((l, i) => { if (!touches(l, id)) return []; const v = flow(i) * (l.a === id ? 1 : -1); return Math.abs(v) < 50 ? [] : [{ who: name(l.a === id ? l.b : l.a), v }]; }).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)), list = (s: typeof all) => s.slice(0, 3).map((q) => `${q.who.replace(/ /g, "\u00a0")}\u00a0${gw(q.v)}`).join(", "); const out = all.filter((q) => q.v > 0), into = all.filter((q) => q.v < 0); return [out.length ? `To ${list(out)}` : "", into.length ? `From ${list(into)}` : ""].filter(Boolean); };
   const tell = (on: On) => {
     if (!on) return null;
     if ("r" in on) {
@@ -210,7 +212,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li><i className="k-gives" />Sends out more</li>
         <li><i className="k-takes" />Takes in more</li>
         {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
-        <li>{dots("#F39A1F")}{story ? `${name(story)} to ${name(home)}` : "Largest exchange"}</li>
+        <li>{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
         {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
@@ -221,7 +223,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           <p><b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>Drag for any hour</em>}<span>Low {Math.round(Math.min(...demand) / 1000)}, high {Math.round(Math.max(...demand) / 1000)}. Scale from {lo / 1000} GW</span></p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={avg ? `The week's average: ${Math.round(using / 1000)} gigawatts in use` : `${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) stop(); }}
-            onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
+            onPointerDown={(e) => { swipe.down(e); drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current && swipe.along(e)) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
               {midnights.map((m) => <line key={m.i} x1={X(m.i)} x2={X(m.i)} y1="0" y2="100" className="d-day" />)}
               {levels.map((v) => <line key={v} x1="0" x2="1000" y1={level(v)} y2={level(v)} className="d-level" />)}

@@ -67,7 +67,8 @@ export const lead = (() => {
       return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < now[id]).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
     // the neighbor whose sending varied most, if the share rose and fell with it; and the largest of the others
     const less = was.filter((w) => w.share < taker.share * 100).length, more = was.length - less, ORD = ["", "second ", "third ", "fourth ", "fifth ", "sixth "];   // where this week's share stands among all of them
-    return { all, place: less <= more ? `${ORD[less] ?? `${less + 1}th `}lowest` : `${ORD[more] ?? `${more + 1}th `}highest`, before: was[was.length - 1], since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
+    const like = yard.this_week && yard.this_week.to === week.to.slice(0, 10) ? { share: yard.this_week.share, by: yard.this_week.by as Record<string, number> } : null;   // this week counted as the earlier years are
+    return { all, like, place: less <= more ? `${ORD[less] ?? `${less + 1}th `}lowest` : `${ORD[more] ?? `${more + 1}th `}highest`, before: was[was.length - 1], since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
   })() : null;
   return { taker, source, past };
 })();
@@ -79,7 +80,8 @@ const byWeek = (days: string[], v: number[]) => { const end = Date.parse(days[da
 export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, daily: r.freq === "D", late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.unit === "USD/MWh" ? byWeek(r.days, r.v as number[]) : r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late) || b.last.t.localeCompare(a.last.t));   // the newest first; a late price does not lead
 export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
-export const mover = board14.filter((r) => r.daily && r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && !r.late && r.week).sort((a, b) => Math.abs(b.week!.pct) - Math.abs(a.week!.pct))[0];
+const moves = board14.filter((r) => r.daily && r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && r.week).sort((a, b) => Number(a.late) - Number(b.late) || Math.abs(b.week!.pct) - Math.abs(a.week!.pct));
+export const mover = moves[0];   // if every one is late, the largest of the late ones: the sentence gives its date
 export const boardBuilt = board.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
 export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name.startsWith("Power, ") ? `${r.name.slice(7).replace("The ", "")} power` : r.name.replace(/^(?!California)./, (c) => c.toLowerCase()), t: r.last.t }));
@@ -122,4 +124,4 @@ export const pictures = {
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
 export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string }>;
-export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string } | null };
+export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string; hours: number } | null };

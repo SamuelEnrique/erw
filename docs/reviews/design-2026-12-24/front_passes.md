@@ -445,3 +445,34 @@ Not done: three passes of readers have asked for the first exchange to lose its 
 reason for the oil dates ("the newest published") is not printed because it is not so: the live set already held Henry Hub to 22 December.
 
 Before: `stills/p14_1440.jpg`, `stills/p14_390.jpg`. After: `stills/p15_1440.jpg`, `stills/p15_390.jpg`.
+
+## Pass 16 (sessions 43000)
+
+Readers' verdicts on pass 15. Graphics editor: "Yes. I would run it today and fix these in the next edition." Venture partner: yes; one new point, that the
+lead has no "so what". Designer: "nothing in matters of taste worth sending back", eight small faults. Impeccable review: 30 of 40.
+
+**The lead's comparison was checked and stands.** The review found that this week and the earlier years were read from opposite sides of California's Arizona
+ties: the map reads the operator first in the alphabet, the earlier years read California. To 2024 the two sides agree; from 2025 they do not (it is
+one of our known faults, `eia930_ciso_ties_disagree`). `yardstick_now.py` now counts this week the earlier years' way, from the archive's December
+parts: 19.4% against the page's 19%, 4.8 GW from the Southwest against 4.7, 1.2 from the Northwest either way. Still the third lowest. This also answers the
+editor's point about two clocks, since it counts Eastern days. Note 1 prints both, and the source line names the two clocks.
+
+What a reader sees:
+
+1. The import bars carry the Southwest's figure at the foot, so 2026's two numbers no longer touch.
+2. A price under the mouse shows one range at a time: its high and low become those of the 60 days, and the label says so.
+3. Every index entry carries its own date; note 6 no longer lists them. The week's demand line has its three labels at every width.
+4. The confession ends on the reason: the grid's operator "had that morning's demand and a weather forecast. Ours had neither."
+5. The day's chart has its names on one left edge, the study's key stands on its own line, and on a phone the character stands beside the confession.
+6. A region's note lists flows from 50 MW up, so the Northwest's add up on the page. Power's weekly move says "week on week".
+
+What was untrue or loose: "Every public hub and zone" (some grids are held or paused; now "the hubs and zones we may publish"); "famous days" (one is a calm
+spring day; now "real days"); the key's "Northwest to California", which was wrong in 38 of the 168 hours of Play (now "and").
+
+Faults in use: if every fuel price were late the page would have failed to draw (now it uses the largest late move, with its date). A finger scrolling over the
+week's line could leave the average (tried on an emulated phone: it stays). A click on an exchange that scrolls the page is no longer undone by the
+row that arrives under the mouse (mended from the code, not reproduced).
+
+Not done: the "so what". No file of the page shows what the Northwest's fall did to prices or gas use, and a sentence that implied a cause would be a guess.
+
+Before: `stills/p15_1440.jpg`, `stills/p15_390.jpg`. After: `stills/p16_1440.jpg`, `stills/p16_390.jpg`.
