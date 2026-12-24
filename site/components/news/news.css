@@ -522,3 +522,12 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .inside.by-two a .to { color: var(--ink); } .np .ledger .lit { color: var(--cardinal); font-weight: 600; }
 .np .co-card dl.facts dd .mark:first-child, .np .co-src .mark { margin-left: 0; }
 @media (max-width: 899px) { .np .ledger tr { border-top-color: var(--hair); } }
+/* ---- geothermal, after its fourth three readers: a profile on one pair of columns, contracts in a firmer line, a phone's drawing before its argument */
+.np .co-card .facts { display: grid; grid-template-columns: 82px minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px 14px; } .np .co-card .facts > [data-k="Founded"] { grid-column: 1; } .np .co-card .facts > [data-k="Place"] { grid-column: 2; } .np .co-card .facts > [data-k="People"] { grid-column: 3; } .np .co-card .facts > [data-k="Says"] { grid-column: 2 / -1; }
+.np .co-card .co-src { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 0 14px; margin-top: 8px; font-size: 13px; } .np .co-card h3 { padding-bottom: 7px; }
+.np .contracts .bar { border-width: 2px; }
+.np .cal .cal-bar { min-width: 7px; } .np .ledger .grp { display: none; }
+@media (max-width: 899px) {
+  .np .hero.first-drawn { display: flex; flex-direction: column; gap: 0; } .np .hero.first-drawn > div:first-child { display: contents; } .np .hero.first-drawn > [data-plate] { order: 1; margin-top: 26px; } .np .hero.first-drawn .sides { order: 2; }
+  .np .ledger .grp { display: block; border-top: 2px solid var(--ink); padding: 8px 0 2px; margin-top: 18px; } .np .ledger .grp th { font-family: var(--font-serif); font-size: 19px; font-weight: 640; } .np .ledger td[data-in] { display: none; } .np .ledger .grp + tr { border-top: 0; }
+}

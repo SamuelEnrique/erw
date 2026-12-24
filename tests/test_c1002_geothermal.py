@@ -12,7 +12,9 @@ MD = json.loads(read(AT / "next-generation-geothermal.json"))["md"]
 DATA = json.loads(read(AT / "next-generation-geothermal.data.json"))
 PAGES = {k: v for k, v in json.loads(read(AT / "next-generation-geothermal.pages.json")).items() if k != "about"}
 # figures no line of the thesis holds as they stand, each with how it is worked out
-WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": next(q["at_usd_7000_per_kw"] for q in DATA["unit_model"] if q["line"] == "operating cost"), "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042}
+WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": next(q["at_usd_7000_per_kw"] for q in DATA["unit_model"] if q["line"] == "operating cost"), "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042,
+          "38.8": (1445.8 - 1012.6) / (2130.2 - 1012.6), "8.1": (83.3 * 8.76 - 160) / 7000, "3.24": 340 / 105, "1,483": 340000 / 229.3,
+          "24": 24, "2004": next(q["year"] for q in DATA["additions_annual"] if q["year"] == 2004 and not q["added_nameplate_mw"])}  # the last is the short seller's claim, fact J3 of docs/state/c996/store/facts_checked.md
 # words about the page's own drawing or rows
 OWN = {"unknown.unit"}
 

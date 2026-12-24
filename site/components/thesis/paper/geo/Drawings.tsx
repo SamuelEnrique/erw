@@ -13,12 +13,12 @@ function wrap(s: string, n: number): string[] { const out: string[] = []; for (c
 
 /* ---- one company's part of the niche: three sums, each drawn the full width, his part in red */
 export function OneOf({ rows, name, rest, slim }: { slim?: boolean; name: string; rest: string; rows: { title: string; unit: string; all: number; one: number; runs?: number; says?: string }[] }) {
-  const [box, W] = useWidth<HTMLDivElement>(820), small = W < 620, h = slim ? 44 : small ? 54 : 76, line = h + (small ? 62 : 52);
+  const [box, W] = useWidth<HTMLDivElement>(820), small = W < 620, h = slim ? 44 : small ? 54 : 92, line = h + (small ? 62 : 52);
   const say = (v: number) => (v % 1 ? n1(v) : n0(v));
   return (
-    <div ref={box}><svg width={W} height={rows.length * line} role="img" aria-label={rows.map((r) => `${r.title}, ${r.unit}: ${name} ${say(r.one)} of ${say(r.all)}`).join("; ")}>
+    <div ref={box}><svg width={W} height={rows.length * line + 8} role="img" aria-label={rows.map((r) => `${r.title}, ${r.unit}: ${name} ${say(r.one)} of ${say(r.all)}`).join("; ")}>
       {rows.map((r, i) => { const y = i * line + (small ? 38 : 24), w = (W * r.one) / r.all; return <g key={r.title}>
-        <text x={0} y={i * line + 14} className="b" style={{ fontSize: 14 }}>{r.title}{r.runs && r.says ? <tspan style={{ fontWeight: 400 }}>{r.says}</tspan> : null}</text><text x={small ? 0 : W} y={i * line + (small ? 31 : 14)} textAnchor={small ? "start" : "end"} className="g">{r.unit.startsWith("USD") ? <>USD <tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> million</> : <><tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> {r.unit}</>}</text>
+        <text x={0} y={i * line + 14} className="b" style={{ fontSize: 14 }}>{r.title}</text>{r.runs && r.says ? <text x={0} y={y + h + 18} className="b">{r.says}</text> : null}<text x={small ? 0 : W} y={i * line + (small ? 31 : 14)} textAnchor={small ? "start" : "end"} className="g">{r.unit.startsWith("USD") ? <>USD <tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> million</> : <><tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> {r.unit}</>}</text>
         {r.runs ? <><rect x={0.8} y={y + 0.8} width={w - 2.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" /><rect x={0} y={y} width={(W * r.runs) / r.all} height={h} fill={INK} /></> : <rect x={0} y={y} width={w - 1} height={h} fill={RED} />}<rect x={w + 1} y={y} width={W - w - 1} height={h} fill={PALE} />
         <text x={12 + (r.runs ? (W * r.runs) / r.all : 0)} y={y + h / 2 + (small || slim ? 10 : 14)} className="n" style={{ fill: r.runs ? RED : "#fff", fontSize: small || slim ? 30 : 42, letterSpacing: "-0.04em" }}>{((100 * r.one) / r.all).toFixed(1)}%</text>
         <text x={w - 10} y={y + h - 11} textAnchor="end" style={{ fill: r.runs ? RED : "#fff" }}>{small && w < 200 ? "" : `${name} `}<tspan className="n">{say(r.one)}</tspan></text>
@@ -44,7 +44,8 @@ export function Lengths({ years, contracts, words }: { years: { year: number; v:
       <text x={0} y={y2 - 11} className="b" style={{ fontSize: small ? 13 : 15, fill: RED }}>{words.sold}</text><text x={total * S} y={y2 - 10} textAnchor="end" className="n" style={{ fontSize: small ? 17 : 24, fill: RED }}>{small ? "" : n0(total)}</text>
       {small ? <text x={W} y={y2 - 10} textAnchor="end" className="n" style={{ fontSize: 17, fill: RED }}>{n0(total)}</text> : null}
       {sold.map((c) => <g key={c.name}><rect x={c.x + 0.8} y={y2 + 0.8} width={c.v * S - 3} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" />{small ? null : <><text x={c.x + (c.v > 60 ? 0 : 0)} y={y2 + h + 18}>{wrap(c.name, Math.max(11, Math.floor((c.v * S) / 6.6))).map((l, i) => <tspan key={l} x={c.x} dy={i ? 15 : 0}>{l}</tspan>)}</text><text x={(c.x ? c.x : on * S) + 9} y={y2 + 27} className="n" style={{ fontSize: 17, fill: RED }}>{n0(c.v)}</text></>}</g>)}
-      <rect x={0} y={y2} width={on * S} height={h} fill={RED} />{small ? null : <text x={on * S + 9} y={y2 + h - 12}>{words.runs} <tspan className="n">{on}</tspan></text>}
+      <rect x={0} y={y2} width={on * S} height={h} fill={INK} />{small ? null : <text x={on * S + 9} y={y2 + h - 12}>{words.runs} <tspan className="n">{on}</tspan></text>}
+      {small ? sold.filter((c) => c.v * S > 44).map((c) => <text key={c.v} x={(c.x ? c.x : on * S) + 8} y={y2 + h / 2 + 6} className="n" style={{ fontSize: 16, fill: RED }}>{n0(c.v)}</text>) : null}
       {small ? sold.map((c, i) => <text key={c.name} x={0} y={y2 + h + 21 + i * 18}><tspan className="n">{n0(c.v)}</tspan>  {c.name}{i ? "" : `, ${on} of it running`}</text>) : null}
     </svg></div>
   );
@@ -76,7 +77,7 @@ export function Wells({ of, words }: { of: Well[]; words: { ground: string; feet
     return <div ref={box}><svg width={W} height={of.length * line + 22} role="img" aria-label={of.map((q) => `${q.who}, ${q.what}: ${n0(q.ft)} feet, ${q.basis}; ${q.temp}; ${q.days}`).join("; ")}>
       {[0, 5000, 10000, 15000, 20000].map((t) => <g key={t}>{of.map((q, i) => <line key={q.what} x1={t * S} x2={t * S} y1={24 + i * line + 31} y2={24 + i * line + 48} stroke={QUIET} />)}<text x={t * S} y={11} textAnchor={t === 0 ? "start" : t === top ? "end" : "middle"} className="n g">{n0(t)}</text></g>)}
       {of.map((q, i) => { const y = 24 + i * line; return <g key={q.what}><text x={0} y={y + 12} className="b" style={HALO}>{q.who}</text><text x={0} y={y + 28} style={HALO}>{q.what}</text>
-        <rect x={0} y={y + 35} width={q.ft * S} height={9} fill={q.hot > 500 ? RED : INK} />{q.plan ? <path d={`M${q.ft * S + STUB},${y + 35.6} H${q.ft * S + 1} M${q.ft * S + STUB},${y + 43.4} H${q.ft * S + 1}`} stroke={RED} strokeWidth="1.3" strokeDasharray="4 3" /> : null}<text x={0} y={y + 60} style={{ fontSize: 12, ...HALO }}><tspan className="n">{n0(q.ft)}</tspan> ft, {q.temp}{q.days ? `, ${q.days}` : ""}{q.plan ? `, ${words.on}` : ""}</text></g>; })}
+        <rect x={0} y={y + 35} width={q.ft * S} height={9} fill={INK} />{q.plan ? <path d={`M${q.ft * S + STUB},${y + 35.6} H${q.ft * S + 1} M${q.ft * S + STUB},${y + 43.4} H${q.ft * S + 1}`} stroke={INK} strokeWidth="1.3" strokeDasharray="4 3" /> : null}<text x={0} y={y + 60} style={{ fontSize: 12, ...HALO }}><tspan className="n">{n0(q.ft)}</tspan> ft{q.basis === "at most" ? " at most" : ""}, <tspan style={q.hot > 500 ? { fill: RED, fontWeight: 600 } : undefined}>{q.temp}</tspan>{q.days ? `, ${q.days}` : ""}{q.plan ? `, ${words.on}` : ""}</text></g>; })}
     </svg></div>;
   }
   const L = 122, T = 74, D = 540, H = D, S = (D - T - 40) / top, slot = (W - L) / of.length, Y = (v: number) => T + v * S;
@@ -86,8 +87,8 @@ export function Wells({ of, words }: { of: Well[]; words: { ground: string; feet
       <rect x={L} y={T} width={W - L} height={3} fill={INK} /><text x={0} y={T + 5} className="b">{words.ground}</text><text x={L - 10} y={Y(5000) + 20} textAnchor="end" className="g">{words.feet}</text>
       {of.map((q, i) => { const x = L + slot * i + 16, hot = q.hot > 500, target = /target/.test(q.temp), at = Y(q.ft), y = target ? at + 96 : at; return <g key={q.what}>
         <text x={x - 6} y={18} className="b">{q.who}</text>{wrap(q.what, Math.floor((slot - 14) / 6.2)).map((l, m) => <text key={l} x={x - 6} y={35 + m * 15} style={{ fontSize: 12.5 }}>{l}</text>)}
-        <rect x={x} y={T} width={12} height={at - T} data-ft={q.ft} fill={hot ? RED : INK} />
-        {q.plan ? <path d={`M${x + 0.8},${at + 1} V${at + STUB + 14} M${x + 11.2},${at + 1} V${at + STUB + 14}`} stroke={RED} strokeWidth="1.6" strokeDasharray="5 4" /> : null}
+        <rect x={x} y={T} width={12} height={at - T} data-ft={q.ft} fill={INK} />
+        {q.plan ? <path d={`M${x + 0.8},${at + 1} V${at + STUB + 14} M${x + 11.2},${at + 1} V${at + STUB + 14}`} stroke={INK} strokeWidth="1.6" strokeDasharray="5 4" /> : null}
         {q.hot ? <text x={x + 22} y={y - (target ? 38 : 20)} className="n" style={{ fontSize: 26, fill: hot ? RED : INK, ...HALO }}>{q.temp.split(" ")[0]}</text> : null}{target || !q.hot ? wrap(q.hot ? "is the target" : q.temp, 14).map((l, m, all) => <text key={l} x={x + 22} y={y - 21 - (all.length - 1 - m) * 15} style={HALO}>{l}</text>) : null}
         <text x={x + 22} y={at - 3} style={HALO}><tspan className="n">{n0(q.ft)}</tspan> ft {q.basis}</text>{q.days ? wrap(q.plan ? `${q.days}, ${words.on}` : q.days, 15).map((l, m) => <text key={l} x={x + 22} y={at + 14 + m * 15} style={HALO}>{l}</text>) : null}</g>; })}
     </svg></div>
@@ -117,9 +118,9 @@ export function Money({ parts, loan, words }: { parts: { name: string; v: number
     <div ref={box}><svg width={W} height={y2 + h + 28} role="img" aria-label={`USD million. ${words.raised} ${n1(all)}: ${parts.map((p) => `${p.name} ${n1(p.v)}`).join(", ")}. ${words.loan}: up to ${n0(loan.v)}, ${words.loanNote}.`}>
       <text x={0} y={16} className="b" style={{ fontSize: small ? 13 : 15 }}>{words.raised}</text><text x={all * S} y={17} textAnchor="end" className="n" style={{ fontSize: small ? 16 : 24 }}>{small ? "" : n1(all)}</text>{small ? <text x={W} y={17} textAnchor="end" className="n" style={{ fontSize: 16 }}>{n1(all)}</text> : null}
       {cut.map((p) => <rect key={p.name} x={p.x} y={26} width={Math.max(1.5, p.v * S - 1.5)} height={h} fill={col[p.c]} />)}
-      {small ? cut.map((p, i) => <g key={p.name}><rect x={0} y={26 + h + 12 + i * 20} width={11} height={11} fill={col[p.c]} /><text x={18} y={26 + h + 22 + i * 20}>{p.name}</text><text x={W} y={26 + h + 22 + i * 20} textAnchor="end" className="n">{n1(p.v)}</text></g>)
+      {small ? cut.map((p, i) => <g key={p.name}><text x={0} y={26 + h + 22 + i * 20} style={{ fill: p.c === "red" ? RED : INK }}>{p.name}</text><text x={W} y={26 + h + 22 + i * 20} textAnchor="end" className="n">{n1(p.v)}</text></g>)
         : cut.map((p) => (p.v * S > 70 ? <g key={p.name}><text x={p.x} y={26 + h + 19} className="b" style={{ fill: p.c === "red" ? RED : INK }}>{p.name}</text><text x={p.x} y={26 + h + 36} className="n">{n1(p.v)}</text></g> : <text key={p.name} x={p.x + (p.v * S) / 2 + 3} y={17} textAnchor="end">{p.name} <tspan className="n">{n1(p.v)}</tspan></text>))}
-      <rect x={0.8} y={y2 + 0.8} width={loan.v * S - 1.6} height={h - 1.6} fill="#fff" stroke={INK} strokeWidth="1.6" strokeDasharray="6 4" /><text x={small ? 0 : 14} y={small ? y2 - 9 : y2 + 36} className="b" style={{ fontSize: small ? 13 : 15 }}>{small ? words.loanShort : words.loan}</text><text x={14} y={y2 + (small ? 33 : 57)}>{words.loanNote}</text><text x={small ? W : W - 12} y={small ? y2 - 9 : y2 + 50} textAnchor="end" className="n" style={{ fontSize: small ? 16 : 24 }}><tspan style={{ fontSize: 13 }}>up to </tspan>{n0(loan.v)}</text>
+      <rect x={0.8} y={y2 + 0.8} width={loan.v * S - 1.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" strokeDasharray="6 4" /><text x={small ? 0 : 14} y={small ? y2 - 9 : y2 + 36} className="b" style={{ fontSize: small ? 13 : 15 }}>{small ? words.loanShort : words.loan}</text><text x={14} y={y2 + (small ? 33 : 57)}>{words.loanNote}</text><text x={small ? W : W - 12} y={small ? y2 - 9 : y2 + 50} textAnchor="end" className="n" style={{ fontSize: small ? 16 : 24 }}><tspan style={{ fontSize: 13 }}>up to </tspan>{n0(loan.v)}</text>
     </svg></div>
   );
 }
@@ -155,37 +156,37 @@ export function Shares({ of, word }: { word: string; of: { name: string; when: s
 }
 
 /* ---- the flow tests, one after another: as wide as they lasted, as high as they flowed, on one scale */
-export function Flows({ of, line, words }: { of: { who: string; when: string; days: number; at: number; peak?: number; say: string; c: string; upto?: boolean }[]; line: [number, string]; words: { peak: string; days: string } }) {
+export function Flows({ of, line, words }: { of: { who: string; when: string; days: number; at: number; peak?: number; say: string; c: string; upto?: boolean }[]; line: [number, string]; words: { peak: string; days: string; lineShort: string } }) {
   const [box, W] = useWidth<HTMLDivElement>(1240), small = W < 700, gap = small ? 0 : 56, S = small ? (W - 4) / 40 : (W - 2 * gap - 4) / of.reduce((a, q) => a + q.days, 0), K = small ? 1.15 : 2.35, top = 126;
   const Test = ({ q, x, y }: { q: (typeof of)[number]; x: number; y: number }) => { const w = q.days * S, h = q.at * K, red = q.c === "red", c = red ? RED : INK, line4 = 34, inside = h > 90; return <g>
     <rect x={x + (q.upto ? 0.8 : 0)} y={y - h + (q.upto ? 0.8 : 0)} width={w - (q.upto ? 1.6 : 0)} height={h} fill={q.upto ? "#fff" : c} stroke={q.upto ? c : undefined} strokeWidth="1.6" />{q.peak ? <><rect x={x} y={y - q.peak * K} width={S} height={(q.peak - q.at) * K} fill={c} /><text x={x + S + 8} y={y - q.peak * K + 13}>{words.peak}</text></> : null}
     <text x={inside ? x + 14 : x} y={inside ? y - h + (small ? 34 : 48) : y - h - 26} className="n" style={{ fontSize: small ? 28 : 40, letterSpacing: "-0.04em", fill: inside ? (q.upto ? c : "#fff") : c, ...(inside ? {} : HALO) }}>{q.at}</text><text x={inside ? x + 14 : x} y={inside ? y - h + (small ? 52 : 70) : y - h - 8} style={{ fill: inside && !q.upto ? "#fff" : INK, ...(inside ? {} : HALO) }}>{q.say}</text>
     <text x={x + w - 8} y={y - 13} textAnchor="end" className="n" style={{ fill: q.upto ? c : "#fff", fontSize: 14 }}>{q.days} {words.days}</text><text x={x} y={y + 19} className="b">{q.who}</text><text x={x} y={y + line4 + 3} className="g">{q.when}</text></g>; };
   const label = of.map((q) => `${q.who}, ${q.when}: ${q.days} days, ${q.say}`).join("; ");
-  if (small) { let y = 0; return <div ref={box}><svg width={W} height={of.reduce((a, q) => a + Math.max(q.peak ?? 0, q.at + (q.at * K > 90 ? 4 : 44)) * K + 62, 0)} role="img" aria-label={label}>{of.map((q) => { y += Math.max(q.peak ?? 0, q.at + (q.at * K > 90 ? 4 : 44)) * K + 62; return <Test key={q.who} q={q} x={0} y={y - 52} />; })}</svg><p className="note">{line[1]}.</p></div>; }
+  if (small) { let y = 0; return <div ref={box}><svg width={W} height={of.reduce((a, q) => a + Math.max(q.peak ?? 0, q.at + (q.at * K > 90 ? 4 : 44)) * K + 62, 0)} role="img" aria-label={label}>{of.map((q) => { y += Math.max(q.peak ?? 0, q.at + (q.at * K > 90 ? 4 : 44)) * K + 62; return <Test key={q.who} q={q} x={0} y={y - 52} />; })}</svg><p className="note">{words.lineShort}</p></div>; }
   const G = 24 + top * K; let x = 0;
   return <div ref={box}><svg width={W} height={G + 46} role="img" aria-label={`${label}. ${line[1]}`}>{of.map((q) => { const at = x; x += q.days * S + gap; return <Test key={q.who} q={q} x={at} y={G} />; })}<line x1={0} x2={of[0].days * S + gap + of[1].days * S + gap - 12} y1={G - line[0] * K} y2={G - line[0] * K} stroke={INK} strokeDasharray="5 4" /><text x={0} y={G - line[0] * K - 9}>{line[1]}</text><line x1={0} x2={W} y1={G + 0.5} y2={G + 0.5} stroke={INK} /></svg></div>;
 }
 
 /* ---- one kilowatt: a year's revenue cut in two, and what is left as a share of the cost, against the price of the one loan */
 export function OneKw({ sale, run, credit, cases, words }: { sale: number; run: number; credit: number; cases: { name: string; cost: number; at: number[]; c: string }[]; words: { in: string; parts: string[]; bars: string[] } }) {
-  const [box, W] = useWidth<HTMLDivElement>(1240), small = W < 700, S = (W - 2) / (sale + credit), h = small ? 48 : 64, top = 18, line = small ? 44 : 30, two = small ? 1 : 2, gap = 56, cw = (W - gap * (two - 1)) / two, K = (cw - (small ? 58 : 268)) / top, L = small ? 0 : 210, Y = h + (small ? 104 : 86), H1 = 38 + cases[0].at.length * line + 12;
+  const [box, W] = useWidth<HTMLDivElement>(1240), small = W < 700, S = (W - 2) / (sale + credit), h = small ? 48 : 64, top = 18, line = small ? 44 : 30, two = small ? 1 : 2, gap = 40, cw = (W - gap * (two - 1)) / two, K = (cw - (small ? 58 : 268)) / top, L = small ? 0 : 210, Y = h + (small ? 104 : 86), H1 = 38 + cases[0].at.length * line + 12;
   return (
     <div ref={box}><svg width={W} height={Y + (small ? 2 * H1 : H1) + 4} role="img" aria-label={`USD a year for one kilowatt: ${words.in} ${n0(sale)}, ${words.parts[0]} ${run}, ${words.parts[1]} ${sale - run}, ${words.parts[2]} ${credit}. ${cases.map((q) => `${q.name}: ${q.at.map((v, i) => `${words.bars[i]} ${v.toFixed(1)}%`).join(", ")}`).join("; ")}.`}>
       <text x={0} y={14} className="b">{words.in} <tspan className="n">{n0(sale)}</tspan></text>
       <rect x={0} y={24} width={run * S - 1} height={h} fill={PALE} /><rect x={run * S} y={24} width={(sale - run) * S} height={h} fill={RED} /><rect x={sale * S + 2} y={24.8} width={credit * S - 2} height={h - 1.6} fill="#fff" stroke={INK} strokeWidth="1.6" />
       <text x={10} y={24 + h / 2 + 7} className="n" style={{ fontSize: small ? 17 : 22 }}>{run}</text><text x={run * S + 12} y={24 + h / 2 + (small ? 8 : 12)} className="n" style={{ fontSize: small ? 24 : 34, fill: "#fff", letterSpacing: "-0.03em" }}>{sale - run}</text><text x={sale * S + 12} y={24 + h / 2 + 7} className="n" style={{ fontSize: small ? 17 : 22 }}>{credit}</text>
-      <text x={0} y={24 + h + 18}>{words.parts[0]}</text><text x={run * S} y={24 + h + 18} className="b" style={{ fill: RED }}>{small ? "" : words.parts[1]}</text>{small ? <><text x={run * S + 12} y={24 + h + 18} className="b" style={{ fill: RED }}>{words.parts[1]}</text><text x={W} y={24 + h + 36} textAnchor="end">{words.parts[2]}</text></> : <text x={sale * S + 2} y={24 + h + 18}>{words.parts[2]}</text>}
+      <text x={0} y={24 + h + 18}>{words.parts[0]}</text><text x={run * S} y={24 + h + 18} className="b" style={{ fill: RED }}>{small ? "" : words.parts[1]}</text>{small ? <><text x={run * S + 12} y={24 + h + 18} className="b" style={{ fill: RED }}>{words.parts[1]}</text><text x={W} y={24 + h + 18} textAnchor="end">{words.parts[2]}</text></> : <text x={sale * S + 2} y={24 + h + 18}>{words.parts[2]}</text>}
       {cases.map((q, i) => { const x = small ? 0 : i * (cw + gap), y = Y + (small ? i * H1 : 0); return <g key={q.name}><line x1={x} x2={x + cw} y1={y} y2={y} stroke={INK} /><text x={x} y={y + 21} className="b" style={{ fontSize: 14 }}>{q.name}</text>
         {q.at.map((v, k) => { const yy = y + 30 + k * line, by = yy + (small ? 19 : 3); return <g key={k}><text x={x} y={yy + (small ? 14 : 18)} style={HALO}>{words.bars[k]}</text><rect x={x + L + (k ? 0.8 : 0)} y={by + (k ? 0.8 : 0)} width={v * K - (k ? 1.6 : 0)} height={small ? 14 : 20} fill={k ? "#fff" : q.c === "red" ? RED : INK} stroke={k ? (q.c === "red" ? RED : INK) : undefined} strokeWidth="1.6" /><text x={x + L + v * K + 8} y={by + (small ? 13 : 16)} className="n" style={{ fontSize: k ? 15 : 19, fill: q.c === "red" ? RED : INK }}>{v.toFixed(1)}%</text></g>; })}</g>; })}
     </svg></div>
   );
 }
 
-/* ---- the whole company at each price: private prices outlined, the market's filled */
+/* ---- the whole company at each price: private prices in black, the market's in red */
 export function Values({ of }: { of: { name: string; when: string; v: number; listed: boolean }[] }) {
   const top = Math.max(...of.map((q) => q.v));
-  return <div data-scale="value" className="values">{of.map((q) => <div key={q.name}><p><b>{q.name}</b><span className="note">{q.when}</span></p><div className="track"><div className="bar" data-c={q.listed ? "cardinal" : "open"} data-bar={q.v} style={{ width: `${(100 * q.v) / top}%`, height: 24 }} /></div><p className="fig">{n1(q.v)}</p></div>)}</div>;
+  return <div data-scale="value" className="values">{of.map((q) => <div key={q.name}><p><b>{q.name}</b><span className="note">{q.when}</span></p><div className="track"><div className="bar" data-c={q.listed ? "cardinal" : "ink"} data-bar={q.v} style={{ width: `${(100 * q.v) / top}%`, height: 24 }} /></div><p className="fig">{n1(q.v)}</p></div>)}</div>;
 }
 
 /* ---- one company's money, layer over layer */

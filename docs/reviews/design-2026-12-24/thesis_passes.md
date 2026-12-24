@@ -143,6 +143,33 @@ line on the first page says what the record shows so far; "on a page we could op
 all of one mould; the phone has the figures under the squares, the laboratory's line and every share sale; Calpine's sale, whose price was not
 read, is out of the table of exits.
 
+## The geothermal thesis, pass 4
+
+Scores: venture partner 7.5 of 10 ("the best short map of this niche I have been handed"); design director 8.3 at the desk and 7.6 on a
+phone, who measured ninety marks against their printed numbers and found none wrong; machine-made reader 7.5 (`readers/g4_*.md`). Stills
+before: `stills/geothermal/pass4-*.jpg`; after: `pass5-*.jpg`.
+
+The three worst, and what was done:
+
+1. **Red and black changed sides inside a page.** What runs is black on every page. Fervo is red everywhere in the capital, its federal loan
+   included. The wells are all black, and only a figure above 500 degrees is red. Private prices are black in both drawings of the exit.
+2. **The first page buried its own headline.** The 36 MW that run are named under their strip, the bars are taller, and one line says what
+   the colors mean. On a phone the drawing comes before the three beliefs.
+3. **Two headlines said more than their drawings.** "Fourteen companies are at a Series A or before, and four name a customer" is now "Of
+   fourteen companies with no round past a Series A, three name a customer or a partner": a pilot in Oman is a place and not a name. The 9%
+   says that it holds if the cost stays at USD 7,000, and gives the 8.1% of the blocks that do cost that.
+
+Also mended: what the short seller claims (the pilot losing 24 degrees a year) stands on the first page and under the beliefs as a claim, with
+who made it and what they hold; it comes from two facts the c996 chain had read twice. The low share price has its date beside the report's.
+Zanskar's 100 MW are said to await Nevada's commission wherever they are counted. Eavor's plant in Germany is on the wells' page. The claim that
+Texas has no old plant, which no drawing showed, is gone. One wording for our own sums. The years with no new plant are named. Quaise's
+"as early as 2030" has a row of its own. The profiles stand on one pair of columns with their sources named; the phone's table of 33 has a
+heading for each place in the chain. Seven labels a phone had lost are back.
+
+Left: the beliefs' cells are the thesis's own words ("commercial rates", "37.0%" without "at least"), noted for the c996 chain; the partner would
+like a line that says where the first dollar goes, and the thesis recommends nothing on purpose; the source numbers run to 339 for 144
+sources, which is for Samuel.
+
 ## The landing page, pass 1
 
 Stills read: `stills/landing/pass1.jpg`. Scores: venture partner 7 of 10; design director 7.4 at the desk and 7.2 on a phone;
