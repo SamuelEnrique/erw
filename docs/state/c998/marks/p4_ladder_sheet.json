@@ -1,0 +1,347 @@
+{
+ "part": "p4_ladder",
+ "rungs": [
+  "runs at a datacenter",
+  "runs elsewhere",
+  "sold, not yet running",
+  "reserved or intended",
+  "prototype or test",
+  "plan"
+ ],
+ "cells": [
+  {
+   "id": "L3.rung",
+   "claim": "Boom Supersonic: how far it has got: sold, not yet running. Crusoe ordered 29 turbines in December 2025; the first deliveries are aimed at mid-2027 and only a first turbine core is built. The press of autumn 2026 says Crusoe is no longer the first customer; Boom's own pages do not say so.",
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "said": "Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers.",
+   "as_of": "2025-12-09"
+  },
+  {
+   "id": "L3.customer",
+   "claim": "Boom Supersonic: customers its pages name: Crusoe",
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "said": "Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers."
+  },
+  {
+   "id": "L12.rung",
+   "claim": "Branch Energy: how far it has got: sold, not yet running. The page tells how its batteries are placed at shops and hotels and what the host is promised; it gives no site and no count of batteries. It says neither that any runs nor that none does, so the lower rung is taken.",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... The company is now expanding its services from Texas to Illinois, among other markets.",
+   "as_of": "2026-09-15"
+  },
+  {
+   "id": "L4.rung",
+   "claim": "Critical Energy: how far it has got: prototype or test. A test unit has made over 50 kW; the page names no order and no site for the units on offer.",
+   "url": "https://criticalenergy.com/what-were-building/",
+   "said": "Our first demo system has already generated over 50 kW in testing.",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L7.rung",
+   "claim": "Parallax: how far it has got: plan. The page tells of a first prototype it aimed to have turning by the end of 2026, and of units for early customers in 2028; it does not say that any has turned.",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028.",
+   "as_of": "2026-09-24"
+  },
+  {
+   "id": "L29.rung",
+   "claim": "GridCARE: how far it has got: prototype or test. A joint project with a utility validated its model and found capacity; no page read says that the first 80 MW reached a datacenter. A finished project with a utility could also be read as use elsewhere; the page calls it a validation, so the lower rung is taken.",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market – unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026.",
+   "as_of": "2026-05-15"
+  },
+  {
+   "id": "L29.customer",
+   "claim": "GridCARE: customers its pages name: Portland General Electric",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market – unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026."
+  },
+  {
+   "id": "L17.rung",
+   "claim": "Heron Power: how far it has got: reserved or intended. Both agreements reserve a share of a factory's output; deliveries to Intersect are planned from 2028.",
+   "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
+   "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement.",
+   "as_of": "2026-11-12"
+  },
+  {
+   "id": "L17.customer",
+   "claim": "Heron Power: customers its pages name: Vantage Data Centers; Intersect",
+   "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
+   "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement."
+  },
+  {
+   "id": "L30.rung",
+   "claim": "Mavria: how far it has got: plan. Its first unit, a demonstration, is still being built; the page tells of none that runs and names no customer.",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain 01 is being built in Houston now. ... Terrain 01 is the first physical demonstration of Mavria’s approach to industrializing data center infrastructure.",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L18.rung",
+   "claim": "Peak Energy: how far it has got: runs elsewhere. Its batteries have run on the grid since August 2025; at a datacenter it plans a pilot. Commercial deliveries begin in 2027.",
+   "url": "https://peakenergy.com/",
+   "said": "Peak has already deployed in partnership with nine of the largest IPPs and utilities in the United States, with grid operation for over 15 months.",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L18.customer",
+   "claim": "Peak Energy: customers its pages name: RWE Americas",
+   "url": "https://peakenergy.com/",
+   "said": "Peak has already deployed in partnership with nine of the largest IPPs and utilities in the United States, with grid operation for over 15 months."
+  },
+  {
+   "id": "L8.rung",
+   "claim": "Reverion: how far it has got: runs elsewhere. Seven plants run at customers' sites; no page read names a site or calls one a datacenter.",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Seven power plants are already in regular operation at customer sites.",
+   "as_of": "2026-09-29"
+  },
+  {
+   "id": "L24.rung",
+   "claim": "Aston Power: how far it has got: plan. The page tells of a pipeline and of first campuses planned; it names no customer and no campus in service.",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "A development pipeline representing 2 gigawatts of power, with initial campuses in Arizona, Texas, and New Mexico.",
+   "as_of": "2026-06-16"
+  },
+  {
+   "id": "L33.rung",
+   "claim": "ThinkLabs AI: how far it has got: sold, not yet running. It names a utility among its first customers; the one use told in detail is a first phase of screening for another utility. A first phase could also be called a test and a named customer a sale; no page says that the software is in daily use.",
+   "url": "https://thinklabs.ai/about",
+   "said": "with Southern California Edison among our first customers",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L33.customer",
+   "claim": "ThinkLabs AI: customers its pages name: Southern California Edison; Duquesne Light Company",
+   "url": "https://thinklabs.ai/about",
+   "said": "with Southern California Edison among our first customers"
+  },
+  {
+   "id": "L10.rung",
+   "claim": "VoltaGrid: how far it has got: sold, not yet running. It has a large order book and plants under construction, but no page read says that one of its plants runs a datacenter. Its site speaks of an existing fleet and names no place for it, so the lower rung is taken.",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "said": "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030",
+   "as_of": "2026-05-11"
+  },
+  {
+   "id": "L10.customer",
+   "claim": "VoltaGrid: customers its pages name: Oracle; Vantage Data Centers",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "said": "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030"
+  },
+  {
+   "id": "L23.rung",
+   "claim": "AGent Energy: how far it has got: runs elsewhere. It says it already dispatches generators in three power markets; it gives no site, no megawatts and no datacenter.",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "AGent is already dispatching in three of the largest wholesale markets in North America",
+   "as_of": "2026-08-13"
+  },
+  {
+   "id": "L11.rung",
+   "claim": "Antora Energy: how far it has got: runs elsewhere. Its 5 GWh system in South Dakota delivers energy to a biofuel plant. The page also tells of signed agreements with the largest datacenter owners and names none of them.",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. Antora is now scaling that proven approach, with a growing pipeline of signed agreements with hyperscalers and industrial leaders.",
+   "as_of": "2026-07-30"
+  },
+  {
+   "id": "L11.customer",
+   "claim": "Antora Energy: customers its pages name: POET; Pratt Energy (from 2027)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. Antora is now scaling that proven approach, with a growing pipeline of signed agreements with hyperscalers and industrial leaders."
+  },
+  {
+   "id": "L13.rung",
+   "claim": "Critical Loop: how far it has got: runs elsewhere. It kept a manufacturer's plant running for eight months; its 25 MW site, a manufacturer's too, is not yet due. No datacenter is named.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "keeping Cover's manufacturing facility fully operational for eight months during a utility outage",
+   "as_of": "2026-04-13"
+  },
+  {
+   "id": "L13.customer",
+   "claim": "Critical Loop: customers its pages name: SRG COMMERCIAL; San Diego International Airport; Cover; Terawatt Infrastructure",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "keeping Cover's manufacturing facility fully operational for eight months during a utility outage"
+  },
+  {
+   "id": "L26.rung",
+   "claim": "Crusoe: how far it has got: runs at a datacenter. It runs datacenters of its own building. The 1 GW is datacenter capacity, not power it makes at the site.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "6GW+ of gross contracted capacity across data centers and cloud, including 1 GW of gross capacity delivered and operational today.",
+   "as_of": "2026-09-17"
+  },
+  {
+   "id": "L26.customer",
+   "claim": "Crusoe: customers its pages name: Cognition; Figure; Perplexity",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "6GW+ of gross contracted capacity across data centers and cloud, including 1 GW of gross capacity delivered and operational today."
+  },
+  {
+   "id": "L16.rung",
+   "claim": "Form Energy: how far it has got: sold, not yet running. Its first commercial pilot, for a Minnesota utility, was being delivered in March 2026 and no page read says that it runs. What Crusoe holds is reserved volume, a rung lower.",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Crusoe has secured reserved volume, pricing, and delivery terms ... commenced delivery of its first commercial pilot system in Minnesota, with the full project expected to come online in 2026. The company has over 75 GWh of commercial projects under agreement",
+   "as_of": "2026-03-24"
+  },
+  {
+   "id": "L16.customer",
+   "claim": "Form Energy: customers its pages name: Great River Energy; Crusoe (reserved)",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Crusoe has secured reserved volume, pricing, and delivery terms ... commenced delivery of its first commercial pilot system in Minnesota, with the full project expected to come online in 2026. The company has over 75 GWh of commercial projects under agreement"
+  },
+  {
+   "id": "L14.rung",
+   "claim": "DG Matrix: how far it has got: prototype or test. It showed its unit and finished a year of tests with NVIDIA; the page speaks of a commercial launch and names no order and no site.",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+   "said": "from prototype through the commercial launch of its Interport products, and has completed a yearlong program testing energy storage solutions for smoothing rapid changes in AI workload power demand in collaboration with NVIDIA",
+   "as_of": "2026-10-13"
+  },
+  {
+   "id": "L27.rung",
+   "claim": "Emerald AI: how far it has got: runs at a datacenter. After five demonstrations it says its software is in commercial use at a whole datacenter in California, which it does not name. The rack in Iceland and the other demonstrations were tests.",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "With its demonstration phase complete, the company has entered commercial scaling, deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain.",
+   "as_of": "2026-08-25"
+  },
+  {
+   "id": "L9.rung",
+   "claim": "Teragen Energy: how far it has got: prototype or test. It has prototypes; its first paid pilot projects are still ahead.",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects.",
+   "as_of": "2026-08-26"
+  },
+  {
+   "id": "L15.rung",
+   "claim": "Equiptra: how far it has got: sold, not yet running. It says it has closed sales of transformers and breakers; it does not say whose, or that any of the machines is in service.",
+   "url": "https://www.equiptra.com/",
+   "said": "$100M+ in transactions closed in the last 18 months",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L28.rung",
+   "claim": "Giga Energy: how far it has got: sold, not yet running. Its AI datacenter in Texas is leased for ten years and due in spring 2027. Its fact page counts 258 MW of sites operational and does not say of what kind, so the lower rung is taken.",
+   "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
+   "said": "today announced a $1 billion lease agreement with an undisclosed U.S.-based AI cloud provider. ... The data center campus will be ready for service in spring 2027.",
+   "as_of": "2026-11-17"
+  },
+  {
+   "id": "L5.rung",
+   "claim": "Mainspring Energy: how far it has got: runs at a datacenter. Its co-founder says the first project with EdgeConneX, a datacenter operator, is operational; no page gives its place or its megawatts. The larger sale, to the utility AEP, is for delivery from 2027.",
+   "url": "https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users",
+   "said": "\"We have our first project with [data center operator] EdgeConneX that's operational, and we're looking at powering more data centers this year.\"",
+   "as_of": "2026-04-02"
+  },
+  {
+   "id": "L5.customer",
+   "claim": "Mainspring Energy: customers its pages name: EdgeConneX; American Electric Power",
+   "url": "https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users",
+   "said": "\"We have our first project with [data center operator] EdgeConneX that's operational, and we're looking at powering more data centers this year.\""
+  },
+  {
+   "id": "L6.rung",
+   "claim": "Mechademy: how far it has got: runs elsewhere. Teams at gas, oil and power plants use its software; the page names no datacenter.",
+   "url": "https://www.mechademy.com/",
+   "said": "Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L1.rung",
+   "claim": "Amphiform: how far it has got: plan. The company is still building its laboratory; the page tells of no unit, no test and no customer.",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Amphiform is currently building its research lab in Oxford",
+   "as_of": "2026-05-14"
+  },
+  {
+   "id": "L34.rung",
+   "claim": "Verse: how far it has got: runs elsewhere. Large companies use its software to manage their energy contracts; its service for datacenters was launched with the round of June 2026 and no site is named.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Its platform, Aria, is already used by Fortune 500 companies to manage complex energy portfolios.",
+   "as_of": "2026-06-18"
+  },
+  {
+   "id": "L31.rung",
+   "claim": "Paces: how far it has got: runs elsewhere. Developers of power plants and datacenters use it to look for sites; the users it names develop power, not datacenters.",
+   "url": "https://www.paces.com/",
+   "said": "Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects.",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L31.customer",
+   "claim": "Paces: customers its pages name: Qcells; Demeter Land Development; onCORE Origination",
+   "url": "https://www.paces.com/",
+   "said": "Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects."
+  },
+  {
+   "id": "L19.rung",
+   "claim": "Redwood Materials: how far it has got: runs at a datacenter. Its batteries and solar feed Crusoe's modular datacenters, with seven months of record.",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months, exceeding our reliability targets and building a foundation of trust between our teams. The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers.",
+   "as_of": "2026-03"
+  },
+  {
+   "id": "L19.customer",
+   "claim": "Redwood Materials: customers its pages name: Crusoe",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months, exceeding our reliability targets and building a foundation of trust between our teams. The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers."
+  },
+  {
+   "id": "L32.rung",
+   "claim": "Rune: how far it has got: sold, not yet running. Its page counts contracted power and hours its machines have run, and says neither where they run, nor for whom, nor that they stand at a solar plant, so the lower rung is taken.",
+   "url": "https://www.rune.energy/",
+   "said": "Contracted power 80 MW+ 1 GW+ coming soon. Fleet operating hours 40,000+ Across three continents.",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L25.rung",
+   "claim": "Cardinal Data Power: how far it has got: reserved or intended. It holds a letter of intent for its first campus, which it lists itself among the things it may fail to turn into a lease.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "said": "the Company has entered into a letter of intent for a 750 MW Phase I data center campus. ... CDP’s ability to convert the letter of intent to a binding definitive lease with similar terms",
+   "as_of": "2026-07-21"
+  },
+  {
+   "id": "L22.rung",
+   "claim": "ZincFive: how far it has got: runs at a datacenter. Its filing says its batteries are deployed at datacenters, among other places. They are backup, not the site's own supply. A datacenter owner in Virginia sues over fires it lays to them [S28], which the firm disputes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "are deployed across a variety of operating environments, including data centers, industrial facilities and outdoor installations",
+   "as_of": "2026-12-08"
+  },
+  {
+   "id": "L22.customer",
+   "claim": "ZincFive: customers its pages name: Vertiv; ABB; Corscale",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "are deployed across a variety of operating environments, including data centers, industrial facilities and outdoor installations"
+  },
+  {
+   "id": "L20.rung",
+   "claim": "Skeleton Technologies: how far it has got: sold, not yet running. Its chief executive says its products are being delivered to AI datacenter customers in Europe and Asia; no page read says that one runs, and none names a customer.",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "our solutions are being delivered to AI data center customers in Europe and Asia, as well",
+   "as_of": "2026-05-07"
+  },
+  {
+   "id": "L21.rung",
+   "claim": "Torus: how far it has got: runs at a datacenter. Its founder says thousands of AI chips already run in its datacenter units for its first customers; the page gives no site and no megawatts.",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running.",
+   "as_of": "2026-11-11"
+  },
+  {
+   "id": "L21.customer",
+   "claim": "Torus: customers its pages name: Hydra Host",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running."
+  },
+  {
+   "id": "L2.rung",
+   "claim": "Arbor Energy: how far it has got: reserved or intended. An investor's page repeats a headline on an order of up to 5 GW. An order would be a sale, but the page says 'up to', no page of either company could be read, and nothing says what binds the buyer, so the lower rung is taken.",
+   "url": "https://www.voyagervc.com/portfolio",
+   "said": "Arbor's rocket-derived Halcyon turbines secured a multibillion-dollar order from GridMarket to supply up to 5 gigawatts of power for data centers",
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "L2.customer",
+   "claim": "Arbor Energy: customers its pages name: GridMarket",
+   "url": "https://www.voyagervc.com/portfolio",
+   "said": "Arbor's rocket-derived Halcyon turbines secured a multibillion-dollar order from GridMarket to supply up to 5 gigawatts of power for data centers"
+  }
+ ]
+}

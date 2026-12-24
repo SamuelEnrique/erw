@@ -1,0 +1,209 @@
+{
+ "part": "p4_startups",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Beebop: is Private, today",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Beebop: its named investors include Left Lane Capital, Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures, Contrarian Ventures",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Beebop: its latest funding round is Series A, USD 20 million, 2026-12-10, from Left Lane Capital led, with Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures and Contrarian Ventures",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-10: Beebop raised a USD 20 million Series A led by Left Lane Capital, for software that pools the spare power of batteries and industrial sites so that utilities and datacenters can use it.",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down. ... millions of batteries, EVs, and solar systems sit idle in homes, commercial and industrial sites. ... Beebop is trusted by leading utilities, including Engie and Exelon Group, traders such as Axpo, and by data center operators"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Beebop raised a USD 20 million Series A led by Left Lane Capital, for software that pools the spare power of batteries and industrial sites so that utilities and datacenters can use it.\" is done, and nothing later changed it: The round is announced, with its use: growth in Europe, the United States and Australia, and more for AI firms.",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "The proceeds from this round will accelerate growth across Europe, the US, and Australia, and expand Beebop’s offering to the AI economy."
+  },
+  {
+   "id": "k10.founders",
+   "claim": "Beebop: its founders: Jan-Willem Rombouts, Sandra Trittin and Bert Claessens",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "said Jan-Willem Rombouts, Beebop Founder and CEO. ... Co-founder and CGO Sandra Trittin ... Co-founder and CPO Bert Claessens"
+  },
+  {
+   "id": "k10.raised",
+   "claim": "Beebop: the money it says it has raised: Latest round: USD 20 million Series A, led by Left Lane Capital (as of 2026-12-10)",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital."
+  },
+  {
+   "id": "k10.founded",
+   "claim": "Beebop: the year it was founded: 2023",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "Founded in 2023 in Belgium"
+  },
+  {
+   "id": "k10.background",
+   "claim": "Beebop: what its founders did before: Jan-Willem Rombouts co-founded REstore, sold to Centrica in 2017; Sandra Trittin co-founded tiko, later bought by Engie. Both were in the same trade.",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "Beebop's founders have built and sold flexibility companies twice. Jan-Willem Rombouts co-founded REstore, sold to Centrica in 2017. Co-founder and CGO Sandra Trittin co-founded tiko, one of Europe's first residential VPPs to scale, later acquired by Engie."
+  },
+  {
+   "id": "k10.buys",
+   "claim": "Beebop: what the last round is for: To grow in Europe, the United States and Australia, and to widen what it sells to AI firms. (as of 2026-12-10)",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "The proceeds from this round will accelerate growth across Europe, the US, and Australia, and expand Beebop’s offering to the AI economy."
+  },
+  {
+   "id": "k10.now",
+   "claim": "Beebop: where it stands: 1.8 GW of flexible power is connected to its software. It names utilities and a trader that use it, Engie, Exelon Group and Axpo, and no datacenter by name. (as of 2026-12-10)",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "Beebop is trusted by leading utilities, including Engie and Exelon Group, traders such as Axpo, and by data center operators around the world ... With 1.8GW of flexible power connected to its infrastructure"
+  },
+  {
+   "id": "k10.stage",
+   "claim": "Beebop: the stage of its last round: Series A (as of 2026-12-10)",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding"
+  },
+  {
+   "id": "c1.role",
+   "claim": "Beebop: what it does in the niche: Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line. (as of 2026-12-24)",
+   "url": "https://beebop.ai/solutions/data-centers",
+   "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset"
+  },
+  {
+   "id": "k10.problem",
+   "claim": "Beebop: the problem it says it solves: A new datacenter adds to the local peak, and the usual fix, a new power line, is slow and dear. (as of 2026-12-24)",
+   "url": "https://beebop.ai/solutions/data-centers",
+   "said": "A new data center adds to the local peak. Power-flow studies then flag transmission constraints and transformer overheating. The usual fix is a new line, which is slow and expensive."
+  },
+  {
+   "id": "k10.solution",
+   "claim": "Beebop: what it sells or builds: Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line. It says a year on average instead of 3 to 5, and names no datacenter connected this way. (as of 2026-12-24)",
+   "url": "https://beebop.ai/solutions/data-centers",
+   "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset ... 1 year to connect on average, instead of 3 to 5 years waiting for new grid infrastructure."
+  },
+  {
+   "id": "k1.now",
+   "claim": "Critical Energy: where it stands: A test unit has made over 50 kW. The units on offer, of 2.5 and 5 MW, are rated by the heat of the brine fed to them, the measure of a geothermal plant; the page names no customer and no site. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/what-were-building/",
+   "said": "Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW Inlet brine temperature 120-190°C ... Apex 5000M Net power output 5 MW Inlet brine temperature 190-330°C and beyond"
+  },
+  {
+   "id": "k1.solution",
+   "claim": "Critical Energy: what it sells or builds: Factory-built plants in shipping containers that make power from the heat of geothermal brine or from waste heat. To datacenters it offers the second: more power from the exhaust of the turbines, engines and fuel cells already at the site. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust"
+  },
+  {
+   "id": "k2.now",
+   "claim": "Parallax: where it stands: It aimed to have a first prototype turning by the end of 2026, and means to ship its first turbines to customers in 2028. The page does not say that one has turned. (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Founded in early 2026 ... Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Portland General Electric told Oregon's Data Center Advisory Committee that, with the startup GridCARE, it had found more than 80 MW of capacity in its existing grid. The slide does not say that a datacenter draws it yet.\" is still open as of 2026-05-29: An investor's page of two weeks before expected the first 80 MW during 2026; no page read says that it arrived.",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026."
+  },
+  {
+   "id": "k5.now",
+   "claim": "Peak Energy: where it stands: Its batteries have run on the grid since August 2025, with nine power producers and utilities it does not name there, and over 6 GWh is contracted through 2030. The page names no datacenter that has one. (as of 2026-12-24)",
+   "url": "https://peakenergy.com/",
+   "said": "Grid operating deployments since August 2025; 6+ GWhs contracted through 2030 ... Peak has already deployed in partnership with nine of the largest IPPs and utilities in the United States, with grid operation for over 15 months."
+  },
+  {
+   "id": "k3.now",
+   "claim": "VoltaGrid: where it stands: It has an order book of about 7.5 GW to 2030; the page does not say how much of it runs. (as of 2026-05-11)",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "said": "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030"
+  },
+  {
+   "id": "k8.now",
+   "claim": "Emerald AI: where it stands: Its tests behind it, the company says its software is in commercial use at a whole datacenter in California, which it does not name; a site of nearly 100 MW in Virginia was to follow later that year. (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "With its demonstration phase complete, the company has entered commercial scaling, deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain. ... in Manassas, Virginia, Emerald AI is working with Digital Realty and NVIDIA to bring online the world's first power-flexible AI factory, the nearly 100-megawatt Vera Rubin AI Research Factory ... slated to come online later this year"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-04-02: Mainspring's co-founder said that its first project with EdgeConneX, a datacenter operator, was operational. The page gives neither its place nor its megawatts. The day is that of the article, not of the start.",
+   "url": "https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users",
+   "said": "This article was originally published by Energy Intelligence Group on April 2, 2026. ... \"We have our first project with [data center operator] EdgeConneX that's operational, and we're looking at powering more data centers this year.\""
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Mainspring's co-founder said that its first project with EdgeConneX, a datacenter operator, was operational. The page gives neither its place nor its megawatts. The day is that of the article, not of the start.\" is done, and nothing later changed it: Mainspring's datacenter page, read on this day, shows EdgeConneX as a customer that got power independent of the grid for a growing datacenter; it gives no megawatts.",
+   "url": "https://www.mainspringenergy.com/solutions/data-center",
+   "said": "Dispatchable onsite power at expanding data center. ... EdgeConneX secured grid-independent power to accelerate its data center’s time to market."
+  },
+  {
+   "id": "k9.now",
+   "claim": "Verse: where it stands: Large companies use its software to manage their power contracts. Its service for datacenters was launched with the round, and the page names no site that uses it. (as of 2026-06-18)",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Its platform, Aria, is already used by Fortune 500 companies to manage complex energy portfolios. ... Alongside this funding round, Verse is launching Dispatch Intelligence™, a new offering designed to help data-centre operators bring capacity online years faster."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-05-29: Portland General Electric told Oregon's Data Center Advisory Committee that, with the startup GridCARE, it had found more than 80 MW of capacity in its existing grid. The slide does not say that a datacenter draws it yet.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE partnered with GridCARE to uncover more than 80MW of capacity in our existing grid by better understanding how data center flexibility impacts the system - with no need for infrastructure."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-05-29: Portland General Electric told Oregon's Data Center Advisory Committee of a battery of 31 MW and 62 MWh at a site of Aligned Data Centers, which owns and pays for it, tied into the utility's grid. The slide does not say that it runs.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system - owned and paid for by Aligned - that is fully integrated into PGE’s grid to maximize grid support and operational flexibility."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Portland General Electric told Oregon's Data Center Advisory Committee of a battery of 31 MW and 62 MWh at a site of Aligned Data Centers, which owns and pays for it, tied into the utility's grid. The slide does not say that it runs.\" is still open as of 2026-05-29: On that day the slide called it a partnership under way and gave no date for the start.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system"
+  },
+  {
+   "id": "c2.role",
+   "claim": "PowerChampions: what it does in the niche: A group that brings independent generator service firms and electrical contractors under one name, and gives them national expertise, capital and support. It serves backup power. It is not a maker of machines, and its page tells of no plant that powers a datacenter. (as of 2026-12-24)",
+   "url": "https://www.power-champions.com/",
+   "said": "We unite independent generator service providers and electrical contractors under one trusted banner ... plays a critical role in delivering backup power ... Our partnership model preserves your brand and leadership, while providing access to national expertise, capital and operational support."
+  },
+  {
+   "id": "k7.solution",
+   "claim": "ZincFive: what it sells or builds: Nickel-zinc battery cabinets for short backup power and AI load swings in datacenters: about 1.5 GW shipped since early 2022 and 0.9 GW more under contract at the end of September 2026. (as of 2026-12-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "Since commencing commercial sales of our first-generation NiZn battery solutions for data centers in early 2022, cumulative shipments and contracted capacity totaled more than 2.4 GW as of September 30, 2026, including approximately 1.5 GW shipped to customers and an additional 0.9 GW under contract."
+  },
+  {
+   "id": "k6.now",
+   "claim": "Skeleton Technologies: where it stands: Its chief executive says its products are being delivered to AI datacenter customers in Europe and Asia; the page names none of them. (as of 2026-05-07)",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "our solutions are being delivered to AI data center customers in Europe and Asia, as well. ... Madiberk says"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-11: Torus said that thousands of AI chips already run in its small datacenter units for its first customers, Hydra Host and an AI cloud provider it does not name. The page gives no site and no megawatts.",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Torus said that thousands of AI chips already run in its small datacenter units for its first customers, Hydra Host and an AI cloud provider it does not name. The page gives no site and no megawatts.\" is still open as of 2026-11-11: It aims at 47,000 AI chips by the end of 2027, a target and not an order.",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Next stop: 47,000 GPUs by the end of 2027."
+  },
+  {
+   "id": "k4.now",
+   "claim": "Torus: where it stands: Its founder says thousands of AI chips already run in its datacenter units, for its first customers, Hydra Host and an AI cloud provider it does not name; the page gives no site and no megawatts. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running."
+  }
+ ]
+}
