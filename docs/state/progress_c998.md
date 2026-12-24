@@ -4,9 +4,9 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (08:58, 24 December) part A is running. Seven fillers write `docs/state/c998/fills/PART.json` and `PART_cards.json` by
-`docs/state/c998/filler.md`. A file that is there and checks clean can be used; one that is not there: start that filler again. Then `combine.py` makes the
-course's `fill1.json`, second readers mark every cell, and `bash docs/state/c998/course.sh` says what comes next at every step.
+**If this window stops here:** (09:15, 24 December) part A: all seven parts are filled (`docs/state/c998/fills/`), and each has a second reader at work by `marker.md`, who
+writes `docs/state/c998/marks/PART_marks.json` from `PART_sheet.json`. A filler on who funds the niche writes `fills/funders.json`. A file that is not there: start
+again: it says what comes next at every step.
 
 | Part | What | State |
 |---|---|---|

@@ -1,0 +1,759 @@
+{
+ "part": "gas_listed",
+ "cells": [
+  {
+   "id": "e19",
+   "claim": "on 2026-07-29: Dynamis Power Solutions ordered 76 NovaLT16 gas turbines from Baker Hughes, about 1.3 GW, for mobile power at data centers and in oil and gas.",
+   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Dynamis-Power-Solutions-Awards-Baker-Hughes-Major-Power-Generation-Order-for-Data-Centers-Oil--Gas/default.aspx",
+   "said": "announced Wednesday a major order for 76 NovaLT™16 gas turbines paired with gearboxes and generators powered by BRUSH™ Power Generation - totaling ~1.3GW for hypermobile power generation across a wide range of data center projects and oil & gas applications."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Dynamis Power Solutions ordered 76 NovaLT16 gas turbines from Baker Hughes, about 1.3 GW, for mobile power at data centers and in oil and gas.\" is still open as of 2026-07-29: Ordered.",
+   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Dynamis-Power-Solutions-Awards-Baker-Hughes-Major-Power-Generation-Order-for-Data-Centers-Oil--Gas/default.aspx",
+   "said": "announced Wednesday a major order for 76 NovaLT™16 gas turbines paired with gearboxes and generators powered by BRUSH™ Power Generation - totaling ~1.3GW for hypermobile power generation across a wide range of data center projects and oil & gas applications."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07-08: Kodiak ordered about 1 GW of gas turbines and generators from Baker Hughes, to be delivered by 2030, within a framework of up to 1.8 GW.",
+   "url": "https://ir.kodiakgas.com/news-events/press-releases/detail/82/kodiak-gas-services-baker-hughes-announce-multi-year-gas",
+   "said": "an initial equipment award that will enable approximately 1 gigawatt (GW) of reliable, scalable power generation capacity to be delivered by 2030, with the broader framework providing a pathway for up to 1.8 GW of power over time. The initial major order includes NovaLT™16 gas turbines, Frame 5 gas turbines and BRUSH™ Power Generation generators"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-09-21: Kodiak agreed to supply 76 MW of on-site baseload power to a West Texas data center for six years with about 40 gas engines, starting in the fourth quarter of 2026.",
+   "url": "https://ir.kodiakgas.com/news-events/press-releases/detail/86/kodiak-gas-services-announces-power-supply-agreement-with",
+   "said": "agreement to provide 76 megawatts of behind-the-meter, baseload power capacity, including balance of plant, to a West Texas data center for a term of six years. ... Kodiak will deploy approximately 40 reciprocating natural gas-fueled generation units ... Deployment of the power assets is expected to begin in the fourth quarter of 2026 and scale into the first quarter of 2027 with revenue recognition anticipated to start in the first quarter of 2027."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Solaris estimated USD 820 million of yearly adjusted EBITDA from about 1,850 MW of net long-term contracts: about USD 443 thousand a megawatt a year (computed).\" was followed on 2026-11-30: The company then showed a potential of about USD 1.8 billion of run-rate EBITDA, with its newest contract, open capacity and services in it.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "New Contracted EBITDA + Illustrative Potential Annual Contract D Contract C Hatchbo Stateline Power Other Contracts Adjusted EBITDA at Full Deployment ... Open Capacity ... ~$1.8 Billion Run-Rate EBITDA"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Solaris put its present and planned investment in power at about USD 5 billion, for more than 3,300 MW by the end of 2029: about USD 1.5 million a megawatt (computed).\" was followed on 2026-11-30: The plan has grown to 3,600 MW with a wider scope.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Fully Funded Current Capital Plan: Growth to 3,600 MW and Contracted Enhanced Scope"
+  },
+  {
+   "id": "e41",
+   "claim": "on 2026-11-30: Solaris showed the return it aims for on a sample 300 MW project: about USD 600 million to build, which is USD 2.0 million a megawatt (computed), USD 850 million of capital over its life, USD 2,025 million of EBITDA, and an unlevered return of about 18 to 20%.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "~$600 million project including 300MW of generation with enhanced scope ... 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ... ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm",
+   "computed": [
+    {
+     "figure": "2.0",
+     "how": "600 / 300"
+    }
+   ]
+  },
+  {
+   "id": "e41.state",
+   "claim": "the event \"Solaris showed the return it aims for on a sample 300 MW project: about USD 600 million to build, which is USD 2.0 million a megawatt (computed), USD 850 million of capital over its life, USD 2,025 million of EBITDA, and an unlevered return of about 18 to 20%.\" is done, and nothing later changed it: A sample with hypothetical terms, as the slide says; no real project's return is given.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-07-22: Liberty Energy and PowerBridge formed a venture for a planned 2 GW campus in West Texas, whose first phase of more than 300 MW is to give first power in the fourth quarter of 2027.",
+   "url": "https://libertyenergy.com/liberty-energy-and-powerbridge-form-strategic-joint-venture-to-support-powered-data-center-campus-development/",
+   "said": "The JV’s current scope is focused on PowerBridge’s Alpha Digital Campus, a planned 2 GW powered campus in West Texas. The initial phase of campus development is expected to include more than 300 megawatts (“MW”) of generation capacity, with the potential for additional phases over time. The first power delivery date is anticipated in the fourth quarter of 2027 and is expected to continue deployment through the first half of 2028."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Liberty Energy and PowerBridge formed a venture for a planned 2 GW campus in West Texas, whose first phase of more than 300 MW is to give first power in the fourth quarter of 2027.\" is still open as of 2026-07-22: Planned.",
+   "url": "https://libertyenergy.com/liberty-energy-and-powerbridge-form-strategic-joint-venture-to-support-powered-data-center-campus-development/",
+   "said": "The JV’s current scope is focused on PowerBridge’s Alpha Digital Campus, a planned 2 GW powered campus in West Texas. The initial phase of campus development is expected to include more than 300 megawatts (“MW”) of generation capacity, with the potential for additional phases over time. The first power delivery date is anticipated in the fourth quarter of 2027 and is expected to continue deployment through the first half of 2028."
+  },
+  {
+   "id": "e45",
+   "claim": "on 2026-12-24: GE Vernova lists the heat rate of its LM2500XPRESS, a 36.3 MW aeroderivative unit used at a Texas data center, at 8,751 Btu a kilowatt-hour on the lower heating value, a net efficiency of 39%.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm2500",
+   "said": "Revolutionizing data center power with flexible, high-efficiency gas turbines in Texas USA 10 LM2500XPRESS gas turbines to be installed ... Net output (MW) 34.5 36.3 Net heat rate (Btu/kWh, LHV) 8669 8751 Net heat rate (kJ/kWh, LHV) 9146 9233 Net efficiency (%, LHV) 39.4% 39%"
+  },
+  {
+   "id": "e45.state",
+   "claim": "the event \"GE Vernova lists the heat rate of its LM2500XPRESS, a 36.3 MW aeroderivative unit used at a Texas data center, at 8,751 Btu a kilowatt-hour on the lower heating value, a net efficiency of 39%.\" is done, and nothing later changed it: The product page as read that day.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm2500",
+   "said": "Revolutionizing data center power with flexible, high-efficiency gas turbines in Texas USA 10 LM2500XPRESS gas turbines to be installed ... Net output (MW) 34.5 36.3 Net heat rate (Btu/kWh, LHV) 8669 8751 Net heat rate (kJ/kWh, LHV) 9146 9233 Net efficiency (%, LHV) 39.4% 39%"
+  },
+  {
+   "id": "c1.role",
+   "claim": "GE Vernova: what it does in the niche: Makes heavy-duty and aeroderivative gas turbines. It had 122 GW of gas turbines in backlog and slot reservations at the end of September 2026. Of about 100 customers, it says, about 80% are traditional ones and 20% are for data centers. (as of 2026-10-28)",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "said": "In 3Q, we shipped 5GWs while signing 11GWs of orders in slot reservation agreements to grow our total gigawatts under contract from 116GWs to 122GWs sequentially. This includes orders for 55 heavy duty units and 57 aeroderivatives. ... Demand also remains diverse, with approximately 100 customers in 25 different countries, of which approximately 80% are traditional customers and 20% are for data centers"
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-10-28: GE Vernova said it sold several turbine slots for delivery in 2032, and that its 2026 gas orders are priced about 50% higher per kilowatt than its 2025 orders.",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "said": "This quarter, we sold multiple slots for 2032 delivery as the demand environment remains strong and customers secure turbines further into the future. ... Full year 2026 Gas orders pricing per kW will be approximately 50% higher than full year 2025 orders."
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"GE Vernova reported 122 GW of gas turbines under contract, 64 GW ordered and 58 GW in slot reservations, and expects at least 130 GW by the end of 2026.\" was followed on 2026-12-03: Its chief executive said it would have at least 150 GW on contract by the end of 2027.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "we see at least 150 gigawatts on contract by the end of next year"
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"GE Vernova said it sold several turbine slots for delivery in 2032, and that its 2026 gas orders are priced about 50% higher per kilowatt than its 2025 orders.\" was followed on 2026-12-03: Its chief executive said it is selling slots for 2030 and 2031 and several for 2032, and will be sold out through 2032 by the end of 2027.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "we're sitting here selling a number of slots for really '30 and '31 and multiple slots into '32 at this point. ... we’ll be sold out through '32 by the end of next year"
+  },
+  {
+   "id": "e43",
+   "claim": "on 2026-12-03: GE Vernova said its customers now pay on average 20% of a gas turbine contract six years before delivery.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "customers paying on average 20% of the Gas contract 6 years before delivery is a lot"
+  },
+  {
+   "id": "e43.state",
+   "claim": "the event \"GE Vernova said its customers now pay on average 20% of a gas turbine contract six years before delivery.\" is done, and nothing later changed it: The company's own statement of that day.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "customers paying on average 20% of the Gas contract 6 years before delivery is a lot"
+  },
+  {
+   "id": "e44",
+   "claim": "on 2026-12-03: GE Vernova said its SoftBank contract is a little under 8 GW of gas turbines for one site in Ohio, with more than half of the contract's cash collected and shipments rising in 2028 and 2029.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "Our SoftBank contract is a little bit less than 8 gigawatts in contracted demand. It is all for one project site in Ohio. ... We've collected north of 50% of the contracts' cash prior to shipping any of the equipment sitting here today. The project is moving forward. The EPC is in place. Kiewit, we're working very closely with them ... Equipment shipments don't really start to ramp up materially until '28 and '29"
+  },
+  {
+   "id": "e44.state",
+   "claim": "the event \"GE Vernova said its SoftBank contract is a little under 8 GW of gas turbines for one site in Ohio, with more than half of the contract's cash collected and shipments rising in 2028 and 2029.\" is still open as of 2026-12-03: No equipment is shipped yet; the company says the project is moving forward.",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "said": "Our SoftBank contract is a little bit less than 8 gigawatts in contracted demand. It is all for one project site in Ohio. ... We've collected north of 50% of the contracts' cash prior to shipping any of the equipment sitting here today. The project is moving forward. The EPC is in place. Kiewit, we're working very closely with them ... Equipment shipments don't really start to ramp up materially until '28 and '29"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Siemens Energy: is Public, listed as Xetra: ENR, today",
+   "url": "https://www.omterra.com/global/en/home/investor-relations/share.html",
+   "said": "Stock exchanges Frankfurt am Main, Xetra First listing 28.09.2020 ... Ticker ENR"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-09-30: Williams agreed to invest about USD 3.1 billion in two more power projects under 10-year contracts, at a cost of about 5 times their yearly EBITDA, to be done in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm",
+   "said": "Effective September 30, 2025, The Williams Companies, Inc. (the “Company”) has agreed to invest approximately $3.1 billion in two additional power innovation projects to continue to deliver speed-to-market solutions in grid-constrained markets. The projects are anticipated to be completed in the first half of 2027, assuming timely receipt of permits. The projects are backed by 10-year, primarily fixed-price power purchase agreements ... The Company’s build multiple for the projects is approximately 5x EBITDA."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-11-03: Williams raised the cost of its Socrates power project by about USD 400 million to USD 2 billion as its scope grew.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000143/wmb_20250930xer.htm",
+   "said": "Expanded scope of Socrates by ~$400 million to $2 billion and announced two additional Power Innovation projects"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-05-04: Williams reported a signed customer agreement for Neo, a 682 MW plant behind the meter costing USD 2.3 billion: about USD 3.37 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000015/wmb_20260331xer.htm",
+   "said": "Signed customer agreement on Neo, a $2.3 billion behind-the-meter power innovation project with 682 megawatts of installed capacity",
+   "computed": [
+    {
+     "figure": "3.37",
+     "how": "2.3 / 682 * 1000"
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "claim": "plant Socrates South and Socrates North, New Albany, Ohio: is owned by Pantheon Power LLC, 51 percent Williams",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "a 51 percent ownership interest in Pantheon Power LLC (Pantheon) (a consolidated variable interest entity, or VIE), which owns the Socrates South power generation facility that was placed in service in the third quarter of 2026 (see Note 7 - Leases) and additional power projects under development"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Williams agreed to invest about USD 3.1 billion in two more power projects under 10-year contracts, at a cost of about 5 times their yearly EBITDA, to be done in the first half of 2027.\" is still open as of 2026-11-02: No project after Socrates is now due before the second half of 2027: Apollo, 490 MW, is due then, and Aquila, 520 MW, in the second half of 2027 and the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Apollo project, in Ohio, has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and to provide 490 MW of capacity. The Aquila project, in Utah, also has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and the first half of 2028 and to provide 520 MW of capacity."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Williams raised the cost of its Socrates power project by about USD 400 million to USD 2 billion as its scope grew.\" was followed on 2026-11-02: Socrates South entered service in late July 2026; Socrates North was still being built and due later in the fourth quarter. The two are 556 MW, under a 10-year power contract at a mostly fixed price.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "which together have an expected 556 MW of capacity. Socrates South was placed into service in late July 2026. Socrates North remains under construction and is expected to be placed into service later in the fourth quarter of 2026. The project is supported by a 10-year, primarily fixed-price power purchase agreement"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Williams reported a signed customer agreement for Neo, a 682 MW plant behind the meter costing USD 2.3 billion: about USD 3.37 million a megawatt (computed).\" is still open as of 2026-11-02: Neo, in Ohio under a 12.5-year contract, is expected in service in the second half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Neo project, in Ohio, has a term of 12.5 years, and Williams expects the ... project to be placed into service in the second half of 2028 and to provide 682 MW of capacity."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion. The part that pays for building, USD 4.4 billion for 49% of the cost, puts the five at about USD 9.0 billion, or USD 3.45 million a megawatt (both computed).\" is still open as of 2026-11-02: USD 3.74 billion came in July and USD 1 billion in October 2026; the rest is expected through the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The initial contribution of $3.74 billion was received in July 2026 and the remaining committed capital is expected to be received through first quarter of 2027, including $1 billion received in October 2026."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-07-13: Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion. The part that pays for building, USD 4.4 billion for 49% of the cost, puts the five at about USD 9.0 billion, or USD 3.45 million a megawatt (both computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "said": "Blackstone and its partners will provide Williams with $5.34 billion of committed capital in exchange for a 49% noncontrolling equity interest in the five Power Innovation projects. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams. ... With more than 2.6 gigawatts announced",
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    },
+    {
+     "figure": "3.45",
+     "how": "4.4 / 49 * 100 / 2.6"
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-07-13: Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "$5.34B1 raised at ~6.35% cost of equity while preserving upside and retaining operatorship and key decision-making authority ... Partner has a target return of 6.35% with no participation in long-term upside"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain.\" is done, and nothing later changed it: The terms as signed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "$5.34B1 raised at ~6.35% cost of equity while preserving upside and retaining operatorship and key decision-making authority ... Partner has a target return of 6.35% with no participation in long-term upside"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2025-10-27: ProPetro signed a long-term contract to supply 60 MW of on-site power to a hyperscaler's data center in the Midwest.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024725000139/propwrdatacenterannounceme.htm",
+   "said": "its PROPWR℠ division has secured a long-term power supply contract to commit 60 megawatts of reliable energy to support a leading hyperscaler data center operator in the Midwest region of the United States"
+  },
+  {
+   "id": "c9.status",
+   "claim": "ProPetro: is Public, listed as NYSE: PUMP, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000058/exhibit994-catframeagree.htm",
+   "said": "ProPetro Holding Corp. (NYSE: PUMP) (“ProPetro”)"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-04-29: ProPetro agreed to buy at least 1.5 GW of generation from Caterpillar, with an option to about 2.1 GW, which with earlier orders makes about 2.6 GW.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000058/exhibit994-catframeagree.htm",
+   "said": "PROPWR agrees to purchase at least 1.5 gigawatts of incremental power generation assets, with the option to bring the total to approximately 2.1 gigawatts of additional power generation capacity over the next five years. When combined with the approximately 550 megawatts previously ordered, PROPWR is positioned to have approximately 2.6 gigawatts of power generation capacity"
+  },
+  {
+   "id": "c9.role",
+   "claim": "ProPetro: what it does in the niche: An oilfield company whose PROPWR arm rents gas generators under contract. It had about 510 MW under contract in October 2026 and one data center deployment running, in the Midwest. (as of 2026-10-28)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "brings our total capacity committed under contract to approximately 510 megawatts. ... our first data center deployment, which is live and operating today in the U.S. Midwest, is built largely on 2.6-megawatt units"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ProPetro signed a long-term contract to supply 60 MW of on-site power to a hyperscaler's data center in the Midwest.\" was followed on 2026-10-28: One year on, the company says its first data center deployment, in the Midwest, is live and operating, largely on 2.6 MW units.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "our first data center deployment, which is live and operating today in the U.S. Midwest, is built largely on 2.6-megawatt units"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"ProPetro agreed to buy at least 1.5 GW of generation from Caterpillar, with an option to about 2.1 GW, which with earlier orders makes about 2.6 GW.\" is still open as of 2026-10-28: The company had about 510 MW of its total under contract with customers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "brings our total capacity committed under contract to approximately 510 megawatts"
+  },
+  {
+   "id": "e34",
+   "claim": "on 2026-10-28: ProPetro said its on-site gas power costs about USD 1.4 to 1.5 million a megawatt with the rest of the plant, and that it aims to earn the money back in four to six years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "We continue to expect capital costs of approximately $1.4 million to $1.5 million per megawatt. That figure includes balance of plant and expected inflation over the life of the Caterpillar framework agreement, and it reflects the advantage of our early-mover position. We continue to target payback periods of four to six years, with oil and gas and midstream projects closer to four years"
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"ProPetro said its on-site gas power costs about USD 1.4 to 1.5 million a megawatt with the rest of the plant, and that it aims to earn the money back in four to six years.\" is done, and nothing later changed it: The company's own guidance of that day.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "We continue to expect capital costs of approximately $1.4 million to $1.5 million per megawatt. That figure includes balance of plant and expected inflation over the life of the Caterpillar framework agreement, and it reflects the advantage of our early-mover position. We continue to target payback periods of four to six years, with oil and gas and midstream projects closer to four years"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-01: Liberty Energy agreed with Vantage Data Centers to develop at least 1 GW of power, with a firm reservation of 400 MW to be delivered during 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "We signed an agreement with Vantage Data Centers to develop and deliver at least one gigawatt (GW) of power solutions to support Vantage data center projects for hyperscale end users, which is supported by a firm reservation of 400 megawatts (MW) of generation capacity to be delivered during 2027."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Liberty Energy agreed with Vantage Data Centers to develop at least 1 GW of power, with a firm reservation of 400 MW to be delivered during 2027.\" is still open as of 2026-02-02: Agreed; the reserved capacity is due during 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "We signed an agreement with Vantage Data Centers to develop and deliver at least one gigawatt (GW) of power solutions to support Vantage data center projects for hyperscale end users, which is supported by a firm reservation of 400 megawatts (MW) of generation capacity to be delivered during 2027."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Liberty Energy: what it does in the niche: Builds and will run on-site gas power through Liberty Power Innovations. It has agreed, not yet built, 1.2 GW for a leading AI lab, to start from the fourth quarter of 2027. (as of 2026-10-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "Liberty Power Innovations (“LPI”) entered into a strategic development agreement with a leading frontier AI lab and a dedicated infrastructure platform for 1.2 GW of integrated power services at data center campuses. ... The agreement also establishes a phased energization schedule from Q4 2027 through Q1 2029"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Liberty Energy: is Public, listed as NYSE: LBRT, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "Liberty Energy Inc. (NYSE: LBRT; “Liberty” or the “Company”)"
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-10-21: Liberty Energy agreed to develop 1.2 GW of on-site power for a leading AI lab, with capacity fees paid ahead and a first contract of about 500 MW aimed for December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "entered into a strategic development agreement with a leading frontier AI lab and a dedicated infrastructure platform for 1.2 GW of integrated power services at data center campuses. The agreement includes a significant prepayment of capacity fees and targeted execution of the first energy service agreement (“ESA”) contract for approximately 500 megawatts (\"MW\") by December 2026. The agreement also establishes a phased energization schedule from Q4 2027 through Q1 2029"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"Liberty Energy agreed to develop 1.2 GW of on-site power for a leading AI lab, with capacity fees paid ahead and a first contract of about 500 MW aimed for December 2026.\" is still open as of 2026-10-21: A development agreement; the first power contract was aimed for December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "entered into a strategic development agreement with a leading frontier AI lab and a dedicated infrastructure platform for 1.2 GW of integrated power services at data center campuses. The agreement includes a significant prepayment of capacity fees and targeted execution of the first energy service agreement (“ESA”) contract for approximately 500 megawatts (\"MW\") by December 2026. The agreement also establishes a phased energization schedule from Q4 2027 through Q1 2029"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-09-30: Liberty Energy had signed equipment contracts of about USD 2.1 billion in 2026 for its power business, with USD 1.6 billion still to pay.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm",
+   "said": "we entered into various equipment supply contracts for the purchase of power generation equipment, including engines, balance of plant equipment, and related services for our distributed power solutions business for an aggregate price of approximately $2.1 billion. As of September 30, 2026, the total remaining commitments under these contracts was $1.6 billion."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Liberty Energy had signed equipment contracts of about USD 2.1 billion in 2026 for its power business, with USD 1.6 billion still to pay.\" is still open as of 2026-09-30: The equipment is on order and arrives from 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm",
+   "said": "We expect to receive the equipment currently on order under these supply contracts beginning in 2027"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-04: Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "Stateline Power, LLC (“Stateline”), a variable interest entity in which Solaris holds a 50.1% equity interest, will provide approximately 900 MW of off-grid power generation capacity to a data center customer with deliveries expected through the first quarter of 2027. ... Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 Apr-2026 Contracted Capacity ~900 MW ~660 MW ~640 MW Tenor 7 years 10 + 8-year option 10 + 5-year option Cancellation Terms 100% (Years 1-3) / 50% (Year 4+) of remaining undiscounted revenue obligation"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-02-12: Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "The Hatchbo Agreement initially provided approximately 530 MW of power generation equipment to Hatchbo, an affiliate of an investment-grade global technology company. ... in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option)"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-04: Solaris signed a 640 MW contract with an affiliate of an investment-grade technology company for several U.S. sites, 10 years with a 5-year option.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "The Customer C Agreement (as described below) provides approximately 640 MW of power capacity, including balance of plant equipment of transformers, batteries, switchgear, etc., to an affiliate of an investment-grade technology company, with deployments across multiple sites in the continental United States beginning in the second half of 2026. ... Tenor 7 years 10 + 8-year option 10 + 5-year option"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-09: Solaris paid about USD 114.0 million in cash for two turbines of over 66 MW from a private party, for use from early 2027: about USD 1.73 million a megawatt (computed) before the rest of the plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "in September 2026, we secured two turbines from a private party for approximately $114.0 million in cash. These units are expected to provide over 66 MW of incremental power generation capacity beginning in the first quarter of 2027",
+   "computed": [
+    {
+     "figure": "1.73",
+     "how": "114.0 / 66"
+    }
+   ]
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Solaris paid about USD 114.0 million in cash for two turbines of over 66 MW from a private party, for use from early 2027: about USD 1.73 million a megawatt (computed) before the rest of the plant.\" is still open as of 2026-09-22: Bought; the units are due to add capacity from the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "in September 2026, we secured two turbines from a private party for approximately $114.0 million in cash. These units are expected to provide over 66 MW of incremental power generation capacity beginning in the first quarter of 2027"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-22: Solaris estimated USD 820 million of yearly adjusted EBITDA from about 1,850 MW of net long-term contracts: about USD 443 thousand a megawatt a year (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "$820 million of estimated annual Adjusted EBITDA contribution from approximately 1,850 MW of net capacity under existing long-term contracts, assuming such contracts are not terminated or otherwise canceled during their stated terms",
+   "computed": [
+    {
+     "figure": "443",
+     "how": "820 / 1,850 * 1000"
+    }
+   ]
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-09-22: Solaris put its present and planned investment in power at about USD 5 billion, for more than 3,300 MW by the end of 2029: about USD 1.5 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "has placed orders to bring its deployed capacity to over 3,300 MW by the end of 2029. ... We estimate that our current and planned investments in our power generation platform represent approximately $5 billion of aggregate capital",
+   "computed": [
+    {
+     "figure": "1.5",
+     "how": "5 / 3,300 * 1000"
+    }
+   ]
+  },
+  {
+   "id": "c6.role",
+   "claim": "Solaris Energy Infrastructure: what it does in the niche: Owns gas turbines and runs them on data center sites under long contracts. It averaged about 820 MW earning revenue in the third quarter of 2026 and has 3.2 GW under long-term contract. (as of 2026-11-04)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "bringing total capacity under long-term contracts to 3.2 GW. ... Third quarter 2026 averaged approximately 820 MW of capacity earning revenue"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Solaris Energy Infrastructure: is Public, listed as NYSE: SEI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "Solaris Energy Infrastructure, Inc. (NYSE:SEI)"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left.\" is still open as of 2026-11-06: The venture's loan stood at USD 433.2 million drawn, of about USD 518.5 million, the rest to be drawn through the first quarter of 2027 as equipment arrives.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Stateline maintains a delayed draw term loan facility with an estimated total capacity of $518.5 million, based on its current capital plan, to fund power generation equipment for its approximately 900 MW data center project. ... increasing the outstanding balance to $433.2 million. The remaining capacity of $85.3 million is expected to be drawn through the first quarter of 2027, depending on the timing of progress payments and equipment deliveries."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option.\" is still open as of 2026-11-06: Contracted, not yet running: deployments are expected to start in the first quarter of 2027 and to scale through 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Revenue recognition and deployments are expected to commence in the first quarter of 2027 and scale through 2028."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-03-13: Solaris bought another company's place in line: rights to 30 Baker Hughes NovaLT16 turbines from Colusa Power, paying USD 131.2 million at closing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "it acquired from Colusa Power Infrastructure Partners, LLC (“Colusa”) all contractual rights to receive 30 NovaLT16 gas turbine generator units (the “NovaLT16 Turbine Acquisition”) from Baker Hughes Energy Services LLC (“Baker Hughes”) under an existing turbine supply contract ... for aggregate closing payments of $131.2 million recorded as construction in progress."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Solaris bought another company's place in line: rights to 30 Baker Hughes NovaLT16 turbines from Colusa Power, paying USD 131.2 million at closing.\" is still open as of 2026-11-06: Two of the units were delivered in September 2026; the rest come through September 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Solaris signed a 640 MW contract with an affiliate of an investment-grade technology company for several U.S. sites, 10 years with a 5-year option.\" is still open as of 2026-11-06: Deployments were set to start in late 2026 and to scale through 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deployments are scheduled to commence in late 2026 and scale through 2028."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-10-01: Solaris issued USD 1.25 billion of 7.000% senior notes due 2032, for general purposes and growth spending.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "7.000% Senior Notes due 2032 On October 1, 2026, Solaris Energy Infrastructure, LLC (“Solaris LLC”), a consolidated subsidiary of the Company, issued $1.25 billion aggregate principal amount of 7.000% Senior Notes due 2032 (the “2032 Senior Notes”) at par in a private placement. ... will be used for general corporate purposes and growth capital expenditures"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Solaris issued USD 1.25 billion of 7.000% senior notes due 2032, for general purposes and growth spending.\" is done, and nothing later changed it: The notes are issued.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "7.000% Senior Notes due 2032 On October 1, 2026, Solaris Energy Infrastructure, LLC (“Solaris LLC”), a consolidated subsidiary of the Company, issued $1.25 billion aggregate principal amount of 7.000% Senior Notes due 2032 (the “2032 Senior Notes”) at par in a private placement. ... will be used for general corporate purposes and growth capital expenditures"
+  },
+  {
+   "id": "e36",
+   "claim": "on 2026-10-29: Solaris signed a 15-year contract, with a 15-year option, for about 900 MW with an investment-grade industrial and technology company, to start in the first half of 2027 and scale through 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On October 29, 2026, the Company entered into a 15-year agreement, with an option to extend for an additional 15-years. This contract will provide approximately 900 MW of power generation, associated balance of plant equipment, and operations and maintenance services. The agreement is with an existing customer, a leading global, investment-grade, diversified industrial and technology company. Deployments are expected to begin in the first half of 2027 and scale through 2028."
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"Solaris signed a 15-year contract, with a 15-year option, for about 900 MW with an investment-grade industrial and technology company, to start in the first half of 2027 and scale through 2028.\" is still open as of 2026-11-06: Contracted, not yet running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deployments are expected to begin in the first half of 2027 and scale through 2028."
+  },
+  {
+   "id": "e38",
+   "claim": "on 2026-11-06: Solaris bought seven turbines of over 200 MW from private parties in the fourth quarter of 2026 for about USD 163.0 million in cash, for use from early 2027: about USD 0.8 million a megawatt (computed) before the rest of the plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "In the fourth quarter of 2026, the Company secured seven turbines from private parties for approximately $163.0 million in cash. These units are expected to provide over 200 MW of incremental power generation capacity beginning in the first quarter of 2027.",
+   "computed": [
+    {
+     "figure": "0.8",
+     "how": "163.0 / 200"
+    }
+   ]
+  },
+  {
+   "id": "e38.state",
+   "claim": "the event \"Solaris bought seven turbines of over 200 MW from private parties in the fourth quarter of 2026 for about USD 163.0 million in cash, for use from early 2027: about USD 0.8 million a megawatt (computed) before the rest of the plant.\" is still open as of 2026-11-06: Bought; the units are due to add capacity from the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "In the fourth quarter of 2026, the Company secured seven turbines from private parties for approximately $163.0 million in cash. These units are expected to provide over 200 MW of incremental power generation capacity beginning in the first quarter of 2027."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Baker Hughes: what it does in the niche: Makes NovaLT and Frame 5 gas turbines and generators for data center power. In the third quarter of 2026 it booked 1.1 GW for one U.S. technology company and about 500 MW for a U.S. energy company's data center projects. (as of 2026-10-27)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "said": "Secured a major integrated power generation order to supply 1.1 gigawatt (GW) of power for a major U.S. technology company. ... Awarded a major power generation equipment order representing approximately 500 megawatts of power capacity for AI infrastructure development. Baker Hughes will provide 18 Frame 5 gas turbine generator packages with BRUSH™ Power Generation generators technology to support data center projects for a U.S. energy company."
+  },
+  {
+   "id": "c5.status",
+   "claim": "Baker Hughes: is Public, listed as Nasdaq: BKR, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "said": "Baker Hughes Company (Nasdaq: BKR)"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-10-27: Baker Hughes reported an order for 1.1 GW of power equipment, 43 gas turbine packages, for a major U.S. technology company, and another of about 500 MW for a U.S. energy company's data center projects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "said": "Secured a major integrated power generation order to supply 1.1 gigawatt (GW) of power for a major U.S. technology company. The orders include 43 NovaLT™ and Frame 5 gas turbine packages ... Awarded a major power generation equipment order representing approximately 500 megawatts of power capacity for AI infrastructure development. Baker Hughes will provide 18 Frame 5 gas turbine generator packages with BRUSH™ Power Generation generators technology to support data center projects for a U.S. energy company."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"Baker Hughes reported an order for 1.1 GW of power equipment, 43 gas turbine packages, for a major U.S. technology company, and another of about 500 MW for a U.S. energy company's data center projects.\" is still open as of 2026-10-27: Ordered.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "said": "Secured a major integrated power generation order to supply 1.1 gigawatt (GW) of power for a major U.S. technology company. The orders include 43 NovaLT™ and Frame 5 gas turbine packages ... Awarded a major power generation equipment order representing approximately 500 megawatts of power capacity for AI infrastructure development. Baker Hughes will provide 18 Frame 5 gas turbine generator packages with BRUSH™ Power Generation generators technology to support data center projects for a U.S. energy company."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-02-05: Kodiak agreed to buy Distributed Power Solutions, 384 MW of rented generation, for about USD 675 million: 7.4 times its expected 2026 EBITDA, or about USD 1.76 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000119312526039600/d109879dex991.htm",
+   "said": "in an equity and cash transaction valued at approximately $675 million (the “Acquisition”), subject to adjustment ... DPS’s fleet consists of approximately 384 MW of state-of-the-art distributed power generation assets driven by a mix of Caterpillar reciprocating engines and turbines. ... The DPS transaction value is equal to approximately 7.4x DPS’s estimated 2026 full year adjusted EBITDA",
+   "computed": [
+    {
+     "figure": "1.76",
+     "how": "675 / 384"
+    }
+   ]
+  },
+  {
+   "id": "c10.role",
+   "claim": "Kodiak Gas Services: what it does in the niche: A gas compression company that also rents out power generation. It had 413 MW of power units at the end of September 2026, 382 MW of them earning revenue or under contract. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgsq32026earningsrelease.htm",
+   "said": "Fleet capacity (hp / MW) (1) 4,592,143 hp 4,495,394 hp 2.2 % 413 MW 405 MW 2.0 % Revenue-generating (hp / MW) (2) 4,515,584 hp 4,413,451 hp 2.3 % 382 MW 363 MW 5.2 % ... Revenue-generating horsepower and megawatts include units that are operating under contract and generating revenue and units which are available to be deployed and for which we have a signed contract"
+  },
+  {
+   "id": "c10.status",
+   "claim": "Kodiak Gas Services: is Public, listed as NYSE: KGS, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgsq32026earningsrelease.htm",
+   "said": "Kodiak Gas Services, Inc. (NYSE: KGS)"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Kodiak agreed to supply 76 MW of on-site baseload power to a West Texas data center for six years with about 40 gas engines, starting in the fourth quarter of 2026.\" is still open as of 2026-11-09: Listed among the quarter's agreements; revenue is expected from the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgsq32026earningsrelease.htm",
+   "said": "Announced agreement to provide 76 megawatts of behind-the-meter, baseload power capacity, including balance of plant, to a West Texas data center"
+  },
+  {
+   "id": "e39",
+   "claim": "on 2026-11-09: Kodiak's power fleet earned USD 41,955 thousand in the third quarter of 2026 on 382 MW earning or contracted at its end: about USD 110 thousand a megawatt for the quarter (computed), at an adjusted gross margin of 75.2%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgsq32026earningsrelease.htm",
+   "said": "Power Infrastructure revenue $ 41,955 $ 32,891 $ - ... Power Infrastructure adjusted gross margin percentage (1) 75.2 % 64.5% -% ... 413 MW 405 MW 2.0 % Revenue-generating (hp / MW) (2) 4,515,584 hp 4,413,451 hp 2.3 % 382 MW 363 MW 5.2 %",
+   "computed": [
+    {
+     "figure": "110",
+     "how": "41,955 / 382"
+    }
+   ]
+  },
+  {
+   "id": "e39.state",
+   "claim": "the event \"Kodiak's power fleet earned USD 41,955 thousand in the third quarter of 2026 on 382 MW earning or contracted at its end: about USD 110 thousand a megawatt for the quarter (computed), at an adjusted gross margin of 75.2%.\" is done, and nothing later changed it: The quarter's figures are published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgsq32026earningsrelease.htm",
+   "said": "Power Infrastructure revenue $ 41,955 $ 32,891 $ - ... Power Infrastructure adjusted gross margin percentage (1) 75.2 % 64.5% -% ... 413 MW 405 MW 2.0 % Revenue-generating (hp / MW) (2) 4,515,584 hp 4,413,451 hp 2.3 % 382 MW 363 MW 5.2 %"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Kodiak agreed to buy Distributed Power Solutions, 384 MW of rented generation, for about USD 675 million: 7.4 times its expected 2026 EBITDA, or about USD 1.76 million a megawatt (computed).\" was followed on 2026-04-01: The purchase closed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "On April 1, 2026, the Company completed the acquisition of Distributed Power Solutions, LLC (“DPS”)"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Kodiak ordered about 1 GW of gas turbines and generators from Baker Hughes, to be delivered by 2030, within a framework of up to 1.8 GW.\" is still open as of 2026-09-30: The order sits within USD 2.8 billion of purchase commitments, compression units included.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "As of September 30, 2026, these commitments amounted to $2.8 billion, of which $652.9 million is expected to be settled within the next twelve months. Included within these future commitments is a multi-year strategic arrangement whereby Baker Hughes will provide power generation solutions"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Caterpillar: what it does in the niche: Makes gas engines and turbines for power generation. Its Power Generation sales were USD 3,421 million in the third quarter of 2026, up 30% on the year, the growth mainly in data center uses. (as of 2026-10-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+   "said": "Power Generation $ 3,421 $ 2,634 $ 787 30 % ... Sales increased mainly in turbines and turbine-related services and in large reciprocating engines, primarily in data center applications."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Caterpillar: is Public, listed as NYSE: CAT, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+   "said": "Caterpillar Inc. (NYSE: CAT) announced third-quarter 2026 results."
+  },
+  {
+   "id": "e35",
+   "claim": "on 2026-10-29: Caterpillar reported Power Generation sales of USD 3,421 million for the third quarter of 2026 against USD 2,634 million a year before, the growth mainly in turbines and large engines for data centers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+   "said": "Power Generation $ 3,421 $ 2,634 $ 787 30 % ... Sales increased mainly in turbines and turbine-related services and in large reciprocating engines, primarily in data center applications."
+  },
+  {
+   "id": "e35.state",
+   "claim": "the event \"Caterpillar reported Power Generation sales of USD 3,421 million for the third quarter of 2026 against USD 2,634 million a year before, the growth mainly in turbines and large engines for data centers.\" is done, and nothing later changed it: The quarter's figures are published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+   "said": "Power Generation $ 3,421 $ 2,634 $ 787 30 % ... Sales increased mainly in turbines and turbine-related services and in large reciprocating engines, primarily in data center applications."
+  },
+  {
+   "id": "e37",
+   "claim": "on 2026-11-04: Caterpillar's firm order backlog stood at about USD 78.1 billion at the end of September 2026, with about USD 32.6 billion not expected to be filled within twelve months.",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm",
+   "said": "At the end of the third quarter of 2026, the dollar amount of backlog believed to be firm was approximately $78.1 billion, about $6.0 billion higher than the second quarter of 2026. The order backlog increased across the three primary segments, with the largest increase in Power & Energy. Of the total backlog at September 30, 2026, approximately $32.6 billion was not expected to be filled in the following twelve months."
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"Caterpillar's firm order backlog stood at about USD 78.1 billion at the end of September 2026, with about USD 32.6 billion not expected to be filled within twelve months.\" is done, and nothing later changed it: The count is as of 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm",
+   "said": "At the end of the third quarter of 2026, the dollar amount of backlog believed to be firm was approximately $78.1 billion, about $6.0 billion higher than the second quarter of 2026. The order backlog increased across the three primary segments, with the largest increase in Power & Energy. Of the total backlog at September 30, 2026, approximately $32.6 billion was not expected to be filled in the following twelve months."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-10-22: Atlas Energy Solutions signed a bridge loan of up to USD 424 million with Goldman Sachs at SOFR plus 2.50% to buy equipment for two power projects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000110465926117979/tm2628081d1_8k.htm",
+   "said": "the Lenders committed to provide term loans in an aggregate principal amount of up to $424 million ... to finance the purchase of certain qualifying equipment for two power generation projects ... Adjusted Term SOFR Rate plus 2.50%"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-03-04: Atlas Energy Solutions reserved about 1.4 GW of Caterpillar generation to the end of 2030 for an initial USD 840 million: about USD 600 thousand a megawatt (computed) for the equipment alone, with yearly rises capped at 8%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526099341/aesi-20260304.htm",
+   "said": "Caterpillar will reserve approximately 1.4 gigawatts (“Reserved Capacity”) of incremental power generation equipment (the “Equipment”) ... ending on December 31, 2030 (the “Term”) for an initial total aggregate purchase obligation of approximately $840 million. The initial purchase price for the Equipment is subject to adjustments including annual escalations capped at 8% per year, shipping and transportation and adjustments for tariffs",
+   "computed": [
+    {
+     "figure": "600",
+     "how": "840 / 1.4"
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-09-18: Atlas Energy Solutions bought about 328 MW of Caterpillar generators and project engineering for about USD 273.0 million: about USD 832 thousand a megawatt (computed), tariffs included, before the rest of the plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526401172/aesi-20260918.htm",
+   "said": "the purchase of approximately 328 megawatts (“MWs”) of power generation equipment, associated equipment and project engineering services (the “Generator Equipment”) for an aggregate purchase price of approximately $273.0 million, payable in installments from September 2026 through January 2028. The purchase price includes tariffs, which are passed through at the actual amounts charged by Caterpillar Inc.",
+   "computed": [
+    {
+     "figure": "832",
+     "how": "273.0 / 328 * 1000"
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-18: Atlas Energy Solutions ordered USD 340.5 million of plant equipment for one power project, backed by a cost reimbursement agreement with a leading AI lab that is meant to buy the power.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526401172/aesi-20260918.htm",
+   "said": "WMC will procure and make available for shipment between June 2027 and December 2027 the BoP Equipment for an aggregate purchase price of approximately $340.5 million ... The BoP Purchase Agreement is supported by a cost reimbursement agreement entered into by Shackelford with a leading frontier AI lab, which is also the intended off taker for the power generation project."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Atlas Energy Solutions reserved about 1.4 GW of Caterpillar generation to the end of 2030 for an initial USD 840 million: about USD 600 thousand a megawatt (computed) for the equipment alone, with yearly rises capped at 8%.\" is still open as of 2026-09-25: The agreement stands: later Caterpillar purchases of 283 MW come on top of it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526401582/aesi-ex99_1.htm",
+   "said": "supports an incremental 283 megawatts of purchase commitments for Caterpillar power generation equipment ... These generating capacity purchases are in addition to Atlas’s obligations under the GFA with Caterpillar."
+  },
+  {
+   "id": "c11.role",
+   "claim": "Atlas Energy Solutions: what it does in the niche: A frac sand company buying gas generators for data center power. In November 2026 it was still negotiating its two significant data center projects. (as of 2026-11-02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "building out our behind-the-meter power business. ... our new $424 million bridge facility have significantly reduced the near-term financing and supply chain risk on the equipment for two significant data center projects we are currently negotiating. ... In our sand business"
+  },
+  {
+   "id": "c11.status",
+   "claim": "Atlas Energy Solutions: is Public, listed as NYSE: AESI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "Atlas Energy Solutions Inc. (NYSE: AESI)"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Atlas Energy Solutions reserved about 240 MW of generation for about USD 278.3 million: about USD 1.16 million a megawatt (computed).\" is still open as of 2026-11-02: Its first on-site project, in Socorro, Texas, is on track for the end of the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "Our first behind-the-meter project in Socorro, Texas, remains on track to come online at the end of the first quarter of next year"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Atlas Energy Solutions bought about 328 MW of Caterpillar generators and project engineering for about USD 273.0 million: about USD 832 thousand a megawatt (computed), tariffs included, before the rest of the plant.\" is still open as of 2026-11-02: On order; the company was still negotiating the two data center projects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "the equipment for two significant data center projects we are currently negotiating"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Atlas Energy Solutions ordered USD 340.5 million of plant equipment for one power project, backed by a cost reimbursement agreement with a leading AI lab that is meant to buy the power.\" is still open as of 2026-11-02: No long-term power contract was signed; the projects were still being negotiated.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "the equipment for two significant data center projects we are currently negotiating"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"Atlas Energy Solutions signed a bridge loan of up to USD 424 million with Goldman Sachs at SOFR plus 2.50% to buy equipment for two power projects.\" is still open as of 2026-11-02: The loan is in place; long-term financing is still to come.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "Our plan is simple: secure the equipment, sign the contracts, lock in long-term financing, and deliver."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-11: Atlas Energy Solutions reserved about 240 MW of generation for about USD 278.3 million: about USD 1.16 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "said": "In November 2025, we entered into the Reservation Agreement for the manufacture of approximately 240 MW of power generation equipment. The aggregate cost of such equipment is approximately $278.3 million. We expect deliveries to begin in late 2026.",
+   "computed": [
+    {
+     "figure": "1.16",
+     "how": "278.3 / 240"
+    }
+   ]
+  },
+  {
+   "id": "c1.status",
+   "claim": "GE Vernova: is Public, listed as NYSE: GEV, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+   "said": "GE Vernova Inc. (NYSE: GEV), a unique industry leader"
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-10-28: GE Vernova reported 122 GW of gas turbines under contract, 64 GW ordered and 58 GW in slot reservations, and expects at least 130 GW by the end of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Siemens Energy: what it does in the niche: Makes gas turbines, a market it says is supported by data centers. Its order backlog was EUR 164 billion at the end of its fiscal year 2026, for the whole group. (as of 2026-11-11)",
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+   "said": "order backlog increased to a new record level of €164bn at fiscal year-end. ... The gas turbine market is expected to remain robust, supported by data centers, government programs for grid stability and coal phase-out"
+  },
+  {
+   "id": "e40",
+   "claim": "on 2026-11-11: Siemens Energy closed its fiscal year 2026 with orders of EUR 68.1 billion and a record backlog of EUR 164 billion, and tied the strength of the gas turbine market to data centers.",
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+   "said": "order backlog increased to a new record level of €164bn at fiscal year-end. ... At €68.1bn, orders were 18.8% above the prior year on a comparable basis. ... The gas turbine market is expected to remain robust, supported by data centers"
+  },
+  {
+   "id": "e40.state",
+   "claim": "the event \"Siemens Energy closed its fiscal year 2026 with orders of EUR 68.1 billion and a record backlog of EUR 164 billion, and tied the strength of the gas turbine market to data centers.\" is done, and nothing later changed it: The year's figures are published.",
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+   "said": "order backlog increased to a new record level of €164bn at fiscal year-end. ... At €68.1bn, orders were 18.8% above the prior year on a comparable basis. ... The gas turbine market is expected to remain robust, supported by data centers"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-04-16: Wärtsilä received an order for 412 MW of gas engines, 40 units, as off-grid primary power for a hyperscale data center in Ohio, with commercial operation expected in early 2028.",
+   "url": "https://www.wartsila.com/gbr/media/news/16-04-2026-wartsila-s-34sg-engine-makes-its-data-center-debut-with-new-412-mw-u-s-project-3740972",
+   "said": "Wärtsilä has received an order to supply 412 MW of engine power to support a major new hyperscale data center project in Ohio, United States. The project includes 40 Wärtsilä 34SG (spark gas) engines. ... primary power, enabling the data center to operate off-grid and avoid long interconnection delays common to the US market. Equipment deliveries are scheduled to align with an anticipated commercial operation date of early 2028."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Wärtsilä received an order for 412 MW of gas engines, 40 units, as off-grid primary power for a hyperscale data center in Ohio, with commercial operation expected in early 2028.\" is still open as of 2026-04-16: Ordered; commercial operation is expected in early 2028.",
+   "url": "https://www.wartsila.com/gbr/media/news/16-04-2026-wartsila-s-34sg-engine-makes-its-data-center-debut-with-new-412-mw-u-s-project-3740972",
+   "said": "Wärtsilä has received an order to supply 412 MW of engine power to support a major new hyperscale data center project in Ohio, United States. The project includes 40 Wärtsilä 34SG (spark gas) engines. ... primary power, enabling the data center to operate off-grid and avoid long interconnection delays common to the US market. Equipment deliveries are scheduled to align with an anticipated commercial operation date of early 2028."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Wärtsilä: is Public, listed as Nasdaq Helsinki: WRT1V, today",
+   "url": "https://www.wartsila.com/investors/shares",
+   "said": "listed on the Large Cap list of Nasdaq Helsinki. Share information Share codes Nasdaq OMX Helsinki WRT1V"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Wärtsilä: what it does in the niche: Makes gas engines for on-site power plants, and says it has sold more than 3 GW for data centers in the United States in seven orders. (as of 2026-10-05)",
+   "url": "https://www.wartsila.com/zaf/media/news/05-10-2026-wartsila-to-supply-282-mw-onsite-power-solution-for-a-u-s-data-center-as-ai-growth-intensifies-demand-for-reliable-power-3797450",
+   "said": "It marks the company's seventh data center-related order in the United States, bringing the total power capacity sold by Wärtsilä for U.S. data center applications to more than 3 GW."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-10-05: Wärtsilä announced an order for a 282 MW on-site plant of 15 gas engines for a U.S. data center, to be delivered in 2028 and fully running in 2029.",
+   "url": "https://www.wartsila.com/zaf/media/news/05-10-2026-wartsila-to-supply-282-mw-onsite-power-solution-for-a-u-s-data-center-as-ai-growth-intensifies-demand-for-reliable-power-3797450",
+   "said": "The Wärtsilä equipment is scheduled for delivery in 2028, and the project is expected to become fully operational in 2029. Fast facts Project size: 282 MW Technology: 15 Wärtsilä 50SG engines"
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"Wärtsilä announced an order for a 282 MW on-site plant of 15 gas engines for a U.S. data center, to be delivered in 2028 and fully running in 2029.\" is still open as of 2026-10-05: Ordered; delivery is scheduled for 2028.",
+   "url": "https://www.wartsila.com/zaf/media/news/05-10-2026-wartsila-to-supply-282-mw-onsite-power-solution-for-a-u-s-data-center-as-ai-growth-intensifies-demand-for-reliable-power-3797450",
+   "said": "The Wärtsilä equipment is scheduled for delivery in 2028, and the project is expected to become fully operational in 2029. Fast facts Project size: 282 MW Technology: 15 Wärtsilä 50SG engines"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Williams: what it does in the niche: A gas pipeline company that builds and owns gas power plants for hyperscalers under long contracts. It says it is investing about USD 17 billion in over 5 GW of such projects. (as of 2026-12-02)",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "With Project Argo, Williams is now investing approximately $17 billion to execute over 5 gigawatts of projects across its power business."
+  },
+  {
+   "id": "c8.status",
+   "claim": "Williams: is Public, listed as NYSE: WMB, today",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "Williams (NYSE: WMB) today announced"
+  },
+  {
+   "id": "e42",
+   "claim": "on 2026-12-02: Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler, with a 20-year term, first power in the fourth quarter of 2028 and phases through 2030.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "it has signed definitive agreements with an investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt power generation project in Texas. ... Williams will provide 2.5 gigawatts of generation capacity with first power expected in fourth quarter 2028 and ramping in phases through 2030. ... The project includes constructing natural gas pipelines to supply on-site power generation ... Project Argo is supported by a 20-year contractual term upon completion of the final phase in 2030"
+  },
+  {
+   "id": "e42.state",
+   "claim": "the event \"Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler, with a 20-year term, first power in the fourth quarter of 2028 and phases through 2030.\" is still open as of 2026-12-02: Signed; first power is expected in the fourth quarter of 2028.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "it has signed definitive agreements with an investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt power generation project in Texas. ... Williams will provide 2.5 gigawatts of generation capacity with first power expected in fourth quarter 2028 and ramping in phases through 2030. ... The project includes constructing natural gas pipelines to supply on-site power generation ... Project Argo is supported by a 20-year contractual term upon completion of the final phase in 2030"
+  }
+ ]
+}

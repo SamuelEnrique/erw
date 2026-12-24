@@ -4,6 +4,8 @@
     combine.py fill OUT PART [PART ...]           docs/state/c998/fills/PART.json -> OUT; says which company stands in two parts (the first part's cells are kept, a cell it lacks is taken from the next)
     combine.py split SHEET DIR N                  the sheet in N shares, cells of one page kept together, a share about equal
     combine.py marks OUT SHARE_MARKS [...]        the shares' marks as one, signed by all; every cell of every share has a mark, or exit 1
+    combine.py partsheet PART                     marks/PART_sheet.json: the part's cells and its cards' cells, for one second reader
+    combine.py join SHEET OUT PART [PART ...]     the course's sheet marked from the parts' marks, matched by claim and page; and marks/PART_cards_marks.json for cards.py
 No model call."""
 import json
 import os
@@ -82,6 +84,40 @@ def main(a):
             return 1
         put(a[1], {"by": "; ".join(who), "day": "2026-12-24", "marks": marks})
         n = [x["mark"] for x in marks.values()]
+        print({k: n.count(k) for k in sorted(set(n))})
+        return 0
+    base = os.path.join(ROOT, "docs", "state", "c998")
+    if a[0] == "partsheet":
+        import fill as fl
+        sys.path.insert(0, base)
+        import cards as cd
+        f, c = load(os.path.join(base, "fills", a[1] + ".json")), load(os.path.join(base, "fills", a[1] + "_cards.json"))
+        cells = fl.sheet(f)["cells"] + [{"id": i, "claim": claim, "url": v["url"], "said": v["said"]} for i, claim, v, _, _ in cd.cells(c)]
+        put(os.path.join(base, "marks", a[1] + "_sheet.json"), {"part": a[1], "cells": json.loads(fl.hyphens(json.dumps(sorted(cells, key=lambda x: x["url"]), ensure_ascii=False)))})
+        print(f"{a[1]}: {len(cells)} cells, {len({x['url'] for x in cells})} pages")
+        return 0
+    if a[0] == "join":
+        got, who, lost = {}, [], []
+        for p in a[3:]:
+            m, s = load(os.path.join(base, "marks", p + "_marks.json")), load(os.path.join(base, "marks", p + "_sheet.json"))["cells"]
+            lost += [f"{p} {c['id']}" for c in s if (m["marks"].get(c["id"]) or {}).get("mark") not in ("right", "wrong", "not found")]
+            who.append(m["by"])
+            got.update({(c["claim"], c["url"]): m["marks"].get(c["id"]) for c in s if not c["id"].startswith("k")})
+            put(os.path.join(base, "marks", p + "_cards_marks.json"), {"by": m["by"], "day": m["day"], "marks": {k: v for k, v in m["marks"].items() if k.startswith("k")}})
+        sheet = load(a[1])
+        import fill as fl
+        want = {c["id"]: got.get((fl.hyphens(c["claim"]), c["url"])) or got.get((c["claim"], c["url"])) for c in sheet["cells"]}
+        lost += [i for i, v in want.items() if not v]
+        series = os.path.join(base, "marks", "series_marks.json")
+        if sheet.get("series") and os.path.exists(series):
+            m = load(series)
+            who.append(m["by"])
+            want.update(m["marks"])
+        if lost:
+            print("no mark for " + ", ".join(lost[:40]))
+            return 1
+        put(a[2], {"by": "; ".join(who), "day": "2026-12-24", "marks": want})
+        n = [x["mark"] for x in want.values()]
         print({k: n.count(k) for k in sorted(set(n))})
         return 0
     return 2

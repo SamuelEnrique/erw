@@ -1,0 +1,1017 @@
+{
+ "part": "batteries",
+ "cells": [
+  {
+   "id": "c13.role",
+   "claim": "Calibrant Energy: what it does in the niche: Agreed in October 2025 to put a 31 MW, 62 MWh battery at Aligned's datacenter campus in the Pacific Northwest so that it can connect years earlier; it was planned to run in 2026. (as of 2025-10-22)",
+   "url": "https://aligneddc.com/?p=7800",
+   "said": "October 22, 2025 ... Calibrant, a premier provider of on-site energy solutions for large power users, will deliver a 31 MW / 62 MWh battery energy storage system (BESS) at Aligned’s data center campus in the Pacific Northwest. The on-site system, planned to be operational in 2026, will enable the facility to come online and scale operations years earlier than would be possible with traditional utility upgrades."
+  },
+  {
+   "id": "c13.status",
+   "claim": "Calibrant Energy: is Private, today",
+   "url": "https://aligneddc.com/?p=7800",
+   "said": "As a Macquarie Asset Management portfolio company, Calibrant is backed by the world’s largest infrastructure fund manager"
+  },
+  {
+   "id": "c13.owner",
+   "claim": "Calibrant Energy: is owned by Macquarie Asset Management",
+   "url": "https://aligneddc.com/?p=7800",
+   "said": "As a Macquarie Asset Management portfolio company, Calibrant is backed by the world’s largest infrastructure fund manager"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-02-24: Google said its Pine Island, Minnesota datacenter comes with 300 MW of Form Energy iron-air batteries on Xcel's grid, beside 1,400 MW of wind and 200 MW of solar.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
+   "said": "Pine Island, Minnesota will be the future home of a Google data center. ... The agreement includes adding an additional 1,400 megawatts (MW) of wind, 200 MW of solar and 300 MW of iron-air battery storage from Form Energy to Xcel’s grid"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Google said its Pine Island, Minnesota datacenter comes with 300 MW of Form Energy iron-air batteries on Xcel's grid, beside 1,400 MW of wind and 200 MW of solar.\" is still open as of 2026-02-24: The datacenter and the batteries were announced, not built.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
+   "said": "Today we’re announcing that Pine Island, Minnesota will be the future home of a Google data center."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Heron Power: is Private, today",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Heron Power: its named investors include Andreessen Horowitz's American Dynamism Fund, Breakthrough Energy Ventures",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Heron Power: its latest funding round is Series B, USD 140 million, 2026-02, from Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures, co-leads",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-09-10: Heron Power took a USD 60 million credit facility from J.P. Morgan and TriplePoint Capital, after a USD 140 million Series B in February 2026.",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Heron Power took a USD 60 million credit facility from J.P. Morgan and TriplePoint Capital, after a USD 140 million Series B in February 2026.\" is done, and nothing later changed it: The facility is in place.",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Vantage reserved over 1 GW of Heron Power's factory output of solid-state transformers for its datacenter campuses.\" is still open as of 2026-10-21: Heron had said in September 2026 that mass production is meant to begin in late 2027.",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "Heron is converting a 286,000 square foot facility in Morgan Hill, California into Heron Factory One with mass production targeted to begin in late 2027."
+  },
+  {
+   "id": "k4.founders",
+   "claim": "Heron Power: its founders: Drew Baglino",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "said Drew Baglino, CEO and Founder of Heron Power."
+  },
+  {
+   "id": "k4.raised",
+   "claim": "Heron Power: the money it says it has raised: Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility (as of 2026-09-10)",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Heron Power: what it does in the niche: Makes a solid-state transformer that turns medium-voltage grid power into 800-volt direct current for datacenter racks, with storage built in; not yet in mass production. (as of 2026-10-21)",
+   "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+   "said": "Heron Link is designed to address those challenges by converting medium-voltage grid power directly to 800 VDC with integrated energy storage, reducing the number of conversion stages and simplifying the path from the grid to the rack."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-10-21: Vantage reserved over 1 GW of Heron Power's factory output of solid-state transformers for its datacenter campuses.",
+   "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+   "said": "Under the agreement, Vantage has secured over 1GW of manufacturing capacity of Heron Link, Heron’s solid-state transformer (SST), to deploy in its hyperscale data center campuses."
+  },
+  {
+   "id": "k4.problem",
+   "claim": "Heron Power: the problem it says it solves: Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
+   "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+   "said": "customers face growing constraints related to power availability, electrical equipment, deployment timelines and cost."
+  },
+  {
+   "id": "k4.solution",
+   "claim": "Heron Power: what it sells or builds: A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer.",
+   "url": "https://heronpower.com/solution/data-centers",
+   "said": "Heron Link is a 5 megawatt medium-voltage power conversion system for every data center use case, with no MV transformers required."
+  },
+  {
+   "id": "k7.founders",
+   "claim": "Peak Energy: its founders: Landon Mossburg and Liam O'Connor",
+   "url": "https://peakenergy.com/company/about",
+   "said": "Landon is Co-Founder and CEO of Peak ... About Liam O'Connor Chief Operations Officer Liam is Co-Founder and COO of Peak."
+  },
+  {
+   "id": "k7.founded",
+   "claim": "Peak Energy: the year it was founded: 2023",
+   "url": "https://peakenergy.com/company/about",
+   "said": "06/2023 Peak Energy is Founded by Industry Veterans from Tesla, Enovix & Northvolt"
+  },
+  {
+   "id": "k7.place",
+   "claim": "Peak Energy: where its head office is: Burlingame, California",
+   "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+   "said": "Burlingame, where it is headquartered"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Peak Energy: what it does in the niche: Makes sodium-ion batteries for the grid; a datacenter pilot is planned, with first commercial deliveries due in 2027. (as of 2026-11-24)",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "the leading developer of passively cooled sodium-ion energy storage systems for the grid ... The new investment will accelerate the company's manufacturing buildout and support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers. The $25 million HSBC facility will support project deliveries beginning in 2027"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Peak Energy: is Private, today",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Peak Energy: its named investors include General Motors Ventures, Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation, LG Technology Ventures",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures."
+  },
+  {
+   "id": "c7.round",
+   "claim": "Peak Energy: its latest funding round is Series B, expanded, USD 157 million: USD 132 million of equity and USD 25 million of debt, 2026-11-24, from General Motors Ventures, lead; HSBC, debt",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-11-24: Peak Energy widened its Series B to USD 157 million, part of it for a pilot of its sodium-ion batteries for datacenters.",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Peak Energy widened its Series B to USD 157 million, part of it for a pilot of its sodium-ion batteries for datacenters.\" is done, and nothing later changed it: The financing is announced as made; the pilot is still to come.",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "The new investment will accelerate the company's manufacturing buildout and support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers."
+  },
+  {
+   "id": "k7.problem",
+   "claim": "Peak Energy: the problem it says it solves: Datacenters add to electricity demand, and buyers want more and better storage.",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "\"Customers are telling us they need a lot more energy storage, and they need better options,\" ... \"That's especially true as data centers drive a new wave of electricity demand."
+  },
+  {
+   "id": "k7.solution",
+   "claim": "Peak Energy: what it sells or builds: Sodium-ion battery systems that need no active cooling, sold for the grid; a datacenter pilot is planned.",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "the leading developer of passively cooled sodium-ion energy storage systems for the grid ... support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers."
+  },
+  {
+   "id": "k7.raised",
+   "claim": "Peak Energy: the money it says it has raised: Latest round: USD 157 million Series B, of which USD 132 million is equity and USD 25 million debt (as of 2026-11-24)",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-12: In tests with Nebius, National Grid and EPRI, Emerald AI cut the power use of an AI computing cluster by up to 40 percent in under a minute.",
+   "url": "https://restservice.epri.com/publicattachment/98143",
+   "said": "In December 2025 EPRI, National Grid (NG), Nebius, and Emerald AI conducted a series of tests ... The controlled AI cluster, which was a high-compute production cluster that was taken out of active production operation for this testing, achieved 100% compliance with more than 200 requested power targets ... Load reductions of up to 40% were delivered with sub‑minute response times"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"In tests with Nebius, National Grid and EPRI, Emerald AI cut the power use of an AI computing cluster by up to 40 percent in under a minute.\" is done, and nothing later changed it: The tests are done, on a cluster taken out of normal service.",
+   "url": "https://restservice.epri.com/publicattachment/98143",
+   "said": "The controlled AI cluster, which was a high-compute production cluster that was taken out of active production operation for this testing"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Amperesand: what it does in the niche: Makes a medium-voltage solid-state transformer for AI datacenters, built at a plant in Reno, Nevada; it says it is deploying to customers among the Fortune 100 and gives no names and no megawatts. (as of 2026-12-24)",
+   "url": "https://www.amperesand.io",
+   "said": "The world's most advanced Medium Voltage Solid State Transformer. ... Our state-of-the-art manufacturing facility Reno, NV ... Amperesand is deploying its Medium Voltage SSTs to Fortune 100 customers"
+  },
+  {
+   "id": "k6.problem",
+   "claim": "Amperesand: the problem it says it solves: Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
+   "url": "https://www.amperesand.io",
+   "said": "Every month of delay is millions in stranded capacity ... Traditional medium voltage power delivery means dozens of components, from separate vendors, on separate timelines, requiring separate integration."
+  },
+  {
+   "id": "k6.solution",
+   "claim": "Amperesand: what it sells or builds: A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space.",
+   "url": "https://www.amperesand.io",
+   "said": "Amperesand gets your power online 5x faster, in 50% less space, with 24/7 uptime. ... Factory-built product consolidates multiple electrical infrastructure components"
+  },
+  {
+   "id": "k6.raised",
+   "claim": "Amperesand: the money it says it has raised: Total: more than USD 100 million (as of 2026-12-24)",
+   "url": "https://www.amperesand.io/about",
+   "said": ">$100M in total funding"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Amperesand: is Private, today",
+   "url": "https://www.amperesand.io/news",
+   "said": "Amperesand closed an oversubscribed $80 million Series A co-led by Walden Catalyst and Temasek"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Amperesand: its named investors include Walden Catalyst, Temasek",
+   "url": "https://www.amperesand.io/news",
+   "said": "Amperesand closed an oversubscribed $80 million Series A co-led by Walden Catalyst and Temasek"
+  },
+  {
+   "id": "k12.founded",
+   "claim": "Verse: the year it was founded: 2023",
+   "url": "https://www.bvp.com/companies/verse",
+   "said": "Founded 2023"
+  },
+  {
+   "id": "c11.role",
+   "claim": "Critical Loop: what it does in the niche: Puts movable batteries and generators at sites that wait for a grid upgrade; datacenters are among the markets it names, but its first announced 25 MW campus serves a manufacturer. (as of 2026-10-27)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+   "said": "25 megawatt hybrid microgrid deployment across a SRG COMMERCIAL (SRG) campus in Southern California ... SRG’s tenant, an advanced manufacturer operating under an early 2027 deadline ... Their energy platform combines advanced autonomous control, battery energy storage, and flexible power generation to solve time-to-power problems for industrial facilities, data centers, utilities, and critical infrastructure."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-10-27: Critical Loop said it will bring 25 MW to a California industrial campus within nine months of contract, with 12 MW and 60 MWh of batteries, while the grid upgrade is awaited; the tenant is a manufacturer, not a datacenter.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+   "said": "SRG’s tenant, an advanced manufacturer operating under an early 2027 deadline. ... Designed to deliver 25 MW of total capacity within just nine months from contract to energization ... Because the local grid connection is limited to approximately 7 MW of firm capacity ... The company will deliver 12 MW | 60 MWh of storage capacity across the campus."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Critical Loop said it will bring 25 MW to a California industrial campus within nine months of contract, with 12 MW and 60 MWh of batteries, while the grid upgrade is awaited; the tenant is a manufacturer, not a datacenter.\" is still open as of 2026-10-27: The system is being deployed for a tenant's deadline of early 2027.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+   "said": "To meet the project deadline, Critical Loop is deploying an 18-month hybrid power solution to bridge the gap until the campus receives its permanent grid upgrade."
+  },
+  {
+   "id": "c11.status",
+   "claim": "Critical Loop: is Private, today",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million"
+  },
+  {
+   "id": "c11.owner",
+   "claim": "Critical Loop: its named investors include Conifer Infrastructure Partners, Hanover, Better Ventures, Climate Capital, Adapt Nation Capital, Cyrus Ventures",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million"
+  },
+  {
+   "id": "c11.round",
+   "claim": "Critical Loop: its latest funding round is Series A, USD 26 million, 2026-04-13, from Conifer Infrastructure Partners and Hanover, leads",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million"
+  },
+  {
+   "id": "k11.problem",
+   "claim": "Critical Loop: the problem it says it solves: Businesses wait years for grid upgrades before they can connect or grow.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand."
+  },
+  {
+   "id": "k11.solution",
+   "claim": "Critical Loop: what it sells or builds: Movable 1 MW battery systems with generation and control software that bridge a site until its grid upgrade.",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "Critical Loop’s CLB-5100 is a scalable, integrated 1 MW battery system that can connect to on-site generation, existing grid infrastructure, and emerging sources of distributed generation. The system can also be moved to wherever grid capacity is constrained, allowing utilities to connect customers while permanent upgrades proceed in the background."
+  },
+  {
+   "id": "k11.raised",
+   "claim": "Critical Loop: the money it says it has raised: Total: USD 49 million of equity and debt, of which a USD 26 million Series A (as of 2026-04-13)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million"
+  },
+  {
+   "id": "k11.founders",
+   "claim": "Critical Loop: its founders: Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
+   "url": "https://www.criticalloop.com/team",
+   "said": "Bala Ramamurthy Chief Executive Officer & Co-Founder ... Andrew Grinalds Chief Operating Officer & Co-Founder ... Lydia Maher Co-Founder"
+  },
+  {
+   "id": "c1.role",
+   "claim": "Redwood Materials: what it does in the niche: Builds storage from used electric car batteries; its 12 MW, 63 MWh system with solar has run Crusoe's modular data centers in Sparks, Nevada since June 2025. (as of 2026-03-24)",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-expand-strategic-partnership-scaling-to-7x-the-original-ai-infrastructure-density",
+   "said": "Following the successful deployment of a Redwood Energy 12 megawatts / 63 megawatt-hour (MWh) microgrid in June 2025, the companies are expanding the campus deployment from 4 to 24 Crusoe Spark™ modular data centers, bringing total compute capacity to nearly 7x the original deployment. ... to power four Crusoe Spark modular data centers on Redwood Materials’ campus in Sparks, Nevada."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Redwood's 12 MW, 63 MWh battery and solar system at Crusoe's modular data centers was available 99.2 percent of the time over its first seven months, and had been built in under four months.\" is done, and nothing later changed it: The system is running, on the company's own count.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-expand-strategic-partnership-scaling-to-7x-the-original-ai-infrastructure-density",
+   "said": "Since commissioning, the system has delivered 99.2% operational availability over seven months of continuous operation with minimal unplanned downtime"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-03-24: Crusoe and Redwood Materials said they are expanding a battery and solar site in Sparks, Nevada from 4 to 24 modular data centers on the same 12 MW, 63 MWh system.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-expand-strategic-partnership-scaling-to-7x-the-original-ai-infrastructure-density",
+   "said": "The expansion adds 20 additional Crusoe Spark modular data centers on the same system ... Following the successful deployment of a Redwood Energy 12 megawatts / 63 megawatt-hour (MWh) microgrid in June 2025, the companies are expanding the campus deployment from 4 to 24 Crusoe Spark™ modular data centers, bringing total compute capacity to nearly 7x the original deployment. ... on Redwood Materials’ campus in Sparks, Nevada."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Crusoe and Redwood Materials said they are expanding a battery and solar site in Sparks, Nevada from 4 to 24 modular data centers on the same 12 MW, 63 MWh system.\" is still open as of 2026-03-24: The companies are expanding the site; the page gives no day by which the added data centers run.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-expand-strategic-partnership-scaling-to-7x-the-original-ai-infrastructure-density",
+   "said": "the companies are expanding the campus deployment from 4 to 24 Crusoe Spark™ modular data centers"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Form Energy: what it does in the niche: Makes iron-air batteries that discharge for up to 100 hours; Crusoe has reserved 12 GWh for AI datacenters from 2027. (as of 2026-03-24)",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Form Energy, an American energy storage company, and Crusoe, the AI factory company, today announced a strategic capacity agreement to deliver 12 gigawatt-hours of multi-day energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027. ... Crusoe has secured reserved volume, pricing, and delivery terms ... discharge energy for up to 100 hours"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-03-24: Crusoe reserved 12 GWh of Form Energy's iron-air batteries for AI datacenters, with deliveries to start in 2027.",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Form Energy, an American energy storage company, and Crusoe, the AI factory company, today announced a strategic capacity agreement to deliver 12 gigawatt-hours of multi-day energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027. ... Crusoe has secured reserved volume, pricing, and delivery terms"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Crusoe reserved 12 GWh of Form Energy's iron-air batteries for AI datacenters, with deliveries to start in 2027.\" is still open as of 2026-03-24: Deliveries are to start in 2027.",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Form Energy, an American energy storage company, and Crusoe, the AI factory company, today announced a strategic capacity agreement to deliver 12 gigawatt-hours of multi-day energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027."
+  },
+  {
+   "id": "k8.problem",
+   "claim": "Form Energy: the problem it says it solves: Datacenters need firm power without leaning on a short grid.",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "where power is developed and secured alongside compute to accelerate deployment and reduce reliance on constrained grid capacity. ... delivering the firm, reliable power needed to support the next generation of AI infrastructure."
+  },
+  {
+   "id": "k8.solution",
+   "claim": "Form Energy: what it sells or builds: Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia.",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "All battery systems will be manufactured at Form Energy’s Form Factory 1 in Weirton, West Virginia ... discharge energy for up to 100 hours"
+  },
+  {
+   "id": "k8.founders",
+   "claim": "Form Energy: its founders: Mateo Jaramillo, co-founder; the page names no other",
+   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+   "said": "Mateo Jaramillo, Co-founder and CEO of Form Energy."
+  },
+  {
+   "id": "k5.place",
+   "claim": "DG Matrix: where its head office is: Raleigh",
+   "url": "https://www.dgmatrix.com/",
+   "said": "goes inside our Raleigh HQ to meet the team building the power fabric for the Intelligence Age"
+  },
+  {
+   "id": "k5.problem",
+   "claim": "DG Matrix: the problem it says it solves: Utilities and transformers take years, while AI datacenters want power in weeks.",
+   "url": "https://www.dgmatrix.com/about",
+   "said": "Utilities face multi-year delays, transformers take years to procure, and AI data centers, commercial and industrial (C&I) sites, and EV fleets require power delivery measured in weeks, not decades."
+  },
+  {
+   "id": "k5.founders",
+   "claim": "DG Matrix: its founders: Haroon Inam and Subhashish Bhattacharya",
+   "url": "https://www.dgmatrix.com/about",
+   "said": "Haroon Inam Co-Founder & Chief Executive Officer ... Dr. Subhashish Bhattacharya Co-Founder & Chief Technology Officer"
+  },
+  {
+   "id": "k5.people",
+   "claim": "DG Matrix: how many people work there: More than 250 engineers; the whole staff is not given (as of 2026-12-24)",
+   "url": "https://www.dgmatrix.com/about",
+   "said": "250+ engineers across power electronics, software, controls, thermal, systems, and manufacturing"
+  },
+  {
+   "id": "c5.status",
+   "claim": "DG Matrix: is Private, today",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "DG Matrix: its named investors include Engine Ventures, Mitsubishi Heavy Industries, ABB",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "c5.round",
+   "claim": "DG Matrix: its latest funding round is Series A, USD 60 million, 2026-02, from Engine Ventures, lead; Mitsubishi Heavy Industries, ABB",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "Heron Power closed a $140 million Series B in February 2026, co-led by Andreessen Horowitzʼs American Dynamism Fund and Breakthrough Energy Ventures. DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Amperesand: its latest funding round is Series A, USD 80 million, 2025-11, from Walden Catalyst and Temasek, co-leads",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "Amperesand raised an $80 million Series A in November 2025, co-led by Walden Catalyst Ventures and Temasek"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-02: DG Matrix closed a USD 60 million Series A led by Engine Ventures, with Mitsubishi Heavy Industries and ABB taking part.",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "Heron Power closed a $140 million Series B in February 2026, co-led by Andreessen Horowitzʼs American Dynamism Fund and Breakthrough Energy Ventures. DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"DG Matrix closed a USD 60 million Series A led by Engine Ventures, with Mitsubishi Heavy Industries and ABB taking part.\" is done, and nothing later changed it: The round is closed.",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "k5.raised",
+   "claim": "DG Matrix: the money it says it has raised: Total: over USD 100 million, of which a USD 60 million Series A (as of 2026-02)",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million."
+  },
+  {
+   "id": "c5.role",
+   "claim": "DG Matrix: what it does in the niche: Makes a solid-state transformer that joins the grid, on-site generation, batteries and datacenter load in one unit. (as of 2026-10-13)",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+   "said": "converts, routes and controls every electron, between the grid, on-site generation, storage and compute loads through a single, software-defined stage."
+  },
+  {
+   "id": "k5.solution",
+   "claim": "DG Matrix: what it sells or builds: A solid-state transformer that joins grid, on-site generation, storage and computing load in one unit.",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+   "said": "converts, routes and controls every electron, between the grid, on-site generation, storage and compute loads through a single, software-defined stage."
+  },
+  {
+   "id": "k5.founded",
+   "claim": "DG Matrix: the year it was founded: 2023",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+   "said": "Since the company’s founding in 2023, DG Matrix has worked closely with NVIDIA"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-09-28: TerraFlow Energy and DG Matrix agreed to deploy a flow battery and a solid-state transformer that together feed a live computing cluster, and gave no megawatts.",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/terraflow-energy-and-dg-matrix-to-deploy-first-u-s-vrfb-and-solid-state-transformer-architecture-to-power-live-high-performance-compute/1235",
+   "said": "TerraFlow Energy and DG Matrix today announced a commercial agreement to deploy the first integrated vanadium redox flow battery (VRFB) and solid-state transformer (SST) architecture in the United States to directly power a live high-performance computing cluster."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"TerraFlow Energy and DG Matrix agreed to deploy a flow battery and a solid-state transformer that together feed a live computing cluster, and gave no megawatts.\" is still open as of 2026-09-28: The first system is still to be deployed.",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/terraflow-energy-and-dg-matrix-to-deploy-first-u-s-vrfb-and-solid-state-transformer-architecture-to-power-live-high-performance-compute/1235",
+   "said": "The initial deployment will integrate TerraFlow's LDUPS™ long-duration uninterruptible power system with DG Matrix's Interport™ solid-state transformer technology and Dell PowerEdge servers"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Emerald AI: what it does in the niche: Sells software that lowers an AI datacenter's power use when the grid is short, so that it can be connected sooner. (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "Emerald AI is tackling AI's power crunch by transforming AI data centers into flexible grid assets that dynamically adjust power consumption in response to power grid conditions, an approach that can unlock up to 100 gigawatts of capacity on the existing U.S. grid for AI ... grants data centers expanded grid access in exchange for verified, dispatchable flexibility."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Emerald AI: is Private, today",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Emerald AI: its named investors include Energize Capital, DCVC, NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "The Series A round was co-led by Energize Capital and DCVC. Several of the world’s largest companies and leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Emerald AI: its latest funding round is Series A, USD 150 million, 2026-08-25, from Energize Capital and DCVC, co-leads",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Emerald AI announced the first commercial use of NVIDIA's flexible-load software at multi-megawatt scale, with the city utility of Santa Clara, California.\" was followed on 2026-08-25: Emerald AI said it was working at an entire data center in California that had cut its use during peak grid strain.",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-08-25: Emerald AI raised USD 150 million at a valuation of USD 1.05 billion.",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Emerald AI raised USD 150 million at a valuation of USD 1.05 billion.\" is done, and nothing later changed it: The money is raised.",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing"
+  },
+  {
+   "id": "k3.solution",
+   "claim": "Emerald AI: what it sells or builds: Software that lowers an AI datacenter's power use when the grid asks.",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "transforming AI data centers into flexible grid assets that dynamically adjust power consumption in response to power grid conditions"
+  },
+  {
+   "id": "k3.founders",
+   "claim": "Emerald AI: its founders: Varun Sivaram",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram"
+  },
+  {
+   "id": "k3.raised",
+   "claim": "Emerald AI: the money it says it has raised: Latest round: USD 150 million Series A at a valuation of USD 1.05 billion (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-10-21: At Nscale's site in Iceland, Emerald AI cut the power use of the server racks under test by about 25 percent and held the cut for 30 minutes.",
+   "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+   "said": "at Nscale’s AI factory in Iceland. ... reduced the power use of the AI server racks under test by about 25%, held that reduction for 30 minutes and then returned to normal operation."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"At Nscale's site in Iceland, Emerald AI cut the power use of the server racks under test by about 25 percent and held the cut for 30 minutes.\" is done, and nothing later changed it: The pilot's results are out; they cover the racks under test, not the whole site.",
+   "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+   "said": "reduced the power use of the AI server racks under test by about 25%, held that reduction for 30 minutes"
+  },
+  {
+   "id": "k3.problem",
+   "claim": "Emerald AI: the problem it says it solves: New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours.",
+   "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+   "said": "Power grids are built to meet a small number of peak hours each year, so they have spare capacity most of the time. AI factories that can ease their power use during those peaks can connect sooner using that existing capacity, instead of waiting years for new power plants and power lines"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-06-01: Emerald AI announced the first commercial use of NVIDIA's flexible-load software at multi-megawatt scale, with the city utility of Santa Clara, California.",
+   "url": "https://www.emerald.ai/blog/nvidia-dsx-pilot-framework",
+   "said": "Emerald AI announced the first commercial, multi-megawatt deployment of NVIDIA DSX Flex, in partnership with NVIDIA and Silicon Valley Power (SVP), the municipally owned utility of Santa Clara, California."
+  },
+  {
+   "id": "c12.role",
+   "claim": "Verse: what it does in the niche: Sells software that runs batteries on a datacenter's site so that the grid sees a flexible load while the computers keep running. (as of 2026-06-18)",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Verse is launching Dispatch Intelligence™, a new offering designed to help data-centre operators bring capacity online years faster. ... By orchestrating physical storage on-site, we deliver flexibility without impacting compute"
+  },
+  {
+   "id": "c12.status",
+   "claim": "Verse: is Private, today",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "c12.owner",
+   "claim": "Verse: its named investors include Bessemer Venture Partners, Google Venture, NVIDIA",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "c12.round",
+   "claim": "Verse: its latest funding round is Series B, USD 54 million, 2026-06-18, from Bessemer Venture Partners, Google Venture, NVIDIA",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-06-18: Verse raised a USD 54 million Series B and launched software that runs on-site batteries so that datacenters can connect sooner.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Verse is launching Dispatch Intelligence™, a new offering designed to help data-centre operators bring capacity online years faster. ... We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Verse raised a USD 54 million Series B and launched software that runs on-site batteries so that datacenters can connect sooner.\" is done, and nothing later changed it: The money is raised.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "k12.problem",
+   "claim": "Verse: the problem it says it solves: Datacenters wait years for grid power.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "lengthy interconnection queues are delaying new capacity for years. Hundreds of data centres are currently waiting for access to power"
+  },
+  {
+   "id": "k12.solution",
+   "claim": "Verse: what it sells or builds: Software that runs on-site batteries so that the grid sees a flexible load while computing goes on at full speed.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "By orchestrating physical storage on-site, we deliver flexibility without impacting compute so systems run full-tilt while the grid sees a flexible load"
+  },
+  {
+   "id": "k12.founders",
+   "claim": "Verse: its founders: Seyed Madaeni and Matt Penfold",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Seyed Madaeni, CEO and co-founder of Verse ... His co-founder, Matt Penfold"
+  },
+  {
+   "id": "k12.raised",
+   "claim": "Verse: the money it says it has raised: Latest round: USD 54 million Series B (as of 2026-06-18)",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Crusoe and ON.energy announced a partnership to deploy 5 GW of battery backup systems at several hyperscale campuses, with commissioning from 2026 into 2027.\" is still open as of 2026-12-24: ON.energy lists projects by code name, without saying whose they are: Gotland at 1,152 MW, Simon at 1,190 MW and Kilby at 396 MW, commissioning through 2026 and beyond.",
+   "url": "https://www.on.energy/expertise/projects",
+   "said": "ON.energy's AI UPS® projects for hyperscale data centers across ERCOT and MISO, part of a 5+ GW pipeline commissioning through 2026 and beyond. ... Gotland 1,152 MW ERCOT Simon 1,190 MW ERCOT Kilby 396 MW ERCOT"
+  },
+  {
+   "id": "c2.role",
+   "claim": "ON.energy: what it does in the niche: Sells a medium-voltage battery backup system that sits between the power source and an AI datacenter and evens out its swings in demand. (as of 2026-07-21)",
+   "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+   "said": "ON.energy’s AI UPS™ is a patented, medium-voltage uninterruptible power system that sits inline between power sources and AI data centers."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-07-21: Crusoe and ON.energy announced a partnership to deploy 5 GW of battery backup systems at several hyperscale campuses, with commissioning from 2026 into 2027.",
+   "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+   "said": "Crusoe, the AI factory company, and ON.energy today announced a partnership to power the next generation of AI infrastructure: deploying 5 gigawatts of AI UPS™ technology across multiple hyperscale campuses. Commissioning will commence in 2026 and extend into 2027."
+  },
+  {
+   "id": "k2.problem",
+   "claim": "ON.energy: the problem it says it solves: AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them.",
+   "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+   "said": "a large AI training facility may produce load patterns unlike traditional facilities, switching between high and low power use, with variability occurring hundreds to thousands of times a day."
+  },
+  {
+   "id": "k2.solution",
+   "claim": "ON.energy: what it sells or builds: A medium-voltage battery backup system that sits between the power source and the datacenter.",
+   "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+   "said": "ON.energy’s AI UPS™ is a patented, medium-voltage uninterruptible power system that sits inline between power sources and AI data centers."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-05-19: ON.energy released results of a test at a federal laboratory in which its battery backup system rode through the voltage faults of the proposed Texas grid rule while AI load swings continued.",
+   "url": "https://www.on.energy/press/on-energy-demonstrates-zero-voltage-ride-through-for-ai-data-centers-in-independent-testing",
+   "said": "the company today released independent validation results demonstrating the medium-voltage system’s performance under real-world conditions, with results benchmarked against ERCOT's proposed large electronic load (LEL) ride-through requirements. The testing, conducted at 13.2 kV using NLR’s distinct 7 MW and 20 MW controllable grid interface ... covered all voltage ride-through requirements while maintaining AI workload transients."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"ON.energy released results of a test at a federal laboratory in which its battery backup system rode through the voltage faults of the proposed Texas grid rule while AI load swings continued.\" is done, and nothing later changed it: The test is done.",
+   "url": "https://www.on.energy/press/on-energy-demonstrates-zero-voltage-ride-through-for-ai-data-centers-in-independent-testing",
+   "said": "covered all voltage ride-through requirements while maintaining AI workload transients."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-12-11: ON.energy signed a supply agreement for 5 GW of transformers, first for its battery backup systems at datacenter campuses from 2026.",
+   "url": "https://www.on.energy/press/on-energy-signs-largest-dedicated-transformer-deal",
+   "said": "today announced a 5-gigawatt (GW) transformer supply agreement for data center and renewable infrastructure applications in the United States. This procurement will initially support the rapid deployment of ON.energy’s AI UPS technology at data center campuses beginning in 2026. ... ON.energy selected Prolec GE to manufacture and deliver three-phase pad-mount transformers"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"ON.energy signed a supply agreement for 5 GW of transformers, first for its battery backup systems at datacenter campuses from 2026.\" is done, and nothing later changed it: The agreement is announced as made.",
+   "url": "https://www.on.energy/press/on-energy-signs-largest-dedicated-transformer-deal",
+   "said": "today announced a 5-gigawatt (GW) transformer supply agreement"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-02-24: Shoals and ON.energy agreed to deploy multiple gigawatts of power systems for AI datacenters.",
+   "url": "https://www.on.energy/press/shoals-technologies-group-and-on-energy-to-deploy-critical-power-systems-for-leading-ai-data-center-operator",
+   "said": "today announced an agreement to deploy multiple gigawatts of critical power systems into the AI data center market."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Shoals and ON.energy agreed to deploy multiple gigawatts of power systems for AI datacenters.\" is done, and nothing later changed it: The agreement is announced as made; the page gives no exact megawatts.",
+   "url": "https://www.on.energy/press/shoals-technologies-group-and-on-energy-to-deploy-critical-power-systems-for-leading-ai-data-center-operator",
+   "said": "today announced an agreement to deploy multiple gigawatts of critical power systems into the AI data center market."
+  },
+  {
+   "id": "k2.founders",
+   "claim": "ON.energy: its founders: Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner",
+   "url": "https://www.on.energy/team",
+   "said": "Alan Cooper CEO & Co-Founder Ricardo De Azevedo CTO & Co-Founder David Fernandes CIO & Founding Partner"
+  },
+  {
+   "id": "k1.founders",
+   "claim": "Redwood Materials: its founders: JB Straubel",
+   "url": "https://www.redwoodmaterials.com/about/",
+   "said": "JB Straubel Founder and CEO"
+  },
+  {
+   "id": "k1.founded",
+   "claim": "Redwood Materials: the year it was founded: 2017",
+   "url": "https://www.redwoodmaterials.com/about/",
+   "said": "Redwood founded 2017"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Redwood Materials closed its Series E at USD 425 million, with Google as a new investor.\" is done, and nothing later changed it: The round is closed; the company's own list dates it 28 January 2026.",
+   "url": "https://www.redwoodmaterials.com/news",
+   "said": "Jan 28, 2026 Redwood Materials announces final close of $425M Series E to scale energy storage"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"Redwood Materials said makers of complete storage systems are sold out, some into 2028 or 2029.\" is done, and nothing later changed it: It is the company's own view of its market, in its year review of 16 December 2026.",
+   "url": "https://www.redwoodmaterials.com/news",
+   "said": "Dec 16, 2026 How Redwood's technology scaled energy storage in 2026"
+  },
+  {
+   "id": "k1.problem",
+   "claim": "Redwood Materials: the problem it says it solves: Datacenters need power now, and a new grid connection can take two to four years.",
+   "url": "https://www.redwoodmaterials.com/news/how-redwood-is-delivering-energy-faster-and-cheaper/",
+   "said": "Data centers need a lot of power, and they need it now. The grid can't add capacity fast enough, and just getting a new grid connection can take two to four years."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Redwood Materials: is Private, today",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Redwood Materials: its named investors include Capricorn, Goldman Sachs Alternatives, Google",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Redwood Materials: its latest funding round is Series E, final close, USD 425 million in all, 2026-01, from Capricorn, Goldman Sachs Alternatives, Google",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-01-28: Redwood Materials closed its Series E at USD 425 million, with Google as a new investor.",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor."
+  },
+  {
+   "id": "k1.raised",
+   "claim": "Redwood Materials: the money it says it has raised: Latest round: USD 425 million Series E, final close (as of 2026-01)",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-03: Redwood's 12 MW, 63 MWh battery and solar system at Crusoe's modular data centers was available 99.2 percent of the time over its first seven months, and had been built in under four months.",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "We built it in under four months ... In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs"
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-12-16: Redwood Materials said makers of complete storage systems are sold out, some into 2028 or 2029.",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "The whole market is short on energy storage. Manufacturers with full, customer-ready systems are sold out, some into 2028 or 2029."
+  },
+  {
+   "id": "k1.solution",
+   "claim": "Redwood Materials: what it sells or builds: Storage built from used electric car batteries: 12 MW and 63 MWh with solar, built in under four months, runs Crusoe's modular data centers.",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "We built it in under four months, and it runs on hardware and software we developed in-house. ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers."
+  },
+  {
+   "id": "c15.role",
+   "claim": "Tesla: what it does in the niche: Sells Megapack batteries; its filing counts USD 626 million of them sold to SpaceX in nine months and does not say what they power. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+   "said": "In the three and nine months ended September 30, 2026, we recognized $221 million and $626 million of revenues, respectively, and $171 million and $478 million of cost of revenues, respectively, from SpaceX for its purchase of our Megapack products in the ordinary course of business."
+  },
+  {
+   "id": "c15.status",
+   "claim": "Tesla: is Public, listed as NASDAQ: TSLA, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+   "said": "Common stock TSLA The Nasdaq Global Select Market"
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-30: Tesla counted USD 626 million of Megapack battery sales to SpaceX in the first nine months of 2026, and did not say what the batteries power.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+   "said": "In the three and nine months ended September 30, 2026, we recognized $221 million and $626 million of revenues, respectively, and $171 million and $478 million of cost of revenues, respectively, from SpaceX for its purchase of our Megapack products in the ordinary course of business."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Tesla counted USD 626 million of Megapack battery sales to SpaceX in the first nine months of 2026, and did not say what the batteries power.\" is still open as of 2026-09-30: Tesla had also billed SpaceX for Megapacks that were not yet delivered.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+   "said": "As of September 30, 2026, accounts receivable from SpaceX was $729 million, which included milestone billings and capacity reservations for Megapacks that have not been delivered."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-05: Fluence signed master supply agreements with two major hyperscalers and expected a first order in its third fiscal quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000014/flncq2fy26earningspressrel.htm",
+   "said": "Signed master supply agreements with two major hyperscalers and expect first order during third quarter of this fiscal year."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-08: Energy Vault said it had signed a contract for storage, power and software equipment for 1.25 GW serving hyperscaler datacenters in Texas and expects USD 500 to 600 million of revenue from it by the end of 2027, about USD 0.40 to 0.48 million for each project megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000100/ex991_evpressreleasex2026q2.htm",
+   "said": "Executed contract for 1.25 GW of integrated power, storage and software infrastructure to support hyperscaler contracts in Texas, expected to generate near-term revenue of $500-600 million in 2H 2026 and 2027",
+   "computed": [
+    {
+     "figure": "0.40",
+     "how": "500 / (1.25 * 1000)"
+    },
+    {
+     "figure": "0.48",
+     "how": "600 / (1.25 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "c14.status",
+   "claim": "Energy Vault: is Public, listed as NYSE: NRGV, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000116/ex991_evpressreleasex2026q.htm",
+   "said": "Energy Vault Holdings, Inc. (NYSE: NRGV)"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Energy Vault said it had signed a contract for storage, power and software equipment for 1.25 GW serving hyperscaler datacenters in Texas and expects USD 500 to 600 million of revenue from it by the end of 2027, about USD 0.40 to 0.48 million for each project megawatt (computed).\" was followed on 2026-11-10: Energy Vault said deliveries to the project had begun in the fourth quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000116/ex991_evpressreleasex2026q.htm",
+   "said": "During the fourth quarter, we began deliveries to the recently announced 1.25GW hybrid generation and energy storage project supporting AI compute infrastructure in Texas."
+  },
+  {
+   "id": "c14.role",
+   "claim": "Energy Vault: what it does in the niche: Supplies batteries, power conversion and controls to a 1.25 GW off-grid power project for hyperscale AI datacenters in Texas, beside another firm's gas generators. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm",
+   "said": "the Company will supply BESS, grid-forming power conversion systems, and AI infrastructure control software to support an initial deployment totaling 1.25 GW of integrated power infrastructure for hyperscaler AI data centers, which is backed by a hyperscaler customer contract. The Company’s customer is a power generation EPC contractor that will provide Caterpillar generator sets and EPC services as part of an integrated, off-grid power solution"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07: Energy Vault began building an 8 MW site for Crusoe's modular datacenter units in Snyder, Texas, due to run in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm",
+   "said": "lease them to a Crusoe affiliate under a long-term lease ... Construction at the Snyder site commenced in July 2026. The initial phase is designed to deliver 8 MW of powered shell capacity, with potential expansion to 25 MW in a second phase, and the Company is targeting commercial operation of the initial phase in the first half of 2027."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Energy Vault began building an 8 MW site for Crusoe's modular datacenter units in Snyder, Texas, due to run in the first half of 2027.\" is still open as of 2026-09-30: The first phase was under construction.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm",
+   "said": "Construction at the Snyder site commenced in July 2026. ... the Company is targeting commercial operation of the initial phase in the first half of 2027"
+  },
+  {
+   "id": "c16.role",
+   "claim": "Fluence Energy: what it does in the niche: Sells large batteries and software; by July 2026 it had secured about USD 850.0 million of datacenter business, given in dollars and not in megawatts. (as of 2026-07-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000028/flncq3fy26earningspressrel.htm",
+   "said": "Secured approximately $850.0 million of data center business through July, including the Company's first large, behind-the-meter order signed during the third quarter and approximately $550.0 million of awards from a hyperscaler in July 2026."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Fluence signed master supply agreements with two major hyperscalers and expected a first order in its third fiscal quarter.\" was followed on 2026-08-05: Fluence said it had secured about USD 850.0 million of datacenter business through July 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000028/flncq3fy26earningspressrel.htm",
+   "said": "Secured approximately $850.0 million of data center business through July, including the Company's first large, behind-the-meter order signed during the third quarter and approximately $550.0 million of awards from a hyperscaler in July 2026."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-08-05: Fluence said it had secured about USD 850.0 million of datacenter business through July 2026, with its first large order for a battery on the customer's side of the meter and about USD 550.0 million of awards from one hyperscaler.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000028/flncq3fy26earningspressrel.htm",
+   "said": "Secured approximately $850.0 million of data center business through July, including the Company's first large, behind-the-meter order signed during the third quarter and approximately $550.0 million of awards from a hyperscaler in July 2026."
+  },
+  {
+   "id": "c16.status",
+   "claim": "Fluence Energy: is Public, listed as NASDAQ: FLNC, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/flncq4andfullfy26earningsp.htm",
+   "said": "Fluence Energy, Inc. (Nasdaq: FLNC)"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Fluence said it had secured about USD 850.0 million of datacenter business through July 2026, with its first large order for a battery on the customer's side of the meter and about USD 550.0 million of awards from one hyperscaler.\" is still open as of 2026-11-23: Its annual report says the timing, size and conversion of future datacenter opportunities remain uncertain.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+   "said": "We are pursuing opportunities to support data center customers and related market participants through our energy storage, software and services offerings and through strategic relationships across the energy ecosystem. While we believe the long-term market opportunity is significant, the timing, size and conversion of future opportunities remain subject to"
+  },
+  {
+   "id": "c9.owner",
+   "claim": "ZincFive: its named investors include Helios Climate Ventures, OGCI Climate Investments",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "Helios Climate Ventures, LLC beneficially owns more than 5% of the outstanding capital stock of Legacy ZincFive. ... OGCI Climate Investments Holdings LLP and its affiliates beneficially own more than 5% of the outstanding capital stock of Legacy ZincFive."
+  },
+  {
+   "id": "c9.round",
+   "claim": "ZincFive: its latest funding round is secured bridge notes, USD 34,517,297, 2026-04-23, from not named here",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "In a series of closings commencing on April 23, 2026, Legacy ZincFive issued secured promissory notes (the “Bridge Notes”) to investors in an aggregate principal amount of $34,517,297."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-12-08: The merger prospectus says ZincFive's losses raise substantial doubt that it can continue as a going concern.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "We have a history of losses and may not achieve or sustain profitability in the future. These factors raise substantial doubt regarding our ability to continue as a going concern."
+  },
+  {
+   "id": "k9.raised",
+   "claim": "ZincFive: the money it says it has raised: Latest round: USD 34,517,297 of secured bridge notes from 23 April 2026 (as of 2026-12-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "In a series of closings commencing on April 23, 2026, Legacy ZincFive issued secured promissory notes (the “Bridge Notes”) to investors in an aggregate principal amount of $34,517,297."
+  },
+  {
+   "id": "k9.people",
+   "claim": "ZincFive: how many people work there: 494, of whom 161 in the United States and 331 in China (as of 2026-11-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "As of November 13, 2026, we employed 494 people worldwide, including 161 employees in the United States, 331 employees in China, and 2 in Europe."
+  },
+  {
+   "id": "k9.founded",
+   "claim": "ZincFive: the year it was founded: 2016, by merger",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "We were formed in 2016 through the merger of Ensite Power, Inc."
+  },
+  {
+   "id": "k9.place",
+   "claim": "ZincFive: where its head office is: Tualatin, Oregon",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "We are headquartered in Tualatin, Oregon, United States."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"ZincFive agreed to go public by merging with Spark I, at an enterprise value of about USD 752 million once merged.\" is still open as of 2026-12-21: Shareholders of Spark I are to vote on 28 December 2026; Nasdaq has moved to delist Spark I because it missed its deadline.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/tm2632301d1_8k.htm",
+   "said": "the Company’s securities would be delisted from Nasdaq because the Company did not complete its initial business combination by September 29, 2026 ... its extraordinary general meeting of shareholders to be held on December 28, 2026 to consider and approve, among other things, the Agreement and Plan of Merger and Reorganization, dated as of June 11, 2026"
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-12-04: Chirisa sued ZincFive in Virginia, alleging that defects in its batteries caused four fires at a datacenter in Chester in 2024 and 2025.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/tm2632301d1_8k.htm",
+   "said": "On December 4, 2026, Chirisa Piscataway, Inc. and Chirisa Richmond, LLC (collectively, “Chirisa”) filed a complaint in the Circuit Court for Chesterfield County, Virginia, against ZincFive and certain of its subsidiaries alleging that defects in ZincFive’s nickel-zinc batteries, battery cabinets, battery management systems, and related components caused four fires at Chirisa’s data center in Chester, Virginia in 2024 and 2025."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"Chirisa sued ZincFive in Virginia, alleging that defects in its batteries caused four fires at a datacenter in Chester in 2024 and 2025.\" is still open as of 2026-12-21: ZincFive disputes the claims and the case is at an early stage.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/tm2632301d1_8k.htm",
+   "said": "ZincFive disputes these allegations and intends to vigorously contest them ... the matter is in a preliminary stage"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"The merger prospectus says ZincFive's losses raise substantial doubt that it can continue as a going concern.\" is still open as of 2026-12-21: The merger that would bring new cash is still to be voted on, on 28 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/tm2632301d1_8k.htm",
+   "said": "its extraordinary general meeting of shareholders to be held on December 28, 2026 to consider and approve, among other things, the Agreement and Plan of Merger and Reorganization, dated as of June 11, 2026"
+  },
+  {
+   "id": "k10.founded",
+   "claim": "Skeleton Technologies: the year it was founded: 2009",
+   "url": "https://www.skeletontech.com/about",
+   "said": "2009 Skeleton Technologies founded in Tartu, Estonia"
+  },
+  {
+   "id": "c10.status",
+   "claim": "Skeleton Technologies: is Private, today",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "today announced the first close of a larger funding round at €33 million, raising its total venture capital funding to €392 million in preparation for its planned initial public offering (IPO) in the United States in 2027."
+  },
+  {
+   "id": "c10.owner",
+   "claim": "Skeleton Technologies: its named investors include Axon Partners Group, SmartCap, Taiwania Capital",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "The new round expands Skeleton’s investor base with the addition of Axon Partners Group, SmartCap, and Taiwania Capital"
+  },
+  {
+   "id": "k10.founders",
+   "claim": "Skeleton Technologies: its founders: Taavi Madiberk, co-founder; the page names no other",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "said Taavi Madiberk, CEO and co-founder of Skeleton Technologies."
+  },
+  {
+   "id": "k10.raised",
+   "claim": "Skeleton Technologies: the money it says it has raised: Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given (as of 2026-05-07)",
+   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+   "said": "today announced the first close of a larger funding round at €33 million, raising its total venture capital funding to €392 million in preparation for its planned initial public offering (IPO) in the United States in 2027."
+  },
+  {
+   "id": "c10.role",
+   "claim": "Skeleton Technologies: what it does in the niche: Makes supercapacitor systems that smooth the fast power swings of AI computing; it is preparing production in the United States and names no US datacenter order. (as of 2026-10-14)",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "Skeleton’s high-power systems address these challenges by eliminating harmonics and managing rapid power fluctuations close to the workload ... The US expansion includes plans to establish domestic cell manufacturing"
+  },
+  {
+   "id": "c10.round",
+   "claim": "Skeleton Technologies: its latest funding round is strategic investment led by Siemens, nine digits; the exact sum is not given, 2026-10-14, from Siemens, lead",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "today announced a strategic investment from Siemens, bringing Skeleton’s valuation to more than $1 billion. ... This 9-digit investment round led by Siemens"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-10-14: Siemens led an investment in Skeleton Technologies that values it at more than USD 1 billion, mainly to build in the United States.",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "today announced a strategic investment from Siemens, bringing Skeleton’s valuation to more than $1 billion. The investment will primarily accelerate the expansion of Skeleton’s US manufacturing footprint"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Siemens led an investment in Skeleton Technologies that values it at more than USD 1 billion, mainly to build in the United States.\" is done, and nothing later changed it: The investment is announced as made; the sum is given only as nine digits.",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "This 9-digit investment round led by Siemens"
+  },
+  {
+   "id": "k10.problem",
+   "claim": "Skeleton Technologies: the problem it says it solves: Groups of AI chips change their power use in milliseconds, which makes fast load swings and peaks.",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "GPU clusters can shift between power states in milliseconds, creating rapid load swings, peaks and harmonics."
+  },
+  {
+   "id": "k10.solution",
+   "claim": "Skeleton Technologies: what it sells or builds: Supercapacitor cells with power electronics that even out the load beside the computers.",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "managing rapid power fluctuations close to the workload ... Skeleton combines its cells with power electronics and system-level controls to manage the rapidly changing power demands of AI clusters."
+  },
+  {
+   "id": "k9.founders",
+   "claim": "ZincFive: its founders: Tim Hysell, co-founder; the page names no other",
+   "url": "https://zincfive.com/company/",
+   "said": "As co-founder of ZincFive, Tim Hysell helped pioneer the development and commercialization of nickel-zinc batteries"
+  },
+  {
+   "id": "c9.role",
+   "claim": "ZincFive: what it does in the niche: Makes nickel-zinc batteries that give datacenters short backup power and absorb fast swings of AI load. (as of 2026-06-11)",
+   "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+   "said": "ZincFive provides mission-critical battery solutions for the data center and AI infrastructure markets through its proprietary high-power, safe, sustainable nickel-zinc battery chemistry ... engineered to support both outage duration backup functionality and real-time AI dynamic power loads"
+  },
+  {
+   "id": "c9.status",
+   "claim": "ZincFive: is Private, today",
+   "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+   "said": "This proposed transaction (the “Transaction” or the “Business Combination”) represents a pro forma enterprise value of approximately $752 million and, upon completion, is expected to result in ZincFive becoming a Nasdaq-listed company under the ticker symbol ZFIV"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-06-11: ZincFive agreed to go public by merging with Spark I, at an enterprise value of about USD 752 million once merged.",
+   "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+   "said": "today announced that it has entered into a definitive business combination agreement (“BCA”) with Spark I Acquisition Corporation (NASDAQ: SPKL) ... represents a pro forma enterprise value of approximately $752 million"
+  },
+  {
+   "id": "k9.problem",
+   "claim": "ZincFive: the problem it says it solves: AI computing makes fast swings in power, and backup batteries must answer without overheating.",
+   "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+   "said": "ZincFive’s products eliminate thermal runaway risk while limiting cooling requirements ... the emerging need for short-duration, high-power solutions for advanced AI infrastructure designs."
+  },
+  {
+   "id": "k9.solution",
+   "claim": "ZincFive: what it sells or builds: Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
+   "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+   "said": "with nearly 2 GW of systems shipped or under contract globally and an approximately $81 million commercial backlog from diversified, blue-chip and hyperscaler customers as of December 31, 2025 ... engineered to support both outage duration backup functionality and real-time AI dynamic power loads"
+  }
+ ]
+}

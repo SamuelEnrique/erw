@@ -1,0 +1,453 @@
+{
+ "part": "fuelcells",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion for a plant near Cheyenne, Wyoming, and sold all of the plant's output for 20 years to one investment grade customer it did not name.\" was followed on 2026-11-05: Google named itself as the customer: the plant is a 702 MW fuel cell development with carbon capture, on Bloom's cells.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+   "said": "The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS) - the largest planned development of its kind to date. ... The fuel cells for this project will be made in America by Bloom Energy"
+  },
+  {
+   "id": "c3.role",
+   "claim": "American Electric Power: what it does in the niche: Owns and develops the Wyoming fuel cell plant sold to Google for 20 years, with capital it puts at about USD 4 billion and service planned by the end of 2028. (as of 2026-12)",
+   "url": "https://docs.aep.com/docs/investors/eventspresentationsandwebcasts/December_2026_Investor_Handout.pdf",
+   "said": "Wyoming fuel cell project supported by 20-year PPA with Google and targeted to be in-service by year- Infrastructure end 2028; total estimated capital of ~$4B"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Scioto Darby Creek Road fuel cell system, Hilliard, Ohio (72.9 MW, under construction): is owned by Ohio Power Company, a subsidiary of American Electric Power",
+   "url": "https://hilliardohio.gov/wp-content/uploads/2025/10/OPSB-Report-Certificate-and-Conditions.pdf",
+   "said": "Ohio Power Company (Applicant) is an electric utility subsidiary of American Electric Power (AEP) ... The Applicant proposes to construct, operate, and maintain a nominal 72.9-megawatt (MW) net capacity solid oxide fuel cell system electric generation plant at 4186 Scioto Darby Creek Road in the city of Hilliard ... The Applicant would own all equipment."
+  },
+  {
+   "id": "c6.status",
+   "claim": "PowerCell: is Public, listed as Nasdaq Stockholm: PCELL, today",
+   "url": "https://powercellgroup.com/investor/the-share/",
+   "said": "PowerCell Sweden AB (publ) is listed on Nasdaq Stockholm. Short name: PCELL"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"ECL ordered hydrogen fuel cells in the 5 MW class from PowerCell for its 35 MW AI campus in Santa Clara, California, for about SEK 30 million.\" is still open as of 2026-07-13: A further 300 MW with ECL is only a non-binding memorandum.",
+   "url": "https://powercellgroup.com/press-releases/powercell-and-ecl-announce-300-mw-hydrogen-power-partnership-for-ai-data-centers-supported-by-bosch/",
+   "said": "The approximately 300 MW figure represents a shared ambition under a non-binding memorandum of understanding. It does not represent committed capacity or revenue"
+  },
+  {
+   "id": "c6.role",
+   "claim": "PowerCell: what it does in the niche: Swedish maker of hydrogen fuel cells with a firm order in the 5 MW class, worth about SEK 30 million, for ECL's 35 MW AI campus in Santa Clara, California. (as of 2026-07-13)",
+   "url": "https://powercellgroup.com/press-releases/powercell-secures-multi-mw-power-generation-order-for-ai-data-center-valued-at-approximately-sek-30-million/",
+   "said": "representing an installed capacity in the 5 MW class ... The contract is valued at approximately SEK 30 million, with deliveries scheduled to be completed by the end of 2026. ... CSC-1 is a 35 MW AI-optimized campus"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-07-13: ECL ordered hydrogen fuel cells in the 5 MW class from PowerCell for its 35 MW AI campus in Santa Clara, California, for about SEK 30 million.",
+   "url": "https://powercellgroup.com/press-releases/powercell-secures-multi-mw-power-generation-order-for-ai-data-center-valued-at-approximately-sek-30-million/",
+   "said": "representing an installed capacity in the 5 MW class ... The contract is valued at approximately SEK 30 million, with deliveries scheduled to be completed by the end of 2026. ... CSC-1 is a 35 MW AI-optimized campus"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Reverion: is Private, today",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Bavarian energy tech company Reverion has completed its Series B funding round, which was closed in September, with additional investors. Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors. They add to a group that includes lead investor Kembara, Allianz, KfW Capital, Aurum Impact and Carbon Equity as well as existing investors."
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Reverion: its named investors include Kembara (lead), Allianz, KfW Capital, Aurum Impact, Carbon Equity, Aviva Investors, RWE Generation, De Hoge Dennen",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Bavarian energy tech company Reverion has completed its Series B funding round, which was closed in September, with additional investors. Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors. They add to a group that includes lead investor Kembara, Allianz, KfW Capital, Aurum Impact and Carbon Equity as well as existing investors."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Reverion closed a USD 175 million Series B led by Kembara to build a factory for 250 MW a year of solid oxide power plants, with datacenters as a new market.\" was followed on 2026-12-17: Aviva Investors, RWE Generation and De Hoge Dennen joined in a second closing.",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Bavarian energy tech company Reverion has completed its Series B funding round, which was closed in September, with additional investors. Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors. They add to a group that includes lead investor Kembara, Allianz, KfW Capital, Aurum Impact and Carbon Equity as well as existing investors."
+  },
+  {
+   "id": "k2.people",
+   "claim": "Reverion: how many people work there: around 250",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "the company employs around 250 people"
+  },
+  {
+   "id": "k2.founded",
+   "claim": "Reverion: the year it was founded: 2022",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Founded in 2022"
+  },
+  {
+   "id": "k2.place",
+   "claim": "Reverion: where its head office is: Eresing, near Munich, Germany",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "based in Eresing near Munich"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Reverion: what it does in the niche: German maker of 500 kW reversible solid oxide power plants that now aims at datacenters; seven commercial plants run, and it is building a site for 250 MW a year. (as of 2026-09-29)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "a new production site in Germany with 250 megawatts of annual manufacturing capacity ... Reverion positions itself as the answer to the rapidly growing power demand of data centers ... With seven commercial plants operating in the field and output per unit upgraded to 500 kW"
+  },
+  {
+   "id": "c8.round",
+   "claim": "Reverion: its latest funding round is Series B; a second closing on 17 December 2026 added investors and gave no new total, USD 175 million, 2026-09-29, from Kembara (lead), Allianz, KfW Capital, Aurum Impact, Carbon Equity, Extantia, Energy Impact Partners, UVC Partners, EIC Fund, alfa8, Possible Ventures",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Led by deeptech and climate fund Kembara, the company has closed a Series B of $175 million. ... Allianz, KfW Capital, Aurum Impact and Carbon Equity are joining as new investors, alongside existing backers Extantia, Energy Impact Partners, UVC Partners, European Innovation Council Fund (EIC Fund), alfa8 and Possible Ventures."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-29: Reverion closed a USD 175 million Series B led by Kembara to build a factory for 250 MW a year of solid oxide power plants, with datacenters as a new market.",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Led by deeptech and climate fund Kembara, the company has closed a Series B of $175 million. ... Allianz, KfW Capital, Aurum Impact and Carbon Equity are joining as new investors, alongside existing backers Extantia, Energy Impact Partners, UVC Partners, European Innovation Council Fund (EIC Fund), alfa8 and Possible Ventures. ... a new production site in Germany with 250 megawatts of annual manufacturing capacity"
+  },
+  {
+   "id": "k2.problem",
+   "claim": "Reverion: the problem it says it solves: Datacenters wait long for a grid connection and meet growing public objection to their effect on the environment.",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Energy-intensive data centers are facing severe grid connection delays and mounting public pushback over environmental impacts."
+  },
+  {
+   "id": "k2.solution",
+   "claim": "Reverion: what it sells or builds: Solid oxide power plants of 500 kW a unit that turn gas into power at 74.2 percent efficiency by its own measure, and can run in reverse to store power as gas.",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Operating at a world-record electrical efficiency of 74.2% ... The same system runs in reverse: in electrolysis mode, it converts surplus electricity into storable gases ... output per unit upgraded to 500 kW"
+  },
+  {
+   "id": "k2.founders",
+   "claim": "Reverion: its founders: Stephan Herrmann and Felix Fischer (each named as co-founder; the page does not say whether there are others)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Stephan Herrmann, CEO and co-founder of Reverion ... Felix Fischer, COO and co-founder"
+  },
+  {
+   "id": "k2.raised",
+   "claim": "Reverion: the money it says it has raised: USD 175 million, the latest round (Series B); no total is given (as of 2026-09-29)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Led by deeptech and climate fund Kembara, the company has closed a Series B of $175 million. ... Allianz, KfW Capital, Aurum Impact and Carbon Equity are joining as new investors, alongside existing backers Extantia, Energy Impact Partners, UVC Partners, European Innovation Council Fund (EIC Fund), alfa8 and Possible Ventures."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-12: Work began on the gas meter station for the 72.9 MW fuel cell plant that AEP Ohio is building for Amazon Web Services in Hilliard, Ohio; the cells go in from early 2027 and the work runs to early fall 2027.",
+   "url": "https://www.aepohio.com/community/projects/scioto-darby-creek/",
+   "said": "Construction on the gas meter station began in December 2026 and fuel cell equipment will be installed in early 2027. Project construction will continue through early fall 2027. ... Amazon Web Services (AWS) contracted with Ohio Power to construct, install and operate a solid oxide fuel cell (SOFC) system made up of 228 Energy Servers® to provide 72.9 megawatts (MW) of power"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Work began on the gas meter station for the 72.9 MW fuel cell plant that AEP Ohio is building for Amazon Web Services in Hilliard, Ohio; the cells go in from early 2027 and the work runs to early fall 2027.\" is still open as of 2026-12: Under construction; AWS pays all costs, and the power modules last about five years before they are replaced.",
+   "url": "https://www.aepohio.com/community/projects/scioto-darby-creek/",
+   "said": "The fuel cell project is part of a contract between Ohio Power and AWS, which will cover all costs ... Each power module, which is made up of multiple stacks of fuel cells, has a lifespan of about five years."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-06: Bloom and Brookfield raised their partnership fivefold to USD 25 billion to build and finance power projects for AI sites.",
+   "url": "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/",
+   "said": "Bloom Energy expanded its strategic partnership with Brookfield fivefold to $25 billion in June 2026 to build and finance rapid power projects for AI infrastructure worldwide."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-07-20: Industrial Development Funding, Oaktree and Bloom put together USD 1.7 billion for fuel cells that power Nebius's AI build-out, with tax equity from Morgan Stanley and senior debt led by MUFG; this is the day of Bloom's account, not of the closing.",
+   "url": "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/",
+   "said": "The announced $1.7 billion project investment supports the deployment of Bloom fuel cell technology for Nebius’ AI infrastructure build-out. ... IDF is the project’s lead developer. Oaktree provides infrastructure capital. Morgan Stanley arranged the tax equity financing and served as the sole tax equity investor. MUFG Bank led the senior debt financing."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-04-13: Oracle agreed on terms to buy up to 2.8 GW of Bloom fuel cells, with a first 1.2 GW being deployed at its US projects; an earlier system was delivered in 55 days against 90 expected.",
+   "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+   "said": "Initial 1.2 GW now deploying across Oracle projects in the US ... Under a master services agreement, Oracle intends to procure up to 2.8 gigawatts (GW) of Bloom’s fuel cell systems. ... Last year, Bloom Energy delivered a fully operational fuel cell system to Oracle in just 55 days-more than a month ahead of the anticipated 90‑day deployment schedule."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-11-06: Crusoe said Google bought its datacenter site in southeast Wyoming, whose power plan combines fuel cells, grid power and gas turbines.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+   "said": "today announced its site in southeast Wyoming has been acquired by Google. ... combining fuel cells, grid power, and natural gas turbines with a long-term roadmap for carbon capture"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Crusoe said Google bought its datacenter site in southeast Wyoming, whose power plan combines fuel cells, grid power and gas turbines.\" is done, and nothing later changed it: Google owns the site, and Crusoe's part there is complete.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+   "said": "Google has acquired Crusoe’s data center site in southeast Wyoming, completing Crusoe’s pre-development work"
+  },
+  {
+   "id": "c5.role",
+   "claim": "HyAxiom: what it does in the niche: Sells Doosan's phosphoric acid fuel cells to US AI datacenters, and holds a supply contract of about KRW 501.4 billion for units due from the second half of 2026 to the first half of 2028. (as of 2026-09-02)",
+   "url": "https://www.doosanfuelcell.com/en/media-center/medi-0101_view/?id=195",
+   "said": "signed a contract to supply HyAxiom with Phosphoric Acid Fuel Cell (PAFC) worth approximately KRW 501.4 billion. PAFC systems will be supplied in phases to HyAxiom from the second half of this year through the first half of 2028. HyAxiom will provide the systems to AI data centers across the U.S."
+  },
+  {
+   "id": "c5.status",
+   "claim": "HyAxiom: is Subsidiary, today",
+   "url": "https://www.doosanfuelcell.com/en/media-center/medi-0101_view/?id=195",
+   "said": "Doosan Fuel Cell is making its first foray into the U.S. power market by supplying fuel cell systems for AI data centers to HyAxiom, a U.S. subsidiary of Doosan Corporation"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "HyAxiom: is owned by Doosan Corporation",
+   "url": "https://www.doosanfuelcell.com/en/media-center/medi-0101_view/?id=195",
+   "said": "Doosan Fuel Cell is making its first foray into the U.S. power market by supplying fuel cell systems for AI data centers to HyAxiom, a U.S. subsidiary of Doosan Corporation"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-09-02: Doosan Fuel Cell signed a contract of about KRW 501.4 billion to supply HyAxiom with phosphoric acid fuel cells for US AI datacenters, from the second half of 2026 to the first half of 2028.",
+   "url": "https://www.doosanfuelcell.com/en/media-center/medi-0101_view/?id=195",
+   "said": "signed a contract to supply HyAxiom with Phosphoric Acid Fuel Cell (PAFC) worth approximately KRW 501.4 billion. PAFC systems will be supplied in phases to HyAxiom from the second half of this year through the first half of 2028. HyAxiom will provide the systems to AI data centers across the U.S."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Doosan Fuel Cell signed a contract of about KRW 501.4 billion to supply HyAxiom with phosphoric acid fuel cells for US AI datacenters, from the second half of 2026 to the first half of 2028.\" was followed on 2026-12-14: Doosan Fuel Cell signed a further contract of KRW 42.8 billion to supply HyAxiom with cell stacks.",
+   "url": "https://www.doosanfuelcell.com/en/media-center/medi-0101_view/?id=203&page=0&",
+   "said": "Doosan Fuel Cell has signed a KRW 42.8 billion contract with its affiliate HyAxiom, Inc. to supply phosphoric acid fuel cell (PAFC) cell stack assemblies (CSAs)."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Teragen Energy: what it does in the niche: Boston startup building modular solid oxide fuel cells for datacenters, industrial sites and utilities; it is still at the prototype stage, before its first commercial pilots. (as of 2026-08-26)",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities ... This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects. ... through a novel solid oxide fuel cell architecture"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Teragen Energy: is Private, today",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Teragen Energy: its named investors include BEVC, Energy Capital Ventures, AP Ventures, AIC Ventures, Massachusetts Clean Energy Center, UntroD Capital Asia",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia."
+  },
+  {
+   "id": "c7.round",
+   "claim": "Teragen Energy: its latest funding round is pre-seed, USD 6 million, 2026-08-26, from BEVC, Energy Capital Ventures, AP Ventures, AIC Ventures, Massachusetts Clean Energy Center, UntroD Capital Asia; the first two led",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-08-26: Teragen Energy closed a USD 6 million pre-seed round for a new solid oxide fuel cell aimed at datacenters, industry and utilities.",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Teragen Energy closed a USD 6 million pre-seed round for a new solid oxide fuel cell aimed at datacenters, industry and utilities.\" is done, and nothing later changed it: The round is closed.",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "today announced the close of an oversubscribed $6 million pre-seed funding round"
+  },
+  {
+   "id": "k1.problem",
+   "claim": "Teragen Energy: the problem it says it solves: Power made at the site today costs a lot, pollutes, takes much room and bends little to demand.",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Unfortunately, today's onsite power solutions come with high costs, high emissions, large footprints, and limited flexibility."
+  },
+  {
+   "id": "k1.solution",
+   "claim": "Teragen Energy: what it sells or builds: Modular solid oxide fuel cells of a new design from Berkeley Lab, now at the prototype stage, for datacenters, industrial sites and utilities.",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "building modular power solutions for data centers, industrial sites, and utilities ... This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects. ... a novel solid oxide fuel cell architecture, co-invented by CEO Dr. Ruofan Wang at Berkeley Lab"
+  },
+  {
+   "id": "k1.raised",
+   "claim": "Teragen Energy: the money it says it has raised: USD 6 million, the latest round (pre-seed); no total is given (as of 2026-08-26)",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia."
+  },
+  {
+   "id": "k1.place",
+   "claim": "Teragen Energy: where its head office is: Boston, Massachusetts (the place its release is dated from)",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "BOSTON, Aug. 26, 2026"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-11-05: NTT DATA agreed to put 900 MW of Bloom fuel cells at several of its datacenter projects around the world, with first shipments in 2027.",
+   "url": "https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+   "said": "to deploy 900 megawatts (MW) of onsite power across multiple data center projects, globally. ... with initial shipments starting in 2027. The agreement is Bloom Energy’s largest international project to date"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"NTT DATA agreed to put 900 MW of Bloom fuel cells at several of its datacenter projects around the world, with first shipments in 2027.\" is still open as of 2026-11-05: First shipments are planned for 2027, and the page does not give the split by country.",
+   "url": "https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+   "said": "with initial shipments starting in 2027"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-04-27: Oracle and BorderPlex said Project Jupiter, an AI campus in Doña Ana County, New Mexico, will run on up to 2.45 GW of Bloom fuel cells in place of the gas turbines and diesel generators planned before.",
+   "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+   "said": "the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity. This updated power design will replace Project Jupiter’s previously planned gas turbines and diesel generators"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Oracle and BorderPlex said Project Jupiter, an AI campus in Doña Ana County, New Mexico, will run on up to 2.45 GW of Bloom fuel cells in place of the gas turbines and diesel generators planned before.\" is still open as of 2026-10-15: The air permit is still pending: Oracle and the developer offered an operating cap that cuts projected emissions by about 35 percent, and said they await a hearing.",
+   "url": "https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/",
+   "said": "The proposed refinement cuts the facility’s permitted emissions by approximately 35%, including greenhouse gas emissions. ... YGI has submitted the proposal refinement to NMED as a supplement to its pending air permit application. ... we look forward to a hearing as soon as possible"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-05-14: Nebius agreed to pay up to USD 2.6 billion over 10 years for 250 MW of guaranteed fuel cell capacity (328 MW installed) that Bloom installs and runs, about USD 119 a MWh if all of it runs every hour (computed); the filing's note does not say who pays for the gas.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm",
+   "said": "On May 14, 2026, Nebius Inc., a wholly owned subsidiary of the Company, entered into a Master Fuel Cell Capacity Agreement and related system orders ... each with a supply term of 10 years ... guaranteed capacity of approximately 250MW and system installed capacity of approximately 328MW. The Company will pay monthly services fees of up to $2.6 billion in the aggregate over the term of the Capacity Agreement",
+   "computed": [
+    {
+     "figure": "119",
+     "how": "2.6 * 1000000000 / (250 * 8760 * 10)"
+    }
+   ]
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Nebius agreed to pay up to USD 2.6 billion over 10 years for 250 MW of guaranteed fuel cell capacity (328 MW installed) that Bloom installs and runs, about USD 119 a MWh if all of it runs every hour (computed); the filing's note does not say who pays for the gas.\" was followed on 2026-11-12: The first Bloom units in New Jersey are running, but the remaining New Jersey tranches slipped into the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "said": "Delivery dates at a number of colocation sites shifted into the first half of 2027, including the remaining New Jersey tranches. ... Bloom generation is already online and we are now scaling this capacity, expecting to deliver additional capacity over the next few weeks."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Industrial Development Funding, Oaktree and Bloom put together USD 1.7 billion for fuel cells that power Nebius's AI build-out, with tax equity from Morgan Stanley and senior debt led by MUFG; this is the day of Bloom's account, not of the closing.\" was followed on 2026-11-12: The first Bloom units at Nebius's New Jersey site are running and more are being added.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "said": "Delivery dates at a number of colocation sites shifted into the first half of 2027, including the remaining New Jersey tranches. ... Bloom generation is already online and we are now scaling this capacity, expecting to deliver additional capacity over the next few weeks."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-02-09: Bloom said it is raising its Fremont factory from 1 GW to 2 GW a year by the end of 2026, and that each further gigawatt up to 5 GW would take about six to nine months and USD 100 million to USD 150 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+   "said": "We are in the process of expanding our annual production capacity run rate at our Fremont facility from 1 gigawatt to 2 gigawatts and expect to complete the expansion by the end of 2026. ... We expect each additional incremental 1 gigawatt increase in our capacity up to 5 gigawatts (if necessary) to require approximately six to nine months to install and capital expenditure of approximately $100 million to $150 million."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Bloom Energy: is Public, listed as NYSE: BE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm",
+   "said": "Common Stock, $0.0001 par value BE New York Stock Exchange"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Bloom said it is raising its Fremont factory from 1 GW to 2 GW a year by the end of 2026, and that each further gigawatt up to 5 GW would take about six to nine months and USD 100 million to USD 150 million.\" was followed on 2026-07-09: Bloom said its supply chain can support 25 GW of fuel cells a year, which is a statement on supply and not a factory built.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm",
+   "said": "We have clear visibility into our supply chain to support production of 25GW of fuel cells per year, and we will continue to expand this capacity."
+  },
+  {
+   "id": "c1.role",
+   "claim": "Bloom Energy: what it does in the niche: Makes solid oxide fuel cells that power customers on site, datacenters among them; its revenue was USD 1,235.8 million in the third quarter of 2026, of which USD 1,073.6 million was product, at a gross margin of 33.8 percent. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
+   "said": "Bloom Energy Reports Record Third Quarter 2026 Financial Results ... Revenue of $1,235.8 million increased 138.1%. Product revenue of $1,073.6 million increased 179.4%. ... Gross margin of 33.8% ... The company’s solid oxide fuel cell systems provide ultra-resilient, highly scalable onsite electricity for Fortune 500 customers around the world, including data centers"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-10-22: Bloom reported third quarter revenue of USD 1,235.8 million, up 138.1 percent, and raised its 2026 forecast to between USD 4.4 billion and USD 4.6 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
+   "said": "Raises full year 2026 revenue guidance to $4.4 billion - $4.6 billion ... Revenue of $1,235.8 million increased 138.1%."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Brookfield Asset Management: what it does in the niche: Created the AI infrastructure fund that houses its joint ventures with Bloom Energy, and holds them with that fund beside a stake of Bloom's; Bloom's own commitment to those ventures was USD 71.6 million at the end of September 2026. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "The Company and Brookfield Asset Management (“Brookfield”) have entered into joint venture structures which are housed in an AI Infrastructure Fund created by Brookfield (the “AI Fund”). ... The AI Fund and Brookfield hold the remaining ownership interests and serve as the primary beneficiaries ... Our total capital commitment to the Fund JVs as of September 30, 2026 is $71.6 million."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Oracle agreed on terms to buy up to 2.8 GW of Bloom fuel cells, with a first 1.2 GW being deployed at its US projects; an earlier system was delivered in 55 days against 90 expected.\" was followed on 2026-05-01: Oracle exercised the warrant that came with the deal and received Bloom shares worth USD 323.9 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "On May 1, 2026 (the “Exercise Date”), Oracle completed a cashless exercise of the Warrant, resulting in the issuance of 1,905,433 shares of our common stock. ... the aggregate fair value of the shares issued upon exercise of the Warrant, including the incremental shares, was $323.9 million."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Bloom and Brookfield raised their partnership fivefold to USD 25 billion to build and finance power projects for AI sites.\" was followed on 2026-09-30: Bloom's own commitment to the joint ventures with Brookfield stood at USD 71.6 million; the fund and Brookfield hold the rest.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "The AI Fund and Brookfield hold the remaining ownership interests and serve as the primary beneficiaries ... Our total capital commitment to the Fund JVs as of September 30, 2026 is $71.6 million."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Bloom reported third quarter revenue of USD 1,235.8 million, up 138.1 percent, and raised its 2026 forecast to between USD 4.4 billion and USD 4.6 billion.\" is done, and nothing later changed it: Two customers were 43 percent and 26 percent of that quarter's revenue, the second a related party.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "During the three months ended September 30, 2026, revenue from two customers*, the second of which is our related party (see Note 11-Related Party Transactions in this Quarterly Report on Form 10-Q), accounted for approximately 43% and 26% of our total revenue."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Brookfield Asset Management: is Public, listed as NYSE: BAM, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937926/000162828026071827/bam-20260930.htm",
+   "said": "Class A Limited Voting Shares BAM New York Stock Exchange"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Cheyenne fuel cell plant, Wyoming (702 MW, planned): is owned by American Electric Power (an unregulated subsidiary)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm",
+   "said": "On January 4, 2026, an unregulated subsidiary of AEP executed (i) an unconditional purchase agreement to acquire a substantial portion of its option for solid oxide fuel cells for the development and construction of a fuel cell generation facility for approximately $2.65 billion, and (ii) a 20 year offtake arrangement with a high investment grade third party customer for 100% of the output of the fuel cell generation facility expected to be located near Cheyenne, Wyoming."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-01-04: An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion for a plant near Cheyenne, Wyoming, and sold all of the plant's output for 20 years to one investment grade customer it did not name.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm",
+   "said": "On January 4, 2026, an unregulated subsidiary of AEP executed (i) an unconditional purchase agreement to acquire a substantial portion of its option for solid oxide fuel cells for the development and construction of a fuel cell generation facility for approximately $2.65 billion, and (ii) a 20 year offtake arrangement with a high investment grade third party customer for 100% of the output of the fuel cell generation facility expected to be located near Cheyenne, Wyoming."
+  },
+  {
+   "id": "c3.status",
+   "claim": "American Electric Power: is Public, listed as Nasdaq: AEP, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "American Electric Power Company Inc. Common Stock, $6.50 par value AEP The NASDAQ Stock Market LLC"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-06: AEP's two Ohio fuel cell contracts, about 98 MW in all, became final when the last appeals against the state commission's approval were dismissed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "In 2025, OPCo signed two contracts totaling approximately 98 MWs for electricity service from fuel cells. The PUCO approved the contracts in May 2025. ... In June 2026, the appeals were dismissed and the PUCO decisions are now final and non-appealable."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"AEP's two Ohio fuel cell contracts, about 98 MW in all, became final when the last appeals against the state commission's approval were dismissed.\" is done, and nothing later changed it: The approvals can no longer be appealed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "In June 2026, the appeals were dismissed and the PUCO decisions are now final and non-appealable."
+  },
+  {
+   "id": "c2.status",
+   "claim": "FuelCell Energy: is Public, listed as Nasdaq: FCEL, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926077042/fcel-20260622x8k.htm",
+   "said": "Common Stock, $0.0001 par value per share ... FCEL ... The Nasdaq Stock Market LLC (Nasdaq Global Market)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "FuelCell Energy: what it does in the niche: Makes carbonate fuel cells in Torrington, Connecticut; it delivered the first 8.75 MW of a planned 30 MW for datacenters in the quarter to October 2026, and still sells below what they cost to make. (as of 2026-10-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+   "said": "Under Phase 0 of its Capital Equipment Purchase Agreement (“CEPA”) with Fit Energy, the Company delivered the first 8.75 MW of a planned 30 MW of FuelCell Energy Blocks. ... product costs and manufacturing overhead that currently exceed the contractual pricing established under the CEPA with Fit Energy"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Fit Energy agreed on terms to buy up to 380.0 MW of FuelCell Energy's units for datacenters, of which only 30 MW is ordered; that first phase is USD 90.8 million of equipment and USD 110.7 million of service over 15 to 20 years, or USD 3.03 million and USD 3.69 million a megawatt (computed).\" was followed on 2026-12-17: The first 8.75 MW of the 30 MW was delivered in the quarter to October 2026; the other 350 MW is potential.",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+   "said": "the Company delivered the first 8.75 MW of a planned 30 MW of FuelCell Energy Blocks. The CEPA contemplates up to an additional 350 MW of FuelCell Energy Block deliveries in three potential additional phases."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-06-22: Fit Energy agreed on terms to buy up to 380.0 MW of FuelCell Energy's units for datacenters, of which only 30 MW is ordered; that first phase is USD 90.8 million of equipment and USD 110.7 million of service over 15 to 20 years, or USD 3.03 million and USD 3.69 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm",
+   "said": "for a total aggregate generating capacity of up to 380.0 MW across four phases. The fuel cell systems are intended to supply baseload electricity for data center applications. Upon execution of the CEPA, the payment obligations with respect to the initial phase, representing a generating capacity of 30.0 MW in Phase 0, became effective. ... These LTSAs are expected to have terms of 15 to 20 years. ... Upon execution, the CEPA added approximately $90.8 million and $110.7 million to product purchase agreements and service agreements remaining performance obligations, respectively.",
+   "computed": [
+    {
+     "figure": "3.03",
+     "how": "90.8 / 30.0"
+    },
+    {
+     "figure": "3.69",
+     "how": "110.7 / 30.0"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09: FuelCell Energy reserved 75 MW of its factory for a colocation datacenter operator's project in Texas; the operator pays a partly refundable fee, and FuelCell Energy expects about USD 226.9 million of product revenue if it becomes an order, or USD 3.03 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm",
+   "said": "In September 2026, we entered into a Capacity Reservation Agreement with a major colocation data center operator for a planned 75 MW project in Texas. ... in exchange for a partially refundable capacity reservation fee. ... Approximately $226.9 million in estimated product revenue is associated with the manufacturing, installation, and commissioning of fuel cell systems associated with the potential capital equipment purchase agreement for which the Company entered into a CRA in fiscal year 2026.",
+   "computed": [
+    {
+     "figure": "3.03",
+     "how": "226.9 / 75"
+    }
+   ]
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"FuelCell Energy reserved 75 MW of its factory for a colocation datacenter operator's project in Texas; the operator pays a partly refundable fee, and FuelCell Energy expects about USD 226.9 million of product revenue if it becomes an order, or USD 3.03 million a megawatt (computed).\" is still open as of 2026-12-17: It is a reservation and not yet a purchase.",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm",
+   "said": "Awarded Capacity Backlog is not contracted backlog, firm order backlog or a guarantee of future revenue."
+  },
+  {
+   "id": "k1.founders",
+   "claim": "Teragen Energy: its founders: Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
+   "url": "https://www.teragenenergy.com/about",
+   "said": "Ruofan Wang, PhD CEO and Co-Founder ... Joshua Persky CTO and Co-Founder ... Emerson Reiter CCO and Co-Founder"
+  }
+ ]
+}

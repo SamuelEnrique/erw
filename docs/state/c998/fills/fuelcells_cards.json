@@ -1,0 +1,93 @@
+{
+ "by": "filler, aipower fuelcells cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Teragen Energy",
+   "part": "Fuel cells",
+   "problem": {
+    "value": "Power made at the site today costs a lot, pollutes, takes much room and bends little to demand.",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "Unfortunately, today's onsite power solutions come with high costs, high emissions, large footprints, and limited flexibility.",
+    "publisher": "Energy Capital Ventures"
+   },
+   "solution": {
+    "value": "Modular solid oxide fuel cells of a new design from Berkeley Lab, now at the prototype stage, for datacenters, industrial sites and utilities.",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "building modular power solutions for data centers, industrial sites, and utilities ... This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects. ... a novel solid oxide fuel cell architecture, co-invented by CEO Dr. Ruofan Wang at Berkeley Lab",
+    "publisher": "Energy Capital Ventures"
+   },
+   "founders": {
+    "value": "Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
+    "url": "https://www.teragenenergy.com/about",
+    "said": "Ruofan Wang, PhD CEO and Co-Founder ... Joshua Persky CTO and Co-Founder ... Emerson Reiter CCO and Co-Founder",
+    "publisher": "Teragen Energy"
+   },
+   "raised": {
+    "value": "USD 6 million, the latest round (pre-seed); no total is given",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia.",
+    "publisher": "Energy Capital Ventures",
+    "as_of": "2026-08-26"
+   },
+   "place": {
+    "value": "Boston, Massachusetts (the place its release is dated from)",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "BOSTON, Aug. 26, 2026",
+    "publisher": "Energy Capital Ventures"
+   },
+   "not_found": {
+    "people": "its home, about, careers and news pages, and its investor's page",
+    "founded": "its home, about, careers and news pages, and its investor's page"
+   }
+  },
+  {
+   "name": "Reverion",
+   "part": "Fuel cells",
+   "problem": {
+    "value": "Datacenters wait long for a grid connection and meet growing public objection to their effect on the environment.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Energy-intensive data centers are facing severe grid connection delays and mounting public pushback over environmental impacts.",
+    "publisher": "Reverion"
+   },
+   "solution": {
+    "value": "Solid oxide power plants of 500 kW a unit that turn gas into power at 74.2 percent efficiency by its own measure, and can run in reverse to store power as gas.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Operating at a world-record electrical efficiency of 74.2% ... The same system runs in reverse: in electrolysis mode, it converts surplus electricity into storable gases ... output per unit upgraded to 500 kW",
+    "publisher": "Reverion"
+   },
+   "founders": {
+    "value": "Stephan Herrmann and Felix Fischer (each named as co-founder; the page does not say whether there are others)",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Stephan Herrmann, CEO and co-founder of Reverion ... Felix Fischer, COO and co-founder",
+    "publisher": "Reverion"
+   },
+   "raised": {
+    "value": "USD 175 million, the latest round (Series B); no total is given",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Led by deeptech and climate fund Kembara, the company has closed a Series B of $175 million. ... Allianz, KfW Capital, Aurum Impact and Carbon Equity are joining as new investors, alongside existing backers Extantia, Energy Impact Partners, UVC Partners, European Innovation Council Fund (EIC Fund), alfa8 and Possible Ventures.",
+    "publisher": "Reverion",
+    "as_of": "2026-09-29"
+   },
+   "people": {
+    "value": "around 250",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "the company employs around 250 people",
+    "publisher": "Reverion"
+   },
+   "founded": {
+    "value": "2022",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "Founded in 2022",
+    "publisher": "Reverion"
+   },
+   "place": {
+    "value": "Eresing, near Munich, Germany",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "based in Eresing near Munich",
+    "publisher": "Reverion"
+   },
+   "not_found": {}
+  }
+ ]
+}
