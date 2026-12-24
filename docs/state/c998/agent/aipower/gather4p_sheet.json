@@ -1,0 +1,43 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-01-28: American Intelligence & Power ordered 2 GW of Caterpillar gas generator sets for its Monarch data center campus in West Virginia, to be delivered from September 2026 through August 2027, with all 2 GW online in 2027. The release offers equipment loans from Caterpillar Financial, subject to customary terms.",
+   "url": "https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx",
+   "said": "Power delivery begins in 2026 with 2 gigawatts (GW) online in 2027 ... AIP Corp has ordered 2 GW of fast-response natural gas generator sets to support the initial phase of Monarch, with deliveries scheduled from September 2026 through August 2027. ... The alliance also includes vendor equipment financing through Caterpillar Financial, subject to customary terms and conditions"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"American Intelligence & Power ordered 2 GW of Caterpillar gas generator sets for its Monarch data center campus in West Virginia, to be delivered from September 2026 through August 2027, with all 2 GW online in 2027. The release offers equipment loans from Caterpillar Financial, subject to customary terms.\" was followed on 2026-11-12: Nscale bought the whole firm and with it the campus in March 2026; its amended share registration of 12 November expects the first 2 GW by the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "with an initial 2 GWs of gross power capacity (1.37 GWs of IT load power capacity) expected to be online by the first half of 2028 ... In March 2026, we acquired 100% of the share capital of American Intelligence & Power Corporation, including the Monarch Compute Campus, a prospective data center site in Mason County, West Virginia"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-24: VoltaGrid says in an undated case study that its gas microgrid powers a datacenter in the Southwest of the United States, first on compressed gas from a temporary station, after the utility's power fell through. It names neither the datacenter nor its megawatts, and gives no date.",
+   "url": "https://voltagrid.com/data-centers/case-study",
+   "said": "A leading data center in the Southwest United States faced a critical situation when its planned utility power fell through due to supply chain issues and unforeseen conditions. ... VoltaGrid installed a temporary CNG station near the data center, ensuring a reliable fuel source until the permanent pipeline was completed. ... VoltaGrid’s rapid deployment ensured that the data center was up and running quickly"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"VoltaGrid says in an undated case study that its gas microgrid powers a datacenter in the Southwest of the United States, first on compressed gas from a temporary station, after the utility's power fell through. It names neither the datacenter nor its megawatts, and gives no date.\" is still open as of 2026-12-24: The page, read on 24 December 2026, says that the datacenter now benefits from a cleaner source; it does not say whether the plant still runs or for how long.",
+   "url": "https://voltagrid.com/data-centers/case-study",
+   "said": "The data center now benefits from a cleaner energy source, contributing to its long-term environmental goals."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06-09: ERock's prospectus says the 366 MW it sold to a regional electric utility will run as a front-of-the-meter power plant, giving prime power until a new substation is done; after that it is to serve the utility at peaks.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "in October 2025, we signed a generator\npurchase agreement with this regional electric utility to provide a total of 813 generators and 366 MW of generation, representing $290 million in revenue. Our power system will operate as a front-of-the-meter power plant, providing prime power\nuntil a new substation can be completed. Once the site has firm utility power, the ERock power system is expected to transition to serve as peaking capacity for the regional electric utility"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ERock's prospectus says the 366 MW it sold to a regional electric utility will run as a front-of-the-meter power plant, giving prime power until a new substation is done; after that it is to serve the utility at peaks.\" is still open as of 2026-11-12: ERock said construction had begun on schedule and was on track for completion in mid-2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm",
+   "said": "Began construction on schedule for the 366 megawatt (MW) El Paso Electric generation facility, supporting Meta's data center campus. ... that project remains on track for completion in mid-2027."
+  }
+ ]
+}
