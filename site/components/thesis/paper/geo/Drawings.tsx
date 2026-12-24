@@ -18,10 +18,10 @@ export function OneOf({ rows, name, rest, slim }: { slim?: boolean; name: string
   return (
     <div ref={box}><svg width={W} height={rows.length * line} role="img" aria-label={rows.map((r) => `${r.title}, ${r.unit}: ${name} ${say(r.one)} of ${say(r.all)}`).join("; ")}>
       {rows.map((r, i) => { const y = i * line + (small ? 38 : 24), w = (W * r.one) / r.all; return <g key={r.title}>
-        <text x={0} y={i * line + 14} className="b" style={{ fontSize: 14 }}>{r.title}</text><text x={small ? 0 : W} y={i * line + (small ? 31 : 14)} textAnchor={small ? "start" : "end"} className="g">{r.unit.startsWith("USD") ? <>USD <tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> million</> : <><tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> {r.unit}</>}</text>
+        <text x={0} y={i * line + 14} className="b" style={{ fontSize: 14 }}>{r.title}{r.runs && r.says ? <tspan style={{ fontWeight: 400 }}>{r.says}</tspan> : null}</text><text x={small ? 0 : W} y={i * line + (small ? 31 : 14)} textAnchor={small ? "start" : "end"} className="g">{r.unit.startsWith("USD") ? <>USD <tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> million</> : <><tspan className="n" style={{ fill: INK }}>{say(r.all)}</tspan> {r.unit}</>}</text>
         {r.runs ? <><rect x={0.8} y={y + 0.8} width={w - 2.6} height={h - 1.6} fill="#fff" stroke={RED} strokeWidth="1.6" /><rect x={0} y={y} width={(W * r.runs) / r.all} height={h} fill={INK} /></> : <rect x={0} y={y} width={w - 1} height={h} fill={RED} />}<rect x={w + 1} y={y} width={W - w - 1} height={h} fill={PALE} />
         <text x={12 + (r.runs ? (W * r.runs) / r.all : 0)} y={y + h / 2 + (small || slim ? 10 : 14)} className="n" style={{ fill: r.runs ? RED : "#fff", fontSize: small || slim ? 30 : 42, letterSpacing: "-0.04em" }}>{((100 * r.one) / r.all).toFixed(1)}%</text>
-        <text x={w - 10} y={y + h - 11} textAnchor="end" style={{ fill: r.runs ? RED : "#fff" }}>{small ? "" : `${name} `}<tspan className="n">{say(r.one)}</tspan>{r.runs ? r.says : ""}</text>
+        <text x={w - 10} y={y + h - 11} textAnchor="end" style={{ fill: r.runs ? RED : "#fff" }}>{small && w < 200 ? "" : `${name} `}<tspan className="n">{say(r.one)}</tspan></text>
         {W - w > 118 ? <text x={w + 11} y={y + h - 11}>{rest}</text> : null}</g>; })}
     </svg></div>
   );

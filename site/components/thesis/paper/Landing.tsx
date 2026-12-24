@@ -8,7 +8,6 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { News, Plate } from "@/components/news/News";
 import { Gap, Years } from "./Drawings";
-import { Fold } from "./Fold";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
 import { OneCompany } from "./geo/Pages";
@@ -23,10 +22,12 @@ import * as D from "@/lib/thesis/paper";
 import { plain, readReport, readThesis, type ReportText } from "@/lib/thesis/reportmd";
 
 const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal";
+const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" } };
+const low = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+/** The head of a thesis's part of the page: its name, how far it is, and what a reader needs before its figures. */
+const Flag = ({ to, title, state, says }: { to: string; title: string; state: string; says: string }) => <header className="flag"><h2><Link href={to}>{title}</Link></h2><p className="state">{state}</p><p className="note">{says}</p></header>;
 /** a sector's place in the index: "the grid" stands under G */
 const sector = (s: string) => s.replace(/^the /, "").toLowerCase();
-/** a compound that must not turn at its hyphen */
-const whole = (s: string) => s.split(/(\S+-\S+)/).map((q, i) => (i % 2 ? <span key={q} style={{ whiteSpace: "nowrap" }}>{q}</span> : q));
 const GOV: [string, string][] = [["sec.gov", "are company filings at the Securities and Exchange Commission"], ["energy.gov", "are the Department of Energy's"], ["eia.gov", "the Energy Information Administration's"]];
 /** the publisher and the series behind a table's line, in words */
 const SAYS: Record<string, string> = { T4: "Energy Information Administration, price of LNG exports by point of exit", T6: "International Monetary Fund, Primary Commodity Price System", T8: "Energy Information Administration, heat content of natural gas" };
@@ -83,51 +84,49 @@ export function Landing({ children }: { children: ReactNode }) {
     <News name="thesis-front">
       <header className="mast">
         <div><p className="name">Thesis Builder</p></div>
-        <p className="folio"><span className="wide-only">Energy Research Warehouse</span><a href="#niches">The niches</a><a href="#traced">How a figure is traced</a></p>
+        <p className="folio"><Link href="/" className="wide-only">Energy Research Warehouse</Link><a href="#traced">How a figure is traced</a><a href="#niches">The niches</a></p>
       </header>
       <div className="rule-thick">
-        <header className="splash-head"><h1 className="splash" style={{ maxWidth: "40ch" }}>{w.head}</h1></header>
+        <header className="splash-head"><h1 className="splash" style={{ maxWidth: "none" }}>{w.head.split(/(?<=,) /).map((q) => <span key={q} className="turn-here">{q} </span>)}</h1></header>
         <div className="cols c-48 front">
           <div>
             <p className="deck">{w.deck}</p><p className="deck" style={{ marginTop: 14 }}>{w.not_advice}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
             <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources</p>
-            <p className="also wide-only"><Link href={SECOND}>{g.title}</Link><span className="note">{w.sample.second}, {two.count} sources</span></p>
+            <p className="also"><Link href={SECOND}>{g.title}</Link><span className="note">{w.sample.second}: {w.sample.holds}</span></p>
           </div>
           <Plate id="front-gap" head title={w.front.title} unit={w.front.unit} source={<><Link href={to("trends")}>{w.sample.from}</Link>. <T keep s={s.trends.price.source.replace(" The events: the year’s list below.", "")} base={SAMPLE} /></>}><Gap {...D.prices(r)} gapWord={s.trends.price.gap} closes={s.trends.price.closes} /></Plate>
         </div>
       </div>
       <div id="traced"><Trail w={w} r={r} /></div>
-      <section className="band" aria-label={c.kicker}>
-        <div className="tales-head"><h2 className="smallhead">{c.head}</h2><p className="note">{plain(r.title)}, {r.written}</p></div>
+      <section className="band flagged" aria-label={plain(r.title)}>
+        <Flag to={SAMPLE} title={plain(r.title)} state={`${w.niches.written}, ${r.written}, ${r.count} sources`} says={c.dagger} />
         <div className="tales">
           <Tale wide={7} to={to("niche")} name={c.niche.page} head={s.niche.head} unit={c.niche.unit} src={c.niche.source}><Steps today={b.running + b.starting} years={years} words={c.niche} /></Tale>
           <Tale wide={5} to={to("capital")} name={name.capital} head={s.capital.head} unit={c.capital.unit} src={s.capital.split.source}><Split name="tale capital" parts={s.capital.split.parts} base={SAMPLE} /></Tale>
           <Tale wide={4} to={to("unit")} name={name.unit} head={c.unit.head} unit={c.unit.unit} src={s.unit.years.source}><Years {...s.unit.years.v} words={s.unit.years} /></Tale>
-          <Tale wide={4} to={to("companies")} name={name.companies} head={s.companies.head} unit={c.companies.unit} src={s.companies.strip.source}><Split name="tale companies" parts={s.companies.strip.parts} base={SAMPLE} /></Tale>
+          <Tale wide={4} to={to("companies")} name={name.companies} head={s.companies.head} unit={c.companies.unit} src={s.companies.strip.source}><Split name="tale companies" parts={s.companies.strip.parts} base={SAMPLE} within /></Tale>
           <Tale wide={4} to={to("unknown")} name={name.unknown} head={s.unknown.head}><ul className="due">{s.unknown.calendar.of.filter((q) => c.unknown.first.includes(q.when)).map((q) => <li key={q.text}><b>{q.when}</b><T s={q.text} base={SAMPLE} /></li>)}</ul><p className="note" style={{ marginTop: 10 }}><Link href={to("unknown")}>{c.unknown.rest}</Link></p></Tale>
-          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six">{s.believe.of.map((q) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[0]} base={SAMPLE} /></dd></div></dl></li>)}</ol></Tale>
+          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six">{s.believe.of.map((q, i) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div></dl></li>)}</ol></Tale>
         </div>
-        <p className="note">{c.dagger}</p>
       </section>
-      <section className="band" aria-label={g.title}>
-        <div className="cols c-75" style={{ marginBottom: 20 }}><h2 className="head">{whole(x.head)}</h2><p className="body beside">{x.state}</p></div>
+      <section className="band flagged" aria-label={g.title}>
+        <Flag to={SECOND} title={g.title} state={`${w.niches.draft}, ${two.written}, ${two.count} sources`} says={x.state} />
         <div className="cols c-75">
           <Plate id="second" title={x.one} source={<T keep s={g.niche.one.source} base={SECOND} />}><OneCompany w={g} slim /></Plate>
-          <div className="heads">{(["cost", "capital", "investors", "startups"] as const).map((k) => <p key={k}><span className="its-name">{x.names[k]}</span><Link href={geo(k)}>{g[k].head}</Link></p>)}<p className="to-it"><Link href={SECOND}>{x.open}</Link><span className="note">{two.written}, {two.count} sources</span></p></div>
+          <div className="heads">{(["cost", "capital", "investors", "startups"] as const).map((k) => <p key={k}><span className="its-name">{x.names[k]}</span><Link href={geo(k)}>{g[k].head}</Link><span className="note"><T keep s={x.sources[k]} base={SECOND} /></span></p>)}<p className="to-it"><Link href={SECOND}>{x.open}</Link></p></div>
         </div>
       </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
-        <div className="cols c-57" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
-        <ul className="done">{[{ to: SAMPLE, title: plain(r.title), state: w.niches.written, on: r.written, n: r.count }, { to: SECOND, title: g.title, state: w.niches.draft, on: two.written, n: two.count }].map((q) => <li key={q.to}><Link href={q.to}>{q.title}</Link><span>{q.state}, {q.on}, {q.n} sources</span></li>)}</ul>
-        <Fold n={TABLE.length} className="offer" what="sectors">{[...TABLE].sort((x, y) => sector(x.label).localeCompare(sector(y.label))).map((t) => (
-          <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3>
-            <ul>{t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).map((q) => <li key={q}>{q}</li>)}</ul></section>))}</Fold>
+        <div className="cols c-75" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
+        <div className="index">{[...TABLE].sort((x, y) => sector(x.label).localeCompare(sector(y.label))).map((t) => {
+          const own = WRITTEN[t.id], rest = t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q)));
+          return <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3><p>{own ? <><Link href={own.to}>{own.niche}</Link> <i>{own.to === SAMPLE ? "finished" : "in draft"}</i>; </> : null}{rest.map((q, i) => (i || own ? low(q) : q)).join("; ")}</p></section>; })}</div>
       </section>
       <section className="band" aria-label={w.not.kicker}>
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>
         <dl className="limits">{w.not.of.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className="body">{t ?? facts}</dd></div>)}</dl>
-        <p className="end"><Link href={SAMPLE} className="open">{w.sample.open}</Link><span className="note">{w.end}, {r.written}, {r.count} sources</span></p>
+        <p className="end"><Link href={SAMPLE} className="open">{w.sample.open}</Link><span className="note">{w.end}</span></p>
       </section>
       <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</section>
     </News>

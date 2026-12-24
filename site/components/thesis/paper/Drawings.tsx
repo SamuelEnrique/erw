@@ -170,9 +170,9 @@ export function Gap({ dock, home, europe, asia, gapWord, closes, events = [] }: 
         {S.slice().reverse().map((s) => <path key={s.name} d={line(s.p)} fill="none" stroke={s.c} strokeWidth={s.w} strokeLinejoin="round" />)}
         {events.map((q, i) => { const px = X(q.at); return <g key={q.day}><path d={`M${px},${H - B - 7}V${H - B + 7}M${px},${H - B + 26}v7`} stroke={INK} />{small ? <text x={px} y={H - 3} textAnchor="middle" className="n b">{i + 1}</text> : <><text x={px} y={H - B + 48} textAnchor="middle" className="b" style={HALO}>{q.day}</text>{wrap(q.say, 17).map((l, m) => <text key={l} x={px} y={H - B + 64 + m * 15} textAnchor="middle" style={{ fontSize: 12.5 }}>{l}</text>)}</>}</g>; })}
         {/* the gap, measured on the last month that has both */}
-        <line x1={X(last)} x2={X(last)} y1={Y(europe[last].v!) + 5} y2={Y(dock[last].v!) - 5} stroke={INK} />
-        <text x={X(last) + (small ? 7 : -9)} y={mid - (small ? 22 : 30)} textAnchor={small ? "start" : "end"} className="s" style={{ fontSize: small ? 13.5 : 18, fontWeight: 640 }}>{gapWord}</text>
-        <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 1 : 2)} textAnchor={small ? "start" : "end"} className="n" style={{ fontSize: small ? 21 : 30, fill: RED }}>{(europe[last].v! - dock[last].v!).toFixed(2)}</text>
+        <line x1={X(last)} x2={X(last)} y1={Y(europe[last].v!)} y2={Y(dock[last].v!) - 5} stroke={RED} strokeWidth="2" /><circle cx={X(last)} cy={Y(europe[last].v!)} r="4" fill={RED} /><text x={X(last) + 8} y={Y(europe[last].v!) + 17} className="n" style={{ fill: RED }}>{europe[last].say}</text>
+        <text x={X(last) + (small ? 7 : -9)} y={mid - (small ? 26 : 46)} textAnchor={small ? "start" : "end"} className="s" style={{ fontSize: small ? 13.5 : 18, fontWeight: 640 }}>{gapWord}</text>
+        <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 1 : 2)} textAnchor={small ? "start" : "end"} className="n" style={{ fontSize: small ? 25 : 46, letterSpacing: "-0.05em", fill: RED }}>{(europe[last].v! - dock[last].v!).toFixed(2)}</text>
         <text x={X(last) + (small ? 7 : -9)} y={mid + (small ? 19 : 23)} textAnchor={small ? "start" : "end"} ><Mixed s={`${europe[last].say} less ${dock[last].say}`} /></text>
         {S.map((s, k) => { const i = ends[k], q = s.p[i], x = k === 2 ? X(i) + 10 : W - R + 10, y = k === 2 ? Y(q.v!) + 5 : want[k] + 4.5; return <g key={s.name}><circle cx={X(i)} cy={Y(q.v!)} r={s.w > 2 ? 4 : 2.5} fill={s.c} />
           <text x={x} y={y} className={s.w > 2 ? "b" : ""} style={{ fill: s.c === QUIET ? GREY : s.c }}>{s.name} <tspan className="n" style={{ fontWeight: 400 }}>{q.say}</tspan></text></g>; })}
@@ -303,7 +303,7 @@ export function Years({ cost, fee, n, words }: { cost: number; fee: number; n: n
         {!small || [0, 4, 9, 14, 19].includes(i) ? <text x={(i + 0.5) * fee * S - 1} y={y2 + h + 17} textAnchor="middle" className="n g" style={{ fontSize: 12 }}>{i + 1}</text> : null}</g>)}
       {small ? null : <text x={(fee * S - 2) / 2} y={y2 + h / 2 + 5} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: 14 }}>{fee > 100 ? fee : fee.toFixed(1)}</text>}
       <line x1={x} x2={x} y1={y1 + h} y2={y2 + h} stroke={INK} strokeWidth="1.5" />
-      <text x={0} y={y2 - 9} className="b" style={HALO}>{words.fees}</text>
+      <text x={0} y={y2 - 9} className="b" style={HALO}>{small && fee < 100 ? `${words.fees.replace(/^What the/, "The")} ${fee.toFixed(1)} a year` : words.fees}</text>
       {note.map((l, i) => <text key={l} x={small ? Math.max(x, 190) : x} textAnchor={small ? "end" : "start"} y={y2 + h + 40 + i * 17}>{l}</text>)}
     </svg></div>
   );

@@ -14,7 +14,7 @@
 .np .paper-name { font-family: var(--font-serif); font-weight: 660; letter-spacing: -0.02em; line-height: 1; text-decoration: none; color: var(--ink); }
 .np .paper-mast .paper-name { font-size: clamp(27px, 3.6vw, 46px); }
 .np .paper-line { font-size: 13px; color: var(--grey); margin: 9px 0 14px; }
-.np .paper-mast nav { display: flex; flex-wrap: wrap; gap: 0 26px; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.np .paper-mast nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); }
 .np .paper-mast nav a { font-size: 14px; padding: 9px 0; text-decoration: none; margin-bottom: -1px; border-bottom: 3px solid transparent; }
 .np .paper-mast nav a[aria-current="page"] { color: var(--cardinal); font-weight: 600; border-bottom-color: var(--cardinal); }
 /* ---- the colophon */
@@ -59,7 +59,7 @@
 .np.look .brand-a details { border-color: var(--hair); } .np.look .brand-a summary { text-decoration: none; }
 @media (max-width: 899px) {
   .np.look { padding: 0 18px 32px; } .np .paper-mast { padding-top: 16px; margin-bottom: 24px; }
-  .np .paper-mast nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .np .paper-mast nav a { white-space: nowrap; }
+  .np .paper-mast nav { flex-wrap: nowrap; justify-content: flex-start; gap: 0 20px; overflow-x: auto; scrollbar-width: none; } .np .paper-mast nav a { white-space: nowrap; }
   .np .colophon { grid-template-columns: minmax(0, 1fr); } .np .colophon p:last-child { text-align: left; } .np .colophon a:not(.paper-name) { margin: 0 14px 0 0; }
 }
 /* ---- the family's EV: the answer is wider than the questions */

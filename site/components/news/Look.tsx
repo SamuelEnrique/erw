@@ -7,10 +7,8 @@ import type { ReactNode } from "react";
 import { News } from "./News";
 import "./look.css";
 
-/** the tools set in the look so far, by the section of the paper each stands in: a tool is added here with its route */
-export const SECTIONS: { name: string; of: { to: string; name: string }[] }[] = [
-  { name: "At home", of: [{ to: "ev", name: "Your family's EV" }] },
-];
+/** the tools set in the look, in the order of the paper's line of sections */
+export const SECTIONS: [to: string, name: string][] = [["research", "Research"], ["ask", "Ask"], ["prices", "Prices"], ["grid", "The grid"], ["curtailment", "Curtailment"], ["queue", "The queue"], ["map", "The map"], ["datacenters", "Datacenters"], ["batteries", "Batteries"], ["generators", "Generators"], ["storage", "Storage"], ["policy", "Policy"], ["companies", "Companies"], ["home-battery", "Home battery"], ["ev", "Family EV"]];
 
 export function Look({ at, children }: { at: string; children: ReactNode }) {
   return (
@@ -18,7 +16,7 @@ export function Look({ at, children }: { at: string; children: ReactNode }) {
       <header className="paper-mast">
         <a href="/" className="paper-name">Energy Research Warehouse</a>
         <p className="paper-line"><span>The record of the US energy system, with a source under every figure</span></p>
-        <nav aria-label="Sections">{SECTIONS.flatMap((s) => s.of).map((t) => <a key={t.to} href={`/design/look/${t.to}`} aria-current={t.to === at ? "page" : undefined}>{t.name}</a>)}</nav>
+        <nav aria-label="Sections">{SECTIONS.map(([to, name]) => <a key={to} href={`/design/look/${to}`} aria-current={to === at ? "page" : undefined}>{name}</a>)}</nav>
       </header>
       {children}
       <footer className="colophon">

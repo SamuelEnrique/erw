@@ -162,3 +162,20 @@ Also mended: the lenders are in cardinal because the headline is about them, her
 line stand in order; the page says why the numbers run past the count; 18.78 is said twice, not three times; the two rows line up; the
 draft's bars are lighter than the finished thesis's; a phone's first screen reaches the chart. Left for Samuel: how a visitor asks for
 a thesis, and who signs the page.
+
+## The landing page, pass 4
+
+Scores: venture partner 7 of 10; design director 8 at the desk and 7.5 on a phone; machine-made reader 7 (`readers/b4_*.md`).
+
+The three worst, and what was done (stills after: `stills/landing/pass5.jpg`):
+
+1. **The draft was announced louder than the finished thesis, and its four headlines had no source.** Both theses now open with the
+   same line: the name, how far it is, its date and its count. Each headline has its source line.
+2. **The niche list still read as generated.** It is an index in three columns of run-in lines, with the two written theses linked inside
+   their own sectors. It is the tool's whole list (13 sectors), so it is still regular: cutting it is Samuel's.
+3. **The best story was set as a caption.** The first chart has a headline in the serif, the September gap is drawn in the red that the
+   trace below takes up, and 25.49 stands on the line where it is read.
+
+Also mended: names and shares inside the blocks of the two companies' chart; what one block of the payback chart is worth; the note on † and
+T stands before their first use; two beliefs whose "against" was only a caveat have evidence; who checked the thesis is said as the record says
+it. Left for Samuel: a contact, a name, and whether the source numbers are renumbered when a thesis is finished.
