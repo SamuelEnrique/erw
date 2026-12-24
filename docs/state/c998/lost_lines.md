@@ -1,0 +1,126 @@
+# Lines of `docs/state/c998/agent/aipower/aipower_v4.md` that cite a page on a host closed by its terms: 65 lines, 56 sources
+
+- line 36, 2. Nine places are shown with power of their own running, mostly by the word of an owner or a seller: S566. | An EdgeConneX datacenter | open | linear generators | runs | the maker, Mainspring | S566 |
+- line 37, 2. Nine places are shown with power of their own running, mostly by the word of an owner or a seller: S414. | Abilene, Texas, first campus, for Oracle | open | GE Vernova turbines | in place, as backup to the grid | Oracle; Crusoe, the builder | S414, S283 |
+- line 44, 2. Nine places are shown with power of their own running, mostly by the word of an owner or a seller: S212. | Jupiter, New Mexico, for Oracle | up to 2,450 | fuel cells | planned; air permit pending | Oracle; the state | S212, S5 |
+- line 67, 3. A plant costs USD 1.4 to 5.7 million a megawatt, and what the delay costs decides whether that is dear: S35. | Expected cost of a first phase, storage included | Vistra and partners, Bryant Ranch | 486 MW, 2,300 | 4.73 | S35 |
+- line 162, 4. Who bears a late grid turns on one clause, and most filings leave it open: S212. **Tenants already pay for speed.** Meta bears the McCloud plant's whole cost, and Oracle all of Jupiter's energy costs [S32, S212].
+- line 172, 5. The contracts run 5 to 20 years, and a customer who leaves Solaris early owes half or more of the revenue left: S35. | Vistra and partners, Bryant Ranch | 486 | 15 years | an unnamed frontier AI lab | up to 800 MW of grid could follow as early as 2029 | S35 |
+- line 205, 6.1 For 500 MW to 2 GW, the date depends on the maker's slot and the permit: S212. | Fuel cells | Bloom delivered one system in 55 days | Jupiter, up to 2,450 planned; Cheyenne, 702 | open | 1.31 to 1.54, two plans [a] | 5.70 | S219, S212, S98, S202, S100 |
+- line 215, 6.1 For 500 MW to 2 GW, the date depends on the maker's slot and the permit: S83, S559. | INNIO, two orders from one campus developer | 1,720 | second quarter and September 2026 | in phases | open | S559, S83 |
+- line 216, 6.1 For 500 MW to 2 GW, the date depends on the maker's slot and the permit: S118. | INNIO, for Liberty Energy | 450 | third quarter of 2026 | by 2028 | open | S553, S118 |
+- line 220, 6.1 For 500 MW to 2 GW, the date depends on the maker's slot and the permit: S35. | Bryant Ranch, first phase | 486 | December 2026 | open | second quarter of 2028; first power two quarters earlier | S35 |
+- line 237, 6.2 Of eleven dated promises, two were kept or beaten, three are late, one came back and five are not yet due: S135, S136. | Blue Energy for Crusoe, gas, Texas | about 1,000 | as early as 2028 | 2030, then 2028 again | moved two years, and back | S275, S135, S136 |
+- line 279, 8. Of 34 startups, nine show something of theirs running at a datacenter: S130. | Emerald AI [S130] | software that lowers computing when the grid is full | - | Series A, 150 million | in use at one whole datacenter in California | What does a site earn for bending? |
+- line 281, 8. Of 34 startups, nine show something of theirs running at a datacenter: S101, S288, S566. | Mainspring [S566, S101, S288] | linear generators; substations come late | EdgeConneX; AEP, 190 MW from 2027 | Series F, 258 million, April 2025; a later round, by the press | first datacenter project operational | What does an installed megawatt cost? |
+- line 284, 8. Of 34 startups, nine show something of theirs running at a datacenter: S475, S543. | Torus [S543, S475] | datacenter units on existing buildings' spare grid | Hydra Host | 500 million, "growth capital" | thousands of chips run, by its founder | How much of the 500 is debt? |
+- line 285, 8. Of 34 startups, nine show something of theirs running at a datacenter: S573. | VoltaGrid [S336, S205, S573] | gas engines in blocks; sites are built in phases | Oracle, Vantage | 1,000 million signed, 775 of it new | a book of about 7.5 GW to 2030 | How much of the book is paid for? |
+- line 289, 8. Of 34 startups, nine show something of theirs running at a datacenter: S151. | Antora [S151] | batteries that hold power for days as heat | POET, a biofuel maker | Series C, 550 million | 5 GWh plant runs in South Dakota | Which datacenter owner has signed? |
+- line 298, 8. Of 34 startups, nine show something of theirs running at a datacenter: S371. | ThinkLabs [S371] | runs the grid study every project waits for | Southern California Edison | Series A, 28 million | used in utilities' studies | Will a utility sign a study it did not redo? |
+- line 299, 8. Of 34 startups, nine show something of theirs running at a datacenter: S306. | Verse [S183, S306] | runs a site's batteries to flex its load | - | Series B, 54 million | large firms use its contract software | How many datacenters have signed? |
+- line 308, 8. Of 34 startups, nine show something of theirs running at a datacenter: S88, S121. | Heron [S88, S121] | 5 MW converter in place of a transformer | Vantage, Intersect | Series B, 140 million, then a 60 million credit facility | over 1 GW and 1.5 GW reserved | Does a reservation bind the buyer? |
+- line 314, 8. Of 34 startups, nine show something of theirs running at a datacenter: S493. | Aston [S494, S493] | private grids of solar, batteries and gas | - | Series A, 20 million | 2 GW in view | Who is the first customer? |
+- line 316, 8. Of 34 startups, nine show something of theirs running at a datacenter: S396. | Parallax [S396] | 10 MW gas generator without scarce alloys | - | Series A, 75 million | first prototype due by end of 2026, customers' units in 2028 | Has it turned, and at what load? |
+- line 333, 9. On seven problems around the plant, few or no young firms were found: S472, S503. | **Cover for a late grid or plant.** In a survey a seller paid for, 79 percent say cover and contracts meet less than half of their exposure | Marsh and Munich Re cover what contractors owe; Descartes natural disasters; Arbol a government halt | Foresight and
+- line 334, 9. On seven problems around the plant, few or no young firms were found: S498. | **Proving a plant of several makers' machines.** NAES, which sells such work, wants the parts proven as one system | NAES sells the testing; Emerson the controls | Aston Power and Critical Loop, for their own plants | a young firm that sells the test alone |
+- line 335, 9. On seven problems around the plant, few or no young firms were found: S498. | **People to run it.** INNIO warns that too few technicians could delay deliveries | NAES, the makers, and Solaris' new service arm; Mitsubishi Power is building a school | Mechademy in part | a young firm that trains or supplies crews | technicians the maker
+- line 336, 9. On seven problems around the plant, few or no young firms were found: S484. | **The air permit.** ERock says the wait has grown and certainty fallen | consultants | AirComply, AiPermit and Paces, with software | a datacenter customer any of them can name | a licensed engineer's name; past filings | fast routes stay at weeks, or the de
+- line 346, 10. Young firms raised about USD 3.9 billion in a year, and larger sums went into platforms, debt and machines: S130, S151, S214. Twenty-two rounds in young firms, 24 December 2025 to 24 December 2026, make USD 3,900 million, and five of them took 73 percent [a]: Valar Atomics' 1,000, Form Energy's 750, Antora's 550, Blue Energy's 380 and Reverion's 175 [S147, S137, S151, S214, S110]. Th
+- line 348, 10. Young firms raised about USD 3.9 billion in a year, and larger sums went into platforms, debt and machines: S573. Alphabet bought Intersect for 5,900 [S228]. J.P. Morgan tells of USD 5 billion of loan and notes for VoltaGrid [S573]; Brookfield raised its framework for Bloom's projects to USD 25 billion, a frame and not a sum spent [S561]. GE Vernova expects 2026's gas ord
+- line 389, Annex A. The sum of section 3, step by step, with the dear case: S472. **A landlord who owes for each late day.** A study's 60 MW example owes 0.36 a megawatt a month beside the rent put off; at that rate a plant is paid for in 4 to 6 months [a]. Foresight, a seller of delay forecasts, paid for the study, and says that little suc
+- line 436, Annex B. Nineteen investors stand in three or more of these companies: S130, S306, S372. | NVIDIA and its arm NVentures | at least 9 | Cloverleaf, Crusoe F, Emerald A, Lancium, Redwood E, SB Energy, TerraPower, ThinkLabs A, Verse B | S132, S117, S130, S131, S13, S134, S322, S372, S306 |
+- line 437, Annex B. Nineteen investors stand in three or more of these companies: S130, S151. | Lowercarbon Capital | 6 | Antora C, Arbor, Crusoe E, Emerald A, Giga, Rune | S151, S290, S374, S130, S24, S438 |
+- line 438, Annex B. Nineteen investors stand in three or more of these companies: S375, S382, S396. | Valor Equity Partners | 6 | Aalo B, Crusoe E and F, Heron, Parallax seed, Redwood, Valar B | S375, S374, S117, S382, S396, S147 |
+- line 439, Annex B. Nineteen investors stand in three or more of these companies: S130, S314, S372. | Energy Impact Partners | 4 | Emerald A, Form F, Reverion B, ThinkLabs A | S130, S314, S110, S372 |
+- line 440, Annex B. Nineteen investors stand in three or more of these companies: S314. | Gigascale Capital | 4 | Arbor, Form F, Heron, Radiant | S194, S314 |
+- line 441, Annex B. Nineteen investors stand in three or more of these companies: S151. | Activate Capital | 3 | Antora C, Crusoe E, Rune | S151, S374, S438 |
+- line 442, Annex B. Nineteen investors stand in three or more of these companies: S121, S376. | Andreessen Horowitz | 3 | Exowatt, Heron B, Radiant B | S437, S121, S376 |
+- line 443, Annex B. Nineteen investors stand in three or more of these companies: S121, S151, S314. | Breakthrough Energy Ventures | 3 | Antora C, Form F, Heron B | S151, S314, S121 |
+- line 444, Annex B. Nineteen investors stand in three or more of these companies: S130, S288, S376. | DCVC | 3 | Emerald A, Mainspring F, Radiant C and D | S130, S288, S376, S377 |
+- line 445, Annex B. Nineteen investors stand in three or more of these companies: S151, S379, S396. | Eclipse | 3 | Antora C, Parallax seed, Peak seed and B | S151, S396, S379, S39 |
+- line 446, Annex B. Nineteen investors stand in three or more of these companies: S130, S384. | Emerson Collective | 3 | Antora B, Emerald A, GridCARE A | S384, S130, S201 |
+- line 447, Annex B. Nineteen investors stand in three or more of these companies: S214, S314. | Engine Ventures | 3 | Blue Energy, DG Matrix A, Form F | S214, S246, S314 |
+- line 448, Annex B. Nineteen investors stand in three or more of these companies: S264, S396. | Founders Fund | 3 | Crusoe D and F, Parallax seed, Radiant D | S380, S117, S396, S264 |
+- line 449, Annex B. Nineteen investors stand in three or more of these companies: S288, S396. | General Catalyst | 3 | Amphiform pre-seed, Mainspring F, Parallax A | S405, S288, S396 |
+- line 450, Annex B. Nineteen investors stand in three or more of these companies: S130, S151. | John Doerr | 3 | Antora C, Emerald A, GridCARE A | S151, S130, S201 |
+- line 451, Annex B. Nineteen investors stand in three or more of these companies: S375. | MCJ | 3 | Aalo B, Crusoe E, Paces A | S375, S374, S308 |
+- line 452, Annex B. Nineteen investors stand in three or more of these companies: S130, S151. | Salesforce Ventures | 3 | Antora C, Crusoe E, Emerald A | S151, S374, S130 |
+- line 454, Annex B. Nineteen investors stand in three or more of these companies: S288, S314. | Temasek | 3 | Amperesand A, by a rival's page; Form F; Mainspring F | S246, S314, S288 |
+- line 462, Annex C. Small reactors draw large rounds, and for 2027 they offer a datacenter one unit of 10 MW: S175, S318, S448. | Aalo Atomics | over 300 million | test unit critical in July 2026; 10 MW due early in 2027 | S318, S448, S175 |
+- line 463, Annex C. Small reactors draw large rounds, and for 2027 they offer a datacenter one unit of 10 MW: S136, S353, S354. | Blue Energy, gas first | over 450 million | first gas power 2028 | S353, S354, S136 |
+- line 466, Annex C. Small reactors draw large rounds, and for 2027 they offer a datacenter one unit of 10 MW: S266, S320. | Last Energy | over 100 million Series C, December 2025 | state grant for early work | S266, S320 |
+- line 467, Annex C. Small reactors draw large rounds, and for 2027 they offer a datacenter one unit of 10 MW: S17, S264, S319. | Radiant | over 575 million | critical on 16 December 2026; Equinix pre-ordered 20 | S264, S319, S17 |
+- line 477, Annex D. Who founded the startups of section 8, and what the last round is for: S151, S340. | Antora Energy | Andrew Ponec, sold Dragonfly to SunPower; Justin Briggs, David Bierman | 2018 | - | large projects, a second factory | S340, S151 |
+- line 479, Annex D. Who founded the startups of section 8, and what the last round is for: S493, S528. | Aston Power | Greg Robinson, Ed McKenzie, Kha Dang, Michael Marshall | 2022, Raleigh | - | to grow | S494, S528, S493 |
+- line 487, Annex D. Who founded the startups of section 8, and what the last round is for: S130, S450. | Emerald AI | Varun Sivaram, once a diplomat | - | - | worldwide use | S130, S450 |
+- line 492, Annex D. Who founded the startups of section 8, and what the last round is for: S121, S445. | Heron Power | Drew Baglino, 18 years at Tesla | Scotts Valley, California | - | - | S121, S445 |
+- line 493, Annex D. Who founded the startups of section 8, and what the last round is for: S101, S288, S289, S335. | Mainspring Energy | Shannon Miller, Adam Simpson | 2010, Menlo Park, California | over 800 million by April 2025; more since, by the press | to grow | S289, S335, S101, S288 |
+- line 497, Annex D. Who founded the startups of section 8, and what the last round is for: S396. | Parallax | Carl Schoeller | 2026, California | 117 million | - | S396 |
+- line 504, Annex D. Who founded the startups of section 8, and what the last round is for: S371, S372, S526. | ThinkLabs AI | Josh Wong; Opus One, GE Vernova | 2024 | - | to serve utilities | S371, S372, S526 |
+- line 505, Annex D. Who founded the startups of section 8, and what the last round is for: S475, S524. | Torus | Nate Walkingshaw | 2021, Salt Lake City; 400 staff | 767 million, any debt included | larger factory, sites | S475, S524 |
+- line 512, Annex D. Who founded the startups of section 8, and what the last round is for: S440, S497, S591. **Firms with fewer than four of the seven facts:** Amperesand makes solid-state transformers [S312]; TAR plans solar and battery plants off the grid [S126]; Karman, once Utilidata, fits more computing into the same power [S497]; ON.energy makes battery backup 
+- line 548, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S151. | Antora, Series C | 550 | 30 July | G2, Eclipse | S151 |
+- line 549, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S475. | Torus | 500 | 11 November | Magnetar; "growth capital", split not told | S475 |
+- line 552, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S214. | Blue Energy | 380 | 21 April | VXI Capital; "financing" | S214 |
+- line 554, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S130. | Emerald AI, Series A | 150 | 25 August | Energize, DCVC; valued at 1,050 | S130 |
+- line 559, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S133. | SB Energy | 3,000 | 17 August | NVIDIA; half prepaid | S133, S134 |
+- line 565, Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million): S573. | VoltaGrid | 5,000 | open | 3,000 of loan and 2,000 of notes, by the bank that arranged it | S573 |
+
+## The sources
+
+- S17: radiantnuclear.com
+- S35: vistracorp.com
+- S83: innio.com
+- S88: heronpower.com
+- S101: mainspringenergy.com
+- S118: innio.com
+- S121: heronpower.com
+- S130: emerald.ai
+- S133: nvidia.com
+- S135: blueenergy.co
+- S136: blueenergy.co
+- S151: antora.com
+- S175: aalo.com
+- S212: oracle.com
+- S214: blueenergy.co
+- S264: radiantnuclear.com
+- S266: lastenergy.com
+- S288: mainspringenergy.com
+- S289: mainspringenergy.com
+- S306: bvp.com
+- S314: tpg.com
+- S318: aalo.com
+- S319: radiantnuclear.com
+- S320: lastenergy.com
+- S335: mainspringenergy.com
+- S340: antora.com
+- S353: blueenergy.co
+- S354: blueenergy.co
+- S371: thinklabs.ai
+- S372: thinklabs.ai
+- S375: aalo.com
+- S376: radiantnuclear.com
+- S379: eclipse.capital
+- S382: valorep.com
+- S384: antora.com
+- S396: eclipse.capital
+- S414: oracle.com
+- S440: fluxco.com
+- S445: heronpower.com
+- S448: aalo.com
+- S450: emerald.ai
+- S472: foresight.works
+- S475: torus.co
+- S484: einpresswire.com
+- S493: astonpower.com
+- S497: karman.co
+- S498: naes.com
+- S503: foresight.works
+- S524: torus.co
+- S526: thinklabs.ai
+- S528: astonpower.com
+- S543: torus.co
+- S559: innio.com
+- S566: mainspringenergy.com
+- S573: jpmorgan.com
+- S591: power-champions.com

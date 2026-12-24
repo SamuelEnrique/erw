@@ -36,6 +36,9 @@ Nothing in the last version, its store, cards or charts may rest on a host of th
 | oracle.com | https://www.oracle.com/legal/terms/ | You agree not to use any robot, spider, scraper or other automated means to access the Site |
 | eradehpower.com | found by a gatherer of the swap, 14:20 UTC | bars automated access; one page was opened in the same command as its terms, before they were read; nothing of it is used |
 | aidatacenterguide.com | the same | bars scraping; never opened |
+| nucleationcapital.com, gunder.com, g2vp.com, radical.vc, astera.org, mcj.vc, jll.com, centrusenergy.com, jobs.hitachi-ventures.com, poet.com, news.duke-energy.com | found by the gatherers of the swap, 14:21 to 14:23 UTC | their terms bar automated readers, by the gatherers' `closed.py host`. Two pages of nucleationcapital.com were opened before its terms were read; nothing of them is used |
+| vistracorp.com | its own terms | the first check read the investor site's terms page, which is another firm's, and passed it; the gatherer read Vistra's own |
+| aboutamazon.com | its page links amazon.com's conditions of use | amazon.com's robots file shuts Claude's reader out by name, so they could not be read: taken as closed |
 
 **Judgements.** innio.com's words are odd ("use any authorized automated means", most likely a slip for unauthorized), and fluxco.com speaks of its platform's data; both are taken as closed, the safe reading. mavria.com bars scraping only "beyond what its published files permit", and its robots file permits our reader; emerson.com bars only a pace no person could keep; nscale.com's, erock.com's and govdelivery's words are about other things. These stay.
 nuscalepower.com and others bar copying without consent and say nothing against an automated reader: chain 975's class B, which stays.
