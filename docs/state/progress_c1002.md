@@ -32,3 +32,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 12:10 UTC. s44022 to s44024 (11:20 to 11:58): fifteen tool pages in the look as preview routes, filmed at 1440 and 390 beside the real ones; stills and look_pages.md still to write.
 - 12:10 UTC. s44025 (12:12): the geothermal pages rebuilt on version 2 of c996's thesis (33 companies, 144 sources): new pages The exit and First check, new drawings of the flow tests, one kilowatt, Fervo's layers and value, the money by year, the wells to drill, prices; two chains of beliefs. Version 3 is being written there with a second tier of press figures that waits on Samuel's ruling, so these pages stay on version 2.
 - 12:36 UTC. s44028: geothermal pass 4 read by three fresh readers (partner 7.5, director 8.3/7.6, machine-made 7.5) and mended; stills pass5
+- 12:39 UTC. s44029: look_pages.md with fifteen before and after stills; a chosen button is white on ink everywhere

@@ -101,3 +101,5 @@
 .np.look .brand-a p.font-serif.text-xl { font-weight: 400; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 62ch; }
 /* the table for screen readers inside it is placed from the page and would widen it, so the figure is made its frame */
 @media (max-width: 899px) { .np.look .brand-a figure[data-look="year-bars"] { overflow-x: auto; position: relative; } }
+/* a choice in a row of choices is a button and not a link: the tool says so itself (no-underline) */
+.np.look .brand-a a.no-underline { text-decoration: none; }
