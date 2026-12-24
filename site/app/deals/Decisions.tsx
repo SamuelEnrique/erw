@@ -21,7 +21,7 @@ export const DECISIONS: { choice: string; session: string; ruling?: string }[] =
   { choice: "A price is a price in US dollars per MWh; a figure in another unit is shown as extracted, never converted.", session: "113" },
   { choice: "The AI power tag is the model's; \"True\" and \"true\" in the table are one flag.", session: "114 and 149" },
   { choice: "A figure a story does not state is \"not stated\", never zero and never an estimate; a sum is over the deals that state the figure, said with their count.", session: "113" },
-  { choice: "The kinds of master plan tool 6 (nuclear restart, small modular reactor, gas generation, behind the meter) are the extraction's type or the same words in the asset or technology; gas generation is not called a buildout, since the table does not say whether a plant is new.", session: "465" },
+  { choice: "The four kinds of deal (nuclear restart, small modular reactor, gas generation, behind the meter) are the extraction's type or the same words in the asset or technology; gas generation is not called a buildout, since the table does not say whether a plant is new.", session: "465" },
   { choice: "The status is the one the stories state; a deal whose stories state none is not given one.", session: "465" },
   { choice: "The comparables view computes nothing from fewer than three deals that state a figure: such a cell says so.", session: "466" },
   { choice: "Each tab offers its public tables as the live set's CSV with a Python and a Stata reader; the evidence sentences are outlet text and stay internal.", session: "328 and 329" },
