@@ -76,3 +76,23 @@ def owed_and_put_off(cost, ratio, rent, rate=.10):
 for label, (lo, hi) in (("campuses' plans", PLANS), ("dear case", DEAR)):
     print(f"   landlord who owes a date, with the rent put off, {label}: {owed_and_put_off(COST[0], lo, RENT[1]):.1f} to {owed_and_put_off(COST[1], hi, RENT[0]):.1f}")
 print(f"   highest rent over its own 20 years: {delay_that_pays(COST[0], PLANS[0], RENT[1], .10, 20):.1f} months")
+
+# the readers of version 3 (two of three): the sum gives the plant no value on the day the grid arrives. The same delay, when a share of the cost comes back on that day (sold, moved or kept working)
+def delay_with_worth(cost, ratio, rent, share, term=15, rate=.10):
+    """Months of delay that pay for the plant when SHARE of its cost comes back at the end of the delay, all in value on the day it starts; the contract is put off, not lost."""
+    r, x = math.log(1 + rate), 0.0
+    whole = rent * (1 - math.exp(-r * term)) / r
+    while whole * (1 - math.exp(-r * x / 12)) + cost * ratio * share * math.exp(-r * x / 12) < cost * ratio:
+        x += .01
+        if x > 600:
+            return float("inf")
+    return x
+
+
+print("landlord, rent put off, when a share of the plant's cost comes back as the grid arrives (months from its start; from the order, 12 to 18 more):")
+for label, (lo, hi) in (("campuses' plans", PLANS), ("dear case", DEAR)):
+    for share in (0, .2, .5, .8, 1.0):
+        a, b = delay_with_worth(COST[0], lo, RENT[1], share), delay_with_worth(COST[1], hi, RENT[0], share)
+        print(f"   {label}, {share:.0%} back: {a:.1f} to {b:.1f}; from the order {a + 12:.0f} to {b + 18:.0f}")
+print("seller of computing, five-year contract put off, half back: "
+      + "; ".join(f"{m} {delay_with_worth(COST[0], PLANS[0], REV * s, .5, 5):.1f} to {delay_with_worth(COST[1], PLANS[1], REV * s, .5, 5):.1f}" for m, s in (("revenue", 1.0), ("adjusted EBITDA", 2256 / 3661), ("adjusted operating income", 379 / 3661))))

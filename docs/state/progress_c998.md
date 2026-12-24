@@ -4,15 +4,15 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (12:55 UTC, 24 December) version 3 is written, checked and proofed (28 points, 14 of fact). The facts its proof found missing are marked and in the store (456 sources, 529 with the startups' and investors' pages). The writer is mending it by `docs/state/c998/agent/aipower/answer3.md` and `docs/state/c998/answer3_extra.md`;
-when `aipower_v3_proof_done.md` stands beside it, run `bash docs/state/c998/course.sh`, then give it to three fresh readers (`reader_c.py 3` makes the third copy). Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
+**If this window stops here:** (13:12 UTC, 24 December) version 3, mended by its proof, was read by three new strangers: 6.5, 6.5, 6.5. It is the best version that stands: `docs/state/c998/agent/aipower/aipower_v3.md`. The fourth and last pass is being gathered in four parts by `docs/state/c998/pass4.md`
+(`fills/p4_running`, `p4_orders`, `p4_leases`, `p4_startups`); then second readers, `gather4.json` by `combine.py`, the store, version 4 by the writer, its proof, and three last readers. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | three gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | versions 1 and 2 written, proofed and mended; version 3 being written |
-| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5 (new readers, new faults); version 3 being written |
+| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; the last pass being gathered |
+| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; each time new readers and new faults |
 | E | The designer's brief | written, `docs/state/c998/brief.md`; to be brought into line with the last version |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
 
