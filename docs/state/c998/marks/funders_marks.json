@@ -1,0 +1,190 @@
+{
+ "by": "second reader, aipower funders",
+ "day": "2026-12-24",
+ "marks": {
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "The page says Paradigm led the equity round."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "Still open: Kairos Power's updates page shows no closing up to 17 December 2026."
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "Right, but the ArcLight purchase itself is still open: neither DigitalBridge's news page nor its filings show it closed as of 24 December 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "wrong",
+   "why": "Nothing followed on 2026-11-19: the page itself dates both NVIDIA agreements (the USD 1.5 billion share purchase and the USD 1.5 billion prepaid forward) 17 August 2026, the day of the event, and the first public S-1 of 1 September 2026 already told both. What is so today: USD 1.5 billion is prepaid, the shares and the other USD 1.5 billion wait on a public offering, and the 19 November draft is SB Energy's newest filing."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "The home page gives no date; its own links to the press on the round are dated 10 and 11 September 2026."
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The home page gives no date; its own links to the press on the round are dated 10 and 11 September 2026."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page adds that the money goes through SK's previously announced USD 250 million investment, so it is not a sum on top of SK's."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

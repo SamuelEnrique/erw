@@ -1,0 +1,303 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower mend_D",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-07-01",
+   "what": "National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft-operated campus in West Texas.",
+   "kind": "private round or project finance",
+   "parties": "Joulent; National Grid Ventures; Chevron; Microsoft",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+   "title": "National Grid Ventures to invest $1.75 billion in Joulent",
+   "said": "National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\"), as part of a broader strategic partnership. ... NGV's investment will enable the development of Joulent's foundational project, Project Kilby (\"Kilby\"), in a 50/50 partnership with Chevron Corporation. Kilby is a 2.67 GW co-located power facility in West Texas that will provide dedicated electricity to a Microsoft-operated data centre campus under a 20-year power purchase agreement. ... Development of the project is at an advanced stage with secured critical equipment including GE Vernova turbines",
+   "publisher": "National Grid plc, Form 6-K",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "National Grid has acquired the 35% interest: by 30 September 2026 it had paid in USD 355 million, and Joulent had drawn USD 159 million of a loan from it.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426009528/a8672b.htm",
+    "said": "During the period, the Group acquired a 35% interest in Joulent LLC. ... During the period, the Group made capital contributions of £268 million ($355 million) to Joulent LLC and entered into a 364-day funding facility with Joulent LLC. At 30 September 2026, £120 million ($159 million) had been drawn under the facility",
+    "publisher": "National Grid plc, Form 6-K, half-year results"
+   },
+   "replaces": "National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft-operated campus in West Texas.",
+   "note": "The same half-year report says all turbines and critical equipment for Kilby are secured and first power is still targeted for 2028. It no longer gives a date for the final investment decision, which the July page expected by the end of 2026; no page we could read says it was taken."
+  },
+  {
+   "gap": "",
+   "date": "2025-12-18",
+   "what": "FERC found PJM's tariff unjust and unreasonable because it is not clear enough on the terms of service for load that sits at a generator's site.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/jun-18-2026-order-instituting-proceeding-large-loads-and-co-located-loads-el26-71.pdf",
+   "title": "FERC order in Docket No. EL26-71-000, which recounts the PJM co-location order",
+   "said": "On December 18, 2025, the Commission found that PJM’s tariff was indeed unjust and unreasonable because it does not contain provisions addressing with sufficient clarity or consistency the rates, terms, and conditions of service that apply to interconnection customers serving",
+   "publisher": "Federal Energy Regulatory Commission (the order, as hosted by the California ISO)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "On rehearing FERC sustained, with changes, its April and June 2026 orders that carry out this ruling, and accepted PJM's third compliance filing.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20261217-el25-49-003.pdf",
+    "said": "(Issued December 17, 2026) ... the April 2026 Order is hereby modified and sustained, as discussed in the body of this order. ... the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. ... PJM’s Third Compliance Filing is hereby accepted, effective April 16, 2026",
+    "publisher": "Federal Energy Regulatory Commission (the order, as hosted by PJM)"
+   },
+   "replaces": "FERC found PJM's tariff unjust and unreasonable because it is not clear enough on the terms of service for load that sits at a generator's site.",
+   "note": "PJM's separate tariff filing for large loads, noticed on 23 November 2026, was still before FERC on the last page we could read."
+  },
+  {
+   "gap": "",
+   "date": "2026-08-13",
+   "what": "Blue Energy said its Texas plant will first power a nearby datacenter with about 1 GW of gas turbines in 2030 and then add another 1.5 GW from up to five reactors from 2032.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Blue Energy; GE Vernova Hitachi",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.blueenergy.co/news/project-acceleration-agreement-with-ge-vernova-hitachi",
+   "title": "Project acceleration agreement with GE Vernova Hitachi",
+   "said": "Blue Energy will initially power a nearby data center with approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032.",
+   "publisher": "Blue Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Blue Energy's latest release expects first gas power in 2028 and first nuclear power in 2030.",
+    "url": "https://www.blueenergy.co/news/blue-energy-becomes-first-gas-to-nuclear-platform-accepted-into-institute-of-nuclear-power-operations",
+    "said": "First gas power is expected in 2028 and first nuclear power in 2030.",
+    "publisher": "Blue Energy"
+   },
+   "replaces": "Blue Energy said its Texas plant will first power a nearby datacenter with about 1 GW of gas turbines in 2030 and then add another 1.5 GW from up to five reactors from 2032.",
+   "note": "The company's own pages disagree: its release of 9 December 2026, eight days earlier, says first power by 2030 and first nuclear power by 2032, and neither explains the change. Its release of 16 November 2026 says the project waits for a final investment decision in 2027."
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "NuScale's report shows an expense of USD 507.4 million (computed) because its partner ENTRA1 entered into a non-binding agreement for 72 reactor modules, all of it settled by 30 September 2026.",
+   "kind": "other",
+   "parties": "NuScale Power; ENTRA1; Tennessee Valley Authority",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm",
+   "title": "NuScale Power 10-Q for the quarter ended 30 September 2026",
+   "said": "(in thousands, except share and per share amounts) ... ENTRA1 entered into a non-binding agreement relating to 72 NPMs. As such, we incurred an expense of $507,393, with $247,509 being settled in 2025 and $259,884 settled during the nine months ended September 30, 2026.",
+   "publisher": "NuScale Power",
+   "computed": [
+    {
+     "figure": "507.4",
+     "how": "507,393 / 1000"
+    }
+   ],
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The Tennessee Valley Authority's annual report still calls its deal with ENTRA1 an agreement to explore six plants of up to 6 GW in all.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+    "said": "TVA and ENTRA1 Energy signed an agreement to explore the potential development of plants that could provide TVA with up to 6 gigawatts of new nuclear power generation in TVA's seven-state region through the deployment of six ENTRA1 Energy Plants utilizing NuScale's SMR technology.",
+    "publisher": "Tennessee Valley Authority, Form 10-K"
+   },
+   "replaces": "NuScale's report shows an expense of USD 507.4 million (computed) because its partner ENTRA1 entered into a non-binding agreement for 72 reactor modules, all of it settled by 30 September 2026."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-21",
+   "what": "Vantage reserved over 1 GW of Heron Power's factory output of solid-state transformers for its datacenter campuses.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Vantage; Heron Power",
+   "law": "",
+   "rank": 1,
+   "title": "Vantage and Heron Power Electronics Announce Gigawatt-Scale 800 VDC Agreement",
+   "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+   "said": "Under the agreement, Vantage has secured over 1GW of manufacturing capacity of Heron Link, Heron’s solid-state transformer (SST), to deploy in its hyperscale data center campuses.",
+   "publisher": "Heron Power",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "Heron has since reserved another 1.5 GW of output for Intersect, from the factory it plans in California, with those deliveries to begin in 2028.",
+    "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
+    "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement. Heron will build the units at Heron Factory One in Morgan Hill, California, with deliveries planned to begin in 2028.",
+    "publisher": "Heron Power"
+   },
+   "replaces": "Vantage reserved over 1 GW of Heron Power's factory output of solid-state transformers for its datacenter campuses.",
+   "note": "Heron said in September 2026 that mass production is meant to begin in late 2027. No page gives a delivery date for Vantage."
+  },
+  {
+   "gap": "",
+   "date": "2025-04",
+   "what": "Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; MZX Tech",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "said": "Stateline Power, LLC (“Stateline”), a variable interest entity in which Solaris holds a 50.1% equity interest, will provide approximately 900 MW of off-grid power generation capacity to a data center customer with deliveries expected through the first quarter of 2027. ... Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 Apr-2026 Contracted Capacity ~900 MW ~660 MW ~640 MW Tenor 7 years 10 + 8-year option 10 + 5-year option Cancellation Terms 100% (Years 1-3) / 50% (Year 4+) of remaining undiscounted revenue obligation",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The November slides put first energization of the 900 MW in the second half of 2026, with the ramp to the full project to follow.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Contract D Contract C Hatchbo Stateline Power ... In Service Date 1H2027 (1) 2H2026 (1) 1H2027 (1) 2H2026 (1) ... ~900 MW ~640 MW ~660 MW ~900 MW ... Reflects initial expected energization with ramp to full project deployment expected to follow.",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "replaces": "Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left.",
+   "note": "On 6 November 2026 the venture's loan stood at USD 433.2 million drawn of about USD 518.5 million, the rest to be drawn through the first quarter of 2027. The slide is a table read as text, its columns matched by their order. No page read says that the first units are energized."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-29",
+   "what": "Solaris signed a 15-year contract, with a 15-year option, for about 900 MW with an investment-grade industrial and technology company, to start in the first half of 2027 and scale through 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "said": "On October 29, 2026, the Company entered into a 15-year agreement, with an option to extend for an additional 15-years. This contract will provide approximately 900 MW of power generation, associated balance of plant equipment, and operations and maintenance services. The agreement is with an existing customer, a leading global, investment-grade, diversified industrial and technology company. Deployments are expected to begin in the first half of 2027 and scale through 2028.",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Contracted, not yet running: the term begins in 2027, and the equipment can be deployed at multiple locations.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "initial 15-year term beginning in 2027, 15-year option period ... equipment can be deployed at multiple locations",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "replaces": "Solaris signed a 15-year contract, with a 15-year option, for about 900 MW with an investment-grade industrial and technology company, to start in the first half of 2027 and scale through 2028."
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Solaris paid about USD 114.0 million in cash for two turbines of over 66 MW from a private party, for use from early 2027: about USD 1.73 million a megawatt (computed) before the rest of the plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "said": "in September 2026, we secured two turbines from a private party for approximately $114.0 million in cash. These units are expected to provide over 66 MW of incremental power generation capacity beginning in the first quarter of 2027",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Solaris counts 400 MW of capacity secured since the middle of 2026, and has 400 MW still in contracting discussions.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Secured an additional 400 MW of available generation capacity since the end of Q2 2026 - 3.2 GW under long-term contracts; 400 MW in contracting discussions",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "computed": [
+    {
+     "figure": "1.73",
+     "how": "114.0 / 66"
+    }
+   ],
+   "note": "Over 66 MW, so at most this price. Due to add capacity from the first quarter of 2027. The slides do not say which units the 400 MW are.",
+   "replaces": "Solaris paid about USD 114.0 million in cash for two turbines of over 66 MW from a private party, for use from early 2027: about USD 1.73 million a megawatt (computed) before the rest of the plant."
+  },
+  {
+   "gap": "",
+   "date": "2026-11-06",
+   "what": "Solaris bought seven turbines of over 200 MW from private parties in the fourth quarter of 2026 for about USD 163.0 million in cash, for use from early 2027: about USD 0.8 million a megawatt (computed) before the rest of the plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "said": "In the fourth quarter of 2026, the Company secured seven turbines from private parties for approximately $163.0 million in cash. These units are expected to provide over 200 MW of incremental power generation capacity beginning in the first quarter of 2027.",
+   "publisher": "Solaris Energy Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Solaris counts 400 MW of capacity secured since the middle of 2026, and has 400 MW still in contracting discussions.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Secured an additional 400 MW of available generation capacity since the end of Q2 2026 - 3.2 GW under long-term contracts; 400 MW in contracting discussions",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "computed": [
+    {
+     "figure": "0.8",
+     "how": "163.0 / 200"
+    }
+   ],
+   "note": "The date is the filing's. Over 200 MW, so at most this price. The September pair cost about twice as much a megawatt; the filing does not say why. The slides do not say which units the 400 MW are.",
+   "replaces": "Solaris bought seven turbines of over 200 MW from private parties in the fourth quarter of 2026 for about USD 163.0 million in cash, for use from early 2027: about USD 0.8 million a megawatt (computed) before the rest of the plant."
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "INNIO announced a 620 MW follow-on order of gas engines from an unnamed developer of U.S. data center campuses, which takes that one customer to about 1.72 GW since July 2026.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "INNIO; an unnamed data center developer",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/",
+   "title": "Follow-on order brings orders from INNIO data center customer to 1.72 GW",
+   "said": "announced a 620 megawatt (MW) follow-on order from a leading developer and operator of mega-scale data center campuses in the U.S. Together with the customer’s 1.1 gigawatt (GW) order announced in July 2026, the new order brings cumulative orders from the customer to approximately 1.72 GW",
+   "publisher": "INNIO",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "Booked in September 2026; the customer also signed a full maintenance agreement for the first 500 MW.",
+    "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/",
+    "said": "The 620 MW equipment order was booked in September 2026. ... the customer has signed a long-term full maintenance agreement covering the first 500 MW of the previously ordered capacity.",
+    "publisher": "INNIO"
+   },
+   "note": "The release names no customer, site, price or delivery date. Nothing on it ties the order to VoltaGrid, INNIO's other large data center customer."
+  },
+  {
+   "gap": "",
+   "date": "2026-09-17",
+   "what": "INNIO announced a firm order from an unnamed U.S. energy company for 450 MW of containerized gas engines for large data center projects, for delivery by 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "INNIO; an unnamed U.S. energy company",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-450-mw-order-to-power-next-generation-data-centers/",
+   "title": "INNIO secures 450 MW order to power next-generation data centers",
+   "said": "announced it has secured an order from a U.S. energy company for 450 megawatts (MW) of power infrastructure. INNIO’s Jenbacher J624 containerized gas engines will support the deployment of prime power solutions for large-scale data center projects in North America. ... The engines are expected to be delivered by 2028. The firm order was booked in INNIO’s current third quarter of 2026.",
+   "publisher": "INNIO",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-17",
+    "what": "On order; delivery is expected by 2028.",
+    "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-450-mw-order-to-power-next-generation-data-centers/",
+    "said": "The engines are expected to be delivered by 2028. The firm order was booked in INNIO’s current third quarter of 2026.",
+    "publisher": "INNIO"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://investor.williams.com/press-releases",
+   "why": "robots.txt cannot be read (HTTP 403); williams.com/newsroom was read in its place"
+  },
+  {
+   "url": "https://www.innio.com/en/news-media/press-releases/third-quarter-2026-financial-results/",
+   "why": "redirects to a host whose robots.txt answers HTTP 403; the 10-Q on sec.gov was read in its place"
+  },
+  {
+   "url": "https://www.tva.com/newsroom/press-releases",
+   "why": "robots.txt cannot be read (HTTP 403); the 10-K on sec.gov was read in its place"
+  },
+  {
+   "url": "https://www.whitecase.com/insight-alert/summary-ferc-meeting-agenda-december-2026",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://www.fenwick.com/insights/experience",
+   "why": "robots.txt cannot be read (HTTP 403): counsel to Mainspring, looked for a later round"
+  },
+  {
+   "url": "https://www.temasek.com.sg/en/news-and-resources",
+   "why": "robots.txt cannot be read (HTTP 403): Amperesand's investor"
+  }
+ ]
+}

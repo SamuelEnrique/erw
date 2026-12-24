@@ -1,0 +1,33 @@
+{
+ "by": "filler, aipower mend_B cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Form Energy",
+   "part": "Batteries at the site",
+   "raised": {
+    "value": "Latest round: USD 750 million Series G",
+    "as_of": "2026-08-12",
+    "url": "https://engineventures.com/companies/form-energy",
+    "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments Engine Ventures Aug 12, 2026",
+    "publisher": "Engine Ventures"
+   },
+   "founders": {
+    "value": "Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford and Marco Ferrara",
+    "url": "https://engineventures.com/companies/form-energy",
+    "said": "Founders & Leadership Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford, Marco Ferrara ... the five founders created a new company: Form Energy.",
+    "publisher": "Engine Ventures"
+   }
+  },
+  {
+   "name": "Skeleton Technologies",
+   "part": "Batteries at the site",
+   "founders": {
+    "value": "Taavi Madiberk and Oliver Ahlberg",
+    "url": "https://www.skeletontech.com/about",
+    "said": "Oliver Ahlberg Chairman of the Board, Co-Founder Taavi Madiberk Chief Executive Officer, Co-Founder",
+    "publisher": "Skeleton Technologies"
+   }
+  }
+ ]
+}
