@@ -3,7 +3,7 @@
 # Usage: bash docs/state/c998/push.sh          from the worktree's root, with everything committed. Exit 0 pushed.
 cd "$(git rev-parse --show-toplevel)" || exit 9
 # a quoted passage of a fill keeps no long dash (hyphens.py), before the check that refuses one
-C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe docs/state/c975/hyphens.py; git diff --quiet docs warehouse/thesis/lists || { git add -u docs warehouse/thesis/lists; git commit -qm "Chain 998: plain hyphens in quoted passages"; }
+C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe docs/state/c998/hyphens.py; git diff --quiet docs warehouse/thesis/lists || { git add -u docs warehouse/thesis/lists; git commit -qm "Chain 998: plain hyphens in quoted passages"; }
 export OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8
 PY=../erw/.venv/Scripts/python.exe
 T=C:/Users/Shared/Documents/erw/warehouse/output
