@@ -4,6 +4,7 @@
 // look.css, scoped to .np.look. Only the preview routes under app/design/look/ use it. No page of the site changes, and an address
 // with no line in lib/release.ts is in review, so a visitor sees the in-review page there.
 import type { ReactNode } from "react";
+import { Choices } from "./Choices";
 import { News } from "./News";
 import "./look.css";
 
@@ -19,6 +20,7 @@ export function Look({ at, children }: { at: string; children: ReactNode }) {
         <nav aria-label="Sections">{SECTIONS.map(([to, name]) => <a key={to} href={`/design/look/${to}`} aria-current={to === at ? "page" : undefined}>{name}</a>)}</nav>
       </header>
       {children}
+      <Choices />
       <footer className="colophon">
         <p className="paper-name">Energy Research Warehouse</p>
         <p>Every number on this page is read from the warehouse&rsquo;s own tables, and names the table it came from. Set in Source Serif 4, IBM Plex Sans and IBM Plex Mono.</p>

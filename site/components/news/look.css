@@ -103,3 +103,18 @@
 @media (max-width: 899px) { .np.look .brand-a figure[data-look="year-bars"] { overflow-x: auto; position: relative; } }
 /* a choice in a row of choices is a button and not a link: the tool says so itself (no-underline) */
 .np.look .brand-a a.no-underline { text-decoration: none; }
+/* ---- session 44045, a second pass. On a desk the title and its standfirst share the page's width, so the answer stands a paragraph higher */
+@media (min-width: 900px) {
+  .np.look .brand-a header:has(> h1 + p.max-w-3xl) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 40px; border-bottom: 0; padding-bottom: 0; margin-bottom: 30px; }
+  .np.look .brand-a header:has(> h1 + p.max-w-3xl) > * { grid-column: 1 / -1; } .np.look .brand-a header > h1:has(+ p.max-w-3xl) { grid-column: 1; } .np.look .brand-a header > h1 + p.max-w-3xl { grid-column: 2; margin: 6px 0 0; font-size: 18px; line-height: 1.45; max-width: 68ch; }
+}
+@media (min-width: 1024px) { .np.look .brand-a .gap-8[class*="lg:grid-cols-["]:has(> [data-choices]) { grid-template-columns: 292px minmax(0, 1fr); column-gap: 48px; } }
+/* ---- on a phone the answer comes first, and the choices open over it from a bar at the foot of the screen */
+.np.look .choices-bar { display: none; }
+@media (max-width: 1023px) {
+  .np.look .choices-bar { display: flex; align-items: center; justify-content: center; position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; min-height: 52px; background: var(--ink); color: #FFFFFF; border: 0; border-top: 1px solid #FFFFFF; font: 600 16px/1.2 var(--font-sans); cursor: pointer; }
+  .np.look .choices-bar:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -6px; }
+  .np.look .brand-a [data-choices="shut"] { display: none; }
+  .np.look .brand-a [data-choices="open"] { position: fixed; z-index: 55; inset: 0 0 52px; overflow-y: auto; background: #FFFFFF; padding: 20px 18px 40px; outline: none; }
+  .np.look:has(.choices-bar) { padding-bottom: 84px; }
+}
