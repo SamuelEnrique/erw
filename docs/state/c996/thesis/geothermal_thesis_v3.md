@@ -3,6 +3,7 @@ Geography United States | written 24 December 2026 | 153 sources cited | every f
 The Energy Research Warehouse (ERW) takes no side on any company or security named here and gives no investment advice. What the press reported stands only in columns, rows and sentences marked *reported*, with 21 papers listed apart in the references.
 
 ## Page 1. The niche on one page: 36 companies, USD 1,876.0 million† of private money in the 15 core ones, and one company holds 54.0%† of it
+![One company holds 54.0% of the USD 1,876.0 million of private money in the 15 core companies](figures/geothermal_2026_niche_scoreboard.png)
 
 **The niche, by one rule.** A company is in this thesis when its product or project makes geothermal power from a resource that conventional practice could not find or could not use (an engineered reservoir, a closed loop, a hidden system found by a new method), or when it sells a tool, a service or a plant that such a project buys. It is *core* when it passes three tests: work in the United States, private money on a page read for this thesis, and a dated page read that is no older than four years. It is at the *edge* when one test fails. That gives 36 companies, 15 core and 21 at the edge.
 
@@ -50,6 +51,7 @@ Data: `charts/geothermal_2026_sources_list.csv`
 Sources: the data files named above.
 
 ## Page 3. The map: 36 companies in seven boxes, and 69.2%† of the private money sits with those that build and run the wells
+![The map: 36 companies in seven boxes, and 69.2% of the private money sits with those that build and run the wells](figures/geothermal_2026_map_boxes.png)
 
 **The scope rule, and how it bites.** In: power from a resource that conventional practice could not find or use, or what such a project buys. Core: that, with US work, private money on a page read, and a dated page no older than four years. Zanskar is core because its method is new, though its resource is hydrothermal; its megawatts are marked wherever they enter a sum. Heat for buildings and lithium from brine are at the edge: they share investors, rigs and the word, not the product. A company with awards and no private money on a page read is at the edge until a round appears.
 
@@ -84,6 +86,7 @@ The toolmakers' 4.1%† of the whole is 7.5%† once Fervo's money is set aside.
 Sources: [S4, S21, S27, S201, S212, S217, S280, S289, S332, S353, T4] and the cards on page 13.
 
 ## Page 4. Contracts run ahead of plant: 1,204 MW† under contract against 1,453.2 MW† started in the 25 years to 2025
+![Contracts run ahead of plant: 1,204 MW under contract against 1,453.2 MW started in the 25 years to 2025](figures/geothermal_2026_additions_annual.png)
 
 From 2001 to 2025 the United States started 106 geothermal units with 1,453.2 MW† of nameplate; the largest year was 2009, with 209.8 MW [T1]. In 2026 to November one unit of 43.0 MW started [T4]. Against that, the companies of this thesis hold 1,204 MW† of contracts with named buyers, 82.9%† of a quarter century's additions, and one contract, Fervo's 396 MW for Google, is 1.89 times† the best year on record [S14, T1].
 
@@ -107,6 +110,7 @@ Fervo holds about 300 MW of interconnection and transmission rights for its next
 Sources: [S14, S202, T1, T2, T4, T5].
 
 ## Page 5. The wells have begun to report: five published flow tests, the longest 37 days, and two accounts of the one plant that has run 6,200 hours
+![The wells have begun to report: five published flow tests, the longest 37 days](figures/geothermal_2026_wells_tests.png)
 
 No page read gives the output of an engineered reservoir over years; pages give tests, set out here with who reports each.
 
@@ -142,6 +146,7 @@ Data: `charts/geothermal_2026_wells_tests.csv`
 Sources: [S14, S23, S201, S202, S216, S230, S316, S317, S318, S319, S320, S323, S355].
 
 ## Page 6. The one exit: Fervo's shares were worth USD 286.2 million† at the start of 2024, USD 7,939.7 million† at the offering price and USD 5,204.2 million† on 23 December 2026
+![The one exit: Fervo's shares were worth USD 286.2 million at the start of 2024, USD 7,939.7 million at the offering price and USD 5,204.2 million on 23 December 2026](figures/geothermal_2026_fervo_value.png)
 
 Fervo Energy completed its initial public offering on 14 May 2026: 80,500,000 Class A shares at USD 27.00, gross USD 2,173.5 million†, net USD 2,031.2 million, under a prospectus dated 12 May 2026 [S202, S201]. A reverse split of 0.7194 for 1 was effected the same day in connection with the offering, and all preferred stock converted [S202, S201].
 
@@ -173,6 +178,7 @@ The prospectus's table of holders is led by Devon Energy (17.4% before the offer
 Sources: [S17, S23, S106, S201, S202].
 
 ## Page 7. The capital of twelve months: USD 3,221.4 million†, 80.6%† of it Fervo's, and its cash covers 58.8%† to 74.8%† of what its megawatts under construction cost whole
+![The capital of twelve months: USD 3,221.4 million, 80.6% of it Fervo's](figures/geothermal_2026_capital_category.png)
 
 | Category | Who and what | USD million | Date | Source |
 |---|---|---|---|---|
@@ -204,6 +210,7 @@ Listed shares were 67.5%† of the niche's twelve months, private rounds and off
 Sources: [S1, S14, S148, S201, S202, S216, S237, S263, S267, S284, S336, S337, S339, S347].
 
 ## Page 8. Private rounds: 83 rows in seven classes, USD 2,210.9 million† in the first tier (USD 1,876.0 million† in the core), USD 586.5 million† of it in 2026
+![Private rounds: USD 2,210.9 million in the first tier, USD 586.5 million of it in 2026](figures/geothermal_2026_rounds_year.png)
 
 **The classes, one line each** (file `charts/geothermal_2026_rounds_class.csv`).
 
@@ -280,6 +287,7 @@ Taking every reported sum in place of or beside the first tier's adds USD 134.6 
 Sources: [S201, S203, S204, S212, S214, S218, S227, S263, S276, S336, S337, S338, S342, S343, S344, S345, S346].
 
 ## Page 9. The investors: 101 names in the first tier, 12 of them in two or more companies, and a drilling contractor in four
+![The investors: 12 names in two or more companies in the first tier, and a drilling contractor in four](figures/geothermal_2026_investors_multi.png)
 
 **One rule.** An investor counts for a company when a round's page names it, or when its own portfolio page lists the company; for a public funder the second door is the agency's own list or the company's filing. The third column adds what named papers reported, and 16 names reach two companies that way (reported).
 
@@ -315,6 +323,7 @@ Data: `charts/geothermal_2026_investors_multi.csv`
 Sources: [S27, S202, S207, S217, S220, S241, S244, S297, S302, S329, S330, S331, S332, S347].
 
 ## Page 10. The seed list: 16 companies at or before a Series A, least money first, USD 108.4 million† of private money among 6 of them
+![The seed list: 16 companies at or before a Series A, USD 108.4 million of private money among 6 of them](figures/geothermal_2026_firstcheck_table.png)
 
 The list holds every company of the thesis at or before a Series A that sells or builds something for power, core or edge. GA Drilling is not on it: its last round, USD 44.1 million with its conversions, and USD 32.7 million† in the first tier put it past a first cheque. The rows run from least money to most; the fourth and sixth columns are reported.
 
@@ -355,6 +364,7 @@ One round each: Baker Hughes (GreenFire Energy), Evok Innovations (Rodatherm Ene
 Sources: [S230, S247, S347] and the cards on page 13.
 
 ## Page 11. Tools against wells: the developers' wells run from 177°C† to 400°C, the toolmakers' ratings from 210°C to 800°C, and one book needs 3,380 to 7,385 rig-days†
+![Tools against wells: the developers' wells run from 177 to 400 C, the toolmakers' ratings from 210 to 800 C](figures/geothermal_2026_tools_wells.png)
 
 | Kind | Company or site | Item | Temperature, C | As the page gives it | Depth, feet | Days to drill | Source |
 |---|---|---|---|---|---|---|---|
@@ -392,6 +402,7 @@ Data: `charts/geothermal_2026_tools_wells.csv`
 Sources: [S14, S23, S38, S201, S216, S217, S220, S241, S244, S256, S261, S310, S316, S317, S323, S324, T4].
 
 ## Page 12. Where the companies come from: Texas holds more of them than any other state, and oil and gas is the commonest earlier trade of the 14 whose origin a page gives
+![Where the companies come from: Texas holds more of them than any other state, and oil and gas is the commonest earlier trade of the 14 whose origin a page gives](figures/geothermal_2026_origins_place.png)
 
 Data: `charts/geothermal_2026_origins_place.csv`
 
@@ -526,6 +537,7 @@ Data: `charts/geothermal_2026_companies_table.csv`
 Sources: on each card and row; [S218, S283].
 
 ## Page 14. Incumbents and exits: four operators hold 70.4%† of 2,713.9 MW†, and an old field changes hands at USD 2,519† to 3,238† per kW
+![Incumbents: four operators hold 70.4% of 2,713.9 MW of operating geothermal plant](figures/geothermal_2026_fleet_operators.png)
 
 The operating fleet is 164 units of 30 operators [T4]. Its four largest operator names are Geysers Power (29.9%†, part of Calpine, which Constellation bought on 7 January 2026 [S57, S60]), Ormat Nevada (19.0%†), CalEnergy Operating (13.0%†) and Coso Operating (8.4%†). Ormat raised USD 1,000 million of convertible notes in March 2026 and USD 600.0 million† of shares in December 2026 [S47, S3], agreed to buy Coso [S7], and signed a joint development agreement with Oriah Geothermal for up to 1 GW of next-generation power [S4].
 
@@ -550,6 +562,7 @@ Data: `charts/geothermal_2026_fleet_operators.csv`
 Sources: [S3, S4, S7, S47, S51, S57, S60, S138, S300, S330, S351, T4].
 
 ## Page 15. Comparables: five sales of operating plant at USD 2,519† to 4,435† per kW, and the listed incumbent at USD 4.26 million† of share value a megawatt
+![Comparables: five sales of operating plant at USD 2,519 to 4,435 per kW](figures/geothermal_2026_plant_sales.png)
 
 **Sales of operating plant, all to one buyer.**
 
@@ -593,6 +606,7 @@ Ormat's adjusted EBITDA was 52.5%† of revenue in the nine months to September 
 Sources: [S3, S7, S21, S51, S106, S202, S351, S352, S353].
 
 ## Page 16. Buyers and terms: Google is 446 MW† of the 1,204 MW†, and the two contract books imply floors of USD 90.3† and USD 83.3† per MWh
+![Buyers: Google is 446 MW of the 1,204 MW under contract to named buyers](figures/geothermal_2026_contracts_buyers.png)
 
 | Seller | Buyer | MW | What it is | Source | In the sum |
 |---|---|---|---|---|---|
@@ -621,6 +635,7 @@ Data: `charts/geothermal_2026_contracts_buyers.csv`
 Sources: [S14, S42, S144, S201, S202, S327].
 
 ## Page 17. One kilowatt as a return: 4.0%† over a 15-year contract at USD 7,000 with no credit, 14.2%† over 30 years at USD 5,500 with the production credit
+![One kilowatt as a return: 4.0% over a 15-year contract at USD 7,000 with no credit, 14.2% over 30 years at USD 5,500 with the production credit](figures/geothermal_2026_unit_model.png)
 
 This page is a worked illustration under stated assumptions; it is not a forecast and, except where a line says so, not the company's own figures. The return is the internal rate of return on the whole cost of one kilowatt, before debt and tax, with nothing left at the end.
 
@@ -703,6 +718,7 @@ Data: `charts/geothermal_2026_beliefs_table.csv`
 Sources: [S1, S14, S23, S38, S104, S138, S148, S201, S202, S216, S220, S317, S320, S323, S324, S327, S329, S330, S331, S332, T2].
 
 ## Page 19. What is not known, and the 11 dates that will tell
+![What is not known, and the 11 dates that will tell](figures/geothermal_2026_open_dates.png)
 
 **No page read for this thesis gives:** an engineered reservoir's output over years; the state's monthly record of Project Red's two wells (page 5); the price in any power contract; the split of a well's cost by line; a tool's price or unit of sale; the federal loan's base rate; what has been spent on the megawatts under construction; a valuation for any private round; headcount for most companies; Fervo's measured output (the ERW's monthly plant table ends in December 2025); the close of Fervo's share on any day before 14 October 2026.
 
