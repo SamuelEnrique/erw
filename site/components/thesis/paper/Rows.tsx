@@ -96,7 +96,7 @@ export function Income({ rows }: { rows: { name: string; v: number; say: string 
     ); })}</div>;
 }
 
-const PART: Record<string, CSSProperties> = { ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
+const PART: Record<string, CSSProperties> = { grey: { background: "var(--grey)" }, ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
 /** One bar cut in parts, each named under itself; on a phone, in a list under the bar. */
 export function Split({ parts, name = "split", base }: { base?: string; parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
   const all = parts.reduce((a, p) => a + p.value, 0), w = (v: number) => `${(100 * v) / all}%`;
@@ -257,22 +257,22 @@ const OPENS: [string, string] = ["var(--ink)", "A plant opens, or returns"], DEC
 const WHAT: Record<string, [string, string]> = { plant: OPENS, world: OPENS, decision: DECIDES, court: DECIDES };
 /** The calendar of answers: the question at the left, its months at the right. 2027 and the years after it are two panels, each
  * with its own scale and its own head. On a phone the months stand under the question, with the same heads once above. */
-export function Calendar({ of, kinds }: { of: Due[]; kinds?: [string, string] }) {
+export function Calendar({ of, open }: { of: Due[]; open?: boolean }) {
   const A = 66, B0 = 70, day = (s: string) => Date.parse(`${s}T00:00:00Z`) / 864e5, a = day("2027-01-01"), b = day("2028-01-01"), z = day("2032-01-01");
   const X = (s: string, last = false) => { const d = day(s) + (last ? 1 : 0); return d <= b ? (A * (d - a)) / (b - a) : B0 + ((100 - B0) * (d - b)) / (z - b); };
   const quarters: [string, number][] = [["January", 0], ["April", X("2027-04-01")], ["July", X("2027-07-01")], ["October", X("2027-10-01")]], years: [number, number][] = [2028, 2029, 2030, 2031].map((y) => [y, y === 2028 ? B0 : X(`${y}-01-01`)]);
   const lines = [...quarters.slice(1), ...years.slice(1)].map((q) => q[1]);
   return (
     <div className="cal">
-      <p className="key">{[OPENS, DECIDES].map(([c, name], i) => <span key={name}><span className="swatch" style={{ background: c }} />{kinds?.[i] ?? name}</span>)}</p>
+      {open ? null : <p className="key">{[OPENS, DECIDES].map(([c, name]) => <span key={name}><span className="swatch" style={{ background: c }} />{name}</span>)}</p>}
       <div className="cal-row cal-heads" aria-hidden="true"><span /><div>
         <b style={{ left: 0 }}>2027</b><b className="wide-only" style={{ left: `${B0}%` }}>2028 to 2031</b>
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
         <i style={{ left: 0, width: `${A}%` }} /><i style={{ left: `${B0}%`, right: 0 }} /></div></div>
-      {of.map((q) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
+      {of.map((q, i) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
         <div key={q.text} className="cal-row">
           <p><b>{q.when}</b><span><T s={q.text} /><span className="sr">, {WHAT[q.kind][1].toLowerCase()}</span></span></p>
-          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, background: WHAT[q.kind][0] }} /></div>
+          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : { background: WHAT[q.kind][0] }) }} /></div>
         </div>); })}
     </div>
   );

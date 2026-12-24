@@ -81,3 +81,65 @@ card returns to the sentence; the card's whole line is the link; a phone shows t
 
 Not done, on purpose: the audit's first fault is that the page prints badly. These reports are view only, so no print layout was
 made. It is a question for Samuel's ruling.
+
+## The geothermal thesis, pass 1
+
+Chain 996 pushed version 1 of a geothermal thesis in the morning, so the same view was built for it: thirteen pages, one drawing
+each, from its text and its data files. Stills read: `stills/geothermal/pass1-desk.jpg` and `pass1-phone.jpg`. Scores: venture
+partner 6 of 10; design director 7 at the desk and 6 on a phone; machine-made reader 6.5 (`readers/g1_*.md`).
+
+The three worst, and what was done (stills after: `stills/geothermal/pass2-*.jpg`):
+
+1. **The running megawatts stood in the wrong contract.** The 36 MW that run were drawn inside Google's 396. They stand in the
+   earlier 658 now, and the contracts are in the order of their size.
+2. **The phone drew a mile that is not drilled.** Mazama's second well is solid to 10,350 feet and outlined for the mile to come.
+3. **A headline said more than the text could.** "No one has published how the rock performs" is gone. Chain 996 has since found
+   published tests by Fervo and at Utah's test site; the pages say so, and will draw them when version 2 has checked them.
+
+Also mended: Fervo is told apart wherever it is split from others; the map opens with its headline's bar; the investors are a
+list in place of a matrix; the fourteen core companies stand in one table before their profiles; one kilowatt is drawn at today's
+cost and at the target against fifteen years of revenue; the share price has the last private price carried across it.
+
+## The geothermal thesis, pass 2
+
+Scores: venture partner 7 of 10; design director 7.1 at the desk and 6.6 on a phone; machine-made reader 6.5 (the drawings 8, the
+words bring it down). Reports: `readers/g2_*.md`.
+
+The three worst, and what was done (stills after: `stills/geothermal/pass3-*.jpg`):
+
+1. **One contract had two meanings of ink.** Filled is now what runs, an outline is signed and not built, a dashed outline is not
+   signed, on the first page, the trends and the buyers alike. The first page's third bar shows its headline: 36 of 1,054.
+2. **The beliefs table had lost its padding.** It has it back, at both widths.
+3. **The pages told of their own reading.** "On no page we could open" stood under twelve of fourteen cards. It is said once, on
+   the page of what is not known. A card's founding year, place and headcount stand on one line.
+
+Also mended: the payback headline says "before running costs"; the target of 750°F stands at the foot of what is still to be
+drilled; the calendar is outlined, with its first date in red; Coso is outlined, since the sale has not closed; Fervo is the
+context in the drawing of a year "without Fervo"; the phone's list of companies has each one's sum again.
+
+Left for version 2 of the text, which is being written: last round, date and lead in the table of companies; payback after
+running costs; the published tests of the wells; the belief that decides the others.
+
+## The landing page, pass 1
+
+Stills read: `stills/landing/pass1.jpg`. Scores: venture partner 7 of 10; design director 7.4 at the desk and 7.2 on a phone;
+machine-made reader 6.5 (`readers/b1_*.md`). Mended after it: one figure of the first chart, 18.78, is followed back to the two
+rows it came from; each finding has its own drawing; the geothermal thesis has its place (stills after: `stills/landing/pass2.jpg`).
+
+## The landing page, pass 2
+
+Scores: venture partner 6.5 of 10; design director 7.0 at the desk and 6.5 on a phone; machine-made reader 6.5
+(`readers/b2_*.md`).
+
+The three worst, and what was done (stills after: `stills/landing/pass3.jpg`):
+
+1. **The link that proves 6.71 opened the wrong table.** The partner opened it: the thesis's line T4 gives EIA's page of volumes.
+   The figure was right. The page now links EIA's page of prices, where the partner read the same four months. The two other
+   links say what a visitor finds behind them. The thesis's own line T4 is unchanged and is for Samuel's ruling.
+2. **"A source under every figure" stopped after the first chart.** Every finding has its source line, and the dagger its note.
+3. **An unchecked draft was as loud as the finished thesis, and called "Written".** It is "In draft", one drawing and four
+   headlines, under a sentence that says why it is there.
+
+Also mended: the page of what is not known names four questions with their dates; a finding that repeated the first chart is gone;
+the six beliefs run the width of the page; the counts of sources add up; on a phone the sentence that says what this is comes
+before the button; the page is about a tenth shorter.

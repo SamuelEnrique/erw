@@ -30,7 +30,7 @@ const headOf = (w: G, k: string) => (w as unknown as Record<string, { head: stri
 export function OneCompany({ w }: { w: G }) {
   const n = w.niche, inYear = data.capital_category.filter((q) => q.in_niche_total === "yes"), held = data.contracts_buyers.filter((q) => q.in_niche_sum === "yes"), fervo = (q: { who?: string; seller?: string }) => (q.who ?? q.seller ?? "").startsWith("Fervo");
   const nums = [[board("venture equity"), board("of it Fervo")], [sum(inYear.map((q) => q.usd_million)), sum(inYear.filter(fervo).map((q) => q.usd_million))], [sum(held.map((q) => q.mw)), sum(held.filter(fervo).map((q) => q.mw))]];
-  return <OneOf name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ title, unit, all: nums[i][0], one: nums[i][1] }))} />;
+  return <OneOf name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) }))} />;
 }
 export function Niche({ w }: P) {
   const n = w.niche;
@@ -145,13 +145,13 @@ const NONE = /^(No total\. )?(Not given|None named)[^.]*\.?$/;
 const field = (c: Card, k: string) => c.fields.find((f) => f.k === k)?.x;
 /** a field with something in it; what no page gives is said once, at the profile's foot */
 const has = (c: Card, k: string) => { const x = field(c, k); return x && !NONE.test(x) ? x.replace(/^No total\. /, "") : undefined; };
-function Profile({ c, s }: { c: Card; s: G["startups"] }) {
-  const [place, ...rest] = c.tag.split(/\. /), gone = ["Problem", "Solution", "Founders", "Raised", "People", "Founded", "Place"].filter((k) => !has(c, k)).map((k) => (s.gone as Record<string, string>)[k]), now = has(c, "Where it stands");
+function Profile({ c }: { c: Card }) {
+  const [place, ...rest] = c.tag.split(/\. /), now = has(c, "Where it stands");
   return (
     <article className="co-card" id={slug(c.name)} tabIndex={-1}>
       <p className="co-place">{cap(place.replace(/^Build and run the wells: /, ""))}</p><h3>{c.name}</h3><p className="co-says">{rest.join(". ")}</p>
-      <dl>{["Problem", "Solution", "Founders", "Raised", "People", "Founded", "Place"].map((k) => { const x = has(c, k); return x ? <div key={k}><dt>{k}</dt><dd><T s={x} /></dd></div> : null; })}{now ? <div><dt>Now</dt><dd><T s={now} /></dd></div> : null}</dl>
-      {gone.length ? <p className="note co-gone">{s.goneSays} {gone.join(", ")}.</p> : null}
+      <dl>{["Problem", "Solution", "Founders", "Raised"].map((k) => { const x = has(c, k); return x ? <div key={k}><dt>{k}</dt><dd><T s={x} /></dd></div> : null; })}{now ? <div><dt>Now</dt><dd><T s={now} /></dd></div> : null}</dl>
+      <dl className="facts">{["Founded", "Place", "People"].map((k) => { const x = has(c, k); return x ? <div key={k}><dt>{k}</dt><dd><T s={x.replace(/\.$/, "")} /></dd></div> : null; })}</dl>
     </article>
   );
 }
@@ -170,7 +170,7 @@ export function Startups({ r, w }: P) {
       <Opening head={s.head} deck={s.deck} />
       <div className="cols c-84"><Plate id="where" head title={s.title} unit={s.unit} source={<Src s={s.source} />}><div className="wheres">{[...big, ...late].map((q) => <Row key={q.g} {...q} />)}</div></Plate>
         <aside><h2 className="smallhead">{s.from.head}</h2><dl className="came">{s.from.of.map(([k, v]) => <div key={k}><dt><Co n={k} /></dt><dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 10 }}>{s.from.note}</p></aside></div>
-      <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><Glance core={core} s={s} /><p className="note" style={{ margin: "10px 0 34px" }}><T s={s.glanceNote} /></p><div className="co-cards">{core.map((c) => <Profile key={c.name} c={c} s={s} />)}</div></section>
+      <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><Glance core={core} s={s} /><p className="note" style={{ margin: "10px 0 34px" }}><T s={s.glanceNote} /></p><div className="co-cards">{core.map((c) => <Profile key={c.name} c={c} />)}</div></section>
       <section className="band"><h2 className="head" style={{ marginBottom: 20 }}>{s.edgeHead}</h2><div className="co-edge">{edge.map((c) => { const [place, why, ...rest] = c.tag.split(/(?<=\.) /); return (
         <article key={c.name} id={slug(c.name)} tabIndex={-1}><p className="co-place">{cap(place.replace(/\.$/, "").replace(/^Build and run the wells: /, ""))}</p><h3>{c.name}</h3><p className="co-why">{[why, ...rest].join(" ")}</p>{c.fields.filter((f) => !NONE.test(f.x)).map((f) => <p key={f.k} className="co-line">{f.k === "Problem and solution" ? null : <><b>{f.k === "Where it stands" ? "Now" : f.k}.</b> </>}<T s={f.x} /></p>)}</article>); })}</div></section>
     </>
@@ -183,7 +183,7 @@ export function Buyers({ w }: P) {
   return (
     <>
       <Opening head={b.head} deck={b.deck} />
-      <Plate id="contracts" head title={b.title} unit={b.unit} source={b.source}><Contracts lead="Google" of={data.contracts_buyers.map((q, i) => ({ seller: q.seller.replace(" (incumbent)", ""), buyer: q.buyer.replace("'s data centers", ""), mw: q.mw, firm: q.in_niche_sum === "yes", says: <T s={b.says[i]} />, upto: [5, 8].includes(i) ? "up to" : i === 6 ? "about" : undefined })).sort((x, y) => Number(y.firm) - Number(x.firm) || y.mw - x.mw)} /></Plate>
+      <Plate id="contracts" head title={b.title} unit={b.unit} source={b.source}><Contracts lead="Google" of={data.contracts_buyers.map((q, i) => ({ seller: q.seller.replace(" (incumbent)", ""), buyer: q.buyer.replace("'s data centers", ""), mw: q.mw, firm: q.in_niche_sum === "yes", runs: i === 1 ? board("in operation") : undefined, says: <T s={b.says[i]} />, upto: [5, 8].includes(i) ? "up to" : i === 6 ? "about" : undefined })).sort((x, y) => Number(y.firm) - Number(x.firm) || y.mw - x.mw)} /></Plate>
       <Band><Wide head={o.head} text={o.text} /><Plate id="fleet" title={o.title} unit={o.unit} source={<Src s={o.source} />}><Split parts={parts} name="fleet" /></Plate></Band>
     </>
   );
@@ -204,7 +204,7 @@ export function Unknown({ w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="calendar" head title={u.title} unit={u.unit}><Calendar of={u.of} kinds={u.kinds as [string, string]} /></Plate>
+      <Plate id="calendar" head title={u.title} unit={u.unit}><Calendar of={u.of} open /></Plate>
       <Band><div className="cols c-57"><div><h2 className="head">{u.gave.head}</h2><ul className="plain" style={{ marginTop: 14 }}>{u.gave.none.map((q) => <li key={q}>{q}</li>)}</ul></div>
         <Plate id="gave" title={u.gave.title}><Measure name="gave" of={29} filled rows={u.gave.rows.map(([k, v]) => ({ name: String(k), v: Number(v), say: `${v} of 29`, color: "ink" }))} /></Plate></div></Band>
       <Band><Wide head={u.shut.head} text={u.shut.text} /></Band>

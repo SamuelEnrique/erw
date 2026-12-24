@@ -25,7 +25,8 @@
      "MW"
     ]
    ],
-   "source": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the rounds of the 29 companies, on their own pages; our sums [a]."
+   "source": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the rounds of the 29 companies, on their own pages; our sums [a].",
+   "runs": ", 36 running"
   },
   "sides": [
    [
@@ -169,7 +170,7 @@
   "source": "Sources: the companies' pages, their investors' pages and SEC filings, each on its card; our sums [a].",
   "text": [
    "At the edge are heat for buildings, old wells, minerals beside power, companies with awards and no round, and foreign companies with little US work.",
-   "The 29 are every company whose own pages could be read. They are not a choice of favorites. Conventional plants are the market, and stand with the buyers."
+   "The 29 are every company found with a page we could read: its own, an investor's, an agency's or a filing. They are not a choice of favorites. Conventional plants are the market, and stand with the buyers."
   ],
   "bar": {
    "title": "Venture equity with a published sum, by place in the chain",
@@ -186,13 +187,8 @@
      "ink"
     ],
     [
-     "Conversion",
-     "Convert",
-     "quiet"
-    ],
-    [
-     "Heat, tools",
-     "Heat|Drill",
+     "All the rest",
+     "Convert|Heat|Drill",
      "ink"
     ]
    ]
@@ -200,7 +196,7 @@
  },
  "wells": {
   "head": "Fervo and Mazama report hotter rock and faster drilling",
-  "deck": "Every figure is the driller's own. Tests of flow and of heat over time have been published, by Fervo and by Utah's test site. They are being checked and are not in this draft.",
+  "deck": "Every figure is the driller's own. Fervo and Utah's test site have published tests of flow and of heat over time, which are still to be checked here.",
   "title": "The wells whose depth is published",
   "unit": "Feet down from the ground. Red is rock above 500°F; 629°F is the 331°C of the other pages. The outline is the mile Mazama still means to drill. Sawtooth 7 is the length of its hole; the first two are vertical depths.",
   "ground": "Ground",
@@ -295,7 +291,7 @@
   ],
   "source": "Sources: Fervo [S14]; the laboratory's baseline [T3]; Ormat on Coso [S7]; our division [a].",
   "back": {
-   "head": "Google's contract would return the cost in seven years at Fervo's target, and in nine at today's",
+   "head": "Before running costs, Google's contract would return the cost in seven years at Fervo's target, nine at today's",
    "text": [
     "Fervo's contracted revenue rose from about USD 7.2 billion to about USD 11.9 billion with the Google contract. If all of that is the one contract's, and the plant runs every hour for 15 years, it pays USD 90.3 per MWh, or USD 791 a year for each kilowatt [a, S14]. Fervo does not confirm the price.",
     "This is gross revenue. The model puts the fixed running cost of an enhanced plant at USD 189.9 to 203.2 per kW a year [T3], about a quarter of it. It is a benchmark and not Fervo's cost."
@@ -383,7 +379,7 @@
  },
  "investors": {
   "head": "The private investor in the most companies is a drilling contractor",
-  "deck": "Nabors Industries is in four of the 29 [S206, S218, S240, S293]. The industry that owns the rigs is the niche's strategic money, so a founder's list of shareholders is also a list of suppliers.",
+  "deck": "It is Nabors Industries, in four companies [S206, S218, S240, S293]. The industry that owns the rigs is the niche's strategic money, so a founder's list of shareholders is also a list of suppliers.",
   "title": "Who is named in the rounds of two or more companies",
   "unit": "The companies whose rounds or awards name them",
   "kinds": {
@@ -464,26 +460,16 @@
    "Founded",
    "Place"
   ],
-  "glanceNote": "Venture equity is the thesis's count of rounds with a sum. GA Drilling's USD 8 million of 2022, from Nabors alone [S240], stands on its profile and not in that count. An empty cell is a figure no open page gives.",
-  "goneSays": "On no page we could open:",
-  "gone": {
-   "Problem": "the problem it names",
-   "Solution": "its solution",
-   "Founders": "founders",
-   "Raised": "money raised",
-   "People": "headcount",
-   "Founded": "founding year",
-   "Place": "place"
-  }
+  "glanceNote": "Venture equity is the thesis's count of rounds with a sum. GA Drilling's USD 8 million of 2022, from Nabors alone [S240], stands on its profile and not in that count. An empty cell is a figure no open page gives."
  },
  "buyers": {
   "head": "Google is in the largest contract and in the newest. No contract states its price",
   "deck": "Google takes 446 of the 1,204 MW, before its part of Fervo's earlier contracts [a, S14, S144]. Meta stands behind two agreements that are not yet power contracts [S212, S136].",
   "title": "Who has agreed to buy, and how firmly",
-  "unit": "MW. Solid is signed, or power the buyer says it is adding; it is not yet built. An outline is an option, a partnership or a memorandum. Red is Google alone; it also has a part of the 658, which no page gives.",
+  "unit": "MW. Filled runs today. An outline is signed, or power the buyer says it is adding, and not built. A dashed outline is an option, a partnership or a memorandum. Red is Google alone; it also has a part of the 658, which no page gives.",
   "says": [
    "15 years, take-or-pay, signed 26 August 2026. First power in the middle of 2028 [S14, S202]",
-   "15 years on average, signed before Google's. 33 MW delivering since 30 September 2026; Fervo runs 36 in all [S14, S201, S202]",
+   "15 years on average, signed before Google's. 36 MW runs, 33 of it delivering since 30 September 2026 [S14, S201, S202]",
    "Power that Amazon and NV Energy say they are adding. Nevada's commission has still to decide [S235, S42]",
    "A power contract, from as early as 2030 [S144]",
    "Agreement to develop in New Mexico, by 2030 [S212]",
@@ -512,7 +498,7 @@
   }
  },
  "believe": {
-  "head": "Eight things have to be true. Four have a test with a date by the end of 2027",
+  "head": "Eight things have to be true, and only some have a test with a date",
   "deck": "Each has what supports it, what stands against it, and what would settle it.",
   "cols": [
    "The belief",
@@ -526,7 +512,7 @@
   "head": "The first of nine dated answers is due on 1 January 2027",
   "deck": "Each question has the date a company, a commission or a lender gives for its answer.",
   "title": "When each answer is due",
-  "unit": "The bar covers the time given; a “by” date is marked at its end. 2027 is drawn by month, 2028 to 2031 on a shorter scale.",
+  "unit": "The outline covers the time given; a “by” date is marked at its end. Red is the first. 2027 is drawn by month, 2028 to 2031 on a shorter scale.",
   "of": [
    {
     "from": "2027-01-01",
@@ -614,7 +600,7 @@
     ]
    ],
    "none": [
-    "No page read for this draft gives a well's flow or its decline. Tests have been published, and are being checked.",
+    "Fervo's published tests of flow and heat are still to be checked here.",
     "No round's page gives a valuation.",
     "No contract states a price."
    ]
@@ -625,11 +611,7 @@
     "The sites of Fervo, Zanskar, Quaise, Mazama, XGS, GreenFire, Hephae, Controlled Thermal Resources and Dandelion refuse automated readers, by their terms or their robots files. So do three newswires. Nothing on them is cited, so some rounds lack a sum or an investor.",
     "The press reports sums for several of those rounds. They are not repeated here, because a report of a round is not the round's own page."
    ]
-  },
-  "kinds": [
-   "A plant or a project delivers",
-   "A company or a commission decides"
-  ]
+  }
  },
  "sources": {
   "head": "Every source, with its address",
