@@ -177,3 +177,35 @@ this pass, the day's chart was a sliver and the board had two wide columns.
 
 Changed with it: "Forecast" stands in the sections in place of "Games". Not taken: a named audience in the masthead, the mascot's removal, cutting the pair
 of gas and sun (pass 5 added it for a reader who could not see the dent).
+
+## Pass 7
+
+Before: `stills/p6_1440.jpg`, `stills/p6_390.jpg`. After: `stills/p7_1440.jpg`, `stills/p7_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | "Paid $33.93 a MWh" can be quoted as a datacenter's whole bill; the lead has no yardstick | No: "Fix that label and I would run it" |
+| Venture partner | The lead is trivia; the page never says what a reader can do with it | Yes: "the whole US power system in one sourced place" |
+| Designer | The index's entries are a filled template: a description, a figure, a date | (not asked) |
+| Impeccable critique | "Everything else" is negative at midday and hides 15 of the sun's 87 gigawatts. 24 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The lead has a yardstick, and with it a story.** California's 19% was 32% in the same week of 2025. The change is in the Northwest (1.2 gigawatts
+   against 5.7); the Southwest has sent between 4.1 and 5.1 in this week of every year since 2019. A dashed line on the red chart marks last year's average,
+   and no hour of this week reaches it. Computed by `docs/state/c1001/tools/yardstick.py` from `eia930_daily_interchange` and `eia930_daily_demand`,
+   held against the hourly table over 48 days both hold (2% apart). The earlier weeks are Eastern days, this week UTC days; note 1 says so.
+2. **The day's generation is drawn right.** Storage is a source of its own, drawn below zero while it fills: 16 gigawatts at 3 pm, 11 given back at 6 pm.
+   Until this pass a negative band folded down over the sun. The page had this fault from the first build.
+3. **The datacenter price says what it is**: wholesale, before delivery and taxes. The leaders' pictures have axes and one frame, the region strip is five
+   labelled bars, and the briefs are sentences somebody would say. Note 6 covers the index, so "Every number has a source" holds for it.
+
+Words that would have turned false, found by reading and mended: "last week" on the 27th; "27 to 2 January"; a mover named "Gulf Coast"; "Northwest drew"; the
+Plains compared with itself; "Saturday" once another Saturday had passed; "its publisher's newest" for two late prices.
+Behavior: a finger on a ranked exchange brings the map into view; a click holds the line; the arrows up and down scroll the page again; the week stops when the
+keyboard reaches its slider; one steady live region for a screen reader; a touch tablet reads "Tap", and gets the map right after the deck as a phone does.
+
+One face for figures now: the text face, tabular, in lists, tables and the clock; the serif for the large prices; mono for table names only (the spec says mono
+for figures; three designers in three passes read the mix as leftovers). Nuclear is the spec's plum. Not taken: datacenters as the lead, the audience in the
+masthead, the mascot's removal, dropping the kickers (the spec has them): for Samuel.

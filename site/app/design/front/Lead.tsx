@@ -103,9 +103,12 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
   useEffect(() => {
     const list = document.querySelector(".f-rank"); if (!list) return;
     const of = (e: Event) => { const b = (e.target as Element).closest?.("[data-pair]"); const i = b ? links.findIndex((l) => `${l.a}-${l.b}` === b.getAttribute("data-pair")) : -1; return i < 0 ? null : { l: i }; };
-    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch") { const o = of(e); if (o) setOn(o); } }, hide = () => setOn(null), press = (e: Event) => { const o = of(e); if (o) { stop(); setOn(o); } };
-    list.addEventListener("pointerover", show); list.addEventListener("focusin", show); list.addEventListener("pointerleave", hide); list.addEventListener("focusout", hide); list.addEventListener("click", press);
-    return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", hide); list.removeEventListener("click", press); };
+    let pinned = false;   // a click holds the line until the reader goes elsewhere
+    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch") { const o = of(e); if (o) { pinned = false; setOn(o); } } }, hide = () => { if (!pinned) setOn(null); }, leave = () => { pinned = false; setOn(null); };
+    const press = (e: Event) => { const o = of(e); if (!o) return; stop(); setOn(o); pinned = true;
+      const m = canvas.current!.getBoundingClientRect(); if (m.bottom < 80 || m.top > innerHeight - 160) canvas.current!.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); };
+    list.addEventListener("pointerover", show); list.addEventListener("focusin", show); list.addEventListener("pointerleave", hide); list.addEventListener("focusout", leave); list.addEventListener("click", press);
+    return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", leave); list.removeEventListener("click", press); };
   }, [links, setOn, stop]);
 
   const set = (p: number) => { stop(); place(Math.max(0, Math.min(n - 1, p))); redraw.current(); };
@@ -113,8 +116,8 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
   const keys = (e: KeyboardEvent) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;   // the browser's own keys stay the browser's
     const slider = (e.target as HTMLElement).getAttribute("role") === "slider";
-    const step: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 };
-    if (e.key in step && (slider || Math.abs(step[e.key]) === 1)) { e.preventDefault(); set(h + step[e.key]); } else if (slider && e.key === "Home") { e.preventDefault(); set(0); } else if (slider && e.key === "End") { e.preventDefault(); set(n - 1); }
+    const step: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ...(slider ? { ArrowUp: 1, ArrowDown: -1, PageUp: 24, PageDown: -24 } : {}) };
+    if (e.key in step) { e.preventDefault(); set(h + step[e.key]); } else if (slider && e.key === "Home") { e.preventDefault(); set(0); } else if (slider && e.key === "End") { e.preventDefault(); set(n - 1); }
   };
 
   // ---- what the pointer, the finger or the keyboard is on
@@ -129,14 +132,15 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW this hour`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
   };
   // the note stands where it covers the fewest other marks and names, and stays inside the panel
-  const spot = (x: number, y: number, own: string | null) => {
+  const names = [...regions.map((r) => [r.x, r.y]), ...links.filter((l) => l.abroad).map((l) => (l.a === "CAN" || l.a === "MEX" ? l.from : l.to))];
+  const spot = (x: number, y: number) => {
     const w = 350, t = 116, at = [[18, -t - 16], [-w - 18, -t - 16], [18, 16], [-w - 18, 16], [-w / 2, -t - 34], [-w / 2, 36], [70, -t / 2], [-w - 70, -t / 2]];
     const cost = ([dx, dy]: number[]) => { const l = x + dx, u = y + dy, out = Math.max(0, -l) + Math.max(0, l + w - W) + Math.max(0, TOP - 30 - u) + Math.max(0, u + t - (TOP + H));
-      return out * 400 + regions.reduce((a, r) => (r.id === own ? a : a + Math.max(0, Math.min(l + w, r.x + 48) - Math.max(l, r.x - 48)) * Math.max(0, Math.min(u + t, r.y + 28) - Math.max(u, r.y - 28))), 0); };
+      return out * 400 + names.reduce((a, [p, q]) => a + Math.max(0, Math.min(l + w, p + 50) - Math.max(l, p - 50)) * Math.max(0, Math.min(u + t, q + 30) - Math.max(u, q - 30)), 0); };
     const i = at.map(cost).reduce((b, c, k, all) => (c < all[b] ? k : b), 0);
     return [["18px", "calc(-100% - 16px)"], ["calc(-100% - 18px)", "calc(-100% - 16px)"], ["18px", "16px"], ["calc(-100% - 18px)", "16px"], ["-50%", "calc(-100% - 30px)"], ["-50%", "32px"], ["60px", "-50%"], ["calc(-100% - 60px)", "-50%"]][i];
   };
-  const note = tell(on), side = note ? spot(note.x, note.y, on && "r" in on ? on.r : null) : ["0", "0"], idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
+  const note = tell(on), side = note ? spot(note.x, note.y) : ["0", "0"], idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
   // a finger's first tap reads the region, its second opens the page; a mouse has read it already
   const open = (id: string) => (e: MouseEvent) => { if (finger.current && !(on && "r" in on && on.r === id)) { e.preventDefault(); stop(); setOn({ r: id }); } };
   const c = clock(hours[h]);
@@ -160,32 +164,35 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerDown={(e) => { if (e.pointerType === "touch") { stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 250 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
           {(() => { const i = links.findIndex(isFirst), a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = links[i].mw[h] ?? 0; return <text x={a.pts[k] - 26} y={a.pts[k + 1] + 36} textAnchor="end" className="m-say">{gw(v)} GW</text>; })()}
-          {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : 10)} y={p[1] + (south ? 16 : 4)} textAnchor={south ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
+          {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south || l.b === "NE" ? -8 : 10)} y={p[1] + (south ? 16 : 4)} textAnchor={south || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           <g className="m-key" transform="translate(6 488)">
             <text y="0">Gigawatts crossing</text>
-            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="27">{v / 1000}</text></g>)}
-            <text y="73">Net, in or out</text>
-            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="94" r={rad} />; })}
-            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="122" className="k-n">{v / 1000}</text>)}
+            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="29">{v / 1000}</text></g>)}
+            <text y="75">Net, in or out</text>
+            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="97" r={rad} />; })}
+            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="127" className="k-n">{v / 1000}</text>)}
           </g>
           {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{idle.lines.map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
-        {note && <p className="f-tip" style={{ ["--tx" as string]: side[0], ["--ty" as string]: side[1], ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role={playing ? undefined : "status"}><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
+        {note && <p className="f-tip" style={{ ["--tx" as string]: side[0], ["--ty" as string]: side[1], ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
       </div>
+      <p className="sr-only" role="status">{note && !playing ? `${note.head}: ${note.lines.join(", ")}` : ""}</p>
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more</li>
         <li><i className="k-takes" />Takes in more</li>
         <li><i className="k-even" />In balance</li>
-        <li>{dots("#F39A1F")}Largest exchange of the week</li>
+        <li>{dots("#F39A1F")}Largest exchange</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
+        <li className="k-shade">Shades part the regions</li>
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower&nbsp;48<span>Low {Math.round(Math.min(...demand) / 1000)}, high {Math.round(Math.max(...demand) / 1000)}. Scale from {lo / 1000} GW</span></p>
+          <p><b>{Math.round(demand[h] / 1000)}&nbsp;GW</b> in use across the Lower&nbsp;48<span>Low {Math.round(Math.min(...demand) / 1000)}, high {Math.round(Math.max(...demand) / 1000)}. Scale from {lo / 1000} GW</span></p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={`${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
+            onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) stop(); }}
             onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={() => { drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
               {midnights.map((m) => <line key={m.i} x1={X(m.i)} x2={X(m.i)} y1="0" y2="100" className="d-day" />)}

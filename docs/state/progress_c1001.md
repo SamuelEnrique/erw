@@ -27,7 +27,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
   this file said it had passed, which was wrong. The page's own files and all they import: exit 0
   (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
-- C: passes 1 to 5 done, each logged in `front_passes.md` with its stills.
+- C: passes 1 to 7 done, each logged in `front_passes.md` with its stills.
 
 ## Choices made without a person
 

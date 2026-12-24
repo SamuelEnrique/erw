@@ -1,5 +1,6 @@
 // Chain 1001 (session 43000): every figure and finding of the front page, worked out from its data files. No number of the page is typed:
 // home.json, board.json and tables.json (site/data/design985) and front.json (site/data/design1001) hold them, and this file does the arithmetic.
+import yard from "@/data/design1001/yardstick.json";
 import home from "@/data/design985/home.json";
 import board from "@/data/design985/board.json";
 import tables from "@/data/design985/tables.json";
@@ -13,6 +14,8 @@ export const n0 = (v: number) => Math.round(v).toLocaleString("en-US");
 export const n1 = (v: number) => (Math.round(v * 10) / 10).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 export const day = (iso: string) => `${Number(iso.slice(8, 10))}\u00a0${MON[Number(iso.slice(5, 7)) - 1]}`;
 export const dayYear = (iso: string) => `${day(iso)} ${iso.slice(0, 4)}`;
+/** Seven days as one phrase: "13 to 19 December", "27 December to 2 January". */
+export const span = (a: string, b: string) => (a.slice(5, 7) === b.slice(5, 7) ? `${Number(a.slice(8, 10))} to ${day(b)}` : `${day(a)} to ${day(b)}`);
 export const month = (ym: string) => `${MON[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 export const weekday = (iso: string) => WEEK[new Date(`${iso.slice(0, 10)}T12:00:00Z`).getUTCDay()];
 /** Whole days from one date to another. */
@@ -57,7 +60,15 @@ export const lead = (() => {
   const zone = ZONE[taker.id] ?? ["America/New_York", "Eastern"], fmt = new Intl.DateTimeFormat("en-US", { timeZone: zone[0], hour: "numeric", hourCycle: "h23" });
   const local = home.flows.hours.map((t) => Number(fmt.format(new Date(t)))), net = regions.find((r) => r.id === taker.id)!.net;
   const by = Array.from({ length: 24 }, (_, h) => mean(net.filter((_, i) => local[i] === h).map((v) => -v)));
-  return { taker, source, clock: zone[1], noons: local.flatMap((h, i) => (h === 12 ? [i] : [])), hard: by.indexOf(Math.max(...by)), soft: by.indexOf(Math.min(...by)) };
+  // the yardstick: the same seven days of earlier years, where the file holds this region and this week's last day
+  type Then = { from: string; to: string; share: number; gw: number; by: Record<string, number> };
+  const old = yard.region === taker.id ? Object.entries(yard.same_week as unknown as Record<string, Then>).filter(([, w]) => w.to.slice(5) === week.to.slice(5, 10)).sort(([a], [b]) => Number(b) - Number(a)) : [];
+  const now = LINKS.filter((l) => l.a === taker.id || l.b === taker.id).map((l) => ({ id: l.a === taker.id ? l.b : l.a, gw: ((l.a === taker.id ? -1 : 1) * mean(l.mw.filter((v): v is number => v !== null))) / 1000 }));
+  const past = old.length && Number(old[0][0]) === Number(week.to.slice(0, 4)) - 1 ? (() => {
+    const last = old[0][1], moved = now.map((x) => ({ ...x, was: last.by[x.id] ?? 0 })).sort((p, q) => Math.abs(q.gw - q.was) - Math.abs(p.gw - p.was))[0], top = old.map(([, w]) => w.by[from.id] ?? 0);
+    return { year: old[0][0], share: last.share, gw: last.gw, since: old[old.length - 1][0], moved: { name: nameOf(moved.id), gw: moved.gw, was: moved.was, whole: Math.abs(moved.gw - moved.was) > Math.abs(taker.gw - last.gw) / 2 && (moved.gw - moved.was) * (taker.gw - last.gw) > 0, id: moved.id }, main: { id: from.id, name: nameOf(from.id), gw: from.gw, lo: Math.min(...top), hi: Math.max(...top) } };
+  })() : null;
+  return { taker, source, past, clock: zone[1], noons: local.flatMap((h, i) => (h === 12 ? [i] : [])), hard: by.indexOf(Math.max(...by)), soft: by.indexOf(Math.min(...by)) };
 })();
 
 // ---- the board
@@ -88,8 +99,9 @@ export const mix = (() => {
   const named = [
     { id: "nuclear", name: "Nuclear", mw: add("nuclear") }, { id: "wind", name: "Wind", mw: add("wind", "wind_with_battery") }, { id: "hydro", name: "Water", mw: add("hydro") },
     { id: "coal", name: "Coal", mw: add("coal") }, { id: "gas", name: "Natural gas", mw: add("natural_gas") }, { id: "solar", name: "Sun", mw: add("solar", "solar_with_battery") },
+    { id: "storage", name: "Storage", mw: add("battery", "pumped_storage", "other_storage", "unknown_storage") },
   ];
-  // what is left of EIA's own total: oil, geothermal, storage and what the authorities call "other"
+  // what is left of EIA's own total: oil, geothermal and what the authorities call "other". Storage is below zero while it fills
   const total = add("mw"), rest = total.map((t, h) => t - named.reduce((a, s) => a + s.mw[h], 0));
   const all = [...named, { id: "other", name: "Everything else", mw: rest }], sum = total.reduce((a, v) => a + v, 0);
   return { date: home.day.date, hours: home.day.hours, demand: home.day.demand as (number | null)[], gwh: sum / 1000, sources: all.map((s) => { const t = s.mw.reduce((a, v) => a + v, 0); return { ...s, gwh: t / 1000, share: t / sum }; }) };

@@ -29,7 +29,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
       </svg>
         <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
-        <p className="b-span" role={open ? "status" : undefined}>{open ? <span>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></span> : <span>since {span(days[0])}</span>}</p>
+        <p className="b-span">{open ? <span>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></span> : <span>since {span(days[0])}</span>}</p>
       </div>
         <p className="b-range">
           <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`} in a week</>}</span>
@@ -40,5 +40,6 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
 
 export function Board({ rows }: { rows: Row[] }) {
   const [on, setOn] = useState<string | null>(null);   // one cell open at a time, so a finger's last answer does not stay behind
-  return <ol className="f-board">{rows.map((r) => <Cell key={r.id} r={r} open={on === r.id} setOpen={(o) => setOn((was) => (o ? r.id : was === r.id ? null : was))} />)}</ol>;
+  const o = rows.find((r) => r.id === on), k = o ? o.v.slice(o.days.findIndex((d) => Date.parse(d) >= Date.parse(o.last.t) - 60 * 864e5)) : [];
+  return <><p className="sr-only" role="status">{o ? `${o.name}, 60 days: ${fig(Math.min(...k), o.unit === "Bcf")} to ${fig(Math.max(...k), o.unit === "Bcf")}` : ""}</p><ol className="f-board">{rows.map((r) => <Cell key={r.id} r={r} open={on === r.id} setOpen={(o) => setOn((was) => (o ? r.id : was === r.id ? null : was))} />)}</ol></>;
 }

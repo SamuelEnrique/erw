@@ -53,19 +53,21 @@ export function YearStrips({ years }: { years: Year[] }) {
   );
 }
 
-const FILL: Record<string, string> = { nuclear: "#7B4A78", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", other: "#E4DFD3" };
+const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", storage: "#B07FAE", other: "#E4DFD3" };
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null);
-  const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 2e4) * 2e4;
-  const marks = [1, 2, 3, 4, 5].map((k) => k * 1e5).filter((v) => v < top);
-  const X = (h: number) => (h / (n - 1)) * 400, Y = (v: number) => 260 - (v / top) * 260;
+  const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0));
+  // what fills is drawn below zero, so the bands above it are each as tall as what they made
+  const up = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + Math.max(0, s.mw[h]), 0)), top = Math.ceil(Math.max(...up) / 2e4) * 2e4, fill = mix.sources.find((s) => s.id === "storage")!, low = Math.floor(Math.min(0, ...fill.mw) / 2e4) * 2e4;
+  const marks = [0, 1, 2, 3, 4, 5].map((k) => k * 1e5).filter((v) => v < top);
+  const X = (h: number) => (h / (n - 1)) * 400, Y = (v: number) => (260 * (top - v)) / (top - low);
   const base = tot.map(() => 0);
-  const bands = mix.sources.map((s) => { const under = [...base]; s.mw.forEach((v, h) => { base[h] += v; }); return { s, d: `M${under.map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${[...base].map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join("L")}Z` }; });
+  const bands = mix.sources.map((s) => { const under = [...base]; s.mw.forEach((v, h) => { base[h] += Math.max(0, v); }); return { s, d: `M${under.map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${[...base].map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join("L")}Z` }; });
   const pick = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); setAt(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
   const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); setAt((a) => Math.max(0, Math.min(n - 1, (a ?? 12) + d))); };
   const all = at === null ? mix.gwh : tot[at] / 1000;
   // a band's name stands on it where it is thick enough to hold one: the sun's at its own noon, the others' at two in the morning
-  const names = mix.sources.map((s, i) => { const h = s.id === "solar" ? s.mw.indexOf(Math.max(...s.mw)) : s.id === "hydro" ? s.mw.indexOf(Math.max(...s.mw.slice(3, n - 3))) : 2, low = mix.sources.slice(0, i).reduce((a, q) => a + q.mw[h], 0); return { s, h, y: (100 * Y(low + s.mw[h] / 2)) / 260, tall: (s.mw[h] / top) * 460 }; }).filter((q) => q.tall > 15);
+  const names = mix.sources.map((s, i) => { const h = s.id === "solar" ? s.mw.indexOf(Math.max(...s.mw)) : s.id === "hydro" ? s.mw.indexOf(Math.max(...s.mw.slice(3, n - 3))) : 2, low = mix.sources.slice(0, i).reduce((a, q) => a + Math.max(0, q.mw[h]), 0); return { s, h, y: (100 * Y(low + s.mw[h] / 2)) / 260, tall: (s.mw[h] / (top - low)) * 460 }; }).filter((q) => q.tall > 15 && q.s.id !== "other");
   // the two that trade places, each from zero on one scale
   const two = ["gas", "solar"].map((id) => mix.sources.find((s) => s.id === id)!), high = Math.max(...two.flatMap((s) => s.mw));
   return (<>
@@ -73,23 +75,25 @@ export function OneDay({ mix }: { mix: Mix }) {
       <div className="f-stack" role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).slice(0, 3).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={pick} onPointerDown={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys} onBlur={() => setAt(null)}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
           {bands.map((b) => <path key={b.s.id} d={b.d} fill={FILL[b.s.id]} />)}
-          {marks.map((v) => <line key={v} x1="0" x2="400" y1={Y(v)} y2={Y(v)} className="s-grid" />)}
+          <path d={`M0,${Y(0)}L${fill.mw.map((v, h) => `${X(h).toFixed(1)},${Y(Math.min(0, v)).toFixed(1)}`).join("L")}L400,${Y(0)}Z`} fill={FILL.storage} />
+          {marks.map((v) => <line key={v} x1="0" x2="400" y1={Y(v)} y2={Y(v)} className={v ? "s-grid" : "s-zero"} />)}
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
         {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}`} style={{ left: `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
+        {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ right: `${100 - (100 * fill.mw.findIndex((v) => v < -4000)) / (n - 1)}%`, top: `calc(${(Y(0) / 260).toFixed(4)} * var(--tall) + 10px)` }}>Storage, filling</b>}
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{v / 1000}{i === marks.length - 1 && <><br />GW</>}</li>)}</ul>
         <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
       </div>
       <table>
         <caption>{at === null ? "The whole day" : `${hourWords(at)} to ${hourWords((at + 1) % 24)}`}</caption>
         <thead><tr><th scope="col">Source</th><th scope="col">{at === null ? "GWh" : "GW"}</th><th scope="col">Share</th></tr></thead>
-        <tbody>{[...mix.sources].reverse().map((s) => { const v = at === null ? s.gwh : s.mw[at] / 1000; return <tr key={s.id}><th scope="row"><i style={{ background: FILL[s.id] }} />{s.name}</th><td>{Math.round(v).toLocaleString("en-US")}</td><td>{((100 * v) / all).toFixed(0)}%</td></tr>; })}</tbody>
+        <tbody>{[...mix.sources].reverse().map((s) => { const v = at === null ? s.gwh : s.mw[at] / 1000; return <tr key={s.id}><th scope="row"><i style={{ background: FILL[s.id] }} />{s.name}</th><td>{Math.round(v).toLocaleString("en-US").replace("-", "\u2212")}</td><td>{Math.round((100 * v) / all).toString().replace(/^-0$/, "0").replace("-", "\u2212")}%</td></tr>; })}</tbody>
         <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td>100%</td></tr></tfoot>
       </table>
     </div>
     <div className="f-pair">{two.map((s) => { const m = Math.max(...s.mw), least = Math.min(...s.mw); return (
       <figure key={s.id}>
-        <figcaption><b>{s.name}</b>, from zero <span>{at === null ? (s.id === "solar" ? `high ${Math.round(m / 1000)} GW` : `${Math.round(least / 1000)} to ${Math.round(m / 1000)} GW`) : `${Math.round(s.mw[at] / 1000)} GW`}</span></figcaption>
+        <figcaption><b>{s.name}</b> <span>{at === null ? (s.id === "solar" ? `0 to ${Math.round(m / 1000)} GW` : `${Math.round(least / 1000)} to ${Math.round(m / 1000)} GW`) : `${Math.round(s.mw[at] / 1000)} GW`}</span></figcaption>
         <svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
           <path d={`M0,100L${s.mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * v) / high).toFixed(1)}`).join("L")}L400,100Z`} fill={FILL[s.id]} />
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="100" className="s-two" />}
