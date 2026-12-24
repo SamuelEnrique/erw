@@ -1,0 +1,65 @@
+{
+ "part": "after",
+ "cells": [
+  {
+   "id": "k1",
+   "claim": "Hallador agreed on or about 1 June 2026 to buy about 460 MW of Siemens gas turbines, generators, a steam turbine and ancillary equipment, never fired, from Energy World Corporation for USD 350 million, about USD 760 a kilowatt; moving, refurbishment, insurance and logistics come to about USD 100 million more. A signed agreement; the page does not say it has closed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000110465926069138/hnrg-20260530xex99d1.htm",
+   "said": "to acquire approximately 460 MW of Siemens gas turbines, generators, a steam turbine, and ancillary equipment for a total purchase price of $350 million, or approximately $760/kW"
+  },
+  {
+   "id": "k2",
+   "claim": "On 21 September 2026 Texas' governor directed the state's environmental agency (TCEQ) to issue no permits sought by datacenter projects until ERCOT had completed its audit",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "September 21 directive instructed TCEQ to issue no permits sought by data center projects until ERCOT completed its audit"
+  },
+  {
+   "id": "k3",
+   "claim": "The agency's pause reached beyond grid-connected projects; it has resumed, and issued an air permit for a datacenter and its gas plant on 16 November 2026",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "pause reached beyond grid-connected projects"
+  },
+  {
+   "id": "k4",
+   "claim": "ERCOT paused approvals to energize datacenters that are large loads after the governor's letter of 3 August 2026, and by its notice of 18 December 2026 resumes for loads that need no further study and have passed its check",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "said": "ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter"
+  },
+  {
+   "id": "k5",
+   "claim": "ERock said on 3 December 2026 that its production is committed into early 2028",
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "said": "With our production committed into early 2028, our priority is turning the demand we see into delivered projects like this one"
+  },
+  {
+   "id": "k6",
+   "claim": "ProPetro targets payback periods of four to six years on its plants, nearer four for oil, gas and midstream projects",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "We continue to target payback periods of four to six years"
+  },
+  {
+   "id": "k7",
+   "claim": "Solaris has unsecured notes of USD 1,300 million at 6.375 percent, due 2031, and 1,250 million at 7.00 percent, due 2032",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Senior Unsecured Notes due 2031"
+  },
+  {
+   "id": "k8",
+   "claim": "Emerald AI has shown its software at datacenters with NVIDIA, Oracle, Nebius and National Grid among others (five demonstrations), and this year launched with NVIDIA a first commercial deployment of several megawatts, by its investor Energize Capital",
+   "url": "https://energizecap.com/insights/why-we-invested-in-emerald-ai",
+   "said": "Emerald AI has already completed five demonstrations at data centers across the globe in partnership with NVIDIA, EPRI, Oracle, Nebius, National Grid"
+  },
+  {
+   "id": "k9",
+   "claim": "ReflowX's list, 24 December 2026: beside the TM2500 at USD 50.88 million (1.50 to 1.64 a megawatt), 19 other used whole sets carry an asking price, from about USD 0.01 to 0.97 million a megawatt, 15 of them under 0.35; 18 of the 19 are for 50 hertz (the US grid runs at 60), and the one for 60 is a 3.5 MW set of 2008 at about 0.27. New machines, core engines and spare parts are not counted; sets with no price are not counted; the page shows 30 of 34 listings",
+   "url": "https://www.reflowx.com/gas-turbine",
+   "said": "34 listings"
+  },
+  {
+   "id": "k10",
+   "claim": "Spark took part in Giga Energy's round of 9 December 2026",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "with participation from Spark, Lowercarbon Capital"
+  }
+ ]
+}
