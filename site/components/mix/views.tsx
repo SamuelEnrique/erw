@@ -7,6 +7,7 @@
 // of up to four applies to every per-grid chart: lines are laid over each other, stacked areas sit side by side. The
 // page face carries no method: a missing figure is a short placeholder with its reason on hover, and the rest is in
 // the Method note (docs/methods/generation_mix_hourly.md).
+import { caisoRebuiltWords } from "@/lib/caisoJoin";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Bars, Heat, HourStack, Lines, type Series } from "@/components/mix/Charts";
@@ -212,6 +213,8 @@ export function RecordsView({ c }: { c: Choice }) {
             <Table caption={`${nameOf(g)}, records`} head={["Record", "Unit", `Since ${file.first.slice(0, 4)}`, "When, local time", `In ${year}`, "When, local time"]}
               rows={[...share, ...extra].map((r) => ({ key: r.key, cells: [r.label, r.unit, val(r.all?.value, r.unit === "hours" || r.unit === "MW" || r.unit === "MWh" ? n0 : n1, why), r.all ? when(r.all.ts_utc, r.kind) : "",
                 val(r.yr?.value, r.unit === "hours" || r.unit === "MW" || r.unit === "MWh" ? n0 : n1, why), r.yr ? when(r.yr.ts_utc, r.kind) : ""] }))} />
+            {/* session 30078: the cleanest and the dirtiest hour of California rest on a rate the ERW computed for part of its history */}
+            {g === "caiso" ? <p className="mt-2 max-w-3xl text-xs text-muted" data-caiso-rebuilt="1">{caisoRebuiltWords()}.</p> : null}
           </Block>
         );
       })}

@@ -8,6 +8,7 @@ import fileJson from "@/data/price_compare.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { COMPARE_DECISIONS } from "@/lib/decisions";
 import { MARKETS, MEASURES, NAME_WORDS, TABLE, choices, gridCarbons, heldGrids, hold, href, label, lacking, monthName, ordered, pairOf, periodName, two, valueOf, type CompareFile, type HeldRow, type Row } from "@/lib/pricecompare";
+import { caisoRebuiltWords } from "@/lib/caisoJoin";  // session 30078
 import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, licenseTitle } from "@/lib/license";
 import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
@@ -291,7 +292,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
               <li>The price at a site. Nodal prices inside a hub or zone differ from its average, and the gap is the thing a developer most needs to know.</li>
               <li>A delivered price: transmission, distribution, capacity, ancillary services and retail charges are not in a hub price.</li>
               <li>Next year. Twelve months hold one winter and one summer; a cold snap or a mild season moves every figure here.</li>
-              <li>The carbon of the power a site would take. The intensity is the grid&apos;s average generation, not the marginal plant and not a hub&apos;s.</li>
+              <li>The carbon of the power a site would take. The intensity is the grid&apos;s average generation, not the marginal plant and not a hub&apos;s. {caisoRebuiltWords()}.</li>
               <li>Whether power can be had there at all: an interconnection or a large-load request is its own queue.</li>
               <li data-zones-said="1">The price where a load settles outside ERCOT. ERCOT&apos;s eight load zones are compared here, in both periods, beside its hubs; CAISO&apos;s and SPP&apos;s rows are hubs only, and a load there settles at its own load point, which is not held.</li>
             </ul>

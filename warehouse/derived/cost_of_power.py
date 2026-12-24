@@ -61,6 +61,7 @@ ISOS = ["ercot", "caiso", "isone", "miso", "nyiso", "spp"]  # PJM excluded: its 
 BA = {"ercot": "erco", "caiso": "ciso", "isone": "isne", "miso": "miso", "nyiso": "nyis", "spp": "swpp"}
 GEO = {"ercot": "US-TX", "caiso": "US-CA", "isone": "US-CT,US-MA,US-ME,US-NH,US-RI,US-VT", "miso": "US-IN",
        "nyiso": "US-NY", "spp": "US-KS,US-NE,US-OK"}  # the hub's own geo is taken from its price rows when present
+MOST_HOURS = 0.9   # session 30078: as carbon_intensity.py's, for the months of California's CO2 rebuilt on CAISO's own supply
 PROFILE_MONTHS = 12
 HUB_HISTORY = "iso_hub_prices_history"  # session 49: a year of the other ISOs' main hubs
 # session 49: a second hub per ISO, priced like the main one and weighted by the same BA's demand: CAISO's NP15, the
@@ -208,6 +209,14 @@ def build_iso(iso, x, retrieved, log, left):
             row = dict(rt_base, ts_utc=f"{month}-01T00:00:00Z", freq="P1M")
             lw = (g["price"] * g["demand_mwh"]).sum() / g["demand_mwh"].sum()
             carbon.append(dict(row, variable="rt_load_weighted", value=r4(lw), unit="USD/MWh"))
+            whole = g
+            if iso == "caiso" and cj.REBUILT_FROM[:7] <= month <= cj.JOIN_MONTH:
+                # session 30078: in the months rebuilt on CAISO's own supply, over the hours CAISO's file holds when they are at least
+                # MOST_HOURS of the month's (the rule of carbon_intensity.py's held_months); the hours missing are named in the log
+                g = g[g["co2_emissions_consumed"].notna()]
+                if len(g) < MOST_HOURS * len(whole):
+                    left.append(f"{iso} carbon {month}: CAISO's own supply holds {len(g)} of {len(whole)} hours")
+                    continue
             if g["co2_emissions_consumed"].notna().all():
                 carbon.append(dict(row, variable="intensity_demand", unit="kgCO2/MWh",
                                    value=r4(g["co2_emissions_consumed"].sum() * 1000 / g["demand_mwh"].sum())))
@@ -352,7 +361,10 @@ def main():
                           ["Over the real-time hours of cost_of_power_monthly's rt_load_hours (a price and demand). "
                            "intensity_demand: EIA's CO2 emissions "
                            "consumed x 1000 over demand; intensity_generation: CO2 generated x 1000 over net generation "
-                           "(the carbon_intensity_* formulas, over the ISO's local month and these hours)."],
+                           "(the carbon_intensity_* formulas, over the ISO's local month and these hours).",
+                           f"CAISO from {cj.REBUILT_FROM[:10]} to {cj.JOIN_DAY} (session 30078): the CO2 is the ERW's own computation from CAISO's own "
+                           "gas (docs/methods/eia930_caiso_break.md), over the hours CAISO's file holds where they are at least "
+                           f"{MOST_HOURS:.0%} of the month's; the month that holds the first of those days has no intensity_generation."],
                           run_id, used, left, log)
         ip.update_sources([{"source": SOURCE, "publisher": "Energy Research Warehouse (ERW), derived",
                             "report": "Cost of power, market-based: load-weighted wholesale prices, hour-of-day "
