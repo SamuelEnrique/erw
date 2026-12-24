@@ -1322,6 +1322,36 @@
     "The rate of the federal loan",
     "The measured output of a new plant"
    ]
+  },
+  "terms": {
+   "head": "Change the terms",
+   "text": [
+    "The same sum, run on this page. It opens at the cost Fervo expects for its first blocks, with no credit and over the contract's 15 years.",
+    "A plant that earns past its contract, a cheaper kilowatt and a credit each lift the answer by more than a point. No company page we read gives how fast its wells cool."
+   ],
+   "words": {
+    "cost": "What a kilowatt costs to build",
+    "run": "What it costs to run, a year",
+    "fall": "How much revenue falls each year",
+    "again": "Part of the cost spent again in year 10",
+    "years": "Years it earns",
+    "credit": "Tax credit",
+    "credits": [
+     "None",
+     "Production, ten years",
+     "Investment, once"
+    ],
+    "answer": "a year over {n} years, before debt and tax.",
+    "never": "None",
+    "back": "Paid back in year",
+    "notBack": "The cost is not paid back",
+    "loan": "To return the {r} that Fervo's project loan costs, a kilowatt could cost at most USD {c}.",
+    "noCost": "At these terms no cost returns what the project loan costs.",
+    "reset": "Back to the thesis's own terms",
+    "start": "These are the thesis's own terms. Nothing you change is kept or sent.",
+    "axis": "USD per kilowatt, all the cash added up year by year",
+    "spent": "Paid out"
+   }
   }
  },
  "compare": {

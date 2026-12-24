@@ -576,3 +576,31 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .plate svg, .np .tale svg { max-width: 100%; }
 /* the server draws the stair for a desk; a phone shows its words in order and keeps the room until its own drawing is made */
 @media (max-width: 899px) { .np .stair .lead-slot { position: static; width: auto; margin-bottom: 22px; } .np .stair .cap-slot { margin-left: 0; min-height: 0; } .np .stair svg { visibility: hidden; height: 440px; } .np .stair .foot-slot { position: static; } .np .stair .foot-slot .investor { margin-top: 26px; } }
+
+/* chain 1002 (session 44035): the terms of a return, for a reader to change: ruled rows, a square thumb on a hairline, words for buttons */
+.np .terms { align-items: start; }
+.np .slide { display: grid; grid-template-columns: 1fr auto; align-items: baseline; border-top: 1px solid var(--hair); padding: 11px 0 5px; font-size: 14px; }
+.np .terms > :first-child > :first-child { border-top-color: var(--ink); }
+.np .slide output { font-family: var(--font-mono); font-size: 17px; letter-spacing: -0.02em; }
+.np .slide input { grid-column: 1 / -1; appearance: none; width: 100%; height: 30px; margin: 0; background: linear-gradient(var(--ink), var(--ink)) 0 50% / var(--at) 3px no-repeat, linear-gradient(var(--quiet), var(--quiet)) 0 50% / 100% 1px no-repeat; cursor: pointer; border-radius: 0; }
+.np .slide input::-webkit-slider-thumb { appearance: none; width: 12px; height: 24px; background: var(--ink); border: 0; border-radius: 0; }
+.np .slide input::-moz-range-thumb { width: 12px; height: 24px; background: var(--ink); border: 0; border-radius: 0; }
+.np .slide input:hover::-webkit-slider-thumb, .np .slide input:focus-visible::-webkit-slider-thumb { background: var(--cardinal); }
+.np .slide input:focus-visible { outline: none; } .np .slide input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--cardinal); outline-offset: 3px; } .np .slide input:focus-visible::-moz-range-thumb { background: var(--cardinal); outline: 2px solid var(--cardinal); outline-offset: 3px; }
+.np .choice { border: 0; border-top: 1px solid var(--hair); margin: 0; padding: 11px 0 9px; font-size: 14px; min-width: 0; }
+.np .choice legend { float: left; width: 100%; padding: 0; }
+.np .choice > div { clear: both; display: flex; flex-wrap: wrap; gap: 0 22px; }
+.np .choice label { position: relative; display: inline-flex; align-items: center; min-height: 36px; cursor: pointer; }
+.np .choice input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.np .choice span { border-bottom: 2px solid transparent; padding-bottom: 1px; color: var(--grey); }
+.np .choice input:checked + span { border-bottom-color: var(--cardinal); color: var(--ink); font-weight: 600; }
+.np .choice label:hover span { color: var(--ink); } .np .choice input:focus-visible + span { outline: 2px solid var(--cardinal); outline-offset: 3px; }
+.np .answer { display: grid; grid-template-columns: auto 1fr; gap: 0 22px; align-items: center; border-top: 1px solid var(--ink); padding: 8px 0 18px; }
+.np .answer b { font-family: var(--font-mono); font-weight: 400; font-size: 64px; line-height: 1.1; letter-spacing: -0.05em; color: var(--cardinal); min-width: 4.1ch; }
+.np .answer span { font-size: 15px; line-height: 1.5; max-width: 42ch; }
+.np .terms svg { display: block; max-width: 100%; overflow: visible; } .np .terms svg text { font-family: var(--font-sans); font-size: 13px; fill: var(--ink); } .np .terms svg .n { font-family: var(--font-mono); letter-spacing: -0.02em; } .np .terms svg .b { font-weight: 600; } .np .terms svg .g { fill: var(--grey); }
+.np .reset { min-height: 40px; padding-top: 6px; } .np .reset button { font: inherit; font-size: 14px; min-height: 36px; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; } .np .reset button:hover { color: var(--cardinal); }
+@media (max-width: 899px) { 
+  /* on a phone the answer stays in sight while the terms under it are moved */
+  .np .terms > :nth-child(2) { display: contents; } .np .terms { row-gap: 0; } .np .answer { order: -1; position: sticky; top: 50px; z-index: 3; background: #FFFFFF; gap: 0 14px; padding: 6px 0 9px; border-bottom: 1px solid var(--ink); } .np .answer b { font-size: 42px; } .np .answer span { font-size: 13px; line-height: 1.4; }
+  .np .terms > :first-child > :first-child { border-top: 0; } .np .terms > div > .note { padding-top: 18px; } .np .choice label { min-height: 44px; } .np .slide input { height: 40px; } }

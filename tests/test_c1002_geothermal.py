@@ -3,10 +3,13 @@ first report's. Run it after every import of a new version (docs/state/c1002/too
 pages the new text no longer bears."""
 import json
 import re
+import shutil
+import subprocess
 import unittest
 
 from tests.test_c1002_thesis_look import FIG, MARK, SITE, read, strings
 
+ROOT = SITE.parent
 AT = SITE / "data" / "thesis"
 MD = json.loads(read(AT / "next-generation-geothermal.json"))["md"]
 DATA = json.loads(read(AT / "next-generation-geothermal.data.json"))
@@ -84,7 +87,7 @@ class TheDrawings(unittest.TestCase):
         short = [re.sub(r" \(called .*\)$", "", q) for q in short]
         for table in ("map_segments", "origins_place", "companies_table", "startups_card", "rounds_company"):
             self.assertEqual(sorted(full + short), sorted(q["company"] for q in DATA[table]), table)
-        self.assertEqual(set(PAGES["investors"]["kinds"]), {q["investor"] for q in DATA["investors_multi"]})
+        self.assertEqual(set(PAGES["investors"]["kinds"]), {q["investor"] for q in DATA["investors_multi"] if q["two_or_more_in_the_first_tier"] == "yes"})
         self.assertEqual(len(PAGES["buyers"]["says"]), len(DATA["contracts_buyers"]))
         self.assertEqual(len(PAGES["exit"]["value"]["rows"]), len(DATA["fervo_value"]))
         self.assertEqual(len(PAGES["capital"]["stack"]["names"]), len(DATA["fervo_stack"]))
@@ -115,6 +118,20 @@ class TheDrawings(unittest.TestCase):
         self.assertIn(f"USD {sale}† per kW a year", MD); self.assertIn(f"USD {run} per kW a year", MD); self.assertIn(f"USD {credit}† per kW a year", MD); self.assertIn(f"USD {sale - run}† a year", MD)
         self.assertEqual((DATA["unit_cover"][0]["cover_in_year_1"], DATA["unit_cover"][0]["cover_in_year_15_if_revenue_falls_2_percent_a_year"], DATA["unit_cover"][1]["rate_percent"]), (1.47, 1.02, 6.944))
         self.assertEqual((len(PAGES["return"]["loan"]["rows"]), len(PAGES["compare"]["sales"]["names"])), (len(DATA["unit_cover"]), len(DATA["plant_sales"]) + 2))
+
+    @unittest.skipUnless(shutil.which("node"), "no node on this machine")
+    def test_the_sum_a_reader_can_change_is_the_thesis_s(self):
+        """site/lib/thesis/kilowatt.ts, run on all 24 cases of the thesis's own file"""
+        src = """import { REVENUE, back, costFor, flows, yearly } from "./site/lib/thesis/kilowatt.ts";
+const cases = JSON.parse(process.argv[1]), base = { revenue: REVENUE, run: 160, fall: 0, credit: "none", again: 0 };
+console.log(JSON.stringify([cases.map((c) => yearly(flows({ ...base, cost: c.cost_usd_per_kw, years: c.years, ...(/production/.test(c.case) ? { credit: "production" } : /investment/.test(c.case) ? { credit: "investment" } : c.case[0] === "2" ? { fall: 0.02 } : c.case[0] === "3" ? { again: 0.25 } : c.case[0] === "4" ? { run: 46.7 / 0.105 } : {}) }))),
+  back(flows({ ...base, cost: 7000, years: 15 })), back(flows({ ...base, cost: 5500, years: 15 })), yearly(flows({ ...base, years: 15, cost: costFor(6.944, { ...base, cost: 1, years: 15 }) }))]));"""
+        q = subprocess.run(["node", "--experimental-strip-types", "--no-warnings", "--input-type=module", "-e", src, json.dumps(DATA["unit_model"])], capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
+        self.assertEqual(q.returncode, 0, q.stderr)
+        got, first, target, loan = json.loads(q.stdout)
+        for g, c in zip(got, DATA["unit_model"]):
+            self.assertAlmostEqual(g, c["internal_rate_of_return_percent"], delta=0.0501, msg=c)
+        self.assertEqual((round(first, 1), round(target, 1), round(loan, 3)), (11.1, 8.7, 6.944))
 
     def test_the_heat_and_the_incumbent(self):
         for kind, words in (("well", "rock"), ("tool", "tools")):

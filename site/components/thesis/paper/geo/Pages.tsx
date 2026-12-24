@@ -8,6 +8,7 @@ import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { Bar, Calendar, curly, Measure, Split, T } from "../Rows";
+import { TermsOf, type TermsWords } from "./Terms";
 import { Beside, Contracts, Cover, Dates, Flows, Grid, Heats, Kilowatt, Lengths, Money, OneKw, OneOf, Prices, Queue, Rounds, Shares, Spans, Stack, Tally, Values, Wells, type Well } from "./Drawings";
 
 export type G = typeof words;
@@ -115,6 +116,7 @@ export function Return({ w }: P) {
     <>
       <Opening head={x.head} deck={x.deck} />
       <Plate id="returns" head title={x.title} unit={x.unit} source={<Src s={x.source} />}><Spans lo={-5} hi={17} ticks={[-4, 0, 4, 8, 12, 16]} unit="%" ends={["15 years", "30 years"]} marks={[{ v: data.unit_cover[1].rate_percent, say: x.mark }]} of={x.rows.map(([c, name, note]) => ({ name, note, lanes: [{ name: x.lanes[0], c: "red", a: irr(c, 15, 7000), b: irr(c, 30, 7000) }, { name: x.lanes[1], c: "ink", a: irr(c, 15, 5500), b: irr(c, 30, 5500) }] }))} /></Plate>
+      <Band><Wide head={x.terms.head} text={x.terms.text} /><TermsOf words={x.terms.words as TermsWords} loan={data.unit_cover[1].rate_percent} /></Band>
       <Band><Wide head={y.head} text={y.text} /><Plate id="back" title={y.title} unit={y.unit} source={<Src s={y.source} />}><OneKw sale={y.sums[0]} run={y.sums[1]} credit={y.sums[2]} cases={[]} words={y} /></Plate></Band>
       <Band><Wide head={k.head} text={k.text} /><Plate id="cover" title={k.title} unit={k.unit} source={<Src s={k.source} />}><Spans lo={0.6} hi={1.6} ticks={[0.8, 1.2, 1.6]} unit="" ends={k.ends as [string, string]} marks={k.marks.map(([v, say]) => ({ v: Number(v), say: String(say) }))} of={data.unit_cover.map((q, i) => ({ name: k.rows[i][0], note: k.rows[i][1], lanes: [{ name: k.rows[i][0], c: i ? "ink" : "red", a: q.cover_in_year_1, b: q.cover_in_year_15_if_revenue_falls_2_percent_a_year }] }))} /></Plate></Band>
       <Band><h2 className="head" style={{ marginBottom: 14 }}>{x.none.head}</h2><ul className="plain two-up">{x.none.of.map((q) => <li key={q}>{q}</li>)}</ul></Band>
@@ -179,7 +181,7 @@ export const costs = () => data.cost_kw.map((q) => q.usd_per_kw);
 export const coreOf = () => [...new Set(data.map_segments.map((q) => q.segment))].map((g) => ({ place: g, of: data.map_segments.filter((q) => q.segment === g && q.scope === "core").map((q) => q.company) })).filter((q) => q.of.length);
 const Tag = ({ n, c }: { n: string; c?: string }) => <a className="tag" data-c={c} href={`#${slug(n)}`}>{n}</a>;
 export function Investors({ w }: P) {
-  const v = w.investors, kinds = v.kinds as Record<string, string>, rows = data.investors_multi.map((q) => ({ name: q.investor, kind: kinds[q.investor], pub: /^(US Department|ARPA)/.test(q.investor), pages: q.which_rounds, of: q.which_companies.split("; ") })).sort((a, b) => b.of.length - a.of.length);
+  const v = w.investors, kinds = v.kinds as Record<string, string>, rows = data.investors_multi.filter((q) => q.two_or_more_in_the_first_tier === "yes").map((q) => ({ name: q.investor, kind: kinds[q.investor], pub: /^(US Department|ARPA)/.test(q.investor), pages: q.which_rounds, of: q.which_companies.split("; ") })).sort((a, b) => b.of.length - a.of.length);
   const List = ({ pub }: { pub: boolean }) => <div className="named">{rows.filter((q) => q.pub === pub).map((q, i) => <div key={q.name} data-lead={!pub && !i ? 1 : undefined}><p><b>{q.name}</b>{q.kind ? <span className="note">{q.kind}</span> : null}</p><p className="fig">{q.of.length}</p><p className="tags">{q.of.map((n) => <Tag key={n} n={n} c={/round page/.test((q.pages.split(`${n} `)[1] ?? "").split(")")[0]) ? (!pub && !i ? "red" : "ink") : "open"} />)}</p></div>)}</div>;
   return (
     <>
