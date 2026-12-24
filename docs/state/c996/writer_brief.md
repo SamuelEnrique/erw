@@ -40,8 +40,8 @@ does not, and five rules for ours) before you plan the thesis. Its rules hold he
    `C:/Users/Shared/Documents/erw-c975/runs/c975/tables/`. Read one by skipping its `#` header lines by count (never
    pandas `comment="#"`: it drops rows). The header gives the source, span and retrieval time. Read a series on its
    whole length.
-4. **Pages you open yourself**, by the store's rules: primary pages only (a company's own site, release or filing, a
-   newswire carrying its release, an investor's own page, an SEC filing, an agency), read ONLY with
+4. **Pages you open yourself**, by the store's rules: primary pages only (a company's own site, release or filing, an
+   investor's own page, an SEC filing, an agency; the newswires are closed), read ONLY with
    `C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe warehouse/thesis/read_page.py URL --find "words"` from
    `C:/Users/Shared/Documents/erw-c996`; never WebFetch, curl, a browser, an archive or a cache; never a way round a
    refusal; a host's terms read before its second page. A page you add gets the next free source id and is listed
@@ -51,6 +51,19 @@ does not, and five rules for ours) before you plan the thesis. Its rules hold he
 
 Python: `C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe`, with `OPENBLAS_NUM_THREADS=1` and
 `PYTHONIOENCODING=utf-8`. Begin every shell command with `cd C:/Users/Shared/Documents/erw-c996`.
+
+## Hosts that are closed, and what that costs
+
+Read `docs/state/c996/hosts_closed.md`. No page on a host listed there is cited in the thesis, opened by you, or
+used for a figure. That bites on the older material: the market report of 22 December cites thinkgeoenergy.com
+(20 sources), zanskargeothermal.substack.com (5), xgsenergy.com, quaise.com and cthermal.com (3 each), and
+mazamaenergy.com and elementalimpact.com (1 each). A fact of that report that rests only on such a source is
+either found again on an open primary page (an SEC filing, an agency, an investor's own page, the buyer's own
+page), with the new page added and cited, or it is left out. Before you use any source id of the old report, look
+at its address. All three newswires and the own sites of Fervo Energy, Zanskar, Quaise Energy, Mazama Energy, XGS
+Energy and GreenFire Energy are closed, so some rounds have no investors or no sum: the thesis says this once, in
+plain words, where it lists what it could not check, and at each card where it matters ("not given on the pages
+open to us").
 
 ## The rules for facts
 
