@@ -1,9 +1,14 @@
 #!/bin/bash
-# Chain 970: carry.sh <to branch> <from sha> <table> [...]: in the worktree erw-c970, merges the earlier landing and adds the codebook of the branch's own tables
-cd "$(dirname "$0")/../../../erw-c970" || exit 9; B=$1; F=$2; shift 2
-git checkout -q "$B" || exit 8; git merge -q --no-edit "$F" > /dev/null 2>&1; C=$(git diff --name-only --diff-filter=U); [ -n "$C" ] && { echo "conflicts: $C"; exit 8; }
-bash ../erw/runs/c970/codebook.sh "$PWD" "$@" > ../erw/runs/c970/cb_tmp.out 2>&1; R=$?; mv ../erw/runs/c970/cb_tmp.out "../erw/runs/c970/cb_$(basename "$B").out" 2>/dev/null; [ $R -eq 0 ] || { echo "codebook $R"; exit 1; }
-git add warehouse/metadata/variables docs/codebook site/data/codebook_methods.json; git diff --cached --stat | tail -1
-git commit -q -m "Chain 970: the codebook of $# tables of this landing, which the full suite asks of every public table
-
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"; git status --short | grep -v '^??' | head -3; git log -1 --format=%h
+# Chain 970: carry.sh <from> <to>: in erw-c970, merge landing X-1 into X for each X; a conflict in the generated catalogue alone is rebuilt.
+cd "$(dirname "$0")/../../../erw-c970" || exit 9
+if [ -n "$(git diff --name-only --diff-filter=U)" ]; then git merge --abort; fi
+for x in $(seq $1 $2); do
+  git checkout -q task/c970-land-$x || exit 1
+  git merge -q --no-edit task/c970-land-$((x-1)) > ../erw/runs/c970/mg.out 2>&1 && continue
+  U=$(git diff --name-only --diff-filter=U); [ "$U" = package/llms.txt ] || { echo "$x stops on: $U"; exit 2; }
+  git checkout -q --ours package/llms.txt && ../erw/.venv/Scripts/python.exe scripts/build_llms.py > ../erw/runs/c970/llms$x.out 2>&1 || { echo "$x: no rebuild"; exit 3; }
+  grep -q '<<<<<<<' package/llms.txt && exit 4
+  git add package/llms.txt; git commit -q -m "Merge landing $((x-1)) into $x: the generated catalogue rebuilt" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" || exit 5
+  echo "$x rebuilt"
+done
+echo carried to $2
