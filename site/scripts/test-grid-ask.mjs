@@ -70,6 +70,11 @@ ok(fx.left.find((l) => l.question_id === "a8")?.why.includes("12.34"), "a figure
 ok(fx.kept.find((e) => e.question_id === "a1").sources[0].figures.join() === "12.34" && fx.kept.find((e) => e.question_id === "a1").sources[0].filter === "entity=spp:SPPNORTH_HUB", "a figure carries its table and filter");
 ok(B.figuresOf("On 1 May 2025 (2025-05-01) it was 12.34.", "").map((f) => f.raw).join() === "12.34", "dates and years are not figures");
 const many = Array.from({ length: 8 }, (_, i) => ({ ...fx.kept[0], id: `x${i}`, question_id: `q${i}`, question: `Q${i}`, session: 100 + i, asked_at_utc: `2026-10-0${i + 1}T00:00:00Z`, via: i === 0 ? "grid" : "general" }));
+// session 30098: an SPP curtailment total asked before the table was mended is left out; one asked after, and another grid's, stay
+const sppQ = (over) => Q("t1", { asked_at_utc: "2026-10-14T09:43:07Z", trace: [{ tool: "query", input: { table: "iso_curtailment_monthly", filters: { entity: "spp:SPP", variable: "curtailed_wind_mwh" } }, result: "12.34" }], ...over });
+ok(B.oldSppTotal(sppQ({})) === true, "SPP's old curtailment total is left out");
+ok(B.oldSppTotal(sppQ({ asked_at_utc: "2026-12-26T00:00:00Z" })) === false, "one asked after the mend stays");
+ok(B.oldSppTotal(sppQ({ grid: "CAISO", question: "CAISO's wind?", trace: [{ tool: "query", input: { table: "iso_curtailment_monthly", filters: { entity: "caiso:ISO", variable: "curtailed_wind_mwh" } }, result: "1" }] })) === false, "another grid's stays");
 const ch = B.chooseForGrid("spp", [...many, { ...many[7], id: "dup" }]);
 ok(ch.examples.length === 5 && ch.usable === 8, `at most five shown, the rest counted (${ch.examples.length} of ${ch.usable})`);
 ok(ch.examples[0].via === "grid" && ch.examples[1].session === 107, "the panel's own route first, then the newest run");
