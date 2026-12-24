@@ -73,7 +73,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   const place = useCallback((p: number) => { pos.current = p; head.current?.setAttribute("transform", `translate(${X(p)} 0)`); setH(Math.min(n - 1, Math.round(p))); }, [X, n]);
   const stop = useCallback(() => { play.current = false; setPlaying(false); }, []);
-  const go = useCallback(() => { setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); place(0); } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n, place]);   // play lets go of what a finger was on
+  const go = useCallback(() => { if (!(finger.current && lit.current && "r" in lit.current)) setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); place(0); } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n, place]);   // a region a finger chose is followed through the week
 
   const back = useCallback(() => { stop(); setOn(null); whole.current = true; setAvg(true); rouse.current(); }, [stop, setOn]);   // the week's average again
 
@@ -92,7 +92,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       links.forEach((l, i) => {
         const v = whole.current ? mean[i] : (l.mw[i0] ?? 0) * (1 - f) + (l.mw[i1] ?? 0) * f, m = Math.abs(v); if (m < 40) return;
         const a = arcs[i], r = (0.9 + Math.sqrt(m / 1000) * 1.15) * small, gap = GAP * small, dir = v > 0 ? 1 : -1;
-        if (!rest.current && (play.current || whole.current)) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
+        if (play.current || (whole.current && !rest.current && !still.matches)) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
         g.fillStyle = isFirst(l) ? "#F39A1F" : l.abroad ? "#6FB1C9" : "#F7F3EA";
         const o = lit.current; g.globalAlpha = !o || ("r" in o ? touches(l, o.r) : o.l === i) ? 1 : 0.16;
         g.beginPath();
@@ -101,8 +101,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       });
     };
     // with less motion asked for, nothing moves by itself; a reader who presses Play has asked for it
-    const loop = (now: number) => { draw(now); cancelAnimationFrame(frame); if (!still.matches || play.current) frame = requestAnimationFrame(loop); };
-    const wake = () => { cancelAnimationFrame(frame); last = 0; if (seen && (!still.matches || play.current)) frame = requestAnimationFrame(loop); else draw(performance.now()); };
+    const live = () => play.current || (whole.current && !rest.current && !still.matches);   // an hour that stands is drawn once
+    const loop = (now: number) => { draw(now); cancelAnimationFrame(frame); if (live()) frame = requestAnimationFrame(loop); };
+    const wake = () => { cancelAnimationFrame(frame); last = 0; if (seen && live()) frame = requestAnimationFrame(loop); else draw(performance.now()); };
     size();
     const ro = new ResizeObserver(() => { size(); draw(performance.now()); }), io = new IntersectionObserver((e) => { seen = e[0].isIntersecting; wake(); });
     ro.observe(c); io.observe(c); still.addEventListener("change", wake); wake();
@@ -125,7 +126,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   // a note opened by a finger closes with a tap anywhere else (a scroll ends in pointercancel, so it leaves the note), and any note with Escape
   useEffect(() => {
-    const off = (e: globalThis.PointerEvent) => { if (lit.current && e.pointerType === "touch" && !(e.target as Element).closest?.(".f-hit, .m-field, .m-hit, .t-tap, [data-pair]")) setOn(null); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape" && lit.current) setOn(null); };
+    const off = (e: globalThis.PointerEvent) => { if (lit.current && e.pointerType === "touch" && !(e.target as Element).closest?.(".f-hit, .m-field, .m-hit, .t-tap, .f-track, .f-play, [data-pair]")) setOn(null); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape" && lit.current) setOn(null); };
     document.addEventListener("pointerup", off); document.addEventListener("keydown", esc);
     return () => { document.removeEventListener("pointerup", off); document.removeEventListener("keydown", esc); };
   }, [setOn]);
@@ -134,6 +135,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   const at = (e: PointerEvent<HTMLDivElement>) => { const b = track.current!.getBoundingClientRect(); set(Math.round(((e.clientX - b.left) / b.width) * (n - 1))); };
   const keys = (e: KeyboardEvent) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;   // the browser's own keys stay the browser's
+    if ((e.target as HTMLElement).closest(".k-rest")) return;   // that button goes when an hour is chosen
     const slider = (e.target as HTMLElement).getAttribute("role") === "slider";
     const step: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ...(slider ? { ArrowUp: 1, ArrowDown: -1, PageUp: 24, PageDown: -24 } : {}) };
     if (e.key in step) { e.preventDefault(); set(avg ? (step[e.key] > 0 ? 0 : n - 1) : h + step[e.key]); } else if (slider && e.key === "Home") { e.preventDefault(); set(0); } else if (slider && e.key === "End") { e.preventDefault(); set(n - 1); }
@@ -192,7 +194,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current && !(on && "r" in on && on.r === r.id)) { stop(); setOn({ r: r.id }); } else window.location.assign(r.href); }} />)}
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onPointerUp={(e) => { if (e.pointerType === "touch") { wired.current = performance.now(); stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"}>{gw(v)} GW</text>; })}
+          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           <g className="m-key" transform="translate(0 479)">
             <text y="0">Gigawatts crossing</text>
@@ -216,7 +218,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li>{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
-        {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
+        {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); rouse.current(); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">

@@ -571,3 +571,30 @@ Not changed, for Samuel: "655 tables, 196,227,956 rows" is the spec's file and c
 are left out.
 
 Before: `stills/p18_1440.jpg`, `stills/p18_390.jpg`. After: `stills/p19_1440.jpg`, `stills/p19_390.jpg`.
+
+## Pass 20 (sessions 43000)
+
+Five fresh readers on pass 19. Verdicts. Graphics editor: yes, "nothing stops the page", four refinements. Venture partner: yes, "a serious institution, closest to a newspaper's data desk".
+Designer: seven faults, one of taste. Impeccable review: 29 of 40. Fact checker: eight lines, against thirteen the pass before.
+
+What a reader sees:
+
+1. The dark panel closes up: the map, its key and the week's demand line stand together, and the demand line is taller. There was an empty band above the line.
+2. The places with no power price are named in full-size type directly under the board. They were in grey small print.
+3. Every cell of the board ends the same way: triangle, figure, words ("▼ 6.6%, 7-day mean"). A line says why the oil and fuel dates trail: EIA posts them once a week.
+4. The lead says its 19% is net of what California sent out, and so does the title of the yearly bars. The caption's second count (19.4%, 4.8) went back to note 1.
+5. The table names fold under "The tables behind the notes". They ran across the page like a log. `eia930_all_demand` and note 4's tables were missing and are now listed.
+6. The index's lines run the width of their column.
+
+What the fact checker found, all mended: the project map counts EIA's whole operating list, 2,340 of whose 28,780 units were on standby or out in October, and shows waiting projects on
+three grids only; the companies' "places in line" are Texas's; a company fleet's figure is the whole company's, "AI or not"; two of the five bills were read on 30 September; crude is in
+"commercial stocks", not tanks. The question quoted under Ask is now the one that was asked, read from its file. "Here is who made it" would have turned false as the week moved on.
+
+Behavior, mended from the code and passed by the trials of `touch.mjs` that touch it; the points marked * were not tried one by one: a region chosen with a finger stays chosen while the
+week is dragged or played*; an open power cell no longer grows a line at 1280*; Page Up, Page Down, Home and End on the year strips, and the first arrow shows the strip's dearest hour*;
+the map's key is in words up to 800 pixels; the map is drawn once while an hour stands still*.
+
+Not changed, for Samuel: the makers' names are only in the foot; "live" beside oil prices nine days old; 24 tools at one weight; the robot. The earlier years are counted in Eastern days and
+this week in UTC days, because home.json's week is cut in UTC; note 1 gives both counts. Building home.json on Eastern days would end it.
+
+Before: `stills/p19_1440.jpg`, `stills/p19_390.jpg`. After: `stills/p20_1440.jpg`, `stills/p20_390.jpg`.
