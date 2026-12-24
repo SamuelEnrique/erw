@@ -45,6 +45,18 @@ gatherers' notes (`store/g1_note.md` to `g4_note.md`, `a_notes.md`).
 | techcrunch.com, thenextweb.com, techtimes.com, betakit.com, builtin.com, utahbusiness.com, venturecapitaljournal.com (pei.group), blog.humbaventures.com | papers and one firm's Substack found closed by the first window's gatherers of the press tier (their notes: `store/g9_reported.md`, `store/g11_facts.md`, `store/g12_facts.md`) | g9, g11, g12 |
 | energytech.com (endeavorbusinessmedia.com) | its terms could not be found, so no article was opened | g12 |
 | 400cenergy.com `/media` | the company's own page, but its items are a closed paper's pieces under that paper's name: not used | g13 |
+| springlanecapital.com | its terms bar automated means | g15 |
+| startupresearcher.com | the robots file answers HTTP 429, twice | g14 |
+| cdn.prod.website-files.com | the robots file answers HTTP 403 (gadrilling.com's terms document sits there, so no new row rests on gadrilling.com) | g14 |
+| natlawreview.com | refused by the reader: its terms need permission | a reader of pass 4 |
+| sltrib.com | disallows the pages | a reader of pass 4, g16 |
+| axios.com | answers HTTP 403 to the reader | g15 |
+| capestation.com | Fervo's site for its plant (a search result shows pages on seismicity there). Held closed as the company's own site, since fervoenergy.com shuts the reader out by name; its own robots file was not asked. For Samuel's ruling | g16 |
+| the deal databases (cbinsights.com, dealroom.co, preqin.com, pitchbook.com, crunchbase.com, tracxn.com) | data vendors: not opened, not cited | g15's brief |
+
+Terms that allow reading and bar reproducing: goodwinlaw.com (g12), dcvc.com and justclimate.com (g15). Their
+pages were read; the fact stands in our words, the page's own words are copied into no file of this chain, and
+the second reader describes where on the page the fact stands instead of quoting it.
 
 Hosts that publish no terms of use at all (teverra.com, terraferno.com, ozarkic.com, birchgeothermal.com,
 altergresources.com, criticalenergy.com, 400cenergy.com, ugv.co), or only a privacy policy (gadrilling.com,
