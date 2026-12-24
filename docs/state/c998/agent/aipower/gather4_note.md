@@ -31,4 +31,4 @@ Three new verdicts, each 6.5 (`aipower_v3_a.md` seed, `_b.md` growth, `_c.md` la
 - Whoever rents a plant gets nothing back when the grid comes early: he owes 50 to 100 percent of what is left. Only an owner keeps the plant's worth.
 - EIA's list of November 2026 lacks a 200 MW datacenter plant that its owner's filing says has run since July.
 - Ohio approved Socrates the Younger at 250 MW of gas and 116 MW of batteries; its owner files 340 MW. Neither page explains the difference.
-- Of 34 young firms, few show a unit running at a datacenter, and of those most are backup, or software.
+- Of 34 young firms, nine show something of theirs running at a datacenter by a primary page, and only one of those pages gives the site's megawatts and its record (Redwood Materials, for Crusoe). Among the nine are backup batteries (ZincFive), software (Emerald AI) and a builder of datacenters (Crusoe).
