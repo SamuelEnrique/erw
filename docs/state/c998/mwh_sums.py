@@ -29,3 +29,10 @@ for n, p in PLANT.items():
             f = {k: fuel(p["heat"], *v) for k, v in GAS.items()}
             print(f"   {rate:.0%} over {years} years, load at {use:.0%}: capital {cap:.0f} + upkeep {keep:.0f} = {cap + keep:.0f} before gas; with gas " + ", ".join(f"{cap + keep + x:.0f} ({k})" for k, x in f.items()))
     print("   gas alone: " + ", ".join(f"{fuel(p['heat'], *v):.0f} ({k})" for k, v in GAS.items()))
+
+# Socrates South, by Williams' filing for the third quarter of 2026 (note on leases): fixed payments of USD 205 million a year, 2027 to 2031, on about USD 1,000 million of plant and pipeline; fuel and power generated are charged on top
+FIXED = 205e6
+for mw, what in ((200, "the 200 MW Ohio approved for this plant"), (278, "half of the 556 MW the filing gives for the two plants together")):
+    for load in (1.0, .85):
+        print(f"Socrates South, fixed payments over {what}, at {load:.0%} load: USD {FIXED / (mw * 8760 * load):.0f} a MWh, before gas and usage; USD {FIXED / mw / 1e6:.2f} million a MW a year")
+print(f"fixed payments over the outlay: {FIXED / 1000e6:.1%} a year")

@@ -47,3 +47,8 @@ Use a professional's terms once explained: EBITDA, depreciation, behind the mete
 ## 5. What stays as it is
 
 The contract table with what leaving costs; promised against delivered; the Texas dates and the 30 minutes; every sum with its working; the form of section 8 (who names the problem, who sells today, what would argue against a company). Readers of all three seats named these as the strong parts.
+
+## 6. Socrates South's price: two measures, both told
+
+`mwh_sums.py` (last lines) gives the fixed payments a megawatt-hour on both measures of the plant: the 200 MW the state approved, and half of the 556 MW Williams files for the two plants. The report prints both, says that the filing does not give this plant's megawatts by itself, that the payments cover the pipeline too, and that fuel comes on top.
+It never sets one of them alone beside the engine sum. The 556 MW and the 200 MW never stand in two tables without a word on why they differ. Socrates the Younger the same: what the state approved, and what the filing says.
