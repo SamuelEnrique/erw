@@ -266,3 +266,9 @@ Each can be undone with one commit, or as said.
     page keeps the file for up to an hour, and it was rebuilt at 13:07 UTC on 23 December, during the check, with an hour EIA had revised. A figure that is in
     neither version still fails, and the check's line names the version it matched. Tried against the live site with a revision made up for the test: the
     old check failed 27 figures of 67, the new one none. In landing 46 (session 30093). Undone by one revert.
+71. **The siting pages' region files are published each night.** The nightly run has built 39 files of `site/data/siting/regions` since 28 November and
+    never committed one: the folder was missing from its list, so each night it set them aside, and the pages stood still for 25 days. Landing 76 adds
+    the folder, brings the build of 23 December (the figures roll one month forward, to November 2026) and a test that every page file the run builds and
+    tests is one it commits. The Northwest's file now names nine members left out of its demand sum, not four: five report no demand to EIA. Undone by one revert.
+72. **A landing waits while the nightly run tests its commit.** The run tests for half an hour, then pushes; three landings reached main in that time on
+    24 December and its push failed three times. Its commit went to main inside landing 61 instead. The wait is in this window's own script (`cycle.sh`).

@@ -115,6 +115,7 @@ PAGE_PATHS+=(site/data/curtailment/where_when.json)   # session 8014 (chain 581,
 PAGE_PATHS+=(site/data/conditions)   # session 9000 (chain 601, parts C and G): congestion and grid conditions (docs/state/page_files_conditions.md)
 PAGE_PATHS+=(site/data/storage/places.json)   # session 8014 (chain 581, part F1): batteries by authority and state
 PAGE_PATHS+=(site/data/supply.json site/data/data_faults.json)   # session 30034 (chain 970): dm_supply_page, dm_data_faults
+PAGE_PATHS+=(site/data/siting/regions)   # session 30094 (chain 970): dm_siting_regions; built each night since 28 November 2026 and left out of this list, so never committed
 PAGE_PATHS+=(site/data/queue_places.json)   # session 8014 (chain 581, part F2): the queues outside the seven grids
 PAGE_PATHS+=(site/data/equities)   # session 10000 (chain 701, part D4): the equities page files (dm_equity_pages)
 PAGE_PATHS+=(site/data/predict)    # session 10000 (chain 701, data request 1 of chain 730): the ERW forecast (dm_predict)
