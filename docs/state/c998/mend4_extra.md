@@ -53,7 +53,7 @@ The contract table with what leaving costs; promised against delivered; the Texa
 `mwh_sums.py` (last lines) gives the fixed payments a megawatt-hour on both measures of the plant: the 200 MW the state approved, and half of the 556 MW Williams files for the two plants. The report prints both, says that the filing does not give this plant's megawatts by itself, that the payments cover the pipeline too, and that fuel comes on top.
 It never sets one of them alone beside the engine sum. The 556 MW and the 200 MW never stand in two tables without a word on why they differ. Socrates the Younger the same: what the state approved, and what the filing says.
 
-## 7. What the gatherers found, and what it does to the argument (13:27 UTC)
+## 7. What the gatherers found, and what it does to the argument (13:26 UTC)
 
 - **The clause** (`fills/p4_leases.md`, tables 1 and 2; only cells marked right may be used). In terms, the landlord's date moves for a late utility on one campus (SB Energy's PORTS-Pike, one form of lease) and does not on another (Milam). In four more the utility is not named, only force majeure. The rest do not tell, or black it out. So: **who bears a late grid is mostly not public, and where it is, the same landlord signed it both ways.**
   Never "leases say"; always how many were read, and that filed leases are not a sample of all leases.

@@ -4,7 +4,7 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (13:12 UTC, 24 December) version 3, mended by its proof, was read by three new strangers: 6.5, 6.5, 6.5. It is the best version that stands: `docs/state/c998/agent/aipower/aipower_v3.md`. The fourth and last pass is being gathered in four parts by `docs/state/c998/pass4.md`
+**If this window stops here:** (13:11 UTC, 24 December) version 3, mended by its proof, was read by three new strangers: 6.5, 6.5, 6.5. It is the best version that stands: `docs/state/c998/agent/aipower/aipower_v3.md`. The fourth and last pass is being gathered in four parts by `docs/state/c998/pass4.md`
 (`fills/p4_running`, `p4_orders`, `p4_leases`, `p4_startups`); then second readers, `gather4.json` by `combine.py`, the store, version 4 by the writer, its proof, and three last readers. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
 
 | Part | What | State |
