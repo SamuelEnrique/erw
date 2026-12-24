@@ -133,7 +133,9 @@ export function Capital({ r, w }: P) {
       <Band>
         <Wide {...c.deals} />
         <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
-        <div style={{ height: 40 }} />
+      </Band>
+      <Band>
+        <Wide head={c.deals.listHead} text={c.deals.listText} />
         <Plate id="deals" title={c.deals.title} unit={c.deals.unit} source={<T keep s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
       </Band>
       <Band>
