@@ -4,17 +4,16 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (09:33 UTC, 24 December) part A: the store is built by `bash docs/state/c998/store.sh gas_young gas_listed fuelcells sites batteries reactors buyers_rules funders mend_A mend_B
-mend_C mend_D` (704 of 716 cells stand; 77 companies, 240 events, 36 startups' cards; every part in `docs/state/c998/fills/`, its second reader's marks in `docs/state/c998/marks/`). Round 2, by
-`docs/state/c998/round2.md`, writes `agent/aipower/lists/fill2.json` and `fills/round2_cards.json`; then `bash docs/state/c998/course.sh` makes `sheet2.json`, a second reader (by `marker.md`) writes
-`marks2.json`, `cards.py merge` takes the cards, and `course.sh` goes on to its gather step and then the writing. The writer is given `thesis_brief.md`, `tables_note.md`, `press_notes.md`,
-`funders_checked.md`, `cards.json` and `charts/` besides what the course's task names. Do not run `store.sh` again after `fill2.json` is there: it makes fill 1 anew, and round 2 stands on it.
+**If this window stops here:** (10:07 UTC, 24 December) the store is kept (`warehouse/thesis/lists/store/`: 77 companies, 253 events and the gather step's 23, every cell read by a second reader), and
+the first draft is being written: the task is `docs/state/c998/write_task.md`, the report `docs/state/c998/agent/aipower/aipower_v1.md`. If that file is not there, start a writer on `write_task.md` again.
+When it is: `bash docs/state/c998/course.sh` runs the check and says what comes next (proof, then the readers). The readers are three, each alone, by `docs/state/c998/reader_brief.md`. Before each new
+pass, after the course has written `sourcesN.json`: `docs/state/c998/card_sources.py N`, which gives the startups' and the investors' pages their ids. Do not run `store.sh` again.
 
 | Part | What | State |
 |---|---|---|
-| A | The checked store | round 1 done: 1,040 cells read by second readers, 65 of them wrong; most of those written again and read again, the rest left out; round 2 running |
+| A | The checked store | done 10:05: 1,165 cells read by second readers in all, 74 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 96 investor pairs |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | |
+| C | The thesis by the course | first draft being written |
 | D | Up to four passes, three fresh readers after each | |
 | E | The designer's brief | |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
@@ -28,3 +27,5 @@ mend_C mend_D` (704 of 716 cells stand; 77 companies, 240 events, 36 startups' c
 - The course's store stops asking once its least numbers are met, so the mends and later news are made part of the first fill (`mend_A` to `mend_D`), and `store.sh` builds the store again.
 - `course_check.py`'s word range became a setting (`THESIS_COURSE_WORDS`, its default unchanged): 34 startups on seven facts do not fit in 7,500 words. Nothing else of the check changed.
 - The thesis tests (182): one fails, `test_session15201_thesis.LongSpanLead.test_a_short_span_and_a_missing_point`. It fails the same on chain 975's branch, without this chain's change; not mended here.
+- Round 3 of the store was filed as "nothing found": the 13 cells still empty had been looked for twice that day, and no readable primary page gives them.
+- One filler had ranked events from 1 to 18; the ranks were set to the store's 1 to 3. A rank is a weight, not a fact: no cell changed.
