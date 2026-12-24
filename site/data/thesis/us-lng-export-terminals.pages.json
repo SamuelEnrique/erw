@@ -457,7 +457,7 @@
     "deals": {
       "kicker": "The deals",
       "head": "Most notes and term loans cost 5.25% to 7.05%; NextDecade paid 13% on one",
-      "text": "Bank margins are published for one of the four decision loans, Sabine Pass's: 1.375% over SOFR for five years and 1.625% after [S14]. NextDecade paid 13.00% on a term loan that stands above its construction loans [S20, S25].",
+      "text": "Bank margins are published for one of the four decision loans, Sabine Pass's: 1.375% over SOFR for five years and 1.625% after [S14]. NextDecade paid 13.00% on a term loan above its construction loans [S20, S25].",
       "listHead": "Eight of the ten issues of notes and term loans replaced older debt or preferred units",
       "listText": "The ten raised USD 15.125 billion [a], beside USD 25.15 billion lent to build the four decided projects [a]. Another USD 5.0 billion is in lines a company draws when it needs them [a].",
       "title": "The financings since December 2025, by what each was for",
@@ -1256,7 +1256,7 @@
           "Qatar loaded 21 cargoes in September and 41 in November's first 27 days, with the Strait still shut [S154].",
           "Europe's front-month price fell about 21% in the month to mid-December [S161]."
         ],
-        "due": "the end of 2027; Qatar's two damaged trains are due back mid to late 2029 [S160, S161]",
+        "due": "at the end of 2027; Qatar's two damaged trains are due back mid to late 2029 [S160, S161]",
         "draw": {
           "title": "Cargoes Qatar loads in a day",
           "rows": [
@@ -1286,7 +1286,7 @@
           "Golden Pass's second train slipped from 2026 to 2027 [T3, S173].",
           "Delfin and Sempra each give a later date than EIA's file does [S34, S18]."
         ],
-        "due": "the second quarter of 2027, when Rio Grande should make its first LNG [S6]",
+        "due": "in the second quarter of 2027, when Rio Grande should make its first LNG [S6]",
         "draw": {
           "title": "2027, Bcf/d of capacity and of exports",
           "rows": [
@@ -1317,7 +1317,7 @@
           "Projects outside the United States could add another 19 Bcf/d [S162].",
           "Tribunals found that selling early broke Calcasieu Pass's duties to BP and to Galp [S20, S30]."
         ],
-        "due": "2029",
+        "due": "in 2029",
         "draw": {
           "title": "Venture Global's fee in 2026, USD per MMBtu",
           "rows": [
@@ -1353,7 +1353,7 @@
           "The 9.6% is before operating costs, interest and tax [a].",
           "NextDecade's interest for January to September was USD 683 million, 444 million of it added to the plant's cost [S25]."
         ],
-        "due": "the first full year of a Rio Grande train",
+        "due": "after the first full year of a Rio Grande train",
         "draw": {
           "title": "Rio Grande, USD for each tonne it can make in a year",
           "rows": [
@@ -1389,7 +1389,7 @@
           "Owners decided four projects of about 4 Bcf/d in 2026, against seven and 9 Bcf/d in 2025 [S162].",
           "Texas LNG's USD 5.7 billion loan is arranged and still waits for a decision [S3]."
         ],
-        "due": "the first quarter of 2027, Texas LNG's new date [S3]",
+        "due": "in the first quarter of 2027, Texas LNG's new date [S3]",
         "draw": {
           "title": "The three decided projects whose cost is known, USD billion",
           "rows": [

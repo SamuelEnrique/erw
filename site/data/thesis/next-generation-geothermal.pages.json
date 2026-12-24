@@ -357,7 +357,7 @@
     "two": {
       "head": "At Project Red, the company and a short seller disagree",
       "text": [
-        "Morpheus Research says it holds a short position in Fervo's shares. Its report of 6 October 2026 is built on the state's record of the wells, which it obtained by a public records request [S23]. What it says stands here as its claim, not as a finding.",
+        "Morpheus Research says it holds a short position in Fervo's shares. Its report of 6 October 2026 is built on the state's record of the wells, which it obtained by a public records request [S23]. What it says is given here as its claim, not as a finding.",
         "The state's own monthly record would settle it. We have not read it: the state's site is open to a person at a browser and not to our software."
       ],
       "cols": [
@@ -616,7 +616,7 @@
     },
     "stack": {
       "head": "The listing brought Fervo more than twice what all its earlier share sales did",
-      "text": "Preferred stock stands at its carrying value, which differs a little from the sums sold, and the listing at its gross [S201, S202]. The rest is loans, project money and grants, some of it promised and not yet paid.",
+      "text": "Preferred stock is at its carrying value, which differs a little from the sums sold, and the listing at its gross [S201, S202]. The rest is loans, project money and grants, some of it promised and not yet paid.",
       "title": "Fervo's capital, on one scale",
       "unit": "USD million. The federal loan, which has not closed, is not here.",
       "layers": {
