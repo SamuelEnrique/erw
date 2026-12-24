@@ -29,7 +29,7 @@ ARMS = {
 
     {py} {ask} NAME 'ARGUMENTS AS JSON'
 
-Start with `{py} {ask} tools`, which lists the tools and what they take. You may make several calls at once. Use the command for nothing else, and read no other file.""",
+Start with `{py} {ask} tools`, which lists the tools and what they take. You may make several calls at once. Use the command for nothing else, pipe its result into nothing, and read no other file.""",
 }
 PAGE = """# {n} questions on US energy
 
@@ -77,21 +77,21 @@ def steps(folder):
 
 def connector_only(c):
     """a command that runs ask.py and nothing else: shorthand (a variable, a function, a loop, cd, echo) is allowed; a pipe, a sum, a file or another program is not"""
-    w = re.sub(r"'[^']*'", " Q ", c.replace("2>&1", " ")); w = re.sub(r'"(\$@|\$\w+|\$\{\w+\}|[^"$`]*)"', r" \1 ", w); w = re.sub(r"(?m)#.*$", " ", w)
-    if re.search(r"[|`<>*]|\$\(|\$\(\(", w) or "ask.py" not in c: return False
+    w = re.sub(r"\S*/python(\.exe)?\"?\s+\"?[^\s\"']*ask\.py", "ASKPY", re.sub(r"(?<==)\"(?=\S*/python)", "", c.replace("2>&1", " ")))
+    w = re.sub(r"'[^']*'", " Q ", w.replace('\\"', "")); w = re.sub(r'"([^"`]*)"', lambda m: " Q " if re.search(r"[ {]", m[1]) and "$(" not in m[1] else " " + m[1] + " ", w); w = re.sub(r"(?m)#.*$", " ", w)
+    if re.search(r"[|`<>*]|\$\(|\$\(\(", w) or "ask.py" not in c or re.search(r"(?<!/ask)\.py\b|\s-c\s|keys\.json|questions\.", c): return False
     for x in re.split(r"[;\n&(){}]+|\bdo\b|\bdone\b", w):
-        x = re.sub(r"^\s*(\w+=\S*\s+)+", "", x + " ").strip(); f = x.split()
-        if not f or re.fullmatch(r"\w+=\S*", x) or f[0] in ("cd", "echo", "for", "wait", "function"): continue
-        if "ask.py" in x and re.match(r"\S*python(\.exe)?$", f[0]): continue
-        if re.match(r"\$\w+$", f[0]) or re.search(rf"(?m)\b{re.escape(f[0])}\s*\(\)|function {re.escape(f[0])}\b", c): continue
+        x = re.sub(r"^\s*(\w+=\S*\s+)+", "", x + " ").strip(' "'); f = x.split()
+        if not f or f[0] in ("cd", "echo", "for", "wait", "function", "ASKPY") or re.match(r"\$\w+$", f[0]) or re.search(rf"\b{re.escape(f[0])}\s*\(\)|function {re.escape(f[0])}\b", c): continue
         return False
     return True
 
 def audit(work, run, folder):
-    m = R(f"{work}/map/{run}.json"); arm, seen, bad = m["arm"], {}, 0; n = lambda x: str(x).replace("\\", "/")
+    m = R(f"{work}/map/{run}.json"); arm, seen, bad = m["arm"], {}, 0; n = lambda x: str(x).replace("\\", "/"); p = f"{work}/map/thrown.json"; thrown = R(p) if os.path.exists(p) else {}
     for a, first, model, use in steps(folder):
         g = re.search(rf"/{re.escape(run)}/(b\d\d)\.md", n(first))
         if not g: continue
+        if a in thrown: print(g[1], a, "thrown away:", thrown[a]); continue
         b = g[1]; out = []; k = {}
         for t, i in use:
             k[t] = k.get(t, 0) + 1
