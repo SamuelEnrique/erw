@@ -1,0 +1,238 @@
+{
+ "by": "second reader, aipower p3_money",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "The page names Meta Platforms as guarantor in a parent guaranty \"issued in connection with the Original PPA\", and the filed copy shows no text under its credit sections (6.1 to 6.4), so neither the amount nor whether it carries over to the amended contract can be read; it should say: \"The contract filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.\""
+  },
+  "e20.state": {
+   "mark": "wrong",
+   "why": "The definition goes on: \"provided, that Seller shall not be permitted to use Cash as a form of Credit Support\"; it should say: \"Credit support may be a letter of credit or a guaranty, or, from the buyer only, cash.\""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The page ties the words \"net AC power available to the grid\" (note k) only to its solar rows, not to the aeroderivative turbine, and says nothing of spare machines; what it says of this cost (note d) is: \"The cost is an overnight cost: it leaves out interest during building and any regional factor.\""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The figures stand, but the row is \"Internal combustion engine\" and the page names no fuel for it, so \"gas engines\" is not on the page; it should say \"a new 21 MW internal combustion engine plant\", and that this is the 2023 edition, since the April 2026 edition lists such an engine only on landfill gas."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The 4,499 kW and 47.0% are for 50 Hz, and the page lists 47.1% for another 50 Hz version; for the American grid it should say: \"at 60 Hz, up to 4,477 kW at up to 46.8% (at 50 Hz up to 4,499 kW and 47.1%)\"."
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "47.0% is not the best case of the table, which reaches 47.1% at 50 Hz and 46.8% at 60 Hz; it should say: \"Upper limits for each of several versions and fuels, at full load, with a tolerance of +5% on energy input.\""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "wrong",
+   "why": "The page says the fixed 9.85% is \"subject to a one-time adjustment based on market rates at that date\", which the cell leaves out; it should say: \"at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day\". The other terms stand."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The words stand but the day does not: the page reads \"Prospectus Dated June 9, 2026\" and nowhere gives 10 June; the date should be 2026-06-09."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "wrong",
+   "why": "The words stand but the day does not: the page reads \"Prospectus Dated June 9, 2026\" and nowhere gives 10 June; the date should be 2026-06-09."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

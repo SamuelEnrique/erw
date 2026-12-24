@@ -43,9 +43,9 @@
    "state": {
     "is": "still open",
     "date": "2026-12-22",
-    "what": "ERCOT is still holding workshops on how this and other cuts to large loads should work in the longer term, and means to file rules after them.",
+    "what": "ERCOT's notice of 22 December 2026 is on the other cut, of loads with backup. It says that workshops are being held on how that and other curtailment processes should work, and that rule changes will follow; it does not name firm load shed.",
     "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
-    "said": "ERCOT is conducting a series of workshops to gather stakeholder input on how this and other curtailment processes should be implemented for a larger volume of Large Loads in the longer term. ERCOT intends to file Protocol revisions",
+    "said": "NOTICE DATE: December 22, 2026 ... any Large Load customer with backup generation ... ERCOT is conducting a series of workshops to gather stakeholder input on how this and other curtailment processes should be implemented for a larger volume of Large Loads in the longer term. ERCOT intends to file Protocol revisions",
     "publisher": "ERCOT"
    }
   },
@@ -94,14 +94,14 @@
   {
    "gap": "",
    "date": "2026-04-15",
-   "what": "The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant that had the load beside it when it first ran is outside the rule.",
+   "what": "The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant whose ERCOT model already included the large load when it was first energized is outside the rule, even if the load itself starts later.",
    "kind": "law, tax guidance or tariff",
    "parties": "Public Utility Commission of Texas; large loads beside existing plants",
    "law": true,
    "rank": 1,
    "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.205/25.205.pdf",
    "title": "16 TAC 25.205, Net Metering Arrangements Involving a Large Load Customer Co-Located with an Existing Generation Resource",
-   "said": "This section does not apply to a generation resource or energy storage resource that meets the following criteria: (1) the modeled generation resource or energy storage resource facility included a co- located large load customer at the time of the generation resource or energy storage resource’s energization ... A generation resource registered with ERCOT as a stand-alone generation resource as of September 1, 2025 ... The commission may impose conditions on a net metering arrangement, including requiring one or more of the following: (A) the retail customer(s) served behind-the-meter to reduce load during certain events",
+   "said": "This section does not apply to a generation resource or energy storage resource that meets the following criteria: (1) the modeled generation resource or energy storage resource facility included a co- located large load customer at the time of the generation resource or energy storage resource’s energization, regardless of whether the large load customer was energized at a later date ... A generation resource registered with ERCOT as a stand-alone generation resource as of September 1, 2025 ... The commission may impose conditions on a net metering arrangement, including requiring one or more of the following: (A) the retail customer(s) served behind-the-meter to reduce load during certain events",
    "publisher": "Public Utility Commission of Texas",
    "state": {
     "is": "final",
@@ -198,15 +198,15 @@
   },
   {
    "gap": "",
-   "date": "2026-11",
-   "what": "A bill before the 2027 Texas legislature, Senate Bill 296, would bar state and local permits for new or larger data centers for two years, and bar utilities from switching on new service to them. It covers sites of 20 megawatts or more, or 50,000 square feet; a project would also need a local vote and a state permit.",
+   "date": "2026-12-24",
+   "what": "Texas Senate Bill 296, as introduced, on the legislature's site when read on 24 December 2026, would for two years bar state and local permits for new or larger data centers, new electric service to them and the building work itself. It covers sites of 20 megawatts or more, or with 50,000 square feet or more mainly for computing equipment; a project would also need a local vote and a state permit.",
    "kind": "law, tax guidance or tariff",
    "parties": "Texas Senator Gutierrez; Texas Legislature; Texas Commission on Environmental Quality",
    "law": true,
    "rank": 1,
    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm",
    "title": "Senate Bill 296, 90th Legislature, as introduced",
-   "said": "S.B. No. 296 ... have a designed aggregate maximum electric demand of 20 megawatts or more; or (B) contain or are proposed to contain 50,000 square feet or more ... TWO-YEAR MORATORIUM. (a) Before the second anniversary of the effective date of the Act adding this chapter, a state agency or political subdivision may not issue a permit, approval, authorization, or certificate for the construction or expansion of a project, and a utility may not energize a new or expanded electric service connection for a project. ... LOCAL ELECTION REQUIRED. ... without a data center impact permit issued by the commission",
+   "said": "S.B. No. 296 ... have a designed aggregate maximum electric demand of 20 megawatts or more; or (B) contain or are proposed to contain 50,000 square feet or more of space primarily devoted to the equipment described by this subdivision. ... TWO-YEAR MORATORIUM. (a) Before the second anniversary of the effective date of the Act adding this chapter, a state agency or political subdivision may not issue a permit, approval, authorization, or certificate for the construction or expansion of a project, and a utility may not energize a new or expanded electric service connection for a project. (b) A person may not commence or continue substantial physical construction of a project during the period ... LOCAL ELECTION REQUIRED. ... without a data center impact permit issued by the commission",
    "publisher": "Texas Legislature",
    "state": {
     "is": "still open",

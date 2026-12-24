@@ -1,5 +1,5 @@
 {
- "by": "second reader, aipower p3_rules",
+ "by": "second reader, aipower p3_rules; second reader, aipower last p3_rules",
  "day": "2026-12-24",
  "marks": {
   "e1": {
@@ -11,12 +11,12 @@
    "why": "The bill's text gives no day; 20 June 2025 is not on this page."
   },
   "e10": {
-   "mark": "not found",
-   "why": "The content is right, but the page gives no day or month of filing, and none was found on a page we may open; 'November 2026' is therefore not shown. Say: Senate Bill 296, as introduced, on the legislature's site when read on 24 December 2026, and date it so. The 50,000 square feet is of space mainly for the computing equipment, and the bill would also bar building work itself for the two years."
+   "mark": "right",
+   "why": ""
   },
   "e10.state": {
    "mark": "right",
-   "why": "No history page of the bill could be opened (robots), so no later step can be shut out; as introduced is what the site holds."
+   "why": ""
   },
   "e11.state": {
    "mark": "right",
@@ -43,8 +43,8 @@
    "why": ""
   },
   "e5": {
-   "mark": "wrong",
-   "why": "The last sentence is not the rule's test. A plant is outside if its model with ERCOT already included the large load when the plant was first energized, 'regardless of whether the large load customer was energized at a later date'; the load need not have stood or run beside it. Say: A plant whose ERCOT model already included the large load when it was first energized is outside the rule, even if the load itself starts later."
+   "mark": "right",
+   "why": ""
   },
   "e5.state": {
    "mark": "right",
@@ -111,8 +111,8 @@
    "why": ""
   },
   "e2.state": {
-   "mark": "wrong",
-   "why": "The notice's 'this' is the cut of loads with backup under section 37.0561(e), not the firm load shed of this event (section 39.170), which the notice never names. Say: ERCOT's notice of 22 December 2026 is on the other cut, of loads with backup; it says workshops are being held on how that 'and other curtailment processes' should work, and that rule changes will follow; it does not name firm load shed."
+   "mark": "right",
+   "why": ""
   },
   "e3": {
    "mark": "right",
