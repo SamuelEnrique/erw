@@ -1,0 +1,797 @@
+{
+ "part": "p3_startups",
+ "cells": [
+  {
+   "id": "k12.stage",
+   "claim": "Boom Supersonic: the stage of its last round: Series B (as of 2025-12-09)",
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "said": "The Series B funding round, led by Darsana Capital, fully funds Symphony engine development"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Branch Energy: what it does in the niche: A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand. (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Everything needed to store and deliver electricity fits inside one container about the size of a parking space ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Branch Energy: is Private, today",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Branch Energy: its named investors include Piva Capital, Clean Energy Ventures, Active Impact Investments, Whitecap Venture Partners, Prelude Ventures, Zero Infinity Partners, Inovia Capital",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Branch Energy: its latest funding round is Series B, USD 33 million, 2026-09-15, from Piva Capital and Clean Energy Ventures led",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "k3.problem",
+   "claim": "Branch Energy: the problem it says it solves: Power for AI data centers is needed faster than the aging grid can give it, and new plants and wires take years. (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Power needed for AI data centers and electrification (EVs, HVAC, advanced manufacturing, etc.) is driving energy demand up faster than the aging grid can accommodate. The traditional solution to meet new demand is to build new power plants and the wires to carry their output, which takes years."
+  },
+  {
+   "id": "k3.solution",
+   "claim": "Branch Energy: what it sells or builds: A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand. (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Everything needed to store and deliver electricity fits inside one container about the size of a parking space ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers"
+  },
+  {
+   "id": "k3.founders",
+   "claim": "Branch Energy: its founders: Alex Ince-Cushman, co-founder; the page names no other",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "said Alex Ince-Cushman, Co-Founder and CEO of Branch Energy"
+  },
+  {
+   "id": "k3.raised",
+   "claim": "Branch Energy: the money it says it has raised: Latest round: USD 33 million Series B (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures"
+  },
+  {
+   "id": "k3.now",
+   "claim": "Branch Energy: where it stands: It is growing from Texas into Illinois and other markets; the page names no datacenter owner that buys from it. (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "The company is now expanding its services from Texas to Illinois, among other markets."
+  },
+  {
+   "id": "k3.stage",
+   "claim": "Branch Energy: the stage of its last round: Series B (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round"
+  },
+  {
+   "id": "k7.raised",
+   "claim": "Critical Energy: the money it says it has raised: USD 22 million, as a press headline listed on its own page has it; the company's pages do not tell the round themselves (as of 2026-06-18)",
+   "url": "https://criticalenergy.com/",
+   "said": "TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants"
+  },
+  {
+   "id": "k7.now",
+   "claim": "Critical Energy: where it stands: A test unit has made over 50 kW; the units it offers are of 2.5 and 5 MW, and the page names no site for one. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/what-were-building/",
+   "said": "Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW ... Apex 5000M Net power output 5 MW"
+  },
+  {
+   "id": "k7.founders",
+   "claim": "Critical Energy: its founders: Spencer Jackson",
+   "url": "https://criticalenergy.com/who-we-are/",
+   "said": "Spencer Jackson founded Critical Energy in 2024"
+  },
+  {
+   "id": "k7.founded",
+   "claim": "Critical Energy: the year it was founded: 2024",
+   "url": "https://criticalenergy.com/who-we-are/",
+   "said": "Spencer Jackson founded Critical Energy in 2024"
+  },
+  {
+   "id": "k7.background",
+   "claim": "Critical Energy: what its founders did before: Spencer Jackson spent seven years at SpaceX, on its Falcon Heavy, Starship and Raptor engine programs.",
+   "url": "https://criticalenergy.com/who-we-are/",
+   "said": "Spencer spent seven years at SpaceX, where he held engineering leadership roles across Falcon Heavy, Starship, and Raptor engine programs"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Critical Energy: what it does in the niche: Container-sized units that turn that heat into more power, for the on-site turbines and engines of data centers among others. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity."
+  },
+  {
+   "id": "k7.problem",
+   "claim": "Critical Energy: the problem it says it solves: Turbines, engines and fuel cells throw away much of the energy in their fuel as hot exhaust.",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Whenever fuel is burned to generate power, a large share of its energy leaves as hot exhaust. Gas turbines, fuel cells, engines, and industrial processes all reject heat into the atmosphere as a byproduct of normal operation."
+  },
+  {
+   "id": "k7.solution",
+   "claim": "Critical Energy: what it sells or builds: Container-sized units that turn that heat into more power, for the on-site turbines and engines of data centers among others. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity."
+  },
+  {
+   "id": "k14.stage",
+   "claim": "Parallax: the stage of its last round: Series A (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Greylock and General Catalyst led the company’s $75M Series A."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Form Energy raised a USD 750 million Series G led by T. Rowe Price, for the making of its iron-air batteries.\" is done, and nothing later changed it: Announced on this day; its counsel's page is dated 7 August.",
+   "url": "https://engineventures.com/companies/form-energy",
+   "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments Engine Ventures Aug 12, 2026"
+  },
+  {
+   "id": "k10.buys",
+   "claim": "Form Energy: what the last round is for: To make more of its iron-air batteries and put them to commercial use, as its investor's page heads the news. (as of 2026-08-12)",
+   "url": "https://engineventures.com/companies/form-energy",
+   "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments"
+  },
+  {
+   "id": "k34.stage",
+   "claim": "GridCARE: the stage of its last round: Series A (as of 2026-05-15)",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "today announced the closing of its $64 million oversubscribed Series A financing"
+  },
+  {
+   "id": "k21.stage",
+   "claim": "Heron Power: the stage of its last round: Series B (as of 2026-02)",
+   "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+   "said": "the $140 million Series B Heron closed in February 2026"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Critical Energy: is Private, today",
+   "url": "https://macventurecapital.com/portfolio/",
+   "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Critical Energy: its named investors include MaC Venture Capital; its pages name no other",
+   "url": "https://macventurecapital.com/portfolio/",
+   "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Mavria: is Private, today",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Mavria: its named investors include Paradigm, AMP PBC, Liquid 2, Critical Frontier, Dream Ventures",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Mavria: its latest funding round is seed; the page bears no day, and this is the day it was read, USD 130 million in total, over a pre-seed and a seed round, 2026-12-24, from Paradigm led the latest, with AMP PBC, Liquid 2, Critical Frontier and Dream Ventures",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-24: Mavria's page, undated and read that day, says it has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory.",
+   "url": "https://mavria.com/introducing",
+   "said": "Our first product, Terrain, is a factory-built data center platform ... We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Mavria's page, undated and read that day, says it has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory.\" is still open as of 2026-12-24: Its first unit is being made in Houston, and no customer is named.",
+   "url": "https://mavria.com/introducing",
+   "said": "Terrain 01 is in production in Houston right now."
+  },
+  {
+   "id": "k4.problem",
+   "claim": "Mavria: the problem it says it solves: The power and buildings AI needs are still built one custom project at a time, over years.",
+   "url": "https://mavria.com/introducing",
+   "said": "Data centers need power. Power needs factories, equipment, supply chains and skilled workers, but much of that infrastructure is still built one custom project at a time, on timelines measured in years."
+  },
+  {
+   "id": "k4.founders",
+   "claim": "Mavria: its founders: Adam Blake, Seth Cohen and Nick Poradek",
+   "url": "https://mavria.com/introducing",
+   "said": "By Adam Blake · Co-Founder and CEO ... My co-founders and I worked together at the Department of Energy ... Nick Poradek is an engineer who became a founder. ... Seth Cohen started as a Kirkland lawyer"
+  },
+  {
+   "id": "k4.raised",
+   "claim": "Mavria: the money it says it has raised: USD 130 million in total, over a pre-seed and a seed round (as of 2026-12-24)",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds."
+  },
+  {
+   "id": "k4.priced",
+   "claim": "Mavria: what a round or a sale valued it at: USD 1 billion, by its latest round (as of 2026-12-24)",
+   "url": "https://mavria.com/introducing",
+   "said": "Our latest round values Mavria at $1 billion and was led by Paradigm"
+  },
+  {
+   "id": "k4.background",
+   "claim": "Mavria: what its founders did before: The founders worked together at the Department of Energy. Adam Blake built a commercial solar company; Nick Poradek sold a company to Liberty Energy; Seth Cohen was a lawyer who worked on restarting nuclear power.",
+   "url": "https://mavria.com/introducing",
+   "said": "My co-founders and I worked together at the Department of Energy ... He built complex energy equipment, sold his last company to Liberty Energy ... Seth Cohen started as a Kirkland lawyer and ended up at the center of the effort to restart American nuclear power ... I built one of the largest commercial solar companies in the U.S."
+  },
+  {
+   "id": "k4.buys",
+   "claim": "Mavria: what the last round is for: To secure its supplies, grow its manufacturing and hire. (as of 2026-12-24)",
+   "url": "https://mavria.com/introducing",
+   "said": "We're already putting that capital to work securing critical supply chains, scaling manufacturing, and expanding our team."
+  },
+  {
+   "id": "k4.stage",
+   "claim": "Mavria: the stage of its last round: seed (as of 2026-12-24)",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Mavria: what it does in the niche: Terrain, a datacenter made in a factory with its power gear, cooling and controls tested as one system. It does not make electricity. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment."
+  },
+  {
+   "id": "k4.solution",
+   "claim": "Mavria: what it sells or builds: Terrain, a datacenter made in a factory with its power gear, cooling and controls tested as one system. It does not make electricity. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment."
+  },
+  {
+   "id": "k4.now",
+   "claim": "Mavria: where it stands: Its first unit, a demonstration, is being built in Houston; the page names no customer. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain 01 is being built in Houston now Terrain 01 is the first physical demonstration of Mavria’s approach"
+  },
+  {
+   "id": "k22.stage",
+   "claim": "Peak Energy: the stage of its last round: Series B (as of 2026-11-24)",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "today announced it has expanded its Series B financing to $157 million"
+  },
+  {
+   "id": "k8.stage",
+   "claim": "Radiant: the stage of its last round: Series C or later (as of 2025-12-17)",
+   "url": "https://radiantnuclear.com/news/series-d-announcement",
+   "said": "today announced that it has raised more than $300 million in a new round of funding. This latest capital raise, coming just six months since closing its Series C"
+  },
+  {
+   "id": "k16.stage",
+   "claim": "Reverion: the stage of its last round: Series B (as of 2026-09-29)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "the company has closed a Series B of $175 million"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Aston Power: what it does in the niche: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record. (as of 2026-06-16)",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "Aston Power’s platform is designed to deliver utility-grade power in just 2 to 3 years. ... capable of flexibly operating between standalone operations and grid-tied operations. ... real-time optimization of diverse supply sources spanning the grid and on-site resources including solar, batteries, and natural gas"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.\" is still open as of 2026-06-16: Its first campuses are a pipeline in Arizona, Texas and New Mexico; none is said to be in service.",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "A development pipeline representing 2 gigawatts of power, with initial campuses in Arizona, Texas, and New Mexico."
+  },
+  {
+   "id": "k2.solution",
+   "claim": "Aston Power: what it sells or builds: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record. (as of 2026-06-16)",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "Aston Power’s platform is designed to deliver utility-grade power in just 2 to 3 years. ... capable of flexibly operating between standalone operations and grid-tied operations. ... real-time optimization of diverse supply sources spanning the grid and on-site resources including solar, batteries, and natural gas"
+  },
+  {
+   "id": "k2.founded",
+   "claim": "Aston Power: the year it was founded: 2022",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "Founded in 2022 and headquartered in Raleigh, NC"
+  },
+  {
+   "id": "k2.place",
+   "claim": "Aston Power: where its head office is: Raleigh, North Carolina (as of 2026-06-16)",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "Founded in 2022 and headquartered in Raleigh, NC"
+  },
+  {
+   "id": "k2.now",
+   "claim": "Aston Power: where it stands: A pipeline of 2 GW, with first campuses planned in Arizona, Texas and New Mexico; the page names no customer and no campus in service. (as of 2026-06-16)",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "A development pipeline representing 2 gigawatts of power, with initial campuses in Arizona, Texas, and New Mexico."
+  },
+  {
+   "id": "k36.stage",
+   "claim": "ThinkLabs AI: the stage of its last round: Series A (as of 2026-12-24)",
+   "url": "https://thinklabs.ai/about",
+   "said": "Energy Impact Partners led our $28 million Series A"
+  },
+  {
+   "id": "k36.buys",
+   "claim": "ThinkLabs AI: what the last round is for: To help utilities bring their grids up to date as AI data centers come online, as a press summary listed on its own page has it. (as of 2026-12-24)",
+   "url": "https://thinklabs.ai/news?58806ce6_page=2",
+   "said": "Series A round to help utility providers modernize power grid infrastructure as a wave of electricity-hungry AI data centres comes online."
+  },
+  {
+   "id": "k25.buys",
+   "claim": "Aalo Atomics: what the last round is for: To build its first nuclear power plant, the Aalo-X. (as of 2025-08-19)",
+   "url": "https://www.aalo.com/post/aalo-closes-100m-series-b",
+   "said": "We now have the capital to build our first nuclear power plant, the Aalo-X"
+  },
+  {
+   "id": "k25.stage",
+   "claim": "Aalo Atomics: the stage of its last round: Series B (as of 2025-08-19)",
+   "url": "https://www.aalo.com/post/aalo-closes-100m-series-b",
+   "said": "We are excited to announce that Aalo has closed a $100M Series B financing led by Valor Equity Partners"
+  },
+  {
+   "id": "c6.role",
+   "claim": "AGent Energy: what it does in the niche: Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead."
+  },
+  {
+   "id": "c6.status",
+   "claim": "AGent Energy: is Private, today",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "AGent Energy: its named investors include Spero Ventures, MassMutual Ventures, Intrepid Investment Management, CIV, Zero Infinity Partners",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "c6.round",
+   "claim": "AGent Energy: its latest funding round is seed, USD 11 million, 2026-08-13, from Spero Ventures and MassMutual Ventures led",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "k6.problem",
+   "claim": "AGent Energy: the problem it says it solves: Data center demand is outpacing new supply, while backup generators sit idle most of the year. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "data center load growth is outpacing new supply across every major market. ... Because the equipment is already built, already paid for, and idle most of the year"
+  },
+  {
+   "id": "k6.solution",
+   "claim": "AGent Energy: what it sells or builds: Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead."
+  },
+  {
+   "id": "k6.raised",
+   "claim": "AGent Energy: the money it says it has raised: USD 17 million in total. Latest round: USD 11 million, a seed round (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures ... bringing AGent's total funding to $17 million in its first 12 months."
+  },
+  {
+   "id": "k6.place",
+   "claim": "AGent Energy: where its head office is: Houston, Texas, by the dateline of its release",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "HOUSTON, Aug. 13, 2026"
+  },
+  {
+   "id": "k6.buys",
+   "claim": "AGent Energy: what the last round is for: To hire, and to sign up generators at businesses, city buildings, schools and hospitals. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "AGent will use the new capital to aggressively scale its team and accelerate its push to unlock 200+ GW of behind-the-meter generation across commercial and industrial facilities and the MUSH sector (municipalities, universities, schools, and hospitals)"
+  },
+  {
+   "id": "k6.now",
+   "claim": "AGent Energy: where it stands: It says it already runs generators in three wholesale power markets; it does not say how many megawatts. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "AGent is already dispatching in three of the largest wholesale markets in North America"
+  },
+  {
+   "id": "k6.stage",
+   "claim": "AGent Energy: the stage of its last round: seed (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing"
+  },
+  {
+   "id": "k6.founders",
+   "claim": "AGent Energy: its founders: Stephanie Hendricks, Françoise Parker and Todd Krause",
+   "url": "https://www.agentenergy.com/team",
+   "said": "Stephanie Hendricks CEO and Co-Founder ... Françoise Parker President and Co-Founder ... Todd Krause Chief Development Officer and Co-Founder"
+  },
+  {
+   "id": "k6.background",
+   "claim": "AGent Energy: what its founders did before: Stephanie Hendricks was chief operating officer of Voltus; Françoise Parker led sales at Voltus and EnerNOC, firms in the demand response trade.",
+   "url": "https://www.agentenergy.com/team",
+   "said": "her experiences as Chief Operating Officer at Voltus ... Fran held senior leadership roles across the demand response industry, including Vice President of Enterprise Sales at Voltus and Director of Enterprise Sales at EnerNOC."
+  },
+  {
+   "id": "k11.stage",
+   "claim": "Amperesand: the stage of its last round: Series A (as of 2025-11)",
+   "url": "https://www.amperesand.io/news",
+   "said": "Amperesand closed an oversubscribed $80 million Series A co-led by Walden Catalyst and Temasek"
+  },
+  {
+   "id": "k18.stage",
+   "claim": "Antora Energy: the stage of its last round: Series C or later (as of 2026-07-30)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding"
+  },
+  {
+   "id": "k2.problem",
+   "claim": "Aston Power: the problem it says it solves: The grid cannot answer demand in time, and data centers are being asked to bring their own power.",
+   "url": "https://www.astonpower.com/",
+   "said": "Demand is outstripping the grid's ability to respond. As utility timelines stretch into decades, innovation is being throttled by infrastructure. In addition, data centers are being asked to bring their own power."
+  },
+  {
+   "id": "k2.founders",
+   "claim": "Aston Power: its founders: Greg Robinson, Ed McKenzie, Kha Dang and Michael Marshall",
+   "url": "https://www.astonpower.com/about",
+   "said": "Greg Robinson Co-Founder and Chief Executive Officer Ed McKenzie Co-Founder and Chief Technology Officer ... Kha Dang Co-Founder and General Counsel Michael Marshall Co-Founder and Chief Financial Officer"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Aston Power: is Private, today",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Aston Power: its named investors include TDK Ventures, JLL",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Aston Power: its latest funding round is funding; its pages name no stage, USD 20 million, 2026-06-16, from TDK Ventures and JLL",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06-16: Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "k2.raised",
+   "claim": "Aston Power: the money it says it has raised: USD 20 million of new funding, with TDK Ventures and JLL named as investors (as of 2026-06-16)",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million"
+  },
+  {
+   "id": "k2.buys",
+   "claim": "Aston Power: what the last round is for: To scale up its operations as demand for power grows. (as of 2026-06-16)",
+   "url": "https://www.astonpower.com/news",
+   "said": "New funding totaling $20 million to scale operations and support growth driven by increasing power demand and growing grid constraints"
+  },
+  {
+   "id": "k26.buys",
+   "claim": "Blue Energy: what the last round is for: To buy equipment that takes long to make, develop its projects and run the company. (as of 2026-04-21)",
+   "url": "https://www.blueenergy.co/news/blue-energy-raises-380m-to-build-worlds-first-project-financeable-nuclear-plant",
+   "said": "Proceeds will support procurement of long-lead equipment, project development activities, and general corporate purposes."
+  },
+  {
+   "id": "k37.stage",
+   "claim": "Verse: the stage of its last round: Series B (as of 2026-06-18)",
+   "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+   "said": "We’re excited to lead Verse’s $54 million Series B"
+  },
+  {
+   "id": "k19.buys",
+   "claim": "Critical Loop: what the last round is for: To speed up its work with partners; the one it names is an airport, in San Diego, and not a datacenter. (as of 2026-04-13)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "will accelerate the company's work with partners, including San Diego International Airport"
+  },
+  {
+   "id": "k19.stage",
+   "claim": "Critical Loop: the stage of its last round: Series A (as of 2026-04-13)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+   "said": "today announced a $26 million Series A round"
+  },
+  {
+   "id": "k9.now",
+   "claim": "Crusoe: where it stands: For its AI datacenters it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more. (as of 2026-06-03)",
+   "url": "https://www.crusoe.ai/resources/newsroom/bergen-engines-signs-approx-750mw-u-s-power-agreement-with-crusoe-for-ai-data-centers",
+   "said": "The agreement includes approximately a 438MW contract and 310 MW letter of intent (LOI). ... Bergen’s natural gas gensets will provide continuous on-site baseload power generation capability"
+  },
+  {
+   "id": "k9.stage",
+   "claim": "Crusoe: the stage of its last round: Series C or later (as of 2026-09-17)",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "the initial closing of its anticipated $3.9 billion Series F funding round"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-08-12: Form Energy raised a USD 750 million Series G led by T. Rowe Price, for the making of its iron-air batteries.",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others."
+  },
+  {
+   "id": "k10.raised",
+   "claim": "Form Energy: the money it says it has raised: Latest round: USD 750 million Series G, led by T. Rowe Price (as of 2026-08-07)",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price"
+  },
+  {
+   "id": "k10.stage",
+   "claim": "Form Energy: the stage of its last round: Series C or later (as of 2026-08-07)",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "its $750 million Series G preferred stock financing round"
+  },
+  {
+   "id": "k27.stage",
+   "claim": "Deployable Energy: the stage of its last round: corporate (as of 2026-08-06)",
+   "url": "https://www.deployable.energy/blog/post/deployable-energy-welcomes-strategic-investment-and-commercialization-collaboration-with-solaris-ene",
+   "said": "Deployable Energy Welcomes Strategic Investment ... Solaris Energy Infrastructure, Inc. (NYSE: SEI) (“Solaris”) has made an equity investment in the company"
+  },
+  {
+   "id": "k20.stage",
+   "claim": "DG Matrix: the stage of its last round: Series A (as of 2026-02)",
+   "url": "https://www.dgmatrix.com/news-and-media/page/3",
+   "said": "Heron Power closed a $140 million Series B in February 2026 ... DG Matrix closed a $60 million Series A the same month, led by Engine Ventures"
+  },
+  {
+   "id": "k33.stage",
+   "claim": "Emerald AI: the stage of its last round: Series A (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing"
+  },
+  {
+   "id": "k17.stage",
+   "claim": "Teragen Energy: the stage of its last round: pre-seed (as of 2026-08-26)",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "today announced the close of an oversubscribed $6 million pre-seed funding round"
+  },
+  {
+   "id": "k3.buys",
+   "claim": "Branch Energy: what the last round is for: To place more of its battery systems, in the words of the law firm that advised it. (as of 2026-09-22)",
+   "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/09/announcements-technology-goodwin-advises-branch-energy-33-million-series-b",
+   "said": "The funding is set to expand Branch’s Arc battery system"
+  },
+  {
+   "id": "k28.buys",
+   "claim": "Kairos Power: what the last round is for: To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee. (as of 2026-09-21)",
+   "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
+   "said": "to enable the successful delivery of the Hermes 2 Demonstration Plant in Oak Ridge, Tennessee"
+  },
+  {
+   "id": "k28.stage",
+   "claim": "Kairos Power: the stage of its last round: corporate (as of 2026-09-21)",
+   "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
+   "said": "today announced the signing of a binding term sheet for Samsung C&T to make a strategic investment in Kairos Power"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-05-28: Utilidata, since renamed Karman, raised USD 40 million more and closed its Series C at USD 100 million, for a device that lets a datacenter fit more computing into the power it already has.",
+   "url": "https://www.karman.co/press-release/utilidata-raises-40-million-extension",
+   "said": "it has secured an additional $40 million in Series C funding. The round was led by existing investor Renown Capital Partners with participation from Keyframe Capital, completing the Series C at $100 million. ... Karman is designed to be embedded at the rack level of data centers to manage rack power in real time"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Utilidata, since renamed Karman, raised USD 40 million more and closed its Series C at USD 100 million, for a device that lets a datacenter fit more computing into the power it already has.\" is done, and nothing later changed it: The company calls this the second and final close of the Series C.",
+   "url": "https://www.karman.co/press-release/utilidata-raises-40-million-extension",
+   "said": "The extension marks the second and final close of Utilidata’s Series C financing"
+  },
+  {
+   "id": "k29.stage",
+   "claim": "Last Energy: the stage of its last round: Series C or later (as of 2025-12-16)",
+   "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+   "said": "today announced it has closed an oversubscribed Series C of more than $100 million"
+  },
+  {
+   "id": "k13.stage",
+   "claim": "Mainspring Energy: the stage of its last round: Series C or later (as of 2025-04-14)",
+   "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+   "said": "it has secured $258 Million in a Series F financing round"
+  },
+  {
+   "id": "k15.stage",
+   "claim": "Amphiform: the stage of its last round: pre-seed (as of 2026-05-14)",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst"
+  },
+  {
+   "id": "k35.buys",
+   "claim": "Paces: what the last round is for: To widen its permitting software across the United States and better its data. (as of 2024-07-24)",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "The $11 million in new funding will enable Paces to enhance its innovative software platform, expanding Permitting Predictor’s availability across the United States and enhancing its data intelligence."
+  },
+  {
+   "id": "k35.stage",
+   "claim": "Paces: the stage of its last round: Series A (as of 2024-07-24)",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "today announced the successful completion of its Series A funding round, raising $11 million"
+  },
+  {
+   "id": "k8.now",
+   "claim": "Radiant: where it stands: Its Kaleidos reactor went critical in Idaho; a run of 150 hours at full power comes next, and deliveries are planned for 2028. It lists an Army contract worth up to USD 750 million and a pre-order by Equinix, a datacenter owner, for 20 units. (as of 2026-12-16)",
+   "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+   "said": "The same unit that achieved criticality will be taken to full power and run for 150 hours without operator intervention, with customer deliveries planned in 2028 ... a pre-order agreement with Equinix for 20 Kaleidos units, a U.S. Army contract worth up to $750 million under the Janus Program"
+  },
+  {
+   "id": "k23.stage",
+   "claim": "Redwood Materials: the stage of its last round: Series C or later (as of 2026-01-28)",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "Today, we announced the final closing of our Series E financing"
+  },
+  {
+   "id": "c5.role",
+   "claim": "ReflowX: what it does in the niche: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/",
+   "said": "The marketplace for used and surplus gas turbines, steam turbines, power plants, gensets and grid equipment, with verified technical data and expert support from RFQ to installation. ... We coordinate dismantling, logistics and installation so the asset is back in service fast. ... in front of qualified buyers worldwide: utilities, IPPs, EPCs and industrial operators."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-24: On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, one of them a bare engine, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings.",
+   "url": "https://www.reflowx.com/",
+   "said": "Solar Centaur 40 Gas Turbine Package - 3.5 MW - 60 Hz - 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package - 16.4 MW - 50/60 Hz - 2027 Per unit$ 14,310,000 ... 3 x GE LM6000 PA Gas Turbine Core Engines - 42 MW each - 50 Hz - 1993-1995 Per unit$ 10,600,000 ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package - 30 MW - 50/60 Hz - 2027 Per unit$ 20,670,000",
+   "computed": [
+    {
+     "figure": "246",
+     "how": "8,374,000 / (34 * 1000)"
+    },
+    {
+     "figure": "304",
+     "how": "5,618,000 / (18.47 * 1000)"
+    },
+    {
+     "figure": "689",
+     "how": "20,670,000 / (30 * 1000)"
+    },
+    {
+     "figure": "873",
+     "how": "14,310,000 / (16.4 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, one of them a bare engine, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings.\" is still open as of 2026-12-24: A buyer must ask for the terms of delivery; the page shows no price paid.",
+   "url": "https://www.reflowx.com/",
+   "said": "Each listing includes rated output, frequency, year and condition data. Submit an RFQ for inspection reports and delivery terms."
+  },
+  {
+   "id": "k5.problem",
+   "claim": "ReflowX: the problem it says it solves: Power equipment stands idle or mothballed while projects look for machines they can have soon. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/",
+   "said": "ReflowX connects power generation assets with the projects that need them. ... Put idle, mothballed or decommissioned equipment in front of qualified buyers worldwide"
+  },
+  {
+   "id": "k5.solution",
+   "claim": "ReflowX: what it sells or builds: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/",
+   "said": "The marketplace for used and surplus gas turbines, steam turbines, power plants, gensets and grid equipment, with verified technical data and expert support from RFQ to installation. ... We coordinate dismantling, logistics and installation so the asset is back in service fast. ... in front of qualified buyers worldwide: utilities, IPPs, EPCs and industrial operators."
+  },
+  {
+   "id": "k5.now",
+   "claim": "ReflowX: where it stands: It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007 at USD 5,618,000 a unit: asking prices, not sales. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/",
+   "said": "2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 Per unit$ 5,618,000 ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000"
+  },
+  {
+   "id": "k5.founded",
+   "claim": "ReflowX: the year it was founded: 2023",
+   "url": "https://www.reflowx.com/about-us",
+   "said": "Nov 2023 ReflowX Established"
+  },
+  {
+   "id": "k32.buys",
+   "claim": "Cardinal Data Power: what the last round is for: To support its first campus, in West Texas. (as of 2026-07-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "said": "Series A financing to support CDP’s inaugural campus in West Texas"
+  },
+  {
+   "id": "k32.stage",
+   "claim": "Cardinal Data Power: the stage of its last round: Series A (as of 2026-07-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "said": "This investment was part of an approximately $70 Million Series A financing"
+  },
+  {
+   "id": "k24.stage",
+   "claim": "TAR: the stage of its last round: Series A (as of 2026-12-24)",
+   "url": "https://www.tar.com/",
+   "said": "Announcing our $120M Series A led by Spark Capital"
+  },
+  {
+   "id": "k30.buys",
+   "claim": "TerraPower: what the last round is for: For its first Natrium plant, and for its plans to build more in the United States and abroad. (as of 2025-06-18)",
+   "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+   "said": "supports both the first Natrium plant, along with the company’s plans to rapidly deploy additional units in the U.S. and abroad"
+  },
+  {
+   "id": "k1.raised",
+   "claim": "Torus: the money it says it has raised: USD 767 million in total. Latest round: USD 500 million; the company does not say how much of it is equity. (as of 2026-12-24)",
+   "url": "https://www.torus.co/news",
+   "said": "$767M Raised ... Torus Launches Modular AI Infrastructure, Foundry, to Meet Surging AI Inference Demand and Secures $500M in Funding"
+  },
+  {
+   "id": "k1.people",
+   "claim": "Torus: how many people work there: 400 (as of 2026-12-24)",
+   "url": "https://www.torus.co/news",
+   "said": "400 employees Company-wide"
+  },
+  {
+   "id": "k1.founded",
+   "claim": "Torus: the year it was founded: 2021",
+   "url": "https://www.torus.co/news",
+   "said": "Founded in 2021 In Springville, UT; headquartered in Salt Lake City"
+  },
+  {
+   "id": "c1.role",
+   "claim": "Torus: what it does in the niche: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Torus: is Private, today",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Torus: its named investors include Magnetar, ICONIQ, Origin Ventures, Ridgeline Partners, Trinity Capital",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Torus: its latest funding round is growth capital; the release does not say how much is equity and how much is debt, USD 500 million, 2026-11-11, from Magnetar led, with ICONIQ, Origin Ventures, Ridgeline Partners and Trinity Capital",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-11: Torus raised USD 500 million of growth capital led by Magnetar and launched small datacenter units that run on spare capacity of existing grid connections; it does not say how much of the money is equity.",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital. ... Because it runs on existing grid capacity"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Torus raised USD 500 million of growth capital led by Magnetar and launched small datacenter units that run on spare capacity of existing grid connections; it does not say how much of the money is equity.\" is done, and nothing later changed it: The round is announced, with its use: a larger factory, and units placed across the United States.",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States."
+  },
+  {
+   "id": "k1.problem",
+   "claim": "Torus: the problem it says it solves: Getting power is the biggest bottleneck for AI, while capacity between substations and existing buildings goes unused. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Securing the power to meet AI demand is the biggest bottleneck today ... Torus’s technology unlocks unused grid capacity that sits between substations and existing commercial and industrial buildings by using existing interconnections."
+  },
+  {
+   "id": "k1.solution",
+   "claim": "Torus: what it sells or builds: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection."
+  },
+  {
+   "id": "k1.founders",
+   "claim": "Torus: its founders: Nate Walkingshaw; the page names no other",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "said Nate Walkingshaw, CEO and Founder of Torus"
+  },
+  {
+   "id": "k1.place",
+   "claim": "Torus: where its head office is: Salt Lake City, Utah",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Headquartered in Salt Lake City, Torus has earned"
+  },
+  {
+   "id": "k1.buys",
+   "claim": "Torus: what the last round is for: To enlarge its Utah factory and to place its storage and computing units across the United States. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States."
+  },
+  {
+   "id": "k1.now",
+   "claim": "Torus: where it stands: Its datacenter units launched with two first customers, Hydra Host and an AI cloud provider it does not name. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider."
+  },
+  {
+   "id": "k31.stage",
+   "claim": "Valar Atomics: the stage of its last round: Series B (as of 2026-08-04)",
+   "url": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia",
+   "said": "the closing of a $1 billion Series B financing led by Sequoia Capital"
+  }
+ ]
+}

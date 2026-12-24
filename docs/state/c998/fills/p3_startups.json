@@ -257,26 +257,6 @@
    }
   },
   {
-   "date": "2026-08-13",
-   "what": "AGent Energy closed a USD 11 million seed round to gather the backup generators of businesses, AI data centers among them, and sell their output when the grid needs it.",
-   "kind": "private round or project finance",
-   "parties": "AGent Energy; Spero Ventures; MassMutual Ventures",
-   "law": false,
-   "rank": 2,
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "title": "AGent Energy Closes Series Seed to Unlock 200+ GW of Behind-the-Meter Generation Across Commercial, Industrial, and Institutional Sectors",
-   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. ... having successfully delivered capacity during grid emergency events",
-   "publisher": "AGent Energy",
-   "state": {
-    "is": "final",
-    "date": "2026-08-13",
-    "what": "The round is closed; the firm names no datacenter among its customers.",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "today announced it has closed an $11 million Series Seed financing",
-    "publisher": "AGent Energy"
-   }
-  },
-  {
    "date": "2026-06-16",
    "what": "Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.",
    "kind": "private round or project finance",
@@ -339,23 +319,41 @@
   },
   {
    "date": "2026-12-24",
-   "what": "The marketplace ReflowX asked, that day, about USD 246 to 304 a kilowatt for used gas turbines built between 2007 and 2020, and about USD 689 to 873 for units of 2027 (computed from its list): asking prices, not sales.",
+   "what": "On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, one of them a bare engine, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings.",
    "kind": "record or published count",
    "parties": "ReflowX",
    "law": false,
    "rank": 1,
    "url": "https://www.reflowx.com/",
    "title": "ReflowX, home page: featured used gas turbines for sale",
-   "said": "Solar Centaur 40 Gas Turbine Package – 3.5 MW – 60 Hz – 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package – 16.4 MW – 50/60 Hz – 2027 Per unit$ 14,310,000 ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package – 30 MW – 50/60 Hz – 2027 Per unit$ 20,670,000",
+   "said": "Solar Centaur 40 Gas Turbine Package – 3.5 MW – 60 Hz – 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package – 16.4 MW – 50/60 Hz – 2027 Per unit$ 14,310,000 ... 3 x GE LM6000 PA Gas Turbine Core Engines – 42 MW each – 50 Hz – 1993-1995 Per unit$ 10,600,000 ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package – 30 MW – 50/60 Hz – 2027 Per unit$ 20,670,000",
    "publisher": "ReflowX",
    "state": {
     "is": "still open",
     "date": "2026-12-24",
-    "what": "The list changes; it does not show what a machine sells for, nor the cost of moving and installing it.",
+    "what": "A buyer must ask for the terms of delivery; the page shows no price paid.",
     "url": "https://www.reflowx.com/",
     "said": "Each listing includes rated output, frequency, year and condition data. Submit an RFQ for inspection reports and delivery terms.",
     "publisher": "ReflowX"
-   }
+   },
+   "computed": [
+    {
+     "figure": "246",
+     "how": "8,374,000 / (34 * 1000)"
+    },
+    {
+     "figure": "304",
+     "how": "5,618,000 / (18.47 * 1000)"
+    },
+    {
+     "figure": "689",
+     "how": "20,670,000 / (30 * 1000)"
+    },
+    {
+     "figure": "873",
+     "how": "14,310,000 / (16.4 * 1000)"
+    }
+   ]
   }
  ],
  "permission": [

@@ -293,6 +293,12 @@
   {
    "name": "AGent Energy",
    "part": "Site finders and grid connection",
+   "place": {
+    "value": "Houston, Texas, by the dateline of its release",
+    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+    "said": "HOUSTON, Aug. 13, 2026",
+    "publisher": "AGent Energy"
+   },
    "problem": {
     "value": "Data center demand is outpacing new supply, while backup generators sit idle most of the year.",
     "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
@@ -349,8 +355,7 @@
    },
    "not_found": {
     "people": "its home, team and news pages give no count",
-    "founded": "its release says the first round closed within two months of founding and names no year",
-    "place": "its releases are dated from Houston, Texas, and no page read names a head office"
+    "founded": "its release says the first round closed within two months of founding and names no year"
    }
   },
   {
