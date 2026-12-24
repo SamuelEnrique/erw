@@ -45,6 +45,12 @@ def main(a):
                 else:
                     by[n] = c
                     out["companies"].append(c)
+            gone = {(d["date"], d["what"]) for d in load(os.path.join(ROOT, "docs", "state", "c998", "drops.json")) if d["part"] == p}  # an event two parts tell stands once
+            hit = [e for e in f.get("events") or [] if (e["date"], e["what"]) in gone]
+            if len(hit) != len(gone):
+                print(f"{p}: {len(gone) - len(hit)} of drops.json is not in the part")
+                return 1
+            f["events"] = [e for e in f.get("events") or [] if e not in hit]
             for k in ("plants", "events", "permission"):
                 out[k] += f.get(k) or []
         days = {}

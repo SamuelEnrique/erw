@@ -1,0 +1,56 @@
+[
+ {
+  "part": "gas_listed",
+  "date": "2026-01",
+  "what": "Liberty Energy agreed with Vantage Data Centers to develop at least 1 GW of power, with a firm reservation of 400 MW to be delivered during 2027.",
+  "why": "buyers_rules tells it with its day"
+ },
+ {
+  "part": "sites",
+  "date": "2026-03-27",
+  "what": "Crusoe announced a 900 MW campus in Abilene, Texas, for Microsoft, with a 900 MW power plant on site, next to its first Abilene campus.",
+  "why": "buyers_rules tells it with the date of first power"
+ },
+ {
+  "part": "buyers_rules",
+  "date": "2026-04-27",
+  "what": "Oracle and BorderPlex Digital Assets said Project Jupiter in New Mexico will run on up to 2.45 GW of Bloom Energy fuel cells in place of its planned gas turbines and diesel generators.",
+  "why": "fuelcells tells it to a later day"
+ },
+ {
+  "part": "sites",
+  "date": "2026-06",
+  "what": "Verse raised USD 54 million in a Series B led by Bessemer Venture Partners, for software that dispatches batteries at data centers so that they connect sooner.",
+  "why": "batteries tells it with its day"
+ },
+ {
+  "part": "batteries",
+  "date": "2026-06-01",
+  "what": "Emerald AI announced the first commercial use of NVIDIA's flexible-load software at multi-megawatt scale, with the city utility of Santa Clara, California.",
+  "why": "sites tells it"
+ },
+ {
+  "part": "buyers_rules",
+  "date": "2026-07",
+  "what": "Williams sold 49 percent of Pantheon, which owns five power projects, to an investor for USD 5.34 billion of committed capital.",
+  "why": "gas_listed tells it with the buyer and the terms"
+ },
+ {
+  "part": "batteries",
+  "date": "2026-08-25",
+  "what": "Emerald AI raised USD 150 million at a valuation of USD 1.05 billion.",
+  "why": "sites tells it with the leads"
+ },
+ {
+  "part": "batteries",
+  "date": "2026-10-21",
+  "what": "At Nscale's site in Iceland, Emerald AI cut the power use of the server racks under test by about 25 percent and held the cut for 30 minutes.",
+  "why": "sites tells it"
+ },
+ {
+  "part": "gas_young",
+  "date": "2026-11-06",
+  "what": "Google acquired Crusoe's data center site in southeast Wyoming, for which Crusoe had arranged approvals and a power plan of fuel cells, grid power and natural gas turbines.",
+  "why": "fuelcells tells it"
+ }
+]
