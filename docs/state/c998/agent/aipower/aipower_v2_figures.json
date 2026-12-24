@@ -1,0 +1,1954 @@
+{
+ "tables": [
+  {
+   "name": "cleared",
+   "t": "T1",
+   "table": "ercot_large_load_status",
+   "entity": "ercot:large_load",
+   "variable": "approved_to_energize_mw",
+   "by": "day",
+   "how": "value"
+  },
+  {
+   "name": "peaks",
+   "t": "T1",
+   "table": "ercot_large_load_status",
+   "entity": "ercot:large_load",
+   "variable": "observed_nonsimultaneous_peak_mw",
+   "by": "day",
+   "how": "value"
+  },
+  {
+   "name": "to_agree",
+   "t": "T2",
+   "table": "interconnection_phases_annual",
+   "entity": "queue:us:all",
+   "variable": "request_to_agreement_median_months",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "to_run",
+   "t": "T2",
+   "table": "interconnection_phases_annual",
+   "entity": "queue:us:all",
+   "variable": "agreement_to_operation_median_months",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "fc_run",
+   "t": "T3",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "where": {
+    "prime_mover": "FC"
+   },
+   "column": "capacity_mw"
+  },
+  {
+   "name": "fc_plan",
+   "t": "T4",
+   "table": "eia860m_planned_generators",
+   "by": "name",
+   "how": "sum",
+   "where": {
+    "prime_mover": "FC"
+   },
+   "column": "capacity_mw"
+  },
+  {
+   "name": "fermi_gas",
+   "t": "T4",
+   "table": "eia860m_planned_generators",
+   "by": "eia_status",
+   "how": "sum",
+   "where": {
+    "name": "Project Matador Gas Plant (PMG)"
+   },
+   "column": "capacity_mw"
+  },
+  {
+   "name": "ind_us",
+   "t": "T6",
+   "table": "eia_retail_electricity_prices",
+   "entity": "eia:retail_price:US:IND",
+   "variable": "retail_price",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "ind_tx",
+   "t": "T6",
+   "table": "eia_retail_electricity_prices",
+   "entity": "eia:retail_price:TX:IND",
+   "variable": "retail_price",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "ind_nj",
+   "t": "T6",
+   "table": "eia_retail_electricity_prices",
+   "entity": "eia:retail_price:NJ:IND",
+   "variable": "retail_price",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "gas_tx",
+   "t": "T7",
+   "table": "eia_gas_prices_state_monthly",
+   "entity": "eia_gas_price:PEU:STX",
+   "variable": "price_electric_power",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "heat_tx",
+   "t": "T8",
+   "table": "eia_gas_heat_content_monthly",
+   "entity": "eia_gas_heat_content:NGA_EPG0_VGTH_STX_BTUCF",
+   "variable": "heat_content",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "fc_year",
+   "t": "T3",
+   "table": "eia860m_operating_generators",
+   "by": "operating_year",
+   "how": "sum",
+   "where": {
+    "prime_mover": "FC"
+   },
+   "column": "capacity_mw"
+  }
+ ],
+ "sums": [
+  {
+   "name": "byog",
+   "figure": "6.8",
+   "what": "load of the projects that bring their own generation, as a share of the load that waits for the study, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     7278,
+     "S11"
+    ],
+    "b": [
+     107296,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "sept_mw",
+   "figure": "127,903",
+   "what": "megawatts of load in the three classes on 3 September 2026",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     11960,
+     "S11"
+    ],
+    "b": [
+     8515,
+     "S11"
+    ],
+    "c": [
+     107428,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "oncor_m",
+   "figure": "22.6",
+   "what": "Oncor's median wait, days turned into months",
+   "how": "a / b",
+   "in": {
+    "a": [
+     687,
+     "days, the median Oncor states (large_load_public, Docket 58306)"
+    ],
+    "b": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "br_first",
+   "figure": "10",
+   "what": "months from the signing of Bryant Ranch (2 December 2026) to the first day of the fourth quarter of 2027",
+   "how": "(a - b) / c",
+   "in": {
+    "a": [
+     303,
+     "days from 2 December 2026 to 1 October 2027"
+    ],
+    "b": [
+     0,
+     "none taken off"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "br_full",
+   "figure": "19",
+   "what": "months from the signing of Bryant Ranch to the last day of the second quarter of 2028",
+   "how": "a / c",
+   "in": {
+    "a": [
+     576,
+     "days from 2 December 2026 to 30 June 2028"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "fc_ratio",
+   "figure": "1.9",
+   "what": "the Cheyenne plant against all fuel cells running at US power plants, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "fc_plan",
+     "Tallgrass - Cheyenne, WY"
+    ],
+    "b": [
+     "fc_run",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "c_cat",
+   "figure": "0.60",
+   "what": "Caterpillar generation reserved by Atlas Energy, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     840,
+     "S231"
+    ],
+    "b": [
+     1400,
+     "S231"
+    ]
+   }
+  },
+  {
+   "name": "c_erock",
+   "figure": "0.79",
+   "what": "ERock generators sold to a regional utility, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     290,
+     "S190"
+    ],
+    "b": [
+     366,
+     "S190"
+    ]
+   }
+  },
+  {
+   "name": "c_atlas",
+   "figure": "0.83",
+   "what": "Caterpillar generators and engineering bought by Atlas Energy, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     273.0,
+     "S116"
+    ],
+    "b": [
+     328,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "c_sol2",
+   "figure": "1.73",
+   "what": "two turbines of over 66 MW bought by Solaris, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     114.0,
+     "S112"
+    ],
+    "b": [
+     66,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "c_dps",
+   "figure": "1.76",
+   "what": "the running fleet of Distributed Power Solutions, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     675,
+     "S245"
+    ],
+    "b": [
+     384,
+     "S245"
+    ]
+   }
+  },
+  {
+   "name": "c_mcc",
+   "figure": "1.51",
+   "what": "the McCloud plant, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     551.8,
+     "S187"
+    ],
+    "b": [
+     366,
+     "S187"
+    ]
+   }
+  },
+  {
+   "name": "c_samp",
+   "figure": "2.00",
+   "what": "Solaris' sample project, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     600,
+     "S38"
+    ],
+    "b": [
+     300,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "c_both",
+   "figure": "1.87",
+   "what": "both Atlas Energy orders together, taken as one plant, USD million a megawatt",
+   "how": "(a + b) / m",
+   "in": {
+    "a": [
+     273.0,
+     "S116"
+    ],
+    "b": [
+     340.5,
+     "S116"
+    ],
+    "m": [
+     328,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "both",
+   "figure": "613.5",
+   "what": "both Atlas Energy orders, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     273.0,
+     "S116"
+    ],
+    "b": [
+     340.5,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "c_neo",
+   "figure": "3.37",
+   "what": "Neo, pipelines included, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2300,
+     "S208"
+    ],
+    "b": [
+     682,
+     "S208"
+    ]
+   }
+  },
+  {
+   "name": "c_soc",
+   "figure": "3.60",
+   "what": "Socrates, pipelines included, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     2,
+     "S273"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ],
+    "b": [
+     556,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "c_bry",
+   "figure": "4.73",
+   "what": "the first phase at Bryant Ranch, storage included, on the gas megawatts, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2300,
+     "S35"
+    ],
+    "b": [
+     486,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "c_che",
+   "figure": "5.70",
+   "what": "the Cheyenne fuel cell plant, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     4,
+     "S98"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ],
+    "b": [
+     702,
+     "S98"
+    ]
+   }
+  },
+  {
+   "name": "r_low",
+   "figure": "1.65",
+   "what": "average rent of the 210 MW lease, USD million a megawatt a year",
+   "how": "a / b / c",
+   "in": {
+    "a": [
+     5200,
+     "S191"
+    ],
+    "b": [
+     210,
+     "S191"
+    ],
+    "c": [
+     15,
+     "S191"
+    ]
+   }
+  },
+  {
+   "name": "r_mid",
+   "figure": "2.00",
+   "what": "average rent of the 150 MW lease, USD million a megawatt a year",
+   "how": "a / b / c",
+   "in": {
+    "a": [
+     5400,
+     "S40"
+    ],
+    "b": [
+     150,
+     "S40"
+    ],
+    "c": [
+     18,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "r_high",
+   "figure": "2.37",
+   "what": "average rent of the 401 MW lease, USD million a megawatt a year",
+   "how": "a / b / c",
+   "in": {
+    "a": [
+     19000,
+     "S179"
+    ],
+    "b": [
+     401,
+     "S179"
+    ],
+    "c": [
+     20,
+     "S179"
+    ]
+   }
+  },
+  {
+   "name": "e_kod",
+   "figure": "0.44",
+   "what": "Kodiak power revenue of the quarter, times four, USD million a megawatt a year",
+   "how": "4 * a / b",
+   "in": {
+    "a": [
+     41.955,
+     "S55"
+    ],
+    "b": [
+     382,
+     "S55"
+    ]
+   }
+  },
+  {
+   "name": "e_sol",
+   "figure": "0.44",
+   "what": "Solaris' own estimate of yearly adjusted EBITDA, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     820,
+     "S112"
+    ],
+    "b": [
+     1850,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "e_cw",
+   "figure": "8.6",
+   "what": "CoreWeave revenue of the quarter, times four, USD million a megawatt active at its end",
+   "how": "4 * a / b",
+   "in": {
+    "a": [
+     3661,
+     "S54"
+    ],
+    "b": [
+     1700,
+     "S54"
+    ]
+   }
+  },
+  {
+   "name": "hi0",
+   "figure": "9.7",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at USD 1.4 million a megawatt, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo0",
+   "figure": "13.9",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at USD 1.4 million a megawatt, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi1",
+   "figure": "10.5",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at the McCloud price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_mcc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo1",
+   "figure": "15.0",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at the McCloud price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_mcc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi2",
+   "figure": "13.9",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: Solaris' sample price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo2",
+   "figure": "19.9",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: Solaris' sample price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi3",
+   "figure": "23.4",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Neo price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_neo"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo3",
+   "figure": "33.6",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Neo price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_neo"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi4",
+   "figure": "25.0",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo4",
+   "figure": "35.8",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi5",
+   "figure": "32.8",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Bryant Ranch price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo5",
+   "figure": "47.1",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Bryant Ranch price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi6",
+   "figure": "39.5",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Cheyenne price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo6",
+   "figure": "56.7",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Cheyenne price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "fl_lo",
+   "figure": "10",
+   "what": "the landlord, the low end of the range in the title, months, to the nearest month",
+   "how": "a + z",
+   "in": {
+    "a": [
+     "hi0"
+    ],
+    "z": [
+     0,
+     "nothing added"
+    ]
+   }
+  },
+  {
+   "name": "fl_hi",
+   "figure": "20",
+   "what": "the high end of the range in the title, months, to the nearest month",
+   "how": "a + z",
+   "in": {
+    "a": [
+     "lo2"
+    ],
+    "z": [
+     0,
+     "nothing added"
+    ]
+   }
+  },
+  {
+   "name": "be_low",
+   "figure": "22",
+   "what": "months until the grid at which a gas plant breaks even on rent: shortest build, cheapest plant, highest rent",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "hi0"
+    ]
+   }
+  },
+  {
+   "name": "be_high",
+   "figure": "38",
+   "what": "months until the grid at which a gas plant breaks even on rent: longest build, dearest bare plant, lowest rent",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "lo2"
+    ]
+   }
+  },
+  {
+   "name": "it_lo",
+   "figure": "1.9",
+   "what": "plant behind one megawatt of critical IT, USD million: cheapest bare gas plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "it_hi",
+   "figure": "2.7",
+   "what": "plant behind one megawatt of critical IT, USD million: dearest bare gas plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "sh_lo",
+   "figure": "19",
+   "what": "cheapest bare plant as a share of TeraWulf's dearer building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_lo"
+    ],
+    "b": [
+     10,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
+    ]
+   }
+  },
+  {
+   "name": "sh_hi",
+   "figure": "34",
+   "what": "dearest bare plant as a share of TeraWulf's cheaper building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_hi"
+    ],
+    "b": [
+     8,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
+    ]
+   }
+  },
+  {
+   "name": "neb",
+   "figure": "119",
+   "what": "what Nebius pays Bloom at most, if every guaranteed megawatt ran every hour, USD a megawatt-hour",
+   "how": "a * u / (b * y * h)",
+   "in": {
+    "a": [
+     2.6,
+     "S202"
+    ],
+    "u": [
+     1000000000,
+     "dollars in a billion"
+    ],
+    "b": [
+     250,
+     "S202"
+    ],
+    "y": [
+     10,
+     "S202"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "fu1",
+   "figure": "15",
+   "what": "gas for one megawatt-hour at 5,811 Btu a kilowatt-hour, at the price Texas power plants paid in 2026-07, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     5811,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "fu2",
+   "figure": "19",
+   "what": "gas for one megawatt-hour at 7,127 Btu a kilowatt-hour, at the price Texas power plants paid in 2026-07, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     7127,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "fu3",
+   "figure": "36",
+   "what": "gas for one megawatt-hour at 5,811 Btu a kilowatt-hour, at the price Texas power plants paid in 2026-01, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     5811,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "fu4",
+   "figure": "44",
+   "what": "gas for one megawatt-hour at 7,127 Btu a kilowatt-hour, at the price Texas power plants paid in 2026-01, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     7127,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "lab0",
+   "figure": "2.7",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: gas plant at USD 1.4 million a megawatt",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab1",
+   "figure": "2.9",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: gas plant at the McCloud price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_mcc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab2",
+   "figure": "3.8",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: Solaris' sample price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab3",
+   "figure": "6.4",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: the Neo price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_neo"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab4",
+   "figure": "6.9",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: the Socrates price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab5",
+   "figure": "9.0",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: the Bryant Ranch price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lab6",
+   "figure": "10.9",
+   "what": "months of CoreWeave's sales on one megawatt that pay for the plant behind it: the Cheyenne price",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lbe_low",
+   "figure": "15",
+   "what": "months until the grid at which a bare gas plant pays for itself in computing sales: shortest build, cheapest plant",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "lab0"
+    ]
+   }
+  },
+  {
+   "name": "lbe_high",
+   "figure": "22",
+   "what": "the same: longest build, dearest bare plant",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "lab2"
+    ]
+   }
+  },
+  {
+   "name": "ow_lo",
+   "figure": "3.2",
+   "what": "years of Solaris' own estimate of operating profit that pay for a plant at USD 1.4 million a megawatt",
+   "how": "a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "e_sol"
+    ]
+   }
+  },
+  {
+   "name": "ow_hi",
+   "figure": "4.5",
+   "what": "the same at Solaris' sample price",
+   "how": "a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_sol"
+    ]
+   }
+  },
+  {
+   "name": "core",
+   "figure": "0.065",
+   "what": "new engine cores every five years, the middle of Solaris' range, USD million a megawatt a year",
+   "how": "(a + b) / 2 / y / k",
+   "in": {
+    "a": [
+     300,
+     "S38"
+    ],
+    "b": [
+     350,
+     "S38"
+    ],
+    "y": [
+     5,
+     "years between new cores, S38"
+    ],
+    "k": [
+     1000,
+     "thousands in a million"
+    ]
+   }
+  },
+  {
+   "name": "ow_lo2",
+   "figure": "3.7",
+   "what": "years, cheapest bare plant, with new engine cores taken off each year",
+   "how": "a / (r - u)",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "e_sol"
+    ],
+    "u": [
+     "core"
+    ]
+   }
+  },
+  {
+   "name": "ow_hi2",
+   "figure": "5.3",
+   "what": "years, dearest bare plant, with new engine cores taken off each year",
+   "how": "a / (r - u)",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_sol"
+    ],
+    "u": [
+     "core"
+    ]
+   }
+  },
+  {
+   "name": "first20",
+   "figure": "0.744",
+   "what": "first-year rent as a part of the average of a 20-year lease that climbs 3 percent a year",
+   "how": "n * g / ((1 + g) ** n - 1)",
+   "in": {
+    "n": [
+     20,
+     "years, the lease of S179"
+    ],
+    "g": [
+     0.03,
+     "the upper end of the steps in S134, 2 to 3 percent"
+    ]
+   }
+  },
+  {
+   "name": "first15",
+   "figure": "0.806",
+   "what": "the same for a lease of 15 years",
+   "how": "n * g / ((1 + g) ** n - 1)",
+   "in": {
+    "n": [
+     15,
+     "years, the lease of S191"
+    ],
+    "g": [
+     0.03,
+     "the upper end of the steps in S134, 2 to 3 percent"
+    ]
+   }
+  },
+  {
+   "name": "st_lo",
+   "figure": "13",
+   "what": "months of first rent for the cheapest bare plant at the highest rent, if that lease climbed 3 percent a year (first year alone, rises within the payback left out)",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "hi0"
+    ],
+    "b": [
+     "first20"
+    ]
+   }
+  },
+  {
+   "name": "st_hi",
+   "figure": "24",
+   "what": "months of rent for the dearest bare plant at the lowest rent, if that lease climbed 3 percent a year, its second year counted at the higher rent",
+   "how": "m + (x / f - m) / (1 + g)",
+   "in": {
+    "x": [
+     "lo2"
+    ],
+    "f": [
+     "first15"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "g": [
+     0.03,
+     "the upper end of the steps in S134, 2 to 3 percent"
+    ]
+   }
+  },
+  {
+   "name": "at_lo",
+   "figure": "0.42",
+   "what": "yearly free cash Atlas Energy expects from Socorro, low end, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     50,
+     "S408"
+    ],
+    "b": [
+     120,
+     "S408"
+    ]
+   }
+  },
+  {
+   "name": "at_hi",
+   "figure": "0.46",
+   "what": "the same, high end",
+   "how": "a / b",
+   "in": {
+    "a": [
+     55,
+     "S408"
+    ],
+    "b": [
+     120,
+     "S408"
+    ]
+   }
+  },
+  {
+   "name": "at5_lo",
+   "figure": "2.1",
+   "what": "the same over the five years of the contract, low end, USD million a megawatt",
+   "how": "y * a / b",
+   "in": {
+    "a": [
+     50,
+     "S408"
+    ],
+    "b": [
+     120,
+     "S408"
+    ],
+    "y": [
+     5,
+     "S408"
+    ]
+   }
+  },
+  {
+   "name": "at5_hi",
+   "figure": "2.3",
+   "what": "the same, high end",
+   "how": "y * a / b",
+   "in": {
+    "a": [
+     55,
+     "S408"
+    ],
+    "b": [
+     120,
+     "S408"
+    ],
+    "y": [
+     5,
+     "S408"
+    ]
+   }
+  },
+  {
+   "name": "c_aep",
+   "figure": "3.77",
+   "what": "fuel cells alone for Cheyenne, if the order is for the whole plant, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2650,
+     "S259"
+    ],
+    "b": [
+     702,
+     "S98"
+    ]
+   }
+  },
+  {
+   "name": "c_wil",
+   "figure": "3.40",
+   "what": "all plants Williams has signed, USD million a megawatt, at most, as the megawatts are told as over 5,000",
+   "how": "k * a / (k * b)",
+   "in": {
+    "a": [
+     17,
+     "S34"
+    ],
+    "k": [
+     1000,
+     "millions in a billion, and megawatts in a gigawatt"
+    ],
+    "b": [
+     5,
+     "S34"
+    ]
+   }
+  },
+  {
+   "name": "three",
+   "figure": "1,692",
+   "what": "megawatts of Apollo, Aquila and Neo",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     490,
+     "S65"
+    ],
+    "b": [
+     520,
+     "S65"
+    ],
+    "c": [
+     682,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "na_lo",
+   "figure": "14",
+   "what": "months from the state approval of PowerConneX New Albany (24 July 2025) to its first engines (September 2026, middle of the month)",
+   "how": "a / c",
+   "in": {
+    "a": [
+     418,
+     "days from 24 July 2025 to 15 September 2026"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "na_hi",
+   "figure": "19",
+   "what": "months from the same day to its last engines (February 2027, middle of the month)",
+   "how": "a / c",
+   "in": {
+    "a": [
+     571,
+     "days from 24 July 2025 to 15 February 2027"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "at_mo",
+   "figure": "12",
+   "what": "months from the contract for Socorro (April 2026) to the end of the first quarter of 2027, counted from the middle of April",
+   "how": "a / c",
+   "in": {
+    "a": [
+     350,
+     "days from 15 April 2026 to 31 March 2027"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "permit_gap",
+   "figure": "10",
+   "what": "months between the median days of the two routes",
+   "how": "(a - b) / c",
+   "in": {
+    "a": [
+     328,
+     "S454"
+    ],
+    "b": [
+     19.5,
+     "S454"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "rt_neb",
+   "figure": "1.31",
+   "what": "megawatts installed for each guaranteed at Nebius",
+   "how": "a / b",
+   "in": {
+    "a": [
+     328,
+     "S202"
+    ],
+    "b": [
+     250,
+     "S202"
+    ]
+   }
+  },
+  {
+   "name": "rt_jup",
+   "figure": "1.54",
+   "what": "megawatts built for each allowed to run at Jupiter",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2462,
+     "S100"
+    ],
+    "b": [
+     1600,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "abil_it",
+   "figure": "672",
+   "what": "megawatts of critical IT at Abilene",
+   "how": "n * b",
+   "in": {
+    "n": [
+     2,
+     "buildings, as the same sentence of S220 says"
+    ],
+    "b": [
+     336,
+     "S220"
+    ]
+   }
+  },
+  {
+   "name": "card",
+   "figure": "250",
+   "what": "value of Cardinal Data Power that a purchase of about 8 percent for USD 20 million implies, USD million",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     20,
+     "S155"
+    ],
+    "b": [
+     8,
+     "S155"
+    ]
+   }
+  },
+  {
+   "name": "rounds",
+   "figure": "3,800",
+   "what": "seventeen rounds in young companies, USD million, to the nearest hundred",
+   "how": "1000 * valar + form + antora + blue + reverion + emerald + heron + peak + tar + parallax + cardinal + gridcare + dgm + verse + cloop + teragen + amphi",
+   "in": {
+    "valar": [
+     1,
+     "S147"
+    ],
+    "form": [
+     750,
+     "S137"
+    ],
+    "antora": [
+     550,
+     "S151"
+    ],
+    "blue": [
+     380,
+     "S214"
+    ],
+    "reverion": [
+     175,
+     "S110"
+    ],
+    "emerald": [
+     150,
+     "S130"
+    ],
+    "heron": [
+     140,
+     "S121"
+    ],
+    "peak": [
+     132,
+     "S39"
+    ],
+    "tar": [
+     120,
+     "S126"
+    ],
+    "parallax": [
+     117,
+     "S396"
+    ],
+    "cardinal": [
+     70,
+     "S155"
+    ],
+    "gridcare": [
+     64,
+     "S201"
+    ],
+    "dgm": [
+     60,
+     "S246"
+    ],
+    "verse": [
+     54,
+     "S306"
+    ],
+    "cloop": [
+     26,
+     "S316"
+    ],
+    "teragen": [
+     6,
+     "S128"
+    ],
+    "amphi": [
+     5.5,
+     "S405"
+    ]
+   }
+  },
+  {
+   "name": "top5",
+   "figure": "75",
+   "what": "the rounds of Valar, Form, Antora, Blue Energy and Reverion as a share of the seventeen, percent",
+   "how": "100 * (1000 * a + b + c + d + e) / t",
+   "in": {
+    "a": [
+     1,
+     "S147"
+    ],
+    "b": [
+     750,
+     "S137"
+    ],
+    "c": [
+     550,
+     "S151"
+    ],
+    "d": [
+     380,
+     "S214"
+    ],
+    "e": [
+     175,
+     "S110"
+    ],
+    "t": [
+     "rounds"
+    ]
+   }
+  },
+  {
+   "name": "nvsb",
+   "figure": "3,000",
+   "what": "what NVIDIA has prepaid and agreed to put into SB Energy, USD million",
+   "how": "k * (a + b)",
+   "in": {
+    "a": [
+     1.5,
+     "S134"
+    ],
+    "b": [
+     1.5,
+     "S133"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "nsc",
+   "figure": "1.46",
+   "what": "megawatts of plant for each of critical IT at Monarch",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2,
+     "S410"
+    ],
+    "b": [
+     1.37,
+     "S410"
+    ]
+   }
+  },
+  {
+   "name": "colusa",
+   "figure": "626",
+   "what": "what Solaris paid and still owed for 30 turbines, USD million",
+   "how": "a + b + c + d",
+   "in": {
+    "a": [
+     66.9,
+     "S59"
+    ],
+    "b": [
+     64.3,
+     "S59"
+    ],
+    "c": [
+     364.9,
+     "S59"
+    ],
+    "d": [
+     130.2,
+     "S59"
+    ]
+   }
+  },
+  {
+   "name": "sol_run",
+   "figure": "26",
+   "what": "Solaris' megawatts earning in the third quarter as a share of those under long contracts, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     820,
+     "S296"
+    ],
+    "b": [
+     3200,
+     "S296"
+    ]
+   }
+  },
+  {
+   "name": "fermi_all",
+   "figure": "11,679",
+   "what": "Fermi America's planned gas units on the EIA list, megawatts",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     "fermi_gas",
+     "P"
+    ],
+    "b": [
+     "fermi_gas",
+     "T"
+    ],
+    "c": [
+     "fermi_gas",
+     "U"
+    ]
+   }
+  }
+ ],
+ "counts": [
+  {
+   "figure": "1,041",
+   "of": "megawatts of the largest plant with a standard permit in charts/aipower_2026_texas_permits.csv, counted from S454"
+  },
+  {
+   "figure": "38",
+   "of": "megawatts of the smallest of the same 32"
+  },
+  {
+   "figure": "687",
+   "of": "days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)"
+  },
+  {
+   "figure": "825",
+   "of": "days: Oncor's average, the same document and page, large_load_public"
+  },
+  {
+   "figure": "220",
+   "of": "days: ERCOT's measured delay, large_load_public (Project 55999, item 121, page 8)"
+  },
+  {
+   "figure": "79",
+   "of": "finished transmission connections behind Oncor's median and average, large_load_statements, the same document"
+  }
+ ],
+ "answers": []
+}

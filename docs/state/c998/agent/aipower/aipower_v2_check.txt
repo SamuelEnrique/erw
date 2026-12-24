@@ -1,0 +1,66 @@
+clean
+LOOK AT
+- a constant: sum 'oncor_m': 687, days, the median Oncor states (large_load_public, Docket 58306)
+- a constant: sum 'oncor_m': 30.4375, days in an average month
+- a constant: sum 'br_first': 303, days from 2 December 2026 to 1 October 2027
+- a constant: sum 'br_first': 0, none taken off
+- a constant: sum 'br_first': 30.4375, days in an average month
+- a constant: sum 'br_full': 576, days from 2 December 2026 to 30 June 2028
+- a constant: sum 'br_full': 30.4375, days in an average month
+- a constant: sum 'c_soc': 1000, millions in a billion
+- a constant: sum 'c_che': 1000, millions in a billion
+- a constant: sum 'hi0': 12, months in a year
+- a constant: sum 'lo0': 12, months in a year
+- a constant: sum 'hi1': 12, months in a year
+- a constant: sum 'lo1': 12, months in a year
+- a constant: sum 'hi2': 12, months in a year
+- a constant: sum 'lo2': 12, months in a year
+- a constant: sum 'hi3': 12, months in a year
+- a constant: sum 'lo3': 12, months in a year
+- a constant: sum 'hi4': 12, months in a year
+- a constant: sum 'lo4': 12, months in a year
+- a constant: sum 'hi5': 12, months in a year
+- a constant: sum 'lo5': 12, months in a year
+- a constant: sum 'hi6': 12, months in a year
+- a constant: sum 'lo6': 12, months in a year
+- a constant: sum 'fl_lo': 0, nothing added
+- a constant: sum 'fl_hi': 0, nothing added
+- a constant: sum 'sh_lo': 10, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
+- a constant: sum 'sh_hi': 8, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
+- a constant: sum 'neb': 1e+09, dollars in a billion
+- a constant: sum 'neb': 8760, hours in a year
+- a constant: sum 'fu1': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu2': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu3': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu4': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'lab0': 12, months in a year
+- a constant: sum 'lab1': 12, months in a year
+- a constant: sum 'lab2': 12, months in a year
+- a constant: sum 'lab3': 12, months in a year
+- a constant: sum 'lab4': 12, months in a year
+- a constant: sum 'lab5': 12, months in a year
+- a constant: sum 'lab6': 12, months in a year
+- a constant: sum 'core': 5, years between new cores, S38
+- a constant: sum 'core': 1000, thousands in a million
+- a constant: sum 'first20': 20, years, the lease of S179
+- a constant: sum 'first20': 0.03, the upper end of the steps in S134, 2 to 3 percent
+- a constant: sum 'first15': 15, years, the lease of S191
+- a constant: sum 'first15': 0.03, the upper end of the steps in S134, 2 to 3 percent
+- a constant: sum 'st_hi': 12, months in a year
+- a constant: sum 'st_hi': 0.03, the upper end of the steps in S134, 2 to 3 percent
+- a constant: sum 'c_wil': 1000, millions in a billion, and megawatts in a gigawatt
+- a constant: sum 'na_lo': 418, days from 24 July 2025 to 15 September 2026
+- a constant: sum 'na_lo': 30.4375, days in an average month
+- a constant: sum 'na_hi': 571, days from 24 July 2025 to 15 February 2027
+- a constant: sum 'na_hi': 30.4375, days in an average month
+- a constant: sum 'at_mo': 350, days from 15 April 2026 to 31 March 2027
+- a constant: sum 'at_mo': 30.4375, days in an average month
+- a constant: sum 'permit_gap': 30.4375, days in an average month
+- a constant: sum 'abil_it': 2, buildings, as the same sentence of S220 says
+- a constant: sum 'nvsb': 1000, millions in a billion
+- a count: 1,041, megawatts of the largest plant with a standard permit in charts/aipower_2026_texas_permits.csv, counted from S454
+- a count: 38, megawatts of the smallest of the same 32
+- a count: 687, days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)
+- a count: 825, days: Oncor's average, the same document and page, large_load_public
+- a count: 220, days: ERCOT's measured delay, large_load_public (Project 55999, item 121, page 8)
+- a count: 79, finished transmission connections behind Oncor's median and average, large_load_statements, the same document

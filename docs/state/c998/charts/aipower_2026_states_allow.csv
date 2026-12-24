@@ -1,0 +1,19 @@
+# What the text of each state's law or rule says of a datacenter's own plant, a third party's plant and a plant without the grid; a reading, not legal advice
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S226: https://pscdocs.utah.gov/electric/26docs/26266001/348127DPUIntlCmnts11-24-2026.pdf
+# S280: https://codes.ohio.gov/ohio-revised-code/section-4928.73
+# S286: https://le.utah.gov/~2025/bills/sbillenr/SB0132.pdf
+# S385: https://wyoleg.gov/statutes/compress/title37.pdf
+# S386: https://wyoleg.gov/InterimCommittee/2026/09-2026082727LSO-0023v0.5.pdf
+# S389: https://billstatus.ls.state.ms.us/documents/2026/html/SB/2001-2099/SB2059IN.htm
+# S390: https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25
+# S412: https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf
+# S428: https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0093.pdf
+state,its_own_plant,a_third_partys_plant_beside_it,with_no_tie_to_the_grid,source
+Texas,not told in this rule,a firm may rent or run generators on the site until the customer can get enough grid power; the power is not resold,the exemption asks for it,S412
+Ohio,yes,"yes, on own or adjoining land",yes: the siting board has approved plants with none,"S280, S390"
+Utah,not told in this law,"yes, from a private seller, for loads of 100 MW or more","yes, in a closed system; the contract goes to the commission","S286, S226"
+New Mexico,"yes, for those tied to the microgrid","from a microgrid of 20 MW or more, if the customer also signs with the utility",it must be able to run apart,S428
+Wyoming,"yes, for itself and its tenants",not exempt; a draft for 2027 would free a seller to one customer of 25 MW or more,not told,"S385, S386"
+Mississippi,"yes, for itself, its employees and tenants, if not resold by the meter",no exemption in this section,not told,S389

@@ -1,0 +1,15 @@
+# One bare gas plant at USD 1.4 to 2.00 million a megawatt, counted by three parties; all worked out in the report
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
+# S48: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm
+# S54: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
+# S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
+# S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
+# S179: https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm
+# S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
+who_asks,what_is_counted,low,high,unit,note,set_against,left_out,source
+The landlord,"average rent for a megawatt of computing, 1.65 to 2.37 a year",10,20,months,,the months by which the plant beats the grid,"the building, which must be paid from the same rent","S73, S38, S48, S191, S179"
+"The lab, or whoever sells the computing","CoreWeave's revenue for a megawatt, 8.6 a year",2.7,3.8,months,,the same months,"chips, staff and every other cost; a lab's own sales may differ","S73, S38, S48, S54"
+The plant's owner,"Solaris' operating profit for a megawatt, 0.44 a year",3.2,4.5,years,,"the years of the contract, 5 to 20","interest, tax, and what the machine is worth afterwards","S73, S38, S112"
+The plant's owner,"Solaris' operating profit for a megawatt, 0.44 a year",3.7,5.3,years,with new engine cores every five years,"the years of the contract, 5 to 20","interest, tax, and what the machine is worth afterwards","S73, S38, S112"

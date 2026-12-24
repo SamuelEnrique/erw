@@ -1,5 +1,5 @@
 # Megawatts of on-site power by state, a firm a block; never to be added across states or firms (MW)
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v1.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S29: https://erock.com/newsroom/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus/
 # S34: https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/
@@ -12,9 +12,7 @@
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
 # S98: https://www.aep.com/news/stories/view/12314/
-# S125: https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm
 # S138: https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm
-# S182: https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S203: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm
 # S211: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000058/exhibit994-catframeagree.htm
@@ -26,9 +24,9 @@
 # T4: ERW table `eia860m_planned_generators`: EIA-860M, inventory of planned generators as of November 2026; retrieved 23 December 2026. https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
 firm,state,as_told,mw,sources_of_the_firm
 Bloom Energy,announced or optioned,"Oracle's Jupiter campus in New Mexico, up to 2,450",2450,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,announced or optioned,"Oracle, up to 2,800",2800,"S212, S219, S60, S98, S202, S37, S203"
+Bloom Energy,announced or optioned,"Oracle, up to 2,800 in all",2800,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,announced or optioned,"NTT DATA, 900 worldwide",900,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,announced or optioned,these may overlap,,"S212, S219, S60, S98, S202, S37, S203"
+Bloom Energy,contracted or ordered,"Oracle, 1,200, deployment begun",1200,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,contracted or ordered,"Cheyenne, 702",702,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,contracted or ordered,"Nebius, 328",328,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,being built,"Hilliard, 72.9",72.9,"S212, S219, S60, S98, S202, S37, S203"
@@ -41,9 +39,6 @@ Fermi America,announced or optioned,"about 17,000 ""if customers sign""",17000,"
 Fermi America,announced or optioned,"a letter of intent for 600 of powered land, with USD 200 million prepaid",600,"S309, S47, S52, T4"
 Fermi America,contracted or ordered,its lease with TensorWave ended,,"S309, S47, S52, T4"
 Fermi America,being built,"300, by EIA's list",300,"S309, S47, S52, T4"
-FuelCell Energy,announced or optioned,up to 380,380,"S125, S182"
-FuelCell Energy,contracted or ordered,30,30,"S125, S182"
-FuelCell Energy,running,8.75 delivered,8.75,"S125, S182"
 ProPetro,announced or optioned,"2,600 of machines, options included",2600,"S211, S73"
 ProPetro,contracted or ordered,510,510,"S211, S73"
 ProPetro,running,one datacenter site,,"S211, S73"
