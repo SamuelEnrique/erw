@@ -64,7 +64,7 @@ write("batchzero", "Load to go through ERCOT's first joint study, Batch Zero, by
 
 # 2.2 the waits, in months, low and high, with the clock of each
 DAYS = 30.4375
-MONTHS = {"91, then 64 days": (64 / DAYS, 91 / DAYS), "under four months": (None, 4), "under 14 months": (None, 14), "about 14 to 19 months": (14, 19),
+MONTHS = {"91, then 64 days": (64 / DAYS, 91 / DAYS), "55 days": (55 / DAYS, 55 / DAYS), "under four months": (None, 4), "under 14 months": (None, 14), "about 14 to 19 months": (14, 19),
           "12 to 18 months": (12, 18), "about 12 months": (12, 12), "about 10 to 19 months": (10, 19), "about two years": (24, 24), "about three years": (36, 36),
           "687 days median (22.6 months), 825 average": (687 / DAYS, 825 / DAYS), "about 220 days late, on average": (220 / DAYS, 220 / DAYS),
           "1 to 5 years": (12, 60), "24 to 48 months": (24, 48)}
@@ -96,13 +96,13 @@ _, t = table("What one megawatt brings in a year")
 rows = [["earned in a year", who, "", n, "USD million a megawatt", basis, src] for who, basis, v, src in t for n in re.findall(r"\d[\d.]*", clean(v))]      # a range gives two rows
 _, t = table("The same sum for dearer plants")
 for plant, high, low, lab in t:
-    for against, cell, other in (("rent, highest, 2.37", high, "S179"), ("rent, lowest, 1.65", low, "S191"), ("computing sales, CoreWeave's, 8.6", lab, "S54")):
+    for against, cell, other in (("rent, highest, 2.37", high, "S179"), ("rent, lowest, 1.65", low, "S191"), ("revenue of a seller of computing, CoreWeave's, 8.6", lab, "S54")):
         vals = re.findall(r"[\d.]+", clean(cell))
         ids = next(v for k, v in (("Bare gas plant, Solaris", "S38"), ("Bare gas plant,", "S73, S187"), ("Gas plant with pipelines", "S208, S273, S65"),
                                   ("Bryant Ranch", "S35"), ("Fuel cell plant", "S98")) if plant.startswith(k))
         for part, v in zip(("low price", "high price") if len(vals) == 2 else ("one price",), vals):
             rows.append(["months that pay for the plant", plant + "; " + part, against, v, "months", "1.37 MW of plant for each megawatt of computing", ids + ", S48, " + other])
-write("earns", "What one megawatt brings in a year, and the months of a datacenter's rent, or of computing sales, that pay for the plant behind a megawatt of computing; all worked out in the report",
+write("earns", "What one megawatt brings in a year, and the months of a datacenter's rent, or of a seller of computing's revenue, that pay for the plant behind a megawatt of computing; all worked out in the report",
       ["measure", "who_or_plant", "set_against", "value", "unit", "basis", "source"], rows)
 
 # 5 the capital

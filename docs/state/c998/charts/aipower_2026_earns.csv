@@ -1,4 +1,4 @@
-# What one megawatt brings in a year, and the months of a datacenter's rent, or of computing sales, that pay for the plant behind a megawatt of computing; all worked out in the report
+# What one megawatt brings in a year, and the months of a datacenter's rent, or of a seller of computing's revenue, that pay for the plant behind a megawatt of computing; all worked out in the report
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
@@ -30,20 +30,20 @@ months that pay for the plant,"Bare gas plant, 1.4 to 1.51; low price","rent, hi
 months that pay for the plant,"Bare gas plant, 1.4 to 1.51; high price","rent, highest, 2.37",10.5,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S179"
 months that pay for the plant,"Bare gas plant, 1.4 to 1.51; low price","rent, lowest, 1.65",13.9,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S191"
 months that pay for the plant,"Bare gas plant, 1.4 to 1.51; high price","rent, lowest, 1.65",15.0,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S191"
-months that pay for the plant,"Bare gas plant, 1.4 to 1.51; low price","computing sales, CoreWeave's, 8.6",2.7,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S54"
-months that pay for the plant,"Bare gas plant, 1.4 to 1.51; high price","computing sales, CoreWeave's, 8.6",2.9,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S54"
+months that pay for the plant,"Bare gas plant, 1.4 to 1.51; low price","revenue of a seller of computing, CoreWeave's, 8.6",2.7,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S54"
+months that pay for the plant,"Bare gas plant, 1.4 to 1.51; high price","revenue of a seller of computing, CoreWeave's, 8.6",2.9,months,1.37 MW of plant for each megawatt of computing,"S73, S187, S48, S54"
 months that pay for the plant,"Bare gas plant, Solaris' sample, 2.00; one price","rent, highest, 2.37",13.9,months,1.37 MW of plant for each megawatt of computing,"S38, S48, S179"
 months that pay for the plant,"Bare gas plant, Solaris' sample, 2.00; one price","rent, lowest, 1.65",19.9,months,1.37 MW of plant for each megawatt of computing,"S38, S48, S191"
-months that pay for the plant,"Bare gas plant, Solaris' sample, 2.00; one price","computing sales, CoreWeave's, 8.6",3.8,months,1.37 MW of plant for each megawatt of computing,"S38, S48, S54"
+months that pay for the plant,"Bare gas plant, Solaris' sample, 2.00; one price","revenue of a seller of computing, CoreWeave's, 8.6",3.8,months,1.37 MW of plant for each megawatt of computing,"S38, S48, S54"
 months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; low price","rent, highest, 2.37",23.4,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S179"
 months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; high price","rent, highest, 2.37",25.0,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S179"
 months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; low price","rent, lowest, 1.65",33.6,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S191"
 months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; high price","rent, lowest, 1.65",35.8,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S191"
-months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; low price","computing sales, CoreWeave's, 8.6",6.4,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S54"
-months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; high price","computing sales, CoreWeave's, 8.6",6.9,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S54"
+months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; low price","revenue of a seller of computing, CoreWeave's, 8.6",6.4,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S54"
+months that pay for the plant,"Gas plant with pipelines, 3.37 to 3.60; high price","revenue of a seller of computing, CoreWeave's, 8.6",6.9,months,1.37 MW of plant for each megawatt of computing,"S208, S273, S65, S48, S54"
 months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; one price","rent, highest, 2.37",32.8,months,1.37 MW of plant for each megawatt of computing,"S35, S48, S179"
 months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; one price","rent, lowest, 1.65",47.1,months,1.37 MW of plant for each megawatt of computing,"S35, S48, S191"
-months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; one price","computing sales, CoreWeave's, 8.6",9.0,months,1.37 MW of plant for each megawatt of computing,"S35, S48, S54"
+months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; one price","revenue of a seller of computing, CoreWeave's, 8.6",9.0,months,1.37 MW of plant for each megawatt of computing,"S35, S48, S54"
 months that pay for the plant,"Fuel cell plant, 5.70; one price","rent, highest, 2.37",39.5,months,1.37 MW of plant for each megawatt of computing,"S98, S48, S179"
 months that pay for the plant,"Fuel cell plant, 5.70; one price","rent, lowest, 1.65",56.7,months,1.37 MW of plant for each megawatt of computing,"S98, S48, S191"
-months that pay for the plant,"Fuel cell plant, 5.70; one price","computing sales, CoreWeave's, 8.6",10.9,months,1.37 MW of plant for each megawatt of computing,"S98, S48, S54"
+months that pay for the plant,"Fuel cell plant, 5.70; one price","revenue of a seller of computing, CoreWeave's, 8.6",10.9,months,1.37 MW of plant for each megawatt of computing,"S98, S48, S54"

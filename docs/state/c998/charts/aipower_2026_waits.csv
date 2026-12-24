@@ -9,14 +9,16 @@
 # S98: https://www.aep.com/news/stories/view/12314/
 # S188: https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm
 # S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
+# S219: https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/
 # S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
 # S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
 # S408: https://www.sec.gov/Archives/edgar/data/1984060/000119312526135688/aesi-ex99_1.htm
 # S426: https://content.govdelivery.com/accounts/OHPUC/bulletins/3eaeca6
 # S427: https://www.edgeconnex.com/pcx-new-albany-energy-center
-# T5: ERW table `large_load_public`: waits stated for large loads in public documents, one row a statement; retrieved 14 October 2026. https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md. The documents used: Oncor, Texas Docket 58306, item 210, page 64, https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF; ERCOT, Texas Project 55999, item 121, page 8, https://interchange.puc.texas.gov/Documents/55999_121_1495046.PDF; Omaha Public Power District, Nebraska 2026 Load and Capability Report, page 93, https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf; Dominion Energy Virginia, PUR-2026-00011, exhibit 5, page 18, https://www.scc.virginia.gov/docketsearch/DOCS/8c2x01!.PDF; California Energy Commission, Data Center Methodology Memo, page 8, https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf; National Grid, New York Case 26-E-0045, page 25, https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BC0F2229E-0000-CB4A-ACB1-7638211C6B93%7D; Google, PUR-2025-00058, brief, page 5, https://www.scc.virginia.gov/docketsearch/DOCS/88yl01!.PDF
+# T5: ERW table `large_load_public`: waits stated for large loads in public documents, one row a statement; retrieved 14 October 2026. https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md. The documents used: Oncor, Texas Docket 58306, item 210, page 64, https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF; ERCOT, Texas Project 55999, item 121, page 8, https://interchange.puc.texas.gov/Documents/55999_121_1495046.PDF; Dominion Energy Virginia, PUR-2026-00011, exhibit 5, page 18, https://www.scc.virginia.gov/docketsearch/DOCS/8c2x01!.PDF
 side,who,size,as_told,months_low,months_high,clock,measured_or_meant,source
 on site,"SpaceX, COLOSSUS II","210, then 220 MW of computing","91, then 64 days",2.1,3.0,to computing online; start day not told,measured,S188
+on site,"Bloom Energy, one system for Oracle",-,55 days,1.8,1.8,delivery; the start is not told,measured,S219
 on site,"Redwood, for Crusoe",12 MW,under four months,,4,building,measured,S13
 on site,"Williams, Socrates South",200 MW,under 14 months,,14,state approval to service,measured,"S285, S65"
 on site,"PowerConneX, New Albany, Ohio",120 MW,about 14 to 19 months,14,19,state approval to first and last engines,its page's expectation,"S426, S427"
@@ -27,5 +29,4 @@ on site,"Williams, Argo, in Texas","2,500 MW",about two years,24,24,December 202
 on site,"AEP, Cheyenne",702 MW,about three years,36,36,January 2026 order to full operation,target,"S259, S98"
 from the grid,"Oncor, Texas",79 connections of every kind,"687 days median (22.6 months), 825 average",22.6,27.1,first submission to power,"measured, 2022 to 2024",T5
 from the grid,"ERCOT, Texas",new large loads,"about 220 days late, on average",7.2,7.2,against the load's own planned date; no cause told,"measured, 2022 to 2024",T5
-from the grid,Omaha Public Power District,"loads under contract, or under 20 MW",1 to 5 years,12,60,from August 2026 to power,expected,T5
 from the grid,Dominion Energy Virginia,last stage only,24 to 48 months,24,48,final design to power,expected,T5

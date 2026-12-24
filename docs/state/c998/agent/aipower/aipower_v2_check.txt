@@ -58,6 +58,11 @@ LOOK AT
 - a constant: sum 'permit_gap': 30.4375, days in an average month
 - a constant: sum 'abil_it': 2, buildings, as the same sentence of S220 says
 - a constant: sum 'nvsb': 1000, millions in a billion
+- a constant: sum 'site_lo': 12, months in a year
+- a constant: sum 'site_hi': 12, months in a year
+- a constant: sum 'che_m': 1000, millions in a billion
+- a count: 190, days the youngest of the seven major source applications pending on 7 October 2026 had waited, charts/aipower_2026_texas_permits.csv
+- a count: 362, days the oldest of the same seven had waited
 - a count: 1,041, megawatts of the largest plant with a standard permit in charts/aipower_2026_texas_permits.csv, counted from S454
 - a count: 38, megawatts of the smallest of the same 32
 - a count: 687, days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)

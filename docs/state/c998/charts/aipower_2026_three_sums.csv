@@ -10,6 +10,6 @@
 # S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
 who_asks,what_is_counted,low,high,unit,note,set_against,left_out,source
 The landlord,"average rent for a megawatt of computing, 1.65 to 2.37 a year",10,20,months,,the months by which the plant beats the grid,"the building, which must be paid from the same rent","S73, S38, S48, S191, S179"
-"The lab, or whoever sells the computing","CoreWeave's revenue for a megawatt, 8.6 a year",2.7,3.8,months,,the same months,"chips, staff and every other cost; a lab's own sales may differ","S73, S38, S48, S54"
+The seller of computing,"CoreWeave's revenue for a megawatt, about 8.6 a year",2.7,3.8,months,,the same months,"chips, staff and every other cost","S73, S38, S48, S54"
 The plant's owner,"Solaris' operating profit for a megawatt, 0.44 a year",3.2,4.5,years,,"the years of the contract, 5 to 20","interest, tax, and what the machine is worth afterwards","S73, S38, S112"
 The plant's owner,"Solaris' operating profit for a megawatt, 0.44 a year",3.7,5.3,years,with new engine cores every five years,"the years of the contract, 5 to 20","interest, tax, and what the machine is worth afterwards","S73, S38, S112"

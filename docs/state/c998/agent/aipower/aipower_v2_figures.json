@@ -1,24 +1,6 @@
 {
  "tables": [
   {
-   "name": "cleared",
-   "t": "T1",
-   "table": "ercot_large_load_status",
-   "entity": "ercot:large_load",
-   "variable": "approved_to_energize_mw",
-   "by": "day",
-   "how": "value"
-  },
-  {
-   "name": "peaks",
-   "t": "T1",
-   "table": "ercot_large_load_status",
-   "entity": "ercot:large_load",
-   "variable": "observed_nonsimultaneous_peak_mw",
-   "by": "day",
-   "how": "value"
-  },
-  {
    "name": "to_agree",
    "t": "T2",
    "table": "interconnection_phases_annual",
@@ -345,42 +327,6 @@
     "b": [
      300,
      "S38"
-    ]
-   }
-  },
-  {
-   "name": "c_both",
-   "figure": "1.87",
-   "what": "both Atlas Energy orders together, taken as one plant, USD million a megawatt",
-   "how": "(a + b) / m",
-   "in": {
-    "a": [
-     273.0,
-     "S116"
-    ],
-    "b": [
-     340.5,
-     "S116"
-    ],
-    "m": [
-     328,
-     "S116"
-    ]
-   }
-  },
-  {
-   "name": "both",
-   "figure": "613.5",
-   "what": "both Atlas Energy orders, USD million",
-   "how": "a + b",
-   "in": {
-    "a": [
-     273.0,
-     "S116"
-    ],
-    "b": [
-     340.5,
-     "S116"
     ]
    }
   },
@@ -1848,6 +1794,89 @@
    }
   },
   {
+   "name": "cl_lo",
+   "figure": "25",
+   "what": "months until the grid at which a bare gas plant pays for itself in rent, if the rent climbs 3 percent a year: shortest build, cheapest plant, highest rent",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "st_lo"
+    ]
+   }
+  },
+  {
+   "name": "cl_hi",
+   "figure": "42",
+   "what": "the same: longest build, dearest bare plant, lowest rent",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "st_hi"
+    ]
+   }
+  },
+  {
+   "name": "site_lo",
+   "figure": "2.0",
+   "what": "months of CoreWeave's revenue for the cheapest bare plant, if its megawatts are the whole site's",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "site_hi",
+   "figure": "2.8",
+   "what": "the same for the dearest bare plant",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "che_m",
+   "figure": "4,000",
+   "what": "what AEP plans to invest in Cheyenne, USD million",
+   "how": "k * a",
+   "in": {
+    "a": [
+     4,
+     "S98"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ]
+   }
+  },
+  {
    "name": "nsc",
    "figure": "1.46",
    "what": "megawatts of plant for each of critical IT at Monarch",
@@ -1860,30 +1889,6 @@
     "b": [
      1.37,
      "S410"
-    ]
-   }
-  },
-  {
-   "name": "colusa",
-   "figure": "626",
-   "what": "what Solaris paid and still owed for 30 turbines, USD million",
-   "how": "a + b + c + d",
-   "in": {
-    "a": [
-     66.9,
-     "S59"
-    ],
-    "b": [
-     64.3,
-     "S59"
-    ],
-    "c": [
-     364.9,
-     "S59"
-    ],
-    "d": [
-     130.2,
-     "S59"
     ]
    }
   },
@@ -1925,6 +1930,14 @@
   }
  ],
  "counts": [
+  {
+   "figure": "190",
+   "of": "days the youngest of the seven major source applications pending on 7 October 2026 had waited, charts/aipower_2026_texas_permits.csv"
+  },
+  {
+   "figure": "362",
+   "of": "days the oldest of the same seven had waited"
+  },
   {
    "figure": "1,041",
    "of": "megawatts of the largest plant with a standard permit in charts/aipower_2026_texas_permits.csv, counted from S454"
