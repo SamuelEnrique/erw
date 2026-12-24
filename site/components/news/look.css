@@ -126,3 +126,42 @@
   .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: 40px; border-top: 1px solid var(--ink); padding-top: 14px; }
   .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > * { grid-column: 2; max-width: 74ch; } .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > :is(.grid, figure, table, form, [data-game]) { max-width: none; } .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > :first-child { grid-column: 1; grid-row: 1 / span 30; align-self: start; border: 0; padding-top: 0; margin-top: 0; }
 }
+/* ==== session 44048: a third pass, from three readers of all fifteen pages (docs/reviews/design-2026-12-24/readers/t1_*.md) ==== */
+/* ---- one form of tab: sans, under the title on a hairline, the open one ruled in ink. The three "cost of power" links are in the line of sections already */
+.np.look .brand-a nav[aria-label="Cost of power"], .np.look .brand-a header > div:has(> nav.mb-4.gap-2):has(+ h1) { display: none; }
+.np.look .brand-a :is([data-map-tab], div):has(> nav[data-tabs] + header) { display: flex; flex-direction: column; } .np.look .brand-a :has(> nav[data-tabs] + header) > * { order: 2; } .np.look .brand-a :has(> nav[data-tabs] + header) > nav[data-tabs] { order: 1; } .np.look .brand-a :has(> nav[data-tabs] + header) > header { order: 0; }
+.np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], h1 + div > nav[aria-label="Views"], [data-look="view-tabs"] > ul) { display: flex; flex-wrap: wrap; gap: 0 26px; margin: 0; }
+.np.look .brand-a header > :is(nav, div:has(> nav), .research-tabs) { flex: 1 0 100%; border-bottom: 1px solid var(--hair); margin: 0; padding: 0; } .np.look .brand-a header:has(> :is(nav, .research-tabs, div > nav)) { border-bottom: 0; padding-bottom: 0; row-gap: 4px; }
+.np.look .brand-a header > :is(nav, div, .research-tabs) nav { border-bottom: 0; }
+.np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], h1 + div > nav[aria-label="Views"]) > :is(a, span) { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--grey) !important; font-size: 15px; font-weight: 400; line-height: 1.3; margin-bottom: -1px; padding: 9px 0; text-decoration: none; }
+.np.look .brand-a [data-look="view-tabs"] :is(a, span, button):is([class*="border-b-2"]) { font-size: 15px; border-bottom-width: 3px; }
+.np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], h1 + div > nav[aria-label="Views"]) > :is([aria-current="page"], .border-accent, .bg-accent) { border-bottom-color: var(--ink); color: var(--ink) !important; font-weight: 600; } .np.look .brand-a [data-look="view-tabs"] [class~="border-accent"] { border-bottom-color: var(--ink); }
+.np.look .brand-a h1 + div:has(> nav[aria-label="Views"]) { border-bottom: 1px solid var(--hair); margin-bottom: 22px; }
+.np.look .brand-a [data-map-tab] > nav[data-tabs], .np.look .brand-a :has(> nav[data-tabs] + header) > nav[data-tabs] { margin-bottom: 24px; }
+/* ---- the figures first, the paragraph that says them under them; and the map before the eighteen totals */
+.np.look .brand-a .min-w-0:has(> [data-summary]) { display: flex; flex-direction: column; } .np.look .brand-a .min-w-0:has(> [data-summary]) > * { width: 100%; }
+.np.look .brand-a .min-w-0:has(> [data-summary]) > .grid.mb-10:has(> .border-t-2.border-accent) { order: -1; margin-bottom: 22px; }
+.np.look .brand-a .min-w-0:has(> [data-map-totals]) { display: flex; flex-direction: column; } .np.look .brand-a .min-w-0:has(> [data-map-totals]) > * { order: 2; width: 100%; } .np.look .brand-a .min-w-0:has(> [data-map-totals]) > [data-map-summary] { order: 0; } .np.look .brand-a .min-w-0:has(> [data-map-totals]) > #map { order: 1; }
+/* ---- the price board: no empty chart before a row is chosen, and the lists take the width */
+.np.look [data-board] :has(> [data-bench-placeholder]) { display: none; } .np.look [data-board] .grid:has(> * > [data-bench-placeholder]) { display: block; }
+/* "stale" is a note and not an answer */
+.np.look [data-board] [class*="border-accent"]:not(button, a, input, select) { border-color: var(--hair); color: var(--grey); }
+/* ---- rules: a fold and a note are as wide as their column, one mark opens every fold, and the panel's rule and the answer's stand on one line */
+.np.look .brand-a details { max-width: none; } .np.look .brand-a details > p, .np.look .brand-a details > div > p { max-width: 74ch; }
+.np.look .brand-a details:not([data-look]) > summary { color: var(--ink); list-style: none; padding-left: 20px; position: relative; } .np.look .brand-a details:not([data-look]) > summary::-webkit-details-marker { display: none; }
+.np.look .brand-a details:not([data-look]) > summary::before { color: var(--grey); content: "+"; font: 400 15px/1.4 var(--font-mono); left: 0; position: absolute; } .np.look .brand-a details[open]:not([data-look]) > summary::before { content: "\2212"; }
+.np.look .brand-a .min-w-0 > [data-question]:first-child { margin-top: -8px; }
+/* ---- a figure that stands alone is set in the serif; the mono is for tables and fields */
+.np.look .brand-a :is(dd, p, div, span).font-mono:is([class*="text-[20px]"], .text-xl, .text-2xl, .text-lg) { font-family: var(--font-serif); font-weight: 600; font-variant-numeric: tabular-nums; }
+/* ---- a table held at its first column keeps its row lines, and a sideways scroll has room for its bar and carries no words with it */
+.np.look .brand-a table { border-collapse: separate; border-spacing: 0; } /* each cell draws the line over itself, so the cell of the next row, which is held in place and painted later, cannot cover it */
+.np.look .brand-a tbody tr.border-b > :is(td, th) { border-top: 1px solid var(--hair); } .np.look .brand-a tbody tr.border-b:last-child > :is(td, th) { border-bottom: 1px solid var(--hair); } .np.look .brand-a thead + tbody > tr:first-child > :is(td, th) { border-top: 1px solid var(--ink); }
+.np.look .brand-a .overflow-x-auto { overflow-y: hidden; padding-bottom: 12px; }
+@media (max-width: 899px) { .np.look .brand-a figure:is([data-scroll-focus], [data-look="year-bars"]) { padding-bottom: 14px; overflow-y: hidden; } .np.look .brand-a figure:is([data-scroll-focus], [data-look="year-bars"]) > :is(figcaption, p) { left: 0; max-width: calc(100vw - 36px); position: sticky; }
+  .np.look [data-board] h1 + p { margin-top: 8px; } }
+.np.look .brand-a h1 + div > nav[aria-label="Views"] > a.bg-accent:is([data-view]) { background: none; }
+/* on a phone the list of companies shows the name, what it operates and the footprint it is ranked by; the other six columns are on a desk and on the company's own page */
+@media (max-width: 899px) { .np[data-design="look-companies"] .brand-a table tr > :is(td, th):is(:nth-child(2), :nth-child(3), :nth-child(4), :nth-child(6), :nth-child(7), :nth-child(8)) { display: none; } .np[data-design="look-companies"] .brand-a table { min-width: 0 !important; } .np[data-design="look-companies"] .brand-a table tr > :is(td, th) { padding-left: 0; padding-right: 8px; white-space: normal; } }
+.np.look .brand-a [data-grid-head] { margin-bottom: 0; } .np.look .brand-a [data-grid-head] + * { border: 0; padding-left: 0; padding-right: 0; }
+.np.look .brand-a .min-w-0 :is(.max-w-3xl, .max-w-xl):has(> details:only-child) { max-width: none; }
+.np.look .brand-a [data-grid-head] > div:has(> nav) { border-bottom: 1px solid var(--hair); } .np.look .brand-a [data-grid-head]:has(> div > nav) { border-bottom: 0; }

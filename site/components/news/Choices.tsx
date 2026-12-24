@@ -4,15 +4,34 @@
 // in the page and never copied, so its fields, links and form work as they do on a desk. Without this script it stands where it was.
 import { useEffect, useRef, useState } from "react";
 
-const PANEL = '.brand-a [class*="lg:grid-cols-["]:not([data-ev-one-screen]) > :first-child:not(:only-child)';
+const PANEL = '.brand-a [class*="lg:grid-cols-["]:not([data-ev-one-screen]) > :first-child:not(:only-child), .brand-a .research-find';
+/** Two faults a stylesheet cannot mend. A drawing wider than a phone opens on its newest years, not its oldest; and a date under a chart
+ *  that would print over the one before it is left out (it is still on hover and in the chart's table). Both are done again when a tool redraws. */
+function tidy(page: HTMLElement) {
+  const seen = new WeakSet<Element>(); let due = 0;
+  const run = () => {
+    due = 0;
+    page.querySelectorAll<HTMLElement>("figure, .overflow-x-auto").forEach((q) => { if (!seen.has(q) && q.scrollWidth > q.clientWidth + 8 && !q.querySelector("table svg") && [...q.querySelectorAll("svg")].some((g) => g.getBoundingClientRect().width > q.clientWidth)) { seen.add(q); q.scrollLeft = q.scrollWidth; } });
+    page.querySelectorAll<SVGSVGElement>("svg[data-plot-left], svg[data-chart]").forEach((svg) => {
+      const lines = new Map<string, SVGTextElement[]>();
+      svg.querySelectorAll<SVGTextElement>("text").forEach((t) => { const y = t.getAttribute("y"); if (!y || t.getAttribute("transform") || !/^\d/.test(t.textContent ?? "")) return; lines.set(y, [...(lines.get(y) ?? []), t]); });
+      lines.forEach((row) => { if (row.length < 3) return; const at = row.map((t) => t.getBoundingClientRect()); if (!at[0].width) return; let k = 1;
+        while (k < row.length && at.some((r, i) => i % k === 0 && i + k < row.length && at[i + k].left < r.right + 10)) k += 1;
+        row.forEach((t, i) => { const v = i % k ? "hidden" : ""; if (t.style.visibility !== v) t.style.visibility = v; }); });
+    });
+  };
+  const soon = () => { if (!due) due = requestAnimationFrame(run); }, eye = new MutationObserver(soon); eye.observe(page, { childList: true, subtree: true }); addEventListener("resize", soon); soon(); void document.fonts?.ready.then(soon);
+  return () => { eye.disconnect(); removeEventListener("resize", soon); cancelAnimationFrame(due); };
+}
 export function Choices() {
   const [panel, setPanel] = useState<HTMLElement | null>(null), [open, setOpen] = useState(false), bar = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    const found = [...document.querySelectorAll<HTMLElement>(PANEL)].find((q) => q.querySelector("input, select, a, button") && /^(choose|your |inputs|filter|assumptions)/i.test(q.textContent?.trim() ?? ""));
+    const found = [...document.querySelectorAll<HTMLElement>(PANEL)].find((q) => !q.matches("[data-ask-panel]") && q.querySelector("input, select, a, button") && /^(choose|your |inputs|filter|assumptions|find)/i.test(q.textContent?.trim() ?? ""));
     const here = document.querySelector<HTMLElement>('.paper-mast nav a[aria-current="page"]'), line = here?.parentElement;
     if (here && line) line.scrollLeft = here.offsetLeft - line.offsetLeft - 40;
     if (found) { found.id ||= "choices"; setPanel(found); }
   }, []);
+  useEffect(() => { const page = document.querySelector<HTMLElement>(".np.look .brand-a"); return page ? tidy(page) : undefined; }, []);
   useEffect(() => {
     if (!panel) return;
     panel.dataset.choices = open ? "open" : "shut";
