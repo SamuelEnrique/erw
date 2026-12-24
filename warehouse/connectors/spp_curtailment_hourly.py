@@ -10,6 +10,7 @@ spp_curtailment_daily (license_verdicts.csv, SPP: may be public; a commercial us
                                                                              # (written to warehouse/output/analysis_internal)
     python warehouse/connectors/spp_curtailment_hourly.py --from-dir DIR     # read the files an earlier run saved; no request
     python warehouse/connectors/spp_curtailment_hourly.py --out-dir DIR      # a trial: the table, its log and the raw files under DIR
+    python warehouse/connectors/spp_curtailment_hourly.py --retotal          # the totals again from the parts held; no request (session 41102)
     --first YYYY-MM-DD, --last YYYY-MM-DD  the Central days asked (default FIRST to yesterday)
 
 Why (Samuel's part A of 11 December 2026: curtailment by place and hour for CAISO and SPP, from their public reports
@@ -159,13 +160,48 @@ def saved(d):
     return out
 
 
+def retotal(run_id, log):
+    """Session 41102: curtailed_<fuel>_mwh again from the parts held, no request; only the rows whose value changes are written."""
+    path = os.path.join(ip.OUT_DIR, f"{NAME}.csv")
+    if not os.path.exists(path):
+        raise ip.SourceGap(f"{NAME} is not on this machine: nothing to add again")
+    held = ip.read_series(path, ip.SERIES_COLS)
+    held["_x"] = pd.to_numeric(held["value"])
+    wide = held.pivot(index=["entity", "ts_utc"], columns="variable", values="_x")
+    out = []
+    for f in ("wind", "solar"):
+        parts = wide[[f"curtailed_{f}_redispatch_mwh", f"curtailed_{f}_manual_mwh"]]
+        if parts.isna().any(axis=None):
+            raise RuntimeError(f"a part of curtailed_{f}_mwh is not held for every hour; nothing written")
+        x = parts.sum(axis=1).round(4).rename("_new").reset_index()
+        t = held[held["variable"] == f"curtailed_{f}_mwh"].merge(x, on=["entity", "ts_utc"])
+        t = t[(t["_new"] - t["_x"]).abs() > 0.00015]       # the parts are held to four decimals
+        out.append(t.assign(value=t["_new"])[ip.SERIES_COLS])
+    rows = pd.concat(out, ignore_index=True)
+    log(f"totals again from the parts held: {len(rows)} of {2 * len(wide)} change")
+    if len(rows):
+        with open(path, encoding="utf-8") as fh:
+            head = []
+            for line in fh:
+                if not line.startswith("#"):
+                    break
+                if not line.startswith(("# Retrieved:", "# Run log:", "# File holds")):
+                    head.append(line[1:].strip().replace("(their sum)", "(redispatch plus manual)").replace("(SPP's 'curtailed for energy')", "(SPP's 'curtailed for energy', a part of redispatch)"))
+        ip.write_csv(rows, NAME, head + [f"Retrieved: no request in run {run_id} (UTC); warehouse/connectors/{CONNECTOR}.py --retotal added the parts held again (session 41102)",
+                                         f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log"], log)
+    return len(rows)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="SPP wind and solar curtailment by BAA and hour (internal)")
     ap.add_argument("--from-dir", help="read the day files saved by an earlier run (its raw folder with manifest.csv)")
     ap.add_argument("--out-dir", help="a trial run: the table, its log and the raw files under this directory")
     ap.add_argument("--first", default=FIRST)
     ap.add_argument("--last", default="")
+    ap.add_argument("--retotal", action="store_true", help="the totals again from the parts held; no request")
     a = ap.parse_args(argv)
+    if a.retotal and (a.from_dir or a.last or a.first != FIRST):
+        ap.error("--retotal takes --out-dir alone")
     # internal: the table, its log, its raw files and its registry row go under warehouse/output/analysis_internal, as
     # ercot_sced_curtailment_hourly's do (chain 820), outside coverage, the live set and every release, until it is matched
     ip.set_out_dir(a.out_dir or INTERNAL_DIR)
@@ -174,6 +210,16 @@ def main(argv=None):
     run_id = now.strftime("%Y%m%dT%H%M%SZ")
     log = ip.Log(os.path.join(ip.LOG_DIR, f"{CONNECTOR}_{run_id}.log"))
     status = dict(table=NAME, market="curtailment", status="ok", detail="")
+    if a.retotal:
+        try:
+            status["detail"] = f"{retotal(run_id, log)} totals added again"
+        except Exception as exc:
+            log(f"FAILED, no output file written:\n{ip.redact(traceback.format_exc())}")
+            status.update(status="failed", detail=str(exc)[:300])
+        ip.write_status(CONNECTOR, run_id, [status])
+        log.close()
+        print(f"{CONNECTOR}: {status['status']}: {status['detail']}; run log {os.path.relpath(log.path, ip.ROOT)}")
+        return 1 if status["status"] == "failed" else 0
     try:
         if ip.paused("spp"):
             raise ip.SourceGap(ip.pause_line("spp"))
