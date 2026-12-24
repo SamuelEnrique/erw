@@ -27,6 +27,31 @@ replaces them.
   October to 23 December 2026, so USD 7.79 is "the lowest close of the period that page shows", never "since the
   listing", and the page is named as a data vendor's.
 
+**A row a second reader did not mark right.** The checked files list such rows at their end, with what the second
+reader read on the page. A refused row may come back in one way only: stated in the second reader's own words of
+what the page says, and listed in `thesis/v2_added.md` with its page, so that a fresh second reader marks the
+sentence as you print it. This matters for one fact above all: the Form D of Quaise Energy, Inc. (rows X1 and X2
+were refused for the issuer's name alone, which the filing gives as "Quaise Energy, Inc."; both second readers
+found every date and sum on the filings: first sale 30 June 2026; USD 133,791,666 sold of USD 144,065,031 offered
+at the notice signed 14 July 2026; USD 179,265,022 sold of USD 180,065,017 offered at the amendment signed 2
+September 2026; equity; no series and no investor named). It is the largest venture round of 2026 outside Fervo
+and it belongs in the first tier as a Form D offering, with the store's Nabors investment of USD 35 million
+shown as part of the same raise only if a page read says so. The same holds for the store's refused cells (the
+part "Cells a second reader refused" of `store/startups_checked.md`).
+
+**Things the gatherers found that change what version 1 says.** Fervo's quarterly report says there are no material
+legal proceedings, while version 1 cites a securities suit [S17]: read S17's passage in the market store again and
+date both statements. The agency's page on the federal loan, as a gatherer read it today, gives USD 4.3 billion in title and text and no
+"4.8"; version 1 prints "up to USD 4.8 billion" from S1 and S2. Read both passages in the market store again and
+give each figure with the page that bears it; if only the press explains the difference (principal plus
+capitalised interest), say that the press does, without building on it, and use in every sum the figure a primary
+page bears.
+The prospectus itemises the "USD 320.0 million" of project money as USD 320.6 million (USD 175.0 million of
+project equity and USD 145.6 million of debt since repaid). Federal monthly output data in the warehouse (EIA-923)
+end in December 2025, before Cape Station's first block started (September 2026), so no measured output can be
+shown yet: say so, with the month the first data are due if a page gives it. The generator table (T4) gives the
+block 43 MW of nameplate.
+
 ## 2. The faults all three named, and what version 2 does
 
 **a. The rounds file cannot be quoted.** Rebuild `charts/geothermal_2026_rounds_class.csv` from the new store, then
