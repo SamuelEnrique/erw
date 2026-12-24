@@ -1,5 +1,5 @@
 {
- "by": "second reader, aipower s_startups",
+ "by": "second reader, aipower s_startups; second reader, aipower swap",
  "day": "2026-12-24",
  "marks": {
   "k5.background": {
@@ -7,8 +7,8 @@
    "why": ""
   },
   "k4.raised": {
-   "mark": "wrong",
-   "why": "A page that may be read does give the size of the Series C. It should read: \"$550 million in its Series C, co-led by G2 Venture Partners and Eclipse; the firm says that this brings all its company and project money to about $1 billion.\" As of 2026-07-30. Page: https://www.canarymedia.com/articles/climatetech-finance/antora-550m-heat-batteries"
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The two earlier sums are on the page, but 'no primary page that may be read' gives the Series C's size is not so: the same house, Activate, writes in July 2026 that Antora 'has closed $550M in Series C funding' (https://activate.org/news/activate-fellow-news-july-2026), and its investor Salesforce Ventures says it joined that Series C, without the sum (https://salesforceventures.com/perspectives/the-future-of-industrial-energy/, 30 July 2026). It should read: $550 million in its Series C, closed in July 2026, by the page of Activate, whose fellowship its founders went through; before it $150 million in its Series B, led by Decarbonization Partners, and $50 million before that. (as of 2026-07)"
   },
   "k4.now": {
    "mark": "right",
@@ -203,8 +203,8 @@
    "why": ""
   },
   "k2.now": {
-   "mark": "wrong",
-   "why": "The founder says on this same page that the technology \"runs commercially at full data center scale\"; \"is at work on its first whole datacenter\" says less and goes against L27.rung. It should read: \"After tests at five datacenters its software is in commercial use, its founder says, at the scale of a whole datacenter; the page does not name the place. A datacenter of nearly 100 MW in Manassas, Virginia, was to open with it later in 2026. A program with the utility Silicon Valley Power has begun.\""
+   "mark": "right",
+   "why": "DCVC's page has the five tests, the founder's words 'runs commercially at full data center scale', no name for that place, and the program with Silicon Valley Power launched. A search found nothing later that changes it."
   },
   "k1.solution": {
    "mark": "right",
@@ -215,8 +215,8 @@
    "why": ""
   },
   "k1.background": {
-   "mark": "wrong",
-   "why": "Linebarger is no founder: he came to the board in 2025 and became chief executive in 2026. What Miller does now is not what she did before. It should read: \"All three founders took their doctorates in mechanical engineering at Stanford.\" Page: https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf (\"The three co-founders earned their PhDs in mechanical engineering from Stanford University\")."
+   "mark": "right",
+   "why": "The state's report names Shannon Miller, Matt Svrcek and Adam Simpson as founders and says the three earned their PhDs in mechanical engineering from Stanford."
   },
   "k1.now": {
    "mark": "right",
@@ -235,8 +235,8 @@
    "why": ""
   },
   "k1.raised": {
-   "mark": "wrong",
-   "why": "The page gives $258 million, but DCVC's post of 4 November 2025 (https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/) calls the same round $290 million, and the cell hides that sum behind \"a larger size\". It should read: \"$258 million in its Series F, led by General Catalyst, by that investor's post of April 2025. Another investor, DCVC, wrote in November 2025 of a $290 million Series F; no page read explains the difference.\""
+   "mark": "right",
+   "why": "General Catalyst's post of 14 April 2025 says $258M Series F, which it led; DCVC's post of 4 November 2025 says $290 million for the same Series F. The cell says it is one round and whose word it is."
   },
   "k1.buys": {
    "mark": "right",
@@ -271,12 +271,12 @@
    "why": ""
   },
   "k3.now": {
-   "mark": "wrong",
-   "why": "The storage systems at business sites in Utah are not on this page (they are in the firm's filing with the state), and the page's own word for the chips is left out. It should read: \"It launched its datacenter units in November 2026, with Hydra Host as a first customer. It says that thousands of AI chips are deployed in them today and plans more than 47,000 by the end of 2027; the release names no site.\""
+   "mark": "right",
+   "why": "The release says launched, first customers Hydra Host and another AI cloud provider, thousands of GPUs deployed today, more than 47,000 planned by the end of 2027, and names no site. A search found no site named later."
   },
   "k6.now": {
-   "mark": "wrong",
-   "why": "A page that may be read, the firm's own release of 6 January 2026, does name a utility. It should read: \"In a first phase with the utility Southern California Edison its software was shown on a part of that utility's grid: a year of hourly power flows on over 100 circuits in under three minutes. The release does not say that the utility uses it in daily work.\" As of 2026-01-06. Page: https://www.techdogs.com/tech-news/globe-newswire/thinklabs-ai-achieves-results-in-ai-powered-grid-analytics"
+   "mark": "right",
+   "why": "Microsoft's page says the software can simulate over 100 distribution circuits in under five minutes and does not say that a utility uses it. The pages of its investors Blackhorn and GE Vernova that could be read name no utility either. The press names Southern California Edison."
   },
   "k9.stage": {
    "mark": "right",

@@ -10,19 +10,6 @@
  ],
  "cells": [
   {
-   "id": "L17.rung",
-   "claim": "Heron Power: how far it has got: reserved or intended. Its investor says it is to install its transformers at a battery site of RWE in West Texas; no day is given. No primary page that may be read tells of a datacenter's order; the press tells of a reservation by one datacenter company.",
-   "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
-   "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE.",
-   "as_of": "2026-10-07"
-  },
-  {
-   "id": "L17.customer",
-   "claim": "Heron Power: customers its pages name: RWE (intended)",
-   "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
-   "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE."
-  },
-  {
    "id": "L11.rung",
    "claim": "Antora Energy: how far it has got: runs elsewhere. Its first large system works at a biofuel plant in South Dakota. No page that may be read names a datacenter that has bought one.",
    "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
@@ -115,6 +102,19 @@
    "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
    "said": "The company has four sites in development totaling 2+ GW power capacity across Albuquerque, Phoenix, Dallas, and Denver",
    "as_of": "2026-06-18"
+  },
+  {
+   "id": "L17.rung",
+   "claim": "Heron Power: how far it has got: reserved or intended. The datacenter company Vantage says it has secured over 1 GW of Heron's manufacturing capacity for its campuses; its release names no site and no delivery day. Its investor says it is to install its transformers at a battery site of RWE in West Texas. The press tells of a second reservation.",
+   "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+   "said": "has secured over 1GW of manufacturing capacity of Heron Link",
+   "as_of": "2026-10-21"
+  },
+  {
+   "id": "L17.customer",
+   "claim": "Heron Power: customers its pages name: Vantage (manufacturing capacity reserved, over 1 GW); RWE (intended)",
+   "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+   "said": "has secured over 1GW of manufacturing capacity of Heron Link"
   },
   {
    "id": "L10.rung",

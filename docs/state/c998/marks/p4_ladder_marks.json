@@ -185,6 +185,22 @@
   "L14.customer": {
    "mark": "right",
    "why": ""
+  },
+  "L17.rung": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The rung holds (reserved or intended), but its ground does not. The customer's own page may be read and tells of the reservation: Vantage, 21 October 2026, 'has secured over 1GW of manufacturing capacity of Heron Link ... to deploy in its hyperscale data center campuses' (https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/). The press also tells of a second, Intersect, 1.5 GW, 12 November 2026, so 'one datacenter company' is short as well. It should read: reserved or intended. The datacenter company Vantage says it has secured over 1 GW of Heron's manufacturing capacity for its campuses; its release names no site and no delivery day. Its investor says it is to install its transformers at a battery site of RWE in West Texas. The press tells of a second reservation, by Intersect. (as of 2026-10-21)"
+  },
+  "L17.customer": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): RWE is on the page, but the list leaves out the larger customer, whose own page may be read: https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/. It should read: Vantage (manufacturing capacity reserved, over 1 GW); RWE (intended)."
+  },
+  "L5.rung": {
+   "mark": "right",
+   "why": "DCVC's page has the charging site at the two ports, running on natural gas, hundreds of field deployments, and a datacenter only as what units could give. No readable primary page was found that names a datacenter where one runs. Note: a search shows the firm's own site, which is closed to the reader, and the press speaking of a first running project with EdgeConneX, so the cell may add: the press tells of one at a datacenter of EdgeConneX."
+  },
+  "L33.rung": {
+   "mark": "right",
+   "why": "The page says the chief executive showcased the simulations and names no utility as a user; the utilities on the panel are speakers. Investors' pages that could be read name none. The press names Southern California Edison."
   }
  }
 }

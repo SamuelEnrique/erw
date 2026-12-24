@@ -1,0 +1,30 @@
+{
+ "by": "second reader, aipower swap",
+ "day": "2026-12-24",
+ "marks": {
+  "k4.raised": {
+   "mark": "wrong",
+   "why": "The two earlier sums are on the page, but 'no primary page that may be read' gives the Series C's size is not so: the same house, Activate, writes in July 2026 that Antora 'has closed $550M in Series C funding' (https://activate.org/news/activate-fellow-news-july-2026), and its investor Salesforce Ventures says it joined that Series C, without the sum (https://salesforceventures.com/perspectives/the-future-of-industrial-energy/, 30 July 2026). It should read: $550 million in its Series C, closed in July 2026, by the page of Activate, whose fellowship its founders went through; before it $150 million in its Series B, led by Decarbonization Partners, and $50 million before that. (as of 2026-07)"
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": "DCVC's page has the five tests, the founder's words 'runs commercially at full data center scale', no name for that place, and the program with Silicon Valley Power launched. A search found nothing later that changes it."
+  },
+  "k1.background": {
+   "mark": "right",
+   "why": "The state's report names Shannon Miller, Matt Svrcek and Adam Simpson as founders and says the three earned their PhDs in mechanical engineering from Stanford."
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": "General Catalyst's post of 14 April 2025 says $258M Series F, which it led; DCVC's post of 4 November 2025 says $290 million for the same Series F. The cell says it is one round and whose word it is."
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": "The release says launched, first customers Hydra Host and another AI cloud provider, thousands of GPUs deployed today, more than 47,000 planned by the end of 2027, and names no site. A search found no site named later."
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": "Microsoft's page says the software can simulate over 100 distribution circuits in under five minutes and does not say that a utility uses it. The pages of its investors Blackhorn and GE Vernova that could be read name no utility either. The press names Southern California Edison."
+  }
+ }
+}
