@@ -1,0 +1,182 @@
+{
+ "by": "second reader, aipower mend_B",
+ "day": "2026-12-24",
+ "marks": {
+  "e7.state": {
+   "mark": "right",
+   "why": "The commission's data center page still lists the agreement as under review when read on 2026-12-24."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The page names Will-Power OH, LLC and never Williams, and it speaks of one plant, not 'gas plants'. The facts hold elsewhere: the siting board's earlier bulletin (https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed) calls Will-Power OH a subsidiary of the Williams Companies and names Sidecat as user of Socrates South; add that address, or name Will-Power OH and one plant."
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The page names Will-Power OH, LLC as builder and never Williams; the rest is on it. The link holds elsewhere: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed calls Will-Power OH a subsidiary of the Williams Companies; add that address."
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "The audit did not pass 344. ERCOT's own report (https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf, sections 1.2 and 4.1) says the verification was not applied to the 110 loads already energized (51 of 9,022 MW and 59 of 15,496 MW, 24,518 MW together); of the 252 it did check, 234 qualified (155,554 MW, computed) and 18 were disqualified (11,237 MW). 344 projects of 180,072 MW is the number qualified for the study, the 110 included; the cover letter says 'qualified', not 'passed'."
+  },
+  "e14.state": {
+   "mark": "wrong",
+   "why": "The figures are the page's (208 of 72,776 MW base load, 136 of 107,296 MW to be studied), but the cell repeats that the audit passed all 344, when the same page says '110 energized loads needed no verification', and it leaves out that a base load must also have met Planning Guide 9.6 and completed the energization checklist, so 72,776 MW reads as cleared. Base load not yet energized: 98 projects of 48,258 MW requested (computed: 208 less 110; 72,776 less 24,518)."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "Sums done again: 9+15+112 = 136 and 7,278+11,665+88,353 = 107,296 MW; September 18+11+129 = 158 and 127,903 MW (the slide's heading prints 125.4 GW, the audit report 127.9). The megawatts are load requested, not generation, and the class exists only among the 136 to be studied."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The notice gives the three conditions; the approval is given load by load, on a request from the transmission company."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": "True of the April release it is dated by. Later: the applicant's filing of 5 November 2026 proposes an enforceable 1,600 MW cap on output, and the air permit is still pending."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The article carries no date itself; Redwood's news list dates it Oct 23, 2026."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The 8-K says about 416.81 million; the 10-Q of 12 November 2026 says about 418.0 million after expenses paid in cash."
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The register names Childress DC1, LLC and 'Project Hyper', not Crusoe or Lancium; Baxtel's page for the same address, 525 A County Road 23, gives it as Crusoe's building on Lancium's campus and says work began in July 2026."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

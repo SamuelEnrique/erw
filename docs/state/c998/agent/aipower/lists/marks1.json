@@ -1,5 +1,5 @@
 {
- "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower series",
+ "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
  "day": "2026-12-24",
  "marks": {
   "c1.role": {
@@ -51,8 +51,8 @@
    "why": "Mainspring's own news list has no later round. A search summary said Forge Global lists a Series G of USD 189 million dated 2026-07-15; the reader refuses that page, so it is not confirmed."
   },
   "c4.role": {
-   "mark": "wrong",
-   "why": "Everything stands on the cited page except \"modular\", a word it does not hold; Voyager's portfolio page (https://www.voyagervc.com/portfolio) says \"modular gas turbines\". Drop the word or cite that page."
+   "mark": "right",
+   "why": ""
   },
   "c4.status": {
    "mark": "right",
@@ -227,8 +227,8 @@
    "why": ""
   },
   "c24.role": {
-   "mark": "wrong",
-   "why": "The page says the project is 'supported by 20-year PPA with Google': it is the plant's power that is sold for 20 years, not the plant, and the page does not say AEP owns it; AEP owns about 92% of the project company, Basalt funds nearly 8% (powermag.com, 15 October 2026)."
+   "mark": "right",
+   "why": ""
   },
   "c24.status": {
    "mark": "right",
@@ -263,8 +263,8 @@
    "why": ""
   },
   "c28.role": {
-   "mark": "wrong",
-   "why": "The page does not call it a Boston company, it only dates the release from Boston; The Engine gives its headquarters as Southborough, Massachusetts. The rest of the cell is right ('Massachusetts startup' would stand)."
+   "mark": "right",
+   "why": ""
   },
   "c28.status": {
    "mark": "right",
@@ -279,8 +279,8 @@
    "why": ""
   },
   "c29.role": {
-   "mark": "wrong",
-   "why": "Says more than its page: the round 'will fund' a new site of 250 MW a year, it is not being built. On 29 May 2026 Reverion was still searching for a site across Germany, and no page read says that one is chosen or that work has begun; the rest of the cell is right."
+   "mark": "right",
+   "why": "Later: on 17 December 2026 Reverion completed the same Series B with Aviva Investors, RWE Generation and De Hoge Dennen; the use of the money is unchanged."
   },
   "c29.status": {
    "mark": "right",
@@ -558,6 +558,10 @@
    "mark": "right",
    "why": ""
   },
+  "c49.round": {
+   "mark": "right",
+   "why": ""
+  },
   "c50.role": {
    "mark": "right",
    "why": ""
@@ -655,8 +659,8 @@
    "why": ""
   },
   "c57.round": {
-   "mark": "wrong",
-   "why": "The company's own pages show later money: the home page gives $300M+ raised against $6M, $30M and $100M (136M) through the Series B, and its company page seats a managing director of Ontario Teachers' Pension Plan, who is not among the Series B names; Dealroom lists a round of May 2026 with that plan and Akka, amount not given. The 2025 Series B is the last round named, not the latest round."
+   "mark": "right",
+   "why": ""
   },
   "c58.role": {
    "mark": "right",
@@ -687,8 +691,8 @@
    "why": ""
   },
   "c59.round": {
-   "mark": "wrong",
-   "why": "The same round was still open and larger later: Radiant's release of 17 February 2026 (radiantnuclear.com/news/lockheed-strategic-investment) adds Lockheed Martin Ventures, 'further oversubscribing Radiant's current financing round', amount not given. The December 2025 state is not the latest."
+   "mark": "right",
+   "why": ""
   },
   "c60.role": {
    "mark": "right",
@@ -767,12 +771,12 @@
    "why": ""
   },
   "c64.round": {
-   "mark": "wrong",
-   "why": "Not a new round of TerraPower's: the same page says KHNP's investment 'will be through SK's previously announced $250 million investment into TerraPower', which the cell leaves out. The last raise by the company itself on its pages is the $650 million of 18 June 2025."
+   "mark": "right",
+   "why": "KHNP joined the investors on 20 January 2026, through SK's earlier USD 250 million investment, so it is not a later round."
   },
   "c65.role": {
    "mark": "wrong",
-   "why": "The page says it was Amazon that 'made an equity investment in X-energy in 2024 and announced options to bring more than 5 GWe' online by 2039; the cell says X-energy announced them."
+   "why": "'Builds the Xe-100 reactor' says more than the page: the same 10-Q calls X-energy a development and design stage company that has 'not yet delivered the Xe-100 or any other reactor to customers' and has no final investment decision for any of them. It designs and develops the Xe-100. The Amazon and Energy Northwest figures are right."
   },
   "c65.status": {
    "mark": "right",
@@ -796,7 +800,7 @@
   },
   "c68.role": {
    "mark": "wrong",
-   "why": "The sentence stands in the risk factors, but the same report (filed 4 November 2026) records that on 16 October 2026 the company entered a Master Energy Purchase Agreement, which it calls binding, and the prospectus of 18 December 2026 no longer holds the sentence. 'No binding power sale yet' is not so today; what is so is that the buyer has no minimum to purchase."
+   "why": "The 10-Q names the other party as the Great Plains Development Authority and nowhere says that it owns the industrial park; no page opened says so either. Name the authority and the rest stands (16 October 2026, no minimum purchase, subject to regulatory approvals)."
   },
   "c68.status": {
    "mark": "right",
@@ -811,8 +815,8 @@
    "why": ""
   },
   "c70.role": {
-   "mark": "wrong",
-   "why": "The page never calls Oracle the tenant: it says Oracle and BorderPlex announced the plan, that Oracle will continue to bear all energy costs, and it links to 'Oracle's data center project'; the fuel cell part (up to 2.45 GW, in place of turbines and diesel generators) is as the page says."
+   "mark": "right",
+   "why": "True of the April release it is dated by. Later: the applicant's filing of 5 November 2026 proposes an enforceable 1,600 MW cap on output, and the air permit is still pending."
   },
   "c70.status": {
    "mark": "right",
@@ -820,7 +824,7 @@
   },
   "c71.role": {
    "mark": "wrong",
-   "why": "The page is of June 2025 and speaks of a plant still to be built; Williams' 10-Q of 2 November 2026 (wmb-20260930.htm) says Socrates South has been in service since late July 2026 and is owned by Pantheon Power LLC, in which Williams holds 51 percent, so 'is to take' and 'Williams owns' are out of date."
+   "why": "The page names Will-Power OH, LLC and never Williams, and it speaks of one plant, not 'gas plants'. The facts hold elsewhere: the siting board's earlier bulletin (https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed) calls Will-Power OH a subsidiary of the Williams Companies and names Sidecat as user of Socrates South; add that address, or name Will-Power OH and one plant."
   },
   "c71.status": {
    "mark": "right",
@@ -862,13 +866,45 @@
    "mark": "right",
    "why": ""
   },
+  "c76.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c76.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c76.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c76.round": {
+   "mark": "right",
+   "why": "The home page gives no date; its own links to the press on the round are dated 10 and 11 September 2026."
+  },
+  "c77.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c77.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c77.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c77.round": {
+   "mark": "right",
+   "why": ""
+  },
   "p1": {
    "mark": "right",
    "why": "The other 49 percent, sold in July 2026 to a Blackstone-led group, is not in the cell and could be added."
   },
   "p2": {
-   "mark": "wrong",
-   "why": "AEP does not own all of it: AEP named the owner on 14 October 2026 as Cheyenne Fuel Cell LLC, about 92% owned and controlled by AEP and nearly 8% by funds advised by Basalt Infrastructure Partners (powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/, 15 October 2026); the January filing cited is older than that and does not give the 702 MW."
+   "mark": "right",
+   "why": ""
   },
   "p3": {
    "mark": "right",
@@ -880,11 +916,11 @@
   },
   "e1": {
    "mark": "right",
-   "why": "Right as an event of that day; the order ended on 2026-09-25, see e1.state."
+   "why": ""
   },
   "e1.state": {
-   "mark": "wrong",
-   "why": "The order is no longer open: Boom's CEO said on 2026-09-25 that Crusoe and Boom are no longer launching the turbine together, and Crusoe's spokesman said \"the partnership isn't the right fit today\" (read at https://baxtel.com/news/crusoe-ends-1-25b-boom-supersonic-turbine-order-for-ai-data-centers, 2026-09-26, and https://www.techrepublic.com/article/news-crusoe-boom-turbine-deal/, 2026-09-28, both reporting TechCrunch); the cited release only names no customer."
+   "mark": "right",
+   "why": ""
   },
   "e2": {
    "mark": "right",
@@ -900,7 +936,7 @@
   },
   "e3.state": {
    "mark": "right",
-   "why": ""
+   "why": "One search on 2026-12-24 found no named customer."
   },
   "e4": {
    "mark": "right",
@@ -908,7 +944,7 @@
   },
   "e4.state": {
    "mark": "right",
-   "why": "One search on 2026-12-24 found no named customer."
+   "why": ""
   },
   "e5": {
    "mark": "right",
@@ -920,19 +956,19 @@
   },
   "e6": {
    "mark": "right",
-   "why": ""
+   "why": "Right as an event of that day; the page says the units were for Crusoe, which left the Superpower order on 2026-09-25."
   },
   "e6.state": {
    "mark": "right",
-   "why": ""
+   "why": "Right as of its date. The page says the units were for Crusoe, which left the Superpower order on 2026-09-25; no page read says what became of the generator order."
   },
   "e7": {
    "mark": "right",
-   "why": "Right as an event of that day; the page says the units were for Crusoe, which left the Superpower order on 2026-09-25."
+   "why": ""
   },
   "e7.state": {
    "mark": "right",
-   "why": "Right as of its date. The page says the units were for Crusoe, which left the Superpower order on 2026-09-25; no page read says what became of the generator order."
+   "why": "Right as of its date; the second quarter has passed and VoltaGrid's news list has nothing later."
   },
   "e8": {
    "mark": "right",
@@ -940,7 +976,7 @@
   },
   "e8.state": {
    "mark": "right",
-   "why": "Right as of its date; the second quarter has passed and VoltaGrid's news list has nothing later."
+   "why": ""
   },
   "e9": {
    "mark": "right",
@@ -948,7 +984,7 @@
   },
   "e9.state": {
    "mark": "right",
-   "why": ""
+   "why": "Right as of its date. No page read says either deal closed, though mid-2026 has passed (one search, VoltaGrid's news list, Halliburton's 10-Q for September 2026)."
   },
   "e10": {
    "mark": "right",
@@ -956,15 +992,15 @@
   },
   "e10.state": {
    "mark": "right",
-   "why": "Right as of its date. No page read says either deal closed, though mid-2026 has passed (one search, VoltaGrid's news list, Halliburton's 10-Q for September 2026)."
+   "why": ""
   },
   "e11": {
    "mark": "right",
    "why": ""
   },
   "e11.state": {
-   "mark": "wrong",
-   "why": "True on 2026-06-09 but later pages move it: ERock's 2026-11-12 release says construction of the 366 MW El Paso Electric plant has begun and is on track for completion in mid-2027 (https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm), and the Texas commission approved it on 2026-12-03 (event e23)."
+   "mark": "right",
+   "why": ""
   },
   "e12": {
    "mark": "right",
@@ -988,7 +1024,7 @@
   },
   "e14.state": {
    "mark": "right",
-   "why": "Right; one search on 2026-12-24 showed no final investment decision yet."
+   "why": ""
   },
   "e15": {
    "mark": "right",
@@ -1019,12 +1055,12 @@
    "why": ""
   },
   "e18.state": {
-   "mark": "wrong",
-   "why": "Overtaken: the core was fired for the first time on 2026-11-21 (https://aerospaceglobalnews.com/news/boom-supersonic-symphony-engine-core-first-fire/, 2026-11-23), so the first firing is not still expected; the same page puts the test of the complete turbine around mid-2027. The factory part of the claim stands."
+   "mark": "right",
+   "why": "Williams' release of the same day had the northern plant on track for service by mid-November; no page read confirms that it entered service."
   },
   "e19": {
    "mark": "right",
-   "why": ""
+   "why": "675 / 384 is 1.76; it is the price of a running business with its contracts, as the cell says."
   },
   "e19.state": {
    "mark": "right",
@@ -1040,19 +1076,19 @@
   },
   "e21": {
    "mark": "right",
-   "why": ""
+   "why": "840 / 1,400 is 0.600; shipping and tariffs come on top."
   },
   "e21.state": {
    "mark": "right",
    "why": ""
   },
   "e22": {
-   "mark": "wrong",
-   "why": "The approval, the 366 MW, Meta and the cost stand, but the page does not say ERock is to run the generators: it only quotes ERock's CEO on \"the people who will operate and maintain the generators\" and does not say whose they are. Drop the last clause, or say the generators are ERock's supply from ERock's own filings."
+   "mark": "right",
+   "why": ""
   },
   "e22.state": {
    "mark": "right",
-   "why": "Right; ERock's 2026-11-12 release adds that construction has begun, with completion on track for mid-2027."
+   "why": ""
   },
   "e23": {
    "mark": "right",
@@ -1079,8 +1115,8 @@
    "why": ""
   },
   "e26": {
-   "mark": "wrong",
-   "why": "278.3 / 240 is 1.16, but the page says it is the cost of the equipment, with about USD 53.7 million more for balance of plant and labor on a part of it; the cell says 'generation' and does not say that the rest of the plant is left out, as e9 and e21 do."
+   "mark": "right",
+   "why": ""
   },
   "e26.state": {
    "mark": "right",
@@ -1092,11 +1128,11 @@
   },
   "e27.state": {
    "mark": "right",
-   "why": "Williams' release of the same day had the northern plant on track for service by mid-November; no page read confirms that it entered service."
+   "why": ""
   },
   "e28": {
    "mark": "right",
-   "why": "675 / 384 is 1.76; it is the price of a running business with its contracts, as the cell says."
+   "why": ""
   },
   "e28.state": {
    "mark": "right",
@@ -1104,7 +1140,7 @@
   },
   "e29": {
    "mark": "right",
-   "why": ""
+   "why": "273.0 / 328 is 0.832; the price also holds associated equipment."
   },
   "e29.state": {
    "mark": "right",
@@ -1112,15 +1148,15 @@
   },
   "e30": {
    "mark": "right",
-   "why": "840 / 1,400 is 0.600; shipping and tariffs come on top."
+   "why": ""
   },
   "e30.state": {
    "mark": "right",
    "why": ""
   },
   "e31": {
-   "mark": "wrong",
-   "why": "USD 131.2 million was not the price of the place in line: the page says Solaris paid Colusa USD 66.9 million for the rights and Baker Hughes USD 64.3 million for overdue invoices and suspension costs, and it still owes Baker Hughes USD 364.9 million and Colusa up to USD 130.2 million as the 30 units arrive, about USD 626 million in all (66.9 + 64.3 + 364.9 + 130.2)."
+   "mark": "right",
+   "why": ""
   },
   "e31.state": {
    "mark": "right",
@@ -1151,24 +1187,24 @@
    "why": ""
   },
   "e35": {
-   "mark": "wrong",
-   "why": "2.3 / 682 is 3.37, but the price buys more than megawatts and the cell does not say so: Williams' 10-Q of 2 November 2026 says Neo is power generation and associated gas pipeline infrastructure and that its megawatts leave out batteries, and New Project Media (newprojectmedia.com/?p=19368) reports a 260 MW battery in Neo's notice to the Ohio siting board; write 'with its pipelines and batteries'."
+   "mark": "right",
+   "why": ""
   },
   "e35.state": {
    "mark": "right",
-   "why": ""
+   "why": "No signing of the first 500 MW contract was found by 24 December 2026, in Liberty's filings list or by search."
   },
   "e36": {
    "mark": "right",
-   "why": ""
+   "why": "Atlas's own release names Barclays beside Goldman Sachs; the margin rises by 0.50% after six months."
   },
   "e36.state": {
    "mark": "right",
-   "why": ""
+   "why": "The loan matures 180 days after 22 October 2026, with one possible extension of 184 days."
   },
   "e37": {
-   "mark": "wrong",
-   "why": "4.4 / 0.49 is 9.0 and 9.0 / 2.6 is 3.45, but the cell does not say what the cost buys: it is the growth spending on five projects with their gas pipelines, and Williams' 10-Q of 2 November 2026 says its megawatts leave out batteries, which the Socrates sites have been amended to add (Williams' Socrates page); write 'pipelines and batteries included'."
+   "mark": "right",
+   "why": ""
   },
   "e37.state": {
    "mark": "right",
@@ -1184,7 +1220,7 @@
   },
   "e39": {
    "mark": "right",
-   "why": ""
+   "why": "The 50% is the company's estimate for the full year 2026, and it says a greater mix of aeroderivatives is part of the higher price of the third quarter."
   },
   "e39.state": {
    "mark": "right",
@@ -1192,7 +1228,7 @@
   },
   "e40": {
    "mark": "right",
-   "why": ""
+   "why": "The figure includes balance of plant and expected inflation."
   },
   "e40.state": {
    "mark": "right",
@@ -1200,7 +1236,7 @@
   },
   "e41": {
    "mark": "right",
-   "why": "114.0 / 66 is 1.73; the page says over 66 MW, so this is a ceiling."
+   "why": ""
   },
   "e41.state": {
    "mark": "right",
@@ -1208,7 +1244,7 @@
   },
   "e42": {
    "mark": "right",
-   "why": "273.0 / 328 is 0.832; the price also holds associated equipment."
+   "why": ""
   },
   "e42.state": {
    "mark": "right",
@@ -1216,7 +1252,7 @@
   },
   "e43": {
    "mark": "right",
-   "why": ""
+   "why": "41,955 / 382 is 109.8, on megawatts at the quarter's end, some of them contracted and not yet earning, as the cell says."
   },
   "e43.state": {
    "mark": "right",
@@ -1232,15 +1268,15 @@
   },
   "e45": {
    "mark": "right",
-   "why": "820 / 1,850 is 0.443, net over net."
+   "why": ""
   },
   "e45.state": {
-   "mark": "wrong",
-   "why": "The two figures are not alike: USD 820 million is Solaris's own share, while the slide's about USD 1.8 billion (1,830+) includes the partner's 49.9% of Stateline, and logistics; the page gives about USD 1.7 billion (1,700+) net to Solaris."
+   "mark": "right",
+   "why": ""
   },
   "e46": {
-   "mark": "wrong",
-   "why": "5,000 / 3,300 is 1.5, but the cell does not say what the money buys: the page speaks of USD 5 billion in the power generation platform and says its scope takes in transformers, switchgear, batteries, energy management and natural gas infrastructure; write 'with plant equipment and batteries, not turbines alone'."
+   "mark": "right",
+   "why": ""
   },
   "e46.state": {
    "mark": "right",
@@ -1252,7 +1288,7 @@
   },
   "e47.state": {
    "mark": "right",
-   "why": ""
+   "why": "True of the contract that remains; the store lacks SoftBank's USD 3.7 billion writedown on cancelled power equipment orders, reported 11 and 12 November 2026."
   },
   "e48": {
    "mark": "right",
@@ -1268,7 +1304,7 @@
   },
   "e49.state": {
    "mark": "right",
-   "why": ""
+   "why": "Bloom said on its 22 October 2026 call that it is preparing for more than 5 GW a year, with no date given."
   },
   "e50": {
    "mark": "right",
@@ -1276,15 +1312,15 @@
   },
   "e50.state": {
    "mark": "right",
-   "why": "No signing of the first 500 MW contract was found by 24 December 2026, in Liberty's filings list or by search."
+   "why": ""
   },
   "e51": {
    "mark": "right",
-   "why": "Atlas's own release names Barclays beside Goldman Sachs; the margin rises by 0.50% after six months."
+   "why": ""
   },
   "e51.state": {
    "mark": "right",
-   "why": "The loan matures 180 days after 22 October 2026, with one possible extension of 184 days."
+   "why": "Later, by search results only (the newspaper's page refuses us): the December hearing was vacated and no new date set; the permit is still pending."
   },
   "e52": {
    "mark": "right",
@@ -1304,7 +1340,7 @@
   },
   "e54": {
    "mark": "right",
-   "why": "The 50% is the company's estimate for the full year 2026, and it says a greater mix of aeroderivatives is part of the higher price of the third quarter."
+   "why": ""
   },
   "e54.state": {
    "mark": "right",
@@ -1312,7 +1348,7 @@
   },
   "e55": {
    "mark": "right",
-   "why": "The figure includes balance of plant and expected inflation."
+   "why": ""
   },
   "e55.state": {
    "mark": "right",
@@ -1324,7 +1360,7 @@
   },
   "e56.state": {
    "mark": "right",
-   "why": ""
+   "why": "Nothing later on the 300 MW on the company's release list to 22 December 2026."
   },
   "e57": {
    "mark": "right",
@@ -1344,7 +1380,7 @@
   },
   "e59": {
    "mark": "right",
-   "why": "163.0 / 200 is 0.815; the page says over 200 MW, so this is a ceiling."
+   "why": ""
   },
   "e59.state": {
    "mark": "right",
@@ -1352,7 +1388,7 @@
   },
   "e60": {
    "mark": "right",
-   "why": "41,955 / 382 is 109.8, on megawatts at the quarter's end, some of them contracted and not yet earning, as the cell says."
+   "why": ""
   },
   "e60.state": {
    "mark": "right",
@@ -1367,8 +1403,8 @@
    "why": ""
   },
   "e62": {
-   "mark": "wrong",
-   "why": "600 / 300 is 2.0, but the slide's USD 600 million buys '300MW of generation with enhanced scope', which the same deck defines as balance of plant, batteries and capitalized engineering and construction; the cell leaves that out, and also that the USD 2,025 million of EBITDA is over 15 years with the 5-year option used."
+   "mark": "right",
+   "why": ""
   },
   "e62.state": {
    "mark": "right",
@@ -1396,7 +1432,7 @@
   },
   "e65.state": {
    "mark": "right",
-   "why": "True of the contract that remains; the store lacks SoftBank's USD 3.7 billion writedown on cancelled power equipment orders, reported 11 and 12 November 2026."
+   "why": ""
   },
   "e66": {
    "mark": "right",
@@ -1407,12 +1443,12 @@
    "why": ""
   },
   "e67": {
-   "mark": "wrong",
-   "why": "Says more than its page: the 20 year sale was not firm. The next sentence of the filing reads 'The offtake arrangement is subject to certain conditions which AEP expects to be satisfied by second quarter 2026', and AEP later moved that date to December 2026 (powermag.com, 15 October 2026); only the cell purchase was unconditional."
+   "mark": "right",
+   "why": ""
   },
   "e67.state": {
    "mark": "right",
-   "why": "AEP itself had named Google and the 702 MW on 14 October 2026, before Google's own post; the offtake conditions ran to December 2026 and no page read says they are met."
+   "why": ""
   },
   "e68": {
    "mark": "right",
@@ -1420,7 +1456,7 @@
   },
   "e68.state": {
    "mark": "right",
-   "why": "Bloom said on its 22 October 2026 call that it is preparing for more than 5 GW a year, with no date given."
+   "why": ""
   },
   "e69": {
    "mark": "right",
@@ -1436,7 +1472,7 @@
   },
   "e70.state": {
    "mark": "right",
-   "why": "Later, by search results only (the newspaper's page refuses us): the December hearing was vacated and no new date set; the permit is still pending."
+   "why": "The page's sentence says the 1 GW connection is 'advancing through' ERCOT's review, but that sentence is undated (only the pad is dated 28 August 2026) and the section's heading reads 'ERCOT Approved'. Later: an agreement with the City of Turkey of up to USD 15.5 million, 9 October 2026."
   },
   "e71": {
    "mark": "right",
@@ -1452,7 +1488,7 @@
   },
   "e72.state": {
    "mark": "right",
-   "why": ""
+   "why": "Right for 25 August 2026; the investor's 10-Q of 6 November 2026 still describes the letter of intent as for a 750 MW first phase."
   },
   "e73": {
    "mark": "right",
@@ -1476,15 +1512,15 @@
   },
   "e75.state": {
    "mark": "right",
-   "why": "Nothing later on the 300 MW on the company's release list to 22 December 2026."
+   "why": ""
   },
   "e76": {
    "mark": "right",
-   "why": "The developer's own release is dated 16 July 2026, a better day for the event than 20 July."
+   "why": ""
   },
   "e76.state": {
-   "mark": "wrong",
-   "why": "The page says Bloom generation is online at Nebius's New Jersey site, but it does not name this financing or its developer, and neither Bloom's account nor the 16 July 2026 release says which site the USD 1.7 billion pays for; the link is the cell's own."
+   "mark": "right",
+   "why": ""
   },
   "e77": {
    "mark": "right",
@@ -1548,7 +1584,7 @@
   },
   "e84.state": {
    "mark": "right",
-   "why": ""
+   "why": "No later filing on the deadline in the SEC's list to 21 December 2026; the 10-Q adds that an extension is being discussed."
   },
   "e85": {
    "mark": "right",
@@ -1560,7 +1596,7 @@
   },
   "e86": {
    "mark": "right",
-   "why": ""
+   "why": "The page names industry benchmarks beside the market deals."
   },
   "e86.state": {
    "mark": "right",
@@ -1576,7 +1612,7 @@
   },
   "e88": {
    "mark": "right",
-   "why": ""
+   "why": "The slide says 'reserved'; the 10-Q of the same day shows that the 600 MW rests on a non-binding letter of intent."
   },
   "e88.state": {
    "mark": "right",
@@ -1596,23 +1632,23 @@
   },
   "e90.state": {
    "mark": "right",
-   "why": "The page's sentence says the 1 GW connection is 'advancing through' ERCOT's review, but that sentence is undated (only the pad is dated 28 August 2026) and the section's heading reads 'ERCOT Approved'. Later: an agreement with the City of Turkey of up to USD 15.5 million, 9 October 2026."
+   "why": ""
   },
   "e91": {
-   "mark": "wrong",
-   "why": "The same page says the buyers took up in full, that same day, an option for USD 56.25 million more: total gross proceeds were USD 431.25 million, and the 10-Q of 12 November 2026 gives USD 431,250 thousand of the notes issued. USD 375 million is only the base amount."
+   "mark": "right",
+   "why": ""
   },
   "e91.state": {
-   "mark": "wrong",
-   "why": "It repeats USD 375 million as the final sum; the page and the 10-Q of 12 November 2026 give USD 431.25 million of 5.00% notes due 2031, the option having been taken up in full on 14 July 2026."
+   "mark": "right",
+   "why": ""
   },
   "e92": {
    "mark": "right",
    "why": ""
   },
   "e92.state": {
-   "mark": "wrong",
-   "why": "A later page changes it: Baxtel's page of Building 1 (https://baxtel.com/data-center/crusoe-project-hyper-childress-building-1, read 2026-12-24) says construction began in July 2026, is due to finish in February 2028, and that three buildings were registered with Texas in September 2026. No release of Crusoe or Lancium confirming the start was found."
+   "mark": "right",
+   "why": ""
   },
   "e93": {
    "mark": "right",
@@ -1628,7 +1664,7 @@
   },
   "e94.state": {
    "mark": "right",
-   "why": "Right for 25 August 2026; the investor's 10-Q of 6 November 2026 still describes the letter of intent as for a 750 MW first phase."
+   "why": ""
   },
   "e95": {
    "mark": "right",
@@ -1700,15 +1736,15 @@
   },
   "e103.state": {
    "mark": "right",
-   "why": ""
+   "why": "Energy Vault's own project page now says the first quarter of 2027, inside the first half given here."
   },
   "e104": {
    "mark": "right",
-   "why": "The fact page says so word for word, but the firm's release of 17 November 2026 calls 258.5 MW 'completed and under development', not operational."
+   "why": ""
   },
   "e104.state": {
-   "mark": "wrong",
-   "why": "The firm's own release of 17 November 2026 (https://www.gigaenergy.com/news/giga-news-hunt-county-deal) gives 'more than 258.5 MW of critical IT capacity completed and under development', so the 258 MW does not stand undisturbed as operational. The fact page is dated only November 2026, so which came last is not known."
+   "mark": "right",
+   "why": ""
   },
   "e105": {
    "mark": "right",
@@ -1732,7 +1768,7 @@
   },
   "e107.state": {
    "mark": "right",
-   "why": "No later filing on the deadline in the SEC's list to 21 December 2026; the 10-Q adds that an extension is being discussed."
+   "why": ""
   },
   "e108": {
    "mark": "right",
@@ -1744,7 +1780,7 @@
   },
   "e109": {
    "mark": "right",
-   "why": "The page names industry benchmarks beside the market deals."
+   "why": ""
   },
   "e109.state": {
    "mark": "right",
@@ -1760,7 +1796,7 @@
   },
   "e111": {
    "mark": "right",
-   "why": "The slide says 'reserved'; the 10-Q of the same day shows that the 600 MW rests on a non-binding letter of intent."
+   "why": ""
   },
   "e111.state": {
    "mark": "right",
@@ -1799,8 +1835,8 @@
    "why": ""
   },
   "e116": {
-   "mark": "wrong",
-   "why": "The page does not say 'each': it says requests on six feeders were screened over 8,760 hours and, apart, 'Base case to screened violations in under 60 seconds'; its own title says requests are screened 'in minutes, not hours'."
+   "mark": "right",
+   "why": ""
   },
   "e116.state": {
    "mark": "right",
@@ -1852,7 +1888,7 @@
   },
   "e122.state": {
    "mark": "right",
-   "why": "Still open; later steps the store should have: the Xcel and Echo Zone (Google) service agreement was filed with the Minnesota commission on 14 April 2026 (docket 26-159) and its page still lists it as under review."
+   "why": ""
   },
   "e123": {
    "mark": "right",
@@ -1867,8 +1903,8 @@
    "why": ""
   },
   "e124.state": {
-   "mark": "wrong",
-   "why": "A later page says the expansion has happened: Redwood's page of 23 October 2026 (redwoodmaterials.com/news/how-redwood-is-delivering-energy-faster-and-cheaper/) says Crusoe has increased its compute power draw on that campus by 7x, so 'still open as of March 2026' is out of date."
+   "mark": "right",
+   "why": ""
   },
   "e125": {
    "mark": "right",
@@ -1899,8 +1935,8 @@
    "why": ""
   },
   "e128.state": {
-   "mark": "wrong",
-   "why": "Says less than its page on the very day it names: the 8-K says trading in Spark I was suspended on 7 October 2026, Nasdaq filed the Form 25 on 11 December and the delisting takes effect on 21 December 2026 (the shares are quoted over the counter), not only that Nasdaq 'has moved to delist'. The vote on 28 December is right."
+   "mark": "right",
+   "why": ""
   },
   "e129": {
    "mark": "right",
@@ -1916,7 +1952,7 @@
   },
   "e130.state": {
    "mark": "right",
-   "why": "Energy Vault's own project page now says the first quarter of 2027, inside the first half given here."
+   "why": ""
   },
   "e131": {
    "mark": "right",
@@ -1939,8 +1975,8 @@
    "why": ""
   },
   "e133.state": {
-   "mark": "wrong",
-   "why": "The sentence quoted from the annual report is about future opportunities, not these awards, and a later page moves the state: Mercom, 26 November 2026, says fourth-quarter orders included USD 586 million from a hyperscaler and data centers are about 10 percent of the USD 8.9 billion backlog."
+   "mark": "right",
+   "why": ""
   },
   "e134": {
    "mark": "right",
@@ -2043,8 +2079,8 @@
    "why": ""
   },
   "e146.state": {
-   "mark": "wrong",
-   "why": "Something later did change it: on 17 February 2026 Radiant said Lockheed Martin Ventures had joined and further oversubscribed the same financing round."
+   "mark": "right",
+   "why": ""
   },
   "e147": {
    "mark": "right",
@@ -2123,8 +2159,8 @@
    "why": ""
   },
   "e156.state": {
-   "mark": "wrong",
-   "why": "The reactor that went critical is the Critical Test Reactor, which Aalo's technology page calls a zero-power reactor (100% complete); the full-power run still ahead is of Aalo-X, a second reactor of 10 MW at groundwork stage. The cell says 'the reactor' will be run at full power, as if it were one."
+   "mark": "right",
+   "why": ""
   },
   "e157": {
    "mark": "right",
@@ -2155,8 +2191,8 @@
    "why": ""
   },
   "e160.state": {
-   "mark": "wrong",
-   "why": "Something later followed: on 11 November 2026 Oklo said the Department of Energy had cleared Groves-1 for unrestricted operations and that it moves to a research, testing and training phase (oklo.com newsroom)."
+   "mark": "right",
+   "why": ""
   },
   "e161": {
    "mark": "right",
@@ -2199,16 +2235,16 @@
    "why": ""
   },
   "e166": {
-   "mark": "wrong",
-   "why": "Announced, not signed, on 19 October: X-energy's own quarterly report says 'In August 2026, we entered into a Joint Development Agreement with AEP'. Write 'announced' in place of 'signed'."
+   "mark": "right",
+   "why": ""
   },
   "e166.state": {
-   "mark": "wrong",
-   "why": "'Done on that day' is not so of the signing: X-energy's quarterly report puts the agreement in August 2026, and 19 October is the day it was announced. Right once e23 says 'announced'."
+   "mark": "right",
+   "why": ""
   },
   "e167": {
    "mark": "right",
-   "why": ""
+   "why": "The page adds that the money goes through SK's previously announced USD 250 million investment, so it is not a sum on top of SK's."
   },
   "e167.state": {
    "mark": "right",
@@ -2220,7 +2256,7 @@
   },
   "e168.state": {
    "mark": "right",
-   "why": ""
+   "why": "Right, but the ArcLight purchase itself is still open: neither DigitalBridge's news page nor its filings show it closed as of 24 December 2026."
   },
   "e169": {
    "mark": "right",
@@ -2263,16 +2299,16 @@
    "why": ""
   },
   "e174": {
-   "mark": "wrong",
-   "why": "The Department of Energy page gives no power for Kaleidos; the 1 MW is not on it. Radiant's own pages (careers, radiant-expands-manufacturing) give it: drop the figure or cite one of them. The rest of the sentence is right."
-  },
-  "e174.state": {
    "mark": "right",
    "why": ""
+  },
+  "e174.state": {
+   "mark": "wrong",
+   "why": "Nothing followed on 2026-11-19: the page itself dates both NVIDIA agreements (the USD 1.5 billion share purchase and the USD 1.5 billion prepaid forward) 17 August 2026, the day of the event, and the first public S-1 of 1 September 2026 already told both. What is so today: USD 1.5 billion is prepaid, the shares and the other USD 1.5 billion wait on a public offering, and the 19 November draft is SB Energy's newest filing."
   },
   "e175": {
    "mark": "right",
-   "why": ""
+   "why": "The home page gives no date; its own links to the press on the round are dated 10 and 11 September 2026."
   },
   "e175.state": {
    "mark": "right",
@@ -2292,7 +2328,7 @@
   },
   "e177.state": {
    "mark": "right",
-   "why": ""
+   "why": "Still open: Kairos Power's updates page shows no closing up to 17 December 2026."
   },
   "e178": {
    "mark": "right",
@@ -2304,7 +2340,7 @@
   },
   "e179": {
    "mark": "right",
-   "why": ""
+   "why": "The page says Paradigm led the equity round."
   },
   "e179.state": {
    "mark": "right",
@@ -2320,11 +2356,11 @@
   },
   "e181": {
    "mark": "right",
-   "why": ""
+   "why": "Right as an event of that day; 1.25 / 1.21 = 1.033, turbines only. The order ended on 2026-09-25, see e1.state."
   },
   "e181.state": {
-   "mark": "right",
-   "why": ""
+   "mark": "wrong",
+   "why": "Something later did change it. The cited release of 2025-12-09 cannot say what is so today: Boom's chief executive said on 2026-09-25 that Crusoe is no longer the launch customer, and Crusoe's spokesman said \"the partnership isn't the right fit today\"; no turbine had been delivered (https://baxtel.com/news/crusoe-ends-1-25b-boom-supersonic-turbine-order-for-ai-data-centers, 2026-09-26; https://www.techrepublic.com/article/news-crusoe-boom-turbine-deal/). Boom's newsroom, read 2026-12-24, lists no release on it. The state must say the order ended on 2026-09-25, as the press reports, or the cell must stay out."
   },
   "e182": {
    "mark": "right",
@@ -2332,7 +2368,7 @@
   },
   "e182.state": {
    "mark": "right",
-   "why": ""
+   "why": "Right as of its date. The press reports the core's first firing on 2026-11-21 (avweb.com, aviationweek.com, seen in search results only); Boom's newsroom has no release on it."
   },
   "e183": {
    "mark": "right",
@@ -2344,7 +2380,7 @@
   },
   "e184": {
    "mark": "right",
-   "why": ""
+   "why": "290 / 366 = 0.79; the page calls it a generator purchase agreement, not the plant."
   },
   "e184.state": {
    "mark": "right",
@@ -2352,7 +2388,7 @@
   },
   "e185": {
    "mark": "right",
-   "why": ""
+   "why": "551.8 / 366 = 1.508; the page prices the whole facility."
   },
   "e185.state": {
    "mark": "right",
@@ -2360,7 +2396,7 @@
   },
   "e186": {
    "mark": "right",
-   "why": ""
+   "why": "2,300 / 486 = 4.73; the page gives the USD 2.3 billion for the first phase of the power project, storage in it."
   },
   "e186.state": {
    "mark": "right",
@@ -2368,7 +2404,7 @@
   },
   "e187": {
    "mark": "right",
-   "why": ""
+   "why": "278.3 / 240 = 1.16; the USD 53.7 million is apart from it, as the claim says."
   },
   "e187.state": {
    "mark": "right",
@@ -2376,7 +2412,7 @@
   },
   "e188": {
    "mark": "right",
-   "why": ""
+   "why": "66.9 + 64.3 + 364.9 + 130.2 = 626.3. The USD 364.9 million is the same in the 10-Qs of 2026-03-31, 2026-06-30 and 2026-09-30, so it reads as the whole obligation taken over; Colusa's USD 130.2 million falls due only as each unit is delivered and accepted."
   },
   "e188.state": {
    "mark": "right",
@@ -2384,7 +2420,7 @@
   },
   "e189": {
    "mark": "right",
-   "why": ""
+   "why": "2,300 / 682 = 3.37. The siting board's papers give the gas plant as 500 MW with a 260 MW battery (e17); Williams defines its megawatts without batteries, so the two counts differ and no page read says why."
   },
   "e189.state": {
    "mark": "right",
@@ -2392,7 +2428,7 @@
   },
   "e190": {
    "mark": "right",
-   "why": ""
+   "why": "4.4 / 0.49 = 8.98, / 2.6 = 3.45. The five projects' megawatts in the 10-Q of 2026-11-02 add up to 2,588 (556 + 490 + 520 + 340 + 682), which gives 3.47, so the megawatts are those of the same five projects."
   },
   "e190.state": {
    "mark": "right",
@@ -2400,15 +2436,15 @@
   },
   "e191": {
    "mark": "right",
-   "why": ""
+   "why": "820 / 1,850 = 443."
   },
   "e191.state": {
    "mark": "right",
-   "why": ""
+   "why": "The USD 1,700 million is the whole company's illustrative adjusted EBITDA net to Solaris, its services and logistics included, not power rental alone."
   },
   "e192": {
    "mark": "right",
-   "why": ""
+   "why": "5,000 / 3,300 = 1.515."
   },
   "e192.state": {
    "mark": "right",
@@ -2416,7 +2452,7 @@
   },
   "e193": {
    "mark": "right",
-   "why": ""
+   "why": "600 / 300 = 2.0. The slide says only \"enhanced scope\"; what that takes in stands in the note of another slide (20) of the same file."
   },
   "e193.state": {
    "mark": "right",
@@ -2428,7 +2464,7 @@
   },
   "e194.state": {
    "mark": "right",
-   "why": ""
+   "why": "3.73 = 2.85 + 0.88; the rebates are not recognized as an asset."
   },
   "e195": {
    "mark": "right",
@@ -2436,11 +2472,11 @@
   },
   "e195.state": {
    "mark": "right",
-   "why": ""
+   "why": "The Crusoe page carries no date."
   },
   "e196": {
    "mark": "right",
-   "why": ""
+   "why": "27 x 12.5 + 20 x 5 = 437.5 MW, which agrees with 438."
   },
   "e196.state": {
    "mark": "right",
@@ -2451,24 +2487,24 @@
    "why": ""
   },
   "e197.state": {
-   "mark": "wrong",
-   "why": "No longer open: Reed Smith wrote on 19 November 2026 that the agency has resumed permitting data centers and quotes it ('has resumed its normal permit review process'), citing media reports that the governor's office lifted the pause on 13 November (https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/)."
+   "mark": "right",
+   "why": "Right as of its date, but both hearing days have passed. Two searches on 2026-12-24 found no decision on Neo; the board's release of 2026-11-19 approves two other plants, and its docket is closed to the reader by robots.txt."
   },
   "e198": {
-   "mark": "wrong",
-   "why": "The notice sets a second condition the cell leaves out: a load must also be classed as Base Load not Subject to Additional Study (and have met Planning Guide 9.6); ERCOT's report shows 136 of the 344 loads that passed, 107,296 of 180,072 MW, are studied loads, which passing alone does not let energize."
+   "mark": "right",
+   "why": ""
   },
   "e198.state": {
    "mark": "right",
-   "why": ""
+   "why": "The 8-K says about 416.81 million; the 10-Q of 12 November 2026 says about 418.0 million after expenses paid in cash."
   },
   "e199": {
    "mark": "right",
    "why": ""
   },
   "e199.state": {
-   "mark": "wrong",
-   "why": "ERCOT resumed approvals only for loads that passed and are also Base Load not Subject to Additional Study; 136 of the 344 that passed (107,296 of 180,072 MW) are studied loads and are not covered."
+   "mark": "right",
+   "why": "The register names Childress DC1, LLC and 'Project Hyper', not Crusoe or Lancium; Baxtel's page for the same address, 525 A County Road 23, gives it as Crusoe's building on Lancium's campus and says work began in July 2026."
   },
   "e200": {
    "mark": "right",
@@ -2508,7 +2544,7 @@
   },
   "e204.state": {
    "mark": "right",
-   "why": ""
+   "why": "The commission's data center page still lists the agreement as under review when read on 2026-12-24."
   },
   "e205": {
    "mark": "right",
@@ -2516,15 +2552,311 @@
   },
   "e205.state": {
    "mark": "right",
-   "why": ""
+   "why": "The article carries no date itself; Redwood's news list dates it Oct 23, 2026."
   },
   "e206": {
    "mark": "right",
    "why": ""
   },
   "e206.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e207": {
+   "mark": "right",
+   "why": ""
+  },
+  "e207.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e208": {
+   "mark": "right",
+   "why": ""
+  },
+  "e208.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e209": {
+   "mark": "right",
+   "why": ""
+  },
+  "e209.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e210": {
+   "mark": "right",
+   "why": "The notice gives the three conditions; the approval is given load by load, on a request from the transmission company."
+  },
+  "e210.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e211": {
    "mark": "wrong",
-   "why": "The order did not stay open: the hearing officer took it back on 10 August 2026 as 'inadvisably filed', told the parties not to respond and left the gas question to the hearing, as the disqualification motion filed 19 August on the department's own site quotes (https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-08-19-AQB-26-57-Mtn-For-Disqual-w.-Attach-filed-1.pdf); that the draft permit is not yet issued is right."
+   "why": "The audit did not pass 344. ERCOT's own report (https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf, sections 1.2 and 4.1) says the verification was not applied to the 110 loads already energized (51 of 9,022 MW and 59 of 15,496 MW, 24,518 MW together); of the 252 it did check, 234 qualified (155,554 MW, computed) and 18 were disqualified (11,237 MW). 344 projects of 180,072 MW is the number qualified for the study, the 110 included; the cover letter says 'qualified', not 'passed'."
+  },
+  "e211.state": {
+   "mark": "wrong",
+   "why": "The figures are the page's (208 of 72,776 MW base load, 136 of 107,296 MW to be studied), but the cell repeats that the audit passed all 344, when the same page says '110 energized loads needed no verification', and it leaves out that a base load must also have met Planning Guide 9.6 and completed the energization checklist, so 72,776 MW reads as cleared. Base load not yet energized: 98 projects of 48,258 MW requested (computed: 208 less 110; 72,776 less 24,518)."
+  },
+  "e212": {
+   "mark": "right",
+   "why": "Sums done again: 9+15+112 = 136 and 7,278+11,665+88,353 = 107,296 MW; September 18+11+129 = 158 and 127,903 MW (the slide's heading prints 125.4 GW, the audit report 127.9). The megawatts are load requested, not generation, and the class exists only among the 136 to be studied."
+  },
+  "e212.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e213": {
+   "mark": "right",
+   "why": ""
+  },
+  "e213.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e214": {
+   "mark": "right",
+   "why": ""
+  },
+  "e214.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e215": {
+   "mark": "right",
+   "why": ""
+  },
+  "e215.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e216": {
+   "mark": "wrong",
+   "why": "The page names Will-Power OH, LLC as builder and never Williams; the rest is on it. The link holds elsewhere: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed calls Will-Power OH a subsidiary of the Williams Companies; add that address."
+  },
+  "e216.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e217": {
+   "mark": "right",
+   "why": ""
+  },
+  "e217.state": {
+   "mark": "wrong",
+   "why": "Not the latest: AEP's 10-Q for the third quarter of 2026, filed 28 October 2026 (docs.aep.com/docs/investors/AEP10Q20263Q.pdf), describes the same order and 20 year offtake and no longer says that it is subject to conditions or that a December 2026 deadline applies, and on 14 October AEP named Google as the buyer under a 20 year agreement. No page read says outright that the conditions are met, but the 30 July state is superseded."
+  },
+  "e218": {
+   "mark": "right",
+   "why": ""
+  },
+  "e218.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e219": {
+   "mark": "right",
+   "why": ""
+  },
+  "e219.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e220": {
+   "mark": "right",
+   "why": ""
+  },
+  "e220.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e221": {
+   "mark": "right",
+   "why": ""
+  },
+  "e221.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e222": {
+   "mark": "right",
+   "why": ""
+  },
+  "e222.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e223": {
+   "mark": "right",
+   "why": "The DOE slides and Aalo's own post give 4 July (12:20 a.m. Mountain time); Aalo's technology page says 3 July."
+  },
+  "e223.state": {
+   "mark": "right",
+   "why": "The page's own timeline gives Aalo-X Q1 2027; the company's 4 July post says only 2027, and its home page has modules still shipping to Aalo-X in 2027."
+  },
+  "e224": {
+   "mark": "right",
+   "why": ""
+  },
+  "e224.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e225": {
+   "mark": "right",
+   "why": ""
+  },
+  "e225.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e226": {
+   "mark": "right",
+   "why": ""
+  },
+  "e226.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e227": {
+   "mark": "right",
+   "why": ""
+  },
+  "e227.state": {
+   "mark": "right",
+   "why": "Still so later: Antares's roadmap update of 6 November and its Series D release of 14 December 2026 both keep Mark-1's electricity in 2027."
+  },
+  "e228": {
+   "mark": "right",
+   "why": ""
+  },
+  "e228.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e229": {
+   "mark": "right",
+   "why": ""
+  },
+  "e229.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e230": {
+   "mark": "right",
+   "why": ""
+  },
+  "e230.state": {
+   "mark": "right",
+   "why": "Later: on 21 December 2026 X-energy, Amazon and Vistra announced a third project; the release does not mention the manufacturing slots."
+  },
+  "e231": {
+   "mark": "right",
+   "why": "True to the page, but the sentence does not say what the announcement was: Nuclearelectrica ended the partnership."
+  },
+  "e231.state": {
+   "mark": "wrong",
+   "why": "The page is only NuScale's side. Nuclearelectrica had already said it ended the partnership with NuScale, after a 30 day deadline passed and it refused six more months, and that it will choose another US partner (world-nuclear-news.org, 9 December 2026, 'Romania set to restart technology search for SMR project'). 'Still open, NuScale is ready to go on' hides that the Romanian side has left."
+  },
+  "e232": {
+   "mark": "right",
+   "why": ""
+  },
+  "e232.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e233": {
+   "mark": "right",
+   "why": ""
+  },
+  "e233.state": {
+   "mark": "wrong",
+   "why": "USD 355 million is only the capital contributions: note 9 of the same report puts the investment at GBP 952 million (USD 1,263 million) at 30 September 2026, the initial consideration paid on acquisition together with those contributions, with up to USD 486 million still committed."
+  },
+  "e234": {
+   "mark": "right",
+   "why": ""
+  },
+  "e234.state": {
+   "mark": "right",
+   "why": "The order says modified and sustained; paragraph text says FERC modifies the discussion and reaches the same result, and it also grants some clarifications."
+  },
+  "e235": {
+   "mark": "right",
+   "why": ""
+  },
+  "e235.state": {
+   "mark": "right",
+   "why": "The page says it and is the latest release, but Blue Energy's release of 9 December 2026, eight days earlier, still said first power by 2030 and first nuclear power by 2032, and the later one announces no change of plan: the cell should give both."
+  },
+  "e236": {
+   "mark": "wrong",
+   "why": "The figure stands (USD 507,393 thousand) but the day does not: the page says the milestone was met and the expense incurred in 2025, the report is of 5 November 2026, and NuScale's June 2026 report already shows the same USD 259,884 thousand settled in the six months to 30 June 2026, so nothing of it happened in September 2026."
+  },
+  "e236.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e237": {
+   "mark": "right",
+   "why": ""
+  },
+  "e237.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e238": {
+   "mark": "right",
+   "why": ""
+  },
+  "e238.state": {
+   "mark": "right",
+   "why": "Settled without the column order: Solaris's filings start the 640 MW contract in late 2026, Hatchbo in the first quarter of 2027 and the new 900 MW in the first half of 2027, which fits the slide's columns and leaves 2H2026 for Stateline; the remarks of 5 November 2026 say an initial portion of two long-term projects was energized towards the end of the third quarter, and by elimination Stateline is one."
+  },
+  "e239": {
+   "mark": "right",
+   "why": ""
+  },
+  "e239.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e240": {
+   "mark": "right",
+   "why": ""
+  },
+  "e240.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e241": {
+   "mark": "right",
+   "why": ""
+  },
+  "e241.state": {
+   "mark": "right",
+   "why": "The 400 MW in discussions is the company's figure, not these turbines: the remarks of 5 November 2026 say the 200 MW just procured was allocated to the new 15-year contract."
+  },
+  "e242": {
+   "mark": "right",
+   "why": ""
+  },
+  "e242.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e243": {
+   "mark": "right",
+   "why": ""
+  },
+  "e243.state": {
+   "mark": "right",
+   "why": ""
   },
   "s1": {
    "mark": "right",

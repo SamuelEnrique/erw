@@ -177,6 +177,28 @@
      "by": "second reader, aipower gas_young",
      "day": "2026-12-24"
     }
+   },
+   "problem": {
+    "value": "Data centers that want to add capacity are held up by delayed grid connections and substation upgrades.",
+    "url": "https://www.mainspringenergy.com/solutions/data-center",
+    "said": "This allows new facilities and expansions to add capacity without waiting for delayed grid interconnections or substation upgrades.",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_A",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Linear generators that switch among fuels and scale from 250 kW to more than 100 MW.",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "including the ability to dynamically switch among fuels. ... They are scalable from a single unit to a grid-level array, delivering from 250 kW to 100+ MW of power in any increment needed. The product is easily manufacturable",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_A",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -323,6 +345,17 @@
      "by": "second reader, aipower fuelcells",
      "day": "2026-12-24"
     }
+   },
+   "founders": {
+    "value": "Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki, co-founders",
+    "url": "https://reverion.com/en/team/",
+    "said": "Founding Team Stephan Herrmann Co-Founder & CEO Felix Fischer Co-Founder & COO Jeremias Weinrich Co-Founder & CPO Maximilian Hauck Co-Founder & CTO Luis Poblotzki Co-Founder & CDO",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_C",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -376,6 +409,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-08-26"
+   },
+   "place": {
+    "value": "Southborough, Massachusetts",
+    "url": "https://engine.xyz/resident-companies/teragen-energy",
+    "said": "Headquarters Southborough, MA",
+    "publisher": "The Engine",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_C",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -420,6 +464,70 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Antora Energy",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "company, careers and Series C pages",
+    "place": "its release is dated from San Jose, California, where its factory is; no page read calls it the head office"
+   },
+   "problem": {
+    "value": "Factories and data centers cannot get enough energy fast enough to grow.",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "\"From factories to data centers, energy is the bottleneck to industrial growth,\"",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Factory-built batteries that charge on cheap electricity, hold it for days as heat in solid carbon, and give it back as heat or power; its first large project is 5 GWh, in South Dakota.",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. The same factory-built modules ... Antora's energy storage systems store energy for multiple days",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Justin Briggs, Andrew Ponec and David Bierman",
+    "url": "https://www.antora.com/company",
+    "said": "Founders Justin Briggs, Andrew Ponec, & David Bierman",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 550 million Series C, co-led by G2 Venture Partners and Eclipse",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-07-30"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://www.antora.com/company",
+    "said": "Antora Energy, which he co-founded in 2018 with Andrew Ponec and Dr. Justin Briggs",
+    "publisher": "Antora Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -564,7 +672,6 @@
    "name": "Form Energy",
    "part": "Batteries at the site",
    "not_given": {
-    "raised": "only the press tells of an August 2026 round; formenergy.com refuses the reader",
     "people": "formenergy.com refuses the reader",
     "founded": "formenergy.com refuses the reader",
     "place": "formenergy.com refuses the reader; Crusoe's page names its factory in Weirton, West Virginia, not its head office"
@@ -592,15 +699,27 @@
     }
    },
    "founders": {
-    "value": "Mateo Jaramillo, co-founder; the page names no other",
-    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
-    "said": "Mateo Jaramillo, Co-founder and CEO of Form Energy.",
-    "publisher": "Crusoe",
+    "value": "Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford and Marco Ferrara",
+    "url": "https://engineventures.com/companies/form-energy",
+    "said": "Founders & Leadership Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford, Marco Ferrara ... the five founders created a new company: Form Energy.",
+    "publisher": "Engine Ventures",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower batteries",
+     "by": "second reader, aipower mend_B",
      "day": "2026-12-24"
     }
+   },
+   "raised": {
+    "value": "Latest round: USD 750 million Series G",
+    "url": "https://engineventures.com/companies/form-energy",
+    "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments Engine Ventures Aug 12, 2026",
+    "publisher": "Engine Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_B",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-12"
    }
   },
   {
@@ -889,6 +1008,61 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "founders": {
+    "value": "Taavi Madiberk and Oliver Ahlberg",
+    "url": "https://www.skeletontech.com/about",
+    "said": "Oliver Ahlberg Chairman of the Board, Co-Founder Taavi Madiberk Chief Executive Officer, Co-Founder",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_B",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "TAR",
+   "part": "Batteries at the site",
+   "not_given": {
+    "founders": "home, news, careers and two job pages speak of founders and name none; only the press names them",
+    "people": "home, news, careers and job pages",
+    "founded": "home, news, careers and job pages",
+    "place": "home and job pages list Austin, Odessa and the San Francisco Bay Area and call none the head office"
+   },
+   "problem": {
+    "value": "AI needs new power, and TAR says the grid takes four years or more to give it.",
+    "url": "https://www.tar.com/",
+    "said": "AI needs new power. We build it. ... Grid 4+ years average wait",
+    "publisher": "TAR",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Solar and battery plants built off the grid by its own robots, sold as powered land, a powered shell or a finished data center; it claims 26 weeks for 1 GW, and names only a pilot plant so far.",
+    "url": "https://www.tar.com/",
+    "said": "Start with powered land, add a shell, or build a turnkey data center with our partners. ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid that homes rely on. Our robots build these plants in modular blocks ... TAR 26 weeks for 1 GW ... Terminal One Our pilot facility in West Texas.",
+    "publisher": "TAR",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 120 million Series A, led by Spark Capital",
+    "url": "https://www.tar.com/",
+    "said": "Announcing our $120M Series A led by Spark Capital",
+    "publisher": "TAR",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower funders",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09"
    }
   },
   {
@@ -1118,6 +1292,17 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Nuclear plants built in large blocks at existing shipyards, brought by barge and put together at the site, which run on gas first and on reactors later; it offers first power in 3 years",
+    "url": "https://www.blueenergy.co/approach",
+    "said": "We manufacture nuclear plants at existing shipyards and fab yards. ... Our plants are delivered on barges in prefabricated megablocks and then assembled at the site in under a year. ... To reach first energization in three years and lower the cost of capital, our first-of-a-kind plants use a strategic gas-to-nuclear bridge. An initial natural gas phase provides immediate energy",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_C",
      "day": "2026-12-24"
     }
    }
@@ -1403,6 +1588,17 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "solution": {
+    "value": "Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck",
+    "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+    "said": "deliver the world’s first factory-built, truck-transportable 1 MW commercial nuclear microreactor at scale ... the ability to fuel reactors in a private facility to then be deployed to the customer site in a fueled, factory-sealed product.",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_C",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -1465,6 +1661,18 @@
      "by": "second reader, aipower reactors",
      "day": "2026-12-24"
     }
+   },
+   "raised": {
+    "value": "USD 650 million, the last round its own pages give a sum for; no total is given",
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "said": "announced today the close of a $650 million fundraise.",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower mend_C",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-06-18"
    }
   },
   {

@@ -1,0 +1,190 @@
+{
+ "by": "second reader, aipower mend_C",
+ "day": "2026-12-24",
+ "marks": {
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": "Later: on 17 December 2026 Reverion completed the same Series B with Aviva Investors, RWE Generation and De Hoge Dennen; the use of the money is unchanged."
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The page's own timeline gives Aalo-X Q1 2027; the company's 4 July post says only 2027, and its home page has modules still shipping to Aalo-X in 2027."
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": "The approach page and the home page say 3 years; the company's release of 9 December 2026 says initial firm power in 48 months or less."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The DOE slides and Aalo's own post give 4 July (12:20 a.m. Mountain time); Aalo's technology page says 3 July."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "Still so later: Antares's roadmap update of 6 November and its Series D release of 14 December 2026 both keep Mark-1's electricity in 2027."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "True to the page, but the sentence does not say what the announcement was: Nuclearelectrica ended the partnership."
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "The page is only NuScale's side. Nuclearelectrica had already said it ended the partnership with NuScale, after a 30 day deadline passed and it refused six more months, and that it will choose another US partner (world-nuclear-news.org, 9 December 2026, 'Romania set to restart technology search for SMR project'). 'Still open, NuScale is ready to go on' hides that the Romanian side has left."
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "wrong",
+   "why": "The 10-Q names the other party as the Great Plains Development Authority and nowhere says that it owns the industrial park; no page opened says so either. Name the authority and the rest stands (16 October 2026, no minimum purchase, subject to regulatory approvals)."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "'Builds the Xe-100 reactor' says more than the page: the same 10-Q calls X-energy a development and design stage company that has 'not yet delivered the Xe-100 or any other reactor to customers' and has no final investment decision for any of them. It designs and develops the Xe-100. The Amazon and Energy Northwest figures are right."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "Later: on 21 December 2026 X-energy, Amazon and Vistra announced a third project; the release does not mention the manufacturing slots."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "Not the latest: AEP's 10-Q for the third quarter of 2026, filed 28 October 2026 (docs.aep.com/docs/investors/AEP10Q20263Q.pdf), describes the same order and 20 year offtake and no longer says that it is subject to conditions or that a December 2026 deadline applies, and on 14 October AEP named Google as the buyer under a 20 year agreement. No page read says outright that the conditions are met, but the 30 July state is superseded."
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": "KHNP joined the investors on 20 January 2026, through SK's earlier USD 250 million investment, so it is not a later round."
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
