@@ -119,6 +119,9 @@ Each can be undone with one commit, or as said.
    be brought back with one command (ruling 23).
 6. **The nightly run does its sums on one thread.** It is about four times faster at them, and the results are the same to
    the last digit. (`warehouse/run_data_machine.sh`)
+   **Corrected on 23 December:** the night hardly shortened. The two forecast steps that run every night took about 5 hours on 20 December and 4.5 on
+   the 22nd; the rest of that Sunday's 12 hours were steps that run only on Sundays. One place's forecast takes 50 seconds by itself and took about 130 that
+   night, at Windows' low priority beside the landing gates. The task runs at normal priority from 23 December (decision 69).
 7. **A Thesis Builder run takes its niche's company list by itself.** The writer reads it after the year's events, and the
    run's log says what the report leaves out. `--companies-from none` turns it off. (`warehouse/thesis/run_lists.py`)
 8. **The testing note loses eight battery-model passages, not only the two bullets:** the same model stood in other
@@ -237,3 +240,29 @@ Each can be undone with one commit, or as said.
 62. **Two things that would have opened by themselves with other pages are shut or blanked.** The licensing record would have opened with Data. One question of
     the problem set of 15 October printed price figures of ISO-NE, MISO and NYISO, and would have opened with the problem sets; it now reads "license
     needed" there. EIA's public figures stay. Undo: revert sessions 30082 and 30083.
+63. **I built the site with question 9's 38 pages open and followed 704 links as a visitor.** No error text, no missing number; held prices and files stay
+    refused. Two faults: twelve pages linked method notes that stay in review, 57 addresses in all, and 59 data files of the problem sets answered "Not
+    found". The links are words now; the files open with the problem sets, except one that holds held prices. At a phone's width all 38 pages fit and none throws an error. Undo: revert landing 75.
+64. **GitHub's check of each landing runs the same tests four at a time, with 75 minutes allowed, not 45.** Landing 29 was cancelled at 45 minutes with every
+    test passed and nothing merged; it was run again unchanged. A test that fails beside others runs again alone, and that run counts. It rides with
+    landing 32. Undo: revert session 30087.
+65. **The value check may read one kind of hour from the database instead of the hourly network file.** Gate 32 failed on three network figures (21 December,
+    04:00 UTC): the file keeps 48 hours, and it was rebuilt at 05:06:16 on 23 December, between the page's read and the check's. The database's own rows
+    held the page's three figures exactly (49,575, 25,552 and 32,537). Now an hour older than all the file holds is read from its stored row, and the page
+    must equal it; an hour missing inside the file's span still fails. In landing 32 (session 30088). Undone by one revert.
+66. **The value check waits 65 seconds and reads the hourly network file once more when a page holds an hour newer than its copy.** Gate 33 failed on one
+    figure (PJM, 95,019, 23 December 04:00 UTC): the store's cache keeps a copy for 60 seconds, and the file was replaced at 06:06:20, as the page was
+    read. The file itself held 95,019. The page must still equal the file. In landing 33 (session 30089). Undone by one revert.
+67. **Landing 32 goes to main inside landing 33.** GitHub did not pass 32 at 06:14: with the tests in batches, two modules could not import the `erw` package,
+    which is not installed there; in one process an earlier module had always added its folder. The batch runner now adds it (session 30090), shown to fail
+    before and pass after on this machine with the package taken off the path. 33 holds 32's commits, so one gate and one check serve both.
+68. **The nightly run's page files are main's again, and a landing during the run no longer keeps them back.** The run of 22 December ended at 09:29 UTC with
+    every step ok or skipped, but its commit of 912 files could not follow main: landings 18 to 38 had changed 39 of them while it ran, 37 of them page
+    files. Landing 41 carries the night's files, those 37 built again by main's code on the same tables. In landing 42 (session 30091) a page folder that
+    both changed stays main's, named in the record, and the next run builds it again; the rest goes through, after the suite as before. Undo: one revert.
+69. **The nightly task was registered again at normal disk and memory priority** (5, was 7), its start 17:00 UTC and its 20 hours as before. It is a setting
+    of this machine. Undo: `scripts/register_data_machine_daily.ps1 -At 09:00` from a checkout before landing 61.
+70. **The value check accepts a network figure from the version of the hourly file its run began with, as well as the version now.** Gate 46 failed on 1 MW: a
+    page keeps the file for up to an hour, and it was rebuilt at 13:07 UTC on 23 December, during the check, with an hour EIA had revised. A figure that is in
+    neither version still fails, and the check's line names the version it matched. Tried against the live site with a revision made up for the test: the
+    old check failed 27 figures of 67, the new one none. In landing 46 (session 30093). Undone by one revert.

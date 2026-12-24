@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -92,7 +93,7 @@ export default async function AiEnergyPage({ searchParams }: { searchParams: Pro
 
       <AiEnergyDecisions />
       <TableDownloads tables={[F.table]} />
-      <SourceLine tables={[F.table]} note={<>Method: <a href="/data/methods/ai_energy_published">the table&apos;s method note</a>. Each publication remains its publisher&apos;s; the page quotes the figures with their sources.</>} />
+      <SourceLine tables={[F.table]} note={<>Method: <SiteLink href="/data/methods/ai_energy_published">the table&apos;s method note</SiteLink>. Each publication remains its publisher&apos;s; the page quotes the figures with their sources.</>} />
       </div>
     </ToolPage>
     </Brand>
