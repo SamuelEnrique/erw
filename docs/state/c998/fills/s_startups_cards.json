@@ -15,7 +15,7 @@
    "solution": {
     "value": "A generator with no turbine and no spinning part, built in a factory. It runs on natural gas today and can switch to hydrogen or ammonia. One unit gives 250 kW and is about the size of a parking space; many stand side by side.",
     "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
-    "said": "This insight enabled Mainspring to build linear generators — no turbines, no spinning — that use compression rather than combustion. Each unit, roughly the size of a parking space, generates 250 kilowatts. They’re modular by design ... allow these generators to seamlessly switch between any gaseous fuel — natural gas, propane, biogas, hydrogen, ammonia",
+    "said": "This insight enabled Mainspring to build linear generators - no turbines, no spinning - that use compression rather than combustion. Each unit, roughly the size of a parking space, generates 250 kilowatts. They’re modular by design ... allow these generators to seamlessly switch between any gaseous fuel - natural gas, propane, biogas, hydrogen, ammonia",
     "publisher": "DCVC",
     "as_of": "2025-11-04"
    },
@@ -85,14 +85,14 @@
    "problem": {
     "value": "Datacenters wait years for a grid connection, because a utility must hold enough capacity for their full demand at every hour.",
     "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
-    "said": "Data center builders and operators face multi-year waits for grid interconnections ... Utilities treat data centers as “firm” customers — reserving capacity to guarantee 100 percent of contracted peak demand at all times",
+    "said": "Data center builders and operators face multi-year waits for grid interconnections ... Utilities treat data centers as “firm” customers - reserving capacity to guarantee 100 percent of contracted peak demand at all times",
     "publisher": "DCVC",
     "as_of": "2026-08-25"
    },
    "solution": {
     "value": "Software, Emerald Conductor, that lowers a datacenter's power use when the grid is strained: it slows, pauses or moves computing work, or draws on batteries at the site. In exchange the datacenter can be connected sooner.",
     "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
-    "said": "the Emerald Conductor platform can reduce power demand in response to grid signals by shifting computational workloads temporally — throttling or pausing workloads within service level agreement (SLA) guardrails — or spatially through geoshifting to networked facilities (amazing!). Conductor also enables resource flexibility by dispatching battery power or other onsite energy resources as needed ... grants data centers expanded grid access in exchange for verified, dispatchable flexibility",
+    "said": "the Emerald Conductor platform can reduce power demand in response to grid signals by shifting computational workloads temporally - throttling or pausing workloads within service level agreement (SLA) guardrails - or spatially through geoshifting to networked facilities (amazing!). Conductor also enables resource flexibility by dispatching battery power or other onsite energy resources as needed ... grants data centers expanded grid access in exchange for verified, dispatchable flexibility",
     "publisher": "DCVC",
     "as_of": "2026-08-25"
    },
@@ -286,7 +286,7 @@
    "now": {
     "value": "Its first large system, of 5 GWh, delivers energy to a biofuel plant of POET in Big Stone City, South Dakota. No page names a datacenter that uses one.",
     "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
-    "said": "Antora commissioned the system at POET's biofuels facility in Big Stone City, South Dakota—one of the largest energy storage projects in the world. The five gigawatt-hour, multi-day thermal battery went from an empty lot to a fully operating production system in under 12 months",
+    "said": "Antora commissioned the system at POET's biofuels facility in Big Stone City, South Dakota-one of the largest energy storage projects in the world. The five gigawatt-hour, multi-day thermal battery went from an empty lot to a fully operating production system in under 12 months",
     "publisher": "Activate",
     "as_of": "2026-05-25"
    },
@@ -391,7 +391,7 @@
    "solution": {
     "value": "Software that builds a working copy of a utility's grid and tests it against overloads and new datacenters. A study of months becomes one of less than a day.",
     "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
-    "said": "ThinkLabs' platform builds a \"digital twin\" of a power grid — a detailed simulation that stress-tests the system against extreme scenarios, from overloads to surging data centre demand. ... \"We're turning a quarter-million-dollar study that will typically take six months to perform into less than a day of analysis",
+    "said": "ThinkLabs' platform builds a \"digital twin\" of a power grid - a detailed simulation that stress-tests the system against extreme scenarios, from overloads to surging data centre demand. ... \"We're turning a quarter-million-dollar study that will typically take six months to perform into less than a day of analysis",
     "publisher": "University of Waterloo",
     "as_of": "2026-04-01"
    },
