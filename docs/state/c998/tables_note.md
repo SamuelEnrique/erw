@@ -20,3 +20,6 @@ EIA's list holds plants of one megawatt or more that report to it. A turbine ren
 Data files made from these tables by `docs/state/c998/charts.py`: `docs/state/c998/charts/aipower_2026_texas_approved.csv`, `aipower_2026_grid_wait.csv`, `aipower_2026_fuel_cells.csv`.
 Two things they show that no company page says: ERCOT's approved figure stood still at 9,456 MW in every report from August to November 2026 while the draw rose to 5,115 MW; and EIA lists
 the 702 MW Cheyenne plant for February 2027, more than half built, while the store has the date its owner, AEP, gives. Set the two dates side by side and say whose each is.
+
+A fresh reader's word on the two ERCOT series (24 December 2026): both are for Texas and for all large loads, not datacenters alone. The highest hour together was last stated on 19 June 2026
+(3,675 MW): never pair it with November's approvals and never call it today's draw. For November use the peaks apart (5,115 MW), which ERCOT itself calls operational.

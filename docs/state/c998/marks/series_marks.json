@@ -1,0 +1,5 @@
+{"by": "second reader, aipower series", "day": "2026-12-24",
+ "marks": {
+  "s1": {"mark": "right", "why": "It answers the question's first part: the megawatts of large load that have received ERCOT's Approval to Energize, 6,874 MW in the report of 28 May 2025 and 9,456 MW in that of 17 November 2026 (the readings from July 2026 on come from ERCOT's Monthly Operational Overviews, not its status reports). It does not measure load drawing power, the wait for the grid, on-site power, datacenters alone (other large loads such as crypto mines are in it) or any grid outside Texas."},
+  "s2": {"mark": "right", "why": "It answers the question's second part: the megawatts the approved large loads drew together in the highest hour of the month each report names, 3,675 MW in the report of 19 June 2026. That is its last reading, five months older than s1's, so it does not show what is drawn today; it also does not measure average use, how much approved load is operational (ERCOT uses the sum of each load's own peak for that, 5,115 MW for October 2026), the wait for the grid, on-site power, datacenters alone or any grid outside Texas."}
+ }}

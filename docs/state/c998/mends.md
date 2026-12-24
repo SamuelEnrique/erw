@@ -17,3 +17,16 @@ Socrates South runs; who owns it now. Liberty and the AI lab: 1.2 GW. Fluence's 
 **C (fuel cells, reactors).** Cheyenne: who owns it, who buys its power, on what conditions, and the date. Nebius and Bloom: what runs. PowerCell's order of 20 November. Aalo's later round; Radiant's second close (17 February);
 TerraPower's investors as its page tells them; X-energy and AEP (agreed in August, announced 19 October); Amazon's options on X-energy; Deep Fission's sale of 16 October and the share sale of 18 December;
 Aalo-X against Aalo's zero-power unit; Oklo's Groves-1 cleared on 11 November; Oklo and Centrus (12 November); the Navy's choice of Radiant (20 October); NuScale's statement on Romania (10 December).
+
+## How a mend is written
+
+You write `docs/state/c998/fills/mend_X.json` and `mend_X_cards.json` (X is your letter), the same forms as `docs/state/c998/filler.md`, holding ONLY what is mended or new; never touch
+another file of `fills/`. Read the part's `fills/PART.json`, `fills/PART_cards.json` and the wrong marks with their reasons first.
+
+- **A wrong company cell**: the company again under its exact name, with only the cells you write anew. **A wrong card field**: the card again by name, with only those fields.
+- **An event that is wrong, or whose state is wrong or out of date**: the whole event again (words, page, passage, and its `state` as of the latest page you can read), with one more key,
+  `"replaces"`: the old event's `what`, copied exactly from the fill (a script checks that it finds one). **A new event** has no such key. A new event must not tell what another already tells.
+- A cell that cannot be put right from a readable primary page: leave it out and say so in the reply (the wrong one does not enter the store).
+- `fill.py check` does not know the key `replaces`: check a copy without it (write the copy to `runs/c998/mend_X/`), and `cards.py check` your cards file.
+
+About 20 web searches and 35 minutes. Reply in at most 12 lines: how many mended, how many new, what could not be mended and why.

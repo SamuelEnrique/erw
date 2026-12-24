@@ -37,7 +37,7 @@ def main(a):
                 n = fl.cl.norm(c["name"])
                 if n in by:
                     old = by[n]
-                    took = [k for k in ("role", "status", "owner", "round") if not old.get(k) and c.get(k)]
+                    took = [k for k in ("role", "status", "owner", "round") if c.get(k) and (p.startswith("mend") or not old.get(k))]      # a mend's cell takes the old one's place
                     for k in took:
                         old[k] = c[k]
                         (old.get("not_found") or {}).pop(k, None)
@@ -51,6 +51,16 @@ def main(a):
                 print(f"{p}: {len(gone) - len(hit)} of drops.json is not in the part")
                 return 1
             f["events"] = [e for e in f.get("events") or [] if e not in hit]
+            for e in f["events"]:      # a mended event names the words of the one it replaces
+                was = e.pop("replaces", None)
+                if was:
+                    left = [x for x in out["events"] if x["what"] != was]
+                    if len(left) != len(out["events"]) - 1:
+                        print(f"{p}: no one event says {was[:90]!r}")
+                        return 1
+                    out["events"] = left
+            for q in f.get("plants") or []:
+                out["plants"] = [x for x in out["plants"] if x["plant"] != q["plant"]]
             for k in ("plants", "events", "permission"):
                 out[k] += f.get(k) or []
         days = {}
