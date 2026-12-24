@@ -4,17 +4,17 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (11:23 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5. Pass 2 is gathered, marked by second readers and in the store (391 sources, 454 with the startups' and the investors' pages). Version 2
-is being written: the tasks are `docs/state/c998/agent/aipower/mend2.md` and `docs/state/c998/mend2_extra.md`, the report `docs/state/c998/agent/aipower/aipower_v2.md`. When it is there: `bash docs/state/c998/course.sh` (check, then proof), and after the proof
-the three readers again (`reader_c.py 2` makes the third copy). Do not run `store.sh` again.
+**If this window stops here:** (11:48 UTC, 24 December) version 2 (`docs/state/c998/agent/aipower/aipower_v2.md`, 10,394 words, 290 sources) is written, proofed (32 points, 15 errors of fact, all mended) and with three fresh readers, whose verdicts land in
+`runs/course_read/bdb2f258` (seed), `9bc75a77` (growth) and `ef38b283` (lab). When all three are there: `bash docs/state/c998/course.sh`, `reader_c.py 2 keep`, then pass 3 if fewer than two say 8, or the review page. The designer's brief is `docs/state/c998/brief.md`;
+bring it into line with the last version. Do not run `store.sh` again.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | done: 1,205 cells read by second readers in all, 78 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 99 investor pairs |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
 | C | The thesis by the course | version 1 written and mended, 10,094 words, 259 sources |
-| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2 being written |
-| E | The designer's brief | |
+| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2 with its readers |
+| E | The designer's brief | written, `docs/state/c998/brief.md`; to be brought into line with the last version |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
 
 ## Decisions made without a person
