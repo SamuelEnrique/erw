@@ -87,10 +87,14 @@
   "publisher": "",
   "read": "2026-12-24",
   "said": [
-   "for the sole use of a producer or other person, or for the use of tenants of a producer or other person and not for sale to others. Such exemptions shall not apply to metered or other direct sales of a utility commodity by a producer or other person to his tenants"
+   "for the sole use of a producer or other person, or for the use of tenants of a producer or other person and not for sale to others. Such exemptions shall not apply to metered or other direct sales of a utility commodity by a producer or other person to his tenants",
+   "by a producer or other person, for the sole use of a producer or other person, or for the use of tenants of a producer or other person and not for sale to others.",
+   "Such exemptions shall not apply to metered or other direct sales of a utility commodity by a producer or other person to his tenants"
   ],
   "claims": [
-   "Wyoming's statute exempts a power plant from utility regulation when it serves its owner or the owner's tenants, but not for sale to others, nor for metered or other direct sales to those tenants."
+   "Wyoming's statute exempts a power plant from utility regulation when it serves its owner or the owner's tenants, but not for sale to others, nor for metered or other direct sales to those tenants.",
+   "In Wyoming the public utility chapter does not apply to electricity generated for the sole use of the producer or its tenants and not for sale to others, under W.S. 37-1-101(a)(vi)(H)(VI).",
+   "In Wyoming the own-use exemption ends where a producer sells power by the meter or directly to its tenants, under W.S. 37-1-101(a)(vi)(H)(VI)."
   ]
  },
  "S386": {
@@ -111,10 +115,12 @@
   "publisher": "Oklahoma Corporation Commission",
   "read": "2026-12-24",
   "said": [
-   "that contract with an electric supplier to add seventy-five (75) megawatts or greater electric load ... It does not include residential, commercial, agricultural, or industrial ratepayers, or those entities that build generation for behind-the-meter projects."
+   "that contract with an electric supplier to add seventy-five (75) megawatts or greater electric load ... It does not include residential, commercial, agricultural, or industrial ratepayers, or those entities that build generation for behind-the-meter projects.",
+   "It does not include residential, commercial, agricultural, or industrial ratepayers, or those entities that build generation for behind-the-meter projects."
   ],
   "claims": [
-   "Oklahoma's commission says its new ratepayer act for users of 75 megawatts or more leaves out those that build generation for behind-the-meter projects."
+   "Oklahoma's commission says its new ratepayer act for users of 75 megawatts or more leaves out those that build generation for behind-the-meter projects.",
+   "Oklahoma's Data Center Customer Ratepayer Protection Act of 2026, on new datacenter loads of 75 MW or more, leaves out entities that build generation for behind-the-meter projects, by the state commission's page."
   ]
  },
  "S388": {
@@ -7532,11 +7538,17 @@
   "read": "2026-12-24",
   "said": [
    "Off-grid electricity providers are not public utilities. ... An off-grid electricity provider that begins operations on or after Aug. 1, 2025 shall be exempt from RSA Title XXXIV. ... if an off-grid electricity provider elects to connect to any portion of an existing electric transmission or distribution system within the state for either primary or backup supply, locates within or crosses any federal, state, or municipal roadway or right-of-way, or crosses state boundaries, it shall cease being an \"off-grid electricity provider\"",
-   "Source. 2025, 285:1, eff. Aug. 1, 2025."
+   "Source. 2025, 285:1, eff. Aug. 1, 2025.",
+   "is not connected to any existing electric transmission or distribution system within the state for either primary or backup supply",
+   "or crosses state boundaries, it shall cease being an \"off-grid electricity provider\" and immediately become subject to the provisions of RSA Title XXXIV.",
+   "Each off-grid electricity provider shall remain subject to all other applicable laws and regulations, such as municipal and state highway safety regulations, and RSA 162-H"
   ],
   "claims": [
    "New Hampshire exempted off-grid electricity providers from its public utility law, so long as they never connect to the grid or cross a public road.",
-   "The section is in the statutes."
+   "The section is in the statutes.",
+   "In New Hampshire a firm that generates and sells electricity to consumers is not a public utility if it has no tie to the existing grid, not even for backup, works independently of existing utilities, crosses no public road or state line, and began operating on or after 1 August 2025, under RSA 374:3-c.",
+   "In New Hampshire an off-grid provider loses its exemption at once if it connects to the grid, crosses a public road or right-of-way, or crosses the state line, under RSA 374:3-c, in force since 1 August 2025.",
+   "In New Hampshire an off-grid provider stays subject to the state's siting law, RSA 162-H, under RSA 374:3-c."
   ]
  },
  "S423": {
@@ -7786,11 +7798,13 @@
   "read": "2026-12-24",
   "said": [
    "Today, Governor Patrick Morrisey signed House Bill 2014, the Power Generation and Consumption Act ... will make West Virginia the most attractive state in the country for data centers ... House Bill 2014, the Power Generation and Consumption Act, creates a certified microgrid program in West Virginia to expand microgrid development, utilize coal and natural gas resources",
-   "House Bill 2014, the Power Generation and Consumption Act, creates a certified microgrid program in West Virginia to expand microgrid development, utilize coal and natural gas resources"
+   "House Bill 2014, the Power Generation and Consumption Act, creates a certified microgrid program in West Virginia to expand microgrid development, utilize coal and natural gas resources",
+   "Today, Governor Patrick Morrisey signed House Bill 2014, the Power Generation and Consumption Act"
   ],
   "claims": [
    "West Virginia's governor signed House Bill 2014, which creates a certified microgrid program meant to draw data centers with coal and gas power.",
-   "The bill is signed."
+   "The bill is signed.",
+   "West Virginia's governor signed House Bill 2014, the Power Generation and Consumption Act, on 30 April 2025."
   ]
  },
  "S615": {
@@ -11791,6 +11805,380 @@
   ],
   "claims": [
    "Mississippi amended its order with xAI's MZX Tech (agenda of 24 September 2026): two temporary turbines due out in May 2026 were to go in August 2026, and two due out in August in May."
+  ]
+ },
+ "S688": {
+  "url": "https://westvirginia.gov/datacenters/certified-microgrid-development-program/",
+  "title": "West Virginia Certified Microgrid Development Program",
+  "publisher": "State of West Virginia, Division of Economic Development",
+  "read": "2026-12-24",
+  "said": [
+   "These entities are not subject to PSC jurisdiction regarding rates, certificates of convenience and necessity, conditions of service, or customer complaints.",
+   "Greater than 70% of the electricity generated within the district must be consumed by one or more high-impact data centers.",
+   "Eligible facilities are not required to connect with or use any public electric utility.",
+   "No more than 10% of the electricity generated within the district may be delivered to the wholesale market."
+  ],
+  "claims": [
+   "In West Virginia, a firm generating power inside a microgrid district certified under House Bill 2014 of 2025 is outside the Public Service Commission's say on rates, certificates of need, conditions of service and customer complaints, by the state's own summary of the law.",
+   "West Virginia certifies a microgrid district only if more than 70% of the electricity generated in it is used by one or more high-impact datacenters, by the state's own summary of House Bill 2014 of 2025.",
+   "In West Virginia an eligible facility that locates in a certified microgrid district is not required to connect with or use any public electric utility, by the state's own summary of House Bill 2014 of 2025.",
+   "A certified West Virginia microgrid district may deliver at most 10% of its electricity to the wholesale market, by the state's own summary of House Bill 2014 of 2025."
+  ]
+ },
+ "S689": {
+  "url": "https://westvirginia.gov/wp-content/uploads/2026/04/Certified-Microgrid-Development-Program-2.pdf",
+  "title": "Certified Microgrid Development Program",
+  "publisher": "State of West Virginia, Division of Economic Development",
+  "read": "2026-12-24",
+  "said": [
+   "does not apply to microgrid districts proposing to produce 300 megawatts or more of electricity or for microgrid districts that are proposing to not be connected in any way to the local distribution electric utility after completion of all construction."
+  ],
+  "claims": [
+   "In West Virginia an applicant for a microgrid district must have tried in good faith to buy power from the local utility at least 120 days before it files its letter of intent, unless the district is to produce 300 MW or more or will have no tie to that utility once built, by the state's own summary of House Bill 2014 of 2025."
+  ]
+ },
+ "S690": {
+  "url": "https://governor.wv.gov/index%2Ephp/article/governor-patrick-morrisey-issues-statement-passage-microgrids-legislation",
+  "title": "Governor Patrick Morrisey Issues Statement on the Passage of Microgrids Legislation",
+  "publisher": "Office of the Governor, West Virginia",
+  "read": "2026-12-24",
+  "said": [
+   "Today, the West Virginia Legislature passed HB 2014, the Power Generation and Consumption Act."
+  ],
+  "claims": [
+   "West Virginia's legislature passed House Bill 2014, the Power Generation and Consumption Act, on 12 April 2025."
+  ]
+ },
+ "S691": {
+  "url": "https://legis.la.gov/Legis/Law.aspx?d=99873",
+  "title": "RS 45:121, Electric public utility defined",
+  "publisher": "Louisiana State Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "provided such person is not primarily engaged in the generation, transmission, distribution, and/or sale of electricity, and provided that such person: (a) consumes all of the electric power and energy generated by such facility for its own use at the site of generation",
+   "means any person furnishing electric service within this state, the parish of Orleans excepted"
+  ],
+  "claims": [
+   "In Louisiana a firm whose main business is not electricity may own a plant and use all its power itself without being an electric public utility, under R.S. 45:121, last amended in 1982.",
+   "In Louisiana, outside Orleans parish, any person furnishing electric service in the state is an electric public utility under R.S. 45:121, and its exemption names own use and sales to an electric public utility, not sales to a datacenter; that a third party's plant selling to a datacenter falls inside is inferred from that definition."
+  ]
+ },
+ "S692": {
+  "url": "https://legis.la.gov/legis/BillInfo.aspx?i=251481",
+  "title": "SB490, 2026 Regular Session",
+  "publisher": "Louisiana State Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "Current Status: Subject to call - Senate final passage"
+  ],
+  "claims": [
+   "Louisiana's Senate Bill 490 of 2026, on private use electrical networks, is not shown as passed by the Senate: the last step on its record is a return to the Senate calendar on 18 May 2026."
+  ]
+ },
+ "S693": {
+  "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1462829",
+  "title": "Senate Bill No. 490, engrossed, 2026 Regular Session",
+  "publisher": "Louisiana State Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "is committed to serving one or more identified load customers under 12 a written agreement with an initial term of five years or greater.",
+   "A private use electrical network shall not be deemed a public utility."
+  ],
+  "claims": [
+   "Louisiana's Senate Bill 490 of 2026, as engrossed in April 2026 and not shown as passed, asked that at least half of a private network's output or capacity be committed to named large customers under written agreements of five years or more.",
+   "Louisiana's Senate Bill 490 of 2026, as engrossed and not shown as passed, would have kept a private use electrical network from being a public utility even when an unaffiliated third party owns or runs it under contract."
+  ]
+ },
+ "S694": {
+  "url": "https://lpsc.louisiana.gov/docs/minutes/December_16_2026_Minutes.pdf",
+  "title": "Minutes of the December 16, 2026 Business and Executive Session",
+  "publisher": "Louisiana Public Service Commission",
+  "read": "2026-12-24",
+  "said": [
+   "DEFERRED Staff was directed by Vice Chairman Coussan to issue a Notice of Comment Period with due dates for comments that would allow for consideration at the March 2027 Business and Executive Session."
+  ],
+  "claims": [
+   "On 16 December 2026 Louisiana's Public Service Commission put off its vote on a final rule for private use electrical networks serving new large loads (docket R-37905), asking staff for a comment period that would allow a vote in March 2027."
+  ]
+ },
+ "S695": {
+  "url": "https://www.leg.state.nv.us/NRS/NRS-704.html",
+  "title": "NRS Chapter 704, Regulation of Public Utilities Generally",
+  "publisher": "Nevada Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "Any plant or equipment that is used by a data center to produce, deliver or furnish electricity at agreed-upon prices for or to persons on the premises of the data center for the sole purpose of those persons storing, processing or distributing data",
+   "within this State for the production, delivery or furnishing for or to other persons, including private or municipal corporations, heat, gas, coal slurry, light, power in any form",
+   "Used to produce not more than 150 percent of that other person's requirements for electricity on an annual basis for the premises on which the individual system is located"
+  ],
+  "claims": [
+   "In Nevada a plant that a datacenter uses to supply electricity at agreed prices to persons on its own premises, for storing, processing or distributing their data, is not a public utility, under NRS 704.021(13).",
+   "In Nevada any plant that furnishes power to other persons, private corporations included, is a public utility unless exempted, under NRS 704.020(2); that a third party's gas plant selling to a datacenter falls inside, unless the sale is licensed and approved under chapter 704B, is inferred from that definition.",
+   "Nevada exempts a third party that sells from a renewable plant on a customer's own premises to that one customer, if the plant makes at most 150 percent of the customer's yearly need, under NRS 704.021(11)."
+  ]
+ },
+ "S696": {
+  "url": "https://law.lis.virginia.gov/vacode/title56/chapter10.1/section56-265.1/",
+  "title": "Section 56-265.1, Definitions",
+  "publisher": "Code of Virginia, Virginia Legislative Information System",
+  "read": "2026-12-24",
+  "said": [
+   "Any company generating and distributing electric energy exclusively for its own consumption.",
+   "\"Public utility\" means any company that owns or operates facilities within the Commonwealth of Virginia for the generation, transmission, or distribution of electric energy for sale"
+  ],
+  "claims": [
+   "In Virginia a company that makes and distributes electricity only for its own consumption is not a public utility under the Utility Facilities Act, Code section 56-265.1(b)(2).",
+   "In Virginia a company that owns a plant generating electricity for sale is a public utility under Code section 56-265.1(b), and its listed exemptions name no sale of gas-fired power to a datacenter; that a third party's plant falls inside is inferred from that definition."
+  ]
+ },
+ "S697": {
+  "url": "https://law.lis.virginia.gov/vacode/title56/chapter23/section56-577/",
+  "title": "Section 56-577, Schedule for transition to retail competition",
+  "publisher": "Code of Virginia, Virginia Legislative Information System",
+  "read": "2026-12-24",
+  "said": [
+   "whose noncoincident peak demand during the most recent calendar year exceeded five megawatts shall be permitted to purchase electric energy from any supplier of electric energy licensed to sell retail electric energy within the Commonwealth"
+  ],
+  "claims": [
+   "In Virginia a business customer of the two large utilities whose peak demand passed 5 MW in the last calendar year may buy electricity from another supplier only if that supplier holds a state license, under Code section 56-577(A)(3)."
+  ]
+ },
+ "S698": {
+  "url": "https://law.lis.virginia.gov/vacode/title56/chapter23/section56-580/",
+  "title": "Section 56-580, Transmission, distribution and generation of electric energy",
+  "publisher": "Code of Virginia, Virginia Legislative Information System",
+  "read": "2026-12-24",
+  "said": [
+   "The Commission shall permit the construction and operation of electric generating facilities and energy storage resource facilities in the Commonwealth upon a finding that"
+  ],
+  "claims": [
+   "In Virginia the State Corporation Commission permits the building of a power plant that is not a rate-regulated utility's once it finds no material harm to the reliability of regulated utilities and nothing contrary to the public interest, under Code section 56-580(D); the section names no exemption for a plant built for own use."
+  ]
+ },
+ "S699": {
+  "url": "https://gc.nh.gov/rsa/html/XII/162-H/162-H-2.htm",
+  "title": "RSA 162-H:2, Definitions",
+  "publisher": "New Hampshire General Court",
+  "read": "2026-12-24",
+  "said": [
+   "Electric generating station equipment and associated facilities designed for, or capable of, operation at any capacity of 30 megawatts or more."
+  ],
+  "claims": [
+   "In New Hampshire a power plant able to run at 30 MW or more is an energy facility under the state's siting law, RSA 162-H:2."
+  ]
+ },
+ "S700": {
+  "url": "https://gc.nh.gov/rsa/html/XXXIV/362/362-2.htm",
+  "title": "RSA 362:2, Public Utility",
+  "publisher": "New Hampshire General Court",
+  "read": "2026-12-24",
+  "said": [
+   "for the manufacture or furnishing of light, heat, sewage disposal, power or water for the public, or in the generation, transmission or sale of electricity ultimately sold to the public"
+  ],
+  "claims": [
+   "In New Hampshire the law's definition of a public utility speaks of power made or furnished for the public or ultimately sold to the public, under RSA 362:2; that a datacenter's own plant for itself falls outside is inferred from that definition."
+  ]
+ },
+ "S701": {
+  "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/66/66.HTM",
+  "title": "Title 66, Public Utilities, section 102",
+  "publisher": "Pennsylvania General Assembly",
+  "read": "2026-12-24",
+  "said": [
+   "Any person or corporation, not otherwise a public utility, who or which furnishes service only to himself or itself.",
+   "Any building or facility owner/operators who hold ownership over and manage the internal distribution system serving such building or facility and who supply electric power and other related electric power services to occupants of the building or facility."
+  ],
+  "claims": [
+   "In Pennsylvania a firm that furnishes electricity only to itself is not a public utility, under 66 Pa.C.S. section 102.",
+   "In Pennsylvania the owner of a building or facility who runs its internal wires and supplies power to its occupants is not a public utility, under 66 Pa.C.S. section 102."
+  ]
+ },
+ "S702": {
+  "url": "https://www.puc.pa.gov/media/3443/ferc_comments_el25-49_042225.pdf",
+  "title": "Comments of the Pennsylvania Public Utility Commission, FERC docket EL25-49",
+  "publisher": "Pennsylvania Public Utility Commission",
+  "read": "2026-12-24",
+  "said": [
+   "when electric service is provided to a \"defined, privileged and limited group\"4 it is not provided \"to or for the public\"",
+   "To date, PA PUC has not made any such determination regarding co-located load arrangements, and the determination would be adjudicated under the unique facts of each case."
+  ],
+  "claims": [
+   "Pennsylvania's Public Utility Commission told FERC on 22 April 2025 that electric service to a defined, privileged and limited group is not service to the public under state law.",
+   "As of 22 April 2025 Pennsylvania's Public Utility Commission had not ruled on whether any plant serving a load beside it is a public utility, and said each case would turn on its own facts."
+  ]
+ },
+ "S703": {
+  "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1000-1099/HB1060SG.htm",
+  "title": "House Bill 1060, as sent to Governor, 2023 Regular Session",
+  "publisher": "Mississippi Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "furnishes the services or commodity described in this paragraph only to himself, his employees or tenants as an incident of such employee service or tenancy, if such services are not sold or resold to such tenants or employees on a metered or consumption basis",
+   "No person shall construct, acquire, extend or operate equipment for manufacture, generating, transmitting or distributing electricity for any intrastate or interstate sale to or for the public for compensation without first having obtained from the commission a certificate"
+  ],
+  "claims": [
+   "In Mississippi a firm that furnishes electricity only to itself, its employees or tenants, and does not resell it to them by the meter, is not a public utility, under Code section 77-3-3(d), as the legislature sent it to the governor in 2023.",
+   "In Mississippi a firm that furnishes electricity for pay to the public, 'whether an individual person or an entity', is a public utility under Code section 77-3-3(d)(i), and a plant generating for sale to or for the public needs a certificate first under section 77-3-11(2), as the legislature sent the text to the governor in 2023; that a third party's plant selling to one datacenter falls inside is inferred."
+  ]
+ },
+ "S704": {
+  "url": "https://iga.in.gov/ic/2026/Title_8/Article_1/Chapter_8.5.pdf",
+  "title": "Indiana Code 2026, IC 8-1-8.5",
+  "publisher": "Indiana General Assembly",
+  "read": "2026-12-24",
+  "said": [
+   "constructs an electric generating facility primarily for that person's own use and not for the primary purpose of producing electricity, heat, or steam for sale to or for the public for compensation",
+   "be required to report to the commission the proposed construction of such a facility before beginning construction of the facility."
+  ],
+  "claims": [
+   "In Indiana a firm that builds a power plant mainly for its own use needs no certificate of need, under IC 8-1-8.5-7 in the 2026 code.",
+   "In Indiana a firm exempt from the certificate must still report its planned plant to the utility commission before building starts, under IC 8-1-8.5-7 in the 2026 code."
+  ]
+ },
+ "S705": {
+  "url": "https://iga.in.gov/ic/2026/Title_8/Article_1/Chapter_2.3.pdf",
+  "title": "Indiana Code 2026, IC 8-1-2.3",
+  "publisher": "Indiana General Assembly",
+  "read": "2026-12-24",
+  "said": [
+   "it shall have the sole right to furnish retail electric service to each Indiana Code 2026 present and future consumer within the boundaries of its assigned service area"
+  ],
+  "claims": [
+   "In Indiana the assigned electricity supplier has the sole right to furnish retail electric service to every present and future consumer in its area, under IC 8-1-2.3-4 in the 2026 code."
+  ]
+ },
+ "S706": {
+  "url": "https://iga.in.gov/ic/2026/Title_8/Article_1/Chapter_2.4.pdf",
+  "title": "Indiana Code 2026, IC 8-1-2.4",
+  "publisher": "Indiana General Assembly",
+  "read": "2026-12-24",
+  "said": [
+   "\"Private generation project\" means a cogeneration facility that has an electric generating capacity of eighty (80) megawatts or more"
+  ],
+  "claims": [
+   "Indiana law recognizes a private generation project: a cogeneration plant of 80 MW or more used mainly by its owner, or one that is a qualifying facility under the federal act of 1978 and mainly serves a single host on the same site, under IC 8-1-2.4-2 in the 2026 code; the chapter does not say its owner is no public utility."
+  ]
+ },
+ "S707": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch66/066_001_0004.html",
+  "title": "K.S.A. 66-104, Utilities subject to supervision; exceptions",
+  "publisher": "Kansas Office of Revisor of Statutes",
+  "read": "2026-12-24",
+  "said": [
+   "that now or hereafter may own, control, operate or manage, except for private use, any equipment, plant or generating machinery",
+   "at the option of an otherwise jurisdictional entity, \"public utility\" does not include any activity or facility of such entity as to the generation, marketing and sale of electricity generated by an electric generation facility"
+  ],
+  "claims": [
+   "In Kansas the definition of a public utility leaves out equipment held for private use, but its part on companies producing power does not repeat those words, under K.S.A. 66-104(a); that a datacenter's own plant for itself falls outside is inferred.",
+   "In Kansas the owner of a plant placed in service since 2001 and in no utility's rate base may choose to keep its generation and sale of electricity outside the definition of a public utility, under K.S.A. 66-104(e)."
+  ]
+ },
+ "S708": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch66/066_001_0173.html",
+  "title": "K.S.A. 66-1,173, Rights and responsibilities of suppliers; exceptions",
+  "publisher": "Kansas Office of Revisor of Statutes",
+  "read": "2026-12-24",
+  "said": [
+   "Every retail electric supplier shall have the exclusive right and responsibility to furnish retail electric service to all electric consuming facilities located within its certified territory"
+  ],
+  "claims": [
+   "In Kansas each retail electric supplier has the exclusive right to serve all electric consuming facilities in its certified territory, under K.S.A. 66-1,173, which may bar a third party's sale to a datacenter there (inferred; the section does not name such a sale)."
+  ]
+ },
+ "S709": {
+  "url": "https://former.okhouse.gov/Documents/2025%20Highlights.pdf",
+  "title": "2025 Session Highlights",
+  "publisher": "Oklahoma House of Representatives, Research Division",
+  "read": "2026-12-24",
+  "said": [
+   "They may not sell the power to the public."
+  ],
+  "claims": [
+   "In Oklahoma, Senate Bill 480 of 2025 lets certain firms that produce power on their own premises avoid regulation as a public utility, and they may not sell that power to the public, by the House research staff's summary."
+  ]
+ },
+ "S710": {
+  "url": "https://oklahoma.gov/governor/newsroom/newsroom/2025/governor-stitt--chickasha-leaders-celebrate-largest-private-inve.html",
+  "title": "Governor Stitt, Chickasha leaders Celebrate Largest Private Investment in City History",
+  "publisher": "Office of the Governor, Oklahoma",
+  "read": "2026-12-24",
+  "said": [
+   "participated in a ceremonial signing of SB 480, a groundbreaking piece of legislation enabling private power generation behind the meter."
+  ],
+  "claims": [
+   "Oklahoma's governor took part in a ceremonial signing of Senate Bill 480, on private power generation behind the meter, told on 5 June 2025; the page does not give the day it was signed into law."
+  ]
+ },
+ "S711": {
+  "url": "https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/meeting-presentations-2025/PUD%20Large%20Load%20Research%206-3-25.pdf",
+  "title": "Public Utility Division, Large Loads Research",
+  "publisher": "Oklahoma Corporation Commission, Public Utility Division",
+  "read": "2026-12-24",
+  "said": [
+   "Oklahoma has attempted to address this issue by creating a behind the meter statute. This statute eliminates the obligation to serve"
+  ],
+  "claims": [
+   "Oklahoma's behind-the-meter statute ends the obligation to serve, by a paper of the state commission's utility staff of June 2025."
+  ]
+ },
+ "S712": {
+  "url": "https://www.ctas.tennessee.edu/sites/default/files/2026%20IOA%20-%20Final.pdf",
+  "title": "Index of Acts Related to County Government, 2026 Edition",
+  "publisher": "County Technical Assistance Service, University of Tennessee",
+  "read": "2026-12-24",
+  "said": [
+   "a local government or electric utility shall not pay or absorb the cost of electrical infrastructure incurred to serve a data center. Effective May 7, 2026."
+  ],
+  "claims": [
+   "Tennessee's Public Chapter 961, effective 7 May 2026, bars a local government or electric utility, with some exceptions, from paying for the electrical infrastructure that serves a datacenter, by a state university service's index of acts."
+  ]
+ },
+ "S713": {
+  "url": "https://memphistn.gov/wp-content/uploads/2026/09/Spinosa-Data-Center-Ordinance.pdf",
+  "title": "Public draft ordinance, Strategic Large-Load Development and Digital Infrastructure District Program",
+  "publisher": "City of Memphis",
+  "read": "2026-12-24",
+  "said": [
+   "permits certain independent-power and behind-the-meter arrangements"
+  ],
+  "claims": [
+   "Tennessee's Public Chapter 961 of 2026 permits certain independent-power and behind-the-meter arrangements for datacenters, by the words of a draft ordinance on the City of Memphis's site; the act itself was not read."
+  ]
+ },
+ "S714": {
+  "url": "https://www.leg.state.nv.us/NRS/NRS-704B.html",
+  "title": "Nevada Legislature",
+  "publisher": "Nevada Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "Does not become and shall not be deemed to be a public utility solely because of that transaction"
+  ],
+  "claims": [
+   "In Nevada a licensed provider that sells power to an eligible customer, such as a business averaging 1 MW or more, under chapter 704B and with the commission's approval, is not a public utility solely because of that sale, under NRS 704B.300."
+  ]
+ },
+ "S715": {
+  "url": "https://wyoleg.gov/2026/Digest/HB0139.pdf",
+  "title": "Wyoming Legislature",
+  "publisher": "Wyoming Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "H Failed Introduction 31-30-1-0-0"
+  ],
+  "claims": [
+   "Wyoming's House Bill 139 of 2026, which would have exempted certain retail electric sales from regulation, failed at introduction on 11 February 2026, with 31 votes for and 30 against."
+  ]
+ },
+ "S716": {
+  "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1664SG.pdf",
+  "title": "Mississippi Legislature",
+  "publisher": "Mississippi Legislature",
+  "read": "2026-12-24",
+  "said": [
+   "primarily for that person's own use and not for the primary"
+  ],
+  "claims": [
+   "In Mississippi a person who builds a power plant primarily for its own use is exempt from the certificate of section 77-3-14 but must report it to the commission before building, under section 77-3-14(6), as a 2024 bill brought the section forward."
   ]
  }
 }

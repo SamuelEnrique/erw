@@ -183,6 +183,30 @@
   "s43": {
    "mark": "right",
    "why": "The draft's recital says it, and the claim says it is a draft and that the act was not read."
+  },
+  "s44": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "s45": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "s46": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "s47": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "s48": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "s49": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
   }
  },
  "table_fixes": [
@@ -327,12 +351,12 @@
    "said": "A private use electrical network shall not be deemed a public utility."
   },
   {
-   "claim": "Wyoming's House Bill 139 of 2026, which would have exempted certain retail electric sales from regulation, failed at introduction on 11 February 2026, by 31 votes to 30.",
+   "claim": "Wyoming's House Bill 139 of 2026, which would have exempted certain retail electric sales from regulation, failed at introduction on 11 February 2026, with 31 votes for and 30 against.",
    "url": "https://wyoleg.gov/2026/Digest/HB0139.pdf",
    "publisher": "Wyoming Legislature",
    "date": "2026-02-11",
    "said": "H Failed Introduction 31-30-1-0-0",
-   "note": "31 ayes and 30 nays: it had the larger count and still failed. That it covered a sale to one customer is in the bill's text, https://wyoleg.gov/2026/Introduced/HB0139.pdf"
+   "note": "That it covered a sale to one customer is in the bill's text, https://wyoleg.gov/2026/Introduced/HB0139.pdf"
   },
   {
    "claim": "In Mississippi a person who builds a power plant primarily for its own use is exempt from the certificate of section 77-3-14 but must report it to the commission before building, under section 77-3-14(6), as a 2024 bill brought the section forward.",

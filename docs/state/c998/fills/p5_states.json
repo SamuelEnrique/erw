@@ -390,15 +390,69 @@
    "publisher": "City of Memphis",
    "date": "2026-09",
    "said": "permits certain independent-power and behind-the-meter arrangements"
+  },
+  {
+   "id": "s44",
+   "claim": "West Virginia's governor signed House Bill 2014, the Power Generation and Consumption Act, on 30 April 2025.",
+   "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop",
+   "title": "Office of the Governor, West Virginia",
+   "publisher": "Office of the Governor, West Virginia",
+   "date": "2025-04-30",
+   "said": "Today, Governor Patrick Morrisey signed House Bill 2014, the Power Generation and Consumption Act"
+  },
+  {
+   "id": "s45",
+   "claim": "In New Hampshire an off-grid provider stays subject to the state's siting law, RSA 162-H, under RSA 374:3-c.",
+   "url": "https://gc.nh.gov/rsa/html/XXXIV/374/374-3-c.htm",
+   "title": "New Hampshire General Court",
+   "publisher": "New Hampshire General Court",
+   "date": "2025-08-01",
+   "said": "Each off-grid electricity provider shall remain subject to all other applicable laws and regulations, such as municipal and state highway safety regulations, and RSA 162-H"
+  },
+  {
+   "id": "s46",
+   "claim": "In Nevada a licensed provider that sells power to an eligible customer, such as a business averaging 1 MW or more, under chapter 704B and with the commission's approval, is not a public utility solely because of that sale, under NRS 704B.300.",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-704B.html",
+   "title": "Nevada Legislature",
+   "publisher": "Nevada Legislature",
+   "date": "2026-04-15",
+   "said": "Does not become and shall not be deemed to be a public utility solely because of that transaction"
+  },
+  {
+   "id": "s47",
+   "claim": "Louisiana's Senate Bill 490 of 2026, as engrossed and not shown as passed, would have kept a private use electrical network from being a public utility even when an unaffiliated third party owns or runs it under contract.",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1462829",
+   "title": "Louisiana State Legislature",
+   "publisher": "Louisiana State Legislature",
+   "date": "2026-04-20",
+   "said": "A private use electrical network shall not be deemed a public utility."
+  },
+  {
+   "id": "s48",
+   "claim": "Wyoming's House Bill 139 of 2026, which would have exempted certain retail electric sales from regulation, failed at introduction on 11 February 2026, with 31 votes for and 30 against.",
+   "url": "https://wyoleg.gov/2026/Digest/HB0139.pdf",
+   "title": "Wyoming Legislature",
+   "publisher": "Wyoming Legislature",
+   "date": "2026-02-11",
+   "said": "H Failed Introduction 31-30-1-0-0"
+  },
+  {
+   "id": "s49",
+   "claim": "In Mississippi a person who builds a power plant primarily for its own use is exempt from the certificate of section 77-3-14 but must report it to the commission before building, under section 77-3-14(6), as a 2024 bill brought the section forward.",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1664SG.pdf",
+   "title": "Mississippi Legislature",
+   "publisher": "Mississippi Legislature",
+   "date": "2024",
+   "said": "primarily for that person's own use and not for the primary"
   }
  ],
  "table": [
   {
    "state": "West Virginia",
    "own_plant": "not told in the state's summary of this law",
-   "third_party": "yes, inside a microgrid district the state has certified: over 70% of its power goes to high-impact datacenters, 10% at most to the wholesale market",
-   "no_grid_tie": "yes, in such a district",
-   "in_force": "passed 12 April 2025; the day it took force was not read. Read in the state's own summary, not in the act",
+   "third_party": "yes, inside a microgrid district the state has certified: over 70% of the district's power goes to high-impact datacenters, 10% at most to the wholesale market",
+   "no_grid_tie": "yes: a facility in such a district need not connect with any public utility",
+   "in_force": "passed 12 April 2025, signed 30 April 2025; the day it took force was not read. Read in the state's own summary, not in the act",
    "cells": [
     "s1",
     "s2",
@@ -411,7 +465,7 @@
   {
    "state": "New Hampshire",
    "own_plant": "not told in the off-grid law; the utility definition speaks only of power for the public, so own use looks to fall outside (inferred)",
-   "third_party": "yes, if it has no tie to the grid and crosses no public road or state line; a plant of 30 MW or more is still under the siting law",
+   "third_party": "yes, if it has no tie to the grid, works independently of the utilities, crosses no public road or state line, and began operating on or after 1 August 2025; a plant of 30 MW or more is still under the siting law",
    "no_grid_tie": "yes: the exemption asks for it",
    "in_force": "since 1 August 2025",
    "cells": [
@@ -424,7 +478,7 @@
   {
    "state": "Nevada",
    "own_plant": "a plant furnishing power only to its owner looks to fall outside (inferred); a datacenter may also sell to those who store or process data on its premises",
-   "third_party": "no exemption for a gas plant, so it looks to be a public utility (inferred); a renewable plant on the site may sell to that one customer, up to 150% of its yearly need",
+   "third_party": "with the commission's approval, a licensed seller may supply a customer of 1 MW or more and is no public utility for that sale alone; without it, a gas plant selling to a datacenter looks to be one (inferred). A renewable plant on the site may sell to that one customer, up to 150% of its yearly need",
    "no_grid_tie": "not told in this law",
    "in_force": "in the code as revised 15 April 2026",
    "cells": [
@@ -436,7 +490,7 @@
   {
    "state": "Virginia",
    "own_plant": "yes, if all the power is for its own use; whether it still needs the commission's permit to build is not told",
-   "third_party": "a plant making power for sale is a public utility, with no exemption for a datacenter's supplier (inferred); a customer above 5 MW may buy from a licensed supplier",
+   "third_party": "a plant making power for sale is a public utility, and no exemption names a datacenter's supplier (inferred); one does cover a central plant that gives a building's tenants power with heating and cooling, unmetered. A customer of the two large utilities that passed 5 MW in the last calendar year may buy from a licensed supplier",
    "no_grid_tie": "not told in this law",
    "in_force": "in the code as read on 24 December 2026",
    "cells": [
@@ -448,10 +502,10 @@
   },
   {
    "state": "Louisiana",
-   "own_plant": "yes, if electricity is not its main business and it uses the power itself or sells the rest to a utility",
+   "own_plant": "yes, if electricity is not its main business and it uses all the power itself, or part of it and sells the rest to a utility",
    "third_party": "not yet: such a seller looks to be a public utility (inferred). A 2026 bill to allow it is not shown as passed, and the commission put off its rule on 16 December 2026, with a vote possible in March 2027",
    "no_grid_tie": "not told in this law",
-   "in_force": "own use: last amended in 1982. Third party: neither bill nor rule in force",
+   "in_force": "own use: in the code, last amended in 1982. Third party: neither bill nor rule in force",
    "cells": [
     "s7",
     "s8",
@@ -463,7 +517,7 @@
   {
    "state": "Pennsylvania",
    "own_plant": "yes, if it serves only itself",
-   "third_party": "likely, when it serves a defined, limited group and not the public; that is the commission's view of April 2025, and it had then ruled on no such plant. A building's owner may supply its occupants",
+   "third_party": "it looks to fall outside when it serves a defined, limited group and not the public (inferred from the commission's view of April 2025; it had then ruled on no such plant). A building's owner may supply its occupants over wires it owns and manages",
    "no_grid_tie": "not told in this law",
    "in_force": "in the code as read on 24 December 2026",
    "cells": [
@@ -475,10 +529,10 @@
   },
   {
    "state": "Kansas",
-   "own_plant": "yes: private use is outside the law",
+   "own_plant": "it looks to fall outside: the law excepts private use, but not in its words on power (inferred)",
    "third_party": "the owner of a plant in service since 2001 and in no utility's rate base may choose to stay outside; but the local utility has the sole right to retail service in its area, which may bar the sale (inferred)",
    "no_grid_tie": "not told in this law",
-   "in_force": "since 1 July 2024, as last amended",
+   "in_force": "in the code: the definition as last amended on 1 July 2024, the sole right to retail service as last amended in 2002",
    "cells": [
     "s35",
     "s36",
@@ -488,7 +542,7 @@
   {
    "state": "Indiana",
    "own_plant": "yes, with no certificate of need, but the plan must be reported to the commission before building",
-   "third_party": "not told outright; the local supplier has the sole right to retail service in its area. A cogeneration plant of 80 MW or more serving mainly one host on the site is recognized",
+   "third_party": "not told outright; the local supplier has the sole right to retail service in its area, which may bar the sale (inferred). A cogeneration plant of 80 MW or more, qualifying under a federal act of 1978 and serving mainly one host on the site, is recognized",
    "no_grid_tie": "not told in this law",
    "in_force": "in the 2026 code",
    "cells": [
@@ -500,8 +554,8 @@
   },
   {
    "state": "Wyoming",
-   "own_plant": "yes, for itself and its tenants, if not sold to others",
-   "third_party": "the exemption covers no sale to others; whether one datacenter counts as the public is not told",
+   "own_plant": "yes, for itself and its tenants, if not sold to others, nor sold to the tenants by the meter or directly",
+   "third_party": "the exemption covers no sale to others; whether one datacenter counts as the public is not told. A bill to exempt a sale to one customer failed at introduction on 11 February 2026",
    "no_grid_tie": "not told in this law",
    "in_force": "in the code as read on 24 December 2026",
    "cells": [
@@ -511,8 +565,8 @@
   },
   {
    "state": "Mississippi",
-   "own_plant": "yes, for itself, its employees and tenants, if not resold by the meter",
-   "third_party": "a sale to or for the public needs the commission's certificate; whether one datacenter counts as the public is not told",
+   "own_plant": "yes, for itself, its employees and tenants, if not resold by the meter; a plant mainly for own use needs no certificate, but must be reported to the commission before building",
+   "third_party": "it looks to be a public utility needing a certificate (inferred): the law counts a sale to a single entity as a sale to the public",
    "no_grid_tie": "not told in this law",
    "in_force": "in the code by 2024, when a Senate bill brought the section forward unchanged on own use; not checked for 2025 and 2026",
    "cells": [
@@ -522,10 +576,10 @@
   },
   {
    "state": "Oklahoma",
-   "own_plant": "yes, for power made on its own premises",
+   "own_plant": "yes, for certain firms making power on their own premises; which firms was not read",
    "third_party": "not to the public; the rest was not read, since the act's text is closed to automated readers",
    "no_grid_tie": "not told in the pages read",
-   "in_force": "signed by June 2025; the day it took force was not read. Read in the state's summaries, not in the act",
+   "in_force": "a ceremonial signing was told on 5 June 2025; the days it was signed into law and took force were not read. Read in the state's summaries, not in the act",
    "cells": [
     "s38",
     "s39",
@@ -747,5 +801,6 @@
  "press_only": [
   "Oklahoma: High Plains Public Radio (hppr.org), August 2026, tells that the behind-the-meter law asks for natural gas as part of the plant (seen in a search result, page not opened).",
   "Tennessee: Tennessee Lookout, April 2026, tells that the bill lets datacenters make their own power, gas turbines included, with little state or local review (seen in a search result, page not opened)."
- ]
+ ],
+ "table_done": "the second reader's table fixes are put in (session 42103)"
 }
