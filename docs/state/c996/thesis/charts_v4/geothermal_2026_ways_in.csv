@@ -1,0 +1,6 @@
+# The three ways into geothermal power that this thesis can price, side by side. Facts from cited pages and sums shown in the appendix; no view on any of them.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+way_in,entry_price_known,what_it_has_yielded,main_open_question,date
+the listed share (Fervo Energy),USD 17.64 a share at the close of 23 December 2026 [S106]; USD 3.63 million a contracted megawatt,-34.7% from the offering price of USD 27.00; 1.55 times the last private round's cost,does an engineered reservoir hold its output for a year,"2027-09-30, a year after the first block began commercial operation"
+a private developer's round,none: no page read gives a valuation for any private round of the niche,"the one path that can be read is Fervo's, page 6",does a second developer make power,"2027-12-31, Mazama's demonstration"
+operating plant,"USD 2,519 to 4,435 a kW in five sales; 24.3 times EBITDA at Coso","at Coso, EBITDA of 4.1% of the base price, 5.8% with the batteries expected","does the Coso purchase close, and is enhanced capacity built on its leases",2027-03-31

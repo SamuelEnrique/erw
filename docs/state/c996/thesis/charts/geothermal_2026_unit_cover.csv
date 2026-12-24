@@ -1,5 +1,5 @@
 # Cover of debt service on the federal loan's share of one kilowatt: cash before debt (USD 631 per kW a year) over a level payment for 15 years.
-# The loan's margin (about 52.5 basis points over Treasuries), its 15 years of repayment and its sizing at 1.40 times are the anticipated terms of a conditional commitment (S148). The base rate here is the 10-year Treasury yield of 2026-12-21, 5.02% (ERW table frb_treasury_yields, T6): the loan's own base is a blended yield set at each draw.
+# The loan's margin (about 52.5 basis points over Treasuries), its 15 years of repayment and its sizing at 1.40 times are the anticipated terms of a conditional commitment (S148). The base rate here is the 10-year Treasury yield of 2026-12-22, 5.02% (ERW table frb_treasury_yields, T6): the loan's own base is a blended yield set at each draw.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 debt,debt_usd_per_kw,rate_basis,rate_percent,payment_usd_per_kw_year,cover_in_year_1,cover_in_year_15_if_revenue_falls_2_percent_a_year
 eligible project costs alone,4300.0,the 10-year Treasury yield plus the margin,5.545,429.7,1.47,1.02

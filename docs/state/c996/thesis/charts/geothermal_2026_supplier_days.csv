@@ -1,0 +1,14 @@
+# A supplier paid for days saved, and a purchase set against revenue: every figure is a page's own or is worked from one; the rig rates are a model's of 2017, not a contract's.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+what,value,unit,how
+"a rig's daily rate, by class of depth (a federal laboratory's model of 2017)","28,500; 33,500; 38,400",USD a day,S361
+days lost to two tool failures a well at the offset wells of one field,5.0,days,S385
+those days at the model's rig rates,"142,500; 167,500; 192,000",USD a well,5 x the daily rate
+as a share of a well of USD 5 million,2.9%; 3.4%; 3.8%,,"over 5,000,000"
+"drilling days, first and sixth of eight wells of one developer",71; 20.1,days,S365
+the days between them at the model's rig rates,1.45; 1.71; 1.95,USD million a well,"50.9 x the daily rate; the developer's own learning, not a tool's doing"
+median of seven purchases of drilling technology companies,47.9,USD million,"S376, S377, S378"
+one purchase's price over its revenue at a yearly rate,7.4,times,"74.3 / (3.3 x 365 / 120), S376"
+revenue at which the median price is that multiple,6.5,USD million a year,"47.9 / 7.4: one purchase's multiple, not a rule"
+"wells a year that pay it at USD 252,000 a well",26,wells,all won
+wells a year at which a year's revenue equals the median price,190,wells,"47.9 million / 252,000"

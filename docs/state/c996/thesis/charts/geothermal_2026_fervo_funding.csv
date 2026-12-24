@@ -1,0 +1,24 @@
+# Fervo Energy's megawatts set side by side, and its cash against what its 466 MW under construction have left to cost, rebuilt on the company's own statements: about USD 7,000 per kW for the three blocks of Phase I and about USD 2.2 billion for Phase II.
+# The two bounds differ only in how much of the plant on the balance sheet is taken as already spent on these megawatts, which the filing does not split.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,value,unit,how
+megawatts contracted to named buyers,1054,MW,S14
+of them operating on 30 September 2026,36,MW,S202
+under construction,466,MW,S202
+"contracted, neither operating nor under construction",552,MW,"1,054 - 466 - 36"
+"ready to build, the filing's own count (not the same megawatts)",550,MW,S202
+the federal loan's two parts,1000,MW,"400 + 600, S148"
+"Google's right to an offer, at least",604,MW,S202
+"interconnection and transmission rights at the next project, about",300,MW,S202; 396 MW are contracted to Google there
+"cash and equivalents, 30 September 2026",1916.5,USD million,S202
+"Phase I whole, three blocks of 33 MW at about USD 7,000 per kW",693.0,USD million,"99 x 7,000, S14, S38"
+of it placed in service for the first block,514.3,USD million,"S202, S14"
+"Phase I left, if nothing more is spent",178.7,USD million,693.0 - 514.3
+"Phase II, the company's cumulative capital expenditure through 2028, about",2200.0,USD million,"S201, S202"
+"left to spend on the 466 MW, first bound",2378.7,USD million,"178.7 + 2,200.0: nothing spent beyond the first block"
+cash short of it,462.2,USD million,first bound less cash
+plant on the balance sheet beyond the first block,977.4,USD million,"1,491.7 - 514.3, S202"
+"left to spend, second bound",1401.3,USD million,an assumption: all of that plant is on the 466 MW
+cash over it,515.2,USD million,cash less the second bound
+"federal loan, eligible costs of its first part, if it closes",1750.0,USD million,S148
+supplier commitments under binding contracts,658.7,USD million,S202

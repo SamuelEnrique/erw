@@ -2,7 +2,7 @@
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 what,value,unit,source,tier
 companies in the thesis,36,count,charts/geothermal_2026_map_segments.csv,first
-of them core,14,count,charts/geothermal_2026_map_segments.csv,first
+of them core,15,count,charts/geothermal_2026_map_segments.csv,first
 "private money of the core companies, all years",1876.0,USD million,charts/geothermal_2026_rounds_class.csv,first
 the same with the edge companies,2255.9,USD million,charts/geothermal_2026_rounds_class.csv,first
 "core and edge, with the reported tier",2390.5,USD million,charts/geothermal_2026_rounds_reported.csv,reported

@@ -1,0 +1,21 @@
+# The niche in numbers for page 1 of version 5: the counts are the counts of status_v5 in geothermal_2026_map_segments.csv, and the money is the first tier of the companies in scope.
+# tier = reported marks the one row that takes in what named papers reported.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+what,value,unit,source,tier
+"companies in scope (core and in scope, not proven)",28,count,charts/geothermal_2026_map_segments.csv,first
+of them core,15,count,charts/geothermal_2026_map_segments.csv,first
+"of them in scope, not proven",13,count,charts/geothermal_2026_map_segments.csv,first
+"of the in-scope companies, with a card",25,count,charts/geothermal_2026_map_segments.csv,first
+"companies of the annex (another business), outside every count",11,count,charts/geothermal_2026_map_segments.csv,first
+names put to the tests,61,count,charts/geothermal_2026_map_segments.csv,first
+"private money of the companies in scope, all years",1898.0,USD million,charts/geothermal_2026_rounds_class.csv,first
+of it the core companies',1876.0,USD million,charts/geothermal_2026_rounds_class.csv,first
+of it Fervo Energy's,1012.6,USD million,charts/geothermal_2026_rounds_class.csv,first
+"the annex, shown apart",357.9,USD million,charts/geothermal_2026_rounds_class.csv,first
+"in scope, with the reported tier",2032.3,USD million,charts/geothermal_2026_rounds_reported.csv,reported
+"raised or committed in the twelve months, in scope",3197.4,USD million,charts/geothermal_2026_capital_category.csv,first
+under contract to named buyers,1204,MW,charts/geothermal_2026_contracts_buyers.csv,first
+in operation at Fervo Energy on 30 September 2026,36,MW,S202,first
+"geothermal units started in the United States, 2001 to 2025",1453.2,MW nameplate,T1,first
+expected cost of Fervo's first three blocks,7000,USD per kW,S14,first
+value of Fervo's shares at the close of 23 December 2026,5204.2,USD million,"S202, S106",first

@@ -1,0 +1,9 @@
+# Sums the pages give in other currencies, turned into US dollars as a memo at the Federal Reserve's rates. None is in any total of the thesis.
+# A yearly average is used where the page gives a year and no day, and is named so.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,sum_as_the_page_gives_it,sum,rate,usd_million_memo,what_the_rate_is,source_of_the_rate,in_a_total
+Eavor Technologies,"$182 million, currency not named, 25 October 2023",182.0,1.3772,132.2,Canadian dollars per US dollar on 25 October 2023; holds only if the page's dollars are Canadian,S358,no
+Eavor Technologies,"a commitment of up to about C$138 million, 3 June 2025",138.0,1.3722,100.6,Canadian dollars per US dollar on 3 June 2025,S358,no
+TLS Geothermics,"EUR 13.3 million, 2022",13.3,1.0534,14.0,"US dollars per euro, the average of 2022, not the day's rate",S359,no
+TLS Geothermics,"EUR 200 thousand, 2016",0.2,1.1072,0.2,"US dollars per euro, the average of 2016",S360,no
+CeraPhi Energy,more than GBP 2.7 million by 2022,2.7,1.2371,3.3,"US dollars per pound, the average of 2022",S359,no
