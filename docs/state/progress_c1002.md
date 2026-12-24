@@ -34,3 +34,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 12:36 UTC. s44028: geothermal pass 4 read by three fresh readers (partner 7.5, director 8.3/7.6, machine-made 7.5) and mended; stills pass5
 - 12:39 UTC. s44029: look_pages.md with fifteen before and after stills; a chosen button is white on ink everywhere
 - 12:46 UTC. s44030: the browser check passes for both theses at both widths; a long card of sources stays on the screen
+- 12:50 UTC. s44031: LNG pass 4 written up; the page for Samuel begun; pass 5's three readers started 12:48 on the LNG report and the landing page

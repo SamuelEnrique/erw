@@ -82,6 +82,33 @@ card returns to the sentence; the card's whole line is the link; a phone shows t
 Not done, on purpose: the audit's first fault is that the page prints badly. These reports are view only, so no print layout was
 made. It is a question for Samuel's ruling.
 
+## Pass 4
+
+Stills read: `stills/pass4/`. Scores: venture partner 7.5 of 10; design director 8.0 at the desk and 7.5 on a phone; machine-made
+reader 7 of 10.
+
+The three worst, and what was done (stills after: `stills/pass5/`):
+
+1. **A chart that hid its own headline.** The scale of the rates broke before 13%, so the step from 7 to 13 was drawn shorter than the
+   step from 6.5 to 7. One unbroken scale from 5 to 13: the empty middle is the story.
+2. **Marks that named the wrong source.** In every source line the mark stood after the semicolon and read as the next name's. A
+   mark now closes up to its own name and the point comes after it. The rule holds for every page of both theses.
+3. **The wrong number on the tallest bar.** Capacity's 16.06 stood over a bar of 17.34. Each bar now carries its own value, and
+   capacity is named at the end of its line.
+
+Also mended: the headlines were two molds (a statement, a full stop, a short turn; or a count of our own list) and were recast one by
+one; the year's events stand under the months of the price chart; the partner's point that the front page showed the shock at its
+largest is met by Qatar's two cargoes a day directly under the drawing; the years after the cost is met say what is still not taken off
+(running costs, interest and tax); both shippers are black and everyone else stone, so "70%" is what the eye adds; financial owners
+that are not among the four are left as they are, and the chart says the red is for the four.
+
+Mended later, by the browser check (session 44030): a card with a long list of sources could run off the foot of the screen when it
+opened from the lower half; it now takes the larger side and never more height than there is.
+
+Not done, on purpose: **the map.** The director's first bold move was a map of the Gulf coast with a circle a plant. No table of the
+warehouse or page of the thesis gives a plant's place more exactly than its state, and a place put in from memory would be the one
+thing on these pages with no source under it. If a source with coordinates is read later (FERC's or EIA's), the map is the first drawing to add.
+
 ## The geothermal thesis, pass 1
 
 Chain 996 pushed version 1 of a geothermal thesis in the morning, so the same view was built for it: thirteen pages, one drawing
