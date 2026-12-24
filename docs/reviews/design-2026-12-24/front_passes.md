@@ -590,11 +590,35 @@ What the fact checker found, all mended: the project map counts EIA's whole oper
 three grids only; the companies' "places in line" are Texas's; a company fleet's figure is the whole company's, "AI or not"; two of the five bills were read on 30 September; crude is in
 "commercial stocks", not tanks. The question quoted under Ask is now the one that was asked, read from its file. "Here is who made it" would have turned false as the week moved on.
 
-Behavior, mended from the code and passed by the trials of `touch.mjs` that touch it; the points marked * were not tried one by one: a region chosen with a finger stays chosen while the
-week is dragged or played*; an open power cell no longer grows a line at 1280*; Page Up, Page Down, Home and End on the year strips, and the first arrow shows the strip's dearest hour*;
-the map's key is in words up to 800 pixels; the map is drawn once while an hour stands still*.
+Behavior, the first three mended and then tried (`docs/state/c1001/tools/try20.mjs`, four trials of four): a region chosen with a finger stays chosen while the week is dragged or
+played; an open power cell no longer grows a line at 1280; Page Up, Page Down, Home and End work on the year strips, and the first arrow shows the strip's dearest hour. The map's key is in
+words up to 800 pixels. The map is drawn once while an hour stands still: from the code, not measured.
 
 Not changed, for Samuel: the makers' names are only in the foot; "live" beside oil prices nine days old; 24 tools at one weight; the robot. The earlier years are counted in Eastern days and
 this week in UTC days, because home.json's week is cut in UTC; note 1 gives both counts. Building home.json on Eastern days would end it.
 
 Before: `stills/p19_1440.jpg`, `stills/p19_390.jpg`. After: `stills/p20_1440.jpg`, `stills/p20_390.jpg`.
+
+## Pass 21 (sessions 43000)
+
+Four fresh readers on pass 20 (no Impeccable reviewer this time; its detector and the Hallmark audit ran as in every pass). Verdicts. Graphics editor: yes, "nothing stops the page", five
+refinements. Venture partner: yes, "a serious institution, not a template". Designer: eight faults, none of taste. Fact checker: six lines.
+
+What a reader sees:
+
+1. On a phone the eight yearly bars, the headline's proof, stand under the lead's text. They came after the map and the week.
+2. The lead ends by saying what it does not know: "These figures show the fall, not its cause."
+3. The foot stands on the same four columns as the tools above it: the character, the confession across two, the faults.
+4. The index reads as speech: "the projects we can match to them in Texas's queue". The four lead entries stand clear of their charts.
+5. The forecast's entry gives its best and worst regions (2.7% in the Northwest, 7.6% in New England) and no longer gives the confession away.
+6. The price board says how far the gap between the two oils closed, $17.15 to $5.60. The editor suspected an error; the daily closes fall in steps in both, in the warehouse's copy of EIA's series.
+
+What the fact checker found: the table count was two days old, and now comes from main's newest coverage by the same rule (656 tables, 197,185,050 rows; `count_now.mjs`); the studies a visitor
+is shown are eight, not six, and two have no code; two of the five bills rest on an assumed energy charge; Queues' West and Southeast are Berkeley Lab's; the quoted question is whole again.
+"The six largest between US regions" could have let Canada in next week, and now cannot. Note 2 says the demand line is EIA's own total, held for every hour: the Northwest's seven missing hours
+do not touch it.
+
+Not changed, for Samuel: the makers' names in the foot (a fourth venture partner running would put them under the masthead); the 60 days under the mouse, which are the spec's; this week in UTC days
+beside earlier years in Eastern, now said in a line under the list.
+
+Before: `stills/p20_1440.jpg`, `stills/p20_390.jpg`. After: `stills/p21_1440.jpg`, `stills/p21_390.jpg`.

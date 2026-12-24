@@ -24,7 +24,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
       <h3><a href={`/board?s=${r.id}`}>{r.name}</a></h3><p className="b-where">{r.where}</p>
-      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !open && ", daily mean"}{(open || months >= 11) && <span>{open ? "60 days" : span}</span>}</p>
+      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !open && ", daily mean"}{(open || months >= 11) && <span>{open ? "last 60 days" : span}</span>}</p>
       <div className="b-line">
       <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true" onPointerMove={seek} onPointerLeave={() => setPick(null)}>
         <rect x={wk} y="0" width={100 - wk} height="50" />

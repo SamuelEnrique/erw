@@ -46,7 +46,7 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
       <p className="f-unit">Dollars a MWh</p>
       <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} /><span aria-hidden="true">{x.edge}</span><span className="sr-only">{x.words}</span></li>)}</ul>
       <p className="f-read" aria-live="polite">
-        <b>{v === NONE ? "missing" : usd(v / 10)}</b> a MWh {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year, boxed."}
+        {v === NONE ? <b>No price held</b> : <><b>{usd(v / 10)}</b> a MWh</>} {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year, boxed."}
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">

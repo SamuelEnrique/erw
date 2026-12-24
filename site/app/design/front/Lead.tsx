@@ -229,14 +229,14 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
             onPointerDown={(e) => { swipe.down(e); drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current && swipe.along(e)) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
               {midnights.map((m) => <line key={m.i} x1={X(m.i)} x2={X(m.i)} y1="0" y2="100" className="d-day" />)}
-              {levels.map((v) => <line key={v} x1="0" x2="1000" y1={level(v)} y2={level(v)} className="d-level" />)}
+              <line x1="0" x2="1000" y1="100" y2="100" className="d-level" />{levels.map((v) => <line key={v} x1="0" x2="1000" y1={level(v)} y2={level(v)} className="d-level" />)}
               <path d={line} className="d-line" />
               <g ref={head} transform={`translate(${X(start)} 0)`} style={{ opacity: avg ? 0 : 1 }}><line y1="-4" y2="104" className="d-head" /></g>
             </svg>
             {levels.map((v, i) => <i key={v} className={i === Math.floor(levels.length / 2) ? "d-say" : "d-say d-more"} style={{ top: `calc((100% - 20px) * ${level(v) / 100})` }}>{v} GW</i>)}
             <i className="d-say" style={{ top: "calc(100% - 20px)" }}>{lo / 1000} GW</i>
             {[Math.max(...demand), Math.min(...demand)].map((v, i) => { const k = demand.indexOf(v); return <i key={i} aria-hidden="true" className={i ? "d-end d-low" : "d-end"} style={{ left: `${X(k) / 10}%`, top: `calc((100% - 20px) * ${Y(v) / 100})` }}>{i ? "low" : "high"} {Math.round(v / 1000)}</i>; })}
-            {midnights.slice(0, 7).map((m) => <span key={m.i} style={{ left: `${X(m.i) / 10}%` }}>{m.c.day.slice(0, 3)}<em> {m.c.day.slice(4)}</em></span>)}
+            {midnights[0]?.i > 3 && <span className="d-stub">{clock(hours[0]).day.slice(0, 3)}</span>}{midnights.slice(0, 7).map((m) => <span key={m.i} style={{ left: `${X(m.i) / 10}%` }}>{m.c.day.slice(0, 3)}<em> {m.c.day.slice(4)}</em></span>)}
           </div>
         </div>
       </div>

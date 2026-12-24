@@ -1,9 +1,9 @@
 // Chain 1001 (session 43000): every figure and finding of the front page, worked out from its data files. No number of the page is typed:
-// home.json, board.json and tables.json (site/data/design985) and front.json (site/data/design1001) hold them, and this file does the arithmetic.
+// home.json (site/data/design985) and board.json, count.json and front.json (site/data/design1001) hold them, and this file does the arithmetic.
 import yard from "@/data/design1001/yardstick.json";
 import home from "@/data/design985/home.json";
 import board from "@/data/design1001/board.json";
-import tables from "@/data/design985/tables.json";
+import tables from "@/data/design1001/count.json";
 import extra from "@/data/design1001/front.json";
 import { licenseHeldGrids } from "@/lib/license";
 import ground from "@/data/design1001/regions.json";
@@ -42,8 +42,8 @@ export const map = home.map, links = LINKS, hours = home.flows.hours, usDemand =
 export const week = { from: hours[0], to: hours[HOURS - 1] };
 
 export type Exchange = { id: string; from: string; to: string; gw: number; turned: number };
-/** The week's exchanges, largest first, by the average power that crossed in the direction it mostly went. */
-export const exchanges: Exchange[] = LINKS.map((l) => {
+/** The week's exchanges between US regions, largest first, by the average power that crossed in the direction it mostly went. */
+export const exchanges: Exchange[] = LINKS.filter((l) => !l.abroad).map((l) => {
   const v = l.mw.filter((x): x is number => x !== null), m = mean(v), out = m >= 0;
   return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000, turned: v.filter((x) => (out ? x < 0 : x > 0)).length };
 }).sort((p, q) => q.gw - p.gw);
@@ -131,5 +131,5 @@ export const pictures = {
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
-export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string; question?: string }>;
+export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string; question?: string; range?: { id: string; by: string }[] }>;
 export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string; hours: number } | null };
