@@ -19,8 +19,11 @@ const SIDE: Record<string, "l" | "r" | "t" | "b"> = { CAL: "b", NW: "t", SW: "b"
 
 type Arc = { d: string; pts: Float32Array; len: number };
 /** A pair's arc: a quadratic curve bowed to one side, and points along it at equal steps for the dots to ride. */
-function arcOf(l: Link): Arc {
-  const [x0, y0] = l.from, [x1, y1] = l.to, dx = x1 - x0, dy = y1 - y0, bow = l.abroad ? 0.06 : 0.2, side = dx >= 0 ? 1 : -1;
+function arcOf(l: Link, others: [number, number][]): Arc {
+  const [x0, y0] = l.from, [x1, y1] = l.to, dx = x1 - x0, dy = y1 - y0, side = dx >= 0 ? 1 : -1;
+  // a line that would pass close by a third region bows further out, or to the other side, until it is clear of it
+  const near = (b: number) => Math.min(...others.filter(([x, y]) => Math.hypot(x - x0, y - y0) > 1 && Math.hypot(x - x1, y - y1) > 1).flatMap(([x, y]) => [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8].map((s) => { const u = 1 - s; return Math.hypot(u * u * x0 + 2 * u * s * ((x0 + x1) / 2 + side * dy * b) + s * s * x1 - x, u * u * y0 + 2 * u * s * ((y0 + y1) / 2 - side * dx * b) + s * s * y1 - y); })));
+  const tries = [0.2, 0.34, -0.2, -0.34, 0.48], bow = l.abroad ? 0.06 : tries.find((b) => near(b) > 34) ?? tries.reduce((m, b) => (near(b) > near(m) ? b : m));
   const cx = (x0 + x1) / 2 + side * dy * bow, cy = (y0 + y1) / 2 - side * dx * bow, N = 64;
   const raw: [number, number][] = Array.from({ length: N + 1 }, (_, i) => { const t = i / N, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]; });
   const at = [0]; for (let i = 1; i <= N; i += 1) at.push(at[i - 1] + Math.hypot(raw[i][0] - raw[i - 1][0], raw[i][1] - raw[i - 1][1]));
@@ -48,7 +51,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   const lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
   const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); redraw.current(); }, []);
   const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
-  const arcs = useMemo(() => links.map(arcOf), [links]);
+  const arcs = useMemo(() => links.map((l) => arcOf(l, regions.map((r) => [r.x, r.y]))), [links, regions]);
   const lead0 = story ? home : first[0], lead1 = story ?? first[1], isFirst = useCallback((l: Link) => touches(l, lead0) && touches(l, lead1), [lead0, lead1]);   // in poppy: the line the story is about, or the week's largest
 
   const homeY = regions.find((r) => r.id === home)?.y ?? 0;
@@ -67,7 +70,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   const place = useCallback((p: number) => { pos.current = p; head.current?.setAttribute("transform", `translate(${X(p)} 0)`); setH(Math.min(n - 1, Math.round(p))); }, [X, n]);
   const stop = useCallback(() => { play.current = false; setPlaying(false); }, []);
-  const go = useCallback(() => { setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); pos.current = 0; } rouse.current(); }, [setOn]);   // play lets go of what a finger was on
+  const go = useCallback(() => { setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); pos.current = 0; } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n]);   // play lets go of what a finger was on
 
   const back = useCallback(() => { stop(); setOn(null); whole.current = true; setAvg(true); rouse.current(); }, [stop, setOn]);   // the week's average again
 
@@ -144,7 +147,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
   };
   /** Where a flow's figure is written: beside its line, on the outer side. */
-  const wordAt = (l: Link, i: number): [number, number] => { const a = arcs[i], under = a.pts[2 * Math.floor(a.len / 2) + 1] > homeY, k = 2 * Math.floor(a.len * (under ? (l.a === home ? 0.68 : 0.32) : 0.5)); return [a.pts[k] - (under ? 16 : 18), a.pts[k + 1] + (under ? 32 : -14)]; };
+  const wordAt = (l: Link, i: number): [number, number] => { const a = arcs[i], under = a.pts[2 * Math.floor(a.len / 2) + 1] > homeY, k = 2 * Math.floor(a.len * (under ? (l.a === home ? 0.68 : 0.32) : 0.5)); return [a.pts[k] - (under ? 16 : 18), a.pts[k + 1] + (under ? 32 : -26)]; };
   const note = tell(on), idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
   // the note stands where it covers the least of the names and figures drawn on the map, measured as they stand; it moves only when it speaks of something else
   const tip = useRef<HTMLParagraphElement>(null), told = useRef("");
@@ -152,10 +155,10 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const el = tip.current, what = note ? JSON.stringify(on) + avg : ""; if (!el || !note) { told.current = ""; return; }
     if (told.current === what) return; told.current = what;
     const room = el.parentElement!, B = room.getBoundingClientRect(), w = el.offsetWidth, t = el.offsetHeight, x = B.left + (note.x / W) * B.width, y = B.top + ((note.y - TOP) / H) * B.height;
-    const drawn = [...room.querySelectorAll(".f-name, .m-say, .m-land, .m-key text")].map((q) => q.getBoundingClientRect()).filter((q) => q.width > 0);
+    const drawn = [...room.querySelectorAll(".f-name, .m-say, .m-land, .m-key text, .m-gives, .m-takes, .m-even")].map((q) => { const b = q.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom, much: /m-(gives|takes|even)/.test(q.getAttribute("class") ?? "") ? 1 : 12 }; }).filter((q) => q.right > q.left);
     const places: number[][] = []; for (let p = -w - 150; p <= 150; p += 8) for (let q = -t - 150; q <= 150; q += 8) { const d = Math.hypot(Math.max(0, p, -p - w), Math.max(0, q, -q - t)); if (d >= 16) places.push([p, q, d]); }   // never on the point itself
     const cost = ([p, q, d]: number[]) => { const l = x + p, u = y + q, out = Math.max(0, B.left - l) + Math.max(0, l + w - B.right) + Math.max(0, B.top - u) + Math.max(0, u + t - B.bottom);
-      return out * 400 + d + drawn.reduce((m, r) => m + Math.max(0, Math.min(l + w, r.right + 4) - Math.max(l, r.left - 4)) * Math.max(0, Math.min(u + t, r.bottom + 3) - Math.max(u, r.top - 3)), 0); };
+      return out * 400 + d + drawn.reduce((m, r) => m + r.much * Math.max(0, Math.min(l + w, r.right + 4) - Math.max(l, r.left - 4)) * Math.max(0, Math.min(u + t, r.bottom + 3) - Math.max(u, r.top - 3)), 0); };
     const best = places.reduce((m, p) => (cost(p) < cost(m) ? p : m));
     el.style.setProperty("--tx", `${Math.round(best[0])}px`); el.style.setProperty("--ty", `${Math.round(best[1])}px`);
   });
@@ -170,7 +173,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <div><p className="f-now" aria-live="off">{avg ? "The week\u2019s average" : <><span>{c.day},</span> <span>{c.hour} Eastern</span></>}</p>
         <button type="button" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
           <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">{playing ? <path d="M5 3h3.5v14H5zM11.500 3H15v14h-3.500z" /> : <path d="M5 2.500 17 10 5 17.500z" />}</svg>{avg && <span>Play the week</span>}
-        </button>{!avg && <button type="button" className="f-avg" onClick={back}><span>Average</span></button>}</div>
+        </button>{!avg && <button type="button" className="f-avg" onClick={(e) => { (e.currentTarget.previousElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); back(); }}><span>Average</span></button>}</div>
       </figcaption>
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${avg ? "the week's average" : `${c.day}, ${c.hour} Eastern`}`}>

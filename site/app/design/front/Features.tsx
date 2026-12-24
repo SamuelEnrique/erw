@@ -43,7 +43,7 @@ export function YearStrips({ years }: { years: Year[] }) {
           <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br">Dearest hour {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</span></em></h4>
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={read(s)} onPointerDown={(e) => { if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
-            {at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
+            {at.s === s && <i data-rest={!touched || undefined} style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
           </div>
           <p className="f-hrs" aria-hidden="true"><span>midnight</span><span>noon</span></p>
           <div className="f-months" aria-hidden="true">{months.map((m) => <span key={m.at} style={{ left: `${(100 * m.at) / 365}%` }}>{m.name.slice(0, 3)}</span>)}</div>

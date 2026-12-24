@@ -23,7 +23,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   const path = (a: number, b: number) => v.slice(a, b).map((q, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)},${y(q).toFixed(1)}`).join("");
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
-      <h3><a href="/board">{r.name}</a></h3><p className="b-where">{r.where}</p>
+      <h3><a href={`/board?s=${r.id}`}>{r.name}</a></h3><p className="b-where">{r.where}</p>
       <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && ", daily mean"}</p>
       <div className="b-line">
       <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true" onPointerMove={seek} onPointerLeave={() => setPick(null)}>
@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <p className="b-span"><span>{open ? <>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></> : span}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? " in 7-day mean" : " in a week"}</>}</span>
+          <span className="b-move" data-off={pick !== null || undefined}>{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? " in 7-day mean" : " in a week"}</>}</span>
         </p>
     </li>
   );

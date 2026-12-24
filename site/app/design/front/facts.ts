@@ -2,7 +2,7 @@
 // home.json, board.json and tables.json (site/data/design985) and front.json (site/data/design1001) hold them, and this file does the arithmetic.
 import yard from "@/data/design1001/yardstick.json";
 import home from "@/data/design985/home.json";
-import board from "@/data/design985/board.json";
+import board from "@/data/design1001/board.json";
 import tables from "@/data/design985/tables.json";
 import extra from "@/data/design1001/front.json";
 import ground from "@/data/design1001/regions.json";
@@ -117,7 +117,7 @@ export const pictures = {
   hours: Array.from({ length: 24 }, (_, h) => mean(tx.filter((v, i): v is number => i % 24 === h && v !== null))),
   /** each region's demand in the week's highest hour, largest first */
   peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.filter((r) => r.demand[k] !== null).map((r) => ({ name: r.name, gw: r.demand[k]! / 1000 })).sort((a, b) => b.gw - a.gw); })(),
-  batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), studies: extra.studies as string[],
+  batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
 export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string }>;

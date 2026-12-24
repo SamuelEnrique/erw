@@ -332,3 +332,32 @@ Not done, and why: the venture partner would lead with the hours below zero or w
 would make every bar of the ranking black (the spec asks for the first in cardinal); figures stay in Plex Sans (for Samuel).
 
 Before: `stills/p10_1440.jpg`, `stills/p10_390.jpg`. After: `stills/p11_1440.jpg`, `stills/p11_390.jpg`.
+
+## Pass 12 (sessions 43000)
+
+Readers' verdicts on pass 11. Graphics editor: no, because a price under the mouse stood beside another day's weekly move. Venture partner: yes.
+Designer: the Research entry set its contents as large as its own name. Impeccable review: 29 of 40, scoring help and errors this time (earlier
+passes were scored of 36).
+
+What a reader sees:
+
+1. The board is main's of 23 December. The two late rows caught up there: Texas power to 23 December, Henry Hub to 15 December, the day the oil and
+   fuel prices reach. "Texas power and natural gas are weeks old" was no longer true and is gone; the page still says so by itself if a daily row falls
+   more than 14 days behind. The file is `site/data/design1001/board.json`, made by `board_data.py`; chain 985's file is untouched.
+2. A price under the mouse hides the weekly move, which belongs to another day.
+3. The Research entry has a picture from a study: the hour of each Texas day's highest price in 2019 and in 2025. The median went from 3 pm to 7 pm.
+4. The map: a line that would pass within 34 units of a third region bows out until it is clear (Southeast to Midwest no longer runs through
+   Tennessee); "Pause motion" stands apart from the key; on the phone California's name and flow are placed by hand.
+5. The index says what a tool does where it used to joke. One joke is left, on severance tax.
+6. The year of prices no longer opens with a label over part of the chart; the small square stays.
+7. Each price's name opens its own row on the board, not the whole board.
+
+What was untrue or loose: "this takes the weather out of it" beside a figure with the weather in it; "its places in line" for companies, when only some
+grids name them; the battery picture counts today's fleet by start year, not what ran in each year. All three are reworded.
+
+Faults in use: Play from the last hour jumped back to the average (now it starts again from the first); "Average" lost the keyboard's place.
+
+Not done, and why: the editor's headline ("fell to 19% from 32% a year ago") compares with last year alone, which pass 9 dropped because last year was
+the highest of the seven; "live", the makers' names under the masthead, another lead story, Plex Mono for figures: for Samuel.
+
+Before: `stills/p11_1440.jpg`, `stills/p11_390.jpg`. After: `stills/p12_1440.jpg`, `stills/p12_390.jpg`.

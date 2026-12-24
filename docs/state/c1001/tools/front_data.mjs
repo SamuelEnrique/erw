@@ -76,9 +76,12 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 
 const out = { about: "Chain 1001's front page: each region's demand in the week the map plays, and one figure from each tool's own file. Written by docs/state/c1001/tools/front_data.mjs; no figure is typed.",
   built: new Date().toISOString().slice(0, 19) + "Z", demand_source: { table: "eia930_ba_demand_hourly", file: "site/data/predict/region-<code>.json, the column actual", built }, demand, index };
-// two of the index's small pictures: the battery fleet of today by the year each unit started (MW, added up), and the studies' names
+// two of the index's small pictures: the battery fleet of today by the year each unit started (MW, added up), and one study's result
 { let sum = 0; out.batteries = Object.entries(read("storage/places.json").us.by_year_of_start).map(([y, v]) => { sum += v.mw; return [Number(y), Math.round(sum)]; }); }
-out.studies = read("findings/catalogue.json").map((c) => c.title[0] + c.title.slice(1).toLowerCase());
+// the research entry's picture: one study's own result, the hour in which each Texas day's highest price fell, its first full year and its last
+{ const s = read("findings/peak_hour_moved.json"), n = s.numbers, of = (y) => s.chart.series.find((q) => q.name === `ERCOT ${y}`).values;
+  out.peak_hour = { from: n.ercot_first_year, to: n.ercot_last_year, then: of(n.ercot_first_year), now: of(n.ercot_last_year), median_then: n.ercot_first_median_hour, median_now: n.ercot_last_median_hour, file: "site/data/findings/peak_hour_moved.json" };
+  if (![out.peak_hour.median_then, out.peak_hour.median_now].every(Number.isFinite) || out.peak_hour.then.length !== 24 || out.peak_hour.now.length !== 24) throw new Error("peak hour"); }
 fs.mkdirSync(path.join(DATA, "design1001"), { recursive: true });
 fs.writeFileSync(path.join(DATA, "design1001", "front.json"), JSON.stringify(out) + "\n");
 
