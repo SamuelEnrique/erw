@@ -1,0 +1,14 @@
+# Mending a short edition after its two strangers (chain 998, session 42116)
+
+Work in `C:/Users/Shared/Documents/erw-c998` (cd first in every command; `PY=C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe`). The scored edition `docs/state/c998/editions/NAME.md` stays as it is. You write a copy beside it, `NAME_after.md`, with its faults put right, and `NAME_after_changes.md`.
+
+1. Read `NAME_1.md`, `NAME_2.md` (the verdicts), `editions/brief.md`, the edition and `NAME_sums.md`.
+2. **Check every point under "What is wrong" and "What is missing" at its source yourself.** A stranger can be wrong too: what does not hold is refused in one line with the words that refute it. Pages are read only with `$PY warehouse/thesis/read_page.py URL [--start N] [--chars N]` (its refusals stand), after
+   `$PY docs/state/c998/closed.py host HOST` for a host that no source of `sources5.json` uses, and `$PY docs/state/c998/terms_check.py HOST` when that does not know it; a host that bars automated readers or reuse is closed: put it in `closed_hosts.txt`. At most 15 web searches (ToolSearch "select:WebSearch").
+   No fact from a search result or from a page not opened enters as a fact; one that several papers tell and no open page has may be told as "by the press", with no figure and no mark.
+3. **New facts** go into `docs/state/c998/fills/p6_NAME.json` in the shape of `fills/p5_late.json` (`cells` with id prefix of your own: s6 for seed, i6 for infra, b6 for lab, then a number; `claim`, `url`, `title`, `publisher`, `date`, `said` word for word; `hosts` with the terms you read). In `NAME_after.md` mark them for now with the cell id, as [s61]; the lead gives them their S number after a second reader has marked them.
+4. **Mend with the fewest words** that make it true and more useful. Take in what a stranger missed when it is sourced and this reader would use it; cut what they said dragged. Clipped or machine-made sentences they quote are rewritten as a person would say them. "Not found" and "not told" in running text: keep one line that says how things were looked for, and let most of the others go.
+   No advice and no ranking: when a stranger asks which to back, say in the text what the evidence shows is strongest and weakest, not what to buy.
+5. `check.py` will list the p6 marks as unknown: that is expected, nothing else may stand in its list. `pages.py` must count seven pages or fewer.
+
+`NAME_after_changes.md`: each point of the two verdicts, one line: mended (where), taken in, or refused (why). No em dash; no figure of PJM, MISO, NYISO, ISO-NE, SPP; law is a reading. No other file, no commit, no push, never rm with a wildcard. Nobody answers questions. Reply in at most 12 lines: what was mended, what was refused, what the long report `aipower_v4_after.md` says that is now known to be wrong.

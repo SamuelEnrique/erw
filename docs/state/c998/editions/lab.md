@@ -1,41 +1,41 @@
 # Two sellers with machines on order promise 900 MW or more by early 2029; Wärtsilä and GE Vernova offer new buyers 2030 or later
 
-United States | 24 December 2026 | 79 sources | [a] marks a sum worked out here
+United States | 24 December 2026 | 77 sources | [a] marks a sum worked out here
 
 1. **Two big makers offer a new buyer delivery in 2030 or later, 36 months or more from today [a] [S738, S30].** Wärtsilä says "2030 and beyond" of all its energy equipment [S738]. GE Vernova is selling turbine slots for 2030 and 2031, and several for 2032 [S30].
 2. **Two sellers with machines on order promise sooner.** Solaris signed 900 MW on 29 October, to start in the first half of 2027 and grow through 2028 [S59]. Liberty has a development agreement with an AI lab for 1,200 MW, in steps to early 2029 [S85]. Neither is shown to run yet.
 3. **For a new large load on Texas' grid, no date was found.** Loads in its first joint study must commit in 11 months; new lines are to be recommended in over 15 [a] [S11]. In 2022 to 2024 Oncor, a Texas utility, took a median of 22.6 months from request to power [a] [T5].
 4. **At Vineland, generators that came before their permits must go.** New Jersey saw 62 of them, on gas, running without permits at this site of Nebius [S729]. By a settlement of December, all 58 still there must be gone by 16 April 2027 [S730].
-5. **Of twelve dated promises, two were kept or beaten, five are late and five are not yet due.** The largest, Monarch, had no binding financing in November [S410]; its owner's page still says early 2028 [S734], the press tells of a pause.
+5. **Of twelve dated promises, two were kept or beaten, five are late and five are not yet due.** The largest, Monarch, had no binding financing in November [S410]; its owner's page still says early 2028 [S734], while the press tells of a pause.
 
 **What a buyer must believe:** that a seller's place in a maker's line is real, and that gas, permit and money will be ready when the machines come.
 
 **The opposite belief:** a promise of 2028 slips like the five late ones, and a site that can get grid power by 2030 loses little by waiting.
 
-## 1. Two big makers offer 2030 or later; nine deals already made plan to finish in 18 to 48 months
+## 1. Two big makers offer 2030 or later; nine deals plan 18 to 48 months
 
-**What a new order gets, and the months nine deals plan, from the month each was signed or told to full power**
+**What a new order gets, and the months nine deals plan to full power**
 
-| What is bought | What a new order gets, by the seller | Deal, and its full power | Months | Longest step (a reading of the dates) | Source |
+| What is bought | What a new order gets, by the seller | Deal, and its full power | Months | Longest step (read from dates) | Source |
 |---|---|---|---|---|---|
-| Large engines, Wärtsilä | "delivery availability in 2030 and beyond" (3 November) | 790 MW, April 2026 to late 2029 | 42 to 44 [a] | the wait for engines, due in month 21 to 32 [a] | S738, S565 |
+| Wärtsilä large engines | "delivery availability in 2030 and beyond" (3 November) | 790 MW, April 2026 to late 2029 | 42 to 44 [a] | engines, due in month 21 to 32 [a] | S738, S565 |
 | | the same | 412 MW, April 2026 to early 2028 | 21 to 23 [a] | not told | S218 |
-| Engines, Caterpillar | no date found | 2,000 MW, Monarch, January 2026 to first half of 2028 | 24 to 29 [a] | not told; money unbound in November, work paused by the press | S578, S410 |
-| Small engines, ERock | factory committed into early 2028 (December) | 486 MW of load, December 2026; all installed by mid-2028 | about 18 [a], to installed | installing, about 12 [a] | S596 |
-| Small turbines | GE Vernova: "sold out so far" ahead, no year (28 October) | 900 MW, Stateline, by Solaris, April 2025 to early 2027 | 21 to 23 [a], to last delivery | not told | S72, S112 |
-| Large turbines | GE Vernova: slots for 2030 and 2031, several for 2032 (3 December) | none found with both dates | not told | not told | S30 |
-| Fuel cells, Bloom | no date for a new order found | 702 MW, Cheyenne, January 2026 to end of 2028 | 35 [a] | not told | S259, S98 |
+| Caterpillar engines | no date found | 2,000 MW, Monarch, January 2026 to first half of 2028 | 24 to 29 [a] | not told; money still open | S578, S410 |
+| ERock small engines | factory committed into early 2028 (December) | 486 MW of load, December 2026; installed by mid-2028 | about 18 [a], to installed | installing, about 12 [a] | S596 |
+| Small turbines | GE Vernova: "sold out so far", no year (28 October) | 900 MW, Stateline, by Solaris, April 2025 to early 2027 | 21 to 23 [a], to last delivery | not told | S72, S112 |
+| Large turbines | GE Vernova: 2030 and 2031, several for 2032 (3 December) | none found with both dates | not told | not told | S30 |
+| Bloom fuel cells | no date for a new order found | 702 MW, Cheyenne, January 2026 to end of 2028 | 35 [a] | not told | S259, S98 |
 | Power from Solaris | not told | 900 MW, October 2026 through 2028 | 26 [a] | growth, after a start in month 3 to 8 [a] | S59 |
 | Power from Liberty | not told | 1,200 MW, a development agreement, October 2026 to first quarter of 2029 | 27 to 29 [a] | about even: first power in month 12 to 14 [a], then growth | S85 |
 | Power from Williams | not told | 2,500 MW, Argo, December 2026 to 2030 | 37 to 48 [a] | not told; first power in month 22 to 24 [a] | S34 |
 
-None of these plants is shown to have reached full power; the dates are their sellers' and owners' plans. No page read gives months by size, so each example stands with its own. ERock's deal includes generators it had sold before [S596].
+None of these plants is shown to have reached full power; the dates are their sellers' and owners' plans. Months run from signing or announcement. No page read gives months by size, so each stands with its own. ERock's deal includes generators sold before [S596].
 
 **The size to order is larger than the load.** Wärtsilä works out that 99.9 percent uptime off the grid takes 1.19 megawatts of its own engines for each one served, 1.55 of small turbines or 1.70 of large turbines with steam [S502]. Scaled up from this maker's sample of 300 MW, a load of 500 MW needs 595, 775 or 850 [a].
 
-**The place in line costs money early.** GE Vernova's customers pay on average 20 percent of the contract six years before delivery [S30]. Solaris has ordered machines to reach over 3,300 MW by the end of 2029 [S112]. Liberty has 450 MW of INNIO's engines due by 2028 [S553], well under the 1,200 MW above. Which contracts these serve is not told. Liberty's first supply contract was due in December [S85]; no filing of one was found.
+**The place in line costs money early.** GE Vernova's customers pay on average 20 percent of the contract six years before delivery [S30]. Solaris has ordered machines to reach over 3,300 MW by the end of 2029 [S112]. Liberty has 450 MW of INNIO's engines due by 2028 [S553], well under the 1,200 MW above. Which contracts these serve is not told, and no SEC filing of Liberty's first supply contract, aimed for December [S85], was found.
 
-**Gas has a clock of its own.** The pipeline company Transwestern asked on 29 January 2026 to build 17.77 miles of line to Project Jupiter, a New Mexico campus for Oracle. It was approved on 17 December, after nearly 11 months and several protests, and must be ready within a year [S470].
+**Gas has a clock of its own.** The pipeline company Transwestern asked on 29 January 2026 to build 17.77 miles of line to Project Jupiter, a New Mexico campus for Oracle. Approval came on 17 December, after nearly 11 months and several protests; the line must be ready within a year [S470].
 
 ## 2. In Texas a load inside the study hears its answer in under ten months; for one shut out, no date of a next study was found
 
@@ -51,19 +51,19 @@ ERCOT, which runs most of the Texas grid, will study 136 large loads of 107,296 
 | no date found | those lines are built; a next study opens | not told | - |
 | *Beside them:* Oncor, 2022 to 2024 | first request to power, connections of every kind | median 22.6, average 27.1 [a] | T5 |
 
-Another 208 loads need no further study, and 98 of them do not yet run. After a pause, ERCOT again approves such loads to draw power, once they meet its conditions [S11]. The state has issued air permits to datacenters again since 16 November [S94].
+Another 208 loads need no further study, and 98 of them do not yet run. After a pause, ERCOT again approves such loads to draw power, once they meet its conditions [S11]. The state's air agency, after a pause of its own, permitted a datacenter again on 16 November [S94].
 
 **Politics can move these dates.** Governor-elect Gina Hinojosa takes office on 19 January. By a law firm's account she has said she will halt datacenter approvals until new protections pass [S94]. Senate Bill 296, filed and not passed, would bar permits, service and building for two years at sites of 20 MW or more [S461].
 
-**Elsewhere the rules are under review.** On 18 June 2026 the federal energy commission opened a case for each of six regional grid operators on large loads and plants beside them. Its view that their rules look unjust is preliminary [S735].
+**Elsewhere the rules are under review.** On 18 June 2026 the federal energy commission opened six cases, one for each regional grid operator it oversees, on large loads and plants beside them [S735].
 
-## 3. Temporary machines gave two sites early power, and state orders now set dates for them to go
+## 3. Temporary machines powered two sites; state orders now set their end
 
-**Vineland, New Jersey, computing by Nebius.** On 22 September the state fined the developer, DataOne, USD 1.07 million over the 62 generators [S729]. The settlement of December sets a fine of USD 486,000 and USD 1.45 million for environmental projects. Sixteen generators stop by 1 January 2027, or cost USD 4,000 a day each. The other 42 may run on through April for up to USD 672,000 together; past 16 April the fine is up to USD 10,000 a day for each [S730]. Nebius told shareholders that retiring temporary generators had reset the site's schedule, and did not mention the fine [S203]. The first of Bloom's fuel cells run there, by Nebius' word [S203]. WHYY reported that the city issued stop-construction orders in August, one over the Bloom units.
+**Vineland, New Jersey, computing by Nebius.** On 22 September the state fined the developer, DataOne, USD 1.07 million over the 62 generators [S729]. The settlement of December sets a fine of USD 486,000 and USD 1.45 million for environmental projects. Sixteen generators stop by 1 January 2027, or cost USD 4,000 a day each. The other 42 may run on meanwhile, for up to USD 672,000 together; past 16 April the fine is up to USD 10,000 a day for each [S730]. Nebius told shareholders that retiring temporary generators had reset the site's schedule, without naming the fine; Bloom's first fuel cells run there, by its word [S203]. WHYY reported that the city ordered construction stopped twice in August, once over the Bloom units.
 
-**Southaven, Mississippi, for xAI's COLOSSUS II.** The state wrote in July 2025 that turbines on trailers needed no permit if they stayed under twelve months. On 30 October 2026 a federal court read the law the other way, on the facts as alleged [S68]. The plaintiffs counted 59 turbines in late September; whether they must stop is undecided [S69]. A state order bars new ones and lets 13 run to 31 December [S399]; as amended, it keeps some for nearly 24 months, the plaintiffs say [S69]. The company says none will stay past July 2027 [S403]. The permanent plant has its permit [S403]; the state's permit board upheld it in November, Mississippi Today reported.
+**Southaven, Mississippi, for xAI's COLOSSUS II.** The state wrote in July 2025 that turbines on trailers needed no permit for under twelve months. On 30 October 2026 a federal court read the law the other way, on the facts as alleged [S68]. The plaintiffs counted 59 turbines in late September; whether they must stop is undecided [S69]. A state order bars new ones and lets 13 run to 31 December [S399]; as amended, it keeps some for nearly 24 months, the plaintiffs say [S69]. The company says none will stay past July 2027 [S403]. The permanent plant's permit was upheld in November, Mississippi Today reported.
 
-**Socrates North, New Albany, Ohio.** This plant is partly at work. Epoch AI read four turbines running, about 73 MW of 200, in thermal drone pictures of 1 December, and expects the whole plant about three months later [S731]. Its owner, Williams, had it under construction in early November, due later in the quarter [S65].
+**Socrates North, New Albany, Ohio.** This plant is partly at work. Epoch AI read four turbines running, about 73 MW of 200, in thermal drone pictures of 1 December, and expects the whole plant about three months later [S731]. In early November Williams, its owner, had it under construction [S65].
 
 **No government count of what runs was found.** Cleanview, which sells a tracker, counted about 2 GW running at four sites in mid-2026, 1,498 MW of it at the two COLOSSUS sites [S722].
 
@@ -71,18 +71,18 @@ Another 208 loads need no further study, and 98 of them do not yet run. After a 
 
 | Rule | What it covers | How long a machine may stay | Where it stands | Source |
 |---|---|---|---|---|
-| Temporary turbines | up to 850 million Btu an hour each, about 75 to 95 MW [a] | 24 months from first run; a swap does not restart it | in force since January 2026; challenged in court, no stay found | S668, S669, S670 |
-| All other new turbines | 10 million Btu an hour or more, begun after 13 December 2024 | no limit | in force since January 2026 | S668 |
+| Temporary turbines | up to 850 million Btu an hour each, about 75 to 95 MW [a] | 24 months from first run; a swap does not restart it | in force since January 2026; in court, no stay found | S668, S669, S670 |
+| All other new turbines | from 10 million Btu an hour, begun after 13 December 2024 | no limit | in force since January 2026 | S668 |
 | Portable engines, exempt as nonroad | engines on wheels, skids or trailers; EPA has not treated turbines so | 12 months at one place, replacements counted | in force | S672, S668 |
-| Portable turbines as nonroad engines | text not public | not told | not in force; a proposal under White House review since 15 October 2026 | S673 |
+| Portable turbines as nonroad engines | text not public | not told | not in force; proposal at the White House since 15 October 2026 | S673 |
 | Permit before building | where air meets the standards, sites able to emit 250 tons a year | no exemption found for a short stay | in force; 100 tons for some kinds of plant | S674 |
 | Early building work | would free offices, utility service and some concrete pads | does not bear | proposed on 13 May 2026, not in force | S675 |
 
 **The temporary class is no permit.** The states' permits and the federal review of large plants still apply [S668]. At the temporary limit for nitrogen oxides, some 55 to 69 MW running all year already makes 250 tons [a] [S669]. A plant of 500 MW is seven to nine times that [a], so it needs the large permit, better controls or an enforceable cap on hours.
 
-**That permit takes most of a year.** In Texas, for turbines of any use, 15 permits by federal review since 2024 took a median of 328 days, and 32 under a rule already written took 19.5 [S454]. Two groups are suing over the fast route at two San Antonio campuses, about 405 MW, alleging that each was split in two to pass as small [S482].
+**That permit takes most of a year.** In Texas, for turbines of any use, 15 permits by federal review since 2024 took a median of 328 days, and 32 under a rule already written took 19.5 [S454].
 
-## 4. In seven of the fifteen states read, the law lets another firm's plant serve the datacenter beside it, each on a condition
+## 4. Seven of fifteen states read allow another firm's plant, on conditions
 
 **Who may own the plant (a reading of the texts, not legal advice)**
 
@@ -90,15 +90,15 @@ Another 208 loads need no further study, and 98 of them do not yet run. After a 
 |---|---|---|---|
 | Texas | yes, if not resold | may rent or run generators until grid power suffices; no grid tie | S412 |
 | Ohio | yes | yes, on own or adjoining land | S280 |
-| Utah | not told in this law | yes, off the grid, for loads of 100 MW or more | S286 |
-| West Virginia | not told in the state's summary | yes, in a certified district; over 70% must serve large datacenters | S688 |
-| New Hampshire | not told in this law | yes, never tied to the grid, crossing no public road or state line | S281 |
+| Utah | not told | yes, off the grid, for loads of 100 MW or more | S286 |
+| West Virginia | not told | yes, in a certified district; over 70% must serve large datacenters | S688 |
+| New Hampshire | not told | yes, never tied to the grid, crossing no public road or state line | S281 |
 | New Mexico | yes, if not resold | in a microgrid of 20 MW or more; customer also signs with utility | S428 |
 | Nevada | yes (inferred) | yes, if licensed and approved; otherwise a utility (inferred) | S714, S695 |
 | Pennsylvania | yes | looks allowed for a defined, limited group (inferred); no ruling by April 2025 | S701, S702 |
 | Kansas | yes (inferred) | may opt out of utility status; local utility's territory may bar it (inferred) | S707, S708 |
-| Indiana | yes, if reported to the state before building | the local supplier's sole right may bar it (inferred) | S704, S705 |
-| Virginia | yes, if all for its own use | looks to be a public utility (inferred) | S696 |
+| Indiana | yes, reported before building | the local supplier's sole right may bar it (inferred) | S704, S705 |
+| Virginia | yes, for its own use | looks to be a public utility (inferred) | S696 |
 | Mississippi | yes, if not resold by the meter | looks to be a utility needing a certificate (inferred) | S703 |
 | Louisiana | yes, if power is not its main business | looks to be a utility (inferred); rule vote possible March 2027 | S691, S694 |
 | Wyoming | yes, if not sold to others | not told for a single datacenter | S385 |
@@ -119,25 +119,25 @@ West Virginia and Oklahoma were read in official summaries, not in the acts, and
 | Matador, Fermi | about 1,100 | end of 2026 | 600 of its own at the end of 2027 | 12 months late, smaller | S420, S48 |
 | Blue Energy | about 1,000 | as early as 2028 | 2030 | 2 years late | S275, S601 |
 | Vineland, Nebius | not told | 2025 and 2026 | rest in second quarter of 2027 | up to 6 months late | S422, S203 |
-| Socrates North | 200 | second half of 2026; a later fact sheet, third quarter | four turbines run, 1 December | due this month; late by the fact sheet | S433, S424, S731 |
+| Socrates North | 200 | second half of 2026; then, by a fact sheet, third quarter | four turbines run, 1 December | due this month; late by the fact sheet | S433, S424, S731 |
 | McCloud, ERock | 366 | mid-2027 | on track for mid-2027 | not yet due | S190, S46 |
-| Stateline, Solaris for xAI | 900 | all delivered by March 2027, told in September | no lease begun by 30 September | not yet due | S112, S59 |
-| Cheyenne, AEP | 702 | end of 2028 | over half built, start February 2027, by the federal list | not yet due | S98, S719 |
-| GW Ranch | 1,000 | first power by mid-2027 | first power in first quarter of 2027; 1,000 in 2028 | not yet due | S249, S250 |
+| Stateline, Solaris for xAI | 900 | delivered by March 2027 | no lease begun by 30 September | not yet due | S112, S59 |
+| Cheyenne, AEP | 702 | end of 2028 | over half built, for February 2027, by federal list | not yet due | S98, S719 |
+| GW Ranch | 1,000 | first power by mid-2027 | first quarter of 2027; 1,000 in 2028 | not yet due | S249, S250 |
 
-The twelve are those whose first word and later word could both be read; they are no fair sample. Each is judged by its first word.
+The twelve are those whose first and later word could both be read, no fair sample. Each is judged by its first word.
 
-**Monarch is pausing, by the press.** Construction Dive reported in December that Nscale was winding down work until its financing closes; on 24 December Nscale's own page still gave early 2028 for the first 1.35 GW of computing [S734].
+**Monarch is pausing, by the press.** Construction Dive reported in December that Nscale was winding down work until its financing closes; on 24 December Nscale's own page still gave early 2028 [S734].
 
-**Jupiter has gas approved and no air permit.** Its gas line must be ready by 17 December 2027 [a] [S470]. The state was still reviewing the air permit for its fuel cells on 21 December, almost eight months after the application [S5]; the federal order speaks of gas-fired turbines [S470]. Reuters reported in September that Oracle had sent the developer a force majeure notice over late power and still called the project on schedule. No first date for its power was found.
+**Jupiter has gas approved and no air permit.** Its gas line must be ready by 17 December 2027 [a] [S470]. The state was still reviewing the air permit for its fuel cells on 21 December, almost eight months after the application [S5]; the federal order speaks of gas-fired turbines [S470]. Reuters reported in September that Oracle had sent the developer a force majeure notice over late power, yet called the project on schedule. No first date for its power was found.
 
 **What lateness costs is set in the contract.** At Monarch a late utility excuses nothing, and Anthropic may drop a late part without paying [S410]. SB Energy's leases to an OpenAI affiliate move day for day with a late utility in Ohio, and in Texas, by its prospectus, they do not [S134]. A buyer who leaves Solaris early owes half or more of the revenue left [S112]. Williams' Socrates contract runs ten years with no right to cancel [S65].
 
 ## 6. Several answers come within weeks; others have no date
 
-On 31 December Socrates North's first promise falls due [S433] and 13 turbines at Southaven must stop, by the state's order [S399]; a day later, the first 16 generators at Vineland [S730]. A conference on Jupiter's air permit is set for 5 January [S64]. The new Texas governor takes office on 19 January [S94]. A load in ERCOT's study has until 29 January to withdraw or shrink, and ERCOT expects the shut-out projects' contested cases to be decided by 31 March [S11].
+On 31 December Socrates North's first promise falls due [S433] and 13 turbines at Southaven must stop, by the state's order [S399]; a day later, the first 16 generators at Vineland [S730]. The new Texas governor takes office on 19 January [S94]. A load in ERCOT's study has until 29 January to withdraw or shrink, and ERCOT expects the shut-out projects' contested cases to be decided by 31 March [S11].
 
-No date was found for Monarch's financing, which Nscale hopes to close early in 2027 by the press, the rule on portable turbines, a hearing on Jupiter's air permit, or the appeals court's ruling on the temporary class.
+No date was found for Monarch's financing, the rule on portable turbines, a hearing on Jupiter's air permit, or the appeals court's ruling on the temporary class.
 
 ## Sources
 
@@ -154,8 +154,6 @@ S46 ERock, third quarter 2026. https://www.sec.gov/Archives/edgar/data/2110029/0
 S48 Fermi, investor slides, 12 November 2026. https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm
 
 S59 Solaris, 10-Q, third quarter 2026. https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
-
-S64 New Mexico, notice of a conference on Jupiter's air permit, 11 December 2026. https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-11-AQB-26-57-Ntc-of-3rd-Status-Conf-filed.pdf
 
 S65 Williams, 10-Q, third quarter 2026. https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 
@@ -224,8 +222,6 @@ S454 Texas environmental agency, turbine permits to 7 October 2026. https://www.
 S461 Texas, Senate Bill 296, as introduced. https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm
 
 S470 Federal energy commission, order on Jupiter's gas line, 17 December 2026. https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf
-
-S482 Public Citizen and Sierra Club v. Vantage, complaint. https://environmentalintegrity.org/wp-content/uploads/2026/09/Lawsuit-against-Vantage-Voltagrid-data-centers-9.21.26.pdf
 
 S502 Wärtsilä, investor seminar, March 2026. https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1
 
