@@ -7,7 +7,7 @@
 //           (site/data/predict/region-<code>.json, the column "actual": eia930_ba_demand_hourly summed to the region). An hour not
 //           held is null.
 //   index   one figure from each tool's own data file, with its date, for the newspaper index. Every entry names its file.
-// The week is home.json's own (site/data/design985/home.json).
+// The week is home.json's seven dates as Eastern days (site/data/design1001/week.json, week_eastern.mjs, run first).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,7 +17,7 @@ const here = path.dirname(fileURLToPath(import.meta.url)), DATA = path.resolve(h
 const m0 = process.argv.indexOf("--main"), MAIN = m0 > 0 ? process.argv[m0 + 1] : null;
 const read = (f) => JSON.parse(fs.readFileSync(MAIN && fs.existsSync(path.join(MAIN, f)) ? path.join(MAIN, f) : path.join(DATA, f), "utf-8"));
 const i = process.argv.indexOf("--predict"), PRED = i > 0 ? process.argv[i + 1] : path.join(DATA, "predict");
-const home = read("design985/home.json"), hours = home.flows.hours;
+const home = read("design985/home.json"), wk = read("design1001/week.json"), hours = wk.hours;
 
 // ---- each region's demand
 const demand = {}, built = {};
@@ -45,7 +45,7 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const c = read("seller/capture.json").grids.ercot.hubs[0].rt, ms = Object.keys(c.solar).sort().filter((m) => c.solar[m][0] === c.solar[m][1]), m = ms.at(-1), v = c.solar[m]; put("/cost-of-power/seller", `$${(v[4] / v[3]).toFixed(2)}`, "a MWh, what Texas solar's output was worth at the hub's real-time price", month(m), "site/data/seller/capture.json"); }
 { const r = read("severance_rules.json").states.TX.products.oil.base[0]; put("/severance", `${(r.rate * 100).toFixed(1)}%`, "of the value of a barrel, Texas's base tax on oil", `since ${day(r.effective)}`, "site/data/severance_rules.json"); }
 
-{ const u = home.flows.us_demand, m = Math.max(...u), k = u.indexOf(m); put("/grid", `${n1(m / 1000)} GW`, "the most the Lower 48 used in any hour of the week", day(new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(hours[k]))), "site/data/design985/home.json (eia930_all_demand)"); }
+{ const u = wk.us_demand, m = Math.max(...u), k = u.indexOf(m); put("/grid", `${n1(m / 1000)} GW`, "the most the Lower 48 used in any hour of the week", day(new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(hours[k]))), "site/data/design1001/week.json (eia930_all_demand)"); }
 { const c = read("conditions/index.json"), s = c.operators.filter((o) => o.strips.demand === "shown"); put("/conditions", n0(c.events.length), "tight spells to replay, from COVID-19 to this January's cold", day(["ercot", "caiso", "spp"].map((g) => { const f = read(`conditions/${g}.json`), i = f.daily_columns.indexOf("demand_peak"); return f.daily.filter((r) => r[i] !== null).at(-1)[0]; }).sort()[0]), "site/data/conditions/index.json"); if (s.length < 3) throw new Error("conditions: fewer than three operators"); }
 { const c = read("conditions/congestion.json").constraints.spp, y = c.years.at(-1); put("/congestion", n0(c.constraints_by_year[y]), `limits that bound in the Plains' day-ahead market in ${y}`, day(new Date(Date.parse(c.last) - 6 * 36e5).toISOString().slice(0, 10)), "site/data/conditions/congestion.json"); }
 { const d = read("demand_growth.json"), a = d.areas.ERCO.years, y = String(d.last_year); put("/demand", `+${n1(100 * (a[y].avg_demand_mw / a["2019"].avg_demand_mw - 1))}%`, "growth in Texas's average demand since 2019", y, "site/data/demand_growth.json"); }
@@ -103,10 +103,10 @@ fs.writeFileSync(path.join(DATA, "design1001", "front.json"), JSON.stringify(out
 // ---- what it holds, and two checks: the regions against EIA's own Lower 48 line, and California's bought share
 for (const [k, v] of Object.entries(demand)) console.log(k, "held", v.filter((x) => x !== null).length, "of", hours.length, "mean", n0(mean(v.filter((x) => x !== null))));
 const whole = hours.map((_, h) => (Object.values(demand).every((v) => v[h] !== null) ? Object.values(demand).reduce((a, v) => a + v[h], 0) : null));
-const both = whole.map((v, h) => (v === null ? null : v / home.flows.us_demand[h])).filter((v) => v !== null);
+const both = whole.map((v, h) => (v === null ? null : v / wk.us_demand[h])).filter((v) => v !== null);
 console.log(`the thirteen regions over EIA's Lower 48, in ${both.length} hours: ${Math.min(...both).toFixed(4)} to ${Math.max(...both).toFixed(4)}`);
 for (const r of home.regions) {
-  const net = hours.map((_, h) => home.flows.links.reduce((a, l) => a + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0));
+  const net = hours.map((_, h) => wk.links.reduce((a, l) => a + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0));
   const d = demand[r.id], ok = hours.map((_, h) => h).filter((h) => d[h] !== null);
   console.log(r.id, "net sent, mean", n0(mean(net)), "least", n0(Math.min(...net)), "most", n0(Math.max(...net)), "share of demand", ((100 * ok.reduce((a, h) => a + net[h], 0)) / ok.reduce((a, h) => a + d[h], 0)).toFixed(1) + "%");
 }

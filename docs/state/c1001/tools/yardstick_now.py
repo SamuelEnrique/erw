@@ -1,6 +1,6 @@
 """Energy Research Warehouse (ERW), chain 1001 (session 43000): this week counted the way the earlier years are.
 
-The map reads each tie from the authority whose code sorts first (docs/methods/grid_network.md), hour by hour in UTC days. The
+The map reads each tie from the authority whose code sorts first (docs/methods/grid_network.md), hour by hour. The
 earlier years of yardstick.json read California's own reports in Eastern days. To 2024 the two sides agree; from 2025 the Arizona
 ties do not (data fault eia930_ciso_ties_disagree), so this counts the lead's week the second way and adds it to yardstick.json
 as "this_week". Reads the month's parts of eia930_daily_interchange and eia930_daily_demand from the private archive bucket

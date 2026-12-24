@@ -43,7 +43,7 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
   const v = data[at.s][at.k], d = dateOf(Math.floor(at.k / 24)), h = at.k % 24, y = years[at.s];
   return (
     <div className="f-year" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) rest(); }}>
-      <p className="f-unit">Dollars a MWh</p>
+      <p className="f-unit">Dollars a MWh<span><i className="f-miss" />Hours missing</span></p>
       <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} /><span aria-hidden="true">{x.edge}</span><span className="sr-only">{x.words}</span></li>)}</ul>
       <p className="f-read" aria-live="polite">
         {v === NONE ? <b>No price held</b> : <><b>{usd(v / 10)}</b> a MWh</>} {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year, boxed."}
@@ -98,7 +98,7 @@ export function OneDay({ mix }: { mix: Mix }) {
         {out > 0 && <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * out) / (n - 1)}%`, top: 0 }}>Storage, emptying<i style={{ height: `calc(${(Y(lift) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>}
         <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * odd) / (n - 1)}%`, top: 0 }}>Everything else<i style={{ height: `calc(${(Y(up[odd] - rest.mw[odd] / 2) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{i === marks.length - 1 && <em>GW</em>}{v / 1000}</li>)}</ul>
-        <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
+        <p aria-hidden="true" className={low < 0 ? "s-hours" : undefined}><span>midnight</span><span>noon</span><span>11 pm</span></p>
       </div>
       <table>
         <caption>{at === null ? "The whole day" : `${hourWords(at)} to ${hourWords((at + 1) % 24)}`}{at !== null && <button type="button" className="f-whole" onClick={() => { setAt(null); chart.current?.focus({ preventScroll: true }); }}>The whole day</button>}</caption>

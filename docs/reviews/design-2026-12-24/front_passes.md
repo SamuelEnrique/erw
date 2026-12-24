@@ -648,3 +648,23 @@ Not a fault: the white strip a reader saw under the foot is the screenshot's; th
 Not changed, for Samuel: the makers' names; "live"; 24 tools at one weight; the character; the order of the fourteen prices.
 
 Before: `stills/p21_1440.jpg`, `stills/p21_390.jpg`. After: `stills/p22_1440.jpg`, `stills/p22_390.jpg`.
+
+## Pass 23 (sessions 43000)
+
+Three fresh readers on pass 22. Verdicts. Graphics editor: yes, four refinements. Venture partner: yes, "a serious institution, closer to a newspaper's data desk than a startup". Designer: seven
+faults, one of taste. Both the editor and the designer named the same two things: the Southwest's 4.8 beside 4.7, and the handle that pass 22 put on the week.
+
+What a reader sees:
+
+1. The lead is on one clock. The map, the story, the bars, the list and the notes all count 13 to 19 December in Eastern days, and the Southwest is 4.8 in each. The week was cut in UTC days by
+   `home.json`; a new file, `week.json`, takes the same seven dates as Eastern days, with five hours from main's newer file (`docs/state/c1001/tools/week_eastern.mjs`). The Lower 48's average is 501
+   gigawatts, from 500. In the hours both files hold, 66 readings had since been revised by more than a megawatt; `home.json`'s are kept, so the page's week is as first read.
+2. The handle is gone. The week opens on a level line marked "average"; the playhead appears once an hour is chosen.
+3. The story opens on the Northwest and its two figures, not on a caveat.
+4. The key to missing hours stands at the head of the price strips. The note says why Southern California's January stripe has no "cold spell" bracket: its grid is not one of the six the spell is dated from.
+5. Two small charts of the index name their place, Texas. A power price's move reads "6.6%, weekly mean".
+6. The character stands level with the confession. On the phone, "Stanford" is back in the top line, and the empty band under the map holds a link to California's page.
+
+Not changed, for Samuel: the makers' names; a lead with a stake ("below zero for 1,130 hours" was one reader's choice); "live"; the character; the weight of the 24 tools.
+
+Before: `stills/p22_1440.jpg`, `stills/p22_390.jpg`. After: `stills/p23_1440.jpg`, `stills/p23_390.jpg`.

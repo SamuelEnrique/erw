@@ -27,7 +27,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
   this file said it had passed, which was wrong. The page's own files and all they import: exit 0
   (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
-- C: passes 1 to 22 done, each logged in `front_passes.md` with its stills.
+- C: passes 1 to 23 done, each logged in `front_passes.md` with its stills.
 - D: every row shows its date; a daily row more than 14 days behind is named under the board by itself. Row C1001-1 in
   `docs/state/landing_request_window1.md` asks window 1 to check the two feeds. Its answer is not in yet.
 
@@ -41,3 +41,4 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - The map draws EIA's regions from the 2021 balancing authority areas the site already held; what changed since (the Southwest Power Pool's western
   authority of April 2026) is not drawn, and note 2 gives the year.
 - In passes 4 to 12 the graphics editor and the venture partner were told that the two late feeds were with window 1. From pass 13 they are told nothing.
+- The lead's week (since pass 23) is `site/data/design1001/week.json`. Order of a rebuild: home.json, then `week_eastern.mjs <main's grid_network.json>`, then `front_data.mjs`, `yardstick.py`, `yardstick_now.py`, `count_now.mjs`.

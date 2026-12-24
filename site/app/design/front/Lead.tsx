@@ -206,7 +206,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {regions.map((r) => { const v = net(r), rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(net(r)) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (!finger.current && o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
-        {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
+        {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em><a className="t-tap" href={regions.find((r) => r.id === (first.includes(home) ? home : first[0]))!.href}>Open its page</a></p>}
         {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more">{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><a className="t-tap" tabIndex={-1} href={regions.find((r) => r.id === on.r)!.href}>Open its page</a></em>}</p>}
       </div>
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
@@ -233,7 +233,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
               <path d={line} className="d-line" />
               <g ref={head} transform={`translate(${X(start)} 0)`} style={{ opacity: avg ? 0 : 1 }}><line y1="-4" y2="104" className="d-head" /></g>
             </svg>
-            {avg && <i className="d-grip" aria-hidden="true" />}
+            {avg && <i className="d-mean" aria-hidden="true" style={{ top: `calc((100% - 20px) * ${Y(using) / 100})` }}><b>average</b></i>}
             {levels.map((v, i) => <i key={v} className={i === Math.floor(levels.length / 2) ? "d-say" : "d-say d-more"} style={{ top: `calc((100% - 20px) * ${level(v) / 100})` }}>{v} GW</i>)}
             <i className="d-say" style={{ top: "calc(100% - 20px)" }}>{lo / 1000} GW</i>
             {[Math.max(...demand), Math.min(...demand)].map((v, i) => { const k = demand.indexOf(v); return <i key={i} aria-hidden="true" className={i ? "d-end d-low" : "d-end"} style={{ left: `${X(k) / 10}%`, top: `calc((100% - 20px) * ${Y(v) / 100})` }}>{i ? "low" : "high"} {Math.round(v / 1000)}</i>; })}

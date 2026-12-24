@@ -2,13 +2,14 @@
 // home.json (site/data/design985) and board.json, count.json and front.json (site/data/design1001) hold them, and this file does the arithmetic.
 import yard from "@/data/design1001/yardstick.json";
 import home from "@/data/design985/home.json";
+import wk from "@/data/design1001/week.json";
 import board from "@/data/design1001/board.json";
 import tables from "@/data/design1001/count.json";
 import extra from "@/data/design1001/front.json";
 import { licenseHeldGrids } from "@/lib/license";
 import ground from "@/data/design1001/regions.json";
 
-export const HOURS = home.flows.hours.length;
+export const HOURS = wk.hours.length;
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const WEEK = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 export const n0 = (v: number) => Math.round(v).toLocaleString("en-US");
@@ -26,11 +27,11 @@ const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
 // ---- the map and its week
 export type Link = { a: string; b: string; mw: (number | null)[]; abroad: boolean; from: number[]; to: number[] };
 export type Region = { id: string; name: string; x: number; y: number; demand: (number | null)[]; net: number[]; href: string; ground: string };
-const LINKS = (home.flows.links as Link[]).filter((l) => l.mw.some((v) => v));   // a pair that carried nothing all week is no exchange
-if (extra.week.from !== home.flows.hours[0] || extra.week.to !== home.flows.hours[HOURS - 1]) throw new Error(`front.json holds the week to ${extra.week.to}, home.json the week to ${home.flows.hours[HOURS - 1]}: run front_data.mjs`);
+const LINKS = (wk.links as Link[]).filter((l) => l.mw.some((v) => v));   // a pair that carried nothing all week is no exchange
+if (extra.week.from !== wk.hours[0] || extra.week.to !== wk.hours[HOURS - 1] || wk.days.to !== home.flows.hours[home.flows.hours.length - 1].slice(0, 10)) throw new Error(`front.json holds the week to ${extra.week.to}, week.json to ${wk.hours[HOURS - 1]}, home.json to ${home.flows.hours[home.flows.hours.length - 1]}: run week_eastern.mjs, then front_data.mjs`);
 const demand = extra.demand as Record<string, (number | null)[]>;
 export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: `/grid?region=${r.id}`, ground: (ground.regions as Record<string, string>)[r.id],
-  net: home.flows.hours.map((_, h) => LINKS.reduce((s, l) => s + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0)) }));
+  net: wk.hours.map((_, h) => LINKS.reduce((s, l) => s + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0)) }));
 const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r) => [r.id, r.name])), CAN: "Canada", MEX: "Mexico" };
 export const nameOf = (id: string) => NAME[id];
 const THE = new Set(["Northwest", "Southwest", "Midwest", "Southeast", "Carolinas", "Mid-Atlantic"]);
@@ -38,8 +39,9 @@ const THE = new Set(["Northwest", "Southwest", "Midwest", "Southeast", "Carolina
 export const REACH: Record<string, string> = { NW: "which EIA counts from Washington to Nevada and Colorado" };
 export const the = (n: string) => (THE.has(n) ? `the ${n}` : n === "Central" ? "the central Plains" : n);
 
-export const map = home.map, links = LINKS, hours = home.flows.hours, usDemand = home.flows.us_demand;
-export const week = { from: hours[0], to: hours[HOURS - 1] };
+export const map = home.map, links = LINKS, hours = wk.hours, usDemand = wk.us_demand;
+/** The week's first and last day: Eastern days, as the earlier years are counted. */
+export const week = wk.days;
 
 export type Exchange = { id: string; from: string; to: string; gw: number; turned: number };
 /** The week's exchanges between US regions, largest first, by the average power that crossed in the direction it mostly went. */
