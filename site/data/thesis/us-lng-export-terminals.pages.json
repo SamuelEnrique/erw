@@ -943,7 +943,7 @@
   "companies": {
     "kicker": "The companies",
     "head": "Two companies ship 70% of US LNG",
-    "deck": "Cheniere ships the most, and with Venture Global carries 70.3% [a, T1, T4].",
+    "deck": "Sixteen companies and plants are on this page. Seven run or are starting up, five are being built, and four are planned, stopped or undecided.",
     "scale": {
       "title": "What each company or plant runs, builds and plans",
       "unit": "Million tonnes of LNG a year. Black runs today, red is being built, an outline is only planned.",
@@ -1429,7 +1429,7 @@
     "deck": "Each question is drawn on the date a company, a court or EIA gives for its answer. The price of an unsold cargo waits for Qatar's two damaged trains, which are due back in mid to late 2029 [S160, S161].",
     "calendar": {
       "title": "When the open questions are due an answer",
-      "unit": "The bar covers the months given; early, middle and end of the year are drawn as four months, four and two. 2027 is drawn by month, 2028 to 2031 on a shorter scale. Red is the date in the headline.",
+      "unit": "The bar covers the months given. Early 2027 is drawn as four months, the middle as four, the end as two; 2028 to 2031 stand on a shorter scale. Red is the date in the headline.",
       "source": "Sources: beside each line.",
       "of": [
         {

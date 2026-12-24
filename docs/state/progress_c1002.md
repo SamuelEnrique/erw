@@ -17,7 +17,7 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 ## To do
 
 - [x] A. The report view as composed pages
-- [ ] B. The landing page
+- [x] B. The landing page
 - [x] C. Four passes or more on each, in `docs/reviews/design-2026-12-24/thesis_passes.md`
 - [x] D. The look on the ready tool pages, as preview routes, in `docs/reviews/design-2026-12-24/look_pages.md`
 - [ ] `docs/reviews/review-2026-12-24-thesis-look.md`
@@ -40,3 +40,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 13:32 UTC. Session 44035, to 13:33 UTC: the Return page's terms can be changed by the reader (site/lib/thesis/kilowatt.ts, held by a test to all 24 cases of the thesis's file); chain 996's mended version 3 files imported.
 - 13:55 UTC. s44037 and s44038 (13:55): geothermal pass 5 read, mended and written up (stills pass7); pass 6's three readers at work on films q1 (readers/g6_*.md). Neither c1001-front nor a newer thesis on c996 since version 3's mends.
 - 14:06 UTC. s44040 (14:07): geothermal pass 6 mended and written up; the thesis's own known faults (chain 996 stopped 13:41, fourteen listed) kept off the pages.
+- 14:24 UTC. s44043 (14:25 UTC): pass 6 of the landing page (7.5, 8.4 and 7.3, 7.5) and of the LNG report (7.5, 8.0 and 7.5, 7.5), their three worst mended and written up with stills; two wrong counts of mine corrected (ten dates in 2027, five investment firms).

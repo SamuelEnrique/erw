@@ -342,3 +342,36 @@ Also mended: Houston is a row of its own, in red, because the headline is about 
 pages; the three ways in are on one measure, with Fervo's value for each contracted kilowatt and then the plant on top of it; both names of the Investors headline
 are red; five of the fifteen core companies give no founder's name, by the profiles themselves. Left for Samuel: whether the pages should say what a check
 returns or what must be true at the present price, which chain 996 also asks.
+
+## The LNG report, pass 6
+
+Scores: venture partner 7.5 of 10 (8.5 as a record of the market, 6 as something to act on); design director 8.0 at the desk and 7.5 on a phone; machine-made
+reader 7.5 (`readers/p6_*.md`). Before: `stills/pass6-desk.jpg`, `pass6-phone.jpg`. After: `stills/pass7-desk.jpg`, `pass7-phone.jpg`.
+
+The three worst, and what was done:
+
+1. **A bar ran off the page, and the two beliefs the headline is about looked like the other four.** The pair is drawn to its larger figure, 22.00. The dates of beliefs 2
+   and 5 stand in red. Each belief now also says who stands on it, from facts already in the thesis.
+2. **The companies page drew its headline last, and its phone button was untrue.** The five newcomers come first. The button says "Show the notes on the other
+   14 companies", because their names and bars are already there. The lead bar carries its names and figures, with a bracket at 70.3% over the first two.
+3. **The count of seven was wrong.** Three dates of 2027 that the thesis gives elsewhere were not on the calendar: the decisions on the CP2 and Plaquemines expansions, and Port
+   Arthur's first LNG. It has ten now, and the date the headline turns on, 2029, is red.
+
+A second count was wrong too, and the partner found it: the capital page said four investment firms hold parts of two plants or more. CPP Investments is a fifth (beside KKR in
+Sempra Infrastructure, and 22.8% of Commonwealth's owner), so the headline, the key and the drawing say five.
+
+Also mended: the page on what a plant earns leads with what its drawing shows, that the fees equal the cost of building in the eleventh year; February's 11.19 is marked where Europe's price starts to climb; every bar
+of the phone's export chart has its figure; the first page says who can put money in. Not mended: the report has no map, and the long table of financings has no headline of its own.
+
+## The landing page, pass 6
+
+Scores: venture partner 7.5 of 10; design director 8.4 at the desk and 7.3 on a phone; machine-made reader 7.5 (`readers/b6_*.md`). The readers saw the page with the changeable sum
+on it for the first time. Before: `stills/landing/pass6.jpg`. After: `stills/landing/pass7.jpg`.
+
+1. **Two blocks of the draft were squeezed into two thirds of a phone.** All three readers put it first or named it. They run the full width.
+2. **The sum did not draw its headline.** The line ended at a gain while the headline said the plant falls short. The cost slider now carries a red mark at the cost that covers the loan, USD 5,770, and it
+   moves with the other terms. The axis ends at the contract's fifteenth year.
+3. **The foot of the page read as generated.** The four equal notes are one long note, on who checked the facts, beside three short ones. The niches are chosen from the tool's own list, two or three a sector, without the near twins.
+
+Also mended: the finished thesis closes on its button; the first screen says the tool is not open yet and points an early-stage investor to the geothermal draft; "Follow the red line" stands beside the rows it
+explains on a desk screen. Not mended: no name, contact or way to ask, which is Samuel's to give.

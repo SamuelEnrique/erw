@@ -340,7 +340,7 @@ export function Wall({ rows }: { rows: { name: string; lo: number; hi: number; s
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label={rows.map((r) => `${r.name}: ${say(r)}`).join("; ")}>
       {[rg, ch].map((r, i) => <g key={r.name}><rect x={i * (bw + gap)} y={Y(r.lo)} width={bw} height={Y(0) - Y(r.lo)} fill={INK} />{r.hi > r.lo ? <rect x={i * (bw + gap) + 0.8} y={Y(r.hi)} width={bw - 1.6} height={Y(r.lo) - Y(r.hi)} fill="#fff" stroke={INK} strokeWidth="1.5" /> : null}
-        <text x={i * (bw + gap)} y={Y(r.hi) - 8} className="n">{small && i ? <><tspan x={bw + gap} dy="-15">2.50 to</tspan><tspan x={bw + gap} dy="15">3.00</tspan></> : say(r)}</text>{under(r.name, i * (bw + gap), small ? 10 : 18)}</g>)}
+        <text x={i * (bw + gap)} y={Y(r.hi) - 8} className="n">{small && i ? <><tspan x={bw + gap} dy="-15">2.50 to</tspan><tspan x={bw + gap} dy="15">3.00</tspan></> : say(r)}</text>{under(small && i ? "Cheniere, unsold" : r.name, i * (bw + gap), small ? 10 : 18)}</g>)}
       <rect x={x3} y={Y(sold.lo)} width={wall - 2} height={Y(0) - Y(sold.lo)} fill={INK} /><text x={x3} y={Y(sold.lo) - 8} className="n">{say(sold)}</text>{under(sold.name, x3, small ? 26 : 52)}
       <rect x={x3 + wall} y={Y(left.lo)} width={one} height={Y(0) - Y(left.lo)} fill={RED} /><rect x={x3 + wall} y={Y(left.hi)} width={one} height={Y(left.lo) - Y(left.hi)} fill="#fff" stroke={RED} />
       <text x={x3 + wall - 10} y={Y(left.lo) + 6} textAnchor="end" className="n" style={{ fill: RED, fontSize: small ? 15 : 22 }}>{say(left)}</text>{wrap(left.name, small ? 20 : 30).map((l, i) => <text key={l} x={x3 + wall - 10} y={Y(left.lo) + 25 + i * 16} textAnchor="end">{l}</text>)}
