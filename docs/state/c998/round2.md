@@ -21,3 +21,19 @@ store has, set `gap` to its first eight to twelve words, copied from the store's
 
 A company with no readable page for its status or owner (Pacifico Energy, Joule Capital Partners, ON.energy's owners, Vantage's, ThinkLabs' round, Splight's round): one look each at a page not yet tried, else a line in
 `not_found`. At most 20 web searches, about 40 minutes. `fill.py check` and `cards.py check` say clean. Reply in at most 12 lines.
+
+# For the gatherer (`agent/aipower/gather1.md`): what is done, and the leads left
+
+Done today by five fillers and nine second readers: every event left open was looked at once more (`docs/state/c998/fills/mend_D_looked.md`), the rounds and the investors, the Act of 3 December 2026, ERCOT's December
+counts, the Texas permits, New Mexico's permit, Cheyenne. Do not search these again. `docs/state/c998/press_notes.md` has what only the press tells.
+
+Left, in this order:
+1. **What one unit earns and costs, beside the grid.** The report has dollars a megawatt; it lacks the price of the power: dollars a megawatt-hour of on-site gas, fuel cells and small reactors where a filing gives the parts
+   (a contract's yearly payment and its megawatts; a fuel cost passed through; a heat rate from a maker's product page), and what a datacenter gains from an earlier start (a lease a megawatt a year from a filing: Galaxy, Applied
+   Digital, Cipher, TeraWulf, IREN, Core Scientific, CoreWeave). One or two filings of each kind. Texas and California grid prices are in the ERW's tables.
+2. **Months from order to power, by technology**, each from a filing or a release that gives both dates of a thing that now runs: xAI's Memphis turbines, Socrates South, Bloom at Oracle, Redwood and Crusoe, ERock, VoltaGrid at San Marcos or Shackelford, Fermi's table.
+3. **What happens to the plant when the grid arrives**: contract terms on termination, relocation, backup duty, in the 10-Qs of Solaris, ProPetro, Liberty, ERock, Williams, Bloom.
+4. X-energy, Amazon and Vistra at Beaver Valley (x-energy.com, 21 December 2026). ThinkLabs' own page names the lead of its Series A. Joule's role again: Caterpillar's release says "four gigawatts of total energy" and no more than that.
+   Kilby's (Pecos, Texas) air permits, granted 16 December 2026 as the press reports: the state agency's own page.
+5. Of the pages behind the first-rank events: a term, a price, a buyer or a condition the store's passage leaves out.
+Rank is 1, 2 or 3.

@@ -1,0 +1,266 @@
+{
+ "by": "second reader, aipower round 2",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": "'The first four reactors' are the first of Amazon's 5 GW: the same filing says Dow is expected to be the first customer to receive a reactor. Later: on 21 December 2026 X-energy, Amazon and Vistra announced a third project, up to 960 MW at Beaver Valley, Pennsylvania, a joint development agreement with no final investment decision."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": "The page is of September 2025; Vantage's own news list, read today to 17 December 2026, shows no listing."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "The page is of September 2025; no later change of these investors was seen."
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": "The day is that of the announcement; Vantage said on 23 November 2025 that the investment was completed. One search showed no later equity round, only a USD 2 billion credit facility of September 2026 and the firm's own words that it closed over USD 40 billion of capital in 2026, not split into debt and equity."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": "Right as dated; the investors of the Series G of August 2026 are not in it."
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": "Thin: the company's own page names Energy Impact Partners as lead of its USD 28 million Series A, with NVentures and Edison International."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "wrong",
+   "why": "Caterpillar's release says only that the project 'will provide four gigawatts of total energy' and, in a separate sentence, that it delivers combined cooling, heat and power; it never says the four gigawatts include heat and cooling, and a trade report of the same agreement (Microgrid Knowledge) calls it 4 GW in power capacity. Drop 'heat and cooling included'. The rest stands."
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The law's own text (H.R. 2347 enrolled, section 2107(a)(3)) says the same, and FERC's order gives the number, the day and the section."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The White House list of signed bills, read today to 23 December 2026, does not show S. 5848. Its text narrows who counts as a data center: it leaves out facilities used mainly for internet access, cable or telecommunications."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Section 2107(a)(3)(A) and (B) of the enrolled text; 90 days from 3 December 2026 is 3 March 2027."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Section 229(b)(1) and (c)(1)(D) of the Federal Power Act, added by section 2107(b). The Act says it recognises this state power and is not its source."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "S. 5848, passed by Congress on 9 December 2026 and not seen as signed, would narrow the definition of the sites this covers; it changes nothing until signed."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Section 2108 of the enrolled text; a group needs at least 100 kilowatts together."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": "FERC also granted some requests for clarification in part; the result is the same."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Table 1 of the report of 10 December: 362 less 110 is 252; 344 less 110 is 234; the slides of 17 December say 'Qualified: 234' themselves."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "72,776 less 15,496 less 9,022 is 48,258 MW and 208 less 110 is 98, from the slides of 17 December."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Slide 6 for the excluded, slide 2 for the 344."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "It is decided, not open: the Texas commission approved the permits at the meeting of 16 December 2026 and denied two hearing requests and one for reconsideration (Reuters on boereport.com and Bloomberg on ttnews.com, both of 16 December). The plant is Project Kilby, 2.67 GW, of Chevron and Joulent, for a Microsoft data center; construction has not started. The agency's list of marked agendas does still end at 18 November."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The release does mention a recent 27 MW order for a US utility, but not as part of this agreement."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The half-year report dates the acquisition itself 30 June 2026 in its note 9, and says elsewhere 'In July 2026, we agreed to invest'; the announcement is of 1 July."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "Later: Texas approved the air permits of Project Kilby on 16 December 2026; Chevron's final investment decision was still ahead."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "The July report was read: it says the conditions' deadline was moved in June 2026 and speaks of conditions to be met in December 2026."
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "It is known that the launch partnership ended: Boom's chief executive announced the split on 25 September 2026 and Crusoe dropped the turbines (TechRepublic, 28 September 2026, citing TechCrunch). The cell tells a reader that nothing is known. Boom's release of 22 October does say mid-2027 deliveries and names no customer, as the cell says."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "NuScale's report for September 2026 shows the same USD 507.4 million and no further milestone owed."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "Williams also sold a minority interest in five power projects, this one among them, in July 2026 for USD 5.34 billion of committed capital."
+  }
+ }
+}

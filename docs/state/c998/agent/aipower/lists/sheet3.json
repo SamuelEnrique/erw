@@ -1,0 +1,8 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "question": "How much large load has been cleared to connect, how much of it is drawing power, and how long is the wait for the grid that on-site power avoids?",
+ "cells": [],
+ "series": []
+}

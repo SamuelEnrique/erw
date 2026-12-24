@@ -1,0 +1,59 @@
+{
+ "key": "aipower",
+ "name": "On-site power for AI datacenters",
+ "names": [
+  "Behind-the-meter power for datacenters",
+  "Bring your own power for datacenters",
+  "Datacenter power that does not wait for the grid",
+  "Onsite generation for AI datacenters",
+  "Speed to power for AI"
+ ],
+ "question": "How much large load has been cleared to connect, how much of it is drawing power, and how long is the wait for the grid that on-site power avoids?",
+ "built": "2026-12-24",
+ "own": [
+  {
+   "id": "erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw",
+   "title": "Large load that ERCOT has approved to energize in Texas (ERCOT)",
+   "measure": "large load approved to connect",
+   "what": "megawatts of large loads, datacenters among them, that have received ERCOT's Approval to Energize, as each of its status reports states"
+  },
+  {
+   "id": "erw:ercot_large_load_status|ercot:large_load|observed_simultaneous_peak_mw",
+   "title": "Highest hour of the approved large loads together in Texas (ERCOT)",
+   "measure": "approved large load drawing power at one hour",
+   "what": "megawatts drawn by ERCOT's approved large loads in the one hour when they together drew the most, as each of its status reports states"
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:interconnection_phases_annual|queue:us:all|request_to_agreement_median_months",
+   "measure": "months a US power project waits from its request to a signed grid agreement: a plant's wait, not a datacenter's",
+   "what": "months a US power project waits from its request to a signed grid agreement: a plant's wait, not a datacenter's"
+  },
+  {
+   "id": "erw:interconnection_phases_annual|queue:us:all|agreement_to_operation_median_months",
+   "measure": "months from a signed grid agreement to operation for US power projects: a plant's wait, not a datacenter's",
+   "what": "months from a signed grid agreement to operation for US power projects: a plant's wait, not a datacenter's"
+  },
+  {
+   "id": "erw:interconnection_queue_summary|queue:us:gas|mw_entered",
+   "measure": "megawatts of gas plants that asked for a US grid connection in the year",
+   "what": "megawatts of gas plants that asked for a US grid connection in the year"
+  },
+  {
+   "id": "erw:eia930_demand_growth|eia930:US48|ytd_avg_demand_mw",
+   "measure": "average demand of the Lower 48 states so far in the year",
+   "what": "average demand of the Lower 48 states so far in the year"
+  },
+  {
+   "id": "erw:eia930_demand_growth|eia930:ERCO|ytd_avg_demand_mw",
+   "measure": "average demand in ERCOT so far in the year",
+   "what": "average demand in ERCOT so far in the year"
+  },
+  {
+   "id": "erw:eia_heat_rates_annual|eia_epa_heat_rate:natural_gas|heat_rate",
+   "measure": "fuel a US gas plant burns for each megawatt-hour, the comparison for an on-site unit",
+   "what": "fuel a US gas plant burns for each megawatt-hour, the comparison for an on-site unit"
+  }
+ ]
+}

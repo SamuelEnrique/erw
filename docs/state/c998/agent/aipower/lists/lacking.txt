@@ -1,0 +1,29 @@
+Arbor Energy: no round that a second reader found right
+Pacifico Energy: no status that a second reader found right
+Pacifico Energy: no owner that a second reader found right
+Pacifico Energy: no round that a second reader found right
+Joule Capital Partners: no status that a second reader found right
+Joule Capital Partners: no owner that a second reader found right
+Joule Capital Partners: no round that a second reader found right
+Camus Energy: no round that a second reader found right
+ThinkLabs AI: no round that a second reader found right
+Splight: no round that a second reader found right
+ON.energy: no status that a second reader found right
+ON.energy: no owner that a second reader found right
+ON.energy: no round that a second reader found right
+event 2026-12-16 'The Texas environmental commission put on its agenda for that day the ': no present state that a second reader found right
+event 2025-12-09 'Boom Supersonic announced Superpower, a 42 MW natural gas turbine for ': no present state that a second reader found right
+not kept: X-energy: what it does in the niche: Builds the Xe-100 reactor, sold in plants of several; Amazon, an investor in it since 2024, announced options for more than (wrong: 'Builds the Xe-100 reactor' says more than the page: the same 10-Q calls X-energy a development and design stage company that has 'not yet delivered the Xe-100 )
+not kept: Deep Fission: what it does in the niche: Plans small reactors at the bottom of deep boreholes, first in Parsons, Kansas; on 16 October 2026 it signed a power sa (wrong: The 10-Q names the other party as the Great Plains Development Authority and nowhere says that it owns the industrial park; no page opened says so either. Name )
+not kept: Meta Platforms: what it does in the niche: Its affiliate Sidecat is the named user of gas plants that a Williams subsidiary builds beside its data center at New (wrong: The page names Will-Power OH, LLC and never Williams, and it speaks of one plant, not 'gas plants'. The facts hold elsewhere: the siting board's earlier bulleti)
+not kept: the event "NVIDIA said it will invest USD 1.5 billion in SB Energy, joining SoftBank and OpenAI, as it backs SB Energy's datacenter campus in Pike County, Ohio. (wrong: Nothing followed on 2026-11-19: the page itself dates both NVIDIA agreements (the USD 1.5 billion share purchase and the USD 1.5 billion prepaid forward) 17 Aug)
+not kept: the event "Boom Supersonic announced Superpower, a 42 MW natural gas turbine for data centers, with an order from Crusoe for 29 units, 1.21 GW, and a backlog of (wrong: Something later did change it. The cited release of 2025-12-09 cannot say what is so today: Boom's chief executive said on 2026-09-25 that Crusoe is no longer t)
+not kept: on 2026-12-10: ERCOT's audit of large loads passed 344 projects of 180,072 MW and disqualified 18 projects of 11,237 MW. (wrong: The audit did not pass 344. ERCOT's own report (https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf, sections 1)
+not kept: on 2026-06-26: Ohio's siting board approved Socrates the Younger, a 250 MW gas plant with 116 MW of batteries at New Albany that a Williams subsidiary is to bui (wrong: The page names Will-Power OH, LLC as builder and never Williams; the rest is on it. The link holds elsewhere: https://content.govdelivery.com/accounts/OHPUC/bul)
+not kept: the event "An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion, without conditions, for a plant near Cheyenne, Wyoming, and agr (wrong: Not the latest: AEP's 10-Q for the third quarter of 2026, filed 28 October 2026 (docs.aep.com/docs/investors/AEP10Q20263Q.pdf), describes the same order and 20 )
+not kept: the event "NuScale answered an announcement by Romania's Nuclearelectrica on the reactor project planned at Doicesti: it said the Romanian side has not met seve (wrong: The page is only NuScale's side. Nuclearelectrica had already said it ended the partnership with NuScale, after a 30 day deadline passed and it refused six more)
+not kept: the event "National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft (wrong: USD 355 million is only the capital contributions: note 9 of the same report puts the investment at GBP 952 million (USD 1,263 million) at 30 September 2026, th)
+not kept: on 2026-09: NuScale's report shows an expense of USD 507.4 million (computed) because its partner ENTRA1 entered into a non-binding agreement for 72 reactor mod (wrong: The figure stands (USD 507,393 thousand) but the day does not: the page says the milestone was met and the expense incurred in 2025, the report is of 5 November)
+not kept: Joule Capital Partners: what it does in the niche: Agreed in August 2025 with Caterpillar and its dealer Wheeler to power its planned data center campus in Utah (wrong: Caterpillar's release says only that the project 'will provide four gigawatts of total energy' and, in a separate sentence, that it delivers combined cooling, h)
+not kept: the event "The Texas environmental commission put on its agenda for that day the air permits of a gas turbine power plant that Energy Forge One plans in Pecos,  (wrong: It is decided, not open: the Texas commission approved the permits at the meeting of 16 December 2026 and denied two hearing requests and one for reconsideratio)
+not kept: the event "Boom Supersonic announced Superpower, a 42 MW natural gas turbine for data centers, with an order from Crusoe for 29 units, 1.21 GW, and a backlog of (wrong: It is known that the launch partnership ended: Boom's chief executive announced the split on 25 September 2026 and Crusoe dropped the turbines (TechRepublic, 28)

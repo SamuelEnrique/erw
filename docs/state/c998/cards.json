@@ -673,7 +673,6 @@
    "part": "Batteries at the site",
    "not_given": {
     "people": "formenergy.com refuses the reader",
-    "founded": "formenergy.com refuses the reader",
     "place": "formenergy.com refuses the reader; Crusoe's page names its factory in Weirton, West Virginia, not its head office"
    },
    "problem": {
@@ -720,6 +719,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-08-12"
+   },
+   "founded": {
+    "value": "2017",
+    "url": "https://www.preludeventures.com/portfolio/form-energy",
+    "said": "Founded 2017",
+    "publisher": "Prelude Ventures, an investor in Form Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower round 2",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -2150,7 +2160,6 @@
    "not_given": {
     "raised": "its news page links the 2026 Series A only to the press and to globenewswire.com, shut to us; energyimpactpartners.com shuts our reader out",
     "people": "home, news and careers pages",
-    "founded": "home and news pages",
     "place": "home, news and careers pages"
    },
    "problem": {
@@ -2183,6 +2192,17 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2024",
+    "url": "https://thinklabs.ai/about",
+    "said": "He founded ThinkLabs in 2024 to close the widening gap between how fast the grid is changing and how fast the engineers responsible for it can keep up",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower round 2",
      "day": "2026-12-24"
     }
    }
