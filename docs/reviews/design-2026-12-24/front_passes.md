@@ -668,3 +668,24 @@ What a reader sees:
 Not changed, for Samuel: the makers' names; a lead with a stake ("below zero for 1,130 hours" was one reader's choice); "live"; the character; the weight of the 24 tools.
 
 Before: `stills/p22_1440.jpg`, `stills/p22_390.jpg`. After: `stills/p23_1440.jpg`, `stills/p23_390.jpg`.
+
+## Pass 24 (sessions 43000)
+
+Three fresh readers on pass 23. Verdicts. Graphics editor: yes, "nothing stops the page", five refinements. Venture partner: yes, "a serious institution, closer to a newspaper's data desk than a
+startup"; four points, all of them choices for Samuel. Designer: seven faults, one of taste.
+
+What a reader sees:
+
+1. The map prints the gigawatts of every line in the list beside it. Only the three western lines had figures. On the phone, where they would not fit, the key gives the widest line's.
+2. The list has its noun back: "The six largest net flows between US regions". Two readers asked "six largest what?".
+3. The week's average is a grey line with its sample beside "501 GW". It was orange, the color of the story's line on the map above it. The chart says that its scale starts at 400 GW, and on the
+   phone it is taller, so that "low 423" clears the foot.
+4. The lighter ground on the map is in the key: "EIA's Northwest".
+5. Fifteen of the index's sentences are rewritten, most of them shorter. "The grid, running", over "The grid", is now "Supply and demand".
+6. The confession is set larger and stands beside the character. Note 4 names its hubs in words; their codes are with the tables.
+7. A power price's move reads "6.6% week on week". Three wordings have been tried: "in a week" was wrong beside a daily price, "in 7-day mean" and "weekly mean" read as field names.
+
+Not changed. The editor would headline "third lowest since 2019"; the story says it, and the headline keeps the spec's finding with its number. The editor wants a visible handle on the week's line, which
+two readers of pass 22 asked to have removed. Figures and dates stay in the index's entries: the spec asks for one in each. For Samuel, as before: the lead's stake, the names, "live", 24 tools.
+
+Before: `stills/p23_1440.jpg`, `stills/p23_390.jpg`. After: `stills/p24_1440.jpg`, `stills/p24_390.jpg`.
