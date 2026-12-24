@@ -6,9 +6,9 @@ import type { Mix, Year } from "./facts";
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 /** The price steps, low to high: the color, and the least price (USD per MWh) of the step above it. */
-export const STEPS: { to: number; color: string; words: string }[] = [
-  { to: 0, color: "#1E9183", words: "under 0" }, { to: 20, color: "#F1EADB", words: "0 to 20" }, { to: 40, color: "#DDC79B", words: "20 to 40" },
-  { to: 80, color: "#E98300", words: "40 to 80" }, { to: 200, color: "#8C1515", words: "80 to 200" }, { to: Infinity, color: "#2E2D29", words: "200 up" },
+export const STEPS: { to: number; color: string; edge: string; words: string }[] = [
+  { to: 0, color: "#1E9183", edge: "", words: "below zero" }, { to: 20, color: "#F1EADB", edge: "0", words: "0 to 20" }, { to: 40, color: "#DDC79B", edge: "20", words: "20 to 40" },
+  { to: 80, color: "#E98300", edge: "40", words: "40 to 80" }, { to: 200, color: "#8C1515", edge: "80", words: "80 to 200" }, { to: Infinity, color: "#2E2D29", edge: "200", words: "200 and up" },
 ];
 const NONE = -32768;
 const unpack = (b64: string) => { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i += 1) u[i] = s.charCodeAt(i); return new Int16Array(u.buffer); };
@@ -41,9 +41,9 @@ export function YearStrips({ years }: { years: Year[] }) {
   return (
     <div className="f-year">
       <p className="f-unit">Dollars a MWh</p>
-      <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} />{x.words}</li>)}</ul>
+      <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} /><span aria-hidden="true">{x.edge}</span><span className="sr-only">{x.words}</span></li>)}</ul>
       <p className="f-read" aria-live="polite">
-        <b>{v === NONE ? "missing" : usd(v / 10)}</b> a MWh {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": the year\u2019s cheapest hour, boxed below."}
+        <b>{v === NONE ? "missing" : usd(v / 10)}</b> a MWh {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year, boxed."}
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">

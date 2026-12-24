@@ -419,3 +419,29 @@ largest move is chosen among daily prices only, so a weekly credit price can nev
 Not done: the first bar stays cardinal, as the spec says. At 1280 the Midwest's note still touches "Central" by a few pixels (1 of 111 tried).
 
 Before: `stills/p13_1440.jpg`, `stills/p13_390.jpg`. After: `stills/p14_1440.jpg`, `stills/p14_390.jpg`.
+
+## Pass 15 (sessions 43000)
+
+Readers' verdicts on pass 14. Graphics editor: yes ("I would fix the headline wording first"). Venture partner: yes; again only Samuel's choices, though they
+now find the makers' names in the footer and want them near the top. Designer: the lead paragraph is "a table read aloud". Impeccable review: 29 of 40.
+
+What a reader sees:
+
+1. The headline ends "with little from the Northwest", not "as the Northwest sent little". The old words were true only of California: the map shows the
+   Northwest sending the Southwest more (1.4 GW) than California (1.2). That 1.4 now stands on its line.
+2. The lead paragraph says what 19% is, the third lowest for the week since 2019, and what it was a year ago (32%), in place of four ranges.
+3. The price key prints 0, 20, 40, 80 and 200 at the places where the colours change.
+4. On a phone the empty band under the map is gone, "Pause motion" no longer splits the key, and the foot runs at full width with the character under it.
+5. The cheapest hour is called Southern California's own, since the strips show three places. Under the board, how far power and oil reach.
+
+What was untrue or incomplete: the forecast's line promised "demand and price" and then gave the error of demand alone (it now says "Texas demand");
+"each figure from the tool it names" was wrong for two entries read from other files of the ERW (Power prices and Curtailment); note 5 did not say that "Everything else" also holds
+output that EIA gives no source.
+
+Faults in use: a scroll that began beside the map closed the open note on a phone (now only a tap does). A picture with a missing region is left out, not
+drawn short. "60 days:" fits its cell on a phone. No note covers a name at 1440, 1280 or 820 (0 of 111 tried).
+
+Not done: three passes of readers have asked for the first exchange to lose its cardinal; the spec orders it, so it is Samuel's to change. The editor's
+reason for the oil dates ("the newest published") is not printed because it is not so: the live set already held Henry Hub to 22 December.
+
+Before: `stills/p14_1440.jpg`, `stills/p14_390.jpg`. After: `stills/p15_1440.jpg`, `stills/p15_390.jpg`.

@@ -121,11 +121,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", leave); list.removeEventListener("click", press); };
   }, [links, setOn, stop]);
 
-  // a note opened by a finger closes with a touch anywhere else, and any note with Escape
+  // a note opened by a finger closes with a tap anywhere else (a scroll ends in pointercancel, so it leaves the note), and any note with Escape
   useEffect(() => {
     const off = (e: globalThis.PointerEvent) => { if (lit.current && e.pointerType === "touch" && !(e.target as Element).closest?.(".f-hit, .m-field, .m-hit, [data-pair]")) setOn(null); }, esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape" && lit.current) setOn(null); };
-    document.addEventListener("pointerdown", off); document.addEventListener("keydown", esc);
-    return () => { document.removeEventListener("pointerdown", off); document.removeEventListener("keydown", esc); };
+    document.addEventListener("pointerup", off); document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerup", off); document.removeEventListener("keydown", esc); };
   }, [setOn]);
 
   const set = (p: number) => { stop(); whole.current = false; setAvg(false); place(Math.max(0, Math.min(n - 1, p))); redraw.current(); };
@@ -189,9 +189,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current && !(on && "r" in on && on.r === r.id)) { stop(); setOn({ r: r.id }); } else window.location.assign(r.href); }} />)}
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onPointerUp={(e) => { if (e.pointerType === "touch") { wired.current = performance.now(); stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !touches(l, home) || Math.abs(v) < 100) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : "m-say m-also"}>{gw(v)} GW</text>; })}
+          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
-          <g className="m-key" transform="translate(6 488)">
+          <g className="m-key" transform="translate(0 488)">
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="29">{v / 1000}</text></g>)}
             <text y="75">Net, in or out</text>

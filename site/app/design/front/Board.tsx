@@ -34,10 +34,10 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         {pick === null && <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />}
       </svg>
         <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
-        <p className="b-span"><span>{open ? <>60-day range <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></> : span}</span></p>
+        <p className="b-span"><span>{open ? <>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></> : span}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? " in 7-day mean" : " in a week"}</>}</span>
+          <span className="b-move">{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? ", 7-day mean" : " in a week"}</>}</span>
         </p>
     </li>
   );

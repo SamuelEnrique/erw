@@ -66,7 +66,8 @@ export const lead = (() => {
     const side = Object.keys(now).map((id) => { const v = was.map((w) => w.by[id] ?? 0), every = all.map((w) => w.by[id] ?? 0), s = all.map((w) => w.share), ma = mean(every), mb = mean(s);
       return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < now[id]).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
     // the neighbor whose sending varied most, if the share rose and fell with it; and the largest of the others
-    return { all, since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
+    const less = was.filter((w) => w.share < taker.share * 100).length, more = was.length - less, ORD = ["", "second ", "third ", "fourth ", "fifth ", "sixth "];   // where this week's share stands among all of them
+    return { all, place: less <= more ? `${ORD[less] ?? `${less + 1}th `}lowest` : `${ORD[more] ?? `${more + 1}th `}highest`, before: was[was.length - 1], since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
   })() : null;
   return { taker, source, past };
 })();
@@ -116,7 +117,7 @@ export const pictures = {
   /** north Texas's average price in each hour of the day, over the year */
   hours: Array.from({ length: 24 }, (_, h) => mean(tx.filter((v, i): v is number => i % 24 === h && v !== null))),
   /** each region's demand in the week's highest hour, largest first */
-  peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.filter((r) => r.demand[k] !== null).map((r) => ({ name: r.name, gw: r.demand[k]! / 1000 })).sort((a, b) => b.gw - a.gw); })(),
+  peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.some((r) => r.demand[k] === null) ? [] : regions.map((r) => ({ name: r.name, gw: r.demand[k]! / 1000 })).sort((a, b) => b.gw - a.gw); })(),
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
