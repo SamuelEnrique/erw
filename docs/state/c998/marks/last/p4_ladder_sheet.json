@@ -1,0 +1,12 @@
+{
+ "part": "p4_ladder",
+ "rungs": [
+  "runs at a datacenter",
+  "runs elsewhere",
+  "sold, not yet running",
+  "reserved or intended",
+  "prototype or test",
+  "plan"
+ ],
+ "cells": []
+}

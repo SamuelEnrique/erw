@@ -1,0 +1,206 @@
+{
+ "by": "second reader, aipower p4_ladder",
+ "day": "2026-12-24",
+ "marks": {
+  "L3.rung": {
+   "mark": "wrong",
+   "why": "Too high: the one sale named, Crusoe's 29 turbines, is off. Boom's chief executive said on 2026-09-25 that the two no longer launch the turbine together and Crusoe's spokesman said it 'isn't the right fit today' (baxtel.com, 2026-09-26, after TechCrunch). Boom speaks of about 250 MW to other sites in 2027 and names no buyer. Right rung: prototype or test. Its chief executive also moved first deliveries to the end of 2027 (Aerospace America, 2026-06-11), not mid-2027."
+  },
+  "L3.customer": {
+   "mark": "wrong",
+   "why": "Out of date: Crusoe left the order in September 2026, by the word of both firms (baxtel.com, 2026-09-26). It should read: none named now; Crusoe until 2026-09-25."
+  },
+  "L12.rung": {
+   "mark": "wrong",
+   "why": "Too low: the page says Branch installs and operates the units, is expanding from Texas, and that its 'optimized battery fleet reduces system-wide costs'; a release of 2024-09-25 (voltus.co) says its batteries at Texas businesses are charged and discharged in real time and counts 15 customers to be fitted by the end of 2024. Right rung: runs elsewhere, with no count in service on any page read."
+  },
+  "L4.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L7.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L29.rung": {
+   "mark": "wrong",
+   "why": "Too low: a utility has used its software in earnest. Portland General Electric told Oregon's committee on 2026-05-29 that it had uncovered more than 80 MW with GridCARE, and Canary Media says PGE used the software and made offers to datacenters on it. Right rung: runs elsewhere, with no page saying that a datacenter draws the 80 MW yet."
+  },
+  "L29.customer": {
+   "mark": "wrong",
+   "why": "The page calls it 'a joint project with Portland General Electric' and PGE's slide says 'partnered'; no page read calls the utility a customer. It should read: no customer named; Portland General Electric is a utility partner that used the software."
+  },
+  "L17.rung": {
+   "mark": "right",
+   "why": "Right; the second agreement, with Vantage, is in Heron's release of 2026-10-21."
+  },
+  "L17.customer": {
+   "mark": "right",
+   "why": "Vantage is not on the cell's page; it is in Heron's release of 2026-10-21 (over 1 GW of capacity secured). Both are reservations. RWE Americas has a pilot agreement (2026-09-21)."
+  },
+  "L30.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L18.rung": {
+   "mark": "right",
+   "why": "Right; the start of commercial deliveries in 2027 and the datacenter pilot are in Peak's release of 2026-11-24, not on the cell's page."
+  },
+  "L18.customer": {
+   "mark": "wrong",
+   "why": "RWE Americas is a pilot host: Peak's release of 2026-03-11 is an agreement 'to pilot' the battery at RWE's lab in Wisconsin. The buyer Peak names is Jupiter Power, up to 4.75 GWh for 2027 to 2030 (release of 2025-11-12, also listed on the cell's page). It should read: Jupiter Power; RWE Americas (pilot)."
+  },
+  "L8.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L24.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L33.rung": {
+   "mark": "wrong",
+   "why": "Too low: ThinkLabs' case study (thinklabs.ai/case-studies/sce-energization-studies) says Southern California Edison ran energization studies on it for about 120 circuits, deployed in the utility's own cloud. So the use told in most detail is not the first phase at Duquesne Light. Right rung: runs elsewhere."
+  },
+  "L33.customer": {
+   "mark": "wrong",
+   "why": "Southern California Edison is right. Duquesne Light is not called a customer: the page of 2026-12-17 tells of Phase 1 of an engagement supported by a program of the US Department of Energy. It should read: Southern California Edison; Duquesne Light Company (first phase of a project)."
+  },
+  "L10.rung": {
+   "mark": "wrong",
+   "why": "Too low: VoltaGrid's own case study (voltagrid.com/data-centers/case-study) says its gas microgrid was put in at 'a leading data center in the Southwest United States', that the datacenter 'was up and running quickly' and 'now benefits from a cleaner energy source'. Right rung: runs at a datacenter, one it does not name, with no megawatts and no date."
+  },
+  "L10.customer": {
+   "mark": "right",
+   "why": "The cell's page names neither. VoltaGrid's releases of 2025-10-15 (2,300 MW for Oracle) and 2025-02-11 (over 1 GW for Vantage) do, in the words 'collaboration' and 'partnership'; cite those two."
+  },
+  "L23.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L11.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L11.customer": {
+   "mark": "right",
+   "why": "Neither is on the cell's page: POET is at antora.com/project-big-stone and Pratt Energy at antora.com/insights/pratt (2026-10-01), both under long-term energy contracts."
+  },
+  "L13.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L13.customer": {
+   "mark": "right",
+   "why": "Cover, Terawatt and the airport are on the cell's page (the airport as a bid won). SRG COMMERCIAL is in the release of 2026-10-27, as a campus being fitted under a preferred provider agreement."
+  },
+  "L26.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L26.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L16.rung": {
+   "mark": "right",
+   "why": "No page read says the Minnesota pilot runs; one of 2026-12-07 (gcn.com) still has it finishing its commissioning."
+  },
+  "L16.customer": {
+   "mark": "wrong",
+   "why": "Crusoe (reserved) is right. Great River Energy is not on the cell's page, and its own page calls the Cambridge project a 'partnership to jointly develop' and a proof of concept. It should read: Crusoe (reserved); Great River Energy (pilot partner)."
+  },
+  "L14.rung": {
+   "mark": "wrong",
+   "why": "Too low: DG Matrix's own release of 2026-09-28 announces a commercial agreement with TerraFlow Energy to deploy its unit to power a live computing cluster, the first of its kind, with more projects to follow. It gives no size, no site and no purchase, so the right rung is reserved or intended."
+  },
+  "L27.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L9.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L15.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L28.rung": {
+   "mark": "wrong",
+   "why": "Too low: the firm's fact page (gigaenergy.com/about) says 'Sites operational 258 MW', and its release of 2026-11-17 counts critical IT capacity 'completed and under development'. The kind of site is not said, so the right rung is runs elsewhere; the AI datacenter in Texas is leased and not yet running."
+  },
+  "L5.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L5.customer": {
+   "mark": "right",
+   "why": "AEP is in Mainspring's release of 2026-10-13: a sales agreement for up to 1.6 GW, with 190 MW bought first for delivery from 2027."
+  },
+  "L6.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L1.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L34.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L31.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L31.customer": {
+   "mark": "right",
+   "why": "Right; Paces' case studies page also names EDF power solutions, New Energy Equity and Chaberton Energy."
+  },
+  "L19.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L19.customer": {
+   "mark": "right",
+   "why": "Right; Redwood's page of 2026-10-23 calls it a microgrid 'powering an AI data center for Crusoe'."
+  },
+  "L32.rung": {
+   "mark": "wrong",
+   "why": "Too low, and the claim misreads the page, which says the machines sit 'co-located on the DC bus of utility-scale solar' and that 40,000+ fleet hours have been run. TechRadar and Dealroom (September 2026) tell of a first working installation at a 200 MW solar plant in Texas. Its unit is itself a small datacenter of up to 1,024 GPUs, so the right rung is runs at a datacenter, its own at a solar plant; no customer is named."
+  },
+  "L25.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L22.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L22.customer": {
+   "mark": "wrong",
+   "why": "Only Corscale is named as a customer ('among direct end-user customers, we count Corscale Data Centers'). Vertiv and ABB are named as makers of backup systems with 'commercial relationships', under channel partners; the filing does not say which makers signed its master purchase agreements. It should read: Corscale; Vertiv and ABB are sales partners."
+  },
+  "L20.rung": {
+   "mark": "wrong",
+   "why": "Too low: the firm's own page (skeletontech.com/about) says 'Hundreds of MW installed in power grids and AI data centers worldwide' and dates the first deliveries to AI datacenter hyperscalers to 2025. Right rung: runs at a datacenter, on the firm's word alone, with no site, no customer and no share for datacenters."
+  },
+  "L21.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L21.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L2.rung": {
+   "mark": "right",
+   "why": "Right as the lower reading. Power Technology (2026-03-26) calls it an agreement to supply up to 5 GW from 2029, which GridMarket passes on to its clients."
+  },
+  "L2.customer": {
+   "mark": "right",
+   "why": "Right as the named orderer; GridMarket buys on behalf of its clients and is not itself a user."
+  }
+ }
+}

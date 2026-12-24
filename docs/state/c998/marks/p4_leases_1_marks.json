@@ -1,0 +1,150 @@
+{
+ "by": "second reader, aipower p4_leases 1",
+ "day": "2026-12-24",
+ "marks": {
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "wrong",
+   "why": "The lease does not black out all that moves the date: section 17.14 can be read and extends the time for any duty but payment by the length of a force majeure event, and only the meaning of force majeure is blacked out; the exhibit is the lease of Building 2 alone and does not name Ellendale in what can be read; it should say: \"In CoreWeave's lease of Applied Digital's Building 2 (the one lease read), a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Time runs on for force majeure, but what counts as that is blacked out, as are the days and the sums, so whether a late utility moves the date cannot be read.\""
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The lease does not black out all that moves the date: section 17.14 can be read and extends the time for any duty but payment by the length of a force majeure event, and only the meaning of force majeure is blacked out; the exhibit is the lease of Building 2 alone and does not name Ellendale in what can be read; it should say: \"In CoreWeave's lease of Applied Digital's Building 2 (the one lease read), a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Time runs on for force majeure, but what counts as that is blacked out, as are the days and the sums, so whether a late utility moves the date cannot be read.\""
+  },
+  "e23": {
+   "mark": "wrong",
+   "why": "The filing does give the megawatts of the fleet: \"approximately 850 megawatts of electrical generation capacity, consisting of 30 mobile gas turbine generators\", as bought on 31 December 2024; it should say: \"The price is not given; the fleet was about 850 MW in 30 mobile gas turbines, used, when the seller bought it at the end of 2024, and the filing does not say how much of it was sold.\" Duos's USD 50.4 million and 10.0 million are its share of the proceeds, not a price of machines."
+  },
+  "e23.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The filing does give the megawatts of the fleet: \"approximately 850 megawatts of electrical generation capacity, consisting of 30 mobile gas turbine generators\", as bought on 31 December 2024; it should say: \"The price is not given; the fleet was about 850 MW in 30 mobile gas turbines, used, when the seller bought it at the end of 2024, and the filing does not say how much of it was sold.\" Duos's USD 50.4 million and 10.0 million are its share of the proceeds, not a price of machines."
+  },
+  "e25": {
+   "mark": "wrong",
+   "why": "The page says \"50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement\": only the second part is discounted, and the cell drops \"undiscounted\" so that its last word can be read of both; it should say: \"a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.\""
+  },
+  "e25.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The page says \"50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement\": only the second part is discounted, and the cell drops \"undiscounted\" so that its last word can be read of both; it should say: \"a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.\""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "wrong",
+   "why": "The seller is Hut 8 and what it sold is the venture itself (100% of the shares), not the venture selling plants, and part of the USD 75.4 million paid at closing cleared the venture's debts and a finance lease of USD 27.9 million; it should say: \"Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with used plants.\""
+  },
+  "e24.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The seller is Hut 8 and what it sold is the venture itself (100% of the shares), not the venture selling plants, and part of the USD 75.4 million paid at closing cleared the venture's debts and a finance lease of USD 27.9 million; it should say: \"Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with used plants.\""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The filing tells of four separate agreements, excuses the shortage only if Nscale placed binding orders in time, and lets Anthropic leave without liability only when a tranche is late by more than \"a specified period after its expected delivery date\", whose length is not told; it should say: \"Nscale's four contracts to deliver computing to Anthropic at its Monarch campus in West Virginia excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.\""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The filing tells of four separate agreements, excuses the shortage only if Nscale placed binding orders in time, and lets Anthropic leave without liability only when a tranche is late by more than \"a specified period after its expected delivery date\", whose length is not told; it should say: \"Nscale's four contracts to deliver computing to Anthropic at its Monarch campus in West Virginia excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.\""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The prospectus sets the steps \"by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase\", not all of them at 12 months before, and Building 1's own lease (exhibit 10.46, section 3(f)) lets the landlord leave only after showing commercially reasonable efforts; it should say: \"Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named. In the one lease read, Building 1, the landlord must first show it tried.\""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The state repeats the claim, which is not right as it stands. The prospectus sets the steps \"by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase\", not all of them at 12 months before, and Building 1's own lease (exhibit 10.46, section 3(f)) lets the landlord leave only after showing commercially reasonable efforts; it should say: \"Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named. In the one lease read, Building 1, the landlord must first show it tried.\""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "by": "second reader, aipower p4_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "No page read says the 80 MW arrived. Canary Media (2025) says PGE used the software and that Aligned's battery is the first project to come of it."
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": "Right. A page of 2026-11-24 adds a pilot project planned for datacenters and deliveries from 2027."
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": "Right for this page. VoltaGrid's own case study (voltagrid.com/data-centers/case-study, no date) tells of an unnamed datacenter in the Southwest that its gas microgrid powers; worth adding."
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Right; the slide's words are 'PGE partnered with GridCARE to uncover more than 80MW'."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "One search found no page that says it runs; the plan was a start in the second half of 2026."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "wrong",
+   "why": "Out of date: the firm's own page (skeletontech.com/about, read 2026-12-24) now says it has 'hundreds of MW installed in power grids and AI data centers worldwide' and that deliveries to AI datacenter hyperscalers began in 2025, so write that it says its units are installed in AI datacenters, names no site and no customer, and splits the megawatts neither way."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
