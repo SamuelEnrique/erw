@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 58 (the last at 01:40 UTC, 24 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 66 (the last at 05:21 UTC, 24 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 59 to 76** (76: 30094, the siting files published each night)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 67 to 77** (76: 30094, the siting files published each night; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -372,3 +372,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   lost three times to landings 56, 57 and 58. Its commit `0babaf83fc` is merged into landing 61 (decision 72), and the main checkout holds it ahead of main.
 - 02:10 Landing 69 would have failed its gate: the site's copy of the fault register was not built again after 30078. Mended on its branch.
 - 02:10 Landing 76 (30094, decision 71) readied on `task/c970-land-76`, on 75. The driver was started to 75: start it again to 76 when it ends.
+- 03:08 Landing 61 is live with the night's page files; the main checkout is at main. Stale scan at 03:26: 194 pages, all answered, nothing newly stopped. Health gate 0.
+- 03:40 Landing 77 (30095, decision 73) readied on `task/c970-land-77`, on 76.
+- 05:21 Landing 66 is live: robots.txt and the site map (Samuel's yes of 22 December). **One difference on the four live pages, expected:** their hidden tag
+  `noindex, nofollow` is gone, before and after read by hand. The snapshot says 0 differences because it compares a page's text and numbers, not its head.
+  robots.txt allows the four demo pages and shuts everything else; the site map names those four; `/`, `/board` and an unknown demo still carry the tag.
+- 05:26 `runs/c970/drive2.sh` is `drive.sh` with one more way on: `cmpNN.ok`, written by hand after each difference of landing NN is read and meant.

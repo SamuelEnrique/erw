@@ -128,7 +128,9 @@ fi
 # done-line request 69): the cost of power by hub and month, which no run built after 4 October (its tables stood at
 # September 2026 while four pages read them), here where the hub histories and EIA's workbooks are held. dm_demand_weather
 # (session 7051, request 170): demand with the weather taken out, after the week's NOAA hours (no schedule built it after
-# 6 October), with its site copy.
+# 6 October), with its site copy. dm_load_queues_pull, dm_load_waits and dm_load_wait_summary (session 30095, Samuel's ruling
+# of 17 December 2026): the week's copies of the four public queues of large power users (NYISO, Grant County PUD, Bonneville,
+# Alberta; about 6 requests under the connector's ceiling of 1,500) and the two internal tables of waits made from them.
 TABLE_STEPS=(
   "dm_eia930_total_interchange|eia930_daily_total_interchange|daily|warehouse/connectors/eia930_daily_total_interchange.py"
   "dm_caiso_ws_forecast|caiso_wind_solar_forecast|daily|warehouse/connectors/caiso_wind_solar_forecast.py --start SINCE"
@@ -153,6 +155,9 @@ TABLE_STEPS=(
   "dm_mix_profile|generation_mix_hourly_profile,generation_mix_records|weekly|warehouse/derived/mix_profile.py --snapshot"
   "dm_curtailment_profile|caiso_curtailment_profile|weekly|warehouse/derived/curtailment_profile.py --snapshot"
   "dm_queue_statistics|iso_queue_statistics|weekly|warehouse/derived/queue_statistics.py --restore"
+  "dm_load_queues_pull|-|weekly|warehouse/connectors/large_load_waits.py --current --publishers nyiso,grantpud,bpa,aeso"
+  "dm_load_waits|large_load_waits|weekly|warehouse/connectors/large_load_waits.py --write"
+  "dm_load_wait_summary|large_load_wait_summary|weekly|warehouse/derived/large_load_wait_summary.py"
   "dm_nuclear_outages_gen|eia_nuclear_outages_generator_daily|daily|warehouse/connectors/eia_nuclear_outages_generator.py --new-days"
   "dm_nuclear_outages_us|eia_nuclear_outages_daily|daily|warehouse/connectors/eia_nuclear_outages.py"
   "dm_nuclear_fleet|nuclear_fleet_status|daily|warehouse/derived/nuclear_fleet_status.py"
