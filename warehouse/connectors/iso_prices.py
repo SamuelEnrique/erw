@@ -807,17 +807,25 @@ def _require_lock(path, what):
     spec.loader.exec_module(lock)
     lock.require(path, what)
 
-def write_csv(series, name, header_lines, log, cols=None, key=None, time_col="ts_utc"):
+def write_csv(series, name, header_lines, log, cols=None, key=None, time_col="ts_utc", gone=None):
     """Write a table, merging into any existing file of the same name.
 
     Defaults are the series shape; the events shape passes its own columns,
     key (event_id) and time column (event_date).
+
+    gone (session 41103): keys whose rows leave the table held, for a row a connector no longer writes on a rule of
+    its own (eia_fuels.py's closed days). Without it no row ever leaves.
     """
     cols = SERIES_COLS if cols is None else cols
     key = SERIES_KEY if key is None else key
     path = os.path.join(OUT_DIR, name + ".csv")
     _require_lock(path, f"writing {name}")  # session 59: the data lock
     old = read_series(path, cols) if os.path.exists(path) else None
+    if gone and old is not None:
+        leave = pd.MultiIndex.from_frame(old[key]).isin(list(gone))
+        if leave.any():
+            log(f"  {name}: {int(leave.sum())} rows held leave the table: {[tuple(k) for k in old.loc[leave, key].values][:40]}")
+            old = old[~leave]
     merged, st = merge_series(old, series, key, cols)
     merge_line = (f"File holds {len(merged)} rows, {merged[time_col].min()} to "
                   f"{merged[time_col].max()}. This run wrote {len(series)} rows: {st['added']} new, "

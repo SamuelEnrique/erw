@@ -22,7 +22,8 @@ CAISO's found no curtailment by zone, node or county from either operator. This 
 hour, which the daily table sums away.
 
 Rows: entity spp:<BAA>; ts_utc the hour's start (UTC); freq PT1H; unit MWh; variables curtailed_<fuel>_redispatch_mwh,
-_manual_mwh, _economic_mwh and curtailed_<fuel>_mwh (their sum), fuel wind or solar. MWh = each 5-minute MW x 5/60,
+_manual_mwh, _economic_mwh and curtailed_<fuel>_mwh, fuel wind or solar. The last is redispatch plus manual: "curtailed for
+energy" is a part of redispatch (session 41101; until then it was added again). MWh = each 5-minute MW x 5/60,
 summed over the twelve intervals that START in the hour (an interval ending 00:05 is the hour 00:00). An hour is
 written only when all twelve intervals are in the files; zero is written as zero. The two files around a day's edge
 are read together, so the hours of a day are whole whatever the Central clock does.
@@ -119,8 +120,8 @@ def rows_of(sums, urls, retrieved):
     rows = []
     for (hour, baa), r in sums.iterrows():
         vals = {COLS[c]: float(r[c]) for c in COLS}
-        vals["curtailed_wind_mwh"] = sum(v for k, v in vals.items() if k.startswith("curtailed_wind_"))
-        vals["curtailed_solar_mwh"] = sum(v for k, v in vals.items() if k.startswith("curtailed_solar_") and k != "curtailed_solar_mwh")
+        # session 41101: "curtailed for energy" is inside redispatch, so it is not added (curtailment.py, SPP_TOTAL_KINDS)
+        vals.update({f"curtailed_{f}_mwh": vals[f"curtailed_{f}_redispatch_mwh"] + vals[f"curtailed_{f}_manual_mwh"] for f in ("wind", "solar")})
         ts = hour.strftime("%Y-%m-%dT%H:%M:%SZ")
         for v, x in vals.items():
             rows.append(dict(entity=f"spp:{baa}", variable=v, ts_utc=ts, value=round(x, 4), unit="MWh", freq="PT1H", geo="",
@@ -199,8 +200,8 @@ def main(argv=None):
         ip.write_csv(rows, NAME, [
             "Energy Research Warehouse (ERW): SPP wind and solar curtailment by balancing authority area and hour, MWh (chain 870, session 17060). INTERNAL",
             "Shape: series (docs/datastandard.md v0). entity spp:<BAA> (the BAA column of SPP's files: SPP, and SWPW since April 2026); ts_utc the hour's "
-            "start; freq PT1H; variables curtailed_<fuel>_redispatch_mwh, _manual_mwh, _economic_mwh (SPP's 'curtailed for energy') and curtailed_<fuel>_mwh "
-            "(their sum). MWh = 5-minute MW x 5/60 over the twelve intervals that start in the hour; an hour is written only with all twelve.",
+            "start; freq PT1H; variables curtailed_<fuel>_redispatch_mwh, _manual_mwh, _economic_mwh (SPP's 'curtailed for energy', a part of redispatch) and curtailed_<fuel>_mwh "
+            "(redispatch plus manual). MWh = 5-minute MW x 5/60 over the twelve intervals that start in the hour; an hour is written only with all twelve.",
             "Below the system, SPP publishes curtailment by BAA alone: no zone, node or county (chain 870's search of SPP's public portal and reports).",
             "Checked against a published figure: NOT YET. SPP's market monitor (State of the Market 2025, p. 53) gives 1,483 MW average hourly curtailment in "
             "2024 and 1,382 MW in 2025; redispatch plus manual for BAA SPP gives 1,487 and 1,324. The 2025 gap (4.2 percent) is not explained.",

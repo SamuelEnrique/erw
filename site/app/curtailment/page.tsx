@@ -68,7 +68,7 @@ const METHOD = "/data/methods/curtailment";
 const D = 86_400_000;
 // session 10210 (the curtailment audit, finding 6): California's hours are Pacific clock time, as CAISO's record keeps
 // them, while "Where free energy is" counts its hours in Pacific standard time; from March to November the two are an hour
-// apart (on standard time 2026's hour with the most is 14:00, not 15:00)
+// apart (January to October 2026: the hour with the most is 14:00 on standard time, 15:00 on the clock)
 const CLOCK_WORDS = "Pacific clock time, with daylight saving time from March to November, so an hour later than the standard time of the prices below in those months; each bar is the period's total in that hour of the day.";
 const exact = (v: number) => (Number.isInteger(v) ? count(v) : price(v));
 const iso = (t: number) => new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
