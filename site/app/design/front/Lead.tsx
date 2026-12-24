@@ -1,0 +1,133 @@
+"use client";
+// Chain 1001 (session 43000): the lead's picture. The week's exchanges between EIA's regions as moving dots on an ink panel, and the
+// Lower 48's demand under them as the line a reader drags to move the hour. The arcs, the regions and the words are SVG and HTML, drawn once
+// an hour; the dots alone are a canvas, drawn every frame. With reduced motion asked for nothing moves until the reader moves it.
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import type { Link, Region } from "./facts";
+
+const W = 975, TOP = -14, H = 632, HOUR_MS = 420, GAP = 15, SPEED = 30;   // the map's own units; 0.42 s an hour; dots 15 units apart, 30 units a second
+const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const gw = (mw: number) => (Math.abs(mw) / 1000).toFixed(1);
+/** EIA's hour, told on the Eastern standard clock (five hours behind UTC; the week is in December). */
+function clock(iso: string) {
+  const d = new Date(Date.parse(iso) - 5 * 3600e3), h = d.getUTCHours();
+  return { day: `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`, hour: `${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? "am" : "pm"}`, h };
+}
+// where a region's name stands beside its mark: the side with room
+const SIDE: Record<string, "l" | "r" | "t" | "b"> = { CAL: "b", NW: "t", SW: "b", TEX: "b", CENT: "t", MIDW: "t", TEN: "l", SE: "b", FLA: "r", CAR: "r", MIDA: "r", NY: "t", NE: "r" };
+
+type Arc = { d: string; pts: Float32Array; len: number };
+/** A pair's arc: a quadratic curve bowed to one side, and points along it at equal steps for the dots to ride. */
+function arcOf(l: Link): Arc {
+  const [x0, y0] = l.from, [x1, y1] = l.to, dx = x1 - x0, dy = y1 - y0, bow = l.abroad ? 0.06 : 0.2, side = dx >= 0 ? 1 : -1;
+  const cx = (x0 + x1) / 2 + side * dy * bow, cy = (y0 + y1) / 2 - side * dx * bow, N = 64;
+  const raw: [number, number][] = Array.from({ length: N + 1 }, (_, i) => { const t = i / N, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]; });
+  const at = [0]; for (let i = 1; i <= N; i += 1) at.push(at[i - 1] + Math.hypot(raw[i][0] - raw[i - 1][0], raw[i][1] - raw[i - 1][1]));
+  const len = at[N], n = Math.ceil(len) + 1, pts = new Float32Array(2 * n);
+  for (let k = 0, i = 1; k < n; k += 1) { const s = Math.min(len, k); while (i < N && at[i] < s) i += 1; const f = (s - at[i - 1]) / (at[i] - at[i - 1] || 1); pts[2 * k] = raw[i - 1][0] + f * (raw[i][0] - raw[i - 1][0]); pts[2 * k + 1] = raw[i - 1][1] + f * (raw[i][1] - raw[i - 1][1]); }
+  return { d: `M${x0},${y0}Q${cx.toFixed(1)},${cy.toFixed(1)} ${x1},${y1}`, pts, len };
+}
+const width = (mw: number) => 0.6 + (Math.abs(mw) / 1000) * 1.9;
+
+export function Lead({ outline, states, regions, links, hours, demand, start, first, title }: { outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; title: string }) {
+  const n = hours.length;
+  const [h, setH] = useState(start), [playing, setPlaying] = useState(false);
+  const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
+  const arcs = useMemo(() => links.map(arcOf), [links]);
+  const isFirst = useCallback((l: Link) => first.includes(l.a) && first.includes(l.b), [first]);
+
+  // ---- the demand line's own drawing, 1000 by 100
+  const lo = Math.floor(Math.min(...demand) / 50000) * 50000, hi = Math.ceil(Math.max(...demand) / 50000) * 50000;
+  const X = useCallback((i: number) => (i / (n - 1)) * 1000, [n]), Y = useCallback((v: number) => 100 - ((v - lo) / (hi - lo)) * 100, [lo, hi]);
+  const line = useMemo(() => demand.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(""), [demand, X, Y]);
+  const midnights = useMemo(() => hours.map((t, i) => ({ i, c: clock(t) })).filter((x) => x.c.h === 0), [hours]);
+
+  const place = useCallback((p: number) => { pos.current = p; head.current?.setAttribute("transform", `translate(${X(p)} 0)`); setH(Math.min(n - 1, Math.round(p))); }, [X, n]);
+  const stop = useCallback(() => { play.current = false; setPlaying(false); }, []);
+  const go = useCallback(() => { play.current = true; setPlaying(true); }, []);
+
+  // ---- the dots, and the hour while it plays
+  useEffect(() => {
+    const c = canvas.current; if (!c) return;
+    const g = c.getContext("2d"); if (!g) return;
+    const still = matchMedia("(prefers-reduced-motion: reduce)");
+    const phase = arcs.map((_, i) => (i * 7.3) % GAP); let last = 0, frame = 0, seen = true;
+    const size = () => { const b = c.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); c.width = Math.round(b.width * k); c.height = Math.round(b.height * k); };
+    const draw = (now: number) => {
+      const dt = last ? Math.min(80, now - last) : 0; last = now;
+      if (play.current) { let p = pos.current + dt / HOUR_MS; if (p >= n - 1) p = 0; place(p); }
+      const s = c.width / W, i0 = Math.floor(pos.current), i1 = Math.min(n - 1, i0 + 1), f = pos.current - i0, small = c.getBoundingClientRect().width < 560 ? 1.7 : 1;
+      g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.setTransform(s, 0, 0, s, 0, -TOP * s);
+      links.forEach((l, i) => {
+        const v = (l.mw[i0] ?? 0) * (1 - f) + (l.mw[i1] ?? 0) * f, m = Math.abs(v); if (m < 40) return;
+        const a = arcs[i], r = (0.9 + Math.sqrt(m / 1000) * 1.15) * small, gap = GAP * small, dir = v > 0 ? 1 : -1;
+        if (!still.matches) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
+        g.fillStyle = isFirst(l) ? "#F39A1F" : l.abroad ? "#6FB1C9" : "#F7F3EA";
+        g.beginPath();
+        for (let q = phase[i]; q < a.len; q += gap) { const k = 2 * Math.floor(q), edge = Math.min(1, Math.min(q, a.len - q) / 14), rr = r * (0.35 + 0.65 * edge); g.moveTo(a.pts[k] + rr, a.pts[k + 1]); g.arc(a.pts[k], a.pts[k + 1], rr, 0, 6.2832); }
+        g.fill();
+      });
+    };
+    const loop = (now: number) => { draw(now); frame = requestAnimationFrame(loop); };
+    const wake = () => { cancelAnimationFrame(frame); last = 0; if (seen && !still.matches) frame = requestAnimationFrame(loop); else draw(performance.now()); };
+    size();
+    const ro = new ResizeObserver(() => { size(); draw(performance.now()); }), io = new IntersectionObserver((e) => { seen = e[0].isIntersecting; wake(); });
+    ro.observe(c); io.observe(c); still.addEventListener("change", wake); wake();
+    // the week starts by itself, unless the reader has asked for less motion
+    const t = still.matches ? 0 : window.setTimeout(go, 900);
+    const again = () => draw(performance.now()); c.addEventListener("erw-draw", again);
+    return () => { cancelAnimationFrame(frame); clearTimeout(t); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); c.removeEventListener("erw-draw", again); };
+  }, [arcs, links, n, place, go, isFirst]);
+
+  const set = (p: number) => { stop(); place(Math.max(0, Math.min(n - 1, p))); canvas.current?.dispatchEvent(new Event("erw-draw")); };
+  const at = (e: PointerEvent<HTMLDivElement>) => { const b = track.current!.getBoundingClientRect(); set(Math.round(((e.clientX - b.left) / b.width) * (n - 1))); };
+  const keys = (e: KeyboardEvent) => {
+    const step: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 };
+    if (e.key in step) { e.preventDefault(); set(h + step[e.key]); } else if (e.key === "Home") { e.preventDefault(); set(0); } else if (e.key === "End") { e.preventDefault(); set(n - 1); }
+  };
+
+  const c = clock(hours[h]);
+  return (
+    <figure className="f-lead-fig" aria-labelledby="lead-title">
+      <figcaption className="f-lead-top">
+        <h2 id="lead-title">{title}</h2>
+        <p className="f-now" aria-live="off"><span>{c.day}</span> <span>{c.hour}</span></p>
+      </figcaption>
+      <div className="f-map">
+        <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of the thirteen EIA regions of the Lower 48 and the power crossing between them, ${c.day}, ${c.hour} Eastern`}>
+          <path d={states} className="m-states" /><path d={outline} className="m-outline" />
+          {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v) }} />; })}
+        </svg>
+        <canvas ref={canvas} aria-hidden="true" />
+        <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks">
+          {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={v >= 0 ? "m-gives" : "m-takes"} />; })}
+        </svg>
+        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <span key={r.id} data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%`, ["--r" as string]: `${(100 * rad) / W}cqw` }}>{r.name}</span>; })}
+      </div>
+      <ul className="f-key">
+        <li><i className="k-gives" />Sends out more than it takes in</li>
+        <li><i className="k-takes" />Takes in more than it sends out</li>
+        <li><i className="k-first" />The week&rsquo;s largest exchange</li>
+        <li><i className="k-abroad" />Canada and Mexico</li>
+      </ul>
+      <div className="f-scrub">
+        <button type="button" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">{playing ? <path d="M5 3h3.5v14H5zM11.500 3H15v14h-3.500z" /> : <path d="M5 2.500 17 10 5 17.500z" />}</svg>
+        </button>
+        <div className="f-demand">
+          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower 48</p>
+          <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={`${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
+            onKeyDown={keys} onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={() => { drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
+            <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+              {midnights.map((m) => <line key={m.i} x1={X(m.i)} x2={X(m.i)} y1="0" y2="100" className="d-day" />)}
+              <path d={line} className="d-line" />
+              <g ref={head} transform={`translate(${X(start)} 0)`}><line y1="-4" y2="104" className="d-head" /></g>
+            </svg>
+            {midnights.slice(0, 7).map((m) => <span key={m.i} style={{ left: `${X(m.i) / 10}%` }}>{m.c.day.slice(0, 3)}<em> {m.c.day.slice(4)}</em></span>)}
+          </div>
+        </div>
+      </div>
+      <span className="sr-only" data-hour={gw(demand[h])} />
+    </figure>
+  );
+}
