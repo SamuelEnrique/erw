@@ -71,6 +71,10 @@ def main(n):
     rows.sort(key=lambda r: (-len(seen[r[0]]), r[0], r[1], r[2]))
     put(os.path.join(W, f"funders{n}.md"), "# Investors and the niche's companies, pair by pair, each borne by its page\n\n| Investor | Companies here | Company | Round and date | Part | Source | Page's words |\n|---|---|---|---|---|---|---|\n"
         + "\n".join(f"| {a} | {len(seen[a])} | {b} | {c} | {d} | {i} | {s} |" for a, b, c, d, i, s in rows) + "\n")
+    for x in load(os.path.join(HERE, "extra_sources.json")):      # a file no page reader opens, read by a script of this folder
+        i = cite(x["url"], x["publisher"], x["said"][0], x["claims"][0])
+        src[i].update(title=x["title"], said=x["said"], claims=x["claims"])
+        print(i, x["title"])
     put(os.path.join(W, "ids.json"), ids)
     put(os.path.join(W, f"sources{n}.json"), src)
     multi = sum(len(v) > 1 for v in seen.values())

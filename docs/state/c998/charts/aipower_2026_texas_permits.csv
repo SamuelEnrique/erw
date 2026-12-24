@@ -1,0 +1,74 @@
+# Air permits for gas turbine plants of 20 MW or more in Texas, for any use: issued since 2024, and pending on 7 October 2026
+# Source: Texas Commission on Environmental Quality, turbine list, version 2026.10.7: https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx
+# read 2026-12-24 by docs/state/c998/turbine_permits.py; days are the issue date less the date received, worked out here; mw as the list prints it
+permit,state,route,received,issued,days,company,county,turbine,units,mw
+173582,issued,major source review,2023-08-10,2024-06-12,307,"FPEC, LLC",Freestone,GE 7FA.05,2,442
+174973,issued,case by case,2023-12-30,2024-01-17,18,Odyssey Energy Altura Cogen LLC,Harris,GE Frame 7E,5,632
+175063,issued,major source review,2024-01-02,2024-11-25,328,"CPV Basic Ranch Holdings, LLC",Ward,GE 7HA.03,2,1320
+175017,issued,major source review,2024-01-08,2026-06-09,883,Motiva Enterprises LLC,Jefferson,GE Model 7F.04,2,552
+175173,issued,major source review,2024-01-25,2025-12-19,694,"Wolf Hollow II Power, LLC",Hood,GE Model 6B,8,352
+176189,issued,case by case,2024-04-26,2025-02-13,293,Braven Environmental - Texarkana I,Bowie,GE LM2500 DLE,1,22.7
+176191,issued,major source review,2024-04-26,2025-04-24,363,"Entergy Texas, Inc.",Jefferson,Mitsubishi MHI501JAC,1,750
+176244,issued,standard,2024-05-01,2024-05-22,21,Stone Creek Peaker LLC,Brazoria,GE LM6000,4,200
+176384,issued,standard,2024-05-17,2024-05-22,5,Bulldog Power LLC,Brazoria,GE 7F.04 or MHI 501 GAC or Siemens SGT6-8000H,1,200
+176482,issued,major source review,2024-05-29,2024-12-27,212,"Jack County Power, LLC",Jack,SGT6-4000F (V84.3a),3,540.6
+176759,issued,standard,2024-06-25,2024-07-15,20,Fort Worth Power Core LLC,Tarrant,Siemens SGT-800,1,62
+176911,issued,standard,2024-07-16,2024-07-22,6,Homestead Power LLC,Austin,GE 7F.04 or MHI 501 GAC or Siemens SGT6-8000H,1,260
+176957,issued,standard,2024-07-23,2024-07-31,8,"Element H2Gen, LLC",Cameron,CTG,2,90
+176993,issued,standard,2024-07-24,2024-08-29,36,Engie North America Inc.,Brazoria,Siemens SGT6-2000E,2,238
+176995,issued,standard,2024-07-24,2024-07-31,7,Engie North America Inc.,Nueces,Siemens SGT6-8000H,3,930
+177232,issued,standard,2024-08-15,2024-08-19,4,Fort Worth Power Core LLC,Tarrant,SGT-800,1,62
+177380,issued,major source review,2024-08-29,2025-10-29,426,"SL Energy Power Plant I, LLC",Lee,SGT6-9000HL,2,1240.2
+177473,issued,case by case,2024-09-09,2025-03-17,189,"Entergy Texas, Inc.",Liberty,Mitsubishi MHI 501JAC,1,460
+177533,issued,standard,2024-09-13,2024-09-19,6,Fort Worth Power Core LLC,Tarrant,SGT-800,1,62
+177854,issued,standard,2024-10-10,2024-11-04,25,Wattbridge Texas LLC,Galveston,GE LM6000,8,400
+178462,issued,major source review,2024-12-03,2025-09-24,295,"Luminant Generation Company, LLC",Ward,GE H-Class 7HA.03,2,833
+178505,issued,standard,2024-12-09,2024-12-20,11,Fort Worth Power Core LLC,Bastrop,Siemens SGT-800,6,818
+178506,issued,standard,2024-12-09,2025-01-15,37,Verdant Industries LLC,Angelina,GE LM6000,12,600
+178649,issued,standard,2024-12-09,2025-01-22,44,Fort Worth Power Core LLC,Jack,Siemens SGT-800,6,818
+178585,issued,major source review,2024-12-13,2026-03-25,467,"MPH Bastrop Peakers, LLC",Bastrop,GE PG7241FA,6,1170
+178987,issued,standard,2025-01-28,2025-02-11,14,Forth Worth Power Core LLC,Bell,Siemens SGT-800,6,223
+178988,issued,standard,2025-01-28,2025-02-19,22,Forth Worth Power Core LLC,Somervell,Siemens SGT-800,6,223
+178989,issued,standard,2025-01-28,2025-02-04,7,Forth Worth Power Core LLC,Williamson,Siemens SGT-800,6,223
+179297,issued,case by case,2025-03-03,2025-08-12,162,"Accelerated Mobile Power, LLC",Upton,Solar Titan 130-23001S Radial,4,60
+179422,issued,standard,2025-03-13,2025-04-03,21,Forth Worth Power Core LLC,Parker,Siemens SGT-400,5,75
+179777,issued,major source review,2025-04-04,2026-03-26,356,Southwestern Public Service Company,Gaines,Siemens SGT6-5000F,5,1003
+179865,issued,major source review,2025-04-14,2026-02-13,305,Arkansas Electric Cooperate Corporation,Morris,SGT6-9000BLL,2,900
+179978,issued,standard,2025-04-28,2025-06-11,44,Forth Worth Power Core LLC,Hale,Siemens SGT-800,6,330
+179979,issued,standard,2025-04-28,2025-06-11,44,Forth Worth Power Core LLC,Carson,Siemens SGT-800,6,330
+180096,issued,major source review,2025-05-07,2026-01-15,253,NRG Jewett Energy Center LLC,Freestone,GE 7HA.02,4,2514
+180294,issued,case by case,2025-05-27,2025-10-30,156,"Accelerated Mobile Power, LLC",Reagan,Solar Titan 130-23001S Radial,4,60
+180579,issued,standard,2025-06-19,2025-07-09,20,Bilateral Energy LLC,Hood,Siemens M501D,8,923
+180887,issued,standard,2025-07-17,2025-08-05,19,Fort Worth Power Core LLC,Fannin,Siemens SGT-800,6,446
+181059,issued,major source review,2025-08-07,2026-08-05,363,NRG Wolf Bone Energy Center LLC,Reeves,GE 7HA.02,2,1180
+178642,issued,standard,2025-09-15,2025-09-17,2,EmberGreen Energy Center LLC,Wharton,SGT6-5000F,4,1041
+181815,pending,major source review,2025-10-10,,,North Royal Energy Center LLC,Lamar,GE 7F.05,2,482
+181895,pending,major source review,2025-10-17,,,Energy Forge One LLC,Reeves,GE 7HA.02 GE 7HA.02 Solar Titan T350 Solar Titan T130,2 3 12 29,2869
+178571,issued,standard,2025-10-20,2025-11-20,31,EmberYork Energy Center LLC,Austin,SGT6-5000F,4,1041
+181944,pending,major source review,2025-10-23,,,West Royal Energy Center LLC,Upton,GE 7F.05,4,896
+182126,pending,major source review,2025-11-07,,,Crusoe Energy Systems LLC,Taylor,GE LM2500 or Aero DT35,39,1330
+182248,issued,major source review,2025-11-19,2026-08-26,280,Southwestern Public Service Company,Lamb,Siemens SGT6-5000,5,1325
+182541,issued,standard,2025-12-19,2026-01-08,20,Featherwood Capital LLC,Reeves,Siemens SGT-800,15,931
+182591,pending,case by case,2025-12-30,,,Targa Genco LLC,Winkler,Solar Titan 130 or Nova LT16,7,112
+182795,pending,major source review,2026-01-22,,,"Big Hill Energy, LLC",Matagorda,Doosan DGT6-300H S2,2,1001
+182880,pending,major source review,2026-01-30,,,Crusoe Energy Systems LLC,Armstrong,GE LM6000 or Aero DT46,20,932.9
+183008,issued,standard,2026-02-13,2026-03-10,25,Fort Worth Power Core LLC,Bowie,Siemens SGT-800,6,446
+183009,issued,standard,2026-02-13,2026-03-10,25,Fort Worth Power Core LLC,Cherokee,Siemens SGT-800,6,446
+183235,issued,standard,2026-03-09,2026-03-12,3,Poolside LF Phase 2 DC Ops LLC,Pecos,TM2500 GEN 8 & TM2500 PLUS,12,332.28
+183570,pending,major source review,2026-03-31,,,"NRG Prairie Energy Center, LLC",Hill,GE 7HA.02,2,1264
+184208,issued,standard,2026-05-28,2026-06-09,12,Burr Computer Enviornments Properties LLC,Victoria,ProEnergy PE6000,6,400
+184359,issued,standard,2026-06-11,2026-06-29,18,ProEnergy Services LLC,Angelina,ProEnergy PE6000,12,600
+184533,pending,standard,2026-06-26,,,ProEnergy Services LLC,Grimes,ProEnergy PE6000,12,600
+184584,issued,standard,2026-07-01,2026-07-29,28,Kinetik Power LLC,Reeves,GE 6531B,1,38
+184634,issued,standard,2026-07-10,2026-07-24,14,Stella Power Company LLC,Caldwell,Solar Turbines PGM130,24,400
+184641,issued,standard,2026-07-10,2026-07-24,14,Propetro Energy Solutions LLC,Martin,Taurus 60-7901S,14,62.22
+184943,pending,standard,2026-08-10,,,Steadfast Energy Center LLC,Ector,Baker Hughes NovaLT16,52,878.8
+185019,pending,standard,2026-08-14,,,Pacifico CCK Energy 1 LLC,Bastrop,Baker Hughes Noval T16 Solar PGM70 Solar SMT60 GE Frame 6B Solar Titan T-130 Ansaldo AW64.3A,6 11 8 6 9 8,1326
+185103,pending,standard,2026-08-23,,,Evolve Energy LLC,Guadalupe,Solar Titan 130,42,630
+185180,pending,standard,2026-08-27,,,Briscoe County Power Plant,Briscoe,Siemens SGT-800,6,446
+185197,pending,standard,2026-08-31,,,Frontiergen Texas LLC,Live Oak,LM 6000,10,500
+185198,pending,standard,2026-08-31,,,Frontiergen Texas LLC,San Patricio,LM 6000,10,500
+185303,pending,standard,2026-09-08,,,Space Exploration Technologies Corp,Cameron,GE Vernova GE Veronva TM2500 Mitsubishi FT8 Solar SMT-130 GE Vernova 7E,3 2 10 18 8,274.94
+185366,pending,standard,2026-09-16,,,Space Exploration Technologies Corp,Bastrop,GE Veronova LM2500,4,149
+185386,pending,standard,2026-09-17,,,Space Exploration Technologies Corp,Cameron,Mars 100-16000S,3,31.14
+185460,pending,standard,2026-09-23,,,Gulf Nexus I LLC,Wharton,LM 6000,10,500

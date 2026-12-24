@@ -1,0 +1,27 @@
+[
+ {
+  "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+  "title": "Issued, pending and voided air permits for gas turbines of 20 MW or more, version 2026.10.7",
+  "publisher": "Texas Commission on Environmental Quality",
+  "said": [
+   "Version 2026.10.7. This is a list of natural gas-fired turbine projects authorized by TCEQ that generate 20 megawatts (MW) or more greater electric output.",
+   "Permit No. 184634 | S | Received 2026-07-10 | Issue Date 2026-07-24 | Stella Power Company LLC | Mustang Ridge | Caldwell | Solar Turbines PGM130 | 24 | Project MW 400",
+   "Permit No. 184641 | S | Received 2026-07-10 | Issue Date 2026-07-24 | Propetro Energy Solutions LLC | Tarzan | Martin | Taurus 60-7901S | 14 | Project MW 62.22",
+   "Permit No. 183235 | S | Received 2026-03-09 | Issue Date 2026-03-12 | Poolside LF Phase 2 DC Ops LLC | Fort Stockton | Pecos | TM2500 GEN 8 & TM2500 PLUS | 12 | Project MW 332.28",
+   "Permit No. 177263 | S | Received 1/11/25 amend 8/15/2024 | Issue Date 1/22/25 amend 8/21/2024 | Abilene DC 1, LLC | Project MW 360",
+   "Permit No. 180096 | PSD 1668 | Received 2025-05-07 | Issue Date 2026-01-15 | NRG Jewett Energy Center LLC | Project MW 2514",
+   "Pending: 182126 | PSD 1688 | Received 2025-11-07 | Pending | Crusoe Energy Systems LLC | Albilene | Taylor | GE LM2500 or Aero DT35 | 39 | Project MW 1330",
+   "Pending: 182880 | PSD 1698 | Received 2026-01-30 | Pending | Crusoe Energy Systems LLC | Claude | Armstrong | GE LM6000 or Aero DT46 | 20 | Project MW 932.9",
+   "Pending: 181895 | PSD 1684 | Received 2025-10-17 | Pending | Energy Forge One LLC | Pecos | Reeves | Project MW 2869",
+   "Pending: 185019 | S | Received 2026-08-14 | Pending | Pacifico CCK Energy 1 LLC | Cedar Creek | Bastrop",
+   "Pending, standard permits (S), Space Exploration Technologies Corp: 185303 received 2026-09-08, Brownsville; 185366 received 2026-09-16, Bastrop, Project MW 149; 185386 received 2026-09-17, Brownsville, Project MW 31.14",
+   "CODES: Permit information - N# = Nonattainment area permit; S = Standard Permit"
+  ],
+  "claims": [
+   "Counted by docs/state/c998/turbine_permits.py from the list's own dates, plants for any use: of the turbine permits issued in Texas from 2024 to 7 October 2026 with plain dates, 32 standard ones took a median of 19.5 days (2 to 44), 14 that went through major source review took a median of 342 (212 to 883), and 5 case by case took a median of 162 (18 to 293).",
+   "One developer, Fort Worth Power Core, holds 14 of the 32 standard permits; the other 18 took a median of 16 days (2 to 37).",
+   "On 7 October 2026 eleven standard applications were pending, for a median of 37 days (14 to 103); no standard application received after 10 July 2026 had been issued, and the last standard permit was issued on 29 July 2026. The list gives no reason.",
+   "The list holds turbines only, not reciprocating engines, and does not say what each plant is for. A permit is not a plant."
+  ]
+ }
+]

@@ -1,0 +1,437 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p2_startups",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "Parallax",
+   "role": {
+    "value": "Developing a gas generator of about 10 MW made without exotic alloys, for AI campuses; none runs yet, and the first shipments are planned for 2028.",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028.",
+    "publisher": "Eclipse, an investor in the company",
+    "part": "On-site gas generation",
+    "as_of": "2026-09-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company"
+   },
+   "owner": {
+    "value": "Eclipse, Lux Capital, Founders Fund, Valor, Greylock, General Catalyst",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-09-24",
+    "kind": "Series A, told on the day the firm first showed itself",
+    "amount": "USD 75 million, after a seed round of USD 42 million",
+    "investors": "Greylock and General Catalyst led",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
+    "publisher": "Eclipse, an investor in the company"
+   }
+  },
+  {
+   "name": "Mechademy",
+   "role": {
+    "value": "Watches gas turbines and engines from afar and tells their owners what is failing; its page names oil, gas and power plants and no datacenter.",
+    "url": "https://www.mechademy.com/",
+    "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis",
+    "publisher": "Mechademy",
+    "part": "On-site gas generation",
+    "as_of": "2026-12-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.silvertonpartners.com/portfolio",
+    "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica.",
+    "publisher": "Silverton Partners (its portfolio page)"
+   },
+   "owner": {
+    "value": "Silverton Partners",
+    "url": "https://www.silvertonpartners.com/portfolio",
+    "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica.",
+    "publisher": "Silverton Partners (its portfolio page)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "its home and about pages; Silverton's list gives no sum and no day; csl-ventures.com could not be read"
+   }
+  },
+  {
+   "name": "Amphiform",
+   "role": {
+    "value": "Developing a fuel cell with a catalyst grown one atomic layer at a time, first for AI data centers; it is at the laboratory stage.",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "hybrid materials, assembled atomic layer by atomic layer ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives. This is where Amphiform will deploy first. ... currently building its research lab in Oxford",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "part": "Fuel cells",
+    "as_of": "2026-05-14"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release"
+   },
+   "owner": {
+    "value": "General Catalyst, Main Object, Thomas Wolf, Charlie Songhurst",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-05-14",
+    "kind": "pre-seed",
+    "amount": "USD 5.5 million",
+    "investors": "General Catalyst led, with Main Object, Thomas Wolf and Charlie Songhurst",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating.",
+    "publisher": "New College, Oxford, carrying the company's release"
+   }
+  },
+  {
+   "name": "Exowatt",
+   "role": {
+    "value": "Makes a factory-built unit that stores the sun's heat and gives electricity day and night, so that a data center can stand where the grid does not reach.",
+    "url": "https://www.atomic.vc/",
+    "said": "Exowatt’s P3 is a modular, factory-built in the U.S. power unit that captures the sun’s heat, stores it in a thermal battery, and delivers electricity on demand, 24 hours a day. Its software runs thousands of units as a single power plant, so data centers can deploy anywhere, even where the grid can’t reach.",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "part": "Batteries at the site",
+    "as_of": "2026-12-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.atomic.vc/",
+    "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors",
+    "publisher": "Atomic, the fund that founded the company with its chief executive"
+   },
+   "owner": {
+    "value": "Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist",
+    "url": "https://www.atomic.vc/",
+    "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors",
+    "publisher": "Atomic, the fund that founded the company with its chief executive",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "Atomic's page names the investors and gives no round; exowatt.com shuts our reader out; only the press gives sums"
+   }
+  },
+  {
+   "name": "Rune",
+   "role": {
+    "value": "Places small data centers at solar plants, wired to the plant's own direct current; it says 80 MW or more is under contract and names no customer.",
+    "url": "https://www.rune.energy/",
+    "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. ... Contracted power 80 MW+",
+    "publisher": "Rune",
+    "part": "Buyers and builders",
+    "as_of": "2026-12-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.rune.energy/",
+    "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures",
+    "publisher": "Rune"
+   },
+   "owner": {
+    "value": "Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund, Vestas Ventures",
+    "url": "https://www.rune.energy/",
+    "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures",
+    "publisher": "Rune",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "rune.energy and Lowercarbon's page name investors and give no round; only the press tells the Series A"
+   }
+  },
+  {
+   "name": "Equiptra",
+   "role": {
+    "value": "Runs a resale platform for surplus high-voltage transformers and circuit breakers; it does not list turbines or engines.",
+    "url": "https://www.equiptra.com/about",
+    "said": "Equiptra is a transaction platform for verified buyers and sellers of surplus and in-process energy equipment, starting with high voltage transformers and circuit breakers. We source real inventory from equipment owners, verify every listing and every counterparty, build the data rooms, and manage the transaction from listing to close.",
+    "publisher": "Equiptra",
+    "part": "Site finders and grid connection",
+    "as_of": "2026-12-24"
+   },
+   "not_found": {
+    "status": "its home, about and contact pages do not say who owns it",
+    "owner": "its home, about and contact pages name no investor",
+    "round": "its home, about and contact pages; only the press tells of a seed round"
+   }
+  },
+  {
+   "name": "Fluxco",
+   "role": {
+    "value": "Runs a marketplace that links buyers of transformers to more than 150 makers around the world.",
+    "url": "https://fluxco.com/",
+    "said": "We connect customers to a network of 150+ OEMs around the world",
+    "publisher": "Fluxco",
+    "part": "Site finders and grid connection",
+    "as_of": "2026-12-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.congruentvc.com/portfolio/fluxco",
+    "said": "FluxCo is building a marketplace for power distribution equipment",
+    "publisher": "Congruent Ventures (its portfolio page)"
+   },
+   "owner": {
+    "value": "Congruent Ventures",
+    "url": "https://www.congruentvc.com/portfolio/fluxco",
+    "said": "FluxCo is building a marketplace for power distribution equipment",
+    "publisher": "Congruent Ventures (its portfolio page)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-09-24",
+   "what": "Parallax, founded in early 2026, showed itself with USD 117 million raised to build a gas generator of about 10 MW without the scarce parts that hold back the big makers.",
+   "kind": "private round or project finance",
+   "parties": [
+    "Parallax",
+    "Eclipse",
+    "Greylock",
+    "General Catalyst"
+   ],
+   "law": "",
+   "rank": 1,
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "title": "Building Turbines on AI Timelines",
+   "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... Parallax is emerging from stealth today with $117 million in funding to date ... Founded in early 2026",
+   "publisher": "Eclipse, an investor in the company",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-24",
+    "what": "No turbine runs yet: a first prototype was aimed at for the end of 2026, and the first shipments for 2028.",
+    "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+    "said": "Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028.",
+    "publisher": "Eclipse, an investor in the company"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-14",
+   "what": "Amphiform, a firm founded by an Oxford student in 2026, raised USD 5.5 million for a new fuel cell catalyst, with AI data centers as its first market.",
+   "kind": "private round or project finance",
+   "parties": [
+    "Amphiform",
+    "General Catalyst",
+    "Main Object"
+   ],
+   "law": "",
+   "rank": 3,
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "title": "Masters Student and CEO raises $5.5M in pre-seed round to solve energy bottlenecks",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst ... Amphiform was founded by New College masters student Grisha Sheldunov in 2026 ... This is where Amphiform will deploy first.",
+   "publisher": "New College, Oxford, carrying the company's release",
+   "state": {
+    "is": "final",
+    "date": "2026-05-14",
+    "what": "The round is closed; the firm was still building its laboratory.",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "currently building its research lab in Oxford",
+    "publisher": "New College, Oxford, carrying the company's release"
+   }
+  },
+  {
+   "gap": "Boom Supersonic showed its first complete turbine core and a USD 150",
+   "date": "2026-10-22",
+   "what": "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "kind": "construction, first operation or restart step",
+   "parties": [
+    "Boom Supersonic"
+   ],
+   "law": "",
+   "rank": 2,
+   "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+   "title": "Boom Supersonic Completes First Turbine Core, Unveils 2GW Superpower Superfactory",
+   "said": "with first customer deliveries targeted for mid-2027 and annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029. ... Spanning nearly 200,000 square feet across two buildings in Centennial, in the South Denver area, the Superpower Superfactory represents a $150 million investment in new manufacturing capacity.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The first firing was expected before Thanksgiving; the company's newsroom, read on 24 December 2026, shows no release after this one, so whether it was fired is not told.",
+    "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+    "said": "Published October 22, 2026 ... The next major milestone—firing the turbine for the first time—is expected before Thanksgiving.",
+    "publisher": "Boom Supersonic"
+   }
+  },
+  {
+   "gap": "Giga Energy raised USD 465 million, with an equity round led by",
+   "date": "2026-12-09",
+   "what": "Giga Energy announced USD 465 million of new financing, part of it an equity round led by CIV, to build data centers on its own powered land; the page does not say how much is equity.",
+   "kind": "private round or project finance",
+   "parties": [
+    "Giga Energy",
+    "CIV"
+   ],
+   "law": "",
+   "rank": 1,
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "title": "Giga Energy Raises $465M to Deliver Turnkey AI Data Centers Faster and Accelerate Time to Intelligence",
+   "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV",
+   "publisher": "Giga Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-12-09",
+    "what": "The financing is announced; its split between equity and debt is not on the company's page.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV",
+    "publisher": "Giga Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "Radiant announced a new headquarters and factory in El Segundo, California, where it will put together its first reactors for sale, beside its campus in Oak Ridge, Tennessee.",
+   "kind": "construction, first operation or restart step",
+   "parties": [
+    "Radiant"
+   ],
+   "law": "",
+   "rank": 2,
+   "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+   "title": "Radiant Expands Manufacturing to Scale Commercial Microreactor Production",
+   "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California — where Radiant will assemble its first commercial reactors for delivery beginning in 2028 — coupled with the continued development of its 81-acre campus in Oak Ridge, Tennessee",
+   "publisher": "Radiant",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-19",
+    "what": "The first deliveries are planned to begin in 2028.",
+    "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+    "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California — where Radiant will assemble its first commercial reactors for delivery beginning in 2028",
+    "publisher": "Radiant"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-01",
+   "what": "Antora Energy announced a 5.8 gigawatt-hour heat battery for a biofuel plant in Pratt, Kansas, an industrial site and not a datacenter.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": [
+    "Antora Energy",
+    "Pratt Energy"
+   ],
+   "law": "",
+   "rank": 3,
+   "url": "https://www.antora.com/insights/pratt",
+   "title": "Antora and Pratt Energy Announce Nearly 6 Gigawatt-Hour Thermal Battery Project",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. Once complete, the project will be one of the largest battery storage systems in the world",
+   "publisher": "Antora Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "The project is announced and not complete.",
+    "url": "https://www.antora.com/insights/pratt",
+    "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. Once complete, the project will be one of the largest battery storage systems in the world",
+    "publisher": "Antora Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-08",
+   "what": "Peak Energy chose Sacramento, California, for a factory to make up to 4 GWh a year of sodium-ion batteries for the grid.",
+   "kind": "construction, first operation or restart step",
+   "parties": [
+    "Peak Energy"
+   ],
+   "law": "",
+   "rank": 2,
+   "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+   "title": "Peak Selects Sacramento to Build America's First Sodium-Ion Grid Storage Factory",
+   "said": "today announced it has selected Sacramento, California as the home of its new manufacturing facility, becoming America's first dedicated to grid-scale sodium-ion energy storage systems. The 183,000-square-foot facility will produce up to 4 GWh of battery systems annually",
+   "publisher": "Peak Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "Production was to start in the first quarter of 2027.",
+    "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+    "said": "183,000 sq ft, up to 4 GWh a year, production starting Q1 2027.",
+    "publisher": "Peak Energy"
+   }
+  },
+  {
+   "gap": "Valar Atomics said the Department of Energy authorized unrestricted operation of Ward",
+   "date": "2026-12-17",
+   "what": "Valar Atomics said the Department of Energy authorized unrestricted operation of Ward 250, whose electricity now runs an AI model on one NVIDIA DGX Spark computer.",
+   "kind": "licence or permit",
+   "parties": [
+    "Valar Atomics",
+    "Department of Energy",
+    "NVIDIA"
+   ],
+   "law": "",
+   "rank": 1,
+   "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+   "title": "Valar Atomics Cleared for Unrestricted Operations, Now Powering a Large Language Model",
+   "said": "Valar Atomics has received authorization from the U.S. Department of Energy to conduct unrestricted operations within the reactor’s approved safety basis. ... Electricity generated by Ward 250 is now powering NVIDIA’s open-source Nemotron 3.5 Lightning large language model, hosted locally on an NVIDIA DGX Spark",
+   "publisher": "Valar Atomics",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "A real load is still to come: the company says it is exploring a 30 MW AI datacenter in Utah.",
+    "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+    "said": "exploring the development of a 30 MW waterless AI factory in Utah",
+    "publisher": "Valar Atomics"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.arbor.co",
+   "why": "robots file cannot be read: its Series A and its agreement with GridMarket"
+  },
+  {
+   "url": "https://www.gridmarket.com",
+   "why": "refused: the buyer's page on the Arbor agreement"
+  },
+  {
+   "url": "https://www.blackstone.com",
+   "why": "refused: the investor's page on VoltaGrid's closing"
+  },
+  {
+   "url": "https://www.exowatt.com",
+   "why": "robots file shuts claudebot out: Exowatt's rounds, people and place"
+  },
+  {
+   "url": "https://www.gridcare.ai",
+   "why": "robots file shuts claudebot out: GridCARE's own pages"
+  },
+  {
+   "url": "https://www.verse.inc",
+   "why": "robots file shuts claudebot out: Verse's own pages"
+  },
+  {
+   "url": "https://formenergy.com",
+   "why": "refused: Form Energy's own pages"
+  },
+  {
+   "url": "https://efts.sec.gov",
+   "why": "refused: the full-text search that would find a Form D by name"
+  },
+  {
+   "url": "https://www.energyimpactpartners.com",
+   "why": "refused: the investor's pages on ThinkLabs AI and Voya Energy"
+  },
+  {
+   "url": "https://www.astromechanica.com",
+   "why": "robots file shuts our reader out: a turbine maker the press says is turning to datacenters"
+  }
+ ]
+}

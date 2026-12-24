@@ -131,6 +131,54 @@
    }
   },
   {
+   "name": "Mechademy",
+   "part": "On-site gas generation",
+   "problem": {
+    "value": "Turbines and engines fail with no spare beside them, and each stop costs dear.",
+    "url": "https://www.mechademy.com/",
+    "said": "early detection alerts to enhance the performance and reliability of your unspared equipment in the oil and gas industry and avoid unplanned downtime losses",
+    "publisher": "Mechademy",
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "Software and a staffed watch room that read the sensors of gas turbines and engines and say what is failing and what to do. Its page speaks of oil, gas and power plants and names no datacenter.",
+    "url": "https://www.mechademy.com/",
+    "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis",
+    "publisher": "Mechademy",
+    "as_of": "2026-12-24"
+   },
+   "place": {
+    "value": "Houston, Texas, as its investor lists it",
+    "url": "https://www.silvertonpartners.com/portfolio",
+    "said": "turning machine intelligence into measurable reliability and performance. Houston, TX",
+    "publisher": "Silverton Partners, an investor in the company"
+   },
+   "founders": {
+    "value": "Ruzbeh Homji and Manav Bhargava",
+    "url": "https://www.mechademy.com/about",
+    "said": "Ruzbeh Homji Founder & CEO ... Manav Bhargava Co-Founder & COO",
+    "publisher": "Mechademy"
+   },
+   "background": {
+    "value": "Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors.",
+    "url": "https://www.mechademy.com/about",
+    "said": "with over 14 years’ experience with Chevron Corporation as a turbomachinery specialist in the LNG Center of excellence",
+    "publisher": "Mechademy"
+   },
+   "now": {
+    "value": "It says it watches more than 1 gigawatt of machines.",
+    "url": "https://www.mechademy.com/",
+    "said": "> 1 gigawatt Driver Power monitored, analyzed, and maintained by the Remote Monitoring Lab in Turbomechanica",
+    "publisher": "Mechademy",
+    "as_of": "2026-12-24"
+   },
+   "not_found": {
+    "raised": "its home and about pages tell no round; its investor Silverton's list marks a seed round and gives no sum; only the press tells a Series A",
+    "people": "its home and about pages",
+    "founded": "its home and about pages, and Silverton's list"
+   }
+  },
+  {
    "name": "Reverion",
    "part": "Fuel cells",
    "mend": true,
