@@ -17,7 +17,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
   const bar = useRef<HTMLDivElement>(null), root = useRef<HTMLDivElement>(null), left = useRef(new Map<string, number>()), asked = useRef(false);
   const [from, setFrom] = useState<string | null>(null);
   const [card, setCard] = useState<{ id: string; x: number; y: number; up: boolean; pin?: boolean } | null>(null);
-  const [menu, setMenu] = useState(false), closing = useRef<ReturnType<typeof setTimeout> | null>(null), inPanel = useRef(false), title = useRef("");
+  const [menu, setMenu] = useState(false), closing = useRef<ReturnType<typeof setTimeout> | null>(null), opener = useRef<HTMLElement | null>(null), inPanel = useRef(false), title = useRef("");
 
   useEffect(() => {
     root.current?.querySelector("[data-lit]")?.removeAttribute("data-lit");
@@ -38,12 +38,12 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
 
   const click = (e: MouseEvent) => {
     const more = (e.target as Element).closest<HTMLElement>("button[data-src]");
-    if (more) { show(more, true); return; }
+    if (more) { show(more, true); opener.current = more; if (e.detail === 0) requestAnimationFrame(() => root.current?.querySelector<HTMLElement>(".card-src a")?.focus()); return; }
     const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
     left.current.set(hash || pages[0].key, scrollY);
     if (!hash) history.replaceState(history.state, "", `#${pages[0].key}`);
-    asked.current = true; inPanel.current = !a.closest('[role="tablist"]'); setCard(null); setMenu(false);
+    asked.current = true; inPanel.current = menu || !a.closest('[role="tablist"]'); setCard(null); setMenu(false);
     if (a.dataset.src || a.dataset.line) setFrom(pages.find((p) => p.key === page)?.label ?? null);
   };
   const show = (m: HTMLElement, pin = false) => {
@@ -59,13 +59,19 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
     if (card && !card.pin) { if (closing.current) clearTimeout(closing.current); closing.current = setTimeout(() => setCard(null), 180); }
   };
   const keys = (e: KeyboardEvent) => {
-    const i = pages.findIndex((p) => p.key === page), to = { ArrowRight: (i + 1) % pages.length, ArrowLeft: (i + pages.length - 1) % pages.length, Home: 0, End: pages.length - 1 }[e.key];
+    const i = pages.findIndex((p) => p.key === page), next = (i + 1) % pages.length, back = (i + pages.length - 1) % pages.length;
+    if (menu) {       // the narrow screen's list: the arrows walk it, Enter opens a page
+      const all = [...(bar.current?.querySelectorAll<HTMLElement>('[role="tab"]') ?? [])], at = all.indexOf(document.activeElement as HTMLElement), go = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: all.length - 1 }[e.key];
+      if (go !== undefined) { e.preventDefault(); all[(go + all.length) % all.length]?.focus(); }
+      return;
+    }
+    const to = { ArrowRight: next, ArrowLeft: back, Home: 0, End: pages.length - 1 }[e.key];
     if (to === undefined) return;
     e.preventDefault(); left.current.set(hash, scrollY); asked.current = true; location.hash = pages[to].key;
     bar.current?.querySelectorAll<HTMLElement>('[role="tab"]')[to]?.focus({ preventScroll: true });
   };
   useEffect(() => {
-    const off = () => setCard(null), esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape") { setCard(null); setMenu(false); } };
+    const off = () => setCard(null), esc = (e: globalThis.KeyboardEvent) => { if (e.key === "Escape") { if ((document.activeElement as Element | null)?.closest?.(".card-src")) opener.current?.focus(); setCard(null); setMenu(false); } };
     const out = (e: globalThis.PointerEvent) => { if (!(e.target as Element).closest?.(".card-src, [data-src]")) setCard(null); };
     addEventListener("scroll", off, { passive: true }); addEventListener("keydown", esc); addEventListener("pointerdown", out);
     return () => { removeEventListener("scroll", off); removeEventListener("keydown", esc); removeEventListener("pointerdown", out); };
@@ -76,7 +82,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
       <div className="pages" data-open={menu ? 1 : undefined}>
         <button type="button" className="pages-open" aria-expanded={menu} onClick={() => setMenu(!menu)}><span>{pages.find((p) => p.key === page)!.label}</span><span>{menu ? "Close" : `All ${pages.length} pages`}</span></button>
         <div ref={bar} role="tablist" aria-label="The pages of the report" onKeyDown={keys} className="pages-in">
-          {pages.map((p) => <a key={p.key} href={`#${p.key}`} id={`tab-${p.key}`} role="tab" aria-selected={p.key === page} aria-controls={`panel-${p.key}`} tabIndex={p.key === page ? 0 : -1}>{p.label}</a>)}
+          {pages.map((p) => <a key={p.key} href={`#${p.key}`} id={`tab-${p.key}`} role="tab" aria-selected={p.key === page} aria-controls={`panel-${p.key}`} tabIndex={menu || p.key === page ? 0 : -1} data-label={p.label}>{p.label}</a>)}
         </div>
       </div>
       {pages.map((p, i) => (
@@ -89,8 +95,8 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
         </div>
       ))}
       {page === "sources" && source && from ? <button type="button" onClick={() => history.back()} className="goback">Back to {from.toLowerCase()}</button> : null}
-      {card ? <div role="tooltip" id="source-card" className="card-src" style={{ left: card.x, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}>
-        {card.id === "a" ? <p>Worked out in the report from the figures it cites.</p> : card.id.split(" ").map((id) => <p key={id}><a href={`#${id}`} data-line={id} className="fig" style={{ color: "var(--cardinal)", marginRight: 8 }}>{id}</a>{lines[id]}</p>)}
+      {card ? <div role={card.pin ? "dialog" : "tooltip"} aria-label={card.pin ? "The sources of this claim" : undefined} id="source-card" className="card-src" style={{ left: card.x, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}>
+        {card.id === "a" ? <p>Worked out in the report from the figures it cites.</p> : card.id.split(" ").map((id) => <p key={id}><a href={`#${id}`} data-line={id} className="fig" style={{ color: "var(--cardinal)", marginRight: 8 }}>{id.replace(/^S/, "")}</a>{lines[id]}</p>)}
       </div> : null}
     </div>
   );

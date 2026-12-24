@@ -20,11 +20,17 @@ MARK = re.compile(r"\[((?:a|[ST]\d+)(?:, (?:a|[ST]\d+))*)\]")
 # figures no line of the report holds as they stand: each is a sum or a remainder of figures the report does hold
 WORKED = {
     "38.71": 14.27 + 6.79 + 17.65,          # running, starting up and under construction, EIA's file
-    "2520": 126 * 20,                       # Rio Grande's yearly fee a tonne over the twenty years of its contracts
+    "100": 3.0 * 1000 / 30,                 # Rio Grande's fees a year over all it can make, USD a tonne of capacity
+    "2000": 3.0 * 1000 / 30 * 20,           # the same over the twenty years of its contracts
+    "2.5": 13 - 10.5,                       # Port Arthur's first phase, less what is sold
+    "1.5": 9.5 - 8,                         # Commonwealth, less what is sold
+    "29.7": 100 - 41.2 - 29.1,              # everyone but Cheniere and Venture Global
+    "42.7": 31.0 + 11.7,                    # Venture Global's two expansions
+    "6.2": 3.25 + 1.75 + 1.2,               # Cheniere's and its partnership's loan and notes
+    "13.35": 8.6 + 1.75 + 0.75 + 2.25,      # Venture Global's project loan, Calcasieu's loan and notes, its own notes
     "5.34": 7.95 - 2.61,                    # the owners' part of three costs, less what is published
     "50.6": 48.6 + 2,                       # Cheniere's units and its general partner's interest
     "23.38": 18.5 + 4.88,                   # Delfin Midstream's two holdings
-    "51.14": 35.76 + 15.38,                 # Global Infrastructure Partners and its co-investors
 }
 # words of the page about itself: a count of its own rows or beliefs, not a figure of the report
 OWN = {"trends.deck", "unknown.deck"}
@@ -47,7 +53,7 @@ def strings(x, at=""):
 
 def figures(s: str) -> set[str]:
     s = re.sub(r"\bT\d+\b|\bS\d+\b", " ", MARK.sub(" ", s))
-    return {f.rstrip(",") for f in FIG.findall(re.sub(r"\b2,520\b", "2520", s))}
+    return {f.rstrip(",") for f in FIG.findall(re.sub(r"\b2,000\b", "2000", s))}
 
 
 class TheWords(unittest.TestCase):
@@ -95,6 +101,21 @@ class TheWords(unittest.TestCase):
             self.assertAlmostEqual(sum(q[1] for q in p["parts"]), 100, delta=0.35, msg=p["name"])
 
     def test_a_drawn_value_is_the_one_written_beside_it(self):
+        y = self.pages["unit"]["years"]
+        self.assertEqual((y["v"]["cost"], y["v"]["fee"], y["v"]["n"]), (31.4, 3, 20))
+        self.assertTrue({"31.4", "3.0"} <= self.known)
+        self.assertEqual(-(-y["v"]["cost"] // y["v"]["fee"]), 11)          # "in the eleventh year"
+        self.assertIn("eleventh", y["cross"])
+        c = self.pages["companies"]
+        self.assertAlmostEqual(sum(q["value"] for q in c["strip"]["parts"]), 100, places=6)
+        for q in c["strip"]["parts"]:
+            self.assertEqual(q["says"], f"{q['value']}%")
+        gp = next(q for g in c["groups"] for q in g["of"] if q["name"] == "Golden Pass LNG")
+        self.assertAlmostEqual(gp["runs"], 0.80 * 40 / 5.2, delta=0.01)     # EIA's 40 Mt/y for 5.2 Bcf/d
+        self.assertAlmostEqual(gp["builds"], 2 * 0.80 * 40 / 5.2, delta=0.01)
+        split = self.pages["capital"]["split"]["parts"]
+        self.assertAlmostEqual(100 * split[0]["value"] / 24.5, 68, delta=0.5)
+        self.assertGreater(split[2]["value"], split[1]["value"])            # "most of that is not published"
         for r in self.pages["unit"]["fees"]["rows"]:
             self.assertTrue({f"{r['lo']:.2f}", f"{r['hi']:.2f}"} <= figures(r["says"]), r["name"])
         for r in self.pages["niche"]["sold"]["rows"]:
@@ -103,6 +124,8 @@ class TheWords(unittest.TestCase):
             for r in b["draw"]["rows"]:
                 self.assertIn(r["v"], {float(x.replace(",", "")) for x in figures(r["say"].replace("%", ""))}, r["name"])
                 self.assertTrue(figures(r["say"].replace("%", "")) <= self.known | set(WORKED), r["name"])
+                for q in r.get("more", []):
+                    self.assertIn(f"{q['v']:g}", {f"{float(x):g}" for x in self.known if "," not in x} | set(WORKED))
 
 
 class TheParts(unittest.TestCase):

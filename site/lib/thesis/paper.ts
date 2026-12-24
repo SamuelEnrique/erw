@@ -32,9 +32,9 @@ export function prices(r: ReportText) {
 /** Each terminal's years, and what it added between the two nine-month rows. */
 export function terminals(r: ReportText) {
   const t = tableOf(r, 4, "Sabine Pass", "Plaquemines", "United States");
-  const years = t.rows.filter((q) => /^\d{4}$/.test(q[0])), rise = t.rows.find((q) => q[0].startsWith("Rise"));
-  if (!rise) throw new Error("no row of rises");
-  return t.head.slice(1, -1).map((h, k) => ({ name: plain(h), years: years.map((q) => point(q, k + 1)), rise: point(rise, k + 1) }));
+  const years = t.rows.filter((q) => /^\d{4}$/.test(q[0])), nine = t.rows.filter((q) => /^January to September \d{4}$/.test(q[0])), rise = t.rows.find((q) => q[0].startsWith("Rise"));
+  if (!rise || nine.length !== 2) throw new Error("no row of rises, or not two rows of nine months");
+  return t.head.slice(1, -1).map((h, k) => ({ name: plain(h), years: years.map((q) => point(q, k + 1)), nine: nine.map((q) => point(q, k + 1)) as [Point, Point], rise: point(rise, k + 1) }));
 }
 
 /** What runs, what is starting, and each project under construction with the year it is due. */

@@ -65,7 +65,7 @@ export default async function ReportPage() {
         <div><Link href="/thesis" className="name">Thesis Builder</Link><p className="says">Investment theses on one energy niche at a time, with a source under every figure. From the Energy Research Warehouse.</p></div>
         <p className="folio"><span style={{ fontWeight: 600 }}>{plain(r.title)}</span><span>{r.geography}</span><span>{r.written}</span><span><a href="#sources">{r.count} sources</a></span></p>
       </header>
-      <PaperShell pages={pages} lines={lines} dagger="Raised marks are sources: S a document, T a table of data. Press one to read its line. † is a figure worked out in the report from the figures it cites." />
+      <PaperShell pages={pages} lines={lines} dagger={words.niche.marks} />
     </News>
   );
 }

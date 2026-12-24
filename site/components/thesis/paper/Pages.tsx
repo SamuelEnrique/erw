@@ -7,8 +7,8 @@ import { Plate } from "@/components/news/News";
 import { plain, type ReportText } from "@/lib/thesis/reportmd";
 import * as D from "@/lib/thesis/paper";
 import type words from "@/data/thesis/us-lng-export-terminals.pages.json";
-import { Cost, Fleet, Gap, Loadings, Rates, Rise, Share, Terminals, Volume } from "./Drawings";
-import { Beliefs, Calendar, Capacities, CompanyTable, Deals, Fees, Income, Marked, Measure, Owners, Profile, Sales, Sold, Split, T, curly, type Company } from "./Rows";
+import { Cost, Fleet, Gap, Loadings, Rates, Rise, Share, Terminals, Volume, Wall, Years } from "./Drawings";
+import { Beliefs, Calendar, Capacities, CompanyTable, Deals, Income, Marked, Owners, Profile, Sales, Sold, Split, T, curly, type Company } from "./Rows";
 import { Fold } from "./Fold";
 
 export type W = typeof words;
@@ -17,17 +17,18 @@ type P = { r: ReportText; w: W };
 const Opening = ({ head, deck }: { head: string; deck?: string }) => (
   <header className="opening cols c-84"><h1 className="banner" tabIndex={-1}>{head}</h1>{deck ? <p className="deck"><T s={deck} /></p> : null}</header>
 );
-const Story = ({ kicker, head, text, small }: { kicker: string; head: string; text: string | string[]; small?: boolean }) => (
+/** a kicker stands over a story on the front page only: inside, the page's own name is the kicker */
+const Story = ({ kicker, head, text, small }: { kicker?: string; head: string; text: string | string[]; small?: boolean }) => (
   <div>
-    <p className="kicker">{kicker}</p>
-    <h2 className={small ? "subhead" : "head"} style={{ marginTop: 5 }}>{head}</h2>
+    {kicker ? <p className="kicker" style={{ marginBottom: 5 }}>{kicker}</p> : null}
+    <h2 className={small ? "subhead" : "head"}>{head}</h2>
     {(Array.isArray(text) ? text : [text]).map((t) => <p key={t} className="body" style={{ marginTop: 12 }}><T s={t} /></p>)}
   </div>
 );
 /** A story over the whole width: its headline at the left, its words in the columns beside it. */
-const Wide = ({ kicker, head, text }: { kicker: string; head: string; text: string | string[] }) => (
+const Wide = ({ head, text }: { head: string; text: string | string[] }) => (
   <div className="cols c-57" style={{ marginBottom: 28 }}>
-    <div><p className="kicker">{kicker}</p><h2 className="head" style={{ marginTop: 5 }}>{head}</h2></div>
+    <h2 className="head">{head}</h2>
     {Array.isArray(text) ? <div className="cols c-66 beside">{text.map((t) => <p key={t} className="body"><T s={t} /></p>)}</div> : <p className="body beside"><T s={text} /></p>}
   </div>
 );
@@ -38,13 +39,15 @@ export function Niche({ r, w }: P) {
   const n = w.niche, b = D.build(r);
   return (
     <>
-      <header className="splash-head"><p className="kicker">{n.kicker}</p><h1 className="splash" tabIndex={-1}>{n.head}</h1></header>
-      <div className="cols c-48 front">
-        <div>{n.deck.map((q) => <p key={q} className="deck"><T s={q} /></p>)}
-          <section aria-label={n.investor.title} className="investor"><h2 className="kicker">{n.investor.title}</h2>
-            <dl>{n.investor.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><T s={v} /></dd></div>)}</dl></section><p className="note marks-said">{n.marks}</p></div>
-        <Plate id="fleet" title={n.hero.title} unit={n.hero.unit} source={<T s={n.hero.source} />}><Fleet running={b.running} starting={b.starting} due={b.due} words={n.hero} /></Plate>
-      </div>
+      <header className="splash-head"><h1 className="splash" tabIndex={-1}>{n.head}</h1></header>
+      <figure className="plate splash-fig" data-plate="fleet" aria-label={n.hero.title}>
+        <Fleet running={b.running} starting={b.starting} due={b.due} words={n.hero}
+          caption={<><p className="plate-title">{n.hero.title}</p><p className="plate-unit">{n.hero.unit}</p></>}
+          lead={n.deck.map((q) => <p key={q} className="deck"><T s={q} /></p>)}
+          foot={<section aria-label={n.investor.title} className="investor"><h2 className="kicker">{n.investor.title}</h2>
+            <dl>{n.investor.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><T s={v} /></dd></div>)}</dl></section>} />
+        <p className="plate-src"><T s={n.hero.source} /></p>
+      </figure>
       <Band><div className="cols ruled c-66">{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
       <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
       <Band><nav aria-label="Inside this report"><h2 className="kicker">Inside this report</h2>
@@ -56,16 +59,20 @@ export function Niche({ r, w }: P) {
 }
 
 /* ---- the trends */
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** the year's events by the first day each names; one that names only the year stands last */
+const byDate = <X extends { t: string }>(items: X[][]): X[][] => {
+  const key = (x: X[]) => { const s = "s" in x[0] ? String(x[0].s).split(":")[0] : "", m = MONTHS.map((q) => s.indexOf(q)).map((at, k) => [at, k]).filter(([at]) => at >= 0).sort((a, b) => a[0] - b[0])[0]; return m ? m[1] * 40 + (/^\d/.test(s) ? Number.parseInt(s, 10) : 0) : 999; };
+  return [...items].sort((a, b) => key(a) - key(b));
+};
 export function Trends({ r, w }: P) {
   const t = w.trends, v = D.volumes(r), p = D.prices(r);
   return (
     <>
       <Opening head={t.head} deck={t.deck} />
-      <section className="band" style={{ marginTop: 0 }}><div className="cols c-48"><Story {...t.capacity} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></section>
-      <Band>
-        <Wide {...t.price} />
-        <Plate id="gap" title={t.price.title} unit={t.price.unit} source={<T s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} /></Plate>
-      </Band>
+      <Plate id="gap" title={t.price.title} unit={t.price.unit} source={<T s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} /></Plate>
+      <div className="cols c-66 under">{t.price.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
+      <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
       <Band>
         <Wide {...t.terminals} />
         <Plate id="terminals" title={t.terminals.title} unit={t.terminals.unit} source={<T s={t.terminals.source} />}><Rise of={D.terminals(r)} /></Plate>
@@ -74,8 +81,8 @@ export function Trends({ r, w }: P) {
       </Band>
       <Band>
         <div className="cols ruled c-66">
-          <div><Story {...t.qatar} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} source={<T s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
-          <div><Story {...t.share} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} source={<T s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
+          <div><Story head={t.qatar.head} text={t.qatar.text} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} source={<T s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
+          <div><Story head={t.share.head} text={t.share.text} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} source={<T s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
         </div>
       </Band>
       <Band>
@@ -85,9 +92,9 @@ export function Trends({ r, w }: P) {
       </Band>
       <Band>
         <h2 className="subhead" style={{ marginBottom: 12 }}>{t.year.head}</h2>
-        <Fold n={D.listOf(r, 9, "ol").length} className="year" what="events">{D.listOf(r, 9, "ol").map((x, i) => {
+        <Fold n={D.listOf(r, 9, "ol").length} className="year" what="events">{byDate(D.listOf(r, 9, "ol")).map((x, i) => {
           const first = x[0]?.t === "text" ? x[0].s : "", at = first.indexOf(": ");
-          return <p key={i}><span className="fig no">{i + 1}</span><span><b>{first.slice(0, at)}.</b> {curly(first.charAt(at + 2).toUpperCase() + first.slice(at + 3))}<Marked x={x.slice(1)} /></span></p>;
+          return <p key={i}><span className="no">{curly(first.slice(0, at)).replace(/ 2026$/, "")}</span><span>{curly(first.charAt(at + 2).toUpperCase() + first.slice(at + 3))}<Marked x={x.slice(1)} /></span></p>;
         })}</Fold>
       </Band>
     </>
@@ -100,17 +107,16 @@ export function Unit({ r, w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T s={u.fees.source} />}><Fees rows={u.fees.rows} /></Plate>
+      <Plate id="years" title={u.years.title} unit={u.years.unit} source={<T s={u.years.source} />}><Years {...u.years.v} words={u.years} /></Plate>
+      <div className="cols c-66 under">{u.against.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
+      <Band><div className="cols c-57"><Story {...u.fee} /><Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T s={u.fees.source} />}><Wall rows={u.fees.rows} /></Plate></div></Band>
       <Band><div className="cols ruled c-66">
-        <div><Story {...u.income} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
-        <div><Story {...u.cost} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={<T s={u.cost.unit} />} source={<T s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
+        <div><Story head={u.income.head} text={u.income.text} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
+        <div><Story head={u.cost.head} text={u.cost.text} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={<T s={u.cost.unit} />} source={<T s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
       </div></Band>
       <Band>
-        <div className="cols c-57"><Story {...u.against} /><Plate id="against" title={u.against.title} source={<T s={u.against.source} />}><Measure rows={u.against.rows} name="against" /></Plate></div>
-      </Band>
-      <Band>
         <Wide {...u.sales} />
-        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T s={u.sales.source} />}><Sales rows={D.agreements(r)} colors={(buyer) => (buyer === "QatarEnergy" ? "cardinal" : "ink")} /></Plate>
+        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T s={u.sales.source} />}><Sales rows={D.agreements(r)} lead="QatarEnergy" /></Plate>
       </Band>
     </>
   );
@@ -143,11 +149,12 @@ export function Companies({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="capacities" title={c.scale.title} unit={c.scale.unit} source={<T s={c.scale.source} />}><Capacities groups={groups} /></Plate>
+      <Plate id="shares" title={c.strip.title} unit={c.strip.unit} source={<T s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" /></Plate>
+      <Band><Plate id="capacities" title={c.scale.title} unit={c.scale.unit} source={<T s={c.scale.source} />}><Capacities groups={groups} /></Plate></Band>
       <Band><div className="cols ruled c-66">{lead.map((q) => <Profile key={q.name} c={q} />)}</div></Band>
       {groups.map((g) => <section key={g.name} style={{ marginTop: 44 }}><CompanyTable name={g.name} of={g.of.filter((q) => !q.lead)} /></section>)}
       <Band>
-        <p className="kicker">{c.suppliers.kicker}</p><h2 className="head" style={{ marginTop: 5, marginBottom: 20 }}>{c.suppliers.head}</h2>
+        <h2 className="head" style={{ marginBottom: 20 }}>{c.suppliers.head}</h2>
         <div className="cols ruled c-3333">{D.suppliers(r).map((q) => <article key={q[0]}><h3 className="smallhead">{plain(q[0])}</h3><p className="note" style={{ margin: "3px 0 8px" }}>{plain(q[1])}</p><p style={{ fontSize: 14, lineHeight: 1.5 }}><T s={q[2]} /></p></article>)}</div>
       </Band>
     </>
@@ -165,7 +172,7 @@ export function Unknown({ r, w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="calendar" title={u.calendar.title} unit={<span className="wide-only">{u.calendar.unit}</span>}><Calendar of={u.calendar.of} /></Plate>
+      <Plate id="calendar" title={u.calendar.title} unit={u.calendar.unit}><Calendar of={u.calendar.of} /></Plate>
       <Band>
         <div className="cols c-66" style={{ rowGap: 0 }}>{D.listOf(r, 10, "ol").map((x, i) => (
           <article key={i} className={i > 1 ? "rule-hair" : ""} style={{ padding: "16px 0 22px" }}>
@@ -192,7 +199,7 @@ export function Sources({ r, w }: P) {
           <h2 className="head" style={{ marginBottom: 10 }}>{g.title}</h2>
           <ol className="src">{g.lines.map((l) => {
             const urls = l.x.filter((p) => p.t === "url").map((p) => ("s" in p ? p.s : ""));
-            return <li key={l.id} id={l.id} tabIndex={-1}><span className="fig">{l.id}</span><span>{l.plain}{urls.map((q) => <a key={q} href={q} target="_blank" rel="noopener noreferrer">{host(q)}</a>)}</span></li>;
+            return <li key={l.id} id={l.id} tabIndex={-1}><span className="fig">{l.id.replace(/^S/, "")}</span><span>{l.plain}{urls.map((q) => <a key={q} href={q} target="_blank" rel="noopener noreferrer">{host(q)}</a>)}</span></li>;
           })}</ol>
         </section>
       ))}
