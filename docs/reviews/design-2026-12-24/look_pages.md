@@ -31,12 +31,12 @@ Each still shows the real page, the look, the real page on a phone, the look on 
 | The grid | `/design/look/grid` | With mends | The figures are set in a ruled row | `stills/look/grid.jpg` |
 | What a datacenter pays | `/design/look/datacenters` | With mends | The inputs lose their box. The sideways scroll of the real page on a phone is gone here (below) | `stills/look/datacenters.jpg` |
 | What a battery earns | `/design/look/batteries` | With mends | The three headline figures become the largest thing after the title | `stills/look/batteries.jpg` |
-| What a generator earns | `/design/look/generators` | With mends | As the battery's. On a phone the choices still come before the answer | `stills/look/generators.jpg` |
+| What a generator earns | `/design/look/generators` | With mends | As the battery's. Since the second pass a phone meets the answer first | `stills/look/generators.jpg` |
 | Price board | `/design/look/prices` | With mends | The list of tables and licenses that opens the real page is at the foot, so prices are the first thing seen. Prices of a held grid are covered in the still, not on the page | `stills/look/prices.jpg` |
 | Storage | `/design/look/storage` | With mends | Frame and type only | `stills/look/storage.jpg` |
-| Curtailment | `/design/look/curtailment` | With mends | Frame and type. The dates under the daily chart still print over each other, and a phone meets the choices first | `stills/look/curtailment.jpg` |
-| The queue | `/design/look/queue` | With mends | Frame and type. A phone meets the choices first | `stills/look/queue.jpg` |
-| Policy | `/design/look/policy` | With mends | It opens, like the real page, on the one view that may not be shown: the look cannot help an empty page | `stills/look/policy.jpg` |
+| Curtailment | `/design/look/curtailment` | With mends | Frame and type. Since the third pass the dates no longer print over each other and a phone meets the answer first | `stills/look/curtailment.jpg` |
+| The queue | `/design/look/queue` | With mends | Frame and type. Since the second pass a phone meets the answer first, and its charts open on the newest years | `stills/look/queue.jpg` |
+| Policy | `/design/look/policy` | With mends | The real page opens on the one view that may not be shown. Since the second pass this preview opens on the next one, "What changed this week" | `stills/look/policy.jpg` |
 | Project map | `/design/look/map` | With mends | Frame and type around the same map | `stills/look/map.jpg` |
 | Companies | `/design/look/companies` | With mends | The table is ruled, with no box | `stills/look/companies.jpg` |
 | The home battery game | `/design/look/home-battery` | With mends | Frame and type; the game is untouched | `stills/look/home-battery.jpg` |
@@ -57,3 +57,32 @@ All fifteen answer 200 at 1440 and at 390, with one main heading each and nothin
 1. Is this the frame for the tools, or only for the Thesis Builder and the front page?
 2. The row of fifteen tools replaces six menus that lead to more pages than these. If the look lands, the others need a home: a page of contents, or a last item, "All pages".
 3. Which page goes first. My order: the EV page (ready now), the price board, the battery.
+
+## The second and third passes (sessions 44045 to 44048, 14:26 to 15:26 UTC)
+
+The stills in `stills/look/` are the first pass. `stills/look-third/` holds the same four views (real page and look at the desk, real page and look on a phone) after the third.
+
+**Second pass, from my own read.** On a phone each tool opens on its answer; the tool's own panel of choices opens over the page from one bar at the foot
+("Change the choices"), and Escape or the bar shuts it. At the desk the title and its first paragraph share the width, so the answer stands a paragraph higher.
+Checked in a browser on seven pages at both widths by `docs/state/c1002/tools/choices_check.mjs`: the bar opens the panel, the panel takes the focus and gives it back, and at
+1440 there is no bar.
+
+**Third pass, from three fresh readers of all fifteen pages** (`readers/t1_*.md`): venture partner 6.5 of 10, design director 7 at the desk and 5.5 on a phone, machine-made reader 6.
+All three said the masthead reads as one paper and the pages under it as fifteen things with a skin. What was done, worst first:
+
+1. **What a page is for is on its first screen.** The map stands before the eighteen totals (it began about 1,450 pixels down). Ask has its field back on a phone; my own bar had hidden it. The large
+   figures on Curtailment and the queue stand before the paragraph. Research's finding stands before its search form. The companies list on a phone shows the megawatts it is ranked by.
+2. **Nothing is drawn wrong or empty.** Dates under a chart no longer print over each other: a label that would touch the one before it is left out, and is still on hover and in the chart's table.
+   A chart wider than a phone opens on its newest years. The empty chart beside the price list is not drawn until a row is chosen. Row lines in tables are whole.
+3. **One form for one job.** One kind of tab, under the title, ruled in ink; one mark, a plus, on everything that opens; rules as wide as their column; a figure that stands alone is in the serif.
+
+## What a landing would have to do properly
+
+The look moves some parts on the screen and leaves them where they are in the page's code, because no real page is changed here. Someone who listens to a page or moves by the
+Tab key still meets the old order: the totals before the map, the paragraph before the figures, the tabs before the title. If the look lands, those five moves belong in the
+pages themselves: `/map`, `/curtailment`, `/queue`, `/storage` and `/play/ev`. Two more are mended here by a script after the page is drawn, and belong in the shared chart file
+(`site/components/svgchart.tsx`): the labels that touch, and opening on the newest years. When a price row is chosen the list narrows to make room for the workbench; the real page keeps
+that room empty on purpose so that nothing moves. Which is better is a choice for Samuel.
+
+Still weak, and the tool's own: long first paragraphs (the queue's is eleven lines on a phone), a wall of some forty buttons on Policy, a legend given twice on Curtailment's charts, "the number on the
+left" on a phone where nothing is at the left, and Research's lead chart, which draws itself on arrival.
