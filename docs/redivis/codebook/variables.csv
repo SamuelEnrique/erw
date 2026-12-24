@@ -9730,7 +9730,7 @@ spp_as_quantities,vintage,"When the publisher published the document the value c
 spp_curtailment_daily,entity,"The thing observed (a price node, a balancing authority, a plant, a country, a station)","Here: The balancing authority area: spp:SPP, or spp:SWPW (SPP's western area, in the files since SPP's western expansion); older files with no area column are SPP's. Type: text. values: spp:SPP, spp:SWPW (read 2026-11-20)."
 spp_curtailment_daily,variable,"What was measured (a price, a load, a count), in snake_case",Type: text. values: see the table's variables (read 2026-11-20).
 spp_curtailment_daily,ts_utc,"The time of the observation, in UTC","Type: utc time. earliest 2014-03-01T00:00:00Z, latest 2026-11-15T00:00:00Z; 4642 distinct values (read 2026-11-20)."
-spp_curtailment_daily,value,"The number observed, in the row's unit","Unit: the row's unit column. Type: number. lowest 0.0, highest 225848.743; more than 5000 distinct values (read 2026-11-20)."
+spp_curtailment_daily,value,"The number observed, in the row's unit","Unit: the row's unit column. Type: number. lowest 0.0, highest 192243.262; more than 5000 distinct values (read 2026-11-20)."
 spp_curtailment_daily,unit,The unit of the row's value,Type: text. values: MWh (read 2026-11-20).
 spp_curtailment_daily,freq,How long the interval of the row is,Type: text. values: P1D (read 2026-11-20).
 spp_curtailment_daily,geo,"Where the thing is, as an ISO 3166-2 code (US-TX)",Here: Not filled: no cell holds a value. Type: empty. no cell holds a value (read 2026-11-20).

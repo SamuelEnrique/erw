@@ -188,6 +188,15 @@
   "table": "eia_state_generation_monthly",
   "value": 50779.25
  },
+ "scan-record-5b03fe83b163": {
+  "fact": "Net generation from wind in Virginia: 143,855 MWh in October 2026, the highest monthly value held since January 2021. The record until now was 5,983.0 MWh, in February 2021.",
+  "held_on": "2026-12-24",
+  "jump_pct": 2304.4,
+  "old_record": 5983.0,
+  "series_key": "entity=eia:generation:VA:WND|variable=net_generation|market=|node=|freq=P1M",
+  "table": "eia_state_generation_monthly",
+  "value": 143855.0
+ },
  "scan-record-5c2546cca358": {
   "fact": "onrr_revenue:federal:onshore:38023_divide:royalties:oil_gas:gas:pipeline_fuel_loss revenue: USD -441.2 in August 2026, the lowest monthly value held since January 2020. The record until now was USD 0.2400, in December 2020.",
   "held_on": "2026-10-23",
@@ -359,6 +368,15 @@
   "table": "eia_product_supplied_monthly",
   "value": 568.0
  },
+ "scan-record-97f0940647a8": {
+  "fact": "eia:generation:SC:HPS net_generation: 180,892 MWh in October 2026, the highest monthly value held since January 2001. The record until now was 3,044.0 MWh, in March 2024.",
+  "held_on": "2026-12-24",
+  "jump_pct": 5842.6,
+  "old_record": 3044.0,
+  "series_key": "entity=eia:generation:SC:HPS|variable=net_generation|market=|node=|freq=P1M",
+  "table": "eia_state_generation_monthly",
+  "value": 180892.0
+ },
  "scan-record-9a1b7ee468da": {
   "fact": "boem_lease:G33608 gas_production: 125.6 MMcf in June 2026, the highest monthly value held since March 2012. The record until now was 81.63 MMcf, in June 2023.",
   "held_on": "2026-10-22",
@@ -466,6 +484,15 @@
   "series_key": "entity=eia_oxygenate_production:M_EPOOXXFE_YOP_NUS_MBBL|variable=oxygenate_plant_production|market=|node=U.S. Oxygenate Plant Production of Oxygenates (excluding Fuel Ethanol) (Thousand Barrels)|freq=P1M",
   "table": "eia_oxygenate_production_monthly",
   "value": 0.0
+ },
+ "scan-record-d42ec6279a02": {
+  "fact": "Net generation from wind in Rhode Island: 238,231 MWh in October 2026, the highest monthly value held since January 2010. The record until now was 166,608 MWh, in September 2026. Before the months new in this scan, the record was 25,293 MWh, in December 2022.",
+  "held_on": "2026-12-24",
+  "jump_pct": 43.0,
+  "old_record": 166608.18,
+  "series_key": "entity=eia:generation:RI:WND|variable=net_generation|market=|node=|freq=P1M",
+  "table": "eia_state_generation_monthly",
+  "value": 238230.92
  },
  "scan-record-d45b0ade948d": {
   "fact": "eia861m:12341:IA commercial_revenue: USD 73,084,612 in July 2026, the highest monthly value held since January 2017. The record until now was USD 56,080,302, in August 2022.",

@@ -12,6 +12,8 @@ Writes three `series` tables, one row per day and variable, MWh, through the mer
     python warehouse/connectors/curtailment.py              # the latest days (the daily run)
     python warehouse/connectors/curtailment.py --history    # every day each source still posts
     python warehouse/connectors/curtailment.py --iso caiso
+    python warehouse/connectors/curtailment.py --iso spp --since 2026-11-01   # SPP's daily files again from a day on
+    python warehouse/connectors/curtailment.py --retotal    # SPP's totals again from the parts held; no request (session 41101)
 
 Sources:
 - CAISO, to 2025-12-31: "Production and curtailments data" (www.caiso.com/library/
@@ -29,7 +31,9 @@ Sources:
   a daylight saving change day).
 - SPP: VER Curtailments (portal.spp.org, file browser ver-curtailments): 5-minute MW by
   balancing authority area of wind and solar curtailed by redispatch, manual (operator)
-  curtailment, and "curtailed for energy" (economic dispatch). Annual zips to 2024, daily files
+  curtailment, and "curtailed for energy" (economic dispatch). "Curtailed for energy" is a part of
+  redispatch, not a third kind, so a fuel's total is redispatch plus manual (session 41101; until then
+  the ERW added it again from 27 October 2022, its first day). Annual zips to 2024, daily files
   since. The day is the Central (America/Chicago) date of each interval's start; a BAA's day is
   written only with every 5-minute interval of it.
 - ERCOT publishes no curtailment figure. Its hourly reports NP4-732-CD (wind) and NP4-745-CD
@@ -79,6 +83,10 @@ SPP_COLS = {"WindRedispatchCurtailments": "curtailed_wind_redispatch_mwh",
             "SolarRedispatchCurtailments": "curtailed_solar_redispatch_mwh",
             "SolarManualCurtailments": "curtailed_solar_manual_mwh",
             "SolarCurtailedForEnergy": "curtailed_solar_economic_mwh"}
+# What a fuel's total adds (session 41101). SPP's guide to its public files names two kinds, redispatch and manual; its
+# "curtailed for energy" never exceeds redispatch in any day held, and with these two alone 2024 averages 1,487 MW where
+# SPP's Market Monitoring Unit gives 1,483 (State of the Market 2025, page 54). Adding it again gave 1,782.
+SPP_TOTAL_KINDS = ("redispatch", "manual")
 SOURCES = {
     "caiso:production_curtailments": ("California ISO (CAISO)", "Production and curtailments data (5-minute)",
                                       CAISO_LEGACY_PAGE, CAISO_LEGACY_PAGE),
@@ -332,7 +340,52 @@ def spp_frame(df):
     return sums, counts
 
 
-def run_spp(history, log, run_id):
+def spp_total(vals, fuel):
+    """A fuel's curtailment in SPP: redispatch plus manual. "Curtailed for energy" is inside redispatch."""
+    return sum(vals[f"curtailed_{fuel}_{k}_mwh"] for k in SPP_TOTAL_KINDS)
+
+
+SPP_VARIABLES = ("Variables: curtailed_<fuel>_redispatch_mwh, _manual_mwh, and curtailed_<fuel>_mwh, their sum. "
+                 "curtailed_<fuel>_economic_mwh is SPP's 'curtailed for energy', a part of redispatch, not added again "
+                 "(until session 41101 the sum counted it twice from 27 October 2022). MWh = 5-minute MW x 5/60. ")
+
+
+def spp_retotal(log, run_id):
+    """Session 41101: curtailed_<fuel>_mwh again from the parts the table holds, no request. Writes only the rows whose value
+    changes, each with the address and time of retrieval of the file its parts came from."""
+    path = os.path.join(ip.OUT_DIR, "spp_curtailment_daily.csv")
+    if not os.path.exists(path):
+        raise ip.SourceGap("spp_curtailment_daily is not on this machine: nothing to add again")
+    held = ip.read_series(path, ip.SERIES_COLS)
+    cells = {(r.entity, r.ts_utc, r.variable): r for r in held.itertuples(index=False)}
+    rows = []
+    for (entity, ts, variable), r in cells.items():
+        fuel = {"curtailed_wind_mwh": "wind", "curtailed_solar_mwh": "solar"}.get(variable)
+        if fuel is None:
+            continue
+        parts = [cells.get((entity, ts, f"curtailed_{fuel}_{k}_mwh")) for k in SPP_TOTAL_KINDS]
+        if any(p is None for p in parts):
+            raise RuntimeError(f"{entity} {ts[:10]}: a part of {variable} is not held; nothing written")
+        x = round(sum(float(p.value) for p in parts), 3)
+        if abs(x - float(r.value)) > 0.0015:  # the parts are held to three decimals
+            rows.append({**r._asdict(), "value": x})
+    log(f"  SPP totals again from the parts held: {len(rows)} of {sum(k[2] in ('curtailed_wind_mwh', 'curtailed_solar_mwh') for k in cells)} change")
+    if not rows:
+        return 0
+    s = pd.DataFrame(rows, columns=ip.SERIES_COLS)
+    ip.write_csv(s, "spp_curtailment_daily", [
+        "Energy Research Warehouse (ERW): SPP wind and solar curtailment by balancing authority area, daily, MWh",
+        "Shape: series (docs/datastandard.md v0). freq P1D: ts_utc is the Central (America/Chicago) date of the "
+        "intervals' starts, at 00:00:00Z (Decision 11). Method and meaning: docs/methods/curtailment.md.",
+        f"Retrieved: no request in run {run_id} (UTC); warehouse/connectors/curtailment.py --retotal added the parts held again",
+        f"Run log: warehouse/output/logs/curtailment_{run_id}.log",
+        f"Source: spp:ver_curtailments {SOURCES['spp:ver_curtailments'][1]}, {SPP_PAGE} (files {SPP_BASE})",
+        SPP_VARIABLES + "A BAA's day is written only with every 5-minute interval.",
+    ], log)
+    return len(rows)
+
+
+def run_spp(history, log, run_id, since=None):
     retrieved = ip.utc_iso(pd.Timestamp.now(tz="UTC"))
     today = pd.Timestamp.now(tz="America/Chicago").date()
     parts = []  # (sums, counts, url of each (day))
@@ -359,7 +412,7 @@ def run_spp(history, log, run_id):
             log(f"  SPP {y}.zip: {len(frames)} daily files, {len(df)} rows")
         start = dt.date(SPP_FIRST_DAILY_YEAR, 1, 1)
     else:
-        start = today - dt.timedelta(days=10)
+        start = since or today - dt.timedelta(days=10)
     d = start
     while d < today:
         url = f"{SPP_BASE}?path=/{d:%Y}/{d:%m}/VER-Curtailments-{d:%Y%m%d}.csv"
@@ -386,8 +439,7 @@ def run_spp(history, log, run_id):
             gaps.append((day, baa, int(counts[(day, baa)]), want))
             continue
         vals = {v: float(row[c]) for c, v in SPP_COLS.items()}
-        vals["curtailed_wind_mwh"] = sum(vals[k] for k in vals if k.startswith("curtailed_wind_"))
-        vals["curtailed_solar_mwh"] = sum(vals[k] for k in vals if k.startswith("curtailed_solar_") and k != "curtailed_solar_mwh")
+        vals.update({f"curtailed_{fuel}_mwh": spp_total(vals, fuel) for fuel in ("wind", "solar")})
         for v, x in vals.items():
             rows.append({"entity": f"spp:{baa}", "variable": v, "ts_utc": f"{day}T00:00:00Z", "value": round(x, 3),
                          "unit": "MWh", "freq": "P1D", "geo": "", "market": "", "node": "",
@@ -406,8 +458,7 @@ def run_spp(history, log, run_id):
         f"Retrieved: {run_id} (UTC) by warehouse/connectors/curtailment.py",
         f"Run log: warehouse/output/logs/curtailment_{run_id}.log; raw files warehouse/raw/curtailment/{run_id}/",
         f"Source: spp:ver_curtailments {SOURCES['spp:ver_curtailments'][1]}, {SPP_PAGE} (files {SPP_BASE})",
-        "Variables: curtailed_<fuel>_redispatch_mwh, _manual_mwh, _economic_mwh (SPP's 'curtailed for energy'), "
-        "and curtailed_<fuel>_mwh, their sum. MWh = 5-minute MW x 5/60. A BAA's day is written only with every "
+        SPP_VARIABLES + "A BAA's day is written only with every "
         f"5-minute interval; {len(gaps)} BAA-days were not complete in this run.",
     ]
     ip.write_csv(s, "spp_curtailment_daily", header, log)
@@ -492,22 +543,31 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW wind and solar curtailment connector")
     ap.add_argument("--history", action="store_true", help="every day each source still posts")
     ap.add_argument("--iso", action="append", choices=sorted(RUNNERS))
+    ap.add_argument("--since", type=dt.date.fromisoformat, metavar="YYYY-MM-DD",
+                    help=f"with --iso spp alone: SPP's daily files from this day (from {SPP_FIRST_DAILY_YEAR}-01-01)")
+    ap.add_argument("--retotal", action="store_true", help="SPP's totals again from the parts held; no request")
     ap.add_argument("--out-dir")
     args = ap.parse_args(argv)
+    if args.since and (args.iso != ["spp"] or args.history or args.retotal or args.since.year < SPP_FIRST_DAILY_YEAR):
+        ap.error(f"--since goes with --iso spp alone, from {SPP_FIRST_DAILY_YEAR}-01-01")
+    if args.retotal and (args.iso or args.history):
+        ap.error("--retotal goes alone")
     if args.out_dir:
         ip.set_out_dir(args.out_dir)
     os.makedirs(ip.LOG_DIR, exist_ok=True)
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     log = ip.Log(os.path.join(ip.LOG_DIR, f"curtailment_{run_id}.log"))
-    ip.RAW.open("curtailment", run_id)
-    log(f"ERW curtailment {run_id}: {'history' if args.history else 'latest days'}")
+    if not args.retotal:
+        ip.RAW.open("curtailment", run_id)
+    log(f"ERW curtailment {run_id}: {'SPP totals again, no request' if args.retotal else 'history' if args.history else f'since {args.since}' if args.since else 'latest days'}")
     results, done = [], []
-    for iso in args.iso or sorted(RUNNERS):
+    for iso in ["spp"] if args.retotal else args.iso or sorted(RUNNERS):
         table, fn, srcs = RUNNERS[iso]
         log(f"{table}:")
         try:
-            n = fn(args.history, log, run_id)
-            results.append(dict(table=table, market=iso, status="ok", detail=f"{n} rows this run"))
+            n = spp_retotal(log, run_id) if args.retotal else fn(args.history, log, run_id, args.since) if args.since else fn(args.history, log, run_id)
+            again = spp_retotal(log, run_id) if iso == "spp" and not args.retotal else 0   # a copy from before session 41101 (a cache, a restore) is put right by the day's run; no change once it is
+            results.append(dict(table=table, market=iso, status="ok", detail=f"{n} rows this run" + (f"; {again} totals added again" if again else "")))
             done.append((table, srcs))
         except Exception:
             tb = ip.redact(traceback.format_exc())
