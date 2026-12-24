@@ -382,3 +382,28 @@ explains on a desk screen. Not mended: no name, contact or way to ask, which is 
   The laboratory's 90 is carried in white across Cape Station's block, the only test that passes it.
 - **LNG, The capital.** The long table of financings has a headline of its own, from the thesis's own count: eight of the ten issues of notes and term loans replaced older debt or preferred units.
 - **LNG, a map.** Asked for again and not drawn. EIA's table of terminals gives a state and no coordinates, and the thesis cites no page that does.
+
+## Pass 7: all three as one publication (session 44054, 16:07 to 16:30 UTC)
+
+Four fresh readers, each alone, each given the landing page and both theses. The fourth ran Impeccable's critique and audit on the stills and the code, then an audit by hand against the usual marks of a generated page, because
+no Hallmark tool is on this machine (`readers/s7_*.md`).
+
+| | Venture partner | Design director, desk and phone | "What looks machine-made" | Impeccable |
+|---|---|---|---|---|
+| Landing page | 7 | 8.5 and 8 | 8 | 8.0 |
+| LNG | 7.5 | 8.5 and 8 | 7.5 | 8.4 |
+| Geothermal | 8 | 7.5 and 7 | 6.5 | 7.4 |
+
+Before: `stills/landing/pass7.jpg`, `stills/pass7-*.jpg`, `stills/geothermal/pass8-*.jpg`. After: `stills/landing/pass8.jpg`, `stills/pass8-*.jpg`, `stills/geothermal/pass9-*.jpg`.
+
+The three worst, named by all four:
+
+1. **The draft did not say it is a draft.** The landing page did; a reader sent straight to an inside page never learned it. "Draft" stands in red in the masthead of every page, and the opening page says to read its figures as provisional.
+2. **Pages contradicted each other.** The map gave one share as 69.2% and 69.1%; both now come from one sum. The exit page's first sentence said the reverse of its chart. Three LNG plants "open late in the year" and one of them in the second quarter. A
+   loan with no closing date had one on another page. One investor was counted twice. A pilot was running on one page and had made no power on another. The belief that the gap lasts past 2027 was to be judged in 2029. All are mended from the theses' own text.
+3. **Conditions had been dropped from headlines.** "Before interest and running costs" is back on what a plant earns. The landing page's USD 7,000 a kilowatt has the USD 15,585 of the first block under it, and its price says it is our estimate.
+
+Also mended: a button for the geothermal draft beside the red one; the two beliefs that break a developer's case are drawn; the sixteen companies of First check stand in one line above their table; on a phone, the button that opens LNG's company notes comes before the
+companies, and geothermal's profiles are closed to a name and a sum until asked (five screens and not eight); a tap on a dagger opens its note.
+
+Not mended, with the reason: no name or address on the landing page (Samuel's to give); Beliefs is the second page of LNG and the fourteenth of geothermal (the order is the brief's); the year's events stay open at the desk, where three columns read as a chronicle; the gray lines that explain a chart's colors are still short and dry.

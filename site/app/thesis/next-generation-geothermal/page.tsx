@@ -73,7 +73,7 @@ export default async function ReportPage() {
     <News name="thesis-report">
       <header className="mast">
         <div><Link href="/thesis" className="name">Thesis Builder</Link><p className="says">Investment theses on one energy niche at a time, with a source under every figure. From the Energy Research Warehouse.</p></div>
-        <p className="folio"><span style={{ fontWeight: 600 }}>{words.title}</span><b className="is-draft">Draft, facts still being checked</b><span>{r.geography}</span><span>{r.written}</span><span><a href="#sources">{r.count} sources</a></span></p>
+        <p className="folio"><span style={{ fontWeight: 600 }}>{words.title}</span><b className="is-draft">Draft</b><span>{r.geography}</span><span>{r.written}</span><span><a href="#sources">{r.count} sources</a></span></p>
       </header>
       <PaperShell pages={pages} lines={lines} dagger={words.niche.marks} />
     </News>

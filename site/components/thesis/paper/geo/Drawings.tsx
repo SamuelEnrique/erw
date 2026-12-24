@@ -148,6 +148,7 @@ export function Shares({ of, word }: { word: string; of: { name: string; when: s
         <text x={x + w / 2} y={Y(q.v) - 8} textAnchor="middle" className="n" style={{ fontSize: 19, fill: q.kind === "listed" ? RED : INK, ...(q.v < last.v && q.kind === "listed" ? { ...HALO } : {}) }}>{q.v.toFixed(2)}</text>
         <text x={x + w / 2} y={H - 38} textAnchor="middle" className="b">{q.name}</text><text x={x + w / 2} y={H - 21} textAnchor="middle" className="g" style={{ fontSize: 12 }}>{q.when}</text></g>; })}
       <line x1={slot * (k + 0.9)} x2={W} y1={Y(last.v)} y2={Y(last.v)} stroke={INK} strokeWidth="1.5" strokeDasharray="5 4" />
+      {of.map((q, i) => (i > k && q.v > last.v ? <g key={q.name}><line x1={slot * (i + 0.1)} x2={slot * (i + 0.9)} y1={Y(last.v)} y2={Y(last.v)} stroke={RED} strokeWidth="2.5" /><line x1={slot * (i + 0.1)} x2={slot * (i + 0.9)} y1={Y(last.v)} y2={Y(last.v)} stroke="#fff" strokeWidth="1.5" strokeDasharray="5 4" /></g> : null))}
       <text x={slot * (k + 2.5)} y={Y(last.v) - 9} textAnchor="middle" style={{ fontSize: 12, ...HALO }}>{word}</text>
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
     </svg></div>

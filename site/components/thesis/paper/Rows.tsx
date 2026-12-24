@@ -214,7 +214,7 @@ export function Capacities({ groups }: { groups: { name: string; say?: string; o
 export function CompanyLedger({ groups }: { groups: { name: string; of: Company[]; planned?: boolean }[] }) {
   const size = (c: Company) => (c.runs ?? 0) + (c.builds ?? 0) + (c.plans ?? 0), all = groups.flatMap((g) => g.of), top = Math.max(...all.map(size));
   return (
-    <Fold n={all.length} rest={all.length - 2} what="companies" say={`Show the notes on the other ${all.length - 2} companies`} className="co-ledger"><div data-scale="capacities">{groups.map((g) => (
+    <Fold n={all.length} rest={all.length - 2} what="companies" say="Show the notes on every company" className="co-ledger"><div data-scale="capacities">{groups.map((g) => (
       <section key={g.name} aria-label={g.name}><h3 className="subhead">{g.name}</h3>
         {[...g.of].sort((a, b) => (b.runs ?? 0) - (a.runs ?? 0) || size(b) - size(a)).map((c) => (
           <article key={c.name} className="co-line" data-lead={c.lead ? 1 : undefined}>

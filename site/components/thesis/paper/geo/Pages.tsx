@@ -8,6 +8,7 @@ import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { Bar, Calendar, curly, Measure, Split, T } from "../Rows";
+import { Fold } from "../Fold";
 import { TermsOf, type TermsWords } from "./Terms";
 import { Beside, Contracts, Cover, Dates, Flows, Grid, Heats, Kilowatt, Lengths, Money, OneKw, OneOf, Prices, Queue, Rounds, Shares, Spans, Stack, Tally, Values, Wells, type Well } from "./Drawings";
 
@@ -42,7 +43,7 @@ export function Niche({ w }: P) {
   return (
     <>
       <header className="splash-head"><h1 className="splash" tabIndex={-1}>{n.head}</h1></header>
-      <div className="cols c-48 hero first-drawn"><div>{n.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<div className="sides">{n.sides.map(([k, t]) => <div key={k}><h2 className="kicker">{k}</h2><p>{t}</p></div>)}</div></div>
+      <div className="cols c-48 hero first-drawn"><div>{n.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<p className="body drafted">{n.draft}</p><div className="sides">{n.sides.map(([k, t]) => <div key={k}><h2 className="kicker">{k}</h2><p>{t}</p></div>)}</div></div>
         <Plate id="one" head title={n.one.title} unit={n.one.unit} source={<Src s={n.one.source} />}><OneCompany w={w} /></Plate></div>
       <Band><Wide head={n.why.head} text={n.why.text} /><Plate id="dates" title={n.why.title} unit={n.why.unit}><Dates of={n.why.dates.map((d) => ({ ...d, say: <T s={d.say} /> }))} /></Plate></Band>
       <Band><nav aria-label={n.insideHead}><h2 className="kicker">{n.insideHead}</h2><ul className="inside by-two">{n.inside.map(([k, name]) => <li key={k}><a href={`#${k}`}><span className="to">{name}</span><span className="t">{headOf(w, k)}</span></a></li>)}</ul></nav></Band>
@@ -228,9 +229,9 @@ function Profile({ c, fix = {} }: { c: Card; fix?: { Product?: string; Founders?
   const total = okay(field(c, "Total it states"));
   return (
     <article className="co-card" id={slug(c.name)} tabIndex={-1}>
-      <p className="co-place">{q.segment}{q.scope === "edge" ? ", at the edge" : ""}</p><h3>{c.name}</h3>
-      <dl>{rows.map(([k, x]) => (x ? <div key={k}><dt>{k}{k === "Now" && when ? <span className="note">{dated(when)}</span> : null}</dt><dd><T s={cap(dagger(degrees(x)))} /></dd></div> : null))}</dl>
-      <dl className="facts">{([["Founded", okay(t.founded)], ["Place", okay(t.place)], ["People", okay(field(c, "People"))?.replace(/[;,] no later count found/, "")], ["Says it has raised", total]] as const).map(([k, x]) => (x ? <div key={k} data-k={k.split(" ")[0]}><dt>{k}</dt><dd><T s={dagger(x.replace(/\.$/, ""))} /></dd></div> : null))}</dl>{field(c, "Sources") ? <p className="note co-src"><span>Sources</span><span><T s={field(c, "Sources")!} /></span></p> : null}
+      <p className="co-place">{q.segment}{q.scope === "edge" ? ", at the edge" : ""}</p><h3>{c.name}</h3>{t.first_tier_usd_million ? <p className="co-sum" aria-hidden="true">USD {one(t.first_tier_usd_million)} million of private money</p> : null}
+      <dl data-more="1">{rows.map(([k, x]) => (x ? <div key={k}><dt>{k}{k === "Now" && when ? <span className="note">{dated(when)}</span> : null}</dt><dd><T s={cap(dagger(degrees(x)))} /></dd></div> : null))}</dl>
+      <dl className="facts" data-more="1">{([["Founded", okay(t.founded)], ["Place", okay(t.place)], ["People", okay(field(c, "People"))?.replace(/[;,] no later count found/, "")], ["Says it has raised", total]] as const).map(([k, x]) => (x ? <div key={k} data-k={k.split(" ")[0]}><dt>{k}</dt><dd><T s={dagger(x.replace(/\.$/, ""))} /></dd></div> : null))}</dl>{field(c, "Sources") ? <p className="note co-src" data-more="1"><span>Sources</span><span><T s={field(c, "Sources")!} /></span></p> : null}
     </article>
   );
 }
@@ -246,7 +247,7 @@ export function Startups({ r, w }: P) {
       <div className="cols c-84"><Plate id="where" head title={s.title} unit={s.unit} source={<Src s={s.source} />}><div className="wheres">{ordered.map((q) => <Row key={q.g} {...q} />)}</div></Plate>
         <aside><h2 className="smallhead">{s.from.head}</h2><dl className="came">{s.from.of.map(([k, v]) => <div key={k}><dt><Co n={k} /></dt><dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 10 }}>{s.from.note}</p></aside></div>
       <section className="band"><h2 className="head">{s.tableHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.tableNote} <T s={s.glanceNote} /></p><Ledger cap={s.tableHead} cols={s.cols} num={[4, 5]} say={[3]} group={{ col: 1, of: table.map((q) => (q.core_or_edge === "edge" ? `${q.segment.split(":")[0]}, at the edge` : q.segment.split(":")[0])) }} rows={table.map((q) => [<Co key={q.company} n={q.company} />, <>{q.segment}{q.core_or_edge === "edge" ? <span className="note"> (edge)</span> : null}</>, (/open to us/.test(q.mw_contracted_or_furthest_project) && !(q.company in s.far) ? "" : cap(degrees((s.far as Record<string, string>)[q.company] ?? q.mw_contracted_or_furthest_project))).replace(/(\d) MW/g, `$1${NB}MW`), last(q), q.first_tier_usd_million ? one(q.first_tier_usd_million) : "", q.founded || ""])} /></section>
-      <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><div className="co-cards">{core.map((c) => <Profile key={c.name} c={c} fix={(s.fix as Record<string, object>)[c.name]} />)}</div></section>
+      <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><Fold n={core.length} rest={core.length} what="companies" say="Open every profile" className="co-cards">{core.map((c) => <Profile key={c.name} c={c} fix={(s.fix as Record<string, object>)[c.name]} />)}</Fold></section>
       <section className="band"><h2 className="head">{s.shortHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.shortNote}</p><Ledger cap={s.shortHead} cols={s.edgeCols} say={[1, 2]} ids={short.map((c) => slug(c.name))} group={{ col: 9, of: short.map((c) => card(c.name).segment.split(":")[0]) }} rows={short.map((c) => [c.name, <T key="does" s={((s.fix as Record<string, { Product?: string }>)[c.name]?.Product ?? cap(degrees(` ${field(c, "Product")!}`).trim())).replace(/ \(reported (\[R\d+, R\d+\])\)/, " $1")} />, <T key="why" s={cap((s.why as Record<string, string>)[c.name] ?? c.tag.replace(/named on a page read/, "named").replace(/ on a page read/g, " found"))} />])} /></section>
     </>
   );
@@ -274,7 +275,7 @@ export function Believe({ r, w }: P) {
   return (
     <><Opening head={b.head} deck={b.deck} />
       {["D", "V"].map((k, c) => <section key={k} className={c ? "band" : undefined}><h2 className="head" style={{ marginBottom: 16 }}>{b.chains[c]}</h2><div className="belief four heads" aria-hidden="true" data-heads="1">{b.cols.map((q) => <span key={q}>{q}</span>)}</div>
-        {r.beliefs.filter((q) => q.id.startsWith(k)).map((q, i) => { const name = curly(plain(q.say)); return <section key={q.id} className="belief four" data-key={b.keys.includes(q.id) ? 1 : undefined} aria-label={name}><div><h3 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{name}</h3>{q.id === "D1" ? <Contract x={w.wells} /> : q.id === "D2" ? <div className="pair">{b.pair.map(([say, v]) => <div key={say}><p>{say}<span className="fig">{Number(v).toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * Number(v)) / Number(b.pair[0][1])}%` }} data-c={v === b.pair[0][1] ? undefined : "open"} /></div>)}</div> : null}</div>{col(b.cols[1], <T s={dagger(cap(noPage(q.for)))} />)}{col(b.cols[2], <T s={dagger(cap(noPage(q.against)))} />)}{col(b.cols[3], <T s={dagger(cap((b.settle as Record<string, string>)[q.id] ?? q.settle))} />)}</section>; })}</section>)}</>
+        {r.beliefs.filter((q) => q.id.startsWith(k)).map((q, i) => { const name = curly(plain(q.say)); return <section key={q.id} className="belief four" data-key={b.keys.includes(q.id) ? 1 : undefined} aria-label={name}><div><h3 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{name}</h3>{q.id === "D1" ? <Contract x={w.wells} /> : q.id === "D2" ? <div className="pair">{b.pair.map(([say, v]) => <div key={say}><p>{say}<span className="fig">{Number(v).toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * Number(v)) / Number(b.pair[0][1])}%` }} data-c={v === b.pair[0][1] ? "red" : "open"} /></div>)}</div> : null}</div>{col(b.cols[1], <T s={dagger(cap(noPage(q.for)))} />)}{col(b.cols[2], <T s={dagger(cap(noPage(q.against)))} />)}{col(b.cols[3], <T s={dagger(cap((b.settle as Record<string, string>)[q.id] ?? q.settle))} />)}</section>; })}</section>)}</>
   );
 }
 
