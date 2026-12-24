@@ -1,0 +1,33 @@
+# The 29 companies of the thesis, each in one segment of the chain, core or edge.
+# Segments and scope are this thesis's own; the reason for the edge is from each company's checked record.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,segment,scope,why_at_the_edge
+Zanskar,Find the resource,core,
+Ignis Energy,Find the resource,core,
+TLS Geothermics,Find the resource,edge,French parent; rounds in euros; hidden hydrothermal targets
+GA Drilling,Drill and measure,core,
+Hephae Energy Technology,Drill and measure,core,
+Eden GeoPower,Drill and measure,core,
+Ozark Integrated Circuits,Drill and measure,edge,grants only; no venture round on an open page
+Teverra,Drill and measure,edge,grants and contracts only; no venture round on an open page
+Fervo Energy,Build and run the wells: enhanced,core,
+400C Energy,Build and run the wells: enhanced,edge,a federal selection only; no round on an open page
+AlterG Resources,Build and run the wells: enhanced,edge,a federal selection only; no investor named on an open page
+Mazama Energy,Build and run the wells: superhot,core,
+Quaise Energy,Build and run the wells: superhot,core,
+XGS Energy,Build and run the wells: closed loop,core,
+Eavor Technologies,Build and run the wells: closed loop,core,
+Rodatherm Energy,Build and run the wells: closed loop,core,
+GreenFire Energy,Build and run the wells: closed loop,core,
+Critical Energy,Convert and store,core,
+Sage Geosystems,Convert and store,core,
+Quidnet Energy,Convert and store,edge,"stores pressure, not heat; Hunt Consolidated has acquired its technology"
+Gradient Geothermal,Reuse old wells,edge,a federal selection only; no venture round on an open page
+Geothermix,Reuse old wells,edge,a federal selection only; no site of its own found
+ICE Thermal Harvesting,Reuse old wells,edge,no item on its news page after October 2023
+CeraPhi Energy,Reuse old wells,edge,British; US work is unnamed consulting
+Controlled Thermal Resources,Minerals beside power,edge,a hydrothermal field; lithium beside power
+Bedrock Energy,Heat for buildings,edge,"ground-source heat, not power"
+Dandelion Energy,Heat for buildings,edge,"ground-source heat, not power"
+Darcy Solutions,Heat for buildings,edge,"ground-source heat, not power"
+Dig Energy,Heat for buildings,edge,"ground-source heat, not power"

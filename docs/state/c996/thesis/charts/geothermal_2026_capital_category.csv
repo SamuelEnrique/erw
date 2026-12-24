@@ -1,0 +1,18 @@
+# Money raised or committed in the twelve months from 24 December 2025 to 24 December 2026, by category.
+# in_niche_total is yes for money raised or committed by one of the 29 companies with a sum in USD on an open page; a commitment not closed, a selection and the incumbent's issues are shown and not added.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+category,who,usd_million,date,where_it_stands,source,in_niche_total
+listed shares,"Fervo Energy, initial public offering",2173.5,2026-05-14,completed; gross,S202,yes
+project debt,"Fervo Energy, credit facility for Cape Station Phase I",421.4,2026-03-06,at its commitment; USD 287.5 million outstanding on 30 September 2026,"S201, S202",yes
+project debt,"Zanskar, development capital facility",40.0,2026-04-16,closed; structured to grow to USD 100 million,S234,yes
+venture rounds,"Sage Geosystems, Series B",97.0,2026-01-21,the page says over USD 97 million,S209,yes
+venture rounds,"Zanskar, Series C",115.0,2026-01,closed,S234,yes
+venture rounds,"Quaise Energy, Series B, the part of one investor",35.0,2026-08-27,the whole round's sum is not on an open page,S218,yes
+venture rounds,"Mazama Energy, new capital with a Series B",135.0,2026-09-17,the Series B alone is not stated,S214,yes
+venture rounds,"Bedrock Energy, financing (heat for buildings)",24.0,2026-11-16,closed,S263,yes
+Form D offerings,"Hephae Energy Technology, less converted SAFEs",11.5,2026-06-30,"first sale; USD 17.8 million sold, USD 6.3 million of it converted SAFEs",S259,yes
+"federal commitment, not closed","Department of Energy to Fervo Energy, a loan of up to this sum",4800.0,2026-12-16,conditional; not closed,"S1, S2",no
+grants and awards,"Department of Energy, 21 projects selected, up to this sum for the first budget period",99.0,2026-09-21,"selections, not awards",S27,no
+convertible debt,"Controlled Thermal Resources, notes held by strategic investors",245.0,2026-10-01,the date is the release's; expected to convert when its merger closes,S280,no
+"incumbent, outside the niche","Ormat Technologies, convertible notes due 2031",1000.0,2026-03-20,completed,S47,no
+"incumbent, outside the niche","Ormat Technologies, 7,117,438 shares at USD 84.30",600.0,2026-12-08,priced,S3,no

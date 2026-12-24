@@ -1,0 +1,12 @@
+# Depth, temperature and drilling days that companies of the niche and the Department of Energy give for their wells.
+# Each figure is the company's or the agency's own, on the page of its source id; none was measured by a third party on a page read.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,well_or_project,year,depth_feet,kind_of_depth,temperature,days_to_depth,what_it_is,source
+Fervo Energy,"Project Red, its pilot",,7500,vertical,about 350 F,,built,S201
+Fervo Energy,"Cape Station Phase I, Utah",,9000,vertical,about 400 F,,built,S201
+Fervo Energy,"Sawtooth 7, its 3.0 design",2026,19500,measured,460 F,21,drilled,S38
+Mazama Energy,"Newberry, Oregon, first well",2025,10350,not stated,629 F (331 C),,reservoir created,S214
+Mazama Energy,"Newberry, Project Athena",2026,10350,not stated,target 750 F (400 C),15,drilling on,S214
+Rodatherm Energy,"pilot near Milford, Utah",2026,9000,as deep as,not given,,"loop running, no power yet",S227
+Quaise Energy,"Project Obsidian, Oregon",2026,,,265 to 365 C at the bottom of the hole,,drilling,"S215, S218"
+GreenFire Energy,"Sierra Army Depot, California",2026,,,target 204 C,,"selected, to be drilled",S215

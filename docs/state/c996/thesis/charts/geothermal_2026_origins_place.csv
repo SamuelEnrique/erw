@@ -1,0 +1,33 @@
+# Place and year founded of the 29 companies, and what a page says each came out of.
+# From the checked startup records of 24 December 2026; an empty year is not given on the pages read.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,scope,place,place_group,founded,came_out_of,source_of_origin
+Zanskar,core,"Salt Lake City, Utah",Utah,2018,not given on its pages,
+Ignis Energy,core,"Houston, Texas",Texas,2021,not given on its pages,
+TLS Geothermics,edge,"Reno, Nevada (US subsidiary of a French company)",one company in the state,2012,not given on its pages,
+GA Drilling,core,"Bratislava, Slovakia",outside the US,2008,not given on its pages,
+Hephae Energy Technology,core,"Spring, Texas",Texas,2020,not given on its pages,
+Eden GeoPower,core,"Somerville, Massachusetts",one company in the state,2017,not given on its pages,
+Ozark Integrated Circuits,edge,"Fayetteville, Arkansas",one company in the state,2011,not given on its pages,
+Teverra,edge,Atlanta,one company in the state,,formerly named Petrolern,S248
+Fervo Energy,core,"Houston, Texas",Texas,2017,not given on its pages,
+400C Energy,edge,"Denver, Colorado",Colorado,,not given on its pages,
+AlterG Resources,edge,"Salt Lake City, Utah",Utah,,"a team drawn from oil and gas, geothermal development and capital formation",S303
+Mazama Energy,core,not given,not given,,incubated by Khosla Ventures,S213
+Quaise Energy,core,"Houston, Texas",Texas,2018,spun out of the MIT Plasma Science and Fusion Center,S216
+XGS Energy,core,"Palo Alto, California",California,,not given on its pages,
+Eavor Technologies,core,"Calgary, Alberta, Canada",outside the US,2017,not given on its pages,
+Rodatherm Energy,core,"Calgary, Alberta, and Salt Lake City, Utah",two countries,,not given on its pages,
+GreenFire Energy,core,"Oklahoma City, Oklahoma",one company in the state,2014,not given on its pages,
+Critical Energy,core,not given,not given,2024,not given on its pages,
+Sage Geosystems,core,"Houston, Texas",Texas,2020,not given on its pages,
+Quidnet Energy,edge,"Houston, Texas",Texas,,not given on its pages,
+Gradient Geothermal,edge,"Denver, Colorado",Colorado,,formed from Transitional Energy and X Machina Sustainable Technologies,S276
+Geothermix,edge,"Austin, Texas",Texas,,not given on its pages,
+ICE Thermal Harvesting,edge,"Houston, Texas",Texas,2021,not given on its pages,
+CeraPhi Energy,edge,"Great Yarmouth, United Kingdom",outside the US,2020,not given on its pages,
+Controlled Thermal Resources,edge,"Imperial, California",California,,not given on its pages,
+Bedrock Energy,edge,"Austin, Texas",Texas,2022,not given on its pages,
+Dandelion Energy,edge,"Mount Kisco, New York",one company in the state,2017,"left X, Alphabet's laboratory, as an independent company",S266
+Darcy Solutions,edge,"New Brighton, Minnesota",one company in the state,2018,"a University of Minnesota spin-out, established by geologists","S273, S274"
+Dig Energy,edge,not given,not given,,not given on its pages,

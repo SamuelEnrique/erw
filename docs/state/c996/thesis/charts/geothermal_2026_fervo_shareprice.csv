@@ -1,0 +1,19 @@
+# Fervo Energy: the price a share of each series of preferred stock, set on the basis of the listed share, and the share's price since the listing.
+# The listed-share basis divides the issue price by 0.7194, the reverse stock split of the prospectus (S201); each preferred share converted into one share before the split.
+# Sources: Fervo Energy's prospectus (S201), https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm ; closing prices from Stock Analysis (S106), https://stockanalysis.com/stocks/frvo/history/
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+series_or_price,when,issue_price_usd,price_on_listed_share_basis_usd,carrying_value_usd_thousand,source
+Series A,not given in the passage read,0.77,1.07,11250,S201
+Series A-1,not given in the passage read,0.05,0.07,1897,S201
+Series B,not given in the passage read,1.15,1.6,28324,S201
+Series C-1,not given in the passage read,2.53,3.52,110100,S201
+Series C-2,not given in the passage read,2.03,2.82,12665,S201
+Series C-3,not given in the passage read,1.69,2.35,18021,S201
+Series D-1,February 2024,2.53,3.52,232753,S201
+Series D-2,February 2024,2.15,2.99,12025,S201
+Series D-3,December 2024,5.28,7.34,133873,S201
+Series D-4,not given in the passage read,4.49,6.24,592,S201
+Series E-1,December 2025,8.17,11.36,461442,S201
+offering price,2026-05-14,,27.0,,S202
+lowest close,2026-11-05,,7.79,,S106
+close,2026-12-23,,17.64,,S106

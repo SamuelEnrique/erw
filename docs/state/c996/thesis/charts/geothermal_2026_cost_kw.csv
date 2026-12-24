@@ -1,0 +1,11 @@
+# What a kilowatt of new geothermal plant costs: reported, targeted and modelled.
+# Sources: Fervo Energy's third quarter 2026 release (S14); ERW table nlr_atb_electricity_costs (T3), NLR 2025 Electricity Annual Technology Baseline, https://atb.nrel.gov/electricity/
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+what,usd_per_kw,basis,source,modelled_cost_usd_per_mwh,modelled_fixed_operating_cost_usd_per_kw_year
+"Fervo, GeoBlocks 1 to 3, expected total cost",7000,reported 9 November 2026,S14,,
+"Fervo, the eight blocks for Google",5500,a target,S14,,
+"Fervo, long term",3000,a target,S14,,
+"NLR baseline 2026, conventional flash plant",6943,"modelled, moderate case, dollars of 2023, no tax credit",T3,64.1,121.2
+"NLR baseline 2026, near-field enhanced binary plant",10962,"modelled, moderate case, dollars of 2023, no tax credit",T3,113.7,189.9
+"NLR baseline 2026, deep enhanced binary plant",13544,"modelled, moderate case, dollars of 2023, no tax credit",T3,136.0,203.2
+"NLR baseline, lowest geothermal capital cost in any case and year to 2060 (deepegsflash, 2060)",3834,"modelled, advanced case, dollars of 2023",T3,,

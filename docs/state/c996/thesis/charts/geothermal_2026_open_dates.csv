@@ -1,0 +1,12 @@
+# The open questions of the niche that carry a date, in order of date.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+date,question,source
+2027-01-01,Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract?,S14
+2027-01-16,Does Plum Acquisition Corp. IV merge with Controlled Thermal Resources or extend its deadline?,S138
+2027-03-31,Does Rodatherm's pilot near Milford make power in the first quarter of 2027?,S227
+2027-03-31,What does Nevada's commission decide on the agreements behind Zanskar's 100 MW and Ormat's up to 150 MW?,"S42, S51"
+2027-09-30,"Does Fervo elect the expansion's part of the federal loan by the date set, and does the loan close?",S148
+2027-12-31,"Does Mazama's Project Ceres demonstrate power in 2027, and does Sage's plant with Ormat in Nevada finish?","S214, S208"
+2028-06-30,"Does first power reach Google from Cape Station in the middle of 2028, with transmission for all 396 MW?","S14, S202"
+2029-03-31,Does Controlled Thermal Resources' 50 MW Stage 1 reach commercial operation in the first quarter of 2029?,S278
+2030-12-31,"Do Quaise's 50 MW, Zanskar's 100 MW and XGS Energy's 150 MW stand by 2030?","S144, S235, S212"

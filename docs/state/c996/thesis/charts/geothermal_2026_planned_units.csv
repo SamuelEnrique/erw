@@ -1,0 +1,12 @@
+# Planned geothermal generators in the United States, as of November 2026.
+# Source: ERW table eia860m_planned_generators (T5), EIA-860M, https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+plant,operator,state,nameplate_mw,status,planned_operation
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,6.2,"Planned for installation, but regulatory approvals not initiated",2027-12
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,4.7,"Planned for installation, but regulatory approvals not initiated",2027-12
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,3.3,"Planned for installation, but regulatory approvals not initiated",2027-12
+Cape Generating Station,Cape HoldCo LLC,UT,43.0,"Construction complete, but not yet in commercial operation",2027-01
+Cape Generating Station,Cape HoldCo LLC,UT,43.0,"Construction complete, but not yet in commercial operation",2027-01
+Rodatherm Milford 1,Rodatherm Energy Corporation,UT,1.8,"Under construction, less than or equal to 50 percent complete",2028-01
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,3.3,"Planned for installation, but regulatory approvals not initiated",2027-12
+Fish Lake Geothermal,Fish Lake Geothermal LLC,NV,9.0,"Planned for installation, but regulatory approvals not initiated",2027-12

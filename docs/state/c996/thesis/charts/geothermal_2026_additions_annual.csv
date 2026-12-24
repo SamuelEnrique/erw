@@ -1,0 +1,31 @@
+# Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.
+# Sources: ERW table geothermal_additions_annual (T1), built from EIA-860M; 2026 from eia860m_operating_generators (T4), the list as of November 2026.
+# https://www.eia.gov/electricity/data/eia860m/
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+year,added_nameplate_mw,units,table
+2001,0.0,0,T1
+2002,7.3,2,T1
+2003,24.0,2,T1
+2004,0.0,0,T1
+2005,26.0,2,T1
+2006,52.5,5,T1
+2007,51.0,5,T1
+2008,64.0,4,T1
+2009,209.8,15,T1
+2010,23.5,2,T1
+2011,6.8,5,T1
+2012,206.0,13,T1
+2013,91.0,10,T1
+2014,20.0,1,T1
+2015,71.7,5,T1
+2016,0.0,0,T1
+2017,37.0,1,T1
+2018,161.2,11,T1
+2019,26.0,1,T1
+2020,47.6,3,T1
+2021,24.8,1,T1
+2022,134.3,9,T1
+2023,116.5,5,T1
+2024,29.2,2,T1
+2025,23.0,2,T1
+2026 to November,43.0,1,T4

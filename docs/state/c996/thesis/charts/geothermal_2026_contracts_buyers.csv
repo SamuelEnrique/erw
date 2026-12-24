@@ -1,0 +1,13 @@
+# Power contracts, agreements and options between companies of the niche and named buyers, with the incumbent's one agreement of 2026 for comparison.
+# in_niche_sum is yes for a contract or announced purchase with a named buyer and a capacity; an agreement to develop, a partnership, an option and a memorandum are shown and not added.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+seller,buyer,mw,term,what_it_is,where_it_stands,source,in_niche_sum
+Fervo Energy,Google,396,15 years,"power contract, take-or-pay, signed 26 August 2026",eight blocks under construction; first power expected in the middle of 2028,"S14, S202",yes
+Fervo Energy,"Shell, Southern California Edison, NV Energy for Google, Clean Power Alliance and others",658,15 years on average,power contracts signed before the Google contract,33 MW delivering since 30 September 2026; timing of some Phase II contracts under renegotiation,"S14, S201, S202",yes
+Zanskar,"NV Energy, for Amazon's data centers",100,not given on the pages open to us,power that Amazon and NV Energy say they are adding,NV Energy's agreements with large customers wait for Nevada's commission,"S235, S42",yes
+Quaise Energy,Google,50,not published,"power contract, from as early as 2030",a rig was drilling at Project Obsidian in August 2026,"S144, S218",yes
+XGS Energy,Meta,150,not given,"agreement to develop, two phases, fully operational by 2030",development under way in early 2026,"S212, S211",no
+Sage Geosystems,Meta,150,not given,partnership for up to 150 MW,"first plant, with Ormat in Nevada, to be completed in 2027","S136, S208",no
+Fervo Energy,Google,600,not given,"an option Fervo will offer, about 600 MW",not a contract,S14,no
+Rodatherm Energy,Fulcrum Point Holdings,10,not given,"memorandum of understanding, 10 MW at first",pilot loop running; power slated for the first quarter of 2027,S227,no
+Ormat Technologies (incumbent),"NV Energy, for Google",150,15 years after the last project,portfolio agreement for up to 150 MW,needs Nevada's commission,S50,no

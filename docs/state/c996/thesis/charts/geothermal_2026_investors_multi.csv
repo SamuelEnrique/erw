@@ -1,0 +1,14 @@
+# Investors and funders that a round's own page names in two or more of the 29 companies.
+# From charts/geothermal_2026_rounds_class.csv, after the alias table of sums.py; Aligned Climate Capital is added from its own portfolio page and a company's undated release.
+# A round on a closed host is not counted, so the list is a floor.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+investor,companies,rounds_or_awards,which_companies,which_rounds,kind_of_money,sources
+US Department of Energy,6,6,Ozark Integrated Circuits; 400C Energy; Gradient Geothermal; Geothermix; ICE Thermal Harvesting; Darcy Solutions,Ozark Integrated Circuits 2024-09-03 (grant or award); 400C Energy 2026-09-22 (grant or award); Gradient Geothermal 2022-01-12 (grant or award); Geothermix 2022-01-12 (grant or award); ICE Thermal Harvesting 2022-01-12 (grant or award); Darcy Solutions 2024 (grant or award),a government,"S215, S250, S258, S273, S277"
+Nabors Industries,4,4,Ignis Energy; GA Drilling; Quaise Energy; Sage Geosystems,Ignis Energy 2025-06-10 (venture equity); GA Drilling 2022-03-30 (strategic investment); Quaise Energy 2026-08-27 (venture equity); Sage Geosystems 2021-06-24 (venture equity),a listed drilling contractor (NYSE: NBR),"S206, S218, S240, S293"
+Grantham Foundation,3,3,Zanskar; Eden GeoPower; Rodatherm Energy,Zanskar 2022-08-26 (venture equity); Eden GeoPower 2023-10 (venture equity); Rodatherm Energy 2025-09-17 (venture equity),"a foundation, by its name; no page of its own was read","S228, S233, S243"
+ARPA-E,2,4,Eden GeoPower; Quidnet Energy,Eden GeoPower 2022-05-25 (grant or award); Eden GeoPower 2022-11 (grant or award); Eden GeoPower 2024-02 (grant or award); Quidnet Energy 2022-11-29 (grant or award),a government agency for advanced energy research,"S242, S244, S245, S298"
+Aligned Climate Capital,2,2,XGS Energy; Darcy Solutions,"XGS Energy 2025-02 (initial investment); Darcy Solutions undated (Series B, co-lead (the company's release carries no date))",an investor with a portfolio page of its own; kind not stated there,"S210, S272"
+Centaurus Capital,2,2,Fervo Energy; Mazama Energy,Fervo Energy 2025 (project finance); Mazama Energy 2026-09-17 (venture equity),an investment firm founded by John Arnold,"S201, S214"
+Helmerich & Payne,2,2,Eden GeoPower; GreenFire Energy,Eden GeoPower 2023-10 (venture equity); GreenFire Energy 2022-05-03 (strategic investment),"an oilfield services provider, as Fervo's prospectus calls it","S201, S230, S243"
+Safar Partners,2,2,Zanskar; Quaise Energy,Zanskar 2022-08-26 (venture equity); Quaise Energy 2024-03-12 (venture equity),not stated on the pages read; its own site could not be read,"S216, S233"
+TechEnergy Ventures,2,2,Eden GeoPower; Rodatherm Energy,Eden GeoPower 2023-10 (venture equity); Rodatherm Energy 2025-09-17 (venture equity),not stated on the pages read,"S228, S243"
