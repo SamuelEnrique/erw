@@ -32,6 +32,7 @@ await withBrowser(async (h) => {
     const e = (await h.evaluate("window.__e")).filter((x) => !x.startsWith("eval() is not supported")); say(`${w}: console errors`, e.length === 0, e[0] ?? "none"); }
   await load(1440, 900);
   { const held = await h.evaluate("[...document.querySelectorAll('.front a[href]')].map((e) => e.getAttribute('href')).filter((u) => /miso|pjm|nyiso|isone/i.test(u)).join(' ')"); say("no link to a held grid", held === "", held || "none"); }
+  { const t = await h.evaluate("(document.querySelector('.front').innerText.match(/.{0,30}(NaN|undefined|Infinity|\\\\bnull\\\\b).{0,20}/g) ?? []).join(' ; ')"); say("no NaN, undefined or null in words", t === "", t || "none"); }
   { const n = await h.evaluate("[...document.querySelectorAll('.front sup a')].filter((a) => !document.querySelector(a.getAttribute('href'))).length"); say("every note's number has its note", n === 0, n); }
   if (page === "grid") {
     const clock = async () => (await text(".g-when")).replace(", gigawatts", ""), head = () => text("#g-r");

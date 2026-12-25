@@ -14,7 +14,7 @@ export const plural = (id: string) => /Carolinas|Plains/.test(the(nameOf(id)));
 const whose = (id: string) => `${the(nameOf(id))}\u2019${plural(id) ? "" : "s"}`;
 /** The six sources a share is counted on: storage gives back what it took, and some operators put their batteries under other. */
 export const NAMED: Src[] = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar"], CLEAN: Src[] = ["nuclear", "wind", "hydro", "solar"];
-type Raw = { name: string; tz: string; blank: string[]; week: Packed; years: Record<string, { months: number; gwh: Partial<Record<Src, number>> }>; same: { months: string[]; then: Partial<Record<Src, number>>; now: Partial<Record<Src, number>>; year: string; base: string }; use: Record<string, number>; over?: Over; day: { month: string; then: Record<string, number[]>; now: Record<string, number[]> }; peaks: Record<string, [number, string, string]>; held_to: string; growth: { since: number; through: string; pct: number | null; gw: number | null }; bas: [string, string][] };
+type Raw = { name: string; tz: string; blank: string[]; week: Packed; years: Record<string, { months: number; gwh: Partial<Record<Src, number>> }>; same: { months: string[]; then: Partial<Record<Src, number>>; now: Partial<Record<Src, number>>; year: string; base: string }; use: Record<string, number>; over?: Over; day: { month: string; then: Record<string, number[]>; now: Record<string, number[]> }; heavy: [number | null, number | null]; peaks: Record<string, [number, string, string]>; held_to: string; growth: { since: number; through: string; pct: number | null; gw: number | null }; bas: [string, string][] };
 const RAW = data.regions as unknown as Record<string, Raw>;
 if (data.days.from !== week.from || data.days.to !== week.to) throw new Error(`grid.json holds ${data.days.from} to ${data.days.to}, the map's week ${week.from} to ${week.to}: run grid_data.py`);
 const share = (g: Partial<Record<Src, number>>, of: Src[]) => (100 * of.reduce((a, s) => a + (g[s] ?? 0), 0)) / NAMED.reduce((a, s) => a + (g[s] ?? 0), 0);
@@ -54,7 +54,7 @@ export const list: Region[] = regions.map((r) => {
     heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
     heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}.`,
   ].filter(Boolean).join(" ");
-  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length, q.bas.map((b) => b[0])), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
+  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, heavy: q.heavy[0] !== null && q.heavy[1] ? 100 * (q.heavy[0] / q.heavy[1] - 1) : null, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length, q.bas.map((b) => b[0])), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
     near: links.filter((l) => l.a === r.id || l.b === r.id).map((l) => { const s = l.a === r.id ? 1 : -1, v = held(l.mw).map((x) => (s * x) / 1000), k = data.pairs[`${l.a}-${l.b}` as keyof typeof data.pairs] as unknown as Record<string, [number, number, number]> | undefined; const id = l.a === r.id ? l.b : l.a; return { id, name: nameOf(id), gw: mean(v), year: k ? Object.fromEntries(Object.entries(k).map(([y, x]) => [y, (s * x[0]) / 1000])) : {} }; }).sort((a, b) => Math.abs(b.gw) - Math.abs(a.gw)) };
 });
 export const byId = Object.fromEntries(list.map((r) => [r.id, r]));
@@ -62,7 +62,7 @@ export const us = data.us as Packed;
 export { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week, big, whose };
 
 export const lead = (() => {
-  const from = byId[LEAD], over = from.over, near = [...from.near].sort((a, b) => b.gw - a.gw)[0], to = { ...near, net: byId[near.id]?.net ?? 0, use: byId[near.id]?.use ?? 0 }, back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
+  const from = byId[LEAD], over = from.over, near = [...from.near].sort((a, b) => b.gw - a.gw)[0], to = { ...near, net: byId[near.id]?.net ?? 0, use: byId[near.id]?.use ?? 0, made: byId[near.id]?.made ?? 0 }, back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
   // the same seven days of every year, all as the taking region's own operators reported them (yardstick.json, from eia930_daily_interchange); only where that file is of this region and this week
   const own = yard.region === to.id && yard.this_week.to === week.to ? [...Object.entries(yard.same_week), [week.to.slice(0, 4), yard.this_week]].map(([y, q]) => [y, (q as { by: Record<string, number> }).by[LEAD]] as [string, number]) : [];
@@ -70,7 +70,8 @@ export const lead = (() => {
   // the plant over its rating: what the week's nuclear share would be if no hour were above it
   const mix = NAMED.map((s) => mean(held(unpack(from.week[s] ?? "")))), nuc = held(unpack(from.week.nuclear ?? "")), capped = over ? mean(nuc.map((v) => Math.min(v, over.mw))) : 0, all6 = sum(mix), shareNow = (100 * mix[0]) / all6, shareCap = (100 * capped) / (all6 - mix[0] + capped);
   const first = [...list].sort((a, b) => a.net - b.net)[0].id === to.id;   // the region that takes in more than any other, net
-  return { first, from, over, usual, ago, own, sides: ((both.to === week.to && (both.pairs as unknown as Record<string, [number, number]>)[k]) || []).map(Math.abs), year, shareNow, shareCap, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
+    const second = (byId[to.id]?.near ?? []).map((x) => ({ name: x.name, id: x.id, gw: -x.gw })).filter((x) => x.id !== from.id && x.gw > 0.3).sort((a, b) => b.gw - a.gw)[0];   // who sends it the next most
+  return { second, first, from, over, usual, ago, own, sides: ((both.to === week.to && (both.pairs as unknown as Record<string, [number, number]>)[k]) || []).map(Math.abs), year, shareNow, shareCap, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
 })();
 
 /** What is made, less what is used and sent, for each region: the largest gaps, which the reports do not explain. */
@@ -107,5 +108,8 @@ export const borders = (() => {
   const doubt = Object.entries(P).filter(([, v]) => v[years[years.length - 1]]?.[3] === 1).map(([k]) => k);   // the borders whose two sides disagree this year
   // this week's figure by each side (both.json), where the two are more than a third, and 0.3 gigawatts, apart
   const two = Object.fromEntries(both.to !== week.to ? [] : Object.entries(both.pairs as unknown as Record<string, [number, number]>).filter(([, [a, b]]) => Math.abs(a - b) > Math.max(0.3, Math.max(Math.abs(a), Math.abs(b)) / 3)).map(([k, v]) => [k, [...v].map(Math.abs).sort((a, b) => a - b).map(n1).join(" or ")])), week2 = Object.keys(two);
-  return { years, large, small, doubt, two, week2, moved, canada, to: data.pairs_to };
+  // a disputed border, counted the other way: what each of the two regions would then send, and what gap would be left
+  const other = week2.map((k) => { const [a, b] = k.split("-"), v = (both.pairs as unknown as Record<string, [number, number]>)[k], used = byId[a].near.find((x) => x.id === b)!.gw, alt = Math.abs(v[0] - used) > Math.abs(v[1] - used) ? v[0] : v[1], by2 = nameOf(alt === v[0] ? b : a);
+    return { by: by2, used: Math.abs(used), alt: Math.abs(alt), sides: [[a, 1], [b, -1]].map(([id, s]) => { const x = byId[id as string], d = (s as number) * (alt - used); return { name: x.name, net: x.net, net2: x.net + d, gap: x.made - x.use - x.net, gap2: x.made - x.use - x.net - d }; }) }; });
+  return { years, large, small, doubt, two, week2, other, moved, canada, to: data.pairs_to };
 })();

@@ -145,3 +145,21 @@ Mended:
 5. On the phone the time chart follows the map, before the key and the list. The small weeks say that they run west to east. The records' chart says which year is left off its scale. One red for this year, one size for notes' marks.
 
 Not changed: the scale of the country's chart starts at 400 GW, as it says; from zero the days' shape is lost at this height.
+
+## Pass 7
+
+Before: `stills/grid_p6_1440.jpg`, `stills/grid_p6_390.jpg`. After: `stills/grid_p7_1440.jpg`, `stills/grid_p7_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The headline's 5.9 is made of 4.8 and a line with no number; 4.8 stood for a week and for a year | No |
+| Trader | 23.2 made and 31.0 used leave 7.8 to explain, imports explain 5.9; the Midwest's row counts one side of a disputed border | Yes |
+| Designer | "That was 19%" is read before its subject; labels that read as queries | (not asked) |
+
+Mended:
+
+1. **The lead adds up in sight**: made, used, net imports, what the reports leave unexplained (1.9), then who sent it: 4.8 and 1.2, both now numbered on the map. The page opens on California, the region the headline names. The yearly sentence is gone from under a weekly chart.
+2. **Note 2 counts the disputed border both ways**: the table uses the Midwest's own 1.9; at 0.8 the Midwest's gap would be +0.4, not +1.5, and the Mid-Atlantic's would grow. The trader found this by adding up the row; the page now says it.
+3. **Heavy week or light**: under each region's use, its change on the same seven weekdays of 2025, by the region's own days, only where every hour is held. The East used less (New York and New England 11% less), the Northwest 10% more.
+4. A region's charts have short titles with the unit beneath; its table names the hours plainly. Where a region has few borders, each border's years are drawn under them.
+5. The Lower 48's bar is said to show shares only. The records' chart says why the Northwest's 2020 is off it. A new trial fails the page on any "NaN" or "undefined": this pass had one, seen by eye.

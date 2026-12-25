@@ -165,7 +165,7 @@ export function Chart({ join, onHour, onPick, picked, outline, states, regions, 
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
   };
   /** Where a flow's figure is written: beside its line, on the outer side. */
-  const wordAt = (l: Link, i: number): [number, number] => { const a = arcs[i], under = a.pts[2 * Math.floor(a.len / 2) + 1] > homeY, k = 2 * Math.floor(a.len * (under ? (l.a === home ? 0.68 : 0.32) : 0.5)); return [a.pts[k] - (under ? 16 : 18), a.pts[k + 1] + (under ? 32 : -26)]; };
+  const wordAt = (l: Link, i: number): [number, number] => { const a = arcs[i], under = a.pts[2 * Math.floor(a.len / 2) + 1] > homeY, k = 2 * Math.floor(a.len * (under ? (l.a === home ? 0.68 : 0.32) : 0.5)); return [a.pts[k] - (under ? 34 : 18) - (l.a === "CAL" && l.b === "NW" ? 16 : 0), a.pts[k + 1] + (under ? 38 : -26)]; };
   const note = tell(on), idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
   // the note stands where it covers the least of the names and figures drawn on the map, measured as they stand; it moves only when it speaks of something else
   const tip = useRef<HTMLParagraphElement>(null), told = useRef("");

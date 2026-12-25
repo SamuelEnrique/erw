@@ -11,6 +11,7 @@ hold is null, and a figure that needs it is left out by the page.
     week     each region's 168 Eastern hours: use, and power made by source, in units of 10 MW, 16 bits, base64 (null is -32768)
     years    each region's energy by source for each year, GWh, with the months held; and for the months held in both 2019 and the newest year
     day      the average day of the newest month that 2019 holds too, by local hour, for both years, MW
+    heavy    the week's average use, MW, and that of the same seven weekdays 52 weeks before, by local days; none where an hour is missing
     peaks    each year's highest hour of use, MW, with its hour (UTC)
     pairs    each pair's average flow for each year, MW from a to b, the mean of the two sides' reports over the hours both hold
 """
@@ -138,6 +139,10 @@ def main():
             if p is not None and p > peaks.get(d[:4], [0])[0]:
                 peaks[d[:4]] = [round(p), t, d]
         r["peaks"], r["held_to"] = peaks, max(d for d, p in zip(dem["daily"]["days"], dem["daily"]["peak_mw"]) if p is not None)
+        # the week's average use against the same seven weekdays 52 weeks before, both by the region's own days and only where every hour is held
+        day = {d: (m, n) for d, m, n in zip(dem["daily"]["days"], dem["daily"]["demand_mwh"], dem["daily"]["hours"])}
+        seven = lambda back: [day.get((datetime.fromisoformat(week["days"]["from"]) + timedelta(days=i - back)).strftime("%Y-%m-%d"), (None, 0)) for i in range(7)]
+        r["heavy"] = [round(sum(m for m, _ in q) / 168) if all(m is not None and n == 24 for m, n in q) else None for q in (seven(0), seven(364))]
         g = dem["growth"]
         r["growth"] = {"since": g["base"], "through": g["ytd_through"], "pct": g["years"].get(new, {}).get(f"ytd_avg_demand_growth_since_{g['base']}_pct"), "gw": g["years"].get(new, {}).get("ytd_avg_demand_mw")}
         r["use"] = {y: round(v["ytd_avg_demand_mw"]) for y, v in g["years"].items() if v.get("ytd_avg_demand_mw")}   # each year's average use, January to the month the newest year holds
