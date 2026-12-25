@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { Colophon, Masthead } from "@/components/news/Paper";
 
-export function ReportHead({ title, draft, place, day, sources }: { title: string; draft?: boolean; place: string; day: string; sources: number }) {
+export function ReportHead({ title, draft, place, day, sources }: { title: string; draft?: boolean; place: string; day: string; sources: number | string }) {
   return (
     <Masthead bare left={<p><Link href="/thesis" className="tb">Thesis Builder</Link><span className="pm-far">Investment theses on one energy niche at a time</span></p>}
       right={<p className="of-this"><b>{title}</b><span>{draft ? <b className="is-draft">Draft</b> : null}{place}, {day}</span> <span><a href="#sources">{sources} sources</a></span></p>} />

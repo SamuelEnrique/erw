@@ -111,7 +111,8 @@ export function readThesis(md: string): ReportText & { cards: Card[]; beliefs: H
     // a full card: a bold name with its place and year, then one line of "*Field:* words"; a short one: its product, why it is at the edge, its money
     for (let i = 0, edge = false; i < lines.length; i++) {
       const full = /^\*\*(.+?)\*\* \((.*)\)\s*$/.exec(lines[i]), short = /^\*\*(.+?)\.\*\* (.*)$/.exec(lines[i]), next = lines[i + 1] ?? "";
-      if (full && next.startsWith("*Product:*")) cards.push({ name: full[1], edge: false, tag: full[2], fields: cut(next) });
+      // (version 7 gives a card only the fields the page before it does not: any field may come first)
+      if (full && /^\*[A-Z][^*]*:\*/.test(next)) cards.push({ name: full[1], edge: false, tag: full[2], fields: cut(next) });
       else if (short && next.startsWith("Why at the edge:")) {
         const [why, now] = next.trim().split(/ Status(?=, date:|, \d)/), money = (lines[i + 2] ?? "").trim();
         cards.push({ name: short[1], edge: true, tag: why.replace(/^Why at the edge: /, ""), fields: [{ k: "Product", x: short[2].trim() }, ...(now ? [{ k: "Status", x: now.replace(/^, (date: )?[^:]*?: ?/, "") }] : []), ...(money ? [{ k: "Money", x: money.replace(/^Money: /, "") }] : [])] });

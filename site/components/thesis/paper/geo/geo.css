@@ -1,0 +1,27 @@
+/*
+ * Energy Research Warehouse (ERW) site, chain 1002 (session 44103): the parts version 7 of the geothermal thesis adds (geo/More.tsx), inside .np.
+ */
+.np .shut { margin-top: 18px; border-top: 1px solid var(--hair); } .np .shut > summary { cursor: pointer; list-style: none; padding: 13px 0; font-size: 15px; font-weight: 600; color: var(--cardinal); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 4px; }
+.np .shut > summary::-webkit-details-marker { display: none; } .np .shut[open] > summary { color: var(--ink); } .np .shut .ledger { font-size: 13.5px; }
+.np .blank { color: var(--grey); } .np .says-it.closing { border-top: 2px solid var(--ink); padding-top: 18px; margin-top: 44px; max-width: 34em; } .np .decks { margin-bottom: 28px; }
+
+/* nine numbers, each beside its worst case */
+.np .nine-q { font-family: var(--font-serif); font-size: 21px; font-weight: 650; line-height: 1.24; padding: 26px 0 8px; border-bottom: 1px solid var(--ink); } .np .nine-q:first-child, .np .heads + .nine-q { padding-top: 6px; }
+.np .nine-row { display: grid; grid-template-columns: 3fr 4fr 4fr 1.5fr; gap: 0 32px; align-items: start; padding: 14px 0 16px; border-bottom: 1px solid var(--hair); } .np .nine-row > p { max-width: none; }
+.np .nine-n { font-size: 15px; font-weight: 600; line-height: 1.4; } .np .nine-best, .np .nine-worst { display: flex; align-items: baseline; line-height: 1.4; } .np .nine-row .sw { flex: none; }
+.np .nine-best { font-family: var(--font-serif); font-size: 22px; line-height: 1.25; font-weight: 600; } .np .nine-best[data-long] { font-family: inherit; font-size: 15px; font-weight: 400; line-height: 1.5; } .np .nine-worst { font-size: 15px; line-height: 1.5; } .np .nine-to { font-size: 14px; }
+
+/* what a page shows and what each blank is */
+.np .blanks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 32px; padding: 4px 0 26px; } .np .blanks > div { display: flex; align-items: center; gap: 5px; border-top: 1px solid var(--hair); padding-top: 10px; } .np .blanks b { flex: 1; font-size: 14px; font-weight: 600; } .np .blanks .sw { width: 20px; height: 20px; margin: 0; }
+.np .proof { display: flex; align-items: baseline; } .np .proof .sw { flex: none; } .np .proofs .ledger td, .np .proofs .ledger tbody th { vertical-align: top; } .np .proofs .ledger th:first-child { width: 16%; } .np .proofs .ledger th { width: 21%; }
+
+/* a link of the case: where it stands, for, against, the date that tells */
+.np .link5 { display: grid; grid-template-columns: 2.2fr 3.4fr 3.4fr 3.4fr 2.2fr; gap: 0 28px; border-bottom: 1px solid var(--hair); padding: 14px 0 18px; } .np .link5.heads { padding: 0 0 7px; font-size: 13px; color: var(--grey); border-bottom: 0; } .np .link5 h4 { font-size: 15px; font-weight: 600; line-height: 1.35; } .np .link5 .cell { font-size: 14px; line-height: 1.5; max-width: none; } .np .link5 .only { display: none; }
+
+.np .rng-mark-say[data-up] { padding-left: 7px; } .np .annex { border-top: 2px solid var(--ink); margin-top: 6px; padding-top: 14px; }
+@media (max-width: 899px) {
+  .np .nine-row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 14px 0 16px; } .np .nine-best { font-size: 20px; }
+  .np .blanks { grid-template-columns: minmax(0, 1fr); gap: 0; padding-bottom: 18px; } .np .blanks > div { padding: 8px 0; }
+  .np .link5 { grid-template-columns: minmax(0, 1fr); gap: 10px; } .np .link5.heads { display: none; } .np .link5 .only { display: block; font-size: 13px; color: var(--grey); }
+  .np .shut > summary { padding: 14px 0; }
+}

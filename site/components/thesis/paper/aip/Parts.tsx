@@ -24,24 +24,25 @@ export const Swatch = ({ c }: { c: string }) => <i className="sw" data-c={c} ari
  * a bar from zero. `say` is the figure printed past its end; `tick` a second mark on the bar (a median). `open` leaves the far end off. */
 export type Lane = { lo: number; hi: number; c: string; say?: ReactNode; tick?: number; open?: boolean; name?: string };
 export type Row = { name: ReactNode; note?: ReactNode; lanes: Lane[]; lead?: boolean; id?: string; side?: ReactNode };
-export type Axis = { lo: number; hi: number; ticks: { v: number; say: ReactNode }[]; /** a rule through every row, with its words over it */ mark?: { v: number; say: ReactNode; red?: boolean } };
+export type Axis = { lo: number; hi: number; ticks: { v: number; say: ReactNode }[]; /** a rule through every row, with its words over it */ mark?: Rule | Rule[] };
+export type Rule = { v: number; say: ReactNode; red?: boolean };
 /** Ticks at these values, each printed as a number. */
 export const at = (vs: number[], unit = "") => vs.map((v) => ({ v, say: `${n(v)}${unit}` }));
 
 /** Rows of ranges, bars or points on one scale. `room` is the space kept at the right for the last figure, `names` the width of the first
  * column, `groups` puts a ruled heading before a row (index of the first row of each group). */
 export function Ranges({ id, rows, axis, room = 96, names = 300, groups, h = 14, side }: { id: string; rows: Row[]; axis: Axis; room?: number; names?: number; groups?: { at: number; say: ReactNode; end?: ReactNode }[]; h?: number; side?: number }) {
-  const w = axis.hi - axis.lo, x = (v: number) => (100 * (v - axis.lo)) / w;
+  const w = axis.hi - axis.lo, x = (v: number) => (100 * (v - axis.lo)) / w, rules = axis.mark ? [axis.mark].flat() : [], many = rules.length > 1;
   const lines = axis.ticks.map((t) => <u key={String(t.v)} style={{ left: `${x(t.v)}%` }} data-zero={t.v === 0 && axis.lo < 0 ? 1 : undefined} />);
   return (
     <div className="rng" data-scale={id} style={{ "--names": `${names}px`, "--room": `${room}px`, "--side": side ? `${side}px` : undefined } as CSSProperties} data-side={side ? 1 : undefined}>
-      <div className="rng-row rng-axis" aria-hidden="true"><span /><div className="rng-track"><div className="rng-in">{axis.ticks.map((t) => <span key={String(t.v)} className="rng-tick" style={{ left: `${x(t.v)}%` }} data-first={x(t.v) < 2 ? 1 : undefined}>{t.say}</span>)}{axis.mark ? <span className="rng-mark-say" data-red={axis.mark.red ? 1 : undefined} data-left={x(axis.mark.v) > 60 ? 1 : undefined} style={x(axis.mark.v) > 60 ? { right: `${100 - x(axis.mark.v)}%` } : { left: `${x(axis.mark.v)}%` }}>{axis.mark.say}</span> : null}</div></div>{side ? <span /> : null}</div>
+      <div className="rng-row rng-axis" aria-hidden="true"><span /><div className="rng-track"><div className="rng-in" style={many ? { height: 28 + 19 * rules.length } : undefined}>{axis.ticks.map((t) => <span key={String(t.v)} className="rng-tick" style={{ left: `${x(t.v)}%` }} data-first={x(t.v) < 2 ? 1 : undefined}>{t.say}</span>)}{rules.map((m, i) => <span key={m.v} className="rng-mark-say" data-red={m.red ? 1 : undefined} data-left={x(m.v) > 60 ? 1 : undefined} style={{ ...(x(m.v) > 60 ? { right: `${100 - x(m.v)}%` } : { left: `${x(m.v)}%` }), ...(many ? { bottom: 26 + 19 * i } : {}) }}>{m.say}</span>)}</div></div>{side ? <span /> : null}</div>
       {rows.map((r, i) => { const g = groups?.find((q) => q.at === i); return (
         <div key={i} className="rng-of">
           {g ? <p className="rng-group"><b>{g.say}</b>{g.end ? <span>{g.end}</span> : null}</p> : null}
           <div className="rng-row" data-lead={r.lead ? 1 : undefined} id={r.id}>
             <p className="rng-name"><b>{r.name}</b>{r.note ? <span className="note">{r.note}</span> : null}</p>
-            <div className="rng-track"><div className="rng-in">{lines}{axis.mark ? <u className="rng-mark" data-red={axis.mark.red ? 1 : undefined} style={{ left: `${x(axis.mark.v)}%` }} /> : null}
+            <div className="rng-track"><div className="rng-in">{lines}{rules.map((m) => <u key={m.v} className="rng-mark" data-red={m.red ? 1 : undefined} style={{ left: `${x(m.v)}%` }} />)}
               {r.lanes.map((q, k) => { const point = POINT.has(q.c) || q.lo === q.hi, a = x(q.lo), b = x(q.hi); return (
                 <div key={k} className="rng-lane" style={{ height: h + 8 }}>
                   {point ? <i className="rng-pt" data-c={q.c} style={{ left: `${a}%` }} /> : <i className="rng-bar" data-c={q.c} data-bar={Math.round((q.hi - q.lo) * 1e6) / 1e6} data-open={q.open ? 1 : undefined} style={{ left: `${a}%`, width: `${b - a}%`, height: h }} />}

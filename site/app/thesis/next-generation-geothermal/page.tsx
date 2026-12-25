@@ -7,6 +7,7 @@ import { ReportFoot, ReportHead } from "@/components/thesis/paper/Head";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Sources } from "@/components/thesis/paper/Pages";
 import { Believe, Buyers, Capital, Compare, Cost, Exit, First, Investors, Map, Niche, Return, Startups, TheWells, Trends, Unknown } from "@/components/thesis/paper/geo/Pages";
+import { Committee, Conditions, Impair, Suppliers, Toolmakers } from "@/components/thesis/paper/geo/More";
 import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/next-generation-geothermal.json";
 import data from "@/data/thesis/next-generation-geothermal.data.json";
@@ -52,18 +53,23 @@ export default async function ReportPage() {
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
     { key: "map", label: "Map", body: <Map {...p} /> },
-    { key: "wells", label: "Wells", body: <TheWells {...p} /> },
     { key: "trends", label: "Plants", body: <Trends {...p} /> },
+    { key: "wells", label: "Wells", body: <TheWells {...p} /> },
+    { key: "committee", label: "Nine numbers", body: <Committee {...p} /> },
+    { key: "exit", label: "Exit", body: <Exit {...p} /> },
+    { key: "capital", label: "Capital", body: <Capital {...p} /> },
     { key: "cost", label: "Cost", body: <Cost {...p} /> },
     { key: "return", label: "Return", body: <Return {...p} /> },
-    { key: "capital", label: "Capital", body: <Capital {...p} /> },
-    { key: "exit", label: "Exit", body: <Exit {...p} /> },
-    { key: "compare", label: "Alternatives", body: <Compare {...p} /> },
-    { key: "investors", label: "Investors", body: <Investors {...p} /> },
-    { key: "first", label: "First check", body: <First {...p} /> },
-    { key: "startups", label: "Companies", body: <Startups {...p} /> },
+    { key: "compare", label: "Comparables", body: <Compare {...p} /> },
     { key: "buyers", label: "Buyers", body: <Buyers {...p} /> },
+    { key: "impair", label: "Risks", body: <Impair {...p} /> },
+    { key: "investors", label: "Investors", body: <Investors {...p} /> },
+    { key: "startups", label: "Companies", body: <Startups {...p} /> },
+    { key: "suppliers", label: "Suppliers", body: <Suppliers {...p} /> },
+    { key: "first", label: "First check", body: <First {...p} /> },
+    { key: "toolmakers", label: "Toolmakers", body: <Toolmakers {...p} /> },
     { key: "believe", label: "Beliefs", body: <Believe {...p} /> },
+    { key: "conditions", label: "Conditions", body: <Conditions {...p} /> },
     { key: "unknown", label: "Not known", body: <Unknown {...p} /> },
     { key: "sources", label: "Sources", body: <Sources {...p} /> },
     { key: "full", label: "Full text", body: (
