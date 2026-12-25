@@ -222,8 +222,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
       <ul className="sr-only" aria-label={avg ? "Every exchange, the week's average" : "Every exchange, this hour"}>{playing ? null : links.map((l, i) => { const v = flow(i); return <li key={i}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}, {gw(v)} gigawatts</li>; })}</ul>
       <ul className="f-key">
-        <li><i className="k-gives" /><span>Sends more<span className="k-long"> than it takes</span></span></li>
-        <li><i className="k-takes" /><span>Takes more<span className="k-long"> than it sends</span></span></li>
+        <li><i className="k-gives" /><span>Sends more than it takes</span></li>
+        <li><i className="k-takes" /><span>Takes more than it sends</span></li>
         {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
         <li className="k-line">{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         {other && <li className="k-line">{dots("#EC6A5A")}{name(other)} and {name(home)}</li>}

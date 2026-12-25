@@ -123,8 +123,8 @@ export function OneDay({ mix, aside }: { aside: ReactNode; mix: Mix }) {
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="100" className="s-two" />}
         </svg>
         <ul>{[0, 100, 200].filter((g) => g * 1000 < high).map((g) => <li key={g} style={{ top: `${100 - (1e5 * g) / high}%` }}>{g}</li>)}</ul>
-        <b className="s-by" style={{ ["--near" as string]: `${(100 - (100 * Math.min(...two[0].mw.slice(0, 5))) / high + 4).toFixed(1)}%`, ["--under" as string]: `${(100 - (100 * Math.min(...two[0].mw)) / high + 5).toFixed(1)}%` }}>Natural gas <i>{at === null ? `${Math.round(Math.min(...two[0].mw) / 1000)} to ${Math.round(high / 1000)}` : Math.round(two[0].mw[at] / 1000)}</i></b>
-        <b style={{ left: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%`, bottom: "8%", transform: "translateX(-50%)" }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
+        <b className="s-by" style={{ ["--near" as string]: `${(100 - (100 * Math.min(...two[0].mw.slice(0, 5))) / high + 4).toFixed(1)}%`, ["--end" as string]: `${(100 - (100 * two[0].mw[n - 1]) / high).toFixed(1)}%`, ["--under" as string]: `${(100 - (100 * Math.min(...two[0].mw)) / high + 5).toFixed(1)}%` }}>Natural gas <i>{at === null ? `${Math.round(Math.min(...two[0].mw) / 1000)} to ${Math.round(high / 1000)}` : Math.round(two[0].mw[at] / 1000)}</i></b>
+        <b className="s-by-sun" style={{ ["--at" as string]: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%` }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
       </div>
       <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
       <p className="f-src">Hours are Eastern standard time. Shares are rounded. EIA, Form EIA&#8209;930.</p>

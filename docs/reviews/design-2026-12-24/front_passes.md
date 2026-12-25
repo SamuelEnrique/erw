@@ -1129,3 +1129,24 @@ What a reader sees:
 Not changed. A total above each bar: the two parts are written in it, and the percentage under it. The designer's first point, the figure in every index entry, is the brief's. The mascot and the red foot's first line are Samuel's.
 
 Before: `stills/p43_1440.jpg`, `stills/p43_390.jpg`. After: `stills/p44_1440.jpg`, `stills/p44_390.jpg`.
+
+## Pass 45 (sessions 43000)
+
+Three fresh readers on pass 44, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing here stops the page. I found no chart that misleads", four refinements. Venture partner: yes, "closer to a newspaper's data desk than a university site, and not a template".
+Designer: six faults and one matter of taste. Fact checker: no wrong number, one wrong wording and five loose ones.
+
+What a reader sees:
+
+1. Every import bar has its total above it: 7.4, 8.7, 10.0, 5.4, 4.5, 7.2, 9.8 and 6.0 gigawatts. The story is about the total and no bar gave it. The 0.1 of 2023, which two designers read as a collision, is gone from the bar: the total and the larger part say it.
+   The percentages have a line of their own under them, "Share of California's use", so the title is plain words. The caption says that the map's own count of this week is 5.9.
+2. A power price prints the mean that moved: "7-day mean 20.24, down 6.6%" (a triangle on the page). Until now the percentage stood under a price that it did not belong to.
+3. The low is a number again on every price. Pass 38's word for it, last "latest", read to two readers as a missing value.
+4. The price board's story starts on the third price's column and "Every price" stands under the board's name. The text had stood 18 pixels off the grid below it.
+5. The oil chart's shaded end says "week to 15 Dec" on the chart itself.
+6. The second chart of the day's story has its two names at the ends of its lines, where the empty column was, and its source line runs under both.
+7. On the phone the map's key says its two sentences whole: "Sends more than it takes", "Takes more than it sends".
+8. From the fact checker: the battery game's famous days are in Texas and California; industry's figure leaves out power-plant losses; Texas's 4.6% is the base rate; New York and the Mid-Atlantic "do not list storage separately", which is not the same as having none; we dated the cold spell ourselves, and the note says so.
+
+Not changed. The designer again asks for fewer figures in the index; the brief asks for one in each. Who made the page, whether the data are free, and the mascot are Samuel's.
+
+Before: `stills/p44_1440.jpg`, `stills/p44_390.jpg`. After: `stills/p45_1440.jpg`, `stills/p45_390.jpg`.
