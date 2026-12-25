@@ -7,12 +7,12 @@
 import fs from "node:fs"; import path from "node:path"; import { createHash } from "node:crypto"; import { withBrowser, sleep, env } from "../../../../site/scripts/browser.mjs";
 const page = process.argv[2], out = path.resolve(process.argv[3]), URL0 = `http://localhost:3985/design/${page}`; fs.mkdirSync(out, { recursive: true });
 if (!["grid", "board"].includes(page)) { console.log("grid or board"); process.exit(2); }
-const FIND = `(() => { const out = [], q = []; const w = document.createTreeWalker(document.querySelector(".front"), NodeFilter.SHOW_TEXT);
+const FIND = (W) => `(() => { const out = [], q = []; const w = document.createTreeWalker(document.querySelector(".front"), NodeFilter.SHOW_TEXT);
   while (w.nextNode()) { const n = w.currentNode, e = n.parentElement; if (!n.textContent.trim() || e.closest(".f-map, .f-track, .f-tip, .w-pic, .r-pic, .d-pic, .x-pic, svg, .f-skip, [hidden], details:not([open]) > :not(summary)")) continue; const s = getComputedStyle(e); if (s.visibility === "hidden" || s.opacity === "0") continue;
     let far = false; for (let p = e; p && !far; p = p.parentElement) { const c = getComputedStyle(p); far = (p.offsetWidth <= 2 && c.overflow !== "visible" && c.display !== "inline") || c.clipPath.startsWith("inset(50"); } if (far) continue;
     const r = document.createRange(); r.selectNodeContents(n); for (const b of r.getClientRects()) if (b.width > 2 && b.height > 2) q.push({ l: b.left, r: b.right, t: b.top + scrollY + b.height * 0.25, b: b.bottom + scrollY - b.height * 0.25, w: n.textContent.trim().slice(0, 40) }); }
   q.sort((a, b) => a.t - b.t); for (let i = 0; i < q.length; i++) for (let j = i + 1; j < q.length && q[j].t < q[i].b; j++) { const x = Math.min(q[i].r, q[j].r) - Math.max(q[i].l, q[j].l), y = Math.min(q[i].b, q[j].b) - q[j].t; if (x > 2 && y > 2) out.push(q[i].w + " | " + q[j].w); }
-  return { lines: q.length, out: [...new Set(out)], side: document.documentElement.scrollWidth - innerWidth, off: q.filter((x) => x.r > innerWidth + 1).map((x) => x.w).slice(0, 5) }; })()`;
+  return { lines: q.length, out: [...new Set(out)], side: document.documentElement.scrollWidth - ${W}, off: q.filter((x) => x.r > ${W} + 1).map((x) => x.w).slice(0, 5) }; })()`;
 let bad = 0;
 await withBrowser(async (h) => {
   await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*"] });
@@ -28,7 +28,7 @@ await withBrowser(async (h) => {
   const key = async (k) => { await h.send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code: k }); await h.send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code: k }); await sleep(120); };
   const tap = async (q, dx = 0) => { const [x, y] = await mid(q); await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: x + dx, y }] }); await sleep(60); await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await sleep(600); };
   const shot = async (n) => fs.writeFileSync(path.join(out, n), Buffer.from((await h.send("Page.captureScreenshot", { format: "png" })).data, "base64"));
-  for (const w of [1440, 1280, 820, 390]) { await load(w, 900); const r = await h.evaluate(FIND); say(`${w}: words over words, of ${r.lines} lines`, r.out.length === 0 && r.lines > 150, r.out.slice(0, 6).join(" ; ") || "none"); say(`${w}: sideways`, r.side <= 0 && r.off.length === 0, `${r.side} ${r.off.join(" ; ")}`);
+  for (const w of [1440, 1280, 820, 390]) { await load(w, 900); const r = await h.evaluate(FIND(w)); say(`${w}: words over words, of ${r.lines} lines`, r.out.length === 0 && r.lines > 150, r.out.slice(0, 6).join(" ; ") || "none"); say(`${w}: sideways`, r.side <= 0 && r.off.length === 0, `${r.side} ${r.off.join(" ; ")}`);
     const e = (await h.evaluate("window.__e")).filter((x) => !x.startsWith("eval() is not supported")); say(`${w}: console errors`, e.length === 0, e[0] ?? "none"); }
   await load(1440, 900);
   { const held = await h.evaluate("[...document.querySelectorAll('.front a[href]')].map((e) => e.getAttribute('href')).filter((u) => /miso|pjm|nyiso|isone/i.test(u)).join(' ')"); say("no link to a held grid", held === "", held || "none"); }
@@ -41,7 +41,7 @@ await withBrowser(async (h) => {
     { await h.evaluate("document.querySelector('.r-pic').focus()"); const a = await clock(); await key("ArrowRight"); const b = await clock(); await key("Escape"); const c = await clock(); say("arrow key, then Escape", a !== b && /average/.test(c), `${a}, ${b}, ${c}`); }
     { await click('.f-hit[aria-label^="California"]'); say("choose California on the map", /California/.test(await head()), await head()); await shot("california.png"); }
     for (const id of ["cal", "nw", "sw", "tex", "cent", "midw", "ten", "se", "fla", "car", "mida", "ny", "ne"]) { if (id === "cal") await load(1440, 900, "?region=ny"); if (id === "cal") say("the address opens a region", /New York/.test(await head()), await head()); await h.evaluate(`document.querySelectorAll(".g-one nav button")[${JSON.stringify(["cal", "nw", "sw", "tex", "cent", "midw", "ten", "se", "fla", "car", "mida", "ny", "ne"])}.indexOf("${id}")].click()`); await sleep(200); const t = await head(), d = await text(".g-one header p"); const v = await h.evaluate("(() => { const c = [...document.querySelectorAll('.g-one td, .g-one b, .g-one svg path')].map((e) => e.innerHTML + (e.getAttribute('d') ?? '')); return c.filter((x) => /NaN|undefined|Infinity|null/.test(x)).length; })()"); say(`open on ${id}`, t.length > 20 && d.length > 60 && v === 0, `${t} / ${d.slice(0, 90)}${v ? ` (${v} bad figures)` : ""}`); }
-    await h.send("Emulation.setTouchEmulationEnabled", { enabled: true }); await load(390, 844);
+    await h.send("Emulation.setTouchEmulationEnabled", { enabled: true }); await load(390, 844); await sleep(900);
     { await tap(".g-one nav li:nth-child(4) button"); say("tap Texas", /Texas/.test(await head()), await head()); }
     { const a = await clock(); await tap(".r-pic svg", 40); say("tap the region's week", a !== (await clock()), await clock()); await shot("phone_week.png"); }
     { await tap('.f-hit[aria-label^="Northwest"]'); const t = await text(".f-tip"); say("tap the map", /Northwest/.test(t), t); }

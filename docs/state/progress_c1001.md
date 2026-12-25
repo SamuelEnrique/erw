@@ -3,7 +3,20 @@
 One page, `site/app/design/front`, on branch `wip/c1001-front` only (cut from `wip/c985-launch`). Worktree `erw-c1001`. Sessions 43000 on.
 Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is `docs/design/front_spec.md`.
 
-## If this window stops here
+## The second window (25 December 2026, sessions 43500 to 43999): the grid page and the price board
+
+The front page is finished at pass 48 and waits for Samuel: leave it. This window builds `site/app/design/grid` (A) and `site/app/design/board` (B) as section pages. To go on:
+
+1. Read `docs/reviews/design-2026-12-24/grid_passes.md` and `board_passes.md`: the next pass is the number after the last "## Pass". Ten each at least.
+2. Data: `bash docs/state/c1001/tools/from_main.sh` copies main's page files into `runs/c1001/main`; `grid_data.py` writes `site/data/design1001/grid.json`.
+3. A pass: three fresh readers on `runs/c1001/<page><N-1>/` (their briefs are in `docs/state/c1001/readers.md`), mend, `bash docs/state/c1001/tools/look.sh <page> <N>`,
+   look, log, `bash docs/state/c1001/tools/send.sh <page> <N> <session> "<what changed>"`.
+4. Delete no file, scratch included. One page open at a time. Then `docs/reviews/review-2026-12-25-grid-board.md` for Samuel, and stop.
+
+Choices made without a person: the week is the home page's (13 to 19 December); exchange is the map's own ties, not EIA's total interchange, which disagrees with them; shares are of the six named
+sources; a year in which the reports exceed what the Southwest's one nuclear plant can make is compared with nothing.
+
+## If this window stops here (the front page)
 
 1. Read this file, `docs/design/front_spec.md` and `docs/reviews/design-2026-12-24/front_passes.md`.
 2. Start the page: in `site/`, `NODE_OPTIONS=--max-old-space-size=3072 npx next dev -p 3985` (never a production build on this machine).

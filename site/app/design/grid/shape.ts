@@ -6,11 +6,13 @@ export const SOURCES: { id: Src; name: string; fill: string }[] = [
   { id: "natural_gas", name: "Natural gas", fill: "#9C9484" }, { id: "solar", name: "Sun", fill: "#F4C542" }, { id: "storage", name: "Storage", fill: "#175E54" }, { id: "other", name: "Everything else", fill: "#D3CCBC" },
 ];
 export type Packed = Partial<Record<Src | "use", string>>;
+/** A plant the reports give more than it can make, the years they did so, and the hours of this week. */
+export type Over = { plant: string; mw: number; vintage: string; years: string[]; hours: number; most: number; gwh: Record<string, number> };
 export type Near = { id: string; name: string; gw: number; year: Record<string, number> };
 export type Region = {
   id: string; name: string; tz: string; week: Packed; blank: string[]; use: number; made: number; net: number; missing: number; head: string; deck: string;
   years: Record<string, { months: number; gwh: Partial<Record<Src, number>> }>; day: { month: string; then: Record<string, number[]>; now: Record<string, number[]> };
-  peaks: [string, number, string][]; top: [number, string]; record: boolean; then: number; now: number; sameMonths: number; growth: number | null; bas: [string, string][]; near: Near[];
+  peaks: [string, number, string][]; top: [number, string]; record: boolean; then: number; now: number; sameMonths: number; base: string; growth: number | null; useBy: [string, number][]; over: Over | null; who: string; bas: [string, string][]; near: Near[];
 };
 export const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
 /** Sixteen bits an hour, in units of 10 MW; the lowest number is an hour the file does not hold. */

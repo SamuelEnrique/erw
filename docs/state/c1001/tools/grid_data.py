@@ -15,15 +15,18 @@ hold is null, and a figure that needs it is left out by the page.
     pairs    each pair's average flow for each year, MW from a to b, the mean of the two sides' reports over the hours both hold
 """
 import base64
+import csv
 import json
 import pathlib
 import struct
 import urllib.parse
 import urllib.request
+from calendar import monthrange
 from datetime import datetime, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 M = ROOT / "runs/c1001/main"
+MAIN = ROOT.parent / "erw"     # the main checkout, which holds the tables; read only
 D = ROOT / "site/data/design1001"
 CODES = "CAL CAR CENT FLA MIDA MIDW NE NW NY SE SW TEN TEX".split()
 SRC = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar", "storage", "other"]
@@ -56,6 +59,15 @@ def lower48(first, last):
             return out
 
 
+def rated():
+    """What the Southwest's nuclear plants can make: the one plant, Palo Verde, as EIA-860M rates its units in winter. The operators' reports have given it more than that."""
+    rows = csv.DictReader(line for line in (MAIN / "warehouse/output/eia860m_operating_generators.csv").open(encoding="utf-8") if not line.startswith("#"))
+    units = [r for r in rows if r["technology_group"] == "nuclear" and r["state"] in ("AZ", "NM", "NV")]
+    if {r["name"] for r in units} != {"Palo Verde"}:
+        raise SystemExit(f"the Southwest's nuclear plants are no longer Palo Verde alone: {sorted({r['name'] for r in units})}")
+    return {"plant": "Palo Verde", "mw": round(sum(float(r["net_winter_mw"]) for r in units)), "vintage": units[0]["vintage"], "source": "eia860m_operating_generators"}
+
+
 def main():
     week, index = read(D / "week.json"), read(M / "index.json")
     H = week["hours"]
@@ -77,12 +89,20 @@ def main():
             e = {s: round(sum(mix["months"][k].get(f"{s}_mwh") or 0 for k in months) / 1000) for s in SRC if s not in blank}
             return {"months": len(months), "gwh": e}
         ys = sorted({k[:4] for k in mix["months"]})
-        r["years"] = {y: total([k for k in mix["months"] if k[:4] == y]) for y in ys if y >= "2019"}
+        # a year in which the reports give the one nuclear plant more than it can make is not compared with anything
+        cap = rated() if c == "SW" else None
+        hrs = lambda y: 24 * sum(monthrange(int(k[:4]), int(k[5:]))[1] for k in mix["months"] if k[:4] == y)
+        bad = [y for y in ys if cap and y >= "2019" and total([k for k in mix["months"] if k[:4] == y])["gwh"]["nuclear"] * 1000 > cap["mw"] * hrs(y)]
+        base = next(y for y in ys if y >= "2019" and y not in bad)
+        if cap:
+            nuc = [None if i is None else h["nuclear"][i] for i in I]
+            r["over"] = {**cap, "years": bad, "hours": sum(v is not None and v > cap["mw"] for v in nuc), "most": round(max(v for v in nuc if v is not None)), "gwh": {y: total([k for k in mix["months"] if k[:4] == y])["gwh"]["nuclear"] for y in bad}}
+        r["years"] = {y: total([k for k in mix["months"] if k[:4] == y]) for y in ys if y >= "2019" and y not in bad}
         new = ys[-1]
-        both = sorted(k[5:] for k in mix["months"] if k[:4] == new and f"2019-{k[5:]}" in mix["months"])
-        r["same"] = {"months": both, "then": total([f"2019-{m}" for m in both])["gwh"], "now": total([f"{new}-{m}" for m in both])["gwh"], "year": new}
+        both = sorted(k[5:] for k in mix["months"] if k[:4] == new and f"{base}-{k[5:]}" in mix["months"])
+        r["same"] = {"months": both, "then": total([f"{base}-{m}" for m in both])["gwh"], "now": total([f"{new}-{m}" for m in both])["gwh"], "year": new, "base": base}
         last = both[-1]
-        r["day"] = {"month": f"{new}-{last}", **{k: {s: [None if v is None else round(v) for v in mix["months"][f"{y}-{last}"]["avg"][s]] for s in SRC + ["demand"] if s not in blank and mix["months"][f"{y}-{last}"]["avg"].get(s)} for k, y in (("then", "2019"), ("now", new))}}
+        r["day"] = {"month": f"{new}-{last}", **{k: {s: [None if v is None else round(v) for v in mix["months"][f"{y}-{last}"]["avg"][s]] for s in SRC + ["demand"] if s not in blank and mix["months"][f"{y}-{last}"]["avg"].get(s)} for k, y in (("then", base), ("now", new))}}
         peaks = {}
         for d, p, t in zip(dem["daily"]["days"], dem["daily"]["peak_mw"], dem["daily"]["peak_at"]):
             if p is not None and p > peaks.get(d[:4], [0])[0]:
@@ -90,6 +110,7 @@ def main():
         r["peaks"], r["held_to"] = peaks, max(d for d, p in zip(dem["daily"]["days"], dem["daily"]["peak_mw"]) if p is not None)
         g = dem["growth"]
         r["growth"] = {"since": g["base"], "through": g["ytd_through"], "pct": g["years"].get(new, {}).get(f"ytd_avg_demand_growth_since_{g['base']}_pct"), "gw": g["years"].get(new, {}).get("ytd_avg_demand_mw")}
+        r["use"] = {y: round(v["ytd_avg_demand_mw"]) for y, v in g["years"].items() if v.get("ytd_avg_demand_mw")}   # each year's average use, January to the month the newest year holds
         r["bas"] = [[b["code"], b["name"]] for b in index["bas"] if b["region"] == c and b.get("active") and not b.get("generation_only")]
         out["regions"][c] = r
     # the Lower 48, by the front page's own groups of EIA's sources
@@ -113,7 +134,7 @@ def main():
             continue
         a, b = (x["a_report_mwh"], x["hours_a"]), (x["b_report_mwh"], x["hours_b"])
         side = [v / n for v, n in (a, b) if v is not None and n]     # each side's own average over the hours it holds
-        pairs.setdefault(f"{x['a']}-{x['b']}", {})[str(x["year"])] = [round(sum(side) / len(side)), x["months_held"], max(x["hours_a"] or 0, x["hours_b"] or 0)]
+        pairs.setdefault(f"{x['a']}-{x['b']}", {})[str(x["year"])] = [round(sum(side) / len(side)), x["months_held"], max(x["hours_a"] or 0, x["hours_b"] or 0), int(len(side) == 2 and abs(side[0] - side[1]) > max(300, max(abs(side[0]), abs(side[1])) / 2))]   # 1: the two sides' reports are more than half apart
     out["pairs"], out["pairs_to"] = pairs, tm["upto"]
     p = D / "grid.json"
     p.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")

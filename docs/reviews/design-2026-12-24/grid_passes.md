@@ -1,0 +1,38 @@
+# The Grid, pass by pass (chain 1001, sessions 43500 on, 25 December 2026)
+
+The page is `site/app/design/grid`: who makes power, who uses it and who sends it to whom, hour by hour, for every region and for one at a time.
+Each pass: stills at 1440 and 390; three fresh readers, each alone and given only the pictures (the graphics editor of a national newspaper; a
+person who trades or buys power for a living; a designer asked only "what here looks machine-made and what looks unfinished"); then at least the
+three worst things are mended. The readers are Claude agents in those roles, not people. "Before" is the page the readers saw; "after" is the page
+once mended, and is the next pass's "before". Every pass ends with the page's checks at exit 0 (`docs/state/c1001/tools/look.sh`: words over words
+and sideways scroll at 1440, 1280, 820 and 390, console errors, the page's answers by mouse, key and finger, lint, types) and with `held_public`
+over `docs/` and the page's data before the push.
+
+## Pass 1
+
+Before: `stills/grid_p0_1440.jpg`, `stills/grid_p0_390.jpg`. After: `stills/grid_p1_1440.jpg`, `stills/grid_p1_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it open |
+|---|---|---|
+| Graphics editor | "Sent away 22%" is net, the next line gives 4.8 GW (31%), the phone a third figure (28%); "uses 20% more than in 2019" has no chart behind it | No |
+| Trader | The Southwest's nuclear is more than its one plant can make; makes, uses and sends do not balance and the page does not say so | No |
+| Designer | Eighteen border charts from one template, most of them empty; an axis number stamped on the data of every small chart | (not asked) |
+
+Mended:
+
+1. **A figure that could not be true.** The trader was right. EIA rates Palo Verde, the only nuclear plant in Arizona, New Mexico and Nevada, at 4,003 MW
+   in winter (EIA-860M, October 2026). The operators' reports to EIA give the region 4,120 to 8,000 MW in every month of 2019 (60.4 TWh in the year, against about
+   31 in each full year since) and up to 4,723 MW in 98 hours of this week. The page's builder now tests for it: a year that fails is compared with
+   nothing (the Southwest is set against 2020), and notes 1 and 5 say so. **The live `/grid` page draws the same 2019 figures**: see the review.
+2. **One base for the lead.** The headline now says what the table shows, that the Southwest makes more than it uses and California takes the rest, with made, used, sent
+   and taken in the next line. The phone's note gives a share of use only for a region that takes power in.
+3. **Borders.** Canada, which the headline is about, has a chart of its own, all borders together, every year labelled; the six borders that moved most follow; every
+   border and year is in a table. Nine border-years in which the two sides' reports are more than half apart carry a dagger in place of a
+   figure (one said the Midwest sent the Mid-Atlantic 4 GW in 2019, the other that it took 2.6).
+4. The gap between made, used and sent is stated under the table and in each region's own; a region's net flow is drawn for every hour under its week; use less wind and sun is given.
+5. Small charts carry their scale in the margin and their days below; the Carolinas' row says 96 of 168 hours are held; California's batteries are named in the key; each region says who runs it.
+6. Average use by year is drawn beside the highest hour. The two dot charts have scales and headed columns, and the regions with only three or four months held stand apart.
+7. Found on the way: the Lower 48's use had been cut at 327.67 GW by the packing of the data file (it is 501.3), and a heading that would not wrap made the phone's page 473
+   px wide, so every tap below it missed. The builder now stops on the first, and the check measures the second.
+
+Not changed: the week shown is the home page's, 13 to 19 December, so the two agree; the trader would rather have the latest hours. On the live site it would be the last whole week.
