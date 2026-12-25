@@ -12,6 +12,8 @@ const NAMED: Src[] = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar"
 const held = (a: (number | null)[]) => a.filter((v): v is number => v !== null), mean = (a: number[]) => sum(a) / (a.length || 1);
 const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 type Full = Region & { s: Series; place: Place | null };
+/** An hour of the week by a region\u2019s own clock. */
+function local(iso: string, tz: string) { const q = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, weekday: "short", day: "numeric", month: "short", hour: "2-digit", hourCycle: "h23" }).formatToParts(new Date(iso)).map((p) => [p.type, p.value])), h = Number(q.hour) % 24; return { day: `${q.weekday} ${q.day} ${q.month}`, hour: `${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? "am" : "pm"}`, h }; }
 /** What a region does in an hour, or over the week: power made and used, by source, and what crossed its borders. Null is an hour its operators did not report. */
 function now(r: Full, h: number | null) {
   const of = (a: (number | null)[]) => (h === null ? (held(a).length ? mean(held(a)) : null) : a[h]);
@@ -30,7 +32,7 @@ const widest = (s: Series, up: number[], top: number) => { const n = up.length; 
 
 /** A week drawn small: what was made, stacked by source, under the line of what was used. */
 function Small({ r, at, on, seek, pick }: { r: Full; at: number | null; on: boolean; seek: (h: number) => void; pick: () => void }) {
-  const p = useMemo(() => stack(r.s, 336, 100), [r.s]), n = r.s.use.length, finger = useAlong(), q = now(r, at), gap = widest(r.s, p.up, p.top);
+  const p = useMemo(() => stack(r.s, 336, 100), [r.s]), n = r.s.use.length, finger = useAlong(), q = now(r, at);
   const go = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); seek(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
   const tick = [500, 100, 50, 20, 10, 5].map((k) => k * 1000).find((k) => k < p.top * 0.9)!;
   return (
@@ -44,7 +46,6 @@ function Small({ r, at, on, seek, pick }: { r: Full; at: number | null; on: bool
           {at !== null && <line x1={p.X(at)} x2={p.X(at)} y1="0" y2="100" className="w-at" />}
         </svg>
         {[tick, 0].map((v) => <i key={v} style={{ top: `${p.Y(v)}%` }}>{v / 1000}</i>)}{p.gaps.filter(([a, b]) => b - a > 20).map(([a, b]) => <em key={a} style={{ left: `${(100 * p.X((a + b) / 2)) / 336}%` }}>not reported</em>)}
-        {gap !== null && <b className="w-in" style={{ left: `${(100 * p.X(gap)) / 336}%`, top: `${(p.Y(r.s.use[gap]!) + p.Y(p.up[gap])) / 2}%` }}>taken in</b>}
       </div>
       <p className="w-days" aria-hidden="true">{["S", "M", "T", "W", "T", "F", "S"].map((d, i) => <span key={i}>{d}</span>)}</p>
     </li>
@@ -75,13 +76,13 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
   useEffect(() => { const q = new URLSearchParams(window.location.search).get("region")?.toUpperCase(); if (q && regions.some((r) => r.id === q)) { const t = setTimeout(() => setPick(q), 0); return () => clearTimeout(t); } }, [regions]);
   const c = h === null ? null : clock(hours[h]), when = c ? `${c.day}, ${c.hour} Eastern` : "The week\u2019s average";
   const rows = [whole, ...[...all].sort((a, b) => b.made - a.made)], r = all.find((x) => x.id === pick)!, q = now(r, h);
-  const big = stack(r.s, 1000, 300, 1.04), days = hours.map((t, i) => ({ i, c: clock(t) })).filter((x) => x.c.h === 0);
+  const big = stack(r.s, 1000, 300, 1.04), days = hours.map((t, i) => ({ i, c: local(t, r.tz) })).filter((x) => x.c.h === 0), here = h === null ? when : `${local(hours[h], r.tz).day}, ${local(hours[h], r.tz).hour} local`;
   const step = [50, 20, 10, 5, 2].map((k) => k * 1000).find((k) => big.top / k >= 2.6) ?? 2000, ticks = Array.from({ length: 14 }, (_, i) => i * step).filter((v) => v < big.top * 0.97);
   const finger = useAlong(), n = hours.length;
   const drag = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); seek(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
   const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === "Escape") { bus.current?.rest(); return; } const s: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 }; if (e.key in s) { e.preventDefault(); seek(Math.max(0, Math.min(n - 1, (h ?? (s[e.key] > 0 ? -1 : n)) + s[e.key]))); } };
-  const Clock = <p className="g-clock"><b>{when}</b>{h !== null && <button type="button" onClick={() => bus.current?.rest()}>Average</button>}<button type="button" onClick={() => bus.current?.play()}>{playing ? "Pause" : "Play the week"}</button></p>;
-  const Key = <ul className="g-key">{SOURCES.map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}{s.id === "storage" && <>; in California, only when filling<sup><a href="#note-3" aria-label="Note 3">3</a></sup></>}</li>)}<li><i className="k-use" />Use</li></ul>;
+  const Clock = <p className="g-clock"><b>{here}</b>{h !== null && <button type="button" onClick={() => bus.current?.rest()}>Average</button>}<button type="button" onClick={() => bus.current?.play()}>{playing ? "Pause" : "Play the week"}</button></p>;
+  const Key = <ul className="g-key">{SOURCES.map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}{s.id === "other" && <>, with California&rsquo;s batteries giving back<sup><a href="#note-3" aria-label="Note 3">3</a></sup></>}</li>)}<li><i className="k-use" />Use: over the stack, power taken in; inside it, power sent out</li></ul>;
   const net = r.place!.net, nHi = Math.max(0, ...net), nLo = Math.min(0, ...net), nY = (v: number) => (64 * (nHi - v)) / (nHi - nLo || 1);
   const peakBy = Object.fromEntries(r.peaks.map((p) => [p[0], p])), useBy = Object.fromEntries(r.useBy), wind = q.by.filter((b) => b.id === "wind" || b.id === "solar").reduce((a, b) => a + (b.mw ?? 0), 0);
   // use less wind and sun, hour by hour; and the last hour in which the one plant was reported above what it can make
@@ -91,6 +92,8 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
   const ahead = (24 + clock(hours[0]).h - Number(new Intl.DateTimeFormat("en-GB", { timeZone: r.tz, hour: "2-digit", hourCycle: "h23" }).format(new Date(hours[0])))) % 24;
   const near = [...r.near], far = Math.max(...near.flatMap((x) => [Math.abs(x.gw), Math.abs(x.year[newest] ?? 0)]), 0.1), shown = near.map((x) => { const l = links.find((k) => (k.a === r.id && k.b === x.id) || (k.b === r.id && k.a === x.id))!; return { ...x, gw: h === null ? x.gw : ((l.a === r.id ? 1 : -1) * (l.mw[h] ?? 0)) / 1000 }; }), wide = Math.max(far, ...shown.map((x) => Math.abs(x.gw)));
   const ys = Object.keys(r.years), high = Math.max(...r.peaks.map((p) => p[1]));
+  // the hour, away from the edges, at which wind and sun stand widest between the two lines: there each line is named
+  const wide2 = r.s.use.map((v, i) => (v === null || i < n * 0.3 || i > n * 0.8 || gust.some((b) => b.mw[i] === null) ? -1 : sum(gust.map((b) => b.mw[i]!)))), tag = gust.length && Math.max(...wide2) > 0.16 * big.top ? wide2.indexOf(Math.max(...wide2)) : null;
   const taken = widest(r.s, big.up, big.top);
   return (<>
     <div className="f-wrap g-top">
@@ -100,12 +103,12 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
         <p className="g-when">{when}, gigawatts</p>
         <ul className="g-key" aria-hidden="true">{SOURCES.filter((s) => NAMED.includes(s.id)).map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}</li>)}</ul>
         <table>
-          <thead><tr><th scope="col">Region</th><th scope="col">Made from</th><th scope="col">Makes</th><th scope="col">Uses</th><th scope="col">Sends<span className="sr-only"> (plus) or takes (minus)</span></th><th scope="col">Gap</th></tr></thead>
+          <thead><tr><th scope="col">Region</th><th scope="col">Its mix</th><th scope="col">Makes</th><th scope="col">Uses</th><th scope="col">Net sent</th><th scope="col">Gap</th></tr></thead>
           <tbody>{rows.map((x) => { const v = now(x, h); if (x.id === "US") v.net = h === null ? mean(abroad) : abroad[h]; return <tr key={x.id} className={x.id === "US" ? "t-all" : x.id === pick ? "t-on" : undefined}>
-            <th scope="row">{x.id === "US" ? x.name : <><button type="button" onClick={() => choose(x.id)}>{x.name}</button><small>{x.who}{x.missing >= 24 && <>; {x.missing} hours missing<sup><a href="#note-2" aria-label="Note 2">2</a></sup></>}</small></>}</th>
+            <th scope="row">{x.id === "US" ? x.name : <><button type="button" onClick={() => choose(x.id)}>{x.name}</button><small>{x.missing < 24 ? x.who : <>{x.missing} hours missing<sup><a href="#note-2" aria-label="Note 2">2</a></sup></>}</small></>}</th>
             <td>{v.made === null ? <span className="t-none">not reported</span> : <><Bar by={v.by} /><span className="sr-only">{words(v.by)}</span></>}</td><td>{v.made === null ? "" : g1(v.made)}</td><td>{v.use === null ? "" : g1(v.use)}</td><td>{v.net === null ? "" : signed(v.net)}</td><td>{v.net === null || v.made === null || v.use === null ? "" : signed(v.made - v.use - v.net)}</td></tr>; })}</tbody>
         </table>
-        <p className="f-src">Sends is less what it takes. The gap is what is made, less what is used and sent: the three are reported separately.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+        <p className="f-src">Net sent: what crossed its borders outward, less what came in; a minus is power taken in. Gap: made, less used and sent; the three are reported separately.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></p>
       </section>
     </div>
 
@@ -120,23 +123,24 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
         <nav aria-label="One region at a time"><ul>{all.map((x) => <li key={x.id}><button type="button" aria-pressed={x.id === pick} onClick={() => choose(x.id, false)}>{x.name}</button></li>)}</ul></nav>
         <header><h2 id="g-r" className="f-head2">{r.head}</h2><p className="f-text">{r.deck}</p></header>
         <div className="r-week">
-          <figure><figcaption><b>{r.name}, {span}</b><span>gigawatts made, by source; line: use; dashes: use less wind and sun; Eastern time{ahead > 0 && `, ${["", "an hour", "two hours", "three hours"][ahead]} ahead of the region`}</span>{Clock}</figcaption>
-            <div className="r-pic" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h ?? 0} aria-valuetext={`${when}: ${q.made === null ? "not reported" : `${g1(q.made)} gigawatts made, ${words(q.by)}`}`} onKeyDown={keys} onPointerMove={(e) => { if (finger.along(e)) drag(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") drag(e); }} onPointerUp={drag}>
+          <figure><figcaption><b>{r.name}, {span}</b><span>Gigawatts made, by source, and used. Days are the region&rsquo;s own{ahead > 0 && `, ${["", "an hour", "two hours", "three hours"][ahead]} behind Eastern time`}</span>{Clock}</figcaption>
+            <div className="r-pic" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h ?? 0} aria-valuetext={`${here}: ${q.made === null ? "not reported" : `${g1(q.made)} gigawatts made, ${words(q.by)}`}`} onKeyDown={keys} onPointerMove={(e) => { if (finger.along(e)) drag(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") drag(e); }} onPointerUp={drag}>
               <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
                 {big.bands.map((b) => <path key={b.id} d={b.d} fill={b.fill} />)}{big.below.map((b) => <path key={`u${b.id}`} d={b.d} fill={b.fill} />)}{big.gaps.map(([a, b]) => <rect key={a} x={big.X(a)} width={Math.max(2, big.X(b) - big.X(a))} y="0" height="300" className="w-gap" />)}
                 {ticks.map((v) => <line key={v} x1="0" x2="1000" y1={big.Y(v)} y2={big.Y(v)} className={v ? "w-tick" : "w-zero"} />)}{days.map((d) => <line key={d.i} x1={big.X(d.i)} x2={big.X(d.i)} y1="0" y2="300" className="r-mid" />)}
                 <path d={lean} className="w-case" /><path d={lean} className="w-lean" /><path d={big.use} className="w-use" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="300" className="w-at" />}
               </svg>
               <svg className="r-net" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">{net.map((v, i) => <rect key={i} x={((i - 0.5) / (n - 1)) * 1000} width={1000 / (n - 1) - 1} y={v >= 0 ? nY(v) : nY(0)} height={Math.max(0.5, Math.abs(nY(v) - nY(0)))} className={v < 0 ? "n-in" : undefined} />)}<line x1="0" x2="1000" y1={nY(0)} y2={nY(0)} className="w-zero" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="64" className="w-at" />}</svg>
-              <b className="n-say">{nHi > 0 && nLo < 0 ? "Sent out (dark) or taken in (red)" : nHi > 0 ? "Sent out" : "Taken in"}, net, up to {g1(Math.max(nHi, -nLo))}</b>
+              <b className="n-say">{nHi > 0 && nLo < 0 ? "Sent out (dark) or taken in (light)" : nHi > 0 ? "Sent out" : "Taken in"}, net, up to {g1(Math.max(nHi, -nLo))}</b>
               {ticks.map((v) => <i key={v} style={{ top: `calc(${(big.Y(v) / 300).toFixed(4)} * var(--tall))` }}>{v / 1000}</i>)}{big.gaps.filter(([a, b]) => b - a > 12).map(([a, b]) => <em key={a} style={{ left: `${big.X((a + b) / 2) / 10}%` }}>not reported</em>)}
-              {late > 0 && <strong className="r-odd" style={{ width: `${big.X(late) / 10}%`, top: `calc(${(big.Y(r.over!.mw * 0.5) / 300).toFixed(4)} * var(--tall))` }}>To {clock(hours[late]).day}: reported above what the one plant, {r.over!.plant}, can make<sup><a href="#note-1" aria-label="Note 1">1</a></sup></strong>}
+              {late > 0 && <strong className="r-odd" style={{ width: `${big.X(late) / 10}%`, top: `calc(${(big.Y(r.over!.mw * 0.5) / 300).toFixed(4)} * var(--tall))` }}>To {local(hours[late], r.tz).day}: reported above what the one plant, {r.over!.plant}, can make<sup><a href="#note-8" aria-label="Note 8">8</a></sup></strong>}
+              {tag !== null && <><strong className="r-tag" style={{ left: `${big.X(tag) / 10}%`, top: `calc(${(big.Y(r.s.use[tag]!) / 300).toFixed(4)} * var(--tall))` }}>use</strong><strong className="r-tag r-low" style={{ left: `${big.X(tag) / 10}%`, top: `calc(${(big.Y(r.s.use[tag]! - sum(gust.map((b) => b.mw[tag]!))) / 300).toFixed(4)} * var(--tall))` }}>use less wind and sun</strong></>}
               {taken !== null && <strong className="r-in" style={{ left: `${big.X(taken) / 10}%`, top: `calc(${((big.Y(r.s.use[taken]!) + big.Y(big.up[taken])) / 600).toFixed(4)} * var(--tall))` }}>taken in</strong>}
               {days.slice(0, 7).map((d) => <span key={d.i} style={{ left: `${big.X(d.i) / 10}%` }}>{d.c.day.slice(0, 3)}<u> {d.c.day.slice(4)}</u></span>)}
             </div>
-            {late > 0 && <p className="f-src r-late">Nuclear, to {clock(hours[late]).day}: reported above what the one plant, {r.over!.plant}, can make.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></p>}
+            {late > 0 && <p className="f-src r-late">Nuclear, to {local(hours[late], r.tz).day}: reported above what the one plant, {r.over!.plant}, can make.<sup><a href="#note-8" aria-label="Note 8">8</a></sup></p>}
           </figure>
-          <table className="r-by"><caption>{when}</caption><thead><tr><th scope="col">Source</th><th scope="col">GW</th><th scope="col">Share</th></tr></thead>
+          <table className="r-by"><caption>{here}</caption><thead><tr><th scope="col">Source</th><th scope="col">GW</th><th scope="col">Share</th></tr></thead>
             <tbody>{[...q.by].reverse().map((b) => { const t = sum(q.by.filter((x) => NAMED.includes(x.id)).map((x) => Math.max(0, x.mw ?? 0))); return <tr key={b.id}><th scope="row"><i style={{ background: b.fill }} />{r.id === "CAL" && b.id === "other" ? "Everything else, with batteries" : b.name}{r.id === "CAL" && b.id === "other" && <sup><a href="#note-3" aria-label="Note 3">3</a></sup>}</th><td>{b.mw === null ? "" : g1(b.mw).replace("-", "\u2212")}</td><td>{b.mw === null || !NAMED.includes(b.id) ? "" : `${Math.round((100 * Math.max(0, b.mw)) / t)}%`}</td></tr>; })}</tbody>
             <tfoot><tr><th scope="row">Made</th><td>{q.made === null ? "" : g1(q.made)}</td><td /></tr>{q.made !== null && q.net !== null && <tr className="b-net"><th scope="row">{q.net < 0 ? "Taken in, net" : "Sent out, net"}</th><td>{g1(Math.abs(q.net))}</td><td /></tr>}<tr><th scope="row">Used</th><td>{q.use === null ? "" : g1(q.use)}</td><td /></tr>{q.use !== null && <tr className="b-net"><th scope="row">Used, less wind and sun</th><td>{g1(q.use - wind)}</td><td /></tr>}{q.made !== null && q.net !== null && q.use !== null && Math.abs(q.made - q.net - q.use) >= 100 && <tr className="b-net"><td colSpan={3}>The reports differ by {g1(Math.abs(q.made - q.net - q.use))}.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></td></tr>}</tfoot></table>
         </div>
@@ -149,7 +153,7 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
             <p className="f-src">The upright mark is the average of {newest} so far.</p></figure>
           <Days r={r} />
           <figure className="r-high"><figcaption>Its use each year, gigawatts: the average (dark) and the highest hour (light)</figcaption>
-            <ol>{r.peaks.map(([y]) => { const v = peakBy[y][1], d = peakBy[y][2], a = useBy[y]; return <li key={y} title={`${Number(d.slice(8))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${y}`} className={v === high ? "h-top" : undefined}><b>{v.toFixed(v < 100 ? 1 : 0)}</b><i style={{ height: `${(116 * v) / high}px` }}>{a !== undefined && <i style={{ height: `${(116 * a) / high}px` }}>{a.toFixed(a < 100 ? 1 : 0)}</i>}{a === undefined && <em>not held</em>}</i><span>{y.slice(2) === "19" ? "2019" : `\u2019${y.slice(2)}`}</span></li>; })}</ol>
+            <ol>{r.peaks.map(([y]) => { const v = peakBy[y][1], d = peakBy[y][2], a = useBy[y]; return <li key={y} title={`${Number(d.slice(8))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${y}`} className={v === high ? "h-top" : undefined}><b>{v.toFixed(v < 100 ? 1 : 0)}</b><i style={{ height: `${(116 * v) / high}px` }}>{a !== undefined && <i style={{ height: `${(116 * a) / high}px` }}>{a.toFixed(a < 100 ? 1 : 0)}</i>}{a === undefined && <em>no average</em>}</i><span>{y.slice(2) === "19" ? "2019" : `\u2019${y.slice(2)}`}</span></li>; })}</ol>
             <p className="f-src">Averages are January to November{r.peaks.some(([y]) => useBy[y] === undefined) && "; a year short of a month is not given"}.</p></figure>
         </div>
         <p className="r-who"><b>Who reports it.</b> {r.bas.map((b) => b[1]).join("; ")}.</p>

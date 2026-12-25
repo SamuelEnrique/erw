@@ -232,7 +232,8 @@ export function Chart({ join, onHour, onPick, picked, outline, states, regions, 
         <li className="k-line">{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         {other && <li className="k-line">{dots("#EC6A5A")}{name(other)} and {name(home)}</li>}
         <li className={other ? "k-line k-land" : "k-line"}>{dots("#6FB1C9")}Canada and Mexico</li>
-        {avg && <li className="k-few">Smaller flows are not numbered{doubt.length > 0 && <>. &dagger; Reports disagree<sup><a href="#note-1" aria-label="Note 1">1</a></sup></>}</li>}
+        {avg && <li className="k-few"><span>Smaller flows unnumbered{doubt.length > 0 && <>; &dagger; reports disagree<sup><a href="#note-7" aria-label="Note 7">7</a></sup></>}</span></li>}
+        {avg && <li className="k-list"><b>The largest flows, GW</b>{[...links].map((l, i) => ({ l, v: flow(i) })).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)).slice(0, 5).map(({ l, v }) => <span key={`${l.a}${l.b}`}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}<i>{gw(v)}{doubt.includes(`${l.a}-${l.b}`) && <>&dagger;</>}</i></span>)}</li>}
         <li className="k-tap">Tap any region</li>
         {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); rouse.current(); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Thicker lines carry more, up to {gw(Math.max(...links.map((_, i) => Math.abs(flow(i)))))} GW. Bigger circles send or take more, net.{story && ` The lighter area is EIA\u2019s ${name(story)}.`}</li>

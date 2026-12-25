@@ -60,7 +60,8 @@ export const lead = (() => {
   const from = byId[LEAD], over = from.over, to = [...from.near].sort((a, b) => b.gw - a.gw)[0], back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
   const k = [LEAD, to.id].sort().join("-"), ago = ((data.ago as unknown as Record<string, [number, number]>)[k] ?? []).map((v) => Math.abs(v) / 1000), usual = ago.length ? mean(ago) : null;   // the same week a year before, as each side reported it, and the mean
-  return { from, over, usual, ago, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
+  const by = Object.entries(to.year).map(([y, v]) => [y, Math.abs(v)] as [string, number]).sort(), years = { v: by, now: by[by.length - 1][1], least: Math.min(...by.map((x) => x[1])), top: Math.max(to.gw, ...by.map((x) => x[1])) };
+  return { from, over, usual, ago, years, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
 })();
 
 /** What is made, less what is used and sent, for each region: the largest gaps, which the reports do not explain. */
