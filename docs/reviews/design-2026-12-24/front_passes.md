@@ -1016,3 +1016,26 @@ What a reader sees:
 Not changed. The designer would set the day's table at 34 pixels a row: it is drawn so that its total stands level with the chart's zero, at an earlier reader's word.
 
 Before: `stills/p38_1440.jpg`, `stills/p38_390.jpg`. After: `stills/p39_1440.jpg`, `stills/p39_390.jpg`.
+
+## Pass 40 (sessions 43000)
+
+Three fresh readers on pass 39, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page", five refinements. Venture partner: yes, "better presented than most of what we pay for"; its four points (the makers'
+names, what the lead means, "live", the power prices we may not publish) are Samuel's. Designer: six faults and a matter of taste; "The masthead, lead story, desktop price grid and paired charts look deliberately made". Fact checker: no wrong number,
+three loose wordings.
+
+What a reader sees:
+
+1. The price board's headline has its picture: Brent and US oil on one scale over three months, the last week shaded. The editor asked for it as "arguably the biggest news here".
+2. The three power prices say "22.4%, 7-day mean" in the cell. Pass 37 had moved that to a star and a note; two editors running read the fall as the day's price's own.
+3. The page excuses itself less. Gone: "and gives no reasons with them" (pass 39's own), and the second mention of the grids whose prices we may not publish.
+4. Note 6 is four sentences. The exceptions that filled it are one click away, under "Tables and fine print".
+5. "Continued: Where power is cheap", in one form for all three stories.
+6. "Eastern time" in the day's story and in its chart's title. The calendars beside it use each grid's own time.
+7. The Northwest is "where EIA also counts Colorado and most of Nevada". A tenth of Nevada's capacity is California's by EIA's count and 7% is the Southwest's.
+8. The storage picture is of "Batteries on EIA's list": 0.9% of October's were out of service, so "running now" was loose.
+9. A region's card keeps off the ground it describes: the Northwest's had hidden Montana. On the phone "New Eng." stands clear of the line from Canada, "California" is inside the margin, and the board's head has air.
+
+Not changed. A price's high and low under the pointer are of the last sixty days, as the spec asks (B); the editor would leave the three months. The 0.1 of 2023 stays in orange on the red: its own band is a pixel high, and earlier readers sent back
+the other places tried. Twenty small entries at one length is the spec's own index, and Samuel's to weigh.
+
+Before: `stills/p39_1440.jpg`, `stills/p39_390.jpg`. After: `stills/p40_1440.jpg`, `stills/p40_390.jpg`.

@@ -87,7 +87,7 @@ export function OneDay({ mix }: { mix: Mix }) {
   // the two that trade places, each from zero on one scale
   const two = ["gas", "solar"].map((id) => mix.sources.find((s) => s.id === id)!), high = Math.max(...two.flatMap((s) => s.mw));
   return (<>
-    <h3 className="f-label">Power made in each hour of the day, by source</h3>
+    <h3 className="f-label">Power made in each hour of the day, by source, Eastern time</h3>
     <div className="f-day" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setAt(null); }}>
       <div className="f-stack" ref={chart} role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={(e) => { if (finger.along(e)) pick(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") pick(e); }} onPointerUp={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">

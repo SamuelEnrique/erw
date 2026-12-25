@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <p className="b-ends"><span><i>high</i>{fig(open ? v[kh] : hi, whole)}</span><span><i>low</i>{fig(open ? v[kl] : lo, whole)}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick === null ? " in a week" : `, week to ${short(r.last.t)}`}{mean && "*"}</i></>}</span>
+          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick !== null ? `, week to ${short(r.last.t)}` : mean ? ", 7-day mean" : " in a week"}</i></>}</span>
         </p>
     </li>
   );

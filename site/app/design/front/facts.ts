@@ -36,7 +36,7 @@ const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r
 export const nameOf = (id: string) => NAME[id];
 const THE = new Set(["Northwest", "Southwest", "Midwest", "Southeast", "Carolinas", "Mid-Atlantic"]);
 /** How far a region reaches, where its name would mislead: EIA counts Seattle, Nevada Power and Public Service Company of Colorado in one Northwest (site/data/eia930_ba_names.json). */
-export const REACH: Record<string, string> = { NW: "where EIA also counts Nevada and Colorado" };
+export const REACH: Record<string, string> = { NW: "where EIA also counts Colorado and most of Nevada" };
 export const the = (n: string) => (THE.has(n) ? `the ${n}` : n === "Central" ? "the central Plains" : n);
 
 export const map = home.map, links = LINKS, hours = wk.hours, usDemand = wk.us_demand;
