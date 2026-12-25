@@ -3,6 +3,8 @@
 Energy Research Warehouse (ERW). Everything is on the branch `wip/c1002-thesis-look`. **Nothing is landed, and no page a visitor can open has changed.** Your pick decides
 what lands. Kept current while the chain runs; the last lines say when it was last true.
 
+**25 December 2026, 21:15 UTC: nothing on this page has changed since 24 December.** The second window lost its day to a laptop in standby. AI power is not drawn, geothermal is still the older draft, and the pages do not yet follow the new front page. What is ready for the next window: `docs/state/c1002/handover_2026-12-25.md`.
+
 ## What there is
 
 | Page | Address on a local build, with the internal cookie | Still |

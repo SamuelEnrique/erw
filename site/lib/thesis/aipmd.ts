@@ -1,0 +1,18 @@
+// Energy Research Warehouse (ERW) site, chain 1002 (session 44100): the AI power thesis in full (chain 998), read for the page "Full text". Its
+// headings are "## 1. Title" and "## Annex A. Title", with two paragraphs before the first: here each becomes a numbered section of the form
+// reportmd.ts reads, and not a word is changed. The sources of the composed pages, which are newer, are laid over the text's own list.
+import { inline, readThesis, type ReportText, type SourceLine } from "./reportmd";
+
+export type Cited = { id: string; title: string; publisher: string; url: string };
+export function readAip(md: string, cited: Cited[], opening: string): ReportText {
+  const text = md.replace(/\r\n/g, "\n"), at = text.indexOf("\n## "), [title, , meta, , ...first] = text.slice(0, at).split("\n");
+  let n = 0;
+  const body = text.slice(at + 1).replace(/^## (?!References)(.*)$/gm, (_, h: string) => { n += 1; return `## Page ${n}. ${h.replace(/^\d+\. /, "")}`; });
+  const r = readThesis(`${title}\n${meta}\n\n## Page 0. ${opening}\n${first.join("\n")}\n${body}`), kept = new Map<string, SourceLine>(r.sources.flatMap((g) => g.lines).map((l) => [l.id, l]));
+  for (const q of cited) {
+    const head = q.publisher && !q.title.toLowerCase().startsWith(q.publisher.toLowerCase()) ? `${q.publisher}: ${q.title}` : q.title, line = head.replace(/[.\s]+$/, "");
+    kept.set(q.id, { id: q.id, x: inline(`${line}. ${q.url}`), plain: line });
+  }
+  const all = [...kept.values()].sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1)));
+  return { ...r, sources: [{ title: "Tables of the Energy Research Warehouse", lines: all.filter((l) => l.id[0] === "T") }, { title: "Pages read", lines: all.filter((l) => l.id[0] === "S") }], count: String(all.length) };
+}

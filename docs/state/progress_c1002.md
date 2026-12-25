@@ -4,6 +4,8 @@ Energy Research Warehouse (ERW). Personal laptop, unattended, started 24 Decembe
 Branch `wip/c1002-thesis-look` only, from `origin/wip/c985-report` at `e501c7b403`. Nothing lands. Model spend USD 0.
 Sessions 44000 to 44999: no session report, prompt or branch carries one of these numbers (checked 08:55 UTC).
 
+**Second window, 25 December 2026: read `docs/state/c1002/handover_2026-12-25.md` first.** The laptop was in standby from 11:18 to 21:09 UTC and the stop was 21:00, so none of the five parts is done; the inputs, one tested sum and the drawing plan are on the branch.
+
 **If this window stops here:** it stopped at 17:54 UTC on 24 December 2026, at Samuel's word, an hour before its ten hours were up. Everything done is on `origin/wip/c1002-thesis-look`, and nothing is landed. Read `docs/reviews/review-2026-12-24-thesis-look.md` first, then `docs/reviews/design-2026-12-24/thesis_passes.md` and `look_pages.md`, then the last lines of the log below. Not done: (1) the full site build last passed at 17:51 UTC, but the last code edits (session 44068: Fahrenheit beside Celsius on First check's drawing, and single dates drawn on their own day in both theses' calendars) came while it ran, so build once more before landing anything; those edits passed this chain's two test files and were looked at in stills, and the type check and `docs/state/c1002/tools/paper_check.mjs` have not run on them; (2) the LNG pages have not had the reading across pages that found geothermal's faults in pass 10, and no reader has seen geothermal since its pass 10 mends; (3) the whole test suite was not run; (4) `origin/wip/c1001-front` never appeared, so the look stands on the prompt's words of the spec.
 
 ## State at the start
@@ -47,3 +49,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 16:27 UTC. s44054: seventh pass of the landing page, LNG and geothermal by four fresh readers; the draft mark, eight contradictions and three dropped conditions mended; page checks pass at both widths; stills pass8 and pass9.
 - 17:49 UTC. s44055 to s44062 (16:29 to 17:12 UTC): geothermal's keys in place of gray lines, pass 8 read and mended; the tool pages' fifth pass; stills pass10 and look-latest.
 - 17:49 UTC. s44063 to s44067 (17:22 to 17:49 UTC): geothermal passes 9 and 10 read by six fresh readers and mended; the tool pages' sixth pass; thesis_passes.md, look_pages.md and the review page brought up to date. The last scores of geothermal are 6.5, 7.5 and 7, 6.5, before the mends.
+- 21:15 UTC, 25 December. s44100: second window. Inputs read, AI power's data copied in, the return sum written and equal to the thesis's eight cases; the laptop slept from 11:18 to 21:09 UTC; stopped at the deadline.
