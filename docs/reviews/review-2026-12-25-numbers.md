@@ -28,7 +28,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
 
-**So far: 31 read. Right: 0. Right with a named mend: 24. Do not open: 7.**
+**The policy monitor (`/policy`) should not open as it stands.** Its first line of the month ahead says that a reactor rule takes effect on 28 December; it was withdrawn on 4 December. Five of its ten lines to 31 January are false (C1003-159).
+
+**So far: 34 read. Right: 0. Right with a named mend: 26. Do not open: 8.**
 
 ## One line a page
 
@@ -41,6 +43,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/forecast` | **Do not open** | It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer |
 | `/curtailment/where-when` | **Do not open** | SPP's 2026 adds a new area, its rise is a change of market, and its ranking mixes two markets (C1003-126 to 128) |
 | `/conditions` | **Do not open** | It opens on California's demand with batteries charging in it (C1003-140). With that mended, or opened on Texas with California's demand blank, it can open |
+| `/policy` | **Do not open** | Three kinds of line in its first view are untrue (C1003-159 to 161). With those and the count of open comments mended it can open |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -65,6 +68,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/storage/places` | **Right with a named mend** | A Washington utility is shown with batteries that stand in Texas and Arizona (C1003-147) |
 | `/map` | **Right with a named mend** | 14 marks stand in another state or in the sea (C1003-148); ERCOT's reactors are drawn as hybrids (C1003-149); The page sends the browser how many rows the held lists have (C1003-150) |
 | `/states` | **Right with a named mend** | Build generation again without its old rows, and read gas again, before it opens (C1003-153, 154). Texas, the state it opens on, has only the gas |
+| `/companies` | **Right with a named mend** | 61 generators are counted both as working and as planned (C1003-163); A hydrogen project is listed as hydro (C1003-164) |
+| `/industry` | **Right with a named mend** | Rounding only |
 
 ## For Samuel to rule
 
@@ -82,7 +87,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (37)
+### A main figure or sentence is wrong (41)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -175,6 +180,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `conditions_page.py:123` and `:182`, `page.tsx:262` and `:94`, as C1003-51. `caiso_area_load_hourly` counts charging too and is no mend.
 - Mend: California's own demand, or EIA's less the charging in `caiso_fuel_supply`; or open on Texas with California's demand blank.
 
+**C1003-159. Rules withdrawn, delayed or only proposed are said to take effect** (`/policy`)
+
+- It says: 28 December: the reactor regulator's AP1000 rule takes effect; 1 January: EPA's fuel standard reallocation takes effect
+- Right: The first was withdrawn on 4 December. The second is a proposal; its date is April's final rule's. Three Energy Department rules shown for 28 December are delayed to 21 June 2027. Five of the ten lines to 31 January are false.
+- Cause: `monitor_site.py:172` and `records.py:207` keep the dates of older documents; `MonitorCalendar.tsx:47` prints the newest title beside them.
+- Mend: Drop a date that a later document ends, read "delayed until", and print each date's own document.
+
+**C1003-160. Other agencies' permits are called decisions of FERC** (`/policy`)
+
+- It says: Decision due: FERC, four lines in the first view
+- Right: The permits of other agencies are due by then (18 CFR 157.22(a)); water certificates carry the same words. 66 steps to come in all.
+- Cause: `warehouse/policy/fields.py:235` and `:240`; `policymonitor.ts:197`.
+- Mend: Two kinds with their own words.
+
+**C1003-161. A reactor's heat is given as its power, and other figures are not the notice's own** (`/policy`)
+
+- It says: Largest of December: 3,354 MW and 3,000,000 Dth a day; 181,000 and 281,970 Dth a day
+- Right: 3,354 is thermal, and the largest electric figure is 308 MW. 3,000,000 is a misprint of the notice ("300,0000"; 300,000 is likely, not proven). The last two are 194,400 and 311,970. Nine of 14 monthly MW maxima are wrong.
+- Cause: `warehouse/policy/fields.py:372`, `:402`, `:414` and `:462`.
+- Mend: A unit for thermal MW, no number with misplaced commas, and the new figure where a notice says from one to another.
+
 **C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
 
 - It says: CAISO took in the most, 4,892 MW; PJM sent out the most, 3,577 MW
@@ -251,6 +277,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 18,850, 13,180 and 545.
 - Cause: C1003-83.
 - Mend: C1003-83.
+
+**C1003-163. 61 generators are counted both as working and as planned** (`/companies`)
+
+- It says: Entergy Texas: 2,527 MW planned, 6,436 in all
+- Right: 1,221 and 5,130. 5,907 MW at 51 companies.
+- Cause: The working list is October's and the planned one was read on 24 October (September's); `companies_page.py:177` takes the month from newer tables, so the page calls both October and its own warning stays blank.
+- Mend: Run `companies.py`, then `companies_page.py`, from tables of one month, keep each list's month with the links, and put both on a schedule.
 
 **C1003-91. The fastest growing industrial load is a change of billing class** (`/demand, consumption by state and by region`)
 
@@ -343,7 +376,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (57)
+### A statement is untrue (58)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -498,6 +531,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 26,086 MW, 20 December 2025, 00:00 UTC, in SPP's own files. EIA repeated 15,786 through that storm. Solar's highest hour is out of date too (2,724; EIA now 3,011).
 - Cause: `warehouse/derived/mix_views.py:221-233`; files of 6 October, as C1003-31.
 - Mend: Build again with SPP's file, or with a note. A plain rebuild would make 10 December 2026 the top day of solar on a bad figure of EIA's.
+
+**C1003-162. Comment periods that have closed are counted as open** (`/policy`)
+
+- It says: Open for comment: 15
+- Right: 1 on 25 December; 12 have closed and 2 have no date. "In effect" is untrue of the three delayed rules too.
+- Cause: `warehouse/policy/fields.py:209`, `policymonitor.ts:29`.
+- Mend: "Comments closed" by the day the page is read.
 
 **C1003-89. The Lower 48's fall of 2020 leaves out Puget Sound Energy** (`/demand, as metered and with the weather taken out`)
 
@@ -744,7 +784,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (36)
+### A date, a label or a small sum is wrong (38)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -914,6 +954,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `AGAINST_SALES`, `explore/demand-growth/Decisions.tsx:68`, `Charging.tsx:19`, `demand_growth.md`.
 - Mend: The date, and whole years.
 
+**C1003-164. A hydrogen project is listed as hydro** (`/companies`)
+
+- It says: Element H2Gen, 79.6 MW, hydro
+- Right: ERCOT has no hydro request in the companies' links.
+- Cause: `companies.py:266` finds "hydro" in "hydrogen".
+- Mend: Look for hydrogen first.
+
 **C1003-98. A sentence on hubs "held since late August 2026" fits none** (`/prices, /prices?tab=ercot, /prices/compare`)
 
 - It says: They are in the month and not in the twelve months
@@ -997,6 +1044,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: California is held from August 2023; the note belongs to the Texas view.
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
+
+**C1003-165. Three cells of the outlook are one too high** (`/industry`)
+
+- It says: Iron and steel 1,035, 1,111 and 1,039
+- Right: 1,034, 1,110 and 1,038; 261 of 17,424 cells of the outlook in all.
+- Cause: Rounded twice, `industry_page.py:137` and `industry.ts:252`.
+- Mend: Keep three decimals in the file.
 
 ### True, and unclear (28)
 

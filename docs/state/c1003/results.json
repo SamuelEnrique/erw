@@ -235,6 +235,29 @@
    "why": "Build generation again without its old rows, and read gas again, before it opens (C1003-153, 154). Texas, the state it opens on, has only the gas",
    "counts": "About 426,000 values of 52 states' files; all but generation in 35 places agree. No rank or per person figure is given. Capacity and the largest plants are right. No held row can be reached. Only Texas was read as drawn",
    "publisher": "EIA for Texas: generation, sales, price, customers, capacity, planned solar, CO2 and energy (equal); gas (apart); Delaware, the District of Columbia and Alaska's generation (apart)"
+  },
+  {
+   "slug": "policy",
+   "page": "/policy",
+   "verdict": "do not open",
+   "why": "Three kinds of line in its first view are untrue (C1003-159 to 161). With those and the count of open comments mended it can open",
+   "counts": "All 105 counts of the filters, 2,288 dated steps and 311 figures equal the table; the faults are in what the table took from the documents. The charts by body and sector were not worked again",
+   "publisher": "The Federal Register's own text of the documents doubted (apart, below); the Bureau of Ocean Energy Management's 6.2 billion dollars (equal)"
+  },
+  {
+   "slug": "companies",
+   "page": "/companies",
+   "verdict": "right with a named mend",
+   "counts": "All 76,248 figures of the index equal `company_links`",
+   "publisher": "EIA's generators for Texas (equal); Florida Power & Light now 41,638 MW for October, 40,818 here (EIA revised it)"
+  },
+  {
+   "slug": "industry",
+   "page": "/industry",
+   "verdict": "right with a named mend",
+   "why": "Rounding only",
+   "counts": "486 of 489 figures as drawn agree",
+   "publisher": "EIA: industry's energy in September 2026, sales in Texas and Louisiana, three industries of the 2022 survey (equal)"
   }
  ],
  "faults": [
@@ -2096,6 +2119,90 @@
    "cause": "`page.tsx`",
    "mend": "One clause each",
    "test": "The months are named"
+  },
+  {
+   "id": 159,
+   "slug": "policy",
+   "rank": 1,
+   "order": 4.6,
+   "title": "Rules withdrawn, delayed or only proposed are said to take effect",
+   "says": "28 December: the reactor regulator's AP1000 rule takes effect; 1 January: EPA's fuel standard reallocation takes effect",
+   "right": "The first was withdrawn on 4 December. The second is a proposal; its date is April's final rule's. Three Energy Department rules shown for 28 December are delayed to 21 June 2027. Five of the ten lines to 31 January are false",
+   "cause": "`monitor_site.py:172` and `records.py:207` keep the dates of older documents; `MonitorCalendar.tsx:47` prints the newest title beside them",
+   "mend": "Drop a date that a later document ends, read \"delayed until\", and print each date's own document",
+   "test": "Those five records"
+  },
+  {
+   "id": 160,
+   "slug": "policy",
+   "rank": 1,
+   "order": 4.7,
+   "title": "Other agencies' permits are called decisions of FERC",
+   "says": "Decision due: FERC, four lines in the first view",
+   "right": "The permits of other agencies are due by then (18 CFR 157.22(a)); water certificates carry the same words. 66 steps to come in all",
+   "cause": "`warehouse/policy/fields.py:235` and `:240`; `policymonitor.ts:197`",
+   "mend": "Two kinds with their own words",
+   "test": "One sentence of each kind"
+  },
+  {
+   "id": 161,
+   "slug": "policy",
+   "rank": 1,
+   "order": 4.8,
+   "title": "A reactor's heat is given as its power, and other figures are not the notice's own",
+   "says": "Largest of December: 3,354 MW and 3,000,000 Dth a day; 181,000 and 281,970 Dth a day",
+   "right": "3,354 is thermal, and the largest electric figure is 308 MW. 3,000,000 is a misprint of the notice (\"300,0000\"; 300,000 is likely, not proven). The last two are 194,400 and 311,970. Nine of 14 monthly MW maxima are wrong",
+   "cause": "`warehouse/policy/fields.py:372`, `:402`, `:414` and `:462`",
+   "mend": "A unit for thermal MW, no number with misplaced commas, and the new figure where a notice says from one to another",
+   "test": "Those sentences"
+  },
+  {
+   "id": 162,
+   "slug": "policy",
+   "rank": 2,
+   "order": 17,
+   "title": "Comment periods that have closed are counted as open",
+   "says": "Open for comment: 15",
+   "right": "1 on 25 December; 12 have closed and 2 have no date. \"In effect\" is untrue of the three delayed rules too",
+   "cause": "`warehouse/policy/fields.py:209`, `policymonitor.ts:29`",
+   "mend": "\"Comments closed\" by the day the page is read",
+   "test": "The count is 1 on 25 December"
+  },
+  {
+   "id": 163,
+   "slug": "companies",
+   "rank": 1,
+   "order": 9.7,
+   "title": "61 generators are counted both as working and as planned",
+   "says": "Entergy Texas: 2,527 MW planned, 6,436 in all",
+   "right": "1,221 and 5,130. 5,907 MW at 51 companies",
+   "cause": "The working list is October's and the planned one was read on 24 October (September's); `companies_page.py:177` takes the month from newer tables, so the page calls both October and its own warning stays blank",
+   "mend": "Run `companies.py`, then `companies_page.py`, from tables of one month, keep each list's month with the links, and put both on a schedule",
+   "test": "No generator is in both lists"
+  },
+  {
+   "id": 164,
+   "slug": "companies",
+   "rank": 3,
+   "order": 43,
+   "title": "A hydrogen project is listed as hydro",
+   "says": "Element H2Gen, 79.6 MW, hydro",
+   "right": "ERCOT has no hydro request in the companies' links",
+   "cause": "`companies.py:266` finds \"hydro\" in \"hydrogen\"",
+   "mend": "Look for hydrogen first",
+   "test": "That project"
+  },
+  {
+   "id": 165,
+   "slug": "industry",
+   "rank": 3,
+   "order": 50,
+   "title": "Three cells of the outlook are one too high",
+   "says": "Iron and steel 1,035, 1,111 and 1,039",
+   "right": "1,034, 1,110 and 1,038; 261 of 17,424 cells of the outlook in all",
+   "cause": "Rounded twice, `industry_page.py:137` and `industry.ts:252`",
+   "mend": "Keep three decimals in the file",
+   "test": "Each cell is rounded once"
   }
  ]
 }

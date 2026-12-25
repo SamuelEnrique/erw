@@ -68,3 +68,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:25 `/queues/places`, `/storage/places`, `/map`: each right with a named mend, eight rows (C1003-145 to 152).
 - 23:26 `/states`: right with a named mend, six rows (C1003-153 to 158).
 - 23:29 Heat events (four pages): first read done, with their second helper.
+- 23:31 `/policy`: **do not open** as it stands; `/companies` and `/industry`: right with a named mend. Seven rows (C1003-159 to 165).
+- 23:33 `/events`, the storm and cold events: first read done, with their second helper.

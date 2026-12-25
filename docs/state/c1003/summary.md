@@ -23,3 +23,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **Where and when curtailment happens (`/curtailment/where-when`) should not open as it stands.** Its SPP total takes in a new area, SPP South's rise is a change of market, and its ranking mixes two markets (C1003-126 to 128). `/curtailment` itself is right with a named mend.
 
 **Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
+
+**The policy monitor (`/policy`) should not open as it stands.** Its first line of the month ahead says that a reactor rule takes effect on 28 December; it was withdrawn on 4 December. Five of its ten lines to 31 January are false (C1003-159).

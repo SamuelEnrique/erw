@@ -1,5 +1,5 @@
 """Chain 1003, pages /explore/demand-growth, /explore/interconnection and /learn/bill: own recount, no code of the site or the builders.
-Run from the worktree's root: python docs/state/c1003/code/explore.py demand|charging|queue|bill
+Run from the worktree's root: python docs/state/c1003/code/explore.py demand|charging|queue|bill|wholesale
 Demand: the workbooks' hourly extracts of 22 December 2026 (EIA-930, the page's own source) and EIA's six-month files (another route)."""
 import sys, json, re, html
 import numpy as np, pandas as pd, polars as pl
@@ -81,6 +81,42 @@ def charging():
     g = lambda sts, y, ms: s.filter(pl.col("st").is_in(sts) & (pl.col("y") == y) & pl.col("m").is_in(list(ms)))["value"].sum()
     for n, sts in dict(US=["US"], TX=["TX"], NY=["NY"], NE=["CT", "ME", "MA", "NH", "RI", "VT"], CA=["CA"]).items(): print(n, "2019 to 2025", round((g(sts, 2025, range(1, 13)) / g(sts, 2019, range(1, 13)) - 1) * 100, 2))
     print("CA Jun-Dec 2025", round((g(["CA"], 2025, range(6, 13)) / g(["CA"], 2019, range(6, 13)) - 1) * 100, 2), "Jan-Aug 2026", round((g(["CA"], 2026, range(1, 9)) / g(["CA"], 2019, range(1, 9)) - 1) * 100, 2))
+
+
+def bill():
+    """the five default bills from the tariff rates, typed here from the passages quoted on the page; the wholesale share; what 'everything else' holds"""
+    k, d = 600, 30
+    pge = {"generation": k * (.2 * .13710 + .8 * .11042) + k * -.01011, "distribution": k * (.2 * .14977 + .8 * .14645) + 225 * -.02786 + 375 * .05354, "transmission": k * (.04638 + .00453 + .00013),
+           "programs and other": k * (.00614 - .00002 + .00027 + .00002 + .00591 + .00391), "fixed": d * .79343}
+    sce = {"generation": k * (.2 * .17956 + .3333 * .08452 + .4667 * .10245), "delivery": k * (.2 * .33156 + .3333 * .25153 + .4667 * .27270 + .00619), "baseline credit": -.10099 * 12 * d, "fixed": d * .794}
+    sd = lambda on, off, sup: k * (.2 * on + .4548 * off + .3452 * sup)
+    sdge = {"generation": sd(.28279, .19868, .10527), "delivery": sd(.61471 - .28279, .53060 - .19868, .43719 - .10527), "fixed": d * .79343}
+    onc = {"generation": k * .0907, "delivery": 4.06 + k * (.036043 + .019046 + .001487 + .000086 + .001027 + .003633)}
+    cnp = {"generation": k * .0853, "delivery": 4.90 + k * (.02324 + .030812 + .006137 + .001576 + .000013 + .000742 + .000048 + .000636 - .000023 + .002848 - .000418 - .000278)}
+    print("PG&E by Sheet 2's total rates", round(k * (.2 * .39757 + .8 * .36757) - 225 * .0814 + d * .79343, 2))
+    ts = {(r["entity"], r["variable"], r["ts_utc"][:7]): float(r["value"]) for r in read("cost_of_power_monthly").to_dicts()}
+    for n, b, e, m in (("PG&E", pge, "caiso:TH_NP15_GEN-APND", "2026-09"), ("SCE", sce, "caiso:TH_SP15_GEN-APND", "2026-09"), ("SDG&E", sdge, "caiso:TH_SP15_GEN-APND", "2026-09"), ("Oncor", onc, "ercot:HB_HUBAVG", "2026-11"), ("CenterPoint", cnp, "ercot:HB_HUBAVG", "2026-11")):
+        t = sum(b.values()); p = ts[e, "rt_load_weighted", m]; w = k * p / 1000; g = b["generation"]
+        print(f"{n}: total {t:.2f}; {({q: round(x, 2) for q, x in b.items()})}; wholesale {w:.2f} at {p}, {100 * w / t:.2f} percent; everything else {t - w:.2f}, of it generation above wholesale {g - w:.2f} ({100 * (g - w) / (t - w):.0f} percent)")
+    su = k * (.2 * .69135 + .4548 * .46421 + .3452 * .37433) + d * .79343
+    print("SDG&E in its summer (1 June to 31 October)", round(su, 2), "| a 240 kWh allowance credits", round(240 * 1.3 * .10702, 2))
+    r = read_sel("eia_retail_electricity_prices", r"retail_price:(TX|CA):RES$", "2026-06"); print(r.sort("entity", "ts_utc").select("entity", "ts_utc", "value").rows())
+
+
+def read_sel(t, pat, since):
+    return pl.scan_csv(O + t + ".csv", comment_prefix="#", infer_schema_length=0).filter(pl.col("entity").str.contains(pat) & (pl.col("ts_utc") >= since)).collect()
+
+
+def wholesale():
+    """the load-weighted prices again: hourly mean of the real-time price, weighted by EIA's demand; and for California by demand less the batteries' charging"""
+    f = read_sel("iso_rtm_hub_prices", r"^(caiso:TH_NP15_GEN-APND|caiso:TH_SP15_GEN-APND|ercot:HB_HUBAVG)$", "2026-08-31").with_columns(pl.col("value").cast(float))
+    print(f.group_by("entity", "variable", "freq").agg(pl.len(), pl.col("ts_utc").min(), pl.col("ts_utc").max().alias("to")).rows())
+    b = read_sel("caiso_fuel_supply", "", "2026-08-31"); b = b.filter(pl.col("variable").str.contains("batter")).with_columns(pl.col("value").cast(float), h=pl.col("ts_utc").str.slice(0, 13)).group_by("h").agg(pl.col("value").mean()).to_pandas().set_index("h")["value"]
+    for e, a, m in (("caiso:TH_NP15_GEN-APND", "CISO", "2026-09"), ("caiso:TH_SP15_GEN-APND", "CISO", "2026-09"), ("ercot:HB_HUBAVG", "ERCO", "2026-11")):
+        x = f.filter(pl.col("entity") == e).with_columns(h=pl.col("ts_utc").str.slice(0, 13)).group_by("h").agg(pl.col("value").mean()).to_pandas().set_index("h")["value"]
+        q = pl.read_parquet("runs/c1003/tmp/demand/ba.parquet").filter((pl.col("ba") == a.lower()) & (pl.col("ts_utc") >= "2026-08-31")).to_pandas(); q.index = q.ts_utc.str[:13]
+        z = pd.DataFrame({"p": x, "d": q["value"], "b": b}); i = pd.to_datetime(z.index + ":00Z", utc=True).tz_convert(TZ[a]); z = z[i.strftime("%Y-%m") == m]
+        print(e, m, "hours", len(z.dropna(subset=["p", "d"])), "simple", round(z.p.mean(), 4), "load-weighted", round((z.p * z.d).sum() / z.d.sum(), 4), "" if a != "CISO" else ("less charging", round((z.p * (z.d + z.b.clip(upper=0))).sum() / (z.d + z.b.clip(upper=0)).sum(), 4)))
 
 
 if __name__ == "__main__":

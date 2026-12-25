@@ -1,8 +1,8 @@
 """Chain 1003, first reader, slug events_cold: my own recount of the winter and COVID-19 event pages.
 Step 1 (extract): the hours of each window, its baselines and the winters, out of the big EIA-930 tables, to runs/c1003/tmp/events_cold/.
 Step 2 (daily): daily figures by local day against the page table event_window_daily.
-Step 3: estimates, lower48, regions, forecasts, intensity (each a word to run).
-Usage: events_cold.py extract | daily | estimates | lower48 | regions | forecasts | intensity
+Step 3: estimates, lower48, regions, northwest, forecasts, intensity (each a word to run).
+Usage: events_cold.py extract | daily | estimates | lower48 | regions | northwest | forecasts | intensity
 No held grid's price is written here."""
 import os, sys
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
@@ -85,7 +85,8 @@ def table(event, entity, variable):
 
 
 def pooled(y, a, z):
-    """OLS of the day on an event dummy, six weekday dummies and baseline-year effects that sum to zero, HC1: effect, low, high, percent, days"""
+    """OLS of the day on an event dummy, six weekday dummies and baseline-year effects that sum to zero, HC1.
+    Back: the pooled effect, its interval, percent of the expected level, days, and the plain mean of the days less the expected level"""
     import numpy as np
     from datetime import date
     days = sorted(y)
@@ -105,8 +106,8 @@ def pooled(y, a, z):
     keep = X[~ev][:, [i for i in range(k) if i != 7]]
     c = np.linalg.lstsq(keep, Y[~ev], rcond=None)[0]
     expected = float(np.mean([np.array(base(d) + [0.0] * (len(years) - 1)) @ c for d in days if a <= d <= z]))
-    est = float(Y[ev].mean() - expected)
-    return round(est, 2), round(b[7] - 1.96 * se, 2), round(b[7] + 1.96 * se, 2), round(est / expected * 100, 2), n
+    q = 1.959964
+    return [round(float(v), 2) for v in (b[7], b[7] - q * se, b[7] + q * se, b[7] / expected * 100, n, Y[ev].mean() - expected)]
 
 
 def estimates():
@@ -114,6 +115,7 @@ def estimates():
     for e, (a, z) in WINDOW.items():
         for g in ["ERCO"] if e == "uri_2021" else ["PJM", "MISO", "SWPP", "NYIS", "ISNE", "ERCO"] + (["CISO", "US48"] if e == "covid_2020" else []):
             print(e, g, pooled(table(e, "eia930:" + g, "demand_mwh"), a, z))
+        print(e, "ERCOT hub", pooled(table(e, "ercot:HB_HUBAVG", "rt_mean"), a, z))
     for e in ("covid_2020", "cold_2026"):
         y = table(e, "eia930:SWPP", "demand_mwh")
         print(e, "SWPP without the repeated days", pooled({d: v for d, v in y.items() if d not in SPP_REPEATS}, *WINDOW[e]))
@@ -161,6 +163,18 @@ def regions():
                 print("  ", k, "hours over 30,000 MW", len(v) - len(ok), "mean on the page", round(sum(v) / len(v)), "without them", round(sum(ok) / len(ok)), "GWh", round(sum(ok) / 1000, 1))
 
 
+def northwest():
+    """the Northwest over Uri and Elliott with Puget Sound Energy left out of every year, so that both baseline years count"""
+    nw = ["AVA", "AVRN", "BPAT", "CHPD", "DOPD", "GCPD", "GRID", "GWA", "IPCO", "NEVP", "NWMT", "PACE", "PACW", "PGE", "PSCO", "SCL", "TPWR", "WACM", "WAUW", "WWA"]
+    d = pl.read_parquet(TMP + "ba_demand.parquet").filter(pl.col("entity").is_in(["eia930:" + b for b in nw])).with_columns(pl.col("value").cast(pl.Float64))
+    gwh = lambda a, z: d.filter((pl.col("ts_utc") >= a) & (pl.col("ts_utc") < z)).select(pl.col("value").sum()).item() / 1000
+    for name, spans3 in (("Uri", [("2021-02-07T05", "2021-02-25T08"), ("2020-02-07T05", "2020-02-25T08"), ("2019-02-07T05", "2019-02-25T08")]),
+                         ("Elliott", [("2022-12-19T05", "2022-12-30T08"), ("2021-12-20T05", "2021-12-31T08"), ("2020-12-21T05", "2021-01-01T08")])):
+        v = [gwh(*x) for x in spans3]
+        print(name, "event and the two baseline years, GWh", [round(x, 1) for x in v], "against both", round((v[0] / ((v[1] + v[2]) / 2) - 1) * 100, 2),
+              "against each", [round((v[0] / x - 1) * 100, 2) for x in v[1:]])
+
+
 def forecasts():
     """days on which five hours or more of the demand column equal the day-ahead forecast to the megawatt"""
     d = pl.scan_csv(OUT + "eia930_ba_demand_hourly.csv", comment_prefix="#", infer_schema_length=0).filter(
@@ -192,4 +206,4 @@ def intensity():
 
 
 if __name__ == "__main__":
-    {f.__name__: f for f in (extract, daily, estimates, lower48, regions, forecasts, intensity)}[sys.argv[1]]()
+    {f.__name__: f for f in (extract, daily, estimates, lower48, regions, northwest, forecasts, intensity)}[sys.argv[1]]()
