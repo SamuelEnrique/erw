@@ -79,3 +79,4 @@
   .np .c-dues { margin-top: 16px !important; } .np .c-time .c-dues li { border: 0; border-left: 1.5px dashed var(--quiet); margin-left: 6px; padding: 0 0 18px 20px; position: relative; } .np .c-dues li:last-child { padding-bottom: 0; } .np .c-dues .c-lead { position: static; height: 0; } .np .c-dues .c-lead::before { display: none; } .np .c-dues .c-lead .rng-pt { left: -0.75px; top: 5px; } .np .c-dues .c-due { padding-top: 0; }
 }
 @media (max-width: 899px) { .np .c-deals .c-track { margin-right: 112px; } .np .c-deals .c-track.c-none { margin-right: 0; } }
+.np .ledger .c-shut::before { content: none !important; }

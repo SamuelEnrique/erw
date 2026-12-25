@@ -464,7 +464,7 @@ Left, with the reason: the thesis takes no view, and the first page now says so 
 most pages open in one form, and breaking it on three would take a redesign; raised numbers stay at a size a finger can hit.
 
 
-## The AI power thesis, pass 1 (session 44105, 25 December, 21:50 to 22:45 UTC)
+## The AI power thesis, pass 1 (session 44105, 25 December, read and mended by 22:38 UTC)
 
 Twenty pages at `/thesis/on-site-power-for-ai-datacenters`, filmed at 1440 and 390 and read by three new readers, each alone (`readers/a1_*.md`): venture partner **7**, design director **7.5** at the desk and **6.5** on a phone, machine-made reader **6**. Their pictures left out Full text and all but the top of Sources.
 
@@ -484,3 +484,21 @@ For chain 998's editor and not redrawn here, because they are the thesis's own f
 - Where some young firms are placed on the ladder (Boom, Form, Equiptra, Rune, Giga, Mavria) does not always follow from the line beside them.
 - Socrates North is filed as not yet due, though the evidence beside it points to a missed date this month. The page now says so.
 - New engine cores are left out of the return. The page says so; the size of it is not worked out.
+
+## The AI power thesis, pass 2 (sessions 44107 and 44108, 25 December, read 22:43 to 22:47 UTC, mended by 23:05)
+
+Three new readers, each alone, on the pages as pass 1 left them (`readers/a2_*.md`): venture partner **7**, design director **7.5** at the desk and **6.5** on a phone, machine-made reader **7**.
+
+The three worst, and what was done:
+
+1. **A first page that led with an order nobody can place today.** Its headline rested on engines ordered in June. It now leads with a plant ordered now, which needs the grid three to five years away, says that the site must already have gas, and prints the measured wait beside it (22.6 months in Texas), which is shorter than every red bar. June's order and the 2029 one are gray.
+2. **"Five are late" was not what the evidence says.** None of the five had passed its first date on 24 December: each was moved. They are now "put back", in the headline, the groups, the key, the beliefs and the landing page. The four still ahead are outlines, not black.
+3. **One color for two things, and drawings in the wrong form.** Capital's five rounds stand in one bar with who led each under it, and the deals outside the count have their own drawing; Cost's grid price is one named line and our own sums are gray; dates ahead are black rings everywhere; deals on Who can still sell are rings and outlines on a scale of months, since every one is a plan; Not known was a scale of dates with nothing to compare and is now four short lists by time.
+
+Also: a landlord's months are 13 to 32 and no longer 10 to 21; ProPetro's unsold is "about 590 MW" in its headline as in its text; "two of the seven failures have a cost on record and a third has a model"; What runs has a second headline of its own; each page ends with the claim of the next; the foot is one line; the permits' drawing has a scale; Texas's dates hang on a line on a phone; an empty cell stands where "none named" was printed seventeen times, and the count is said once; about thirty lines rewritten.
+
+Not done, and why:
+
+- New engine cores would take about a point off the return, by the partner's own sum. The thesis gives no figure for it, so the page says only that they are left out.
+- GW Ranch is permitted, and its developer plans first power in the first quarter of 2027. Both are now said beside it; which one is likely is for the editor.
+- The thesis cites a page about the 89th Texas Legislature for the session of 2027 (source 476). For the editor to check.
