@@ -1,7 +1,7 @@
 "use client";
 // Chain 1001 (session 43000): the two features under the board. YearStrips: a year of hourly prices at three hubs, one cell an hour, 365 days
 // across and 24 hours down. OneDay: a day's generation by source, stacked, beside its table. Both answer the pointer, the finger and the keyboard.
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode } from "react";
 import type { Mix, Year } from "./facts";
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -50,12 +50,13 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">
-          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br">Highest {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]} {dateOf(Math.floor(q.topAt / 24)).getUTCFullYear()}</span></em></h4>
+          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br"><i className="h-box" aria-hidden="true" />Highest {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]} {dateOf(Math.floor(q.topAt / 24)).getUTCFullYear()}</span></em></h4>
           {cold.on.includes(q.id) && <p className="f-cold" style={{ left: 0, marginLeft: `${(100 * chill[0]) / 365}%`, "--w": `${(100 * (chill[1] - chill[0])) / (365 - chill[0])}%` } as CSSProperties}><i />Cold spell, {dm(cold.from)} to {dm(cold.to)} {cold.to.slice(0, 4)}</p>}
           {s === 0 && !cold.on.includes(q.id) && <p className="f-cold" style={{ marginLeft: `${(100 * (Math.floor(q.lowAt / 24) + 0.5)) / 365}%` }} aria-hidden="true">Cheapest hour, {usd(data[0][q.lowAt] / 10)}, {dateOf(Math.floor(q.lowAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.lowAt / 24)).getUTCMonth()]}, {hourWords(q.lowAt % 24)}</p>}
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour and the day, Page Up and Page Down thirty days. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={(e) => { if (finger.along(e)) read(s)(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onPointerLeave={(e) => { if (e.pointerType !== "touch") rest(); }} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
             {s === 0 && <><s style={{ left: `${(100 * (Math.floor(q.lowAt / 24) + 0.5)) / 365}%`, height: `calc(${(100 * (q.lowAt % 24)) / 24}% + 4px)` }} /><i style={{ left: `${(100 * Math.floor(q.lowAt / 24)) / 365}%`, top: `${(100 * (q.lowAt % 24)) / 24}%` }} /></>}
+            <i style={{ left: `${(100 * Math.floor(q.topAt / 24)) / 365}%`, top: `${(100 * (q.topAt % 24)) / 24}%` }} />
             {touched && at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
           </div>
           <p className="f-hrs" aria-hidden="true"><span>midnight</span><span>6 am</span><span>noon</span><span>6 pm</span></p>
@@ -67,7 +68,7 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
 }
 
 const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", storage: "#175E54", other: "#E4DFD3" };
-export function OneDay({ mix }: { mix: Mix }) {
+export function OneDay({ mix, aside }: { aside: ReactNode; mix: Mix }) {
   const [at, setAt] = useState<number | null>(null), finger = useAlong(), chart = useRef<HTMLDivElement | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0));
   // what fills is drawn below zero, so the bands above it are each as tall as what they made
@@ -125,6 +126,7 @@ export function OneDay({ mix }: { mix: Mix }) {
         <b style={{ left: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%`, bottom: "8%", transform: "translateX(-50%)" }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
       </div>
       <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
+      <p className="f-by-the-by">{aside}</p>
     </figure>
   </>);
 }

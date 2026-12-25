@@ -1085,3 +1085,26 @@ Not changed. The lead's headline: the editor would lead on the fall of four-fift
 The notes were whole in pass 20 and ran on from pass 38 so that their columns ended level. Now they are whole and level, because two of them are shorter.
 
 Before: `stills/p41_1440.jpg`, `stills/p41_390.jpg`. After: `stills/p42_1440.jpg`, `stills/p42_390.jpg`.
+
+## Pass 43 (sessions 43000)
+
+Three fresh readers on pass 42, and a fact checker on what had changed. Graphics editor: **yes**, "I found nothing that stops the page", four refinements. Venture partner: yes, "a serious institution, closer to a data newsroom than a startup"; its five
+points (the makers' names, a consequence in the lead, "live", 24 tools at one weight, the mascot) are Samuel's, as in passes 33 to 42. Designer: seven faults and a matter of taste. Fact checker: no wrong number, two wrong wordings and a loose one.
+
+What a reader sees:
+
+1. The day's second chart is as wide as the first and stands under it, so noon is under noon and the eye can drop from the sun to the gas. The sentence about storage is beside it.
+2. The day's story follows its own headline: "natural gas made 209 gigawatts at 8 am, 156 at 1 pm, when the sun made 87, and 204 at 7 pm". It had opened on storage and never named gas again. The hours are found in the data; on a day whose gas does not dip in daylight
+   the sentence is not written.
+3. The dearest hour of the year is boxed on each of the three calendars, and the box stands before "Highest" in each heading.
+4. Brent: "That is counted from $101.36, after a one-day jump from $95.19; from before the jump it is $11.86." A reader who took $83.33 from $95.19 got a figure the page did not have.
+5. Where a price stands at its three-month low, the low reads "now". Five prices had shown the same number twice.
+6. How the cold spell is dated has left the caption for note 4, in words that take one reading.
+7. "656 tables, 197 million rows". The strip had a raw counter.
+8. The Northwest's 0.1 in 2023 has a line to its sliver of the bar. "Tables and fine print" has equal space above and below. "24 tools over one set of tables."
+9. Three entries of the index say what the tool holds. Congestion's limits are the day-ahead market's, to 23 December. The battery game opens on a recent day in Texas, with seven famous ones after it. Policy's link shows all 1,647 records; it had shown the 284 of most weight.
+
+Not changed. The designer, for the third pass running, would take the figure out of most index entries. Part B of the brief asks for one real figure, with its date, in each: it is Samuel's choice, and is in the review. The small chart of gas and sun stays; the editors of
+passes 42 and 43 name it among what to keep, or build on it.
+
+Before: `stills/p42_1440.jpg`, `stills/p42_390.jpg`. After: `stills/p43_1440.jpg`, `stills/p43_390.jpg`.

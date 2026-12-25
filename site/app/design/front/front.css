@@ -264,3 +264,12 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 @media (min-width: 1181px) and (max-width: 1279px) { .front .f-board li:nth-child(n) { padding-right: 8px; } .front .f-board li:not(:nth-child(7n + 1)) { padding-left: 9px; } .front .f-board li h3 { font-size: 13px; } .front .f-board .b-move { font-size: 12px; } .b-line { grid-template-columns: 62px minmax(0, 1fr); } }
 @media (max-width: 385px) { .f-board .b-line { grid-template-columns: 60px minmax(0, 1fr); } .front .f-board li:nth-child(n) { padding-left: 10px; padding-right: 10px; } .front .f-board li:nth-child(2n + 1) { padding-left: 0; } .front .f-board li:nth-child(2n) { padding-right: 0; } .front .f-board .b-move { font-size: 12px; } }
 @media (min-width: 641px) and (max-width: 720px) { .front .f-index figcaption { white-space: normal; } }
+
+/* the day's two charts on one width, so noon stands under noon; what was said about storage beside the second */
+.f-pair { display: grid; grid-template-columns: minmax(0, 1fr) 236px; column-gap: 20px; } .f-pair figcaption { grid-column: 1 / -1; } .f-pair > :is(div, p[aria-hidden]) { grid-column: 1; }
+.f-two .f-pair .f-by-the-by { grid-area: 2 / 2; display: block; margin: 8px 0 0; padding-top: 9px; font-size: 14px; line-height: 1.45; color: var(--ink); border-top: 1px solid var(--rule); align-self: start; }
+@media (max-width: 640px), (min-width: 1181px) and (max-width: 1399px) { .f-pair { grid-template-columns: minmax(0, 1fr); } .f-two .f-pair .f-by-the-by { grid-area: auto; margin-top: 12px; padding-top: 0; border-top: 0; } }
+.h-box { display: inline-block; width: 8px; height: 10px; border: 2px solid var(--ink); margin-right: 6px; }
+.f-net li i u { position: relative; } .f-net li i u::after { content: ""; position: absolute; left: 50%; top: 100%; height: 5px; border-left: 1px solid var(--poppy); }
+.f-col .f-tables { padding-top: 15px; margin-bottom: -7px; }
+.f-pair .s-by { top: var(--under); } @media (min-width: 1400px) { .f-pair svg { height: 192px; } } @media (min-width: 641px) { .h-box { margin-left: 9px; } }
