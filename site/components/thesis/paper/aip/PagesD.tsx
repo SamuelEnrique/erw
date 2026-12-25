@@ -31,7 +31,7 @@ export function Investors({ w }: P) {
       <Plate id="investors" head title={v.title} unit={v.unit} colors={v} source={<Src s={v.source} />}>
         <table className="d-grid">
           <caption className="sr">{v.title}</caption>
-          <thead><tr><th scope="col" className="d-who">{v.cols[0]}</th><th scope="col" className="d-n">{v.cols[1]}</th>{cols.map((c) => <th key={c} scope="col" className="d-co-head" data-most={c === cols[0] ? 1 : undefined}><span>{named(c)}</span></th>)}</tr></thead>
+          <thead><tr><th scope="col" className="d-who">{v.cols[0]}</th><th scope="col" className="d-n">{v.cols[1]}</th>{cols.map((c) => <th key={c} scope="col" className="d-co-head" data-out={typeof named(c) === "string" ? 1 : undefined} data-most={c === cols[0] ? 1 : undefined}><span>{named(c)}</span></th>)}</tr></thead>
           <tbody>{rows.map((r, i) => (
             <tr key={r.who} data-lead={i === 0 ? 1 : undefined}>
               <th scope="row" className="d-who">{r.who} <T s={r.src} /></th><td className="d-n fig">{r.count}</td>

@@ -26,12 +26,12 @@ export function TheMap({ w }: P) {
   return (
     <>
       <Opening head={m.head} deck={m.deck} />
-      <Plate id="ten" head title={m.ten.title}>
+      <div className="cols c-48 b-open"><Plate id="ten" head title={m.ten.title}>
         <div className="b-ten">{[[groups[0][2].length, "ink", m.ten.runs] as const, [groups[1][2].length, "ink-line", m.ten.part] as const].map(([k, mark, say]) => <div key={say}><Squares size={34} label={`${k} sites ${say}`} of={[{ n: k, c: mark }]} /><p><b>{k}</b>{say}</p></div>)}</div>
       </Plate>
-      <Plate id="count" title={c.title} unit={c.unit} source={<Src s={c.source} />}>
-        <div className="b-count"><Ledger cap={c.title} cols={c.cols} rows={rows.map(([who, what, gw, as], i) => [who, what, <Mini key="gw" v={gw} top={191} wide={360} c={i ? "grey" : "red"} />, <T key="as" s={as} />])} /></div>
-      </Plate>
+      <Plate id="count" head title={c.title} unit={c.unit} source={<Src s={c.source} />}>
+        <div className="b-count"><Ledger cap={c.title} cols={c.cols} rows={rows.map(([who, what, gw, as], i) => [who, what, <Mini key="gw" v={gw} top={191} wide={200} c={i > 1 ? "grey" : i ? "ink" : "red"} />, <T key="as" s={as} />])} /></div>
+      </Plate></div>
       <Band><Wide head={m.far.head} text={m.far.text} /><Plate id="plants" title={m.title} unit={m.unit} colors={m} source={<Src s={m.source} />}>
         <div className="b-map" data-scale="plants">
           <div className="b-plant b-heads" aria-hidden="true">{m.cols.map((q) => <span key={q}>{q}</span>)}</div>
@@ -76,7 +76,7 @@ export function Promises({ w }: P) {
                 <div key={r.who} className="b-slip">
                   <p className="b-name">{r.who}{r.mw === null ? null : <span className="note">{n(r.mw)} MW</span>}</p>
                   <div className="b-cal">
-                    {YEARS.map((q, i) => <u key={q} style={{ left: `${(100 * i) / 6}%` }} />)}<u className="b-today" style={{ left: `${(100 * month(TODAY, true)) / MONTHS}%` }} />
+                    {YEARS.map((q, i) => (q === 2027 ? null : <u key={q} style={{ left: `${(100 * i) / 6}%` }} />))}<u className="b-today" style={{ left: `${(100 * month(TODAY, true)) / MONTHS}%` }} />
                     <div className="b-lane"><Told of={r.first} c="pale" /></div>
                     <div className="b-lane">{late && from > end ? <i className="b-gap" style={{ left: `${(100 * end) / MONTHS}%`, width: `${(100 * (from - end)) / MONTHS}%` }} /> : null}<Told of={r.now} c={late ? "red" : so === "due" ? "line" : "ink"} /></div>
                     {late ? <i className="b-stop" style={{ left: `${(100 * end) / MONTHS}%` }} /> : null}
@@ -108,7 +108,7 @@ export function Cost({ w }: P) {
   const rows = m.rows as unknown as [string, number, number, string, string][], texas = rows[rows.length - 1];
   const names = [...new Set([texas, ...rows].map((r) => r[0]))];
   const line: Row[] = names.map((name) => { const of = rows.filter((r) => r[0] === name); return {
-    name, lead: of[0][3] === "red", lanes: of.map(([, lo, hi, mark]) => ({ lo, hi, c: mark, say: span(lo, hi) })),
+    name, lead: of[0][3] === "red", lanes: of.map(([, lo, hi, mark]) => ({ lo, hi, c: mark, say: span(lo, hi), before: hi < texas[1] })),
     side: of.map((r) => <span key={r[4]} className="b-lane-note"><T s={r[4]} /></span>) }; });
   return (
     <>
@@ -169,8 +169,8 @@ function Lengths({ rows }: { rows: [string, number, number][] }) {
     <div className="b-len">
       <div className="b-len-in">
         {[0, 5, 10, 15, 20].map((v) => <span key={v} className="b-rule fig" data-zero={v ? undefined : 1} style={{ top: `${y(v)}%` }} aria-hidden="true">{v}%</span>)}
-        {rows.map(([name, a, b]) => (
-          <div key={name} className="b-year" data-under={b < 0 ? 1 : undefined} style={{ left: `${(100 * (parseInt(name, 10) - from)) / (to - from)}%` }}>
+        {rows.map(([name, a, b], i) => (
+          <div key={name} className="b-year" data-red={i < 2 ? 1 : undefined} data-under={b < 0 ? 1 : undefined} style={{ left: `${(100 * (parseInt(name, 10) - from)) / (to - from)}%` }}>
             <p className="b-len-name">{/^\d+ years$/.test(name) ? <>{parseInt(name, 10)}<span className="far"> years</span></> : name}</p>
             <i style={{ top: `${y(b)}%`, height: `${(100 * (b - a)) / (hi - lo)}%` }} data-high={b - a} />
             <span className="fig" style={{ top: `${y(b < 0 ? a : b)}%` }}>{span(a, b)}</span>

@@ -65,7 +65,7 @@ function Prices({ rows }: { rows: Sale[] }) {
     <div className="c-prices">
       <div className="c-levels" aria-hidden="true">{[0, 0.5, 1, 1.5, 2].map((v) => <span key={v} style={{ bottom: `${(100 * v) / TOP}%` }}><b>{n(v)}</b></span>)}</div>
       <ol>{rows.map(([name, lo, hi, c, note]) => (
-        <li key={name} style={vars({ "--lo": lo / TOP, "--hi": hi / TOP })}>
+        <li key={name} data-lead={c === "red" ? 1 : undefined} style={vars({ "--lo": lo / TOP, "--hi": hi / TOP })}>
           <p className="c-name"><b>{name}</b><span className="note"><T s={note} /></span></p>
           <div className="c-col"><div className="c-col-in">
             {c === "ring" ? <><i className="c-stem" /><i className="rng-pt c-at-lo" data-c={c} /><i className="rng-pt c-at-hi" data-c={c} /></> : <><i className="rng-bar c-fill" data-c={c} />{lo === hi ? null : <i className="c-cut" />}</>}

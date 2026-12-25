@@ -22,7 +22,7 @@ export const Swatch = ({ c }: { c: string }) => <i className="sw" data-c={c} ari
 
 /** One lane of a row: a bar from lo to hi, or a point where the mark is a point or both ends are one value. `from0` draws a value as
  * a bar from zero. `say` is the figure printed past its end; `tick` a second mark on the bar (a median). `open` leaves the far end off. */
-export type Lane = { lo: number; hi: number; c: string; say?: ReactNode; tick?: number; open?: boolean; name?: string };
+export type Lane = { lo: number; hi: number; c: string; say?: ReactNode; tick?: number; open?: boolean; name?: string; /** print the figure before the bar */ before?: boolean };
 export type Row = { name: ReactNode; note?: ReactNode; lanes: Lane[]; lead?: boolean; id?: string; side?: ReactNode };
 export type Axis = { lo: number; hi: number; ticks: { v: number; say: ReactNode; /** shorter words for a phone; "" for none */ sm?: string }[]; /** a rule through every row, with its words over it */ mark?: Rule | Rule[] };
 export type Rule = { v: number; say: ReactNode; red?: boolean };
@@ -47,7 +47,7 @@ export function Ranges({ id, rows, axis, room = 96, names = 300, groups, h = 14,
                 <div key={k} className="rng-lane" style={{ height: h + 8 }}>
                   {point ? <i className="rng-pt" data-c={q.c} style={{ left: `${a}%` }} /> : <i className="rng-bar" data-c={q.c} data-bar={Math.round((q.hi - q.lo) * 1e6) / 1e6} data-open={q.open ? 1 : undefined} style={{ left: `${a}%`, width: `${b - a}%`, height: h }} />}
                   {q.tick === undefined ? null : <i className="rng-in-tick" style={{ left: `${x(q.tick)}%`, height: h + 6 }} />}
-                  {q.say === undefined ? null : <span className="rng-say" style={{ left: `calc(${b}% + ${point ? 12 : 8}px)` }}>{q.name ? <span className="rng-lane-name">{q.name}</span> : null}<span className="fig">{q.say}</span></span>}
+                  {q.say === undefined ? null : <span className="rng-say" data-before={q.before ? 1 : undefined} style={q.before ? { right: `calc(${100 - a}% + 8px)` } : { left: `calc(${b}% + ${point ? 12 : 8}px)` }}>{q.name ? <span className="rng-lane-name">{q.name}</span> : null}<span className="fig">{q.say}</span></span>}
                 </div>); })}
             </div></div>
             {side ? <p className="rng-side">{r.side}</p> : null}

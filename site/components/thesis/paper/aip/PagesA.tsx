@@ -21,6 +21,17 @@ export function Waits({ w, base }: P & { base?: string }) {
   return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: [0, 1, 2, 3, 4, 5, 6, 7].map((y) => ({ v: 12 * y, say: 12 * y })) }}
   rows={(w.niche.one.rows as [string, number, number, string, string][]).map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} base={base} />, lead: c === "red", lanes: c === "ink" ? [{ lo, hi: lo, c: "dot", say: `${lo}, the median` }, { lo: hi, hi, c: "dot", say: `${hi}, the average` }] : [{ lo, hi, c, say: `${span(lo, hi)} months` }] }))} />;
 }
+/** A contract's years, a cell each: gray until the payments have returned the cost, red after it. */
+function TenYears({ of }: { of: P["w"]["niche"]["years"] }) {
+  const at = pc((100 * of.paid) / of.of);
+  return (
+    <div className="a-years" data-scale="years">
+      <p className="a-years-say" style={{ left: at }}>{of.say}</p>
+      <div className="a-years-bar"><i className="rng-part" data-c="grey" data-bar={of.paid} style={{ width: at }} /><i className="rng-part" data-c="red" data-bar={Math.round((of.of - of.paid) * 10) / 10} style={{ width: pc(100 - (100 * of.paid) / of.of) }} />{Array.from({ length: of.of - 1 }, (_, i) => <u key={i} style={{ left: pc((100 * (i + 1)) / of.of) }} />)}</div>
+      <p className="a-years-of fig" aria-hidden="true">{Array.from({ length: of.of }, (_, i) => <span key={i}>{i + 1}</span>)}</p>
+    </div>
+  );
+}
 export function Niche({ w }: P) {
   const q = w.niche;
   return (
@@ -28,9 +39,12 @@ export function Niche({ w }: P) {
       <header className="splash-head"><h1 className="splash" tabIndex={-1}>{q.head}</h1></header>
       <div className="cols c-48 hero first-drawn">
         <div>{q.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<p className="body drafted a-draft"><b>{q.draft[0]}</b> {q.draft[1]}</p></div>
-        <Plate id="one" head title={q.one.title} unit={q.one.unit} colors={q.one} source={<Src s={q.one.source} />}>
-          <Waits w={w} />
-        </Plate>
+        <div className="a-two">
+          <Plate id="years" head title={q.years.title} unit={q.years.unit} colors={q.years} source={<Src s={q.years.source} />}><TenYears of={q.years} /></Plate>
+          <Plate id="one" title={q.one.title} unit={q.one.unit} colors={q.one} source={<Src s={q.one.source} />}>
+            <Waits w={w} />
+          </Plate>
+        </div>
         <div className="sides a-sides">{q.sides.map(([k, t]) => <div key={k}><h2 className="kicker">{k}</h2><p><T s={t} /></p></div>)}</div>
       </div>
       <Band><Wide head={q.why.head} text={q.why.text} />

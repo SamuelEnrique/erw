@@ -69,3 +69,4 @@
 .np :is(.answer b, .c-median, .c-five .fig, .a-step .fig, .e-when .fig) { font-family: var(--font-sans); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.03em; }
 .np .belief.five.heads { border-top-width: 1px; font-weight: 400; color: var(--grey); font-size: 13px; }
 .np .turn a.next:has(.next-says) { text-decoration: none; }
+.np .rng-pt { z-index: 3; } .np .rng-say[data-before] { padding: 0 0 0 3px; }

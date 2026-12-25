@@ -2,14 +2,14 @@
  "about": "Chain 998 (session 42120): the words and the rows of the composed pages of the on-site power thesis. Written from the checked report (docs/state/c998/agent/aipower/aipower_v4_after.md), its fifth store and the three mended editions; where they differ the editions hold. Every figure carries its mark or stands in a block whose source line does (docs/state/c998/pages/check.py); the new sums are in sums.md. Rows hold the numbers to be drawn. One line a page:\nniche: four bars on one scale of months, the measured wait beside the wait that pays, from one.rows [name, from, to, colour, note]; under it the year as a line of dates.\nwait: bars of months in two groups, from groups; then grid, a strip of the Texas study's steps beside Oncor's waits.\nsellers: one stacked bar a seller, sold and left, from rows; then slots (delivery years), deals (months to full power), bought (words), size (four bars).\nlate: a grid of nine filings by who carries a late utility (second cell: tenant, landlord, open), with three large facts; then loss, two bars.\nmap: plants as bars in four groups by state, never totalled, a null has no bar; then count, a table of who counts what.\ntrends: two bars a plant on a calendar, first told and told now, from rows, with days for the one told in days; then why, a table.\ncost: dots on one scale in four groups by what the price buys, [value, name, note, colour]; then mwh, ranges.\nreturn: a grid of three by three ranges; then price (words), length and money (ranges), and terms, a sum to run on the page: with the opening inputs it gives 12.53 percent, with build 0 it gives 14.65, with run 0 it gives 15.12 and 17.84.\ncompare: bars of years with the option in outline, the last cell true where leaving terms are filed; then leave, two stacked bars against the plant's cost, and fee, three bars.\nexit: dots or ranges of a megawatt's price; then fourteen squares, worth (ranges of months) and after, a table.\nrules: a calendar of two stops and five dates; then permits (range and median), and tables for air, states and the words of clock.\ncapital: bars in four kinds kept apart, [name, value, line kind, note]; then slide, four bars of multiples.\ninvestors: a row of marks for each of thirteen investors, from the count in the second cell.\nfirst: seven problems as a table with the firms found as names, from rows; then price, a table.\nstartups: 34 marks by rung, from rungs [rung, count, companies], and the companies one by one; then early, twelve bars by sum, and from, where founders came from.\nbuyers: bars by buyer, coloured by how far each plant has got.\nbelieve: ten beliefs in two chains; keys names the ones that break a case.\nunknown: sixteen dates on a line, from of; then gave, what was not found, with four bars.",
  "title": "On-site power for AI datacenters",
  "niche": {
-  "head": "A gas plant beside an AI datacenter needs a buyer for ten years, or a grid still three to five years away",
+  "head": "An Ohio gas plant rests on a buyer for ten years; a landlord without one needs a grid three to five years away",
   "deck": [
    "This thesis covers power made on site for AI datacenters: who sells it, what it costs, who pays when the grid is late, and what the plant is worth when the grid arrives.",
-   "At one Ohio plant, signed payments return the cost 5.4 years after it opens, with an assumed tenth for running costs [S65, a]. A landlord with no such contract who orders now needs the grid to be 37 to 56 months away, on a site that already has gas [S596, a]. In June, when small engines still took 12 to 18 months, it was 25 to 50 [S190, a]. At the one Texas utility we could measure the median wait was 22.6 months, so there the grid would have come first [T5, a]."
+   "At one Ohio plant, with a pipeline of its own, signed payments return the cost 5.4 years after it opens, if a tenth goes on running it [S65, a]. A landlord with no such contract who orders a plant now needs the grid to be 37 to 56 months away, on a site that already has gas [S596, a]. In June, when small engines still took 12 to 18 months, it was 25 to 50 [S190, a]. At the one Texas utility we could measure the median wait was 22.6 months, so there the grid would have come first [T5, a]."
   ],
   "one": {
    "title": "The wait for the grid, and the wait that pays for a plant",
-   "unit": "Months. The first line is what one Texas utility took from first request to power. The bars count from the day the plant is ordered, on a site that needs no new pipeline; with one the wait is far longer. The red and gray ones take the plant as worth nothing when the grid arrives.",
+   "unit": "Months. The first line is what one Texas utility took from first request to power. The bars count from the day a plant is ordered, for a site that needs no new pipeline.",
    "legend": [
     [
      "dot",
@@ -21,7 +21,7 @@
     ],
     [
      "grey",
-     "The wait that pays, for two other orders"
+     "The same, ordered in June"
     ],
     [
      "red-line",
@@ -56,16 +56,9 @@
      35,
      "red-line",
      "An example, from the page Afterwards [a]"
-    ],
-    [
-     "One large order, due in late 2029",
-     55,
-     74,
-     "grey",
-     "Wärtsilä's 790 MW, ordered in the second quarter of 2026 [S565, a]"
     ]
    ],
-   "source": "Sources: Oncor's waits [T5]; plant costs, rents and plant for each megawatt of computing [S73, S38, S191, S179, S220, S410]; building times [S190, S596, S565]; our sums [a], at 10 percent a year on a 15-year lease."
+   "source": "Sources: Oncor's waits [T5]; plant costs, rents and plant for each megawatt of computing [S73, S38, S191, S179, S220, S410]; building times [S190, S596]; our sums [a], at 10 percent a year on a 15-year lease. Red and gray take the plant as worth nothing when the grid arrives. With a new pipeline the wait is far longer, and time for an air permit is not counted."
   },
   "sides": [
    [
@@ -271,7 +264,25 @@
      "believe"
     ]
    ]
-  ]
+  ],
+  "years": {
+   "title": "The buyer's ten years at Socrates South, Ohio",
+   "unit": "Years from the day the plant opened, with a tenth of the payments spent on running it.",
+   "legend": [
+    [
+     "grey",
+     "Payments that return the cost"
+    ],
+    [
+     "red",
+     "Payments that are the owner's return"
+    ]
+   ],
+   "paid": 5.4,
+   "of": 10,
+   "say": "Cost back after 5.4 years",
+   "source": "Five years of such payments would lose money, and seven would return 7 to 8 percent a year [S65, S285, a]."
+  }
  },
  "wait": {
   "head": "Seven to 19 months of delay cost a seller of computing as much as a plant; for a landlord it takes 13 to 32",
@@ -500,35 +511,35 @@
      "Caterpillar, some large engines",
      2029,
      2029,
-     "ink",
+     "line",
      "\"as far out as 2029\", as a trade magazine quotes its call [S750]"
     ],
     [
      "Caterpillar, turbines",
      2030,
      2030,
-     "ink",
+     "line",
      "the same call: orders into 2030 [S750]"
     ],
     [
      "Wärtsilä, its energy equipment",
      2030,
      null,
-     "ink",
+     "line",
      "2030 and beyond [S738]"
     ],
     [
      "GE Vernova, gas turbines",
      2030,
      2032,
-     "ink",
+     "line",
      "slots for 2030 and 2031, several for 2032 [S30]"
     ],
     [
      "Mitsubishi, large turbines",
      2030,
      2031,
-     "ink",
+     "line",
      "projects now under discussion [S556]"
     ]
    ],
@@ -643,12 +654,12 @@
     [
      "Small turbines",
      775,
-     "ink"
+     "grey"
     ],
     [
      "Turbines with steam, in blocks of 72.8 MW",
      850,
-     "ink"
+     "grey"
     ]
    ],
    "source": "Source: Wärtsilä's seminar of March 2026 [S502]; our scaling [a]. GE Vernova's large turbines are not in it."
@@ -988,6 +999,12 @@
      "the middle of 2026 [S722]"
     ],
     [
+     "The federal census",
+     "fuel cells in service at datacenters",
+     0.0441,
+     "the end of 2025 [S717]"
+    ],
+    [
      "Global Energy Monitor",
      "gas plants for datacenters, under construction",
      16.9,
@@ -1004,12 +1021,6 @@
      "proposed: 130 gas plants for datacenters",
      191,
      "16 November 2026 [S725]"
-    ],
-    [
-     "The federal census",
-     "fuel cells in service at datacenters",
-     0.0441,
-     "the end of 2025 [S717]"
     ]
    ],
    "source": ""
@@ -1026,7 +1037,7 @@
  },
  "trends": {
   "head": "Of eleven dated promises two were kept or beaten, five have been put back, and four still stand",
-  "deck": "Each is judged by the first date its own firm gave. None of the five had missed its first date by 24 December 2026; each has moved it. Only plants with a first and a later word on an open page are here, so this is no fair sample.",
+  "deck": "Each is judged by the first date its own firm gave, and kept means in service by then on the owner's word, even if not yet at full power. None of the five had missed its first date by 24 December 2026; each has moved it. Only plants with a first and a later word on an open page are here, so this is no fair sample.",
   "title": "The first date given, and the latest",
   "unit": "The pale bar is the first promise, the one under it the latest. A bar is as long as the promise was vague. The black line is 24 December 2026.",
   "legend": [
@@ -1503,9 +1514,9 @@
    ]
   },
   "length": {
-   "head": "The same payments for seven years return 7 to 8 percent, and for five years they lose money",
+   "head": "With a tenth spent on running, the same payments return 7 to 8 percent over seven years and lose money over five",
    "text": [
-    "To earn 10 percent on a plant that is worth nothing at the end, a bridge of three years must charge about 2.5 times what a ten-year contract does, or 1.9 times if half the cost comes back [a]. These are our sums and nobody's quoted price."
+    "To earn 10 percent on a plant that is worth nothing at the end, a bridge of three years must charge about 2.5 times what a ten-year contract does, or 1.9 times if half the cost comes back at the end of either [a]. These are our sums and nobody's quoted price."
    ],
    "title": "The return, by the years of the contract",
    "unit": "Percent a year, with a tenth of the payments spent on running and nothing left at the end.",
@@ -1874,7 +1885,7 @@
    "head": "On one plant's numbers, a fee of half the revenue left decides whether the owner gets its money back",
    "text": [
     "Socrates South's buyer has signed no such fee. The sum puts Solaris' term on its payments, for a buyer who leaves after three years, before running costs [S65, S112, a].",
-    "Without the fee the machines would have to fetch USD 385 million, or 1.4 to 1.9 million a megawatt [a]. With it the owner has its cost back, and still has the machines."
+    "Without the fee the machines would have to fetch USD 385 million, or 1.4 to 1.9 million a megawatt [a]. Machines whose size we know cost their buyers 0.75 to 0.98 [S587, S588, S662, a]. With it the owner has its cost back, and still has the machines."
    ],
    "title": "What the owner has back when a buyer leaves after three years",
    "unit": "USD million.",
@@ -1951,18 +1962,18 @@
   ]
  },
  "exit": {
-  "head": "Machines have sold at USD 0.75 to 1.73 million a megawatt, and we found no sale from a site that had just got its grid",
-  "deck": "Two whole firms changed hands at 0.24 and 1.76, and no two sales are of the same thing [a]. What a bridge plant fetches on the day its site gets the grid is therefore still a guess.",
+  "head": "Machines of a known size cost their buyers USD 0.75 to 0.98 million a megawatt, and none came from a site that had just got its grid",
+  "deck": "For two more sales the seller gives only a smallest size, so their 0.82 and 1.73 are at most. Two whole firms changed hands at 0.24 and 1.76 [a]. What a bridge plant fetches on the day its site gets the grid is still a guess.",
   "title": "What a megawatt has fetched",
   "unit": "USD million a megawatt. A white line marks the low figure of a range.",
   "legend": [
    [
-    "ink",
-    "Machines, paid or agreed"
+    "red",
+    "Machines, their size known"
    ],
    [
     "line",
-    "Machines, at most: the seller gives only a smallest size"
+    "Machines, at most: only a smallest size is given"
    ],
    [
     "ring",
@@ -1975,24 +1986,17 @@
   ],
   "rows": [
    [
-    "Four working gas plants, Ontario, by Hut 8",
-    0.24,
-    0.24,
-    "grey",
-    "310 MW for USD 75.4 million; a firm with its plants and sites [S576, a]"
-   ],
-   [
     "14 used mobile turbines, to Puerto Rico, March 2024",
     0.75,
     0.88,
-    "ink",
+    "red",
     "USD 306.6 million in all, by the makers' ratings and by the regulator's [S587, S588, a]"
    ],
    [
     "Siemens turbines never fired, to Hallador",
     0.76,
     0.98,
-    "ink",
+    "red",
     "about 460 MW for USD 350 million; then with about 100 more for moving and refurbishing [S662, a]"
    ],
    [
@@ -2010,18 +2014,25 @@
     "over 66 MW for USD 114 million; new or used is not said [S112, a]"
    ],
    [
-    "A rented fleet, to Kodiak",
-    1.76,
-    1.76,
-    "grey",
-    "384 MW for about USD 675 million; a whole business [S245, S172, a]"
-   ],
-   [
     "One used mobile turbine of 2025, on ReflowX",
     1.5,
     1.64,
     "ring",
     "31 to 34 MW, asking USD 50.88 million [S465, a]"
+   ],
+   [
+    "Four working gas plants, Ontario, by Hut 8",
+    0.24,
+    0.24,
+    "grey",
+    "310 MW for USD 75.4 million; a firm with its plants and sites [S576, a]"
+   ],
+   [
+    "A rented fleet, to Kodiak",
+    1.76,
+    1.76,
+    "grey",
+    "384 MW for about USD 675 million; a whole business [S245, S172, a]"
    ]
   ],
   "source": "We divided each price by the megawatts it bought [a].",
@@ -2053,7 +2064,7 @@
      "Out of service"
     ],
     [
-     "red",
+     "pale",
      "In forced outage"
     ]
    ],
@@ -2071,7 +2082,7 @@
     [
      "In forced outage",
      8,
-     "red"
+     "pale"
     ]
    ],
    "source": "Source: Puerto Rico's energy bureau [S588]. In June the plant's operator had reported only two removed from service [S588]."
@@ -2544,7 +2555,7 @@
   "head": "NVIDIA has put or promised money in nine companies around datacenter power, five of them among our 34",
   "deck": "Twelve other investors have backed three or more. NVIDIA sells the chips that wait for the power, and it backs those who find land, build datacenters, store power and shift when it is used.",
   "title": "The names behind three or more of the companies",
-  "unit": "One mark is one company, in any round. It says nothing of how much each put in.",
+  "unit": "One mark is one company, in any round. It says nothing of how much each put in. Names in gray are not among our 34.",
   "legend": [
    [
     "red",
@@ -2997,17 +3008,8 @@
    ],
    [
     "Sold, not yet running",
-    3,
+    2,
     [
-     [
-      "Boom",
-      "A gas turbine of 42 MW",
-      "None now; Crusoe's order ended, the press reports",
-      "Series B, USD 300 million",
-      "First core built; deliveries aimed at mid-2027",
-      "Who takes the first turbine?",
-      "[S270, S82]"
-     ],
      [
       "Equiptra",
       "Resale of surplus transformers and breakers",
@@ -3072,8 +3074,17 @@
    ],
    [
     "Prototype",
-    3,
+    4,
     [
+     [
+      "Boom",
+      "A gas turbine of 42 MW",
+      "None now; Crusoe's order ended, the press reports",
+      "Series B, USD 300 million",
+      "First core built; deliveries aimed at mid-2027",
+      "Who takes the first turbine?",
+      "[S270, S82]"
+     ],
      [
       "Critical Energy",
       "Power from exhaust or geothermal heat",
@@ -3599,10 +3610,15 @@
     "Who owns the plant on the day the grid arrives, and who must go on paying?",
     "Is the machine in hand and the permit granted, and what does it cost to walk away?"
    ]
+  },
+  "breaks": {
+   "P1": "Breaks the landlord's case",
+   "P2": "Breaks the owner's case",
+   "Y2": "Breaks the young firm's case"
   }
  },
  "unknown": {
-  "head": "Six answers are due by 1 January 2027. The one that matters most comes from Texas on 8 October 2027",
+  "head": "Texas answers the landlord's question on 8 October 2027; the owner's and the young firm's have no date",
   "deck": "Each question has the date that a company, a state or a court has given for its answer. A date that passes in silence is an answer too.",
   "title": "When each answer is due",
   "unit": "In order. A \"by\" date is the last day given.",
@@ -3650,10 +3666,24 @@
     "kind": "plant"
    },
    {
+    "from": "2027-01-12",
+    "to": "2027-01-12",
+    "when": "12 January 2027",
+    "text": "The Texas legislature opens, with a bill filed to bar large datacenters' permits and service for two years [S476, S461]",
+    "kind": "court"
+   },
+   {
     "from": "2027-01-19",
     "to": "2027-01-19",
     "when": "19 January 2027",
     "text": "The governor-elect of Texas takes office, and the halt she has spoken of takes a form or does not [S94]",
+    "kind": "court"
+   },
+   {
+    "from": "2027-01-29",
+    "to": "2027-01-29",
+    "when": "29 January 2027",
+    "text": "The last day to withdraw or shrink a load in Texas' first study [S11]",
     "kind": "court"
    },
    {
@@ -3759,7 +3789,7 @@
    ],
    [
     "By the middle of April 2027",
-    5
+    7
    ],
    [
     "Middle of 2027",

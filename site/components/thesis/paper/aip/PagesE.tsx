@@ -20,7 +20,7 @@ export function Believe({ w }: P) {
           <div className="belief five heads" aria-hidden="true">{b.cols.map((q) => <span key={q}>{q}</span>)}</div>
           {b.rows.filter((q) => q[0].startsWith(k)).map((q, i) => (
             <section key={q[0]} className="belief five" data-key={b.keys.includes(q[0]) ? 1 : undefined} aria-label={q[1]}>
-              <div><h3 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{q[1]}</h3></div>
+              <div>{(b.breaks as Record<string, string>)[q[0]] ? <p className="kicker e-breaks">{(b.breaks as Record<string, string>)[q[0]]}</p> : null}<h3 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{q[1]}</h3></div>
               {q.slice(2).map((s, j) => <div key={j}><p className="only">{b.cols[j + 1]}</p><p className="cell"><T s={s} /></p></div>)}
             </section>))}
         </section>))}
