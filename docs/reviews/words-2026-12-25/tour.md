@@ -31,3 +31,9 @@ A visitor asks: I know little about US energy: where do I start, and how long wi
 - 'Ten-minute' in the title is worked out from the stops' seconds (MINUTES in site/lib/tour.ts) and must follow them.
 - The definition of natural gas is this file's own: no other page has needed one.
 - If the tour's first page may show one picture, the States page's chart of what makes US electricity is the one this sentence speaks of.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It walks a newcomer through this site one page at a time, so they come away with the basics of the American power business: prices, customers and what is under construction.
+- The graduate student, who would click: It is the beginner's way into a big website of energy figures: a short guided walk that takes you from page to page and tells you what to notice on each, so you leave with a rough picture of where American power comes from.
+- The grid engineer, who would not click: It is the starting point of a guided walk through this site for people new to the subject: a button and a list of short stops, each sending you to another of its pages with one thing to look at.

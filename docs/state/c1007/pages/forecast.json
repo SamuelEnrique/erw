@@ -1,0 +1,1244 @@
+{
+ "page": "/forecast",
+ "name": "ERW forecast",
+ "code": [
+  "site/app/forecast/page.tsx",
+  "site/app/forecast/view.tsx",
+  "site/app/forecast/lines.tsx",
+  "site/app/forecast/realtime.tsx",
+  "site/lib/predict.ts",
+  "site/lib/predictlines.ts"
+ ],
+ "data": [
+  "site/data/predict/region-tex.json",
+  "site/data/predict/index.json",
+  "site/data/predict/scores.json"
+ ],
+ "question": "How much power will your region need the next day, and how far off is the forecast?",
+ "menu": {
+  "today": "Forecast",
+  "new": "Forecast"
+ },
+ "title": {
+  "today": "ERW forecast",
+  "at": "site/app/forecast/view.tsx:644",
+  "new": "Next-day power forecasts, and how they did"
+ },
+ "line": {
+  "today": "The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened.",
+  "at": "site/app/forecast/view.tsx:637",
+  "new": "Our forecast of Texas's power demand, made the day before, was off by 4.68 percent on average from 24 November to 23 December 2026; the grid operator's was off by 1.11 percent.",
+  "template": "Our forecast of {place}'s power demand, made the day before, was off by {our_miss} percent on average from {first_day} to {last_day}; the grid operator's was off by {operator_miss} percent.",
+  "figures": [
+   {
+    "text": "4.68",
+    "file": "site/data/predict/region-tex.json",
+    "expr": "d['series']['demand']['summary']['last_30_days']['mape']['erw']",
+    "raw": 4.678,
+    "date": "24 November to 23 December 2026",
+    "date_expr": "d['series']['demand']['summary']['last_30_days']['last_day']",
+    "how": "The page's own sentence above the charts and its table The last 30 days, Texas, column ERW forecast, printed there as 4.68: the average gap between forecast and demand, as a percent of each hour's demand, over 720 hours."
+   },
+   {
+    "text": "1.11",
+    "file": "site/data/predict/region-tex.json",
+    "expr": "d['series']['demand']['summary']['last_30_days']['mape']['operator']",
+    "raw": 1.114,
+    "date": "24 November to 23 December 2026",
+    "date_expr": "d['series']['demand']['summary']['last_30_days']['last_day']",
+    "how": "The same sentence and row, column Operator, printed there as 1.11: the Texas grid operator's day-ahead forecast as filed with EIA, on the same 720 hours. The page's own check finds that filing sound for these months (99.8 and 100.5 percent of demand)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under Place, pick a region you know, such as Florida: the sentence above the chart says how far off we were there."
+ },
+ "controls": [
+  {
+   "where": "in the sentence under the title",
+   "kind": "hint",
+   "today": "What it is",
+   "at": "site/app/forecast/view.tsx:638",
+   "new": "What this is, and is not",
+   "why": "The hover says both."
+  },
+  {
+   "where": "in the sentence under the title",
+   "kind": "hint",
+   "today": "when it is made",
+   "at": "site/app/forecast/view.tsx:639",
+   "new": "when it is made",
+   "why": "Kept."
+  },
+  {
+   "where": "in the sentence under the title",
+   "kind": "hint",
+   "today": "the band",
+   "at": "site/app/forecast/view.tsx:640",
+   "new": "what the shaded range means",
+   "why": "'Band' is the statistician's word."
+  },
+  {
+   "where": "in the sentence under the title",
+   "kind": "hint",
+   "today": "how a method is chosen",
+   "at": "site/app/forecast/view.tsx:641",
+   "new": "how we pick a method",
+   "why": "Who picks."
+  },
+  {
+   "where": "under the title",
+   "kind": "note",
+   "today": "ERW forecast: a model's output, tier derived. Files built 2026-12-24.",
+   "at": "site/app/forecast/view.tsx:645",
+   "new": "Our own calculation, not an official forecast. Updated {date}",
+   "why": "'Tier derived' and 'files built' are ours, not the visitor's."
+  },
+  {
+   "where": "the box on the left: its heading",
+   "kind": "heading",
+   "today": "Choices",
+   "at": "site/app/forecast/view.tsx:668",
+   "new": "Choose",
+   "why": "The word of the other pages."
+  },
+  {
+   "where": "the box on the left, the words after Reset",
+   "kind": "label",
+   "today": "Texas alone, demand, the newest past day, percent error",
+   "at": "site/app/forecast/view.tsx:668",
+   "new": "Texas, demand, the newest day, misses in percent",
+   "why": "In step with the labels below."
+  },
+  {
+   "where": "the box on the left, the first list",
+   "kind": "label",
+   "today": "Place A",
+   "at": "site/app/forecast/view.tsx:670",
+   "new": "Place",
+   "why": "There is no B until one is chosen."
+  },
+  {
+   "where": "the list Place",
+   "kind": "options",
+   "today": "",
+   "at": "",
+   "new": "Two groups: Regions; Grid operators and power companies",
+   "why": "Thirteen regions and fifty-one companies stand in one list. Texas and California are in it twice, once as a region and once as their grid operator."
+  },
+  {
+   "where": "the list Place, one region",
+   "kind": "option",
+   "today": "Central",
+   "at": "site/data/predict/index.json:1",
+   "new": "Central plains",
+   "why": "Central what? The other twelve names are kept."
+  },
+  {
+   "where": "the list Place, the grid operators",
+   "kind": "option",
+   "today": "Electric Reliability Council of Texas, Inc. (ERCO)",
+   "at": "site/data/predict/index.json:1",
+   "new": "Texas (ERCOT)",
+   "why": "The names of the other pages, in place of EIA's codes ERCO, CISO, SWPP."
+  },
+  {
+   "where": "the box on the left, the second list",
+   "kind": "label",
+   "today": "Place B, side by side",
+   "at": "site/app/forecast/view.tsx:671",
+   "new": "Compare with",
+   "why": "The settled words."
+  },
+  {
+   "where": "the list Compare with, first choice",
+   "kind": "option",
+   "today": "None",
+   "at": "site/app/forecast/view.tsx:671",
+   "new": "No other place",
+   "why": "Reads on from Compare with."
+  },
+  {
+   "where": "the box on the left, the third list; and the two tabs above the chart",
+   "kind": "label",
+   "today": "Forecast of",
+   "at": "site/app/forecast/view.tsx:672",
+   "new": "What is forecast",
+   "why": "'Forecast of' waits for its noun."
+  },
+  {
+   "where": "the tabs above the chart, the first",
+   "kind": "tab",
+   "today": "Demand",
+   "at": "site/lib/predict.ts:17",
+   "new": "Demand",
+   "why": "Kept."
+  },
+  {
+   "where": "the tabs above the chart, the second",
+   "kind": "tab",
+   "today": "Price",
+   "at": "site/lib/predict.ts:17",
+   "new": "Day-ahead price",
+   "why": "Which price: the real-time one has a section of its own under it."
+  },
+  {
+   "where": "the box on the left, the fourth list",
+   "kind": "label",
+   "today": "Past day",
+   "at": "site/app/forecast/view.tsx:673",
+   "new": "Look back at",
+   "why": "With a day after it, it reads as a phrase."
+  },
+  {
+   "where": "the list Look back at, first choice",
+   "kind": "option",
+   "today": "The newest day held",
+   "at": "site/app/forecast/view.tsx:673",
+   "new": "The newest day we have",
+   "why": "No 'held'. A day without figures reads: {day}, we have no figure."
+  },
+  {
+   "where": "the box on the left, the fifth list",
+   "kind": "label",
+   "today": "Score shown",
+   "at": "site/app/forecast/view.tsx:674",
+   "new": "Show misses in",
+   "why": "What the list changes."
+  },
+  {
+   "where": "the list Show misses in",
+   "kind": "option",
+   "today": "Percent error (MAPE)",
+   "at": "site/app/forecast/view.tsx:662",
+   "new": "percent",
+   "why": "Reads on from Show misses in. The initials belong in the method note."
+  },
+  {
+   "where": "the list Show misses in",
+   "kind": "option",
+   "today": "Error in MW (MAE)",
+   "at": "site/app/forecast/view.tsx:662",
+   "new": "megawatts",
+   "why": "As above. For the price: USD per megawatt-hour."
+  },
+  {
+   "where": "the box on the left, only for a browser without scripts",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/forecast/view.tsx:677",
+   "new": "Show",
+   "why": "Kept."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "Forecast for Friday 25 Dec 2026",
+   "at": "site/lib/predict.ts:210",
+   "new": "Forecast for {Friday, 25 December 2026}",
+   "why": "Kept, with the day written out."
+  },
+  {
+   "where": "the first section, the first card",
+   "kind": "label",
+   "today": "Highest hour",
+   "at": "site/app/forecast/view.tsx:168",
+   "new": "Highest {demand} of the day",
+   "why": "Highest what. Its note: our forecast, for the hour from {8 am}."
+  },
+  {
+   "where": "the first section, the second card",
+   "kind": "label",
+   "today": "Operator, same hour",
+   "at": "site/app/forecast/view.tsx:171",
+   "new": "The grid operator's forecast for that hour",
+   "why": "Says whose figure it is and for when."
+  },
+  {
+   "where": "the first section, the third card",
+   "kind": "label",
+   "today": "Lowest hour",
+   "at": "site/app/forecast/view.tsx:174",
+   "new": "Lowest {demand} of the day",
+   "why": "As the first."
+  },
+  {
+   "where": "the first chart's title",
+   "kind": "chart title",
+   "today": "ERW forecast of demand: Friday 25 Dec 2026",
+   "at": "site/app/forecast/view.tsx:178",
+   "new": "{Demand} hour by hour, {Friday, 25 December 2026}",
+   "why": "The key names whose forecast each line is."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "ERW forecast",
+   "at": "site/lib/predict.ts:19",
+   "new": "Our forecast",
+   "why": "The same person as the line above. A chart that is shared alone needs ERW forecast."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "Operator's forecast",
+   "at": "site/app/forecast/view.tsx:51",
+   "new": "The grid operator's forecast",
+   "why": "Which operator."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "What happened",
+   "at": "site/app/forecast/view.tsx:52",
+   "new": "What happened",
+   "why": "Kept. The best two words on the page."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "Band of the ERW forecast",
+   "at": "site/app/forecast/view.tsx:53",
+   "new": "Range that was right eight times in ten",
+   "why": "What the shading is worth."
+  },
+  {
+   "where": "beside the charts' titles",
+   "kind": "hint",
+   "today": "source",
+   "at": "site/app/forecast/view.tsx:179",
+   "new": "how it was made",
+   "why": "The hover tells when it was made, by which method, from what."
+  },
+  {
+   "where": "beside the charts' titles",
+   "kind": "hint",
+   "today": "band",
+   "at": "site/app/forecast/view.tsx:179",
+   "new": "what the shaded range means",
+   "why": "As above."
+  },
+  {
+   "where": "under the first chart",
+   "kind": "fold",
+   "today": "Hour by hour, Friday 25 Dec 2026",
+   "at": "site/app/forecast/view.tsx:184",
+   "new": "Hour by hour, {Friday, 25 December 2026}",
+   "why": "Kept."
+  },
+  {
+   "where": "the hour by hour table",
+   "kind": "table head",
+   "today": "Hour; ERW forecast; Operator",
+   "at": "site/app/forecast/view.tsx:187",
+   "new": "Hour; Our forecast; The grid operator's",
+   "why": "In step with the key."
+  },
+  {
+   "where": "the hour by hour table",
+   "kind": "table head",
+   "today": "Band, low; Band, high",
+   "at": "site/app/forecast/view.tsx:187",
+   "new": "Bottom of the range; Top of the range",
+   "why": "In step with the key."
+  },
+  {
+   "where": "the days after, their heading",
+   "kind": "heading",
+   "today": "Texas: the days after Friday 25 Dec 2026",
+   "at": "site/app/forecast/view.tsx:213",
+   "new": "{Texas}: the days after {Friday, 25 December 2026}",
+   "why": "Kept, with the day written out."
+  },
+  {
+   "where": "the days after, the chart's title",
+   "kind": "chart title",
+   "today": "ERW forecast of demand: Saturday 26 Dec 2026 to Wednesday 30 Dec 2026",
+   "at": "site/app/forecast/view.tsx:245",
+   "new": "Demand hour by hour, {26} to {30 December 2026}",
+   "why": "One date is enough."
+  },
+  {
+   "where": "the days after, beside the chart's title",
+   "kind": "hint",
+   "today": "which days are shown",
+   "at": "site/app/forecast/view.tsx:246",
+   "new": "why a day may be missing",
+   "why": "That is what the hover answers."
+  },
+  {
+   "where": "the days after, the table",
+   "kind": "table head",
+   "today": "Error, %: ERW forecast",
+   "at": "site/app/forecast/view.tsx:260",
+   "new": "Our average miss that far ahead, percent",
+   "why": "The record of forecasts made as many days ahead."
+  },
+  {
+   "where": "the days after, the table",
+   "kind": "table head",
+   "today": "Error, %: week ago",
+   "at": "site/app/forecast/view.tsx:261",
+   "new": "Average miss if the week before is repeated, percent",
+   "why": "'Week ago' reads as last week's error."
+  },
+  {
+   "where": "the days after, the table",
+   "kind": "table head",
+   "today": "Error, MW: operator, day-ahead",
+   "at": "site/app/forecast/view.tsx:262",
+   "new": "Grid operator's average miss, one day ahead, MW",
+   "why": "One day ahead is easier than five: the head must say so."
+  },
+  {
+   "where": "the days after, the table",
+   "kind": "table head",
+   "today": "In band, %",
+   "at": "site/app/forecast/view.tsx:263",
+   "new": "Fell inside our range, percent of hours",
+   "why": "A percent of what."
+  },
+  {
+   "where": "wind and solar, the heading",
+   "kind": "heading",
+   "today": "Texas: wind, solar and net demand",
+   "at": "site/app/forecast/lines.tsx:76",
+   "new": "{Texas}: wind, solar, and the demand left after them",
+   "why": "Net demand, said in words."
+  },
+  {
+   "where": "wind and solar, the first two cards",
+   "kind": "label",
+   "today": "Lowest net demand; Highest net demand",
+   "at": "site/app/forecast/lines.tsx:145",
+   "new": "Lowest demand after wind and solar; Highest demand after wind and solar",
+   "why": "As above."
+  },
+  {
+   "where": "wind and solar, the last two cards",
+   "kind": "label",
+   "today": "Highest wind hour",
+   "at": "site/app/forecast/lines.tsx:150",
+   "new": "Most {wind} power in an hour",
+   "why": "'Highest wind hour' has three nouns in a row."
+  },
+  {
+   "where": "wind and solar, the chart's title",
+   "kind": "chart title",
+   "today": "ERW forecast of demand, wind, solar and net demand: Friday 25 Dec 2026",
+   "at": "site/app/forecast/lines.tsx:155",
+   "new": "Demand, wind, solar and what is left, {Friday, 25 December 2026}",
+   "why": "In step with the heading."
+  },
+  {
+   "where": "wind and solar, the fold",
+   "kind": "fold",
+   "today": "Texas, hour by hour, Friday 25 Dec 2026: demand, wind, solar, net demand",
+   "at": "site/app/forecast/lines.tsx:120",
+   "new": "The same figures, hour by hour",
+   "why": "The place and the day stand just above."
+  },
+  {
+   "where": "wind and solar, the table of misses, the first head",
+   "kind": "table head",
+   "today": "Texas: error, % of the mean",
+   "at": "site/app/forecast/lines.tsx:196",
+   "new": "{Texas}: average miss, percent of the average",
+   "why": "Of the average output or demand, since at night solar is zero."
+  },
+  {
+   "where": "wind and solar, the table of misses, the rows",
+   "kind": "row",
+   "today": "the last two years; the backtest; the hours the operator also forecast",
+   "at": "site/lib/predictlines.ts:74",
+   "new": "two years; since {2019}; the hours the grid operator forecast too",
+   "why": "'The backtest' says how, not when."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "How it has done",
+   "at": "site/app/forecast/view.tsx:701",
+   "new": "How it has done",
+   "why": "Kept."
+  },
+  {
+   "where": "a past day, the chart's title",
+   "kind": "chart title",
+   "today": "Wednesday 23 Dec 2026: ERW forecast and what happened",
+   "at": "site/app/forecast/view.tsx:304",
+   "new": "{Wednesday, 23 December 2026}: our forecast and what happened",
+   "why": "In step with the key."
+  },
+  {
+   "where": "a past day, the table's first head",
+   "kind": "table head",
+   "today": "Error on the day, MW",
+   "at": "site/app/forecast/view.tsx:309",
+   "new": "Average miss that day, MW",
+   "why": "'Miss' is the page's own verb, in its best sentence."
+  },
+  {
+   "where": "every table of misses, the heads",
+   "kind": "table head",
+   "today": "Operator",
+   "at": "site/lib/predict.ts:153",
+   "new": "The grid operator's",
+   "why": "In step with the key; ERW forecast becomes Ours."
+  },
+  {
+   "where": "every table of misses, the heads",
+   "kind": "table head",
+   "today": "Yesterday",
+   "at": "site/lib/predict.ts:153",
+   "new": "Repeating the last full day",
+   "why": "It is the day before the forecast is made, two days before the one forecast: 'yesterday' is wrong for demand."
+  },
+  {
+   "where": "every table of misses, the heads",
+   "kind": "table head",
+   "today": "Week ago",
+   "at": "site/lib/predict.ts:153",
+   "new": "Repeating the week before",
+   "why": "Says that it is a rule of thumb, not a date."
+  },
+  {
+   "where": "the tables by month, by hour and of all places, the last heads",
+   "kind": "table head",
+   "today": "Regression; Regression, recent",
+   "at": "site/lib/predict.ts:153",
+   "new": "Our formula; Our formula with newer days",
+   "why": "The two methods of ours that Ours is picked from."
+  },
+  {
+   "where": "How it has done, the first table",
+   "kind": "heading",
+   "today": "The last 30 days and the whole backtest, %",
+   "at": "site/app/forecast/view.tsx:501",
+   "new": "Average miss of each forecast, percent",
+   "why": "What the numbers are; the rows say over which days."
+  },
+  {
+   "where": "How it has done, the first table, its rows",
+   "kind": "row",
+   "today": "The last 30 days; The backtest",
+   "at": "site/app/forecast/view.tsx:456",
+   "new": "The last 30 days; Every day since {July 2019}",
+   "why": "The start says more than the method."
+  },
+  {
+   "where": "every table of misses, the first two heads",
+   "kind": "table head",
+   "today": "Span; Hours",
+   "at": "site/app/forecast/view.tsx:502",
+   "new": "Days; Hours counted",
+   "why": "The settled words. 'Hours' stood beside 'Hour' in the next table."
+  },
+  {
+   "where": "How it has done, the second table",
+   "kind": "heading",
+   "today": "The day's peak: the error of its size, %, and how often its hour was the day's, % of days",
+   "at": "site/app/forecast/view.tsx:518",
+   "new": "The busiest hour of the day: how high, and when",
+   "why": "The two things a grid operator wants to know, in nine words."
+  },
+  {
+   "where": "How it has done, the second table, its rows",
+   "kind": "row",
+   "today": "its hour, exactly; its hour, within one",
+   "at": "site/lib/predict.ts:468",
+   "new": "named the right hour, percent of days; within an hour of it",
+   "why": "The row on size reads: average miss, percent."
+  },
+  {
+   "where": "How it has done, the third table",
+   "kind": "heading",
+   "today": "With the weather known (not a forecast), beside the regression and the operator on the same hours, %",
+   "at": "site/app/forecast/view.tsx:531",
+   "new": "If the weather had been known in advance, percent",
+   "why": "The thought behind the table."
+  },
+  {
+   "where": "How it has done, the long tables",
+   "kind": "heading",
+   "today": "By month; By hour of day",
+   "at": "site/app/forecast/view.tsx:539",
+   "new": "Month by month; By hour of the day",
+   "why": "The words of the other pages."
+  },
+  {
+   "where": "How it has done, the last table",
+   "kind": "heading",
+   "today": "Every hour, the last two years, the highest-demand days and the events, %",
+   "at": "site/app/forecast/view.tsx:543",
+   "new": "On hard days: the highest demand, storms and heat waves, percent",
+   "why": "Why anyone would look."
+  },
+  {
+   "where": "How it has done, the last table, the first head",
+   "kind": "table head",
+   "today": "Hours scored",
+   "at": "site/app/forecast/view.tsx:544",
+   "new": "Which hours",
+   "why": "The next head says how many."
+  },
+  {
+   "where": "How it has done, the last table, a row for prices",
+   "kind": "row",
+   "today": "Price spikes (hours above the grid's 99th percentile)",
+   "at": "site/lib/predict.ts:337",
+   "new": "The most expensive hour in every hundred",
+   "why": "The same thing in words."
+  },
+  {
+   "where": "How it has done, the last table, a row",
+   "kind": "row",
+   "today": "The months whose operator filing passes its check",
+   "at": "site/lib/predict.ts:340",
+   "new": "Months when the grid operator's report looks right",
+   "why": "In step with the part on that check."
+  },
+  {
+   "where": "How it has done, the last table, the rows of events",
+   "kind": "link",
+   "today": "Event: uri 2021",
+   "at": "site/app/forecast/view.tsx:448",
+   "new": "{Winter Storm Uri, February 2021}",
+   "why": "The names of /events. An event of another region should not stand under Texas."
+  },
+  {
+   "where": "the check of the grid operator's report",
+   "kind": "heading",
+   "today": "Texas: the operator's filed forecast, checked by month",
+   "at": "site/app/forecast/lines.tsx:303",
+   "new": "{Texas}: does the grid operator's reported forecast look right?",
+   "why": "The question the check answers."
+  },
+  {
+   "where": "the check of the grid operator's report",
+   "kind": "hint",
+   "today": "its hours fit best moved by 1",
+   "at": "site/app/forecast/lines.tsx:304",
+   "new": "its times look one hour off",
+   "why": "The same in plain words."
+  },
+  {
+   "where": "the check of the grid operator's report",
+   "kind": "fold",
+   "today": "The filing month by month: 90 months, 1 flagged",
+   "at": "site/app/forecast/lines.tsx:321",
+   "new": "Month by month: {90} months, {1} that looks wrong",
+   "why": "'Flagged' for what."
+  },
+  {
+   "where": "the check of the grid operator's report, the table",
+   "kind": "table head",
+   "today": "Filed forecast, % of demand; Check",
+   "at": "site/app/forecast/lines.tsx:324",
+   "new": "Forecast as reported, percent of demand; Looks right",
+   "why": "As above."
+  },
+  {
+   "where": "the forecast with the weather",
+   "kind": "heading",
+   "today": "Texas: with the weather forecast (a separate line, not the ERW forecast), KDFW: 39 days (at least 30 are needed), %",
+   "at": "site/app/forecast/lines.tsx:355",
+   "new": "{Texas}: a second forecast of ours, on trial, that reads the weather",
+   "why": "KDFW is the code of the airport of Dallas and Fort Worth."
+  },
+  {
+   "where": "the forecast with the weather, the heads",
+   "kind": "table head",
+   "today": "With the weather forecast; With the airport's weather known",
+   "at": "site/lib/predictlines.ts:43",
+   "new": "With the weather forecast; With the weather as it was",
+   "why": "The second is no forecast, and says so."
+  },
+  {
+   "where": "the forecast with the weather",
+   "kind": "fold",
+   "today": "Its line for Friday 25 Dec 2026, hour by hour, beside the ERW forecast",
+   "at": "site/app/forecast/lines.tsx:369",
+   "new": "Both our forecasts for {Friday, 25 December 2026}, hour by hour",
+   "why": "'Its line' was nobody's."
+  },
+  {
+   "where": "wind and solar, the folds on their misses",
+   "kind": "fold",
+   "today": "Texas: ERW forecast of solar, by hour of day, % of the mean (24 hours)",
+   "at": "site/app/forecast/lines.tsx:410",
+   "new": "{Texas}, {solar}: our average miss, {by hour of the day}",
+   "why": "What is inside."
+  },
+  {
+   "where": "the part on the range",
+   "kind": "heading",
+   "today": "Texas: the band, and how often what happened fell inside it (a band made to hold 80 percent of hours)",
+   "at": "site/app/forecast/lines.tsx:465",
+   "new": "{Texas}: how often our range was right",
+   "why": "Its aim, eight hours in ten, goes in the sentence under it."
+  },
+  {
+   "where": "the part on the range, the table",
+   "kind": "table head",
+   "today": "Band of; Hours scored; Inside the band, %; Below it, %; Above it, %",
+   "at": "site/app/forecast/lines.tsx:467",
+   "new": "Range for; Hours counted; Inside it, percent; Below it, percent; Above it, percent",
+   "why": "The word of the key."
+  },
+  {
+   "where": "the part on the range, the chart's title",
+   "kind": "chart title",
+   "today": "Inside the band of the ERW forecast, by the hour of the day",
+   "at": "site/app/forecast/lines.tsx:472",
+   "new": "How often our range was right, by hour of the day, percent",
+   "why": "As above."
+  },
+  {
+   "where": "the part on the range",
+   "kind": "fold",
+   "today": "ERW forecast of demand: inside the band month by month (25 months)",
+   "at": "site/app/forecast/lines.tsx:485",
+   "new": "{Demand}: how often our range was right, month by month",
+   "why": "As above."
+  },
+  {
+   "where": "the section on the real-time price",
+   "kind": "heading",
+   "today": "Real-time price",
+   "at": "site/lib/predictlines.ts:233",
+   "new": "Real-time price",
+   "why": "Kept."
+  },
+  {
+   "where": "the section on the real-time price, the place's heading",
+   "kind": "heading",
+   "today": "Texas: the real-time price at ercot:HB_NORTH",
+   "at": "site/app/forecast/realtime.tsx:223",
+   "new": "{North Texas}: the real-time price",
+   "why": "The names of /prices. The same beside the place's name in the first section."
+  },
+  {
+   "where": "the section on the real-time price, the second card",
+   "kind": "label",
+   "today": "Day-ahead price, same hour",
+   "at": "site/app/forecast/realtime.tsx:164",
+   "new": "The day-ahead price for that hour",
+   "why": "The market's own guess, set beside ours."
+  },
+  {
+   "where": "the section on the real-time price, the table by year",
+   "kind": "heading",
+   "today": "Real-time price year by year, the backtest from {date}",
+   "at": "site/app/forecast/realtime.tsx:190",
+   "new": "Average miss year by year since {2019}",
+   "why": "What the numbers are."
+  },
+  {
+   "where": "the section on other hubs",
+   "kind": "heading",
+   "today": "More hubs",
+   "at": "site/app/forecast/realtime.tsx:245",
+   "new": "Other places on the same grid",
+   "why": "'Hub' is not known this far down the page."
+  },
+  {
+   "where": "the section on other hubs, the first three heads",
+   "kind": "table head",
+   "today": "Hub; Day-ahead, highest hour; Lowest hour",
+   "at": "site/app/forecast/realtime.tsx:251",
+   "new": "Place; Highest day-ahead price; Lowest day-ahead price",
+   "why": "A price, not an hour."
+  },
+  {
+   "where": "the section on other hubs, the last three heads",
+   "kind": "table head",
+   "today": "Day-ahead: ERW forecast, the backtest; Real-time: ERW forecast, two years; Real-time: day-ahead price",
+   "at": "site/app/forecast/realtime.tsx:254",
+   "new": "Our miss, day-ahead; Our miss, real-time; The day-ahead price's miss, real-time",
+   "why": "Three misses, each with its forecaster."
+  },
+  {
+   "where": "the section on other hubs, under the table",
+   "kind": "link",
+   "today": "Close ercot:HB_WEST",
+   "at": "site/app/forecast/realtime.tsx:278",
+   "new": "Close {West Texas}",
+   "why": "The name."
+  },
+  {
+   "where": "the table of all places",
+   "kind": "heading",
+   "today": "Every place",
+   "at": "site/app/forecast/view.tsx:719",
+   "new": "All places in one table",
+   "why": "What follows."
+  },
+  {
+   "where": "the table of all places, the first head",
+   "kind": "table head",
+   "today": "Place (%)",
+   "at": "site/app/forecast/view.tsx:564",
+   "new": "Place, average miss in percent",
+   "why": "Percent of what."
+  },
+  {
+   "where": "the second table of all places",
+   "kind": "table caption",
+   "today": "Every place, the day's peak over the last two years",
+   "at": "site/app/forecast/view.tsx:588",
+   "new": "The busiest hour of the day, over two years: average miss, percent",
+   "why": "In step with the table above."
+  },
+  {
+   "where": "the last section",
+   "kind": "heading",
+   "today": "Downloads",
+   "at": "site/app/forecast/view.tsx:723",
+   "new": "Download the data",
+   "why": "The words of the shared pieces."
+  },
+  {
+   "where": "Download the data, first line",
+   "kind": "label",
+   "today": "Texas, hour by hour (tomorrow and every past day held, both series)",
+   "at": "site/app/forecast/view.tsx:726",
+   "new": "{Texas}, hour by hour: the next day and past days, demand and price",
+   "why": "'Series' and 'held' go."
+  },
+  {
+   "where": "Download the data, second line",
+   "kind": "label",
+   "today": "The report card, every place, method and cut",
+   "at": "site/app/forecast/view.tsx:731",
+   "new": "How every forecast has done, all places",
+   "why": "The words of the section."
+  },
+  {
+   "where": "Download the data, third line",
+   "kind": "label",
+   "today": "The ledger of demand, every place: each forecast as it was made on its day, never rewritten",
+   "at": "site/app/forecast/view.tsx:736",
+   "new": "Every forecast of {demand} as we first made it, never changed since",
+   "why": "The strongest proof on the page, and it was hidden behind 'ledger'."
+  },
+  {
+   "where": "Download the data, the next lines",
+   "kind": "label",
+   "today": "The days after tomorrow, every place, hour by hour",
+   "at": "site/app/forecast/view.tsx:742",
+   "new": "The days after that, all places, hour by hour",
+   "why": "'Tomorrow' depends on the day of the visit."
+  },
+  {
+   "where": "Download the data, the next lines",
+   "kind": "label",
+   "today": "Texas, net demand, wind and solar, hour by hour (the day forecast now and every past day of wind and solar held)",
+   "at": "site/app/forecast/view.tsx:749",
+   "new": "{Texas}: wind, solar, and the demand left after them, hour by hour",
+   "why": "In step with the heading."
+  },
+  {
+   "where": "Download the data, the last line",
+   "kind": "link",
+   "today": "Texas: the operator's own forecast against demand, every year held",
+   "at": "site/app/forecast/view.tsx:761",
+   "new": "{Texas}: the grid operator's own record, year by year",
+   "why": "Shorter, and no 'held'."
+  },
+  {
+   "where": "the source line",
+   "kind": "link",
+   "today": "Methods: demand, price",
+   "at": "site/app/forecast/view.tsx:765",
+   "new": "How these figures are worked out: demand, price",
+   "why": "The words of the other pages."
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "average miss",
+   "means": "how far a forecast was from what happened, above or below, on average"
+  },
+  {
+   "term": "miss in percent",
+   "means": "the miss as a share of what happened in that hour"
+  },
+  {
+   "term": "shaded range",
+   "means": "where eight of ten past hours fell, at the same time of day"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "balancing authority",
+   "means": "whoever keeps supply equal to demand in one area; the largest are grid operators"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "net demand",
+   "means": "the demand left after wind and solar"
+  },
+  {
+   "term": "our formula",
+   "means": "a calculation fitted to the two years before, and fitted again every day"
+  },
+  {
+   "term": "backtest",
+   "means": "a forecast method tried on past days it had not seen"
+  },
+  {
+   "term": "National Weather Service",
+   "means": "the federal government's weather forecaster"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the line",
+   "today": "The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened.",
+   "at": "site/app/forecast/view.tsx:637",
+   "new": "We forecast each region's demand every day, and prices in Texas, California and the central plains. The grid operator's own forecast stands beside ours, and both are checked against what happened.",
+   "why": "What there is, where, and that it is checked."
+  },
+  {
+   "when": "always, the sentence above the chart, where the grid operator was closer",
+   "today": "Over the last 30 days the ERW's forecast of demand for Texas missed by 4.68 % on average, and the operator's own by 1.11 %. The operator's was closer.",
+   "at": "site/app/forecast/view.tsx:352",
+   "new": "Over the last 30 days our forecast of demand in {Texas} was off by {4.68} percent on average, and the grid operator's by {1.11} percent. Theirs was closer.",
+   "why": "The page's best sentence, kept."
+  },
+  {
+   "when": "the sentence above the chart, where ours was closer",
+   "today": "The ERW's was closer.",
+   "at": "site/app/forecast/view.tsx:349",
+   "new": "Ours was closer.",
+   "why": "Only where the grid operator's report looks right: see the next one."
+  },
+  {
+   "when": "the sentence above the chart, where the grid operator's report looks wrong in the same months",
+   "today": "The ERW's was closer.",
+   "at": "site/app/forecast/view.tsx:349",
+   "new": "Over the last 30 days our forecast of demand in {California} was off by {3.16} percent on average. The forecast reported for the grid operator does not match its demand in these months, so we do not compare the two.",
+   "why": "The page's own check marks California and the central plains, and the sentence claims a win all the same."
+  },
+  {
+   "when": "the sentence above the chart, for prices",
+   "today": "Over the last 30 days the ERW's forecast of price for California missed by 20.64 % on average, and simply repeating the day before by 25.89 %. The ERW's was closer.",
+   "at": "site/app/forecast/view.tsx:352",
+   "new": "Over the last 30 days our forecast of the price in {California} was off by {20.64} percent on average; repeating the day before's price would have been off by {25.89}. No grid operator publishes a price forecast.",
+   "why": "Says why there is no operator to compare with."
+  },
+  {
+   "when": "the sentence above the chart, for prices in Texas",
+   "today": "The two did equally well.",
+   "at": "site/app/forecast/view.tsx:349",
+   "new": "For prices in {Texas}, nothing we tried has beaten repeating the day before, so that is our forecast. It was off by {49.57} percent on average over the last 30 days.",
+   "why": "Today the page compares the forecast with itself and calls it a draw."
+  },
+  {
+   "when": "What this is, and is not, is opened",
+   "today": "ERW forecast is a model's output (the warehouse's tier \"derived\"), never a published or official figure. The operator's forecast is the operator's own, as published. The page says what was forecast and how it scored, and nothing on what to do.",
+   "at": "site/app/forecast/view.tsx:638",
+   "new": "Our forecast is our own calculation, not an official figure. The grid operator's is its own, as it reported it. Neither is advice.",
+   "why": "The same three facts."
+  },
+  {
+   "when": "when it is made is opened",
+   "today": "The demand forecast for a place's day is made at 20:00 UTC the day before, from the demand the warehouse holds then (through 23:00 local two days before the day)",
+   "at": "site/data/predict/index.json:1",
+   "new": "The demand forecast is made at 20:00 UTC the day before, 3 pm in New York in winter, from demand up to the end of the day before that. The price forecast is made from the prices of the day before.",
+   "why": "One clock a reader has, and what we knew at the time."
+  },
+  {
+   "when": "what the shaded range means is opened",
+   "today": "The band is the 10th and 90th percentile of the method's own past errors at the same local hour, over the last 365 days held: about eight hours in ten have fallen inside it, and each file prints the share that did.",
+   "at": "site/data/predict/index.json:1",
+   "new": "Over the past year, about eight hours in ten fell inside this range at the same time of day. Two in ten did not.",
+   "why": "The second sentence is the one that matters."
+  },
+  {
+   "when": "how we pick a method is opened",
+   "today": "Each day's method is chosen before that day, place by place: for each target day, the method with the lowest mean absolute error over the two years (730 days) that end the day before it",
+   "at": "site/data/predict/index.json:1",
+   "new": "For each place and day we use the method that missed least over the two years before. The choice is made before the day comes, so no method is judged on a day that helped it win.",
+   "why": "Why the record can be trusted."
+  },
+  {
+   "when": "the page's figures are behind",
+   "today": "The ledger already holds a newer ERW forecast for this place, for {day}: these files, built {date}, are behind it, and the day drawn here, {day}, is the newest they hold.",
+   "at": "site/app/forecast/view.tsx:165",
+   "new": "We have made a newer forecast for this place, for {Saturday, 26 December 2026}. The page is behind and still shows {Friday, 25 December 2026}.",
+   "why": "What a visitor needs to know: this is not the newest."
+  },
+  {
+   "when": "the grid operator's forecast is missing for the day",
+   "today": "Operator's forecast: not in the file for these hours yet (an operator's forecast is drawn once it is published and held).",
+   "at": "site/app/forecast/view.tsx:155",
+   "new": "The grid operator's forecast for this day has not reached us yet.",
+   "why": "The first thing the stranger met was 'not held'. In the card itself: not here yet."
+  },
+  {
+   "when": "the grid operator's column, for prices",
+   "today": "not published: no operator publishes a forecast of its day-ahead price",
+   "at": "site/data/predict/region-tex.json:1",
+   "new": "No grid operator publishes a forecast of its prices.",
+   "why": "In the cell: not published."
+  },
+  {
+   "when": "Day-ahead price is chosen for a region whose prices need a license",
+   "today": "ERW forecast of price, New York: license needed",
+   "at": "site/app/forecast/view.tsx:135",
+   "new": "We need a license to show prices for {New York}, so there is no price forecast here. Press Demand for the forecast of demand.",
+   "why": "What next."
+  },
+  {
+   "when": "Day-ahead price is chosen for the Midwest",
+   "today": "paused: MISO's terms forbid automated access",
+   "at": "site/data/predict/index.json:1",
+   "new": "Prices for the Midwest are not shown while we review MISO's terms. Press Demand for the forecast of demand.",
+   "why": "The settled words."
+  },
+  {
+   "when": "Day-ahead price is chosen for a place without a power market of its own",
+   "today": "not built: no organised day-ahead market whose hub prices the warehouse holds covers this region",
+   "at": "site/data/predict/index.json:1",
+   "new": "{Florida} has no day-ahead power market whose prices we collect, so there is no price to forecast. Press Demand for the forecast of demand.",
+   "why": "'Not built yet' promised something nobody is building."
+  },
+  {
+   "when": "a place has too few past days",
+   "today": "too short a history",
+   "at": "site/lib/predict.ts:114",
+   "new": "We have too few past days for {place} to forecast from.",
+   "why": "A whole sentence."
+  },
+  {
+   "when": "the forecasts are not on the site",
+   "today": "The forecast's files are not on the site yet.",
+   "at": "site/app/forecast/view.tsx:645",
+   "new": "The forecasts did not load. Reload the page in a minute.",
+   "why": "What to do."
+  },
+  {
+   "when": "a past day without a forecast is asked for",
+   "today": "The file holds {day} to {day} of this place's clock.",
+   "at": "site/app/forecast/view.tsx:290",
+   "new": "We have no forecast for {day}. Choose a day from {first day} to {last day}.",
+   "why": "What next."
+  },
+  {
+   "when": "the hover of a past day's chart",
+   "today": "on the day, and never overwritten; by the walk-forward backtest, from a model fit only on days before it",
+   "at": "site/app/forecast/view.tsx:300",
+   "new": "Made {the day before} and never changed since. Or, for older days: worked out later, from nothing that was not known the day before.",
+   "why": "The difference between a forecast and a test: the visitor must be able to tell them apart."
+  },
+  {
+   "when": "a later day has no forecast in the table of the days after",
+   "today": "not shown",
+   "at": "site/app/forecast/view.tsx:266",
+   "new": "Not shown: this far ahead, we did no better than repeating the week before.",
+   "why": "The reason is to our credit, and it was in a hover."
+  },
+  {
+   "when": "the grid operator's forecast of wind or solar over a span it does not cover",
+   "today": "not scored",
+   "at": "site/app/forecast/lines.tsx:178",
+   "new": "We have this only since {30 September 2026}: see the row for the hours the grid operator forecast too.",
+   "why": "'Not scored' ran down the whole column."
+  },
+  {
+   "when": "the check finds months that look wrong",
+   "today": "In 1 of 90 months the forecast filed on Form EIA-930 is more than 5 percent from the demand it forecasts over the whole month. In those months the filed forecast is not the operator's own forecast.",
+   "at": "site/app/forecast/lines.tsx:307",
+   "new": "In {1} of {90} months the forecast reported to the federal government for this place adds up to over {5} percent more or less than its demand. That points to a fault in the report, not in the operator's forecast.",
+   "why": "What we conclude, and why."
+  },
+  {
+   "when": "the hover of the grid operator's times that look one hour off",
+   "today": "Moved by 1, the forecast stamped an hour earlier is set against each hour's demand. The scores on this page set the filing against demand as filed, not moved.",
+   "at": "site/app/forecast/lines.tsx:304",
+   "new": "This forecast fits the demand better when moved by one hour, so its times may be labeled another way. We use it as reported, which makes it look worse than it is.",
+   "why": "Fair to the operator."
+  },
+  {
+   "when": "always, under If the weather had been known in advance",
+   "today": "it reads the day's own weather, so it is not a forecast; it shows how much of the regression's error a perfect weather forecast could remove",
+   "at": "site/data/predict/region-tex.json:1",
+   "new": "This uses the day's real temperatures, which nobody has the day before. It shows how much of our miss comes from not knowing the weather.",
+   "why": "The one idea of the table."
+  },
+  {
+   "when": "always, under the second forecast, on trial",
+   "today": "(a separate line, not the ERW forecast)",
+   "at": "site/app/forecast/lines.tsx:355",
+   "new": "It reads the National Weather Service's forecast for {the airport of Dallas and Fort Worth}. We have {39} days of it, since {16 October 2026}, and it is not the forecast drawn above.",
+   "why": "Where, since when, and why it stands apart. Under thirty days it adds: too few to judge."
+  },
+  {
+   "when": "a company that makes power but serves no customers is shown beside a region",
+   "today": "a generation-only authority (EIA's reference): it serves no demand of its own",
+   "at": "site/data/predict/wind_solar.json:1",
+   "new": "{Avangrid Renewables} makes power in {the Northwest} but has no customers of its own there. The region's total already counts it.",
+   "why": "Why a second chart appears."
+  },
+  {
+   "when": "the table of the busiest hour for all places is missing",
+   "today": "not built yet",
+   "at": "site/app/forecast/view.tsx:583",
+   "new": "We have no figures for the busiest hour of the day yet.",
+   "why": "A whole sentence."
+  },
+  {
+   "when": "a number is missing in a table",
+   "today": "not held",
+   "at": "site/app/forecast/view.tsx:81",
+   "new": "we have no figure",
+   "why": "The settled words."
+  }
+ ],
+ "uses": [
+  {
+   "word": "forecast",
+   "means_here": "the next day's demand or price, worked out by us or by a grid operator; on the page about economic impact it is another tool",
+   "at": "site/app/forecast/view.tsx:644",
+   "quote": "ToolHeader title={LABEL}"
+  },
+  {
+   "word": "operator",
+   "means_here": "the grid operator or power company that runs the area; for a region, those of the region added up",
+   "at": "site/app/forecast/view.tsx:51",
+   "quote": "Operator's forecast"
+  },
+  {
+   "word": "yesterday",
+   "means_here": "for demand, the same hour two days before the day forecast; for the day-ahead price, one day before",
+   "at": "site/lib/predict.ts:143",
+   "quote": "Same hour yesterday"
+  },
+  {
+   "word": "error, miss, score",
+   "means_here": "three words for one thing: the average gap between a forecast and what happened",
+   "at": "site/lib/predict.ts:297",
+   "quote": "Mean absolute percent error"
+  },
+  {
+   "word": "band",
+   "means_here": "the range that eight of ten past hours fell in",
+   "at": "site/app/forecast/view.tsx:53",
+   "quote": "Band of the ERW forecast"
+  },
+  {
+   "word": "peak",
+   "means_here": "the hour of a day with the highest demand; on the Texas price page, 4 to 9 pm",
+   "at": "site/app/forecast/view.tsx:518",
+   "quote": "The day&apos;s peak"
+  },
+  {
+   "word": "hours, hour",
+   "means_here": "in one table both a count (Hours) and a time of day (Hour)",
+   "at": "site/app/forecast/view.tsx:540",
+   "quote": "By hour of day"
+  },
+  {
+   "word": "net demand",
+   "means_here": "demand less wind and solar",
+   "at": "site/app/forecast/lines.tsx:110",
+   "quote": "Net demand"
+  },
+  {
+   "word": "Central",
+   "means_here": "EIA's region of the central plains; elsewhere US Central time",
+   "at": "site/data/predict/index.json:1",
+   "quote": "\"name\":\"Central\""
+  },
+  {
+   "word": "Texas, California",
+   "means_here": "EIA's regions; their grid operators stand in the same list as places of their own",
+   "at": "site/data/predict/index.json:1",
+   "quote": "Electric Reliability Council of Texas, Inc."
+  },
+  {
+   "word": "the last two years",
+   "means_here": "730 days to the last day that could be checked",
+   "at": "site/lib/predict.ts:337",
+   "quote": "The last two years"
+  },
+  {
+   "word": "event",
+   "means_here": "a storm or a heat wave with its own page",
+   "at": "site/app/forecast/view.tsx:448",
+   "quote": "Event: ${key.replace"
+  },
+  {
+   "word": "filing, filed",
+   "means_here": "what a grid operator reports to EIA every hour; on the policy pages, a document put before a commission",
+   "at": "site/app/forecast/lines.tsx:303",
+   "quote": "the operator&apos;s filed forecast, checked by month"
+  },
+  {
+   "word": "ledger",
+   "means_here": "every forecast as first made, kept unchanged",
+   "at": "site/app/forecast/view.tsx:736",
+   "quote": "The ledger of"
+  },
+  {
+   "word": "with the weather",
+   "means_here": "twice: with the weather as it turned out, which is no forecast, and with the weather forecast, which is",
+   "at": "site/lib/predictlines.ts:43",
+   "quote": "With the weather forecast"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today it opens with a balancing authority and 'tier derived', and the record is found by digging. A forecaster that says in its first sentence how far off it was, and that the other one was closer, is worth a second look."
+ },
+ "doubts": [
+  "The page opens on Texas, where the grid operator does four times better. That is the honest first line; opening on another place is Samuel's choice.",
+  "For California and the central plains the page says ours was closer while its own check finds the operator's reported figures wrong in the same months (92 and 108 percent of demand). The sentence must not claim a win there; it needs a line of code.",
+  "For prices in Texas our forecast is the day before's price repeated, and the page compares it with itself: 'The two did equally well.' One message above says so plainly.",
+  "'Yesterday' is two days before the day forecast for demand and one day before for prices; the new label is true of both.",
+  "Texas and California each stand twice in the list, as a region and as a grid operator, with nearly the same figures.",
+  "The long tables, month by month since 2019 and by the hour, could be folded away: the stranger lost the thread there.",
+  "Winter storms and heat waves of other regions stand under Texas."
+ ]
+}

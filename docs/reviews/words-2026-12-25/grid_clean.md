@@ -94,3 +94,9 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 - The chart's 2026 bar is January to September beside whole years (numbers review, C1003-36). It needs a mark.
 - 'Dirtiest hour' is blunt. If Samuel finds it too much: the hour with most CO2.
 - The line counts nuclear as clean, as the page does. The words name the four sources so that a reader who disagrees can see it.
+
+**What its last readers took it for:**
+
+- The venture partner, who would not click: It lets you compare how much carbon comes with the electricity in different parts of the US, and find the times of day when each part's power carries the least.
+- The graduate student, who would click: It compares parts of the US by how much CO2 comes with their electricity, and shows at what hours and in which months each one's power is least polluting and how that has changed since 2018.
+- The grid engineer, who would click: It ranks the seven US power market areas by CO2 rate, hour by hour and back to 2018, and for a few of them shows when the carbon-free share peaks and how far a yearly clean-power purchase matches real hourly load.

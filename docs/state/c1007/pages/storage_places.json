@@ -22,8 +22,8 @@
  "line": {
   "today": "Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as the storage page counts them. What one earns is on the battery tab.",
   "at": "site/app/storage/places/page.tsx:72",
-  "new": "Texas had more large-battery power than any other state in November 2026, 19,855 MW, but California's batteries last about twice as long.",
-  "template": "{first_state} had more large-battery power than any other state in {inventory_month}, {operating_mw} MW, but {second_state}'s batteries last {times_in_words} as long.",
+  "new": "Texas had more large-battery power than any other state in November 2026, 19,855 MW, but a full battery in California runs for about twice as many hours.",
+  "template": "{first_state} had more large-battery power than any other state in {inventory_month}, {operating_mw} MW, but a full battery in {second_state} runs for {times_in_words} as many hours.",
   "figures": [
    {
     "text": "19,855",
@@ -103,7 +103,7 @@
    "kind": "option",
    "today": "No authority named in EIA-860M",
    "at": "site/app/storage/places/page.tsx:37",
-   "new": "Balancing authority: none on the federal list",
+   "new": "Balancing authority: none on EIA's list",
    "why": "Plainer."
   },
   {
@@ -247,7 +247,7 @@
    "kind": "hover",
    "today": "edition 2026-11, as the ERW's tables eia860m_operating_generators and eia860m_planned_generators hold it.",
    "at": "site/app/storage/places/page.tsx:31",
-   "new": "From the federal list of {month}",
+   "new": "From EIA's list of generators, {month}",
    "why": "Seventy words and two table names stand behind every number today."
   }
  ],
@@ -323,7 +323,7 @@
    "when": "under the list: batteries that name no balancing authority",
    "today": "Units with no authority in EIA-860M: {mw} MW operating.",
    "at": "site/app/storage/places/page.tsx:105",
-   "new": "Batteries of {mw} MW name no balancing authority on the federal list."
+   "new": "Batteries adding up to {mw} MW name no balancing authority on EIA's list."
   }
  ],
  "uses": [

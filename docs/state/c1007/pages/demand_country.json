@@ -1,0 +1,486 @@
+{
+ "page": "/demand?view=country",
+ "name": "Demand growth: the whole country",
+ "code": [
+  "site/components/demand/Country.tsx",
+  "site/components/demand/CountryForecast.tsx",
+  "site/lib/countrydemand.ts",
+  "site/app/demand/page.tsx"
+ ],
+ "data": [
+  "site/data/regions/index.json",
+  "site/data/regions/demand/sw.json",
+  "site/data/regions/demand/ny.json"
+ ],
+ "question": "Is my part of the country using more electricity than it did?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Demand growth",
+  "at": "site/components/demand/Country.tsx:328",
+  "new": "How electricity use has changed in your region"
+ },
+ "line": {
+  "today": "Demand in each of EIA's thirteen regions of the lower 48 and in every balancing authority that files with EIA: day by day, year by year since 2019, by month and hour of the day, and for a region with the weather taken out.",
+  "at": "site/components/demand/Country.tsx:329",
+  "new": "The Southwest, from Arizona to El Paso, used 17.1 percent more electricity in 2025 than in 2019, while New York used 2.7 percent less.",
+  "template": "{place} used {percent} percent more electricity in {year} than in {first year}, while {other place} used {percent} percent less.",
+  "figures": [
+   {
+    "text": "17.1 percent",
+    "file": "site/data/regions/demand/sw.json",
+    "expr": "d['growth']['years'][str(d['growth']['last_year'])]['avg_demand_growth_since_2019_pct']",
+    "raw": 17.12,
+    "date": "2025",
+    "date_expr": "d['growth']['last_year']",
+    "how": "The average hour went from 11,942.6 to 13,987.4 MW. EIA's region Southwest is six utilities and agencies here, those of Phoenix, Tucson, New Mexico and El Paso among them."
+   },
+   {
+    "text": "2.7 percent",
+    "file": "site/data/regions/demand/ny.json",
+    "expr": "abs(d['growth']['years'][str(d['growth']['last_year'])]['avg_demand_growth_since_2019_pct'])",
+    "raw": 2.73,
+    "date": "2025",
+    "date_expr": "d['growth']['last_year']",
+    "how": "The file has it as minus 2.73; 'less' says the minus."
+   },
+   {
+    "text": "2019",
+    "file": "site/data/regions/demand/sw.json",
+    "expr": "d['growth']['base']",
+    "raw": 2019,
+    "date": "2019",
+    "date_expr": "d['growth']['base']"
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under First place, pick Southwest to see in which months and hours of the day its use grew most."
+ },
+ "controls": [
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Place A",
+   "at": "site/components/demand/Country.tsx:336",
+   "new": "First place",
+   "why": "Letters are ours."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Place B",
+   "at": "site/components/demand/Country.tsx:337",
+   "new": "Compare with",
+   "why": "The same on every page."
+  },
+  {
+   "where": "the menu Compare with",
+   "kind": "menu option",
+   "today": "None",
+   "at": "site/components/demand/Country.tsx:337",
+   "new": "No other place",
+   "why": "The same as on Congestion."
+  },
+  {
+   "where": "both menus of places",
+   "kind": "menu option",
+   "today": "(region)",
+   "at": "site/components/demand/Country.tsx:203",
+   "new": "{name}, a region",
+   "why": "Under the regions stand the local grids by name, without their codes: 'Tucson Electric Power'."
+  },
+  {
+   "where": "both menus of places",
+   "kind": "menu option",
+   "today": ", generation only",
+   "at": "site/components/demand/Country.tsx:204",
+   "new": "{name}, power plants only",
+   "why": "It has no customers, so nothing can be drawn. Better left out of the menus."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Days drawn",
+   "at": "site/components/demand/Country.tsx:338",
+   "new": "Days to show",
+   "why": "Plainer."
+  },
+  {
+   "where": "the menu Days to show",
+   "kind": "menu option",
+   "today": "Every day held",
+   "at": "site/components/demand/Country.tsx:338",
+   "new": "All days since July 2018",
+   "why": "Says how far back it goes."
+  },
+  {
+   "where": "beside the menus, for a browser without scripts; the menus act by themselves",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/components/demand/Country.tsx:341",
+   "new": "Show",
+   "why": "Kept; best hidden where scripts run."
+  },
+  {
+   "where": "above the charts",
+   "kind": "hint",
+   "today": "What a region is",
+   "at": "site/components/demand/Country.tsx:346",
+   "new": "What a region is",
+   "why": "Kept. 'The places drawn first' and 'Six regions are new to the site' go: a visitor does not care when we drew them."
+  },
+  {
+   "where": "above the charts",
+   "kind": "hint",
+   "today": "How a figure here is formed",
+   "at": "site/components/demand/Country.tsx:348",
+   "new": "How these figures are made",
+   "why": "Plainer."
+  },
+  {
+   "where": "above each place's name",
+   "kind": "label",
+   "today": "Place",
+   "at": "site/components/demand/Country.tsx:154",
+   "new": "First place",
+   "why": "The second: Compared with."
+  },
+  {
+   "where": "beside the name of a big grid",
+   "kind": "link",
+   "today": "as metered",
+   "at": "site/components/demand/Country.tsx:158",
+   "new": "{grid} under Growth by grid",
+   "why": "Names the tab it opens. 'another file' beside it goes."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "Demand by day",
+   "at": "site/components/demand/Country.tsx:358",
+   "new": "Power used, day by day",
+   "why": "Same words as in the other views."
+  },
+  {
+   "where": "the first chart",
+   "kind": "chart line",
+   "today": "Highest hour",
+   "at": "site/components/demand/Country.tsx:369",
+   "new": "The day's busiest hour",
+   "why": "The other line: The day's average hour."
+  },
+  {
+   "where": "the table under the first chart",
+   "kind": "column head",
+   "today": "Days with a whole day's demand",
+   "at": "site/components/demand/Country.tsx:378",
+   "new": "Days with every hour counted",
+   "why": "Plainer."
+  },
+  {
+   "where": "the table under the first chart",
+   "kind": "column head",
+   "today": "Most in a day, GWh",
+   "at": "site/components/demand/Country.tsx:381",
+   "new": "Most used in a day, GWh",
+   "why": "The others: Least used in a day, GWh; Busiest hour, MW."
+  },
+  {
+   "where": "under that table",
+   "kind": "heading",
+   "today": "The newest days",
+   "at": "site/components/demand/Country.tsx:390",
+   "new": "The last seven days on record",
+   "why": "How many, and that they are not up to the hour."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "Year by year",
+   "at": "site/components/demand/Country.tsx:401",
+   "new": "Year by year",
+   "why": "Kept; its columns as in Growth by grid."
+  },
+  {
+   "where": "the third section",
+   "kind": "heading",
+   "today": "Where the growth is",
+   "at": "site/components/demand/Country.tsx:425",
+   "new": "Which months and hours grew most",
+   "why": "As in Growth by grid."
+  },
+  {
+   "where": "the fourth section",
+   "kind": "heading",
+   "today": "With the weather taken out",
+   "at": "site/components/demand/Country.tsx:449",
+   "new": "Without the weather",
+   "why": "As the tab. Its choices and columns take the words of that view."
+  },
+  {
+   "where": "the fifth section",
+   "kind": "heading",
+   "today": "A region beside its grid",
+   "at": "site/components/demand/Country.tsx:489",
+   "new": "Two counts of nearly the same place",
+   "why": "It sets Texas the region against Texas the grid; the old words did not say why."
+  },
+  {
+   "where": "the sixth section",
+   "kind": "heading",
+   "today": "Forecast against actual",
+   "at": "site/components/demand/CountryForecast.tsx:67",
+   "new": "How good the day-before forecast was",
+   "why": "A question a reader has."
+  },
+  {
+   "where": "the table of forecasts",
+   "kind": "column head",
+   "today": "Mean miss, % of demand",
+   "at": "site/components/demand/CountryForecast.tsx:72",
+   "new": "Typical miss, percent of power used",
+   "why": "Plainer."
+  },
+  {
+   "where": "the table of forecasts",
+   "kind": "column head",
+   "today": "Bias, %",
+   "at": "site/components/demand/CountryForecast.tsx:72",
+   "new": "Too high (+) or too low (-) on average, percent",
+   "why": "What a bias is."
+  },
+  {
+   "where": "the last section",
+   "kind": "heading",
+   "today": "Every region and balancing authority",
+   "at": "site/components/demand/Country.tsx:529",
+   "new": "Every region and local grid",
+   "why": "As the tab."
+  },
+  {
+   "where": "the table of regions",
+   "kind": "column head",
+   "today": "Balancing authorities",
+   "at": "site/components/demand/Country.tsx:534",
+   "new": "Local grids in it",
+   "why": "The next: Big grids among them; Record begins; Record ends."
+  },
+  {
+   "where": "the last section",
+   "kind": "fold",
+   "today": "The balancing authorities",
+   "at": "site/components/demand/Country.tsx:550",
+   "new": "All {n} local grids",
+   "why": "Its columns: Name; Region; Time zone; One of the seven big grids; Has customers; Still running; Record begins; Record ends."
+  }
+ ],
+ "terms": [
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "local grid",
+   "means": "the area one balancing authority runs, often a single utility's"
+  },
+  {
+   "term": "balancing authority",
+   "means": "whoever keeps supply equal to demand in one area; the largest are grid operators"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "gigawatt-hour (GWh)",
+   "means": "one thousand megawatt-hours"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "give or take",
+   "means": "the most the method was off by, on years it had not seen"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the sentence under each place's name",
+   "today": "average demand went from MW to MW",
+   "at": "site/components/demand/Country.tsx:143",
+   "new": "{place} used {percent} percent more electricity in {year} than in 2019. Its busiest hour grew {percent} percent, to {mw} MW. A hot or a cold year moves both.",
+   "why": "Same words as in Growth by grid."
+  },
+  {
+   "when": "a place whose record does not reach back to the whole of 2019, such as Florida",
+   "today": "no growth since",
+   "at": "site/components/demand/Country.tsx:148",
+   "new": "We have no whole year 2019 for {place}: its record is first whole in {year}. The table gives each year against the one before.",
+   "why": "What can be read instead."
+  },
+  {
+   "when": "a local grid with power plants and no customers",
+   "today": "files no demand",
+   "at": "site/components/demand/Country.tsx:109",
+   "new": "{place} is a group of power plants with no customers of its own, so there is no use to show. Pick another place.",
+   "why": "'Generation-only balancing authority' says nothing."
+  },
+  {
+   "when": "a place across the border",
+   "today": "It files no Form EIA-930 with EIA, so there is no demand to draw for it",
+   "at": "site/components/demand/Country.tsx:58",
+   "new": "{place} lies in {country} and does not report to the federal energy statistics office. Pick a place in the Lower 48.",
+   "why": "Plainer."
+  },
+  {
+   "when": "a place whose figures are not there yet",
+   "today": "is written by the data machine from EIA's Form EIA-930 and is not on the site yet",
+   "at": "site/components/demand/Country.tsx:111",
+   "new": "We have no figures for {place} yet. Pick another place, or its region.",
+   "why": "'The data machine' is ours."
+  },
+  {
+   "when": "a place without a whole year",
+   "today": "holds no whole year of demand",
+   "at": "site/components/demand/Country.tsx:135",
+   "new": "We have no whole year for {place}.",
+   "why": "Shorter."
+  },
+  {
+   "when": "a local grid, the section Without the weather",
+   "today": "The weather view is built for EIA's regions, not for a single balancing authority",
+   "at": "site/components/demand/Country.tsx:295",
+   "new": "We work this out for whole regions only. {place} lies in {region}: pick that region to see it.",
+   "why": "What to do next."
+  },
+  {
+   "when": "a region's weather figure is missing for a year",
+   "today": "A figure is written only when at least 95 percent of its hours hold both demand and weather",
+   "at": "site/components/demand/Country.tsx:78",
+   "new": "We have no figure: too many hours of {year} lack weather or demand. It takes 95 percent of them.",
+   "why": "The reason, short."
+  },
+  {
+   "when": "a day with hours missing",
+   "today": "hours are used, so no demand of the whole day is given",
+   "at": "site/components/demand/Country.tsx:243",
+   "new": "{n} of the day's {of} hours were reported, so we give no total.",
+   "why": "Shorter."
+  },
+  {
+   "when": "what a region is",
+   "today": "A region's demand here is the sum of its balancing authorities that file demand",
+   "at": "site/components/demand/Country.tsx:346",
+   "new": "EIA puts every local grid of the Lower 48 in one of thirteen regions. A region's figure is their sum, given for an hour only when all of them reported it.",
+   "why": "Two sentences for eight."
+  },
+  {
+   "when": "how the figures are made",
+   "today": "Every figure is read from the place's file, which the data machine writes with the measures and the screen of hours of the as-metered view",
+   "at": "site/components/demand/Country.tsx:348",
+   "new": "Every figure comes from what each local grid reports to EIA, hour by hour. We leave out faulty hours, add up days and years, and fill in nothing.",
+   "why": "Plainer."
+  },
+  {
+   "when": "two counts of nearly the same place",
+   "today": "The two differ in",
+   "at": "site/components/demand/Country.tsx:511",
+   "new": "The two counts differ in {n} of {m} years. EIA publishes both, in two files that it corrects at different times, and some regions hold a small local grid more. We show both.",
+   "why": "The reason in the line."
+  },
+  {
+   "when": "forecasts of wind and sun missing",
+   "today": "Wind and solar forecasts not drawn:",
+   "at": "site/components/demand/CountryForecast.tsx:141",
+   "new": "We have wind and solar forecasts for Texas and California only.",
+   "why": "The reasons go to the hover."
+  },
+  {
+   "when": "a missing figure",
+   "today": "not held",
+   "at": "site/components/demand/CountryForecast.tsx:38",
+   "new": "we have no figure",
+   "why": "The settled words."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Place A",
+   "means_here": "the first of two places compared",
+   "at": "site/components/demand/Country.tsx:336",
+   "quote": "Place A"
+  },
+  {
+   "word": "The whole country",
+   "means_here": "any part of it, one at a time; never a total",
+   "at": "site/lib/tabs.ts:24",
+   "quote": "The whole country"
+  },
+  {
+   "word": "region",
+   "means_here": "one of EIA's thirteen areas; Texas is a region and also a grid",
+   "at": "site/components/demand/Country.tsx:203",
+   "quote": "(region)"
+  },
+  {
+   "word": "Demand",
+   "means_here": "electricity used in a day, in GWh, and power in an hour, in MW",
+   "at": "site/components/demand/Country.tsx:394",
+   "quote": ": demand, GWh"
+  },
+  {
+   "word": "Metered",
+   "means_here": "power used, with the weather in it",
+   "at": "site/components/demand/Country.tsx:466",
+   "quote": "Metered, MW"
+  },
+  {
+   "word": "Hours used",
+   "means_here": "hours counted",
+   "at": "site/components/demand/Country.tsx:403",
+   "quote": "Which hours are used"
+  },
+  {
+   "word": "grid",
+   "means_here": "one of the seven big grids, not the electricity system",
+   "at": "site/components/demand/Country.tsx:535",
+   "quote": "Grids among them"
+  },
+  {
+   "word": "not held, not built yet",
+   "means_here": "four different reasons for a blank",
+   "at": "site/components/demand/Country.tsx:134",
+   "quote": "not built yet"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "'Your region' is the one thing every American visitor can look up. Today it opens on Tennessee and the Carolinas and explains why those two were 'new to the site'."
+ },
+ "doubts": [
+  "Not in the menu by itself, so 'menu' is empty.",
+  "The page opens on Tennessee and the Carolinas; opened on the Southwest and New York it would show the line's own two figures without a click.",
+  "'From Arizona to El Paso' is my gloss on EIA's region Southwest, taken from the utilities in it (Arizona Public Service, Salt River Project, Tucson, New Mexico, El Paso).",
+  "Local grids hold bigger swings (Arizona Public Service 31.0 percent more, Los Angeles 7.9 percent less), but a change in what a utility reports can make them, so the line stays with regions.",
+  "'Has customers' for 'Files demand' is true of every local grid but the plants-only ones; an agency that sells wholesale only would be the exception."
+ ]
+}

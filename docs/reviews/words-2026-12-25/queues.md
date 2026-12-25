@@ -96,3 +96,9 @@ A visitor asks: Of all the power projects that ask to join the US grid, how many
 - The page's sentences on solar with batteries are untrue of Texas, which lists the two as two requests (row C1003-84). They must be mended in the code; none is repeated here.
 - 'More than everything already running' needs a second figure for each part of the country; the map's file has the MW running under each grid operator.
 - The first menu's options are places, so it is called 'Part of the country' as on the storage pages, not 'Grid operator': two of them are what lies outside the seven.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows, for any part of the US and any kind of plant, how much new power is stuck in line for a grid connection, how often past projects in that line got built, and how many years they took.
+- The graduate student, who would click: It lets you look up, by region and by kind of power source, how many proposed plants and batteries that applied for a hookup to the electric grid got built, how many fell away, how many are still in line, and how many years the finished ones took.
+- The grid engineer, who would click: To show, by region and by technology, how much generation and storage sits in the interconnection queues, what share of past applications reached commercial operation, and how many years that took.

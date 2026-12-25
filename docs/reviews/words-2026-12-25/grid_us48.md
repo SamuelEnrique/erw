@@ -128,3 +128,9 @@ A visitor asks: How much electricity is the United States using, and what is mak
 - Samuel ruled on 4 December that no word names storage to a visitor, and the numbers review asks that 'other' say it holds storage. I wrote the note; drop its last clause if the ruling stands at the opening.
 - The seven-day chart of hourly sources drops to zero about once a day in red blocks. The reader of 22 December thought the site was broken. No words mend that.
 - The four tabs read best in this order: Use and sources, How clean, Flow map, Imports and exports. Today the one that opens is second.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: A place to look up how much electricity the country, or one piece of it like Texas, is drawing in a given hour, which fuels it came from, and how dirty it was.
+- The graduate student, who would click: It lets anyone look up how much electricity the country, or one large piece of it, was drawing at a recent hour, and whether that came from gas, coal, wind or something else.
+- The grid engineer, who would click: It shows the load on the Lower 48, or on one operator's system, hour by hour, with the fuels that met it, how the day-ahead forecast did, the exchange with neighbors and the CO2 rate, all from EIA's hourly grid data.

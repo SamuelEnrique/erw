@@ -10,7 +10,7 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 | 52.2 | **Under the title** | A utility that operates 40,818 MW of power plants, most of it gas, and plans 969 MW more (EIA, October 2026). Its rows name Florida, Texas, California, Georgia. 475 public rows of 7 tables name it. | Florida Power & Light ran 40,818 MW of power plants in October 2026, more than any other company on EIA's list, and two thirds of it burns gas. | |
 | 52.3 | **Try first** | (nothing) | See what its power is made from in the first table, then how old its plants are in the chart below. | |
 | 52.4 | above the name | Companies / {utility} | All companies / {utility} | |
-| 52.5 | the first sentences | Its rows name {Florida, Texas, California, Georgia}. | Named in {Florida, Texas, California, Georgia} | |
+| 52.5 | the first sentences | Its rows name {states}. | Named in {Florida, Texas, California, Georgia} | |
 | 52.6 | the first sentences | {475} public rows of {7} tables name it; {2} held rows do too. | {475} public records name it. | |
 | 52.7 | the panel | Kind; Segment; Parent | What it is; Main fuel or business; Parent company | |
 | 52.8 | the panel | EIA utility id | EIA's number for it | |
@@ -19,7 +19,7 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 | 52.11 | the panel | Grids | Grid operators where it is active | |
 | 52.12 | the panel | Seen | First and last date on any list | |
 | 52.13 | the panel | Match | How sure we are it is one company | |
-| 52.14 | the panel, beside that label | The lowest confidence of the rules that matched its rows: 1.0 an EIA id, 0.95 a reviewed alias, 0.9 an anchored name | The weakest link among its records: a federal number is certain, a name less so. | |
+| 52.14 | the panel, beside that label | The lowest confidence of the rules that matched its rows: 1.0 an EIA id, 0.95 a reviewed alias, 0.9 an anchored name | Its weakest link: a federal number is certain, a matching name less so. | |
 | 52.15 | the panel | Its rows | Where it is named | |
 | 52.16 | in that list, and over each table at the foot | EIA-860M operating generators; EIA-860M planned generators; EIA-860 plants; EIA-860 generator owners | Generators running; generators planned; plants, yearly; shares of plants (all from EIA) | |
 | 52.17 | in that list, and over each table at the foot | EIA-861 utility data; EIA-861 service territories; ERCOT interconnection queue; NRC power reactors | Sales and customers; counties it serves; waiting in Texas; nuclear reactors | |

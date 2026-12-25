@@ -7,9 +7,9 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 40.1 | **Title** | Energy use by industry | What US industry runs on, by fuel, industry and state | |
-| 40.2 | **Under the title** | How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different ... (56 words in all) | Natural gas supplied 42.2 percent of all the energy US industry used in 2025, more than oil, electricity or coal. | |
+| 40.2 | **Under the title** | How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different ... (56 words in all) | Natural gas supplied 42.2 percent of the energy that reached US industry in 2025, as fuel or as raw material, more than any other source. | |
 | 40.3 | **Try first** | (nothing) | Pick an industry you know, such as food or paper, under Industry A, and see what it runs on. | |
-| 40.4 | above the monthly chart | Months drawn | Start the chart in | |
+| 40.4 | above the monthly chart | Months drawn | Start the chart in (back to 1973) | |
 | 40.5 | above the ranking | Census region | Part of the country | |
 | 40.6 | above the states | Source | Fuel or electricity | |
 | 40.7 | above EIA's outlook | Series | What to show | |
@@ -34,6 +34,7 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 - coke and breeze: coke is baked coal for making iron; breeze is its small pieces
 - scenario: one way the years ahead could go, worked out from stated assumptions
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
+- raw material: fuel that becomes part of a product: gas in fertilizer, ethane in plastics, asphalt
 
 **Where the figure comes from:**
 
@@ -45,9 +46,10 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 - The button 'Show' stands beside menus that act by themselves. Hide it when scripts run: readers thought the page waited for it.
 - Coal supplied 15.0 percent in 1973 and 3.1 in 2025 (the same sums): the chart starts in 2015 by default, and starting it in 1973 would let a reader see it.
 - Readers asked what share of the whole country's energy industry uses. The page's file does not hold the country's total.
+- Fuel used as raw material (ethane in plastics, gas in fertilizer) is inside EIA's total; no word of today's page says so, and an engineer asked. The new line says it.
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a lookup for which American industries burn the most energy and whether that is gas, power, coal or something else, so you can put two industries or two states side by side and see the government's forecast.
-- The graduate student, who would click: To let someone look up which American industries and states use the most energy, what fuels they depend on, and what the government thinks comes next.
-- The grid engineer, who would click: A lookup page for what American industry burns and buys: one industry against another, one state against another, month by month, plus what the federal forecasts expect next.
+- The venture partner, who would click: It is for looking up which fuels, and how much electricity, American factories, farms and mines depend on, one trade or state against another, and where the government thinks that is heading.
+- The graduate student, who would click: It lets me look up which fuels American factories, farms and mines depend on, and set one line of business or one state against another.
+- The grid engineer, who would click: It shows how much gas, petroleum, coal, electricity and so on American factories, farms, mines and building sites use, lets you set one industry or state against another, and ends with EIA's projections.

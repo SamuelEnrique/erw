@@ -39,3 +39,9 @@ A visitor asks: What can this site tell me, before I use it?
 - The three lines under the films are the numbers review's (rows C1003-71 to 73, 25 December 2026), in plainer words. They should go up before anything else on this list: the films are public now and each says something that is not so.
 - The page's figure is a cost at the wholesale price, without delivery. 'What power costs' is explained by the hover on 'wholesale price', and the film's page says 'wholesale' in its line.
 - Once the site is open these films matter less than the tools. The page could then be reached from the home page or left to the QR codes that lead here.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows off an energy-data site with three silent clips, each running one of its calculators on a money question: what a battery makes, which regions lean on each other for power, and what a big datacenter spends on electricity.
+- The graduate student, who would click: It is a quick taster of a website about electricity: three short silent clips of its charts, so a newcomer can see what the site can tell them before using it.
+- The grid engineer, who would click: A shop window: three short silent screen recordings that show what the site's calculators do, for battery revenue, power exchanged between regions, and the energy cost of a big load.

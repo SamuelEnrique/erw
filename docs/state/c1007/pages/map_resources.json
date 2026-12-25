@@ -604,7 +604,7 @@
    "when": "a layer ERW does not have",
    "today": "not held",
    "at": "site/lib/resources.ts:182",
-   "new": "not in ERW"
+   "new": "we have no figure"
   },
   {
    "when": "on that word, for the gross capacity factor",
@@ -622,8 +622,8 @@
    "when": "a grid operator's waiting list cannot be drawn",
    "today": "ISO-NE: license needed; MISO: paused while terms are reviewed",
    "at": "site/lib/resources.ts:373",
-   "new": "New England: license needed; New York: license needed; Midwest: paused while terms are reviewed",
-   "why": "The Midwest's words are Samuel's own and stay."
+   "new": "New England and New York: we need a license. Midwest: not shown while we review MISO's terms.",
+   "why": "Samuel's own words for the Midwest were 'paused while terms are reviewed'. Readers asked what is paused and whose terms, so the new words say both."
   },
   {
    "when": "a place, a lease or a dam has no name in its publisher's file",

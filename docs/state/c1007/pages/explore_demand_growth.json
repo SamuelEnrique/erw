@@ -1,0 +1,414 @@
+{
+ "page": "/explore/demand-growth",
+ "name": "Explorer: demand growth",
+ "code": [
+  "site/app/explore/demand-growth/page.tsx",
+  "site/app/explore/demand-growth/Charging.tsx",
+  "site/app/explore/demand-growth/Decisions.tsx",
+  "site/lib/explore/demandgrowth.ts",
+  "site/components/explore/HeldFreshness.tsx"
+ ],
+ "data": [
+  "site/data/demand_growth.json"
+ ],
+ "question": "At what time of day is electricity use growing most?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Demand growth",
+  "at": "site/app/explore/demand-growth/page.tsx:86",
+  "new": "When US electricity use has grown most"
+ },
+ "line": {
+  "today": "Demand growth is how much more power a grid used than in 2019: the change in its average hour (or its highest hour) of metered demand, in percent, over the whole year, the year so far, one month or one hour of the day.",
+  "at": "site/app/explore/demand-growth/page.tsx:87",
+  "new": "At two in the morning Texas used 31.8 percent more power in 2025 than in 2019, the fastest growth of any hour of the day.",
+  "template": "At {hour} {place} used {percent} percent more power in {year} than in {first year}, the fastest growth of any hour of the day.",
+  "figures": [
+   {
+    "text": "31.8 percent",
+    "file": "site/data/demand_growth.json",
+    "expr": "d['areas']['ERCO']['years'][str(d['last_year'])]['growth_pct_h02']",
+    "raw": 31.8,
+    "date": "2025",
+    "date_expr": "d['last_year']",
+    "how": "The highest of the 24 hours of the day in the file; the lowest is 25.15 percent, at ten in the morning. The page reads a database; this file of the page Demand growth holds the same rows."
+   },
+   {
+    "text": "2019",
+    "file": "site/data/demand_growth.json",
+    "expr": "d['base']",
+    "raw": 2019,
+    "date": "2019",
+    "date_expr": "d['base']"
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under Time of the year or day, pick At 2 a.m. to see how much each grid's nights have grown."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser title",
+   "today": "Demand growth explorer",
+   "at": "site/app/explore/demand-growth/page.tsx:41",
+   "new": "When US electricity use has grown most",
+   "why": "The tab beside it reads 'Demand growth' too."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Grid",
+   "at": "site/app/explore/demand-growth/page.tsx:75",
+   "new": "Grid",
+   "why": "Kept. Its options: Texas (ERCOT), California (CAISO), Central plains (SPP), Midwest to Louisiana (MISO), Mid-Atlantic to Illinois (PJM), New York (NYISO), New England (ISO-NE), Lower 48."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Window",
+   "at": "site/app/explore/demand-growth/page.tsx:76",
+   "new": "Time of the year or day",
+   "why": "A window onto what."
+  },
+  {
+   "where": "the menu Time of the year or day",
+   "kind": "menu option",
+   "today": "Whole year, average hour",
+   "at": "site/lib/explore/demandgrowth.ts:34",
+   "new": "The whole year",
+   "why": "Same words as on Demand growth."
+  },
+  {
+   "where": "the menu Time of the year or day",
+   "kind": "menu option",
+   "today": "Whole year, highest hour",
+   "at": "site/lib/explore/demandgrowth.ts:35",
+   "new": "The year's busiest hour",
+   "why": "Same words as on Demand growth."
+  },
+  {
+   "where": "the menu Time of the year or day",
+   "kind": "menu option",
+   "today": "The year so far, average hour",
+   "at": "site/lib/explore/demandgrowth.ts:36",
+   "new": "January to {month} {year}",
+   "why": "Stays true whatever the day."
+  },
+  {
+   "where": "the menu Time of the year or day",
+   "kind": "menu option",
+   "today": "January, average hour",
+   "at": "site/lib/explore/demandgrowth.ts:37",
+   "new": "January",
+   "why": "The same for each month."
+  },
+  {
+   "where": "the menu Time of the year or day",
+   "kind": "menu option",
+   "today": "02:00 local, average over the year",
+   "at": "site/lib/explore/demandgrowth.ts:38",
+   "new": "At 2 a.m.",
+   "why": "The same for each hour. A note under the menu: every day of the year, by the grid's own clock."
+  },
+  {
+   "where": "the first of the three figures",
+   "kind": "headline",
+   "today": "Growth since 2019, average demand, ERCOT, 2025",
+   "at": "site/app/explore/demand-growth/page.tsx:164",
+   "new": "{grid}, {time}: growth from 2019 to {year}",
+   "why": "Who, when, what. Under it: From {old} to {new} MW."
+  },
+  {
+   "where": "the third of the three figures",
+   "kind": "headline",
+   "today": "The year so far: growth since 2019",
+   "at": "site/app/explore/demand-growth/page.tsx:143",
+   "new": "{grid}, January to {month} {year}: growth on the same months of 2019",
+   "why": "Which months. Give it its MW line like the other two."
+  },
+  {
+   "where": "the first chart",
+   "kind": "chart title",
+   "today": "The headline chart: growth since 2019 by grid, average demand",
+   "at": "site/app/explore/demand-growth/page.tsx:179",
+   "new": "Growth from 2019 to {year}, grid by grid: {time}",
+   "why": "'The headline chart' is about us."
+  },
+  {
+   "where": "the first chart, under one bar",
+   "kind": "label",
+   "today": "shown below",
+   "at": "site/app/explore/demand-growth/page.tsx:185",
+   "new": "your pick",
+   "why": "Shorter, and says why it is marked."
+  },
+  {
+   "where": "the first table",
+   "kind": "heading",
+   "today": "Every grid: average demand",
+   "at": "site/app/explore/demand-growth/page.tsx:190",
+   "new": "Every grid: {time}",
+   "why": "In the words of the menu."
+  },
+  {
+   "where": "the first table",
+   "kind": "column head",
+   "today": "Growth since 2019, percent",
+   "at": "site/app/explore/demand-growth/page.tsx:192",
+   "new": "Growth, percent",
+   "why": "Put it second, so that a phone shows it. The years stand over the two columns of MW."
+  },
+  {
+   "where": "the first table",
+   "kind": "column head",
+   "today": "Change, MW",
+   "at": "site/app/explore/demand-growth/page.tsx:192",
+   "new": "Growth, MW",
+   "why": "One word for one thing."
+  },
+  {
+   "where": "the second chart",
+   "kind": "chart title",
+   "today": "growth since 2019, year by year, by window",
+   "at": "site/app/explore/demand-growth/page.tsx:210",
+   "new": "{grid}: growth since 2019, year by year",
+   "why": "'By window' goes; the legend says it."
+  },
+  {
+   "where": "the second chart",
+   "kind": "legend",
+   "today": "Average hour, whole year",
+   "at": "site/app/explore/demand-growth/page.tsx:147",
+   "new": "The whole year",
+   "why": "The others: The year's busiest hour; January to {month}."
+  },
+  {
+   "where": "the third chart",
+   "kind": "chart title",
+   "today": "by year, MW",
+   "at": "site/app/explore/demand-growth/page.tsx:229",
+   "new": "{grid}: power used, {time}, MW",
+   "why": "What the bars are."
+  },
+  {
+   "where": "the second table",
+   "kind": "column head",
+   "today": "Hours used",
+   "at": "site/app/explore/demand-growth/page.tsx:241",
+   "new": "Hours counted",
+   "why": "As on Demand growth. The next: Hours in the year."
+  },
+  {
+   "where": "the second table",
+   "kind": "column head",
+   "today": "On the year before, percent",
+   "at": "site/app/explore/demand-growth/page.tsx:241",
+   "new": "Change on the year before, percent",
+   "why": "As on Demand growth."
+  },
+  {
+   "where": "California only",
+   "kind": "heading",
+   "today": "California: growth with and without the batteries' charging",
+   "at": "site/app/explore/demand-growth/Charging.tsx:15",
+   "new": "How much of California's growth is batteries charging",
+   "why": "The question the table answers."
+  },
+  {
+   "where": "California only, the table",
+   "kind": "column head",
+   "today": "Less the charging, percent",
+   "at": "site/app/explore/demand-growth/Charging.tsx:24",
+   "new": "Growth without the charging, percent",
+   "why": "'Less' reads as a smaller charging. 'Then, MW' becomes {year}, MW."
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "busiest hour",
+   "means": "the hour of the year when customers used the most power"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "charging",
+   "means": "taking in energy to store it, from the grid or a plant beside it"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "how fresh the figures are",
+   "today": "was last computed on",
+   "at": "site/components/explore/HeldFreshness.tsx:25",
+   "new": "Figures to the end of {month year}, worked out on {date}.",
+   "why": "No table name. Move it to the foot, beside the source."
+  },
+  {
+   "when": "the figures are older than they should be",
+   "today": "Stale since",
+   "at": "site/components/explore/HeldFreshness.tsx:24",
+   "new": "Overdue: newer figures should have come after {date} and have not.",
+   "why": "The settled word."
+  },
+  {
+   "when": "what the figures include",
+   "today": "Weather is not removed: a year's demand is what was metered that year.",
+   "at": "site/app/explore/demand-growth/page.tsx:67",
+   "new": "The weather is in these figures: a hot or a cold year grows more. Demand growth has a view without it.",
+   "why": "Where to go for the other."
+  },
+  {
+   "when": "the newest year, not yet whole",
+   "today": "The newest year is partial: the table holds its year so far",
+   "at": "site/app/explore/demand-growth/page.tsx:67",
+   "new": "{year} runs from January to {month}, and is compared with the same months of 2019.",
+   "why": "Shorter."
+  },
+  {
+   "when": "the Lower 48 and its busiest hour",
+   "today": "The table gives no peak for the Lower 48: its demand is EIA's sum over every balancing authority, faulty hours included, so its highest hour could be a fault",
+   "at": "site/app/explore/demand-growth/page.tsx:159",
+   "new": "We give no busiest hour for the Lower 48: the total has faulty hours in it, and one of them would win. Every single grid has one below.",
+   "why": "Same words as on Demand growth."
+  },
+  {
+   "when": "the address asks for a grid or a time that does not exist",
+   "today": "The address asked for a the table does not hold; the page shows the default in its place.",
+   "at": "site/app/explore/demand-growth/page.tsx:79",
+   "new": "We do not know that grid or time, so this shows Texas over the whole year. Pick another above.",
+   "why": "What is shown instead, and what to do."
+  },
+  {
+   "when": "under the first chart",
+   "today": "One bar a grid, at its last whole year, largest first",
+   "at": "site/app/explore/demand-growth/page.tsx:180",
+   "new": "Fastest growth first. A grid without a bar has no figure for this time.",
+   "why": "The rest is seen."
+  },
+  {
+   "when": "a missing figure",
+   "today": "not held",
+   "at": "site/app/explore/demand-growth/page.tsx:122",
+   "new": "we have no figure",
+   "why": "The settled words."
+  },
+  {
+   "when": "the figures did not load",
+   "today": "the table returned no rows",
+   "at": "site/app/explore/demand-growth/page.tsx:98",
+   "new": "The figures could not be loaded. Reload the page in a minute, or open Demand growth, which has the same ones.",
+   "why": "What to do, twice."
+  },
+  {
+   "when": "California's batteries, how it is worked out",
+   "today": "demand counts what California's batteries draw when they charge; the last column takes the charging off.",
+   "at": "site/app/explore/demand-growth/Charging.tsx:16",
+   "new": "The federal count of California's use includes the power batteries take in to give back later. The last column leaves it out.",
+   "why": "Why anyone would take it off."
+  },
+  {
+   "when": "California's batteries, no figures",
+   "today": "data could not be read, so no growth without the charging is shown",
+   "at": "site/app/explore/demand-growth/Charging.tsx:21",
+   "new": "The grid operator's battery figures could not be loaded. Reload the page in a minute.",
+   "why": "What to do."
+  },
+  {
+   "when": "at the foot, the way to the other page",
+   "today": "The same table is drawn on Demand growth, with the map of where the growth sits by month and hour of the day",
+   "at": "site/app/explore/demand-growth/page.tsx:256",
+   "new": "Demand growth shows every month and hour of one grid at once, and ranks the grids.",
+   "why": "'The same table is drawn on Demand growth' stood on a page of that name."
+  },
+  {
+   "when": "at the foot, on forecasts",
+   "today": "The table holds no forecast.",
+   "at": "site/app/explore/demand-growth/page.tsx:260",
+   "new": "Nothing here is a forecast. What the grid operators themselves expect is under Cost of power, all grids.",
+   "why": "Kept in substance."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Window",
+   "means_here": "a part of the year or of the day",
+   "at": "site/app/explore/demand-growth/page.tsx:76",
+   "quote": "Window"
+  },
+  {
+   "word": "demand",
+   "means_here": "power used, the average of the hours chosen",
+   "at": "site/app/explore/demand-growth/page.tsx:87",
+   "quote": "Demand growth is how much more power a grid used"
+  },
+  {
+   "word": "metered demand",
+   "means_here": "power used, with the weather in it",
+   "at": "site/app/explore/demand-growth/page.tsx:87",
+   "quote": "metered demand"
+  },
+  {
+   "word": "peak demand",
+   "means_here": "the year's busiest hour",
+   "at": "site/lib/explore/demandgrowth.ts:35",
+   "quote": "peak demand"
+  },
+  {
+   "word": "Change",
+   "means_here": "growth in MW, beside growth in percent",
+   "at": "site/app/explore/demand-growth/page.tsx:192",
+   "quote": "Change, MW"
+  },
+  {
+   "word": "the table",
+   "means_here": "ours, in a database; the reader looks for one on the page",
+   "at": "site/app/explore/demand-growth/page.tsx:260",
+   "quote": "The table holds no forecast."
+  },
+  {
+   "word": "local",
+   "means_here": "by the grid's own clock",
+   "at": "site/lib/explore/demandgrowth.ts:38",
+   "quote": ":00 local, average over the year"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "That Texas's nights grew more than its afternoons is the best thing on the page, and it lies behind a menu called 'Window'. Two pages with the title 'Demand growth' get two titles."
+ },
+ "doubts": [
+  "Not in the menu, so 'menu' is empty. The address has the word 'explore'; the page does not.",
+  "The page opens on the whole year; opened on the night hour it would show the line's own figure at once.",
+  "Why the nights grew most is not in the source, so the page must not say datacenters.",
+  "It repeats much of Demand growth. If only one of the two opens on 4 January, let it be that one, with the hours of the day under it."
+ ]
+}

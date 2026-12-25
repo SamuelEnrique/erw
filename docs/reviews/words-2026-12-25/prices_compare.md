@@ -72,3 +72,9 @@ A visitor asks: Where in the country is wholesale power cheapest?
 - 'Sellers paid to have their power taken' is what a price below zero means at the hub. Many wind plants still earn a tax credit on that hour; the page does not say so, and nor do these words.
 - 'As when wind outruns demand' is one common cause, given as an example. The page itself names none.
 - The file ends with October 2026 and was made on 30 November. The line moves only when the file is made again.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It lets you rank a few American regions by what electricity costs in bulk, and see where it is cheap, where it jumps around, and where it sometimes goes for less than nothing.
+- The graduate student, who would click: It compares what electricity sells for in bulk, before it reaches anybody's bill, across areas of Texas, California and the plains over the past year or a single month, so you can see who pays least and where the price swings or drops under nothing.
+- The grid engineer, who would click: It ranks pricing points in the Texas, California and central plains markets by average wholesale price, negative-price hours, price spikes and daily spread, and lets me set any two side by side.

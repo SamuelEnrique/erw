@@ -1,0 +1,373 @@
+{
+ "page": "/play/ev",
+ "name": "The EV game",
+ "code": [
+  "site/app/play/ev/page.tsx",
+  "site/app/play/ev/EvGame.tsx",
+  "site/app/play/ev/Decisions.tsx",
+  "site/lib/ev.ts"
+ ],
+ "data": [
+  "site/data/ev_prices.json",
+  "docs/methods/ev_game.md"
+ ],
+ "question": "Would an electric car cost my family less than one that runs on gasoline?",
+ "menu": {
+  "today": "The EV game",
+  "new": "Electric or gasoline car"
+ },
+ "title": {
+  "today": "Should your family get an EV?",
+  "at": "site/app/play/ev/page.tsx:20",
+  "new": "What an electric car would cost your family, against gasoline"
+ },
+ "line": {
+  "today": "What driving costs where you live, on gasoline and on electricity, and how long an EV takes to pay back what it costs more to buy. Change any number; point at or tap a small square to see where a number comes from.",
+  "at": "site/app/play/ev/page.tsx:22",
+  "new": "At average US prices on 9 November 2026, charging a small electric SUV for a year cost USD 1,375 less than filling its gasoline twin. The car itself costs more.",
+  "template": "At average US prices on {day}, charging a small electric SUV for a year cost USD {saving} less than filling its gasoline twin. The car itself costs more.",
+  "figures": [
+   {
+    "text": "1,375",
+    "file": "site/data/ev_prices.json",
+    "expr": "15000 / 27 * d['us']['gas']['value'] - 15000 * 0.31 * d['us']['power']['value'] / 1000",
+    "raw": 1375.0044,
+    "date": "9 November 2026",
+    "date_expr": "d['us']['gas']['ts']",
+    "how": "The game as it opens: 15,000 miles a year, 27 miles a gallon and 0.31 kilowatt-hours a mile (the 2025 Chevrolet Equinox, gasoline and electric), gasoline at USD 3.995 a gallon in the week of 9 November 2026 and home electricity at 18.16 cents in August 2026, both from EIA. The method note gives the same 1,375.00."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under Your state choose your own, then Hawaii: with the same two cars, the answer there is no."
+ },
+ "controls": [
+  {
+   "where": "over the numbers a family can change",
+   "kind": "heading",
+   "today": "Your family",
+   "at": "site/app/play/ev/EvGame.tsx:161",
+   "new": "Your family",
+   "why": "Kept."
+  },
+  {
+   "where": "the first list, and its first choice",
+   "kind": "menu",
+   "today": "Your state; United States (average)",
+   "at": "site/app/play/ev/EvGame.tsx:163",
+   "new": "Your state; The whole country, on average",
+   "why": "The label stays: the first thing to try names it."
+  },
+  {
+   "where": "the two prices of driving",
+   "kind": "slider",
+   "today": "Electricity at home, cents a kWh; Gasoline, a gallon",
+   "at": "site/app/play/ev/EvGame.tsx:170",
+   "new": "Electricity at home, cents a kilowatt-hour; Gasoline, dollars a gallon",
+   "why": "The units in full, as on a bill and at a pump."
+  },
+  {
+   "where": "how far, and how thirsty the two cars are",
+   "kind": "slider",
+   "today": "Miles a year; The gasoline car's miles per gallon; The EV's kWh per mile",
+   "at": "site/lib/ev.ts:11",
+   "new": "Miles a year; Gasoline car, miles a gallon; Electric car, kilowatt-hours a mile",
+   "why": "'EV' becomes electric car everywhere."
+  },
+  {
+   "where": "what the two cars cost to buy",
+   "kind": "slider",
+   "today": "The gasoline car's price, USD; The EV's price, USD",
+   "at": "site/lib/ev.ts:14",
+   "new": "Price of the gasoline car; Price of the electric car",
+   "why": "The value beside it carries the dollar sign."
+  },
+  {
+   "where": "where the car is charged",
+   "kind": "slider",
+   "today": "Charging done at home, percent",
+   "at": "site/lib/ev.ts:18",
+   "new": "Share of charging done at home, percent",
+   "why": "Says percent of what."
+  },
+  {
+   "where": "shown once some charging is done away from home",
+   "kind": "box",
+   "today": "A public charger's price, cents a kWh",
+   "at": "site/app/play/ev/EvGame.tsx:182",
+   "new": "Price at a public charger, cents a kilowatt-hour",
+   "why": "The unit in full."
+  },
+  {
+   "where": "the last two sliders",
+   "kind": "slider",
+   "today": "Years you keep the car; Interest rate, percent a year",
+   "at": "site/lib/ev.ts:19",
+   "new": "Years you keep the car; Interest rate, percent a year",
+   "why": "Kept."
+  },
+  {
+   "where": "under the sliders",
+   "kind": "checkbox",
+   "today": "Federal tax credit for the EV",
+   "at": "site/app/play/ev/EvGame.tsx:190",
+   "new": "Count a federal tax credit for the electric car",
+   "why": "Says what ticking it does."
+  },
+  {
+   "where": "under a number the family has changed",
+   "kind": "button",
+   "today": "changed by you; Reset {label}",
+   "at": "site/app/play/ev/EvGame.tsx:43",
+   "new": "changed by you; Put our figure back",
+   "why": "Says what comes back."
+  },
+  {
+   "where": "under all the numbers",
+   "kind": "button",
+   "today": "Reset everything",
+   "at": "site/app/play/ev/EvGame.tsx:196",
+   "new": "Reset everything",
+   "why": "Kept."
+  },
+  {
+   "where": "the first result",
+   "kind": "label",
+   "today": "Payback",
+   "at": "site/app/play/ev/EvGame.tsx:205",
+   "new": "Years until the electric car has paid for itself",
+   "why": "'Payback' is a banker's word."
+  },
+  {
+   "where": "the second result",
+   "kind": "label",
+   "today": "Net present value, {n} years",
+   "at": "site/app/play/ev/EvGame.tsx:212",
+   "new": "Better or worse off after {8} years, in today's money",
+   "why": "The same thing in words a parent uses. The trade's name stays in its meaning."
+  },
+  {
+   "where": "the small table of one year",
+   "kind": "label",
+   "today": "A year of gasoline; A year of electricity; Saved a year with the EV; Extra a year with the EV",
+   "at": "site/app/play/ev/EvGame.tsx:221",
+   "new": "A year of gasoline; A year of electricity; Saved each year; Extra each year",
+   "why": "Shorter."
+  },
+  {
+   "where": "over the chart",
+   "kind": "heading",
+   "today": "What each car has cost, year by year",
+   "at": "site/app/play/ev/EvGame.tsx:229",
+   "new": "What each car has cost you by the end of each year",
+   "why": "Says that the costs add up."
+  },
+  {
+   "where": "the two lines of the chart, and the point where they meet",
+   "kind": "legend",
+   "today": "Gasoline car; EV; they cross at {n} years",
+   "at": "site/app/play/ev/EvGame.tsx:231",
+   "new": "Gasoline car; Electric car; even after {3.6} years",
+   "why": "'They cross' says nothing of what it means."
+  },
+  {
+   "where": "under the chart",
+   "kind": "fold",
+   "today": "Every number, for your parents",
+   "at": "site/app/play/ev/EvGame.tsx:245",
+   "new": "Every number and where it comes from, for your parents",
+   "why": "Says what a parent finds there."
+  },
+  {
+   "where": "in that fold",
+   "kind": "button",
+   "today": "Print for my parents",
+   "at": "site/app/play/ev/EvGame.tsx:259",
+   "new": "Print for my parents",
+   "why": "Kept."
+  },
+  {
+   "where": "beside that button",
+   "kind": "link",
+   "today": "How it works",
+   "at": "site/app/play/ev/EvGame.tsx:262",
+   "new": "how this was worked out",
+   "why": "The words every page now uses."
+  },
+  {
+   "where": "at the foot of the page",
+   "kind": "fold",
+   "today": "Decisions in this game (each with its default and its source on hover)",
+   "at": "site/app/play/ev/Decisions.tsx:66",
+   "new": "Choices we made in this game",
+   "why": "As on the other pages."
+  }
+ ],
+ "terms": [
+  {
+   "term": "electric car",
+   "means": "a car that runs on a battery alone and is charged from the grid"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "today's money",
+   "means": "what later savings are worth now, since money can earn interest while you wait"
+  },
+  {
+   "term": "paid for itself",
+   "means": "when the money saved on gasoline equals what the car cost more to buy"
+  },
+  {
+   "term": "interest rate",
+   "means": "what your money would earn each year if you kept it instead"
+  },
+  {
+   "term": "starting price",
+   "means": "the maker's lowest list price, before delivery to the dealer"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the electric car comes out ahead (the first sentence of the game)",
+   "today": "Yes, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} better off, in today's money.",
+   "at": "site/app/play/ev/EvGame.tsx:154",
+   "new": "Yes, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {3,887} better off, in today's money.",
+   "why": "Says what is counted. Electricity is not a fuel."
+  },
+  {
+   "when": "the gasoline car comes out ahead",
+   "today": "No, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} worse off, in today's money.",
+   "at": "site/app/play/ev/EvGame.tsx:154",
+   "new": "No, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {2,720} worse off, in today's money.",
+   "why": "The same sentence, the other way."
+  },
+  {
+   "when": "always, after that sentence",
+   "today": "Repairs, insurance, a home charger, state incentives and what each car sells for are not counted.",
+   "at": "site/app/play/ev/EvGame.tsx:156",
+   "new": "Not counted: repairs, insurance, a charger at home, help from your state, and what each car would sell for.",
+   "why": "'Incentives' is a form's word."
+  },
+  {
+   "when": "a reader points at Your state",
+   "today": "Each state's newest prices from the warehouse's copies of two EIA tables. Before you choose, the game uses the average of the whole country.",
+   "at": "site/app/play/ev/EvGame.tsx:163",
+   "new": "The game takes your state's prices for electricity and gasoline. Until you choose, it takes the average of the whole country.",
+   "why": "Without the tables."
+  },
+  {
+   "when": "a reader points at the price of electricity",
+   "today": "Default {n} cents: the average price homes paid in {state} in {month}, the newest month EIA has published. Table {table}, entity {code}.",
+   "at": "site/app/play/ev/EvGame.tsx:171",
+   "new": "{18.16} cents is what homes in {place} paid on average in {August 2026}, from EIA. Your own bill may say more or less.",
+   "why": "Without the codes, and with what to do about it."
+  },
+  {
+   "when": "a reader points at the price of gasoline",
+   "today": "Default {n}: regular gasoline, the week of {day}; {region}: EIA does not publish a weekly price for {state}, so this is its region's.",
+   "at": "site/app/play/ev/EvGame.tsx:176",
+   "new": "USD {3.995} is the average for regular gasoline in the week of {9 November 2026}, from EIA. For most states EIA gives only the price of the region around them.",
+   "why": "Says once why two states can show one price."
+  },
+  {
+   "when": "a reader points at the price of a public charger",
+   "today": "The warehouse holds no prices for public chargers, so the game does not guess one. Type the price a charger near you shows. Until you do, the results wait.",
+   "at": "site/app/play/ev/EvGame.tsx:182",
+   "new": "We have no prices for public chargers and do not guess one. Type the price a charger near you shows, and the answer comes back.",
+   "why": "'The results wait' did not say for what."
+  },
+  {
+   "when": "some charging is done away from home and no price is typed",
+   "today": "Type a public charger's price to see the results.",
+   "at": "site/app/play/ev/EvGame.tsx:242",
+   "new": "Type the price at a public charger, in cents, and the answer comes back.",
+   "why": "Names the box and the unit."
+  },
+  {
+   "when": "we have no price for a state",
+   "today": "The warehouse holds no {electricity} price for {state}, so the game has no results to show there.",
+   "at": "site/app/play/ev/EvGame.tsx:241",
+   "new": "We have no figure for {electricity} in {state}, so the game cannot answer there. Type a price of your own.",
+   "why": "The settled words for a figure we do not have, and what to do."
+  },
+  {
+   "when": "a reader points at the federal tax credit",
+   "today": "No federal credit for cars bought after 30 September 2025. Switch it on to see what a credit would change; the amount is then your family's assumption.",
+   "at": "site/app/play/ev/EvGame.tsx:191",
+   "new": "There is none for a car bought after {30 September 2025}, the tax office (IRS) says. Tick it to see what one would change; the amount is up to you.",
+   "why": "Says why it is off, and who says so."
+  },
+  {
+   "when": "a reader points at the years until the car has paid for itself",
+   "today": "How many years until the money saved on fuel adds up to what the EV costs more to buy: {n}. \"At once\" when the EV costs no more; \"never\" when it saves nothing a year.",
+   "at": "site/app/play/ev/EvGame.tsx:205",
+   "new": "The electric car costs USD {5,000} more to buy. This is how many years of cheaper driving make that up. Never means that driving it saves nothing.",
+   "why": "Three short sentences for one long one."
+  },
+  {
+   "when": "a reader points at better or worse off",
+   "today": "What choosing the EV is worth today: each year's saving on fuel, counted for less the later it comes (at {n} percent a year), added up, less what the EV costs more to buy.",
+   "at": "site/app/play/ev/EvGame.tsx:212",
+   "new": "All the yearly savings, less what the electric car costs more to buy. A saving counts for less the later it comes, by {5} percent a year. Bankers call this the net present value.",
+   "why": "The idea first, the name last."
+  },
+  {
+   "when": "a reader points at the chart's heading",
+   "today": "Each line starts at the car's price and adds a year of fuel at a time, at today's prices, not discounted. Where they cross, the EV has paid back what it cost more to buy.",
+   "at": "site/app/play/ev/EvGame.tsx:229",
+   "new": "Each line starts at the price of the car and adds a year of driving at a time, with prices staying as they are. Where the lines meet, the electric car has paid for itself.",
+   "why": "Without 'discounted'."
+  },
+  {
+   "when": "always, at the foot of the numbers",
+   "today": "Prices built into the game on {day}.",
+   "at": "site/app/play/ev/EvGame.tsx:262",
+   "new": "Prices as they stood on {17 November 2026}. What you type stays in your browser.",
+   "why": "The promise a parent looks for."
+  }
+ ],
+ "uses": [
+  {
+   "word": "EV",
+   "means_here": "a car that runs on a battery alone, here the 2025 Chevrolet Equinox EV",
+   "at": "site/app/play/ev/page.tsx:20",
+   "quote": "Should your family get an EV?"
+  },
+  {
+   "word": "fuel",
+   "means_here": "gasoline for one car and electricity for the other",
+   "at": "site/app/play/ev/EvGame.tsx:154",
+   "quote": "on the cars' prices and their fuel alone"
+  },
+  {
+   "word": "Default",
+   "means_here": "the figure the game opens with, before the family changes it",
+   "at": "site/app/play/ev/EvGame.tsx:171",
+   "quote": "the average price homes paid in"
+  },
+  {
+   "word": "Payback",
+   "means_here": "years until the savings equal the higher price, with no interest counted",
+   "at": "site/app/play/ev/EvGame.tsx:205",
+   "quote": "Payback"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Many families ask themselves this, and the game answers yes or no for their own state in dollars. The words around it are a banker's."
+ },
+ "doubts": [
+  "The two car prices were read by a search on 15 October 2026 and wait for a person to confirm them.",
+  "Hawaii and Maine are the two places where the game says no as it opens. If the prices are brought up to date, check that Hawaii still does.",
+  "The opening text of the game says USD where the sliders show a dollar sign. One of the two should hold for both."
+ ]
+}

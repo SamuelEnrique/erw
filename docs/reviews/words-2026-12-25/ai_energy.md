@@ -12,8 +12,8 @@ A visitor asks: How much energy does one question to an AI use, and who says so?
 | 73.4 | **In the menu** | AI energy use | Energy one AI question takes | |
 | 73.5 | over the table | What is measured | What was measured | |
 | 73.6 | What was measured: the first choice, and the two for one question | Every measure; energy per prompt; energy per query | Everything; A question to Gemini; A question to ChatGPT | |
-| 73.7 | What was measured: the choices for models in a study | {energy per inference}; {energy per 1,000 inferences} | One answer, in a laboratory study; A thousand answers, in a laboratory study | |
-| 73.8 | What was measured: the choices for making and running a model | {energy of a training run}; {energy of a deployment}; {energy of all the experiments of a project} | Training one model; Running one model online; All the experiments of a project | |
+| 73.7 | What was measured: the choices for models in a study | energy per inference; energy per 1,000 inferences | One answer, in a laboratory study; A thousand answers, in a laboratory study | |
+| 73.8 | What was measured: the choices for making and running a model | energy of a training run; energy of a deployment; energy of all the experiments of a project | Training one model; Running one model online; All the experiments of a project | |
 | 73.9 | What was measured: the last choice | energy of a fleet in a year | A whole company in one year | |
 | 73.10 | over the table, the second list | Order: Publisher, A to Z; What is measured, A to Z; Date, newest first; Date, oldest first | Order: Publisher, A to Z; What was measured; Newest first; Oldest first | |
 | 73.11 | beside the two lists | The order shown first | why there is no order by size | |

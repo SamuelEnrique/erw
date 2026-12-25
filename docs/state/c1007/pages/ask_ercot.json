@@ -10,7 +10,8 @@
   "site/lib/chat/ready.ts"
  ],
  "data": [
-  "site/data/grid_ask_examples.json"
+  "site/data/grid_ask_examples.json",
+  "site/data/problem_editions/2026-11-21.json"
  ],
  "question": "Can I ask about power in Texas and get the figure, its source and a chart?",
  "menu": {
@@ -25,25 +26,25 @@
  "line": {
   "today": "A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse.",
   "at": "site/app/ask/ercot/page.tsx:30",
-  "new": "Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025. Ask for a figure like that in your own words, and get it with its source and often a chart.",
-  "template": "Wholesale power in Texas cost {cents_per_kwh} cents a kilowatt-hour in {month}. Ask for a figure like that in your own words, and get it with its source and often a chart.",
+  "new": "The real-time wholesale price of power in Texas averaged 3.7 cents a kilowatt-hour in October 2026. Ask for such a figure, or how something works: an AI model answers from our data and shows its source.",
+  "template": "The real-time wholesale price of power in Texas averaged {cents_per_kwh} cents a kilowatt-hour in {month}. Ask for such a figure, or how something works: an AI model answers from our data and shows its source.",
   "figures": [
    {
-    "text": "3.4",
-    "file": "site/data/grid_ask_examples.json",
-    "expr": "float([e for e in d['grids']['ercot']['examples'] if e['id'] == 's302:q02'][0]['sources'][0]['figures'][0])",
-    "raw": 34.18,
+    "text": "3.7",
+    "file": "site/data/problem_editions/2026-11-21.json",
+    "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b1'][0]['answer'] if isinstance(p, dict)][1]",
+    "raw": 37.0204,
     "scale": 0.1,
-    "date": "July 2025",
-    "date_expr": "re.search('start=([0-9]{4}-[0-9]{2})', [e for e in d['grids']['ercot']['examples'] if e['id'] == 's302:q02'][0]['sources'][0]['filter']).group(1)",
-    "how": "A stored answer of this site, graded right: USD 34.18 per megawatt-hour, the average real-time price in Texas weighted by demand. Ten dollars a megawatt-hour is one cent a kilowatt-hour, the unit of a home bill."
+    "date": "October 2026",
+    "date_expr": "re.search('[0-9]{4}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b1'][0]['answer'])).group(0)",
+    "how": "USD 37.02 a megawatt-hour: the plain average of the real-time price at the average of ERCOT's trading hubs over October 2026, as a problem set of this site gives it. Ten dollars a megawatt-hour is one cent a kilowatt-hour, the unit of a home bill."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Type \"How are power prices set in Texas?\" and press Ask. The answer comes in a few seconds, right under the box."
+  "new": "Press \"What was the highest demand the Texas grid has ever had, and when?\" The answer comes in seconds, under the box."
  },
  "controls": [
   {
@@ -115,8 +116,8 @@
    "kind": "link",
    "today": "the general chat",
    "at": "site/app/ask/ercot/page.tsx:32",
-   "new": "Ask about the whole country instead",
-   "why": "Says where it leads. 'The general chat' names our own division."
+   "new": "Ask about the whole country",
+   "why": "The same name wherever another box sends a reader there."
   },
   {
    "where": "under the box, before anything is asked (new: today there is nothing)",
@@ -131,8 +132,16 @@
    "kind": "button",
    "today": "",
    "at": "",
-   "new": "What was the highest demand Texas has ever had, and when?",
-   "why": "A question anyone in Texas would ask. The tool answered it with a figure and a date in its October test."
+   "new": "What was the highest demand the Texas grid has ever had, and when?",
+   "why": "A record everyone in Texas can check. It is the grid's record, not the whole state's. The first thing to try names it."
+  },
+  {
+   "where": "under the box, before anything is asked (new: today there is nothing)",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "How high did the wholesale power price in Texas go in February 2021?",
+   "why": "The month of Winter Storm Uri is what most people know of the Texas grid, and it shows how far back the box can look."
   },
   {
    "where": "under the box, before anything is asked (new: today there is nothing)",
@@ -155,15 +164,15 @@
    "kind": "label",
    "today": "{n} rows",
    "at": "site/components/ask/AskPanel.tsx:81",
-   "new": "{n} figures drawn",
-   "why": "A reader sees points, not rows."
+   "new": "{744} points on the chart",
+   "why": "'Figures drawn' was read as pictures, or as taken from somewhere."
   },
   {
    "where": "under an answer's chart, when some figures have no place on it",
    "kind": "label",
    "today": "{n} of {n} rows",
    "at": "site/components/ask/AskPanel.tsx:81",
-   "new": "{n} of {n} figures drawn; the table has them all",
+   "new": "{700} of {744} points on the chart; the table has them all",
    "why": "Says where the rest are."
   },
   {
@@ -179,8 +188,8 @@
    "kind": "column heads",
    "today": "value, rows",
    "at": "site/components/ask/AskPanel.tsx:92",
-   "new": "Figure, How many readings it is made of",
-   "why": "'Rows' over a column of numbers says nothing."
+   "new": "Figure; Worked out from",
+   "why": "The cell says what was counted: {744} hourly prices."
   },
   {
    "where": "under an answer",
@@ -203,16 +212,16 @@
    "kind": "label",
    "today": "Computed from {n} rows.",
    "at": "site/components/ask/AskPanel.tsx:110",
-   "new": "Worked out from {n} readings.",
-   "why": "Plainer."
+   "new": "Worked out from {744} hourly prices.",
+   "why": "A reading is read off a meter. This says what was counted."
   },
   {
    "where": "under an answer",
    "kind": "label",
    "today": "Answered in {s} seconds, {n} reads of the warehouse.",
    "at": "site/components/ask/AskPanel.tsx:140",
-   "new": "Answered in {s} seconds.",
-   "why": "The second number means nothing outside."
+   "new": "Answered by an AI model in {4} seconds",
+   "why": "Says who answers, which every reader asked."
   }
  ],
  "terms": [
@@ -238,7 +247,7 @@
   },
   {
    "term": "the Texas average",
-   "means": "one price for Texas: the average of its main trading areas"
+   "means": "one price for Texas: the plain average of the prices at its trading hubs"
   },
   {
    "term": "we need a license",
@@ -345,7 +354,7 @@
    "when": "you ask about another grid or something Ask does not cover",
    "today": "Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers.",
    "at": "site/lib/chat/ready.ts:104",
-   "new": "This box answers for Texas. For other parts of the country it knows four things only: unused wind and solar, what a datacenter pays for power, what wind and solar earn, and where the natural resources are. For the rest, use Ask.",
+   "new": "This box answers for Texas. Elsewhere it knows only the wind and solar power turned away, what a datacenter pays, what wind and solar plants are paid, and where sun and wind are strong. For the rest, press Ask about the whole country.",
    "why": "'Capture price' and 'resource layers' lost the stranger."
   },
   {
@@ -420,7 +429,7 @@
  "doubts": [
   "The panel is a shared piece, and the shared pieces are in another file. The words here and in ask.json are meant to be one set; where the shared file differs, one of the two must give way.",
   "/ask?grid=ercot gives the general box for Texas under the same new title as this page. One of the two addresses should lead to the other.",
-  "The three questions to press are new. The first is in the tool's own list of question kinds (docs/methods/ask_ercot.md) and the second was answered in its October test; each must be asked once in these words before they go up.",
+  "The four questions to press are new. The one on the last thirty days is in the tool's own list of question kinds (docs/methods/ask_ercot.md) and the second was answered in its October test; each must be asked once in these words before they go up.",
   "'A few seconds' and 'half a minute' rest on that October test: a median of 4.6 seconds for questions about numbers, and 28 seconds for the slowest.",
   "'The menu' has no line for this page today; the name is a proposal for any link to it."
  ]

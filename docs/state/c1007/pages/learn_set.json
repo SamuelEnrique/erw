@@ -1,0 +1,376 @@
+{
+ "page": "/learn/problems/know-your-grid",
+ "name": "One problem set",
+ "code": [
+  "site/app/learn/problems/[slug]/page.tsx",
+  "site/app/learn/problems/[slug]/[edition]/page.tsx",
+  "site/lib/problems.ts",
+  "site/lib/problemkit.ts"
+ ],
+ "data": [
+  "site/data/problem_editions/2026-11-21.json"
+ ],
+ "question": "Can I work out for myself how the Texas and California power grids differ?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Know your grid: ERCOT and CAISO side by side",
+  "at": "site/lib/problems.ts:643",
+  "new": "Two power grids compared, Texas and California"
+ },
+ "line": {
+  "today": "Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data.",
+  "at": "site/lib/problems.ts:643",
+  "new": "On 19 November 2026 demand for power peaked at 53,325 megawatts in Texas, and nearly two fifths lower in California. Students learn to read such days and compare two grids.",
+  "template": "On {day} demand for power peaked at {mw} megawatts in Texas, and {how_much_lower} in California. Students learn to read such days and compare two grids.",
+  "figures": [
+   {
+    "text": "53,325",
+    "file": "site/data/problem_editions/2026-11-21.json",
+    "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'know-your-grid'][0]['questions'] if q['id'] == 'a1'][0]['answer'] if isinstance(p, dict)][0]",
+    "raw": 53325,
+    "date": "19 November 2026",
+    "date_expr": "[q for q in [s for s in d['sets'] if s['slug'] == 'know-your-grid'][0]['questions'] if q['id'] == 'a1'][0]['day']['d']",
+    "how": "The answer to one of the set's questions, in its copy of 21 November 2026: the highest hour of demand in Texas (ERCOT) on that day, by the world's standard clock. California's (CAISO) was 32,785 megawatts, 39 percent lower. EIA's hourly figures."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Read the worked example at the top, then try the first question before you press Show answer."
+ },
+ "controls": [
+  {
+   "where": "at the top",
+   "kind": "heading",
+   "today": "Worked example",
+   "at": "site/app/learn/problems/[slug]/page.tsx:61",
+   "new": "Worked example",
+   "why": "Kept. The first thing to try names it."
+  },
+  {
+   "where": "in the worked example and in each answer",
+   "kind": "label",
+   "today": "Answer.; Computation.; Worked solution; Why it matters",
+   "at": "site/app/learn/problems/[slug]/page.tsx:122",
+   "new": "Answer; In one line; Step by step; Why it matters",
+   "why": "'Computation' and 'Worked solution' sound alike. One is a line, the other the steps."
+  },
+  {
+   "where": "over each question",
+   "kind": "heading",
+   "today": "Question {n}",
+   "at": "site/app/learn/problems/[slug]/page.tsx:115",
+   "new": "Question {1}",
+   "why": "Kept."
+  },
+  {
+   "where": "under each question",
+   "kind": "fold",
+   "today": "Show answer",
+   "at": "site/app/learn/problems/[slug]/page.tsx:121",
+   "new": "Show answer",
+   "why": "Kept. Says what it does."
+  },
+  {
+   "where": "under each question",
+   "kind": "label",
+   "today": "Tables: {names}; Page file: {names}",
+   "at": "site/app/learn/problems/[slug]/page.tsx:51",
+   "new": "Where the figures come from",
+   "why": "The names of our tables stay as links, under words a student reads."
+  },
+  {
+   "where": "in the box for teachers",
+   "kind": "label",
+   "today": "For teachers.; Pages: {names}",
+   "at": "site/app/learn/problems/[slug]/page.tsx:98",
+   "new": "For teachers; Pages to open first",
+   "why": "Says when to open them."
+  },
+  {
+   "where": "in the box for teachers",
+   "kind": "link",
+   "today": "the edition of {day}; its teacher's copy",
+   "at": "site/app/learn/problems/[slug]/page.tsx:103",
+   "new": "Students' copy of {21 November 2026}, without answers; Teacher's copy, with every answer",
+   "why": "The same two names as on the list of sets."
+  },
+  {
+   "where": "a students' copy: under each question",
+   "kind": "link",
+   "today": "The {n} rows this question needs (CSV)",
+   "at": "site/app/learn/problems/[slug]/[edition]/page.tsx:45",
+   "new": "The data for this question, {48} lines (CSV)",
+   "why": "Plainer."
+  },
+  {
+   "where": "a students' copy: under the title",
+   "kind": "link",
+   "today": "the teacher's copy; The live set",
+   "at": "site/app/learn/problems/[slug]/[edition]/page.tsx:36",
+   "new": "Teacher's copy; The same questions with the newest figures",
+   "why": "'Live set' is a workshop word."
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "discharging",
+   "means": "giving stored energy back to the grid"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "Every answer is computed from the warehouse's tables when the page is built, so the numbers move as the data updates. Each answer is computed from the unrounded figures and printed as a whole number or to two decimals, so a student who works from the printed figures, or from a legend that prints fewer decimals, can differ in the last digit.",
+   "at": "site/app/learn/problems/[slug]/page.tsx:93",
+   "new": "The figures change as new data comes in. We work with unrounded numbers, so an answer worked out from the rounded ones may differ in the last digit.",
+   "why": "The two things a student needs to know."
+  },
+  {
+   "when": "always, after that",
+   "today": "After this set a student can {can}.",
+   "at": "site/app/learn/problems/[slug]/page.tsx:95",
+   "new": "After this set you can read a day of any US grid, hour by hour, and compare two of them by a difference, a ratio and a share.",
+   "why": "Speaks to the student."
+  },
+  {
+   "when": "always, in the box for teachers",
+   "today": "About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data.",
+   "at": "site/lib/problems.ts:644",
+   "new": "About {45} minutes. Students should already tell power from energy (megawatts from megawatt-hours) and be able to read a table. It helps to open the pages below first.",
+   "why": "Without addresses, one of which is no longer there."
+  },
+  {
+   "when": "always, under a question about one day",
+   "today": "Figures of {day}: {note}.",
+   "at": "site/app/learn/problems/[slug]/page.tsx:118",
+   "new": "Figures of {19 November 2026}, the newest day we have complete for both grids. The day runs by UTC.",
+   "why": "Without the names of our tables."
+  },
+  {
+   "when": "the set did not load",
+   "today": "No data",
+   "at": "site/app/learn/problems/[slug]/page.tsx:107",
+   "new": "The set did not load: our database did not answer. Please open the page again in a few minutes, or take the students' copy, which does not need it.",
+   "why": "Says what still works."
+  },
+  {
+   "when": "always, on a students' copy",
+   "today": "The edition of {day}: the questions as the warehouse's tables stood that day. Its numbers do not move, so a class answers what its teacher prepared.",
+   "at": "site/app/learn/problems/[slug]/[edition]/page.tsx:33",
+   "new": "The figures of this copy were fixed on {21 November 2026} and do not change, so the whole class has the same answers as its teacher.",
+   "why": "The reason to use it."
+  }
+ ],
+ "each": [
+  {
+   "address": "/learn/problems/know-your-grid",
+   "title": {
+    "today": "Know your grid: ERCOT and CAISO side by side",
+    "at": "site/lib/problems.ts:643",
+    "new": "Two power grids compared, Texas and California"
+   },
+   "line": {
+    "today": "Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data.",
+    "at": "site/lib/problems.ts:643",
+    "new": "After it a student can read a grid's demand, fuels, batteries and carbon hour by hour, and say how two grids differ."
+   }
+  },
+  {
+   "address": "/learn/problems/prices-and-your-bill",
+   "title": {
+    "today": "Prices and your bill",
+    "at": "site/lib/problems.ts:646",
+    "new": "Power prices and a home bill"
+   },
+   "line": {
+    "today": "Load-weighted against simple prices, the shape premium, the wholesale share of two real bills, and the cheapest and dearest hour.",
+    "at": "site/lib/problems.ts:646",
+    "new": "After it a student can say what a month of power cost at wholesale prices, which hours cost most, and how much of a home's bill that is."
+   }
+  },
+  {
+   "address": "/learn/problems/when-the-grid-broke",
+   "title": {
+    "today": "When the grid broke: four events",
+    "at": "site/lib/problems.ts:649",
+    "new": "What storms and heat waves did to four power grids"
+   },
+   "line": {
+    "today": "Winter Storm Uri, CAISO's August 2020 heat, Winter Storm Elliott and ERCOT's 2023 heat, one question each and one comparing two.",
+    "at": "site/lib/problems.ts:649",
+    "new": "After it a student can measure how far a storm or a heat wave pushed demand and prices beyond ordinary days, and compare two of them."
+   }
+  },
+  {
+   "address": "/learn/problems/storage-and-taxes",
+   "title": {
+    "today": "Storage and taxes",
+    "at": "site/lib/problems.ts:653",
+    "new": "What a battery earns and what an oil well owes"
+   },
+   "line": {
+    "today": "How much energy ERCOT's batteries give back, when they charge and discharge, what one home battery cycle earns, and the oil and gas production taxes of three states.",
+    "at": "site/lib/problems.ts:653",
+    "new": "After it a student can work out what a battery loses and earns in one use, and what tax a well owes in Texas, Louisiana and New Mexico."
+   }
+  },
+  {
+   "address": "/learn/problems/networks-and-money",
+   "title": {
+    "today": "Networks and money",
+    "at": "site/lib/problems.ts:657",
+    "new": "Which way power flows, and what plants earn from it"
+   },
+   "line": {
+    "today": "ERCOT's ties and the biggest exporter in the network's newest hour, a solar plant's capture rate, a battery's debt cover, and what a plant earned in Winter Storm Uri.",
+    "at": "site/lib/problems.ts:657",
+    "new": "After it a student can read which way power crosses between neighboring grids, and judge whether a solar plant or a battery earns enough to repay its loans."
+   }
+  },
+  {
+   "address": "/learn/problems/who-trades-with-whom",
+   "title": {
+    "today": "Who trades with whom: power between regions",
+    "at": "site/lib/problemsets/who-trades-with-whom.ts:20",
+    "new": "Which parts of the country send power to which"
+   },
+   "line": {
+    "today": "Tennessee's net imports from each neighbour in a month, two sides' reports of one flow and the gap between them, a pair of regions that disagreed about which way the power ran, and a border where only one side reports.",
+    "at": "site/lib/problemsets/who-trades-with-whom.ts:21",
+    "new": "After it a student can say how much power Tennessee took from each neighbor in a month, and why two sides report the same flow differently."
+   }
+  },
+  {
+   "address": "/learn/problems/storm-across-the-country",
+   "title": {
+    "today": "A storm across the country: Elliott and Uri",
+    "at": "site/lib/problemsets/storm-across-the-country.ts:21",
+    "new": "Two winter storms, hour by hour and region by region"
+   },
+   "line": {
+    "today": "Winter Storm Elliott in Tennessee and the Carolinas beside Winter Storm Uri in Texas: the highest hour of demand against the baseline, what ran in that hour, and the power that moved between regions.",
+    "at": "site/lib/problemsets/storm-across-the-country.ts:22",
+    "new": "After it a student can find the hour of highest demand in a storm, and say which plants were running and which neighbors sent power."
+   }
+  },
+  {
+   "address": "/learn/problems/under-the-ground-and-in-the-wind",
+   "title": {
+    "today": "What is under the ground and in the wind",
+    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:18",
+    "new": "How much sun, wind and underground heat America has"
+   },
+   "line": {
+    "today": "The resource map's layers read in their own units: the wind and the sun, a modelled wind farm's capacity factor, geothermal sites, power that dams without turbines could make, and biomass counted in tonnes.",
+    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:19",
+    "new": "After it a student can read a map of natural resources in its own units, and tell what a place could give from what a power plant makes."
+   }
+  },
+  {
+   "address": "/learn/problems/where-energy-goes",
+   "title": {
+    "today": "Where energy goes: industry, by fuel and by state",
+    "at": "site/lib/problemsets/where-energy-goes.ts:23",
+    "new": "What US factories run on, by industry and by state"
+   },
+   "line": {
+    "today": "The industrial sector's energy month by month and what electrical losses add, the manufacturing industries that use the most and on which fuels, a factory that makes its own power, and two states compared.",
+    "at": "site/lib/problemsets/where-energy-goes.ts:24",
+    "new": "After it a student can say which kinds of factory use the most energy, which fuels they run on, and how two states compare."
+   }
+  },
+  {
+   "address": "/learn/problems/your-own-balancing-authority",
+   "title": {
+    "today": "Your own balancing authority: what it owns, what is coming, how clean it is, whom it leans on",
+    "at": "site/lib/problemsets/your-own-balancing-authority.ts:31",
+    "new": "The power system where you live"
+   },
+   "line": {
+    "today": "The Tennessee Valley Authority's power plants and its largest, what it plans to build and retire, what its nuclear and gas plants generated against what they could, the neighbour it imports from, two grids' carbon side by side, and how fast its demand grew.",
+    "at": "site/lib/problemsets/your-own-balancing-authority.ts:32",
+    "new": "After it a student can say which plants supply a place, what is planned, how clean its power is and which neighbor it leans on. The worked example is the Tennessee Valley."
+   }
+  },
+  {
+   "address": "/learn/problems/a-forecasts-report-card",
+   "title": {
+    "today": "A forecast's report card: the ERW forecast against the operator's and two simple rules",
+    "at": "site/lib/problemsets/a-forecasts-report-card.ts:30",
+    "new": "How far off our forecast of Texas demand was"
+   },
+   "line": {
+    "today": "How far a day-ahead forecast of Texas's demand was from what happened, in megawatts and in percent, beside the grid operator's own forecast and two rules that need no model (the same hour of the latest day held, and of a week before)",
+    "at": "site/lib/problemsets/a-forecasts-report-card.ts:31",
+    "new": "After it a student can score a forecast against what happened, compare it with the grid operator's own and with two simple guesses, and say when it fails."
+   }
+  }
+ ],
+ "uses": [
+  {
+   "word": "grid",
+   "means_here": "the area one grid operator runs, here Texas or California",
+   "at": "site/lib/problems.ts:643",
+   "quote": "Know your grid: ERCOT and CAISO side by side"
+  },
+  {
+   "word": "the latest day both are held",
+   "means_here": "the newest day with every hour in our data, for both grids",
+   "at": "site/app/learn/problems/[slug]/page.tsx:117",
+   "quote": "the day the figures belong to"
+  },
+  {
+   "word": "Page file",
+   "means_here": "a file of figures behind one of this site's other pages",
+   "at": "site/app/learn/problems/[slug]/page.tsx:52",
+   "quote": "Page file"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "It teaches a skill in five questions, and opens with a paragraph on rounding and the names of four tables."
+ },
+ "doubts": [
+  "The questions themselves are full of our own words, such as 'the latest day both are held'. They need the same care, set by set.",
+  "Question 2 of Networks and money adds up flows in a way our review of the figures found wrong. It should be checked before 4 January.",
+  "In the copy of 21 November the batteries of Texas gave back 3,755 megawatt-hours against 24,833 taken in, a day our review marks as incomplete. The line does not use it.",
+  "A twelfth set, on an oil company's accounts, waits for approval and is not in this list."
+ ]
+}

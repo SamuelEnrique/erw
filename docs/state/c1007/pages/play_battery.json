@@ -1,0 +1,518 @@
+{
+ "page": "/play/battery",
+ "name": "The home battery game",
+ "code": [
+  "site/app/play/battery/page.tsx",
+  "site/app/play/battery/Game.tsx",
+  "site/lib/battery.ts",
+  "site/lib/levels.ts"
+ ],
+ "data": [
+  "docs/methods/battery_game.md",
+  "site/data/battery_levels.json"
+ ],
+ "question": "Could I make money with a battery at home, if I could buy and sell power?",
+ "menu": {
+  "today": "Home battery game",
+  "new": "Home battery game"
+ },
+ "title": {
+  "today": "The home battery game",
+  "at": "site/app/play/battery/page.tsx:83",
+  "new": "Run a home battery for a day of real prices"
+ },
+ "line": {
+  "today": "You own one home battery. A real day of wholesale power prices goes by in about 90 seconds, fifteen minutes at a time: charge when power is cheap, sell when it is dear, and see what a battery that knew every price would have earned.",
+  "at": "site/app/play/battery/page.tsx:85",
+  "new": "On 10 August 2023, a hot day in Texas, a home battery trading at wholesale prices could have earned USD 60.97, had every price been known in advance. Play the same day yourself.",
+  "template": "On {day}, a hot day in Texas, a home battery trading at wholesale prices could have earned USD {earned}, had every price been known in advance. Play the same day yourself.",
+  "figures": [
+   {
+    "text": "60.97",
+    "file": "docs/methods/battery_game.md",
+    "expr": "float(re.search('the perfect battery ([0-9.]+) on Easy and Normal', d).group(1))",
+    "raw": 60.97,
+    "date": "10 August 2023",
+    "date_expr": "re.search('the ([0-9-]{10}) level: 24.90', d).group(1)",
+    "how": "Worked out by the game's own rules on Texas's average real-time price of that day: a battery of 13.5 kilowatt-hours and 5 kilowatts that gives back 90 percent, half full at the start at no cost, on Easy or Normal. No home trades at these prices."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Keep Easy, choose A hot August day and press Start. Charge while the line is low, sell when it is high."
+ },
+ "controls": [
+  {
+   "where": "over the game",
+   "kind": "button",
+   "today": "Easy; Normal; Hard",
+   "at": "site/lib/battery.ts:58",
+   "new": "Easy; Normal; Hard",
+   "why": "Kept. Everyone knows them."
+  },
+  {
+   "where": "under those buttons",
+   "kind": "menu",
+   "today": "The day",
+   "at": "site/app/play/battery/Game.tsx:957",
+   "new": "Day",
+   "why": "Kept, shorter."
+  },
+  {
+   "where": "Day: the two groups of the list",
+   "kind": "menu",
+   "today": "ERCOT (Texas), Central time; CAISO SP15 (Southern California), Pacific time",
+   "at": "site/app/play/battery/Game.tsx:57",
+   "new": "Texas (ERCOT), Central time; Southern California, Pacific time",
+   "why": "The place first. The code of the price goes."
+  },
+  {
+   "where": "Day: the first choice, the newest day we have",
+   "kind": "menu",
+   "today": "Today's level",
+   "at": "site/lib/levels.ts:74",
+   "new": "The newest whole day, {23 December 2026}",
+   "why": "It is never today: the day has to be over."
+  },
+  {
+   "where": "Day: the choice the first thing to try names",
+   "kind": "menu",
+   "today": "A summer scarcity day",
+   "at": "site/data/battery_levels.json:337",
+   "new": "A hot August day",
+   "why": "'Scarcity' is the trade's word for prices near the cap."
+  },
+  {
+   "where": "Day: a day of much sun",
+   "kind": "menu",
+   "today": "A solar-heavy day",
+   "at": "site/data/battery_levels.json:983",
+   "new": "A day with much solar power",
+   "why": "Plainer."
+  },
+  {
+   "where": "Day: the day of the lowest prices",
+   "kind": "menu",
+   "today": "A negative-price day",
+   "at": "site/data/battery_levels.json:1306",
+   "new": "A day when power cost less than nothing",
+   "why": "Strange and true, so it is worth saying in words."
+  },
+  {
+   "where": "Day: the first day in Southern California",
+   "kind": "menu",
+   "today": "CAISO SP15: the cheapest midday",
+   "at": "site/data/battery_levels.json:1629",
+   "new": "The cheapest midday",
+   "why": "The place stands over the group."
+  },
+  {
+   "where": "Day: the second day in Southern California",
+   "kind": "menu",
+   "today": "CAISO SP15: the steepest evening ramp",
+   "at": "site/data/battery_levels.json:1953",
+   "new": "The steepest evening rise",
+   "why": "'Ramp' is the trade's word."
+  },
+  {
+   "where": "under the list of days",
+   "kind": "button",
+   "today": "Start; How to play (30 seconds)",
+   "at": "site/app/play/battery/Game.tsx:971",
+   "new": "Start; How to play, in half a minute",
+   "why": "Kept."
+  },
+  {
+   "where": "in the short lesson",
+   "kind": "button",
+   "today": "Skip; Next; Play",
+   "at": "site/app/play/battery/Game.tsx:195",
+   "new": "Skip; Next; Play",
+   "why": "Kept."
+  },
+  {
+   "where": "during the game, on Easy",
+   "kind": "button",
+   "today": "Charge; Sell",
+   "at": "site/app/play/battery/Game.tsx:1039",
+   "new": "Charge; Sell",
+   "why": "Kept."
+  },
+  {
+   "where": "during the game, on Normal and Hard",
+   "kind": "button",
+   "today": "Hold to charge (buy); Hold to sell (discharge)",
+   "at": "site/app/play/battery/Game.tsx:1039",
+   "new": "Hold down to buy; Hold down to sell",
+   "why": "One word for each."
+  },
+  {
+   "where": "during the game, beside the battery",
+   "kind": "label",
+   "today": "State of charge; Money; fleet of {n} homes",
+   "at": "site/app/play/battery/Game.tsx:1011",
+   "new": "In the battery; Money; If {10,000} homes did the same",
+   "why": "'State of charge' is an engineer's phrase."
+  },
+  {
+   "where": "Normal and Hard: under the list of days",
+   "kind": "fold",
+   "today": "The battery: settings (each default an assumption or a cited figure; editable within its range)",
+   "at": "site/app/play/battery/Game.tsx:359",
+   "new": "Change the battery",
+   "why": "The name of a thing to do."
+  },
+  {
+   "where": "in that fold: size, speed and loss",
+   "kind": "box",
+   "today": "Usable energy, kWh; Continuous power, kW; Round-trip efficiency, percent",
+   "at": "site/lib/battery.ts:49",
+   "new": "It holds, kilowatt-hours; It charges at, kilowatts; It gives back, percent",
+   "why": "Three facts about a battery in the words of a shop."
+  },
+  {
+   "where": "in that fold: the two that count on Hard only",
+   "kind": "box",
+   "today": "Backup reserve, percent; Degradation cost, USD per kWh discharged",
+   "at": "site/lib/battery.ts:52",
+   "new": "Kept for a blackout, percent; Wear, USD for each kilowatt-hour sold",
+   "why": "Says what each is for."
+  },
+  {
+   "where": "in that fold",
+   "kind": "button",
+   "today": "Reset the battery's settings",
+   "at": "site/app/play/battery/Game.tsx:374",
+   "new": "Reset the battery",
+   "why": "Shorter."
+  },
+  {
+   "where": "Hard: over the fold",
+   "kind": "checkbox",
+   "today": "Add-ons; Rooftop solar",
+   "at": "site/app/play/battery/Game.tsx:338",
+   "new": "Extras; Solar panels on the roof",
+   "why": "Plainer."
+  },
+  {
+   "where": "after the game: the table",
+   "kind": "column heads",
+   "today": "Earned; Bought, kWh; Sold, kWh",
+   "at": "site/app/play/battery/Game.tsx:412",
+   "new": "Earned; Bought, kilowatt-hours; Sold, kilowatt-hours",
+   "why": "The unit in full."
+  },
+  {
+   "where": "after the game: the lines of the table",
+   "kind": "label",
+   "today": "You; The perfect battery; No battery",
+   "at": "site/app/play/battery/Game.tsx:404",
+   "new": "You; The perfect battery; No battery",
+   "why": "Kept. The perfect battery is among the words with a meaning."
+  },
+  {
+   "where": "after a game on Normal or Hard",
+   "kind": "heading",
+   "today": "Replay: the perfect battery beside yours",
+   "at": "site/app/play/battery/Game.tsx:283",
+   "new": "Watch the perfect battery play your day",
+   "why": "Says what there is to see."
+  },
+  {
+   "where": "under that heading",
+   "kind": "button",
+   "today": "Play the replay; Pause; Resume",
+   "at": "site/app/play/battery/Game.tsx:286",
+   "new": "Watch; Pause; Go on",
+   "why": "Shorter."
+  },
+  {
+   "where": "under that picture",
+   "kind": "fold",
+   "today": "Every switch of the perfect plan ({n})",
+   "at": "site/app/play/battery/Game.tsx:316",
+   "new": "Everything it did, and why ({n} moves)",
+   "why": "A switch is read as a thing on a wall."
+  },
+  {
+   "where": "after the game",
+   "kind": "button",
+   "today": "Make a share card; Copy the text; Save the card (PNG)",
+   "at": "site/app/play/battery/Game.tsx:166",
+   "new": "Make a picture to share; Copy the text; Save the picture",
+   "why": "A share card is read as something of a bank."
+  },
+  {
+   "where": "after the game",
+   "kind": "box",
+   "today": "Nickname (optional, 3 to 16 letters and digits)",
+   "at": "site/app/play/battery/Game.tsx:1072",
+   "new": "Nickname, if you like ({3} to {16} letters and digits)",
+   "why": "Friendlier than 'optional'."
+  },
+  {
+   "where": "after the game",
+   "kind": "button",
+   "today": "Post to the leaderboard; Play again",
+   "at": "site/app/play/battery/Game.tsx:1075",
+   "new": "Post my score; Play again",
+   "why": "Says whose score."
+  },
+  {
+   "where": "over the list of scores",
+   "kind": "heading",
+   "today": "Leaderboard, {date}: {preset}",
+   "at": "site/app/play/battery/Game.tsx:1083",
+   "new": "Best scores for {23 December 2026}, on {Easy}",
+   "why": "Without the battery's settings, unless someone changed them."
+  },
+  {
+   "where": "under the game",
+   "kind": "heading",
+   "today": "The day and the battery; The game's rules (version 5)",
+   "at": "site/app/play/battery/page.tsx:91",
+   "new": "What is real and what is made up; The rules",
+   "why": "The first thing a parent or a teacher asks. A version means nothing to a visitor."
+  },
+  {
+   "where": "under the game",
+   "kind": "heading",
+   "today": "The fleet call: how it mirrors ERCOT's ADER pilot",
+   "at": "site/app/play/battery/page.tsx:134",
+   "new": "When the grid calls on many homes at once",
+   "why": "'ADER' is the name of a program nobody knows."
+  },
+  {
+   "where": "under the game",
+   "kind": "heading",
+   "today": "The fleet: fictional and real; What is stored",
+   "at": "site/app/play/battery/page.tsx:155",
+   "new": "The game's homes beside Texas's real batteries; What we keep of your game",
+   "why": "'What is stored' reads as power in a battery."
+  }
+ ],
+ "terms": [
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "the perfect battery",
+   "means": "the same battery, run as if every price had been known in advance"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "kilowatt (kW)",
+   "means": "one thousand watts of power; a US home uses 1.2 on average"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "it gives back",
+   "means": "the share of the electricity used to charge a battery that it gives back"
+  },
+  {
+   "term": "wear",
+   "means": "what a battery loses in value each time it is used"
+  },
+  {
+   "term": "call",
+   "means": "an hour when the grid pays many home batteries extra to sell"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  }
+ ],
+ "messages": [
+  {
+   "when": "Easy is chosen",
+   "today": "The whole day's prices show ahead of time. Charge when the line is low, sell when it is high.",
+   "at": "site/app/play/battery/Game.tsx:550",
+   "new": "You see every price of the day before it starts. Charge when the line is low, sell when it is high.",
+   "why": "Speaks to the player."
+  },
+  {
+   "when": "Normal is chosen",
+   "today": "No forecast: the day arrives fifteen minutes at a time. Once, in the dearest hour, the grid calls the fleet.",
+   "at": "site/app/play/battery/Game.tsx:551",
+   "new": "You see only what has passed. Once, before the most expensive hour of the day, the grid gives you a quarter of an hour's warning.",
+   "why": "No fleet, no forecast: what the player sees."
+  },
+  {
+   "when": "Hard is chosen",
+   "today": "No forecast, a backup reserve, wear on every kWh sold, and a grid emergency that ends in a two-hour outage.",
+   "at": "site/app/play/battery/Game.tsx:552",
+   "new": "You see only what has passed, each sale wears the battery, and a blackout of two hours comes. Keep enough in it to light the house.",
+   "why": "Says what to do about the blackout."
+  },
+  {
+   "when": "Easy is about to start",
+   "today": "Buy power into your battery when it is cheap and sell it when it is dear. You start with $5; the game ends if you go below $0.",
+   "at": "site/app/play/battery/Game.tsx:956",
+   "new": "Buy power when it is cheap, sell it when it is expensive. You start with USD {5}, and the game ends if you run out of money.",
+   "why": "'Dear' is not a US word for expensive."
+  },
+  {
+   "when": "a day is chosen: the hot August day",
+   "today": "{day}, a hot August day with a {n} USD/MWh interval. It held ERCOT's highest hour of 2023.",
+   "at": "site/lib/levels.ts:55",
+   "new": "{10 August 2023}. Texas used more power than in any other hour of {2023}, and for a quarter of an hour the price reached USD {3.84} a kilowatt-hour.",
+   "why": "The price in the unit of a home bill."
+  },
+  {
+   "when": "the day is shown before the game starts",
+   "today": "the day's real prices at a glance, USD per MWh. lowest; average; highest; most prices: {n} to {n}. On this day, below about {n} is cheap and above it is dear.",
+   "at": "site/app/play/battery/Game.tsx:524",
+   "new": "On this day power cost from USD {24.90} to USD {3,842.89} a megawatt-hour. Below about USD {512} is cheap, above it expensive.",
+   "why": "One sentence in place of six labels."
+  },
+  {
+   "when": "the call is a quarter of an hour away (Normal)",
+   "today": "Fleet call in 15 minutes: the grid's dearest hour of the day. Keep charge to sell then.",
+   "at": "site/app/play/battery/Game.tsx:999",
+   "new": "In a quarter of an hour power will be at its most expensive of the day. Keep some in the battery to sell then.",
+   "why": "Says what is coming and what to do."
+  },
+  {
+   "when": "the call is on",
+   "today": "Fleet call: discharge now to earn the bonus (a game rule modeled on ERCOT's ADER pilot; the rules are below).",
+   "at": "site/app/play/battery/Game.tsx:1002",
+   "new": "The grid is calling. Sell now: this hour pays double.",
+   "why": "The bonus is the hour's average price again, so a sale pays about twice."
+  },
+  {
+   "when": "the blackout is on (Hard)",
+   "today": "Outage (a game rule): the grid is down. Your house runs on its battery, {n} kW. If the battery runs dry, the lights go out, the round ends, and you pay for the power the house needed in the whole outage",
+   "at": "site/app/play/battery/Game.tsx:987",
+   "new": "The grid is down for two hours and your battery runs the house. If it runs empty the lights go out, the game ends, and you pay USD {105}. This is a rule of the game, not a real blackout.",
+   "why": "The four facts, in order."
+  },
+  {
+   "when": "the player runs out of money",
+   "today": "Out of money at {time}: below $0 the game ends (a game rule). Buying when power is dear costs more than the battery can earn back.",
+   "at": "site/app/play/battery/Game.tsx:466",
+   "new": "You ran out of money at {time}. Power bought at a high price cost more than the battery could earn back.",
+   "why": "Speaks to the player."
+  },
+  {
+   "when": "the lights go out",
+   "today": "Lights out at {time}: the battery ran dry in the outage, so the round ended there. A dark house costs money (a game rule)",
+   "at": "site/app/play/battery/Game.tsx:471",
+   "new": "The lights went out at {time}. The house needed {3.16} kilowatt-hours for the two hours, and the battery had {1.20} when they began. That costs you USD {105}.",
+   "why": "What was needed, what there was, what it cost."
+  },
+  {
+   "when": "the game is over: under the table",
+   "today": "A battery earns the spread: the perfect battery bought at an average of {n} and sold at {n} USD per MWh, {n} apart, and loses {n} percent of the energy on the round trip. It starts half full, so it can sell more than it buys.",
+   "at": "site/app/play/battery/Game.tsx:429",
+   "new": "A battery earns the gap between two prices. The perfect one bought at USD {40} a megawatt-hour on average and sold at USD {2,900}. A tenth of the electricity is lost on the way.",
+   "why": "'The spread' and 'the round trip' in words."
+  },
+  {
+   "when": "a reader points at The perfect battery",
+   "today": "The same battery with every price of the day known in advance, held to the game's three moves (charge at full power, sell at full power, or hold). The most any play of this day could earn; a battery free to run at part power could earn a little more. Not a real battery's earnings.",
+   "at": "site/app/play/battery/Game.tsx:401",
+   "new": "What this battery could have earned, had every price been known in advance, with the same three moves as you: buy, sell or wait. One that could also run at part power would earn a little more.",
+   "why": "The settled words. It is not the most a battery could earn."
+  },
+  {
+   "when": "nobody has posted a score for this day",
+   "today": "No scores yet for this day and mode.",
+   "at": "site/app/play/battery/Game.tsx:1093",
+   "new": "Nobody has posted a score for this day yet. Yours would be the first.",
+   "why": "An empty list becomes a reason to play."
+  },
+  {
+   "when": "the scores did not load",
+   "today": "The leaderboard could not be loaded.",
+   "at": "site/app/play/battery/Game.tsx:629",
+   "new": "The scores did not load. Your game is not affected.",
+   "why": "Says what it means for the player."
+  },
+  {
+   "when": "a score is posted, or could not be",
+   "today": "Posted.; Not stored: the server could not be reached.",
+   "at": "site/app/play/battery/Game.tsx:820",
+   "new": "Your score is on the list. / Your score could not be saved. Please press Post my score again in a minute.",
+   "why": "Says what to do."
+  },
+  {
+   "when": "someone has played very many games in an hour",
+   "today": "limit reached: 30 game requests per hour; try again later",
+   "at": "site/app/api/play/score/route.ts:22",
+   "new": "You have saved {30} games this hour, which is our limit. You can go on playing; saving works again within the hour.",
+   "why": "The game itself does not stop."
+  },
+  {
+   "when": "the newest day's prices did not come",
+   "today": "no complete ERCOT operating day in the last 30 days of the live set",
+   "at": "site/app/play/battery/page.tsx:99",
+   "new": "No figure for the newest day in Texas: no whole day of prices has come in. The other days can be played.",
+   "why": "Says what still works."
+  },
+  {
+   "when": "always, under the game",
+   "today": "No household buys or sells at these wholesale prices. A home pays its retail rate for the power it takes, which carries delivery and other charges the wholesale price does not, and is paid for the power it sends back whatever its retailer or aggregator offers.",
+   "at": "site/app/play/battery/page.tsx:112",
+   "new": "The prices are real, the battery and the homes are made up. No home trades at these prices: yours pays for delivery too, and gets for its power what its supplier offers. On a calm day a real home battery would earn nothing this way.",
+   "why": "The one truth a buyer must not miss, near the top."
+  },
+  {
+   "when": "always, at the foot",
+   "today": "Scores are public. Posting one stores the level, your nickname if you give one, your score, the perfect-foresight score, the mode and battery settings it was played under, and the time; nothing else, and no email, account or IP address.",
+   "at": "site/app/play/battery/page.tsx:161",
+   "new": "A score you post is public: the day, your nickname if you gave one, the score, the settings and the time. We also keep the moves of each finished game, without a name, to study how people run batteries. No email, no account.",
+   "why": "The same promise in three sentences."
+  }
+ ],
+ "uses": [
+  {
+   "word": "level",
+   "means_here": "one day of real prices that can be played",
+   "at": "site/app/play/battery/page.tsx:95",
+   "quote": "Today's level"
+  },
+  {
+   "word": "fleet",
+   "means_here": "ten thousand made-up homes with the same battery; and also the real batteries of Texas",
+   "at": "site/app/play/battery/page.tsx:155",
+   "quote": "The fleet: fictional and real"
+  },
+  {
+   "word": "Held",
+   "means_here": "the battery did not move, because it was at its reserve",
+   "at": "site/app/play/battery/Game.tsx:1016",
+   "quote": "the battery is at its backup reserve"
+  },
+  {
+   "word": "spread",
+   "means_here": "the gap between the average price bought at and the average price sold at",
+   "at": "site/app/play/battery/Game.tsx:429",
+   "quote": "A battery earns the spread"
+  },
+  {
+   "word": "reserve",
+   "means_here": "the charge kept in the battery for a blackout, not standby power for the grid",
+   "at": "site/lib/battery.ts:52",
+   "quote": "Backup reserve"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "A game anyone can win or lose in ninety seconds is hidden under eleven rules, a pilot program's name and the initials of two grids."
+ },
+ "doubts": [
+  "The game offers the first day of the blackouts of Winter Storm Uri, in which people died, as a day to play. Samuel may want to take it out of a game.",
+  "The best scores start empty for each new day. A few plays before 4 January would help.",
+  "The game says that the perfect battery earns the most any play could. That is true only of the game's three moves; the new words say so.",
+  "The figures in braces in the messages are examples of the form, except those of 10 August 2023 and the USD 105, which the method note gives."
+ ]
+}

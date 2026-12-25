@@ -65,10 +65,10 @@ A visitor asks: Where in the US are the best wind and sun, and the oil, gas, coa
 | 44.57 | Message, when a layer is on its way | reading | on its way | |
 | 44.58 | Message, when a layer did not arrive | not read | did not arrive: untick it and tick it again | |
 | 44.59 | Message, when the list of layers itself could not be read | layers not read | The list of layers could not be read. Reload the page in a few minutes. | |
-| 44.60 | Message, when a layer ERW does not have | not held | not in ERW | |
+| 44.60 | Message, when a layer ERW does not have | not held | we have no figure | |
 | 44.61 | Message, on that word, for the gross capacity factor | Not fetched: no gross capacity factor was found among the files the laboratory (NLR, until 2025 NREL) offers without a key | Its publisher gives it only to people who sign up by name, and ERW has not. | |
 | 44.62 | Message, on that word, for uranium and critical minerals | Not fetched: USGS's mineral deposit databases are served from mrdata.usgs.gov, whose robots file disallows every path to every agent | The U.S. Geological Survey maps these, and does not allow automated reading of its files. | |
-| 44.63 | Message, when a grid operator's waiting list cannot be drawn | ISO-NE: license needed; MISO: paused while terms are reviewed | New England: license needed; New York: license needed; Midwest: paused while terms are reviewed | |
+| 44.63 | Message, when a grid operator's waiting list cannot be drawn | ISO-NE: license needed; MISO: paused while terms are reviewed | New England and New York: we need a license. Midwest: not shown while we review MISO's terms. | |
 | 44.64 | Message, when a place, a lease or a dam has no name in its publisher's file | not named in the source | no name published | |
 | 44.65 | Message, when the method document is missing from the build | The method document docs/methods/resources.md was not in the repository when this page was built. | The longer note did not come with this copy of the page. Look for Resources under Methods. | |
 
@@ -106,3 +106,8 @@ A visitor asks: Where in the US are the best wind and sun, and the oil, gas, coa
 - The names, units and texts of the layers come from the data files, not from the page's code.
 - On a phone the map comes after the whole list of layers, so 'point at your own town' has nothing to point at on the first screen. The map should come first.
 - The word 'modelled' under Wind speed is British spelling.
+
+**What its last readers took it for:**
+
+- The venture partner, who would not click: A map of the United States where you switch layers on and off to compare the energy nature offers in a place with the plants and projects that are there or on the way.
+- The graduate student, who would click: It is a map of the country where I can switch on one natural source of power after another and compare those places with the power plants that are running, planned or waiting for a hookup.

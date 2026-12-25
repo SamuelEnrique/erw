@@ -46,3 +46,9 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 - The labels and messages this page shares with the other event pages are in event_uri.
 - The blackouts were in the Southeast, and the first charts leave the Southeast out. The part on the regions, where Tennessee and the Carolinas stand, would serve better higher up.
 - The two reports by federal investigators and by PJM stay linked beside the words that rest on them.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows, region by region, how much more electricity people used in the big freeze just before Christmas 2022, and that the region with the biggest jump was not the one where the lights went out.
+- The graduate student, who would click: It shows, region by region, how much more electricity people used in the freeze just before Christmas 2022 than they normally would, and that the places where power companies cut people off were not the place where use jumped most.
+- The grid engineer, who would click: It shows how far electricity demand rose, region by region, in the December 2022 freeze, and makes the point that the utilities that had to cut customers off were in the Southeast.

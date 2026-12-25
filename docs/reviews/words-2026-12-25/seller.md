@@ -167,3 +167,9 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - A visitor cannot use 'Have a plant?': the price files it reads are shut to him (SellerProfile.tsx:40). Open them or take the part away.
 - The words of the tabs, of the scenario block (Copy A to B, Reset, Where A and B differ, the chart's own words) and of 'Prices of' are in battery.json, once for the three pages.
 - Left alone, because no visitor sees them: negative prices and the tax credit, the CO2 rows and their method, and the parts no longer drawn (SellerCharts, SellerContract, SellerHubYears).
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is a calculator: choose a region of the US and a type of power plant, and it tells you roughly what that plant would have taken in at market prices over the past year, and whether that is enough to pay the bank and justify the investment.
+- The graduate student, who would click: It works out from past electricity prices what a solar, wind, battery or gas plant would have made by selling on the open market in Texas, California or the central plains, and whether that is enough to pay back the loan and make it worth building.
+- The grid engineer, who would click: To work out from past hourly prices what a solar, wind, battery or peaking gas plant would have taken in on the open market in Texas, California or SPP, and whether that would pay for building it.

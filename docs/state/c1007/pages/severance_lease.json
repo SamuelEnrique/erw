@@ -1,0 +1,551 @@
+{
+ "page": "/severance?tab=lease",
+ "name": "Severance tax for a lease",
+ "code": [
+  "site/app/severance/lease/view.tsx",
+  "site/app/severance/lease/LeaseTool.tsx",
+  "site/lib/lease.ts",
+  "site/app/severance/page.tsx"
+ ],
+ "data": [
+  "site/data/severance_rules.json"
+ ],
+ "question": "What do my wells owe the state, and which of them may owe less?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Severance tax for a lease: every well, every month",
+  "at": "site/app/severance/lease/view.tsx:37",
+  "new": "What your wells owe the state"
+ },
+ "line": {
+  "today": "For each well and month the tool computes the state production tax at the base rate and with the reduced rates you tick, and flags each rule whose thresholds the well's own numbers meet, with the statute or agency page that states it.",
+  "at": "site/app/severance/lease/view.tsx:40",
+  "new": "As of 30 September 2026, Texas and Louisiana grant at least 24 reduced rates and exemptions on oil and gas, and a well's own monthly numbers show which ones it may qualify for.",
+  "template": "As of {date}, Texas and Louisiana grant at least {count} reduced rates and exemptions on oil and gas, and a well's own monthly numbers show which ones it may qualify for.",
+  "figures": [
+   {
+    "text": "24",
+    "file": "site/data/severance_rules.json",
+    "expr": "sum(len(p['options']) for s in d['states'].values() for p in s['products'].values())",
+    "raw": 24,
+    "date": "30 September 2026",
+    "date_expr": "d['version'][:10]",
+    "how": "The page's own list of rules: ten for Texas and fourteen for Louisiana, counted for oil, gas and condensate apart, so a rule that covers two of them counts twice. New Mexico has none in the list, because no page of the state that we read gives a rate. 'At least', because the method note names rules left out. The date is the day every rule was read from the states' own pages."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press Try it with made-up wells and see which of them may owe less."
+ },
+ "controls": [
+  {
+   "where": "over the title, the way back to the first tab",
+   "kind": "link",
+   "today": "Severance tax calculator",
+   "at": "site/app/severance/lease/view.tsx:36",
+   "new": "One month of oil or gas",
+   "why": "The words of the first tab. The tab stands right above, so the link could go."
+  },
+  {
+   "where": "over the tool",
+   "kind": "title",
+   "today": "Your lease",
+   "at": "site/app/severance/lease/view.tsx:59",
+   "new": "Give your wells' numbers",
+   "why": ""
+  },
+  {
+   "where": "the large dashed box",
+   "kind": "box",
+   "today": "Drop a CSV here, or click to choose one. It is read in this tab only.",
+   "at": "site/app/severance/lease/LeaseTool.tsx:77",
+   "new": "Drop your file here, or click to choose one (CSV, from any spreadsheet)",
+   "why": "'CSV' alone stops whoever keeps a spreadsheet."
+  },
+  {
+   "where": "in the dashed box, once a file is in",
+   "kind": "status",
+   "today": "Loaded:",
+   "at": "site/app/severance/lease/LeaseTool.tsx:79",
+   "new": "Reading from {file name}",
+   "why": ""
+  },
+  {
+   "where": "under it, a large text box",
+   "kind": "box",
+   "today": "Or paste the rows (a header line first)",
+   "at": "site/app/severance/lease/LeaseTool.tsx:81",
+   "new": "Or paste the rows here, with the column names in the first line",
+   "why": ""
+  },
+  {
+   "where": "a button",
+   "kind": "button",
+   "today": "Try the sample (fictional wells)",
+   "at": "site/app/severance/lease/LeaseTool.tsx:86",
+   "new": "Try it with made-up wells",
+   "why": "This is what a stranger should press first: put it above the dashed box."
+  },
+  {
+   "where": "a button",
+   "kind": "button",
+   "today": "Download the template",
+   "at": "site/app/severance/lease/LeaseTool.tsx:87",
+   "new": "Download an empty file to fill in (CSV)",
+   "why": ""
+  },
+  {
+   "where": "a button",
+   "kind": "button",
+   "today": "Download the sample",
+   "at": "site/app/severance/lease/LeaseTool.tsx:88",
+   "new": "Download the made-up wells (CSV)",
+   "why": ""
+  },
+  {
+   "where": "a button, once there are rows",
+   "kind": "button",
+   "today": "Clear",
+   "at": "site/app/severance/lease/LeaseTool.tsx:89",
+   "new": "Clear and start again",
+   "why": ""
+  },
+  {
+   "where": "a fold beside the boxes",
+   "kind": "fold",
+   "today": "state, well_id and month are required",
+   "at": "site/app/severance/lease/LeaseTool.tsx:97",
+   "new": "What each column means; only state, well_id and month are needed",
+   "why": "The column names are part of the file, so they stay as they are."
+  },
+  {
+   "where": "the fold, beside oil_price",
+   "kind": "hint",
+   "today": "USD per bbl; blank: the month's WTI Cushing mean from the warehouse",
+   "at": "site/lib/lease.ts:29",
+   "new": "USD per barrel; if blank, the month's average US oil price",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside gas_price",
+   "kind": "hint",
+   "today": "USD per Mcf; blank: the month's Henry Hub mean (USD per MMBtu, times 1.034 MMBtu per Mcf)",
+   "at": "site/lib/lease.ts:30",
+   "new": "USD per thousand cubic feet; if blank, the month's average at Henry Hub, Louisiana",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside completion_date",
+   "kind": "hint",
+   "today": "YYYY-MM-DD; Louisiana's oil rate, and the windows of the horizontal, deep and high-cost gas rules",
+   "at": "site/lib/lease.ts:32",
+   "new": "The day the well was finished, YYYY-MM-DD; several rules count from it",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside days_produced",
+   "kind": "hint",
+   "today": "producing days in the month (Louisiana stripper and incapable oil wells); blank: the calendar days",
+   "at": "site/lib/lease.ts:35",
+   "new": "Days the well ran in the month; if blank, every day",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside water_cut_pct",
+   "kind": "hint",
+   "today": "produced water as a percent of oil and water (TX low-producing oil lease, LA incapable oil well)",
+   "at": "site/lib/lease.ts:36",
+   "new": "Water, as a percent of all the oil and water that came up",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside well_type",
+   "kind": "hint",
+   "today": "oil or gas, as the state designates the well (TX low-producing and high-cost gas, LA incapable gas)",
+   "at": "site/lib/lease.ts:37",
+   "new": "Oil or gas, as the state has the well on its books",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside inactive_months",
+   "kind": "hint",
+   "today": "months without production before the well's production resumed (two-year inactive wells)",
+   "at": "site/lib/lease.ts:38",
+   "new": "How many months the well stood idle before it produced again",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside hcg_cost_ratio",
+   "kind": "hint",
+   "today": "drilling and completion costs over the median for high-cost gas wells (TX high-cost gas)",
+   "at": "site/lib/lease.ts:39",
+   "new": "Texas gas: the cost of the well over the median cost of such wells",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside nm_district",
+   "kind": "hint",
+   "today": "New Mexico: the TRD suffix (e.g. 2510) or the county, district and suffix label",
+   "at": "site/lib/lease.ts:40",
+   "new": "New Mexico: the county and district, or their number in the state's tax table",
+   "why": ""
+  },
+  {
+   "where": "the fold, beside exemptions",
+   "kind": "hint",
+   "today": "rule ids you claim, separated by ';' (e.g. tx_eor;tx_lp_oil); you can also tick them on the page",
+   "at": "site/lib/lease.ts:44",
+   "new": "Reductions you already claim; easier to choose on this page, well by well",
+   "why": ""
+  },
+  {
+   "where": "the result, first figure",
+   "kind": "result",
+   "today": "Base tax, the lease",
+   "at": "site/app/severance/lease/LeaseTool.tsx:118",
+   "new": "Tax at the full rate, all wells",
+   "why": ""
+  },
+  {
+   "where": "the result, second figure",
+   "kind": "result",
+   "today": "With the rules you ticked",
+   "at": "site/app/severance/lease/LeaseTool.tsx:119",
+   "new": "Tax with the reductions you chose",
+   "why": ""
+  },
+  {
+   "where": "the result, third figure",
+   "kind": "result",
+   "today": "Potential savings, flagged rules",
+   "at": "site/app/severance/lease/LeaseTool.tsx:120",
+   "new": "What these wells might save",
+   "why": "The figure a visitor came for. It should be the first of the four."
+  },
+  {
+   "where": "the result, fourth figure",
+   "kind": "result",
+   "today": "Regulatory fees (not in the tax)",
+   "at": "site/app/severance/lease/LeaseTool.tsx:121",
+   "new": "State cleanup fees, on top of the tax",
+   "why": "Texas only: its two cleanup fees, on oil and on gas."
+  },
+  {
+   "where": "under the figures, a button",
+   "kind": "button",
+   "today": "Download the results (CSV)",
+   "at": "site/app/severance/lease/LeaseTool.tsx:137",
+   "new": "Download the results (CSV)",
+   "why": "Right as it is."
+  },
+  {
+   "where": "under the figures, a button",
+   "kind": "button",
+   "today": "Tick the best flagged rule of each well",
+   "at": "site/app/severance/lease/LeaseTool.tsx:138",
+   "new": "Choose the largest reduction for every well",
+   "why": ""
+  },
+  {
+   "where": "under the figures, a button",
+   "kind": "button",
+   "today": "Untick all",
+   "at": "site/app/severance/lease/LeaseTool.tsx:139",
+   "new": "Take all reductions away",
+   "why": ""
+  },
+  {
+   "where": "the first table, its title",
+   "kind": "title",
+   "today": "May qualify: the largest potential savings first",
+   "at": "site/app/severance/lease/LeaseTool.tsx:144",
+   "new": "Wells that may owe less, largest saving first",
+   "why": ""
+  },
+  {
+   "where": "the first table, its columns",
+   "kind": "column",
+   "today": "Savings",
+   "at": "site/app/severance/lease/LeaseTool.tsx:151",
+   "new": "Well; Reduction; Months; Might save; Law",
+   "why": "Today: Well, Rule, Months, Savings, Source."
+  },
+  {
+   "where": "the list of wells, its title",
+   "kind": "title",
+   "today": "Each well: totals and the rules you tick",
+   "at": "site/app/severance/lease/LeaseTool.tsx:169",
+   "new": "Well by well: choose a reduction and see the tax",
+   "why": ""
+  },
+  {
+   "where": "for each well and product, a menu",
+   "kind": "menu",
+   "today": "reduced rate or exemption",
+   "at": "site/app/severance/lease/LeaseTool.tsx:187",
+   "new": "{Oil}: a way to owe less",
+   "why": "The words of the first tab."
+  },
+  {
+   "where": "the first line of that menu",
+   "kind": "option",
+   "today": "None: the base rate",
+   "at": "site/app/severance/lease/LeaseTool.tsx:189",
+   "new": "None: the full rate",
+   "why": ""
+  },
+  {
+   "where": "in that menu, before a reduction the well's numbers fit",
+   "kind": "option",
+   "today": "May qualify:",
+   "at": "site/app/severance/lease/LeaseTool.tsx:190",
+   "new": "Seems to fit:",
+   "why": "'May qualify' stands beside each figure already; in a list the shorter words read faster."
+  },
+  {
+   "where": "the last table, its title",
+   "kind": "title",
+   "today": "Every well, month and product",
+   "at": "site/app/severance/lease/LeaseTool.tsx:210",
+   "new": "Every line of your file, with its tax",
+   "why": ""
+  },
+  {
+   "where": "the last table, columns 6 and 7",
+   "kind": "column",
+   "today": "With ticks",
+   "at": "site/app/severance/lease/LeaseTool.tsx:216",
+   "new": "Tax at the full rate; Tax with your choice",
+   "why": ""
+  },
+  {
+   "where": "the last table, the last column",
+   "kind": "column",
+   "today": "May qualify (the well's numbers against the rule)",
+   "at": "site/app/severance/lease/LeaseTool.tsx:216",
+   "new": "Reductions that may fit, and why",
+   "why": ""
+  },
+  {
+   "where": "the last table, the small word under each price",
+   "kind": "label",
+   "today": "warehouse",
+   "at": "site/app/severance/lease/LeaseTool.tsx:224",
+   "new": "from your file; average for the month",
+   "why": "'Warehouse' is our own word."
+  }
+ ],
+ "terms": [
+  {
+   "term": "severance tax",
+   "means": "a state tax on oil and gas as it leaves the ground"
+  },
+  {
+   "term": "lease",
+   "means": "the right to drill on someone's land, and the wells drilled under it"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that every spreadsheet can save and open"
+  },
+  {
+   "term": "exemption",
+   "means": "a rule that lets some wells pay less tax, or none"
+  },
+  {
+   "term": "low-producing well",
+   "means": "a well whose daily output is under the limit a state's rule sets",
+   "how": "The limits stand in severance_rules.json: for a Texas oil lease 15 barrels a well a day, for a Louisiana stripper well 10."
+  },
+  {
+   "term": "stripper well",
+   "means": "Louisiana's name for a well that gives very little oil each day"
+  },
+  {
+   "term": "condensate",
+   "means": "a very light oil that comes up with natural gas"
+  },
+  {
+   "term": "thousand cubic feet",
+   "means": "the unit gas is measured in at the well; the trade writes Mcf"
+  }
+ ],
+ "messages": [
+  {
+   "when": "under the title, first of all",
+   "today": "Your file stays on your computer. It is read and computed in this browser tab. Nothing in it is sent to this site's server or anywhere else, and nothing is stored: close the tab and it is gone.",
+   "at": "site/app/severance/lease/view.tsx:50",
+   "new": "Your file stays on your computer. It is worked out in your own browser; nothing is sent or stored. Close the page and it is gone.",
+   "why": "An owner's first worry. It stands third today, under two paragraphs."
+  },
+  {
+   "when": "under the title, what to give",
+   "today": "Drop a CSV of your wells' monthly production, or paste the rows.",
+   "at": "site/app/severance/lease/view.tsx:40",
+   "new": "Give the state, a name and the month for each well, with the oil or gas it brought up. Texas, Louisiana and New Mexico.",
+   "why": ""
+  },
+  {
+   "when": "beside the results, on the rates used",
+   "today": "Every month of a file is taxed at the rates the rules file holds today: Louisiana's gas rate and horizontal well shares for July 2026 to June 2027, New Mexico's table for April to August 2026. A month outside those may have owed at another rate; only Texas's certified prices are read month by month.",
+   "at": "site/app/severance/lease/view.tsx:45",
+   "new": "Every month is taxed at the rates in force on 30 September 2026. An older month may have owed more or less in Louisiana, where gas has a new rate each July, and in New Mexico.",
+   "why": "A reader of 22 December: 'Which months of mine are wrong?' The two states named are the answer."
+  },
+  {
+   "when": "beside the results, what 'may' means",
+   "today": "flag means the numbers in your file meet the rule's thresholds; the state still has to certify or designate the well, and some tests (payout, pressure, the Railroad Commission's designation) are not in the file.",
+   "at": "site/app/severance/lease/view.tsx:54",
+   "new": "An estimate, not tax advice. 'May owe less' means the well's numbers fit the rule. The state must still approve the well, and some rules ask for things your file does not have.",
+   "why": ""
+  },
+  {
+   "when": "under the buttons, on the made-up wells",
+   "today": "The sample's wells, FICTIONAL-TX-1 to FICTIONAL-NM-3, are made up: not real wells, operators or production. They are there to show what each flag looks like.",
+   "at": "site/app/severance/lease/LeaseTool.tsx:92",
+   "new": "The made-up wells stand for no real well, company or output. They show what the result looks like.",
+   "why": ""
+  },
+  {
+   "when": "some lines of the file cannot be used",
+   "today": "Rows to check",
+   "at": "site/app/severance/lease/LeaseTool.tsx:106",
+   "new": "{n} lines need another look. The rest are worked out below.",
+   "why": ""
+  },
+  {
+   "when": "the file has columns we do not use",
+   "today": "Columns not used:",
+   "at": "site/app/severance/lease/LeaseTool.tsx:110",
+   "new": "We did not use these columns: {names}.",
+   "why": ""
+  },
+  {
+   "when": "the file is empty",
+   "today": "The file is empty",
+   "at": "site/lib/lease.ts:119",
+   "new": "This file has nothing in it. Choose another, or try the made-up wells.",
+   "why": ""
+  },
+  {
+   "when": "a needed column is missing",
+   "today": "The header has no",
+   "at": "site/lib/lease.ts:124",
+   "new": "The first line of the file must name a column called {column}. The empty file has every name.",
+   "why": ""
+  },
+  {
+   "when": "a line names another state",
+   "today": "is not one of",
+   "at": "site/lib/lease.ts:145",
+   "new": "Line {n}: we know the rules of Texas (TX), Louisiana (LA) and New Mexico (NM) only, not {state}.",
+   "why": ""
+  },
+  {
+   "when": "a month is written another way",
+   "today": "is not YYYY-MM",
+   "at": "site/lib/lease.ts:152",
+   "new": "Line {n}: write the month as year and month, for example 2026-08.",
+   "why": ""
+  },
+  {
+   "when": "the same well and month stand twice",
+   "today": "appears twice; only the first row is used",
+   "at": "site/lib/lease.ts:154",
+   "new": "Line {n}: {well} already has a line for {month}. We used the first one.",
+   "why": ""
+  },
+  {
+   "when": "a number cannot be read",
+   "today": "is not a number of zero or more",
+   "at": "site/lib/lease.ts:102",
+   "new": "Line {n}: {column} should be a number, zero or more. It says \"{typed}\".",
+   "why": ""
+  },
+  {
+   "when": "two reductions were chosen for one well and month",
+   "today": "both ticked: only",
+   "at": "site/lib/lease.ts:484",
+   "new": "Two reductions are chosen, and only one counts for a well in a month. We used {name}.",
+   "why": ""
+  },
+  {
+   "when": "a Louisiana oil well has no completion date",
+   "today": "completion_date not given:",
+   "at": "site/lib/lease.ts:480",
+   "new": "No completion date given, so we took the rate for wells finished before 1 July 2025: {rate} percent.",
+   "why": "The most expensive case of the page: 12.5 percent instead of 6.5."
+  },
+  {
+   "when": "no well fits any reduction",
+   "today": "No rule's thresholds are met by the numbers in the file.",
+   "at": "site/app/severance/lease/LeaseTool.tsx:145",
+   "new": "None of these wells fits a reduction by its numbers. More columns, such as the completion date, may show one.",
+   "why": ""
+  },
+  {
+   "when": "beside the buttons, on what the wells might save",
+   "today": "Potential savings take, for each well, month and product, the one flagged rule that saves the most (reduced rates do not stack).",
+   "at": "site/app/severance/lease/LeaseTool.tsx:140",
+   "new": "What the wells might save counts one reduction for each well and month, the largest: the states allow only one reduced rate at a time.",
+   "why": ""
+  },
+  {
+   "when": "the hover beside the fees, when no well is in Texas",
+   "today": "The rules file holds regulatory fees for Texas only: its two cleanup fees, on oil and on gas. This file has no Texas well, so no fee is computed.",
+   "at": "site/app/severance/lease/LeaseTool.tsx:128",
+   "new": "We have the cleanup fees of Texas only, and none of these wells is there. Louisiana has a fee of its own that is not counted here.",
+   "why": "In the figure itself: 'we have no figure'."
+  },
+  {
+   "when": "under the last table, on the prices",
+   "today": "are the month's hub means (hover for the label), not the value at the well, which is what the states tax.",
+   "at": "site/app/severance/lease/LeaseTool.tsx:242",
+   "new": "Where your file gives no price we took the month's average US price. States tax the price at your own well, so put yours in the file for a closer answer.",
+   "why": ""
+  },
+  {
+   "when": "the source line under the tool",
+   "today": "Default prices only: monthly means of EIA daily spot prices, WTI Cushing (oil, condensate;",
+   "at": "site/app/severance/lease/view.tsx:61",
+   "new": "Average prices from EIA, the federal energy statistics office, {first} to {last}. Tax rules from each state's laws and tax office, as they stood on 30 September 2026.",
+   "why": ""
+  }
+ ],
+ "uses": [
+  {
+   "word": "rule",
+   "means_here": "a reduction or an exemption, not the tax itself",
+   "at": "site/app/severance/lease/LeaseTool.tsx:119",
+   "quote": "With the rules you ticked"
+  },
+  {
+   "word": "flag",
+   "means_here": "a sign that a well's numbers fit a reduction",
+   "at": "site/app/severance/lease/LeaseTool.tsx:120",
+   "quote": "Potential savings, flagged rules"
+  },
+  {
+   "word": "warehouse",
+   "means_here": "our own monthly price, not the file's",
+   "at": "site/app/severance/lease/LeaseTool.tsx:224",
+   "quote": "warehouse"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "The tool finds wells that may be taxed too much and says so nowhere on its first screen: four paragraphs of conditions come first. The new line gives the promise and the first press shows it on made-up wells."
+ },
+ "doubts": [
+  "The tool tests a well's numbers against 15 of the 24 reductions by itself; the others can only be chosen by hand (site/lib/lease.ts, flagsFor). The line says 'which ones it may qualify for' and not 'all'.",
+  "The words 'at least 24' count a rule once for oil and once for gas. The two states may have others: docs/methods/severance.md lists what was left out.",
+  "The first press needs its button near the top. Today it stands under the dashed box and the paste box, below the first screen on a phone.",
+  "The names of the reductions come from severance_rules.json in the states' own words, as on the first tab.",
+  "The terms 'severance tax' and 'lease' are repeated from the first tab, since a visitor may land here."
+ ]
+}

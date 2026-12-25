@@ -69,3 +69,9 @@ A visitor asks: What has power cost in Texas over the last month, hour by hour?
 - The Texas average is ERCOT's average of its four trading hubs. That is most of Texas, not all of it: El Paso and parts of the Panhandle and the east are on other grids.
 - 'A third of what it was the day before' is true of 25 December. The page must work the change out itself each day ('a third more than', 'much the same as'); if it cannot, stop the sentence at the date.
 - 'Tomorrow's day-ahead prices are published today' uses two words the brief bars for a figure. Here they describe how the market works, not a figure.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: Checking what wholesale electricity has been trading for in Texas, now and over the past month, and setting it against another market.
+- The graduate student, who would click: It shows what electricity sold for in Texas in each hour of the past month, once as agreed the day before and once as it came out at the last minute, and lets you hold that against another part of the country.
+- The grid engineer, who would click: It tracks what wholesale power cost at ERCOT's hub average over the last 30 days, day-ahead against real-time, and lets you set it against a hub or zone in another market.

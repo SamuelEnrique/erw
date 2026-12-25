@@ -130,7 +130,7 @@
    "kind": "options",
    "today": "ERCOT, CAISO, PJM, MISO, SPP, NYISO, ISO-NE",
    "at": "warehouse/derived/project_map.py:39",
-   "new": "Texas (ERCOT), California (CAISO), Mid-Atlantic (PJM), and so on",
+   "new": "Texas (ERCOT), California (CAISO), Mid-Atlantic to Illinois (PJM), and so on",
    "why": "The settled names of the seven."
   },
   {
@@ -442,7 +442,7 @@
    "kind": "hover",
    "today": "The MW is what each position asks to connect, not a load.",
    "at": "site/app/map/ProjectMap.tsx:302",
-   "new": "The MW each project asks for. Some are also on the federal list above.",
+   "new": "The MW each project asks for. Some are also on EIA's list above.",
    "why": "The page never adds the two, and this says why a visitor should not."
   },
   {
@@ -770,6 +770,11 @@
   {
    "term": "license needed",
    "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "the rest of the country",
+   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
   }
  ],
  "messages": [
@@ -783,8 +788,8 @@
    "when": "projects waiting to connect are chosen for places whose lists cannot be drawn",
    "today": "Queue positions are those of {grids} alone: no queue position of {other grids} is on this map.",
    "at": "site/app/map/ProjectMap.tsx:286",
-   "new": "Waiting projects are drawn for Texas, California and the central plains only. The other grid operators' lists may not be shown here, or are not in ERW.",
-   "why": "The hover names each one's reason: Midwest, paused while terms are reviewed; New York and New England, license needed; Mid-Atlantic, not in ERW."
+   "new": "Waiting projects are drawn for Texas, California and the central plains only. We need a license for New York's and New England's lists, are still reviewing the Midwest's terms, and have no list for the Mid-Atlantic.",
+   "why": "Each grid operator's reason, in a sentence a stranger can follow."
   },
   {
    "when": "some waiting projects have no place",
@@ -803,7 +808,7 @@
    "when": "under the map: a list that needs a license",
    "today": "{name} queue positions: {words}",
    "at": "site/app/map/ProjectMap.tsx:329",
-   "new": "New England's waiting projects: license needed",
+   "new": "New England's waiting projects: we need a license",
    "why": "One line a list, with the settled word for the reason."
   },
   {

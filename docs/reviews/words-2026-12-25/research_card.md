@@ -51,3 +51,9 @@ A visitor asks: How often does wholesale power in Texas cost less than the gas t
 - The line is this study's own. The page serves every study, so each needs one such sentence or the general one given under 'controls'.
 - Under the chart the study's own data note still says 'placeholders', 'held' and the codes of the hubs (HB_HUBAVG). It is written by the code that makes the study, and is Samuel's to change.
 - The fresh reader doubted the study's 'barely moved': 2021 stands at 52 percent and 2024 at 33. The new line gives one year and claims no trend.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows how often, year by year, electricity in Texas was so cheap that a gas plant would have lost money running, and it hands me the figures and the code to check that.
+- The graduate student, who would click: It lays out one piece of research, on how often electricity in Texas was cheaper than the fuel needed to generate it, and hands me the figures and the working so I can check it.
+- The grid engineer, who would click: It counts how often, year by year, the spot price of power in Texas and a few other US grids fell below a gas plant's fuel cost, which my trade calls a negative spark spread, and hands over the figures and code so others can check it.

@@ -89,3 +89,9 @@ A visitor asks: How has the price of evening power in Texas changed against midd
 - 'Stale' was printed on 22 December because the figures are made on one machine and reach the site late. New words do not mend that; the red box comes back whenever they are three days old.
 - 'Overdue: full years are not affected' is true when neither year chosen is the current one. If the visitor picks the current year, leave the second sentence out.
 - The prices are each year's own dollars. From 2015 to 2025 prices in general rose by about a third (the page's own note says 32.5 percent), and the line does not say so.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It lets me check whether wholesale power in Texas now costs more after about 4 pm than it does earlier in the afternoon, by putting one year next to another.
+- The graduate student, who would click: You choose a place in Texas and two years, and it shows whether wholesale electricity cost more in the evening than in the early afternoon in each of them, and by how much.
+- The grid engineer, who would click: To set two years of ERCOT spot prices next to each other and see how much more the 4 to 9 pm block costs than the early afternoon, for one location and for a month or a whole year.

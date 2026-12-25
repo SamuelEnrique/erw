@@ -88,7 +88,7 @@
    "kind": "headline note",
    "today": "units in EIA's monthly generator inventory (EIA-860M) of November 2026, nameplate power.",
    "at": "site/app/storage/page.tsx:360",
-   "new": "the full power of {count} batteries on the federal list of {month}, added up",
+   "new": "the full power of {count} batteries on EIA's list of {month}, added up",
    "why": "The readers could not tell a count from megawatts. The form's number belongs on the source line."
   },
   {
@@ -136,8 +136,8 @@
    "kind": "legend",
    "today": "MISO",
    "at": "site/app/storage/page.tsx:38",
-   "new": "Midwest (MISO)",
-   "why": "As Texas. Four letters tell a stranger nothing."
+   "new": "Midwest to Louisiana (MISO)",
+   "why": "As Texas. Louisiana is not in the Midwest, and MISO runs that far."
   },
   {
    "where": "both hourly charts, and the rows of the tables",
@@ -441,6 +441,11 @@
   {
    "term": "UTC",
    "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "the rest of the country",
+   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
   }
  ],
  "messages": [

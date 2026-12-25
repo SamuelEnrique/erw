@@ -34,3 +34,7 @@ A visitor asks: What would a large datacenter pay for its power?
 - Row C1003-71 of the numbers review (25 December 2026): the film says 'Turns off in the 100 most expensive hours of each year'; the rule caught 38 of them. The line under the film is needed until it is recorded again, and the tool's own sentence (site/lib/datacenter.ts:280) says the same wrong thing.
 - Row C1003-74: the film's figures per GPU-hour rest on an older power per chip (1.3 kW; the tool uses 1.275 since 4 December). No word here uses them.
 - The film ends on a table of two grids that nothing explains; the next recording could end on the cost.
+
+**What its last readers took it for:**
+
+- The graduate student, who would click: It uses a very short silent clip to show how much a big computer site in Texas could trim its electricity bill by going dark for a few days' worth of hours a year, and then points people who run such a site to a calculator.

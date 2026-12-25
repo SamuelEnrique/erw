@@ -61,16 +61,16 @@
   {
    "where": "What was measured: the choices for models in a study",
    "kind": "menu",
-   "today": "{energy per inference}; {energy per 1,000 inferences}",
-   "at": "site/lib/aienergy.ts:44",
+   "today": "energy per inference; energy per 1,000 inferences",
+   "at": "site/data/ai_energy.json:350",
    "new": "One answer, in a laboratory study; A thousand answers, in a laboratory study",
    "why": "An inference is one answer of a model."
   },
   {
    "where": "What was measured: the choices for making and running a model",
    "kind": "menu",
-   "today": "{energy of a training run}; {energy of a deployment}; {energy of all the experiments of a project}",
-   "at": "site/lib/aienergy.ts:44",
+   "today": "energy of a training run; energy of a deployment; energy of all the experiments of a project",
+   "at": "site/data/ai_energy.json:270",
    "new": "Training one model; Running one model online; All the experiments of a project",
    "why": "Plain words for training run and deployment."
   },

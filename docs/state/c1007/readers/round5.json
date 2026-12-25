@@ -1,0 +1,423 @@
+[
+ {
+  "page": "demo_battery",
+  "who": "partner",
+  "purpose": "It plays a short silent clip of a battery calculator, to show an outsider that a battery that runs longer brings in more in Texas, and that neither size pays for itself.",
+  "click": true,
+  "why": "Yes, for the ten seconds: it is short, silent and about money, and \"both lose money\" is the opposite of what battery founders tell me. Then I would leave, because the film shows that a smaller battery earns less, which I could have guessed, and not why they lose money.",
+  "after_first": "A row of bars, one for each year, all getting shorter at once when four hours becomes two, and I would be looking for the 38.9 percent in that drop.",
+  "not_understood": [
+   {
+    "quote": "all three cases lose money",
+    "why": "Which three? I have met two batteries, a four-hour and a two-hour. The third is never named, and I am not told what it knows if only \"the first two\" know every price."
+   },
+   {
+    "quote": "at that rate both lose money over twenty years",
+    "why": "What rate? It comes right after a percentage, so I went back to 38.9. And \"lose money\" is not a measure: less cash back than went in, or a return below what investors ask for? Those are two different deals to me. I am told a fifth is borrowed, but not what the battery costs or what return is expected."
+   },
+   {
+    "quote": "every year earns less",
+    "why": "Which years? The sentence above speaks of one twelve-month stretch and of twenty years, so the bars could be past years or the years ahead."
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}, with that day's figures",
+    "why": "I am already on the page, so which page was filmed? I guess it is a calculator elsewhere on the site, but nobody says so."
+   },
+   {
+    "quote": "The other two films",
+    "why": "Films of what? With no subject I would not tap it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "a four-hour Texas battery would have earned 38.9 percent more than a two-hour one",
+    "why": "It reads as a win for the four-hour battery. If both have the same power, the four-hour one holds twice the energy and must cost far more, so 38.9 percent more income is a weak result. Better: \"with twice the storage, a four-hour battery would have earned only 38.9 percent more than a two-hour one of the same power\"."
+   },
+   {
+    "quote": "at that rate both lose money over twenty years",
+    "why": "I would walk out saying \"batteries in Texas lose money\", which is more than this shows: it is one year's income repeated twenty times. Battery people tell me part of their Texas income is pay for standing ready to help the grid, and nothing here says whether that is counted. If it is only buying and selling power, say so in this sentence."
+   },
+   {
+    "quote": "What a battery could earn, in ten seconds",
+    "why": "I first read it as the money a battery makes in ten seconds of running. Better: \"A ten-second film: what a battery could earn\"."
+   },
+   {
+    "quote": "Watch the bars when the battery's hours go from four to two",
+    "why": "The sentence above goes up, from two hours to four, 38.9 percent more. The film goes down, from four to two, and that same gap is a fall of about 28 percent. I would look for 38.9 in the bars and think something was off. Run both in the same direction."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "38.9 percent more than a two-hour one in the twelve months to October 2026",
+    "why": "Sounds like a machine filling in a template. For a thought experiment where the battery knows the future, a person would say \"almost 40 percent\"."
+   },
+   {
+    "quote": "the first two results know every price in advance",
+    "why": "Results do not know anything. It sounds like a note between the people who built the model, not words meant for me."
+   }
+  ],
+  "one_change": "Put the surprise first and in dollars: even knowing every Texas price in advance, this battery would earn back only so much of what it cost."
+ },
+ {
+  "page": "demo_battery",
+  "who": "student",
+  "purpose": "It is a ten-second silent film of some calculator on this site, made to show that a big Texas battery that can run for four hours brings in more money than one that can run for two, and that neither earns back what it cost.",
+  "click": true,
+  "why": "It asks for ten seconds and tells me exactly what to look at, so I would watch it once. Then I would leave: it points me to a smaller battery earning less, which I could have guessed, and it never touches the question I do have, which is why anyone builds these if they lose money.",
+  "after_first": "A row of bars, one for each year, each getting shorter as the setting changes from four hours to two, with dollars up the side I suppose.",
+  "not_understood": [
+   {
+    "quote": "What a battery could earn",
+    "why": "No sentence says how a battery earns anything. From the word 'price' I guess it buys power when it is cheap and sells it when it is dear, but that is my guess, and the whole page rests on it."
+   },
+   {
+    "quote": "at that rate both lose money over twenty years",
+    "why": "What rate? The only one in the sentence is 38.9 percent. I had also just read that they earned money, and nothing there says they cost more than they bring in."
+   },
+   {
+    "quote": "all three cases lose money",
+    "why": "The top of the page compares two batteries and says 'both'. Here there are three, the first two 'know every price in advance', and these words never say what the third is or what it goes by instead."
+   },
+   {
+    "quote": "A fifth of the cost is borrowed.",
+    "why": "I know the words, but not why I am being told this, or whether borrowing makes the result better or worse."
+   },
+   {
+    "quote": "The other two films",
+    "why": "Nothing told me there were three, and the link does not say what the others show, so I would not click it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What a battery could earn, in ten seconds",
+    "why": "I first took this as the money a battery makes in ten seconds. It is the film that lasts ten seconds. Better: 'What a big Texas battery could earn: a ten-second film'."
+   },
+   {
+    "quote": "every year earns less",
+    "why": "It reads as if earnings fall from one year to the next, so I would look for bars stepping down from left to right. If it means that each year's bar shrinks, say 'every bar gets shorter' or 'it earns less in every year shown'."
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}, with that day's figures",
+    "why": "It sounds as if the bars show what a battery earned on 30 November, but the sentence above is about the twelve months to October. Better: 'Filmed on 30 November 2026, with the figures we had that day'. 'The page' is also odd: I am on a page, and this seems to be a film of another one."
+   },
+   {
+    "quote": "a four-hour Texas battery would have earned 38.9 percent more than a two-hour one",
+    "why": "It makes the four-hour battery sound like the better buy. One that lasts twice as long must cost more, and the sentence does not say how much, so I cannot tell which of the two loses more. Put the extra cost beside the extra earnings."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "What a battery could earn, in ten seconds",
+    "why": "'Earn' next to 'in ten seconds' sounds like a get-rich-quick advertisement."
+   },
+   {
+    "quote": "38.9 percent more than a two-hour one in the twelve months to October 2026; at that rate both lose money over twenty years",
+    "why": "It reads as if a program filled in the blanks: a decimal point for something that never happened, packed into one breath with two batteries, twelve months and twenty years. A newspaper would say 'about 39 percent'."
+   },
+   {
+    "quote": "Work it out for your own battery",
+    "why": "The only battery I own is in my phone. It sounds like a sales page talking to an investor; 'Try a different battery' would include me."
+   }
+  ],
+  "one_change": "Before giving me any percentage, open with one plain sentence on what this battery is and how it makes money, such as 'A large battery on the Texas grid buys power when it is cheap and sells it when it is dear'."
+ },
+ {
+  "page": "demo_battery",
+  "who": "engineer",
+  "purpose": "It is a silent ten-second clip, meant to lead people to a battery calculator, showing that a two-hour battery in Texas would have taken in less than a four-hour one at past prices, and that neither pays for itself.",
+  "click": true,
+  "why": "It costs me ten seconds, the definitions are correct, and the sentence owns up to perfect foresight and to a loss, which battery sites usually hide. I would watch once and then leave, unless the calculator button is there and shows the cost and which revenues it counts.",
+  "after_first": "The yearly bars get shorter when four hours becomes two, by about 28 percent for the latest twelve months and nowhere near half, if the 38.9 percent is right.",
+  "not_understood": [
+   {
+    "quote": "all three cases lose money",
+    "why": "The page names two batteries, four-hour and two-hour. What is the third? I can guess it is the one that does not know the prices in advance, but not how many hours it has or how it decides when to sell."
+   },
+   {
+    "quote": "both lose money over twenty years",
+    "why": "Does the revenue never cover the cost, or does it miss a required return after discounting? Those are different results. The only assumption given is that a fifth of the cost is borrowed: no cost, no interest rate, no discount rate."
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}, with that day's figures",
+    "why": "Which page? I am on the page, and it holds the film. And 'that day's figures' sounds like earnings on 30 November, while the sentence above says twelve months to October."
+   },
+   {
+    "quote": "The other two films",
+    "why": "About what? Nothing says what they show, so I would not click."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "at that rate both lose money over twenty years",
+    "why": "'That rate' points at nothing: the only figure before it is 38.9 percent, which is a difference between two batteries, not a rate of earning. Also, the only price the page defines is day-ahead, so reserves and real-time sales, which Texas batteries also live on, seem to be left out without a word. If so, the right words are: 'if every year paid like that one, day-ahead sales alone would not pay for either battery in twenty years'."
+   },
+   {
+    "quote": "a four-hour Texas battery would have earned 38.9 percent more than a two-hour one",
+    "why": "More per what? At the same megawatts it is 38.9 percent more; per megawatt-hour of storage it is about 31 percent less. Say 'than a two-hour one of the same megawatts', if that is what was compared."
+   },
+   {
+    "quote": "Watch the bars when the battery's hours go from four to two: every year earns less.",
+    "why": "The sentence above counts up from two hours to four; the film goes down from four to two. A rise of 38.9 percent is a fall of 28 percent, so people will look for 38.9 in the bars and not find it. Also, a battery earns, a year does not: 'the battery earns less in every year'."
+   },
+   {
+    "quote": "What a battery could earn, in ten seconds",
+    "why": "Reads as money earned in ten seconds, and in a control room ten seconds means frequency response. It is only the length of the film. Say 'What a battery could earn: a ten-second film'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "the first two results know every price in advance",
+    "why": "Machine talk. A result knows nothing; in the first two cases the battery is given every price in advance."
+   }
+  ],
+  "one_change": "Put the yearly revenue and yearly cost of both batteries in dollars per kilowatt right under the title, and name the revenues that are counted, so I can check 'lose money' for myself."
+ },
+ {
+  "page": "demo_datacenter",
+  "who": "student",
+  "purpose": "It uses a very short silent clip to show how much a big computer site in Texas could trim its electricity bill by going dark for a few days' worth of hours a year, and then points people who run such a site to a calculator.",
+  "click": true,
+  "why": "It is ten seconds, it starts by itself, and datacenters and electricity are exactly what the seminar will argue about, so I would watch it. I would watch it once and leave, though: the note under the film lost me, and nothing in the words says where the prices come from, so I could not cite it.",
+  "after_first": "A dollar figure on the right of the picture that ticks down by roughly 7.7 percent as the datacenter goes dark for its hundred hours, probably beside one that stays on and stays more expensive.",
+  "not_understood": [
+   {
+    "quote": "The \"foreseen\" figure switches off for 125 hours.",
+    "why": "Which figure is that? \"Foreseen\" is not among the definitions, a figure cannot switch off, and I had just been told a hundred hours, not 125."
+   },
+   {
+    "quote": "was off in 38 of the 100 most expensive hours",
+    "why": "The definition says the price is set the day before, so the datacenter already knows which hours are expensive. Then how does it miss 62 of them? Either there is a second price nobody mentions, or I have misunderstood the first one."
+   },
+   {
+    "quote": "Avoiding all 100 would give USD 30.10 per megawatt-hour.",
+    "why": "Give what: a cost or a saving? There is no other dollar amount in the words to hold it against, so I cannot tell whether 30.10 is good or bad."
+   },
+   {
+    "quote": "goes by the day-ahead price",
+    "why": "The definition explains the price but not \"goes by\". I guess the datacenter uses that price to pick its hours off, but it could as easily mean that is the price it is billed."
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}, with that day's figures",
+    "why": "Which page? The one I am on seems to be only the film. And \"that day's figures\" sounds like prices for 30 November, when the sentence at the top says twelve months to October."
+   },
+   {
+    "quote": "The other two films",
+    "why": "I have never been here, so I do not know what the others are about, and the link does not say."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "switches off for a hundred hours",
+    "why": "The note under the film gives 125 hours for the \"foreseen\" figure. If the 7.7 percent is that figure, the top sentence is wrong; if it is not, the page should say which number of hours goes with which saving."
+   },
+   {
+    "quote": "What a datacenter pays for power, in ten seconds",
+    "why": "I first read it as the bill for ten seconds of power. \"What a datacenter pays for power: a ten-second film\" could not be misread."
+   },
+   {
+    "quote": "would have paid 7.7 percent less for power",
+    "why": "I would repeat this in class as \"the power bill falls 7.7 percent\". But the definitions speak of a wholesale price, before delivery, and the note counts per megawatt-hour, so it may not be the whole bill at all. If so, say \"7.7 percent less per megawatt-hour, before delivery\"."
+   },
+   {
+    "quote": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours.",
+    "why": "\"Was off\" sounds like the record of a real datacenter, while the top says \"would have paid\", which sounds like a calculation. To a historian that is the difference between evidence and a model. If it is worked out, write \"would have been off\" and say it is an imagined datacenter."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Avoiding all 100 would give USD 30.10 per megawatt-hour.",
+    "why": "The note under the film reads like something printed by a spreadsheet. A newspaper would write \"$30.10\" and tell me what it is the price of."
+   },
+   {
+    "quote": "Work it out for your own datacenter",
+    "why": "I do not have one, and neither does anyone in the seminar. This is where it starts to sound like a pitch to customers and I feel I am in the wrong room."
+   }
+  ],
+  "one_change": "Say in the first sentence that a hundred hours is only about four days of the year, picked because they looked expensive the day before; as it stands, \"it was off, so it paid less\" is no news."
+ },
+ {
+  "page": "demos",
+  "who": "partner",
+  "purpose": "It shows off an energy-data site with three silent clips, each running one of its calculators on a money question: what a battery makes, which regions lean on each other for power, and what a big datacenter spends on electricity.",
+  "click": true,
+  "why": "Thirty seconds, nothing to press, and a real dollar figure on datacenter power, which is the question my infrastructure founders keep bringing me, so I would watch. I would leave at the notes under the films, because they are caveats to answers nobody has given me yet.",
+  "after_first": "A silent clip of a battery's earnings chart dropping, maybe by about half, when someone cuts its hours from, say, four to two, though I am guessing that \"hours\" means how long it lasts on a full charge.",
+  "not_understood": [
+   {
+    "quote": "see its chart shrink when its hours are halved",
+    "why": "Which hours? The hours it works in a day, or how long it lasts on a full charge? I have heard people say \"four-hour battery\", so I guess the second. But this is the first thing you tell me to look at, and I am guessing."
+   },
+   {
+    "quote": "the first two results know every price in advance",
+    "why": "Two of which results? I am never told what the three are, or what the third one does differently. I suppose the first two are the best case and the third is the realistic one. If so, say that."
+   },
+   {
+    "quote": "California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more",
+    "why": "More than what? The film's own number is not given, and the caption dates the film 30 November while this is about the 26th. I cannot tell whether the film is wrong, or by how much."
+   },
+   {
+    "quote": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours.",
+    "why": "This is the first I hear that the datacenter switches itself off to save money. And your definition says the day-ahead price is set the day before, so how did it miss 62 of the worst hours? There must be a second price, the one on the day itself, and the page never mentions it."
+   },
+   {
+    "quote": "The \"foreseen\" figure switches off for 125 hours.",
+    "why": "I do not know what the foreseen figure is, a figure cannot switch off, and the sentence before was about 100 hours. Where does 125 come from?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Avoiding all 100 would give USD 30.10 per megawatt-hour.",
+    "why": "Pay me 30.10, save me 30.10, or cost me 30.10? After USD 29.85 million at the top, it even looks as if switching off costs more. By my arithmetic, 29.85 million for a hundred megawatts all year is about USD 34 per megawatt-hour. So I think you mean: \"would bring the average price down from about USD 34 to USD 30.10 per megawatt-hour\"."
+   },
+   {
+    "quote": "what power costs a hundred-megawatt datacenter: in North Texas, USD 29.85 million",
+    "why": "Your own definition says the wholesale price is before delivery. If that is what this is, it is not the bill: a datacenter also pays for the wires and for whoever sells it the power. A founder would paste this into a model and come up short. Say \"wholesale power, before delivery charges\", and say whether it runs all year or switches off in the expensive hours."
+   },
+   {
+    "quote": "all three cases lose money",
+    "why": "On what test? Never getting the cash back and missing a target return are very different things to an investor, and you give no interest rate or return, only that a fifth is borrowed. Say \"never earn back what they cost\" or \"return less than X percent a year\", whichever is true."
+   },
+   {
+    "quote": "7,434 MW at six, 31.5 percent of demand",
+    "why": "26 November 2026 was Thanksgiving, not a normal evening. People will walk away thinking California usually buys in nearly a third of its power at six. Say it was the holiday, or use an ordinary day."
+   },
+   {
+    "quote": "Three energy questions, ten seconds each",
+    "why": "For a second I took it for a quiz with a timer, and the line under it never says \"film\". \"Three energy questions, each answered in a ten-second film\" would settle it."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand",
+    "why": "A machine reading out its log. \"Nearly a third of its power that evening\" is all I would remember."
+   }
+  ],
+  "one_change": "Put the answer in one plain line above each film and the caveats below it, starting with the best line you have, which is buried: \\\"Even knowing every price in advance, this battery would lose money over 20 years.\\\""
+ },
+ {
+  "page": "demos",
+  "who": "student",
+  "purpose": "It is a quick taster of a website about electricity: three short silent clips of its charts, so a newcomer can see what the site can tell them before using it.",
+  "click": true,
+  "why": "The clips start on their own and cost me half a minute, and a datacenter's yearly power cost is something I could bring to the seminar. The notes under them lost me, though, so I would watch and then leave without daring to quote anything.",
+  "after_first": "A short silent clip of a chart of what a battery earns, with the chart getting smaller partway through when someone cuts the battery's hours in half, though I am guessing at what those hours are.",
+  "not_understood": [
+   {
+    "quote": "see its chart shrink when its hours are halved",
+    "why": "What hours? Hours of the day, hours it works, or how long it lasts on one charge? This is the one thing I am told to look for, and no definition covers it."
+   },
+   {
+    "quote": "the first two results know every price in advance",
+    "why": "Which two, and how does a result know a price? I think it means the model was allowed to cheat, but neither those two nor the third is named, and further on they become 'cases', so I am not sure they are the same three things."
+   },
+   {
+    "quote": "California's imports in the film use some neighbors' reports.",
+    "why": "Imports cannot use reports. I guess the film counts only what some neighboring regions said they sent, so its number is too low. But it does not say that, or what the film's number is, so 'reported more' leaves me asking: more than what?"
+   },
+   {
+    "quote": "Avoiding all 100 would give USD 30.10 per megawatt-hour.",
+    "why": "Megawatt is defined but megawatt-hour is not. 'Give' sounds like money coming in, when I think it is a price paid, and there is no other price beside it to tell me whether 30.10 is a little better or a lot."
+   },
+   {
+    "quote": "The \"foreseen\" figure switches off for 125 hours.",
+    "why": "I do not know which figure this is, a figure cannot switch off, and I was just told about 100 hours, so why 125?"
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}",
+    "why": "Which page? I am already on a page. I only worked out from the 'Try it with your own numbers' button that these are recordings of other pages on the site."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours.",
+    "why": "This sounds like a real datacenter that really went dark. The battery note says it is a model; this one does not, and nobody has told me that it switches off when power is dear. If it is imagined, say so: 'Our imagined datacenter switches off when the price set the day before is high. That caught only 38 of the 100 most expensive hours.'"
+   },
+   {
+    "quote": "what power costs a hundred-megawatt datacenter: in North Texas, USD 29.85 million",
+    "why": "I would quote this as the datacenter's whole electricity bill. The definition of wholesale price makes me suspect that delivery is left out, and the sentence does not say. If so, it should read 'at wholesale prices, before delivery'."
+   },
+   {
+    "quote": "On 26 November 2026 its grid operator reported more",
+    "why": "That was Thanksgiving Day, hardly a normal evening for electricity, and the page does not mention it. The caption also dates the film 30 November, so 'more' seems to compare two different days. Name the holiday, and give the film's number for the same hour."
+   },
+   {
+    "quote": "What a battery could earn",
+    "why": "The heading promises earnings, and the last sentence of the note says every version loses money. Anyone who watches the clip and skips the note leaves with the opposite idea. 'What a battery could earn, and whether that pays for it' would be fairer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "A fifth of the cost is borrowed.",
+    "why": "It drops in from nowhere, like a line on a loan form. I can read it, but I have no idea why I am being told."
+   },
+   {
+    "quote": "6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand",
+    "why": "It reads like a correction slip printed by a machine. The interesting part, that close to a third of the power used there at six came from outside, is left for me to dig out."
+   }
+  ],
+  "one_change": "Put one plain sentence with the answer above each film, such as 'Even knowing every price in advance, this battery loses money over 20 years', and move the notes that are there now to the bottom as fine print."
+ },
+ {
+  "page": "demos",
+  "who": "engineer",
+  "purpose": "A shop window: three short silent screen recordings that show what the site's calculators do, for battery revenue, power exchanged between regions, and the energy cost of a big load.",
+  "click": true,
+  "why": "The units are right, the four definitions can stand, and the one number up front survives a sum in my head: 100 MW all year is 876,000 MWh, so USD 29.85 million is about USD 34 each, which is sane for North Texas. It also admits that the battery loses money even when it knows the prices, which no salesman writes, so it gets its thirty seconds, though the datacenter note is where it would lose me.",
+  "after_first": "A silent screen recording in which the battery's storage is cut to half the hours at the same megawatts and the revenue bars drop, by less than half, because the first hours of storage catch the best prices.",
+  "not_understood": [
+   {
+    "quote": "see its chart shrink when its hours are halved",
+    "why": "Hours of what? I guess storage duration: the same megawatts, half the megawatt-hours. It could as well be hours of running. And it is the revenue that falls, not the chart. Say 'when it can run two hours at full power instead of four', or whatever the film really does."
+   },
+   {
+    "quote": "The \"foreseen\" figure switches off for 125 hours.",
+    "why": "A figure does not switch off; a datacenter does. The film may show the label, but the sentence does not say who foresees what, or why it is 125 hours here and 100 in the sentence before."
+   },
+   {
+    "quote": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours.",
+    "why": "'Goes by' is loose. Does it pay the day-ahead price, or only decide by it and pay the real-time price? And the 100 most expensive hours of which market? If it is all day-ahead, it has the prices in hand the day before, so missing 62 of the 100 needs a reason, such as a fixed price limit."
+   },
+   {
+    "quote": "Avoiding all 100 would give USD 30.10 per megawatt-hour.",
+    "why": "Give to whom? I take it as the average price it would then pay. Compared with what? The only other cost in the text is USD 29.85 million a year, in another unit, and I had to divide to get about USD 34, assuming it draws 100 MW all year, which the page does not say."
+   },
+   {
+    "quote": "California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more",
+    "why": "More than what? The note gives neither the film's own figure nor the day it shows. I know that the two sides of a tie line often report different flows. A stranger will only gather that the film's number is off, and not by how much."
+   },
+   {
+    "quote": "all three cases lose money",
+    "why": "Against what cost? The note gives the borrowed share but not the price of the battery, nor whether the revenues include reserves (ancillary services) or only buying low and selling high. And 'lose' can mean it never earns back its cost, or only that it falls short of a required return."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "what power costs a hundred-megawatt datacenter: in North Texas, USD 29.85 million in the twelve months to October 2026",
+    "why": "At about USD 34 per megawatt-hour that is the energy alone, at the wholesale price. A load that size also pays for transmission, ancillary services, losses and a retailer, which can add several million a year. Right words: 'what the energy alone costs at wholesale prices, before delivery'. The heading 'What a datacenter pays for power' has the same fault."
+   },
+   {
+    "quote": "its grid operator reported more: 6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand",
+    "why": "The California ISO runs about four fifths of the state's demand, not all of it: Los Angeles, Sacramento and the Imperial Valley run their own systems. 7,434 MW at 31.5 percent makes a demand of 23,600 MW, which is the ISO's area, not the state. Write 'the California ISO' and 'of its own demand', and 'net imports' if they are net. That day was also Thanksgiving, with low demand, so the share is not a typical one."
+   },
+   {
+    "quote": "was off in 38 of the 100 most expensive hours",
+    "why": "Told as if a real datacenter did this. The battery gets 'A model, not a real battery'; this one needs the same label. Few real datacenters drop to zero for a price: they shed part of the load or start their own generators. Right words: 'a model of a datacenter that can switch off completely'."
+   },
+   {
+    "quote": "A film of the page on {30 November 2026}, with that day's figures",
+    "why": "In my trade 'that day's figures' are the figures for that day. The text itself speaks of 26 November for California and of twelve months to October for Texas. Right words: 'the page as it stood on 30 November 2026'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Three energy questions, ten seconds each",
+    "why": "On first reading it is a quiz with a timer, on second a teaser. Nothing in it says these are three short films. And all three questions are about electricity, so say electricity."
+   },
+   {
+    "quote": "the first two results know every price in advance",
+    "why": "Results know nothing. It reads like a note between programmers. 'Worked out with every price known in advance, which no operator ever has' says it to people, and tells them those two are a ceiling."
+   }
+  ],
+  "one_change": "Write the datacenter note as one comparison in one unit, marked as wholesale energy only: always on, about USD 34 per megawatt-hour; switching off by the day-ahead price, so much; off in the 100 most expensive hours, USD 30.10."
+ }
+]

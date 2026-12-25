@@ -71,3 +71,9 @@ A visitor asks: What does wholesale power cost at this hour in each part of the 
 - All times are in UTC. A visitor in Dallas reads 07:30 and is wrong by six hours; the place's own time, which the page can already work out (whenWords in site/lib/pricehub.ts), would help more than any word here.
 - On a day when the cheaper of the two places has a price at or below zero, the ratio in the line means nothing: print instead 'cost USD {gap} more per megawatt-hour in {dear_place} than in {cheap_place}'.
 - The table of MISO prints 'license needed' because its rows go through the same gate as New York's; the words for MISO are Samuel's own and are already on the price board.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is a price board for bulk electricity: what it trades for in the regional US markets right now, what it was priced at the day before, and how that moved over the past month.
+- The graduate student, who would click: It lets you check what electricity is selling for in bulk at the moment, before it ever becomes a household bill, and see how much that differs from one part of the country to another.
+- The grid engineer, who would click: It lists the latest real-time and day-ahead wholesale prices at the main trading points of the US power markets it is allowed to show, which comes down to Texas, California and the central plains, with a month of hourly history behind each one.

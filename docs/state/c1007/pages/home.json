@@ -28,8 +28,8 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026; every figure here, from oil to batteries, names its public source.",
-  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}; every figure here, from oil to batteries, names its public source.",
+  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. Every figure here can be traced to public data.",
+  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}, not adjusted for inflation. Every figure here can be traced to public data.",
   "figures": [
    {
     "text": "32.6",
@@ -38,14 +38,14 @@
     "raw": 32.57,
     "date": "October 2026",
     "date_expr": "d['retail']['months'][-1]",
-    "how": "EIA's average price of electricity to homes: 18.64 cents a kilowatt-hour in October 2026 and 14.06 in October 2021 (186.4 and 140.6 USD per MWh in the file). Worked out here from two figures of the States page's own file; not adjusted for inflation, which the hover on the figure says. The home page reads no committed file but the daily chart's, whose subject changes every day, so it would read this one."
+    "how": "EIA's average price of electricity to homes: 18.64 cents a kilowatt-hour in October 2026 and 14.06 in October 2021 (186.4 and 140.6 USD per MWh in the file). Worked out here from two figures of the States page's own file; not adjusted for inflation, which the sentence says. The home page reads no committed file but the daily chart's, whose subject changes every day, so it would read this one."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state, and see what homes there pay for electricity and what it is made from."
+  "new": "Pick your own state, and see what homes there pay for electricity and what its power plants run on."
  },
  "controls": [
   {
@@ -61,8 +61,8 @@
    "kind": "hover",
    "today": "",
    "at": "",
-   "new": "The federal energy statistics office's (EIA's) average, not adjusted for inflation",
-   "why": "New. The sentence promises a source for every figure; its own comes first. A reader who knows prices asks about inflation at once."
+   "new": "From the federal energy statistics office (EIA): the average for all US homes",
+   "why": "New. The sentence promises that a figure can be traced; its own comes first."
   },
   {
    "where": "the first words of what to try first",
@@ -105,6 +105,14 @@
    "why": "As above."
   },
   {
+   "where": "the strip, on the name of each of the three places",
+   "kind": "hover",
+   "today": "",
+   "at": "",
+   "new": "The trade's name: {ERCOT four-hub average, CAISO SP15 or SPP North hub}",
+   "why": "New, for the reader from the trade, who cannot check a price without the name of its pricing point."
+  },
+  {
    "where": "the strip: gas",
    "kind": "label",
    "today": "Henry Hub natural gas",
@@ -133,8 +141,8 @@
    "kind": "text",
    "today": "real time, the interval from {time}",
    "at": "site/app/page.tsx:65",
-   "new": "Real-time price, {time} UTC, {date}",
-   "why": "'Interval' is a market's word. The date is written out: 22 December 2026, not 2026-12-22."
+   "new": "Real-time price, {time} Texas time, {date}",
+   "why": "'Interval' is a market's word, and three readers took UTC for their own time. California's price says California time, the central plains' says Central time. The date is written out: 22 December 2026."
   },
   {
    "where": "under each fuel price",
@@ -261,24 +269,24 @@
    "kind": "text",
    "today": "What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices",
    "at": "site/app/page.tsx:122",
-   "new": "What a Texas battery could have earned per kilowatt, {month} to {month}",
-   "why": "A stranger asked: which model? Never 'at most': the method note (docs/methods/battery_earns_algorithm.md, 4.11) says a finer model earns about 9 percent more."
+   "new": "What a Texas battery could have earned per kilowatt of size, {month} to {month}",
+   "why": "A stranger asked: which model? A student asked whether the kilowatt is the battery's size or what it sold. Never 'at most': the method note (docs/methods/battery_earns_algorithm.md, 4.11) says a finer model earns about 9 percent more."
   },
   {
    "where": "Economics: the same sentence goes on",
    "kind": "text",
    "today": "with perfect foresight of prices",
    "at": "site/app/page.tsx:122",
-   "new": "had every price been known in advance",
-   "why": "What 'perfect foresight' means, in the settled words, so that nobody takes the figure for money paid."
+   "new": "had every price been known in advance; our calculation from ERCOT's prices",
+   "why": "What 'perfect foresight' means, in the settled words, and whose figure it is: nobody published it."
   },
   {
    "where": "Economics: on that figure",
    "kind": "hover",
    "today": "4-hour battery",
    "at": "site/app/page.tsx:122",
-   "new": "A large battery that lasts four hours at full power",
-   "why": "The size of the battery, for the reader who asks."
+   "new": "A four-hour battery, buying and selling power and standing by for the grid",
+   "why": "What the income is made of: an engineer asked whether reserves are in it. They are."
   },
   {
    "where": "Grid: how its line begins",
@@ -317,16 +325,16 @@
    "kind": "text",
    "today": "curtailment",
    "at": "site/app/page.tsx:155",
-   "new": "wind and solar power turned away",
-   "why": "Says what the word means instead of using it."
+   "new": "wind and solar power that went unused",
+   "why": "Says what the word means instead of using it. 'Turned away' left a student asking by whom."
   },
   {
    "where": "Grid: the words beside its figure",
    "kind": "text",
    "today": "ERCOT's demand at {time} UTC on {date}, the newest hour held.",
    "at": "site/app/page.tsx:128",
-   "new": "What Texas was using at {time} UTC on {date}",
-   "why": "'Held' is ours. The hour is the newest EIA has, which can be two days old: its date is enough."
+   "new": "What most of Texas was using at {time} Texas time, {date} (EIA)",
+   "why": "ERCOT's grid is most of Texas, not all of it. 'Held' is ours. The hour is the newest EIA has, which can be two days old: its date is enough."
   },
   {
    "where": "Infrastructure: how its line begins",
@@ -389,8 +397,8 @@
    "kind": "text",
    "today": "Every answer from the tables",
    "at": "site/app/page.tsx:159",
-   "new": "Answers you can check",
-   "why": "The tables are ours; the checking is the reader's. It echoes the title."
+   "new": "What the figures show",
+   "why": "'Answers you can check' repeated the title, and two readers asked: answers to what?"
   },
   {
    "where": "Analysis, in its line",
@@ -405,8 +413,8 @@
    "kind": "text",
    "today": "a warehouse you can ask",
    "at": "site/app/page.tsx:159",
-   "new": "a box for your own question",
-   "why": "Nobody asks a warehouse."
+   "new": "an AI model that answers your question from our data and shows its source",
+   "why": "All three readers asked who answers. They are told before they type."
   },
   {
    "where": "Analysis, in its line",
@@ -429,16 +437,16 @@
    "kind": "text",
    "today": "Analyses you can run in the research library, each with the inputs you choose: seven findings, three of them in two versions, and the impact study.",
    "at": "site/app/page.tsx:144",
-   "new": "longer studies, which you can run again with your own choices",
-   "why": "'Three of them in two versions' is our bookkeeping. Research calls these studies."
+   "new": "longer studies, which you can run again with your own assumptions",
+   "why": "'Three of them in two versions' is our bookkeeping. Two readers asked: choices of what?"
   },
   {
    "where": "Games: how its line begins",
    "kind": "text",
    "today": "Learn by playing",
    "at": "site/app/page.tsx:161",
-   "new": "Learn by playing",
-   "why": "Kept: the best line of the five."
+   "new": "Where to start if energy is new to you",
+   "why": "An investor took 'learn by playing' for a children's app and would have missed the tour, which is what he wanted."
   },
   {
    "where": "Games, in its line",
@@ -461,8 +469,8 @@
    "kind": "text",
    "today": "the tour",
    "at": "site/app/page.tsx:161",
-   "new": "take the tour",
-   "why": "In step with the parts beside it."
+   "new": "take the ten-minute tour",
+   "why": "Says how long. It is the first of the five a newcomer needs: better placed first in the line."
   },
   {
    "where": "Games, in its line",
@@ -485,8 +493,8 @@
    "kind": "text",
    "today": "Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own.",
    "at": "site/app/page.tsx:139",
-   "new": "What Texas's batteries could deliver at once. The game gives you one.",
-   "why": "A stranger found 'real batteries a strange headline for games'. The second sentence ties the two."
+   "new": "What large batteries on Texas's main grid could deliver at once (EIA)",
+   "why": "The figure stands beside the battery game. Three readers stopped at the joke that tied the two; the plain fact, with its source, does not need it."
   },
   {
    "where": "at the foot; Data and methods is the link",
@@ -499,8 +507,8 @@
  ],
  "terms": [
   {
-   "term": "the Texas average",
-   "means": "one price for Texas: the average of its main trading areas"
+   "term": "Texas average (ERCOT)",
+   "means": "the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "wholesale price",
@@ -508,11 +516,11 @@
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "spot price",
@@ -547,41 +555,53 @@
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
-   "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
   },
   {
    "term": "kilowatt (kW)",
-   "means": "a unit of power, one thousandth of a megawatt"
+   "means": "one thousand watts of power; a US home uses 1.2 on average"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "needs the publisher's permission",
+   "means": "we may show this figure only once its publisher agrees in writing"
   }
  ],
  "messages": [
   {
-   "when": "always, in place of three empty prices of the strip",
+   "when": "always, one line in place of the empty prices of the strip",
    "today": "license needed",
    "at": "site/components/NoData.tsx:10",
-   "new": "New York and New England: we need a license to show these prices. Midwest to Louisiana (MISO): not shown while we review MISO's terms.",
-   "why": "Half the strip read 'license needed' and looked broken. One line says it once, in the settled words, and gives the room back to the prices."
+   "new": "New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and West have no such market.",
+   "why": "Half the strip read 'license needed' and looked broken. One line says it once, and it is complete: all three readers of the shorter one saw that the Mid-Atlantic was missing from it."
   },
   {
    "when": "the newest price of a grid has not arrived",
@@ -601,7 +621,7 @@
    "when": "no daily chart has been drawn",
    "today": "No daily chart is held yet (docs/digest/charts/ is empty).",
    "at": "site/app/page.tsx:100",
-   "new": "No chart to show just now. One is drawn on most weekdays; the prices above do not wait for it.",
+   "new": "No chart to show just now; one is drawn on most weekdays. The prices above are not affected.",
    "why": "A folder's name was printed to visitors."
   },
   {
@@ -693,13 +713,16 @@
  },
  "doubts": [
   "The title. Samuel chose today's line on 18 October 2026. It is kept, lightly mended, as the site's one-line description (shared.json), so the page may take the new title without losing it. Only 'citable' says something the new title leaves out.",
+  "Hours: the page prints UTC today. The new words give the place's own time, so code must turn the hour and the date (six in the evening in Texas in winter is already tomorrow in UTC). Until it does, the words must say UTC.",
+  "Games: an investor and a student would skip a group of that name and so miss the tour, the electric bill and the problem sets, which are not games. 'Learn' would fit all five. The name is Samuel's; ours to offer only.",
   "The first instruction needs the States page open and the words 'Pick your own state' made a link. If States stays shut on the day: 'Press a price you know, such as natural gas, and see how it has moved.'",
   "In the new design (docs/design/front_spec.md on wip/c1001-front): the title goes in the left ear of the masthead, in place of today's line there. The sentence under the title is not needed at the top, where that design prints a finding of the week; it can open the index 'Inside the warehouse'. The first instruction goes under the Ask box or at the head of that index. The strip's names are for its price board, the group lines for the four heads of its index, the source line for its last section. The chart of the day has no place there.",
   "Each group's line names tools and links none of them: only the group's name is a link, and it opens the first page of its group. Every part should be a link. That would do more than any word here.",
-  "A stranger found that the five large figures have nothing to do with the words beside them. The new notes tie them; the one under Games would still be better left out.",
   "The daily chart's own title and sentence come from the program that draws it. On 25 December the title was RECORD HIGH, of what it did not say. A pattern a person can read: 'Diesel cost USD 5.01 a gallon in the week to 20 December 2026, down USD 0.28 in a week. Only six of the 104 weekly changes before it were as large.'",
   "The sentence on the Thesis Builder (site/app/page.tsx:164) should not be drawn to a visitor until that tool opens.",
-  "The strip names the grid operators in the order ERCOT, CAISO, NYISO, MISO, SPP, ISO-NE and never names PJM. The new single line leaves out the Mid-Atlantic for the same reason: no price of it is on this page.",
-  "'The deals behind them' (Infrastructure) is written for the day the Deals pages open. They stay shut on 4 January, so that part is not drawn until then."
+  "'The deals behind them' (Infrastructure) is written for the day the Deals pages open. They stay shut on 4 January, so that part is not drawn until then.",
+  "An investor wants two more links beside 'Pick your own state': 'What a datacenter pays for power' and 'What a large battery could earn'. On a phone they stand below six prices and a chart.",
+  "No reader could tell who is behind the site. The words of /terms beside the name would do it: 'Energy Research Warehouse, a Stanford student research project'. Samuel's to say.",
+  "A student asked how far back the figures go. The States page's prices begin in January 2001: 'monthly since 2001' could stand beside the link."
  ]
 }

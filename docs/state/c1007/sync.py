@@ -15,19 +15,30 @@ from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # a term's old name -> its settled name
-NAMES = {"license needed": "we need a license", "not in erw": "we have no figure", "power exchange": "imports and exports", "price spread": "daily price spread",
-         "standard error": "standard error (se)", "p-value": "p-value (p)", "kilowatt": "kilowatt (kw)"}
+CLOSED = "not shown without its publisher's permission"
+NAMES = {"license needed": CLOSED, "we need a license": CLOSED, "needs the publisher's permission": CLOSED, "not in erw": "we have no figure",
+         "power exchange": "imports and exports", "price spread": "daily price spread", "standard error": "standard error (se)", "p-value": "p-value (p)", "kilowatt": "kilowatt (kw)",
+         "texas average": "texas average (ercot)", "the texas average": "texas average (ercot)", "load zone": "zone"}
+OLD = r"(?:held, not shown: license needed|licensed source needed|license needed|we need a license|needs? (?:the|its) publisher's permission)"
 # a wording in the new words -> its settled wording; read the printed lines, for grammar is not checked here
 WORDS = [
-    (r"\bheld, not shown: license needed\b", "we need a license"),
-    (r"\blicensed source needed\b", "we need a license"),
-    (r"\bLicense needed\b", "We need a license"),
-    (r"\blicense needed\b", "we need a license"),
+    (r"^" + OLD + "$", CLOSED),
+    (r"(?<=: )" + OLD + r"(?=$|[.;,)])", CLOSED),
+    # a sentence that already says whose permission: the label in front of it goes
+    (r"\b(?:License needed|We need a license): ((?:this|the) (?:operator's|news outlets')) (?:written )?permission(?: is needed)?,? before ", r"We need \1 permission before "),
+    (r"\b(?:License needed|We need a license): (?=\w[^.]*(?:permission|let us))(\w)", lambda m: m.group(1).upper()),
+    (r"\b(?:license needed|we need a license)\. (?=Its publisher asks)I", "i"),
+    (r"\b(?:License needed|We need a license): ", "We need its publisher's permission: "),
+    (r"\bwe need a license from (their|its) publisher\b", r"we need \1 publisher's permission"),
+    (r"^(?:License needed|We need a license)$", "Not shown without its publisher's permission"),
+    (r"\b(?:license needed|we need a license)\b", "we need the publisher's permission"),
     (r"\b[Pp]aused while (its |the |MISO's )?terms are (being )?reviewed\b", "not shown while we review MISO's terms"),
     (r"\bnot in ERW\b", "we have no figure"),
     (r"\bNot in ERW\b", "We have no figure"),
     (r"\bMidwest \(MISO\)", "Midwest to Louisiana (MISO)"),
     (r"\bMid-Atlantic \(PJM\)", "Mid-Atlantic to Illinois (PJM)"),
+    (r"\b[Pp]ower exchange\b", "imports and exports"),
+    (r"\bload zone\b", "zone"),
 ]
 
 
@@ -68,13 +79,18 @@ def main():
         seen, kept = set(), []
         for t in p["terms"]:
             key = t["term"].strip().lower()
-            r = settled.get(NAMES.get(key, key))
+            r = settled.get(NAMES.get(key, key).lower())
             if r and (t["means"] != r["means"] or t["term"] != r["term"]):
                 t["term"], t["means"] = r["term"], r["means"]
                 defs[r["term"]] += 1
             if t["term"].lower() not in seen:
                 kept.append(t)
             seen.add(t["term"].lower())
+        have = {t["term"].lower() for t in kept}
+        if "usd per megawatt-hour" in have and "megawatt-hour (mwh)" not in have:
+            r = settled["megawatt-hour (mwh)"]
+            kept.append({"term": r["term"], "means": r["means"]})
+            defs["megawatt-hour added"] += 1
         p["terms"] = kept
         if json.dumps(p, sort_keys=True) != before:
             files += 1

@@ -129,3 +129,9 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 - The page gives two counts of the hours near the ceiling: about 86 (ours) and about 77 (EIA's). The words now say why, on the strength of our own note; EIA's rule is in no file I could read.
 - People died in this storm and the page does not say so. A sentence needs a source, and ERW's files have none.
 - 'Our estimate' is for a specialist, and stands between the charts and the regions. Folded shut, it would let a stranger pass to the regions.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: To show in charts what the price and supply of electricity in Texas did during the February 2021 freeze, set beside the two years before and the rest of the country.
+- The graduate student, who would click: It shows, in day-by-day charts set against the two Februaries before, what the February 2021 freeze did to the price and supply of electricity in Texas, and then what the rest of the country's grid was doing on the same days.
+- The grid engineer, who would click: It sets ERCOT's prices, energy delivered, energy generated and CO2 rate for the weeks around Uri beside the same February days of 2019 and 2020, then tries to say how far out of line the usage was, in Texas and in the rest of the Lower 48.

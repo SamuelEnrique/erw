@@ -1,0 +1,537 @@
+{
+ "page": "/battery/customer",
+ "name": "What a battery saves a customer",
+ "code": [
+  "site/app/battery/customer/page.tsx",
+  "site/app/battery/customer/Calc.tsx",
+  "site/app/battery/customer/Decisions.tsx",
+  "site/lib/customerbattery.ts",
+  "site/lib/pages.ts"
+ ],
+ "data": [
+  "docs/methods/battery_customer.md"
+ ],
+ "question": "How much would a battery take off my business's power bill?",
+ "menu": {
+  "today": "What a battery saves a customer",
+  "new": "What a battery saves a customer"
+ },
+ "title": {
+  "today": "What a battery saves a customer",
+  "at": "site/app/battery/customer/page.tsx:22",
+  "new": "What a battery saves on a business power bill"
+ },
+ "line": {
+  "today": "A business that pays a demand charge can lower its bill with a battery in two ways: by discharging through its peak, so the highest demand on the meter is lower, and by charging when energy is cheap and discharging when it is dear.",
+  "at": "site/app/battery/customer/page.tsx:23",
+  "new": "A hundred-kilowatt, 4-hour battery could take USD 11,830 a year off the power bill of a mid-sized business in Seattle, at the rates of 16 November 2026 and before the battery is paid for.",
+  "template": "A {size}, {hours}-hour battery could take USD {saving} a year off the power bill of {this business}, at {these rates} and before the battery is paid for.",
+  "figures": [
+   {
+    "text": "11,830",
+    "file": "docs/methods/battery_customer.md",
+    "expr": "float(re.search(r'medium case in the City saves USD ([\\d,]+\\.\\d+) a year', d).group(1).replace(',', ''))",
+    "raw": 11830.26,
+    "date": "16 November 2026",
+    "date_expr": "re.search(r'As read on (\\d+ \\w+ \\d{4}); the page prints no date', d).group(1)",
+    "how": "The page has no data file: it opens on an example whose numbers stand in site/lib/customerbattery.ts (EXAMPLE), and prints this result. The rates are Seattle City Light's for a business of 50 to 999 kilowatts, as its page printed them on 16 November 2026: USD 5.36 a month for each kilowatt of peak, 12.18 cents a kilowatt-hour in peak hours, 6.09 outside them. The business (a peak of 400 kilowatts) and the battery (100 kilowatts, 400 kilowatt-hours) are made up. Worked out again by hand: 85 kilowatts off the peak is USD 455.60 a month, moving 400 kilowatt-hours on 26 days is USD 530.25, together USD 985.85 a month."
+   }
+  ]
+ },
+ "first": {
+  "today": "Type your own bill and a battery's size to see what each is worth.",
+  "at": "site/app/battery/customer/page.tsx:24",
+  "new": "Type 8 under How long your peak lasts and see how much of the saving goes."
+ },
+ "controls": [
+  {
+   "where": "under the title, the way to the other battery page",
+   "kind": "link",
+   "today": "What a battery earns",
+   "at": "site/app/battery/customer/page.tsx:25",
+   "new": "What a battery could earn selling to the grid",
+   "why": "The two pages look alike in a list. This link and the title must tell them apart."
+  },
+  {
+   "where": "left column, over the boxes",
+   "kind": "title",
+   "today": "Your numbers",
+   "at": "site/app/battery/customer/Calc.tsx:35",
+   "new": "Your numbers",
+   "why": "Right as it is."
+  },
+  {
+   "where": "under that title",
+   "kind": "hint",
+   "today": "From your own bill and your own battery quote. Nothing here leaves this page.",
+   "at": "site/app/battery/customer/Calc.tsx:36",
+   "new": "From your power bill and the battery seller's offer. Nothing is sent.",
+   "why": ""
+  },
+  {
+   "where": "in the example's box",
+   "kind": "button",
+   "today": "Clear it and type mine",
+   "at": "site/app/battery/customer/Calc.tsx:41",
+   "new": "Clear the example and type my own",
+   "why": "'Mine' alone leaves a noun hanging."
+  },
+  {
+   "where": "the first box",
+   "kind": "box",
+   "today": "Your peak demand",
+   "at": "site/lib/customerbattery.ts:26",
+   "new": "Your highest demand in a month, kW",
+   "why": ""
+  },
+  {
+   "where": "the first box, under it",
+   "kind": "hint",
+   "today": "The highest demand on your bill in a month.",
+   "at": "site/lib/customerbattery.ts:26",
+   "new": "The peak demand printed on your bill",
+   "why": ""
+  },
+  {
+   "where": "the second box",
+   "kind": "box",
+   "today": "Demand charge",
+   "at": "site/lib/customerbattery.ts:27",
+   "new": "Demand charge, USD per kW each month",
+   "why": "The words on the bill itself, so they stay."
+  },
+  {
+   "where": "the second box, under it",
+   "kind": "hint",
+   "today": "What your tariff charges for each kW of that peak.",
+   "at": "site/lib/customerbattery.ts:27",
+   "new": "What your utility charges for each kilowatt of that peak",
+   "why": ""
+  },
+  {
+   "where": "the third box",
+   "kind": "box",
+   "today": "Energy rate, peak hours",
+   "at": "site/lib/customerbattery.ts:30",
+   "new": "Price of electricity in peak hours, USD per kWh",
+   "why": ""
+  },
+  {
+   "where": "the third box, under it",
+   "kind": "hint",
+   "today": "In dollars: 0.25 is 25 cents.",
+   "at": "site/lib/customerbattery.ts:30",
+   "new": "In dollars: 0.25 is 25 cents",
+   "why": ""
+  },
+  {
+   "where": "the fourth box",
+   "kind": "box",
+   "today": "Energy rate, off-peak hours",
+   "at": "site/lib/customerbattery.ts:31",
+   "new": "Price of electricity in the other hours, USD per kWh",
+   "why": ""
+  },
+  {
+   "where": "the fourth box, under it",
+   "kind": "hint",
+   "today": "The rate in the hours the battery would charge, in dollars.",
+   "at": "site/lib/customerbattery.ts:31",
+   "new": "The price when the battery would charge, in dollars",
+   "why": ""
+  },
+  {
+   "where": "the fifth box",
+   "kind": "box",
+   "today": "Battery power",
+   "at": "site/lib/customerbattery.ts:32",
+   "new": "Battery size, kW",
+   "why": ""
+  },
+  {
+   "where": "the fifth box, under it",
+   "kind": "hint",
+   "today": "How fast it can discharge.",
+   "at": "site/lib/customerbattery.ts:32",
+   "new": "How much power it can give at once",
+   "why": ""
+  },
+  {
+   "where": "the sixth box",
+   "kind": "box",
+   "today": "Battery energy",
+   "at": "site/lib/customerbattery.ts:33",
+   "new": "How much electricity it stores, kWh",
+   "why": ""
+  },
+  {
+   "where": "the sixth box, under it",
+   "kind": "hint",
+   "today": "How much it holds. Energy over power is its duration.",
+   "at": "site/lib/customerbattery.ts:33",
+   "new": "Divided by the box above, this is how many hours it lasts",
+   "why": ""
+  },
+  {
+   "where": "the seventh box. It starts at 4 hours",
+   "kind": "box",
+   "today": "How long your peak lasts",
+   "at": "site/lib/customerbattery.ts:34",
+   "new": "How long your peak lasts, hours",
+   "why": ""
+  },
+  {
+   "where": "the seventh box, under it",
+   "kind": "hint",
+   "today": "How long your own demand stays near its highest, in the hours your demand charge counts.",
+   "at": "site/lib/customerbattery.ts:34",
+   "new": "How long your demand stays near its highest; the battery must last through it",
+   "why": ""
+  },
+  {
+   "where": "the eighth box. It starts at 21 days, the example at 26",
+   "kind": "box",
+   "today": "Days a month it runs",
+   "at": "site/lib/customerbattery.ts:35",
+   "new": "Days the battery runs each month",
+   "why": ""
+  },
+  {
+   "where": "the eighth box, under it",
+   "kind": "hint",
+   "today": "The days with peak-rate hours: about 21 if weekends are off-peak.",
+   "at": "site/lib/customerbattery.ts:35",
+   "new": "About 21 if weekends have no peak hours",
+   "why": ""
+  },
+  {
+   "where": "the ninth box. It starts at 86 percent",
+   "kind": "box",
+   "today": "Round trip",
+   "at": "site/lib/customerbattery.ts:36",
+   "new": "Electricity it gives back, percent",
+   "why": "A reader of 22 December: 'Round trip alone is jargon.'"
+  },
+  {
+   "where": "the ninth box, under it",
+   "kind": "hint",
+   "today": "Of each kWh put in, how much comes back out.",
+   "at": "site/lib/customerbattery.ts:36",
+   "new": "The rest is lost as heat while charging and discharging",
+   "why": ""
+  },
+  {
+   "where": "under the boxes, a second group",
+   "kind": "title",
+   "today": "Other seasons",
+   "at": "site/app/battery/customer/Calc.tsx:59",
+   "new": "Only if your rates change with the season",
+   "why": "A reader counted these among the boxes to fill in. The group should be closed until opened."
+  },
+  {
+   "where": "the hover on that title",
+   "kind": "hint",
+   "today": "If your plan charges other rates in some months, type each season's months and rates. The rates above hold for the months left.",
+   "at": "site/app/battery/customer/Calc.tsx:59",
+   "new": "The rates above count for every month you do not give here",
+   "why": ""
+  },
+  {
+   "where": "the names of the two groups",
+   "kind": "label",
+   "today": "Season",
+   "at": "site/app/battery/customer/Calc.tsx:62",
+   "new": "Second season; Third season",
+   "why": "'Season 2' made a reader look for Season 1."
+  },
+  {
+   "where": "the first box of each season. The other three repeat the boxes above",
+   "kind": "box",
+   "today": "Months of this season",
+   "at": "site/lib/customerbattery.ts:173",
+   "new": "How many months it lasts",
+   "why": ""
+  },
+  {
+   "where": "the large figure",
+   "kind": "result",
+   "today": "Saved a year",
+   "at": "site/app/battery/customer/Calc.tsx:90",
+   "new": "Saved each year, before the battery is paid for",
+   "why": "The page leaves the price of the battery out, and says so today only in a closed fold."
+  },
+  {
+   "where": "the second figure",
+   "kind": "result",
+   "today": "From shaving the peak",
+   "at": "site/app/battery/customer/Calc.tsx:97",
+   "new": "Each month, from a lower peak",
+   "why": ""
+  },
+  {
+   "where": "the third figure",
+   "kind": "result",
+   "today": "From shifting energy",
+   "at": "site/app/battery/customer/Calc.tsx:102",
+   "new": "Each month, from buying when it is cheap",
+   "why": ""
+  },
+  {
+   "where": "under the figures",
+   "kind": "title",
+   "today": "How the two numbers are made",
+   "at": "site/app/battery/customer/Calc.tsx:109",
+   "new": "How the two savings are worked out",
+   "why": ""
+  },
+  {
+   "where": "a fold under the calculator",
+   "kind": "fold",
+   "today": "What this assumes",
+   "at": "site/app/battery/customer/page.tsx:33",
+   "new": "What we take for granted",
+   "why": ""
+  },
+  {
+   "where": "a fold under the calculator",
+   "kind": "fold",
+   "today": "What it leaves out",
+   "at": "site/app/battery/customer/page.tsx:42",
+   "new": "What the saving leaves out",
+   "why": ""
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand charge",
+   "means": "the part of a business's bill set by its highest use of the month"
+  },
+  {
+   "term": "peak",
+   "means": "here, the hours of the month when the business uses the most power"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "kilowatt (kW)",
+   "means": "one thousand watts of power; a US home uses 1.2 on average",
+   "how": "docs/state/c1007/terms.csv"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "battery hours",
+   "means": "how many hours a full battery lasts at full power"
+  },
+  {
+   "term": "round-trip efficiency",
+   "means": "the share of the electricity used to charge a battery that it gives back"
+  },
+  {
+   "term": "peak hours",
+   "means": "here, the hours when your utility charges its higher price",
+   "how": "The settled words, '6 a.m. to 10 p.m. on working days', are the wholesale market's. Each utility sets its own hours for a bill."
+  },
+  {
+   "term": "utility",
+   "means": "the company or city office that delivers electricity and sends the bill"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the box under the title",
+   "today": "This page uses your own numbers, not ERW data. The warehouse holds no customer's bill, and no table of it is read here; every figure below is arithmetic on what is typed. It opens on an example at one utility's published rates; clear it and type your own.",
+   "at": "site/app/battery/customer/page.tsx:27",
+   "new": "Your numbers stay with you. Nothing you type is sent or stored; close the page and it is gone.",
+   "why": "The one thing a business owner needs to know before typing a bill. The rest said it for insiders."
+  },
+  {
+   "when": "in the left column, while the example is untouched",
+   "today": "An example, not your bill: a 400 kW customer and a 4 hour battery, at",
+   "at": "site/app/battery/customer/Calc.tsx:39",
+   "new": "This is an example: a business with a peak of {peak} kilowatts, at the rates Seattle's city utility printed on {date}. The rates are real, the business is made up.",
+   "why": ""
+  },
+  {
+   "when": "in the left column, while part of the example is left",
+   "today": "Part of this is still the example:",
+   "at": "site/app/battery/customer/Calc.tsx:40",
+   "new": "{n} of the {all} numbers of your bill and battery are still the example's.",
+   "why": ""
+  },
+  {
+   "when": "a box is empty, in place of the result",
+   "today": "Fill in every field to see what the battery saves.",
+   "at": "site/app/battery/customer/Calc.tsx:79",
+   "new": "{n} of {all} boxes are still empty. Fill them in to see the saving.",
+   "why": "'No number is assumed for you' answers a question nobody has yet."
+  },
+  {
+   "when": "under a box, when the number typed cannot be used",
+   "today": "Not a number this page can use",
+   "at": "site/app/battery/customer/Calc.tsx:53",
+   "new": "This box takes {low} to {high}.",
+   "why": "For a price: 'This box takes 0 to 1, in dollars: 12 cents is 0.12.'"
+  },
+  {
+   "when": "the answer in one sentence, over the figures",
+   "today": "lowers the bill by",
+   "at": "site/app/battery/customer/Calc.tsx:84",
+   "new": "A {size}-kilowatt battery that lasts {hours} hours takes USD {year} a year off this bill: USD {a} a month from a lower peak, and USD {b} a month from buying electricity when it is cheap.",
+   "why": "With the example's numbers this is the line under the title; both change together."
+  },
+  {
+   "when": "under the large figure",
+   "today": "a month, twelve months alike.",
+   "at": "site/app/battery/customer/Calc.tsx:94",
+   "new": "USD {month} a month, the same in all twelve.",
+   "why": "With seasons: '{n} months at USD {a}, {n} months at USD {b}.'"
+  },
+  {
+   "when": "a season is filled in only in part",
+   "today": "is not whole: every value is needed",
+   "at": "site/app/battery/customer/Calc.tsx:70",
+   "new": "The {second} season is not counted yet: fill in all four of its boxes.",
+   "why": ""
+  },
+  {
+   "when": "the seasons typed fill the whole year",
+   "today": "The seasons typed take twelve months or more: none is left for the rates above, so they are not counted.",
+   "at": "site/app/battery/customer/Calc.tsx:94",
+   "new": "The other seasons already fill twelve months, so they are not counted. Leave at least one month for the rates above.",
+   "why": ""
+  },
+  {
+   "when": "under the second figure",
+   "today": "the demand charge was",
+   "at": "site/app/battery/customer/Calc.tsx:99",
+   "new": "{shaved} kilowatts off a peak of {peak}. Without the battery the demand charge is USD {before} a month.",
+   "why": ""
+  },
+  {
+   "when": "the hover on the kilowatts taken off the peak, for a battery of 4 hours or more",
+   "today": "The battery holds 4 hours or more, so 85 percent of its power is counted off the peak: on the measured loads of 98 buildings the National Renewable Energy Laboratory says",
+   "at": "site/lib/customerbattery.ts:96",
+   "new": "We count 85 percent of the battery's power. A federal laboratory measured 98 buildings and found that a more reasonable expectation than all of it (National Renewable Energy Laboratory, January 2015).",
+   "why": ""
+  },
+  {
+   "when": "the same hover, for a shorter battery",
+   "today": "The whole of the battery's power is counted, the most it could take off.",
+   "at": "site/lib/customerbattery.ts:98",
+   "new": "We count all of the battery's power, which is generous: the National Renewable Energy Laboratory found less for a battery that lasts under 4 hours.",
+   "why": ""
+  },
+  {
+   "when": "under the third figure",
+   "today": "kWh a day out at the peak rate,",
+   "at": "site/app/battery/customer/Calc.tsx:104",
+   "new": "On each of {days} days it gives {out} kilowatt-hours in peak hours and takes in {in} at the lower price.",
+   "why": ""
+  },
+  {
+   "when": "how the first saving is worked out",
+   "today": "The smallest of the three is what comes off:",
+   "at": "site/app/battery/customer/Calc.tsx:113",
+   "new": "To lower the peak the battery must last through all {hours} hours of it. It can take off {shaved} kilowatts; {what sets it} is the limit. At USD {charge} for each kilowatt that is USD {a} a month.",
+   "why": "'What sets it' is one of three: its power, how much it stores, or the peak itself."
+  },
+  {
+   "when": "how the second saving is worked out",
+   "today": "Each day it runs, the battery puts out",
+   "at": "site/app/battery/customer/Calc.tsx:120",
+   "new": "Each day it gives {out} kilowatt-hours at the higher price and buys {in} at the lower one; the difference is what is lost on the way. That is USD {day} a day, USD {b} over {days} days.",
+   "why": ""
+  },
+  {
+   "when": "the battery stores more than the building can use",
+   "today": "but your building takes at most",
+   "at": "site/app/battery/customer/Calc.tsx:122",
+   "new": "This battery stores more than the business uses in its peak hours, so only {n} kilowatt-hours are counted.",
+   "why": ""
+  },
+  {
+   "when": "the two prices are too close together",
+   "today": "At your rates moving energy does not pay: each kWh out at the peak rate costs more than it saves once the round trip is counted",
+   "at": "site/app/battery/customer/Calc.tsx:124",
+   "new": "At these prices, buying cheap to use later does not pay: the peak price would have to pass USD {price} per kilowatt-hour. The battery then works only on the peak, and what it loses costs USD {b} a month.",
+   "why": ""
+  },
+  {
+   "when": "the first and second lines under What we take for granted",
+   "today": "The battery knows when the peak comes and is full when it does. A battery that misses the peak once in a month saves no demand charge that month.",
+   "at": "site/app/battery/customer/page.tsx:36",
+   "new": "The peak falls in the hours of the higher price, and the battery is always full when it comes. One missed peak, and that month's demand charge is not lowered at all.",
+   "why": "The largest risk to a real owner. It deserves to be seen without opening a fold."
+  },
+  {
+   "when": "the other lines under What we take for granted",
+   "today": "Many tariffs have several (a peak-period charge and an all-hours charge), a ratchet that remembers last summer, or seasons.",
+   "at": "site/app/battery/customer/page.tsx:38",
+   "new": "The battery runs once a day and charges only in the cheaper hours. The bill has one demand charge, on one peak a month. Many have more, and some remember last summer's peak: use the charge for the hours of yours.",
+   "why": ""
+  },
+  {
+   "when": "the lines under What the saving leaves out",
+   "today": "What the battery costs: its price, its installation, its upkeep and its wearing out. This is the saving on the bill, not a return.",
+   "at": "site/app/battery/customer/page.tsx:44",
+   "new": "What the battery costs to buy, install and keep; taxes and fixed charges on the bill; payments from a utility's program; and solar panels on the same meter.",
+   "why": ""
+  },
+  {
+   "when": "the last line under What the saving leaves out",
+   "today": "A peak that is one sharp hour needs less battery than this asks for; one that lasts all afternoon needs more.",
+   "at": "site/app/battery/customer/page.tsx:47",
+   "new": "A peak of one sharp hour needs a smaller battery than one that lasts all afternoon. Set yours under How long your peak lasts.",
+   "why": ""
+  },
+  {
+   "when": "the source line at the foot",
+   "today": "Source: none. No ERW table is read on this page and no number on it comes from the warehouse.",
+   "at": "site/app/battery/customer/page.tsx:55",
+   "new": "The example's rates are Seattle City Light's own, for a mid-sized business in the city, as printed on 16 November 2026. The business and its battery are made up.",
+   "why": "The site's footer says every number comes from a table of ours. 'Source: none' contradicts it; naming the utility does not."
+  }
+ ],
+ "uses": [
+  {
+   "word": "customer",
+   "means_here": "a business that pays a demand charge, not a home",
+   "at": "site/app/battery/customer/page.tsx:22",
+   "quote": "What a battery saves a customer"
+  },
+  {
+   "word": "energy",
+   "means_here": "kilowatt-hours, against the kilowatts of the peak",
+   "at": "site/lib/customerbattery.ts:30",
+   "quote": "Energy rate, peak hours"
+  },
+  {
+   "word": "peak",
+   "means_here": "both the highest demand of the month and the hours of the higher price",
+   "at": "site/app/battery/customer/page.tsx:35",
+   "quote": "Your peak falls in the peak-rate hours"
+  },
+  {
+   "word": "year",
+   "means_here": "twelve times one month, unless seasons are typed",
+   "at": "site/app/battery/customer/Calc.tsx:94",
+   "quote": "a month, twelve months alike"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "The page now opens on a worked example, and nobody would know it: the title could be the other battery page's, and the first box says what the page is not. The new line gives a saving in dollars on a bill a person can picture."
+ },
+ "doubts": [
+  "The menu's name, 'What a battery saves a customer', stays as chosen on 12 October 2026. 'Customer' says little: a stranger may take it for a shop's. 'What a battery saves a business' would be clearer.",
+  "The line follows the boxes. Once a visitor types, it must read 'your business' and 'your rates', and drop Seattle and the date.",
+  "Whether the saving pays for the battery is the next question of every visitor, and the page has no price for one. A box 'What the battery costs' and a line 'It pays for itself in {n} years' would answer it: code and a ruling.",
+  "The line says 'mid-sized' for what the utility calls medium general service, 50 to 999 kilowatts.",
+  "The fold 'Decisions on this page' is written in shared.json."
+ ]
+}

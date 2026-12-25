@@ -1,0 +1,363 @@
+{
+ "page": "/demand?view=consumption",
+ "name": "Demand growth: consumption",
+ "code": [
+  "site/app/consumption/view.tsx",
+  "site/app/demand/page.tsx",
+  "site/lib/tabs.ts"
+ ],
+ "data": [
+  "site/data/states/us.json",
+  "site/data/states/ne.json"
+ ],
+ "question": "Who is buying more electricity, homes or businesses?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Consumption by sector",
+  "at": "site/app/consumption/view.tsx:94",
+  "new": "Who is buying more electricity, state by state"
+ },
+ "line": {
+  "today": "Electricity sold to homes, businesses, industry and transport in every state, monthly, from EIA's monthly survey of utilities and retail sellers (Form EIA-861M).",
+  "at": "site/app/consumption/view.tsx:96",
+  "new": "Businesses in Nebraska bought 20.0 percent more electricity in the twelve months to October 2026 than in the twelve before, against 4.2 percent across the country.",
+  "template": "Businesses in {state} bought {percent} percent more electricity in the twelve months to {month year} than in the twelve before, against {nation} percent across the country.",
+  "figures": [
+   {
+    "text": "20.0 percent",
+    "file": "site/data/states/ne.json",
+    "expr": "100 * (sum(d['retail']['sales_mwh']['commercial'][-12:]) / sum(d['retail']['sales_mwh']['commercial'][-24:-12]) - 1)",
+    "raw": 19.98,
+    "date": "October 2026",
+    "date_expr": "d['retail']['months'][-1]",
+    "how": "17,477,860 MWh against 14,566,807. The page prints the same change, worked out from the same federal series in a database; the state files hold that series for all to read. The largest rise of any state that sold a million MWh or more to businesses."
+   },
+   {
+    "text": "4.2 percent",
+    "file": "site/data/states/us.json",
+    "expr": "100 * (sum(d['retail']['sales_mwh']['commercial'][-12:]) / sum(d['retail']['sales_mwh']['commercial'][-24:-12]) - 1)",
+    "raw": 4.21,
+    "date": "October 2026",
+    "date_expr": "d['retail']['months'][-1]",
+    "how": "The same for the whole country."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Find your state under Every state to see whose buying grew there: homes, businesses or industry."
+ },
+ "controls": [
+  {
+   "where": "the first block",
+   "kind": "heading",
+   "today": "United States",
+   "at": "site/app/consumption/view.tsx:104",
+   "new": "The whole country",
+   "why": "Plainer."
+  },
+  {
+   "where": "the second block",
+   "kind": "heading",
+   "today": "Where industrial and commercial load is growing fastest",
+   "at": "site/app/consumption/view.tsx:120",
+   "new": "The ten states where businesses, and industry, buy more",
+   "why": "'Load' here is electricity bought over a year."
+  },
+  {
+   "where": "the second block, over each table",
+   "kind": "heading",
+   "today": "Commercial",
+   "at": "site/app/consumption/view.tsx:124",
+   "new": "Businesses",
+   "why": "Put it first: it is where the growth is. The other: Industry."
+  },
+  {
+   "where": "the two tables of ten",
+   "kind": "column head",
+   "today": "MWh, 2025-11 to 2026-10",
+   "at": "site/app/consumption/view.tsx:130",
+   "new": "Bought from {month year} to {month year}, million MWh",
+   "why": "'17.5' is read, '17,477,860' is not. Months in words."
+  },
+  {
+   "where": "all four tables",
+   "kind": "column head",
+   "today": "Change",
+   "at": "site/app/consumption/view.tsx:131",
+   "new": "Change on the twelve months before",
+   "why": "Change on what. Put it second, so that a phone shows it."
+  },
+  {
+   "where": "the third block",
+   "kind": "heading",
+   "today": "Sector shares and growth, by state",
+   "at": "site/app/consumption/view.tsx:158",
+   "new": "Every state",
+   "why": "Where a visitor looks for his own."
+  },
+  {
+   "where": "the table of states",
+   "kind": "column head",
+   "today": "All sectors, MWh",
+   "at": "site/app/consumption/view.tsx:164",
+   "new": "All customers, million MWh",
+   "why": "A sector is a kind of customer."
+  },
+  {
+   "where": "the table of states",
+   "kind": "column head",
+   "today": "Residential: share (change)",
+   "at": "site/app/consumption/view.tsx:168",
+   "new": "Homes: share of sales, and change",
+   "why": "The same for Businesses, Industry and Trains."
+  },
+  {
+   "where": "the kinds of customer",
+   "kind": "label",
+   "today": "Residential",
+   "at": "site/app/consumption/view.tsx:20",
+   "new": "Homes",
+   "why": "Plainer."
+  },
+  {
+   "where": "the kinds of customer",
+   "kind": "label",
+   "today": "Commercial",
+   "at": "site/app/consumption/view.tsx:21",
+   "new": "Businesses",
+   "why": "Shops, offices, schools, hospitals. The trade word stays on the hover."
+  },
+  {
+   "where": "the kinds of customer",
+   "kind": "label",
+   "today": "Industrial",
+   "at": "site/app/consumption/view.tsx:22",
+   "new": "Industry",
+   "why": "Factories, mines, farms and building sites."
+  },
+  {
+   "where": "the kinds of customer",
+   "kind": "label",
+   "today": "Transportation",
+   "at": "site/app/consumption/view.tsx:23",
+   "new": "Trains",
+   "why": "It counts electric railways and transit only, and no cars: 'transportation' misleads."
+  },
+  {
+   "where": "the fourth block",
+   "kind": "heading",
+   "today": "Industrial and commercial energy, all fuels (US)",
+   "at": "site/app/consumption/view.tsx:202",
+   "new": "All the energy US industry and businesses use, not only electricity",
+   "why": "Says how it differs from the blocks above."
+  },
+  {
+   "where": "the table of all energy",
+   "kind": "column head",
+   "today": "Series (Monthly Energy Review)",
+   "at": "site/app/consumption/view.tsx:220",
+   "new": "What is counted",
+   "why": "'Series' is ours."
+  },
+  {
+   "where": "the table of all energy",
+   "kind": "column head",
+   "today": "TBtu, 2025-09 to 2026-08",
+   "at": "site/app/consumption/view.tsx:221",
+   "new": "Trillion Btu, {month year} to {month year}",
+   "why": "The unit in full."
+  },
+  {
+   "where": "the table of all energy",
+   "kind": "row label",
+   "today": "Industrial: total energy consumed",
+   "at": "site/app/consumption/view.tsx:33",
+   "new": "Industry: all energy",
+   "why": "Drop the code beside it. The others: Industry: electricity bought; Industry: natural gas; Businesses: all energy; Businesses: electricity bought."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "Method, sources and gaps",
+   "at": "site/app/demand/page.tsx:194",
+   "new": "Sources, method and what is missing",
+   "why": "Same words as on the other views."
+  }
+ ],
+ "terms": [
+  {
+   "term": "homes",
+   "means": "customers billed as households; the trade says residential"
+  },
+  {
+   "term": "businesses",
+   "means": "shops, offices, schools, hospitals and the like; the trade says commercial"
+  },
+  {
+   "term": "industry",
+   "means": "factories, mines, farms and building sites; the trade says industrial"
+  },
+  {
+   "term": "trains",
+   "means": "electric railways and transit, not cars; EIA says transportation"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "trillion Btu (TBtu)",
+   "means": "a trillion British thermal units, about the energy in 28,000 homes' yearly electricity"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "above the title",
+   "today": "Retail sales are not demand at the grid. Demand at the grid, as metered is the first view.",
+   "at": "site/app/demand/page.tsx:196",
+   "new": "This is what customers were billed for, month by month. What the grid delivered, hour by hour, is under Growth by grid.",
+   "why": "Put it under the line, not above the title."
+  },
+  {
+   "when": "what is compared",
+   "today": "The sector shares, the change over the latest 12 months against the 12 before",
+   "at": "site/app/consumption/view.tsx:101",
+   "new": "Every change is twelve months against the twelve before, so summer and winter count once in each. The newest month EIA has published is {month year}.",
+   "why": "Kept in substance."
+  },
+  {
+   "when": "the sentence on the whole country",
+   "today": "Retail sales, MWh, on. Residential; Commercial; Industrial; Transportation",
+   "at": "site/app/consumption/view.tsx:109",
+   "new": "US customers bought {n} million MWh from {month year} to {month year}, {percent} percent more than in the twelve months before. Homes bought {percent} percent more, businesses {percent}, industry {percent}.",
+   "why": "One sentence a reader can repeat; the shares stand in the table."
+  },
+  {
+   "when": "under the two tables of ten",
+   "today": "States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months, so a small base does not lead.",
+   "at": "site/app/consumption/view.tsx:155",
+   "new": "Only states that sold a million MWh or more to that kind of customer are ranked. Utilities decide who counts as a business and who as industry, and move some between them: read both tables.",
+   "why": "The two cautions that change how a figure is read."
+  },
+  {
+   "when": "under the two tables of ten, on the newest months",
+   "today": "The months are EIA's estimates from its monthly sample of sellers, revised when the annual survey is in",
+   "at": "site/app/consumption/view.tsx:155",
+   "new": "EIA estimates each month from a sample of sellers, and corrects it once a year.",
+   "why": "Kept, shorter."
+  },
+  {
+   "when": "a state without twelve whole months",
+   "today": "no data",
+   "at": "site/app/consumption/view.tsx:177",
+   "new": "EIA left out {month year}",
+   "why": "'no data' was read as an oversight of ours. The month is known."
+  },
+  {
+   "when": "a state without electric trains",
+   "today": "Blank: EIA reports no such sector for the state.",
+   "at": "site/app/consumption/view.tsx:197",
+   "new": "none",
+   "why": "A word in place of an empty cell."
+  },
+  {
+   "when": "a state whose trains use almost nothing",
+   "today": "Transportation is electric rail and transit; EIA counts it only in some states.",
+   "at": "site/app/consumption/view.tsx:197",
+   "new": "too little to compare",
+   "why": "'0.0% (-69.9%)' of Texas is noise."
+  },
+  {
+   "when": "under the table of all energy",
+   "today": "A sector's total energy consumed holds its share of the electrical system's losses in making and delivering the power it buys",
+   "at": "site/app/consumption/view.tsx:250",
+   "new": "All energy includes what power plants and power lines lose in making and delivering the electricity these customers buy. These figures come out some months after the sales above.",
+   "why": "Kept, plainer."
+  },
+  {
+   "when": "the sales did not load",
+   "today": "the table returned no rows",
+   "at": "site/app/consumption/view.tsx:71",
+   "new": "The sales figures could not be loaded. Reload the page in a minute.",
+   "why": "No table names."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Consumption",
+   "means_here": "electricity sold to customers",
+   "at": "site/app/consumption/view.tsx:94",
+   "quote": "Consumption by sector"
+  },
+  {
+   "word": "energy consumed",
+   "means_here": "all fuels, with the losses of making electricity",
+   "at": "site/app/consumption/view.tsx:33",
+   "quote": "Industrial: total energy consumed"
+  },
+  {
+   "word": "load",
+   "means_here": "electricity bought over twelve months",
+   "at": "site/app/consumption/view.tsx:120",
+   "quote": "Where industrial and commercial load is growing fastest"
+  },
+  {
+   "word": "demand",
+   "means_here": "power drawn from the grid, hour by hour",
+   "at": "site/app/demand/page.tsx:196",
+   "quote": "Retail sales are not demand at the grid."
+  },
+  {
+   "word": "Retail sales",
+   "means_here": "electricity billed to customers, not a shop's sales",
+   "at": "site/app/consumption/view.tsx:109",
+   "quote": "Retail sales"
+  },
+  {
+   "word": "sector",
+   "means_here": "a kind of customer, as the utility bills it",
+   "at": "site/app/consumption/view.tsx:158",
+   "quote": "Sector shares and growth, by state"
+  },
+  {
+   "word": "Transportation",
+   "means_here": "electric trains and transit, no cars",
+   "at": "site/app/consumption/view.tsx:23",
+   "quote": "Transportation"
+  },
+  {
+   "word": "Series",
+   "means_here": "what is counted in a row",
+   "at": "site/app/consumption/view.tsx:220",
+   "quote": "Series (Monthly Energy Review)"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Nebraska at five times the national rate is a figure nobody expects, and it is in the page today, unmarked, under 'load' and 'sectors'."
+ },
+ "doubts": [
+  "Not in the menu by itself, so 'menu' is empty.",
+  "The page has nothing to press: 'first' says what to look at. A menu of states would serve it better than a table of fifty rows.",
+  "Why Nebraska's businesses buy so much more is not in the source, so the page must not say datacenters.",
+  "Industry in EIA's sense includes farms and building sites; 'Factories' would be shorter and wrong."
+ ]
+}

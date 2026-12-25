@@ -1,0 +1,191 @@
+{
+ "page": "/learn/problems",
+ "name": "Problem sets",
+ "code": [
+  "site/app/learn/problems/page.tsx",
+  "site/app/learn/problems/Decisions.tsx",
+  "site/lib/problems.ts",
+  "site/lib/problemkit.ts"
+ ],
+ "data": [
+  "site/data/problem_editions/2026-11-21.json",
+  "site/data/problem_editions/index.json"
+ ],
+ "question": "Is there homework on US energy with real data and worked answers, ready for my class?",
+ "menu": {
+  "today": "Problem sets",
+  "new": "Problem sets"
+ },
+ "title": {
+  "today": "Problem sets",
+  "at": "site/app/learn/problems/page.tsx:19",
+  "new": "Eleven problem sets on US energy, with worked answers"
+ },
+ "line": {
+  "today": "Questions for an undergraduate class, answered from the warehouse's own tables. Each question names its tables, and each answer opens to a worked solution with the actual numbers and a line on why it matters.",
+  "at": "site/app/learn/problems/page.tsx:21",
+  "new": "On the average day of October 2026 wholesale power in Texas cost USD 40.81 a megawatt-hour more in the early evening than in the late morning. Students work out such figures from real data.",
+  "template": "On the average day of {month} wholesale power in Texas cost USD {gap} a megawatt-hour more in the {most_expensive_hour} than in the {cheapest_hour}. Students work out such figures from real data.",
+  "figures": [
+   {
+    "text": "40.81",
+    "file": "site/data/problem_editions/2026-11-21.json",
+    "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'] if isinstance(p, dict)][2]",
+    "raw": 40.8103,
+    "date": "October 2026",
+    "date_expr": "re.search('[0-9]{4}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'])).group(0)",
+    "how": "The answer to one of the questions: the average real-time price of power in Texas for each hour of the day, over October 2026. The hour from 7 p.m. averaged USD 62.40 and the hour from 11 a.m. USD 21.59, Texas time."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Open Power prices and a home bill: a worked example stands first, and five questions follow with their answers folded away."
+ },
+ "controls": [
+  {
+   "where": "over the list",
+   "kind": "heading",
+   "today": "Sets",
+   "at": "site/app/learn/problems/page.tsx:30",
+   "new": "The eleven sets",
+   "why": "'Sets' alone could be anything."
+  },
+  {
+   "where": "under each set, the first of three",
+   "kind": "link",
+   "today": "The live set",
+   "at": "site/app/learn/problems/page.tsx:50",
+   "new": "With the newest figures",
+   "why": "'Live set' is a workshop word. The numbers of this one change."
+  },
+  {
+   "where": "under each set, the second",
+   "kind": "link",
+   "today": "the edition of {day}",
+   "at": "site/app/learn/problems/page.tsx:50",
+   "new": "Students' copy of {21 November 2026}, without answers",
+   "why": "Says who it is for and what it leaves out."
+  },
+  {
+   "where": "under each set, the third",
+   "kind": "link",
+   "today": "its teacher's copy",
+   "at": "site/app/learn/problems/page.tsx:50",
+   "new": "Teacher's copy, with every answer",
+   "why": "Says what a teacher finds there."
+  },
+  {
+   "where": "under each set",
+   "kind": "label",
+   "today": "Grid: {names}. Tables: {names}. Skills: {skills}.",
+   "at": "site/app/learn/problems/page.tsx:41",
+   "new": "Places; What a student practices",
+   "why": "The names of our tables go: they fill the screen and tell a teacher nothing."
+  },
+  {
+   "where": "under each set",
+   "kind": "link",
+   "today": "The set's data, CSV",
+   "at": "site/app/learn/problems/page.tsx:46",
+   "new": "The data for this set (CSV)",
+   "why": "Plainer."
+  },
+  {
+   "where": "beside the title",
+   "kind": "hint",
+   "today": "for instructors",
+   "at": "site/app/learn/problems/page.tsx:19",
+   "new": "for teachers",
+   "why": "The same word as teacher's copy."
+  }
+ ],
+ "terms": [
+  {
+   "term": "problem set",
+   "means": "a few questions on one subject, each answered from data a student can download"
+  },
+  {
+   "term": "worked answer",
+   "means": "the answer with every step that leads to it, and why it matters"
+  },
+  {
+   "term": "students' copy",
+   "means": "the questions with that day's figures, which never change, and no answers"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "Each set comes two ways. The live set asks its questions of the newest data, so its numbers move as the tables update. A dated edition keeps the numbers of its day: its students' copy has no answers, each question comes with the rows it needs, and its teacher's copy has every answer, ready to print.",
+   "at": "site/app/learn/problems/page.tsx:26",
+   "new": "For a college class, about {45} minutes each. A set with the newest figures changes as the data does. For homework take the dated copies: one for students, without answers, and one for the teacher, ready to print.",
+   "why": "How long, for whom, and which one to hand out."
+  },
+  {
+   "when": "a set has no dated copy yet",
+   "today": "The live set; no dated edition holds this set yet. The live page shows every answer and worked solution under each question.",
+   "at": "site/app/learn/problems/page.tsx:53",
+   "new": "No dated copy yet. The set with the newest figures has every answer under its question.",
+   "why": "Shorter."
+  },
+  {
+   "when": "a set also uses the figures behind other pages",
+   "today": "It also reads the figures behind this site's own pages; its CSV says which.",
+   "at": "site/app/learn/problems/page.tsx:45",
+   "new": "It also uses figures from other pages of this site. The data file names them.",
+   "why": "Plainer."
+  },
+  {
+   "when": "a reader points at 'for teachers'",
+   "today": "Table keys by set: {names}. Every figure carries its check key, recomputed by site/scripts/check-values.mjs. Method note: {address}.",
+   "at": "site/lib/problemkit.ts:96",
+   "new": "Every figure in a set comes from data you can download, and is worked out again by a check before it goes up. How the sets are made is on the page behind this link.",
+   "why": "The names of our files are of no use to a teacher."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Set",
+   "means_here": "a problem set, five to seven questions on one subject",
+   "at": "site/app/learn/problems/page.tsx:30",
+   "quote": "Sets"
+  },
+  {
+   "word": "live",
+   "means_here": "worked out from the newest data each time the page is built",
+   "at": "site/app/learn/problems/page.tsx:26",
+   "quote": "The live set asks its questions of the newest data"
+  },
+  {
+   "word": "edition",
+   "means_here": "a copy whose figures were fixed on one day",
+   "at": "site/app/learn/problems/page.tsx:26",
+   "quote": "A dated edition keeps the"
+  },
+  {
+   "word": "Grid",
+   "means_here": "the grid operators, regions or states a set asks about",
+   "at": "site/app/learn/problems/page.tsx:41",
+   "quote": "Grid:"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "A teacher needs three things, for whom, how long and the copy with answers, and finds them under table names and file paths."
+ },
+ "doubts": [
+  "The set on the forecast's report card has no dated copy yet. The other ten have those of 21 November 2026.",
+  "A new dated copy before 4 January would let a class begin the year with figures of December.",
+  "If a twelfth set is approved, the title changes with it: the page can count them."
+ ]
+}

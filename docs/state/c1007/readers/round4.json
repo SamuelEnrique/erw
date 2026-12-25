@@ -1,0 +1,2262 @@
+[
+ {
+  "page": "ask_ercot",
+  "who": "partner",
+  "purpose": "It is a question box for Texas electricity: you ask in plain English about prices, demand or where the power comes from, and it hands back the number and who published it, so you do not have to dig for it.",
+  "click": true,
+  "why": "The title and the first number tell me what it is, there is a ready question I can tap, and a number with a source is what I need to check a claim in a founder's deck. It gets one answer to show me it beats ChatGPT, because its best point, that it gives no answer when a figure cannot be checked, only appears in an error message.",
+  "after_first": "A short written explanation under the box of how the price gets set, with a source line, and probably no number or chart, which is odd because the line above promised me a figure.",
+  "not_understood": [
+   {
+    "quote": "For the rest, use Ask.",
+    "why": "I thought I was on Ask: it is in the menu name and on the button I just pressed. If it means the page for the whole country, use the name of that link, 'Ask about the whole country'."
+   },
+   {
+    "quote": "Worked out from {n} readings.",
+    "why": "Readings of what: meters, hourly prices, power plants? 'Hourly prices' or 'data points' I would get at once. Same problem with the column head 'How many readings it is made of'."
+   },
+   {
+    "quote": "{n} figures drawn",
+    "why": "Drawn from a source, or drawn on the chart? I only worked out that it means points on the chart from the longer version that mentions the table."
+   },
+   {
+    "quote": "unused wind and solar, what a datacenter pays for power, what wind and solar earn, and where the natural resources are",
+    "why": "'Unused' could be power that was thrown away or sites nobody has built on. 'Natural resources' to me means oil, gas and copper. I cannot tell what I would get for either one."
+   },
+   {
+    "quote": "one price for Texas: the average of its main trading areas",
+    "why": "A plain average, or weighted by how much power is sold in each area? In finance those are two different numbers. It does not say which, or what a trading area is."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025.",
+    "why": "It reads as one fixed price, but it has to be an average over the month, so the word is 'averaged'. Also, July 2025 is about a year and a half ago. I would assume the data stops there, while a button lower down offers the last thirty days. Use last month's number."
+   },
+   {
+    "quote": "It opens again at midnight UTC, this afternoon or evening in the United States.",
+    "why": "Not true if I read it at 9 pm in New York. Midnight UTC has already passed by then, so the next one is tomorrow evening. Say 'It opens again in {n} hours', the way the hourly message gives minutes."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Ask has answered all the questions it can afford today. Each one costs us money.",
+    "why": "It sounds as if I ran up your bill. 'Today's questions are used up' is enough. As an investor it also makes me wonder who is paying for this and how long it lasts."
+   }
+  ],
+  "one_change": "Have me tap a question that comes back as a number I would use, such as what a datacenter pays for power in Texas, instead of telling me to type a textbook question on a phone."
+ },
+ {
+  "page": "ask_ercot",
+  "who": "student",
+  "purpose": "It is a box where you ask about electricity in Texas in plain English and get back a short answer, usually a number, with a note of where the number came from.",
+  "click": true,
+  "why": "Three questions are already written under the box, so trying it costs me one press (I would press the one about the highest demand ever, not type out the one it tells me to type), and a named source is what a seminar asks for. The opening nearly loses me: July 2025 is a random month, I am not told whether 3.4 cents is a lot or a little, and nothing says how far back the figures go.",
+  "after_first": "A short written explanation, right under the box, of who sets the price and how, with a source named; I cannot tell whether a number or a chart comes with it, because the question asks \"how\" and the line above it promised figures.",
+  "not_understood": [
+   {
+    "quote": "the average of its main trading areas",
+    "why": "I do not know what a trading area is: a region of the state, a company, a kind of exchange? So I cannot tell what has been averaged, or whether the 3.4 cents at the top is this average."
+   },
+   {
+    "quote": "{n} figures drawn",
+    "why": "In my field a figure is a picture, and 'figures drawn from the census' means taken from it. I cannot tell whether this counts numbers, points on the chart or charts. '{n} numbers on this chart' I would understand."
+   },
+   {
+    "quote": "Worked out from {n} readings.",
+    "why": "Nobody says what a reading is: a price taken once an hour, once a day, a meter on a wall? The table's column 'How many readings it is made of' has the same gap, and it is exactly what I would have to explain in a footnote."
+   },
+   {
+    "quote": "unused wind and solar, what a datacenter pays for power, what wind and solar earn, and where the natural resources are",
+    "why": "I cannot picture wind being 'unused', I do not know who is being paid when wind and solar 'earn', and 'natural resources' could be oil, rivers or sunshine."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025.",
+    "why": "It reads like one fixed price for the whole month. A question further down asks how the price moved over the last thirty days, so this must be an average and should say so: 'cost 3.4 cents a kilowatt-hour on average in July 2025'. It also has no source that I can see, right before the promise that a figure like that comes with its source."
+   },
+   {
+    "quote": "Ask for a figure like that in your own words",
+    "why": "The first thing it then tells me to ask, 'How are power prices set in Texas?', is not a figure at all. Either the box also explains things and this line sells it short, or I am about to be let down. If it does both, say so: 'Ask for a figure, or how something works'."
+   },
+   {
+    "quote": "For the rest, use Ask.",
+    "why": "Ask is the button I have just pressed, on a page the menu calls 'Ask about Texas', so this sends me in a circle. The right words are the link's own: use 'Ask about the whole country instead', under the title."
+   },
+   {
+    "quote": "What was the highest demand Texas has ever had, and when?",
+    "why": "Its own definition says ERCOT runs the grid for most of Texas, not all of it, so I take it the record is for that grid and not for the state. 'The highest demand ever on the Texas grid' would be safer, and I would want to know since what year 'ever' counts."
+   },
+   {
+    "quote": "It opens again at midnight UTC, this afternoon or evening in the United States.",
+    "why": "If I read this at nine at night in New York, that midnight has already passed and the next one is tomorrow evening, so 'this' is wrong. The hourly message counts down in minutes; this one could say 'It opens again in {n} hours'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Ask has answered all the questions it can afford today. Each one costs us money.",
+    "why": "It sounds like I am being shown the bill for asking, and 'Ask' is suddenly somebody's name. 'No more questions can be answered today' would be enough."
+   },
+   {
+    "quote": "Answered in {s} seconds.",
+    "why": "A machine pointing at its own stopwatch. I was there while it worked, and it tells me nothing about the answer."
+   }
+  ],
+  "one_change": "Put a question about the February 2021 blackout among the ready ones, because that is the piece of Texas grid history my seminar already knows and it would show me the figures go back that far, while two of the three offered now are about this week or the last thirty days."
+ },
+ {
+  "page": "ask_ercot",
+  "who": "engineer",
+  "purpose": "It is a question box for ERCOT data: I type a plain question about Texas prices, load or generation, and a program replies with a number, where it came from and sometimes a plot.",
+  "click": true,
+  "why": "The record-demand button is one press and I know that number by heart, so I can test the thing in ten seconds. The opening price nearly sent me away, because it names neither ERCOT nor the market, and the trade quotes dollars a megawatt-hour.",
+  "after_first": "A few sentences under the box on how the last plant needed sets the price every five minutes, with a source, but no figure and probably no chart, because that question asks for neither.",
+  "not_understood": [
+   {
+    "quote": "one price for Texas: the average of its main trading areas",
+    "why": "ERCOT has trading hubs and it has load zones, and their prices differ. 'Trading areas' is neither, so I cannot tell what was averaged, or whether it is a plain average or weighted by load. If it is the hubs, say so and name them: North, South, Houston and West."
+   },
+   {
+    "quote": "For the rest, use Ask.",
+    "why": "I have just pressed a button called Ask, on a page called Ask about Texas. It must mean the other page, so use the name on its link: Ask about the whole country."
+   },
+   {
+    "quote": "unused wind and solar",
+    "why": "It could be curtailment, which is output that was held back, or good sites nobody has built on. If it is curtailment, say 'wind and solar output that was held back'."
+   },
+   {
+    "quote": "where the natural resources are",
+    "why": "Wind and sun, or gas, coal and water? I would not know what to ask for."
+   },
+   {
+    "quote": "{n} figures drawn",
+    "why": "Under a chart, 'figure' normally means the chart itself. I take this to mean points on the chart; then say 'points plotted'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025.",
+    "why": "The size is believable but the label is not good enough. This is an average spot price, and it does not say day-ahead or real-time, or at which points; the two markets can sit several dollars a megawatt-hour apart in one month. Most power is bought under contract, so it is not what power 'cost' either. Right words: 'The day-ahead (or real-time, whichever it is) price across ERCOT's trading hubs averaged $34 a megawatt-hour, or 3.4 cents a kilowatt-hour, in July 2025.'"
+   },
+   {
+    "quote": "What was the highest demand Texas has ever had, and when?",
+    "why": "Any record I know of is ERCOT's, not the state's. ERCOT carries about 90 percent of Texas load; El Paso, much of the Panhandle and parts of East Texas are on other grids. Right words: 'What is the highest demand ERCOT has ever recorded, and when?'"
+   },
+   {
+    "quote": "Worked out from {n} readings.",
+    "why": "Readings come off a meter. A market price is a published value for an hour or a quarter of an hour. Say what was counted and at what interval, for example '744 hourly prices' for July. The column head 'How many readings it is made of' has the same fault."
+   },
+   {
+    "quote": "It opens again at midnight UTC, this afternoon or evening in the United States.",
+    "why": "In Texas midnight UTC is 6 pm in winter and 7 pm in summer. Read this at 8 pm and that hour has gone by, so it opens tomorrow, not this evening. Give the Central time and say today or tomorrow, whichever is true."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Answered in {s} seconds.",
+    "why": "A machine timing itself. I want to know what day the data runs to, not how quick the computer was."
+   }
+  ],
+  "one_change": "Label the first number the way someone in the trade would: ERCOT, day-ahead or real-time, averaged over which hubs, $34 a megawatt-hour beside the 3.4 cents, and from last month rather than July 2025."
+ },
+ {
+  "page": "event_elliott",
+  "who": "partner",
+  "purpose": "It shows, region by region, how much more electricity people used in the big freeze just before Christmas 2022, and that the region with the biggest jump was not the one where the lights went out.",
+  "click": true,
+  "why": "Texas had the biggest jump and the lights went out somewhere else; I did not expect that, and checking it costs me one look and one scroll. I would be gone within a minute, though, because nothing here says why Texas held and the Southeast did not.",
+  "after_first": "Texas as one line far above five others around 23 December, and then, further down, Tennessee and the Carolinas with the blackout hours showing as a dip or a marked band.",
+  "not_understood": [
+   {
+    "quote": "The blackouts ordered in the storm were in the Southeast, not in Texas.",
+    "why": "Who orders a blackout, and why would anyone? I guess the utility cuts off some customers on purpose to save the rest. It is the key word of the page and it has no definition."
+   },
+   {
+    "quote": "At the worst moment {90,500} MW of power plants had failed, run short or not started, the federal inquiry found.",
+    "why": "Run short of what: fuel, or output? And 90,500 out of how many? Without a total I cannot tell if that is a bad day or a disaster."
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM): we need a license.",
+    "why": "A license for what, and from whom? It reads like a note somebody forgot to finish. The other four regions have no prices either, and no reason is given for them."
+   },
+   {
+    "quote": "PJM's report says {23 December}, the date in UTC. We cannot tell which clock it used.",
+    "why": "One sentence says the date is in UTC, the next says you cannot tell which clock it is. And I do not see why the Mid-Atlantic's operator is reporting on the central plains at all."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand for power in Texas peaked 65 percent above the same weekday of the two years before",
+    "why": "65 percent over what? 23 December 2022 was a Friday. If I count right, the matching Fridays were Christmas Eve 2021 and Christmas Day 2020, when businesses are shut. That is an easy comparison and it makes the number look bigger than what the storm did. The only hint is 'The earlier years include Christmas too', at the end of the third paragraph below. The definition also says 'the same days', not 'the same weekday'. Name the two days next to the number, or compare with ordinary December workdays."
+   },
+   {
+    "quote": "Tennessee and the Carolinas come first, because blackouts were ordered there.",
+    "why": "They do not come first. The page itself tells me to go down to them, and says they are not among the six places charted first. Say: 'Of the regions further down, Tennessee and the Carolinas come first, because blackouts were ordered there.'"
+   },
+   {
+    "quote": "The plants that failed on {24 December} do not show here, because customers were still served.",
+    "why": "A few lines up, blackouts were ordered. Now customers were still served. I think you mean only the Mid-Atlantic, so say it: 'The Mid-Atlantic plants that failed on 24 December do not show here, because customers there were still served.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One date does not match. EIA's hours put the central plains' highest demand, {n} MW, at {six} in the evening of {22 December}, Central time",
+    "why": "This is one analyst's note to another, an audit remark left on the page. I never asked about that date, and on a phone it sits between me and the next chart."
+   }
+  ],
+  "one_change": "Say right under the title why the lights went out in Tennessee and the Carolinas and not in Texas; I suspect it is the failed power plants, and those only turn up further down."
+ },
+ {
+  "page": "event_elliott",
+  "who": "student",
+  "purpose": "It shows, region by region, how much more electricity people used in the freeze just before Christmas 2022 than they normally would, and that the places where power companies cut people off were not the place where use jumped most.",
+  "click": true,
+  "why": "The surprise got me: I would have bet on Texas, and the power was cut in Tennessee and the Carolinas instead. Finding one line in one chart costs me five seconds, but if the page does not then tell me why the Southeast went dark, I am gone.",
+  "after_first": "A Texas line shooting up to about 65 percent on 23 December with the other five places well below it, and then, further down, charts for Tennessee and the Carolinas where I hope to see the hours when people were cut off, though nothing tells me what those charts measure.",
+  "not_understood": [
+   {
+    "quote": "The blackouts ordered in the storm were in the Southeast, not in Texas.",
+    "why": "Who orders a blackout, and why would anyone? I guess the companies switched neighborhoods off in turns to save the rest, but I am guessing. The page explains eight sets of initials and not the one idea it turns on."
+   },
+   {
+    "quote": "The earlier years include Christmas too.",
+    "why": "So what? I cannot tell whether this means 'do not worry, the comparison is fair' or 'careful, it is not'."
+   },
+   {
+    "quote": "PJM's report says {23 December}, the date in UTC. We cannot tell which clock it used.",
+    "why": "First it tells me the date is in UTC, then that nobody knows which clock was used. And why is the Mid-Atlantic's operator the one reporting on the central plains?"
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM): we need a license.",
+    "why": "A license to do what, and from whom? It also covers only one place: the other four have no prices either, and I get no reason for them. It reads like a line from somebody's to-do list."
+   },
+   {
+    "quote": "had failed, run short or not started",
+    "why": "Run short of what? I read it as out of fuel. If it means the plants gave less power than they should have, say that."
+   },
+   {
+    "quote": "the federal inquiry found",
+    "why": "Which inquiry, by which agency, in what year? For a seminar I have to name my source, and from these words I cannot."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "peaked 65 percent above the same weekday of the two years before",
+    "why": "23 December 2022 was a Friday. Count back in whole weeks and the matching Fridays are 24 December 2021 and 25 December 2020, so the yardstick is Christmas Eve and Christmas Day. That makes the jump look bigger than it would against ordinary days. The definition blurs it further by saying 'the same days' where the opening says 'the same weekday'. If that is how it was counted, say it outright: 'above the matching Fridays of 2021 and 2020, which were Christmas Eve and Christmas Day'."
+   },
+   {
+    "quote": "Then go down to Tennessee and the Carolinas, where the blackouts were.",
+    "why": "The word 'ordered' has dropped out, and without it this is not true. I remember Buffalo: people there sat in the dark too, because the storm itself knocked the power out. New York is even one of the six lines, so I would conclude the lights stayed on there. Right words: 'where blackouts were ordered'."
+   },
+   {
+    "quote": "The plants that failed on {24 December} do not show here, because customers were still served.",
+    "why": "A page about blackouts tells me customers were still served. As far as I know the Carolinas were being cut off that same morning. It must mean the Mid-Atlantic only, so say: 'The Mid-Atlantic plants that failed on 24 December do not show here, because customers there were still served.'"
+   },
+   {
+    "quote": "At the worst moment {90,500} MW of power plants had failed, run short or not started, the federal inquiry found.",
+    "why": "It does not say where. Coming right after a sentence on Texas, I counted Texas in. I believe the inquiry's figure is for the eastern grid, which leaves most of Texas out. If so, write 'in the eastern grid, which does not include most of Texas', and tell me what share of all plants that was."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One date does not match. EIA's hours put the central plains' highest demand, {n} MW, at {six} in the evening of {22 December}, Central time",
+    "why": "This is a note between colleagues checking their figures. I like that somebody checked, but it is a footnote, and it sits right under the main chart as if I had asked."
+   }
+  ],
+  "one_change": "Open with the TVA and Duke Energy cutting people off, on which days, for how long and for how many homes, and say why there and not in Texas, because that is the question the first two sentences raise and the words never answer."
+ },
+ {
+  "page": "event_elliott",
+  "who": "engineer",
+  "purpose": "It shows how far electricity demand rose, region by region, in the December 2022 freeze, and makes the point that the utilities that had to cut customers off were in the Southeast.",
+  "click": true,
+  "why": "It puts the ordered blackouts in the Southeast and not in Texas, which is right and which many sites confuse with 2021. I would stay to look at the Tennessee and Carolinas hours, but the 65 percent makes me suspicious at once and I would not forward the page until it is fixed.",
+  "after_first": "Texas spiking far above the other five on 23 December as a percentage over earlier years, then lower down the hourly demand of Tennessee and the Carolinas, with a dent on the mornings of the 23rd and 24th where customers were cut off.",
+  "not_understood": [
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "The line under the title says the same weekday, this says the same days. Same date or same weekday? They are different days and give a different percentage, and the whole first chart rests on it."
+   },
+   {
+    "quote": "The earlier years include Christmas too.",
+    "why": "It hangs at the end of a paragraph about blackouts and does not say what it does to the numbers. I can work out that it matters a great deal; a stranger cannot."
+   },
+   {
+    "quote": "PJM's report says {23 December}, the date in UTC. We cannot tell which clock it used.",
+    "why": "It names UTC and in the next breath says it cannot tell. And why ask PJM when the central plains peaked? SPP published its own peak; cite that and the puzzle goes away."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand for power in Texas peaked 65 percent above the same weekday of the two years before",
+    "why": "23 December 2022 was a Friday. The same weekday in the two years before is 24 December 2021 and 25 December 2020, so the 65 percent is measured against a Christmas Eve and a Christmas Day, with offices and factories shut. Say that in the sentence, or compare with ordinary December weekdays."
+   },
+   {
+    "quote": "The plants that failed on {24 December} do not show here, because customers were still served.",
+    "why": "True of the six places in that chart, but it reads as a statement about the day, and on the morning of 24 December TVA and Duke were cutting customers off. Write: 'because in these six places no customers were cut off by order'."
+   },
+   {
+    "quote": "At the worst moment {90,500} MW of power plants had failed, run short or not started, the federal inquiry found.",
+    "why": "That figure is for the Eastern Interconnection, which leaves out most of Texas. On a page that opens with Texas, readers will take it for the whole country. Write: 'In the eastern grid, which does not include most of Texas, 90,500 MW of capacity was unexpectedly out at the worst moment', and name the source, the joint FERC and NERC inquiry."
+   },
+   {
+    "quote": "In the Mid-Atlantic almost a quarter of all power plant capacity was out at one point, its grid operator (PJM) writes, and demand on {23 December} came in at about {136,000} MW, where about {127,000} had been forecast.",
+    "why": "These are figures for all of PJM, as far as Illinois, as your own legend says. Inside PJM, 'Mid-Atlantic' means only the eastern zones. And 136,000 MW is the peak of the day, not the demand of a day: 'demand peaked at about 136,000 MW on 23 December, where a peak of about 127,000 had been forecast'."
+   },
+   {
+    "quote": "New England barely moved",
+    "why": "Its demand barely moved. Its grid did: on the evening of 24 December ISO New England lost plants and imports, ran short of reserves and went to its emergency procedures. Write 'New England's demand barely moved'."
+   },
+   {
+    "quote": "Then go down to Tennessee and the Carolinas, where the blackouts were.",
+    "why": "Most of them. LG&E and KU in Kentucky also cut customers off, on the evening of 23 December. 'Where most of the blackouts were' would be right."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM): we need a license.",
+    "why": "Reads like a system message or a note the site left for itself. A license from whom, to do what? If PJM does not let others republish its prices without one, say that, and say why the other four regions have no prices either."
+   },
+   {
+    "quote": "One date does not match.",
+    "why": "A data checker's log entry printed under the main chart. I respect the honesty, but it belongs in a footnote."
+   }
+  ],
+  "one_change": "Put Tennessee and the Carolinas in the first chart, with how many megawatts were cut and in which hours, because they are the story and Texas is only the contrast."
+ },
+ {
+  "page": "event_uri",
+  "who": "partner",
+  "purpose": "To show in charts what the price and supply of electricity in Texas did during the February 2021 freeze, set beside the two years before and the rest of the country.",
+  "click": true,
+  "why": "I remember this storm, the title says plainly what I will get, and the first thing to try is one gesture with a promised result, so I would give it a minute. I would leave at the tables of thirteen regions: nine columns on a phone, times in UTC, and mostly not about Texas.",
+  "after_first": "The 2021 line shoots up, runs flat along the top near USD 9,000 a megawatt-hour on 16, 17 and 18 February, then drops back, with 2019 and 2020 lying close to zero and the day's price showing where I touch.",
+  "not_understood": [
+   {
+    "quote": "During the outages Texas still made more electricity than on the same days of earlier years",
+    "why": "Then why did the lights go out? Nothing in these words says that plants and gas supply froze while everybody's heating was running, and that is the first thing I would ask."
+   },
+   {
+    "quote": "the highest price the rules then allowed, nine dollars a kilowatt-hour",
+    "why": "The note under the chart says USD 9,000 per megawatt-hour. I had to stop and work out that the two are the same price. Use one unit, or give both together."
+   },
+   {
+    "quote": "Point at the first chart and follow the line of the storm",
+    "why": "I am on a phone and have nothing to point with. Do I tap, hold or drag? 'Touch the first chart' would tell me."
+   },
+   {
+    "quote": "it uses other prices and draws the line elsewhere",
+    "why": "Which prices, and what line? Your number is 86 hours, the government's is 77, and from this I cannot tell which one to repeat in a meeting."
+   },
+   {
+    "quote": "The figures for single days, below, allow for the weather in another way, so the two can differ widely. Neither measures how much the weather caused.",
+    "why": "Two figures that may disagree, no word on which to trust, and then I am told that neither answers the question. I do not know what to do with either."
+   },
+   {
+    "quote": "More than {21} days are drawn day by day, so that the lines can be read.",
+    "why": "This page covers 18 days, so I cannot see what this has to do with me. I guess it means that longer events get one point a day."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the price hardly moved, because it stood at its ceiling",
+    "why": "As I remember the news, the state's utility commission ordered the price held at the ceiling during the emergency, and there was a long fight over the billions it cost. As written, it looks as if the market sat there by itself. Say: 'because the state's utility commission ordered it kept at its ceiling'."
+   },
+   {
+    "quote": "blackouts ordered in one area after another, to keep the whole grid from failing",
+    "why": "That is what was meant to happen. In this storm they mostly did not rotate: millions lost power and many homes stayed dark for days. Say: 'blackouts ordered to keep the whole grid from failing; they were meant to move from area to area, but many homes stayed dark for days'."
+   },
+   {
+    "quote": "Our estimate: demand compared with what was expected",
+    "why": "To me demand is what people wanted, and here many of them were cut off. Your own definition says it is use at one moment, but the estimate counts MWh a day. Say: 'Our estimate: electricity used, compared with what was expected'."
+   },
+   {
+    "quote": "Allowing for the weather does not make the difference smaller, so none of it can be put down to the weather.",
+    "why": "It does not follow, and the next sentence says that neither figure measures what the weather caused. On a page about a storm it would look absurd. Say: 'so this does not tell us how much of it is the weather'."
+   },
+   {
+    "quote": "none of the seven grid operators on this site is in them, so the charts above leave them out",
+    "why": "On this page the charts above show Texas only, so they leave out every other region, not just these six. The words here never name the seven operators either, and I have not seen the rest of the site."
+   },
+   {
+    "quote": "what power costs before a utility delivers it, not what a home pays",
+    "why": "In this very storm some Texas homes did pay it: Griddy's customers were on wholesale prices and got bills of thousands of dollars. Say 'not what most homes pay'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "We do not say how much of the difference is the weather.",
+    "why": "Sounds like a spokesman declining to comment, as if you knew and would not tell me. Your own explanation shows that you cannot know, so say 'We cannot tell how much of the difference is the weather.'"
+   },
+   {
+    "quote": "Nothing else that happened in those days is taken into account.",
+    "why": "By here it is the third caveat in a row, and it reads like the small print of a fund prospectus. One line on the limits would do."
+   },
+   {
+    "quote": "The dearest quarter of an hour cost USD {n} per megawatt-hour",
+    "why": "'Dearest' is how a letter begins; nobody I work with says it of a price. The storm's own chart says 'highest', so use that everywhere."
+   }
+  ],
+  "one_change": "Put the money in the sentence under the title: say that the ceiling was USD 9,000 a megawatt-hour and what the same days cost a year earlier, so I see the size of it before I touch anything."
+ },
+ {
+  "page": "event_uri",
+  "who": "student",
+  "purpose": "It shows, in day-by-day charts set against the two Februaries before, what the February 2021 freeze did to the price and supply of electricity in Texas, and then what the rest of the country's grid was doing on the same days.",
+  "click": true,
+  "why": "I remember that storm, the title is plain, and the first thing to try takes five seconds, so I would stay for the Texas charts. I would give up around the estimate and the nine-column table of regions, because by then it is all MW and GWh and nobody has told me how many people lost power or why.",
+  "after_first": "The 2021 line shooting up and then running flat along the top of the chart from the 16th to the 18th, with 2019 and 2020 lying near the bottom and each day's price popping up as I point (for a second I took \"the line of the storm\" for a track on a map).",
+  "not_understood": [
+   {
+    "quote": "over five days the wholesale price of power stood at or near its ceiling for about 86 hours",
+    "why": "Five days, 86 hours, and then the next line says three days. I had to divide by 24 to see that they fit together (about three and a half days, spread over five dates), and this is the one sentence everybody reads."
+   },
+   {
+    "quote": "nine dollars a kilowatt-hour",
+    "why": "The definition of the ceiling is per kilowatt-hour, but the text under the chart says USD 9,000 per megawatt-hour. Nothing on the page tells me one is a thousand of the other, so I could not tell whether it is the same ceiling."
+   },
+   {
+    "quote": "During the outages Texas still made more electricity than on the same days of earlier years",
+    "why": "Then why did the lights go out? I suppose the cold made everyone need far more than usual, but the page never puts that in so many words, and this is the most surprising sentence on it."
+   },
+   {
+    "quote": "it uses other prices and draws the line elsewhere",
+    "why": "Which other prices, and what line? I have 86 hours from this page and 77 from a federal office, and I cannot tell which one to cite in a paper."
+   },
+   {
+    "quote": "Six regions have none of the seven grid operators we follow",
+    "why": "I do not know what a grid operator does; the definition of ERCOT calls it one without saying. Only ERCOT is named, never the other six. It reads like a riddle."
+   },
+   {
+    "quote": "The figures for single days, below, allow for the weather in another way, so the two can differ widely. Neither measures how much the weather caused.",
+    "why": "If neither figure tells me what the weather did, I do not know what either one is for, or which of the two to believe."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "rotating outages: blackouts ordered in one area after another, to keep the whole grid from failing",
+    "why": "That is what the term means, but in this storm many of them did not rotate: millions of people lost power and some sat in the dark for days. A reader will picture an hour or two each. Better: blackouts ordered to keep the whole grid from failing, meant to move from area to area; in this storm some homes were dark for up to four days."
+   },
+   {
+    "quote": "the price hardly moved, because it stood at its ceiling",
+    "why": "It leaves out who kept it there. As I remember the coverage, the state's utility commission ordered the price held at the maximum while power was being cut, and it stayed there more than a day after the ordered blackouts ended. Without that I would believe buyers bid it up to the limit by themselves. Better: it stood at its ceiling because state regulators ordered it held there."
+   },
+   {
+    "quote": "Allowing for the weather does not make the difference smaller, so none of it can be put down to the weather.",
+    "why": "The second half does not follow from the first, and the very next sentence says neither figure measures how much the weather caused. On a page about a winter storm it would sound absurd. Better: so this estimate cannot tell us what part the weather played."
+   },
+   {
+    "quote": "none of the seven grid operators on this site is in them, so the charts above leave them out",
+    "why": "On this page the charts above are about Texas only, as the page itself says when it explains why Texas comes first. They leave out all twelve other regions, not just these six, and not for this reason."
+   },
+   {
+    "quote": "The hour's start, in UTC. Point at a time to read it in the region's own time.",
+    "why": "The top of the page runs on Texas time and this table on a clock six hours ahead, so a peak on the evening of the 14th in Texas would be listed under the 15th, the day the outages began. I would copy down the wrong date. The definition gives me the gap from New York, not from Texas. Print the region's own time and put UTC behind the pointer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "its ceiling of USD {9,000} per megawatt-hour",
+    "why": "USD reads like a bank's data feed. An American newspaper prints $9,000, and the page itself says \"nine dollars\" in its definition."
+   },
+   {
+    "quote": "The dearest quarter of an hour cost USD {n} per megawatt-hour",
+    "why": "If this shows on this page: to an American, \"dearest\" is how you start a letter. It sounds quaint about a disaster. \"The most expensive fifteen minutes\" is what I would say."
+   },
+   {
+    "quote": "Expected means what the same days of earlier years would lead us to, allowing for the day of the week and the year. Nothing else that happened in those days is taken into account.",
+    "why": "The estimate reads like the methods section of a paper: one sentence after another about what the number does not say, before I know what I am supposed to take from it."
+   }
+  ],
+  "one_change": "Say at the top, in plain words, how many people lost power, for how long, why the plants could not keep up, and that more than two hundred died: the title promises what happened, and the page answers with a price."
+ },
+ {
+  "page": "event_uri",
+  "who": "engineer",
+  "purpose": "It sets ERCOT's prices, energy delivered, energy generated and CO2 rate for the weeks around Uri beside the same February days of 2019 and 2020, then tries to say how far out of line the usage was, in Texas and in the rest of the Lower 48.",
+  "click": true,
+  "why": "The date is right, 86 hours is a figure I can check, and the note that people who were cut off used nothing is the one most sites miss. But the title asks what happened to power and the first line answers mostly with price; I came for the megawatts.",
+  "after_first": "A 2021 line of daily average prices that climbs to about USD 9,000 per MWh, runs flat through 16, 17 and 18 February and falls away on the 19th, with 2019 and 2020 along the bottom at a few tens of dollars, and the day and price shown where I point.",
+  "not_understood": [
+   {
+    "quote": "The Texas average stood at USD {8,900} per megawatt-hour or more for about {86} hours",
+    "why": "Average of what? ERCOT has hubs, load zones and thousands of nodes, not one price, and the heading of the first chart does not say real-time or day-ahead. Name the price, or nobody can check the 86."
+   },
+   {
+    "quote": "EIA counts approximately {77} hours at or near the ceiling; it uses other prices and draws the line elsewhere.",
+    "why": "Which prices, and what line? A nine-hour gap with the federal count needs a reason I can check, not 'other' and 'elsewhere'."
+   },
+   {
+    "quote": "Expected means what the same days of earlier years would lead us to, allowing for the day of the week and the year.",
+    "why": "Lead us to what? The sentence stops short. And I do not know what allowing for 'the year' means: load growth, or something else, and from only two years."
+   },
+   {
+    "quote": "The figures for single days, below, allow for the weather in another way, so the two can differ widely.",
+    "why": "What other way? If two allowances for the same weather differ widely, tell me which one to trust, or print only one."
+   },
+   {
+    "quote": "likely range: a range that should contain the true figure nineteen times in twenty",
+    "why": "I know what a 95 percent range is. I do not see how you get an honest one when your 'earlier years' are two years. In planning we would not sign that without seeing how it was done."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "From {16} to {18 February} the price hardly moved, because it stood at its ceiling of USD {9,000} per megawatt-hour.",
+    "why": "It leaves out why it stood there. The state utility commission ordered it. As written, a reader thinks bidding pushed the price up and the ceiling held it down; in fact an order held it up, even on the 18th, when ERCOT was no longer ordering cuts. Right words: 'The state's utility commission ordered the price set at the ceiling while power was being cut, and it was kept there until the morning of 19 February, more than a day after the last ordered cuts ended.'"
+   },
+   {
+    "quote": "rotating outages: blackouts ordered in one area after another, to keep the whole grid from failing",
+    "why": "True of the term, not of this storm. The cuts were so deep that utilities had few circuits left to swap, and many homes sat dark for days. Right words: 'blackouts ordered to keep the whole grid from failing; they are meant to move from area to area, but in this storm many homes stayed dark for days.'"
+   },
+   {
+    "quote": "Our estimate: demand compared with what was expected",
+    "why": "You define demand as power at one moment, then give me MWh a day, which is energy. And while load is being shed, what was delivered is not what was demanded; your own note under the title says so. Right words: 'Electricity delivered, compared with what was expected', as the chart below it already has it."
+   },
+   {
+    "quote": "Allowing for the weather does not make the difference smaller, so none of it can be put down to the weather.",
+    "why": "It does not follow. It only shows that your allowance, built on two earlier years, does not catch any. Two lines on you say neither figure measures how much the weather caused, so the page contradicts itself. Stop after 'smaller'."
+   },
+   {
+    "quote": "Electricity made in Texas each day",
+    "why": "These look like ERCOT's figures, and ERCOT is about nine tenths of the state's load, not all of Texas: El Paso, part of the Panhandle and a strip of the east are on other grids. ERCOT is in your definitions but on none of the labels or messages I was shown. Say once, at the top: 'Texas here means the ERCOT grid, which covers most of the state.'"
+   },
+   {
+    "quote": "wholesale price: what power costs before a utility delivers it, not what a home pays",
+    "why": "In this very storm some homes did pay it. Thousands of customers on wholesale-price plans such as Griddy's got bills in the thousands of dollars, and it was national news. Right words: 'not what most homes pay'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas comes first, because the charts above are about Texas.",
+    "why": "Sounds like a machine. Nobody would ask, and the answer tells me nothing. Drop it, and the words that lead to it."
+   },
+   {
+    "quote": "The dearest quarter of an hour cost USD {n} per megawatt-hour, on {day}.",
+    "why": "Quaint, and loose: a quarter of an hour costs nothing, the power does. It is for your other price pages, but say 'The highest 15-minute price was USD n per megawatt-hour'."
+   },
+   {
+    "quote": "why we do not say how much",
+    "why": "Coy. Do not make me point at a refusal; print the reason itself: those days were colder than any in the earlier years, so there is nothing to compare them with."
+   }
+  ],
+  "one_change": "In the line under the title, give the megawatts: how much load was ordered off at the worst (20,000 MW) and how much plant was out, because as it stands the page tells me Texas made more electricity than in earlier years and never says why the lights went out."
+ },
+ {
+  "page": "events",
+  "who": "partner",
+  "purpose": "A lookup of nine rough patches for the US power system since 2020, eight of them weather and one of them COVID, showing how far prices and electricity use went from normal each time.",
+  "click": true,
+  "why": "Uri is the storm every Texas battery founder brings up, nine dollars for a unit that costs me cents at home is a real hook, and you tell me exactly which card to tap. I'd open that one and probably stop there, because five of the other eight cards give me a peak in megawatts with nothing to say whether that is a lot.",
+  "after_first": "The Texas price in February 2021 shooting up to about nine dollars and sitting there for days, with the same days of 2019 and 2020 nearly flat beside it, and a mark showing when people were cut off.",
+  "not_understood": [
+   {
+    "quote": "Furthest above earlier years, in a day's highest hour",
+    "why": "Furthest what? It never says demand. After three reads my guess is the busiest hour of the worst day against the same days of the two years before, but it is a guess."
+   },
+   {
+    "quote": "Deepest weekly drop in electricity used, from the week of 22 March",
+    "why": "I can't tell if 22 March is the week of the drop, the week you start looking, or the level you measure down from. The unit then says against 2019, which gives me yet another starting point."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "How the power grid coped with storms and heat waves",
+    "why": "Coped makes me expect to learn whether the lights stayed on. The cards give prices and demand, and only the line about Uri mentions blackouts. I remember rolling blackouts in California in August 2020, and nothing in that card's words says so. Either add it, or call the page what it is: what storms and heat waves did to power prices and demand."
+   },
+   {
+    "quote": "Choose a storm, a heat wave or a cold spell",
+    "why": "One of the nine is the first spring of COVID-19, which is none of the three. Say 'Choose an event', or set COVID apart with a line on why it is here."
+   },
+   {
+    "quote": "for days the price stood near the highest the rules allowed",
+    "why": "The cap I have always heard for Uri is USD 9,000 a megawatt-hour, which is 9.00 a kilowatt-hour. Your 9.05 is over that, while 'near the highest' makes me think the cap was above 9.05. Say the cap was USD 9 and why the price went slightly past it."
+   },
+   {
+    "quote": "USD per megawatt-hour",
+    "why": "The top of the page says 9.05 a kilowatt-hour, but the card you send me to is in megawatt-hours, so the same price shows up as roughly 9,050. In a hurry on a phone I would take it for a different number. Use one unit, or print both on the card."
+   },
+   {
+    "quote": "Demand moved by five percent or more in {n} of {n} regions:",
+    "why": "Your own definition says demand is the power used at one moment, but the note behind this line counts all the electricity used from the first day to the last. That is mixing a run rate with a total. 'Electricity use was at least five percent above or below earlier years in...' would be right."
+   }
+  ],
+  "tone": [],
+  "one_change": "On every card, say in a few plain words whether the lights stayed on (blackouts ordered, people asked to cut back, or nobody cut off), because that is what the title promises and what would make me scroll through all nine."
+ },
+ {
+  "page": "events",
+  "who": "student",
+  "purpose": "It shows what nine recent emergencies, mostly storms and heat waves, did to the price of electricity and to how much of it Americans used, set against the same dates in the years just before.",
+  "click": true,
+  "why": "I remember the Texas blackouts from the news, the events are named and dated the way I look things up, and the page tells me where to begin. I stumbled on USD 9.05, because nothing beside it says what an ordinary day costs.",
+  "after_first": "A page on the Texas storm with the price drawn through February 2021, shooting up and then lying flat near a ceiling for several days, with the same days of 2019 and 2020 drawn under it and the hours of the blackouts marked.",
+  "not_understood": [
+   {
+    "quote": "for days the price stood near the highest the rules allowed",
+    "why": "Whose rules, and how high was the limit? I did not know power prices had a ceiling, and I cannot tell whether 9.05 is that ceiling or just under it."
+   },
+   {
+    "quote": "the grid operator ordered blackouts",
+    "why": "The page uses 'grid operator' to define PJM and Flex Alert but never says what one is: a company, a state agency, the utility? It does not name the Texas one either, and who gave the order is the first thing my seminar would ask."
+   },
+   {
+    "quote": "Furthest above earlier years, in a day's highest hour",
+    "why": "Highest hour of what, price or electricity used? The label never says what is being measured."
+   },
+   {
+    "quote": "Deepest weekly drop in electricity used, from the week of 22 March",
+    "why": "I cannot tell whether the drop happened in the week of 22 March or whether that is the week you started counting from."
+   },
+   {
+    "quote": "USD per megawatt-hour",
+    "why": "The top of the page gives the Texas price per kilowatt-hour and the card gives it per megawatt-hour, so I expect about 9 in one place and about 9,000 in the other. I can multiply by a thousand, but I am still not sure the two are meant to be the same price."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Choose a storm, a heat wave or a cold spell",
+    "why": "The second card is the first spring of COVID-19, which is none of the three, and neither the title nor the menu name prepares me for it. Say 'Choose an event', or set that card apart with a line on why it is here."
+   },
+   {
+    "quote": "Demand moved by five percent or more in {n} of {n} regions:",
+    "why": "Your definition says demand is use at one moment, but the note on the regions counts all the electricity used from the first day to the last. 'Moved' also hides whether it rose or fell, and in the Texas blackouts people used less because they were cut off, not because they wanted less. Better: 'Electricity used was five percent or more above or below earlier years in {n} of {n} regions'."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "I would take this to mean normal, but the cold spell of January 2026 is then measured partly against January 2025, which has its own card here as a cold spell. If the dates overlap, that card should say so. The COVID-19 card is also set against 2019 alone, not two years."
+   },
+   {
+    "quote": "How the power grid coped with storms and heat waves",
+    "why": "I expected to learn who lost power and for how long. Going by the labels, every card gives a price or an amount of electricity used. Closer: 'What storms and heat waves did to power prices and power use'."
+   },
+   {
+    "quote": "not what a home pays",
+    "why": "True for most homes, but in this very storm some Texas households were on plans tied to the wholesale price and got bills in the thousands of dollars; it was in the newspapers. Say 'not what most homes pay'."
+   },
+   {
+    "quote": "{7 to 24 February 2021}. {Texas}.",
+    "why": "Under a storm's name, dates read as the dates of the storm, and I would copy them into a paper that way. I remember the storm and the blackouts as about a week in the middle of the month. If these are the days the charts cover, say 'Days shown: 7 to 24 February 2021'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "USD 9.05 a kilowatt-hour on 17 February 2021",
+    "why": "'USD' reads like a bank transfer form; on a page about Texas anyone would write $9.05. It makes the most dramatic sentence on the page sound as if a machine filled it in."
+   }
+  ],
+  "one_change": "Put an ordinary day's price right beside the USD 9.05 in the first sentence, so I can see within ten seconds how extreme it was."
+ },
+ {
+  "page": "events",
+  "who": "engineer",
+  "purpose": "It sets electricity use, and for Texas the wholesale price, during nine US events since 2020 against the average of the same days in the two years before.",
+  "click": true,
+  "why": "A price with a date on it, taken by the quarter hour, and a link to the method tell me there is real data behind this, and Uri is the event I can check from memory. I would give it that one click, and leave if the Uri page shows price and demand but not the load that was cut.",
+  "after_first": "Texas load and the 15-minute price from 7 to 24 February 2021 drawn over the average of 2019 and 2020, with the price flat at about USD 9,000 a megawatt-hour from the 15th to the 19th, and I hope the load shed marked, though nothing here promises it.",
+  "not_understood": [
+   {
+    "quote": "Furthest above earlier years, in a day's highest hour",
+    "why": "Furthest above in what? The word demand is missing. I guess it means the biggest rise in daily peak demand, in percent, but I should not have to guess."
+   },
+   {
+    "quote": "Deepest weekly drop in electricity used, from the week of 22 March",
+    "why": "Is 22 March the week it dropped from, or the first week you looked at? The unit, percent against 2019, suggests the second; the label reads like the first."
+   },
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "Same dates or same weekdays? If dates, Tuesday 18 August 2020 is set against a Sunday and a Saturday, and a weekend alone lowers the peak by several percent."
+   },
+   {
+    "quote": "Highest price in any quarter of an hour, Texas",
+    "why": "There is no single Texas price. Each ERCOT hub and load zone has its own every 15 minutes. Which one is this, or is it the highest of them all?"
+   },
+   {
+    "quote": "Highest demand in any hour, California",
+    "why": "Whose California? The state grid operator's own record, 52,061 MW on 6 September 2022, leaves out the city utilities of Los Angeles and Sacramento, which EIA's California region takes in. And is it the highest in these days, or ever?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "How the power grid coped with storms and heat waves",
+    "why": "The cards do not measure coping. Every figure on them is a price or how much electricity was used; none is load shed, generation lost or reserves. Elliott's card gives PJM's highest demand, when the news was power plants failing in the cold and TVA and Duke cutting customers off. One card is COVID-19, which is no storm, and the Lower 48 has three grids, not one. Right words: Electricity demand and prices in storms, heat waves and the COVID-19 spring."
+   },
+   {
+    "quote": "the grid operator ordered blackouts, and for days the price stood near the highest the rules allowed",
+    "why": "Loose twice. ERCOT, which the page never names although it defines PJM, ordered controlled cuts of up to 20,000 MW to avoid a blackout of its whole system. And the price was not near a limit: it was held at the cap of USD 9,000 a megawatt-hour on the orders of the state utility commission. The 9.05 in the first sentence is therefore over the cap, and anyone who knows the cap will take it for a mistake unless you say why."
+   },
+   {
+    "quote": "wholesale power in Texas reached USD 9.05 a kilowatt-hour",
+    "why": "Wholesale power is quoted per megawatt-hour, and the cards on this same page do so, so one price appears in two units a thousand apart. Nothing says what is normal either. Right words: about USD 9,050 a megawatt-hour, against 20 to 30 in an ordinary hour."
+   },
+   {
+    "quote": "Demand moved by five percent or more in {n} of {n} regions",
+    "why": "The page defines demand as power at one moment, but what it compares here is the electricity used from the first day to the last, which is energy. Right words: electricity use over these days was at least five percent above or below earlier years in n of n regions. It should also say that once customers are cut off the figure counts only what was delivered; otherwise the dip in Uri reads as people needing less."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "Two years do not make a normal. January 2026 is set against January 2025, which has its own card here, and September 2022 against September 2020, which had its own heat wave, so one extreme hides another. Load growth gets counted as weather: in Texas that alone can be most of five percent. And the COVID-19 figure is against 2019 only, so the definition does not hold for all nine cards. At the least say: the average of two earlier years, which may have had storms of their own."
+   },
+   {
+    "quote": "On its hottest evenings California's grid operator asks people to use less power: a Flex Alert.",
+    "why": "Not so. The trigger is a forecast that supply will run short, not the heat itself. July 2024 was the hottest month on California's record and, as I remember it, brought no Flex Alert. Right words: when it expects supply to run short, usually on a hot evening, California's grid operator asks people to use less power."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "in a day's highest hour",
+    "why": "We say daily peak, and so does every newspaper. This and 'any quarter of an hour' read like a machine that was told not to use the ordinary word."
+   }
+  ],
+  "one_change": "Put the megawatts of load shed and of generation lost on every card next to demand, because that is how you tell whether a grid coped; if you do not have them, change the title to say demand and prices."
+ },
+ {
+  "page": "explore_peak_premium",
+  "who": "partner",
+  "purpose": "It lets me check whether wholesale power in Texas now costs more after about 4 pm than it does earlier in the afternoon, by putting one year next to another.",
+  "click": true,
+  "why": "The line under the title gives me a real number and a real change over ten years, and that gap is what a battery company would live on, so picking August is worth a tap. I would give it one try and no more, because nothing tells me why the gap opened, or whether USD 14.52 is a lot next to the midday price.",
+  "after_first": "Two figures, one for August 2015 and one for August 2025, with the 2025 one well above USD 14.52 because August is when Texas runs its air conditioning flat out.",
+  "not_understood": [
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "I read it three times and it is still a riddle. I wanted the difference between the two places, and I cannot tell why I am not allowed to have it."
+   },
+   {
+    "quote": "Lower quarter, Middle, Upper quarter",
+    "why": "In my world a quarter is three months. I also cannot tell whether this is the line where the cheapest quarter ends or the average inside it. I read 'bottom quartile' and 'top quartile' in fund tables every week, so say that."
+   },
+   {
+    "quote": "Price that one quarter-hour in a thousand passed",
+    "why": "I had to work it out. I think it is the price topped only in the most expensive nine hours or so of a year. Nothing tells me there is a separate price for every quarter-hour, so the row comes out of nowhere."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what: power plants, wires, towns? The only hub I know by ear is Henry Hub, for gas, and this does not tell me if it is the same kind of thing."
+   },
+   {
+    "quote": "for the weekday hours that traders price together",
+    "why": "I do not know what pricing hours together means. If these are the 'peak hours' in your definitions, use that name here."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025",
+    "why": "It does not say wholesale. I would repeat it as what Texans pay on their bills, and only the definition of the unit tells me otherwise. Start with 'Wholesale power in Texas'."
+   },
+   {
+    "quote": "Evening price less midday price",
+    "why": "It never says whether this is an average or a middle price, and the place is called 'Texas average', so I would quote 14.52 as an average. The rest of the page runs on middle prices and says an average sits far above them. If this is the middle price, say so in the sentence under the title and in this label."
+   },
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "The lead number on the page looks like exactly that: one middle price taken away from another. Either it is fine in both spots, or the top number needs the same warning."
+   },
+   {
+    "quote": "Midday, noon to 4 pm",
+    "why": "Noon to 4 pm is the afternoon. I read 'midday' in the first sentence as around lunch, and I would pass it on that way. Say 'early afternoon', or put the hours in the sentence under the title."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "Sounds like an advert for a phone plan. Everyone in finance remembers negative oil prices, so say 'at zero or below'."
+   },
+   {
+    "quote": "A few very dear hours pull an average far above the middle price.",
+    "why": "Nobody I work with says 'dear' for expensive. On a page about Texas it reads like a translation or an old English novel."
+   },
+   {
+    "quote": "No second place",
+    "why": "Reads like a line from a sports poster. 'Compare with another place' and 'None' would do."
+   },
+   {
+    "quote": "in California, Saturdays too",
+    "why": "This page is about Texas, so it reads as if a machine pasted in a definition from some other page."
+   }
+  ],
+  "one_change": "Add one line under the title saying why the gap opened and who earns it (I assume solar at midday and batteries in the evening), because that is the part I would forward to a colleague."
+ },
+ {
+  "page": "explore_peak_premium",
+  "who": "student",
+  "purpose": "You choose a place in Texas and two years, and it shows whether wholesale electricity cost more in the evening than in the early afternoon in each of them, and by how much.",
+  "click": true,
+  "why": "The line under the title gives me a then and a now, which is my kind of question, and the first step is one menu and one choice. I would not last long after that, because nothing tells me why the gap opened.",
+  "after_first": "The first large number and the first chart should switch from whole years to August 2015 and August 2025, and I would guess evening stands further above midday than it does over the whole year, because August in Texas is hot.",
+  "not_understood": [
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "I read it three times and it is still a riddle. I know what a middle price is by then, but not what 'the middle of the gap' is, or what 'none' refers to."
+   },
+   {
+    "quote": "the weekday hours that traders price together",
+    "why": "Nobody has told me there are traders, what they trade, or what it means to price hours together."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "It turns one unit into another but never says how much electricity a megawatt-hour is. I still cannot tell whether 14.52 more is a little or a lot; 'what one home uses in so many days' would do it."
+   },
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "How can power cost less than nothing, and who pays whom? Nothing says that prices are set by the quarter-hour either, so I do not know why the page counts quarter-hours."
+   },
+   {
+    "quote": "Texas average",
+    "why": "An average over what: cities, customers, power plants? It gets worse when the page then gives me the middle price of the Texas average, and also its average price."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what: towns, power plants, spots on a map? The definition needs a definition."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025",
+    "why": "I took this for what people in Texas paid on their bills. Only the definition I have to point at says it is the wholesale price, so the sentence itself should say 'on the wholesale market'."
+   },
+   {
+    "quote": "ten years earlier it cost no more at all",
+    "why": "Was it the same, or lower? It also seems to be true of the middle price only, and further down the page says averages run far above the middle price, so the sentence should say 'the middle evening price'."
+   },
+   {
+    "quote": "Evening price less midday price",
+    "why": "This labels the number that leads the page, and at a glance I read it as 'evening is less than midday', the reverse of the finding. The page's own definition has the better words: how much more power costs in the evening than at midday."
+   },
+   {
+    "quote": "Midday, noon to 4 pm",
+    "why": "I call that the afternoon; at 'midday' I picture lunch. The top sentence uses 'midday' and 'evening' without hours, so it should say early afternoon, noon to 4 pm, and that evening here starts at 4 pm."
+   },
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "But the first large number on the page is itself a gap, evening price less midday price. Either that number has the same trouble or this line needs to say why it is fine there and not here; as it stands the page argues with itself."
+   },
+   {
+    "quote": "see how far evening prices ran above midday in each of the two years",
+    "why": "The sentence just above says that in the earlier year evening cost no more, so this takes for granted a gap I was just told was not there. 'See whether evening prices ran above midday, and how far' would be safer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Each figure is the place's own. The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "A lecture: a statistics teacher correcting me for a mistake I had not made yet."
+   },
+   {
+    "quote": "USD 14.52",
+    "why": "Sounds like a bank form or a machine. The page is about Texas; write $14.52."
+   },
+   {
+    "quote": "A few very dear hours pull an average far above the middle price.",
+    "why": "I meet 'dear' for 'expensive' in old letters and account books, not on a page about 2025. It sounds put on; 'expensive' is the word."
+   },
+   {
+    "quote": "in California, Saturdays too",
+    "why": "The page is only about Texas, so this sounds like a definition pasted in from some other page."
+   }
+  ],
+  "one_change": "Tell me in one plain sentence near the top what changed in Texas between 2015 and 2025 to make evening power cost more than midday power, because without the cause it is only a number and not something I can bring to a seminar."
+ },
+ {
+  "page": "explore_peak_premium",
+  "who": "engineer",
+  "purpose": "To set two years of ERCOT spot prices next to each other and see how much more the 4 to 9 pm block costs than the early afternoon, for one location and for a month or a whole year.",
+  "click": true,
+  "why": "The top line is a real number with a unit and a year, on a question I get asked at work, and one menu gets me to August. But it does not say which price it is, so I would open the method before I believed or repeated the 14.52.",
+  "after_first": "The boxes and the big numbers should switch to August 2015 and August 2025: a wide evening gap in 2025, and in 2015 about none or slightly negative, because the grid then peaked near 5 pm with almost no solar, so \"how far evening prices ran above midday in each\" may not fit 2015.",
+  "not_understood": [
+   {
+    "quote": "Texas average",
+    "why": "Average of what? ERCOT publishes a hub average, a bus average and load zone prices, and they are different numbers. This is the default for the whole page, the 14.52 included, and it is never defined. By your own definition ERCOT is only most of Texas, so it is not a Texas average either."
+   },
+   {
+    "quote": "Evening price less midday price",
+    "why": "This is the lead number and I cannot tell what was subtracted: two medians, two averages, or the median of each day's difference. Those are three different answers. The definition of evening premium only says how much more power costs."
+   },
+   {
+    "quote": "the weekday hours that traders price together",
+    "why": "I guess this is the on-peak block, 5x16, but I am guessing. Your own list calls those hours 'peak hours', so use that name. Also say whether holidays are left out: the list says 'working days', the table row says 'weekdays'."
+   },
+   {
+    "quote": "Average price, weighted by demand",
+    "why": "Whose demand? A hub has no load of its own, so it must be the load of the whole system or of a zone, and the label does not say which."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025",
+    "why": "It reads as what power cost on average, or on a bill. Going by the labels below, it is a median real-time wholesale price, and your own third table warns that averages come out differently. If so, the right words are: 'In 2025 the median real-time wholesale price in ERCOT was USD 14.52 per megawatt-hour higher from 4 to 9 pm than from noon to 4 pm.'"
+   },
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap, so none is printed.",
+    "why": "True, but it undercuts the top of the page. If the 14.52 is the evening median less the midday median, it is exactly the kind of gap you refuse to print here. Label the 14.52 'difference between two medians', and treat both places the same way."
+   },
+   {
+    "quote": "Midday, noon to 4 pm",
+    "why": "That is the afternoon. In 2015 it was the climb to a summer peak at about 5 pm, not a midday lull. And 10 am to noon, when solar is already strong, is filed under 'Night and morning'. Call it 'Afternoon, noon to 4 pm', and put the hours in the sentence under the title."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power",
+    "why": "A unit is not a price. Right words: 'US dollars for one megawatt-hour of energy, the unit wholesale power is priced in; USD 10 per megawatt-hour is one cent per kilowatt-hour.' And the row 'Quarter-hours at USD 1,000 or more' drops the unit: it should be USD 1,000 per megawatt-hour."
+   },
+   {
+    "quote": "A few very dear hours pull an average far above the middle price.",
+    "why": "It is shown whatever I pick, but it is only true when there were price spikes. In a quiet month the two are close, and with enough negative prices the average can fall below the median. Write 'can pull'."
+   },
+   {
+    "quote": "Middle price, whole day",
+    "why": "It is the median, and you define median, so write 'Median price'. Beside 'midday price' and 'middle half', a quick reader takes middle and midday for the same word. 'Lower quarter' and 'Upper quarter' are loose too: each column holds one price, the lower or upper quartile, not a quarter of anything."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "A wink in a table of counts, and loose as well: the spot price was zero or negative, nobody's power was free. Write 'Quarter-hours at zero or negative prices'."
+   },
+   {
+    "quote": "The gap between two middle prices is not the middle of the gap",
+    "why": "A riddle. I know what it means and still had to read it twice. 'Subtracting two medians does not give the median difference' says it."
+   },
+   {
+    "quote": "ten years earlier it cost no more at all",
+    "why": "A flourish where a number belongs. Was the 2015 gap zero or below zero? Print it."
+   },
+   {
+    "quote": "very dear hours",
+    "why": "Quaint. In Texas, and in the trade, those are high-priced hours."
+   },
+   {
+    "quote": "No second place",
+    "why": "Sounds like the result of a race. 'Compare with' for the list and 'Nothing to compare' for this option would do."
+   }
+  ],
+  "one_change": "Say in the line under the title exactly which price this is (median or average, real-time, which ERCOT settlement point, which hours) and print the 2015 number beside the 14.52."
+ },
+ {
+  "page": "industry",
+  "who": "partner",
+  "purpose": "It is for looking up which fuels, and how much electricity, American factories, farms and mines depend on, one trade or state against another, and where the government thinks that is heading.",
+  "click": true,
+  "why": "It asks me for one pick and I know what I will get back, and which trades still lean on gas is the market every industrial-heat founder pitches me. I would give it that one try and not much more, because the sentence on top is a snapshot and does not say where things are going.",
+  "after_first": "I pick food and see its energy split into gas, electricity, coal and the rest, with amounts, next to whatever trade is set as Industry B.",
+  "not_understood": [
+   {
+    "quote": "all the energy US industry used",
+    "why": "Percent of what? The page explains 'electrical system losses' but does not say whether those losses are in this total, and the 42.2 would change if they were."
+   },
+   {
+    "quote": "factories, farms, mines, oil and gas fields and building sites, counted together",
+    "why": "Data centers are the first thing I would look for. This neither names them nor says they are counted somewhere else, so I am left guessing that they are out."
+   },
+   {
+    "quote": "electricity bought, plus any made from sun, wind or water, less what is sold",
+    "why": "Plenty of plants make their own power from gas. I cannot tell whether that power is left out or already counted as gas."
+   },
+   {
+    "quote": "or would give away one company's",
+    "why": "One company's what? The sentence seems to stop a word early; 'one company's own figure' would fix it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What US industry runs on",
+    "why": "Part of the oil and gas a chemical company buys ends up in the plastic or the fertilizer, not in the furnace, and as far as I know EIA's industry total counts it. That part is raw material, not what the plant runs on, so the page should say the total covers energy used 'as fuel or as raw material'."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say in that first sentence which way it is moving, with gas's and electricity's shares of twenty years ago beside today's, because I invest in the change and not in the snapshot."
+ },
+ {
+  "page": "industry",
+  "who": "student",
+  "purpose": "It lets me look up which fuels American factories, farms and mines depend on, and set one line of business or one state against another.",
+  "click": true,
+  "why": "The title is plain, the first sentence hands me a number I could use in seminar, and the thing to try is a single pick from a list, so I would give it a minute. I would leave soon after if it turned out to be only about the present, because 2025 is the only date I was shown.",
+  "after_first": "A chart of how much of the food industry's energy comes from natural gas, electricity, coal and so on, which I would assume is for 2025 like the sentence above it, next to the same thing for whatever already sits under Industry B.",
+  "not_understood": [
+   {
+    "quote": "42.2 percent of all the energy US industry used in 2025",
+    "why": "One of the definitions is about energy lost in making electricity and carrying it to the customer. I cannot tell whether that lost energy is counted in \"all the energy\" here, and it seems like it would change the percentage."
+   },
+   {
+    "quote": "net electricity: electricity bought, plus any made from sun, wind or water, less what is sold",
+    "why": "I follow the sum but not the reason for it. If a paper mill makes its own power by burning gas or wood, this seems to leave that out, and nothing says where it goes instead."
+   },
+   {
+    "quote": "or would give away one company's",
+    "why": "One company's what? I read it twice and had to supply the word \"figure\" myself."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "all the energy US industry used",
+    "why": "I took this to mean factories. The definition says farms, mines, oil and gas fields and building sites are in it too, so if I had not pointed at it I would have quoted 42.2 percent in seminar as a fact about factories. Clearer: \"all the energy US factories, farms, mines, oil and gas fields and building sites used\"."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say under the title how far back the figures go and what led before natural gas did, because one number for 2025 does not tell a history student there is any past in here."
+ },
+ {
+  "page": "industry",
+  "who": "engineer",
+  "purpose": "It shows how much gas, petroleum, coal, electricity and so on American factories, farms, mines and building sites use, lets you set one industry or state against another, and ends with EIA's projections.",
+  "click": true,
+  "why": "It puts the monthly figures, the industry survey, the states and the outlook on one page, and I normally open four EIA files for that. The definitions mostly hold up too: a trillion Btu is 293 GWh, which over 28,000 homes is about 10,500 kWh each, and that is right.",
+  "after_first": "That industry's use split by source (gas, net electricity, coal and the rest) in trillion Btu and percent, with the survey year shown; for paper I expect wood waste and pulping liquor to come out ahead of gas.",
+  "not_understood": [
+   {
+    "quote": "would give away one company's",
+    "why": "One company's what? The sentence stops on a possessive and I had to read it twice to see that 'figure' is meant. Write 'would reveal one company's data'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "42.2 percent of all the energy US industry used in 2025",
+    "why": "Of which total? EIA gives two for industry, with and without electrical system losses, and your own definitions list those losses, so I cannot tell which this is. It must be the one without, because with losses counted gas drops to roughly 35 percent (from memory). Right words: 'of the energy delivered to US industry, not counting losses at power stations and on the lines'."
+   },
+   {
+    "quote": "What US industry runs on",
+    "why": "EIA's industrial totals also count fuel used as raw material: ethane made into plastics, gas made into ammonia, asphalt laid on roads. From memory that is about a fifth of the total, and nothing runs on it. None of the words I was shown say it is in there. Add 'including fuel used as raw material'."
+   },
+   {
+    "quote": "electricity bought, plus any made from sun, wind or water, less what is sold",
+    "why": "True as far as it goes, but it hides the catch. Power a plant makes on site by burning gas, wood or pulping liquor is not counted, because that fuel is already counted. Paper mills make a large part of their own power that way, and paper is one of the two industries you tell me to try, so a reader will think mills use far less electricity than they do. Add 'power made on site by burning fuel is left out, since the fuel is already counted'."
+   },
+   {
+    "quote": "more than oil, electricity or coal",
+    "why": "True, but the list looks complete and is not: wood and other biomass give industry more energy than coal does. And 'oil' is loose. EIA's category is petroleum products, and the largest part of it in industry is HGL such as ethane, most of which comes out of natural gas, not crude. Say 'petroleum products', and name biomass."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say in the first sentence what the 42.2 percent is a share of: energy delivered to industry, with losses at power stations and on the lines left out and fuel used as raw material counted in."
+ },
+ {
+  "page": "prices",
+  "who": "partner",
+  "purpose": "It is a price board for bulk electricity: what it trades for in the regional US markets right now, what it was priced at the day before, and how that moved over the past month.",
+  "click": true,
+  "why": "Nearly five times the price in one state as in another on the same day makes me want to look, and it only asks for one tap. I would give it that tap and not much more: the sentence has no dollars and no reason, and PJM, the grid I hear named most, is not there.",
+  "after_first": "A chart of Northern California's price for every hour of the past month, in dollars, where I can see the daily swing and any spikes; if I had pressed New York, I would expect to be told they need a license.",
+  "not_understood": [
+   {
+    "quote": "Houston, price buyers pay",
+    "why": "Every price is one a buyer pays. It makes me think the other Texas rows are something else, maybe what sellers get, and nothing tells me which row I should look at."
+   },
+   {
+    "quote": "Texas (ERCOT), evening against midday",
+    "why": "Evening what against midday what? I guess prices, but the tab does not say so, or say why the gap matters, so I would not open it."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what? And a zone is also an area with one average price, so after reading both definitions I cannot tell a hub from a zone."
+   },
+   {
+    "quote": "the price quoted for this grid",
+    "why": "Quoted by whom? If it means the one people cite as 'the Texas price', the word I know is benchmark."
+   },
+   {
+    "quote": "From this time (UTC)",
+    "why": "The definition only converts to New York, and New York has no prices here. For Texas or California I still have to work out the local hour in my head."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "US wholesale power prices, hour by hour",
+    "why": "Only three grids show prices: Texas, California and the central plains. New York, New England, the Midwest (MISO) and PJM show none. Right words: 'Wholesale power prices in Texas, California and the central plains, hour by hour'."
+   },
+   {
+    "quote": "Press the name of the place nearest you to see its last month of prices, hour by hour.",
+    "why": "In New York or Boston the place nearest me says 'we need a license', and in Washington there is no table at all, so the first thing I am told to do fails. Name a place that works: 'Press Northern California or Texas to see its last month of prices'."
+   },
+   {
+    "quote": "Prices for the Mid-Atlantic to Illinois (PJM) are missing because PJM gives them only to those who hold its license, and we do not hold one yet.",
+    "why": "It reads as if PJM were the only gap, when New York, New England and the Midwest have no prices either. I also believe anyone can look at PJM's prices on PJM's own site, and that the license is for republishing them. Right words: 'We show Texas, California and the central plains. PJM, New York and New England require a license to republish their prices, and we are still reviewing MISO's terms.'"
+   },
+   {
+    "quote": "Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026",
+    "why": "The page has two prices, real-time and day-ahead, and this does not say which one, or whether it covers the whole day or one moment of a day that is not over. Without dollars I cannot tell an expensive California from a nearly free Texas. Name the price and give both dollar figures."
+   },
+   {
+    "quote": "each grid sets its own price, every few minutes",
+    "why": "'Sets' sounds like a regulator fixing a rate, and 'its own price' sounds like one price per grid, yet the page lists Northern and Southern California separately. I believe the price comes out of an auction and differs by place. Right words: 'each grid runs its own market, and the price changes from place to place and every few minutes'."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "Small one: that is the unit, not the price, and 'ten of these' took me two reads. Right words: 'the unit wholesale power is priced in; $10 per megawatt-hour is 1 cent per kilowatt-hour'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "on 25 December 2026",
+    "why": "Reads like a date a machine dropped into a slot, and with 'cost' in the past tense I first took it for an old report. It is today's date; 'today' would tell me at once that the page is live."
+   }
+  ],
+  "one_change": "Put the two prices in dollars in the sentence under the title, with a few words on why California costs so much more, so I walk into my next meeting with something I can repeat."
+ },
+ {
+  "page": "prices",
+  "who": "student",
+  "purpose": "It lets you check what electricity is selling for in bulk at the moment, before it ever becomes a household bill, and see how much that differs from one part of the country to another.",
+  "click": true,
+  "why": "The title is plain, and Northern California paying nearly five times what Texas paid is odd enough that I would press a name to see it for myself. I would not stay long, though: it never says why the gap exists, and by its own messages New York, New England, the Midwest and the Mid-Atlantic have no prices to look at.",
+  "after_first": "A page for that one place with a line going up and down over the past month, one point for every hour, in dollars, though if I pressed a place in New York or New England I suspect I would just get \"we need a license\".",
+  "not_understood": [
+   {
+    "quote": "the price quoted for this grid",
+    "why": "Quoted by whom, and for what? It marks one place in each table, and nothing says whether that is the official price, an average, or just the one this site picked."
+   },
+   {
+    "quote": "Houston, price buyers pay",
+    "why": "Don't buyers pay all of these prices? It makes me wonder what the other rows are, and no definition answers that."
+   },
+   {
+    "quote": "ten of these is one cent a kilowatt-hour",
+    "why": "Ten of what? I think it means $10 a megawatt-hour is the same as 1 cent a kilowatt-hour, the unit on my bill, but I had to guess. The same line also calls a unit \"the wholesale price of power\", which muddles it further."
+   },
+   {
+    "quote": "a group of points whose average price stands for an area",
+    "why": "Points of what? Power plants, towns, spots on the wires? The definition of hub leans on a word it never explains."
+   },
+   {
+    "quote": "Hour starting (UTC)",
+    "why": "I follow the definition of UTC, but it only converts to New York, which shows no prices here. For Texas or California I still cannot tell whether a price is from the morning or the evening without working it out."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "each grid sets its own price, every few minutes",
+    "why": "The page itself lists several places inside one grid, each with its own price (Northern and Southern California, Houston and the Texas average), so a grid does not have one price. And if the operator runs a market, I take it buyers and sellers make the price, not the grid. Better: \"each region runs its own market, where prices change every few minutes and from place to place.\""
+   },
+   {
+    "quote": "Press the name of the place nearest you to see its last month of prices, hour by hour.",
+    "why": "This fails for anyone in New York, Boston, Chicago or Philadelphia: the nearest place has no price, or there is no name to press at all. Better: \"Press any place that shows a price\", or name one that works."
+   },
+   {
+    "quote": "Newest prices, every place",
+    "why": "By its own messages there is no price for New York, New England, the Midwest to Louisiana, or the Mid-Atlantic to Illinois, and I see no word about the Southeast or the Northwest. What is left is Texas, California and the central plains. \"US\" in the title has the same problem; say up front which regions have prices."
+   },
+   {
+    "quote": "Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026",
+    "why": "It does not say which of the page's two prices this is, or whether it is an average for the day or one moment, and it is a single day, Christmas. I could easily repeat it in class as \"California pays five times what Texas pays\". Give both prices in dollars and say what they are averaged over."
+   },
+   {
+    "quote": "PJM gives them only to those who hold its license",
+    "why": "It reads as if nobody else may even see these prices. The page's own note on \"we need a license\" says something milder, that permission is needed to show them. If the public can look them up at PJM, the right words are \"PJM does not let us republish its prices without a license.\""
+   }
+  ],
+  "tone": [],
+  "one_change": "Right after the 4.8 times, tell me in one line why Northern California paid so much more than Texas, because the reason is the part I could bring to the seminar."
+ },
+ {
+  "page": "prices",
+  "who": "engineer",
+  "purpose": "It lists the latest real-time and day-ahead wholesale prices at the main trading points of the US power markets it is allowed to show, which comes down to Texas, California and the central plains, with a month of hourly history behind each one.",
+  "click": true,
+  "why": "Real-time beside day-ahead, with the unit and the start of the interval written on the column, is how I would lay it out, so I would press Texas average and check it against ERCOT's own numbers. The sentence under the title nearly sent me away: a bare ratio that names no market, then a claim that a grid has one price.",
+  "after_first": "A page for that one hub or zone with about 720 hourly prices in USD per MWh, real-time and day-ahead together so I can read the spread, unless the place nearest me is in New York, New England or the Midwest, where I expect a blank.",
+  "not_understood": [
+   {
+    "quote": "the price quoted for this grid",
+    "why": "Quoted by whom? No grid has one official price. Traders mostly quote North Hub for Texas and SP15 for California. If this is the site's own pick for comparing grids, it should say so."
+   },
+   {
+    "quote": "Texas average",
+    "why": "Average of what? ERCOT publishes a hub average and a bus average, and neither is weighted by load. I cannot tell which one this is, or whether the site worked out its own."
+   },
+   {
+    "quote": "for 15 minutes",
+    "why": "It is listed for every table. Texas settles real time in 15-minute intervals, but SPP prices and settles in five, and California runs both a 15-minute and a 5-minute market. I cannot tell whether this is the market's own interval or an average the site made."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "each grid sets its own price, every few minutes",
+    "why": "A grid does not have one price; the page's own tables list several for each. The market sets a price at every pricing point, hundreds or thousands of them, about every five minutes in real time, and the day-ahead price is set once a day for each hour. Say: each market sets its own prices, about every five minutes in real time and once a day for the day ahead."
+   },
+   {
+    "quote": "Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026",
+    "why": "It does not say real-time or day-ahead, which point in each grid, or which hours; the tables are in UTC, and in UTC the 25th starts at 6 pm on the 24th in Texas. A ratio also hides the size of both prices and runs away when Texas is near zero, which happens on windy, low-load days. Give the two averages in USD per MWh and name the market."
+   },
+   {
+    "quote": "PJM gives them only to those who hold its license",
+    "why": "False. Anyone can read PJM's prices on PJM's own website; what needs a license is publishing them again. Say: PJM publishes its prices, but we may not republish them without its license, which we do not hold yet."
+   },
+   {
+    "quote": "Newest prices, every place",
+    "why": "Four of the seven grid operators named here, PJM, MISO, New York and New England, show no price, and the Southeast is not mentioned at all. The numbers cover Texas, California and the central plains, and the title should say so, because a reader in Chicago, New York or Boston who looks for the nearest place finds no price."
+   },
+   {
+    "quote": "the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "This defines a unit as if it were a price. The arithmetic is right. Say: US dollars for one megawatt-hour, the unit wholesale power is priced in; 10 USD per MWh is one cent per kWh."
+   },
+   {
+    "quote": "Houston, price buyers pay",
+    "why": "This looks like the Houston load zone, the price at which retailers and utilities settle, not what a household pays. A person in Houston is a buyer too and will read it as the bill. Say: Houston load zone."
+   }
+  ],
+  "tone": [],
+  "one_change": "Replace the 4.8 ratio with the two prices behind it in USD per MWh, and name the market, the two hubs and the hours they cover."
+ },
+ {
+  "page": "prices_compare",
+  "who": "partner",
+  "purpose": "It lets you rank a few American regions by what electricity costs in bulk, and see where it is cheap, where it jumps around, and where it sometimes goes for less than nothing.",
+  "click": true,
+  "why": "Yes, for one press: where power is cheap is a question my data-center and infrastructure companies ask, and the answer is right there with a number and a date. Sellers paying people to take their power is something I would repeat in my next meeting, so I want to see where it happens.",
+  "after_first": "The table re-sorts with the place that had the most below-zero hours on top and the count beside it, probably somewhere windy in West Texas, unless that separate \"Show the highest first\" link means it comes up lowest first.",
+  "not_understood": [
+   {
+    "quote": "the southern central plains",
+    "why": "The title asks where, and this is not a place I can point to. Oklahoma? Kansas? No state is named and there is no definition, here or for 'Central plains, south' in the table."
+   },
+   {
+    "quote": "a quarter less than in Austin",
+    "why": "I follow the sum but not why Austin. Is it the most expensive place on the list, a middling one, or just a city I have heard of? That decides whether a quarter is a lot."
+   },
+   {
+    "quote": "their prices need a license or are paused",
+    "why": "Paused by whom, and why? I cannot tell which of the four is a legal matter and which is something that broke."
+   },
+   {
+    "quote": "Gap between the day's four dearest hours and its four cheapest",
+    "why": "I can do the subtraction. I do not know why it is four hours, or what a wide gap is good for. If it is what a battery makes its money on, say so."
+   },
+   {
+    "quote": "Second less first",
+    "why": "I read it three times. I think it is the second place's figure minus the first's. 'Second minus first' or 'Difference' would do."
+   },
+   {
+    "quote": "Press the heading Hours below zero",
+    "why": "I do not usually press headings, and the same words are also a link in the side panel. On a phone I would be hunting for the right one instead of tapping it in this sentence."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "New York, New England, the Midwest and the Mid-Atlantic are missing",
+    "why": "It reads as the full list of what is left out. Nothing I can see mentions the Northwest, the Southeast or the mountain states, and the Northwest is the first place I think of for cheap hydro. Add them to the list; as it stands the title promises the cheapest anywhere and the page can only say the cheapest of three regions."
+   },
+   {
+    "quote": "On any single day it is usually wider, because the dearest hours move.",
+    "why": "I doubt 'usually'. A handful of wild days pull an average up, so on most days the gap could be narrower than the one shown. The safe version: 'Worked out day by day and then averaged, it is wider, because the most expensive hours move.'"
+   },
+   {
+    "quote": "the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "USD per megawatt-hour is a unit, not a price, just as dollars a barrel is not the price of oil. Try: 'the unit wholesale power is priced in; USD 10 a megawatt-hour is one cent a kilowatt-hour'."
+   },
+   {
+    "quote": "as when wind outruns demand",
+    "why": "Small, but it explains the very thing I am told to try first. California is one of the three regions here, and there I have always heard it is the midday sun. 'As when there is more wind or sun than buyers can use' covers both."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "the day's four dearest hours",
+    "why": "To an American, 'dearest' is how a letter starts. On a page about Texas and California it sounds quaint; say 'most expensive'."
+   }
+  ],
+  "one_change": "Name the states in the first sentence: the title asks where, and \"the southern central plains\" is not something I can find on a map or repeat in a meeting."
+ },
+ {
+  "page": "prices_compare",
+  "who": "student",
+  "purpose": "It compares what electricity sells for in bulk, before it reaches anybody's bill, across areas of Texas, California and the plains over the past year or a single month, so you can see who pays least and where the price swings or drops under nothing.",
+  "click": true,
+  "why": "The line about sellers paying to have their power taken is odd enough that I would press that one heading, and it only costs me a click. I would not stay long after that, because the answer to the title is a region I cannot place on a map and nothing up top says why it is cheap.",
+  "after_first": "The table reorders itself so the place with the most hours below zero is at the top, with a count of those hours beside every place, and I would guess the winner is somewhere windy in west Texas or on the plains.",
+  "not_understood": [
+   {
+    "quote": "the southern central plains",
+    "why": "This is the answer to the title and I cannot place it. In my field the Southern Plains (Oklahoma, the Texas panhandle) and the Central Plains (Kansas, Nebraska) are two different regions. The table only turns it round to 'Central plains, south', and no state is given for it in anything I read."
+   },
+   {
+    "quote": "an hour when sellers pay buyers to take power, as when wind outruns demand",
+    "why": "I get what happens but not why. Why would a seller pay instead of just switching off? The page sends me to this first, so it is the first question I have, and the definition stops short of it."
+   },
+   {
+    "quote": "their prices need a license or are paused",
+    "why": "'License' is explained, 'paused' is not. Did the market stop, did the publisher stop, or did this site stop collecting? I also cannot tell which of the four regions is which."
+   },
+   {
+    "quote": "Second less first",
+    "why": "I read this column head three times. I think it is the second place minus the first, the 'difference' promised in the message before you choose. 'Difference' would do, with a word on which is taken from which."
+   },
+   {
+    "quote": "The gap is read off the average day of the period. On any single day it is usually wider, because the dearest hours move.",
+    "why": "What is an average day, and where do the hours move to? My guess is that the expensive hours fall at different times on different days, so averaging flattens them, but I am guessing. Nothing says why it is four hours either, and 'dearest' for 'most expensive' slowed me down."
+   },
+   {
+    "quote": "The average of ERCOT's four trading hubs: North, South, Houston and West",
+    "why": "ERCOT is never spelled out; I half remember it from news of the 2021 Texas blackouts. 'Hub' is defined as 'a group of points', but points of what?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Where wholesale power is cheapest",
+    "why": "Sounds like the whole country, but only Texas, California and the central plains are compared, so the real cheapest place may be one that is missing. The next sentence does say 'Of the places shown', but the title is what gets passed around. 'Where wholesale power is cheapest in Texas, California and the central plains' would be true."
+   },
+   {
+    "quote": "New York, New England, the Midwest and the Mid-Atlantic are missing",
+    "why": "Reads as the full list of what is left out. The Southeast, the Pacific Northwest and the Mountain states are not here either, and this line does not say so. That is TVA and Bonneville country, the first thing a seminar on American infrastructure would ask about. I do not know why they are absent; the page should say."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "That is a unit, not a price, as if 'dollars a gallon' meant 'the price of gas'. Better: 'the unit wholesale prices are given in; USD 10 per megawatt-hour is one cent a kilowatt-hour'. Then I can work out that 28.95 is about 2.9 cents, which the page could have told me."
+   },
+   {
+    "quote": "a quarter less than in Austin",
+    "why": "Makes me assume Austin is the most expensive place shown, or the usual yardstick, and nothing says either. If it is the most expensive, say so; if not, compare with the one that is."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Of the places shown, wholesale power was cheapest on the southern central plains, at USD 28.95 per megawatt-hour over the twelve months to October 2026, a quarter less than in Austin.",
+    "why": "Place, price, unit, dates and comparison in one breath: it reads like a form whose blanks were filled in by a program. The rest of the page is plain and does not try to sell me anything."
+   }
+  ],
+  "one_change": "Follow the first sentence with one on why power is cheapest there, whether it is the wind or lines too full to carry it away, because the reason is what I could bring to a seminar on infrastructure and the number alone is not."
+ },
+ {
+  "page": "prices_compare",
+  "who": "engineer",
+  "purpose": "It ranks pricing points in the Texas, California and central plains markets by average wholesale price, negative-price hours, price spikes and daily spread, and lets me set any two side by side.",
+  "click": true,
+  "why": "Negative hours, hours above 200 and the top-four to bottom-four spread are measures I actually use, and seeing three markets in one table saves me building it from three operators' files. But the first thing I would do is check the USD 28.95, and if I could not find out which market and which point it comes from, I would leave.",
+  "after_first": "The table sorted again with the most hours below zero at the top and a count of hours against each place; my money is on the central plains, West Texas or southern California coming first.",
+  "not_understood": [
+   {
+    "quote": "USD 28.95 per megawatt-hour over the twelve months to October 2026",
+    "why": "Day-ahead or real-time? The page defines both and lets me switch between them, but the headline number does not say which one it is. A price quoted to the cent with no market named cannot be checked."
+   },
+   {
+    "quote": "Central plains, south",
+    "why": "No operator has a pricing point by that name. I take it to be the SPP South Hub, but the page never says so, and I should not have to guess."
+   },
+   {
+    "quote": "a quarter less than in Austin",
+    "why": "Why Austin? Nothing says whether it is the dearest place, the next one up, or just a city people know. As far as I know ERCOT prices Austin only as a load zone, so this also sets a zone against what I take to be a hub."
+   },
+   {
+    "quote": "their prices need a license or are paused",
+    "why": "A price does not pause. Did the operator stop publishing, or did you stop collecting? And which of the four regions is which?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Widest gap within a day",
+    "why": "The note under the table says the gap is read off the average day, so it did not happen within any actual day. As a large number, readers will take it for the biggest swing of the year. Say 'Widest gap on the average day', and in the column head 'the average day's four dearest hours'."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "This is a unit, not a price. The arithmetic is right, the definition is not. Say: 'the unit wholesale power is priced in; USD 10 per megawatt-hour is one cent per kilowatt-hour'. The heading 'Hours above USD 200' needs the same unit after it."
+   },
+   {
+    "quote": "price below zero: an hour when sellers pay buyers to take power, as when wind outruns demand",
+    "why": "Wind alone seldom if ever exceeds demand across these grids, and in California the usual cause is midday solar. Prices go negative when wind, solar and plants that will not shut down make more than demand and the lines out can take, often in one corner of the grid. A price is also not an hour. Say: 'a price at which sellers pay buyers to take power, as when wind and sun make more than an area can use or send out'."
+   },
+   {
+    "quote": "Texas, California and the central plains are compared here. New York, New England, the Midwest and the Mid-Atlantic are missing",
+    "why": "The list of gaps stops short. The Southeast and most of the West outside California are not here either, and under a title that says 'where' a reader will assume they are covered. Neither state is whole: ERCOT leaves out El Paso, and the California ISO leaves out the Los Angeles and Sacramento municipal utilities. Say 'most of Texas, most of California' and name the other missing regions."
+   },
+   {
+    "quote": "On any single day it is usually wider, because the dearest hours move.",
+    "why": "'Usually' does not follow. What is certain is that the daily gaps, averaged, are at least as wide. A handful of spike evenings, as Texas had in August 2023, can lift the average day's gap above that of most real days. Say: 'Worked out day by day and then averaged, the gap would be wider, because the dearest hours move.'"
+   },
+   {
+    "quote": "The average of ERCOT's four trading hubs: North, South, Houston and West",
+    "why": "Small, but ERCOT has more hubs than these four; there is a Panhandle hub, which its hub average leaves out. Say 'the average of four of ERCOT's hubs: North, South, Houston and West'."
+   }
+  ],
+  "tone": [],
+  "one_change": "Name the market and the pricing point in the first sentence, for example 'SPP South Hub, day-ahead, USD 28.95 per megawatt-hour', so I can check the number against the operator's own file."
+ },
+ {
+  "page": "prices_ercot",
+  "who": "partner",
+  "purpose": "It tells me how much more electricity sells for in the evening than in the early afternoon on the Texas grid, by area and by year, which I take to be the gap a battery business lives on, though the page never says so.",
+  "click": true,
+  "why": "It is one tap, and that evening gap is what battery companies pitch me on, so a number I can hold against a deck is worth a minute. I nearly left at the 14.52, because nothing says what it is on top of, so I cannot tell if it is small or huge.",
+  "after_first": "The 14.52 turns into Houston's own number, in the first box I see, with its evening price and its midday price next to it.",
+  "not_understood": [
+   {
+    "quote": "Price that one quarter-hour in a thousand passed",
+    "why": "Three readings and I am still guessing: the level that only one quarter-hour in a thousand went above? 'That one quarter-hour' sends me the wrong way at first. 'Only one quarter-hour in a thousand cost more than this' I would get at once."
+   },
+   {
+    "quote": "Texas average",
+    "why": "Average of which places, and does a place that uses more power count for more? I assume the 14.52 at the top rests on it, and it has no definition."
+   },
+   {
+    "quote": "a group of points whose average price stands for an area",
+    "why": "Points of what? I get that it stands for an area, but not what is being averaged."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the boxes show how far its evening price ran above midday's",
+    "why": "One box of the ten does, and it is the sixth. On a phone I pick Houston, see 'Middle price, whole day' first, and think I did it wrong. The first chart has boxes of its own too, so I am not sure which are meant. Put 'Evening price less midday price' first, or name that box in this line."
+   },
+   {
+    "quote": "Midday, noon to 4 pm",
+    "why": "That is the afternoon. Midday to me is an hour or two either side of noon, and 4 pm is not evening either. The gap depends on the hours you pick, and I only find them at the first chart. Put them in the sentence under the title: 4 to 9 pm against noon to 4 pm."
+   },
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025",
+    "why": "The lines at the top never say this is the wholesale price. If I forwarded it, people would think Texans pay more at home in the evening. 'Evening power in Texas cost USD 14.52 more per megawatt-hour on the wholesale market' fixes it."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power",
+    "why": "That is the unit, not the price. Better: 'the unit wholesale power is priced in; USD 10 a megawatt-hour is one cent a kilowatt-hour.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "A small quip in the middle of hard numbers. The box before it says 'at USD 1,000 or more', so 'at USD 0 or less' would match it and leave me nothing to work out."
+   },
+   {
+    "quote": "That price, as a multiple of the middle price",
+    "why": "Reads like a spreadsheet heading. Alone in its own box on a phone, 'that price' points at nothing."
+   }
+  ],
+  "one_change": "Put the two prices behind the 14.52 in the sentence under the title, evening and midday, so I can see in one glance whether the gap is a tenth or a doubling."
+ },
+ {
+  "page": "prices_ercot",
+  "who": "student",
+  "purpose": "It shows how much more electricity sells for in Texas late in the day than in the early afternoon, before it reaches anyone's home bill, and lets you compare parts of the state and different years.",
+  "click": true,
+  "why": "The sentence is plain and the thing to try is one menu, so I would pick West Texas and look. I would not stay long as it stands: the sentence gives the gap but neither of the two prices, so I cannot tell whether USD 14.52 is a lot, and nothing on the page says why evening costs more.",
+  "after_first": "The boxes change to Houston's evening price, its midday price and the dollar gap between them, which I can hold against the 14.52 for Texas.",
+  "not_understood": [
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "I can do the sum, so 14.52 is about a cent and a half a kilowatt-hour. I still do not know how much power a megawatt-hour is, for example how long it would run a house, so the headline number stays abstract."
+   },
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "How can something cost less than nothing, and who pays whom? It reads like a joke until somebody explains it, and no definition does."
+   },
+   {
+    "quote": "Price that one quarter-hour in a thousand passed",
+    "why": "I read it three times; at first I took 'passed' to mean time going by. I think it means only one quarter-hour in a thousand cost more than this, but I am guessing, and the next box, 'That price, as a multiple of the middle price', depends on it."
+   },
+   {
+    "quote": "Quarter-hours counted",
+    "why": "Nothing tells me that Texas has a new price every fifteen minutes, if that is the reason. Until I guessed it I did not know what was being counted, or why it was not hours."
+   },
+   {
+    "quote": "Lower quarter",
+    "why": "Is the one number under this heading the average of the cheapest quarter, or the price where that quarter ends? The page also uses 'quarter' for fifteen minutes, which does not help."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what? I also do not see the word hub among the page's labels; the list says Place, so I cannot tell whether a place is a hub."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025",
+    "why": "I took this as what Texans pay. A definition says it is the wholesale price, not what a home pays, but the title, this sentence and the first thing to try never say so, and I would have repeated it wrongly in the seminar. Better: 'Wholesale power in Texas cost USD 14.52 more per megawatt-hour in the evening than at midday in 2025'."
+   },
+   {
+    "quote": "Midday, noon to 4 pm",
+    "why": "Noon to 4 is the afternoon to me, and 4 pm is not yet evening. The title and the sentence under it give no hours, so I pictured lunchtime against after dinner. Put the hours in that sentence: evening (4 to 9 pm), midday (noon to 4 pm)."
+   },
+   {
+    "quote": "the boxes show how far its evening price ran above midday's",
+    "why": "Only one of the ten boxes shows that, the sixth, and under another name, 'Evening price less midday price'. The first box is the whole-day price, and no box gives the middle evening price or the middle midday price. 'Boxes' could also mean the ones drawn in the first chart. Name the box to look at."
+   },
+   {
+    "quote": "Half of all prices lie inside the box, and the line in it is the middle price.",
+    "why": "The chart has a row for each time of day and one for the whole day, so each box can hold only half of its own row's prices. Better: 'Half of the prices in each row lie inside its box, and the line in it is that row's middle price.'"
+   },
+   {
+    "quote": "Texas average",
+    "why": "The main figures under it are middle prices, so I would have noted down 'the average price in Texas' and been wrong. If it is an average across the places in the list, say that. Also, by the page's own definition ERCOT runs the grid for most of Texas, not all of it."
+   }
+  ],
+  "tone": [],
+  "one_change": "Put an earlier year beside 2025 in the sentence under the title, so I can see whether the evening gap is new or growing, which is the question a history seminar would ask."
+ },
+ {
+  "page": "prices_ercot",
+  "who": "engineer",
+  "purpose": "It measures how much dearer wholesale power on the ERCOT grid gets late in the day than in the early afternoon, area by area and year by year, and counts how often the price spiked or went negative.",
+  "click": true,
+  "why": "It opens with a number that carries a unit, a year and a statistic, which most energy sites fail to do, and I would want to set West against Houston. I would stay warily, because the top of the page never says wholesale, real-time or which hours it calls evening and midday.",
+  "after_first": "I expect all the figures to switch to West Texas, with one of them giving the evening median less the midday median in dollars per megawatt-hour, and I would bet on a wider gap than Houston's because solar out there pulls the midday price down.",
+  "not_understood": [
+   {
+    "quote": "Texas average",
+    "why": "Average of what? ERCOT publishes a hub average, which is the plain mean of four regional hubs, and a separate bus average, and neither is weighted by load. The page defines a hub but does not say which average this is."
+   },
+   {
+    "quote": "pick Houston or West Texas",
+    "why": "Hub or load zone? ERCOT publishes a price for both under each of those names, and in the West the two can sit well apart. I guess hub from the definitions, but I should not have to guess."
+   },
+   {
+    "quote": "{place}, year by year",
+    "why": "Year by year of what? The heading gives the place and the time step but not the quantity. It could be the whole-day median or the gap between evening and midday."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025, comparing the middle price of each.",
+    "why": "The number may be right but the sentence misleads. It does not say wholesale, so a Texan will read it as their bill, and 'midday' turns out to be noon to 4 pm, which I call the afternoon. Right words: 'In 2025 the median real-time wholesale price on the ERCOT grid was USD 14.52 per megawatt-hour higher from 4 to 9 pm than from noon to 4 pm.'"
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "That is a unit, not a price. Right words: 'US dollars for one megawatt-hour, the unit wholesale power is priced in; USD 10 per megawatt-hour is one cent per kilowatt-hour.' The arithmetic is correct. The label 'Quarter-hours at USD 1,000 or more' then leaves 'per megawatt-hour' off altogether."
+   },
+   {
+    "quote": "Lowest, Lower quarter, Middle, Upper quarter, Highest",
+    "why": "A quarter is a group of prices. The column holds a single price, the one that marks off the lowest or the highest quarter, and that is a quartile. Right words: 'Lower quartile', 'Median', 'Upper quartile'. On a page that counts quarter-hours, reusing 'quarter' makes it worse."
+   },
+   {
+    "quote": "real-time price: the price set minutes before the power is used",
+    "why": "True enough of ERCOT's five-minute dispatch price, but not of the prices counted here. A quarter-hour price is the average of the five-minute prices inside it and is only known once the quarter-hour is over. Right words: 'the price set about every five minutes as power is used, averaged here over each quarter-hour'."
+   },
+   {
+    "quote": "the boxes show how far its evening price ran above midday's",
+    "why": "Only one of the ten figures shows that, the one labelled 'Evening price less midday price'. The note under the first chart also says 'box' for the drawing there, so I would look in the wrong place. Name the figure: 'the figure Evening price less midday price shows the gap'."
+   },
+   {
+    "quote": "Prices counted up to {time} on {date}, Texas time.",
+    "why": "Small but loose. Texas has two time zones; El Paso is on Mountain time. ERCOT runs on Central time with daylight saving. Right words: 'US Central time'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Quarter-hours when power was free, or less than free",
+    "why": "A joke that falls flat, and it is loose: nobody's power was free, the wholesale price was zero or negative. Write 'Quarter-hours at zero or negative prices'."
+   },
+   {
+    "quote": "Price that one quarter-hour in a thousand passed",
+    "why": "Reads like a percentile put through a translation machine. I took 'that one quarter-hour' the wrong way first and had to start again. Write 'Price exceeded in one quarter-hour out of a thousand'."
+   }
+  ],
+  "one_change": "Put the full specification into the sentence under the title: ERCOT, wholesale, real-time, median, 4 to 9 pm against noon to 4 pm."
+ },
+ {
+  "page": "prices_hub",
+  "who": "partner",
+  "purpose": "Checking what wholesale electricity has been trading for in Texas, now and over the past month, and setting it against another market.",
+  "click": true,
+  "why": "A weak yes. Nine dollars, a third of the day before, is a number I get in one read, and one tap on a list is cheap, so I would try Texas against California once; but it does not tell me why the gap should matter to me, whether nine dollars is normal or why it fell, so after one table I am gone.",
+  "after_first": "A small table showing Texas minus the place I picked, in dollars per megawatt-hour over the last 30 days, with the typical gap, the biggest gaps and how many hours Texas was the cheaper one.",
+  "not_understood": [
+   {
+    "quote": "Texas average power price, hour by hour",
+    "why": "Average of what? Hour by hour means it is not averaged over time, so I guess it is averaged across Texas, but no line says so, and the very next sentence uses 'averaged' for the whole day."
+   },
+   {
+    "quote": "a group of points whose average price stands for an area",
+    "why": "Points of what? And 'zone' is also an area with one average price, so I cannot tell the two apart or say which one this page shows."
+   },
+   {
+    "quote": "Middle",
+    "why": "Middle of what? I suppose it is the median gap, a word the page defines, but the column does not say so. I know the word median; use it."
+   },
+   {
+    "quote": "not shown while we review MISO's terms",
+    "why": "ERCOT gets a definition and MISO does not. I also cannot tell which terms: a contract, a price, or a website's small print."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "6 am to 10 pm, Monday to Friday, except six national holidays",
+    "why": "The note under the title says times are in UTC, so I would read this as UTC, which is midnight to 4 pm in Texas. Say '6 am to 10 pm Texas time'. The UTC definition should also say six hours ahead of Texas in winter, not only how far it is from New York."
+   },
+   {
+    "quote": "The day-ahead price of power in Texas averaged USD 9.37 per megawatt-hour",
+    "why": "It never says wholesale. This is under one cent a kilowatt-hour and homes pay more than ten times that, so someone will take it for the price on a bill. Say 'The wholesale day-ahead price of power in Texas'."
+   },
+   {
+    "quote": "so they end a little earlier",
+    "why": "If the chart is filled once a day, it can be most of a day behind. That is not a little on a page whose title promises hour by hour. Say 'so they can end up to a day earlier'."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "The arithmetic is right, but this is a unit, not a price, and 'ten of these' reads like a riddle. Say 'US dollars for each megawatt-hour, the unit wholesale power is priced in; USD 10 per megawatt-hour is one cent per kilowatt-hour'."
+   },
+   {
+    "quote": "peak hours: 6 a.m. to 10 p.m. on working days; in California, Saturdays too",
+    "why": "Fine for Texas, but as far as I know New York and New England count 7 a.m. to 11 p.m., so California is not the only exception. Most readers like me would not catch this one."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "{grid operator} calls it {code}. The last 30 days, times in UTC.",
+    "why": "Machine talk in the best spot on my phone. A system code right under the title is for whoever downloads the data, not for me; put it lower down."
+   },
+   {
+    "quote": "Choose a second place",
+    "why": "An accidental joke: it sounds like the runner-up in a race. Your own error message says it better: 'Choose another place.'"
+   },
+   {
+    "quote": "The colored line is the real-time price, the gray steps the day-ahead price",
+    "why": "Clipped like a telegram. With no second verb, I first read 'steps' as the verb. Say 'the gray steps are the day-ahead price'."
+   }
+  ],
+  "one_change": "Name a place and the payoff in the first thing to try, for example 'Pick California under Compare with to see in how many hours of the last 30 days Texas was cheaper', because that is a number I would repeat in my next meeting and 'how far apart the two prices ran' is not."
+ },
+ {
+  "page": "prices_hub",
+  "who": "student",
+  "purpose": "It shows what electricity sold for in Texas in each hour of the past month, once as agreed the day before and once as it came out at the last minute, and lets you hold that against another part of the country.",
+  "click": true,
+  "why": "Yes, for a minute: I did not know the price of power could fall by two thirds overnight, and what I am asked to do is one pick from a list, so I would set Texas against California. I would not stay longer, because it goes back only 30 days and never says why the price fell, which is the first thing a history seminar would ask.",
+  "after_first": "A small table giving the gap in dollars between Texas and the place I picked over the past 30 days, and in how many of those hours Texas was the cheaper one; I would half expect a second line on the chart too, but it only promises a table.",
+  "not_understood": [
+   {
+    "quote": "day-ahead price: the price set the day before for each hour's power",
+    "why": "Set by whom? In what I read, rates are set by a state commission, so I first pictured a regulator. It may be an auction or a company; the page never says, and this is the first term in the first sentence."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "'Ten of these' took me three readings. I worked out that USD 9.37 is just under one cent a kilowatt-hour, but I still cannot say whether that is cheap or dear, because no usual price is given. It also explains a unit as if it were a price."
+   },
+   {
+    "quote": "Middle",
+    "why": "Middle of what? It is a column in the very table I am told to try first. The definitions explain 'median', a word I see on none of the labels, so I can only guess that the two are the same thing."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what: towns, power plants, spots on a map? And I cannot tell whether 'Texas average' is one of these hubs."
+   },
+   {
+    "quote": "not shown while we review MISO's terms",
+    "why": "ERCOT is spelled out, MISO is not. If I picked a place in the Midwest I would not know who that is or what terms are meant."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Every other hour: nights, weekends and six national holidays",
+    "why": "In ordinary English 'every other hour' means every second hour: one, three, five. Say 'All the remaining hours: nights, weekends and six national holidays'."
+   },
+   {
+    "quote": "6 am to 10 pm, Monday to Friday, except six national holidays",
+    "why": "The line under the title says times are in UTC, so I would take these hours as UTC too. They must be Texas hours: say '6 am to 10 pm Texas time'. I would also like to know which six holidays, since the day in the headline is Christmas."
+   },
+   {
+    "quote": "UTC: the world's standard clock, five hours ahead of New York in winter",
+    "why": "True, but the page is about Texas, where the gap is six hours in winter. Six in the evening in Texas sits at midnight on the chart, so I would have told the seminar that prices peak in the middle of the night. Use Texas time, or at least say 'six hours ahead of Texas in winter'."
+   },
+   {
+    "quote": "The day-ahead price of power in Texas averaged USD 9.37 per megawatt-hour on 25 December 2026",
+    "why": "I took this for what people in Texas pay on their bills. It is the wholesale price, and that word turns up only inside the definition of the unit. Say 'The wholesale price of power in Texas'."
+   },
+   {
+    "quote": "a third of what it was the day before",
+    "why": "The 25th is Christmas Day and the page does not say so. I would have repeated this as a collapse in the price when it may be little more than a holiday with offices shut. Setting it against the usual price of the last 30 days would be fairer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "averaged USD 9.37 per megawatt-hour",
+    "why": "'USD' is a currency code, like on a bank transfer. A newspaper would print $9.37, above all in a story about Texas."
+   },
+   {
+    "quote": "Hours {place} was cheaper",
+    "why": "Going by the title, the blank is filled with 'Texas average', so it comes out as 'Hours Texas average was cheaper'. That reads like a form filled in by a machine."
+   },
+   {
+    "quote": "{place} less {second place}, USD per megawatt-hour",
+    "why": "'Less' for minus is an accountant's word. Beside a column about which place was cheaper, I first read it as 'lower than'. 'Minus' would do."
+   },
+   {
+    "quote": "we need a license",
+    "why": "Sounds like a note between colleagues, not an answer to me. New York is the first place I would think of picking, and I would want to be told plainly that its prices cannot be shown here, and which places can."
+   }
+  ],
+  "one_change": "Tell me right under the title what a usual day costs in Texas and that the 25th was Christmas, so I know at once whether USD 9.37 is remarkable or only a quiet holiday."
+ },
+ {
+  "page": "prices_hub",
+  "who": "engineer",
+  "purpose": "It tracks what wholesale power cost at ERCOT's hub average over the last 30 days, day-ahead against real-time, and lets you set it against a hub or zone in another market.",
+  "click": true,
+  "why": "The title is loose, but the next line has the right unit, a date and the words day-ahead, and the note gives the grid operator's own code, so I can check it. ERCOT's site will not give me the spread against another market over the same hours, so I would try one.",
+  "after_first": "A short table under the list, Texas less the place I picked in USD per megawatt-hour over the last 30 days: the average, median, lowest and highest hourly difference, how many hours were compared, and in how many of them Texas was cheaper.",
+  "not_understood": [
+   {
+    "quote": "averaged USD 9.37 per megawatt-hour on 25 December 2026",
+    "why": "Whose 25 December? The page says its times are in UTC, but ERCOT's operating day runs midnight to midnight Central. The two are six hours apart in winter and do not give the same daily average."
+   },
+   {
+    "quote": "real-time price: the price set minutes before the power is used",
+    "why": "Fine as far as it goes, but I still do not know what is plotted: the 5-minute dispatch price, the 15-minute settlement price, or an hourly average of it. The title says hour by hour, the note says the price is read every 15 minutes, and the highest and lowest figures depend on the answer."
+   },
+   {
+    "quote": "Middle",
+    "why": "As a column head, middle of what? I guess the median of the hourly differences, since the page defines median, but then the head should say Median."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Texas average power price, hour by hour",
+    "why": "Neither the title nor the line under it says wholesale, so people will hold USD 9.37 per megawatt-hour, under one cent a kilowatt-hour, against their bill. And I take 'Texas average' to be ERCOT's hub average, the plain mean of the North, South, Houston and West hubs: it is not weighted by load and it leaves out the parts of Texas outside ERCOT. Right words: 'Texas wholesale power price (ERCOT hub average), hour by hour'."
+   },
+   {
+    "quote": "6 am to 10 pm, Monday to Friday, except six national holidays",
+    "why": "The hours are right for Texas, but no clock is named, on a page that says its times are in UTC. It must be Central time; in winter that is 12:00 to 04:00 UTC. Right words: '6 a.m. to 10 p.m. Central time'."
+   },
+   {
+    "quote": "USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour",
+    "why": "That is a unit, not a price. Right words: 'US dollars for one megawatt-hour, or 1,000 kilowatt-hours, the unit wholesale power is priced in'. The second half, ten to one cent a kilowatt-hour, is correct."
+   },
+   {
+    "quote": "peak hours: 6 a.m. to 10 p.m. on working days; in California, Saturdays too",
+    "why": "True for Texas and California, false as a general rule, and the site names New York and New England. There, and in PJM, the peak block is 7 a.m. to 11 p.m. Eastern. Say 'in Texas', or give the hours grid by grid."
+   },
+   {
+    "quote": "The chart and the table are filled once a day, so they end a little earlier.",
+    "why": "Filled once a day means anything up to a day behind, and to an operator a day is not a little. Right words: 'so they can end up to a day earlier'."
+   },
+   {
+    "quote": "a table shows how far apart the two prices ran over the month",
+    "why": "Small, but on 25 December 'the month' reads as December so far. Everywhere else the page says the last 30 days; say that here too."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say in the first two lines exactly which price this is, the wholesale ERCOT hub average for the operating day in Central time, so that I can check it against ERCOT's own figures before I trust the rest."
+ },
+ {
+  "page": "queues",
+  "who": "partner",
+  "purpose": "It shows, for any part of the US and any kind of plant, how much new power is stuck in line for a grid connection, how often past projects in that line got built, and how many years they took.",
+  "click": true,
+  "why": "Fewer than one in five built and seven in ten gone is a number I can use in my next meeting, and picking Texas is one tap. I would give it a minute, though the title promises me the projects waiting now and the sentence under it only talks about the old ones.",
+  "after_first": "I tap Texas and expect the big numbers to switch to Texas: how many megawatts are waiting, what percent got built, what percent dropped out, and how many years the built ones took.",
+  "not_understood": [
+   {
+    "quote": "in this century's first two decades",
+    "why": "Which years? 2000 to 2019, or 2001 to 2020? It is in the first sentence I read, and I had to stop and work it out. The big numbers further down give a first and last year; do the same here."
+   },
+   {
+    "quote": "More of it asked in {year} than in any other year.",
+    "why": "More of what? I had to read it three times. I think it means more of the waiting megawatts applied in that year than in any other, but the sentence does not say so."
+   },
+   {
+    "quote": "Counted in MW: {share} percent. Still waiting or on hold: {share} percent.",
+    "why": "Is the second percent also in megawatts, or back to counting projects? I cannot tell, and the two could be far apart."
+   },
+   {
+    "quote": "{count} of the {count} built have both dates.",
+    "why": "Which two dates? From the label above it I guess the day it applied and the day it started running, but it never says, and the phrase comes back in two of the messages."
+   },
+   {
+    "quote": "Berkeley Lab's own summary counts about 749 GW of storage waiting",
+    "why": "The menu has 'Batteries alone' and 'Solar with batteries', never 'storage', so I do not know which rows this is about. The tables are in MW and GW is never defined; I assume it is a thousand MW."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Of the power projects that asked to join the US grid",
+    "why": "The count underneath is of requests, and the page's own definition says a developer may make several. I have heard that developers file for a few spots and keep the best one. So seven in ten requests dropped is not seven in ten projects dead, and I would have repeated it that way. Say 'Of the requests to connect', or say that some are repeats."
+   },
+   {
+    "quote": "projects waiting for permission to connect to the grid",
+    "why": "On this page anything not running, dropped or on hold counts as waiting. So a project that already has its permission and is being built, or is short of money, must be in that number too. Better: 'projects that have asked to connect and are not running yet'."
+   },
+   {
+    "quote": "Berkeley Lab's yearly record of every request",
+    "why": "It cannot be every request when the same page has a part called 'What the record leaves out'. Say 'of the requests it can collect'. Same for 'Nobody has asked to connect a project of this kind here': all you know is that the record shows none."
+   },
+   {
+    "quote": "one million watts of power, the average use of about eight hundred US homes",
+    "why": "True for a megawatt used around the clock, but the megawatts in this line are what a plant can do at its best. Do the sum on the page's own 749 GW of storage and you get about 600 million homes, around four times what the country has. Add that solar averages about a quarter of its megawatts over a year, and that a battery only stores power."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One year draws no line.",
+    "why": "Sounds like a proverb, or a joke that did not land. 'One year is not enough for a chart' does the job."
+   },
+   {
+    "quote": "What is waiting, by the year it asked",
+    "why": "Asked, asking, ask, all the way down the page. It starts to read like a children's book. Projects apply; 'by the year it applied' is what anyone would say."
+   },
+   {
+    "quote": "so there is no wait to give",
+    "why": "A machine filling in a blank. A person would say 'so we cannot tell how long they took'."
+   }
+  ],
+  "one_change": "Put how much is waiting today and how many years a project typically takes in the sentence under the title, because that is what the title promises and what I came for."
+ },
+ {
+  "page": "queues",
+  "who": "student",
+  "purpose": "It lets you look up, by region and by kind of power source, how many proposed plants and batteries that applied for a hookup to the electric grid got built, how many fell away, how many are still in line, and how many years the finished ones took.",
+  "click": true,
+  "why": "Seven in ten dropping out surprised me, and the first step is one easy choice about my own region. I would also open \"What the record leaves out\", because a page that admits the gaps in its source is one I can use in a seminar.",
+  "after_first": "I expect the big numbers and the charts to switch to my region and show what share of its proposals got built, what share dropped out, and how many years the finished ones typically took.",
+  "not_understood": [
+   {
+    "quote": "request: one project's ask to connect to the grid; a developer may make several",
+    "why": "Several for the same plant, or one each for several plants? And is asking a formal application that costs money, or a cheap way to hold a place? If it is cheap, or one plant can be counted three times, 'seven in ten had dropped out' means much less than it sounds."
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM)",
+    "why": "The first thing I am told to do is pick my part of the country, but nothing lists which states are in which region. Someone from Indiana could pick this one or MISO, 'from Minnesota to Louisiana', and would be guessing."
+   },
+   {
+    "quote": "More of it asked in {year} than in any other year.",
+    "why": "What is 'it', and how does it ask? I think it means the largest part of what is waiting now applied in that year, but it took me a few readings."
+   },
+   {
+    "quote": "Counted in MW: {share} percent.",
+    "why": "A percent counted in megawatts stopped me. I think it gives big projects more weight than small ones, but it does not say so, and I would not know which of the two shares to quote."
+   },
+   {
+    "quote": "Berkeley Lab's own summary counts about 749 GW of storage waiting; its data file adds up to {gw} GW. It does not say why, and ERW has not settled it.",
+    "why": "GW is not among the definitions, only MW is. 'Storage' seems to be what the menu calls batteries. ERW turns out to be the website itself, which I only saw by going back to its name."
+   },
+   {
+    "quote": "grid operator: the body that runs a region's power system and its market",
+    "why": "Two of the choices, the Southeast and the rest of the West, name no operator. I cannot tell who keeps the list there, or whether those places have such a body at all."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Berkeley Lab's yearly record of every request",
+    "why": "The same page has a part called 'What the record leaves out', so it cannot be every request. 'Of the requests it could collect' would be true, with the share covered if that is known."
+   },
+   {
+    "quote": "The record marks no such request as dropped out. That is how Texas's list is labeled, not a sign that they all stayed.",
+    "why": "The note is honest, but if I read it right it sits beside a zero that is not a zero. I would copy the zero and lose the note. Put 'not known' there instead. And if the dropped ones are missing from that list, the share built is probably too high as well."
+   },
+   {
+    "quote": "megawatt (MW): one million watts of power, the average use of about eight hundred US homes",
+    "why": "The figure may be right, but it invites me to multiply. Taking a GW as a thousand MW, the page's own 749 GW of storage comes to about 600 million homes, in a country of about 340 million people. It should add that a project's MW is the most it can put out at once, not what it gives around the clock."
+   },
+   {
+    "quote": "in this century's first two decades",
+    "why": "Is that 2000 to 2019 or 2001 to 2020? Strictly, the century began in 2001. The big numbers further down carry the two years, so print them here too."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "one project's ask to connect to the grid",
+    "why": "'Ask' as a noun is fundraising and office talk. 'Application' is the ordinary word."
+   },
+   {
+    "quote": "One year draws no line.",
+    "why": "It sounds like a proverb. 'A line needs at least two years' says it plainly."
+   },
+   {
+    "quote": "18.8 percent were running by the end of 2025; seven in ten had dropped out",
+    "why": "A spreadsheet decimal and then a round fraction in the same sentence. 'Fewer than one in five were running, and seven in ten had dropped out' sounds like a person and is easier to compare."
+   }
+  ],
+  "one_change": "Right after \"seven in ten had dropped out\", add one sentence on why they did, or say that the record gives no reasons, because that is the first thing my seminar would ask and nothing listed here promises an answer."
+ },
+ {
+  "page": "queues",
+  "who": "engineer",
+  "purpose": "To show, by region and by technology, how much generation and storage sits in the interconnection queues, what share of past applications reached commercial operation, and how many years that took.",
+  "click": true,
+  "why": "The title is plain, the figure has an end date and is close to the Berkeley Lab number I already know, and picking my own region lets me test the page in a minute. It nearly lost me by naming neither its source nor its exact years in the top line.",
+  "after_first": "My region's figures in place of the national ones: MW in the queue, percent of older requests built and withdrawn, and median years from request to commercial operation, with the charts and tables redrawn to match.",
+  "not_understood": [
+   {
+    "quote": "in this century's first two decades",
+    "why": "Which years: 2000 to 2019, 2001 to 2020, or 2000 to 2020? A share given to a tenth of a percent needs its exact years. The label lower down has them; the sentence people will quote does not."
+   },
+   {
+    "quote": "More of it asked in {year} than in any other year.",
+    "why": "What is 'it'? I guess the year that holds the largest part of today's waiting MW, but it can also be read as the year with the most requests of all. Those can be different years."
+   },
+   {
+    "quote": "Counted in MW: {share} percent. Still waiting or on hold: {share} percent.",
+    "why": "The first share is of MW. Is the second of MW or of requests? Built, dropped out and waiting should add to 100, and I cannot tell which three to add."
+   },
+   {
+    "quote": "Solar with batteries",
+    "why": "MW of what? The solar and battery ratings added together, or the limit at the connection point? For one hybrid plant the first can be double the second. No definition covers it; maybe the part that opens at the foot does."
+   },
+   {
+    "quote": "not published",
+    "why": "By whom? Either ISO New England does not publish its in-service dates, or they are just not in the Berkeley Lab file. Those are two different claims, and the first is a claim about a grid operator."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "interconnection queue: projects waiting for permission to connect to the grid",
+    "why": "False for a good part of it. Many projects in the queue already have permission, a signed interconnection agreement, and are waiting on money, equipment, grid upgrades or construction. Right words: the list of power plants and batteries that have asked to connect and are not yet running, whether still being studied or already holding a signed agreement. Say plants and batteries, because data centers and other big loads now have queues of their own."
+   },
+   {
+    "quote": "grid operator: the body that runs a region's power system and its market",
+    "why": "True of the seven named here, false for two choices in the page's own menu. In the Southeast and most of the West there is no such body: each utility or federal power agency (Duke, Southern, TVA, Bonneville) runs its own lines and its own queue. Right words: whoever runs the high-voltage grid in an area. In seven regions that is an independent operator, which also runs the market; elsewhere it is the local utility."
+   },
+   {
+    "quote": "Queued Up: Berkeley Lab's yearly record of every request",
+    "why": "Not every request. It gathers the queues of the seven regional operators and several dozen utilities, which is most of US capacity but not all, and only requests to the high-voltage grid. Small plants on local lines are not in it. The page contradicts itself with a section called 'What the record leaves out'. Right words: Berkeley Lab's yearly collection of requests to connect to the high-voltage grid, from the seven regional operators and most large utilities. Same slip in 'Nobody has asked to connect a project of this kind here': the record shows none, which is not the same."
+   },
+   {
+    "quote": "Of the power projects that asked to join the US grid",
+    "why": "What is counted is requests, not projects. Developers file several requests, at different sites or connection points, when they mean to build one plant, so part of the seven in ten that dropped out were never separate projects. Say 'Of the requests to connect made from (year) to (year)', and stop using the two words as if they were one."
+   },
+   {
+    "quote": "one million watts of power, the average use of about eight hundred US homes",
+    "why": "The arithmetic is right, but on this page it misleads. The MW here are requested capacity, the most a plant may send out, and most of the queue is solar and batteries. A solar MW averages about a quarter of that, nearer two hundred homes, and a battery makes no energy of its own. Someone will multiply the waiting MW by eight hundred. Add: here, the most a plant can send out at one moment, not its average."
+   },
+   {
+    "quote": "Berkeley Lab's own summary counts about 749 GW of storage waiting; its data file adds up to {gw} GW. It does not say why",
+    "why": "The table above this note is in MW and GW is defined nowhere, so a note about two numbers that do not match also makes the reader convert units. Use one unit. And from memory, so check it: the lab's slides have carried a note that battery size in hybrid projects is estimated where the queue gives none. That may be the gap, and then 'It does not say why' is wrong."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One year draws no line.",
+    "why": "A little proverb where I wanted a plain reason. 'One point is not enough for a line chart' does the job."
+   },
+   {
+    "quote": "so there is no wait to give",
+    "why": "Reads like a machine translation. Say 'so no median is shown'."
+   },
+   {
+    "quote": "one project's ask to connect to the grid",
+    "why": "'Ask' as a noun is sales-meeting talk. It is an application."
+   },
+   {
+    "quote": "MW, by the year each asked",
+    "why": "Megawatts do not ask. Simplified so far that it talks down to me; 'MW, by year of request' is shorter and exact."
+   }
+  ],
+  "one_change": "Split the waiting megawatts into projects still being studied and projects that already hold a signed interconnection agreement, because that is the first thing a planner asks and the page lumps them together."
+ },
+ {
+  "page": "research_card",
+  "who": "partner",
+  "purpose": "It shows how often, year by year, electricity in Texas was so cheap that a gas plant would have lost money running, and it hands me the figures and the code to check that.",
+  "click": true,
+  "why": "Power going for less than its own fuel four hours in ten surprised me, and I have money in companies that live off that price, so I would give one chart twenty seconds. The title nearly lost me because it says nothing, and I would not repeat the number in a meeting until I knew who is behind this site.",
+  "after_first": "One Texas bar per year, ending at about 41 percent in 2025 and, I guess, climbing to it (the text never says which way it goes), then a small table with the same percentages by year and region.",
+  "not_understood": [
+   {
+    "quote": "by our estimate",
+    "why": "Power prices and gas prices are published, so what is being estimated? I suppose it is how much gas the plant burns, but nothing here says what kind of plant they assumed."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what? And Henry Hub, a few lines up, is one single place for gas, so the same word means two different things."
+   },
+   {
+    "quote": "the file repeats our sums in it",
+    "why": "To me sums are totals. I cannot tell whether the file holds the results or redoes the whole calculation. If it is the second, say calculation."
+   },
+   {
+    "quote": "One small chart each",
+    "why": "Each what: each region, each year? The chart may make it obvious, but 'One small chart per region' would settle it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "then press Table to read the exact numbers behind them",
+    "why": "No button in the list is called Table. I see Bars side by side, Lines and One small chart each. Another message says the numbers are 'in the table under the chart', so do I press or do I scroll?"
+   },
+   {
+    "quote": "wholesale power in Texas sold for less",
+    "why": "The definitions talk about a real-time price, which I would call spot. Plenty of power is sold under long contracts at other prices, so 'the spot price of power in Texas was below' is closer to what I think they measured."
+   },
+   {
+    "quote": "the gas a power plant would burn to make it",
+    "why": "The only gas price defined here is Henry Hub, in Louisiana. If that is the one used, it is not necessarily what a plant in Texas paid, and the sentence should say 'gas at the national benchmark price'."
+   },
+   {
+    "quote": "In 40.9 percent of the hours of 2025",
+    "why": "A decimal on something they call an estimate. Assume a different plant and it should move by whole points, so 'about 41 percent' is the more honest figure."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One study, with its chart and its data",
+    "why": "A machine's label for a folder. It would fit every study on the site and says nothing about Texas, power or money."
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM): we need a license",
+    "why": "Sounds like a note to themselves, and it does not say the region is left out. The Midwest line does it better: 'not shown while we review MISO's terms'."
+   },
+   {
+    "quote": "Worked out on {day}.",
+    "why": "Alone on a line it reads like a gym log. 'Calculated on' is plain."
+   }
+  ],
+  "one_change": "Put the finding where the title is, in round words: 'In four hours out of ten in 2025, the price of power in Texas did not cover the gas to make it.'"
+ },
+ {
+  "page": "research_card",
+  "who": "student",
+  "purpose": "It lays out one piece of research, on how often electricity in Texas was cheaper than the fuel needed to generate it, and hands me the figures and the working so I can check it.",
+  "click": true,
+  "why": "The title told me nothing, but the sentence under it did: a thing selling for less than its own fuel is strange enough that I want to see whether it holds from year to year, and following bars is something I can do. I would not stay long past the table, though, unless something told me why it happens.",
+  "after_first": "One Texas bar per year, which I would guess climb to 40.9 percent in 2025, each showing the share of hours when power went for less than the gas, and then a table with those same shares as exact numbers.",
+  "not_understood": [
+   {
+    "quote": "wholesale power in Texas sold for less than the gas a power plant would burn to make it",
+    "why": "I know what each word means and still do not see how it can happen. Who sells a thing for less than its fuel costs, and why not switch the plant off? My guess is wind and sun, which burn nothing, but nothing in these words tells me."
+   },
+   {
+    "quote": "heat rate: the fuel a plant burns to make one megawatt-hour",
+    "why": "Megawatt-hour is not in the definitions. I have seen kilowatt-hours on an electric bill, but I do not know if a megawatt-hour is a house for a day or a town for a year. A comparison with a home would settle it."
+   },
+   {
+    "quote": "hub: a group of points whose average price stands for an area",
+    "why": "Points of what: power plants, towns, places on a map? And Henry Hub, in the same list, is a single pipeline junction, so 'hub' seems to mean two different things."
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM): we need a license",
+    "why": "ERCOT, CAISO and SPP are spelled out in the definitions; PJM and MISO are not. The place names let me guess they are the same kind of body, but I could not say what the letters stand for."
+   },
+   {
+    "quote": "by our estimate",
+    "why": "Whose? I can see the site is called Energy Research Warehouse, but not whether that is a university, a company or one person. In a seminar I would have to say who made the estimate before anyone took the number seriously."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the gas a power plant would burn to make it",
+    "why": "My first reading was that Texas plants ran at a loss four hours in ten. I think the sentence only compares the price with what the fuel would have cost a gas plant, whether or not one was running. 'Less than the fuel alone would have cost a gas-fired plant' would have kept me from that mistake."
+   },
+   {
+    "quote": "In 40.9 percent of the hours of 2025",
+    "why": "The decimal says it was counted, and the end of the same sentence says it is an estimate. 'In about four of every ten hours of 2025' is easier to hold and claims less; 40.9 can stay in the table."
+   },
+   {
+    "quote": "then press Table to read the exact numbers behind them",
+    "why": "No button called Table is in the list of buttons I was given, and another message speaks of 'the table under the chart', as if it were already there. If the button exists, ignore this; if it does not, the first thing I am told to do sends me looking for nothing."
+   },
+   {
+    "quote": "Henry Hub: the Louisiana pipeline junction whose gas price the country quotes",
+    "why": "The claim is about Texas, but the gas price seems to be Louisiana's. I do not know whether a Texas plant pays that price, and if it does not, the 40.9 percent could be off. If that is the price used, the page should say so plainly next to the finding."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One study, with its chart and its data",
+    "why": "It sounds like a label a machine left in an empty slot. It could sit on any page of the site, and it spends the first line I read without saying Texas, power or gas. The finding under it should be the title."
+   }
+  ],
+  "one_change": "Right after the finding, tell me in one plain sentence why anyone would sell power for less than the fuel it takes to make it, because that is the first thing I asked and nothing here answers it."
+ },
+ {
+  "page": "research_card",
+  "who": "engineer",
+  "purpose": "It counts how often, year by year, the spot price of power in Texas and a few other US grids fell below a gas plant's fuel cost, which my trade calls a negative spark spread, and hands over the figures and code so others can check it.",
+  "click": true,
+  "why": "The claim is specific, it is about ERCOT, and a method, a CSV and the code mean I can check it. I would stay to hunt for the heat rate and gas price behind the 40.9 percent, because the sentence leaves both out; the title alone would have lost me.",
+  "after_first": "One Texas bar per year giving the percent of hours when the power price was below the gas cost, ending at 40.9 for 2025, and then a table of the same percents by year and by grid operator.",
+  "not_understood": [
+   {
+    "quote": "the gas a power plant would burn to make it",
+    "why": "Which plant? Heat rate is defined, but I see no number for it. An efficient combined-cycle plant needs roughly 7 MMBtu per MWh and a peaker roughly 10, and the share of hours changes a lot between the two. It may be under Method, but the sentence needs it."
+   },
+   {
+    "quote": "wholesale power in Texas sold for less than the gas",
+    "why": "Real-time or day-ahead price, and at which ERCOT hub? The page defines real-time price and hub, but the sentence never says which it used."
+   },
+   {
+    "quote": "then press Table to read the exact numbers behind them",
+    "why": "The buttons listed over the chart are Bars side by side, Lines and One small chart each. I see none called Table, and another message says the table is under the chart, so I do not know whether to press or scroll."
+   },
+   {
+    "quote": "One small chart each",
+    "why": "Each what? I guess one per grid operator, but it could be one per year."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the gas a power plant would burn to make it",
+    "why": "Only a gas-fired plant burns gas, and a stranger will conclude that gas plants ran at a loss for 40.9 percent of the year. Many of them back down to minimum or shut off in those hours. Right words: 'the cost of the gas for a gas-fired plant with a heat rate of X MMBtu per MWh', with the real number in place of X."
+   },
+   {
+    "quote": "wholesale power in Texas sold for less than the gas",
+    "why": "If this is the real-time hub price, it is a spot price. Most energy in Texas is sold under contract or hedged ahead, not at that price. Right words: 'the real-time price at the ERCOT hub was below'."
+   },
+   {
+    "quote": "Henry Hub: the Louisiana pipeline junction whose gas price the country quotes",
+    "why": "The definition is right, and so are the others. The trouble is if this is the gas price used for Texas: plants there buy at Waha, Katy or Houston Ship Channel, and Waha was far below Henry Hub in 2025, under zero on many days. In that case the sentence must say 'gas at the Henry Hub price'."
+   },
+   {
+    "quote": "the exact numbers behind them",
+    "why": "The sentence above says 'by our estimate', and an estimate that rests on an assumed plant has no exact numbers. Say 'the numbers behind them', and 'about 41 percent' in the sentence, with the decimal kept for the table."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "One study, with its chart and its data",
+    "why": "Sounds like a label printed by the system. It describes the format and would fit every study page on the site; it says nothing of power, gas or Texas."
+   },
+   {
+    "quote": "Worked out on {day}.",
+    "why": "To an American this reads like a gym diary. 'Calculated on' is the plain word."
+   },
+   {
+    "quote": "the file repeats our sums in it",
+    "why": "'Sums' is a schoolroom word for a calculation, and 'repeats' leaves me unsure whether this is the code that made the figures or a copy written later."
+   }
+  ],
+  "one_change": "Make the finding the title, and put the heat rate, the gas price and the ERCOT hub it assumes into that same sentence."
+ },
+ {
+  "page": "research_week",
+  "who": "partner",
+  "purpose": "It is a weekly outlier alert for American energy statistics: out of everything released in a given week, it shows the single number that behaved least like its own past.",
+  "click": true,
+  "why": "The number stops me: I keep hearing that power demand grows two or three percent a year, so 9.0 is either the data center story or a hot month, and looking at one chart costs me five seconds. But the page then explains how the chart was picked, not why the number jumped, so I would not stay much longer than that.",
+  "after_first": "A line that wobbles within a few percent for years and jumps to 9.0 at the right-hand edge, with a note under it saying this beat nearly all the earlier changes, and nothing on what caused it.",
+  "not_understood": [
+   {
+    "quote": "the new figures of that week",
+    "why": "New from whom, and how many? September is a month, so I am guessing it means figures published that week. The oddest of ten numbers is nothing, the oddest of a thousand is news, and I am not told which."
+   },
+   {
+    "quote": "what homes, shops, offices and factories bought from their power companies",
+    "why": "Are data centers in this or not? It is the first thing anyone in my office would ask about a 9 percent jump, and the list leaves them out."
+   },
+   {
+    "quote": "draw the one that stands out most",
+    "why": "I first read 'draw' as in a raffle, and 'No person chooses' right after it made that worse. I think it means 'make a chart of it'."
+   },
+   {
+    "quote": "The same week's Roundup",
+    "why": "The same as which week? It sits above the title, so I meet it before any week has been named. I also do not know what a Roundup is here: a newsletter, or another page like this one."
+   },
+   {
+    "quote": "The others are under Research.",
+    "why": "The link at the top is called 'All findings and studies', not Research. I suppose it is the same place, but then it should have one name."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Americans bought 9.0 percent more electricity",
+    "why": "By the page's own definition this is homes, shops, offices and factories together. 'Americans' makes me picture households, and I would repeat it wrongly in my next meeting. Say 'US homes and businesses bought 9.0 percent more electricity'."
+   },
+   {
+    "quote": "The week's most unusual change in US energy",
+    "why": "The change did not happen that week. It is one September against the September before, and I assume the figure was only published that week. With 'Week of' under the title and 'September 2026' in the next line, I have two dates and no link between them. 'The week's most unusual new number in US energy', with 'Published in the week of ...' under it, would be right."
+   },
+   {
+    "quote": "It was higher than {p} percent of the {n} values before it.",
+    "why": "Only on the two oldest weeks, but as I read it this ranks the figure itself, not its change. Then the title ('most unusual change') and the explanation ('compare its change with the changes it made before') do not fit those two pages, and the page should say so there."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "No person chooses.",
+    "why": "Sounds like a machine, and a little like a boast. Two sentences earlier it was 'we', and somebody did choose the list of figures and the rule. 'A fixed rule picks it, not an editor' is warmer and more accurate."
+   },
+   {
+    "quote": "the most unusual change among the new figures of that week",
+    "why": "This is the title again, almost word for word, one line later. It reads like a template that was filled in, and it uses up the best spot on the page."
+   },
+   {
+    "quote": "Follow the line to its last point, the change named above",
+    "why": "A bit of a school lesson. I read charts all day and do not need to be told to look at the end of the line; tell me what I will find there."
+   }
+  ],
+  "one_change": "Use the second half of the opening sentence, which only repeats the title, to tell me how much this number moves in a normal year, so I can see at once how far out 9.0 percent is."
+ },
+ {
+  "page": "research_week",
+  "who": "student",
+  "purpose": "Every week it goes through the energy numbers that have just come out and shows the one that moved furthest from its normal pattern, which this time is a jump in electricity sales.",
+  "click": true,
+  "why": "Nine percent more electricity in a single year surprised me, and looking at the end of a line costs me nothing. I would not stay long, though, because the page tells me why the chart was picked and never why the electricity went up.",
+  "after_first": "A line that ends on a high point for September 2026, labelled 9.0 percent, and under it one sentence saying this rise beat nearly all the earlier ones.",
+  "not_understood": [
+   {
+    "quote": "the most unusual change among the new figures of that week",
+    "why": "New in what sense, and out of how many? I guess it means every energy number published that week, but the page does not say 'published'. If that is five numbers, being the oddest means little; if it is five hundred, it means more."
+   },
+   {
+    "quote": "Follow the line to its last point, the change named above",
+    "why": "I cannot tell whether the line draws the amount of electricity or the percent change. The page explains megawatt-hours, so I guess it draws the amount, and then the last point is an amount and not the 9.0 percent I was told to look for."
+   },
+   {
+    "quote": "compare its change with the changes it made before",
+    "why": "Change since when? The top of the page compares with a year earlier, but the next sentence here talks about a figure that 'swings every week'. I do not know whether the 9.0 percent was set against other yearly changes or against weekly or monthly ones."
+   },
+   {
+    "quote": "one megawatt for one hour",
+    "why": "I do not know what a megawatt is, so this explains the word with itself. The second half, what a US home uses in five weeks, is the only part that helped me."
+   },
+   {
+    "quote": "The others are under Research.",
+    "why": "None of the links listed here is called Research. The one over the title says 'All findings and studies', and I can only guess that it is the same place."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The week's most unusual change in US energy",
+    "why": "The change is not the week's. It is September 2026 against the September before, and only the release of the number belongs to that week. I first took it for something that had just happened, then tripped over 'September'. Better: 'The most unusual of the week's new US energy figures', and in the sentence below, 'among the figures published that week'."
+   },
+   {
+    "quote": "Americans bought 9.0 percent more electricity",
+    "why": "I read this as people at home using more. The page's own definition also counts shops, offices and factories. Better: 'US homes and businesses bought 9.0 percent more electricity'."
+   },
+   {
+    "quote": "No person chooses.",
+    "why": "Somebody chose which figures are in the running and somebody wrote the rule, and that is the first thing a historian asks about a source. It claims more neutrality than it has. Better: 'The same rule picks the chart every week; we do not pick it by hand.'"
+   },
+   {
+    "quote": "It was higher than {p} percent of the {n} values before it.",
+    "why": "On those two oldest weeks the note speaks of a high number, while the title and the explanation of the pick speak of a big change. A number can be high without having changed much, so the reader gets two different reasons for the same chart."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Follow the line to its last point, the change named above, then read under the chart why it was picked.",
+    "why": "Mildly like a school worksheet. I can read a line chart, and 'the change named above' is how a form talks. A label on the last point would do the same job."
+   }
+  ],
+  "one_change": "Right after the first sentence, add one that says what is known about why sales jumped, such as a hot month or new data centers, or says plainly that these figures cannot tell."
+ },
+ {
+  "page": "research_week",
+  "who": "engineer",
+  "purpose": "Each week a fixed rule goes through the US energy statistics that just came out and puts on one chart the series whose latest move is rarest against its own past.",
+  "click": true,
+  "why": "National electricity sales normally move a few percent from one year to the next, so 9.0 percent in a single month is a number I would stay to check on the line. The definitions are right too, which is rare, but the page only promises to say why the chart was picked, not what drove the rise, so I would not stay long.",
+  "after_first": "A monthly line of percent change from a year earlier that jumps to 9.0 at September 2026, with a note under it saying this beat something like 99 percent of the earlier changes.",
+  "not_understood": [
+   {
+    "quote": "Follow the line to its last point, the change named above",
+    "why": "What does the line plot: percent change from a year earlier, or MWh? The MWh definition makes me expect MWh, and then the last point is one month's sales, not a change. If each point is the percent change from the same month a year earlier, say so."
+   },
+   {
+    "quote": "compare its change with the changes it made before",
+    "why": "Change since when: last week, last month, or the same month a year before? Electricity sales follow the seasons, so that choice decides the answer. It also does not say whether a large fall counts the same as a large rise."
+   },
+   {
+    "quote": "every figure that is new",
+    "why": "Every figure from which list, and how many are there? The oddest of 20 and the oddest of 2,000 are different claims. With 2,000, something looks rare every week by chance alone."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The week's most unusual change in US energy",
+    "why": "The change did not happen in a week: it is one September against the September before. It is also only the pick among the series this site follows, not all of US energy. Right words: 'The most unusual of the US energy figures we updated this week'."
+   },
+   {
+    "quote": "the most unusual change among the new figures of that week",
+    "why": "The only date before 'that week' is September 2026, so it reads as a week in September. EIA publishes September sales about two months later. Right words: 'among the figures published in the week of', then the date."
+   },
+   {
+    "quote": "Americans bought 9.0 percent more electricity",
+    "why": "This reads as households. By the page's own definition it is sales to all customers, and homes buy well under half of that; offices, data centres and factories buy most of the rest. Right words: 'US electricity sales to all customers were 9.0 percent higher in September 2026 than in September 2025'."
+   },
+   {
+    "quote": "It was higher than {p} percent of the {n} values before it.",
+    "why": "This ranks the level, while the title and the method say changes are ranked. On a series that grows over the years most new values are high, and that is not unusual. Rank the change on those two weeks as well, or say the rule was different then."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "No person chooses.",
+    "why": "Sounds like a machine talking, and a person did choose the list of series and the rule. 'The pick is automatic' says it plainly."
+   }
+  ],
+  "one_change": "Say what drove the 9.0 percent: give the MWh for both Septembers, split into homes, commercial and industrial customers, and say whether the month was hotter."
+ }
+]

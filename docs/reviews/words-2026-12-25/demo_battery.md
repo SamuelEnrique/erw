@@ -34,3 +34,9 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 - Row C1003-73 of the numbers review (25 December 2026): the film itself still says 'Earned USD 80.40 per kW' and 'covered its debt 2.58 times', older words than the tool's. The line under it is not to be left out until the film is recorded again.
 - The link to the tool must open for visitors on 4 January; today ToolLink shows a visitor nothing.
 - On a phone the film is a crop of the desk page, cut at both sides (a stranger's read of 22 December).
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It plays a short silent clip of a battery calculator, to show an outsider that a battery that runs longer brings in more in Texas, and that neither size pays for itself.
+- The graduate student, who would click: It is a ten-second silent film of some calculator on this site, made to show that a big Texas battery that can run for four hours brings in more money than one that can run for two, and that neither earns back what it cost.
+- The grid engineer, who would click: It is a silent ten-second clip, meant to lead people to a battery calculator, showing that a two-hour battery in Texas would have taken in less than a four-hour one at past prices, and that neither pays for itself.

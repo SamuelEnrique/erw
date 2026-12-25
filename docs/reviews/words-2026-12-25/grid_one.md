@@ -127,3 +127,9 @@ A visitor asks: How much electricity is Texas using, what makes it, and what doe
 - The line says 'the summer before'. In the summer itself the template should compare with the summer of the year before, or drop the clause.
 - The hourly charts run in UTC and the words in Texas time. The words cannot mend that; the axis must say it.
 - The written part of the page (docs/grids/ercot.md) prints its web addresses in full after each paragraph. They would read better as named links.
+
+**What its last readers took it for:**
+
+- The venture partner, who would not click: It is a public dashboard of the Texas power market: how much electricity the state is using, what it sells for wholesale, what makes it, and who is waiting to plug in, datacenters included.
+- The graduate student, who would click: It shows how much electricity Texas uses from one hour to the next, and below that what the power sells for, what it is made from, and which new plants and datacenters want to plug in.
+- The grid engineer, who would click: A public status sheet for the main Texas grid, written for people outside the trade: load by the hour, wholesale prices, what generated the power, who is waiting to connect, and the news about it.

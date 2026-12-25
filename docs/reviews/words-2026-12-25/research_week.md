@@ -38,3 +38,9 @@ A visitor asks: What changed most in US energy that week, and how unusual was it
 - The heading over the chart, the sentence under it and the caption are left as they are. The new title stands where the week's number stands today.
 - The line's sentence differs each week. The chart's own file holds the change and the period; who or what it is about has to be written once for each of the figures the rule follows.
 - The Roundup is not in the list of pages opening on 4 January. If it stays shut, its link should go.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is a weekly outlier alert for American energy statistics: out of everything released in a given week, it shows the single number that behaved least like its own past.
+- The graduate student, who would click: Every week it goes through the energy numbers that have just come out and shows the one that moved furthest from its normal pattern, which this time is a jump in electricity sales.
+- The grid engineer, who would click: Each week a fixed rule goes through the US energy statistics that just came out and puts on one chart the series whose latest move is rarest against its own past.

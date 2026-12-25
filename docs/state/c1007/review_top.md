@@ -16,7 +16,7 @@ Each is a word you chose yourself, or a rule of yours the new words bend. My def
 
 | No. | The question | Why it is asked | Default |
 |---|---|---|---|
-| Q1 | "license needed" becomes "we need a license"? | Your standard's words, on almost every page. Six of six readers asked whose license, theirs or ours; one took it for a paywall. | Yes |
+| Q1 | "license needed" becomes "not shown without its publisher's permission"? | Your standard's words, on almost every page. Readers asked whose license, theirs or ours; two took it for a paywall. "We need a license" was tried next, and an investor read it as a legal fault of ours. The new words match the next row's. | Yes |
 | Q2 | MISO's "paused while terms are reviewed" becomes "not shown while we review MISO's terms"? | Your words in `docs/voice.md`. Three readers asked what is paused, and whose terms. | Yes |
 | Q3 | Home's title: "US energy in numbers you can check"? | You chose "The live, citable record of the US energy system" on 18 October. It stays, whole, as the site's one-line description. | Yes |
 | Q4 | Two names in the menu: "Power prices" for Prices, "Power plants" for Generators? | "Prices" stands beside "Price board" and reads as the same page. To most people a generator is a machine for a power cut. | Yes to both |

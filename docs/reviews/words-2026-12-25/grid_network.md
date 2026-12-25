@@ -142,3 +142,9 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 - 'Any day since 2019' is given with its year; take the first year of the index.
 - New York and the Mid-Atlantic stand in the line. Their flows and demand are EIA's and public; their prices are not used.
 - The two buttons on batteries and California's evening are drawn for us only, so they have no entry here.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It lets anyone see which parts of the country lean on their neighbors for electricity, at any hour since 2019, and how that shifted in a crisis like the Texas freeze.
+- The graduate student, who would click: To look up almost any hour since 2019 and see which parts of the country were living on their neighbors' electricity and which had some to spare.
+- The grid engineer, who would click: It shows how much power actually crossed between each pair of neighboring balancing areas, and which way, for any hour back to 2019, using EIA's hourly grid data with demand, CO2 and price hung on each area.

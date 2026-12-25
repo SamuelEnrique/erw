@@ -22,7 +22,7 @@
  "line": {
   "today": "How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different things.",
   "at": "site/app/industry/page.tsx:138",
-  "new": "Natural gas supplied 42.2 percent of all the energy US industry used in 2025, more than oil, electricity or coal.",
+  "new": "Natural gas supplied 42.2 percent of the energy that reached US industry in 2025, as fuel or as raw material, more than any other source.",
   "template": "{first_source} supplied {share} percent of all the energy US industry used in {last_whole_year}, more than {the_next_ones}.",
   "figures": [
    {
@@ -47,7 +47,7 @@
    "kind": "menu",
    "today": "Months drawn",
    "at": "site/app/industry/page.tsx:153",
-   "new": "Start the chart in",
+   "new": "Start the chart in (back to 1973)",
    "why": "The choice is a first year, not a set of months. Its options read 1973, 1990 and so on, without 'From'."
   },
   {
@@ -208,6 +208,10 @@
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "raw material",
+   "means": "fuel that becomes part of a product: gas in fertilizer, ethane in plastics, asphalt"
   }
  ],
  "messages": [
@@ -260,6 +264,7 @@
   "The three figures above the first chart are in trillion Btu, which no stranger can picture. The new sentence does that work with shares; the three stay as they are.",
   "The button 'Show' stands beside menus that act by themselves. Hide it when scripts run: readers thought the page waited for it.",
   "Coal supplied 15.0 percent in 1973 and 3.1 in 2025 (the same sums): the chart starts in 2015 by default, and starting it in 1973 would let a reader see it.",
-  "Readers asked what share of the whole country's energy industry uses. The page's file does not hold the country's total."
+  "Readers asked what share of the whole country's energy industry uses. The page's file does not hold the country's total.",
+  "Fuel used as raw material (ethane in plastics, gas in fertilizer) is inside EIA's total; no word of today's page says so, and an engineer asked. The new line says it."
  ]
 }

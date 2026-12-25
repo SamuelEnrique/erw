@@ -19,7 +19,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 | 43.11 | in that list | Planned units | Planned or being built | |
 | 43.12 | in that list | Queue positions | Projects waiting to connect to the grid | |
 | 43.13 | the panel at the left (first on a phone) | Grid | Grid operator | |
-| 43.14 | in that list | ERCOT, CAISO, PJM, MISO, SPP, NYISO, ISO-NE | Texas (ERCOT), California (CAISO), Mid-Atlantic (PJM), and so on | |
+| 43.14 | in that list | ERCOT, CAISO, PJM, MISO, SPP, NYISO, ISO-NE | Texas (ERCOT), California (CAISO), Mid-Atlantic to Illinois (PJM), and so on | |
 | 43.15 | in that list | Outside the seven ISOs | The rest of the country | |
 | 43.16 | the panel at the left (first on a phone) | Technology | Fuel or technology | |
 | 43.17 | in that list | Other storage | Pumped water and other storage | |
@@ -54,7 +54,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 | 43.46 | the totals | Generating units, by EIA's status | Power plants and batteries, by stage | |
 | 43.47 | on that heading | "Operating" is EIA's operating inventory: it also holds units on standby and units out of service, some not expected back within the next calendar year | Operating counts plants on standby or out of service too, as EIA does. | |
 | 43.48 | the totals | Queue positions, by status (MW requested) | Projects waiting to connect, by stage (MW asked for) | |
-| 43.49 | on that heading | The MW is what each position asks to connect, not a load. | The MW each project asks for. Some are also on the federal list above. | |
+| 43.49 | on that heading | The MW is what each position asks to connect, not a load. | The MW each project asks for. Some are also on EIA's list above. | |
 | 43.50 | under each total | {count} units | {count} generators and batteries | |
 | 43.51 | under each total | {count} positions | {count} projects | |
 | 43.52 | under that heading | Drag to move, scroll or pinch to zoom, hover for a row, click a unit for its card, click a state to choose it. | Scroll or pinch to zoom, drag to move; pick a mark for its card. | |
@@ -82,10 +82,10 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 | 43.74 | the last table | Technology group | Fuel or technology | |
 | 43.75 | the last table | MW requested | MW asked for | |
 | 43.76 | Message, when nothing matches the choices | Nothing on this map matches these choices. | Nothing on the map matches these choices. Press Reset, or take one of them back. | |
-| 43.77 | Message, when projects waiting to connect are chosen for places whose lists cannot be drawn | Queue positions are those of {grids} alone: no queue position of {other grids} is on this map. | Waiting projects are drawn for Texas, California and the central plains only. The other grid operators' lists may not be shown here, or are not in ERW. | |
+| 43.77 | Message, when projects waiting to connect are chosen for places whose lists cannot be drawn | Queue positions are those of {grids} alone: no queue position of {other grids} is on this map. | Waiting projects are drawn for Texas, California and the central plains only. We need a license for New York's and New England's lists, are still reviewing the Midwest's terms, and have no list for the Mid-Atlantic. | |
 | 43.78 | Message, when some waiting projects have no place | queue positions the ERW holds (withdrawn ones among them) are not on the map: their county words name no county, city or town the Census Bureau lists in their state, or they state no county or no state. | {count} projects that asked to connect are not on the map: the county or town on their papers is missing, or is not one the Census Bureau knows. | |
 | 43.79 | Message, under the map: some of what is chosen cannot be drawn | of the rows chosen have no place on the drawing (Puerto Rico, or no location in the source); they are in the totals and the table. | {count} of what you chose are in the totals and not on the map: they stand in Puerto Rico, or their place is not published. | |
-| 43.80 | Message, under the map: a list that needs a license | {name} queue positions: {words} | New England's waiting projects: license needed | |
+| 43.80 | Message, under the map: a list that needs a license | {name} queue positions: {words} | New England's waiting projects: we need a license | |
 | 43.81 | Message, when no mark has been picked | Click a unit on the map for its card: name, capacity, status, operator or developer, date and the table it comes from. | Pick any mark on the map and its card opens here: what it is, how big, who runs it, and since when. | |
 | 43.82 | Message, when a card is on its way | Reading the card of {name}... | Opening the card of {name} | |
 | 43.83 | Message, when a card did not arrive | The card could not be read for {name}: {error} | The card of {name} did not arrive. Close it and pick the mark again; if that fails, reload the page. | |
@@ -121,6 +121,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - geothermal: power made with the heat of the earth
 - kilovolt (kV): a thousand volts; a line of higher voltage can carry more power
 - license needed: the publisher's permission is needed before this figure can be shown here
+- the rest of the country: everywhere no large grid operator runs the system, such as Florida or Arizona
 
 **Where the figure comes from:**
 
@@ -134,3 +135,9 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - Datacenters are neither drawn nor offered while their license is open. Their words are here for the day they return.
 - 'Project map' in the menu says little. 'Power plant map' would say it; Samuel chose the name, so it stays.
 - The names of the lists (kinds, stages, fuels, grid operators) are written into the data file by warehouse/derived/project_map.py, not by the page.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: A lookup map of the American power business: tap a place and see which plants and batteries run there, which are coming, how far along each one is, and which company is behind it.
+- The graduate student, who would click: It lets you look up any power plant in the country on a map, the ones that exist and the ones companies say they will build, state by state.
+- The grid engineer, who would click: It lets me look up any generating unit or battery in the country, running or proposed, see its size, status and operator, and add them up by state, fuel and grid region, with a few regions' connection queues laid on top.

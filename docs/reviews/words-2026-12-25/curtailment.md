@@ -130,7 +130,7 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 - grid: here, the area one grid operator runs, such as Texas or California
 - grid operator: the body that runs a region's power system and its market
 - CAISO: California Independent System Operator, the grid operator for most of California
-- SPP: Southwest Power Pool, the grid operator from North Dakota to Oklahoma
+- SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - NYISO: New York Independent System Operator, the grid operator for New York State

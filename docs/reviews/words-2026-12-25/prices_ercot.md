@@ -73,3 +73,9 @@ A visitor asks: How much more does power cost in Texas in the evening than at mi
 - The chart 'year by year' draws the range of evening prices and the middle price, and not evening less midday, which the title promises. That figure is in the same table, for every year.
 - 'Quarter-hours when power was free, or less than free' is a wholesale price at or below zero: no home was paid. If that is too loose, use 'Quarter-hours at zero or below'.
 - 'Evening' starts at 4 pm. In a Texas summer that is afternoon; the hours stand beside the word everywhere.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It tells me how much more electricity sells for in the evening than in the early afternoon on the Texas grid, by area and by year, which I take to be the gap a battery business lives on, though the page never says so.
+- The graduate student, who would click: It shows how much more electricity sells for in Texas late in the day than in the early afternoon, before it reaches anyone's home bill, and lets you compare parts of the state and different years.
+- The grid engineer, who would click: It measures how much dearer wholesale power on the ERCOT grid gets late in the day than in the early afternoon, area by area and year by year, and counts how often the price spiked or went negative.

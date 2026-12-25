@@ -138,3 +138,9 @@ A visitor asks: What is this site, and where do I find what I came for?
 - A few pages end with 'reads the site's own copy of ...'. It says nothing a visitor can use.
 - Two sub-groups of the menu get new names (Project costs and earnings; By state and place). Samuel's word settles them; the six groups keep theirs.
 - 'License needed' was Samuel's word. Six readers asked whose license, so the settled words are now 'we need a license'; they stand on almost every page and want his yes.
+
+**What its last readers took it for:**
+
+- The venture partner, who would not click: A reference site for looking up American energy numbers, from prices to who is building which plant, battery or datacenter, with a note of where each number came from.
+- The graduate student, who would click: It gathers published figures on American energy (what it costs, where the electricity comes from, what is under construction) in one place, so that someone like me can look a number up, see who published it, and cite it.
+- The grid engineer, who would not click: It gathers US energy figures that others publish (power, gas and oil prices, generation, load, and projects planned or under construction) in one place where you can chart them, see whose figure each one is, and download it.

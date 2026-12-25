@@ -1,0 +1,26 @@
+today,was,settled,where,not,why
+Method|Method note|Method notes|How it is computed|How a figure here is formed|How this is computed,(?:Method|Method note|How (?:it is worked out|this was worked out|these figures are (?:made|added up|worked out)|these prices are gathered)),How these figures are worked out,controls,,eight labels for one link
+"Method, sources and gaps|Sources, method and gaps",.*,"How these figures are worked out, and what is missing",controls,,
+Side by side with|Place B|Compare with|Overlay,(?:Side by side with|Compare with|Place B|Overlay),Compare with,controls,,the second of two places
+Place A|Region A|A,(?:Place A|First place|First region),First place,controls,,
+Choose|Pick|Grid|Choose a grid,(?:Choose|Pick) a grid,Pick a grid,controls,,pick or choose
+,Choose what to compare,Pick what to compare,controls,,
+,Choose a place,Pick a place,controls,,
+,Not named by EIA,Source not named by EIA,controls,,
+,(?:Part of the year only|Part of a year),Part of a year,controls,,
+,(?:Planned or being built|Being built or planned),Being built or planned,controls,,
+,read by a model,read by an AI model,all,,what reads the filings
+,\bRead by a model\b,Read by an AI model,all,,
+no second (?:place|region|state)|none|no second,(?:No second place|No second region|No second state|No other place|No other region|No other state),No other place,controls,states,
+public,(?:public|Open to everyone|open to everyone),open to everyone,controls,,'public' beside a table reads as 'published'
+Day-ahead,Day-ahead(?: price)?,Day-ahead price,controls,,
+Real time|Real-time,Real-time(?: price)?,Real-time price,controls,,
+Hours held|Hours used|Hours published,(?:Hours counted|Hours published|Hours used),Hours counted,controls,,
+Days held,(?:Days counted|Days we have),Days counted,controls,,
+Ask next,(?:Ask|You could ask next|Ask next),You could ask next,controls,,
+What it does not say,.*,What this cannot tell you,controls,,three labels for one part
+What is counted,(?:What is counted|What these figures count),What these figures count,controls,,
+Peak demand,(?:Highest demand of the day|The busiest hour),The busiest hour,controls,,
+,\bReload the page in (?:a few minutes|a minute|a little while)\b,Reload the page in a minute,all,,one advice for one fault
+,\bReload it in (?:a few minutes|a minute)\b,Reload it in a minute,all,,
+,\b(did|could) not (?:be loaded|be read|arrive)\b(?=\. Reload),did not load,all,,one name for one fault

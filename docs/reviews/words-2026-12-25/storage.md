@@ -12,13 +12,13 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 | 47.4 | the three tabs | The fleet | The batteries | |
 | 47.5 | the three tabs | The build-out | Growth by year | |
 | 47.6 | the large number | Batteries operating in the US | Battery power operating in the US | |
-| 47.7 | under the large number, after the count | units in EIA's monthly generator inventory (EIA-860M) of November 2026, nameplate power. | the full power of {count} batteries on the federal list of {month}, added up | |
+| 47.7 | under the large number, after the count | units in EIA's monthly generator inventory (EIA-860M) of November 2026, nameplate power. | the full power of {count} batteries on EIA's list of {month}, added up | |
 | 47.8 | under the large number, second sentence | (nothing) | Only sites of one megawatt and more; batteries in homes are not counted. | |
 | 47.9 | the first chart | The last 24 hours, by grid, MW | Batteries filling and emptying, by grid operator: the 24 hours to {hour} UTC, {date} | |
 | 47.10 | both hourly charts, and the rows of the tables | ERCOT | Texas (ERCOT) | |
 | 47.11 | both hourly charts, and the rows of the tables | CAISO (CAISO's data) | California (CAISO) | |
 | 47.12 | both hourly charts, and the rows of the tables | ISO-NE | New England (ISO-NE) | |
-| 47.13 | both hourly charts, and the rows of the tables | MISO | Midwest (MISO) | |
+| 47.13 | both hourly charts, and the rows of the tables | MISO | Midwest to Louisiana (MISO) | |
 | 47.14 | both hourly charts, and the rows of the tables | SPP | Central plains (SPP) | |
 | 47.15 | the first block of figures | The fleet | Batteries by stage | |
 | 47.16 | the first block of figures | Under construction | Being built, or built and not yet running | |
@@ -79,6 +79,7 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - hybrid plant: a solar or wind farm with a battery at the same site
 - UTC: the world's standard clock, five hours ahead of New York in winter
+- the rest of the country: everywhere no large grid operator runs the system, such as Florida or Arizona
 
 **Where the figure comes from:**
 

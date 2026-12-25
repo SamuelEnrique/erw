@@ -88,3 +88,9 @@ A visitor asks: What should I look at here, and where do I go next?
 - Stop 8 no longer says 'then the network, then the map'. The map's sums are doubted this week (row C1003-41), and three steps were two too many.
 - Two more stops wait in the code: the forecast (site/lib/tour.ts:141) and energy shares (:149). If the forecast joins the tour: 'How well tomorrow's demand can be foretold', and 'Our own forecast of the next day's demand, the grid operator's beside it, and how far each one missed.'
 - A stranger's one wish for these pages was a picture of the page to come. A small still of each, with its date, would do more than the words.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is one stop on a guided tour of a site about US energy data: it introduces a tool that shows what a big battery could have made by trading power in Texas or California, and whether that covers its cost, then sends me to that tool.
+- The graduate student, who would click: It is one stop on a guided tour of an energy website: it tells me in a line about a tool that works out the money a giant battery could make by trading electricity, and sends me there with one small exercise.
+- The grid engineer, who would click: A signpost: one stop on a guided tour of a US energy data site, telling me there is a calculator for what a grid battery would have made in Texas or California, giving me one thing to try in it, and sending me there.

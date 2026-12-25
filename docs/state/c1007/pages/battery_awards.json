@@ -156,7 +156,7 @@
    "kind": "hint",
    "today": "A 4-hour battery holds about twice the energy per MW of ERCOT's fleet: 1.83 hours at the end of 2025",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:211",
-   "new": "Texas's batteries last under two hours on average, so compare them with the 2-hour one",
+   "new": "Texas's batteries last under two hours on average: compare them with the 2-hour one",
    "why": "The figure and its source (1.83 hours, the state's market monitor, June 2026) stay in the method note."
   },
   {
@@ -268,7 +268,7 @@
    "kind": "row",
    "today": "at any price",
    "at": "site/app/cost-of-power/battery/awards/Offers.tsx:90",
-   "new": "at any price; at USD {price} per megawatt-hour or less; at the price of that hour",
+   "new": "at any price; at USD {price} or less; at the price of that hour",
    "why": ""
   },
   {

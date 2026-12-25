@@ -1,0 +1,476 @@
+{
+ "page": "/severance",
+ "name": "Severance tax",
+ "code": [
+  "site/app/severance/page.tsx",
+  "site/app/severance/Calculator.tsx",
+  "site/app/severance/Decisions.tsx",
+  "site/lib/tabs.ts",
+  "site/lib/pages.ts",
+  "site/data/severance_rules.json"
+ ],
+ "data": [
+  "site/data/severance_collections.json",
+  "site/data/severance_rules.json"
+ ],
+ "question": "How much of my oil or gas does the state take, and could it be less?",
+ "menu": {
+  "today": "Severance tax",
+  "new": "Severance tax"
+ },
+ "title": {
+  "today": "Severance tax calculator: Texas, Louisiana, New Mexico",
+  "at": "site/app/severance/page.tsx:78",
+  "new": "What a state takes from an oil or gas well"
+ },
+ "line": {
+  "today": "What a month of oil, gas or condensate owes in state production taxes at the base rate, what it owes with the reduced rates and exemptions a well may qualify for, and the difference.",
+  "at": "site/app/severance/page.tsx:81",
+  "new": "Texas took in USD 5.88 billion from its severance tax on oil in the fiscal year 2026, yet a well brought back after two idle years can owe nothing for five years.",
+  "template": "Texas took in USD {collected} from its severance tax on oil in the fiscal year {year}, yet a well brought back after two idle years can owe nothing for five years.",
+  "figures": [
+   {
+    "text": "5.88",
+    "file": "site/data/severance_collections.json",
+    "expr": "[r['collected_usd'] for r in d['texas_oil'] if r['fiscal_year'] == max(q['fiscal_year'] for q in d['texas_oil'])][0] / 1e9",
+    "raw": 5.876551,
+    "date": "2026",
+    "date_expr": "max(r['fiscal_year'] for r in d['texas_oil'])",
+    "how": "What the Texas Comptroller counted in as oil production tax in the state's fiscal year 2026, from its yearly table of all revenue. The page prints it whole (USD 5,876,551,070) in the hover beside its tax at the base rate. The second half of the line is a rule of the page's own list: site/data/severance_rules.json, tx_oil_inactive, 0.0 percent of market value for five years, for a well the Railroad Commission of Texas has certified as a two-year inactive well (Tax Code, section 202.056(b))."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press Two-Year Inactive Well Exemption and see the tax on a thousand barrels fall to nothing."
+ },
+ "controls": [
+  {
+   "where": "above the title, two tabs",
+   "kind": "tab",
+   "today": "Calculator",
+   "at": "site/lib/tabs.ts:22",
+   "new": "One month of oil or gas; All the wells of a lease",
+   "why": "'Calculator' and 'Lease' do not say what the choice is."
+  },
+  {
+   "where": "under the title, the way to the second tab",
+   "kind": "link",
+   "today": "The lease tool",
+   "at": "site/app/severance/page.tsx:92",
+   "new": "Work out all the wells of a lease from a file",
+   "why": ""
+  },
+  {
+   "where": "over the boxes",
+   "kind": "title",
+   "today": "Calculator",
+   "at": "site/app/severance/page.tsx:96",
+   "new": "One month, one well or one owner's share",
+   "why": "The hover on the volume says today that a share can be typed. A landowner must see it without one."
+  },
+  {
+   "where": "over the boxes, a button",
+   "kind": "reset",
+   "today": "Reset to the defaults",
+   "at": "site/app/severance/Calculator.tsx:112",
+   "new": "Start again with a thousand barrels of Texas oil",
+   "why": "Takes in the sentence beside it: 'Texas, oil, a monthly volume of 1,000 at the latest price shown, no deductions.'"
+  },
+  {
+   "where": "the first menu",
+   "kind": "menu",
+   "today": "State",
+   "at": "site/app/severance/Calculator.tsx:114",
+   "new": "State",
+   "why": "Right as it is: Texas, Louisiana, New Mexico."
+  },
+  {
+   "where": "the second menu",
+   "kind": "menu",
+   "today": "Product",
+   "at": "site/app/severance/Calculator.tsx:119",
+   "new": "What the well brings up",
+   "why": ""
+  },
+  {
+   "where": "the choices of the second menu",
+   "kind": "option",
+   "today": "",
+   "at": "",
+   "new": "Oil; natural gas; condensate (light oil that comes up with gas)",
+   "why": "Today they print the data file's words in small letters: oil, gas, condensate."
+  },
+  {
+   "where": "a number",
+   "kind": "box",
+   "today": "Monthly volume,",
+   "at": "site/app/severance/Calculator.tsx:128",
+   "new": "How much in the month, barrels",
+   "why": "For gas: 'How much in the month, thousand cubic feet'. Today the units are bbl and Mcf."
+  },
+  {
+   "where": "the hover on that box",
+   "kind": "hint",
+   "today": "one owner's share of the volume (a one-eighth royalty: the month's volume divided by 8) gives the tax on that share",
+   "at": "site/app/severance/Calculator.tsx:130",
+   "new": "For your own share, type your share: with a one-eighth royalty, an eighth",
+   "why": ""
+  },
+  {
+   "where": "a number",
+   "kind": "box",
+   "today": "Price, USD per",
+   "at": "site/app/severance/Calculator.tsx:136",
+   "new": "Price, USD per barrel",
+   "why": "For gas: 'Price, USD per thousand cubic feet'."
+  },
+  {
+   "where": "only for Louisiana oil, a menu",
+   "kind": "menu",
+   "today": "Well completion",
+   "at": "site/app/severance/Calculator.tsx:142",
+   "new": "When the well was finished",
+   "why": "'Completion' is the trade's word for making a drilled well ready to produce."
+  },
+  {
+   "where": "the choices of that menu",
+   "kind": "option",
+   "today": "",
+   "at": "",
+   "new": "Before 1 July 2025 (12.5 percent); on or after 1 July 2025 (6.5 percent)",
+   "why": "The words stand in severance_rules.json: 'Well completed before July 1, 2025'."
+  },
+  {
+   "where": "only for Louisiana oil, a number",
+   "kind": "box",
+   "today": "",
+   "at": "",
+   "new": "Trucking, barge and pipeline fees, USD per barrel",
+   "why": "Today 'Trucking, barging and pipeline fees, USD per bbl', from severance_rules.json."
+  },
+  {
+   "where": "only for New Mexico, a number",
+   "kind": "box",
+   "today": "Royalties to the US, NM or a tribe, % of value",
+   "at": "site/app/severance/Calculator.tsx:155",
+   "new": "Royalties to the federal government, the state or a tribe, percent of value",
+   "why": ""
+  },
+  {
+   "where": "only for New Mexico, a number",
+   "kind": "box",
+   "today": "Trucking, USD per",
+   "at": "site/app/severance/Calculator.tsx:158",
+   "new": "Cost of trucking it to market, USD per barrel",
+   "why": ""
+  },
+  {
+   "where": "only for New Mexico, a menu",
+   "kind": "menu",
+   "today": "Ad valorem production: your unit's county, district and suffix (TRD's 2026 table)",
+   "at": "site/app/severance/Calculator.tsx:161",
+   "new": "Local tax on production: your county and district",
+   "why": "'Ad valorem' and 'TRD' are explained nowhere."
+  },
+  {
+   "where": "the first line of that menu",
+   "kind": "option",
+   "today": "Not chosen: ad valorem left out",
+   "at": "site/app/severance/Calculator.tsx:163",
+   "new": "Not chosen: the local tax is left out",
+   "why": ""
+  },
+  {
+   "where": "the list of reductions, its title",
+   "kind": "title",
+   "today": "Reduced rate or exemption (one per well and month)",
+   "at": "site/app/severance/Calculator.tsx:170",
+   "new": "Ways to owe less, one at a time",
+   "why": "The best part of the page, under a lawyer's title."
+  },
+  {
+   "where": "the list of reductions, its first choice",
+   "kind": "option",
+   "today": "None: the base rate",
+   "at": "site/app/severance/Calculator.tsx:171",
+   "new": "None: the full rate",
+   "why": "'Full' is what a taxpayer calls it. The names of the reductions stay as the states write them."
+  },
+  {
+   "where": "under some reductions, a menu",
+   "kind": "menu",
+   "today": "Report period (the production month)",
+   "at": "site/app/severance/Calculator.tsx:64",
+   "new": "Month the oil or gas came up",
+   "why": ""
+  },
+  {
+   "where": "a line of that menu",
+   "kind": "option",
+   "today": "Report period",
+   "at": "site/app/severance/Calculator.tsx:72",
+   "new": "{month}: the state's price was USD {price} ({credit})",
+   "why": "Today: 'Report period 2026-08: certified $53.55 (Not Eligible for Credit)'."
+  },
+  {
+   "where": "the result, row 1",
+   "kind": "result",
+   "today": "Gross value",
+   "at": "site/app/severance/Calculator.tsx:198",
+   "new": "What the month's oil or gas is worth",
+   "why": ""
+  },
+  {
+   "where": "the result, the row after allowed costs",
+   "kind": "result",
+   "today": "Taxable value, after the deductions the rule states",
+   "at": "site/app/severance/Calculator.tsx:199",
+   "new": "The part the state taxes, after the costs it lets you take off",
+   "why": ""
+  },
+  {
+   "where": "the result, the first total",
+   "kind": "result",
+   "today": "Tax at the base rate",
+   "at": "site/app/severance/Calculator.tsx:214",
+   "new": "Tax at the full rate",
+   "why": ""
+  },
+  {
+   "where": "the result, the second total",
+   "kind": "result",
+   "today": "Tax with the exemptions chosen",
+   "at": "site/app/severance/Calculator.tsx:224",
+   "new": "Tax with the reduction you chose",
+   "why": ""
+  },
+  {
+   "where": "the result, the last total",
+   "kind": "result",
+   "today": "Savings",
+   "at": "site/app/severance/Calculator.tsx:225",
+   "new": "Saved in the month",
+   "why": "While no reduction is chosen it reads 0.00 and teaches nothing: hide the row, or say 'Choose a way to owe less'."
+  },
+  {
+   "where": "the result, a fee's row",
+   "kind": "result",
+   "today": "(a fee, not in the tax or the savings)",
+   "at": "site/app/severance/Calculator.tsx:227",
+   "new": "{name of the fee}, on top of the tax",
+   "why": ""
+  },
+  {
+   "where": "under the result, about the reduction chosen",
+   "kind": "label",
+   "today": "Who qualifies:",
+   "at": "site/app/severance/Calculator.tsx:233",
+   "new": "Who can have it; What it does; For how long; In the state's words",
+   "why": "Four short labels, one line each, instead of one paragraph."
+  },
+  {
+   "where": "the list at the foot, its title",
+   "kind": "title",
+   "today": "Every rule, with its source",
+   "at": "site/app/severance/page.tsx:101",
+   "new": "Every rate and reduction, with the law it comes from",
+   "why": "Longer than the calculator itself: one fold for each state would serve better."
+  }
+ ],
+ "terms": [
+  {
+   "term": "severance tax",
+   "means": "a state tax on oil and gas as it leaves the ground"
+  },
+  {
+   "term": "lease",
+   "means": "the right to drill on someone's land, and the wells drilled under it"
+  },
+  {
+   "term": "royalty",
+   "means": "the landowner's share of what the wells bring in"
+  },
+  {
+   "term": "barrel",
+   "means": "the unit oil is sold in, forty-two gallons"
+  },
+  {
+   "term": "thousand cubic feet",
+   "means": "the unit gas is measured in at the well; the trade writes Mcf"
+  },
+  {
+   "term": "condensate",
+   "means": "a very light oil that comes up with natural gas"
+  },
+  {
+   "term": "exemption",
+   "means": "a rule that lets some wells pay less tax, or none"
+  },
+  {
+   "term": "fiscal year",
+   "means": "the year a state keeps its books by; in Texas it ends in August"
+  },
+  {
+   "term": "Railroad Commission of Texas",
+   "means": "the state office that regulates oil and gas in Texas, despite its name"
+  },
+  {
+   "term": "WTI",
+   "means": "West Texas Intermediate, the main US crude oil price"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "local tax on production (ad valorem)",
+   "means": "a New Mexico county tax on the value of the oil or gas produced"
+  }
+ ],
+ "messages": [
+  {
+   "when": "under the title, small: what is covered and what it is not",
+   "today": "An estimate for education and planning, not tax advice. Deductions such as marketing costs vary by state: they are listed, and computed only where the state's rule states them",
+   "at": "site/app/severance/page.tsx:85",
+   "new": "Texas, Louisiana and New Mexico. An estimate to learn and plan with, not tax advice.",
+   "why": "Eight lines of exceptions stand before the first box today. Each belongs beside the state it concerns, in the message below."
+  },
+  {
+   "when": "under the title, on the second tab",
+   "today": "takes a CSV of every well's monthly production, computes each well and month, and flags the reduced rates each well's numbers may qualify for. Your file is read in your browser and never sent.",
+   "at": "site/app/severance/page.tsx:92",
+   "new": "With a file of every well's monthly output, the second tab works out each one and shows which may owe less. The file stays on your computer.",
+   "why": ""
+  },
+  {
+   "when": "under the price box, while it holds the price we put there",
+   "today": "A hub price is not the value at the well, which is what the states tax.",
+   "at": "site/app/severance/Calculator.tsx:140",
+   "new": "This is the average US oil price of {month}, from EIA, the federal energy statistics office. The state taxes the price at your well, so type the one on your own statement.",
+   "why": "For gas: 'the average gas price at Henry Hub, Louisiana, in {month}'."
+  },
+  {
+   "when": "the same, once a visitor has chosen a month",
+   "today": "The report period's price (an assumption, edit it):",
+   "at": "site/app/severance/Calculator.tsx:140",
+   "new": "This is the average price of {month}, the month you chose. Type your own if you have it.",
+   "why": ""
+  },
+  {
+   "when": "the database gave no price",
+   "today": "not held: enter a price",
+   "at": "site/app/severance/page.tsx:72",
+   "new": "We have no price to start with. Type one, and the tax appears.",
+   "why": ""
+  },
+  {
+   "when": "the volume or the price is empty, in place of the result",
+   "today": "Enter a volume and a price.",
+   "at": "site/app/severance/Calculator.tsx:194",
+   "new": "Type how much came up in the month and a price, and the tax appears here.",
+   "why": ""
+  },
+  {
+   "when": "a state has no reduction listed for this product",
+   "today": "on the pages read (see the method).",
+   "at": "site/app/severance/Calculator.tsx:172",
+   "new": "We found no reduced rate for {product} in {state} on the state's own pages. There may be one: ask the state's tax office.",
+   "why": "New Mexico has some that we could not read a rate for."
+  },
+  {
+   "when": "New Mexico, no county chosen",
+   "today": "no district chosen: left out of the total",
+   "at": "site/app/severance/Calculator.tsx:209",
+   "new": "The county's own tax is not in this total. It runs from {low} to {high} percent: choose your county and district to add it.",
+   "why": ""
+  },
+  {
+   "when": "the hover beside the tax at the full rate",
+   "today": "The base rate on a hub price is not what a state collects. It was measured for Texas oil: on all of Texas's oil, 4.6 percent of EIA's production at this tool's default price (WTI Cushing monthly means) is",
+   "at": "site/app/severance/Calculator.tsx:216",
+   "new": "The full rate on all of Texas's oil would have brought USD {full} in the fiscal year {year}. The state took in USD {collected}, because some wells pay less or nothing and the price at the well is another.",
+   "why": "The second reason is the page's own: at EIA's price at the Texas well the gap is a little smaller."
+  },
+  {
+   "when": "the hover beside the month, on the price and the credit",
+   "today": "The credit follows the Comptroller's certified price of the month chosen here.",
+   "at": "site/app/severance/Calculator.tsx:66",
+   "new": "The credit depends on the oil or gas price the Texas Comptroller certified for that month, in 2005 dollars, not on the price you type. The newest we have is {month}.",
+   "why": ""
+  },
+  {
+   "when": "under the result, Texas",
+   "today": "",
+   "at": "",
+   "new": "Texas taxes what the oil or gas is worth at the well. The state has rules for taking off the cost of marketing gas; we do not apply them.",
+   "why": "Today (severance_rules.json, basis_note): 'publishes an Audit Policy ... that this page did not read'. A page should not say what it failed to do before it says what it does."
+  },
+  {
+   "when": "under the result, Louisiana",
+   "today": "",
+   "at": "",
+   "new": "Louisiana taxes oil on what the first buyer paid, less trucking, barge and pipeline fees, or on the posted price of the field if that is higher. Gas is taxed by volume, whatever its price.",
+   "why": "From the same note, without section numbers. Condensate is taxed on its whole value."
+  },
+  {
+   "when": "under the result, New Mexico",
+   "today": "",
+   "at": "",
+   "new": "New Mexico taxes the price at the well less royalties to governments and tribes and fair trucking costs. These are its rates for April to August 2026, the newest table published by 30 September 2026.",
+   "why": "From the same note. A yearly tax on equipment is left out: the method note says so."
+  },
+  {
+   "when": "the source line under the calculator",
+   "today": "Default prices only: EIA daily spot prices (WTI Cushing, Henry Hub). The tax rules are site/data/severance_rules.json, each with its statute or agency citation",
+   "at": "site/app/severance/page.tsx:98",
+   "new": "Starting prices from EIA, the federal energy statistics office. Tax rules from each state's laws and tax office, as they stood on 30 September 2026, each linked beside its figure.",
+   "why": "Takes in 'Rules version 2026-09-30.2'."
+  },
+  {
+   "when": "in the list of rules, the state's price for a credit",
+   "today": "Latest certified price:",
+   "at": "site/app/severance/page.tsx:121",
+   "new": "The state's price for {month}: USD {price}, in 2005 dollars.",
+   "why": ""
+  }
+ ],
+ "uses": [
+  {
+   "word": "base rate",
+   "means_here": "the full tax rate, before any reduction",
+   "at": "site/app/severance/Calculator.tsx:214",
+   "quote": "Tax at the base rate"
+  },
+  {
+   "word": "completion",
+   "means_here": "the day a drilled well was made ready to produce",
+   "at": "site/app/severance/Calculator.tsx:142",
+   "quote": "Well completion"
+  },
+  {
+   "word": "certified",
+   "means_here": "a price the state sets for a credit, or a well the state has approved for one",
+   "at": "site/app/severance/Calculator.tsx:66",
+   "quote": "the Comptroller's certified price"
+  },
+  {
+   "word": "report period",
+   "means_here": "the month the oil or gas was produced",
+   "at": "site/app/severance/Calculator.tsx:64",
+   "quote": "Report period (the production month)"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "A landowner searching for what the state takes finds a statute's language and eight lines of exceptions before the first box. The new words say in one breath how much the tax brings in and that some wells owe nothing, and the first press shows it."
+ },
+ "doubts": [
+  "The line's second half is a rule, not a figure: the well must be certified by the Railroad Commission as a two-year inactive well. 'Can' carries that. The page's own list gives the law.",
+  "Who bears the tax, the company or each owner, is a question every landowner will ask. The page says it has not read a rule on it, and the new words do not answer it either.",
+  "The names of the reductions come from severance_rules.json as the states write them ('Enhanced Oil Recovery (EOR), Exempt Type 05'). The form numbers help whoever files; a stranger would want a plain name before them.",
+  "New Mexico's rates end in August 2026. If the state has published a newer table since, the page should have it before it opens.",
+  "'Two-Year Inactive Well Exemption' stands in the list for Texas oil, which is where the page opens. The first step fails if another state is chosen first."
+ ]
+}

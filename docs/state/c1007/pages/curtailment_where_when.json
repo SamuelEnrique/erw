@@ -1,0 +1,618 @@
+{
+ "page": "/curtailment/where-when",
+ "name": "Where and when power is spare",
+ "code": [
+  "site/app/curtailment/where-when/page.tsx",
+  "site/app/curtailment/where-when/Decisions.tsx",
+  "site/lib/wherewhen.ts",
+  "site/data/curtailment/where_when.json"
+ ],
+ "data": [
+  "site/data/curtailment/where_when.json"
+ ],
+ "question": "When and where is there more electricity than buyers want?",
+ "menu": {
+  "today": "Where and when power is spare",
+  "new": "Spare power"
+ },
+ "title": {
+  "today": "Where and when power is spare",
+  "at": "site/app/curtailment/where-when/page.tsx:146",
+  "new": "Where and when there is power to spare"
+ },
+ "line": {
+  "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side.",
+  "at": "site/app/curtailment/where-when/page.tsx:148",
+  "new": "In the south of the central plains, sellers paid to have their power taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
+  "template": "In {place}, sellers paid to have their power taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
+  "figures": [
+   {
+    "text": "17.1",
+    "file": "site/data/curtailment/where_when.json",
+    "expr": "d['ranked_negative'][0]['share_negative_pct']",
+    "raw": 17.08,
+    "date": "January to mid-December 2026",
+    "date_expr": "d['ranked_negative'][0]['year']",
+    "date_how": "The file gives the year, 2026. Its count of hours for this place is full from January to October, one day short in November, and has seventeen days of December for each hour of the day.",
+    "how": "The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press Central plains, south, first in the ranking: a chart shows at which hours of which months its price fell below zero."
+ },
+ "controls": [
+  {
+   "where": "above the title",
+   "kind": "link",
+   "today": "Curtailment",
+   "at": "site/app/curtailment/where-when/page.tsx:147",
+   "new": "Curtailment",
+   "why": "Kept: it is the menu's name of the page above this one."
+  },
+  {
+   "where": "in the sentence under the title",
+   "kind": "link",
+   "today": "What a battery earns",
+   "at": "site/app/curtailment/where-when/page.tsx:148",
+   "new": "What a battery could have earned",
+   "why": "That page works it out; nobody was paid it."
+  },
+  {
+   "where": "under the title",
+   "kind": "hint",
+   "today": "What it does not say",
+   "at": "site/app/curtailment/where-when/page.tsx:149",
+   "new": "What this does not tell you",
+   "why": "The words settled on the price pages."
+  },
+  {
+   "where": "under the title",
+   "kind": "note",
+   "today": "License: public. File built {date}.",
+   "at": "site/app/curtailment/where-when/page.tsx:150",
+   "new": "From the grid operators' public reports. Updated {date}",
+   "why": "A visitor has no use for a file."
+  },
+  {
+   "where": "above the first chart",
+   "kind": "list",
+   "today": "Place",
+   "at": "site/app/curtailment/where-when/page.tsx:154",
+   "new": "Place",
+   "why": "Kept."
+  },
+  {
+   "where": "the list Place, the two whole grids",
+   "kind": "option",
+   "today": "CAISO, the whole system: curtailment",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "California: wind and solar left unused",
+   "why": "The place, then what is shown. The other one: Central plains: wind and solar left unused."
+  },
+  {
+   "where": "the list Place, the hubs and zones",
+   "kind": "option",
+   "today": "CAISO TH_SP15_GEN-APND: hours below zero",
+   "at": "site/app/curtailment/where-when/page.tsx:129",
+   "new": "Southern California: hours priced below zero",
+   "why": "The names of /prices on every row: Central plains, south; West Texas; Houston. And 'priced', or a stranger thinks of the weather."
+  },
+  {
+   "where": "the list Place, West Texas and the other Texas names that stand twice",
+   "kind": "option",
+   "today": "HB_WEST; LZ_WEST",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "West Texas, price sellers trade at; West Texas, price buyers pay",
+   "why": "Two prices for one place need two names. These are the words of /prices."
+  },
+  {
+   "where": "the list Place, the two averages",
+   "kind": "option",
+   "today": "(an average)",
+   "at": "site/app/curtailment/where-when/page.tsx:129",
+   "new": "Texas average; Texas average, point by point",
+   "why": "HB_HUBAVG and HB_BUSAVG, as the price pages name them."
+  },
+  {
+   "where": "above the first chart",
+   "kind": "list",
+   "today": "Side by side with",
+   "at": "site/app/curtailment/where-when/page.tsx:155",
+   "new": "Compare with",
+   "why": "The settled words, and shorter."
+  },
+  {
+   "where": "the list Compare with, first choice",
+   "kind": "option",
+   "today": "No second place",
+   "at": "site/app/curtailment/where-when/page.tsx:155",
+   "new": "No other place",
+   "why": "Reads on from Compare with."
+  },
+  {
+   "where": "above the first chart",
+   "kind": "list",
+   "today": "Year",
+   "at": "site/app/curtailment/where-when/page.tsx:156",
+   "new": "Year",
+   "why": "Kept."
+  },
+  {
+   "where": "the list Year, first choice",
+   "kind": "option",
+   "today": "Every year held",
+   "at": "site/app/curtailment/where-when/page.tsx:156",
+   "new": "All years together",
+   "why": "The years are added up, and no 'held'."
+  },
+  {
+   "where": "above the first chart",
+   "kind": "list",
+   "today": "Curtailed energy of",
+   "at": "site/app/curtailment/where-when/page.tsx:157",
+   "new": "Unused electricity from",
+   "why": "With Solar, Wind, or Wind and solar it reads as one phrase. It changes nothing when a price is shown, and could be hidden then."
+  },
+  {
+   "where": "after the four lists, only for a browser without scripts",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/curtailment/where-when/page.tsx:158",
+   "new": "Show",
+   "why": "Kept."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "When in the day and the year",
+   "at": "site/app/curtailment/where-when/page.tsx:161",
+   "new": "At what hours, and in which months",
+   "why": "What the two sides of the chart are."
+  },
+  {
+   "where": "the first chart's title, a whole grid",
+   "kind": "chart title",
+   "today": "CAISO, the whole system: solar curtailed, MWh, 2025",
+   "at": "site/app/curtailment/where-when/page.tsx:100",
+   "new": "{California}: solar electricity left unused, MWh, {2025}",
+   "why": "The words of the page Curtailment."
+  },
+  {
+   "where": "the first chart's title, a hub or a zone",
+   "kind": "chart title",
+   "today": "SPP SPPSOUTH_HUB: the share of hours priced below zero, 2026",
+   "at": "site/app/curtailment/where-when/page.tsx:82",
+   "new": "{Central plains, south}: share of hours priced below zero, {2026}",
+   "why": "The name in place of the code."
+  },
+  {
+   "where": "the first chart, the row of hours",
+   "kind": "table head",
+   "today": "0, 1, 2 to 23",
+   "at": "site/app/curtailment/where-when/page.tsx:55",
+   "new": "Midnight, 3 am, 6 am, 9 am, noon, 3 pm, 6 pm, 9 pm",
+   "why": "Hours as an American says them; every third is enough."
+  },
+  {
+   "where": "the hover of a square, a whole grid",
+   "kind": "hover",
+   "today": "Mar, hour 14: 126,053. MWh curtailed in that hour of the day over the month's days. {source}",
+   "at": "site/app/curtailment/where-when/page.tsx:62",
+   "new": "{March}, from {2 pm} to {3 pm}: {126,053} MWh left unused",
+   "why": "The unit beside its number, and an hour a person can place."
+  },
+  {
+   "where": "the hover of a square, a hub or a zone",
+   "kind": "hover",
+   "today": "{n} of {n} hours held priced below zero (real time), {time}. {grid}'s prices as the ERW's tables {tables} hold them.",
+   "at": "site/app/curtailment/where-when/page.tsx:81",
+   "new": "{n} of the {n} hours had a {real-time} price below zero",
+   "why": "No table names."
+  },
+  {
+   "where": "the table shown in place of the chart for the central plains",
+   "kind": "table caption",
+   "today": "SPP, the whole system: curtailed by month, 2025 (MWh)",
+   "at": "site/app/curtailment/where-when/page.tsx:92",
+   "new": "{Central plains}: electricity left unused each month, MWh",
+   "why": "As above. Its heads Month, Wind and Solar are kept."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "The trend by year",
+   "at": "site/app/curtailment/where-when/page.tsx:165",
+   "new": "Year by year",
+   "why": "No trend is worked out: it is one point a year."
+  },
+  {
+   "where": "the second section, the first chart's title",
+   "kind": "chart title",
+   "today": "Share of hours priced below zero, by whole year",
+   "at": "site/app/curtailment/where-when/page.tsx:167",
+   "new": "Share of each year's hours priced below zero, percent",
+   "why": "A percent of what."
+  },
+  {
+   "where": "the second section, the second chart's title",
+   "kind": "chart title",
+   "today": "Solar curtailed, GWh a whole year",
+   "at": "site/app/curtailment/where-when/page.tsx:172",
+   "new": "{Solar} electricity left unused each year, GWh",
+   "why": "'A whole year' hung in the air. The line's name in the key follows it."
+  },
+  {
+   "where": "beside the two chart titles",
+   "kind": "hover",
+   "today": "(source)",
+   "at": "site/app/curtailment/where-when/page.tsx:167",
+   "new": "which years count",
+   "why": "That is what the hover says."
+  },
+  {
+   "where": "the third section",
+   "kind": "heading",
+   "today": "The places ranked",
+   "at": "site/app/curtailment/where-when/page.tsx:178",
+   "new": "Where prices fell below zero most often",
+   "why": "Ranked by what."
+  },
+  {
+   "where": "the ranking's caption",
+   "kind": "table caption",
+   "today": "Hubs and zones by the share of hours priced below zero, in each one's newest whole year",
+   "at": "site/app/curtailment/where-when/page.tsx:181",
+   "new": "Places in Texas, California and the central plains, {2026 so far}",
+   "why": "Which places, and that the year was not over."
+  },
+  {
+   "where": "the ranking, its rows",
+   "kind": "link",
+   "today": "{n}. {code}",
+   "at": "site/app/curtailment/where-when/page.tsx:183",
+   "new": "1. Central plains, south",
+   "why": "The names of /prices on every row. Today the first row reads 1. SPPSOUTH_HUB."
+  },
+  {
+   "where": "the ranking, heads one to three",
+   "kind": "table head",
+   "today": "Place, Grid, Year",
+   "at": "site/app/curtailment/where-when/page.tsx:182",
+   "new": "Place, Grid, Year",
+   "why": "Kept. In the second column the grid's own short name is right: ERCOT, CAISO, SPP."
+  },
+  {
+   "where": "the ranking, the fourth head",
+   "kind": "table head",
+   "today": "Hours below zero",
+   "at": "site/app/curtailment/where-when/page.tsx:182",
+   "new": "Hours priced below zero",
+   "why": "One word more, and it is no longer the weather."
+  },
+  {
+   "where": "the ranking, the fifth head",
+   "kind": "table head",
+   "today": "Share",
+   "at": "site/app/curtailment/where-when/page.tsx:182",
+   "new": "Share of all hours",
+   "why": "A share of what."
+  },
+  {
+   "where": "the table under the ranking",
+   "kind": "table caption",
+   "today": "The operators that publish curtailment, by whole year (GWh)",
+   "at": "site/app/curtailment/where-when/page.tsx:189",
+   "new": "Wind and solar electricity left unused each year, GWh",
+   "why": "What the numbers are. The stranger could not tell that wind is in them."
+  },
+  {
+   "where": "the table under the ranking, the first head",
+   "kind": "table head",
+   "today": "Operator",
+   "at": "site/app/curtailment/where-when/page.tsx:190",
+   "new": "Grid",
+   "why": "The rows become California and Central plains."
+  },
+  {
+   "where": "under the tables",
+   "kind": "hint",
+   "today": "Not drawn: MISO prices, PJM prices, ISO-NE prices, NYISO prices, ERCOT curtailment",
+   "at": "site/app/curtailment/where-when/page.tsx:196",
+   "new": "What is missing, and why",
+   "why": "Nine names in a row read as holes. One label, and under it one line for each, in the words below."
+  },
+  {
+   "where": "the source line",
+   "kind": "link",
+   "today": "the view's method note",
+   "at": "site/app/curtailment/where-when/page.tsx:202",
+   "new": "How these figures are worked out",
+   "why": "The words settled on the price pages."
+  }
+ ],
+ "terms": [
+  {
+   "term": "price below zero",
+   "means": "a time when sellers pay to have their electricity taken"
+  },
+  {
+   "term": "curtailment",
+   "means": "wind or solar power that was available and not taken"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "gigawatt-hour (GWh)",
+   "means": "one thousand megawatt-hours, a year's use of about ninety-four US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year, so 1 GWh is a year of 94.4 homes"
+  },
+  {
+   "term": "standard time",
+   "means": "the winter clock, kept all year without the summer hour"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the line",
+   "today": "the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held",
+   "at": "site/app/curtailment/where-when/page.tsx:148",
+   "new": "There are two signs of too much power: wind and solar plants told to make less, and prices below zero, when a seller pays the buyer. Pick a place to see its hours and months.",
+   "why": "Says why two different measures stand on one page."
+  },
+  {
+   "when": "the hint under the title is opened",
+   "today": "The view shows what the operators and the prices recorded. It gives no advice on where to put a load, and it makes no estimate of its own.",
+   "at": "site/app/curtailment/where-when/page.tsx:149",
+   "new": "It shows what happened, not what will. It is no advice on where to build, and none of its figures is an estimate of ours.",
+   "why": "'Put a load' is the trade's way of saying build something that uses power."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "The darkest cell is the grid's largest figure, 126,053; a pale grey cell holds no figure.",
+   "at": "site/app/curtailment/where-when/page.tsx:70",
+   "new": "The darker the square, the more of it. The darkest here is {126,053 MWh}; with two places, each has its own scale. Gray means we have no figure.",
+   "why": "The unit was missing, 'grid' meant the chart, and nobody was told that two charts cannot be compared by their color."
+  },
+  {
+   "when": "always, under the chart of a hub or a zone",
+   "today": "Hours of the day and months in US Central standard time, no daylight saving shift. Real time where the place holds 95 percent of the year's hours, otherwise day-ahead, said per place and year. An hour of real time is the mean of its four 15-minute prices and counts only when all four are held.",
+   "at": "site/app/curtailment/where-when/page.tsx:82",
+   "new": "Hours are in {US Central} standard time, the winter clock, all year. Prices are real-time where we have nearly all of the year's hours, otherwise day-ahead.",
+   "why": "The four quarter hours belong in the method note."
+  },
+  {
+   "when": "always, under the chart of California",
+   "today": "Hours of the day in Pacific clock time, as CAISO's five-minute record is.",
+   "at": "site/app/curtailment/where-when/page.tsx:100",
+   "new": "Hours are as on the clock in California, with the summer hour.",
+   "why": "In summer this chart runs an hour later than the price charts."
+  },
+  {
+   "when": "a hub or a zone has no price in the year chosen",
+   "today": "No hour of {place} is held for {year}.",
+   "at": "site/app/curtailment/where-when/page.tsx:79",
+   "new": "We have no prices for {place} in {year}. Choose another year.",
+   "why": "What next."
+  },
+  {
+   "when": "a whole grid has no figure in the year chosen",
+   "today": "No month of {grid} is held for {year}.",
+   "at": "site/app/curtailment/where-when/page.tsx:98",
+   "new": "We have no figure for {place} in {year}. Choose another year.",
+   "why": "As above."
+  },
+  {
+   "when": "the central plains are chosen",
+   "today": "SPP publishes its curtailment by day, not by hour, so it has no hour of the day. Its months instead:",
+   "at": "site/app/curtailment/where-when/page.tsx:91",
+   "new": "The central plains' grid operator publishes this by the day, not by the hour, so here it is month by month.",
+   "why": "One sentence, and whose choice it was."
+  },
+  {
+   "when": "a number is missing in a table or a square",
+   "today": "not held",
+   "at": "site/app/curtailment/where-when/page.tsx:43",
+   "new": "we have no figure",
+   "why": "The settled words."
+  },
+  {
+   "when": "the hover of a year with too few days",
+   "today": "Fewer than 90 percent of the year's days are held.",
+   "at": "site/app/curtailment/where-when/page.tsx:194",
+   "new": "{2026} is not complete yet, or too many of its days are missing for a total.",
+   "why": "The two cases a reader meets: California in 2026 is the first."
+  },
+  {
+   "when": "the hover of a year before the figures begin",
+   "today": "No day of the year is held.",
+   "at": "site/app/curtailment/where-when/page.tsx:194",
+   "new": "Our figures for {place} begin in {year}.",
+   "why": "Says when they do begin."
+  },
+  {
+   "when": "always, above the ranking",
+   "today": "",
+   "at": "",
+   "new": "The choices at the top do not change this list. The two Texas averages are left out, for they are no place of their own.",
+   "why": "The stranger asked whether Year and the other lists move the ranking."
+  },
+  {
+   "when": "under What is missing, New York's and New England's prices",
+   "today": "license needed",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "We need a license to show prices for New York and New England.",
+   "why": "The settled words in a sentence."
+  },
+  {
+   "when": "under What is missing, prices from the Mid-Atlantic to Illinois",
+   "today": "licensed source needed",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "We need a license to show prices for the Mid-Atlantic to Illinois.",
+   "why": "As above."
+  },
+  {
+   "when": "under What is missing, prices from the Midwest to Louisiana",
+   "today": "paused while terms are reviewed. Its places: {places}",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "Prices from the Midwest to Louisiana are not shown while we review MISO's terms.",
+   "why": "As above."
+  },
+  {
+   "when": "under What is missing, wind and solar left unused in Texas",
+   "today": "ERCOT publishes no curtailment figure; the curtailment page's ERCOT figure is the ERW's arithmetic (output against the limits ERCOT publishes) and is not drawn here",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "The Texas grid operator publishes no figure for this. Our own estimate for Texas is on the page Curtailment.",
+   "why": "Where to find it instead."
+  },
+  {
+   "when": "under What is missing, wind and solar left unused elsewhere",
+   "today": "no curtailment figure of PJM is held; ISO-NE's monthly undelivered energy is held internal under its legal notice and not shown",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "New England publishes a monthly figure that we need a license to show. For New York, the Mid-Atlantic and the Midwest we have no figure.",
+   "why": "Plain, and one sentence for three."
+  }
+ ],
+ "uses": [
+  {
+   "word": "spare",
+   "means_here": "power there was more of than buyers wanted: left unused, or priced below zero",
+   "at": "site/app/curtailment/where-when/page.tsx:146",
+   "quote": "Where and when power is spare"
+  },
+  {
+   "word": "unpaid",
+   "means_here": "sold at a price below zero",
+   "at": "site/app/curtailment/where-when/page.tsx:148",
+   "quote": "Where and when power went unused or unpaid"
+  },
+  {
+   "word": "grid",
+   "means_here": "twice the chart of squares, and elsewhere the power grid",
+   "at": "site/app/curtailment/where-when/page.tsx:70",
+   "quote": "The darkest cell is the grid"
+  },
+  {
+   "word": "place",
+   "means_here": "a whole power grid for what went unused; a hub, a zone or an average for prices",
+   "at": "site/app/curtailment/where-when/page.tsx:154",
+   "quote": "label=\"Place\""
+  },
+  {
+   "word": "hours below zero",
+   "means_here": "hours whose price was below zero, as a count; on the board also as a share",
+   "at": "site/app/curtailment/where-when/page.tsx:182",
+   "quote": "Hours below zero"
+  },
+  {
+   "word": "whole year",
+   "means_here": "a year with 95 percent of its hours, or 90 percent of its days: 2026 was called whole before it ended",
+   "at": "site/app/curtailment/where-when/page.tsx:181",
+   "quote": "in each one's newest whole year"
+  },
+  {
+   "word": "operators",
+   "means_here": "grid operators; on the plant pages an operator runs a plant",
+   "at": "site/app/curtailment/where-when/page.tsx:189",
+   "quote": "The operators that publish curtailment"
+  },
+  {
+   "word": "trend",
+   "means_here": "one point a year, with nothing worked out from them",
+   "at": "site/app/curtailment/where-when/page.tsx:165",
+   "quote": "The trend by year"
+  },
+  {
+   "word": "held",
+   "means_here": "in our files; for a license it means kept back",
+   "at": "site/app/curtailment/where-when/page.tsx:43",
+   "quote": "not held"
+  },
+  {
+   "word": "system",
+   "means_here": "the whole of one operator's grid",
+   "at": "site/data/curtailment/where_when.json:1",
+   "quote": "CAISO, the whole system"
+  },
+  {
+   "word": "energy",
+   "means_here": "electricity",
+   "at": "site/app/curtailment/where-when/page.tsx:157",
+   "quote": "Curtailed energy of"
+  },
+  {
+   "word": "the view",
+   "means_here": "this page",
+   "at": "site/app/curtailment/where-when/page.tsx:149",
+   "quote": "The view shows"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today's title nearly works, and then the page speaks in codes: its best table begins with SPPSOUTH_HUB. One hour in six, in a place with a name, is something a stranger repeats."
+ },
+ "doubts": [
+  "The ranking is the best part and stands third. It belongs at the top, and the line and the first thing to press both point to it.",
+  "The page opens on California's unused solar for 2025, not on the place of the line. Opening on Central plains, south, would make the two agree.",
+  "The file has a better story than the page tells: in Southern California prices fell below zero almost only in daylight, on the central plains half the time between 10 pm and 6 am (2026). It needs a line of code, or a second place chosen from the start.",
+  "2026 stands as a whole year while it is not over; the words say January to mid-December, and the code must write the last day.",
+  "On a phone the chart shows the hours to 9 am only, so California's midday is off the screen.",
+  "The file does not say where the southern hub lies, so no state is named."
+ ]
+}
