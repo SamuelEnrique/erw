@@ -309,4 +309,4 @@ Each can be undone with one commit, or as said.
     ever changed a value and could hold such a row; tables over 500,000 rows are followed from now on, not searched back.
     I could measure 9 of the 49 tables GitHub restores each day; five came back with wrong rows: SPP's daily curtailment (16 rows of November 2026, the old double count), the batteries' monthly
     stack (24 counts of days left out), and three more of 4, 44 and 3 rows, the last two differing by 0.0001 only. In the live set only December 2019's four rows are wrong. A correction made by hand
-    now has its own command, `archive.py settle` (session 30102, landing 83), which shows each row before it stores one.
+    now has its own command, `archive.py settle` (session 30102, landing 82), which shows each row before it stores one.
