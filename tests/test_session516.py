@@ -2,8 +2,9 @@
 
 Energy Research Warehouse (ERW). Held on real records of EIA's API (21 October 2026): one entity a plant with its name,
 MW kept, the percent as a ratio; the run reads until a short page (EIA's total counts the plants with blank figures, which
-the data leave out) and stops when the pages leave day order or a day has no row. The table is held from /data and
-Redivis v1 until uploaded.
+the data leave out) and stops when the pages leave day order. A day EIA does not hold is left blank and named, at most three
+in a row (session 30103: EIA has no row for 26 November 2026, and one missing day stopped every run after it). The table is
+held from /data and Redivis v1 until uploaded.
 """
 
 import os
@@ -59,8 +60,15 @@ class TheReading(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(len(ws.call_args[0][0]), 9)
 
-    def test_a_missing_day_stops(self):
+    def test_a_day_eia_does_not_hold_is_left_blank_and_named(self):
         rc, ws = run_with([self.page(["2026-10-19", "2026-10-21"])], self.tmp)
+        self.assertEqual(rc, 0)
+        table, header = ws.call_args[0][0], " ".join(ws.call_args[0][2])
+        self.assertEqual(sorted(table["ts_utc"].str[:10].unique()), ["2026-10-19", "2026-10-21"])   # nothing filled
+        self.assertIn("EIA holds no row for 2026-10-20", header)
+
+    def test_more_than_three_missing_days_in_a_row_stop(self):
+        rc, ws = run_with([self.page(["2026-10-19", "2026-10-24"])], self.tmp)
         self.assertEqual(rc, 1)
         ws.assert_not_called()
 

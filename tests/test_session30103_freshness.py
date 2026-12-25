@@ -581,6 +581,24 @@ class TheStep(unittest.TestCase):
         with mock.patch.object(rd.os, "replace", side_effect=PermissionError), mock.patch.object(rd.time, "sleep"), self.assertRaises(PermissionError):
             rd.put("a", "b")
 
+    def test_a_feed_of_two_hosts_waits_for_both(self):
+        import threading
+        going, seen, lock = set(), [], threading.Lock()
+        base = self.conf["eia_steo"]
+        conf = {"a": dict(base, host="one"), "b": dict(base, host="two"), "ab": dict(base, host="one; two")}
+        def pull(name, *_):
+            with lock:
+                going.add(name)
+                seen.append(set(going))
+            rd.time.sleep(0.05)
+            with lock:
+                going.discard(name)
+            return {"connector": name, "tables": {}}
+        with mock.patch.object(self.r, "pull", pull):
+            verdicts, left = rd.pull_all(self.r, ["a", "ab", "b"], conf, {}, set(), 5, workers=3)
+        self.assertEqual((len(verdicts), left), (3, []))
+        self.assertFalse([s for s in seen if "ab" in s and len(s) > 1])
+
     def test_one_connector_s_fault_is_its_own(self):
         conf = dict(self.conf, other=dict(self.conf["eia_steo"], connector="eia_steo", host="k", tables=["u"]))
         was = self.r.pull
@@ -633,6 +651,51 @@ class WhatIsDue(unittest.TestCase):
                     with open(p, "w", encoding="utf-8") as f:
                         f.write(text)
                     self.assertIn(said, rd.refused_here("x")) if said else self.assertEqual(rd.refused_here("x"), "")
+
+    def test_a_script_whose_neighbour_takes_out_dir_can_be_staged(self):
+        self.assertEqual((rd.refused_here("caiso_dam_cleared"), rd.refused_here("caiso_area_load")), ("", ""))
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "x.py")
+            with open(os.path.join(d, "shared.py"), "w", encoding="utf-8") as f:
+                f.write('A = "--out-dir"\n')
+            self.assertTrue(rd.takes_out_dir(p, "import shared\n"))
+            self.assertFalse(rd.takes_out_dir(p, "import iso_prices as ip\n"), "every connector imports that one: it says nothing of this one")
+
+
+class TheYearOfSubRegions(unittest.TestCase):
+    """eia930_subba.py --year 2026 --since <day>: the newest months alone, for a whole year asked again passes its ceiling."""
+
+    def run_year(self, *args):
+        import eia930_subba as S
+        asked = []
+
+        def page(connector, url):
+            asked.append(url)
+            first = ip.re.search(r"start=(\d{4}-\d\d)", url).group(1)
+            data = [{"period": f"{first}-02T{h:02d}", "subba": "PGAE", "subba-name": "Pacific Gas and Electric", "parent": "CISO",
+                     "parent-name": "California Independent System Operator", "value": "10000", "value-units": "megawatthours"} for h in range(3)]
+            return json.dumps({"response": {"total": "3", "data": data}}).encode(), {}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ip, "load_key", return_value="k"), mock.patch.object(ip, "raw_cached", side_effect=page), \
+             mock.patch.object(ip, "write_snapshot") as wrote, mock.patch.multiple(ip, OUT_DIR=d, LOG_DIR=d, RAW_DIR=d, METADATA_DIR=d, STATUS_DIR=d), \
+             mock.patch.object(ip.RAW, "open"), redirect_stdout(io.StringIO()):
+            rc = S.main(["--year", "2026", *args, "--out-dir", d])
+        return rc, asked, wrote
+
+    def test_only_the_months_from_that_day_on_are_asked(self):
+        rc, asked, wrote = self.run_year("--since", "2026-11-15")
+        self.assertEqual(rc, 0)
+        self.assertEqual([ip.re.search(r"start=(\d{4}-\d\d-\d\d)", u).group(1) for u in asked], ["2026-11-01", "2026-12-01"])
+        self.assertIn("(2 monthly windows)", " ".join(wrote.call_args[0][2]))
+
+    def test_without_it_the_whole_year_is(self):
+        rc, asked, wrote = self.run_year()
+        self.assertEqual((rc, len(asked)), (0, 12))
+
+    def test_a_day_after_the_year_asks_nothing(self):
+        with mock.patch.object(sys, "stderr", io.StringIO()):
+            rc, asked, wrote = self.run_year("--since", "2027-02-10")
+        self.assertEqual((rc, asked), (1, []))
+        wrote.assert_not_called()
 
 
 if __name__ == "__main__":

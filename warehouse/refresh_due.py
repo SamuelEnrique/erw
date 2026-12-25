@@ -123,6 +123,20 @@ def code_strings(text):
     return "\n".join(n.value for n in ast.walk(tree) if isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in docs)
 
 
+def takes_out_dir(path, text):
+    """Whether a script takes --out-dir itself, or through a module of its own folder that it imports (the day-ahead energy
+    and zone load connectors each share one)."""
+    if '"--out-dir"' in text:
+        return True
+    for name in re.findall(r"^\s*(?:from|import) (\w+)", text, re.M):
+        beside = os.path.join(os.path.dirname(path), name + ".py")
+        if name != "iso_prices" and os.path.exists(beside):
+            with open(beside, encoding="utf-8") as f:
+                if '"--out-dir"' in f.read():
+                    return True
+    return False
+
+
 def refused_here(connector):
     """Why this connector is never run by the refresh, or "": it is not there, or asks a path the owner has closed."""
     path = script_of(connector)
@@ -132,7 +146,7 @@ def refused_here(connector):
         text = f.read()
     if FORBIDDEN.search(code_strings(text)):
         return "it asks ERCOT's /misapp or /misdownload paths (ruling 2 of 6 November 2026)"
-    if '"--out-dir"' not in text:
+    if not takes_out_dir(path, text):
         return "it has no --out-dir, so it cannot be staged"
     if not re.search(r"^\s*(import iso_prices|from iso_prices)", text, re.M) and re.search(r"^\s*(import|from) (requests|urllib|http|httpx|aiohttp)\b", text, re.M):
         return "it does not use the shared request code, so nothing would read robots.txt first"
@@ -510,6 +524,11 @@ def free_gb(path):
     return shutil.disk_usage(path).free / 1e9
 
 
+def hosts(conf_row):
+    """The hosts a run asks: its `host` column, two or more parted by a semicolon."""
+    return {h.strip() for h in conf_row["host"].split(";") if h.strip()}
+
+
 def pull_all(r, names, conf, basis, registry, minutes, workers=3, on_done=None):
     """Pull the connectors in order, several at once but never two on one host, until the minutes are used, the drive is
     short of room or a held table was written into. Returns the verdicts and the connectors left."""
@@ -528,12 +547,12 @@ def pull_all(r, names, conf, basis, registry, minutes, workers=3, on_done=None):
                         r.log(f"under {DISK_FLOOR_GB:g} GB free: no new pull is started, {len(waiting)} connectors left")
                         r.short = True
                         return
-                    pick = next((n for n in waiting if conf[n]["host"] not in busy), None)
+                    pick = next((n for n in waiting if not hosts(conf[n]) & busy), None)
                     if pick:
                         break
                     cond.wait(2)
                 waiting.remove(pick)
-                busy.add(conf[pick]["host"])
+                busy.update(hosts(conf[pick]))
             try:
                 try:
                     v = r.pull(pick, conf[pick], basis, registry)
@@ -546,7 +565,7 @@ def pull_all(r, names, conf, basis, registry, minutes, workers=3, on_done=None):
                     on_done(v)
             finally:
                 with cond:
-                    busy.discard(conf[pick]["host"])
+                    busy.difference_update(hosts(conf[pick]))
                     cond.notify_all()
 
     with cf.ThreadPoolExecutor(max_workers=workers) as pool:

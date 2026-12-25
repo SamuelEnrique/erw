@@ -16,7 +16,8 @@ EIA estimates the outages from the Nuclear Regulatory Commission's daily power r
 percent of full power, set against its capacity); the figures are EIA's as it publishes them. A blank has no row; nothing
 is filled. A unit not in the map stops the run; so does a day given twice. A day EIA itself does not hold is left blank and
 named in the header, at most three in a row (26 November 2026, Thanksgiving, is one: the reactor table's rule of 5 December,
-which this connector did not have until session 30103, so every run after that day stopped).
+which this connector did not have until session 30103, so every run after that day stopped). A day missing where two windows
+meet still stops the run: that is a day this connector failed to ask for, not one EIA skipped.
 
     python warehouse/connectors/eia_nuclear_outages_facility.py [--from 2015-01-01] [--offline | --fresh]   # one window
     python warehouse/connectors/eia_nuclear_outages_facility.py [--offline | --fresh]                     # both windows
@@ -154,6 +155,9 @@ def main(argv=None):
         if not days:
             raise RuntimeError("no rows")
         skipped = skipped_days(days)   # more than three in a row stop the run: a page lost, not a day EIA skipped
+        seams = {w[1] for w in windows[:-1]} | {w[0] for w in windows[1:]}
+        if seams & set(skipped):
+            raise RuntimeError(f"no row for {', '.join(sorted(seams & set(skipped)))}, where two windows meet")
         log(f"{len(days):,} rows, {len(set(days)):,} days from {days[0]} to {days[-1]}, "
             + (f"days EIA does not hold, left blank: {', '.join(skipped)}" if skipped else "none missing")
             + f" (EIA's total for the last window says {int(resp['total']):,})")

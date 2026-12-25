@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """EIA's shale gas proved reserves and their changes, the U.S., the states and the reporting districts, a year from 2007
-to 2021 (session 2250, chain 101: a third source of the session's own choosing).
+(session 2250, chain 101: a third source of the session's own choosing).
 
 Energy Research Warehouse (ERW) connector. One series table, warehouse/output/eia_shale_gas_reserves_annual.csv, from the
 U.S. Energy Information Administration's API v2, route natural-gas/enr/shalegas (U.S. Crude Oil and Natural Gas Proved
-Reserves, shale gas):
+Reserves, shale gas), and from the yearly report of that name:
 
     https://api.eia.gov/v2/natural-gas/enr/shalegas/data/?frequency=annual&data[]=value&start=2007
+    https://www.eia.gov/naturalgas/crudeoilreserves/ (the workbook of all its tables, the newest the page names)
 
     entity    eia_shale_gas_reserves:<series>, EIA's series id (one a measure and area)
     variable  proved_reserves, reserves_based_production, revision_increases, revision_decreases, sales, acquisitions,
@@ -17,26 +18,36 @@ Reserves, shale gas):
               districts within a state (California's coastal, San Joaquin and state offshore, North and South Louisiana,
               East and West New Mexico, Texas's Railroad Commission districts and state offshore); node EIA's description
 
-The route ends in 2021: EIA's metadata gives 2007 to 2021, and its shale gas production route ends there too (session
-2250). The table is a closed record, not a running series. The states and their districts overlap, and the U.S. holds
-both: a sum takes one level. A blank has no row; nothing is filled. A process, unit or area not in the map stops the
-run; so does a key given twice.
+The route stands at 2021 and the report goes on (session 30103). Its table of the proved reserves and production of shale
+plays by states and areas gives each edition's last four years: from it come the years after the route's of proved_reserves
+and reserves_based_production, under the route's series ids and names. Where both give a year the two are compared: on 25
+December 2026 all 56 figures of 2021 were equal; when more than 1 in 10 differ the run stops; a figure EIA has since revised
+is the report's. The yearly changes end with the route: the report gives them for its last year alone, and revisions and
+adjustments as one net figure, which is none of the route's. The states it puts together as "Other States" have no row.
+
+The states and their districts overlap, and the U.S. holds both: a sum takes one level. A blank has no row; nothing is
+filled. A process, unit, area or heading not as read stops the run; so does a key given twice.
 
     python warehouse/connectors/eia_shale_gas_reserves.py [--from 2007] [--offline | --fresh]
 
-Ceiling: 10 requests a run (pages of 5,000, 3 seconds apart; a page an earlier run saved in warehouse/raw is reused
-unless --fresh; --offline asks nothing). License: public (EIA, record 1 of license_reads.csv; cite "U.S. Energy
-Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves").
+Ceiling: 10 requests a run to the API (pages of 5,000, 3 seconds apart; a page an earlier run saved in warehouse/raw is
+reused unless --fresh; --offline asks nothing), and the report's page and workbook, asked at every run. License: public
+(EIA, record 1 of license_reads.csv; cite "U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved
+Reserves").
 """
 
 import argparse
 import datetime as dt
+import io
 import json
 import os
+import re
 import sys
 import time
 import traceback
+import urllib.parse
 
+import openpyxl
 import pandas as pd
 import requests
 
@@ -48,6 +59,7 @@ CONNECTOR = "eia_shale_gas_reserves"
 SOURCE = "eia:natural-gas/enr/shalegas"
 API = "https://api.eia.gov/v2/natural-gas/enr/shalegas/"
 PAGE = "https://api.eia.gov/v2/natural-gas/enr/shalegas/"  # the route, as read in session 2250
+REPORT = "https://www.eia.gov/naturalgas/crudeoilreserves/"
 CEILING, PAUSE, RETRY_WAIT = 10, 3, 60
 FIRST = "2007"
 SPLIT, EARLY_END = "2007", "2006"   # one window: the route starts in 2007
@@ -67,6 +79,17 @@ def GEO_OF(area):
         return "US"
     return "US-" + (DISTRICTS[area] if area in DISTRICTS else area[1:])
 UNITS = {"bcf": ("bcf", 1.0, "")}
+KEY = ["entity", "variable", "ts_utc"]
+# session 30103: the report's table, as its edition of 7 April 2026 heads it and names its areas
+TITLE = "natural gas, wet after lease separation, proved reserves and production of shale plays, by states and areas"
+MEASURES = {"natural gas production from shale plays": "R5302", "natural gas proved reserves of shale plays": "R5301"}
+NAMED = {"U.S. Total": "NUS", "Lower 48 States": "R48", "Federal Offshore": "RUSF", **dict(zip(
+    ("Alaska", "Alabama", "Arkansas", "California", "Colorado", "Kansas", "Kentucky", "Louisiana", "Michigan", "Mississippi", "Montana",
+     "North Dakota", "New Mexico", "New York", "Ohio", "Oklahoma", "Pennsylvania", "Texas", "Utah", "Virginia", "West Virginia", "Wyoming"),
+    ("S" + st for st in STATES)))}
+PARTS = {("California", "Coastal Region Onshore"): "RCAC", ("California", "San Joaquin Basin Onshore"): "RCAJ",
+         ("California", "State Offshore"): "RCASF", ("Louisiana", "North Onshore"): "RLAN", ("Louisiana", "South Onshore"): "RLASO",
+         ("New Mexico", "East"): "RNMEAST", ("New Mexico", "West"): "RNMWEST", ("Texas", "State Offshore"): "RTXSF"}
 
 
 def rows(data, url, retrieved):
@@ -94,6 +117,83 @@ def rows(data, url, retrieved):
     if len(t) and t.duplicated(["entity", "variable", "ts_utc"]).any():
         raise RuntimeError("an (entity, variable, ts_utc) is given twice")
     return t
+
+
+def newest_book(html):
+    """The address of the newest workbook of all the report's tables among the page's links (robots.txt closes /archive/)."""
+    links = re.findall(r"""href\s*=\s*["']([^"']*ARR_(\d{4})_TABLES_ALL\.xlsx)["']""", html, re.I)
+    links = [(int(year), urllib.parse.urljoin(REPORT, link)) for link, year in links]
+    links = [(year, address) for year, address in links if "/archive/" not in address]
+    if not links:
+        raise RuntimeError(f"{REPORT} names no workbook of all its tables (ARR_<year>_TABLES_ALL.xlsx)")
+    return max(links)[1]
+
+
+def area_of(state, name):
+    """The route's code for a line of the report: a state or a total (state None), or a part of the state it stands under."""
+    district = re.fullmatch(r"RRC District (\d+)([A-C]?)(?: Onshore)?", name)
+    if state == "Texas" and district:
+        return f"RTX{int(district[1]):02d}{district[2]}"
+    return PARTS.get((state, name)) if state else NAMED.get(name)
+
+
+def report_rows(content, url, names, retrieved, vintage=""):
+    """The report's table as rows. names: every series id of the route and its name, those without a figure too."""
+    sheets = [[list(r) for r in sheet.iter_rows(values_only=True)] for sheet in openpyxl.load_workbook(io.BytesIO(content), data_only=True).worksheets]
+    tables = [t for t in sheets if TITLE in " ".join(str(c) for r in t[:4] for c in r if c is not None).lower()]
+    if len(tables) != 1:
+        raise RuntimeError(f"{len(tables)} sheets of {url} are headed {TITLE!r}, not one")
+    table = tables[0]
+    head = next((i for i, r in enumerate(table) if str(r[0] or "").strip() == "State and Subdivision"), 0)
+    if not head or not any(str(r[0] or "").strip().lower() == "(billion cubic feet)" for r in table[:head]):
+        raise RuntimeError("the report's table does not say State and Subdivision, or billion cubic feet")
+    columns, process = {}, None
+    for c in range(1, len(table[head])):
+        above, year = str(table[head - 1][c] or "").strip().lower(), table[head][c]
+        if above:
+            process = MEASURES.get(above)
+        if year is None and not above:
+            continue
+        if process is None or not re.fullmatch(r"20\d\d", str(year)):
+            raise RuntimeError(f"a column of the report's table not understood: {above!r}, {year!r}")
+        columns[c] = (process, int(year))
+    if {p for p, _ in columns.values()} != set(MEASURES.values()):
+        raise RuntimeError("the report's table does not give both production and reserves")
+    out, state, name = [], None, ""
+    for r in table[head + 1:]:
+        label = str(r[0] or "")
+        name = label.strip()
+        part = label[:1] == " "
+        state = state if part else name
+        for c, (process, year) in columns.items():
+            if r[c] is None or str(r[c]).strip() == "-" or name.startswith("Other States"):   # "- No data reported"
+                continue
+            area = area_of(state if part else None, name)
+            series = f"RES_EPG0_{process}_{area}_BCF"
+            if series not in names or not isinstance(r[c], (int, float)):
+                raise RuntimeError(f"a figure of the report's table not understood: {state!r}, {name!r}, {year}: {r[c]!r}")
+            out.append(dict(entity=f"eia_shale_gas_reserves:{series}", variable=PROCESSES[process], ts_utc=f"{year}-01-01T00:00:00Z",
+                            value=float(r[c]), unit="bcf", freq="P1Y", geo=GEO_OF(area), market="", node=names[series], source=SOURCE,
+                            source_url=url, retrieved_at=retrieved, vintage=vintage))
+        if name == "U.S. Total":
+            break
+    t = pd.DataFrame(out)
+    if name != "U.S. Total" or not len(t) or t.duplicated(KEY).any():
+        raise RuntimeError("the report's table has no line for the U.S., no figure, or an area twice")
+    return t
+
+
+def join(api, report):
+    """(the route's rows and the report's later ones, what the comparison of the years both give says)."""
+    both = api.merge(report[KEY + ["value"]], on=KEY, suffixes=("", "_report"))
+    gap = (both["value"] - both["value_report"]).abs()
+    said = f"{len(both)} figures in both, {int((gap == 0).sum())} equal, largest difference {gap.max():g}" if len(both) else "no year in both"
+    if (gap > 0).mean() > 0.1:
+        raise RuntimeError(f"the report's table and the route are not the same series: {said}")
+    revised = pd.MultiIndex.from_frame(both.loc[gap > 0, KEY])
+    api = api[~pd.MultiIndex.from_frame(api[KEY]).isin(revised)]
+    later = report[~pd.MultiIndex.from_frame(report[KEY]).isin(pd.MultiIndex.from_frame(api[KEY]))]
+    return pd.concat([api, later], ignore_index=True).sort_values(["ts_utc", "entity"], kind="stable"), said
 
 
 def main(argv=None):
@@ -143,7 +243,7 @@ def main(argv=None):
         retrieved = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         # session 635: months before SPLIT are a window of their own, so the pages of SPLIT on answer again
         windows = [(args.first, EARLY_END), (SPLIT, None)] if args.first < SPLIT else [(args.first, None)]
-        frames, records = [], 0
+        frames, records, names = [], 0, {}
         for first, last in windows:
             offset, total = 0, None
             while True:
@@ -157,6 +257,7 @@ def main(argv=None):
                 resp = body["response"]
                 total = int(resp["total"])
                 frames.append(rows(resp["data"], url.split("&length")[0], served))
+                names.update((str(r["series"]).strip(), str(r.get("series-description") or "").strip()) for r in resp["data"])
                 offset += len(resp["data"])
                 if offset >= total or len(resp["data"]) < 5000:
                     break
@@ -167,27 +268,36 @@ def main(argv=None):
         s = pd.concat([f for f in frames if len(f)], ignore_index=True)
         if s.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a row on two pages")
+        route_end = s["ts_utc"].max()[:4]
+        page, _ = ip.fetch_raw(CONNECTOR, REPORT, log, offline=args.offline, fresh=True, pause=PAUSE, timeout=120)
+        book = newest_book(page.decode("utf-8", errors="replace"))
+        content, rec = ip.fetch_raw(CONNECTOR, book, log, offline=args.offline, fresh=True, pause=PAUSE, timeout=120)
+        report = report_rows(content, book, names, rec.get("retrieved_at") or retrieved, ip.vintage_of(rec))
+        s, said = join(s, report[report["ts_utc"] >= args.first])
+        log(f"  the route to {route_end}, {book} to {report['ts_utc'].max()[:4]}: {said}")
         s = s[ip.SERIES_COLS]
         span = f"{s['ts_utc'].min()[:7]} to {s['ts_utc'].max()[:7]}"
         header = [
-            "Energy Research Warehouse (ERW): EIA, shale gas proved reserves and their changes, the U.S., the states and the reporting districts, a year, 2007 to 2021 (session 2250)",
+            f"Energy Research Warehouse (ERW): EIA, shale gas proved reserves and their changes, the U.S., the states and the reporting districts, a year, {span[:4]} to {span[-7:-3]} (session 2250)",
             "Shape: series (docs/datastandard.md v0). entity eia_shale_gas_reserves:<series>; variable proved_reserves, reserves_based_production and the reserves' changes, in bcf; ts_utc the year's 1 January (as of 31 December); freq P1Y; "
-            "geo US or US-<state>; node EIA's description. States and their districts overlap: a sum takes one level. EIA's route ends in 2021: a closed record.",
-            f"A blank has no row; nothing is filled. Years {span[:4]} to {span[-7:-3]}; {total:,} records of EIA's, {len(s):,} rows.",
-            f"Retrieved: {run_id} (UTC) by warehouse/connectors/eia_shale_gas_reserves.py; {asked[0]} requests of {CEILING}",
+            "geo US or US-<state>; node EIA's description. States and their districts overlap: a sum takes one level.",
+            f"A blank has no row; nothing is filled. Years {span[:4]} to {span[-7:-3]}; {total:,} records of EIA's route, {len(s):,} rows, {int((s['source_url'] == book).sum()):,} of them from the report.",
+            f"The route stands at {route_end}. The later years of proved_reserves and reserves_based_production are from EIA's yearly report, its table of the shale plays by states and areas ({said}); "
+            f"the yearly changes end in {route_end}, for the report nets revisions and adjustments into one figure and gives its last year alone; its Other States, put together there, have no row.",
+            f"Retrieved: {run_id} (UTC) by warehouse/connectors/eia_shale_gas_reserves.py; {asked[0]} requests of {CEILING} to the API, and the report's page and workbook",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
-            f"Source: {SOURCE} U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas), {PAGE}",
-            f"  access: {API}data/?frequency=annual&data[]=value&" + "&".join(f"facets[process][]={k}" for k in PROCESSES) + f"&start={args.first}",
+            f"Source: {SOURCE} U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas, and the yearly report), {PAGE} and {REPORT}",
+            f"  access: {API}data/?frequency=annual&data[]=value&" + "&".join(f"facets[process][]={k}" for k in PROCESSES) + f"&start={args.first} and {book}",
             'License: public (a work of the U.S. government; cite "U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves").',
         ]
         ip.write_snapshot(s, NAME, header, log, ip.SERIES_COLS)
         if not args.out_dir:
             ip.update_sources([dict(source=SOURCE, publisher="U.S. Energy Information Administration (EIA)",
-                                    report="U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2)", report_url=PAGE, document_list=API,
+                                    report="U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, and the yearly report)", report_url=REPORT, document_list=API,
                                     license="public", tables=[NAME])])
         results.append(dict(table=NAME, market="all", status="ok", detail=f"{len(s):,} rows"))
-        print(f"{NAME}: {len(s):,} rows, {s['entity'].nunique()} series, {span}; {asked[0]} requests")
+        print(f"{NAME}: {len(s):,} rows, {s['entity'].nunique()} series, {span}; {asked[0]} requests to the API; {said}")
     except Exception:
         tb = ip.redact(traceback.format_exc())
         log(f"FAILED, no output file written:\n{tb}")

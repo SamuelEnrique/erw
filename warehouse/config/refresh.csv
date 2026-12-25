@@ -16,12 +16,15 @@ bfe_weekly_balance,bfe_weekly_balance,,10,www.bfe-ogd.ch,bfe_ch_electricity_wedn
 blm_oil_gas_stats,blm_oil_gas_stats,,10,www.blm.gov,blm_oil_gas_statistics_annual,,
 blm_renewable,blm_renewable,,10,gis.blm.gov,blm_ca_renewable_rows,,
 boem_leases,boem_leases,,10,www.boem.gov,boem_renewable_leases,,
-boem_ogor,boem_ogor,,10,www.data.boem.gov,boem_ogor_lease_production_monthly,,
+boem_ogor,boem_ogor,,10,www.data.boem.gov,boem_ogor_lease_production_monthly,230000 before,"asked from 2015, as its connector does: 1996 to 2014 stay as read in October"
 boem_platforms,boem_platforms,,10,www.data.boem.gov,boem_offshore_platforms,,
 bpa_ba,bpa_ba,,10,transmission.bpa.gov,bpa_ba_hourly,,
 bsee_incidents,bsee_incidents,,10,www.bsee.gov,bsee_offshore_incidents,,
 caiso_alert_prices,caiso_alert_prices,,10,oasis.caiso.com,caiso_dam_alert_day_hub_prices,,
+caiso_area_load,caiso_area_load,,10,oasis.caiso.com,caiso_area_load_hourly,,the weekly supply step asks it on Saturdays alone
 caiso_curtailment_causes,caiso_curtailment_causes,,10,github.com,caiso_curtailment_causes_monthly,,
+caiso_curtailment_intervals,caiso_curtailment_intervals,--new-only,15,www.caiso.com,caiso_curtailment_intervals,,the monthly step asks it on the month's first run alone
+caiso_dam_cleared,caiso_dam_cleared,,10,oasis.caiso.com,caiso_dam_cleared_energy,,the weekly supply step asks it on Saturdays alone
 cbs_curacao_electricity,cbs_curacao_electricity,,10,www.cbs.cw,cbs_curacao_electricity_annual,,
 cbs_electricity,cbs_electricity,,10,datasets.cbs.nl,cbs_netherlands_electricity_monthly,,
 cec_total_system,cec_total_system,,10,www.energy.ca.gov,cec_total_system_generation_annual,,
@@ -36,6 +39,7 @@ census_wood_pellet_exports,census_wood_pellet_exports,,10,www.census.gov,census_
 cer_electricity_trade,cer_electricity_trade,,10,www.cer-rec.gc.ca,cer_electricity_trade,,
 cer_gas_trade,cer_gas_trade,,10,www.cer-rec.gc.ca,cer_gas_trade,,
 cer_throughput,cer_throughput,,10,www.cer-rec.gc.ca,cer_pipeline_throughput,,
+cftc_cot,cftc_cot,,10,publicreporting.cftc.gov,cftc_cot_positions,,the weekly supply step asks it on Saturdays alone; two reports a week since 14 December
 crude_price_gap,crude_price_gap,,10,api.eia.gov,crude_price_gap_monthly,,
 cso_ireland_electricity,cso_ireland_electricity,,10,ws.cso.ie,cso_ireland_electricity_monthly,,
 czso_regional_electricity,czso_regional_electricity,,10,csu.gov.cz,czso_cz_regional_electricity_annual,,
@@ -46,15 +50,14 @@ desnz_dukes_fuel_used,desnz_dukes_fuel_used,,10,assets.publishing.service.gov.uk
 desnz_dukes_interconnectors,desnz_dukes_interconnectors,,10,assets.publishing.service.gov.uk,desnz_uk_interconnector_flows_annual,,
 desnz_dukes_mpp_countries,desnz_dukes_mpp_countries,,10,assets.publishing.service.gov.uk,desnz_uk_mpp_capacity_countries_annual,,
 desnz_dukes_plant_loads,desnz_dukes_plant_loads,,10,assets.publishing.service.gov.uk,desnz_uk_plant_loads_annual,,
-desnz_dukes_power_stations,desnz_dukes_power_stations,,10,assets.publishing.service.gov.uk,desnz_uk_power_stations,,
 desnz_dukes_storage,desnz_dukes_storage,,10,assets.publishing.service.gov.uk,desnz_uk_storage_annual,,
 desnz_energy_trends,desnz_energy_trends,,10,assets.publishing.service.gov.uk,desnz_uk_electricity_quarterly,,
 desnz_gas,desnz_gas,,10,assets.publishing.service.gov.uk,desnz_uk_gas_quarterly,,
 desnz_regional_renewable_capacity,desnz_regional_renewable_capacity,,10,assets.publishing.service.gov.uk,desnz_regional_renewable_capacity_annual,,
 desnz_regional_renewables,desnz_regional_renewables,,10,assets.publishing.service.gov.uk,desnz_regional_renewables_annual,,
 desnz_renewables,desnz_renewables,,10,assets.publishing.service.gov.uk,desnz_uk_renewables_quarterly,,
-desnz_subnational_consumption,desnz_subnational_consumption,,10,assets.publishing.service.gov.uk,desnz_gb_regional_consumption_annual,,
-desnz_subnational_gas_consumption,desnz_subnational_gas_consumption,,10,assets.publishing.service.gov.uk,desnz_gb_regional_gas_consumption_annual,,
+desnz_subnational_consumption,desnz_subnational_consumption,,10,www.gov.uk; assets.publishing.service.gov.uk,desnz_gb_regional_consumption_annual,,
+desnz_subnational_gas_consumption,desnz_subnational_gas_consumption,,10,www.gov.uk; assets.publishing.service.gov.uk,desnz_gb_regional_gas_consumption_annual,,
 desnz_uk_nations_electricity,desnz_uk_nations_electricity,,10,assets.publishing.service.gov.uk,desnz_uk_nations_electricity_annual,,
 destatis_electricity_monthly,destatis_electricity_monthly,,10,www.destatis.de,destatis_de_electricity_monthly,,
 dfe_ni_electricity,dfe_ni_electricity,,10,datavis.nisra.gov.uk,dfe_ni_electricity_monthly,,
@@ -95,7 +98,7 @@ eia_annual_crosscheck,eia_annual_crosscheck,,10,www.eia.gov,eia_annual_crosschec
 eia_biofuels_supply,eia_biofuels_supply,,10,api.eia.gov,eia_biofuels_supply_monthly,,
 eia_co2_state,eia_co2_state,,10,api.eia.gov,eia_co2_state_annual,,
 eia_coal_delivered_price,eia_coal_delivered_price,,10,api.eia.gov,eia_coal_delivered_price_annual,,
-eia_coal_distribution,eia_coal_distribution,,10,www.eia.gov,eia_coal_distribution_quarterly,1000 before,each edition holds its own year only
+eia_coal_distribution,eia_coal_distribution,,10,www.eia.gov,eia_coal_distribution_quarterly,,
 eia_coal_mine_production,eia_coal_mine_production,,10,api.eia.gov,eia_coal_mine_production_annual,,
 eia_coal_price_rank,eia_coal_price_rank,,10,api.eia.gov,eia_coal_price_rank_annual,,
 eia_coal_prices,eia_coal_prices,,10,api.eia.gov,eia_coal_prices_annual,,
@@ -108,7 +111,7 @@ eia_crude_production_state,eia_crude_production_state,,10,api.eia.gov,eia_crude_
 eia_crude_quality,eia_crude_quality,,10,api.eia.gov,eia_crude_quality_monthly,,
 eia_crude_reserves,eia_crude_reserves,,10,api.eia.gov,eia_crude_reserves_annual,,
 eia_crude_tank_farm_stocks,eia_crude_tank_farm_stocks,,10,api.eia.gov,eia_crude_tank_farm_stocks_monthly,,
-eia_drilling,eia_drilling,,10,api.eia.gov,eia_drilling_monthly,,
+eia_drilling,eia_drilling,,10,api.eia.gov; www.eia.gov,eia_drilling_monthly,,
 eia_energy_efficiency,eia_energy_efficiency,,10,api.eia.gov,eia_energy_efficiency_state_annual,,
 eia_epa_costs,eia_epa_costs,,10,www.eia.gov,eia_power_costs_annual,,
 eia_epa_tables@annual_factors,eia_epa_tables,--table eia_capacity_factors_annual,10,www.eia.gov,eia_capacity_factors_annual,,"the Electric Power Annual, each October"
@@ -125,7 +128,6 @@ eia_gas_pipeline_projects,eia_gas_pipeline_projects,,10,www.eia.gov,eia_gas_pipe
 eia_gas_plant_processing,eia_gas_plant_processing,,10,api.eia.gov,eia_gas_plant_processing_annual,,
 eia_gas_prices_state,eia_gas_prices_state,,10,api.eia.gov,eia_gas_prices_state_monthly,,
 eia_gas_production_state,eia_gas_production_state,,10,api.eia.gov,eia_gas_production_state_monthly,,
-eia_gas_reserves,eia_gas_reserves,,10,api.eia.gov,eia_gas_reserves_annual,,
 eia_gas_storage_capacity,eia_gas_storage_capacity,,10,api.eia.gov,eia_gas_storage_capacity_monthly,,
 eia_gas_storage_state,eia_gas_storage_state,,10,api.eia.gov,eia_gas_storage_state_monthly,,
 eia_gas_storage_type,eia_gas_storage_type,,10,api.eia.gov,eia_gas_storage_type_monthly,,
@@ -137,32 +139,33 @@ eia_intl_bulk@electricity,eia_intl_bulk,--table eia_world_electricity_annual,10,
 eia_intl_bulk@energy_co2,eia_intl_bulk,--table eia_world_energy_co2_annual,10,www.eia.gov,eia_world_energy_co2_annual,170000,"EIA's file of 18 December 2026 no longer gives its 35 regions and groups, nor 40 kinds of series"
 eia_intl_bulk@oil_gas,eia_intl_bulk,--table eia_world_oil_gas_annual,10,www.eia.gov,eia_world_oil_gas_annual,190000,"EIA's file of 18 December 2026 no longer gives its 35 regions and groups, nor 40 kinds of series"
 eia_intl_bulk@oil_monthly,eia_intl_bulk,--table eia_world_oil_monthly,10,www.eia.gov,eia_world_oil_monthly,420000,"EIA's file of 18 December 2026 no longer gives its 35 regions and groups, nor 40 kinds of series"
+eia_lng_liquefaction,eia_lng_liquefaction,,10,www.eia.gov,eia_lng_liquefaction_projects,,
 eia_lng_storage,eia_lng_storage,,10,api.eia.gov,eia_lng_storage_annual,,
 eia_mecs,eia_mecs,,10,www.eia.gov,eia_mecs_manufacturing,,
 eia_meters,eia_meters,,10,api.eia.gov,eia_meters_state_annual,,
 eia_net_imports,eia_net_imports,,10,api.eia.gov,eia_net_imports_monthly,,
 eia_net_metering,eia_net_metering,,10,api.eia.gov,eia_net_metering_state_annual,,
 eia_net_metering_monthly,eia_net_metering_monthly,,10,www.eia.gov,eia_net_metering_monthly,,
-eia_ngl_production,eia_ngl_production,,10,api.eia.gov,eia_ngl_production_monthly,,
+eia_ngl_production,eia_ngl_production,,10,api.eia.gov,eia_ngl_production_monthly,30000 before,"asked from 2015, as its connector does: 1973 to 2014 stay as read in October"
 eia_nuclear_outages_facility,eia_nuclear_outages_facility,--from {day:120},10,api.eia.gov,eia_nuclear_outages_facility_daily,12000 before,"only the last 120 days are asked (three pages, not 98)"
 eia_oxygenate_production,eia_oxygenate_production,,10,api.eia.gov,eia_oxygenate_production_monthly,,
-eia_padd_movements,eia_padd_movements,,10,api.eia.gov,eia_padd_rail_barge_movements_monthly,,
+eia_padd_movements,eia_padd_movements,,10,api.eia.gov,eia_padd_rail_barge_movements_monthly,50000 before,"asked from 2010, as its connector does: 1986 to 2009 stay as read in October"
 eia_petroleum_exports,eia_petroleum_exports,,10,api.eia.gov,eia_petroleum_exports_by_destination,,
-eia_petroleum_snd,eia_petroleum_snd,,10,api.eia.gov,eia_petroleum_snd_monthly,,
+eia_petroleum_snd,eia_petroleum_snd,--from {month:1100},10,api.eia.gov,eia_petroleum_snd_monthly,111000 before,only the last three years are asked: the whole history is more pages than a run's ceiling
 eia_petroleum_stocks,eia_petroleum_stocks,,10,api.eia.gov,eia_petroleum_stocks_monthly,,
-eia_petroleum_stocks_state,eia_petroleum_stocks_state,,10,api.eia.gov,eia_petroleum_stocks_state_monthly,,
+eia_petroleum_stocks_state,eia_petroleum_stocks_state,--from {month:1100},10,api.eia.gov,eia_petroleum_stocks_state_monthly,15000 before,only the last three years are asked: the whole history is more pages than a run's ceiling
 eia_power_co2_state,eia_power_co2_state,,10,api.eia.gov,eia_power_co2_state_annual,,
 eia_power_fuel_stocks,eia_power_fuel_stocks,,10,api.eia.gov,eia_power_fuel_stocks_monthly,,
 eia_product_supplied,eia_product_supplied,,10,api.eia.gov,eia_product_supplied_monthly,,
-eia_refinery_capacity,eia_refinery_capacity,,10,api.eia.gov,eia_refinery_capacity_annual,,
-eia_refinery_inputs,eia_refinery_inputs,,10,api.eia.gov,eia_refinery_inputs_monthly,,
-eia_refinery_production,eia_refinery_production,,10,api.eia.gov,eia_refinery_production_monthly,,
+eia_refinery_capacity,eia_refinery_capacity,,10,api.eia.gov,eia_refinery_capacity_annual,45000 before,"asked from 1995, as its connector does: 1982 to 1994 stay as read in October"
+eia_refinery_inputs,eia_refinery_inputs,,10,api.eia.gov,eia_refinery_inputs_monthly,110000 before,"asked from 2015, as its connector does: 2005 to 2014 stay as read in October"
+eia_refinery_production,eia_refinery_production,--from {month:1100},10,api.eia.gov,eia_refinery_production_monthly,34000 before,only the last three years are asked: the whole history is more pages than a run's ceiling
 eia_refinery_utilization,eia_refinery_utilization,,10,api.eia.gov,eia_refinery_utilization_monthly,,
 eia_refinery_weekly,eia_refinery_weekly,,10,api.eia.gov,eia_refinery_weekly,,
 eia_seds,eia_seds,,10,api.eia.gov,eia_seds_state_energy,,
 eia_seds_industrial,eia_seds_industrial,,10,api.eia.gov,eia_seds_industrial_annual,,
 eia_seds_residential,eia_seds_residential,,10,api.eia.gov,eia_seds_residential_annual,,
-eia_shale_gas_reserves,eia_shale_gas_reserves,,10,api.eia.gov,eia_shale_gas_reserves_annual,,
+eia_shale_gas_reserves,eia_shale_gas_reserves,,10,api.eia.gov; www.eia.gov,eia_shale_gas_reserves_annual,4500,EIA's report covers four years: 2022 would leave with the edition of 2027
 eia_small_scale_solar_monthly,eia_small_scale_solar_monthly,,10,www.eia.gov,eia_small_scale_solar_monthly,,
 eia_state_capacity,eia_state_capacity,,10,api.eia.gov,eia_state_capacity_annual,,
 eia_state_disposition,eia_state_disposition,,10,api.eia.gov,eia_state_source_disposition_annual,,
@@ -290,9 +293,8 @@ ssb_electricity,ssb_electricity,,10,data.ssb.no,ssb_norway_electricity_monthly,,
 stat_kz_kazakhstan_electricity,stat_kz_kazakhstan_electricity,,10,stat.gov.kz,stat_kz_kazakhstan_electricity_annual,,
 stat_tj_tajikistan_electricity,stat_tj_tajikistan_electricity,,10,www.stat.tj,stat_tj_tajikistan_electricity_annual,,
 statat_electricity_monthly,statat_electricity_monthly,,10,www.statistik.at,statat_austria_electricity_monthly,,
-statat_energy_balance,statat_energy_balance,,10,www.statistik.at,statat_austria_electricity_annual,,
+statat_energy_balance,statat_energy_balance,,10,www.statistik.at,statat_austria_electricity_annual,4500,the publisher now prints a dot where it gave a zero (sub-fuels of 1970 to 2004): the zeros stay as read in October
 statbank_moldova,statbank_moldova,,10,statbank.statistica.md,statbank_moldova_electricity_monthly,,
-statbel_electricity_production,statbel_electricity_production,,10,bestat.statbel.fgov.be,statbel_be_electricity_production_annual,,
 statcan_electricity,statcan_electricity,,10,www150.statcan.gc.ca,statcan_electricity_generation_monthly,,
 statcan_electricity_trade,statcan_electricity_trade,,10,www150.statcan.gc.ca,statcan_electricity_trade_monthly,,
 statcan_energy_balance,statcan_energy_balance,,10,www150.statcan.gc.ca,statcan_energy_balance_annual,,

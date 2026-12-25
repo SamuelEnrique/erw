@@ -37,7 +37,7 @@ France is the only country with reprocessing production in every year.
 
 - **Not written:** the annual average burnup of discharged fuel (BAA_IRRADF, GWd/tHM, 543 observations), a unit the ERW does not hold.
 - Production against its plant's capacity, in 1,573 country-year-plant comparisons: none above.
-- 3,610 zeros are kept (most countries have no fuel cycle plant). 31 blanks have no row. The United Kingdom, Kosovo and EA21 are left out.
+- 3,610 zeros are kept (most countries have no fuel cycle plant). Since session 30103 a newest year for which no area has given anything but a zero is not written: in December 2026 the file held 2026 for Turkey alone, all zeros. 31 blanks have no row. The United Kingdom, Kosovo and EA21 are left out.
 - **France's 2024 nuclear heat (88,138 ktoe, flag p) is 2023's figure carried forward,** kept as published (below).
 - The run stops, asking nothing, while Eurostat is paused. It also stops, filling nothing, on:
   - a header not Eurostat's;
