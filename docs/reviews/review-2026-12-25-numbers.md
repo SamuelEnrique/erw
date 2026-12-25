@@ -17,7 +17,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
 
-**So far: 15 read. Right: 0. Right with a named mend: 12. Do not open: 3.**
+**So far: 16 read. Right: 0. Right with a named mend: 13. Do not open: 3.**
 
 ## One line a page
 
@@ -38,10 +38,11 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)` | **Right with a named mend** | One line under each film makes it true; no film has to come down (C1003-71 to 73) |
 | `/cost-of-power` | **Right with a named mend** | Choosing 2026 charges ten months as a whole year, for twenty years (C1003-75); "Off in the 100 most expensive hours of each year" (C1003-76); A method note prints figures of prices held for a license (C1003-81) |
 | `/queues` | **Right with a named mend** | Build the table again with each request once before it opens (C1003-83): the default view moves by 0.4 of a point, New York's by half |
+| `/demand, as metered and with the weather taken out` | **Right with a named mend** | Texas, the view a visitor meets, has no fault; California's growth is batteries (C1003-87) |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (14)
+### A main figure or sentence is wrong (15)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -120,6 +121,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/cost-of-power/model.ts:81` (k = 1); fixed words in `LoadScenarios.tsx`. By reading, the same in `seller/model.ts` and `battery/Scenarios.tsx:96`.
 - Mend: Scale by the hours held, and take the labels from the window.
 
+**C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
+
+- It says: 2025 against 2019: +4.45 percent as metered, and +4.6 more than the temperature explains, a finding; 2024 and 2026 too
+- Right: Without charging (1,621 MW on average in 2025): -2.1 percent, and -1.8, give or take 2.8: no growth in any year. Four of seven grids grew beyond temperature in 2025, not five.
+- Cause: EIA's demand counts charging, as C1003-51. The metered view says it in one hover, the weather view nowhere. Also `/demand?view=country`, `/cost-of-power?view=allgrids` and Research's `q_demand_growth`.
+- Mend: Take charging off before the fit in `demand_weather.py`; print the figure without it beside the metered one and in the ranking.
+
 **C1003-83. 138 requests are counted twice, 104 of them in New York** (`/queues`)
 
 - It says: A request is counted once. New York: 19.42 percent of 1,035 reached operation, 71.98 withdrawn; the United States 18.78
@@ -141,7 +149,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (32)
+### A statement is untrue (34)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -248,6 +256,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `MixTable`, `site/components/grid/Conditions.tsx:288`, lacks the test that line 229 has. It stands on every grid's mix view, the Lower 48's and California's own.
 - Mend: Withhold the row, or draw `caiso_fuel_supply`.
 
+**C1003-88. California's peaks of 2022 and 2023 are timed an hour late** (`/demand, as metered and with the weather taken out`)
+
+- It says: 6 September 2022, 17:00; 16 August 2023, 18:00
+- Right: 16:00 and 17:00; California's own list says 16:57 and 17:59. The MW stand.
+- Cause: `warehouse/derived/caiso_join.py:365` starts at November 2023, as C1003-53.
+- Mend: As C1003-53, and the "late-hours" decision in `site/lib/decisions.ts`.
+
 **C1003-60. The Northwest's carbon rate is a tenth too high** (`/cost-of-power?view=allgrids and view=grids`)
 
 - It says: 256.2 kg per MWh; peak 60,319 MW
@@ -261,6 +276,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 26,086 MW, 20 December 2025, 00:00 UTC, in SPP's own files. EIA repeated 15,786 through that storm. Solar's highest hour is out of date too (2,724; EIA now 3,011).
 - Cause: `warehouse/derived/mix_views.py:221-233`; files of 6 October, as C1003-31.
 - Mend: Build again with SPP's file, or with a note. A plain rebuild would make 10 December 2026 the top day of solar on a bad figure of EIA's.
+
+**C1003-89. The Lower 48's fall of 2020 leaves out Puget Sound Energy** (`/demand, as metered and with the weather taken out`)
+
+- It says: 2020 -3.30 percent, 2021 +3.26
+- Right: About -2.6 and +2.5. EIA's hourly file holds 109 of the year's 8,784 hours for Puget; its daily one holds all. 2025's +7.03 stands.
+- Cause: EIA's national total lacks it. Also `/explore/demand-growth`, `q_demand_growth`, and `/events` on COVID-19 (-6.06 percent, about -5.3 with Puget).
+- Mend: Add Puget's daily figures, or a note beside both years.
 
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
@@ -367,7 +389,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (22)
+### A date, a label or a small sum is wrong (23)
 
 **C1003-81. A method note prints figures of prices held for a license** (`/cost-of-power`)
 
@@ -480,6 +502,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 1,288 (1,288.45, rounded twice).
 - Cause: The builder was mended on 29 November (7365a6c25b); the table and `site/data/queues.json` were not built again.
 - Mend: With C1003-83.
+
+**C1003-90. California's batteries are held from 2018, not "from June 2025"** (`/demand, as metered and with the weather taken out`)
+
+- It says: from June 2025
+- Right: Hourly from June 2018.
+- Cause: `AGAINST_SALES`, `explore/demand-growth/Decisions.tsx:68`, `Charging.tsx:19`, `demand_growth.md`.
+- Mend: The date, and whole years.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 

@@ -42,3 +42,4 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 22:35 `/demand`, consumption and country: first read done; its second helper waits for a place. `/demand` and `/prices`: second helpers at work.
 - 22:37 `/supply`: first read done, with its second helper (gas storage against normal is not by EIA's rule).
 - 22:39 `/queues`: right with a named mend, four rows (C1003-83 to 86).
+- 22:45 `/demand`, metered and weather: right with a named mend, four rows (C1003-87 to 90).

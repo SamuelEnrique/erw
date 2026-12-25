@@ -111,6 +111,14 @@
    "why": "Build the table again with each request once before it opens (C1003-83): the default view moves by 0.4 of a point, New York's by half",
    "counts": "All 17,246 figures of its 76 views follow from the rows; the fault is in the rows. Only the default view was read as drawn",
    "publisher": "Berkeley Lab's own file: 38,201 rows, 26 years of entries and seven operators' status counts, repeats included (equal); its report's 19 percent of projects and 13 percent of capacity (page 18.78 and 12.83). The page reads no operator's held list"
+  },
+  {
+   "slug": "demand",
+   "page": "/demand, as metered and with the weather taken out",
+   "verdict": "right with a named mend",
+   "why": "Texas, the view a visitor meets, has no fault; California's growth is batteries (C1003-87)",
+   "counts": "24,042 of 24,060 metered values equal EIA's six-month files (the rest are later revisions and one hour); 680 of 680 values of the weather view by a second fit",
+   "publisher": "EIA's API: Texas's peak of 2026, 91,075 MW, and retail sales 2019 to 2025 (equal); California's own list of peaks (the hour of 2022 and 2023 apart); daily highs of five Texas stations"
   }
  ],
  "faults": [
@@ -1118,6 +1126,54 @@
    "cause": "`site/app/queues/page.tsx`",
    "mend": "One sentence under the figure",
    "test": "The page names 2,061 GW there"
+  },
+  {
+   "id": 87,
+   "slug": "demand",
+   "rank": 1,
+   "order": 8,
+   "title": "California's growth in demand is batteries charging",
+   "says": "2025 against 2019: +4.45 percent as metered, and +4.6 more than the temperature explains, a finding; 2024 and 2026 too",
+   "right": "Without charging (1,621 MW on average in 2025): -2.1 percent, and -1.8, give or take 2.8: no growth in any year. Four of seven grids grew beyond temperature in 2025, not five",
+   "cause": "EIA's demand counts charging, as C1003-51. The metered view says it in one hover, the weather view nowhere. Also `/demand?view=country`, `/cost-of-power?view=allgrids` and Research's `q_demand_growth`",
+   "mend": "Take charging off before the fit in `demand_weather.py`; print the figure without it beside the metered one and in the ranking",
+   "test": "California has no finding for 2024 and 2025"
+  },
+  {
+   "id": 88,
+   "slug": "demand",
+   "rank": 2,
+   "order": 15,
+   "title": "California's peaks of 2022 and 2023 are timed an hour late",
+   "says": "6 September 2022, 17:00; 16 August 2023, 18:00",
+   "right": "16:00 and 17:00; California's own list says 16:57 and 17:59. The MW stand",
+   "cause": "`warehouse/derived/caiso_join.py:365` starts at November 2023, as C1003-53",
+   "mend": "As C1003-53, and the \"late-hours\" decision in `site/lib/decisions.ts`",
+   "test": "The two hours in UTC are 2022-09-06 23:00 and 2023-08-17 00:00"
+  },
+  {
+   "id": 89,
+   "slug": "demand",
+   "rank": 2,
+   "order": 18,
+   "title": "The Lower 48's fall of 2020 leaves out Puget Sound Energy",
+   "says": "2020 -3.30 percent, 2021 +3.26",
+   "right": "About -2.6 and +2.5. EIA's hourly file holds 109 of the year's 8,784 hours for Puget; its daily one holds all. 2025's +7.03 stands",
+   "cause": "EIA's national total lacks it. Also `/explore/demand-growth`, `q_demand_growth`, and `/events` on COVID-19 (-6.06 percent, about -5.3 with Puget)",
+   "mend": "Add Puget's daily figures, or a note beside both years",
+   "test": "2020 is between -2.5 and -2.8, or has the note"
+  },
+  {
+   "id": 90,
+   "slug": "demand",
+   "rank": 3,
+   "order": 43,
+   "title": "California's batteries are held from 2018, not \"from June 2025\"",
+   "says": "from June 2025",
+   "right": "Hourly from June 2018",
+   "cause": "`AGAINST_SALES`, `explore/demand-growth/Decisions.tsx:68`, `Charging.tsx:19`, `demand_growth.md`",
+   "mend": "The date, and whole years",
+   "test": "The words are gone"
   }
  ]
 }
