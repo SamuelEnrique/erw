@@ -227,6 +227,14 @@
    "verdict": "right with a named mend",
    "counts": "242,221 fields of the map's rows and 566 figures of its queues agree. Not worked: the resource layers and the lines",
    "publisher": "EIA's November inventory (equal)"
+  },
+  {
+   "slug": "states",
+   "page": "/states",
+   "verdict": "right with a named mend",
+   "why": "Build generation again without its old rows, and read gas again, before it opens (C1003-153, 154). Texas, the state it opens on, has only the gas",
+   "counts": "About 426,000 values of 52 states' files; all but generation in 35 places agree. No rank or per person figure is given. Capacity and the largest plants are right. No held row can be reached. Only Texas was read as drawn",
+   "publisher": "EIA for Texas: generation, sales, price, customers, capacity, planned solar, CO2 and energy (equal); gas (apart); Delaware, the District of Columbia and Alaska's generation (apart)"
   }
  ],
  "faults": [
@@ -2017,6 +2025,77 @@
    "cause": "`project_map.py:282` rounds each row first",
    "mend": "Round once",
    "test": "The file's sum equals the table's"
+  },
+  {
+   "id": 153,
+   "slug": "states",
+   "rank": 1,
+   "order": 7.2,
+   "title": "Some generation is counted twice in 35 states and places",
+   "says": "Delaware 5.1 TWh, 84.9 percent gas; District of Columbia 226,118 MWh, 38.3 percent gas; Utah 0.7 percent high; Alaska's 2025 2.3 percent high",
+   "right": "5.0 and 88.1; 208,408 and 41.5. 166 of 1,508 printed cells move; the national rows and Texas are right",
+   "cause": "`generation_mix.py` calls `write_csv` (`iso_prices.py:810`), which merges, without naming the rows that are gone, so 307 rows of 27 September stand beside the new ones. Also the grid page by state, `q_generation_mix.py`, `funfact.py`, `mix_views.py`. **Any other builder that writes a whole table through `write_csv` without `gone` can keep old rows in the same way: only two files in `warehouse/` pass it. The others were not searched**",
+   "mend": "Pass the dropped keys as `gone`, then build again; `mix_history.json` too",
+   "test": "The fuels equal EIA's total within 1 MWh (304 state-months fail today)"
+  },
+  {
+   "id": 154,
+   "slug": "states",
+   "rank": 2,
+   "order": 16.5,
+   "title": "Natural gas of 2025 is from before EIA's revision",
+   "says": "Texas homes 221.5 billion cubic feet, industry 2,047.0; the country's industry 8,626.1",
+   "right": "211.9, 2,033.1 and 9,016.0; 221 of 260 cells move",
+   "cause": "Both tables were read once, on 21 October, and are on no schedule. Also `gas_balance_weekly.py`",
+   "mend": "Read both now and again after EIA's release of 31 December, then put them on a schedule",
+   "test": "The day read is not before EIA's release"
+  },
+  {
+   "id": 155,
+   "slug": "states",
+   "rank": 2,
+   "order": 32,
+   "title": "What a state sends and takes does not add up",
+   "says": "Vermont 2024: makes 2.26 TWh, sells 5.45, sends out 2.68",
+   "right": "It took 6.18 from Canada, which the file holds and the page does not draw. New York 8.85, Washington 1.23, North Dakota 0.70",
+   "cause": "`Operates` in `site/app/states/page.tsx`",
+   "mend": "Draw imports, exports and direct use. EIA has 2025 for this now; the page stops at 2024",
+   "test": "Supply less uses is within 1 percent"
+  },
+  {
+   "id": 156,
+   "slug": "states",
+   "rank": 2,
+   "order": 40,
+   "title": "Two authorities that ended in April still operate seven states' grids",
+   "says": "Wyoming 36.35 percent and South Dakota 24.54 under two of the Western Area's authorities",
+   "right": "Both ended on 1 April 2026, when SPP's western area began; how their people divide since cannot be told",
+   "cause": "`build_serving` in `states_page.py` does not read `retired`; California's share here is C1003-145",
+   "mend": "Print the end date",
+   "test": "No retired authority without it"
+  },
+  {
+   "id": 157,
+   "slug": "states",
+   "rank": 3,
+   "order": 42,
+   "title": "Three small figures and words",
+   "says": "Batteries' MWh beside 80,381 MW; 4,677 MWh in the fold; no public source by the hour",
+   "right": "22,224 of those MW are pumped storage; 2,438; New York has one",
+   "cause": "`page.tsx`, `Decisions.tsx`",
+   "mend": "\"In batteries\"; the figure from the table; the exception",
+   "test": "The fold's figure equals the table's"
+  },
+  {
+   "id": 158,
+   "slug": "states",
+   "rank": 4,
+   "title": "Two words on what is counted",
+   "says": "Biofuels under petroleum and under renewables; retired already",
+   "right": "About 1,941 trillion Btu are in both rows of the country; the retired are of January 2025 to November 2026",
+   "cause": "`page.tsx`",
+   "mend": "One clause each",
+   "test": "The months are named"
   }
  ]
 }

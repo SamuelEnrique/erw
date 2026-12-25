@@ -28,7 +28,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
 
-**So far: 30 read. Right: 0. Right with a named mend: 23. Do not open: 7.**
+**So far: 31 read. Right: 0. Right with a named mend: 24. Do not open: 7.**
 
 ## One line a page
 
@@ -64,6 +64,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/queues/places` | **Right with a named mend** | The share of each state's people outside the grids is wrong (C1003-145), and the repeats of C1003-83 are here |
 | `/storage/places` | **Right with a named mend** | A Washington utility is shown with batteries that stand in Texas and Arizona (C1003-147) |
 | `/map` | **Right with a named mend** | 14 marks stand in another state or in the sea (C1003-148); ERCOT's reactors are drawn as hybrids (C1003-149); The page sends the browser how many rows the held lists have (C1003-150) |
+| `/states` | **Right with a named mend** | Build generation again without its old rows, and read gas again, before it opens (C1003-153, 154). Texas, the state it opens on, has only the gas |
 
 ## For Samuel to rule
 
@@ -81,7 +82,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (36)
+### A main figure or sentence is wrong (37)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -216,6 +217,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: EIA repeats whole hours for days (243 hours in January 2026), and `flags()` (`warehouse/derived/mix_profile.py:245`) counts them as real. Also the clean view, `/cost-of-power/seller`, the Central region and `carbon_intensity_monthly`.
 - Mend: **A choice for Samuel:** SPP's own file for the shares (better), or leave repeated hours out, which blanks five of the last 14 months.
 
+**C1003-153. Some generation is counted twice in 35 states and places** (`/states`)
+
+- It says: Delaware 5.1 TWh, 84.9 percent gas; District of Columbia 226,118 MWh, 38.3 percent gas; Utah 0.7 percent high; Alaska's 2025 2.3 percent high
+- Right: 5.0 and 88.1; 208,408 and 41.5. 166 of 1,508 printed cells move; the national rows and Texas are right.
+- Cause: `generation_mix.py` calls `write_csv` (`iso_prices.py:810`), which merges, without naming the rows that are gone, so 307 rows of 27 September stand beside the new ones. Also the grid page by state, `q_generation_mix.py`, `funfact.py`, `mix_views.py`. **Any other builder that writes a whole table through `write_csv` without `gone` can keep old rows in the same way: only two files in `warehouse/` pass it. The others were not searched**.
+- Mend: Pass the dropped keys as `gone`, then build again; `mix_history.json` too.
+
 **C1003-75. Choosing 2026 charges ten months as a whole year, for twenty years** (`/cost-of-power`)
 
 - It says: A year's energy: USD 24.91 million; present value USD 218.02 million
@@ -335,7 +343,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (54)
+### A statement is untrue (57)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -477,6 +485,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `where_when.py:148` and `:104`.
 - Mend: Whole only once the year has ended.
 
+**C1003-154. Natural gas of 2025 is from before EIA's revision** (`/states`)
+
+- It says: Texas homes 221.5 billion cubic feet, industry 2,047.0; the country's industry 8,626.1
+- Right: 211.9, 2,033.1 and 9,016.0; 221 of 260 cells move.
+- Cause: Both tables were read once, on 21 October, and are on no schedule. Also `gas_balance_weekly.py`.
+- Mend: Read both now and again after EIA's release of 31 December, then put them on a schedule.
+
 **C1003-68. SPP's highest hour of wind is not the highest** (`/grid?grid=spp`)
 
 - It says: 24,779 MW, 3 September 2026
@@ -610,6 +625,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/lib/datacenter/filings.ts:29`, `includes("Kentucky Power")`.
 - Mend: `startsWith`.
 
+**C1003-155. What a state sends and takes does not add up** (`/states`)
+
+- It says: Vermont 2024: makes 2.26 TWh, sells 5.45, sends out 2.68
+- Right: It took 6.18 from Canada, which the file holds and the page does not draw. New York 8.85, Washington 1.23, North Dakota 0.70.
+- Cause: `Operates` in `site/app/states/page.tsx`.
+- Mend: Draw imports, exports and direct use. EIA has 2025 for this now; the page stops at 2024.
+
 **C1003-96. The page says it prices more than it does** (`/prices, /prices?tab=ercot, /prices/compare`)
 
 - It says: Every public hub and zone of six ISOs, refreshed every 15 minutes
@@ -673,6 +695,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `trader_view.py:191`; the heading at `BoardView.tsx:393`; also `Workbench.tsx:327`.
 - Mend: Say "the ten highest in each grid".
 
+**C1003-156. Two authorities that ended in April still operate seven states' grids** (`/states`)
+
+- It says: Wyoming 36.35 percent and South Dakota 24.54 under two of the Western Area's authorities
+- Right: Both ended on 1 April 2026, when SPP's western area began; how their people divide since cannot be told.
+- Cause: `build_serving` in `states_page.py` does not read `retired`; California's share here is C1003-145.
+- Mend: Print the end date.
+
 **C1003-38. "The latest day EIA has published" was two days old** (`/grid (the Lower 48)`)
 
 - It says: the latest day EIA has published, so far: 2026-12-23 ... 2,012,931 MWh
@@ -715,7 +744,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (35)
+### A date, a label or a small sum is wrong (36)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -871,6 +900,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: The builder was mended on 29 November (7365a6c25b); the table and `site/data/queues.json` were not built again.
 - Mend: With C1003-83.
 
+**C1003-157. Three small figures and words** (`/states`)
+
+- It says: Batteries' MWh beside 80,381 MW; 4,677 MWh in the fold; no public source by the hour
+- Right: 22,224 of those MW are pumped storage; 2,438; New York has one.
+- Cause: `page.tsx`, `Decisions.tsx`.
+- Mend: "In batteries"; the figure from the table; the exception.
+
 **C1003-90. California's batteries are held from 2018, not "from June 2025"** (`/demand, as metered and with the weather taken out`)
 
 - It says: from June 2025
@@ -962,7 +998,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (27)
+### True, and unclear (28)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -1152,3 +1188,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: California 14, PJM 11, New York 5, SPP 2; at most 2 percent out where it can be told.
 - Cause: `conditions_page.py:155`.
 - Mend: Leave the peak out when its hour or more than three hours are missing, and say so.
+
+**C1003-158. Two words on what is counted** (`/states`)
+
+- It says: Biofuels under petroleum and under renewables; retired already
+- Right: About 1,941 trillion Btu are in both rows of the country; the retired are of January 2025 to November 2026.
+- Cause: `page.tsx`.
+- Mend: One clause each.

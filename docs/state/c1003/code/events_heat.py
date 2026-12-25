@@ -3,6 +3,7 @@ events_heat.py extract   the hours needed, out of the big EIA-930 tables, to run
 events_heat.py daily     every daily row of event_window_daily (demand, comparisons, net generation, CO2) against my own
 events_heat.py country   every cell of 'The whole country' against my own sums from the region tables
 events_heat.py study     the regressions, by numpy, from the hours
+events_heat.py faults    the right figure for each fault of the report
 No price of a held grid is read or written here."""
 import json, os, sys
 from datetime import date, datetime, timedelta, timezone
@@ -197,5 +198,41 @@ def study():
                 print("   baseline cdd max %.1f hdd max %.1f; event days hotter %d colder %d of %d; event max cdd %.1f hdd %.1f" % (bc, bh, sum(x[4] > bc for x in e), sum(x[3] > bh for x in e), len(e), max(x[4] for x in e), max(x[3] for x in e)))
 
 
+def scan(t, cond, cols=("entity", "variable", "ts_utc", "value")):
+    d = pl.scan_csv(OUT + t + ".csv", comment_prefix="#", infer_schema_length=0).filter(cond).select(cols).collect(engine="streaming")
+    return {(r[0].split(":")[1], r[1], r[2]): float(r[3]) for r in d.iter_rows() if r[3]}
+
+
+def faults():
+    """the right figure for each fault of the report"""
+    R = lookup("region", ["entity", "variable", "ts_utc"]); F = lookup("fuel", ["entity", "variable", "ts_utc"])
+    B = scan("eia930_ba_demand_hourly", (pl.col("variable") == "demand_mw") & pl.col("x_region").is_in(["CAL", "CENT"]) & spans())
+    S = scan("spp_mtlf_hourly", (pl.col("variable") == "load_actual_mw") & spans()); C = scan("caiso_fuel_supply_history", spans())
+    C |= scan("caiso_fuel_supply", (pl.col("ts_utc") >= "2025-06-19") & (pl.col("ts_utc") < "2025-07-01"))
+    H1 = timedelta(hours=1); late = lambda t, lo: lo <= z(t) < "2025-12-02T22"
+    def cal(t, mend):   # California: CAISO read an hour earlier, the other four authorities as they are
+        v = [B.get((b, "demand_mw", z(t + H1 if b == "CISO" and mend and late(t, "2022-06-14T07") else t))) for b in ("CISO", "LDWP", "BANC", "IID", "TIDC")]
+        return None if None in v else sum(v)
+    def spp(t, mend):   # Central: SPP's own load where EIA's stands over 2,000 MW from it
+        v = R.get(("eia930:CENT", "demand_mw", z(t))); a, b = S.get(("SPP", "load_actual_mw", z(t))), B.get(("SWPP", "demand_mw", z(t)))
+        return v + a - b if mend and None not in (v, a, b) and abs(a - b) > 2000 else v
+    for ev in EV:
+        for name, f in (("California", cal), ("Central", spp)):
+            for mend in (0, 1):
+                x = [(t, f(t, mend), [f(t - timedelta(o), mend) for o in (364, 728)]) for t in window(ev)]; x = [(t, e, sum(b) / 2) for t, e, b in x if e is not None and None not in b]
+                top = max(x, key=lambda r: r[1]); print(ev, name, "mended  " if mend else "as filed", "GWh %.1f, %+.2f percent, highest %.0f at %s, baseline %.0f" % (sum(r[1] for r in x) / 1e3, (sum(r[1] for r in x) / sum(r[2] for r in x) - 1) * 100, top[1], z(top[0]), top[2]))
+    w = window("caiso_heat_2020"); hs = lambda t: C[("ISO", "large_hydro_mw", z(t))] + C[("ISO", "small_hydro_mw", z(t))]
+    fd = sum(F[("eia930:CAL", "net_generation_hydro_mw", z(t))] - sum(F[("eia930:CAL", "net_generation_hydro_mw", z(t - timedelta(o)))] for o in (364, 728)) / 2 for t in w)
+    gap = sum(hs(t) for t in w if z(t) < "2020-08-24T17"); print("California's hydro, August 2020, GWh less the baseline: as filed %.1f; with CAISO's own in the empty hours %.1f; put back %.1f" % (fd / 1e3, (fd + gap) / 1e3, gap / 1e3))
+    for d in range(14, 20):
+        t0 = datetime(2020, 8, d, tzinfo=ZoneInfo("America/Los_Angeles")).astimezone(timezone.utc)
+        n = {i: B[("CISO", "demand_mw", z(t0 + i * H1))] - C[("ISO", "solar_mw", z(t0 + i * H1))] - C[("ISO", "wind_mw", z(t0 + i * H1))] for i in range(24)}; i = max(n, key=n.get)
+        g = max(range(24), key=lambda j: B[("CISO", "demand_mw", z(t0 + j * H1))]); print("  %d August: highest demand %.0f at %d:00; highest demand less solar and wind %.0f at %d:00 PDT" % (d, B[("CISO", "demand_mw", z(t0 + g * H1))], g, n[i], i))
+    w = window("east_heat_2025"); chg = {}
+    for o in (0, 364, 728):
+        h = [(max(0, -C[("ISO", "batteries_mw", z(t - timedelta(o)))]), C[("ISO", "natural_gas_mw", z(t - timedelta(o)))], F[("eia930:CAL", "net_generation_natural_gas_mw", z(t - timedelta(o) + (H1 if late(t - timedelta(o), "2023-11-01T07") else 0 * H1)))]) for t in w if ("ISO", "batteries_mw", z(t - timedelta(o))) in C]
+        chg[o] = np.mean(h, axis=0); print("June window,", o, "days before: batteries charging %.0f MW, CAISO's gas %.0f, EIA's California gas %.0f, hours %d" % (*chg[o], len(h)))
+
+
 if __name__ == "__main__":
-    {"extract": extract, "daily": daily, "country": country, "study": study}[sys.argv[1]]()
+    {"extract": extract, "daily": daily, "country": country, "study": study, "faults": faults}[sys.argv[1]]()
