@@ -84,7 +84,7 @@ def main():
         for r in page["daily"]:
             for c, v in zip(page["daily_columns"][1:], r[1:]):
                 try:
-                    w = mine[c](r[0])
+                    w = mine[c](r[0]) if c not in ("adder_hours", "cons_hours") or by[{"adder_hours": "adder", "cons_hours": "cons_n"}[c]].get(r[0]) else None
                 except (KeyError, ValueError, ZeroDivisionError):
                     w = None
                 if v is None and w is None:
@@ -143,5 +143,27 @@ def main():
             print("   days since the first with no binding row:", [k for k in days if k not in by["cons_n"]][-8:], sum(1 for k in days if k not in by["cons_n"]))
 
 
+def findings():
+    """What the report's faults rest on: SPP's frozen hours, the adder's median, and the rows priced at zero by month."""
+    z = ZoneInfo("America/Chicago")
+    q = pl.read_parquet(X + "dem.parquet").filter((pl.col("ba") == "swpp") & (pl.col("variable") == "demand_mw"))
+    d = screen({P(t): v for t, v in q.select("ts_utc", "value").iter_rows()})
+    s, i, frozen = sorted(d), 0, []
+    while i < len(s):
+        j = i
+        while j + 1 < len(s) and d[s[j + 1]] == d[s[i]] and s[j + 1] - s[j] == H:
+            j += 1
+        if j - i + 1 >= 5:
+            frozen += s[i:j + 1]
+        i = j + 1
+    c = Counter(t.astimezone(z).strftime("%Y-%m-%d") for t in frozen)
+    print("SPP: hours in runs of five or more at one value", len(frozen), "; days touched", len(c), "; days wholly at one value", sum(v >= 23 for v in c.values()), "; of 2026", sum(t.year == 2026 for t in frozen))
+    a = [(t, v) for t, v in pl.read_parquet(X + "scar.parquet").iter_rows() if v > 0]
+    print("ERCOT adder, median of the hours above zero: from June 2014", statistics.median(v for _, v in a), "; from July 2018", statistics.median(v for t, v in a if t >= "2018-07-01T05"))
+    m = pl.read_parquet(X + "cons.parquet").filter(pl.col("market") == "caiso_dam").group_by(pl.col("ts_utc").str.slice(0, 7).alias("m")).agg(pl.len(), (pl.col("value") == 0).sum().alias("zero")).sort("m")
+    print("CAISO: month, rows, rows at a price of zero", m.tail(14).rows())
+
+
 if __name__ == "__main__":
     main()
+    findings()

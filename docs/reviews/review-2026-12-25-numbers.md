@@ -21,7 +21,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The forecast page (`/forecast`) should not open as it stands.** It says the ERW beat the operator in 19 places and the claim stands in 2; the operators of California and SPP are closer than the ERW. The mend is words and one condition (C1003-105).
 
-**So far: 20 read. Right: 0. Right with a named mend: 15. Do not open: 5.**
+**So far: 21 read. Right: 0. Right with a named mend: 16. Do not open: 5.**
 
 ## One line a page
 
@@ -47,10 +47,21 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/demand, as metered and with the weather taken out` | **Right with a named mend** | Texas, the view a visitor meets, has no fault; California's growth is batteries (C1003-87) |
 | `/demand, consumption by state and by region` | **Right with a named mend** | "Oregon +17.3 percent" heads a list and is not growth (C1003-91) |
 | `/prices, /prices?tab=ercot, /prices/compare` | **Right with a named mend** | The comparison of hubs is a month old, and a name changes (C1003-95); The page says it prices more than it does (C1003-96); One hub's December stops three days early (C1003-97) |
+| `/cost-of-power/battery/awards` | **Right with a named mend** | The fleet does not beat the model once both pay for charging alike (C1003-112). The site has no page of public grants or contracts |
+
+## For Samuel to rule
+
+1. **ERCOT's report paths.** Your ruling 2 of 6 November says no new request goes to `/misapp` and `/misdownload`, but for the daily price pull. The daily run still asks them each day for battery offers
+   (`run_daily.sh:462`, `ercot_dam_esr.py --daily`) and a weekly job does too (`dm_ercot_sced_pull`), while three method notes say that nothing does. The daily one was approved in the prompt of session 116, before the ruling, and the ruling does not name it. Its runs since 22 November timed out. Stop both, or allow them? This chain stopped nothing.
+2. **SPP's wind and solar shares** (C1003-66): SPP's own file, or months left blank where EIA repeats hours? SPP's file is the better record.
+3. **ERCOT's day-ahead prices of 7 and 8 November** (C1003-80): fill them from the yearly workbook already on the machine? Your default of 17 November was not to.
+4. **ComEd's signed load** (C1003-46): about 45 percent of 9 GW from its deck, or the 6,500 MW under agreement in the ERW's table?
+5. **The board's off-peak change across a holiday** (C1003-14): leave it blank when one of the two days is a holiday and the other is not?
+6. **EIA's archive of state sales.** EIA's robots file now refuses `/electricity/data/eia861m/archive/`, which `eia861m_sales.py` reads. The copy held stays good; the connector should not ask again without your word.
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (22)
+### A main figure or sentence is wrong (23)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -171,6 +182,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/derived/forecast_error.py:92-101` and `:182-183` do not screen demand.
 - Mend: `impossible_hours.screen` first, with a test of one lone hour for small places, whose real hours the rule would drop.
 
+**C1003-112. The fleet is said to earn more per MWh than the model** (`/cost-of-power/battery/awards`)
+
+- It says: The fleet netted USD 45.97 per MWh against the model's 38.45, so price narrows the gap by 0.74
+- Right: The fleet's figure pays for 0.71 MWh of charging for each MWh sold, the model's for 1.16. Charged alike the fleet nets about 36.5, and price widens the gap by about 0.19.
+- Cause: `site/lib/storageawards.ts:320-321`, `Offers.tsx:72-73`; `tests/test_session116_page.py:246-247` and `:343` hold the old rule.
+- Mend: Charge the fleet 1/0.86 MWh for each MWh sold, or take the price row out.
+
 **C1003-101. Last week's reports are shown as the newest** (`/supply`)
 
 - It says: Gas and crude of 11 December, futures positions of 16 December; crude -2.1, tighter
@@ -206,7 +224,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (40)
+### A statement is untrue (42)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -376,6 +394,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: As C1003-51; the page never names batteries.
 - Mend: Say so under the figure, or leave it out.
 
+**C1003-113. "A floor on market revenue" is not a floor** (`/cost-of-power/battery/awards`)
+
+- It says: So this is a floor on market revenue
+- Right: At the hub's price, real time took money away on 26,918 of 68,255 days of a battery, and from 72 of 342 batteries over the whole 208 days. The fleet as a whole gained in each month.
+- Cause: `page.tsx:158-159` and `:201`, `RealTime.tsx`; `tests/test_session115_page.py:112` and `:121` ask for the word.
+- Mend: "One part of market revenue; real time can add or take away".
+
 **C1003-21. "Every month held" is only the full years** (`/cost-of-power/seller`)
 
 - It says: Every month held: 130.80 (Texas solar), 29.66 (California)
@@ -431,6 +456,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 11 hubs of three grids and no zone; day-ahead is read once a day, and MISO not since 4 October.
 - Cause: `site/app/prices/page.tsx:96`.
 - Mend: Say it from the rows.
+
+**C1003-114. Why the data stop is not said, and what is said is not so** (`/cost-of-power/battery/awards`)
+
+- It says: The most recent months that fit were taken
+- Right: Day-ahead stops on 31 August and real time on 27 August because the pull met its own limit of 12 GB and the daily step has brought nothing since 21 November.
+- Cause: `RealTime.tsx:71-73`.
+- Mend: Both last days, and the limit.
 
 **C1003-27. "Longer than any Texas then had" is untrue at 2 and 4 hours** (`/cost-of-power/battery`)
 
@@ -679,7 +711,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (22)
+### True, and unclear (23)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -834,3 +866,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Both are yesterday's price.
 - Cause: The method chosen for Texas is the simple one.
 - Mend: "The ERW's forecast is the day before's price, repeated".
+
+**C1003-115. Three small words** (`/cost-of-power/battery/awards`)
+
+- It says: 2026: 243 of 243 days; 33 percent of what it put out had been sold; 32.2 percent and 252 batteries in the notes
+- Right: 243 of 365; sales equal to 33 percent (matched by battery and hour, 23); 31.8 and 263 for August, the month the page shows.
+- Cause: `storageawards.ts:124`, `RealTime.tsx:120-121`, `Decisions.tsx`.
+- Mend: The words, and the notes filled from the rows.

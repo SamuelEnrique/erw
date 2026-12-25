@@ -150,6 +150,14 @@
    "why": "It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer",
    "counts": "18,810 cells of 64 places, 309 apart (another two years for three small places). No hindsight: with all later demand changed, a forecast moves by 0.0 MW. Not worked: scores before December 2024, wind, solar and net demand, days two to six ahead",
    "publisher": "EIA's API (192 figures for Texas, Southern, California and SPP, all equal). California's own error is about 2 percent where the page says 8 to 10; SPP's own 1.43 where it says 9.09"
+  },
+  {
+   "slug": "awards",
+   "page": "/cost-of-power/battery/awards",
+   "verdict": "right with a named mend",
+   "why": "The fleet does not beat the model once both pay for charging alike (C1003-112). The site has no page of public grants or contracts",
+   "counts": "All 274 figures follow from the tables. Not worked: the model's schedule (read on the battery page)",
+   "publisher": "EIA: 18,204.5 MW and 259 batteries in ERCOT, August 2026 (equal); ERCOT's market monitor, 1.83 hours (equal); ERCOT's own files on this machine, 60 sums (equal). ERCOT's site was not asked"
   }
  ],
  "faults": [
@@ -1453,6 +1461,53 @@
    "cause": "The method chosen for Texas is the simple one",
    "mend": "\"The ERW's forecast is the day before's price, repeated\"",
    "test": "No \"equally well\" when both are one method"
+  },
+  {
+   "id": 112,
+   "slug": "awards",
+   "rank": 1,
+   "order": 11.5,
+   "title": "The fleet is said to earn more per MWh than the model",
+   "says": "The fleet netted USD 45.97 per MWh against the model's 38.45, so price narrows the gap by 0.74",
+   "right": "The fleet's figure pays for 0.71 MWh of charging for each MWh sold, the model's for 1.16. Charged alike the fleet nets about 36.5, and price widens the gap by about 0.19",
+   "cause": "`site/lib/storageawards.ts:320-321`, `Offers.tsx:72-73`; `tests/test_session116_page.py:246-247` and `:343` hold the old rule",
+   "mend": "Charge the fleet 1/0.86 MWh for each MWh sold, or take the price row out",
+   "test": "Equal prices with unequal purchases give a price part of 0"
+  },
+  {
+   "id": 113,
+   "slug": "awards",
+   "rank": 2,
+   "order": 22,
+   "title": "\"A floor on market revenue\" is not a floor",
+   "says": "So this is a floor on market revenue",
+   "right": "At the hub's price, real time took money away on 26,918 of 68,255 days of a battery, and from 72 of 342 batteries over the whole 208 days. The fleet as a whole gained in each month",
+   "cause": "`page.tsx:158-159` and `:201`, `RealTime.tsx`; `tests/test_session115_page.py:112` and `:121` ask for the word",
+   "mend": "\"One part of market revenue; real time can add or take away\"",
+   "test": "The word is gone, and those two tests turn"
+  },
+  {
+   "id": 114,
+   "slug": "awards",
+   "rank": 2,
+   "order": 34,
+   "title": "Why the data stop is not said, and what is said is not so",
+   "says": "The most recent months that fit were taken",
+   "right": "Day-ahead stops on 31 August and real time on 27 August because the pull met its own limit of 12 GB and the daily step has brought nothing since 21 November",
+   "cause": "`RealTime.tsx:71-73`",
+   "mend": "Both last days, and the limit",
+   "test": "The text holds the last day held"
+  },
+  {
+   "id": 115,
+   "slug": "awards",
+   "rank": 4,
+   "title": "Three small words",
+   "says": "2026: 243 of 243 days; 33 percent of what it put out had been sold; 32.2 percent and 252 batteries in the notes",
+   "right": "243 of 365; sales equal to 33 percent (matched by battery and hour, 23); 31.8 and 263 for August, the month the page shows",
+   "cause": "`storageawards.ts:124`, `RealTime.tsx:120-121`, `Decisions.tsx`",
+   "mend": "The words, and the notes filled from the rows",
+   "test": "The notes' month is the page's"
   }
  ]
 }

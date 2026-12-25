@@ -33,6 +33,8 @@ order = {"do not": 0, "right with": 1}
 for p in sorted(R["pages"], key=lambda p: next((v for k, v in order.items() if p["verdict"].startswith(k)), 2)):
     why = p.get("why") or "; ".join(f"{f['title']} (C1003-{f['id']})" for f in ids(p["slug"], (1, 2, 3))[:3]) or "Every figure worked again agrees"
     t.append(f"| `{p['page']}` | **{p['verdict'][0].upper() + p['verdict'][1:]}** | {cell(why)} |")
+q = os.path.join(HERE, "for_samuel.md")
+if os.path.exists(q): t += ["", open(q, encoding="utf8").read().rstrip()]
 t += ["", "## The faults, worst first", ""]
 for r, name in ((1, "A main figure or sentence is wrong"), (2, "A statement is untrue"), (3, "A date, a label or a small sum is wrong"), (4, "True, and unclear")):
     g = [f for f in F if f["rank"] == r]
