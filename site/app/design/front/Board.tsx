@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <p className="b-ends"><span><i>high</i>{fig(sixty ? v[kh] : hi, whole)}</span><span><i>low</i>{fig(sixty ? v[kl] : lo, whole)}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i>{mean && pick === null && <>7-day <span className="b-w">mean </span>{fig(r.week.v + r.week.ch, whole)} </>}<svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick !== null ? `, ${mean ? "mean" : "week"} to ${short(r.last.t)}` : mean ? "" : " in a week"}</i></>}</span>
+          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && (mean && pick !== null ? <i>7-day <span className="b-w">mean </span>{fig(r.week.v + r.week.ch, whole)}, {short(r.last.t)}</i> : <><i>{mean && <>7-day <span className="b-w">mean </span>{fig(r.week.v + r.week.ch, whole)} </>}<svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick !== null ? `, week to ${short(r.last.t)}` : mean ? "" : " in a week"}</i></>)}</span>
         </p>
     </li>
   );

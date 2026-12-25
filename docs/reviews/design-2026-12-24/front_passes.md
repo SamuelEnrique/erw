@@ -1150,3 +1150,24 @@ What a reader sees:
 Not changed. The designer again asks for fewer figures in the index; the brief asks for one in each. Who made the page, whether the data are free, and the mascot are Samuel's.
 
 Before: `stills/p44_1440.jpg`, `stills/p44_390.jpg`. After: `stills/p45_1440.jpg`, `stills/p45_390.jpg`.
+
+## Pass 46 (sessions 43000)
+
+Three fresh readers on pass 45, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page. All five are refinements". Venture partner: yes, "close to a good newspaper's data desk, and not a template"; all five of the partner's points are Samuel's.
+Designer: seven faults and one matter of taste. Fact checker: no wrong number, four loose wordings.
+
+What a reader sees:
+
+1. **The map and its demand line stand together in one laptop screen.** The line had been drawn 330 pixels tall, to fill the height of the column beside it, so a reader who played the week could not see both, and swings on a scale that starts at 400 looked larger than they are. It is 136 now.
+   The eight flows, which made that column so long, run under both columns as two lists of four. The brief puts them in the left third: this is a departure, and it takes 174 pixels off the page.
+2. The calendars no longer put a small hollow box before "Highest", which read as a missing character. The word "boxed" says it.
+3. 2023's 0.1 from the Northwest has a place that no reader has called a collision: the key, "Northwest, 0.1 in 2023".
+4. The caption under the bars is three plain sentences. Why the map has 5.9 gigawatts and the bars 6.0 is in note 1, with the reason: one adds up hourly reports, the other takes daily totals. The totals count small flows with Mexico, and the caption says so, because 5.1 and 2.4 do not make 7.4.
+5. With the pointer on a power price's line, the mean stays in the cell with its date. It had vanished.
+6. The oil chart says its scale starts at 70, and its shaded week's name stands clear of the shading.
+7. On the phone "Drag for any hour" has a line of its own, in the lighter type.
+8. The Lower 48's peak is 561 gigawatts in both places, not 561 and 561.3. From the fact checker: industry's figure counts builders and leaves out electricity losses, and the cold spell is dated from the grids it covers.
+
+Not changed. The Southwest is a lighter red on the ink map than on white paper, because cardinal on ink cannot be read; the editor would rather have one red. The figures in the index are the brief's.
+
+Before: `stills/p45_1440.jpg`, `stills/p45_390.jpg`. After: `stills/p46_1440.jpg`, `stills/p46_390.jpg`.

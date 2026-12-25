@@ -269,14 +269,23 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 .f-pair { display: grid; grid-template-columns: minmax(0, 1fr) 236px; column-gap: 20px; } .f-pair figcaption { grid-column: 1 / -1; } .f-pair > :is(div, p[aria-hidden]) { grid-column: 1; }
 .f-day .f-stack { grid-row: 1 / 3; } .f-day .f-by-the-by { grid-column: 2; margin: 14px 0 0; font-size: 14px; line-height: 1.45; } .f-two .f-pair .f-src { grid-area: 2 / 2; display: block; margin: 12px 0 0; padding: 0; font-size: 13px; line-height: 1.45; align-self: end; }
 @media (max-width: 640px), (min-width: 1181px) and (max-width: 1399px) { .f-pair { grid-template-columns: minmax(0, 1fr); } .f-day .f-stack, .f-day .f-by-the-by, .f-two .f-pair .f-src { grid-area: auto; } .f-day .f-by-the-by { margin-top: 0; } .f-two .f-pair .f-src { margin-top: 12px; } }
-.h-box { display: inline-block; width: 8px; height: 10px; border: 2px solid var(--ink); margin-right: 6px; }
+
 .f-net li strong { font: 700 12px/16px var(--sans); font-variant-numeric: tabular-nums; } .front .f-net .n-row { font-size: 12px; line-height: 1.35; color: var(--quiet); text-align: center; margin-top: 2px; }
 .s-by-sun { left: var(--at); bottom: 8%; transform: translateX(-50%); }
 @media (min-width: 1400px), (min-width: 641px) and (max-width: 1180px) { .front .f-pair .s-by, .front .f-pair .s-by-sun { left: calc(100% + 20px); } .f-pair :is(.s-by, .s-by-sun) i { display: block; } .front .f-pair .s-by { top: calc(var(--end) - 9px); } .front .f-pair .s-by-sun { bottom: -8px; transform: none; } .f-two .f-pair .f-src { grid-area: 4 / 1 / 5 / 3; margin-top: 10px; } }
-.f-oils em { position: absolute; right: 0; top: 3px; font-style: normal; font-size: 12px; line-height: 1; color: var(--quiet); white-space: nowrap; }
+.f-oils em { position: absolute; top: 3px; font-style: normal; font-size: 12px; line-height: 1; color: var(--quiet); white-space: nowrap; }
 .f-col .f-tables { padding-top: 15px; margin-bottom: -7px; }
-.f-pair .s-by { top: var(--under); } @media (min-width: 1400px) { .f-pair svg { height: 192px; } } @media (min-width: 641px) { .h-box { margin-left: 9px; } }
+.f-pair .s-by { top: var(--under); } @media (min-width: 1400px) { .f-pair svg { height: 192px; } }
 @media (max-width: 640px) { .front .f-index li:not(:first-child) p { text-wrap: pretty; } }
 .b-move i svg:not(:first-child) { margin: 0 4px; }
 @media (min-width: 1181px) and (max-width: 1399px) { .front .f-board .b-move { font-size: 12px; } }
-.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 166px) { .front .b-w { display: none; } }
+.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 176px) { .front .f-board .b-range .b-move { font-size: 13px; } } @container (max-width: 158px) { .front .b-w { display: none; } }
+/* the flows run under both columns, so the map and its demand line stand in one laptop screen */
+@media (min-width: 1181px) {
+  .f-lead { grid-template-rows: auto auto; row-gap: 26px; } .f-lead-fig { grid-area: 1 / 2; } .f-under { grid-area: 2 / 1 / 3 / 3; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); grid-template-rows: auto 1fr; column-gap: 40px; }
+  .f-lead .f-demand .f-track { min-height: 136px; } .front .f-under .f-label { padding-top: 4px; } .f-under .f-src { grid-area: 2 / 1; } .f-under .f-rank { grid-area: 1 / 2 / 3 / 3; margin-top: 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(4, auto); grid-auto-columns: minmax(0, 1fr); column-gap: 40px; }
+  .f-under .f-rank li:nth-child(4n) { border-bottom: 0; } .f-under .f-rank .r-told { border-top: 0; margin-top: 0; }
+}
+.front .f-sec .b-news { margin-bottom: 8px; }
+@media (max-width: 640px) { .f-demand p .d-drag { flex-basis: 100%; margin-left: 0; color: var(--fog); } }
+@media (min-width: 641px) { .front .h-br { margin-left: 14px; } }
