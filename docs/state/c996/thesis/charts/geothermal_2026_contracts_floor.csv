@@ -2,7 +2,7 @@
 # A floor divides contracted revenue by the energy of the contracted megawatts in every hour of the term; less output means a higher price.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 contract_or_benchmark,usd_per_mwh,basis,source
-"Fervo and Google, 396 MW, floor at full output",90.3,"USD 4.7 billion over 396 MW, every hour of 15 years, if the whole sum added is this contract's",S14
+"Fervo and Google, 396 MW, floor at full output",90.3,"approximately USD 4.7 billion added (our subtraction of the release's two figures) over 396 MW, every hour of 15 years, if the whole sum added is this contract's",S14
 "Fervo's earlier contracts, 658 MW, floor at full output",83.3,"USD 7.2 billion over 658 MW, every hour of 15 years","S14, S201"
 "Google, at a capacity factor of 83%",108.8,the floor divided by the capacity factor of the prospectus's illustrative project,"S14, S201"
 "Earlier contracts, at a capacity factor of 83%",100.3,the same,"S14, S201"

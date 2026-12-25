@@ -2060,23 +2060,18 @@ def contracts_buyers(name, headline):
     inn = [r for r in rows if r["in_niche_sum"] == "yes"]
     total = sum(num(r, "mw") for r in inn)
     google = sum(num(r, "mw") for r in inn if r["buyer"] == "Google")
-    # After the mend: a contract that only a trade paper reported is in no sum of the first tier.
-    # It is the row whose sources hold an R id: it stands apart, outlined, and marked reported.
+    # After the second mend: the file holds no contract known from a paper only (the one such row
+    # is out of it, its page not readable by us), and the figure draws none: a row whose sources
+    # hold an R id stops the run.
     press = [r for r in rows if any(i.startswith("R") for i in ids([r["source"]]))]
-    rest = [r for r in rows if r not in inn and r not in press]
-    check((total, google) == (1154.0, 396.0) and len(press) == 1 and all(r not in inn for r in press)
-          and all("(reported)" in r["where_it_stands"] for r in press),
-          "396 of 1,154; one contract by report only, apart")
+    rest = [r for r in rows if r not in inn]
+    check((total, google) == (1154.0, 396.0) and not press, "396 of 1,154; no row known from a paper only")
     bars = []
-    for r in inn + press + rest:
+    for r in inn + rest:
         v = num(r, "mw", blank_ok=True)
         yes = r in inn
-        kind = ("card" if r["buyer"] == "Google" else "grey") if yes else "reported" if r in press else "hatch"
+        kind = ("card" if r["buyer"] == "Google" else "grey") if yes else "hatch"
         text = "%d MW" % v if v else "megawatts: no page says"
-        if r in press:
-            rid = ", ".join(i for i in ids([r["source"]]) if i.startswith("R"))
-            text = "%d MW (reported [%s]); with them %s MW" % (v, rid, "{:,.0f}".format(total + v))
-            bars.append({"header": "Apart: a contract a trade paper reported (reported), in no sum of the first tier"})
         if rest and r is rest[0]:
             bars.append({"header": "Shown and not added"})
         bars.append({"label": wrapc("%s to %s" % (r["seller"], r["buyer"]), 60), "sub": wrapc(r["what_it_is"], 72),
@@ -2087,7 +2082,6 @@ def contracts_buyers(name, headline):
             "and are not drawn",
             source(", ".join(ids(r["source"] for r in rows)), name), rows_height(bars),
             key=[("card", "Google, in the sum of %s MW" % "{:,.0f}".format(total)), ("grey", "another buyer, in the sum"),
-                 ("reported", "a contract a trade paper reported (reported): apart, in no sum"),
                  ("hatch", "shown and not added: an agreement to develop, a partnership, an offer, a memorandum")])
     draw_hbars(F, F.axes(left=5.4, right=1.0), bars, max(num(r, "mw", True) or 0 for r in rows))
     F.save()

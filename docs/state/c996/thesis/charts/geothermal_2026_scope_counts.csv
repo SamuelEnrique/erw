@@ -1,6 +1,6 @@
 # The niche in numbers for page 1 of version 5: the counts are the counts of status_v5 in geothermal_2026_map_segments.csv, and the money is the first tier of the companies in scope.
 # tier = reported marks the one row that takes in what named papers reported.
-# After the proof: every sum of private money in this file is a floor; the last three rows are the range of ours beside the floor (page 12), and megawatts under contract are the first tier's.
+# After the proof: every sum of private money in this file is a floor; the last three rows are the range of ours beside the floor (page 12), and megawatts under contract are the first tier's: Fervo's 1,054, without the 100 MW that Amazon says it is working with NV Energy to add from Zanskar, which page 10's sum of 1,154 holds.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 what,value,unit,source,tier
 "companies in scope (core and in scope, not proven); a 28th is known by report only",27,count,charts/geothermal_2026_map_segments.csv,first
@@ -17,7 +17,7 @@ of it Fervo Energy's,1012.6,USD million,charts/geothermal_2026_rounds_class.csv,
 "the annex, shown apart",357.9,USD million,charts/geothermal_2026_rounds_class.csv,first
 "in scope, with the reported tier and the 28th company",2032.3,USD million,charts/geothermal_2026_rounds_reported.csv,reported
 "raised or committed in the twelve months, in scope",3197.4,USD million,charts/geothermal_2026_capital_category.csv,first
-under contract to named buyers,1154,MW,charts/geothermal_2026_contracts_buyers.csv,first
+under contract to named buyers,1054,MW,charts/geothermal_2026_contracts_buyers.csv,first
 in operation at Fervo Energy on 30 September 2026,36,MW,S202,first
 "geothermal units started in the United States, 2001 to 2025",1453.2,MW nameplate,T1,first
 expected cost of Fervo's first three blocks,7000,USD per kW,S14,first

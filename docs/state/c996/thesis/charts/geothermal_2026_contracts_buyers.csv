@@ -1,10 +1,10 @@
 # Power contracts, agreements and options between companies of the thesis and named buyers, with the incumbent's one agreement of 2026 for comparison.
-# in_niche_sum is yes for a contract or announced purchase with a named buyer and a capacity; an agreement to develop, a partnership, an offer and a memorandum are shown and not added. mw is empty where the page gives none.
+# in_niche_sum is yes for a contract with a named buyer and a capacity, and for the 100 MW that Amazon says it is working with NV Energy to add from Zanskar, by Amazon's own page, for which no page read states a contract; an agreement to develop, a partnership, an offer and a memorandum are shown and not added. mw is empty where the page gives none.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 seller,buyer,mw,term,what_it_is,where_it_stands,source,in_niche_sum
 Fervo Energy,Google,396,15 years,"power contract, take-or-pay, signed 26 August 2026; four tranches of 99 MW from 2028",eight blocks under construction; first power expected in the middle of 2028,"S14, S202",yes
 Fervo Energy,"Shell, Southern California Edison, NV Energy for Google, Clean Power Alliance, Desert Community Energy and Calchoice",658,"15 years, on similar terms",power contracts signed before the Google contract; Shell's is 31 MW,33 MW delivering since 30 September 2026; delivery under some Phase II contracts being renegotiated toward the early 2030s,"S14, S201, S202",yes
-Zanskar,"NV Energy, for Amazon's data centers",100,not readable by us: its own site,power that Amazon and NV Energy say they are adding; a hydrothermal resource found by a new method,NV Energy's agreements with large customers wait for Nevada's commission,"S238, S42",yes
+Zanskar,"NV Energy, for Amazon's data centers",100,not readable by us: its own site,"power that Amazon says it is working with NV Energy to add, planned; no page read states a contract; a hydrothermal resource found by a new method","planned, by Amazon's page; NV Energy's agreements with large customers wait for Nevada's commission, in a filing that does not name Zanskar","S238, S42",yes
 XGS Energy,Meta,150,not given,"agreement to develop, two phases, fully operational by 2030",development under way in early 2026,"S213, S212",no
 Sage Geosystems,Meta,150,not given,partnership for up to 150 MW,"first plant, with Ormat in Nevada, to be completed in 2027","S136, S209",no
 Fervo Energy,Google,604,not given,at least 604 MW more that Fervo agreed to offer,not a contract,S202,no

@@ -484,7 +484,7 @@ STACK = [  # layer, item, USD million, where it stands, source
 CONTRACTS = [  # seller, buyer, MW, term, what it is, where it stands, source, counted in the niche's sum
     ("Fervo Energy", "Google", 396, "15 years", "power contract, take-or-pay, signed 26 August 2026; four tranches of 99 MW from 2028", "eight blocks under construction; first power expected in the middle of 2028", "S14, S202", "yes"),
     ("Fervo Energy", "Shell, Southern California Edison, NV Energy for Google, Clean Power Alliance, Desert Community Energy and Calchoice", 658, "15 years, on similar terms", "power contracts signed before the Google contract; Shell's is 31 MW", "33 MW delivering since 30 September 2026; delivery under some Phase II contracts being renegotiated toward the early 2030s", "S14, S201, S202", "yes"),
-    ("Zanskar", "NV Energy, for Amazon's data centers", 100, "not given on the pages open to us", "power that Amazon and NV Energy say they are adding; a hydrothermal resource found by a new method", "NV Energy's agreements with large customers wait for Nevada's commission", "S238, S42", "yes"),
+    ("Zanskar", "NV Energy, for Amazon's data centers", 100, "not given on the pages open to us", "power that Amazon says it is working with NV Energy to add, planned; no page read states a contract; a hydrothermal resource found by a new method", "planned, by Amazon's page; NV Energy's agreements with large customers wait for Nevada's commission, in a filing that does not name Zanskar", "S238, S42", "yes"),
     ("XGS Energy", "Meta", 150, "not given", "agreement to develop, two phases, fully operational by 2030", "development under way in early 2026", "S213, S212", "no"),
     ("Sage Geosystems", "Meta", 150, "not given", "partnership for up to 150 MW", "first plant, with Ormat in Nevada, to be completed in 2027", "S136, S209", "no"),
     ("Fervo Energy", "Google", 604, "not given", "at least 604 MW more that Fervo agreed to offer", "not a contract", "S202", "no"),
@@ -613,7 +613,7 @@ OPEN_DATES = [  # date, question, source
     ("2027-01-01", "Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract?", "S14, S201"),
     ("2027-01-16", "Does Plum Acquisition Corp. IV merge with Controlled Thermal Resources or extend its deadline?", "S138"),
     ("2027-03-31", "Does Rodatherm's pilot near Milford make power in the first quarter of 2027?", "S230"),
-    ("2027-03-31", "What does Nevada's commission decide on the agreements behind Zanskar's 100 MW and Ormat's up to 150 MW?", "S42, S51"),
+    ("2027-03-31", "What does Nevada's commission decide on NV Energy's agreements with large customers and on Ormat's up to 150 MW?", "S42, S51"),
     ("2027-03-31", "Does Ormat's purchase of Coso close, and at what final price?", "S7"),
     ("2027-09-30", "Does Fervo elect the expansion's part of the federal loan by the date set, and does the loan close?", "S148"),
     ("2027-12-31", "Does Mazama's Project Ceres demonstrate power in 2027, and does Sage's plant with Ormat in Nevada finish?", "S216, S209"),
@@ -1096,12 +1096,12 @@ def build():
     geo = [r for r in t4 if r["energy_source"] == "GEO"]
     new26 = [r for r in geo if r["operating_year"] == "2026"]
     rows.append(["2026 to November", round(sum(float(r["nameplate_mw"]) for r in new26), 1), len(new26), "T4"])
-    con_mw = sum(c[2] for c in CONTRACTS if c[7] == "yes")
-    con_src = ", ".join(sorted(set(x.strip() for c in CONTRACTS if c[7] == "yes" for x in c[6].split(",")), key=lambda x: int(x[1:])))
-    assert con_mw == 1154, con_mw
+    con_mw = sum(c[2] for c in CONTRACTS if c[7] == "yes" and c[0] == "Fervo Energy")  # under contract: Fervo's rows alone, since the third reading
+    con_src = ", ".join(sorted(set(x.strip() for c in CONTRACTS if c[7] == "yes" and c[0] == "Fervo Energy" for x in c[6].split(",")), key=lambda x: int(x[1:])))
+    assert con_mw == 1054, con_mw
     rows = [r + [con_mw, con_src] for r in rows]
     write("additions_annual", ["year", "added_nameplate_mw", "units", "table", "under_contract_to_named_buyers_mw", "under_contract_sources"], rows,
-          ["under_contract_to_named_buyers_mw is one sum and not a year's figure, the same on every row: the megawatts under contract to named buyers on 24 December 2026 (the rows of geothermal_2026_contracts_buyers.csv with in_niche_sum yes), which page 4's headline sets against the megawatts started in 2001 to 2025; under_contract_sources holds its source ids.",
+          ["under_contract_to_named_buyers_mw is one sum and not a year's figure, the same on every row: the megawatts under contract to named buyers on 24 December 2026 (Fervo's two rows of geothermal_2026_contracts_buyers.csv with in_niche_sum yes; the 100 MW that Amazon says it is working with NV Energy to add from Zanskar are not in it), which page 4's headline sets against the megawatts started in 2001 to 2025; under_contract_sources holds its source ids.",
            "Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.",
            "Sources: ERW table geothermal_additions_annual (T1), built from EIA-860M; 2026 from eia860m_operating_generators (T4), the list as of November 2026.",
            "https://www.eia.gov/electricity/data/eia860m/"])
@@ -1215,7 +1215,7 @@ def build():
     write("contracts_buyers", ["seller", "buyer", "mw", "term", "what_it_is", "where_it_stands", "source", "in_niche_sum"],
           [list(c) for c in CONTRACTS],
           ["Power contracts, agreements and options between companies of the thesis and named buyers, with the incumbent's one agreement of 2026 for comparison.",
-           "in_niche_sum is yes for a contract or announced purchase with a named buyer and a capacity; an agreement to develop, a partnership, an offer and a memorandum are shown and not added. mw is empty where the page gives none."])
+           "in_niche_sum is yes for a contract with a named buyer and a capacity, and for the 100 MW that Amazon says it is working with NV Energy to add from Zanskar, by Amazon's own page, for which no page read states a contract; an agreement to develop, a partnership, an offer and a memorandum are shown and not added. mw is empty where the page gives none."])
     write("exits_kind", ["kind", "what", "when", "price_or_terms", "where_it_stands", "source"], [list(e) for e in EXITS],
           ["Exits and purchases in and around the niche, by kind: a listing, a merger with a listed shell, a sale of technology, sales of old plants, a purchase of an operator, an investor's sale of a stake."])
     write("beliefs_table", ["chain", "id", "belief", "what_would_settle_it"], [list(b) for b in BELIEFS],
@@ -1299,7 +1299,7 @@ def unit():
     out["unit_rows"] = rows
     out.update({"kwy": kwy, "floor_g": floor_g, "floor_e": floor_e, "ptc": ptc, "rate": rate, "y1": y1, "y2": y2, "y3": y3, "added": added})
     out["floor_rows"] = [
-        ["Fervo and Google, 396 MW, floor at full output", round(floor_g, 1), "USD 4.7 billion over 396 MW, every hour of 15 years, if the whole sum added is this contract's", "S14"],
+        ["Fervo and Google, 396 MW, floor at full output", round(floor_g, 1), "approximately USD 4.7 billion added (our subtraction of the release's two figures) over 396 MW, every hour of 15 years, if the whole sum added is this contract's", "S14"],
         ["Fervo's earlier contracts, 658 MW, floor at full output", round(floor_e, 1), "USD 7.2 billion over 658 MW, every hour of 15 years", "S14, S201"],
         ["Google, at a capacity factor of 83%", round(floor_g / CF_ILLUSTRATIVE, 1), "the floor divided by the capacity factor of the prospectus's illustrative project", "S14, S201"],
         ["Earlier contracts, at a capacity factor of 83%", round(floor_e / CF_ILLUSTRATIVE, 1), "the same", "S14, S201"],
@@ -1436,9 +1436,11 @@ def sums(quiet=False):
     out["mw_niche"] = sum(int(r["mw"]) for r in insum)
     fervo_mw = sum(int(r["mw"]) for r in insum if r["seller"] == "Fervo Energy")
     p("contract rows / in the sum", "%d / %d" % (len(con), len(insum)))
-    p("contracted to named buyers, the niche, MW", out["mw_niche"], "396 + 658 + 100")
+    p("under contract to named buyers (1,054) with the 100 MW that Amazon says it is working with NV Energy to add, MW", out["mw_niche"], "396 + 658 + 100")
     p("  Fervo's MW and share; without Zanskar's hydrothermal 100 MW", "%d, %.1f%%; %d" % (fervo_mw, 100.0 * fervo_mw / out["mw_niche"], out["mw_niche"] - 100))
     p("  the sum against 2001 to 2025 additions", "%.1f%%" % (100.0 * out["mw_niche"] / out["added_total"]))
+    p("  the 1,054 MW under contract against 2001 to 2025 additions", "%.1f%%" % (100.0 * fervo_mw / out["added_total"]))
+    p("  Forms 144: two notices of 27,767 shares each, shares in all", 27767 * 2)
     p("  396 MW against the largest year", "%.2f times" % (396 / float(top["added_nameplate_mw"])))
     p("  Google's MW in the sum, without its part of the 658", "%d, %.1f%%" % (396, 100.0 * 396 / out["mw_niche"]), "the new contract alone")
     p("  Google: contracted, with the 604 MW offered", 396 + 604, "396 + 604: the filing's 'approximately 1,000 MW', subject to Google's acceptance and a definitive agreement")
@@ -3448,7 +3450,7 @@ def build_v5():
            ["the annex, shown apart", round(H["annex_usd"], 1), "USD million", "charts/geothermal_2026_rounds_class.csv", "first"],
            ["in scope, with the reported tier", round(H["rep_scope"], 1), "USD million", "charts/geothermal_2026_rounds_reported.csv", "reported"],
            ["raised or committed in the twelve months, in scope", round(H["cap_total"], 1), "USD million", "charts/geothermal_2026_capital_category.csv", "first"],
-           ["under contract to named buyers", 1154, "MW", "charts/geothermal_2026_contracts_buyers.csv", "first"],
+           ["under contract to named buyers", 1054, "MW", "charts/geothermal_2026_contracts_buyers.csv", "first"],
            ["in operation at Fervo Energy on 30 September 2026", 36, "MW", "S202", "first"],
            ["geothermal units started in the United States, 2001 to 2025", 1453.2, "MW nameplate", "T1", "first"],
            ["expected cost of Fervo's first three blocks", 7000, "USD per kW", "S14", "first"],
@@ -3771,7 +3773,7 @@ PROOFS6 = [  # company, a named run, hours at circulating temperature, a price a
     ("GTO Technologies", "no page says: surface tests of seals (S388)", "no page says", "no page says", "no page says"),
     ("Eden GeoPower", "no page says in the United States; shown: a pilot in Oman (S247)", "no page says", "no page says", "no page says"),
     ("Hephae Energy Technology", "reported: at the leader's Cape Station, 'for the first time commercially' and again since, by its chief executive (R32); shown: an abstract with no operator, well or date (S389)", "not readable by us: its own site",
-     "not readable by us: its own site; reported: tools are to be rented, six now, 18 planned by the second quarter of 2027 and possibly 40 by the end of 2027, with no rent or day rate given (R32)", "reported: the paper writes that a tool 'will soon ship' to Mazama Energy (R32)"),
+     "not readable by us: its own site; reported: the tools it raised money to build are to be rented; it has six tools now, plans 18 by the second quarter of 2027, and the total could reach 40 by the end of 2027, by the paper, with no rent or day rate (R32)", "reported: the paper writes that a tool 'will soon ship' to Mazama Energy (R32)"),
     ("TerraWave Energy", "no page says: a one-metre bore by laser (S311)", "no page says", "no page says", "no page says"),
     ("GA Drilling", "no page says: tests in Norway (S389)", "no page says", "no price; its page takes pre-orders (S371)", "shown, neither a geothermal well: Petrobras offshore; 400C Energy as partner (S372, S243)"),
 ]
@@ -3809,11 +3811,11 @@ def build_v6():
     write("backlog_risk", ["date", "megawatts", "what_stands_behind_the_date", "how", "source"],
           [["2026-10-01", 33, "Unit 1 of Cape Station Phase I: met on 30 September 2026", "the filing's block", "S14, S201"],
            ["2027-01-01", 66, "Units 2 and 3 of Phase I: one synchronized on 4 November 2026, one in cold commissioning; the buyer may end the contract six months after the deadline", "2 x 33", "S201, S202"],
-           ["2028-06-01", int(list(b.values())[0]), "Phase II and the rest of the earlier book, 559 MW or more: our subtraction, 559 if Phase I's three 33 MW blocks (99 MW by our product; the release says approximately 100) are all in the 658 MW of earlier contracts; damages after the date and a right to end six months later; delivery under certain of these contracts is being renegotiated toward the early 2030s", "658 - 99", "S201, S202"],
+           ["2028-06-01", int(list(b.values())[0]), "by the filing the date is Phase II's, 384 MW contracted; 559 MW or more stand behind it only if every megawatt of the earlier book outside Phase I is due no sooner (our assumption; 559 if Phase I's three 33 MW blocks, 99 MW by our product where the release says approximately 100, are all in the 658 MW of earlier contracts); damages after the date and a right to end six months later; delivery under certain of these contracts is being renegotiated toward the early 2030s", "658 - 99", "S201, S202"],
            ["2028-06-01", int(list(b.values())[1]), "megawatts of the two expanded Phase II contracts beyond the wires the prospectus gave: 384 MW contracted on about 290 MW of rights", "384 - 290", "S201"],
            ["2028, the middle", int(list(b.values())[2]), "megawatts of Google's 396 MW beyond the rights at the next project, about 300 MW", "396 - 300", "S202"],
            ["no date on a page", int(round(list(b.values())[3])), "megawatts of the earlier book neither operating nor under construction, if none of Google's 396 MW has begun (an assumption)", "552 - 396", "S14, S202"],
-           ["2028-06-01", round(list(b.values())[4], 1), "USD million of the earlier book's approximately USD 7.2 billion of potential revenue backlog behind the Phase II date, if revenue is even across its megawatts (an assumption)", "7,200 x 559 / 658", "S201"]],
+           ["2028-06-01", round(list(b.values())[4], 1), "USD million of the earlier book's approximately USD 7.2 billion of potential revenue backlog behind the Phase II date, if every megawatt of the earlier book outside Phase I is due no sooner and revenue is even across its megawatts (two assumptions)", "7,200 x 559 / 658", "S201"]],
           ["One line of backlog at risk, joined: our sums on the filings' figures, each assumption named. The megawatts and the buyers under renegotiation, and the dollar size of any damages: no page says."])
     write("suppliers_proofs", ["company", "a_named_run", "hours_at_circulating_temperature", "a_price_a_day_against_the_incumbents_rental", "a_second_customer"], PROOFS6,
           ["Ten suppliers against four proofs, in the order of the seed list (least private money first) and in no order of merit. A cell says 'shown' with its source for the first tier, 'reported' with the paper's id for what a named paper reported, or 'no page says'."])
@@ -4005,7 +4007,7 @@ def build_v6b():
         for r in rows:
             if r["what"] == "in scope, with the reported tier":
                 r["what"] = "in scope, with the reported tier and the 28th company"
-        write("scope_counts", head, [[r[k] for k in head] for r in rows] + extra, _notes("scope_counts") + ["After the proof: every sum of private money in this file is a floor; the last three rows are the range of ours beside the floor (page 12), and megawatts under contract are the first tier's."])
+        write("scope_counts", head, [[r[k] for k in head] for r in rows] + extra, _notes("scope_counts") + ["After the proof: every sum of private money in this file is a floor; the last three rows are the range of ours beside the floor (page 12), and megawatts under contract are the first tier's: Fervo's 1,054, without the 100 MW that Amazon says it is working with NV Energy to add from Zanskar, which page 10's sum of 1,154 holds."])
     # the investors of the 27: sources, reported ids and what a name is
     ri = [dict(r) for r in read("rounds_investor")]
     sc = set(H["status"]["core"] + H["status"]["in scope, not proven"])
@@ -4093,7 +4095,7 @@ def build_v6b():
         if r["company"] == "Hephae Energy Technology":
             r["reported_run_v6"] = "reported (R32): its chief executive says its tool was deployed 'for the first time commercially' at Fervo's Cape Station earlier in 2026 and used there again since; Fervo declined to comment to the paper"
             r["reported_customer_v6"] = "reported (R32): Fervo, by its chief executive's account; the paper writes that the company 'will soon ship' a tool to Mazama Energy"
-            r["reported_price_v6"] = "reported (R32): tools are to be rented; six tools now, 18 planned by the second quarter of 2027 and possibly 40 by the end of 2027; no rent or day rate is given"
+            r["reported_price_v6"] = "reported (R32): the tools it raised money to build are to be rented; it has six tools now, plans 18 by the second quarter of 2027, and the total could reach 40 by the end of 2027, by the paper, with no rent or day rate"
         if r["company"] == "GA Drilling":
             r["a_price_or_unit_of_sale"] = "no price; its page takes pre-orders ahead of commercial deployment [S371]"
             if "S371" not in r["sources"]:
