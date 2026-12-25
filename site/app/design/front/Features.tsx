@@ -56,7 +56,7 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
             {at.s === s && <i data-rest={!touched || undefined} style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
           </div>
-          <p className="f-hrs" aria-hidden="true"><span>midnight</span><span>noon</span></p>
+          <p className="f-hrs" aria-hidden="true"><span>midnight</span><span>6 am</span><span>noon</span><span>6 pm</span></p>
           <div className="f-months" aria-hidden="true">{months.map((m) => <span key={m.at} style={{ left: `${(100 * m.at) / 365}%` }}>{m.name.slice(0, 3)}</span>)}</div>
         </div>
       ))}
@@ -85,6 +85,7 @@ export function OneDay({ mix }: { mix: Mix }) {
   // the two that trade places, each from zero on one scale
   const two = ["gas", "solar"].map((id) => mix.sources.find((s) => s.id === id)!), high = Math.max(...two.flatMap((s) => s.mw));
   return (<>
+    <h3 className="f-label">Power made in each hour of the day, by source</h3>
     <div className="f-day" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setAt(null); }}>
       <div className="f-stack" ref={chart} role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={(e) => { if (finger.along(e)) pick(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") pick(e); }} onPointerUp={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
@@ -94,7 +95,7 @@ export function OneDay({ mix }: { mix: Mix }) {
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
         {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}${q.h === 2 ? " s-in" : ""}`} style={{ left: q.h === 2 ? "12px" : `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
-        {low < 0 && <b aria-hidden="true" className="s-name s-fills" >Storage, filling</b>}
+        {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ ["--dip" as string]: `${(100 * (fill.mw.findLastIndex((v) => v < -1000) + 1)) / (n - 1)}%` }}>Storage, filling</b>}
         {out > 0 && <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * out) / (n - 1)}%`, top: 0 }}>Storage, emptying<i style={{ height: `calc(${(Y(lift) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>}
         <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * odd) / (n - 1)}%`, top: 0 }}>Everything else<i style={{ height: `calc(${(Y(up[odd] - rest.mw[odd] / 2) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{i === marks.length - 1 && <em>GW</em>}{v / 1000}</li>)}</ul>

@@ -780,3 +780,22 @@ What a reader sees:
 Not changed. The Southwest is lighter on ink than on paper: the page's red cannot be read there. For Samuel: the names, the lead's stake, "live", 24 tools.
 
 Before: `stills/p27_1440.jpg`, `stills/p27_390.jpg`. After: `stills/p28_1440.jpg`, `stills/p28_390.jpg`.
+
+## Pass 29 (sessions 43000)
+
+Three fresh readers on pass 28 and an Impeccable critique. Verdicts. Graphics editor: yes, once one caption is mended, and that caption was a fault of pass 28. Venture partner: yes, "better presented than most paid
+products"; the items are Samuel's. Designer: seven faults and a matter of taste. Impeccable: 31 of 40 (30 at pass 22), "mostly no" to whether a machine made it, and where it still shows: "Inside the warehouse".
+
+What a reader sees:
+
+1. The storage chart's caption is true again: "Today's batteries, GW in place at each year's end". Pass 28 had it say the total by the year they opened, which a running total is not.
+2. The lead paragraph is two lines shorter. A range the bars already show is gone, and so is "These figures do not say why", which three partners and two designers called flat and three editors called honest. Note 1 now says it.
+3. The fourteen price names carry the hairline underline every other link has. A power cell says "7-day mean 20.24" and nothing more.
+4. The price strips mark 6 am and 6 pm. The day's chart has a title of its own, as the rules ask.
+5. Two groups of the index have names that fit what is in them: "What energy costs", and "Plants, owners, places". Two of three sentences built the same way are rewritten.
+6. "Drag for any hour" stands alone at the right of the week's line. On the phone the foot's mark is level with its first line, and the map's names are 12px, from 11.
+
+Not changed. A handle on the week's line at rest: readers of pass 22 took it for the hour shown. The table's rows, which match the chart. The dates in the index, which the spec asks for. The Northwest at the foot of the
+bars: its smallest year is 0.1, and its figure would have nowhere to stand. The sections as a row that scrolls on the phone. Two headlines to weigh, from editors: "down from 32% a year ago", and "the third lowest since 2019".
+
+Before: `stills/p28_1440.jpg`, `stills/p28_390.jpg`. After: `stills/p29_1440.jpg`, `stills/p29_390.jpg`.

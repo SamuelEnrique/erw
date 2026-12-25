@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
       </div>
         <p className={r.unit === "USD/MWh" && r.week ? "b-range b-two" : "b-range"}>
           <span className="b-move">{open ? <>60 days: {fig(v[kl], whole)} to {fig(v[kh], whole)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{" in a week"}</>}</span>
-          {r.unit === "USD/MWh" && r.week && <span>{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : <>{open ? "7-day mean " : "by 7-day mean, now "}{fig(r.week.v + r.week.ch, whole)}</>}</span>}
+          {r.unit === "USD/MWh" && r.week && <span>{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : <>7-day mean {fig(r.week.v + r.week.ch, whole)}</>}</span>}
         </p>
     </li>
   );
