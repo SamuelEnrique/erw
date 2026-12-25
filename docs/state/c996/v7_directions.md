@@ -159,4 +159,53 @@ used only where the page uses them. One whole read after the last mend.
 
 ## Part 6. After the gather
 
-Written by the orchestrating session once the second readers have marked the two desks.
+Both desks are marked, every row by a second reader who saw the sentence, the address and the page and nothing
+else. The checked files are `store/facts_checked_p7.md` (136 rows kept, 27 not right) and
+`store/reported_checked_p7.md` (2 kept). Of g20's 65 rows 61 are right (`g20_marks_a.md`, `g20_marks_b.md`); of
+g21's 100 rows 77 are right (`g21_marks_a.md`, `_b.md`, `_c.md`).
+
+**The rule for a refused row.** A row not marked right is never stated as the gatherer wrote it. Where the
+second reader gives the right wording, the fact may come back in that wording, as a row of `thesis/v7_added.md`
+with its address, and it is read again there. The 27, by ground:
+
+| Rows | The second reader's ground | What version 7 does |
+|---|---|---|
+| D38 to D41, D66 | the buyer's public copy is headed "PROPOSED EXECUTION VERSION", undated and unsigned; the rows call it "the redacted contract" | each fact may come back as what "the proposed execution version of the contract, in the buyer's public copy, undated and unsigned" says |
+| D14, D17, D18, D19 | the facts are on the page; the page numbers given are off | come back with the printed page numbers the reader found (25, 31, 32, 31 to 32) or with none |
+| D15, D26 | a count not called ours (2 + 2 = 4 agrees); a signature date called a filing date | come back as "our count" and as "signed 1 September 2026" |
+| D12, D13, D20, D21, D25, D34 | substance: a condition cut short ("or alternative delivery arrangements"); "the same wire" joins what two pages do not join; the quarterly report gives Phase II no megawatts; the release gives no USD 2.2 billion; "nameplate" is said of the surface facilities' capacity, not of the 400 MW; the loan's hedges dropped | only in the reader's wording; D13's joining of the two wires is ours and is said as ours, or left out |
+| D57, D63, D64 | the law's page does not say "phase-out" and the row leaves out the 12 months after enactment; one page cannot bear "no measured capacity factor in any filing read"; "many of our PPAs", not "the contracts" | the reader's wording; the absence is said as "no page read gives one" with the pages read named |
+| D94, D96, D98 | "conditional commitment"; earnings before interest, taxes, depreciation and amortization, not "earnings"; "will pay", not "pays" | the reader's wording |
+| C4, C17, C28, C56 | "says only" is not borne (the page also lists Texas feasibility studies for power and testing in Starr County); the well is drilled to find whether Salt Cove holds an extension, not "at" it; the paragraph does name contracts; the page never says "sells" | the reader's wording; for Sage this means: the storage facility is "commissioned and cycling as of Q1 2025" by its own page, and no page read says it sells power |
+
+**Notes on rows marked right.**
+- D72 to D83 (the twelve months of plant 56982, NGP Blue Mountain I LLC) are right on figure, plant and month.
+  The plant's tie to the leader's pilot is not in the table. Version 7 prints the months only if a page already
+  among the thesis's sources says, in its own words, that the pilot's wells feed that plant or stand in that
+  field's plant, and cites it beside the table; the months are then called the whole plant's, a 2025 series
+  from the ERW's table of Form EIA-923, with the sale of the plant during the year (page 9's row) named. The
+  2026 months are "not read by us" (eia.gov gives them as a workbook archive the reader cannot keep whole).
+- C61's "27 companies in scope" is this thesis's count, not the page's: the count of the Department's list on
+  the 27 is ours (10 by name), from C-rows that name each recipient. Page 13's count is remade from them, and
+  the rule it follows is written once: a recipient is counted for a company only where the list names that
+  company itself (a regional partner is not the company).
+- C39's "$12 Million" on a company's own page in the United States is read as USD under page 2's convention,
+  which version 7 widens by one clause: a "$" on the page of a company whose head office the page puts in the
+  United States.
+- C42 to C44 and C60 hold counts that agree and are ours: say "our count".
+- The USD 100 to 130 per MWh is a consultancy's range that the prospectus quotes (D-row): it is printed as the
+  consultancy's, with the prospectus as the page, and never as the company's or its finance chief's.
+- 400C Energy's USD 7.8 million: no page a row may rest on states it (the Department's page gives no sum and
+  says "selection"). Version 7 takes it out of page 17's sum of awards, restates the sum in `sums.py`, and says
+  in one line that the company's award is on a page we do not read. For Samuel's ruling.
+
+**What was looked for and not found** (to be said where the page needs it, in the two wordings): a Form D of
+Mazama Energy on EDGAR; any figure for what cooling costs; a partner or board seat on the investor's own page
+for nine leads; a day for any workshop paper; which blocks or megawatts of wire serve which contract; the
+megawatts of two buyers each alone; the price or terms of the credit's sale; the pumps' own load; a measured
+capacity factor; the loan's borrower and security; the loan office's time from commitment to closing; any
+contract's price. The table of megawatts (Part 3, point 7) therefore has cells that say "no page says", and
+says in its first line which joins are the filings' and which are ours.
+
+**Closed since version 6:** congress.gov (its robots file names ClaudeBot). The law is cited from the
+government host the desk read it on.
