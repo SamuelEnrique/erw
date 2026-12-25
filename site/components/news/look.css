@@ -102,7 +102,7 @@
   .np.look .choices-bar:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -6px; }
   .np.look .brand-a [data-choices="shut"] { display: none; }
   .np.look .brand-a [data-choices="open"] { position: fixed; z-index: 55; inset: 0 0 52px; overflow-y: auto; background: #FFFFFF; padding: 20px 18px 40px; outline: none; }
-  .np.look:has(.choices-bar) { padding-bottom: 84px; }
+  .np.look:has(.choices-bar) .pm-card { padding-bottom: 84px; }
 }
 @media (max-width: 899px) { .np.look .brand-a header:has(> h1 + p.max-w-3xl) { border-bottom: 0; padding-bottom: 0; margin-bottom: 26px; } .np.look .brand-a h1 + p.max-w-3xl { font-size: 17px; margin: 12px 0 26px; } .np.look .brand-a header > h1 + p.max-w-3xl { margin-bottom: 0; }
   /* the family's EV: the verdict first, the ten sliders under it */

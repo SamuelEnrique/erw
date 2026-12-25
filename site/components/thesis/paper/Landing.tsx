@@ -139,4 +139,8 @@ export function Landing({ children }: { children: ReactNode }) {
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>
         <dl className="cols c-57 rely">{w.not.of.map((side, i) => <div key={i}>{side.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className={i ? "body" : "deck"}>{t ?? facts}</dd></div>)}</div>)}</dl>
       </section>
-      <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</sect
+      <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</section>
+      <Colophon />
+    </News>
+  );
+}

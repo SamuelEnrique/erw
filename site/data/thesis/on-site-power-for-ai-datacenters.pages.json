@@ -5,7 +5,7 @@
   "head": "A gas plant beside an AI datacenter earns back its cost on a long contract, or when the grid is two to six years away",
   "deck": [
    "This thesis covers power made on site for AI datacenters: who sells it, what it costs, who pays when the grid is late, and what the plant is worth when the grid arrives.",
-   "At one Ohio plant, signed payments return the cost in 5.4 years, with an assumed tenth for running costs [S65, a]. A landlord with no such contract needs the grid to be 25 to 50 months away on the day he orders small engines, built in 12 to 18 months [S190, a]."
+   "At one Ohio plant, signed payments return the cost in 5.4 years, with an assumed tenth for running costs [S65, a]. A landlord with no such contract needs the grid to be 25 to 50 months away on the day small engines, which take 12 to 18 months to build, are ordered [S190, a]."
   ],
   "one": {
    "title": "The wait for the grid, and the wait that pays for a plant",
@@ -302,7 +302,7 @@
   "text": [
    [
     "The landlord's count is the longer one",
-    "His lease is taken as kept. It only starts later, so he loses what the delay is worth, and 13 to 32 months of it equal a plant [a]. Some tenants may leave sooner: Anthropic may drop a phase at Riot's site once it is 270 days late [S545]. Both rents are taken whole; where he pays for fuel and upkeep, the wait must be longer."
+    "The lease is taken as kept. It only starts later, so the landlord loses what the delay is worth, and 13 to 32 months of it equal a plant [a]. Some tenants may leave sooner: Anthropic may drop a phase at Riot's site once it is 270 days late [S545]. Both rents are taken whole; where the landlord pays for fuel and upkeep, the wait must be longer."
    ],
    [
     "Which rent is used moves the answer",
@@ -1646,7 +1646,7 @@
   }
  },
  "compare": {
-  "head": "For ten of 15 deals, nobody outside can read what the buyer owes if he leaves",
+  "head": "For ten of 15 deals, nobody outside can read what the buyer owes if it leaves",
   "deck": "The terms run from a bridge of up to 5 years to 20 [S187, S34]. Where the leaving terms are filed they differ widely, from a word that says the contract cannot be cancelled to half of the revenue left.",
   "title": "Fifteen deals, by their years and by what a leaving buyer owes",
   "unit": "Years, options in outline. The megawatts are in different states and are not to be added. Liberty's is a development agreement; the others are signed for power or for a plant.",
@@ -3437,7 +3437,7 @@
     "The buyer pays to the end",
     "Socrates' ten years are \"noncancellable\" by the filing [S65], and three of Solaris' customers would owe half or more of the revenue left if they ended early [S112].",
     "Ten of the 15 deals do not say what a leaving buyer owes [a]. Fermi's one signed lease ended after three months [S47].",
-    "A large buyer leaves early, or has his price rewritten",
+    "A large buyer leaves early, or has its price rewritten",
     "Each quarter's reports"
    ],
    [
@@ -3653,7 +3653,7 @@
      10
     ],
     [
-     "The buyer's name, though his kind is told",
+     "The buyer's name, though the kind of buyer is told",
      5
     ],
     [
