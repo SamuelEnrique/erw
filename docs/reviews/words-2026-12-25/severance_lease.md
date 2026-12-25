@@ -45,7 +45,7 @@ A visitor asks: What do my wells owe the state, and which of them may owe less?
 | 19.37 | the last table, columns 6 and 7 | With ticks | Tax at the full rate; Tax with your choice | |
 | 19.38 | the last table, the last column | May qualify (the well's numbers against the rule) | Reductions that may fit, and why | |
 | 19.39 | the last table, the small word under each price | warehouse | from your file; average for the month | |
-| 19.40 | Message: under the title, first of all | Your file stays on your computer. It is read and computed in this browser tab. Nothing in it is sent to this site's server or anywhere else, and nothing is stored: close the tab and it is gone. | Your file stays on your computer. It is worked out in your own browser; nothing is sent or stored. Close the page and it is gone. | |
+| 19.40 | Message: under the title, first of all | Your file stays on your computer. It is read and computed in this browser tab. Nothing in it is sent to this site's server or anywhere else, and nothing is stored: close the tab and it is gone. | Your file stays on your computer. It is worked out in your own browser: nothing is sent, nothing is stored. Close the page and it is gone. | |
 | 19.41 | Message: under the title, what to give | Drop a CSV of your wells' monthly production, or paste the rows. | Give the state, a name and the month for each well, with the oil or gas it brought up. Texas, Louisiana and New Mexico. | |
 | 19.42 | Message: beside the results, on the rates used | Every month of a file is taxed at the rates the rules file holds today: Louisiana's gas rate and horizontal well shares for July 2026 to June 2027, New Mexico's table for April to August 2026. A month outside those may have owed at another rate; only Texas's certified prices are read month by month. | Every month is taxed at the rates in force on 30 September 2026. An older month may have owed more or less in Louisiana, where gas has a new rate each July, and in New Mexico. | |
 | 19.43 | Message: beside the results, what 'may' means | flag means the numbers in your file meet the rule's thresholds; the state still has to certify or designate the well, and some tests (payout, pressure, the Railroad Commission's designation) are not in the file. | An estimate, not tax advice. 'May owe less' means the well's numbers fit the rule. The state must still approve the well, and some rules ask for things your file does not have. | |
@@ -90,3 +90,9 @@ A visitor asks: What do my wells owe the state, and which of them may owe less?
 - The first press needs its button near the top. Today it stands under the dashed box and the paste box, below the first screen on a phone.
 - The names of the reductions come from severance_rules.json in the states' own words, as on the first tab.
 - The terms 'severance tax' and 'lease' are repeated from the first tab, since a visitor may land here.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: Someone who runs oil or gas wells in Texas, Louisiana or New Mexico loads a spreadsheet of monthly output and sees the state production tax on each well, and which wells could be paying less.
+- The graduate student, who would click: It works out how much tax the owner of oil or gas wells pays to Texas, Louisiana or New Mexico, and points to the tax breaks that could make the bill smaller.
+- The grid engineer, who would not click: A calculator for people who own oil or gas wells: from each well's output for a month it works out the state production tax in Texas, Louisiana or New Mexico, and points to wells that might be due a lower rate.

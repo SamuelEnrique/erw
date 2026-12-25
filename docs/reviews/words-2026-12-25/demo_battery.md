@@ -7,7 +7,7 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 9.1 | **Title** | What a battery earns | A ten-second film of what a battery could earn | |
-| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have earned USD 8.04 million in Texas in the year to October 2026, and a two-hour one USD 5.79 million. Neither repays its cost. | |
+| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026, too little to repay what it cost. | |
 | 9.3 | **Try first** | (nothing) | Watch the bars: when the battery lasts two hours instead of four, it earns less in every year shown. | |
 | 9.4 | the browser's tab | What a battery earns | A ten-second film of what a battery could earn | |
 | 9.5 | above the film | (nothing) | A battery buys power cheap, sells it high and is paid to stand by | |
@@ -29,7 +29,6 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 **Where the figure comes from:**
 
 - 8.04, October 2026, from `docs/reviews/demos-2026-11-29.md`. The first result the film shows, from its own record: 100 MW for four hours, buying and selling power and standing by for the grid (a third of the income), the twelve months to October 2026.
-- 5.79, October 2026, from `docs/reviews/demos-2026-11-29.md`. The second result the film shows. That neither repays its cost in twenty years like this one, at the page's own costs, is row C1003-73 of the numbers review of 25 December 2026: a loss of USD 58.4 and 24.6 million after tax.
 
 **To know:**
 

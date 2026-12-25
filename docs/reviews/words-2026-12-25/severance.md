@@ -48,8 +48,8 @@ A visitor asks: How much of my oil or gas does the state take, and could it be l
 | 18.40 | Message: the hover beside the tax at the full rate | The base rate on a hub price is not what a state collects. It was measured for Texas oil: on all of Texas's oil, 4.6 percent of EIA's production at this tool's default price (WTI Cushing monthly means) is | The full rate on all of Texas's oil would have brought USD {full} in the fiscal year {year}. The state took in USD {collected}, because some wells pay less or nothing and the price at the well is another. | |
 | 18.41 | Message: the hover beside the month, on the price and the credit | The credit follows the Comptroller's certified price of the month chosen here. | The credit depends on the oil or gas price the Texas Comptroller certified for that month, in 2005 dollars, not on the price you type. The newest we have is {month}. | |
 | 18.42 | Message: under the result, Texas | (nothing) | Texas taxes what the oil or gas is worth at the well. The state has rules for taking off the cost of marketing gas; we do not apply them. | |
-| 18.43 | Message: under the result, Louisiana | (nothing) | Louisiana taxes oil on what the first buyer paid, less trucking, barge and pipeline fees, or on the posted price of the field if that is higher. Gas is taxed by volume, whatever its price. | |
-| 18.44 | Message: under the result, New Mexico | (nothing) | New Mexico taxes the price at the well less royalties to governments and tribes and fair trucking costs. These are its rates for April to August 2026, the newest table published by 30 September 2026. | |
+| 18.43 | Message: under the result, Louisiana | (nothing) | Louisiana taxes oil on what the first buyer paid, minus trucking, barge and pipeline fees, or on the posted price of the field if that is higher. Gas is taxed by volume, whatever its price. | |
+| 18.44 | Message: under the result, New Mexico | (nothing) | New Mexico taxes the price at the well minus royalties to governments and tribes and fair trucking costs. These are its rates for April to August 2026, the newest table published by 30 September 2026. | |
 | 18.45 | Message: the source line under the calculator | Default prices only: EIA daily spot prices (WTI Cushing, Henry Hub). The tax rules are site/data/severance_rules.json, each with its statute or agency citation | Starting prices from EIA, the federal energy statistics office. Tax rules from each state's laws and tax office, as they stood on 30 September 2026, each linked beside its figure. | |
 | 18.46 | Message: in the list of rules, the state's price for a credit | Latest certified price: | The state's price for {month}: USD {price}, in 2005 dollars. | |
 
@@ -81,3 +81,9 @@ A visitor asks: How much of my oil or gas does the state take, and could it be l
 - The names of the reductions come from severance_rules.json as the states write them ('Enhanced Oil Recovery (EOR), Exempt Type 05'). The form numbers help whoever files; a stranger would want a plain name before them.
 - New Mexico's rates end in August 2026. If the state has published a newer table since, the page should have it before it opens.
 - 'Two-Year Inactive Well Exemption' stands in the list for Texas oil, which is where the page opens. The first step fails if another state is chosen first.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is a calculator for people who own or run oil and gas wells, to see how much Texas, Louisiana or New Mexico will tax a month's production and which state tax breaks would cut the bill.
+- The graduate student, who would click: It works out how much tax Texas, Louisiana or New Mexico would charge on a month of oil or gas from a well, and how much of that goes away if the well fits one of the state's tax breaks.
+- The grid engineer, who would click: It works out the production tax due on a month's oil or gas from a well in Texas, Louisiana or New Mexico, and shows how much a given exemption or lower rate would take off.

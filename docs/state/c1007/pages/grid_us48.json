@@ -655,8 +655,8 @@
    "when": "a note to add under the table of sources",
    "today": "",
    "at": "",
-   "new": "Other: sources EIA does not name, plus what batteries and pumped water give back, less what they take in. They store power and make none, so this row can fall below zero.",
-   "why": "The numbers review of 25 December asks that the page say what its 'other' holds: today the code adds storage to it. All three readers stumbled on the first wording."
+   "new": "Other: every source EIA reports outside the six named ones. Some of it takes power in and gives it back later, so this row can fall below zero.",
+   "why": "The numbers review of 25 December asks that the page say what its 'other' holds: today the code adds storage to it. All three readers stumbled on the first wording. The words name no battery and no storage: Samuel's ruling of 4 December (site/lib/reviewerfuels.ts)."
   },
   {
    "when": "the fold on the hours",
@@ -860,7 +860,7 @@
   "The line counts all fifty states; the large figure under it counts the Lower 48. Alaska and Hawaii are the difference.",
   "Texas (ERCOT) stands in the row of grids and Texas in the list of regions, one place under two names; California differs between the two by five balancing authorities. The regions' fold says why.",
   "The numbers review counts 60 active balancing authorities where the regions' fold counts 72. Count the active ones.",
-  "Storage needs a row of its own in every table of sources (code). Until then the note on 'Other' names batteries and pumped water, against Samuel's ruling of 4 December that no word names storage to a visitor: his to decide.",
+  "The note on 'Other' keeps Samuel's ruling of 4 December: no word of the Grid pages names storage to a visitor. If he now allows it, 'batteries and pumped water' is plainer than 'some of it'.",
   "The seven-day chart of hourly sources drops to zero about once a day in red blocks. The reader of 22 December thought the site was broken. No words mend that.",
   "The four tabs read best in this order: Power used and what makes it, How clean (CO2), Map of power flows, Imports and exports by grid. Today the one that opens is second.",
   "The full day is cut at midnight UTC, seven in the evening in New York, so its highest hour can be the last before the cut and not the evening's own. Close each day at local midnight (code).",

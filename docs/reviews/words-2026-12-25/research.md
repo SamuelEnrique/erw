@@ -1,4 +1,4 @@
-# 57. Research (`/research`): labels, buttons and messages
+# 58. Research (`/research`): labels, buttons and messages
 
 Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
 
@@ -6,57 +6,57 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
-| 57.1 | **Title** | Research | Energy findings, each with its chart and data | |
-| 57.2 | **Under the title** | One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note. | Half of the US power plants that started up in 2025 had asked to connect to the grid more than 5.4 years earlier, the time to build them included. | |
-| 57.3 | **Try first** | (nothing) | Under Topic choose Waiting to connect to the grid, then press Show studies to see how many projects give up. | |
-| 57.4 | beside the title | Today | Finding of the day | |
-| 57.5 | beside the title | Library | Longer studies | |
-| 57.6 | over the two lists that lead to the studies | Find a finding | Find a study | |
-| 57.7 | under Find a study | Grid | Part of the country | |
-| 57.8 | under Find a study, the first choice in the list | All grids | All places | |
-| 57.9 | in the list of parts of the country | ERCOT | Texas (ERCOT) | |
-| 57.10 | in the list of parts of the country | CAISO | California (CAISO) | |
-| 57.11 | in the list of parts of the country | SPP | Central plains (SPP) | |
-| 57.12 | in the list of parts of the country | No single grid | The country as a whole | |
-| 57.13 | in the list of topics | Interconnection queue | Waiting to connect to the grid | |
-| 57.14 | in the list of topics | Generation by fuel | Electricity by source | |
-| 57.15 | in the list of topics | Interchange | Imports and exports | |
-| 57.16 | in the list of topics | Events | Storms and heat waves | |
-| 57.17 | in the list of topics | Generators | Power plants | |
-| 57.18 | in the list of topics | Other tables | Everything else | |
-| 57.19 | under Find a study | Show | Show studies | |
-| 57.20 | in the list of links under the title | Today's finding | Finding of the day | |
-| 57.21 | in the list of links under the title | The days before it | Earlier findings | |
-| 57.22 | in the list of links under the title | Findings library | Longer studies | |
-| 57.23 | over the finding, on a day that has a new one | Today's finding | Finding of the day | |
-| 57.24 | over the finding, on a day with no new one | The finding of {day} | Newest finding, {17 December 2026} | |
-| 57.25 | under the moving chart | Replay | Play again | |
-| 57.26 | under the chart, the finding's facts | Table | Taken from | |
-| 57.27 | under the chart, the finding's facts | Publisher | Published by | |
-| 57.28 | under the chart, the finding's facts | Read {day} from the warehouse; taken from the publisher on {day} | Collected from the publisher on {day} | |
-| 57.29 | under the chart, the finding's facts | Data CSV, {n} rows | Download the numbers (CSV, {n} rows) | |
-| 57.30 | under the finding's facts | The values as a table | The numbers as a table | |
-| 57.31 | under the finding, when a film of it exists | The film of this finding, as posted {day} | This finding as a short film, posted {day} | |
-| 57.32 | over an earlier finding | Back to today's finding, or Back to the newest finding | Back to the newest finding | |
-| 57.33 | over the cards of earlier findings | The days before it | Earlier findings | |
-| 57.34 | over the short list of studies under the finding | From the library | Longer studies | |
-| 57.35 | the head of the list of studies | Finding, What it found, Grids | Study, What it found, Where | |
-| 57.36 | under the list of studies | Each opens in the Library with its chart, its data and its method. | Each opens with its chart, its data and how it was worked out. | |
-| 57.37 | over the studies | Findings library | Longer studies | |
-| 57.38 | over the studies, two rows of buttons | By grid | By place | |
-| 57.39 | beside the studies, the list of their titles | Card index, {n} of {n} | Showing {n} of {n} studies | |
-| 57.40 | over a study's chart | Shown as | Draw it as | |
-| 57.41 | over a study's chart | Paired bars | Bars side by side | |
-| 57.42 | over a study's chart | Small multiples | One small chart for each line | |
-| 57.43 | over a study's chart | Points with a fitted line | Dots with a line through them | |
-| 57.44 | under a study | Downloads: data (CSV), Python, Stata do-file | Download: the numbers (CSV), the Python code, the Stata code | |
-| 57.45 | under a study, after its source | Computed {day}. | Calculated on {day}. | |
-| 57.46 | Message: no study covers both the place and the topic you chose | No card matches both. Choose All in one row. | No study covers both that place and that topic yet. Press All in either row to see more. | |
-| 57.47 | Message: no study has been published at all | No card yet: no finding has run (data/findings/ is empty). | No study is ready to read yet. The findings of the day are in the other tab. | |
-| 57.48 | Message: a study has no file of one kind | Stata do-file: not held | Stata code: none for this study | |
-| 57.49 | Message: a study has no files at all | Downloads: data (CSV), Python and Stata do-file: not held. | This study has no files to download. Its numbers are in the table under the chart. | |
-| 57.50 | Message: a study leaves out the Mid-Atlantic | PJM: licensed source needed | Mid-Atlantic to Illinois (PJM): not shown without its publisher's permission | |
-| 57.51 | Message: a study leaves out the Midwest | MISO: paused while terms are reviewed | Midwest to Louisiana (MISO): not shown while we review MISO's terms | |
+| 58.1 | **Title** | Research | Energy findings, each with its chart and data | |
+| 58.2 | **Under the title** | One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note. | Half of the US power plants that started up in 2025 had asked to connect to the grid more than 5.4 years earlier, the time to build them included. | |
+| 58.3 | **Try first** | (nothing) | Under Topic choose Waiting to connect to the grid, then press Show studies to see how many projects give up. | |
+| 58.4 | beside the title | Today | Finding of the day | |
+| 58.5 | beside the title | Library | Longer studies | |
+| 58.6 | over the two lists that lead to the studies | Find a finding | Find a study | |
+| 58.7 | under Find a study | Grid | Part of the country | |
+| 58.8 | under Find a study, the first choice in the list | All grids | All places | |
+| 58.9 | in the list of parts of the country | ERCOT | Texas (ERCOT) | |
+| 58.10 | in the list of parts of the country | CAISO | California (CAISO) | |
+| 58.11 | in the list of parts of the country | SPP | Central plains (SPP) | |
+| 58.12 | in the list of parts of the country | No single grid | The country as a whole | |
+| 58.13 | in the list of topics | Interconnection queue | Waiting to connect to the grid | |
+| 58.14 | in the list of topics | Generation by fuel | Electricity by source | |
+| 58.15 | in the list of topics | Interchange | Imports and exports | |
+| 58.16 | in the list of topics | Events | Storms and heat waves | |
+| 58.17 | in the list of topics | Generators | Power plants | |
+| 58.18 | in the list of topics | Other tables | Everything else | |
+| 58.19 | under Find a study | Show | Show studies | |
+| 58.20 | in the list of links under the title | Today's finding | Finding of the day | |
+| 58.21 | in the list of links under the title | The days before it | Earlier findings | |
+| 58.22 | in the list of links under the title | Findings library | Longer studies | |
+| 58.23 | over the finding, on a day that has a new one | Today's finding | Finding of the day | |
+| 58.24 | over the finding, on a day with no new one | The finding of {day} | Newest finding, {17 December 2026} | |
+| 58.25 | under the moving chart | Replay | Play again | |
+| 58.26 | under the chart, the finding's facts | Table | Taken from | |
+| 58.27 | under the chart, the finding's facts | Publisher | Published by | |
+| 58.28 | under the chart, the finding's facts | Read {day} from the warehouse; taken from the publisher on {day} | Collected from the publisher on {day} | |
+| 58.29 | under the chart, the finding's facts | Data CSV, {n} rows | Download the numbers (CSV, {n} rows) | |
+| 58.30 | under the finding's facts | The values as a table | The numbers as a table | |
+| 58.31 | under the finding, when a film of it exists | The film of this finding, as posted {day} | This finding as a short film, posted {day} | |
+| 58.32 | over an earlier finding | Back to today's finding, or Back to the newest finding | Back to the newest finding | |
+| 58.33 | over the cards of earlier findings | The days before it | Earlier findings | |
+| 58.34 | over the short list of studies under the finding | From the library | Longer studies | |
+| 58.35 | the head of the list of studies | Finding, What it found, Grids | Study, What it found, Where | |
+| 58.36 | under the list of studies | Each opens in the Library with its chart, its data and its method. | Each opens with its chart, its data and how it was worked out. | |
+| 58.37 | over the studies | Findings library | Longer studies | |
+| 58.38 | over the studies, two rows of buttons | By grid | By place | |
+| 58.39 | beside the studies, the list of their titles | Card index, {n} of {n} | Showing {n} of {n} studies | |
+| 58.40 | over a study's chart | Shown as | Draw it as | |
+| 58.41 | over a study's chart | Paired bars | Bars side by side | |
+| 58.42 | over a study's chart | Small multiples | One small chart for each line | |
+| 58.43 | over a study's chart | Points with a fitted line | Dots with a line through them | |
+| 58.44 | under a study | Downloads: data (CSV), Python, Stata do-file | Download: the numbers (CSV), the Python code, the Stata code | |
+| 58.45 | under a study, after its source | Computed {day}. | Calculated on {day}. | |
+| 58.46 | Message: no study covers both the place and the topic you chose | No card matches both. Choose All in one row. | No study covers both that place and that topic yet. Press All in either row to see more. | |
+| 58.47 | Message: no study has been published at all | No card yet: no finding has run (data/findings/ is empty). | No study is ready to read yet. The findings of the day are in the other tab. | |
+| 58.48 | Message: a study has no file of one kind | Stata do-file: not held | Stata code: none for this study | |
+| 58.49 | Message: a study has no files at all | Downloads: data (CSV), Python and Stata do-file: not held. | This study has no files to download. Its numbers are in the table under the chart. | |
+| 58.50 | Message: a study leaves out the Mid-Atlantic | PJM: licensed source needed | Mid-Atlantic to Illinois (PJM): not shown without its publisher's permission | |
+| 58.51 | Message: a study leaves out the Midwest | MISO: paused while terms are reviewed | Midwest to Louisiana (MISO): not shown while we review MISO's terms | |
 
 **Kept as they are:** Topic; All topics; Fuel prices; Curtailment; Batteries; Demand; Power prices; By topic; All; Lines; Stacked bars; Method and estimates.
 

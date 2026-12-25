@@ -12,7 +12,7 @@
  "question": "How much energy does one question to an AI use, and who says so?",
  "menu": {
   "today": "AI energy use",
-  "new": "Energy one AI question takes"
+  "new": "Energy AI uses"
  },
  "title": {
   "today": "Energy per AI query, as published",
@@ -22,8 +22,8 @@
  "line": {
   "today": "Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet (a model maker's, a cloud operator's or a peer-reviewed paper's), not every figure ever printed, in the publication's own words, with its date and what it measures.",
   "at": "site/app/ai-energy/page.tsx:49",
-  "new": "A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement. Each publisher counts in its own way, so set no two side by side.",
-  "template": "A typical text question to {product} took {figure} watt-hours of electricity in {month}, by {publisher}'s own measurement. Each publisher counts in its own way, so set no two side by side.",
+  "new": "A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement: less than an average US home uses in one second.",
+  "template": "A typical text question to {product} took {figure} watt-hours of electricity in {month}, by {publisher}'s own measurement: less than an average US home uses in one second.",
   "figures": [
    {
     "text": "0.24",
@@ -32,7 +32,7 @@
     "raw": 0.24,
     "date": "May 2025",
     "date_expr": "re.search('[A-Z][a-z]+ [0-9]{4}', [r for r in d['rows'] if r['event_id'] == 'ai_energy:google_2025_1'][0]['x_period']).group(0)",
-    "how": "Google, Measuring the environmental impact of delivering AI at Google Scale, 21 August 2025, a paper by the company itself: the median text prompt to its Gemini apps, with the chips, the computers around them, idle machines and the datacenter's own use counted."
+    "how": "Google, Measuring the environmental impact of delivering AI at Google Scale, 21 August 2025, a paper by the company itself: the median text prompt to its Gemini apps, with the chips, the computers around them, idle machines and the datacenter's own use counted. Less than a second of a home: a US home uses 1.210 kW on average (docs/state/c1007/homes.py over site/data/states/us.json, twelve months to October 2026), so 0.336 watt-hours a second."
    }
   ]
  },
@@ -67,12 +67,28 @@
    "why": "An inference is one answer of a model."
   },
   {
-   "where": "What was measured: the choices for making and running a model",
+   "where": "What was measured: making a model",
    "kind": "menu",
-   "today": "energy of a training run; energy of a deployment; energy of all the experiments of a project",
+   "today": "energy of a training run",
    "at": "site/data/ai_energy.json:270",
-   "new": "Training one model; Running one model online; All the experiments of a project",
-   "why": "Plain words for training run and deployment."
+   "new": "Training one model",
+   "why": "Plain words for a training run."
+  },
+  {
+   "where": "What was measured: one model in use",
+   "kind": "menu",
+   "today": "energy of a deployment",
+   "at": "site/data/ai_energy.json:270",
+   "new": "Running one model online while a study measured it",
+   "why": "All three asked for how long: the paper measured one model's service during its own study, no day or year."
+  },
+  {
+   "where": "What was measured: everything behind one model",
+   "kind": "menu",
+   "today": "energy of all the experiments of a project",
+   "at": "site/data/ai_energy.json:290",
+   "new": "Every experiment behind one model, its final training among them",
+   "why": "'A project' of whose, asked all three, and is the training inside? It is (x_subject of ai_energy:bloom_2022_3)."
   },
   {
    "where": "What was measured: the last choice",
@@ -127,8 +143,8 @@
    "kind": "column heads",
    "today": "Publisher; Figure; Publication; What it measures; Of what; The publication's words",
    "at": "site/app/ai-energy/page.tsx:73",
-   "new": "Publisher; Figure; Publication; What was measured; Of what; Its own words",
-   "why": "The same words as the list above the table."
+   "new": "Publisher; Figure; Publication; What was measured; Which model or company; Its own words",
+   "why": "'Of what' was half a question to all three; the column holds a model or a company."
   },
   {
    "where": "over the list at the foot",
@@ -163,7 +179,7 @@
   },
   {
    "term": "AI model",
-   "means": "a computer program trained to read and write text"
+   "means": "a program that learned from large amounts of data, for example to write text"
   },
   {
    "term": "training",
@@ -175,7 +191,7 @@
   },
   {
    "term": "PUE",
-   "means": "a datacenter's whole use of power, divided by what its computers use"
+   "means": "power usage effectiveness: a datacenter's whole use divided by its computers'; lower is better"
   },
   {
    "term": "peer-reviewed",
@@ -184,25 +200,25 @@
  ],
  "messages": [
   {
-   "when": "a reader points at 'counts in its own way'",
+   "when": "always, a small line under the opening line (today it stands behind a mark there)",
    "today": "Each publication measures something of its own: one prompt, a thousand inferences, a training run, a deployment, a year of a fleet. Most figures are not comparable with one another, and the page sets none against another.",
    "at": "site/app/ai-energy/page.tsx:50",
-   "new": "One publisher counts a single question, another a thousand answers, the training of a model or a company's whole year. Some count only the chips, others the building around them. Most of these figures cannot be compared.",
-   "why": "Names the two ways in which they differ."
+   "new": "Makers and researchers count in different ways, some only the chips, others the datacenter around them, so most of these figures cannot be compared. What they measure differs too: one question, the training of a model, or a company's whole year.",
+   "why": "The true reason first. 'Set no two side by side' was an order, and the first thing to try broke it."
   },
   {
    "when": "a reader points at the note that no figure is ours",
    "today": "No figure is averaged, summed, converted to another unit or ranked. Each is the number the publication printed, read by a session from the publication's saved copy.",
    "at": "site/app/ai-energy/page.tsx:51",
-   "new": "We have not averaged, added up, converted or ranked anything. Each figure is the one its publisher printed, in the publisher's own unit.",
-   "why": "The same promise, with a subject."
+   "new": "Each figure is the one its publisher printed, in the publisher's own unit. We have changed none.",
+   "why": "Four warnings against comparing read as a lecture; this one only says whose number it is."
   },
   {
    "when": "always, over the table",
    "today": "A fleet's figure is a company's whole consumption in a year, as the company reports it (its data centers, or its data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone. No figure here gives AI's share of a fleet.",
    "at": "site/app/ai-energy/page.tsx:62",
-   "new": "The figures for a whole company cover everything it runs, all over the world: search, email, offices and AI together. No publisher here says how much of that is AI.",
-   "why": "The one thing a reader would get wrong."
+   "new": "A company's yearly figure covers AI and everything else it used electricity for, all over the world: its datacenters, and for some its offices too. None of these figures says how much of that was AI.",
+   "why": "'No publisher says how much is AI' is not so of all they ever wrote, two readers said; it is so of the figures here."
   },
   {
    "when": "always, under the number of publications",
@@ -222,8 +238,8 @@
    "when": "a reader points at 'why there is no order by size'",
    "today": "By publisher, A to Z, then by date: the page's own choice. No order by the figure's size is offered, so no company is ranked.",
    "at": "site/app/ai-energy/page.tsx:67",
-   "new": "The figures measure different things. An order by size would look like a ranking of companies, and it would be wrong.",
-   "why": "The reason, not the rule."
+   "new": "The figures measure different things, so an order by size would rank companies wrongly.",
+   "why": "One sentence is enough."
   },
   {
    "when": "a reader points at a figure",
@@ -233,11 +249,11 @@
    "why": "The code of the saved file is of no use to a visitor."
   },
   {
-   "when": "always, under the opening line",
+   "when": "always, to stand at the foot of the page (today under the opening line)",
    "today": "License: {license}. File built {day}.",
    "at": "site/app/ai-energy/page.tsx:52",
-   "new": "Short quotations with their sources. Each publication belongs to its publisher. Collected {19 November 2026}.",
-   "why": "Without the words of a data file."
+   "new": "Short quotations with their sources; copyright stays with each publisher. Collected {19 November 2026}.",
+   "why": "It read as a lawyer's footer in the best place of the page. It belongs at the foot."
   }
  ],
  "uses": [
@@ -271,6 +287,8 @@
   "why": "Millions have wondered what one question costs in power, and the page has it from the companies themselves, under a title that reads as a filing label."
  },
  "doubts": [
+  "What every reader would add: a column that says what was counted, the chips alone or the whole datacenter. The file has it for each figure (x_basis); today it shows only when one points at the number.",
+  "The warning that most figures cannot be compared stands today behind a mark in the opening line; that line no longer has the words it hung on, so it should be a small line of its own under it.",
   "OpenAI's figure, 0.34 watt-hours a query, stands in a blog post by its chief executive that does not say what was counted. The line uses Google's, which does.",
   "Google's paper is its own and was not peer-reviewed when we read it; the line says it is Google's own measurement.",
   "The first choices of the list need new names in the code: the page builds them from the data file's words.",

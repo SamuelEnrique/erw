@@ -16,13 +16,13 @@
  "title": {
   "today": "Companies",
   "at": "site/app/companies/page.tsx:95",
-  "new": "US power companies, and what each one runs"
+  "new": "US power companies, and how big each one is"
  },
  "line": {
   "today": "Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's interconnection queue and the NRC's licensees. The policy actions' agencies are not listed while policy_actions is held for a license.",
   "at": "site/app/companies/page.tsx:96",
-  "new": "The largest of more than twelve thousand company names in US power is Florida Power & Light, whose plants came to 40,818 MW in October 2026, more than all of Ohio's.",
-  "template": "The largest of more than {thousands_in_words} thousand company names in US power is {largest_company}, whose plants came to {plants_mw} MW in {month}, more than all of {a_state_just_below_it}'s.",
+  "new": "Florida Power & Light is the largest of over twelve thousand companies: its plants could make 40,818 MW at full power in October 2026, more than all of Ohio's. One owner's companies are not added up.",
+  "template": "{Company} is the largest of over {count_in_words} companies: its plants could make {operating_mw} MW at full power in {month_of_the_list_in_service}, more than all of {state}'s. One owner's companies are not added up.",
   "figures": [
    {
     "text": "40,818",
@@ -31,14 +31,14 @@
     "raw": 40818.1,
     "date": "October 2026",
     "date_expr": "re.search(r'as of ([A-Z][a-z]+ [0-9]{4})', d['sources']['eia860m_operating_generators']).group(1)",
-    "how": "The first row of the page's own table when it is sorted by what each company runs: EIA's list of generators in service, which is public domain. The list has 12,708 names. Ohio's plants: 36,131 MW (site/data/states/index.json, OH, capacity_mw)."
+    "how": "The first row of the page's own table when it is sorted by what each company runs: EIA's list of generators in service, which is public domain. The list has 12,708 names. Ohio's plants: 36,131 MW (site/data/states/index.json, OH, capacity_mw). The megawatts are nameplate, the full power each maker gives (docs/methods/companies.md). First by what it runs and by the page's own total."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Type the company on your power bill under Name, or pick your state, then press Show to see who runs what."
+  "new": "Type one word of your power company's name, such as Edison or Duke, then press Show to see every company that carries it."
  },
  "controls": [
   {
@@ -62,8 +62,8 @@
    "kind": "hover",
    "today": "Every word typed must be in the company's name or in another name its rows give it.",
    "at": "site/app/companies/page.tsx:107",
-   "new": "Every word you type must be in one of the company's names.",
-   "why": "Plainer."
+   "new": "Full names: Pacific Gas, not PG&E. Every word typed must be in it.",
+   "why": "Tried on the page's own file: PG&E finds nothing, Pacific Gas finds the company."
   },
   {
    "where": "the panel",
@@ -86,24 +86,24 @@
    "kind": "hover",
    "today": "The first of regulator, lab or hyperscaler, OEM, utility, IPP, lender or investor, developer, operator, power marketer, other that the company's rows show",
    "at": "site/app/companies/page.tsx:111",
-   "new": "ERW sorts each company by the federal forms that name it.",
-   "why": "The rule in full belongs under Method."
+   "new": "ERW works it out from EIA's forms, Texas's list and the nuclear regulator's.",
+   "why": "'Which forms?' asked all three; 'sorts' also read as 'orders'."
   },
   {
    "where": "the panel",
    "kind": "menu",
    "today": "Segment",
    "at": "site/app/companies/page.tsx:112",
-   "new": "Main fuel or business",
-   "why": "'Segment' is an analyst's word, and 'utility' stood in both menus."
+   "new": "Main fuel, if any",
+   "why": "'Business' was explained nowhere."
   },
   {
    "where": "the panel, beside that menu",
    "kind": "hover",
    "today": "The fuel or line with the most MW across the company's plants, plans and queue positions; a utility or a government body with none is its kind's line.",
    "at": "site/app/companies/page.tsx:113",
-   "new": "The fuel with the most megawatts among its plants and plans.",
-   "why": "Plainer."
+   "new": "The fuel with the most megawatts; without any, what it is, such as utility.",
+   "why": "Says what stands there when a company has no plant."
   },
   {
    "where": "the panel",
@@ -120,6 +120,14 @@
    "at": "site/lib/companydb.ts:180",
    "new": "Texas (2,404 companies)",
    "why": "The state's name, and what the number counts."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "Pick California and Florida Power & Light comes first, with all its megawatts: it owns part of one plant there.",
+   "where": "the panel, beside that menu, and above the table once a state is picked",
+   "kind": "note, new",
+   "new": "Its megawatts are the whole company's, not only those in the state."
   },
   {
    "where": "the panel",
@@ -150,16 +158,16 @@
    "kind": "options",
    "today": "Operating plants; ERCOT queue positions; Reactors; Policy actions; Deals; Datacenter facilities",
    "at": "site/app/companies/page.tsx:20",
-   "new": "Plants running; projects waiting in Texas; nuclear reactors; and so on",
-   "why": "The three that need a license say so after the word."
+   "new": "Plants in service; projects waiting in Texas; nuclear reactors; and so on",
+   "why": "To an engineer a plant is running when it makes power this minute. EIA's list also holds plants on standby."
   },
   {
    "where": "the panel, beside that menu",
    "kind": "hover",
    "today": "Deals and datacenter facilities are held for a license: which company has them is not shown until a permission is recorded.",
    "at": "site/app/companies/page.tsx:124",
-   "new": "Deals, datacenters and policy news by company are not shown without their publishers' permission.",
-   "why": "Plainer."
+   "new": "Gray choices are not shown without their publishers' permission.",
+   "why": "All three read the old words as a legal notice about things they had not asked for."
   },
   {
    "where": "the panel",
@@ -182,8 +190,8 @@
    "kind": "note",
    "today": "every listed company, the largest footprint first.",
    "at": "site/app/companies/page.tsx:105",
-   "new": "every company, the largest first",
-   "why": "Plainer."
+   "new": "every company, the largest total first",
+   "why": "'Largest by what?' asked two readers."
   },
   {
    "where": "above the table",
@@ -206,32 +214,40 @@
    "kind": "hover",
    "today": "A parent's figures are not summed and a group's companies are rows of their own",
    "at": "site/app/companies/page.tsx:138",
-   "new": "A parent and its companies stand apart; their megawatts are not added together.",
-   "why": "Plainer."
+   "new": "Each company stands as it signs EIA's list; owners are not added up.",
+   "why": "The coordinator's words, and the line's."
   },
   {
    "where": "above the table",
    "kind": "note",
    "today": "Footprint MW is the sum of what a company operates, owns, plans and has in the queue. A generator it both owns and operates counts once.",
    "at": "site/app/companies/page.tsx:141",
-   "new": "Total adds what it runs, part-owns, plans, and has waiting in Texas.",
-   "why": "The rest of today's note goes to the hover."
+   "new": "Total adds these three and part-owned plants; a Texas project can count twice.",
+   "why": "All three objected to the sum. It does count twice: of 40 companies with megawatts planned and waiting, 29 have the same number in both, such as Gransolar Texas Four, 380 and 380, total 760."
   },
   {
    "where": "the table",
    "kind": "column heads",
    "today": "Company; Kind; Segment; States",
    "at": "site/app/companies/page.tsx:147",
-   "new": "Company; What it is; Main fuel or business; States",
-   "why": "As the menus."
+   "new": "Company; What it is; Main fuel, if any; States",
+   "why": "As in the panel."
   },
   {
    "where": "the table",
    "kind": "column heads",
    "today": "Operating MW; Planned MW; Queue MW; Footprint MW",
    "at": "site/app/companies/page.tsx:151",
-   "new": "Running, MW; Planned, MW; Waiting in Texas, MW; Total, MW",
-   "why": "The queue here is Texas's alone, and no head says so."
+   "new": "In service, MW; Planned, MW; Waiting in Texas, MW; Total, MW",
+   "why": "To an engineer a plant is running when it makes power this minute. EIA's list also holds plants on standby."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "One place says what the letters mean.",
+   "where": "on the head States",
+   "kind": "hover, new",
+   "new": "Where it has plants, shares of plants, customers or plans."
   },
   {
    "where": "on a column head",
@@ -246,8 +262,32 @@
    "kind": "hover",
    "today": "company_directory, {column}: summed from the public rows of company_links",
    "at": "site/app/companies/page.tsx:78",
-   "new": "Added up by ERW from EIA's list of generators, {month}",
-   "why": "Two table names go. For the Texas column, 'from ERCOT's own list'."
+   "new": "Full power (nameplate), from EIA's list of {October 2026}, added up by ERW",
+   "why": "The rating, said once, and the month of this list alone."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "The planned list is a month older than the list of plants in service (row C1003-163): no one month for both.",
+   "where": "on a number under Planned",
+   "kind": "hover, new",
+   "new": "As of {September 2026}, on EIA's list; some are never built."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "Two of three asked why one state has a column of its own.",
+   "where": "on the head Waiting in Texas",
+   "kind": "hover, new",
+   "new": "Only Texas: most other grid operators' lists name no company."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "Of the 3,224 utilities on the list 2,399 have nothing in service. Whoever looks up his own must not think the page is broken.",
+   "where": "under the table",
+   "kind": "note, new",
+   "new": "Many utilities run no plants: they deliver power that others make."
   },
   {
    "where": "after a name that two companies share",
@@ -270,16 +310,16 @@
    "kind": "hover",
    "today": "Built from the warehouse's own tables and nothing else: no figure is typed in and no model is asked.",
    "at": "site/app/companies/page.tsx:96",
-   "new": "One entry for each EIA number, or for each name without one.",
-   "why": "What a visitor needs to read the list."
+   "new": "One row for each EIA company ID; those without one go by name.",
+   "why": "'Number' read as a figure."
   },
   {
    "where": "the source line at the foot",
    "kind": "note",
    "today": "Built {day} from the public rows of {8} of the {13} tables it reads ({5} held for a license add nothing)",
    "at": "site/app/companies/page.tsx:184",
-   "new": "From EIA's lists, Texas's list of waiting projects and the nuclear regulator's; dates differ",
-   "why": "Plainer."
+   "new": "In service: EIA, {October 2026}. Planned: EIA, {September 2026}. Waiting: Texas's list of {day}.",
+   "why": "'Dates differ' and gave none."
   }
  ],
  "terms": [
@@ -293,7 +333,7 @@
   },
   {
    "term": "independent power producer",
-   "means": "a company that makes power to sell and has no homes to serve"
+   "means": "a company that makes power to sell and is not the local utility"
   },
   {
    "term": "power marketer",
@@ -317,7 +357,7 @@
   },
   {
    "term": "waiting in Texas",
-   "means": "asking the Texas grid operator for permission to connect, and not yet cleared"
+   "means": "on the Texas grid operator's list, asking to connect; some are never built"
   },
   {
    "term": "part-owned",
@@ -342,6 +382,15 @@
   {
    "term": "we need a license",
    "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "full power (nameplate)",
+   "means": "the most its maker says a plant can deliver at any one moment"
+  },
+  {
+   "term": "in service",
+   "means": "already built, on EIA's list; some may be on standby or out of order",
+   "how": "site/app/storage/page.tsx, FLEET_STATUS_WORDS: EIA's operating inventory also counts units on standby and out of service"
   }
  ],
  "messages": [
@@ -355,8 +404,8 @@
    "when": "no company fits what was typed or picked",
    "today": "No listed company matches. Every company.",
    "at": "site/app/companies/page.tsx:176",
-   "new": "No company fits. Try one word of its full name, as EIA writes it: Consolidated Edison, not Con Ed. Or go back to every company.",
-   "why": "People type the name on the bill; EIA has the company's formal one."
+   "new": "No company fits. Try one word of its full name, as EIA writes it: Pacific Gas, not PG&E. Or go back to every company.",
+   "why": "Con Ed does find Consolidated Edison; PG&E finds nothing."
   },
   {
    "when": "a choice we may not show",
@@ -370,6 +419,13 @@
    "at": "site/app/companies/page.tsx:30",
    "new": "none",
    "why": "A row of zeros reads as a broken table; more than half the companies run no plant."
+  },
+  {
+   "when": "the two EIA lists are of different months",
+   "today": "EIA-860M's operating inventory here is of {month} and its planned inventory of {month}, so a generator that began operating between the two is counted in both, in operating and in planned MW.",
+   "at": "site/lib/companydb.ts:50",
+   "new": "The list of plants in service is of {October 2026}, the planned one of {September 2026}: a plant that started in between is counted in both.",
+   "why": "The page has the sentence and does not print it, because it takes both for October's (row C1003-163)."
   }
  ],
  "uses": [
@@ -442,14 +498,16 @@
  ],
  "gain": {
   "score": 4,
-  "why": "'Every company the warehouse names in a public row' is written for whoever built the table. The new line says how many there are and how big the biggest is; the first step sends a visitor to his own power bill."
+  "why": "'Every company the warehouse names in a public row' is written for whoever built the table. The new line says how many there are, how big the biggest is and what is not added up; the first step finds a visitor's own power company by one word of its name."
  },
  "doubts": [
   "The license record marks the company tables 'license needed' as a whole, because deals, datacenters and policy news feed them. The file this page reads has only the public rows, and the figure of the line is EIA's own. If the page must wait for the license, so must the line.",
-  "A row does not add up to its total: Florida Power & Light runs 40,818 and plans 969, and the total says 42,015, because the plants it owns part of have no column. A column would mend what no word can.",
-  "These are company names, not owners: a parent and its companies stand apart. The line says 'names' for that reason.",
+  "All three readers would drop the total and rank by what is in service. It adds plants that stand to plans that may never be built, a Texas project can be in it twice (29 companies), and a row does not add up to it, because the plants a company owns part of have no column: Florida Power & Light runs 40,818 and plans 969, and the total says 42,015. A decision and code; the first name stays the same.",
+  "One owner stands behind many rows: the twelve that carry the name Duke add up to 60,860 MW, more than the largest single company. A reader would see each owner's companies added up: EIA's list names no parent, and the file knows one for 18 companies only.",
   "On a phone every MW column, the one that ranks the list included, is off the screen.",
-  "The file was built on 30 November from the October list; the storage pages and the map have November's.",
-  "Two of the kinds are the trade's initials (IPP, OEM) and two are ERW's own words (lab or hyperscaler); the page of one company already spells them out, and the same words should stand here."
+  "The file was built on 30 November from October's list of plants in service and September's planned one (row C1003-163: 61 generators, 5,907 MW, stand in both); the storage pages and the map have November's.",
+  "Two of the kinds are the trade's initials (IPP, OEM) and two are ERW's own words (lab or hyperscaler); the page of one company already spells them out, and the same words should stand here.",
+  "Row C1003-164: a hydrogen project is listed as hydro. No sentence here uses it.",
+  "The two gray choices could leave the menu until the permission is there, and the note beside it with them. Code."
  ]
 }

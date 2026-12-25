@@ -1,4 +1,4 @@
-# 32. Congestion (`/congestion`): labels, buttons and messages
+# 33. Congestion (`/congestion`): labels, buttons and messages
 
 Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
 
@@ -6,57 +6,58 @@ A visitor asks: What does it cost when power lines are full?
 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
-| 32.1 | **Title** | Congestion | Where full power lines raise the price of electricity | |
-| 32.2 | **Under the title** | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion. | In 2026, to 24 December, full lines added USD 2.03 to the average megawatt-hour in the north of the central plains, and made it cheaper in the south. | |
-| 32.3 | **Try first** | (nothing) | Press South hub in the table of places to see the hours and months when full lines cut its price most. | |
-| 32.4 | the browser's tab | Congestion | Congestion: where full power lines raise the price | |
-| 32.5 | above the tables | Operator | Grid | |
-| 32.6 | above the tables | Year | Year of the lines | |
-| 32.7 | the menu Year of the lines | Every year held | All years | |
-| 32.8 | above the tables | Constraint | Line or equipment | |
-| 32.9 | above the tables | Side by side with | Compare with | |
-| 32.10 | the menu Compare with | No second place | No other place | |
-| 32.11 | above the tables | Year of the places | Year of the prices | |
-| 32.12 | the first block | Where congestion adds to the price and where it takes off | Where full lines raise the price, and where they cut it | |
-| 32.13 | above each table of places | 's hubs and zones | {grid}, place by place | |
-| 32.14 | the table of places, the central plains | (nothing) | South hub; North hub | |
-| 32.15 | the table of places, California | (nothing) | North (hub NP15); Central (hub ZP26); South (hub SP15) | |
-| 32.16 | the table of places, California | (nothing) | Customers of PG&E; of SCE; of SDG&E (San Diego); of Valley Electric | |
-| 32.17 | the table of places | Mean LMP | Average price, USD per MWh | |
-| 32.18 | the table of places | Mean congestion part | Of which full lines, USD | |
-| 32.19 | the table of places | Share of the price | Full lines, as a share of the price | |
-| 32.20 | the table of places | Hours it added | Hours they raised it | |
-| 32.21 | the second block | The constraints that bound most and cost most | The lines most often full, and the most expensive | |
-| 32.22 | the first list of lines | Bound most: ranked by hours bound | Most hours at the limit | |
-| 32.23 | the second list of lines | Cost most: ranked by shadow price summed over the hours bound | Most expensive, hours and price together | |
-| 32.24 | the lists of lines | Constraint, and the operator's code for it | Line or equipment, and the operator's code | |
-| 32.25 | the lists of lines | Hours bound | Hours at the limit | |
-| 32.26 | the lists of lines | Mean shadow price | Worth of one more megawatt, USD an hour | |
-| 32.27 | the lists of lines | Highest | In the worst hour, USD | |
-| 32.28 | the lists of lines | Summed (USD/MWh x hours) | All hours added, for the ranking | |
-| 32.29 | the lists of lines | Phase shifter at | Flow control at {name} | |
-| 32.30 | the lists of lines | Nomogram: one limit on several elements together | One limit on several lines together | |
-| 32.31 | the third block | When a constraint binds | When this line is full, by hour and month | |
-| 32.32 | the third block | Hours bound, by month | Hours at the limit, month by month | |
-| 32.33 | the last block | Two places side by side | {place}, month by month | |
-| 32.34 | the last block | Mean congestion part of the day-ahead price, by month (USD/MWh) | What full lines did to the price, USD per megawatt-hour | |
-| 32.35 | the last block | Share of the price that was congestion, by month | The same, as a share of the price | |
-| 32.36 | under the title | What it does not say | What this cannot tell you | |
-| 32.37 | Message: the sentence over the lists of lines | day-ahead market, the costliest limit was: its shadow price summed to USD per MWh over the hours it bound. The limit that bound most was | The most expensive limit was the {line}: full for {hours} hours of {year}, to {date}. Room for one more megawatt would have saved USD {price} in an average one of them. The {other line} was full longest, {n} hours. | |
-| 32.38 | Message: under that sentence | constraints bound in constraint-hours over days held in | {n} lines and other equipment reached their limit in {year}, to {date}. The year is not whole. | |
-| 32.39 | Message: what is counted as one line | A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it | A line has a limit in ordinary times and another for each breakdown the operator plans for. Each limit has its own row, so one line can stand on two. | |
-| 32.40 | Message: what the price part is measured against | Each operator splits its price against its own reference | Each grid operator splits its own price into energy, full lines and losses. The part for full lines is above or below that grid's reference price, so compare places of one grid, never of two. | |
-| 32.41 | Message: above the central plains' lists | SPP's market took in its western area on 1 April 2026 | The central plains' market took in a western area on 1 April 2026. Figures from then on may be those of a larger market than before. | |
-| 32.42 | Message: grids with no figures here | Not drawn: | Only the central plains and California publish this openly. For New York, New England and the Mid-Atlantic we need the publisher's permission; for Texas we have no figure; the Midwest is not shown while we review MISO's terms. | |
-| 32.43 | Message: under the table of hours and months, a line | The darkest cell is the grid's largest figure | The darker, the more hours at the limit. The darkest square is {hours} hours, all years together. Grey: no figure. | |
-| 32.44 | Message: under the table of hours and months, a place | Positive (adds to the price) in the accent color, negative (takes off) in the second color. | Green: full lines raised the price. Blue: they cut it. The darkest square is USD {price} per megawatt-hour. | |
-| 32.45 | Message: how the hours are numbered | Hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1; hour 17 is hour ending 18. | Hours are named by their start, on the grid's own clock: 17 is the hour from 5 to 6 p.m. | |
-| 32.46 | Message: a table of places with no figure that year | places is held in: they are held from | We have no prices for {grid} in {year}. They begin on {date}: pick a later year. | |
-| 32.47 | Message: a line without any hour, or none chosen | No constraint chosen. | Pick a line under Line or equipment, or press one in the lists. | |
-| 32.48 | Message: a missing figure in a table | Not held in the file. | we have no figure | |
-| 32.49 | Message: under the charts by month | Each point is the mean of the hours held in its month, so the first and the newest month can hold part of a month | Each point is one month's average. The figures run from {date} to {date}, so the first and last months may not be whole. | |
-| 32.50 | Message: what the page leaves out | A constraint is named as the operator names it, with no guess at where it is on a map. It gives no advice and makes no estimate of its own. | Lines carry the names their operator gives them; no map of them is published here. No operator says how much power each full line kept out, so nobody can add up a bill in dollars. | |
-| 32.51 | Message: at the foot, on downloads | this page's four tables are not offered one by one yet. | The figures behind the page are in one file, by month and year. The hourly tables they come from cannot be downloaded yet. | |
+| 33.1 | **Title** | Congestion | How full power lines move the wholesale price of electricity | |
+| 33.2 | **Under the title** | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion. | In 2026, to 24 December, full power lines made wholesale power in the north of the central plains USD 5.34 per megawatt-hour more expensive than in the south, about a sixth of its price. | |
+| 33.3 | **Try first** | (nothing) | Press North hub in the table of places to see in which hours and months full lines raised its price most. | |
+| 33.4 | the browser's tab | Congestion | Congestion: how full power lines move the price of electricity | |
+| 33.5 | above the tables | Operator | Grid | |
+| 33.6 | above the tables | Year | Year the lines were full | |
+| 33.7 | the menu Year of the lines | Every year held | All years | |
+| 33.8 | above the tables | Constraint | Line or equipment | |
+| 33.9 | above the tables | Side by side with | Compare with | |
+| 33.10 | the menu Compare with | No second place | No other place | |
+| 33.11 | above the tables | Year of the places | Year of the prices | |
+| 33.12 | the first block | Where congestion adds to the price and where it takes off | Where full lines raise the price, and where they cut it | |
+| 33.13 | above each table of places | 's hubs and zones | {grid}, place by place | |
+| 33.14 | the table of places, the central plains | (nothing) | South hub; North hub | |
+| 33.15 | the table of places, California | (nothing) | North (hub NP15); Central (hub ZP26); South (hub SP15) | |
+| 33.16 | the table of places, California | (nothing) | PG&E's area; Southern California Edison's; San Diego's (SDG&E); Valley Electric's | |
+| 33.17 | the table of places | Mean LMP | Average wholesale price, USD per MWh | |
+| 33.18 | the table of places | Mean congestion part | Added or taken off by full lines, USD per MWh | |
+| 33.19 | the table of places | Share of the price | Full lines, as a share of the price | |
+| 33.20 | the table of places | Hours it added | Hours they raised it | |
+| 33.21 | the second block | The constraints that bound most and cost most | The lines most often full, and where more room would have saved most | |
+| 33.22 | the first list of lines | Bound most: ranked by hours bound | Most hours at the limit | |
+| 33.23 | the second list of lines | Cost most: ranked by shadow price summed over the hours bound | Where one more megawatt would have saved most, all hours added | |
+| 33.24 | the lists of lines | Constraint, and the operator's code for it | Line or equipment, and the operator's code | |
+| 33.25 | the lists of lines | Hours bound | Hours at the limit | |
+| 33.26 | the lists of lines | Mean shadow price | Worth of one more megawatt, USD an hour, on average | |
+| 33.27 | the lists of lines | Highest | In the highest hour, USD | |
+| 33.28 | the lists of lines | Summed (USD/MWh x hours) | That worth added up over all its hours, USD per megawatt | |
+| 33.29 | the lists of lines | Phase shifter at | Flow control at {name} | |
+| 33.30 | the lists of lines | Nomogram: one limit on several elements together | One limit on several lines together | |
+| 33.31 | the third block | When a constraint binds | When this line is full, by hour and month | |
+| 33.32 | the third block | Hours bound, by month | Hours at the limit, month by month | |
+| 33.33 | the last block | Two places side by side | {place}, month by month | |
+| 33.34 | the last block | Mean congestion part of the day-ahead price, by month (USD/MWh) | What full lines did to the price, USD per megawatt-hour | |
+| 33.35 | the last block | Share of the price that was congestion, by month | The same, as a share of the price | |
+| 33.36 | under the title | What it does not say | What this cannot tell you | |
+| 33.37 | Message: the sentence over the lists of lines | day-ahead market, the costliest limit was: its shadow price summed to USD per MWh over the hours it bound. The limit that bound most was | On the {line}, at the limit set in case {contingency} fails, one more megawatt would have saved most: USD {price} in an average hour, over {hours} hours of {year}, to {date}. The {other line} was at its limit longest, {n} hours. | |
+| 33.38 | Message: under that sentence | constraints bound in constraint-hours over days held in | {n} lines and other equipment reached their limit in the day-ahead market in {year}, to {date}. | |
+| 33.39 | Message: what is counted as one line | A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it | A line has a limit in ordinary times and another for each possible failure the operator guards against, such as the loss of a line nearby. Each limit has its own row, so the same line can appear several times. | |
+| 33.40 | Message: what the price part is measured against | Each operator splits its price against its own reference | Both operators split their price into energy, full lines and power lost on the way; California adds a part for CO2 since 1 May 2026. Energy costs the same across a grid. Full lines put a place above or below that. | |
+| 33.41 | Message: under the first heading, always there | (nothing) | Where cheap power is stuck behind a full line, its price falls; beyond the line more expensive plants must run, and it rises. The figures do not say what a place would pay if no line were full. | |
+| 33.42 | Message: above the central plains' lists | SPP's market took in its western area on 1 April 2026 | On 1 April 2026 the central plains' market grew to the west. Lines there can be in the lists from that day on, so 2026 is not quite like the years before. | |
+| 33.43 | Message: grids with no figures here | Not drawn: | We can show only the central plains and California so far. Texas, New York, New England and the Mid-Atlantic publish theirs where we may not read or reprint them, and the Midwest is not shown while we review its operator's terms. | |
+| 33.44 | Message: under the table of hours and months, a line | The darkest cell is the grid's largest figure | The darker, the more hours at the limit. The darkest square is {hours} hours, all years together. Gray: no figure. | |
+| 33.45 | Message: under the table of hours and months, a place | Positive (adds to the price) in the accent color, negative (takes off) in the second color. | Green: full lines raised the price. Blue: they cut it. The darkest square is USD {price} per megawatt-hour. | |
+| 33.46 | Message: how the hours are numbered | Hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1; hour 17 is hour ending 18. | Hours are named by their start, on the grid's own clock: 17 is the hour from 5 to 6 p.m. | |
+| 33.47 | Message: a table of places with no figure that year | places is held in: they are held from | We have no prices for {grid} in {year}. They begin on {date}: pick a later year. | |
+| 33.48 | Message: a line without any hour, or none chosen | No constraint chosen. | Pick a line under Line or equipment, or press one in the lists. | |
+| 33.49 | Message: a missing figure in a table | Not held in the file. | we have no figure | |
+| 33.50 | Message: under the charts by month | Each point is the mean of the hours held in its month, so the first and the newest month can hold part of a month | Each point is one month's average. The figures run from {date} to {date}, so the first and last months may not be whole. | |
+| 33.51 | Message: what the page leaves out | A constraint is named as the operator names it, with no guess at where it is on a map. It gives no advice and makes no estimate of its own. | Lines carry the names their operator gives them; no map of them is published here. The files do not say how much power each full line carried, so we cannot add up a bill in dollars. Each grid's market monitor publishes a yearly total. | |
+| 33.52 | Message: at the foot, on downloads | this page's four tables are not offered one by one yet. | The figures behind the page are in one file, by month and year. The hourly tables they come from cannot be downloaded yet. | |
 
 **Kept as they are:** Place; Show.
 
@@ -69,10 +70,10 @@ A visitor asks: What does it cost when power lines are full?
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - hub: a set of points on the wires whose average price stands for an area
 - zone: an area where everyone buying power for customers pays one average price
-- worth of one more megawatt: what an hour's power would cost less if the line could carry more
+- worth of one more megawatt: the grid's saving that hour if the line carried one megawatt more (shadow price)
 - transformer: equipment that joins lines of different voltage
 - flow control: equipment that steers how much power a line carries; engineers say phase shifter
-- backup case: a breakdown the operator plans for, such as the loss of another line
+- contingency: a failure the operator guards against, such as the loss of another line
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - CAISO: California Independent System Operator, the grid operator for most of California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
@@ -81,16 +82,17 @@ A visitor asks: What does it cost when power lines are full?
 
 **Where the figure comes from:**
 
-- USD 2.03, 2026, from `site/data/conditions/congestion.json`. The part of the day-ahead price that the grid operator itself puts down to full lines, averaged over 8,592 hours; the average price there was USD 33.74.
+- USD 5.34, 2026, from `site/data/conditions/congestion.json`. The part of the day-ahead price that the grid operator puts down to full lines: 2.03 above the grid's common price at the North hub, 3.31 below it at the South hub, averaged over 8,592 hours. The page prints both. Only the gap stands by itself: neither half says what a place would pay if no line were full. The average price at the North hub was USD 33.74.
 - 24 December, 2026, from `site/data/conditions/congestion.json`. The last hour in the file is 11 p.m. on 24 December 2026 by the central plains' clock.
 
 **To know:**
 
-- The block of prices by place answers the title and should stand first; today it is the third.
+- The block of prices by place answers the title and should stand first; today it is the third. The first instruction needs it.
 - A price spread here is between two places; everywhere else on the site the daily price spread is between two hours of one day. Say 'price gap between two places' here.
 - 'Green' and 'blue' in the note on the squares must be checked against the colors as drawn.
-- In California the line would read: added USD 1.94 for customers in San Diego, and took USD 3.44 off at the southern hub. The two are close to each other on a map, which a stranger would find odd; hence the central plains.
-- 'Backup case' is our own plain word for a contingency; the trade will look for the trade word, which stays on the hover.
+- In California the line would set San Diego (USD 1.94 above) against the southern hub (3.44 below). The two are close to each other on a map, which a stranger would find odd; hence the central plains.
+- Which states the two hubs stand for is nowhere in our files, and three readers asked. A person should add it: North hub ({states}).
+- The central plains' lists of 2014 count limits that were only watched (numbers review, C1003-123). Of the 7,756 hours of one limit 6,861 had a price: show priced hours where they differ (C1003-125). The note on signs should say 'most' (C1003-124).
 
 **What its last readers took it for:**
 

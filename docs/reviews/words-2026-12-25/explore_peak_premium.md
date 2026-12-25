@@ -50,7 +50,7 @@ A visitor asks: How has the wholesale price of evening power in Texas changed si
 | 16.42 | near the foot | The rows drawn here, as CSV with the table's header: | Download the figures drawn here (CSV) | |
 | 16.43 | Message: the figures are more than three days old | Stale since | Overdue: these prices were last brought up to date on {date}, {n} days ago. Full years are not affected. | |
 | 16.44 | Message: the figures are up to date | was last computed on | Prices up to {time} on {date}, US Central time. | |
-| 16.45 | Message: always, under the date | The newest 15-minute interval the tables were computed from starts | Real-time prices of the Texas average, the plain average of four of ERCOT's hubs. The newest month and year are not over, and are marked 'so far'. | |
+| 16.45 | Message: always, under the date | The newest 15-minute interval the tables were computed from starts | Real-time prices of {the Texas average, the plain average of four of ERCOT's hubs}. The newest month and year are not over, and are marked 'so far'. | |
 | 16.46 | Message: the age of the figures could not be read | How old these tables are could not be read: the catalogue did not answer. | We could not check how old these figures are. Reload the page in a minute; the figures themselves are shown as we last had them. | |
 | 16.47 | Message: one table has no date | was last computed is not in the site's catalogue. | We have no date for some of these figures. | |
 | 16.48 | Message: the link asked for a place or a year that is not there | The address asked for a | The link asked for a {place or year} we do not have, so the usual one is shown in its place. | |
@@ -75,7 +75,6 @@ A visitor asks: How has the wholesale price of evening power in Texas changed si
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - hub: a set of points on the wires whose average price stands for an area
 - demand: the power the grid has to supply, averaged over each hour
-- peak hours: 6 a.m. to 10 p.m. on working days; California's market adds Saturdays
 - overdue: a newer figure should have come by now and has not
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
@@ -93,6 +92,9 @@ A visitor asks: How has the wholesale price of evening power in Texas changed si
 - 'Overdue: full years are not affected' is true when neither year chosen is the current one. If the visitor picks the current year, leave the second sentence out.
 - From 2015 to 2025 prices in general rose by about a third (the page's own note says 32.5 percent). The line says 'unadjusted for inflation'; the change of sign does not hang on it.
 - The readers asked why the evening came to cost more. The page has no source for a reason, and gives none.
+- From 2 January the page opens on 2015 against 2026 (C1003-136): the code must fill the line from its template, for the figures of 2025 in it are then of another year.
+- Two rules changed inside the years shown: the highest price allowed fell from USD 9,000 to 5,000 per megawatt-hour in 2022, and a new real-time market began on 5 December 2025 (C1003-136). One sentence with both dates belongs under the chart by year, once ERCOT's notices are read.
+- Today's first sentence says 'how much wider than at midday', which is not what is measured: midday's prices ranged wider in 7 of 12 years (C1003-135). No new word here says it.
 
 **What its last readers took it for:**
 

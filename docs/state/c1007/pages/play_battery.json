@@ -24,17 +24,17 @@
  "line": {
   "today": "You own one home battery. A real day of wholesale power prices goes by in about 90 seconds, fifteen minutes at a time: charge when power is cheap, sell when it is dear, and see what a battery that knew every price would have earned.",
   "at": "site/app/play/battery/page.tsx:85",
-  "new": "On 10 August 2023, a hot day in Texas, a home battery trading at wholesale prices could have earned USD 60.97, had every price been known in advance. Play the same day yourself.",
-  "template": "On {day}, a hot day in Texas, a home battery trading at wholesale prices could have earned USD {earned}, had every price been known in advance. Play the same day yourself.",
+  "new": "On 10 August 2023 the wholesale price of electricity in Texas rose from under three cents a kilowatt-hour in the morning to USD 3.84 in the afternoon.",
+  "template": "On {day} the wholesale price of electricity in Texas rose from under three cents a kilowatt-hour in the morning to USD {highest price} in the afternoon.",
   "figures": [
    {
-    "text": "60.97",
-    "file": "docs/methods/battery_game.md",
-    "expr": "float(re.search('the perfect battery ([0-9.]+) on Easy and Normal', d).group(1))",
-    "raw": 60.97,
+    "text": "3.84",
+    "file": "site/data/battery_levels.json",
+    "expr": "max([l for l in d['levels'] if l['slug'] == 'heat'][0]['price']) / 1000",
+    "raw": 3.84289,
     "date": "10 August 2023",
-    "date_expr": "re.search('the ([0-9-]{10}) level: 24.90', d).group(1)",
-    "how": "Worked out by the game's own rules on Texas's average real-time price of that day: a battery of 13.5 kilowatt-hours and 5 kilowatts that gives back 90 percent, half full at the start at no cost, on Easy or Normal. No home trades at these prices."
+    "date_expr": "[l for l in d['levels'] if l['slug'] == 'heat'][0]['date']",
+    "how": "The day the first step names, A hot August day: Texas's average real-time price for each quarter of an hour. The highest was USD 3,842.89 a megawatt-hour at 3:30 p.m., the lowest USD 24.90 at 8:45 a.m., or 2.5 cents a kilowatt-hour."
    }
   ]
  },
@@ -85,12 +85,28 @@
    "why": "'Scarcity' is the trade's word for prices near the cap."
   },
   {
+   "where": "Day: the first day of the Texas blackouts of 2021",
+   "kind": "menu",
+   "today": "Winter Storm Uri",
+   "at": "site/data/battery_levels.json:14",
+   "new": "Winter Storm Uri",
+   "why": "Kept."
+  },
+  {
+   "where": "Day: the day of the smallest price moves",
+   "kind": "menu",
+   "today": "A calm spring day",
+   "at": "site/data/battery_levels.json:660",
+   "new": "A spring day when the price hardly moved",
+   "why": "To the trade a calm day has no wind, and then the Texas price jumps."
+  },
+  {
    "where": "Day: a day of much sun",
    "kind": "menu",
    "today": "A solar-heavy day",
    "at": "site/data/battery_levels.json:983",
-   "new": "A day with much solar power",
-   "why": "Plainer."
+   "new": "A day with a lot of solar power",
+   "why": "'Much' sounded translated to two readers."
   },
   {
    "where": "Day: the day of the lowest prices",
@@ -113,8 +129,8 @@
    "kind": "menu",
    "today": "CAISO SP15: the steepest evening ramp",
    "at": "site/data/battery_levels.json:1953",
-   "new": "The steepest evening rise",
-   "why": "'Ramp' is the trade's word."
+   "new": "The evening the price rose most",
+   "why": "'Rise of what', asked all three."
   },
   {
    "where": "under the list of days",
@@ -147,6 +163,14 @@
    "at": "site/app/play/battery/Game.tsx:1039",
    "new": "Hold down to buy; Hold down to sell",
    "why": "One word for each."
+  },
+  {
+   "where": "during the game, the price over the chart",
+   "kind": "label",
+   "today": "now; when the play ended",
+   "at": "site/app/play/battery/Game.tsx:489",
+   "new": "a kilowatt-hour now; a kilowatt-hour when the game ended",
+   "why": "Two readers met one price in two units and took it for two prices. The battery is counted in kilowatt-hours, so is the price."
   },
   {
    "where": "during the game, beside the battery",
@@ -217,8 +241,8 @@
    "kind": "heading",
    "today": "Replay: the perfect battery beside yours",
    "at": "site/app/play/battery/Game.tsx:283",
-   "new": "Watch the perfect battery play your day",
-   "why": "Says what there is to see."
+   "new": "Watch how the perfect battery played this day",
+   "why": "The old words read as a commercial."
   },
   {
    "where": "under that heading",
@@ -316,19 +340,31 @@
   },
   {
    "term": "it gives back",
-   "means": "the share of the electricity used to charge a battery that it gives back"
+   "means": "of every hundred kilowatt-hours put in, how many come back out"
   },
   {
    "term": "wear",
    "means": "what a battery loses in value each time it is used"
   },
   {
-   "term": "call",
-   "means": "an hour when the grid pays many home batteries extra to sell"
-  },
-  {
    "term": "megawatt (MW)",
    "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "home battery",
+   "means": "a battery at a house that stores electricity to use or sell later"
+  },
+  {
+   "term": "bonus",
+   "means": "what the game adds in the day's most expensive hour; no market pays it"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set every few minutes as the power is used"
+  },
+  {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
   }
  ],
  "messages": [
@@ -343,14 +379,14 @@
    "when": "Normal is chosen",
    "today": "No forecast: the day arrives fifteen minutes at a time. Once, in the dearest hour, the grid calls the fleet.",
    "at": "site/app/play/battery/Game.tsx:551",
-   "new": "You see only what has passed. Once, before the most expensive hour of the day, the grid gives you a quarter of an hour's warning.",
-   "why": "No fleet, no forecast: what the player sees."
+   "new": "You see only the prices so far. A quarter of an hour before the most expensive hour of the day you get a warning.",
+   "why": "It is the game that warns, not the grid."
   },
   {
    "when": "Hard is chosen",
    "today": "No forecast, a backup reserve, wear on every kWh sold, and a grid emergency that ends in a two-hour outage.",
    "at": "site/app/play/battery/Game.tsx:552",
-   "new": "You see only what has passed, each sale wears the battery, and a blackout of two hours comes. Keep enough in it to light the house.",
+   "new": "You see only the prices so far, each sale wears the battery, and a blackout of two hours comes. Keep enough in it to light the house.",
    "why": "Says what to do about the blackout."
   },
   {
@@ -361,18 +397,67 @@
    "why": "'Dear' is not a US word for expensive."
   },
   {
+   "when": "always, over the Start button",
+   "today": "",
+   "at": "",
+   "new": "Your battery holds {13.5} kilowatt-hours, about what a US home uses in eleven hours, and starts half full. The day goes by in about {90} seconds.",
+   "why": "The battery's size was the first thing two readers missed, and how long a game takes the third."
+  },
+  {
    "when": "a day is chosen: the hot August day",
    "today": "{day}, a hot August day with a {n} USD/MWh interval. It held ERCOT's highest hour of 2023.",
    "at": "site/lib/levels.ts:55",
-   "new": "{10 August 2023}. Texas used more power than in any other hour of {2023}, and for a quarter of an hour the price reached USD {3.84} a kilowatt-hour.",
-   "why": "The price in the unit of a home bill."
+   "new": "In one hour of {10 August 2023} the Texas grid supplied more power than in any other hour of that year. For a quarter of an hour the wholesale price was USD {3.84} a kilowatt-hour.",
+   "why": "The old words set a day against an hour: all three."
+  },
+  {
+   "when": "when a day is chosen: Winter Storm Uri",
+   "today": "2021-02-15, the first day of ERCOT's rotating outages.",
+   "at": "site/data/battery_levels.json:15",
+   "new": "{15 February 2021}, the first day of the blackouts of Winter Storm Uri. For {14} hours of it the wholesale price in Texas was above USD {8} a kilowatt-hour.",
+   "why": "Says what a price near the cap was."
+  },
+  {
+   "when": "when a day is chosen: the spring day",
+   "today": "2026-04-26: the narrowest range of real-time prices of any day, March to May 2026.",
+   "at": "site/data/battery_levels.json:661",
+   "new": "{26 April 2026}: on no other day from March to May 2026 did the Texas price move so little, {1.8} cents a kilowatt-hour from lowest to highest.",
+   "why": "Without 'range'."
+  },
+  {
+   "when": "when a day is chosen: the day with a lot of solar power",
+   "today": "2026-08-29: solar made 19.5 percent of ERCOT's net generation, the most of the days the warehouse holds EIA's fuel mix for (32 complete days, 2026-08-26 to 2026-09-26).",
+   "at": "site/data/battery_levels.json:984",
+   "new": "{29 August 2026}: solar plants made {19.5} percent of the electricity on the Texas grid, the most of the {32} days we had figures for.",
+   "why": "Without the warehouse."
+  },
+  {
+   "when": "when a day is chosen: the day when power cost less than nothing",
+   "today": "2025-01-05: the lowest average real-time price of any day since 2015.",
+   "at": "site/data/battery_levels.json:1307",
+   "new": "{5 January 2025}: the lowest average price of any day in Texas since {2015}. For {17} hours whoever took power was paid to take it.",
+   "why": "Says what a price below zero means."
+  },
+  {
+   "when": "when a day is chosen: the cheapest midday",
+   "today": "2026-04-27: the lowest midday price of any day held from 2025-09-01 on, a mean of -22.13 USD/MWh from 10:00 to 15:00 Pacific, when California's solar floods the grid.",
+   "at": "site/data/battery_levels.json:1630",
+   "new": "{27 April 2026}: from 10 a.m. to 3 p.m. the price in Southern California was {2.2} cents a kilowatt-hour below zero on average, the lowest midday of the {441} days we compared.",
+   "why": "The hours in words, the unit of the page."
+  },
+  {
+   "when": "when a day is chosen: the evening the price rose most",
+   "today": "2026-07-24: the largest rise of any day held from 2025-09-01 on, from a 53.37 USD/MWh mean at 12:00 to 15:00 Pacific to 462.27 at 18:00 to 21:00, 408.90 USD/MWh, as the sun sets and demand stays high.",
+   "at": "site/data/battery_levels.json:1954",
+   "new": "{24 July 2026}: from early afternoon to evening the price in Southern California rose by {41} cents a kilowatt-hour, the most of the {441} days we compared.",
+   "why": "The same."
   },
   {
    "when": "the day is shown before the game starts",
    "today": "the day's real prices at a glance, USD per MWh. lowest; average; highest; most prices: {n} to {n}. On this day, below about {n} is cheap and above it is dear.",
    "at": "site/app/play/battery/Game.tsx:524",
-   "new": "On this day power cost from USD {24.90} to USD {3,842.89} a megawatt-hour. Below about USD {512} is cheap, above it expensive.",
-   "why": "One sentence in place of six labels."
+   "new": "On this day a kilowatt-hour cost from {2.5} cents to USD {3.84}, {51} cents on average. Buy well below the average and sell well above it.",
+   "why": "USD 512 a megawatt-hour is the day's average, and ten times an ordinary price: nobody should buy at it. All three."
   },
   {
    "when": "the call is a quarter of an hour away (Normal)",
@@ -385,43 +470,50 @@
    "when": "the call is on",
    "today": "Fleet call: discharge now to earn the bonus (a game rule modeled on ERCOT's ADER pilot; the rules are below).",
    "at": "site/app/play/battery/Game.tsx:1002",
-   "new": "The grid is calling. Sell now: this hour pays double.",
-   "why": "The bonus is the hour's average price again, so a sale pays about twice."
+   "new": "The most expensive hour has begun: sell now. For this hour the game pays about double, a bonus of its own on top of the real price.",
+   "why": "All three would have left thinking Texas pays homes double."
   },
   {
    "when": "the blackout is on (Hard)",
    "today": "Outage (a game rule): the grid is down. Your house runs on its battery, {n} kW. If the battery runs dry, the lights go out, the round ends, and you pay for the power the house needed in the whole outage",
    "at": "site/app/play/battery/Game.tsx:987",
-   "new": "The grid is down for two hours and your battery runs the house. If it runs empty the lights go out, the game ends, and you pay USD {105}. This is a rule of the game, not a real blackout.",
-   "why": "The four facts, in order."
+   "new": "The grid is down for two hours and your battery runs the house. If it runs empty, the lights go out, the game ends and you pay USD {105}. This blackout is a rule of the game.",
+   "why": "'Not a real blackout' is untrue on the day of Winter Storm Uri, which can be played."
   },
   {
    "when": "the player runs out of money",
    "today": "Out of money at {time}: below $0 the game ends (a game rule). Buying when power is dear costs more than the battery can earn back.",
    "at": "site/app/play/battery/Game.tsx:466",
-   "new": "You ran out of money at {time}. Power bought at a high price cost more than the battery could earn back.",
-   "why": "Speaks to the player."
+   "new": "You ran out of money at {time}, so the game ends. The power cost more than you had left: buy when it is cheaper, or sell some first.",
+   "why": "Running out of cash is not a bad trade, as one reader said."
   },
   {
    "when": "the lights go out",
    "today": "Lights out at {time}: the battery ran dry in the outage, so the round ended there. A dark house costs money (a game rule)",
    "at": "site/app/play/battery/Game.tsx:471",
-   "new": "The lights went out at {time}. The house needed {3.16} kilowatt-hours for the two hours, and the battery had {1.20} when they began. That costs you USD {105}.",
-   "why": "What was needed, what there was, what it cost."
+   "new": "The lights went out at {time}. The battery had {1.20} kilowatt-hours when the blackout began, and two hours take {3.16}. That costs you USD {105}, by the value Texas's utility commission puts on power not delivered.",
+   "why": "Says where the USD 105 comes from (site/lib/battery.ts, LIGHTS_OUT)."
   },
   {
    "when": "the game is over: under the table",
    "today": "A battery earns the spread: the perfect battery bought at an average of {n} and sold at {n} USD per MWh, {n} apart, and loses {n} percent of the energy on the round trip. It starts half full, so it can sell more than it buys.",
    "at": "site/app/play/battery/Game.tsx:429",
-   "new": "A battery earns the gap between two prices. The perfect one bought at USD {40} a megawatt-hour on average and sold at USD {2,900}. A tenth of the electricity is lost on the way.",
-   "why": "'The spread' and 'the round trip' in words."
+   "new": "A battery earns the gap between two prices. The perfect one bought at {18} cents a kilowatt-hour on average and sold at USD {1.58}. A tenth of the electricity is lost on the way.",
+   "why": "The figures are those of 10 August 2023; the unit is the page's."
+  },
+  {
+   "when": "when the game is over, under that sentence",
+   "today": "",
+   "at": "",
+   "new": "USD {16.18} of the perfect battery's USD {60.97} is the game's bonus for the most expensive hour. Without it the same plan earns USD {44.79}.",
+   "why": "Nothing at the end says today that the perfect battery's sum has the game's own bonus in it."
   },
   {
    "when": "a reader points at The perfect battery",
    "today": "The same battery with every price of the day known in advance, held to the game's three moves (charge at full power, sell at full power, or hold). The most any play of this day could earn; a battery free to run at part power could earn a little more. Not a real battery's earnings.",
    "at": "site/app/play/battery/Game.tsx:401",
-   "new": "What this battery could have earned, had every price been known in advance, with the same three moves as you: buy, sell or wait. One that could also run at part power would earn a little more.",
-   "why": "The settled words. It is not the most a battery could earn."
+   "new": "What this battery could have earned, had every price been known in advance, with your three moves: buy, sell or wait. The game's bonus is in it. Trading at less than full speed could earn a little more.",
+   "why": "'Part power' was a riddle to two of three."
   },
   {
    "when": "nobody has posted a score for this day",
@@ -455,15 +547,15 @@
    "when": "the newest day's prices did not come",
    "today": "no complete ERCOT operating day in the last 30 days of the live set",
    "at": "site/app/play/battery/page.tsx:99",
-   "new": "No figure for the newest day in Texas: no whole day of prices has come in. The other days can be played.",
-   "why": "Says what still works."
+   "new": "The newest Texas prices did not come through. The other days can be played.",
+   "why": "It read as a line of a log."
   },
   {
    "when": "always, under the game",
    "today": "No household buys or sells at these wholesale prices. A home pays its retail rate for the power it takes, which carries delivery and other charges the wholesale price does not, and is paid for the power it sends back whatever its retailer or aggregator offers.",
    "at": "site/app/play/battery/page.tsx:112",
-   "new": "The prices are real, the battery and the homes are made up. No home trades at these prices: yours pays for delivery too, and gets for its power what its supplier offers. On a calm day a real home battery would earn nothing this way.",
-   "why": "The one truth a buyer must not miss, near the top."
+   "new": "The prices are real; the battery and the homes are made up. Hardly any home trades at these prices: it pays for delivery too, and is paid what its supplier offers. On a day when the price hardly moves, a home battery would earn nothing.",
+   "why": "A few homes were on such plans, so 'no home' was too strong; and a calm day is one without wind."
   },
   {
    "when": "always, at the foot",
@@ -471,6 +563,55 @@
    "at": "site/app/play/battery/page.tsx:161",
    "new": "A score you post is public: the day, your nickname if you gave one, the score, the settings and the time. We also keep the moves of each finished game, without a name, to study how people run batteries. No email, no account.",
    "why": "The same promise in three sentences."
+  },
+  {
+   "when": "always, under the game: which prices these are",
+   "today": "The prices are real: ERCOT's real-time settlement point price at the hub average (HB_HUBAVG), every interval of the day; on the California days, CAISO's real-time price at the SP15 trading hub",
+   "at": "site/app/play/battery/page.tsx:102",
+   "new": "These are the real-time wholesale prices of each quarter of an hour: for Texas (ERCOT) the average of its four main trading hubs, for Southern California (CAISO) the price at its hub, SP15.",
+   "why": "An engineer asked which prices, and the name of California's market."
+  },
+  {
+   "when": "when a reader points at the best scores",
+   "today": "The leaderboard ranks version 5 plays only against version 5 plays with the same mode, battery and add-ons",
+   "at": "site/app/play/battery/page.tsx:130",
+   "new": "The score is what you earned, in dollars. Only games of the same day, the same difficulty and the same battery are ranked together.",
+   "why": "Nothing said what a score is, nor that a bigger battery is ranked apart."
+  },
+  {
+   "when": "when the text or the picture to share is made",
+   "today": "I earned with one home battery percent of perfect foresight No battery My fleet of homes",
+   "at": "site/app/play/battery/Game.tsx:134",
+   "new": "{A hot August day, 10 August 2023}: I earned USD {n} with a home battery, {n} percent of what the perfect battery made. The prices are real, the battery is not.",
+   "why": "A friend who gets it has never heard of perfect foresight."
+  },
+  {
+   "when": "in the short lesson, the first card",
+   "today": "A real day of wholesale prices, Texas's (ERCOT) or California's (CAISO), scrolls past in about 90 seconds, fifteen minutes at a time. On Normal and Hard you see only the past; on Easy the whole day shows ahead.",
+   "at": "site/app/play/battery/Game.tsx:180",
+   "new": "A real day of wholesale prices in Texas or Southern California goes by in about {90} seconds. On Easy you see the whole day before it starts, on Normal and Hard only what has passed.",
+   "why": "The four cards were not among the page's words."
+  },
+  {
+   "when": "in the short lesson, the second card",
+   "today": "Hold Charge to buy power into your battery when it is cheap; hold Sell to discharge it when it is dear. Let go to idle. Keys: C and S, or the arrows.",
+   "at": "site/app/play/battery/Game.tsx:181",
+   "new": "Hold down to buy while power is cheap, and hold down to sell when it is expensive. Let go to wait. On a keyboard use C and S, or the arrows.",
+   "why": "The words of the two buttons."
+  },
+  {
+   "when": "in the short lesson, the third card",
+   "today": "Once a day the fleet is called for the day's dearest hour, with a 15-minute warning. Energy you deliver in that hour earns a bonus: a game rule, modeled on ERCOT's ADER pilot.",
+   "at": "site/app/play/battery/Game.tsx:182",
+   "new": "The most expensive hour of the day comes with a quarter of an hour's warning. What you sell in it earns a bonus: a rule of the game, modeled on a trial in Texas that calls on many home batteries at once.",
+   "why": "Without the fleet and the pilot's name."
+  },
+  {
+   "when": "in the short lesson, the fourth card",
+   "today": "On Hard the battery keeps a backup reserve, every kWh you discharge wears it (a cost), and a grid emergency ends in an outage: keep the house lit, because a dark house costs money. After the day, replay the perfect battery's day beside yours.",
+   "at": "site/app/play/battery/Game.tsx:183",
+   "new": "On Hard each sale wears the battery and a blackout comes: keep enough back to light the house, because a dark house costs money. Afterwards you can watch the perfect battery's day beside yours.",
+   "why": "Plain words for reserve, emergency and outage."
   }
  ],
  "uses": [
@@ -510,9 +651,13 @@
   "why": "A game anyone can win or lose in ninety seconds is hidden under eleven rules, a pilot program's name and the initials of two grids."
  },
  "doubts": [
+  "USD 60.97, the old line's figure, is not what the prices of that day would have paid: USD 16.18 of it is the bonus the game adds in the most expensive hour (site/lib/battery.ts, optimum). By the same rules without the bonus the day gives USD 44.79 (worked out again from site/data/battery_levels.json; the same script gives the note's 60.97 and 0.44 with it). So the line now gives the price itself. No text may quote 60.97 as what a home battery could have earned in Texas.",
+  "Every price of this page per kilowatt-hour: the live price, the look before the day starts and the table at the end show USD per megawatt-hour today (site/lib/battery.ts, shownPrices; site/app/play/battery/Game.tsx:426, 524). If the code cannot be changed, give the messages per megawatt-hour too: one unit on the page.",
+  "Open the page with A hot August day chosen: whoever only presses Start plays the newest day, which the line does not speak of.",
   "The game offers the first day of the blackouts of Winter Storm Uri, in which people died, as a day to play. Samuel may want to take it out of a game.",
   "The best scores start empty for each new day. A few plays before 4 January would help.",
-  "The game says that the perfect battery earns the most any play could. That is true only of the game's three moves; the new words say so.",
-  "The figures in braces in the messages are examples of the form, except those of 10 August 2023 and the USD 105, which the method note gives."
+  "The game says that the perfect battery earns the most any play could. That is true only of the game's three moves, at full speed; the new words say so.",
+  "The figures in braces in the messages are those of the day named, worked out from site/data/battery_levels.json; the 1.20 kilowatt-hours left when a blackout begins is an example of the form.",
+  "One reader wants what the battery would have made over a whole year, since one wild day is a story. No file of ours has it; on the spring day the perfect battery makes USD 0.44, bonus included."
  ]
 }

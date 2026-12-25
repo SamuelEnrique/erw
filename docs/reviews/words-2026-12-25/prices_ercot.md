@@ -14,7 +14,7 @@ A visitor asks: How much more does wholesale power cost in Texas in the evening 
 | 13.6 | above the title | ERCOT | Texas prices, evening against early afternoon | |
 | 13.7 | above the title | Explorer | Power prices | |
 | 13.8 | under the title | Tables and licenses | Sources and licenses | |
-| 13.9 | under the title | Ask ERCOT about this view | Ask a question about these prices | |
+| 13.9 | under the title | Ask ERCOT about this view | Ask about these Texas prices | |
 | 13.10 | under the title | Method | How these figures are worked out | |
 | 13.11 | top of the tool | Hub | Place | |
 | 13.12 | the options of Place | HB_HUBAVG | Texas average | |
@@ -40,14 +40,15 @@ A visitor asks: How much more does wholesale power cost in Texas in the evening 
 | 13.32 | the third chart's lines | Peak median | Evening | |
 | 13.33 | Message: the year chosen is not over | intervals: the year is not over, and the figures cover only the intervals so far. | The year is not over: these figures cover {n} of its {total} quarter-hours. | |
 | 13.34 | Message: always, under the title | Last input interval: | Prices counted up to {time} on {date}, US Central time. | |
-| 13.35 | Message: one figure is missing for the place and year chosen | row for this hub and year | we have no figure | |
-| 13.36 | Message: no figure at all for the place and year chosen | no block summaries for this hub and year | We have no prices for {place} in {year}. Choose another year. | |
-| 13.37 | Message: a time of day lacks one of its five figures | statistics | A price is missing for this time of day, so its bar is not drawn. | |
-| 13.38 | Message: always, under the first chart | Box: Q1 to Q3, accent mark the median, whiskers to the min and max. The price axis is drawn around the boxes; a whisker that reaches past it stops at its edge. | Half of the prices in each row lie inside its box, and the line in it is that row's median. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. | |
-| 13.39 | Message: always, under the second chart | Each point is one ERCOT operating year; the last year is partial. | One point a year; the last covers the year so far. | |
-| 13.40 | Message: always, in the note under a chart | Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00 | Hours are US Central time, on every day of the year, weekends and holidays included. The Texas average is the plain average of four of ERCOT's hubs: North, South, Houston and West. | |
-| 13.41 | Message: the yearly prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
-| 13.42 | Message: the monthly prices did not load | ercot_peak_premium_monthly | The monthly prices did not load. Reload the page in a minute; the yearly figures above are not affected. | |
+| 13.35 | Message: the hover of Ask about these Texas prices | (nothing) | An AI model answers from our data and shows where each figure comes from. | |
+| 13.36 | Message: one figure is missing for the place and year chosen | row for this hub and year | we have no figure | |
+| 13.37 | Message: no figure at all for the place and year chosen | no block summaries for this hub and year | We have no prices for {place} in {year}. Choose another year. | |
+| 13.38 | Message: a time of day lacks one of its five figures | statistics | A price is missing for this time of day, so its bar is not drawn. | |
+| 13.39 | Message: always, under the first chart | Box: Q1 to Q3, accent mark the median, whiskers to the min and max. The price axis is drawn around the boxes; a whisker that reaches past it stops at its edge. | Half of the prices in each row lie inside its box, and the line in it is that row's median. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. | |
+| 13.40 | Message: always, under the second chart | Each point is one ERCOT operating year; the last year is partial. | One point a year; the last covers the year so far. | |
+| 13.41 | Message: always, in the note under a chart | Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00 | Hours are US Central time, on every day of the year, weekends and holidays included. The Texas average is the plain average of four of ERCOT's hubs: North, South, Houston and West. | |
+| 13.42 | Message: the yearly prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
+| 13.43 | Message: the monthly prices did not load | ercot_peak_premium_monthly | The monthly prices did not load. Reload the page in a minute; the yearly figures above are not affected. | |
 
 **Kept as they are:** Year.
 
@@ -76,6 +77,8 @@ A visitor asks: How much more does wholesale power cost in Texas in the evening 
 - The yearly chart does not draw the evening against the early afternoon, which the title promises. That figure is in the same table, for every year.
 - C1003-97: for the West Texas hub the page's December stops three days early (28.475 and 14.05, where 28.74 and 14.40 are right). The year 2025 is not touched; the mend is code.
 - 'Evening' starts at 4 pm. In a Texas summer that is afternoon; the hours stand in the line and beside the word everywhere.
+- Once 2026 is over the line must be filled from its template with the newest full year.
+- Two rules changed inside the years shown: the highest price allowed fell from USD 9,000 to 5,000 per megawatt-hour in 2022, and a new real-time market began on 5 December 2025 (C1003-136). One sentence with both dates belongs under the chart by year, once ERCOT's notices are read.
 
 **What its last readers took it for:**
 

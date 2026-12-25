@@ -23,8 +23,8 @@
  "line": {
   "today": "A utility that operates 40,818 MW of power plants, most of it gas, and plans 969 MW more (EIA, October 2026). Its rows name Florida, Texas, California, Georgia. 475 public rows of 7 tables name it.",
   "at": "site/app/companies/[id]/page.tsx:148",
-  "new": "Florida Power & Light ran 40,818 MW of power plants in October 2026, more than any other company on EIA's list, and two thirds of it burns gas.",
-  "template": "{Company} ran {plants_mw} MW of power plants in {month}, {its_rank_on_the_list}, and {share_in_words} of it {burns_gas_or_is_solar}.",
+  "new": "Florida Power & Light, which NextEra Energy owns, can make up to 40,818 MW at any one moment, more than any other single company on EIA's list of October 2026. Two thirds of that is gas.",
+  "template": "{Company}{, which {parent} owns,} can make up to {operating_mw} MW at any one moment, {rank_in_words} on EIA's list of {month_of_the_list_in_service}. {Share_in_words} of that is {main_fuel}.",
   "figures": [
    {
     "text": "40,818",
@@ -33,14 +33,14 @@
     "raw": 40818.1,
     "date": "October 2026",
     "date_expr": "re.search(r'as of ([A-Z][a-z]+ [0-9]{4})', d['sources']['eia860m_operating_generators']).group(1)",
-    "how": "The page's own first large number, added up from 241 generators at 140 plants on EIA's list. The rank: the list sorted by the same column. Two thirds: 26,891 of 40,818 MW is gas, 65.9 percent (site/data/companies/c/4e.json)."
+    "how": "The page's own first large number, added up from 241 generators at 140 plants on EIA's list. The rank: the list sorted by the same column. Two thirds: 26,891 of 40,818 MW is gas, 65.9 percent (site/data/companies/c/4e.json). The megawatts are nameplate, the full power each maker gives (docs/methods/companies.md). The owner: NextEra Energy, Inc., from the nuclear regulator's list (parent and parent_basis in the same file)."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "See what its power is made from in the first table, then how old its plants are in the chart below."
+  "new": "See what its plants run on in the first table, then how old they are in the chart below."
  },
  "controls": [
   {
@@ -56,16 +56,16 @@
    "kind": "note",
    "today": "Its rows name {states}.",
    "at": "site/app/companies/[id]/page.tsx:148",
-   "new": "Named in {Florida, Texas, California, Georgia}",
-   "why": "A company has no rows to a stranger."
+   "new": "Has plants, shares of plants, customers or plans in {Florida, Texas, California, Georgia}",
+   "why": "'Named by whom, and as what?' asked all three."
   },
   {
    "where": "the first sentences",
    "kind": "note",
    "today": "{475} public rows of {7} tables name it; {2} held rows do too.",
    "at": "site/lib/companydb.ts:231",
-   "new": "{475} public records name it.",
-   "why": "The count of tables helps nobody."
+   "new": "It appears {475} times on the {7} public lists we read.",
+   "why": "It sounded like a background check on a suspect, and 475 entries are not 475 documents."
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -80,24 +80,24 @@
    "kind": "labels",
    "today": "Kind; Segment; Parent",
    "at": "site/app/companies/[id]/page.tsx:154",
-   "new": "What it is; Main fuel or business; Parent company",
-   "why": "As on the list."
+   "new": "What it is; Main fuel, if any; Parent company",
+   "why": "As on the list of companies."
   },
   {
    "where": "the panel",
    "kind": "label",
    "today": "EIA utility id",
    "at": "site/app/companies/[id]/page.tsx:157",
-   "new": "EIA's number for it",
-   "why": "Plainer."
+   "new": "EIA's company ID",
+   "why": "'Number' read as a figure."
   },
   {
    "where": "the panel, beside that label",
    "kind": "hover",
    "today": "Another id is another company, even of the same group",
    "at": "site/app/companies/[id]/page.tsx:157",
-   "new": "Another number is another company, even with the same parent.",
-   "why": "The one part of 60 words that matters."
+   "new": "Sister companies each have an ID of their own.",
+   "why": "It read as a riddle."
   },
   {
    "where": "the panel",
@@ -120,8 +120,8 @@
    "kind": "label",
    "today": "Seen",
    "at": "site/app/companies/[id]/page.tsx:160",
-   "new": "First and last date on any list",
-   "why": "'Seen 1958-11-01 to 2027-10-01 (planned)' stopped the reader of 22 December."
+   "new": "Earliest and latest date, such as a plant's start",
+   "why": "'The date of what?' asked two."
   },
   {
    "where": "the panel",
@@ -136,24 +136,24 @@
    "kind": "hover",
    "today": "The lowest confidence of the rules that matched its rows: 1.0 an EIA id, 0.95 a reviewed alias, 0.9 an anchored name",
    "at": "site/app/companies/[id]/page.tsx:161",
-   "new": "Its weakest link: a federal number is certain, a matching name less so.",
-   "why": "Plainer."
+   "new": "Matched by a federal ID, or only by its name, which is less sure.",
+   "why": "All three read it three times."
   },
   {
    "where": "the panel",
    "kind": "heading over a list of links",
    "today": "Its rows",
    "at": "site/app/companies/[id]/page.tsx:164",
-   "new": "Where it is named",
-   "why": "As above."
+   "new": "Where it appears",
+   "why": "In a newspaper a company is 'named' in a lawsuit."
   },
   {
    "where": "in that list, and over each table at the foot",
    "kind": "labels",
    "today": "EIA-860M operating generators; EIA-860M planned generators; EIA-860 plants; EIA-860 generator owners",
    "at": "site/lib/companydb.ts:56",
-   "new": "Generators running; generators planned; plants, yearly; shares of plants (all from EIA)",
-   "why": "The forms' numbers are codes."
+   "new": "In service; planned; its plants in EIA's yearly survey; shares of plants (all EIA)",
+   "why": "'Plants, yearly' could be two different surveys."
   },
   {
    "where": "in that list, and over each table at the foot",
@@ -168,16 +168,32 @@
    "kind": "headlines",
    "today": "Operating; Planned",
    "at": "site/app/companies/[id]/page.tsx:135",
-   "new": "Running; Planned",
-   "why": "As on the list."
+   "new": "In service, {October 2026}; Planned as of {September 2026}",
+   "why": "Each with the month of its own list (row C1003-163). To an engineer a plant is running when it makes power this minute. EIA's list also holds plants on standby."
   },
   {
    "where": "beside the first",
    "kind": "hover",
    "today": "Nameplate MW of the {241 operating generators} at {140 plants} it operates (EIA-860M).",
    "at": "site/app/companies/[id]/page.tsx:135",
-   "new": "{241} generators at {140} plants, from EIA's list",
-   "why": "Plainer."
+   "new": "Full power (nameplate) of {241} generators at {140} plants, from EIA's list",
+   "why": "Which rating, asked the engineer."
+  },
+  {
+   "today": "Nameplate MW of planned generators at {13 plants} it would operate (EIA-860M).",
+   "at": "site/app/companies/[id]/page.tsx:136",
+   "why": "The planned list is a month older (row C1003-163).",
+   "where": "beside Planned",
+   "kind": "hover",
+   "new": "Full power at {13} plants; one that has since started may count twice."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "A reader wants the plans up here, with their kind and their year. The file has both: 13 solar farms, all due in 2027.",
+   "where": "under that number",
+   "kind": "headline note, new",
+   "new": "{All of it solar}, due to start in {2027}"
   },
   {
    "where": "the large numbers",
@@ -192,8 +208,8 @@
    "kind": "hover",
    "today": "Nameplate MW times the percent owned, of {5 jointly owned generators} (EIA-860 schedule 4 lists only those).",
    "at": "site/app/companies/[id]/page.tsx:137",
-   "new": "Partly the same plants as under Running, so do not add the two.",
-   "why": "What a reader would otherwise do."
+   "new": "Partly the same plants as under In service, so do not add the two.",
+   "why": "The new name of that number."
   },
   {
    "where": "the large numbers",
@@ -202,6 +218,14 @@
    "at": "site/app/companies/[id]/page.tsx:138",
    "new": "Waiting to connect in Texas",
    "why": "As on the list."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "All three asked why only Texas; one asked whether a project counts twice. It can.",
+   "where": "beside that number",
+   "kind": "hover, new",
+   "new": "Only Texas: most other lists name no company. May stand under Planned too."
   },
   {
    "where": "the large numbers",
@@ -232,8 +256,8 @@
    "kind": "column heads",
    "today": "Fuel; MW; Share",
    "at": "site/app/companies/[id]/page.tsx:188",
-   "new": "Fuel; MW; Percent of all it runs",
-   "why": "Percent of what, said."
+   "new": "Fuel or kind; MW; Percent of its MW in service",
+   "why": "A battery is no fuel, and the percent is of megawatts, not of the power made."
   },
   {
    "where": "the first table",
@@ -256,8 +280,8 @@
    "kind": "legend",
    "today": "Operating, by first month; Planned, by planned month; ERCOT queue, by queue date",
    "at": "site/app/companies/[id]/page.tsx:122",
-   "new": "Running; Planned; Waiting to connect in Texas",
-   "why": "The title says the rest."
+   "new": "In service; Planned; Waiting to connect in Texas, by the year it asked",
+   "why": "The third kind of bar stands at the year of the request, not of a start."
   },
   {
    "where": "the chart, when its years are many",
@@ -272,16 +296,16 @@
    "kind": "chart title",
    "today": "Deals by quarter",
    "at": "site/app/companies/[id]/page.tsx:209",
-   "new": "Deals by quarter",
-   "why": "Kept."
+   "new": "Deals the news reported, by quarter",
+   "why": "Nothing said what a deal is."
   },
   {
    "where": "the foot",
    "kind": "heading",
    "today": "Its rows",
    "at": "site/app/companies/[id]/page.tsx:219",
-   "new": "Every public record that names it",
-   "why": "As above."
+   "new": "Every entry we can show",
+   "why": "No list of ours holds every record of a utility this size."
   },
   {
    "where": "under that heading",
@@ -296,8 +320,8 @@
    "kind": "column heads",
    "today": "Row; Role; Name as written; Date; Detail; Match",
    "at": "site/app/companies/[id]/page.tsx:58",
-   "new": "Entry; Its part; Name as written; Date; Details; How sure",
-   "why": "Plainer."
+   "new": "Entry; Its role; Name as written; Date; Details; How sure",
+   "why": "'Its part' read as the share it owns."
   },
   {
    "where": "under a long table",
@@ -335,7 +359,7 @@
   },
   {
    "term": "independent power producer",
-   "means": "a company that makes power to sell and has no homes to serve"
+   "means": "a company that makes power to sell and is not the local utility"
   },
   {
    "term": "power marketer",
@@ -359,7 +383,7 @@
   },
   {
    "term": "waiting to connect in Texas",
-   "means": "asking the Texas grid operator for permission, and not yet cleared"
+   "means": "on the Texas grid operator's list, asking to connect; some are never built"
   },
   {
    "term": "share of a plant",
@@ -367,7 +391,7 @@
   },
   {
    "term": "generator",
-   "means": "one machine that makes power; a plant may have several"
+   "means": "one entry on EIA's list: a turbine, or a block of panels or batteries"
   },
   {
    "term": "nuclear regulator (NRC)",
@@ -388,6 +412,20 @@
   {
    "term": "we need a license",
    "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "deal",
+   "means": "a sale, a financing or a power contract that a news story reported",
+   "how": "docs/methods/deal_tracker.md:29"
+  },
+  {
+   "term": "full power (nameplate)",
+   "means": "the most its maker says a plant can deliver at any one moment"
+  },
+  {
+   "term": "in service",
+   "means": "already built, on EIA's list; some may be on standby or out of order",
+   "how": "site/app/storage/page.tsx, FLEET_STATUS_WORDS: EIA's operating inventory also counts units on standby and out of service"
   }
  ],
  "messages": [
@@ -401,7 +439,8 @@
    "when": "the first sentence, for a company that runs no plant and plans one",
    "today": "{A developer}. Its rows name {Texas}.",
    "at": "site/app/companies/[id]/page.tsx:148",
-   "new": "{Company} ran no power plant in {month}. It had {planned} MW planned, {most of it} {solar}."
+   "new": "{Company} had no plant in service in {October 2026}. As of {September 2026} it planned {planned} MW, {most of it} {solar}.",
+   "why": "Each figure with the month of its own list."
   },
   {
    "when": "the first sentence, for a company that only waits in Texas",
@@ -425,13 +464,20 @@
    "when": "records we may not show",
    "today": "License needed: the publishers ask for permission, not yet recorded (warehouse/metadata/license_status.csv). The rows are counted, never shown.",
    "at": "site/app/companies/[id]/page.tsx:166",
-   "new": "{count} more records name it, in tables not shown without their publishers' permission."
+   "new": "{count} more entries are not shown without their publishers' permission."
   },
   {
    "when": "deals name the company and we may not show them",
    "today": "{count} rows of energy_deals name this company; the table is held for a license, so no deal is drawn.",
    "at": "site/app/companies/[id]/page.tsx:212",
    "new": "{count} news stories of deals name this company. They are not shown without their publishers' permission."
+  },
+  {
+   "when": "the two EIA lists are of different months",
+   "today": "EIA-860M's operating inventory here is of {month} and its planned inventory of {month}, so a generator that began operating between the two is counted in both, in operating and in planned MW.",
+   "at": "site/lib/companydb.ts:50",
+   "new": "The list of plants in service is of {October 2026}, the planned one of {September 2026}: a plant that started in between is counted in both.",
+   "why": "As on the list of companies."
   }
  ],
  "uses": [
@@ -498,14 +544,14 @@
  ],
  "gain": {
   "score": 3,
-  "why": "Today's sentence, written in December, already says what the company runs. What is new is its size among the others, and the end of 'its rows' and 'public rows of 7 tables name it'."
+  "why": "Today's sentence, written in December, already says what the company runs. What is new: what the megawatts are, whose company it is, its size among the others, and the end of 'its rows' and 'public rows of 7 tables name it'."
  },
  "doubts": [
   "The pattern of the title: '{company as EIA writes it}, what it runs and plans'. For one that runs and plans nothing: '{company}, and where it is named'. EIA's spelling is kept in the title; the sentence may drop 'Co'.",
   "How the line reads when a company has no figure of that kind stands under the messages: of 12,708 companies 6,087 run a plant, 778 only plan one, 756 only wait in Texas, 1,558 only own part of one, and 3,529 have no megawatts at all.",
-  "The rank is new and must be worked out from the list: 'more than any other company', 'the third most', and past the hundredth nothing at all.",
+  "The rank is new and must be worked out from the list: 'more than any other single company', 'the third most', and past the hundredth nothing at all. It is of single companies: Duke Energy's twelve together have more. The owner is known for 18 companies only; for the others the words between the commas fall away.",
   "The license record marks the company tables 'license needed' as a whole, though this file has public rows only. The figure of the line is EIA's own.",
-  "'Its rows name Florida, Texas, California, Georgia' says where a list names the company, not where it has customers. The new label says 'Named in'.",
-  "The list is October's; the storage pages and the map have November's."
+  "Florida Power & Light runs plants in Florida only; the other three states are there because EIA's yearly list gives it part of one generator in each. The file knows which is which, so the page could say 'Runs plants in Florida; owns part of plants in Texas, California and Georgia'. Code.",
+  "The list of plants in service is October's and the planned one September's (row C1003-163), so no sentence gives one month for both. The company of the line is not touched: its 13 planned solar farms are all due in 2027. The storage pages and the map have November's list."
  ]
 }

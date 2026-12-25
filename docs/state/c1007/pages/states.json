@@ -20,13 +20,13 @@
  "title": {
   "today": "Every state",
   "at": "site/app/states/page.tsx:348",
-  "new": "How every state makes its electricity, and what it pays"
+  "new": "How every state makes its electricity, and what homes pay"
  },
  "line": {
   "today": "What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who operates its grid, and its emissions: one state, or two side by side, from EIA's monthly and annual figures.",
   "at": "site/app/states/page.tsx:349",
-  "new": "Homes in Hawaii paid 45.9 cents for a kilowatt-hour of electricity in the year to October 2026, almost four times what homes in North Dakota paid.",
-  "template": "Homes in {the_state_where_it_costs_most} paid {price} cents for a kilowatt-hour of electricity in the year to {month}, {times_in_words} what homes in {the_state_where_it_costs_least} paid.",
+  "new": "Homes in Hawaii, the only state that makes most of its power from oil, paid 45.9 cents a kilowatt-hour in the year to October 2026, almost four times what homes in North Dakota paid.",
+  "template": "Homes in {highest_state}{, the only state that makes most of its power from oil,} paid {cents} cents a kilowatt-hour in the year to {month}, {times_in_words} what homes in {lowest_state} paid.",
   "figures": [
    {
     "text": "45.9",
@@ -35,14 +35,14 @@
     "raw": 45.942,
     "date": "October 2026",
     "date_expr": "d['retail']['last12']['to']",
-    "how": "What Hawaii's homes paid over what they bought, November 2025 to October 2026, as the page works it out for each state. North Dakota: 12.4 cents (site/data/states/nd.json), so 3.7 times. The country: 18.1. Every state has such a figure but Colorado and New Mexico, where EIA left out a month or more; none of the others is above Hawaii or below North Dakota."
+    "how": "What Hawaii's homes paid over what they bought, November 2025 to October 2026, as the page works it out for each state. North Dakota: 12.4 cents (site/data/states/nd.json), so 3.7 times. The country: 18.1. Every state has such a figure but Colorado and New Mexico, where EIA left out a month or more; none of the others is above Hawaii or below North Dakota. Oil: 'Oil and other' made 79.4 percent of Hawaii's electricity in those twelve months (generation.last12 of the same file). Of the kinds that group can hold beside oil Hawaii has one plant of 39 MW, at most 4 percent of the total. In no other state is that group the largest source; Alaska is next with 13.9 percent. Row C1003-153 of the numbers review may move the share, not the sentence."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state under State, and a second under Compare with, to see who pays more."
+  "new": "Pick your state, then one to compare it with: the first table then shows what homes pay in each."
  },
  "controls": [
   {
@@ -78,6 +78,38 @@
    "new": "{first state}; {second state}"
   },
   {
+   "today": "Side by side",
+   "at": "site/app/states/page.tsx:372",
+   "why": "As on the page of batteries by place.",
+   "where": "the first table, once a second state is picked",
+   "kind": "heading",
+   "new": "The two side by side"
+  },
+  {
+   "today": "Net generation, last twelve months (TWh); {Natural gas} share, last twelve months",
+   "at": "site/app/states/page.tsx:301",
+   "why": "The words of the large numbers.",
+   "where": "that table",
+   "kind": "row labels",
+   "new": "Electricity made in twelve months, TWh; {Natural gas}, percent of it"
+  },
+  {
+   "today": "Average price, {homes (residential)} (cents a kWh)",
+   "at": "site/app/states/page.tsx:303",
+   "why": "The row the first step sends a visitor to.",
+   "where": "that table",
+   "kind": "row label",
+   "new": "What {homes} pay, cents a kilowatt-hour"
+  },
+  {
+   "today": "Operating capacity (GW); CO2 from power, {year} (million t)",
+   "at": "site/app/states/page.tsx:304",
+   "why": "'Capacity' is the trade's word.",
+   "where": "that table",
+   "kind": "row labels",
+   "new": "Full power of its plants, GW; CO2 from them, million tons"
+  },
+  {
    "where": "beside each menu, for a browser without scripts",
    "kind": "button",
    "today": "Show",
@@ -90,8 +122,8 @@
    "kind": "hover",
    "today": "Choose a second place under the first; every table and chart below then shows both, or the two in one chart.",
    "at": "site/app/states/page.tsx:350",
-   "new": "Pick a second state, and every table and chart below shows both.",
-   "why": "Shorter."
+   "new": "Pick a second state, and the tables and charts below show both.",
+   "why": "One chart, of the electricity sold, shows the first state only."
   },
   {
    "where": "under the first sentences",
@@ -142,6 +174,14 @@
    "why": "The reader of 22 December could not find the dates."
   },
   {
+   "today": "",
+   "at": "",
+   "why": "All three readers would look here for Hawaii's 45.9 cents and find 41.5.",
+   "where": "under that number",
+   "kind": "note, new",
+   "new": "Homes, businesses and industry together; what homes alone pay is further down."
+  },
+  {
    "where": "the large numbers",
    "kind": "headline",
    "today": "CO2 from power, {year}",
@@ -162,16 +202,16 @@
    "kind": "note",
    "today": "Monthly, not hourly: no public source gives a state's generation by the hour.",
    "at": "site/app/states/page.tsx:367",
-   "new": "By the month: nobody publishes a state's electricity by the hour.",
-   "why": "Shorter."
+   "new": "By the month: EIA does not publish a state's electricity by the hour.",
+   "why": "'Nobody' was false: New York's grid operator does, for its one state (row C1003-157 of the numbers review)."
   },
   {
    "where": "under the large numbers",
    "kind": "link",
    "today": "the Grid tool, at {Texas}'s largest authority's region",
    "at": "site/app/states/page.tsx:368",
-   "new": "Hour by hour, for the grid around {Texas}",
-   "why": "Says where it leads."
+   "new": "Hour by hour, for the main grid in {Texas}",
+   "why": "Texas has a grid inside it, not around it. The link opens the grid that serves the most of a state's people."
   },
   {
    "where": "the first section",
@@ -218,8 +258,16 @@
    "kind": "hover",
    "today": "A source can be below zero: pumped storage uses more than it makes, and it is counted in Oil and other (EIA's code HPS), so that line can fall below zero.",
    "at": "site/app/states/page.tsx:80",
-   "new": "Solar is solar farms only, not roofs. Oil and other can fall below zero.",
-   "why": "The two things a reader trips on, first."
+   "new": "Oil and other can go negative: its pumped storage uses more than it makes.",
+   "why": "Three readers asked how a source can make less than nothing."
+  },
+  {
+   "today": "Solar is EIA's utility-scale solar: small-scale solar, such as rooftop panels, is not in EIA's state figures here.",
+   "at": "site/app/states/page.tsx:80",
+   "why": "It stood in a hover. In Hawaii and California it changes what the chart means.",
+   "where": "under the first chart, in plain sight",
+   "kind": "note",
+   "new": "Solar counts sites of one megawatt or more; most rooftop panels are left out."
   },
   {
    "where": "the first table",
@@ -306,8 +354,8 @@
    "kind": "chart title",
    "today": "Average retail price, {homes}, cents a kWh",
    "at": "site/app/states/page.tsx:399",
-   "new": "What {homes} pay, cents a kilowatt-hour",
-   "why": "Plainer."
+   "new": "What {homes} pay, cents a kilowatt-hour, not adjusted for inflation",
+   "why": "The chart runs over years: part of any climb is inflation."
   },
   {
    "where": "the third section",
@@ -340,6 +388,14 @@
    "at": "site/app/states/page.tsx:165",
    "new": "Source; Full power, MW; Full power in summer heat, MW; Generators",
    "why": "Plainer."
+  },
+  {
+   "today": "({number} MWh)",
+   "at": "site/app/states/page.tsx:168",
+   "why": "The row also holds pumped storage, for which EIA gives no MWh: 22,224 of the country's 80,381 MW (row C1003-157).",
+   "where": "in that table's last column, beside batteries",
+   "kind": "note in a cell",
+   "new": "({number} MWh in the batteries alone)"
   },
   {
    "where": "the fourth section",
@@ -378,24 +434,24 @@
    "kind": "note",
    "today": "Retired already, in EIA-860M's retired sheet: {years and MW}",
    "at": "site/app/states/page.tsx:187",
-   "new": "Already shut down: {years and MW}",
-   "why": "Plainer."
+   "new": "Shut down since {January 2025}: {years and MW}",
+   "why": "The list holds only the last two years, not every plant ever shut (row C1003-158)."
   },
   {
    "where": "the fifth section",
    "kind": "heading",
    "today": "Who operates its grid",
    "at": "site/app/states/page.tsx:411",
-   "new": "Who runs the grid its people live on",
-   "why": "The table counts people."
+   "new": "Who runs the grid that serves it",
+   "why": "Nobody lives on a grid: all three readers stopped there."
   },
   {
    "where": "the fifth section",
    "kind": "column heads",
    "today": "Balancing authority; One of the seven grids; Counties; Share of the people",
    "at": "site/app/states/page.tsx:208",
-   "new": "Balancing authority; Regional grid operator, if any; Counties; Percent of its people",
-   "why": "Nobody has met the seven; and the Tennessee Valley Authority is big too."
+   "new": "Balancing authority; Its regional power market, if any; Counties; Percent of its people",
+   "why": "Every area has a grid operator; only some have a market. The same words as on the page of batteries by place."
   },
   {
    "where": "the fifth section",
@@ -418,8 +474,16 @@
    "kind": "row labels",
    "today": "Net interstate trade (out less in); Estimated losses",
    "at": "site/app/states/page.tsx:218",
-   "new": "Sent to other states, less taken in; lost on the way, an estimate",
-   "why": "Plainer."
+   "new": "Sent to other states, minus what came in; lost on the way, an estimate",
+   "why": "'Less taken in' took a reader three readings."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "Without it the rows do not add up: Vermont bought 6.18 TWh from Canada in 2024 (row C1003-155). It can go once the code draws those rows.",
+   "where": "under that table",
+   "kind": "note, new",
+   "new": "Left out: trade with other countries, and power that factories make and use themselves."
   },
   {
    "where": "the sixth section",
@@ -442,8 +506,8 @@
    "kind": "row label",
    "today": "Marketed production",
    "at": "site/app/states/page.tsx:254",
-   "new": "Produced and sold",
-   "why": "Plainer."
+   "new": "Gas sent to market (EIA's marketed production)",
+   "why": "'Produced and sold' could be three different figures; EIA's own name settles which."
   },
   {
    "where": "the seventh section",
@@ -454,20 +518,28 @@
    "why": "Plainer."
   },
   {
+   "today": "",
+   "at": "",
+   "why": "Added up, the rows count them twice (row C1003-158).",
+   "where": "under that table",
+   "kind": "note, new",
+   "new": "Biofuels stand in two rows: petroleum and renewable energy."
+  },
+  {
    "where": "the seventh section",
    "kind": "row label",
    "today": "Electricity sold to customers (already counted in the total)",
    "at": "site/lib/states.ts:56",
-   "new": "Electricity sold (already in the total)",
-   "why": "Shorter."
+   "new": "Electricity sold (not added again: the energy above made it)",
+   "why": "A reader asked whether not every row is in the total."
   },
   {
    "where": "the eighth section",
    "kind": "heading",
    "today": "Large loads and severance tax",
    "at": "site/app/states/page.tsx:423",
-   "new": "Laws on very large power users, and taxes on oil and gas",
-   "why": "Two trade words in five."
+   "new": "Laws on large users such as datacenters, and taxes on oil and gas",
+   "why": "Two readers looked for datacenters and would have scrolled past."
   },
   {
    "where": "the eighth section",
@@ -532,8 +604,8 @@
    "means": "power EIA counts in the total without saying what made it"
   },
   {
-   "term": "very large power user",
-   "means": "one site that asks for as much power as a whole town",
+   "term": "large users",
+   "means": "datacenters, factories and others whose demand is as big as a town's",
    "how": "The laws on the page begin at 10 MW (South Dakota) to 150 MW (Alabama). One megawatt is the average use of 827 US homes (docs/state/c1007/homes.py), so 10 MW is that of some 8,000."
   },
   {
@@ -563,6 +635,23 @@
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "gigawatt-hour (GWh)",
+   "means": "one thousand megawatt-hours"
+  },
+  {
+   "term": "gigawatt (GW)",
+   "means": "one thousand megawatts"
+  },
+  {
+   "term": "generator",
+   "means": "one entry on EIA's list: a turbine, or a block of panels or batteries",
+   "how": "As on the map of projects."
+  },
+  {
+   "term": "pumped storage",
+   "means": "water pumped uphill with spare power, then let down to make power"
   }
  ],
  "messages": [
@@ -596,7 +685,8 @@
    "when": "Texas's law on very large power users",
    "today": "Texas's S.B. 6 is not listed, because an official copy that may be read automatically has not been found",
    "at": "site/data/states/tx.json:1",
-   "new": "Texas has a law on very large power users, S.B. 6. It is not on our list yet: we have not found an official copy we may read."
+   "new": "Texas has a law on large users, S.B. 6. We have not added it to our list yet.",
+   "why": "The law is public; the reason is our own rule on which hosts a program may read."
   },
   {
    "when": "no plant is being built or planned there",
@@ -634,6 +724,20 @@
    "today": "not stated",
    "at": "site/app/states/page.tsx:280",
    "new": "not stated in the law"
+  },
+  {
+   "when": "one of the two authorities that ended in April is named (Colorado, Montana, Nebraska, New Mexico, South Dakota, Utah, Wyoming)",
+   "today": "",
+   "at": "",
+   "new": "{Authority} ended on {April 1, 2026}, when the central plains grid took in this area. We cannot say how its people divide since.",
+   "why": "Row C1003-156: the page names both as if they still ran these grids."
+  },
+  {
+   "when": "until EIA's revised gas figures are read again",
+   "today": "",
+   "at": "",
+   "new": "EIA has since revised these gas figures; the new ones are not here yet.",
+   "why": "Row C1003-154: the year 2025 is from before the revision."
   }
  ],
  "uses": [
@@ -715,12 +819,14 @@
   "why": "Today the page opens on Texas under a sentence of forty-seven words with no figure. Nobody reads 'four times what homes in North Dakota paid' without wondering about his own state, and the first step answers it."
  },
  "doubts": [
-  "The page opens on Texas and the line is about Hawaii and North Dakota. Once a state is picked, the line can say its own: 'Homes in Texas paid 16.0 cents for a kilowatt-hour in the year to October 2026; the country as a whole paid 18.1.' The first step is to pick, so the change will be seen.",
-  "Prices are in the dollars of their year, not adjusted for inflation; the chart of prices since 2001 should say so near its title.",
-  "The paragraph on Texas's S.B. 6 that the reader of 22 December called the worst thing on the page has been cut since to one sentence in the data file. The new words are plainer still, and need the data machine to write them.",
-  "The headline price covers all buyers, homes and factories together, and the line covers homes. The label says 'all buyers'; a headline for homes would serve a visitor better.",
+  "The page opens on Texas and the line is about Hawaii and North Dakota. Once a state is picked, the line can say its own: 'Homes in Texas paid 16.0 cents for a kilowatt-hour in the year to October 2026; the country as a whole paid 18.1.' With two picked: 'Homes in Texas paid 16.0 cents for a kilowatt-hour in the year to October 2026; homes in California paid 32.2.' A reader asked for just that. Code.",
+  "The sentence on Texas's S.B. 6 stands in the data file (tx.json): the data machine must write the new one. All three readers heard a refused program in the old words.",
+  "The headline price covers all buyers and the line covers homes. All three readers want the homes' price up there, or both; it is in the same file. Code. Until then the note under the number sends them down.",
   "'not itemized by EIA' is what remains when EIA withholds a source to protect one plant's owner; it is not a kind of plant.",
   "On a phone most tables are cut at the right edge.",
-  "Under Who runs the grid its people live on, the percents are wrong today: whole counties are given to one utility, so California's operator gets 99.93 percent (row C1003-145). The table must be mended or left out before the page opens; if it is worked from customers, its last head becomes 'Percent of its power customers'. No sentence here uses it."
+  "Under Who runs the grid that serves it, the percents are wrong today: whole counties are given to one utility, so California's operator gets 99.93 percent (row C1003-145). The table must be mended or left out before the page opens; if it is worked from customers, its last head becomes 'Percent of its power customers'. No sentence here uses it.",
+  "The line stands whatever row C1003-153 does (generation counted twice in 35 places): prices are not touched, and Hawaii's oil is far above half. Its table's percents must be built again.",
+  "'Transportation' as a buyer of power: a reader asked whether it means cars or trains. No method note of ours says, so the label stays EIA's; its own definition should be read and printed.",
+  "One chart is in TWh a year and the next in GWh a month: one unit would spare a definition. Code."
  ]
 }

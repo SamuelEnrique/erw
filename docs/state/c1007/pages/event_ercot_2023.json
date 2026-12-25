@@ -24,8 +24,8 @@
  "line": {
   "today": "This page sets ERCOT's demand served, its peak hour each day, the carbon intensity of its generation and its hub prices over 2023-08-01 to 2023-09-10 against the same weekdays 364 and 728 days earlier.",
   "at": "site/app/events/ercot-heat-2023/page.tsx:48",
-  "new": "The real-time wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, the day the grid operator declared an emergency. It ordered no blackouts.",
-  "template": "The real-time wholesale price of power in Texas reached USD {price} a kilowatt-hour on {day}, the day the grid operator declared an emergency. It ordered no blackouts.",
+  "new": "On 6 September 2023 Texas's grid operator declared an emergency but ordered no blackouts; real-time wholesale power reached USD 5.08 a kilowatt-hour, against about three cents in a typical hour of those weeks.",
+  "template": "On {day} Texas's grid operator declared an emergency but ordered no blackouts; real-time wholesale power reached USD {price} a kilowatt-hour, against {typical} in a typical hour of those weeks.",
   "figures": [
    {
     "text": "5.08",
@@ -36,13 +36,22 @@
     "date": "6 September 2023",
     "date_expr": "re.search('real-time price of the window, ([0-9,.]+) USD/MWh, came on ([0-9-]{10})', d).group(2)",
     "how": "The highest price of any quarter of an hour from 1 August to 10 September 2023, for the Texas average: USD 5,075.46 a megawatt-hour. The grid operator wrote that evening that no power outages were necessary."
+   },
+   {
+    "text": "about three cents",
+    "file": "site/data/datacenter/ercot_2023.json",
+    "expr": "round(sorted(d['regions']['HB_HUBAVG']['rt']['v'][5088:6072])[492] / 10)",
+    "raw": 3,
+    "date": "6 September 2023",
+    "date_expr": "'2023-09-06'",
+    "how": "The middle price of the 984 hours from 1 August to 10 September 2023, for the Texas average: USD 29.31 a megawatt-hour. Half of the hours cost less."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Set the price chart beside the chart of demand: the emergency did not come on the day of the highest demand."
+  "new": "Compare the chart of price with the chart of demand: the emergency did not come on the day of the highest demand."
  },
  "controls": [
   {
@@ -57,7 +66,11 @@
  "terms": [
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
+  },
+  {
+   "term": "price of power in Texas",
+   "means": "here, the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -65,27 +78,27 @@
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "earlier years",
-   "means": "the same weekdays of the two years before, averaged"
+   "means": "the matching days of the two years before, Sunday against Sunday, averaged"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "ERCOT",
@@ -94,6 +107,18 @@
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "EEA",
+   "means": "Energy Emergency Alert, the grid operators' own name for these emergencies"
+  },
+  {
+   "term": "reserves",
+   "means": "standby power, and fine adjustments, that a grid operator pays for"
+  },
+  {
+   "term": "UTC, in summer",
+   "means": "the world's standard clock, in summer five hours ahead of Texas"
   }
  ],
  "messages": [
@@ -101,29 +126,50 @@
    "when": "always, under the opening line",
    "today": "On September 6, 2023 ERCOT issued an Energy Emergency Alert Level 2; that evening it exited emergency operations, and wrote that \"No power outages associated with the ERCOT power grid were necessary\". ERCOT's chief executive named the cause: \"High demand, lower wind generation, and the declining solar generation during sunset led to lower operating reserves on the grid\".",
    "at": "site/app/events/ercot-heat-2023/page.tsx:35",
-   "new": "The emergency was of the second of three levels and was over the same evening. The grid operator's chief executive gave the cause as high demand, less wind, and solar power fading at sunset. No outages were necessary, it wrote.",
-   "why": "The same facts, and who gives the cause. The two releases stay linked."
+   "new": "It was a level two emergency (EEA 2) out of three, one step short of ordered blackouts, and was over the same evening. ERCOT's chief executive put it down to high demand, less wind and solar power fading at sunset, which lowered its reserves.",
+   "why": "What level two means, and the cause as the grid operator itself gave it. The two releases stay linked."
   },
   {
    "when": "always, after that",
+   "today": "",
+   "at": "",
+   "new": "The market monitor names another cause as well: ERCOT itself had kept {1,500} MW of supply off its lines that day, so as not to overload them.",
+   "why": "The independent monitor's cause beside the grid operator's own."
+  },
+  {
+   "when": "always, after that too",
    "today": "Eight days later ERCOT wrote that it \"set an all-time peak demand record of 85,464 MW on August 10, 2023\" and a September record of 84,182 MW on September 8; it adds that the records are unofficial until settlement",
    "at": "site/app/events/ercot-heat-2023/page.tsx:43",
-   "new": "By the grid operator's count, which was not yet final, Texas set a record for demand on {10 August 2023}, at {85,464} MW, and a record for any September on {8 September}, at {84,182} MW.",
-   "why": "The same facts. 'A record', because demand has been higher since."
+   "new": "The highest demand of {2023}, a record then and passed since, had come almost four weeks before, on {10 August}: {85,508} MW by ERCOT's own final count. On the day of the emergency it counted {82,705} MW.",
+   "why": "ERCOT's final count in place of its first one, the two days that matter side by side, and that the record has fallen."
   },
   {
    "when": "always, last under the opening line",
    "today": "Demand here is demand served, from EIA's hourly data, which need not equal ERCOT's own peak figures. Days are ERCOT operating days (Central time).",
    "at": "site/app/events/ercot-heat-2023/page.tsx:53",
-   "new": "Demand in the charts is EIA's count and can differ a little from the grid operator's own. Days run midnight to midnight, Central time.",
-   "why": "Shorter."
+   "new": "Demand in the charts is what ERCOT reported to EIA, hour by hour. The figures ERCOT publishes itself can differ a little. Days run midnight to midnight, Central time.",
+   "why": "EIA does not count it; ERCOT does."
   },
   {
    "when": "always, under the first chart",
    "today": "The emergency did not come on the day of the highest demand. On 2023-09-06 EIA's highest hour was {n} MW, beside the 82,705 MW ERCOT announced that evening as its September record; the highest hour of the window came on {day}, {n} MW. The price tells the emergency: the highest 15-minute real-time price of the window was {n} USD/MWh on {day}.",
    "at": "site/app/events/ercot-heat-2023/page.tsx:60",
-   "new": "The emergency did not come on the day of the highest demand. That was {10 August}, at {n} MW; on {6 September} the highest hour was {n} MW. The price shows the emergency: USD {n} per megawatt-hour, the highest of all these days.",
-   "why": "The surprise first, then the figures."
+   "new": "On {6 September} demand peaked at {n} MW, against {n} MW on {10 August}. Wind power averaged {7,727} MW that day, less than half of the day before.",
+   "why": "Goes on from the first thing to try, with the reason, in place of saying it again."
+  },
+  {
+   "when": "always, under the price chart, after its highest prices",
+   "today": "",
+   "at": "",
+   "new": "On {6 September} the price averaged USD {5,036} per megawatt-hour from {7} to {8 p.m.}, five dollars a kilowatt-hour and about the ceiling the rules then set. Half of all hours in these weeks cost less than USD {29}, three cents a kilowatt-hour.",
+   "why": "How long it lasted, both units together, and an ordinary price beside it."
+  },
+  {
+   "when": "always, after that",
+   "today": "",
+   "at": "",
+   "new": "The price alone does not tell an emergency: it passed USD {5,000} per megawatt-hour on {17} and {30 August} too, without one.",
+   "why": "The page says today that the price tells the emergency, which is untrue."
   },
   {
    "when": "a reader points at why Texas comes first",
@@ -155,10 +201,14 @@
  ],
  "gain": {
   "score": 4,
-  "why": "A price of five dollars a kilowatt-hour on a day with no blackout is worth a retelling; the page opens on three quoted press releases."
+  "why": "Five dollars a kilowatt-hour against the usual three cents, with no blackout, is worth a retelling; the page opens on three quoted press releases."
  },
  "doubts": [
   "The labels and messages this page shares with the other event pages are in event_uri.",
-  "The year is in the title because the site has other summers; it cannot go out of date."
+  "The title carries the year because the site has other summers; it cannot go out of date.",
+  "ERCOT's final count of 85,508 MW is in our note on demand growth, which does not say where it was read. The page now gives the first count, 85,464.",
+  "The price from 7 to 8 p.m. and the middle price come from the file behind the datacenter page. The ceiling of USD 5,000 is in our note on the battery game.",
+  "These 41 days are drawn with one point a day. One chart of the evening itself, with wind and sun by the hour, would show what a day's average hides: work for code.",
+  "The market monitor's cause is taken from our review of the numbers (row 176). Its report should be linked beside it."
  ]
 }

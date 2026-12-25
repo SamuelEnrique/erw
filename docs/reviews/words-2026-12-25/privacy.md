@@ -1,4 +1,4 @@
-# 83. Privacy (`/privacy`): labels, buttons and messages
+# 84. Privacy (`/privacy`): labels, buttons and messages
 
 Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
 
@@ -6,14 +6,16 @@ A visitor asks: What do you record about me?
 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
-| 83.1 | **Title** | Privacy | Privacy, and what we record | |
-| 83.2 | **Under the title** | This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. | (no change) | |
-| 83.3 | **Try first** | (nothing) | Read Usage counts: it lists the five things recorded when you open a page, and there are no others. | |
-| 83.4 | the browser's tab | Privacy | Privacy, and what we record | |
-| 83.5 | the last section | Other parties | The companies we rely on | |
-| 83.6 | under the first section | the usage counts method note | how the daily code is made, step by step | |
-
-**Kept as they are:** Usage counts; Cookies and browser storage; Limits on requests; What else the site stores.
+| 84.1 | **Title** | Privacy | Privacy, and what we record | |
+| 84.2 | **Under the title** | This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. | This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. We count ourselves how its pages are used, in a way that cannot follow a person. | |
+| 84.3 | **Try first** | (nothing) | Read the five things we write down: the page, its name, one of four actions, the day, and a one-day code for your browser. | |
+| 84.4 | the browser's tab | Privacy | Privacy, and what we record | |
+| 84.5 | the first section | Usage counts | The five things we write down when you use a page | |
+| 84.6 | the second section | Cookies and browser storage | Cookies, and what the battery game keeps in your browser | |
+| 84.7 | the third section | Limits on requests | How many questions and downloads one visitor may make | |
+| 84.8 | the fourth section | What else the site stores | What else we keep, if you write, sign up or play | |
+| 84.9 | the last section | Other parties | The companies that help run this site | |
+| 84.10 | under the first section | the usage counts method note | how your browser's one-day code is made, step by step | |
 
 **Defined on this page, on pointing at the word:**
 

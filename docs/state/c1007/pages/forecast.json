@@ -14,7 +14,7 @@
   "site/data/predict/index.json",
   "site/data/predict/scores.json"
  ],
- "question": "How much power will your region need the next day, and how far off is the forecast?",
+ "question": "How much power will your region need the next day, and how far off are the forecasts?",
  "menu": {
   "today": "Forecast",
   "new": "Forecast"
@@ -22,38 +22,29 @@
  "title": {
   "today": "ERW forecast",
   "at": "site/app/forecast/view.tsx:644",
-  "new": "Next-day power forecasts, and how they did"
+  "new": "How well can tomorrow's power demand be forecast?"
  },
  "line": {
   "today": "The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened.",
   "at": "site/app/forecast/view.tsx:637",
-  "new": "Tested afterwards on the days from 24 November to 23 December 2026, our next-day forecast of power demand in Texas missed by 4.68 percent on average; the grid operator's own missed by 1.11 percent.",
-  "template": "Tested afterwards on the days from {first_day} to {last_day}, our next-day forecast of power demand in {place} missed by {our_miss} percent on average; the grid operator's own missed by {operator_miss} percent.",
+  "new": "Texas's grid operator forecast the next day's demand to within 2.05 percent on average over the two years to 23 December 2026, less than half the miss of our own method, which ignores the weather.",
+  "template": "{place}'s grid operator forecast the next day's demand to within {operator_miss} percent on average over the two years to {last_day}, {share} the miss of our own method, which ignores the weather.",
   "figures": [
    {
-    "text": "4.68",
+    "text": "2.05",
     "file": "site/data/predict/region-tex.json",
-    "expr": "d['series']['demand']['summary']['last_30_days']['mape']['erw']",
-    "raw": 4.678,
-    "date": "24 November to 23 December 2026",
-    "date_expr": "d['series']['demand']['summary']['last_30_days']['last_day']",
-    "how": "The page's own sentence above the charts and its table The last 30 days, Texas, column ERW forecast, printed there as 4.68: the average gap between forecast and demand, as a percent of each hour's demand, over 720 hours. All thirty days were run afterwards, as if the day before (numbers review C1003-106), and the sentence says so. The review calls Texas's comparison right. Where the page's own check marks one of these months, as for California, the second half of the template is left out."
-   },
-   {
-    "text": "1.11",
-    "file": "site/data/predict/region-tex.json",
-    "expr": "d['series']['demand']['summary']['last_30_days']['mape']['operator']",
-    "raw": 1.114,
-    "date": "24 November to 23 December 2026",
-    "date_expr": "d['series']['demand']['summary']['last_30_days']['last_day']",
-    "how": "The same sentence and row, column Operator, printed there as 1.11: the Texas grid operator's day-ahead forecast as filed with EIA, on the same 720 hours. The page's own check finds that filing sound for these months (99.8 and 100.5 percent of demand)."
+    "expr": "d['series']['demand']['operator_filing']['sound_last_2_years']['mape']['operator']",
+    "raw": 2.047,
+    "date": "23 December 2026",
+    "date_expr": "d['series']['demand']['operator_filing']['sound_last_2_years']['last_day']",
+    "how": "The page's table On hard days, Texas, the row of the last two years, the grid operator's column, printed there as 2.05: the average gap between the forecast reported for the grid operator and demand, as a percent of each hour's demand, over 17,372 hours from 24 December 2024, no month of them marked by the page's own check. Ours on the same hours is 4.94 (raw 4.935), so the grid operator's is 0.41 of it. {share} is 'less than half' under 0.5 and 'less than' up to 1. Leave out everything after the date where ours was closer or where fewer than half the hours can be compared (California, the central plains, Florida, the Northwest). 'Ignores the weather': docs/methods/predict.md, 'reads older demand and no weather'; it knows the calendar too, so 'only past demand' would not be true."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Place, pick a region you know, such as New York: the sentence above the chart says how far off we were there."
+  "new": "Under How it has done, find Winter Storm Uri, February 2021: it shows how badly every forecast missed when blackouts hit Texas."
  },
  "controls": [
   {
@@ -445,8 +436,8 @@
    "kind": "table head",
    "today": "Texas: error, % of the mean",
    "at": "site/app/forecast/lines.tsx:196",
-   "new": "{Texas}: average miss, percent of the average",
-   "why": "Of the average output or demand, since at night solar is zero."
+   "new": "{Texas}: average miss, as a percent of average output or demand",
+   "why": "Round 9: three readers: the average of what"
   },
   {
    "where": "wind and solar, the table of misses, the rows",
@@ -509,8 +500,8 @@
    "kind": "table head",
    "today": "Regression; Regression, recent",
    "at": "site/lib/predict.ts:153",
-   "new": "Our formula; Our formula with newer days",
-   "why": "The two methods of ours that Ours is picked from."
+   "new": "Our formula; The same, reading three more past hours",
+   "why": "Round 9: three readers: newer than what; the note names three more past hours"
   },
   {
    "where": "How it has done, the first table",
@@ -557,8 +548,8 @@
    "kind": "heading",
    "today": "With the weather known (not a forecast), beside the regression and the operator on the same hours, %",
    "at": "site/app/forecast/view.tsx:531",
-   "new": "If the weather had been known in advance, percent",
-   "why": "The thought behind the table."
+   "new": "If the weather had been known in advance: average miss in percent",
+   "why": "Round 9: a unit glued to the end of a sentence"
   },
   {
    "where": "How it has done, the long tables",
@@ -573,16 +564,16 @@
    "kind": "heading",
    "today": "Every hour, the last two years, the highest-demand days and the events, %",
    "at": "site/app/forecast/view.tsx:543",
-   "new": "On hard days: the highest demand, storms and heat waves, percent",
-   "why": "Why anyone would look."
+   "new": "On hard days: storms, heat waves and the highest demand",
+   "why": "Round 9: the first step leads here, so it opens with the storms; the unit moves to the first head"
   },
   {
    "where": "How it has done, the last table, the first head",
    "kind": "table head",
    "today": "Hours scored",
    "at": "site/app/forecast/view.tsx:544",
-   "new": "Which hours",
-   "why": "The next head says how many."
+   "new": "When; average miss in {percent}",
+   "why": "Round 9: carries the unit the heading lost"
   },
   {
    "where": "How it has done, the last table, a row for prices",
@@ -613,8 +604,8 @@
    "kind": "heading",
    "today": "Texas: the operator's filed forecast, checked by month",
    "at": "site/app/forecast/lines.tsx:303",
-   "new": "{Texas}: can the grid operator's forecast and this demand be compared?",
-   "why": "The question the check answers."
+   "new": "{Texas}: our check of the forecast reported for the grid operator",
+   "why": "Round 9: read like a note left on the page"
   },
   {
    "where": "the check of the grid operator's report",
@@ -757,16 +748,16 @@
    "kind": "table head",
    "today": "Day-ahead: ERW forecast, the backtest; Real-time: ERW forecast, two years; Real-time: day-ahead price",
    "at": "site/app/forecast/realtime.tsx:254",
-   "new": "Our miss, day-ahead; Our miss, real-time; The day-ahead price's miss, real-time",
-   "why": "Three misses, each with its forecaster."
+   "new": "Our miss, day-ahead price; Our miss, real-time price; Gap between day-ahead and real-time price",
+   "why": "Round 9: a price cannot miss"
   },
   {
    "where": "the section on other hubs, under the table",
    "kind": "link",
    "today": "Close ercot:HB_WEST",
    "at": "site/app/forecast/realtime.tsx:278",
-   "new": "Close {West Texas}",
-   "why": "The name."
+   "new": "Hide {West Texas}",
+   "why": "Round 9: three readers: near West Texas, or shut it"
   },
   {
    "where": "the table of all places",
@@ -872,7 +863,7 @@
   },
   {
    "term": "shaded range",
-   "means": "where eight of ten past hours fell, at the same time of day"
+   "means": "the range around our forecast that eight in ten past misses stayed within"
   },
   {
    "term": "grid operator",
@@ -920,7 +911,7 @@
   },
   {
    "term": "our formula",
-   "means": "a calculation fitted to the two years before, and fitted again every day"
+   "means": "past demand, weekday, holidays and season, weighted to match the two years before"
   },
   {
    "term": "backtest",
@@ -929,6 +920,10 @@
   {
    "term": "National Weather Service",
    "means": "the federal government's weather forecaster"
+  },
+  {
+   "term": "repeating an earlier day",
+   "means": "the simplest forecast: each hour copies the same hour of an earlier day"
   }
  ],
  "messages": [
@@ -936,15 +931,22 @@
    "when": "always, under the line",
    "today": "The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened.",
    "at": "site/app/forecast/view.tsx:637",
-   "new": "We forecast each region's demand every day, and prices in Texas, California and the central plains. The forecast reported for the grid operator stands beside ours, and both are checked against what happened.",
-   "why": "What there is, where, and that it is checked."
+   "new": "The grid operator's forecast is the mark to beat. Ours shows how far past demand and the calendar alone will take you. Both are checked against what happened, region by region, every day. For Texas, California and the central plains we forecast prices too.",
+   "why": "Round 9: says what each forecast is good for"
   },
   {
    "when": "always, the sentence above the chart, where the grid operator was closer",
    "today": "Over the last 30 days the ERW's forecast of demand for Texas missed by 4.68 % on average, and the operator's own by 1.11 %. The operator's was closer.",
    "at": "site/app/forecast/view.tsx:352",
-   "new": "Over {30} days, tested as if the day before, our forecast of demand in {Texas} missed by {4.68} percent on average; the grid operator's missed by {1.11}. Theirs was closer. On the {9} days we did forecast ahead, ours missed by {4.56}, theirs by {1.24}.",
-   "why": "The page's best sentence, kept, with what it left out: the thirty days are a test run afterwards, and nine were forecast ahead (C1003-106)."
+   "new": "Over the {30} days to {23 December 2026}, our forecast of demand in {Texas} missed by {4.68} percent on average and the grid operator's by {1.11}. Theirs was closer.",
+   "why": "Round 9: 'tested as if the day before' read like a machine; how the days were worked out is the next message"
+  },
+  {
+   "when": "always, under that sentence",
+   "today": "",
+   "at": "",
+   "new": "We worked these days out afterwards, using only what was known the day before. On the {9} days we also forecast ahead, ours missed by {4.56} percent and the grid operator's by {1.24}.",
+   "why": "Round 9: all three took the thirty days for thirty real forecasts"
   },
   {
    "when": "the sentence above the chart, where ours was closer and the two can be compared in every month of the thirty days",
@@ -957,50 +959,57 @@
    "when": "the sentence above the chart, where the page's own check marks one of the months",
    "today": "The ERW's was closer.",
    "at": "site/app/forecast/view.tsx:349",
-   "new": "Over {30} days, tested as if the day before, our forecast of demand in {California} missed by {3.16} percent on average. The grid operator's forecast and the federal count of demand do not measure the same demand there, so we name no winner.",
-   "why": "The page claims a win over the operators of California and the central plains. Against its own demand each of them was closer than we were (C1003-105)."
+   "new": "Over the {30} days to {23 December 2026}, our forecast of demand in {California} missed by {3.16} percent on average. The grid operator's forecast and the federal count of demand do not measure the same demand there, so the two forecasts cannot be compared.",
+   "why": "Round 9: no referee's talk"
   },
   {
    "when": "the sentence above the chart, for prices",
    "today": "Over the last 30 days the ERW's forecast of price for California missed by 20.64 % on average, and simply repeating the day before by 25.89 %. The ERW's was closer.",
    "at": "site/app/forecast/view.tsx:352",
-   "new": "Over {30} days, tested as if the day before, our forecast of the price in {California} missed by {20.64} percent on average; repeating the day before's price would have missed by {25.89}. No grid operator publishes a price forecast.",
-   "why": "Says why there is no operator to compare with."
+   "new": "Over the {30} days to {24 December 2026}, our forecast of the price in {Southern California} missed by {USD 5.63 per megawatt-hour} on average; repeating the day before's price, by {USD 6.74}. We know of no price forecast by the grid operator.",
+   "why": "Round 9: dollars, as a percent swells when a price is near zero; the place is the hub's; three readers doubted that nobody publishes one"
   },
   {
    "when": "the sentence above the chart, for prices in Texas",
    "today": "The two did equally well.",
    "at": "site/app/forecast/view.tsx:349",
-   "new": "Our forecast of the price in {Texas} is the day before's price, repeated: nothing else we tried did better. Over {30} days it missed by {49.57} percent on average.",
-   "why": "Today the page compares the forecast with itself and calls it a draw (C1003-111)."
+   "new": "Our forecast of the price in {North Texas} is the day before's price, repeated: nothing else we tried did better. Over the {30} days to {24 December 2026} it missed by {USD 9.80 per megawatt-hour} on average.",
+   "why": "Round 9: dollars, and the place whose price it is"
   },
   {
    "when": "What this is, and is not, is opened",
    "today": "ERW forecast is a model's output (the warehouse's tier \"derived\"), never a published or official figure. The operator's forecast is the operator's own, as published. The page says what was forecast and how it scored, and nothing on what to do.",
    "at": "site/app/forecast/view.tsx:638",
-   "new": "Our forecast is our own calculation, not an official figure. The grid operator's is the one reported to the federal government. Neither is advice.",
-   "why": "The same three facts. For the central plains the reported forecast is not the operator's own, so 'its own' goes (C1003-107)."
+   "new": "Our forecast is our own calculation, not an official figure. The grid operator's is the one reported to the federal government; where a region has several, theirs are added up.",
+   "why": "Round 9: 'Neither is advice' came out of nowhere; an engineer: the Northwest has no single operator"
   },
   {
    "when": "when it is made is opened",
    "today": "The demand forecast for a place's day is made at 20:00 UTC the day before, from the demand the warehouse holds then (through 23:00 local two days before the day)",
    "at": "site/data/predict/index.json:1",
-   "new": "The demand forecast is made at 20:00 UTC the day before, 3 pm in New York in winter, from demand up to the end of the day before that. The price forecast is made from the prices of the day before.",
-   "why": "One clock a reader has, and what we knew at the time."
+   "new": "Our demand forecast is made at 20:00 UTC the day before, 3 pm in New York in winter, from demand up to two days before. We do not know at what hour the grid operator made its own, or if it was changed later.",
+   "why": "Round 9: an engineer asks at what hour theirs is made: docs/methods/forecast_error.md says EIA does not tell"
+  },
+  {
+   "when": "when it is made is opened, for prices",
+   "today": "",
+   "at": "",
+   "new": "The price forecast reads prices up to the end of the day before, and is tested as if made at 14:00 UTC. The one shown for the next day is often made later, after the auction's prices are out; it does not read them.",
+   "why": "Round 9: an engineer: by then the auction has cleared. docs/methods/predict_price.md says so, and the file's forecast for 25 December was made at 22:00 UTC"
   },
   {
    "when": "what the shaded range means is opened",
    "today": "The band is the 10th and 90th percentile of the method's own past errors at the same local hour, over the last 365 days held: about eight hours in ten have fallen inside it, and each file prints the share that did.",
    "at": "site/data/predict/index.json:1",
-   "new": "Over the past year, about eight hours in ten fell inside this range at the same time of day. Two in ten did not.",
-   "why": "The second sentence is the one that matters."
+   "new": "The range around our forecast is drawn from our own misses: at this time of day, eight out of ten over the past year were small enough to fall inside it, two were not.",
+   "why": "Round 9: all three read that demand itself fell inside"
   },
   {
    "when": "how we pick a method is opened",
    "today": "Each day's method is chosen before that day, place by place: for each target day, the method with the lowest mean absolute error over the two years (730 days) that end the day before it",
    "at": "site/data/predict/index.json:1",
-   "new": "For each place and day we use the method that missed least over the two years before. The choice is made before the day comes, so no method is judged on a day that helped it win.",
-   "why": "Why the record can be trusted."
+   "new": "For each place and day we use the method that missed least over the two years before. The choice never looks at the day itself, so no method is judged on a day that helped it win.",
+   "why": "Round 9: 'before the day comes' is not true of days worked out afterwards"
   },
   {
    "when": "the page's figures are behind",
@@ -1020,8 +1029,8 @@
    "when": "the grid operator's column, for prices",
    "today": "not published: no operator publishes a forecast of its day-ahead price",
    "at": "site/data/predict/region-tex.json:1",
-   "new": "No grid operator publishes a forecast of its prices.",
-   "why": "In the cell: not published."
+   "new": "We know of no price forecast by the grid operator.",
+   "why": "Round 9: says what we know, not what nobody does"
   },
   {
    "when": "Day-ahead price is chosen for a region whose prices need a license",
@@ -1069,8 +1078,8 @@
    "when": "the hover of a past day's chart",
    "today": "on the day, and never overwritten; by the walk-forward backtest, from a model fit only on days before it",
    "at": "site/app/forecast/view.tsx:300",
-   "new": "Made {the day before} and never changed since. Or: worked out afterwards, from nothing that was not known the day before.",
-   "why": "The difference between a forecast and a test: the visitor must be able to tell them apart."
+   "new": "Made {the day before} and never changed since. Or: worked out afterwards, using only what was known the day before.",
+   "why": "Round 9: two negatives in a row"
   },
   {
    "when": "a later day has no forecast in the table of the days after",
@@ -1090,15 +1099,15 @@
    "when": "the check finds months that look wrong",
    "today": "In 1 of 90 months the forecast filed on Form EIA-930 is more than 5 percent from the demand it forecasts over the whole month. In those months the filed forecast is not the operator's own forecast.",
    "at": "site/app/forecast/lines.tsx:307",
-   "new": "In {1} of {90} months the forecast reported for {Texas} is over {5} percent more or less than its demand. Either the two do not measure the same demand, or demand was cut, as in Texas in February 2021. We name no winner there.",
-   "why": "The page says the reported forecast is not the operator's own. That is untrue of California and of Texas (C1003-107)."
+   "new": "In {1} of {90} months the forecast reported for {Texas} is over {5} percent more or less than its demand. Either the two do not measure the same demand, or customers were cut off, as in Texas in February 2021. Those months cannot be compared.",
+   "why": "Round 9: nobody wanted less power that week; no referee's talk"
   },
   {
    "when": "the hover of the grid operator's times that look one hour off",
    "today": "Moved by 1, the forecast stamped an hour earlier is set against each hour's demand. The scores on this page set the filing against demand as filed, not moved.",
    "at": "site/app/forecast/lines.tsx:304",
-   "new": "The forecast fits the demand better when one of them is moved by an hour. We do not know which clock is wrong, so we do not compare who named the right hour.",
-   "why": "Today the page says the grid operator from New Jersey to Illinois names the right hour on 12 days in 100; with the hour moved it is 63 (C1003-109)."
+   "new": "The forecast fits the demand better when one of them is moved by an hour. We do not know which clock is wrong. Until we do, the grid operator's miss here may be too large, and we do not compare who named the right hour.",
+   "why": "Round 9: an hour's shift swells the miss too: 3.47 percent as reported, 2.53 when moved, for the Mid-Atlantic over two years"
   },
   {
    "when": "always, under If the weather had been known in advance",
@@ -1111,8 +1120,8 @@
    "when": "always, under the second forecast, on trial",
    "today": "(a separate line, not the ERW forecast)",
    "at": "site/app/forecast/lines.tsx:355",
-   "new": "It reads the National Weather Service's forecast for {the airport of Dallas and Fort Worth}. We have {39} days of it, since {16 October 2026}, and it is not the forecast drawn above.",
-   "why": "Where, since when, and why it stands apart. Under thirty days it adds: too few to judge."
+   "new": "It reads the National Weather Service's forecast for {the airport of Dallas and Fort Worth}. It covers {39} of the {69} days since {16 October 2026}: on the others we had saved no weather forecast early enough. It is not the forecast drawn above.",
+   "why": "Round 9: all three counted 69 days; docs/methods/predict.md, section 19, gives the reason"
   },
   {
    "when": "a company that makes power but serves no customers is shown beside a region",
@@ -1146,8 +1155,8 @@
    "when": "under California's highest demand of the day",
    "today": "",
    "at": "",
-   "new": "This counts the power batteries take in to charge, most of all around noon. What customers themselves used was highest in the evening, from 5 to 7 pm, on all thirty days to {23 December 2026}.",
-   "why": "The page prints an afternoon hour as California's highest and never names batteries (C1003-108)."
+   "new": "This counts the power batteries take in to charge, most of all around noon. What customers took from the grid was highest in the evening, from 5 to 7 pm, on all thirty days to {23 December 2026}.",
+   "why": "Round 9: rooftop solar never shows in this demand"
   },
   {
    "when": "a place has figures for fewer than half of the thirty days, as the Carolinas do",
@@ -1155,6 +1164,20 @@
    "at": "",
    "new": "We have figures for only {6} of the last 30 days in the {Carolinas}, too few to say how far off the forecast was.",
    "why": "In place of the sentence above the chart, not beside it (C1003-110)."
+  },
+  {
+   "when": "under On hard days, when Texas is chosen",
+   "today": "",
+   "at": "",
+   "new": "Demand here counts only the power supplied. In February 2021 blackouts cut off customers in Texas, so those misses measure the blackouts as well as the forecasts.",
+   "why": "Round 9: the first step leads to this row"
+  },
+  {
+   "when": "always, under the list Place",
+   "today": "",
+   "at": "",
+   "new": "A region adds up its grid operators and power companies. Texas has only one, so Texas and Texas (ERCOT) give the same figures.",
+   "why": "Round 9: nothing said which of the two to pick"
   }
  ],
  "uses": [
@@ -1202,7 +1225,7 @@
   },
   {
    "word": "net demand",
-   "means_here": "demand less wind and solar",
+   "means_here": "demand minus wind and solar",
    "at": "site/app/forecast/lines.tsx:110",
    "quote": "Net demand"
   },
@@ -1251,17 +1274,22 @@
  ],
  "gain": {
   "score": 4,
-  "why": "Today it opens with a balancing authority and 'tier derived', and the record is found by digging. A forecaster that says in its first sentence how far off it was, and that the other one was closer, is worth a second look."
+  "why": "Today it opens with a balancing authority and 'tier derived', and the record is found by digging. It would open with how close the professionals come, say what ours leaves out, and lead to the storm in which every forecast failed."
  },
  "doubts": [
-  "The page opens on Texas, where the grid operator does four times better. That is the honest first line; opening on another place is Samuel's choice.",
+  "The line gives two years, 2.05 percent, not the thirty days' 1.11: two years hold every season, an engineer who knows Texas expects about 2, 'less than half' will not change from day to day, and the storm's row stands in the same table. The page opens on Texas; another place is Samuel's choice.",
   "C1003-105: the page says ours was closer in 19 of 64 places, and it stands in two (PacifiCorp East, Western Lower Colorado). The sentence must name no winner where the page's own check marks one of the thirty days' months. That is one condition in the code.",
-  "C1003-106: all thirty days are a test run afterwards. The nine that were forecast ahead for Texas missed by 4.56 percent, its operator by 1.24: the sentence needs that count and both figures from the file.",
+  "C1003-106: all thirty days were worked out afterwards, the 4.68 too, so 'for 21 of the 30' would not be true. Nine were also forecast ahead (4.56, the grid operator's 1.24). The file's summary holds neither: the code must take them from the rows marked live.",
   "C1003-107 to 111: the words above mend the two demands that are not the same, California's batteries, the clocks an hour apart, the six days of the Carolinas and the price forecast for Texas. Each needs its condition in the code.",
   "Florida would be a better known region to try, but it fails the page's own check in December. New York passes it, with all thirty days.",
   "'Yesterday' is two days before the day forecast for demand and one day before for prices; the new label is true of both.",
   "Texas and California each stand twice in the list, as a region and as a grid operator, with nearly the same figures.",
   "The long tables, month by month since 2019 and by the hour, could be folded away: the stranger lost the thread there.",
-  "Winter storms and heat waves of other regions stand under Texas."
+  "Winter storms and heat waves of other regions stand under Texas.",
+  "The first step leads to the sixth table of How it has done. Make those words a link to it, or put that table first.",
+  "An engineer finds 1.11 percent too good for a forecast of the day before. EIA prints one forecast an hour and does not say if it was filed late or revised, so we cannot rule it out; the page now says so.",
+  "In the days after, the grid operator's miss is in MW beside two columns in percent, and three readers took it for hiding. The file must give it in percent.",
+  "For prices a percent says little, as an hour near zero swamps the average (71.83 percent in the central plains). Offer only dollars there.",
+  "The price forecast shown for the next day is made after the auction's prices are out. In Texas it then repeats an old price while the new one is public: make it earlier, or mark it. Samuel's choice."
  ]
 }

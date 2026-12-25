@@ -7,8 +7,8 @@ A visitor asks: What is this site, and where do I find what I came for?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 6.1 | **Title** | ERW | Energy Research Warehouse | |
-| 6.2 | **Under the title** | The live, citable record of the US energy system: prices, flows, projects, deals and policy across power, gas, oil, nuclear, renewables, storage and transmission. | The live, citable record of the US energy system: what power, gas and oil cost, how electricity is made and used, and what is being built. | |
-| 6.3 | **Try first** | (nothing) | Open States in the menu and pick your own: you see what electricity costs there and what its power plants run on. | |
+| 6.2 | **Under the title** | The live, citable record of the US energy system: prices, flows, projects, deals and policy across power, gas, oil, nuclear, renewables, storage and transmission. | The live, citable record of the US energy system: what power, natural gas and oil cost, how electricity is made and used, and what is being built. | |
+| 6.3 | **Try first** | (nothing) | In the menu, open Infrastructure, then States, and pick yours: what electricity costs homes there, and what its power plants run on. | |
 | 6.4 | the browser's tab, on a page with no title of its own | ERW | Energy Research Warehouse | |
 | 6.5 | the browser's tab, and the title a search engine prints, on every page | {title} / ERW | {the page's title} / Energy Research Warehouse | |
 | 6.6 | the mark at the top left, read aloud | ERW, home | Energy Research Warehouse, home page | |
@@ -49,7 +49,7 @@ A visitor asks: What is this site, and where do I find what I came for?
 | 6.41 | a row of tabs, read aloud | {t.name}: tabs | {name}: choose a view | |
 | 6.42 | above a chart | Linear; Log; Adjusted | Even scale; Logarithmic scale; Tallest bar cut short | |
 | 6.43 | on Even scale | every value to one scale | Twice as tall means twice as much | |
-| 6.44 | on Logarithmic scale | base 10: equal steps are equal ratios; drawn only when every value is above zero | Each step up is ten times the one below, so heights cannot be compared | |
+| 6.44 | on Logarithmic scale | base 10: equal steps are equal ratios; drawn only when every value is above zero | Each step up is tenfold: twice as tall is not twice as much | |
 | 6.45 | on Tallest bar cut short | a period more than 2.5 times the next is drawn to the top of the scale with a break and its value written | A bar far taller than the rest is cut and its value written in | |
 | 6.46 | under a striped bar | Incomplete period | Part of the period only | |
 | 6.47 | under a striped bar of a year | Incomplete year | Part of a year | |
@@ -80,7 +80,7 @@ A visitor asks: What is this site, and where do I find what I came for?
 | 6.72 | under a figure or a table | Source: {publisher}, ERW table {name} (source report {code}) | Source: {publisher}, {name of its report}, collected on {date} | |
 | 6.73 | above links to other pages | Related: | See also: | |
 | 6.74 | beside a chart of Texas | Ask ERCOT about this view | Ask a question about this chart | |
-| 6.75 | an answer of the Ask panel, under its chart | Every row fetched is a point of the chart. | Nothing is left off this chart. | |
+| 6.75 | an answer of the Ask panel, under its chart | Every row fetched is a point of the chart. | Everything in the table is on this chart. | |
 | 6.76 | an answer of the Ask panel, under its chart | Not on the chart, and in the table: {names} | In the table but not on the chart: {names} | |
 | 6.77 | a refusal of the Ask panel: where it points instead | the written page about {grid}; the price board and Supply and trade; the list of tables | our page about {Texas}; the price board, and Supply and trade; all our data | |
 | 6.78 | the sources of an answer | Written page; Price board; Supply and trade; ERW table | Our own notes; Price board; Supply and trade; Our data | |
@@ -104,7 +104,7 @@ A visitor asks: What is this site, and where do I find what I came for?
 | 6.96 | Message: the counts of our data could not be read | The warehouse's status file was not read for this build, so its counts are not shown. | The count of our data did not load, so it is not shown. | |
 | 6.97 | Message: always, under the counts of our data | The site's tools read {n} tables with public rows, {n} rows, from {n} publishers and {n} source reports. | The figures on this site come from {reports} reports by {publishers} publishers. | |
 | 6.98 | Message: always, under the counts of our data | Source: the warehouse's status file (STATUS.md), generated {date} from its coverage list; the site's counts from its live catalogue. | Counted on {date}. | |
-| 6.99 | Message: a figure of California's carbon intensity stands above | California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from {date}, and EIA's CO2 over EIA's generation in the years before the days named next, joined and not blended. | California's carbon intensity (CO2 for each megawatt-hour made there) is counted two ways. From {date} we divide EIA's CO2 by the electricity its grid operator (CAISO) reports; before that, by EIA's own count. A jump at that date may come from the counting alone. | |
+| 6.99 | Message: a figure of California's carbon intensity stands above | California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from {date}, and EIA's CO2 over EIA's generation in the years before the days named next, joined and not blended. | California's carbon intensity here is for the area of its grid operator, CAISO, and counted two ways: the CO2 EIA reports there, divided from {date} by CAISO's count of generation, before that by EIA's. A jump at that date may come from the counting alone. | |
 | 6.100 | Message: California's electricity by source is drawn from the federal count | California's generation by fuel here is EIA-930's, whose solar and wind have read below CAISO's own supply since {date} | California: this is the federal count (EIA's). Since {date} it has shown less wind and solar than the grid operator (CAISO) does. | |
 | 6.101 | Message: California's electricity by source is left out | Not shown: {what}. Since {date} the generation EIA-930 reports for California is not the series it was, and this page reads only EIA-930. | Not shown: {California's electricity by source}. Since {date} the federal count (EIA's), the only one this page uses, has been too low for California. CAISO's own figures, for most of the state, are under The grid. | |
 
@@ -133,18 +133,20 @@ A visitor asks: What is this site, and where do I find what I came for?
 - available wind and solar output: what a wind or solar farm could make in the weather it has
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - CSV: a plain table file that any spreadsheet can open
-- Python: a programming language; the file reads the data into it
-- Stata: a statistics program many economists use; the file reads the data into it
-- R: a free statistics program; the file reads the data into it
+- Python: a programming language; our package loads the tables into it
+- Stata: a statistics program many economists use; our package loads the tables into it
+- R: a free statistics program; our package loads the tables into it
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - overdue: a newer figure should have come by now and has not
 - logarithmic scale: a scale on which each step up is ten times the one below
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **To know:**
 
 - Third count, 'Public' (616 tables, 178,828,531 rows on 25 December 2026): it takes in 59 tables, 5,267,461 rows, that the site's own license record (site/data/table_verdicts.json) calls unsettled, 50 of them 'license needed'. Free to publish are 557 tables with 173,561,070 rows. warehouse/metadata/build_status.py should count by the license record before the opening; until it does, the new label is not true either.
-- The one-line description keeps Samuel's sentence of 18 October 2026 whole and trades the eleven nouns after it for three plain clauses. All three readers stopped at 'live' (the labels say 'collected on {date}') and at 'the record', which they take for EIA's. If he agrees: 'Published figures on the US energy system, each with its source: what power, gas and oil cost, how electricity is made and used, and what is being built.'
+- The one-line description keeps Samuel's sentence of 18 October 2026, 'The live, citable record of the US energy system', and trades the nouns after it for three plain clauses. All six readers of two rounds stopped at 'live', which they hear as seconds old, and at 'the record', which they take for EIA's. The site is brought up to date every day, its newest power prices every fifteen minutes. If he agrees: 'US energy in numbers, updated every day, each with its source: what power, natural gas and oil cost, how electricity is made and used, and what is being built.'
+- States stands in the menu under Infrastructure, By state and place, where nobody looks for a price. A link to it in the first sentence, or the list of states itself on the first screen, would do more than the instruction.
 - The words of the Ask panel stand in ask_ercot.json, and those of the scenarios, the price years and the three scales in battery.json. They serve every page that draws the same piece, and are not repeated here.
 - 'Source: {publisher}, {name of its report}' needs both names where the page has only a table's name today. The Data and methods page has them for every table.
 - The glossary (site/lib/glossary.ts) should take the settled definitions as they are. Its entry ISO becomes 'grid operator'; DAM, RTM and LMP become day-ahead, real-time and local price; HSL and RPM have plain names in the terms above.

@@ -397,8 +397,8 @@
    "when": "the hover beside the month, on the price and the credit",
    "today": "The credit follows the Comptroller's certified price of the month chosen here.",
    "at": "site/app/severance/Calculator.tsx:66",
-   "new": "The credit depends on the oil or gas price the Texas Comptroller certified for that month, in 2005 dollars, not on the price you type. The newest we have is {month}.",
-   "why": ""
+   "new": "The credit depends on the oil or gas price that the Texas Comptroller, the state's tax office, certified for that month, in 2005 dollars, not on the price you type. We have these prices up to {month}.",
+   "why": "The month is named and never called the newest: three more months are out (C1003-166)."
   },
   {
    "when": "under the result, Texas",
@@ -418,8 +418,8 @@
    "when": "under the result, New Mexico",
    "today": "",
    "at": "",
-   "new": "New Mexico taxes the price at the well less royalties to governments and tribes and fair trucking costs. These are its rates for April to August 2026, the newest table published by 30 September 2026.",
-   "why": "From the same note. A yearly tax on equipment is left out: the method note says so."
+   "new": "New Mexico taxes the price at the well less royalties to governments and tribes and fair trucking costs. The rates here are those for {April to August 2026}.",
+   "why": "A newer table is out (C1003-167). Until it is in, add: 'Some counties' own rates have changed since.'"
   },
   {
    "when": "the source line under the calculator",
@@ -470,7 +470,7 @@
   "The line's second half is a rule, not a figure: the well must be certified by the Railroad Commission as a two-year inactive well. 'Can' carries that. The page's own list gives the law.",
   "Who bears the tax, the company or each owner, is a question every landowner will ask. The page says it has not read a rule on it, and the new words do not answer it either.",
   "The names of the reductions come from severance_rules.json as the states write them ('Enhanced Oil Recovery (EOR), Exempt Type 05'). The form numbers help whoever files; a stranger would want a plain name before them.",
-  "New Mexico's rates end in August 2026. If the state has published a newer table since, the page should have it before it opens.",
+  "Two of the state tables are behind (C1003-166 and 167): Texas's certified prices stop at August 2026 and September to November are out; New Mexico has a table from September 2026 on, with 11 of 35 district rates changed and the state's own unchanged. The words name each month and never say 'latest'. Neither figure of the first screen rests on them. Both should be in before the page opens.",
   "'Two-Year Inactive Well Exemption' stands in the list for Texas oil, which is where the page opens. The first step fails if another state is chosen first."
  ]
 }

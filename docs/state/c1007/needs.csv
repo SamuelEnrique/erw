@@ -21,7 +21,7 @@ grid_clean,"The hours are UTC: ""cleanest hour"" in the grid's own time needs co
 grid_us48,The four tabs share one title and have no line today: each needs a place for both.
 seller,The page should not open until row C1003-19 is mended: a Texas solar plant's income stands about a fifth too high.
 forecast,The page should not open until row C1003-105 is mended: it claims to beat operators it does not beat.
-supply,The page should not open until row C1003-100 is mended: gas in storage against normal is not worked EIA's way.
+supply,The page should not open until row C1003-100 is mended: gas in storage against normal is not worked EIA's way. The oil reserve should be the first card.
 grid_network,The view should not open until its first sentence is mended (row C1003-41).
 data_faults,The text of each entry names our sessions and approvals and is written in warehouse/faults/faults.yaml: it must be rewritten there.
 not_found,The link to Ask is new and needs one line of code.
@@ -33,3 +33,18 @@ about,"The same count as on Data: 557 tables are free to publish, not 616."
 explore_peak_premium,From 2 January the page opens on 2015 against 2026 (row C1003-136): the sentence must be filled by code.
 caiso_alerts,Fifteen of the 38 days are read an hour late (row C1003-137): the megawatts and dollars on the page wait for that. The new sentence does not use them.
 battery_customer,The page can give a battery more than its power allows once a visitor types a size (rows C1003-116 and 117).
+storage_owners,The data file is two of EIA's lists old and must be built again (row C1003-7). The parent companies all six readers asked for are data we do not hold.
+storage_buildout,"One blank stands for ""none yet"" and for ""not reported"": code must tell them apart. Past years' MWh are too low until row C1003-8 is mended."
+queues_places,The table gives outcomes in MW only and the sentence counts requests. Its column of percents stays out until row C1003-145 is mended.
+states,"The table ""Who runs the grid its people live on"" is worked from the wrong thing (row C1003-145). Code must drop the letters A and B before the names."
+storage_places,A Washington utility is shown with batteries that stand in Texas and Arizona (row C1003-147). Code must drop the letters A and B before the names.
+map,"Fourteen marks stand in another state or in the sea (row C1003-148), and Texas's reactors are drawn as hybrids (C1003-149)."
+grid_exchange,New England's total for a year is not printed on the page yet: code must add up the twelve months.
+congestion,"""The most expensive"" list counts one case of a line, not the line (row C1003-122)."
+policy,"The page should not open until rows C1003-159 to 162 are mended: withdrawn and delayed rules are said to take effect, and closed comment periods to be open."
+event_caiso_2020,"The page should not open until rows C1003-172 and 173 are mended: it draws the carbon chart these words say is missing, and a fall in water power that is hours EIA left out."
+event_covid,The same table as the 2020 heat page: take the carbon chart and California's water power out (rows C1003-172 and 173).
+companies,"61 plants stand both as running and as planned (row C1003-163), and a hydrogen project as water power (C1003-164)."
+severance,"The newest certified price is August's; September's to November's are out, and New Mexico's district rates are last year's (rows C1003-166 and 167)."
+impact,"Two cases need two messages: no rule read, and a rule without its local rate (Texas, Illinois, Montana; row C1003-168)."
+ai_energy,Three figures of whole companies show no year on the page (row C1003-171).

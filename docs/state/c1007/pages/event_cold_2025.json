@@ -11,7 +11,7 @@
   "docs/methods/events.md",
   "site/data/regions/events/cold_2025.json"
  ],
- "question": "What happened to demand for power in the cold spell of January 2025?",
+ "question": "What happened to demand for power, and to its price, in the cold of January 2025?",
  "menu": {
   "today": "",
   "new": ""
@@ -19,13 +19,13 @@
  "title": {
   "today": "The January 2025 cold: six grids",
   "at": "site/app/events/cold-2025/page.tsx:24",
-  "new": "What happened to power in the January 2025 cold"
+  "new": "Power demand and wholesale prices in the January 2025 cold"
  },
  "line": {
   "today": "In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data.",
   "at": "site/app/events/cold-2025/page.tsx:46",
-  "new": "On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before. From the Midwest to New England the winter's peak came then or a day before.",
-  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before. From the Midwest to New England the winter's peak came then or a day before.",
+  "new": "On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before, yet real-time wholesale power cost no more that day than it had then.",
+  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before, yet real-time wholesale power cost no more that day than it had then.",
   "figures": [
    {
     "text": "48",
@@ -34,14 +34,14 @@
     "raw": 47.97,
     "date": "22 January 2025",
     "date_expr": "re.search('above the baseline on ([0-9-]{10}), ERCOT', d).group(1)",
-    "how": "Texas's highest hour of that day, against the average of the highest hours of the same weekday 364 and 728 days earlier (EIA's hourly demand). The first chart draws it."
+    "how": "Texas's highest hour of that day, 77,426 MW, against the average of the highest hours of the matching Wednesdays 364 and 728 days earlier (EIA's hourly demand). The first chart draws it. The real-time price averaged USD 21.52 per megawatt-hour that day, against 27.92 and 16.88 on those Wednesdays of 2024 and 2023."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Follow Texas in the first chart, then read what its wholesale power cost on the same days."
+  "new": "Follow Texas in the first chart, then find the same day in the chart of its prices: demand stands highest, the price does not."
  },
  "controls": [
   {
@@ -72,27 +72,43 @@
  "terms": [
   {
    "term": "earlier years",
-   "means": "the same weekdays of the two years before, averaged"
+   "means": "the matching days of the two years before, Sunday against Sunday, averaged"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
+  },
+  {
+   "term": "ordered blackouts",
+   "means": "customers cut off on purpose to keep the whole grid from failing"
+  },
+  {
+   "term": "weather watch",
+   "means": "the Texas grid operator's early notice of weather that may strain the grid"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
+  },
+  {
+   "term": "price of power in Texas",
+   "means": "here, the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "EIA",
@@ -129,11 +145,25 @@
  ],
  "messages": [
   {
-   "when": "always, under the opening line",
+   "when": "always, first under the opening line",
+   "today": "",
+   "at": "",
+   "new": "Texas's grid operator issued a weather watch for {20} to {23 January 2025}. None of its news releases of those days announces an emergency or ordered blackouts.",
+   "why": "Whoever remembers February 2021 asks this first. The releases are in our file of grid conditions."
+  },
+  {
+   "when": "always, after that",
+   "today": "",
+   "at": "",
+   "new": "We have no such record for the other five places, and no count anywhere of homes cut off by ice or broken lines.",
+   "why": "Says plainly what the page does not cover."
+  },
+  {
+   "when": "always, after that too",
    "today": "This page was chosen from that data, not from a news account: it sets the demand served by the six grids of the Winter Storm Elliott page, their peak hour each day and the carbon intensity of their generation over 2025-01-17 to 2025-01-26 against the same weekdays 364 and 728 days earlier.",
    "at": "site/app/events/cold-2025/page.tsx:47",
-   "new": "The charts run from {17} to {26 January 2025}. We chose these days from EIA's hourly figures, not from the news: from the Midwest to New England, no other hour of the winter was higher.",
-   "why": "Says how the days were chosen without sending the reader to another page."
+   "new": "The charts run from {17} to {26 January 2025}: from the Midwest to New England the winter's highest demand fell on {21} or {22 January}, which is why we chose these days. Texas and the central plains went higher still on {20 February}.",
+   "why": "The reason for the days, and that the opening line is not the winter's peak in Texas."
   },
   {
    "when": "always, beside the price charts",
@@ -143,25 +173,32 @@
    "why": "Which prices stand here, and why the others do not."
   },
   {
+   "when": "always, under the chart of Texas prices, after its highest prices",
+   "today": "",
+   "at": "",
+   "new": "On {22 January}, when demand in Texas stood furthest above earlier years, the real-time price averaged USD {22} per megawatt-hour, against USD {28} and {17} on the matching {Wednesdays} of {2024} and {2023}. Its highest quarter of an hour, USD {192}, came a day later.",
+   "why": "The price beside the demand, and beside an ordinary day's. All of these figures are in the table behind the chart."
+  },
+  {
    "when": "always, last under the opening line",
    "today": "Demand here is demand served. The baseline weeks (the same weekdays of January 2024 and January 2023) hold cold days of their own, so a small difference against the baseline is not a mild week. No weather is held for this event, so no estimate controls for temperature. The hubs have no baseline days.",
    "at": "site/app/events/cold-2025/page.tsx:59",
-   "new": "The same weeks of {2024} and {2023} had cold days of their own, so a small difference does not mean a mild week. We have no temperatures for these days.",
-   "why": "The one thing a reader can get wrong."
+   "new": "We have no temperatures for these days, nor for the days we compare them with, so we cannot say how much of a difference is the cold. Part of it in Texas is growth: demand there rose {5.6} percent from {2024} to {2025} alone.",
+   "why": "What the page cannot tell, without a claim about earlier years that we cannot prove."
   },
   {
    "when": "always, under the first chart",
    "today": "PJM's highest hour of the window was {n} MW on {day}, and MISO's {n} MW on {day}. PJM's peak hour stood furthest above the baseline on {day}, {n}% above the mean of the same weekdays 364 and 728 days earlier.",
    "at": "site/app/events/cold-2025/page.tsx:69",
-   "new": "From the Mid-Atlantic to Illinois demand reached {n} MW on {day}, {n} percent above earlier years; from the Midwest to Louisiana, {n} MW on {day}.",
-   "why": "The places in place of the initials."
+   "new": "The highest hours: Texas {n} MW, {n} percent above earlier years, and the Mid-Atlantic to Illinois {n} MW, {n} percent, both on {22 January}; the Midwest to Louisiana {n} MW, {n} percent, on {21 January}.",
+   "why": "The same two figures for each place."
   },
   {
    "when": "a reader points at why the Mid-Atlantic comes first",
    "today": "PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first.",
    "at": "site/app/events/cold-2025/page.tsx:80",
-   "new": "The Mid-Atlantic comes first, as in the charts above. You can choose any other region in the menu.",
-   "why": "Short, and says what to do."
+   "new": "The Mid-Atlantic comes first because its grid operator, PJM, has the highest demand of these six. You can choose any other region in the menu.",
+   "why": "A reason, and what to do."
   }
  ],
  "uses": [
@@ -186,11 +223,12 @@
  ],
  "gain": {
   "score": 4,
-  "why": "Today the page opens on which year of our price tables the event falls in. The reader wants to know what the cold did."
+  "why": "Half as much demand again, and a price that did not move, is a surprise worth a retelling. Today the page opens on which year of our price tables the event falls in."
  },
  "doubts": [
   "The labels and messages this page shares with the other event pages are in event_uri.",
-  "The year is in the title because two January cold spells stand side by side; it cannot go out of date.",
-  "Demand moved most in Texas, and the regions further down begin with the Mid-Atlantic. Beginning with Texas would follow the opening line."
+  "The title carries the year because two January cold spells stand side by side; it cannot go out of date.",
+  "Demand moved most in Texas, and the regions further down begin with the Mid-Atlantic. Beginning with Texas would follow the opening line.",
+  "That Texas announced no emergency rests on its grid operator's news releases, all of which we have. We have not read the notices of the other five, and no file of ours counts homes that lost power to ice."
  ]
 }

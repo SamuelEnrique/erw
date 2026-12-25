@@ -394,8 +394,15 @@
    "when": "beside the results, on the rates used",
    "today": "Every month of a file is taxed at the rates the rules file holds today: Louisiana's gas rate and horizontal well shares for July 2026 to June 2027, New Mexico's table for April to August 2026. A month outside those may have owed at another rate; only Texas's certified prices are read month by month.",
    "at": "site/app/severance/lease/view.tsx:45",
-   "new": "Every month is taxed at the rates in force on 30 September 2026. An older month may have owed more or less in Louisiana, where gas has a new rate each July, and in New Mexico.",
-   "why": "A reader of 22 December: 'Which months of mine are wrong?' The two states named are the answer."
+   "new": "Every month is taxed at one set of rates: in Louisiana those for {July 2026 to June 2027}, in New Mexico those for {April to August 2026}. A month outside them may have owed more or less.",
+   "why": "A reader of 22 December: 'Which months of mine are wrong?' The two spans are the answer. New Mexico has a newer table (C1003-167), so 'the rates in force on 30 September' was untrue."
+  },
+  {
+   "when": "a Texas well's month is later than the last price the state certified that we have",
+   "today": "no credit computed",
+   "at": "site/lib/lease.ts:257",
+   "new": "The credit for {month} is not worked out: we have the state's certified prices up to {last month}. This well may owe less than shown.",
+   "why": "Today it says 'its latest is' of a price three months old, and the tax stands as if it were owed. A gas well the review tested owes nothing for those months (C1003-166)."
   },
   {
    "when": "beside the results, what 'may' means",
@@ -546,6 +553,7 @@
   "The words 'at least 24' count a rule once for oil and once for gas. The two states may have others: docs/methods/severance.md lists what was left out.",
   "The first press needs its button near the top. Today it stands under the dashed box and the paste box, below the first screen on a phone.",
   "The names of the reductions come from severance_rules.json in the states' own words, as on the first tab.",
-  "The terms 'severance tax' and 'lease' are repeated from the first tab, since a visitor may land here."
+  "The terms 'severance tax' and 'lease' are repeated from the first tab, since a visitor may land here.",
+  "Texas's certified prices for September to November 2026 and New Mexico's table from September 2026 are out and not in our file (C1003-166 and 167). Until they are, a file with autumn months shows some Texas wells a tax they do not owe; the new message says so."
  ]
 }

@@ -1,0 +1,1480 @@
+{
+ "page": "/cost-of-power?view=allgrids",
+ "name": "What a datacenter pays: every grid on one page",
+ "code": [
+  "site/app/cost-of-power/AllGridsView.tsx",
+  "site/app/cost-of-power/AllGridsForm.tsx",
+  "site/app/cost-of-power/AllGridsNodes.tsx",
+  "site/app/cost-of-power/AllGridsDownload.tsx",
+  "site/app/cost-of-power/RegionsSection.tsx",
+  "site/app/cost-of-power/RegionsChoices.tsx",
+  "site/app/cost-of-power/RegionsDownload.tsx",
+  "site/app/cost-of-power/regions.ts",
+  "site/app/cost-of-power/LargeLoadSection.tsx",
+  "site/app/cost-of-power/LargeLoadRules.tsx",
+  "site/lib/siting.ts",
+  "site/lib/largeloadrules.ts",
+  "site/app/cost-of-power/page.tsx"
+ ],
+ "data": [
+  "site/data/siting/regions/table.json",
+  "site/data/siting/regions/index.json",
+  "site/data/siting/headroom.json"
+ ],
+ "question": "How do the regions of the country compare as places for a new datacenter?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Datacenters",
+  "at": "site/app/cost-of-power/page.tsx:139",
+  "new": "How US regions compare for a new datacenter"
+ },
+ "line": {
+  "today": "What a large load pays for power, grid by grid",
+  "at": "site/app/cost-of-power/page.tsx:143",
+  "new": "On average, a datacenter's electricity came with three times as much CO2 in the Midwest as in California in the year to November 2026: 453 kilograms a megawatt-hour against 143.",
+  "template": "On average, a datacenter's electricity came with {times} times as much CO2 in {the highest region} as in {the lowest region} in the year to {month}: {a} kilograms a megawatt-hour against {b}.",
+  "figures": [
+   {
+    "text": "453",
+    "file": "site/data/siting/regions/table.json",
+    "expr": "[r['v'][[c['key'] for c in d['columns']].index('mix_carbon.intensity')] for r in d['rows'] if r['id'] == 'region-midw'][0]",
+    "raw": 453.4,
+    "date": "November 2026",
+    "date_expr": "[c['period'] for c in d['columns'] if c['key'] == 'mix_carbon.intensity'][0].split('..')[1][:7]",
+    "how": "The mean of all hours of the twelve months: the CO2 of the electricity used in the region, what it took from its neighbors counted and what it sent out taken off, divided by the region's demand. The hourly CO2 is EIA's own estimate. The Midwest is the highest of EIA's thirteen regions and California the lowest. The numbers review of 25 December 2026 finds twelve of the thirteen within 0.4 percent of EIA's own sheet, these two among them; only the Northwest is wrong (C1003-60)."
+   },
+   {
+    "text": "143",
+    "file": "site/data/siting/regions/table.json",
+    "expr": "[r['v'][[c['key'] for c in d['columns']].index('mix_carbon.intensity')] for r in d['rows'] if r['id'] == 'region-cal'][0]",
+    "raw": 143.4,
+    "date": "November 2026",
+    "date_expr": "[c['period'] for c in d['columns'] if c['key'] == 'mix_carbon.intensity'][0].split('..')[1][:7]",
+    "how": "Worked out the same way. 453.4 over 143.4 is 3.16: 'three times'."
+   }
+  ]
+ },
+ "first": {
+  "today": "Press a place's name for everything its file holds.",
+  "at": "site/app/cost-of-power/RegionsSection.tsx:509",
+  "new": "Press your region's name to see its peak demand, its CO2, the power plants waiting to connect and the rules for large users."
+ },
+ "controls": [
+  {
+   "where": "the heading of the box on the left",
+   "kind": "heading",
+   "today": "Your load",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:606",
+   "new": "Your datacenter, or another large user",
+   "why": "The box also offers a hydrogen plant and heavy industry."
+  },
+  {
+   "where": "the box when it is folded, on a phone",
+   "kind": "fold",
+   "today": "load factor; sorted and filtered; A and B set",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:35",
+   "new": "{kind of user}, {size} MW, {share} of full power; {table sorted}; {two places compared}",
+   "why": ""
+  },
+  {
+   "where": "the box, a menu. It acts at once",
+   "kind": "menu",
+   "today": "Profile",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:52",
+   "new": "Kind of user",
+   "why": ""
+  },
+  {
+   "where": "the choices of Kind of user",
+   "kind": "options",
+   "today": "Datacenter; Flexible compute; Electrolyzer; Heavy industry",
+   "at": "site/lib/siting.ts:37",
+   "new": "Datacenter, always on; Datacenter that can switch off; Hydrogen plant; Heavy industry",
+   "why": "'Compute' and 'electrolyzer' are the trade's words."
+  },
+  {
+   "where": "under that menu",
+   "kind": "note",
+   "today": "Default: Datacenter. This one: load factor",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:57",
+   "new": "Runs at {share} of full power, {when it switches off}",
+   "why": "Four endings: 'never off'; 'off at Texas's four summer peaks and at very high prices'; 'on only while prices are low'; 'off only when the grid operator asks'."
+  },
+  {
+   "where": "under each setting that was changed",
+   "kind": "button",
+   "today": "Reset",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:25",
+   "new": "Back to {the starting value}",
+   "why": "'Reset load factor' brings the trade's word back."
+  },
+  {
+   "where": "the box, a number",
+   "kind": "box",
+   "today": "Size, MW",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:63",
+   "new": "Size, MW",
+   "why": "Under it: 'Starts at {value}'."
+  },
+  {
+   "where": "the box, a number. Only the hydrogen plant can change it",
+   "kind": "box",
+   "today": "Load factor",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:70",
+   "new": "Share of full power it uses, from {low} to {high}",
+   "why": ""
+  },
+  {
+   "where": "under that number",
+   "kind": "note",
+   "today": "Default, set by the profile",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:74",
+   "new": "Starts at {value}, set by the kind of user",
+   "why": ""
+  },
+  {
+   "where": "the box, a number, only for the two users that switch off by price",
+   "kind": "box",
+   "today": "Strike, USD per MWh",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:82",
+   "new": "Switches off at this price or higher, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "under that number, for the hydrogen plant",
+   "kind": "note",
+   "today": "each row's own price at the load factor (empty field)",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:86",
+   "new": "Left empty: each place's own price, so that it runs {share} of the hours",
+   "why": ""
+  },
+  {
+   "where": "the box, the first fold",
+   "kind": "fold",
+   "today": "Sort and filter",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:93",
+   "new": "Sort and filter the table",
+   "why": ""
+  },
+  {
+   "where": "that fold, a menu",
+   "kind": "menu",
+   "today": "Sort by",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:94",
+   "new": "Sort by",
+   "why": ""
+  },
+  {
+   "where": "the choices of Sort by",
+   "kind": "options",
+   "today": "grid, then name; energy; transmission and the four peaks; capacity; generators' median months in the queue; demand growth; carbon",
+   "at": "site/lib/siting.ts:1059",
+   "new": "Grid, then name; Price; High-voltage lines; Capacity; Wait; Growth; CO2; Utility; All together",
+   "why": ""
+  },
+  {
+   "where": "that fold, a menu",
+   "kind": "menu",
+   "today": "Order; largest first; smallest first",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:100",
+   "new": "Order: highest first; lowest first",
+   "why": ""
+  },
+  {
+   "where": "that fold, seven boxes to tick",
+   "kind": "boxes",
+   "today": "Grids shown",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:106",
+   "new": "Show only these grids",
+   "why": ""
+  },
+  {
+   "where": "under those boxes",
+   "kind": "note",
+   "today": "Default: none ticked, every grid",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:115",
+   "new": "None ticked shows all of them",
+   "why": ""
+  },
+  {
+   "where": "that fold, a menu",
+   "kind": "menu",
+   "today": "Kind; load zones and hubs; load zones only; hubs only",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:119",
+   "new": "Kind of place: zones and trading hubs; zones only; trading hubs only",
+   "why": ""
+  },
+  {
+   "where": "that fold, two numbers",
+   "kind": "box",
+   "today": "Energy band, USD per MWh; from; to",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:122",
+   "new": "Price between {from} and {to}, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "that fold, a box to tick",
+   "kind": "box",
+   "today": "Only rows whose every cost part is held",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:127",
+   "new": "Only places where we have every part of the cost",
+   "why": ""
+  },
+  {
+   "where": "the box, the second fold",
+   "kind": "fold",
+   "today": "A and B, side by side",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:132",
+   "new": "Compare two places",
+   "why": ""
+  },
+  {
+   "where": "that fold, two menus and what they say at first",
+   "kind": "menu",
+   "today": "none",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:136",
+   "new": "First place: pick a place; Compare with: no other place",
+   "why": ""
+  },
+  {
+   "where": "under the box. The kind of user acts at once; every other setting waits for this",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/cost-of-power/AllGridsForm.tsx:144",
+   "new": "Show the result",
+   "why": ""
+  },
+  {
+   "where": "the large figure",
+   "kind": "tile",
+   "today": "All grids; hubs and load zones priced",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:618",
+   "new": "Places with a wholesale price we can show",
+   "why": "A count of our rows answers nobody. The cheapest place and the most expensive one would."
+  },
+  {
+   "where": "the two figures beside it",
+   "kind": "tile",
+   "today": "grids priced; rows in all",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:621",
+   "new": "Grids with a price, of seven; places in the table",
+   "why": ""
+  },
+  {
+   "where": "a fold under the figures",
+   "kind": "fold",
+   "today": "The rows, grid by grid",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:24",
+   "new": "How many places each grid has",
+   "why": ""
+  },
+  {
+   "where": "two tabs over the table",
+   "kind": "tabs",
+   "today": "Hubs and zones; ERCOT nodes",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:133",
+   "new": "Zones and trading hubs ({n}); Single points of the Texas grid ({n})",
+   "why": ""
+  },
+  {
+   "where": "a link over the table",
+   "kind": "link",
+   "today": "every region side by side",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:478",
+   "new": "Further down: US regions side by side",
+   "why": "The link names a table the visitor has not met: say what it is."
+  },
+  {
+   "where": "two places side by side, the title",
+   "kind": "title",
+   "today": "A and B, side by side",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:444",
+   "new": "{first place} beside {second place}",
+   "why": ""
+  },
+  {
+   "where": "two places side by side, the heads",
+   "kind": "table",
+   "today": "USD per MWh unless said; A; B; B less A",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:447",
+   "new": "USD per MWh unless it says otherwise; {first place}; {second place}; Difference",
+   "why": ""
+  },
+  {
+   "where": "two places side by side, the last row but one",
+   "kind": "row",
+   "today": "A year of energy, transmission and capacity, USD",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:453",
+   "new": "One year for {size}: electricity, high-voltage lines and capacity, USD",
+   "why": ""
+  },
+  {
+   "where": "two places side by side, the last row",
+   "kind": "row",
+   "today": "Energy used a year, MWh",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:454",
+   "new": "Electricity used in a year, MWh",
+   "why": ""
+  },
+  {
+   "where": "two places side by side, a chart when both are single points in Texas",
+   "kind": "chart",
+   "today": "The two nodes, month by month: mean daily day-ahead basis to",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:477",
+   "new": "Each point's price against the Texas average, month by month",
+   "why": ""
+  },
+  {
+   "where": "the first table, column 1",
+   "kind": "column",
+   "today": "Grid and region",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:660",
+   "new": "Place",
+   "why": "A 'region' is one of thirteen in the second table."
+  },
+  {
+   "where": "the first table, column 2",
+   "kind": "column",
+   "today": "Day-ahead",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:586",
+   "new": "Day-ahead price, twelve months, USD per MWh",
+   "why": "Write each place's own months in the cell: six Texas averages run a month behind the rest (numbers review, C1003-64)."
+  },
+  {
+   "where": "the first table, column 3",
+   "kind": "column",
+   "today": "Real time",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:588",
+   "new": "Real-time price, twelve months, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the first table, column 4",
+   "kind": "column",
+   "today": "Transmission and 4CP",
+   "at": "site/lib/siting.ts:75",
+   "new": "High-voltage lines (transmission), USD per MWh",
+   "why": "4CP is Texas's own rule; the terms explain it as four summer peaks."
+  },
+  {
+   "where": "small words under that figure, for Texas",
+   "kind": "cell",
+   "today": "firm; off",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:179",
+   "new": "always on; off at the four peaks",
+   "why": ""
+  },
+  {
+   "where": "the first table, column 5",
+   "kind": "column",
+   "today": "Capacity",
+   "at": "site/lib/siting.ts:77",
+   "new": "Charge for keeping power plants ready (capacity), USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "that column, for Texas, California and the central plains",
+   "kind": "cell",
+   "today": "no capacity market",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:201",
+   "new": "None: this grid has no such charge",
+   "why": ""
+  },
+  {
+   "where": "the first table, column 6",
+   "kind": "column",
+   "today": "Generator queue, median months",
+   "at": "site/lib/siting.ts:81",
+   "new": "Months a new power plant waited to connect, median",
+   "why": "It is a power plant's wait. No public file gives a datacenter's."
+  },
+  {
+   "where": "that column, its small second line",
+   "kind": "cell",
+   "today": "large load: rule; MW approved; filed steps",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:221",
+   "new": "Large users: rule of {month}; {n} MW approved to take power; steps, with times",
+   "why": "Give a month only to a rule that is decided: two of today's only open a case (C1003-58)."
+  },
+  {
+   "where": "the first table, column 7",
+   "kind": "column",
+   "today": "Headroom",
+   "at": "site/lib/siting.ts:83",
+   "new": "Room for new demand",
+   "why": ""
+  },
+  {
+   "where": "that column, its first small lines",
+   "kind": "cell",
+   "today": "planning reserve margin; generators under construction; coming",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:253",
+   "new": "{n} percent more supply than the expected peak; {n} MW being built",
+   "why": "'Coming' counts from September 2026 until its file is built again (C1003-61)."
+  },
+  {
+   "where": "that column, its other small lines",
+   "kind": "cell",
+   "today": "requests in queue with a signed interconnection agreement; active requests; peak forecast",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:274",
+   "new": "{n} MW signed to connect; {n} MW waiting; {year} peak forecast raised {n} MW",
+   "why": "Texas's 'waiting' is 131,627 MW short until that file is built again (C1003-57)."
+  },
+  {
+   "where": "the first table, column 8",
+   "kind": "column",
+   "today": "Carbon",
+   "at": "site/lib/siting.ts:85",
+   "new": "CO2 for each MWh, kilograms",
+   "why": ""
+  },
+  {
+   "where": "the first table, column 9",
+   "kind": "column",
+   "today": "Utility",
+   "at": "site/lib/siting.ts:87",
+   "new": "Largest seller to industry, and its average price, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "small words in that column",
+   "kind": "cell",
+   "today": "delivery only; energy only",
+   "at": "site/lib/siting.ts:959",
+   "new": "wires only; electricity only",
+   "why": ""
+  },
+  {
+   "where": "the first table, the last column",
+   "kind": "column",
+   "today": "Energy + transmission + capacity",
+   "at": "site/lib/siting.ts:91",
+   "new": "Electricity, high-voltage lines and capacity added, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the button under the table",
+   "kind": "button",
+   "today": "Download these rows (CSV)",
+   "at": "site/app/cost-of-power/AllGridsDownload.tsx:17",
+   "new": "Download these {n} places (CSV)",
+   "why": ""
+  },
+  {
+   "where": "a link at the foot of the table",
+   "kind": "link",
+   "today": "Method note",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:709",
+   "new": "How these figures are worked out",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, a box",
+   "kind": "box",
+   "today": "Find a node by name; for example RN or SOLAR",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:96",
+   "new": "Find a point by its code, such as SOLAR",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, three menus",
+   "kind": "menu",
+   "today": "Class; Zone; County",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:100",
+   "new": "What stands there; Zone; County",
+   "why": ""
+  },
+  {
+   "where": "the first choice of each of the three",
+   "kind": "options",
+   "today": "every class; every zone; every county",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:103",
+   "new": "Anything; Every zone; Every county",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, columns 1 to 4",
+   "kind": "column",
+   "today": "Node; Class; County; Zone",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "new": "Point, by the operator's code; What stands there; County; Zone",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, columns 5 and 6",
+   "kind": "column",
+   "today": "Energy; Basis to HB_HUBAVG",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "new": "Day-ahead price; Above or below the Texas average; both USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, column 7",
+   "kind": "column",
+   "today": "Basis spread",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "new": "How far that changes from day to day, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, column 8",
+   "kind": "column",
+   "today": "Intraday swing",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "new": "Gap between a day's four expensive and four cheap hours, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the list of single points, the last column",
+   "kind": "column",
+   "today": "Days held",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "new": "Days counted",
+   "why": ""
+  },
+  {
+   "where": "the panel of one point, three links",
+   "kind": "links",
+   "today": "Set as A; Set as B; Close",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:518",
+   "new": "Make it the first place; Compare with it; Close",
+   "why": ""
+  },
+  {
+   "where": "the panel of one point, its chart",
+   "kind": "chart",
+   "today": "Each month's mean daily basis, USD per MWh",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:541",
+   "new": "Each month against the Texas average, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the title of the second table",
+   "kind": "title",
+   "today": "Where the next gigawatts can go",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:30",
+   "new": "US regions, grids and large utilities, side by side",
+   "why": "Today's title promises an answer the table does not give: it says itself that nothing is ranked."
+  },
+  {
+   "where": "over the second table, a menu. It acts at once",
+   "kind": "menu",
+   "today": "Places listed",
+   "at": "site/app/cost-of-power/RegionsChoices.tsx:41",
+   "new": "Places shown",
+   "why": ""
+  },
+  {
+   "where": "the choices of Places shown",
+   "kind": "options",
+   "today": "regions; market operators; balancing authorities",
+   "at": "site/app/cost-of-power/regions.ts:57",
+   "new": "All places; Regions; The seven grids; Large utilities",
+   "why": "'Balancing authority' says nothing to a stranger. These are Duke, TVA, Bonneville and others of their size."
+  },
+  {
+   "where": "over the second table, two menus. They act at once",
+   "kind": "menu",
+   "today": "A, side by side; B, side by side; none",
+   "at": "site/app/cost-of-power/RegionsChoices.tsx:48",
+   "new": "First place: pick a place; Compare with: no other place",
+   "why": ""
+  },
+  {
+   "where": "beside those menus, once two places are chosen",
+   "kind": "button",
+   "today": "Clear A and B",
+   "at": "site/app/cost-of-power/RegionsChoices.tsx:59",
+   "new": "Stop comparing",
+   "why": ""
+  },
+  {
+   "where": "over the second table, a fold",
+   "kind": "fold",
+   "today": "Columns shown",
+   "at": "site/app/cost-of-power/RegionsChoices.tsx:62",
+   "new": "Columns: {n} of {all} shown",
+   "why": ""
+  },
+  {
+   "where": "that fold, three buttons",
+   "kind": "button",
+   "today": "Show these columns; Every column; The columns the table opens on",
+   "at": "site/app/cost-of-power/RegionsChoices.tsx:79",
+   "new": "Show these {n} columns; Show all; Back to the first {n}",
+   "why": ""
+  },
+  {
+   "where": "the second table, the head of each column",
+   "kind": "hint",
+   "today": "Press the column's name to sort by it; again to turn the order round.",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:206",
+   "new": "Press to sort by this column; press again to turn it around",
+   "why": ""
+  },
+  {
+   "where": "beside the name of the sorted column",
+   "kind": "mark",
+   "today": "(largest first); (smallest first)",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:204",
+   "new": "(highest first); (lowest first)",
+   "why": ""
+  },
+  {
+   "where": "small words beside a place's name",
+   "kind": "mark",
+   "today": "region; operator; authority",
+   "at": "site/app/cost-of-power/regions.ts:59",
+   "new": "region; grid; utility",
+   "why": ""
+  },
+  {
+   "where": "two small buttons beside a place's name",
+   "kind": "button",
+   "today": "Set as A; Set as B; Take",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:222",
+   "new": "1; 2",
+   "why": "Their hovers: 'Make this the first place' and 'Compare with this one'."
+  },
+  {
+   "where": "the second table, small heads over the columns 1 to 4",
+   "kind": "heading",
+   "today": "Price; Congestion; How tight the grid runs; What is waiting to connect",
+   "at": "site/data/siting/regions/index.json:1",
+   "new": "Price; Full lines; How close to its limit; Power plants waiting to connect",
+   "why": ""
+  },
+  {
+   "where": "the second table, small heads over the columns 5 and 6",
+   "kind": "heading",
+   "today": "Large loads; What the power is made of and what it emits",
+   "at": "site/data/siting/regions/index.json:1",
+   "new": "Rules for large users; What makes its electricity, and the CO2",
+   "why": ""
+  },
+  {
+   "where": "the second table, small heads over the columns 7 to 10",
+   "kind": "heading",
+   "today": "What it leans on its neighbours for; What is spare; How well its demand is forecast; Datacenters already there",
+   "at": "site/data/siting/regions/index.json:1",
+   "new": "Power from neighbors; Wind and solar not taken; Demand forecast; Datacenters there",
+   "why": ""
+  },
+  {
+   "where": "the second table, price, column 1",
+   "kind": "column",
+   "today": "Day-ahead price, mean",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Day-ahead price, average of twelve months, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the second table, price, column 2",
+   "kind": "column",
+   "today": "Day-ahead price, 95th percentile",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Price passed in one hour in twenty, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the second table, price, columns 3 and 4",
+   "kind": "column",
+   "today": "Day-ahead hours above USD 100; Day-ahead hours below zero",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Hours priced above USD {level}; Hours priced below zero",
+   "why": ""
+  },
+  {
+   "where": "the second table, price, column 5",
+   "kind": "column",
+   "today": "Real-time price, mean",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Real-time price, average of twelve months, USD per MWh",
+   "why": ""
+  },
+  {
+   "where": "the second table, full lines",
+   "kind": "column",
+   "today": "Share of the price that was congestion",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Part of the price caused by full lines, percent",
+   "why": ""
+  },
+  {
+   "where": "the second table, its limit, columns 1 and 2",
+   "kind": "column",
+   "today": "Peak demand; Growth of the peak",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Highest demand of the year, MW; Its growth in a year, percent",
+   "why": "California's growth counts batteries charging (C1003-87)."
+  },
+  {
+   "where": "the second table, its limit, columns 3 and 4",
+   "kind": "column",
+   "today": "Days with any notice; Out of service at the peak hour",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Days with a warning; Power plants out of service at the peak, MW",
+   "why": ""
+  },
+  {
+   "where": "the second table, its limit, column 5",
+   "kind": "column",
+   "today": "Planning reserve margin",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Supply above the expected peak, percent",
+   "why": ""
+  },
+  {
+   "where": "the second table, waiting, columns 1 and 2",
+   "kind": "column",
+   "today": "Active requests; Share withdrawn, historically",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Power plants waiting to connect, MW; Requests later withdrawn, percent",
+   "why": ""
+  },
+  {
+   "where": "the second table, waiting, column 3",
+   "kind": "column",
+   "today": "Median years from request to operation",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Years a new power plant waited to connect, median",
+   "why": ""
+  },
+  {
+   "where": "the second table, rules, columns 1 and 2",
+   "kind": "column",
+   "today": "Large-load rules held; Smallest load a rule applies to",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Rules for large users we have read; Smallest user covered, MW",
+   "why": ""
+  },
+  {
+   "where": "the second table, CO2",
+   "kind": "column",
+   "today": "Carbon intensity, mean",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "CO2 for each MWh used, kilograms",
+   "why": "The figure of the line at the top. The Northwest's is a tenth too high until it is mended (C1003-60)."
+  },
+  {
+   "where": "the second table, neighbors, columns 1 and 2",
+   "kind": "column",
+   "today": "Net imports as a share of demand; Net imports, 100 highest hours",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Power from neighbors, percent of demand; The same in the {n} highest hours",
+   "why": "Below zero the place sends out more than it takes."
+  },
+  {
+   "where": "the second table, not taken, columns 1 and 2",
+   "kind": "column",
+   "today": "Wind curtailed; Solar curtailed",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Wind power not taken, MWh; Solar power not taken, MWh",
+   "why": ""
+  },
+  {
+   "where": "the second table, the forecast, columns 1 and 2",
+   "kind": "column",
+   "today": "Operator's forecast error; ERW forecast's error",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "How far the operator's forecast missed, percent; How far ours missed, percent",
+   "why": "For Duke Energy Florida, Colorado, California and the central plains most of it is a gap in what is counted, not a miss (C1003-59): mark those cells."
+  },
+  {
+   "where": "the second table, datacenters, columns 1 and 2",
+   "kind": "column",
+   "today": "Facilities held; Projects' stated megawatts",
+   "at": "site/data/siting/regions/table.json:1",
+   "new": "Datacenters we have found; Announced datacenters, MW",
+   "why": ""
+  },
+  {
+   "where": "over the second table, the link that downloads it",
+   "kind": "link",
+   "today": "CSV of these places and columns; Python; Stata",
+   "at": "site/app/cost-of-power/RegionsDownload.tsx:12",
+   "new": "Download this table (CSV); the same in Python; in Stata",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of prices",
+   "kind": "table",
+   "today": "Each hub's hourly prices",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:340",
+   "new": "Prices at each trading hub over twelve months",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of full lines",
+   "kind": "table",
+   "today": "Congestion in each hub's price",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:360",
+   "new": "What full lines added to the price at each hub",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, two tables of single lines",
+   "kind": "table",
+   "today": "The ten constraints that bound for the most hours; The ten constraints with the highest cost",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:362",
+   "new": "The ten lines full most often; The ten that cost the most",
+   "why": ""
+  },
+  {
+   "where": "those tables, their heads",
+   "kind": "table",
+   "today": "Constraint, as the operator names it; Contingency; Hours bound; Cost, USD/MWh times hours; Mean",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:356",
+   "new": "Line, by the operator's code; If this fails; Hours full; Cost; Average cost",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of plants waiting",
+   "kind": "table",
+   "today": "Active requests by fuel; Fuel, as Berkeley Lab names it",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:366",
+   "new": "Power plants waiting to connect, by fuel",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of rules",
+   "kind": "table",
+   "today": "The large-load rules of its utilities, each as its document prints it",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:384",
+   "new": "What its utilities ask of very large users, in each document's words",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of requests",
+   "kind": "table",
+   "today": "Large-load requests its utilities have stated, each as printed",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:389",
+   "new": "New demand that its utilities say customers have asked for",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of laws",
+   "kind": "table",
+   "today": "State laws and bills on large loads, in the states it reaches",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:392",
+   "new": "Laws and bills on very large users, state by state",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the small chart of CO2",
+   "kind": "chart",
+   "today": "By hour of day",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:402",
+   "new": "CO2 by hour of the day, local time",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of fuels",
+   "kind": "table",
+   "today": "Each fuel's share of net generation",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:407",
+   "new": "What its power plants run on, percent",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of neighbors",
+   "kind": "table",
+   "today": "The three neighbours it took most from, net",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:412",
+   "new": "The three neighbors that sent it the most power",
+   "why": ""
+  },
+  {
+   "where": "a region's panel, the table of datacenters",
+   "kind": "table",
+   "today": "The datacenters there, the largest stated first",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:420",
+   "new": "Datacenters there, largest first",
+   "why": ""
+  },
+  {
+   "where": "the third part, its title",
+   "kind": "title",
+   "today": "Large-load rules by utility",
+   "at": "site/app/cost-of-power/LargeLoadSection.tsx:125",
+   "new": "What utilities ask of very large users",
+   "why": ""
+  },
+  {
+   "where": "over the table of rules, three menus and a box",
+   "kind": "menu",
+   "today": "State; Grid; Status; Utility or rule",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:135",
+   "new": "State; Grid; Stage; Utility or rule, by name",
+   "why": ""
+  },
+  {
+   "where": "the first choice of each menu",
+   "kind": "options",
+   "today": "every state; every grid; every status",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:137",
+   "new": "Every state; Every grid; Every stage",
+   "why": ""
+  },
+  {
+   "where": "beside the menus",
+   "kind": "button",
+   "today": "Every rule",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:144",
+   "new": "Show every rule",
+   "why": ""
+  },
+  {
+   "where": "the choices of Stage, and the words in that column",
+   "kind": "options",
+   "today": "in effect; approved; proposed; ordered; denied; withdrawn",
+   "at": "site/lib/largeloadrules.ts:96",
+   "new": "In force; Approved, not yet in force; Proposed; Ordered by the regulator; Denied; Withdrawn",
+   "why": ""
+  },
+  {
+   "where": "the table of rules, columns 1 to 5",
+   "kind": "column",
+   "today": "Utility and rule; State; Grid; Status; Date",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:28",
+   "new": "Utility and rule; State; Grid; Stage; Date",
+   "why": ""
+  },
+  {
+   "where": "the table of rules, columns 6 to 10",
+   "kind": "column",
+   "today": "Smallest load; Contract length; Minimum bill; Collateral; Exit fee",
+   "at": "site/lib/largeloadrules.ts:76",
+   "new": "Smallest user covered; Contract length; Minimum bill; Security deposit; Fee for leaving",
+   "why": ""
+  },
+  {
+   "where": "the table of rules, columns 11 to 13",
+   "kind": "column",
+   "today": "Study time; Time to energize; Queue",
+   "at": "site/lib/largeloadrules.ts:77",
+   "new": "Time to study the request; Time to switch on; Waiting list",
+   "why": ""
+  },
+  {
+   "where": "under the table of rules",
+   "kind": "button",
+   "today": "drawn; the CSV holds every rule shown",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:203",
+   "new": "Show {n} more",
+   "why": ""
+  },
+  {
+   "where": "the title of the last table",
+   "kind": "title",
+   "today": "What changed in the last 90 days",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:2",
+   "new": "What changed in these rules, {first day} to {last day}",
+   "why": "The list runs from 18 August to 20 November, not to today (numbers review, C1003-63)."
+  },
+  {
+   "where": "over the last table, buttons",
+   "kind": "button",
+   "today": "South; East; Midwest; West; Grid operators and FERC",
+   "at": "site/lib/largeloadrules.ts:114",
+   "new": "All; South; East; Midwest; West; Grid operators and the federal regulator",
+   "why": ""
+  },
+  {
+   "where": "the last table, its heads",
+   "kind": "column",
+   "today": "Date; Region; Utility; What happened; Rule it changed",
+   "at": "site/app/cost-of-power/LargeLoadRules.tsx:223",
+   "new": "Date; Region; Utility; What happened; Rule it changed",
+   "why": ""
+  },
+  {
+   "where": "a small link in the first table, under the utility",
+   "kind": "link",
+   "today": "large-load rule; state's large-load rule",
+   "at": "site/app/cost-of-power/LargeLoadSection.tsx:60",
+   "new": "Its rules for large users; The state's rules for large users",
+   "why": ""
+  }
+ ],
+ "terms": [
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area where everyone buying power for customers pays one average price"
+  },
+  {
+   "term": "node",
+   "means": "one point on the grid with its own price"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what most homes pay"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set every few minutes as the power is used"
+  },
+  {
+   "term": "Texas average (ERCOT)",
+   "means": "the plain average of prices at Texas's four main trading hubs"
+  },
+  {
+   "term": "datacenter",
+   "means": "a building full of computers that run websites, software and AI"
+  },
+  {
+   "term": "high-voltage lines (transmission)",
+   "means": "the large lines that carry power across a region"
+  },
+  {
+   "term": "four summer peaks (4CP)",
+   "means": "the busiest quarter-hour of each month from June to September in Texas"
+  },
+  {
+   "term": "capacity charge",
+   "means": "what some grids charge buyers to keep enough power plants ready"
+  },
+  {
+   "term": "delivery",
+   "means": "carrying electricity to a customer over the wires, which a utility charges for"
+  },
+  {
+   "term": "large user",
+   "means": "a customer so big that utilities have rules of their own for it"
+  },
+  {
+   "term": "large utilities",
+   "means": "here, utilities and agencies that keep supply equal to demand in their own area"
+  },
+  {
+   "term": "supply above the expected peak (reserve margin)",
+   "means": "how far power plants are expected to exceed the highest demand, in percent"
+  },
+  {
+   "term": "CO2 for each megawatt-hour used",
+   "means": "from the plants that supplied a place, power from its neighbors counted"
+  },
+  {
+   "term": "Berkeley Lab",
+   "means": "Lawrence Berkeley National Laboratory, a federal research laboratory in California"
+  },
+  {
+   "term": "security deposit (collateral)",
+   "means": "money a large user puts up in case it leaves early"
+  },
+  {
+   "term": "stage",
+   "means": "how far a rule has come, from proposed to in force"
+  },
+  {
+   "term": "peak demand",
+   "means": "the highest demand of a day, a season or a year"
+  },
+  {
+   "term": "congestion",
+   "means": "full lines that keep cheap power from reaching some places"
+  },
+  {
+   "term": "curtailment",
+   "means": "wind or solar power that was available and not taken"
+  },
+  {
+   "term": "interconnection queue",
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "utility",
+   "means": "a company or agency that sells power or runs the wires in one area"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
+  },
+  {
+   "term": "FERC",
+   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
+  },
+  {
+   "term": "not published",
+   "means": "the publisher left this figure out of its own table"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the sentence under the large figure",
+   "today": "load of MW at a load factor of",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:624",
+   "new": "For a {kind of user} of {size} megawatts that runs at {share} of full power, {when it switches off}.",
+   "why": ""
+  },
+  {
+   "when": "inside the fold How many places each grid has",
+   "today": "priced rows, in of the grids; grids held for a license, one row each; rows in all",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:633",
+   "new": "{n} places have a wholesale price: {a} in Texas, {b} in California, {c} in the central plains. Four more grids run a market; their prices are not shown without their publishers' permission or, for MISO, while we review its terms.",
+   "why": ""
+  },
+  {
+   "when": "no two places are chosen yet",
+   "today": "in the box to set two rows beside each other; A sets this line.",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:495",
+   "new": "Open Compare two places in the box and pick two, to see them side by side.",
+   "why": ""
+  },
+  {
+   "when": "the answer for the first place chosen",
+   "today": "per MWh for energy, transmission and capacity; generators there took a median of months in the queue",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:501",
+   "new": "A {kind of user} of {size} megawatts in {place} would pay USD {x} a megawatt-hour for electricity, high-voltage lines and capacity, before local delivery: USD {y} a year. New power plants there waited a median of {n} months to connect.",
+   "why": ""
+  },
+  {
+   "when": "one of the three costs is missing for that place",
+   "today": "has no figure for energy, transmission and capacity added (not every one of the three is held)",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:500",
+   "new": "We do not have all three costs for {place}, so there is no total. Outside Texas we have no comparable charge for the high-voltage lines, and a datacenter there usually pays its utility's rate.",
+   "why": ""
+  },
+  {
+   "when": "under the table of two places",
+   "today": "Each is rounded to the cent after B less A is taken, so a difference can stand a cent from the two figures drawn.",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:458",
+   "new": "The difference is worked out before rounding, so it can be a cent off. The months are a new power plant's wait, not a datacenter's.",
+   "why": ""
+  },
+  {
+   "when": "under the chart of two single points",
+   "today": "B less A: the basis spread; the intraday swing",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:487",
+   "new": "Against the Texas average, the price at {second} changes USD {a} {more or less} from day to day than at {first}. Its gap between cheap and expensive hours is USD {b} {wider or narrower}.",
+   "why": ""
+  },
+  {
+   "when": "under the first table, how it is sorted",
+   "today": "a row with no figure after them, the held grids last. The order is the column's, not a ranking of sites.",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:693",
+   "new": "Sorted by {column}, {highest or lowest} first; places without a figure come last. {n} of {all} shown. This is the order of one column, not a verdict on the places.",
+   "why": ""
+  },
+  {
+   "when": "no place passes the filters",
+   "today": "",
+   "at": "",
+   "new": "No place matches these filters. Take one away, or go back to the full table.",
+   "why": "Today the table is simply empty."
+  },
+  {
+   "when": "under the first table, when it is sorted by utility",
+   "today": "The column's revenue per MWh is of three kinds, and each cell names its own",
+   "at": "site/lib/siting.ts:964",
+   "new": "This column mixes three kinds of price: electricity and wires together, wires only, and electricity only. The small words say which. Compare like with like.",
+   "why": ""
+  },
+  {
+   "when": "a grid whose prices are closed, in the first table",
+   "today": "license needed",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:194",
+   "new": "not shown without its publisher's permission",
+   "why": "For MISO: 'not shown while we review MISO's terms'."
+  },
+  {
+   "when": "a cell without a figure",
+   "today": "not held",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:108",
+   "new": "we have no figure",
+   "why": ""
+  },
+  {
+   "when": "a place without a full year of day-ahead prices",
+   "today": "Twelve whole months of day-ahead prices are not held for",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:111",
+   "new": "We do not have twelve whole months of day-ahead prices for {place}.",
+   "why": ""
+  },
+  {
+   "when": "at the foot of the first table",
+   "today": "One row a hub, zone or node; one column a question. Each column is computed from the warehouse's own tables",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:708",
+   "new": "These are wholesale prices, before local delivery, taxes and fees. In California and the central plains a datacenter usually pays its utility's rate instead.",
+   "why": "The one thing a visitor must know before comparing prices."
+  },
+  {
+   "when": "over the list of single points in Texas",
+   "today": "Every node below is in ERCOT, and shares these, drawn once: the four-peak charge",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:392",
+   "new": "All {n} points lie in Texas and share these: USD {a} a megawatt-hour for the high-voltage lines, no charge for capacity, and {kg} kilograms of CO2 a megawatt-hour. New power plants waited a median of {m} months.",
+   "why": ""
+  },
+  {
+   "when": "under that, on what is missing",
+   "today": "Not held for any node: its load zone, its settlement hub and its wires utility",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:408",
+   "new": "We do not know which utility's wires any of these points stands on: ERCOT, the Texas grid operator, lists it in a file we have not collected.",
+   "why": ""
+  },
+  {
+   "when": "under the list of points, how it is sorted",
+   "today": "a node with no figure last. Click a heading to sort by it, again to turn it round.",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:124",
+   "new": "Sorted by {column}, {highest or lowest} first. {n} of {all} points shown. Press a column's name to sort by it, again to turn it around; press a point's code to open it.",
+   "why": ""
+  },
+  {
+   "when": "the panel of one point, the first sentence",
+   "today": "Its daily day-ahead basis to; one day in ten at or below; nine in ten at or below",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:522",
+   "new": "Against the Texas average, its daily price ran from USD {a} to USD {b} a megawatt-hour on eight days in ten, and stood at USD {c} on the middle day. Below zero means cheaper than the average.",
+   "why": ""
+  },
+  {
+   "when": "the panel of one point, on its cheap and expensive hours",
+   "today": "Its day-ahead intraday swing, each day's four dearest hours' mean less its four cheapest",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:535",
+   "new": "On the average day its four most expensive hours cost USD {a} a megawatt-hour more than its four cheapest. That gap is what a user saves by moving to the cheap hours.",
+   "why": ""
+  },
+  {
+   "when": "the panel of one point, when others share its price",
+   "today": "It settles at the same day-ahead prices as",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:529",
+   "new": "On every day we have, its price is the same as at {points}. Our data do not say why.",
+   "why": ""
+  },
+  {
+   "when": "the panel of one point, on what is being built nearby",
+   "today": "generators due to operate in County; under construction; with approvals",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:563",
+   "new": "In {county} County {a} megawatts of power plants are under construction and {b} more have their approvals, due by {date}. They are in the county, not at this point.",
+   "why": ""
+  },
+  {
+   "when": "the panel of one point, when we cannot place it",
+   "today": "does not place this node",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:551",
+   "new": "We could not tell which county this point stands in, so nothing nearby is listed.",
+   "why": ""
+  },
+  {
+   "when": "over the second table",
+   "today": "places side by side, a row a place and a column a count; nothing is scored or ranked. Press a place's name for everything its file holds.",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:509",
+   "new": "Thirteen regions, the seven grids with a market and {n} large utilities, with the same figures for each. We score nothing. Press a name to open everything we have on that place.",
+   "why": ""
+  },
+  {
+   "when": "the next sentence there, on empty cells",
+   "today": "A blank cell is a count held for a license; a word in a cell is why a count is not shown. The reason is on its hover.",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:511",
+   "new": "A cell is empty when its publisher has not agreed that we show the figure. Where words stand in place of a figure, point at them for the reason.",
+   "why": ""
+  },
+  {
+   "when": "a column that is empty for every place shown",
+   "today": "Not drawn, for every place shown",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:234",
+   "new": "Not shown without their publishers' permission: {columns}.",
+   "why": ""
+  },
+  {
+   "when": "a region with no wholesale market",
+   "today": "not a market",
+   "at": "site/app/cost-of-power/regions.ts:220",
+   "new": "no market price here",
+   "why": "Most of the Southeast and the West have no such market."
+  },
+  {
+   "when": "a figure with too little behind it",
+   "today": "too few",
+   "at": "site/app/cost-of-power/regions.ts:220",
+   "new": "too little data for a figure",
+   "why": ""
+  },
+  {
+   "when": "the prices of the Midwest",
+   "today": "paused",
+   "at": "site/app/cost-of-power/regions.ts:220",
+   "new": "not shown while we review MISO's terms",
+   "why": ""
+  },
+  {
+   "when": "a region's panel, its first lines",
+   "today": "the authorities its demand sums; left out of the sum; the hub its prices are read at; its clock",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:456",
+   "new": "{place} is one of EIA's thirteen regions. Its demand adds up {n} local grids; {m} are left out because hours are missing. Its prices are those of {hub}. Hours are in {clock}.",
+   "why": ""
+  },
+  {
+   "when": "a region's panel, on its cleanest hour",
+   "today": "lowest; highest",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:404",
+   "new": "Cleanest hour: {hour}, {a} kilograms of CO2 a megawatt-hour. Dirtiest: {hour}, {b}.",
+   "why": ""
+  },
+  {
+   "when": "a region whose details are missing",
+   "today": "this place's own file is not on this build of the site; the table's row is all the page holds of it",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:462",
+   "new": "The details of {place} did not load. The table below still has its main figures.",
+   "why": ""
+  },
+  {
+   "when": "the whole second table is missing",
+   "today": "Every region, market operator and large balancing authority side by side; not built yet",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:494",
+   "new": "The regions did not load. Reload the page in a minute.",
+   "why": ""
+  },
+  {
+   "when": "under the second table's menus, how it is sorted",
+   "today": "places shown; not a ranking of places",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:518",
+   "new": "{n} of {all} places shown, sorted by {column}. This is the order of one column, not a verdict on the places.",
+   "why": ""
+  },
+  {
+   "when": "over the table of rules",
+   "today": "of US utilities and state commissions for a large load; changes in the last 90 days below; state laws and bills on Policy",
+   "at": "site/app/cost-of-power/LargeLoadSection.tsx:131",
+   "new": "{n} rules that US utilities and state regulators set for very large users, each read in its own document. Below them stand {m} filings and decisions from {first day} to {last day}. State laws and bills are on the Policy page.",
+   "why": "'The last 90 days' end on 20 November (C1003-63): print both days."
+  },
+  {
+   "when": "a utility for which we found no rule",
+   "today": "no large-load rule found",
+   "at": "site/app/cost-of-power/LargeLoadSection.tsx:50",
+   "new": "We found no rule for very large users at {utility}.",
+   "why": ""
+  },
+  {
+   "when": "a utility whose rules we have not read",
+   "today": "no large-load rule read",
+   "at": "site/app/cost-of-power/LargeLoadSection.tsx:50",
+   "new": "We have not read {utility}'s rules for very large users.",
+   "why": ""
+  },
+  {
+   "when": "no rule passes the filters",
+   "today": "",
+   "at": "",
+   "new": "No rule matches. Press Show every rule to start again.",
+   "why": ""
+  }
+ ],
+ "uses": [
+  {
+   "word": "region",
+   "means_here": "a trading hub or a zone in the first table; one of EIA's thirteen areas in the second",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:660",
+   "quote": "Grid and region"
+  },
+  {
+   "word": "load",
+   "means_here": "one large user in the box; all the buyers of an area in 'load zone'",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:606",
+   "quote": "Your load"
+  },
+  {
+   "word": "queue",
+   "means_here": "power plants waiting to connect in both tables; a utility's list of large users in the table of rules",
+   "at": "site/lib/siting.ts:81",
+   "quote": "Generator queue, median months"
+  },
+  {
+   "word": "capacity",
+   "means_here": "a charge on buyers in column 5; what power plants can make in column 7",
+   "at": "site/lib/siting.ts:77",
+   "quote": "Capacity"
+  },
+  {
+   "word": "headroom",
+   "means_here": "growth in demand, plants being built and the reserve margin, in one column",
+   "at": "site/lib/siting.ts:83",
+   "quote": "Headroom"
+  },
+  {
+   "word": "held",
+   "means_here": "that we have a figure, and also that we may not show it",
+   "at": "site/app/cost-of-power/AllGridsView.tsx:633",
+   "quote": "grids held for a license"
+  },
+  {
+   "word": "basis",
+   "means_here": "a point's price less the Texas average",
+   "at": "site/app/cost-of-power/AllGridsNodes.tsx:20",
+   "quote": "Basis to HB_HUBAVG"
+  },
+  {
+   "word": "authority",
+   "means_here": "a large utility or agency that keeps its own area's supply equal to demand",
+   "at": "site/app/cost-of-power/regions.ts:59",
+   "quote": "authority"
+  },
+  {
+   "word": "count",
+   "means_here": "any figure of the second table, prices included",
+   "at": "site/app/cost-of-power/RegionsSection.tsx:3",
+   "quote": "a column a count"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "A stranger who asks where a datacenter could go meets a wall of codes such as HB_BUSAVG and four rows that say 'license needed'. The table that answers, thirteen regions side by side, stands far below under a title that promises more than it gives. The new words say what the view is for and lead to that table first."
+ },
+ "doubts": [
+  "The line's figure stands in the second table, and the first step opens it. That table should stand first on the page: it covers the whole Lower 48, the first one only Texas, California and the central plains. Code.",
+  "The page must work out the highest and the lowest region by itself when the figures are built again. The Northwest's figure is a tenth too high until row C1003-60 of the numbers review is mended; it is neither of the two.",
+  "Told apart from its neighbor: '?view=grids' is about hours and prices on three grids, this one about places. Its name in the list, 'every grid on one page', still sounds like 'grid by grid'; 'US regions compared for a datacenter' would not.",
+  "No figure here comes from rows the numbers review calls wrong. C1003-57: Texas's list of plants waiting (298,606 MW and 1,169 requests; right: 430,233 and 1,639). C1003-63: 'the last 90 days' that end on 20 November. C1003-64: six Texas averages over an earlier twelve months than the other places, in one ranking.",
+  "Also to mend before it opens: orders that only open a case shown as the newest rule (C1003-58), gaps in what is counted shown as a forecast's error (C1003-59), plants 'coming' counted from September (C1003-61). My words fit the mended figures, not today's.",
+  "Only Texas gets a total of the three costs: elsewhere we have no comparable charge for the high-voltage lines. The last column is empty for California and the central plains, and says so.",
+  "The table of rules and the list of what changed belong with the Policy page or on a page of their own: three subjects on one address. A ruling.",
+  "'Large utilities' stands for EIA's balancing authorities. Two are federal agencies (TVA and Bonneville); the term says 'utilities and agencies'."
+ ]
+}

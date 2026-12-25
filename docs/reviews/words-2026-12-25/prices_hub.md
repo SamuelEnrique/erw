@@ -39,7 +39,7 @@ A visitor asks: What has wholesale power cost in Texas over the last thirty days
 | 14.31 | Message: a place whose prices may not be shown (New York, New England) | are held, not shown | not shown without its publisher's permission | |
 | 14.32 | Message: a place in the Midwest (MISO) | are held, not shown | not shown while we review MISO's terms | |
 | 14.33 | Message: no price in the last 30 days | for this entity in the last 30 days | We have no {real-time} price for this place from the last 30 days. | |
-| 14.34 | Message: always, under the table | Min, mean and max of every interval held from 30 days before the page was drawn, USD/MWh, computed on this page from the rows charted above. | USD per megawatt-hour, over the last 30 days. The day-ahead price is set a day early, so its row can end a day later than the real-time one. | |
+| 14.34 | Message: always, under the table | Min, mean and max of every interval held from 30 days before the page was drawn, USD/MWh, computed on this page from the rows charted above. | USD per megawatt-hour, over the last 30 days. The day-ahead price is set a day early, so its row can end a day or two later than the real-time one. | |
 | 14.35 | Message: two places with no full hour in common | no hour held whole by both | We do not have a full hour of prices for both places, so there is nothing to compare. Choose another place. | |
 
 **Kept as they are:** From; Compare; Median.

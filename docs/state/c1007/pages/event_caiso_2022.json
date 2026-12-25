@@ -29,12 +29,12 @@
   "figures": [
    {
     "text": "32",
-    "file": "site/data/regions/events/caiso_heat_2022.json",
-    "expr": "100 * (max(d['regions']['CAL']['demand_mw'][147:171]) / max(d['regions']['CAL']['baseline']['demand_mw'][147:171]) - 1)",
-    "raw": 31.99,
+    "file": "site/data/conditions/caiso.json",
+    "expr": "100 * (2 * next(r[1] for r in d['daily'] if r[0] == '2022-09-06') / (next(r[1] for r in d['daily'] if r[0] == '2021-09-07') + next(r[1] for r in d['daily'] if r[0] == '2020-09-08')) - 1)",
+    "raw": 32.24,
     "date": "6 September 2022",
-    "date_expr": "d['end'][:8] + '0' + str((d['regions']['CAL']['demand_mw'].index(max(d['regions']['CAL']['demand_mw'])) - 3) // 24)",
-    "how": "California as the federal energy statistics office draws it: 63,622 MW in the highest hour of 6 September 2022, against 48,202 MW, the average of the same hour of the same weekday in 2021 and 2020. In the grid operator's own smaller area, which the first chart draws, it is 32.2 percent. Its own list of emergencies names no ordered blackouts that day."
+    "date_expr": "next(r[0] for r in d['daily'] if r[1] == 51104)",
+    "how": "The highest hour of 6 September 2022 in the grid operator's area, 51,104 MW, against the average of the highest hours of the matching Tuesdays of 2021 and 2020 (EIA's hourly demand), as the first chart draws it. The grid operator's own list of emergencies names no ordered blackouts that day."
    }
   ]
  },
@@ -100,7 +100,7 @@
   },
   {
    "term": "earlier years",
-   "means": "the same weekdays of the two years before, averaged"
+   "means": "the matching days of the two years before, Sunday against Sunday, averaged"
   },
   {
    "term": "grid operator",
@@ -124,7 +124,7 @@
    "when": "always, under the opening line",
    "today": "Ten days of heat across the West, 2022-08-31 to 2022-09-09. CAISO called Flex Alerts, asking Californians to conserve, and on one evening declared its highest emergency, an Energy Emergency Alert 3",
    "at": "site/app/events/caiso-heat-2022/page.tsx:45",
-   "new": "The heat lay over the West from {31 August} to {9 September 2022}; on each of those days the grid operator asked people to use less power. The highest emergency ran from {5:17} to {8 p.m.} on {6 September}. The operator's list names no ordered blackouts.",
+   "new": "The heat lay over the West from {31 August} to {9 September 2022}, and every day the grid operator asked people to use less power. Its highest emergency ran from {5:17} to {8 p.m.} on {6 September}. Its list names no ordered blackouts.",
    "why": "Answers the first question of every reader, and gives the hours of the emergency."
   },
   {
@@ -138,7 +138,7 @@
    "when": "always, under the first chart",
    "today": "The peak. CAISO's highest hour of demand served in the window was {n} MW on {day}; against the baseline, the peak hour rose most on {day}, {n}% above it, and on 2022-09-06 it was {n}% above.",
    "at": "site/app/events/caiso-heat-2022/page.tsx:64",
-   "new": "The highest hour averaged {n} MW, on {6 September}, {n} percent above the same weekday of the two years before. The widest gap, {n} percent, came on {day}. The grid operator's own highest reading, at {4:57 p.m.} on {6 September}, was a record {52,061} MW.",
+   "new": "The highest hour averaged {n} MW, on {6 September}, {n} percent above the same weekday of the two years before. The grid operator's record that day, {52,061} MW, is for a single moment. The widest gap in percent, {n}, came on {day}.",
    "why": "An hour's average and the operator's highest instant side by side, since people remember the second."
   },
   {
@@ -193,6 +193,7 @@
   "\"Ordered no blackouts\" rests on the grid operator's own list of emergencies, which names none for these days, and on our note on its alerts. I recall that some city utilities cut customers off by mistake that evening; no file of ours says so.",
   "The hours of the emergency, 5:17 to 8 p.m., stand in our own page on grid conditions, not on this page yet. The grid operator's reading of 4:57 p.m. is in our note on the event pages.",
   "The year is in the title because the August 2020 heat has a page of its own; it cannot go out of date.",
-  "The charts by the hour print the world's standard clock. The first thing to try needs them in California's own time, which is work for code."
+  "The charts by the hour print the world's standard clock. The first thing to try needs them in California's own time, which is work for code.",
+  "California's hours stand one hour late in the region charts of this event (row 175 of our review of the numbers). That must be mended before a visitor is sent to them: work for code."
  ]
 }

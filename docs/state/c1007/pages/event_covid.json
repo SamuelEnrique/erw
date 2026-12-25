@@ -23,24 +23,24 @@
  "line": {
   "today": "This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018.",
   "at": "site/app/events/covid-2020/page.tsx:91",
-  "new": "In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
-  "template": "In the week of {week} the Lower 48 used {percent} percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
+  "new": "In the week of 17 May 2020 the Lower 48 used about a tenth less electricity than a year earlier, its deepest weekly drop after California's stay-at-home order, not adjusted for the weather.",
+  "template": "In the week of {week} the Lower 48 used {share} less electricity than a year earlier, its deepest weekly drop after California's stay-at-home order, not adjusted for the weather.",
   "figures": [
    {
-    "text": "10.6",
+    "text": "about a tenth",
     "file": "docs/reviews/events-faults-2026-11-16.md",
-    "expr": "abs(float(re.search('week of 2020-03-22: (-[0-9.]+) %, ([0-9-]{10})', d).group(1)))",
-    "raw": 10.62,
+    "expr": "round(abs(float(re.search('week of 2020-03-22: (-[0-9.]+) %, ([0-9-]{10})', d).group(1))) / 100, 1)",
+    "raw": 0.1,
     "date": "17 May 2020",
     "date_expr": "re.search('week of 2020-03-22: (-[0-9.]+) %, ([0-9-]{10})', d).group(2)",
-    "how": "Electricity used in the week from Sunday 17 May 2020, against the same week of 2019 (EIA's hourly demand). The order was of 19 March 2020; weeks are counted from 22 March, the first whole one after it."
+    "how": "Electricity used in the week from Sunday 17 May 2020, against the same week of 2019: 10.6 percent less by EIA's hourly total. That total lacks one utility near Seattle in 2020 (row 89 of our review of the numbers), and with it the fall is nearer 10 percent; so the words say about a tenth. The order was of 19 March 2020; weeks are counted from 22 March, the first whole one after it."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Find your part of the country in the first chart, then its own chart below it: some fell far more than others."
+  "new": "Follow California's line in the first chart: above earlier years until the week of the stay-at-home order, below them for the six weeks after."
  },
  "controls": [
   {
@@ -56,8 +56,8 @@
    "kind": "heading",
    "today": "Each grid: daily demand served, 2020 and the same weekday of 2019 and 2018",
    "at": "site/app/events/covid-2020/page.tsx:116",
-   "new": "Each place: electricity used each day, beside the same weekday of earlier years",
-   "why": "'Place' covers Texas, New England and the Lower 48."
+   "new": "Daily use in each place, {2020} against {2019} and {2018}",
+   "why": "Plain, and says which years."
   },
   {
    "where": "the lines of the charts and the small headings: four of the eight places",
@@ -115,7 +115,7 @@
   },
   {
    "term": "earlier years",
-   "means": "the matching weeks of the year before, or of the two years before, averaged"
+   "means": "matching days of the two years before, averaged; for the Lower 48, one year"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -123,15 +123,15 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "EIA",
@@ -140,6 +140,10 @@
   {
    "term": "region",
    "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "CAISO",
@@ -182,21 +186,35 @@
    "when": "always, after that",
    "today": "The baseline of the seven ISO grids is the mean of the same weekday of 2019 and of 2018 (EIA's six-month file for January to June 2018); the Lower 48 is not in that file and is set against 2019 alone. Those years' weather is in every weekly comparison: the weekly figures do not control for temperature, and the estimates at the foot of the page do so only at one or two airports a grid. Easter falls on different weeks.",
    "at": "site/app/events/covid-2020/page.tsx:97",
-   "new": "The Lower 48 is compared with {2019} alone, because EIA's figures for it do not reach further back; every other place with {2019} and {2018}. The weekly figures leave the weather in, and Easter fell in different weeks.",
-   "why": "The two things that could mislead, in two sentences."
+   "new": "The weekly figures are not adjusted for the weather: in the first week of {March}, before the order, use in the Lower 48 was already down by more than a tenth on the year before. Easter, when many businesses close, fell in a different week.",
+   "why": "The two things that could mislead, with the figure that shows how much the weather can do."
+  },
+  {
+   "when": "always, after that too",
+   "today": "",
+   "at": "",
+   "new": "The Lower 48 is compared with {2019} alone, because EIA's file for early {2018} has no total for it; every other place with the average of {2018} and {2019}.",
+   "why": "Which years stand behind which line."
   },
   {
    "when": "always, under the first chart",
    "today": "Each point is a week, Sunday to Saturday, dated by its Sunday: the week's demand served over the baseline demand of the same seven weekdays (each day the mean of 2019 and 2018; the Lower 48, 2019 alone), minus one, in percent. A week with a missing day, in any year, has no point.",
    "at": "site/app/events/covid-2020/page.tsx:110",
-   "new": "Each point is one week, Sunday to Saturday: how much more or less electricity was used than in the same week of earlier years, in percent. A week with a day missing has no point.",
-   "why": "The same rule, without the sum."
+   "new": "Each point is one week, Sunday to Saturday: how much more or less electricity the grid supplied than in the same week of earlier years, in percent. Power from a home's roof is not in it. A week with a missing day is left blank.",
+   "why": "The same rule without the sum, and what is not counted."
+  },
+  {
+   "when": "always, after that",
+   "today": "",
+   "at": "",
+   "new": "The charts draw seven parts of the country, and the Lower 48 as a whole. The Southeast, Florida, the Carolinas, Tennessee, the Northwest and the Southwest have no line here; they are in the tables further down.",
+   "why": "A reader from Atlanta or Phoenix would look for a line that is not there."
   },
   {
    "when": "always, over the charts of each place",
    "today": "Under each grid, its deepest weekly drop against the baseline. Where that week comes before the week of 2020-03-22, the first whole week after California's order, the line also gives the deepest week from then on: a drop before any order is not the pandemic's, and the warehouse holds no weather to say what it was.",
    "at": "site/app/events/covid-2020/page.tsx:118",
-   "new": "Under each chart stands its deepest weekly drop. Where that came before the week of {22 March}, the deepest after it stands beside it, because a drop before the first order cannot be put down to the pandemic.",
+   "new": "Each chart gives its deepest weekly drop, and the deepest since {22 March} if the first came earlier. {22 March} begins the first full week after California's order; an earlier drop says less about the pandemic.",
    "why": "Shorter, with the reason kept."
   },
   {
@@ -207,11 +225,18 @@
    "why": "Two whole statements."
   },
   {
+   "when": "always, under the last chart",
+   "today": "",
+   "at": "",
+   "new": "Texas alone has prices here, because it is the one place of these whose prices of {2020} we have. They are the average of its main trading hubs. We claim no link between them and the pandemic.",
+   "why": "Every reader asks why Texas, and what to see in it."
+  },
+  {
    "when": "a reader points at why California comes first",
    "today": "California is drawn first: the page above dates its weeks from California's stay-at-home order (Executive Order N-33-20).",
    "at": "site/app/events/covid-2020/page.tsx:178",
-   "new": "California comes first, because the weeks are counted from its stay-at-home order.",
-   "why": "Shorter."
+   "new": "California comes first: the date these charts turn on is its governor's order.",
+   "why": "A reason that does not go in a circle."
   }
  ],
  "uses": [
@@ -240,7 +265,10 @@
  },
  "doubts": [
   "The labels and messages this page shares with the other event pages are in event_uri.",
-  "The opening figure is not proof of what the pandemic did: the weather is still in it, and the line says so.",
-  "The first charts follow seven grid operators and the Lower 48, the tables further down EIA's thirteen regions. A reader has to change maps halfway."
+  "The opening figure is not proof of what the pandemic did: the weather is still in it, and the line says so. A chart with the weather taken out would answer every reader's first question.",
+  "The first charts follow seven grid operators and the Lower 48, the tables further down EIA's thirteen regions. A reader has to change maps halfway.",
+  "Readers remember that California's was the first statewide order. No file of ours says so, and the words do not either.",
+  "EIA's total for the Lower 48 lacks Puget Sound Energy in 2020, so every fall of the Lower 48 on this page is a little too large, by less than one point (row 89 of our review of the numbers). The opening line holds either way; the figures in the charts need the utility put back or a note.",
+  "The chart of carbon intensity must leave California out here too, as on the page about August 2020 (rows 172 and 173)."
  ]
 }

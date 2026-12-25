@@ -24,7 +24,7 @@ OUT = os.path.join(REVIEWS, "review-2026-12-25-words.md")
 LISTS = "words-2026-12-25"
 ORDER = """home shared | tour tour_stop demos demo_battery demo_network demo_datacenter |
 board prices prices_ercot prices_hub prices_compare explore_peak_premium supply severance severance_lease impact |
-battery battery_awards battery_customer seller cost_of_power cost_of_power_grids |
+battery battery_awards battery_customer seller cost_of_power cost_of_power_allgrids cost_of_power_grids |
 grid_us48 grid_one grid_network grid_mix grid_clean grid_exchange conditions congestion caiso_alerts demand demand_weather demand_consumption demand_country explore_demand_growth forecast industry curtailment curtailment_where_when |
 map map_resources map_queues datacenters storage storage_buildout storage_owners storage_places companies company states queues queues_places explore_interconnection |
 research research_card research_week ask ask_ercot events event_uri event_elliott event_caiso_2020 event_caiso_2022 event_ercot_2023 event_covid event_cold_2025 event_heat_2025 event_cold_2026 policy ai_energy |
@@ -52,6 +52,7 @@ def same(a, b):
     return cell(a).lower().strip(" .") == cell(b).lower().strip(" .")
 
 
+FIRST = re.compile(r"first sentence|opening sentence|opening line|under the title|first line|in that sentence", re.I)  # a change a reader asks for in the sentence under the title
 NEEDS = {r["file"]: r["needs"] for r in rows("needs.csv")}  # what code must do before the new words are true
 
 
@@ -214,7 +215,8 @@ def main():
     every = [a for r in got.values() for v in r.values() for a in v]
     last = [a for r in got.values() for a in r[max(r)]]
     for k, v in {"PAGES": len(listed), "ROWS": marks + len(settled) + len(terms), "LABELS": labels, "READERS": len(every), "CLICKS": sum(a["click"] for a in every), "LASTREADERS": len(last),
-                 "LASTCLICKS": sum(a["click"] for a in last), "READPAGES": len(got), "CLASHES": len(settled), "TERMS": len(terms)}.items():
+                 "LASTCLICKS": sum(a["click"] for a in last), "NOS": sum(not a["click"] for a in every), "NOPARTNER": sum(not a["click"] for a in every if a["who"] == "partner"),
+                 "FIRSTLINE": sum(bool(FIRST.search(str(a["one_change"]))) for a in every), "READPAGES": len(got), "CLASHES": len(settled), "TERMS": len(terms)}.items():
         text = text.replace("{{" + k + "}}", f"{v:,}")
     unfilled = re.findall(r"\{\{[A-Z]+\}\}", text)
     if unfilled:

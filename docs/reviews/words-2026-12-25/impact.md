@@ -150,7 +150,7 @@ A visitor asks: How many jobs and how much tax would a power plant or a datacent
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- heat rate: the fuel a plant burns to make one megawatt-hour
+- heat rate: the fuel, in million British thermal units, that one megawatt-hour takes to make
 - MMBtu: one million British thermal units, the unit gas is priced in
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 
@@ -170,3 +170,9 @@ A visitor asks: How many jobs and how much tax would a power plant or a datacent
 - A datacenter may build its own gas plant, and the page does not count that. The row 'Severance tax on the gas it burns' therefore says only that a datacenter buys its electricity.
 - No name of a single datacenter stands in these words. The list of announced datacenters shows names and figures, and rests on papers each project published.
 - One chart draws a tall first bar and twenty-five years of nothing for a plant in Texas. A sentence under it would help: 'After the building years, only property tax and income tax go on.' It needs code to know which of the two apply.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is a calculator for checking a developer's promise: you choose a project and a state, and it estimates the local employment and public revenue that would follow, with room to compare two versions.
+- The graduate student, who would click: It is a calculator that estimates how many people a new energy plant or server complex would employ in a given state, and how much tax it would pay there, during construction and in the years after.
+- The grid engineer, who would click: A calculator that estimates, for a given US state, how much work and how much tax money a new power plant or datacenter brings while it goes up and while it operates, with two cases next to each other.

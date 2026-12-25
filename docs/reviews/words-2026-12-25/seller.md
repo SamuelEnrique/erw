@@ -63,7 +63,7 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 | 23.55 | the large box | hourly values, MW, one a line | Average output in each hour of the year, MW, one number a line | |
 | 23.56 | beside the large box, a menu | Year | Prices of the year | |
 | 23.57 | beside the large box | Or a file | Or open a file from your device | |
-| 23.58 | under the large box | Computed on this device. Nothing you paste or upload is sent or stored. | Worked out on your own device. Nothing you put here is sent or kept. | |
+| 23.58 | under the large box | Computed on this device. Nothing you paste or upload is sent or stored. | Worked out on your own device. Nothing you put here is sent or stored. | |
 | 23.59 | the result of a visitor's own year | Generation; Revenue at the hub price | Electricity made; Income at the area's average price | |
 | 23.60 | the result of a visitor's own year | Capture price; The hub's simple average; Capture ratio | The price it was paid; The average price; Percent of the average | |
 | 23.61 | the result of a visitor's own year, with a battery | Plant alone, the days solved; Co-optimized pair, one interconnection | The plant alone; Plant and battery together, on one grid connection | |
@@ -126,7 +126,7 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 **Defined on this page, on pointing at the word:**
 
 - average price: the plain average of every hour's price, day and night
-- income: what its electricity sells for, less a gas plant's fuel; before yearly costs
+- income: what its electricity sells for, minus a gas plant's fuel; before yearly costs
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - price it was paid (capture price): the average price of its electricity, hours of high output counting for more
 - gas peaker: a gas plant; here it runs whenever the price covers its gas
@@ -135,8 +135,8 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - hub: a set of points on the wires whose average price stands for an area
 - zone: an area where everyone buying power for customers pays one average price
 - node: one point on the grid with its own price
-- basis: the price at one spot less the average price of its area
-- heat rate: the fuel a plant burns to make one megawatt-hour
+- basis: the price at one spot minus the average price of its area
+- heat rate: the fuel, in million British thermal units, that one megawatt-hour takes to make
 - MMBtu: one million British thermal units, the unit gas is priced in
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
@@ -146,11 +146,11 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - reserves: standby power, and fine adjustments, that a grid operator pays for
-- net present value: what the owners' future cash is worth today, less what they put in
+- net present value: what the owners' future cash is worth today, minus what they put in
 - return the owners ask for (hurdle rate): the yearly return below which the owners would rather not build
 - yearly return to the owners (IRR): what the owners' own money would earn a year over the plant's life
-- debt payments covered: a year's income less fixed yearly costs, divided by the year's debt payments
-- fixed yearly costs (fixed O&M): staff and upkeep, paid whether it runs or not; not fuel, not debt
+- debt payments covered: a year's income minus fixed yearly costs, divided by the year's debt payments
+- fixed yearly costs (fixed O&M): what operating, maintaining and insuring it costs each year, used or not
 - federal tax credit for producing: money off the owners' taxes for each megawatt-hour made in the first ten years
 - Lazard: an investment bank whose yearly report on energy costs is widely quoted
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office

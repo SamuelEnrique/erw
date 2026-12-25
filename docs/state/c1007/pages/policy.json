@@ -31,8 +31,8 @@
  "line": {
   "today": "The regulatory actions of the last seven and thirty days, by agency and topic: federal regulators, state commissions and grid operators.",
   "at": "site/app/policy/page.tsx:66",
-  "new": "As of 25 December 2026, 81 federal energy and environment cases are open for public comment, most of them about a single pipeline, dam or nuclear plant.",
-  "template": "As of {day}, {count} federal energy and environment cases are open for public comment, most of them about a single pipeline, dam or nuclear plant.",
+  "new": "As of 25 December 2026, 81 federal energy and environment cases are open for public comment by the deadlines in their own documents, most of them about a single pipeline, dam or nuclear plant.",
+  "template": "As of {day}, {count} federal energy and environment cases are open for public comment by the deadlines in their own documents, most of them about a single pipeline, dam or nuclear plant.",
   "figures": [
    {
     "text": "81",
@@ -48,7 +48,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Under The month ahead press \"Show every date\": comment deadlines then come soonest first. State laws on datacenters are further down."
+  "new": "Go down to \"State laws on datacenters and other large users\" and press the name of one: the law itself opens."
  },
  "controls": [
   {
@@ -146,6 +146,14 @@
    "at": "site/lib/policymonitor.ts:196",
    "new": "takes effect; ends; last day to comment; decision due; meeting",
    "why": "The words of the list the first thing to try leads to. 'Comments due' reads as if we asked for them."
+  },
+  {
+   "where": "Rules and deadlines: in the second list, after the day by which other agencies must grant their permits",
+   "kind": "label",
+   "today": "decision due",
+   "at": "site/lib/policymonitor.ts:197",
+   "new": "other agencies' permits due",
+   "why": "The page calls these days decisions of FERC. They are the permits of others, and need a label of their own (row 160 of our review of the numbers)."
   },
   {
    "where": "Rules and deadlines: in the second list, after a day of this kind",
@@ -681,12 +689,13 @@
  },
  "doubts": [
   "The menu's Policy opens on the rules and cases, not on the list of every document, which waits for a license. The words are written in that order.",
-  "The page opens on what an AI model rated five or more. Most cases open for comment are not rated yet, so The month ahead hides most of the 81 until the reader presses \"Show every date\". Opening with everything shown would be better (code).",
+  "The month ahead is not yet to be trusted: five of its ten lines to 31 January are untrue, among them a reactor rule that was withdrawn on 4 December (row 159 of our review of the numbers). The first thing to try leads to the state laws until that is mended (code).",
   "Once a state is ticked the three charts stay national. The words now say so; letting them follow would be better.",
   "The third view is closed because it holds news releases of the Public Utility Commission of Texas. The first view already leaves those out; doing the same would open the third.",
-  "No choice under Status brings up the 81 cases still open for comment: \"Opened for comment\" finds 54, and 44 of them have closed. A box \"Still open for comment\" would answer the page's own question (code).",
+  "The status \"Opened for comment\" is out of date for 14 of the 15 cases the review looked at, and \"In effect\" for three delayed rules (row 162). A box \"Still open for comment\", counted by the deadlines, would answer the page's own question (code).",
   "The state laws on datacenters stand under two lists, two tables and two charts. A link at the top would take an investor straight to them: the address exists (#large-load-laws).",
   "Texas's Senate Bill 6 and Indiana's House Enrolled Act 1007 need a link to the legislature's own page. Indiana's address is in our research file; Texas's a person must look up.",
-  "Two readers want the next case to close named under the title, with its agency and its last day. The file holds all three (code)."
+  "Two readers want the next case to close named under the title, with its agency and its last day. The file holds all three (code).",
+  "Some sizes in the table are not the document's own: a reactor's heat stands as its power, and one figure is a misprint (row 161). The words over that table hold once the figures are mended (code)."
  ]
 }

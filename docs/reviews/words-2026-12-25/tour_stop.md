@@ -7,35 +7,35 @@ A visitor asks: What should I look at here, and where do I go next?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 8.1 | **Title** | What a battery earns | What a grid battery could earn | |
-| 8.2 | **Under the title** | A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it. | A large battery buys power cheap, sells it when prices are high and is paid to stand by: what a year of that could have earned in Texas or California, against what the battery costs. | |
+| 8.2 | **Under the title** | A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it. | A battery buys cheap power, sells it later and is paid to stand in reserve: what a year could have earned, had every price been known in advance, and whether twenty like it repay the cost. | |
 | 8.3 | **Try first** | Read "What did it earn?", then "Is it worth building?". Change the battery's hours under "Assumptions" and watch both move. | Open the full page. Under Battery hours, press 8 instead of 4, and see whether the extra income keeps up with the extra cost. | |
 | 8.4 | `/tour/1`, title | What a battery earns | What a grid battery could earn | |
-| 8.5 | `/tour/1`, line | A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it. | A large battery buys power cheap, sells it when prices are high and is paid to stand by: what a year of that could have earned in Texas or California, against what the battery costs. | |
+| 8.5 | `/tour/1`, line | A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it. | A battery buys cheap power, sells it later and is paid to stand in reserve: what a year could have earned, had every price been known in advance, and whether twenty like it repay the cost. | |
 | 8.6 | `/tour/1`, what to look at | Read "What did it earn?", then "Is it worth building?". Change the battery's hours under "Assumptions" and watch both move. | Under Battery hours, press 8 instead of 4, and see whether the extra income keeps up with the extra cost. | |
 | 8.7 | `/tour/2`, title | What a generator earns | What a power plant could earn | |
 | 8.8 | `/tour/2`, line | The other side of every price: what a solar farm, a wind farm, a battery or a gas peaker earns at a grid's main hub, month by month. | What a wind farm or a gas plant could have earned, month by month, had it sold its power at the wholesale price. | |
 | 8.9 | `/tour/2`, what to look at | Read "What did it earn?", then switch the plant under "Your plant" from solar to a gas peaker and compare. | Pick "Gas peaker" under "Kind of plant", and see what running only when prices are high could earn. | |
 | 8.10 | `/tour/3`, title | What a datacenter pays | What a datacenter would pay for electricity | |
-| 8.11 | `/tour/3`, line | A large load of your size on a grid: what its power will cost, whether the power will be there, how clean it is and how soon it can connect. | What a datacenter running around the clock would pay at wholesale prices, delivery left out; how often power ran short, how clean it was, and how long a new one waits to connect. | |
+| 8.11 | `/tour/3`, line | A large load of your size on a grid: what its power will cost, whether the power will be there, how clean it is and how soon it can connect. | What a datacenter running around the clock would pay at wholesale prices, delivery left out; how often power ran short, how clean it was, and what is published on the wait to connect. | |
 | 8.12 | `/tour/3`, what to look at | Read "What will it pay?", then "How soon?". | Pick "California (CAISO)" under "Grid", and see what the same datacenter would have paid there. | |
 | 8.13 | `/tour/4`, title | The grid | Texas electricity, hour by hour | |
 | 8.14 | `/tour/4`, line | One grid at a time, ERCOT first: what it is doing now, where its power comes from, who runs it and what it costs. | One grid close up: how much power most of Texas uses in each hour of a day, which plants make it, and what the grid expected the day before. | |
-| 8.15 | `/tour/4`, what to look at | Read "The mix in that hour" and "Today so far: demand", then pick another grid at the top. | Press "How clean", beside the title, to see which hours of the day bring Texas its cleanest power. | |
+| 8.15 | `/tour/4`, what to look at | Read "The mix in that hour" and "Today so far: demand", then pick another grid at the top. | Press "How clean (CO2)", above the title, to see which hours of the day bring Texas its cleanest power. | |
 | 8.16 | `/tour/5`, title | Research | What the data has shown so far | |
 | 8.17 | `/tour/5`, line | Ask for an analysis of the warehouse's data, and read today's chart, this week's and the library of findings, each with its data and its code. | Questions already answered, such as how long a new power plant waits to connect to the grid, each with its chart, its source and its data. | |
 | 8.18 | `/tour/5`, what to look at | Read "Today's chart", then open the "Findings library". | Under "Topic" choose "Waiting to connect to the grid", press "Show studies", and see how many projects give up. | |
 | 8.19 | `/tour/6`, title | The price board | What power, gas and oil cost | |
 | 8.20 | `/tour/6`, line | Every price the warehouse holds on one screen: power by hub and zone, gas, oil and refined products, with the day's moves. | Wholesale prices of power, natural gas, oil and gasoline on one page, each with its date and how far it has moved. | |
 | 8.21 | `/tour/6`, what to look at | Read "Power, by hub and zone", then "Natural gas". | Press "US crude oil (WTI)": a chart shows how its price has moved, over a week or over every year we have. | |
-| 8.22 | `/tour/7`, title | The Energy Digest | The day's energy news in brief | |
-| 8.23 | `/tour/7`, line | The weekday brief: the day's energy news, scored and ranked, with the day's numbers from the warehouse and a chart. | The news of US energy, the weightiest stories first. It is paused at the moment; every past issue can still be read. | |
+| 8.22 | `/tour/7`, title | The Energy Digest | Past issues of a daily energy briefing | |
+| 8.23 | `/tour/7`, line | The weekday brief: the day's energy news, scored and ranked, with the day's numbers from the warehouse and a chart. | The news of US energy, the biggest stories first. It is paused at the moment; every past issue can still be read. | |
 | 8.24 | `/tour/7`, what to look at | Read today's issue; when there is none yet, open the newest the page names, or the newest under "Archive", and read its opening number, then its numbers. | Open the newest issue in the list and read its first story. | |
 | 8.25 | `/tour/8`, title | Every region of the grid | Where a region's power comes from | |
 | 8.26 | `/tour/8`, line | The Grid tool beyond the seven grids: the thirteen regions EIA reports, each with its mix, its trade and the balancing authorities inside it, and the map of every balancing authority under the network view. | The country in thirteen regions, from the Northwest to Florida: what each one's power plants run on, and how much electricity each one uses. | |
 | 8.27 | `/tour/8`, what to look at | Pick Tennessee, or any of the thirteen regions, in the region list at the top; open its Network tab, then press Map for the map; then read "Ask", beside the tool on a wide screen and under it on a phone. | Under "Or pick another part of the country", choose Tennessee, the area of the Tennessee Valley Authority, and see where its power comes from. | |
 | 8.28 | `/tour/9`, title | A storm across the country | A winter storm across the country | |
 | 8.29 | `/tour/9`, line | An event page now follows the storm beyond one grid: each region across the event, what ran against the baseline, and the power that moved between regions. | Winter Storm Elliott, just before Christmas 2022: how much power each region used as the cold reached it, and what its neighbors sent. | |
-| 8.30 | `/tour/9`, what to look at | Read "The whole country", then "Power between regions, pair by pair". | Find Texas, well above the rest, in the first chart. Then go down to Tennessee and the Carolinas, where the blackouts were. | |
+| 8.30 | `/tour/9`, what to look at | Read "The whole country", then "Power between regions, pair by pair". | Go down to Tennessee and the Carolinas, hour by hour: utilities there cut customers off in turns, and none did in Texas. | |
 | 8.31 | `/tour/10`, title | Demand in every region | Where US electricity use is growing fastest | |
 | 8.32 | `/tour/10`, line | How much power each place uses, year by year since 2019, for the grids and the regions and balancing authorities of the whole country, two places side by side. | Which parts of the country use more electricity than a few years ago, how much more, and at which hours of the day. | |
 | 8.33 | `/tour/10`, what to look at | Read "Year by year", then "Where the growth is". | Under "Pick a grid", press "New York (NYISO)" to see one that uses less electricity than it did, and in which hours. | |
@@ -55,19 +55,19 @@ A visitor asks: What should I look at here, and where do I go next?
 | 8.47 | `/tour/15`, line | One state, or two side by side: what it runs on and how that changed since 2001, what its homes, businesses and industry pay, what is built and coming, and who operates its grid. | What a state's power plants run on, what homes and businesses there pay for electricity, and which plants are being built or shut down. | |
 | 8.48 | `/tour/15`, what to look at | Read "What it runs on", then "What its homes, businesses and industry buy and pay". | Pick your own state under "State", and a second under "Side by side with", to see who pays more. | |
 | 8.49 | `/tour/16`, title | Grid conditions | When a grid runs short | |
-| 8.50 | `/tour/16`, line | Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events. | A hard day on a grid, hour by hour: how much power was needed, how much was out of service, and which warnings went out. | |
+| 8.50 | `/tour/16`, line | Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events. | A hard day on a grid, hour by hour: how much power was needed, how many power plants were out of service, and which warnings went out. | |
 | 8.51 | `/tour/16`, what to look at | Read "The strips" for California, then choose ERCOT and Winter Storm Uri under Event; then read "What is held for each grid". | Under "Heat wave, freeze or other event", pick the Texas freeze of February 2021, and follow the hours of the coldest night. | |
 | 8.52 | the browser's tab | The tour, stop {n}: {title} | {title}, stop {n} of the tour | |
-| 8.53 | above the row of bars | The tour | All the stops | |
+| 8.53 | above the row of bars | The tour | All the stops of the tour | |
 | 8.54 | the row of bars, one for each stop | Stop {i + 1}: {s.title} | Stop {n}: {title} | |
-| 8.55 | under the row of bars | Stop {at} of {n} | Stop {n} of {total} | |
-| 8.56 | under the row of bars, on the last stop, in place of Next | The tour's first page | All the stops | |
+| 8.55 | under the row of bars | Stop {at} of {n} | Tour stop {n} of {total} | |
+| 8.56 | under the row of bars, on the last stop, in place of Next | The tour's first page | All the stops of the tour | |
 | 8.57 | over the instruction | What to look at | Try this | |
 | 8.58 | under the instruction | About {n} seconds. Come back with the browser's Back button, or open the page in a new tab. | About {n} seconds. Your browser's Back button brings you back here. | |
 | 8.59 | under the instruction | Open {title} | Open the full page | |
 | 8.60 | at the foot | Next: {title}. | Next stop: {title} | |
 | 8.61 | at the foot of the last stop | The last stop. After the tour: the home page shows the five groups of tools, and data and methods says how every number is built. | That was the last stop. The home page has every tool. | |
-| 8.62 | Message: the page of this stop is still shut | in review | This page is not open yet. Press Next for the following stop. | |
+| 8.62 | Message: the page of this stop is still shut | in review | We have not published this stop's page yet. Press Next for the following stop. | |
 | 8.63 | Message: an address names a stop that does not exist (/tour/40) | No page at this address | There is no page at this address | |
 
 **Kept as they are:** Back; Next.
@@ -83,7 +83,7 @@ A visitor asks: What should I look at here, and where do I go next?
 
 **To know:**
 
-- All three readers wanted a figure on the stop itself. Every page has one in the sentence under its title: code could draw that same sentence here, and no second copy would fall behind.
+- All six readers of two rounds wanted a figure, with its year, on the stop itself, and two would rather have the chart. Every page has a figure in the sentence under its title: code could draw that same sentence here, and no second copy would fall behind.
 - Each instruction is the first step of the page it opens, in that page's own new words (files of 25 December 2026, 15:20). A name to press stands in quotation marks, as in the code today: check-tour.mjs looks the quoted names up and must be given the new ones.
 - Stop 7, the Digest, sends a visitor to a page that stays shut. It must leave the tour on the day; its new words are here only in case Samuel opens it.
 - Stop 2 must not lead to the solar view until row C1003-19 is mended: Texas and California solar are drawn wrong there. The new words ask for the gas plant, which is sound.

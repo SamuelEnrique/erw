@@ -1,4 +1,4 @@
-# 62. Events (`/events`): labels, buttons and messages
+# 63. Events (`/events`): labels, buttons and messages
 
 Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
 
@@ -6,39 +6,39 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
-| 62.1 | **Title** | Events | What storms and heat did to power prices and use | |
-| 62.2 | **Under the title** | What happened to a grid during a major event, day by day, set against the same days of earlier years. Every figure is read from the warehouse's table event_window_daily. Method. | In Winter Storm Uri wholesale power in Texas averaged USD 9.00 a kilowatt-hour on 17 February 2021, the highest price allowed, against about two cents on such days in earlier years. | |
-| 62.3 | **Try first** | (nothing) | Open Winter Storm Uri: blackouts were ordered in Texas, and for three days the price hardly left its ceiling. | |
-| 62.4 | **In the menu** | Events | Storms and heat waves | |
-| 62.5 | over the nine cards | Events in the warehouse | Pick an event | |
-| 62.6 | the card of Winter Storm Uri, 2021 | Winter Storm Uri: ERCOT, February 2021 | Winter Storm Uri, Texas, February 2021 | |
-| 62.7 | the card of the first months of COVID-19, 2020 | COVID-19: demand in the seven ISO grids, spring 2020 | The first spring of COVID-19, all of the Lower 48, 2020 | |
-| 62.8 | the card of the California heat of 2020 | The August 2020 heat wave: CAISO | Heat wave, California, August 2020 | |
-| 62.9 | the card of the California heat of 2022 | The September 2022 heat wave: CAISO | Heat wave, California, September 2022 | |
-| 62.10 | the card of Winter Storm Elliott, 2022 | Winter Storm Elliott: six grids, December 2022 | Winter Storm Elliott, Texas to New England, December 2022 | |
-| 62.11 | the card of the Texas heat of 2023 | The summer 2023 heat: ERCOT | Heat, Texas, August and September 2023 | |
-| 62.12 | the card of the cold of January 2025 | The January 2025 cold: six grids | Cold spell, Texas to New England, January 2025 | |
-| 62.13 | the card of the heat of June 2025 | The June 2025 heat: four eastern grids | Heat wave, Midwest to New England, June 2025 | |
-| 62.14 | the card of the cold of January 2026 | The late January 2026 cold: six grids | Cold spell, Texas to New England, January 2026 | |
-| 62.15 | under each card's name: its days and its places | {dates}. {grids}. | Days shown: {7 to 24 February 2021}. {Texas}. | |
-| 62.16 | on the cards of Uri, California in 2020, and Elliott (new: today there is nothing) | (nothing) | Blackouts were ordered in {Texas} | |
-| 62.17 | on the cards of California in 2022, and Texas in 2023 (new) | (nothing) | People were asked to use less power; No blackouts were ordered | |
-| 62.18 | the card's figure: Winter Storm Uri, and Texas in 2023 | Highest 15-minute real-time price | Highest real-time price in any quarter of an hour, Texas average | |
-| 62.19 | the card's figure: the first spring of COVID-19 | Lower 48, deepest weekly drop from the week of 2020-03-22 | Biggest weekly drop in electricity used, Lower 48, after the first stay-at-home order | |
-| 62.20 | the card's figure: California in 2020 | Peak hour, highest against the baseline | The day's highest demand, at its furthest above earlier years | |
-| 62.21 | the card's figure: California in 2022 | CAISO's highest hour of demand served | Highest demand in any hour of these days, California (CAISO) | |
-| 62.22 | the card's figure: Elliott, and the cold and heat of 2025 and 2026 | PJM's highest hour of demand served | Highest demand in any hour of these days, Mid-Atlantic to Illinois (PJM) | |
-| 62.23 | after the figures of the cards | USD/MWh; % above the baseline; % against the same weeks of 2019; MW | USD per megawatt-hour (USD {9.05} a kilowatt-hour); percent above or below earlier years; MW | |
-| 62.24 | at the foot of each card | Reached {n} of {n} regions: | At least five percent more or less electricity used, in {n} of {13} regions: | |
-| 62.25 | at the foot of each card, after the names of the regions | The whole country | See every region | |
-| 62.26 | after the cards | Across many events: the Flex Alert scorecard | When California asks people to use less power | |
-| 62.27 | in the words under that heading | The Flex Alert scorecard | The record of every Flex Alert since {2018} | |
-| 62.28 | after the first sentences | Method | How these figures are worked out | |
-| 62.29 | Message: a reader points at the names of the regions on a card | A region is counted when its demand over the window ({start} to {end}) stood {n} percent or more from the baseline, above or below. Default: {n} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: {list}. Source: EIA Form EIA-930, by region. | A region is counted when the electricity it used from {first day} to {last day} was at least {five} percent above or below earlier years. The {five} percent is our own choice. Every region, in percent: {list}. Source: EIA. | |
-| 62.30 | Message: a region is left out of that count because too few of its hours are known | Not counted, the file holding fewer than nine tenths of the window's hours of their demand: {names}. | Left out, because we have too few hours of their demand: {names}. | |
-| 62.31 | Message: the regions of an event have not been worked out | Regions reached: not built yet | The regions this event touched have not been worked out yet. | |
-| 62.32 | Message: a card's figure is missing | not held | we have no figure | |
-| 62.33 | Message: always, under the heading about California's calls to save power | Each page above studies one window. The Flex Alert scorecard takes every CAISO alert day since 2018 at once and asks how far demand in the alert hours fell below a weather-and-calendar model, with intervals and a wholesale value. | Now and then California's grid operator asks people to use less power for some hours: a Flex Alert. The record sets demand in the hours of every alert since {2018} beside what the weather and the calendar would lead us to expect. | |
+| 63.1 | **Title** | Events | What storms and heat did to power prices and use | |
+| 63.2 | **Under the title** | What happened to a grid during a major event, day by day, set against the same days of earlier years. Every figure is read from the warehouse's table event_window_daily. Method. | In Winter Storm Uri wholesale power in Texas averaged USD 9.00 a kilowatt-hour on 17 February 2021, the highest price allowed, against about two cents on such days in earlier years. | |
+| 63.3 | **Try first** | (nothing) | Open Winter Storm Uri: blackouts were ordered in Texas, and for three days the price hardly left its ceiling. | |
+| 63.4 | **In the menu** | Events | Storms and heat waves | |
+| 63.5 | over the nine cards | Events in the warehouse | Pick an event | |
+| 63.6 | the card of Winter Storm Uri, 2021 | Winter Storm Uri: ERCOT, February 2021 | Winter Storm Uri, Texas, February 2021 | |
+| 63.7 | the card of the first months of COVID-19, 2020 | COVID-19: demand in the seven ISO grids, spring 2020 | The first spring of COVID-19, all of the Lower 48, 2020 | |
+| 63.8 | the card of the California heat of 2020 | The August 2020 heat wave: CAISO | Heat wave, California, August 2020 | |
+| 63.9 | the card of the California heat of 2022 | The September 2022 heat wave: CAISO | Heat wave, California, September 2022 | |
+| 63.10 | the card of Winter Storm Elliott, 2022 | Winter Storm Elliott: six grids, December 2022 | Winter Storm Elliott, Texas to New England, December 2022 | |
+| 63.11 | the card of the Texas heat of 2023 | The summer 2023 heat: ERCOT | Heat, Texas, August and September 2023 | |
+| 63.12 | the card of the cold of January 2025 | The January 2025 cold: six grids | Cold spell, Texas to New England, January 2025 | |
+| 63.13 | the card of the heat of June 2025 | The June 2025 heat: four eastern grids | Heat wave, Midwest to New England, June 2025 | |
+| 63.14 | the card of the cold of January 2026 | The late January 2026 cold: six grids | Cold spell, Texas to New England, January 2026 | |
+| 63.15 | under each card's name: its days and its places | {dates}. {grids}. | Days shown: {7 to 24 February 2021}. {Texas}. | |
+| 63.16 | on the cards of Uri, California in 2020, and Elliott (new: today there is nothing) | (nothing) | Blackouts were ordered in {Texas} | |
+| 63.17 | on the cards of California in 2022, and Texas in 2023 (new) | (nothing) | People were asked to use less power; No blackouts were ordered | |
+| 63.18 | the card's figure: Winter Storm Uri, and Texas in 2023 | Highest 15-minute real-time price | Highest real-time price in any quarter of an hour, Texas average | |
+| 63.19 | the card's figure: the first spring of COVID-19 | Lower 48, deepest weekly drop from the week of 2020-03-22 | Biggest weekly drop in electricity used, Lower 48, after the first stay-at-home order | |
+| 63.20 | the card's figure: California in 2020 | Peak hour, highest against the baseline | The day's highest demand, at its furthest above earlier years | |
+| 63.21 | the card's figure: California in 2022 | CAISO's highest hour of demand served | Highest demand in any hour of these days, California (CAISO) | |
+| 63.22 | the card's figure: Elliott, and the cold and heat of 2025 and 2026 | PJM's highest hour of demand served | Highest demand in any hour of these days, Mid-Atlantic to Illinois (PJM) | |
+| 63.23 | after the figures of the cards | USD/MWh; % above the baseline; % against the same weeks of 2019; MW | USD per megawatt-hour (USD {9.05} a kilowatt-hour); percent above or below earlier years; MW | |
+| 63.24 | at the foot of each card | Reached {n} of {n} regions: | At least five percent more or less electricity used, in {n} of {13} regions: | |
+| 63.25 | at the foot of each card, after the names of the regions | The whole country | See every region | |
+| 63.26 | after the cards | Across many events: the Flex Alert scorecard | When California asks people to use less power | |
+| 63.27 | in the words under that heading | The Flex Alert scorecard | The record of every Flex Alert since {2018} | |
+| 63.28 | after the first sentences | Method | How these figures are worked out | |
+| 63.29 | Message: a reader points at the names of the regions on a card | A region is counted when its demand over the window ({start} to {end}) stood {n} percent or more from the baseline, above or below. Default: {n} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: {list}. Source: EIA Form EIA-930, by region. | A region is counted when the electricity it used from {first day} to {last day} was at least {five} percent above or below earlier years. The {five} percent is our own choice. Every region, in percent: {list}. Source: EIA. | |
+| 63.30 | Message: a region is left out of that count because too few of its hours are known | Not counted, the file holding fewer than nine tenths of the window's hours of their demand: {names}. | Left out, because we have too few hours of their demand: {names}. | |
+| 63.31 | Message: the regions of an event have not been worked out | Regions reached: not built yet | The regions this event touched have not been worked out yet. | |
+| 63.32 | Message: a card's figure is missing | not held | we have no figure | |
+| 63.33 | Message: always, under the heading about California's calls to save power | Each page above studies one window. The Flex Alert scorecard takes every CAISO alert day since 2018 at once and asks how far demand in the alert hours fell below a weather-and-calendar model, with intervals and a wholesale value. | Now and then California's grid operator asks people to use less power for some hours: a Flex Alert. The record sets demand in the hours of every alert since {2018} beside what the weather and the calendar would lead us to expect. | |
 
 **Defined on this page, on pointing at the word:**
 

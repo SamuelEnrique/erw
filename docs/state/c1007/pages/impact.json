@@ -185,6 +185,22 @@
    "why": ""
   },
   {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The first full calendar year from today. Every dollar is a 2025 dollar whatever the year.",
+   "at": "site/lib/forecastui.ts:93",
+   "new": "Starts at {2027}; every amount is in 2025 dollars, whatever the year",
+   "why": "'The first full calendar year from today' stops being true on 2 January 2027 (C1003-169): name the year alone."
+  },
+  {
+   "where": "under the same box, for a datacenter",
+   "kind": "note",
+   "today": "The first full calendar year from today: a choice. Every dollar is a 2025 dollar whatever the year.",
+   "at": "site/lib/dcui.ts:60",
+   "new": "Starts at {2027}; every amount is in 2025 dollars, whatever the year",
+   "why": ""
+  },
+  {
    "where": "The project",
    "kind": "box",
    "today": "Construction, years",
@@ -1071,11 +1087,25 @@
    "why": "Show it as a line of text, not only on hover."
   },
   {
-   "when": "we have read no property tax rule for this state and kind of plant",
+   "when": "we have read no property tax rule of this state for this kind of project, as for a wind farm in Oregon",
    "today": "No statute is held for this state and technology: a rate typed here is the reader's own, applied to the capital cost as it falls.",
    "at": "site/lib/forecastui.ts:131",
    "new": "We have read no property tax rule of {state} for this kind of project. Type a rate and we apply it to the cost to build, less the wear of each year.",
    "why": ""
+  },
+  {
+   "when": "we have the state's property tax rule but not the local rate, as in Texas, Illinois and Montana",
+   "today": "no property tax rule held: sales and income tax only",
+   "at": "site/app/impact/Forecast.tsx:518",
+   "new": "We have {state}'s property tax rule but not the local rate, so no amount is worked out. Type a rate to see one.",
+   "why": "Today's words deny a rule that we have (numbers review, C1003-168): the code tests for an amount, not for a rule. Its own note already gives the reason, 'the local levy is not given' (site/lib/forecast.ts:402)."
+  },
+  {
+   "when": "we have only a note of what the state says, and it gives no rate for the whole state, as in Alabama",
+   "today": "A rate typed here is the reader's own, applied to the capital cost as it falls.",
+   "at": "site/lib/forecastui.ts:129",
+   "new": "{what we have read of the state's rule}. We have no rate for {state}, so no amount is worked out. Type a rate to see one.",
+   "why": "The chart of other states says 'no property tax rule held' of these too."
   },
   {
    "when": "the state does not tax pay, as in Texas",
@@ -1198,6 +1228,7 @@
   "The jobs come from models of 2009 to 2017 and the note says that solar plants run with fewer people now: the hover on 'Jobs once it runs' must keep that warning in plain words: 'for solar, read this as a high figure'.",
   "A datacenter may build its own gas plant, and the page does not count that. The row 'Severance tax on the gas it burns' therefore says only that a datacenter buys its electricity.",
   "No name of a single datacenter stands in these words. The list of announced datacenters shows names and figures, and rests on papers each project published.",
-  "One chart draws a tall first bar and twenty-five years of nothing for a plant in Texas. A sentence under it would help: 'After the building years, only property tax and income tax go on.' It needs code to know which of the two apply."
+  "One chart draws a tall first bar and twenty-five years of nothing for a plant in Texas. A sentence under it would help: 'After the building years, only property tax and income tax go on.' It needs code to know which of the two apply.",
+  "Property tax by state: the numbers review names Texas, Illinois and Montana (C1003-168). The rules file shows the same hover over 19 more places for a wind farm, where we hold a note and no rate; for Arkansas, Indiana, Oklahoma and Utah the note says the state's pages could not be read. Three cases, three sentences. Montana's amount also leaves out a tax of 0.20 dollars a megawatt-hour that we have: code."
  ]
 }

@@ -786,8 +786,8 @@
    "when": "the fold under the table of sources",
    "today": "A reviewer's \"other\" row holds every fuel EIA reports outside the six named ones.",
    "at": "site/components/grid/YourGrid.tsx:187",
-   "new": "Other: sources EIA does not name, plus what batteries and pumped water give back, less what they take in, so it can fall below zero. A source with fewer hours than the rest is one EIA left out of some hours.",
-   "why": "'A reviewer's' is printed to every visitor today. It must go before the opening. The code adds storage to 'other', so the words say so."
+   "new": "Other: every source EIA reports outside the six named ones. Some of it takes power in and gives it back later, so it can fall below zero. A source with fewer hours than the rest is one EIA left out of some hours.",
+   "why": "'A reviewer's' is printed to every visitor today. It must go before the opening. The code adds storage to 'other', so the words say so. The words name no battery and no storage: Samuel's ruling of 4 December (site/lib/reviewerfuels.ts)."
   },
   {
    "when": "a day's degree days cannot be worked out",
@@ -930,7 +930,7 @@
   "The hourly charts run in UTC and the words in Texas time (C1003-35). The words cannot mend that; the axis must say it.",
   "The written part of the page (docs/grids/ercot.md) prints its web addresses in full after each paragraph. They would read better as named links.",
   "California's two dates are not a slip. By site/lib/caisoJoin.ts and docs/methods/eia930_caiso_break.md the federal count has had two faults: from 12 December 2023 to 15 December 2025, and another from 16 December 2025. CaisoMixWithheld.tsx names only the second.",
-  "Storage needs a row of its own in the table of sources (code); the note names batteries against Samuel's ruling of 4 December: his to decide.",
+  "The note on 'Other' keeps Samuel's ruling of 4 December: no word of the Grid pages names storage to a visitor. If he now allows it, 'batteries and pumped water' is plainer than 'some of it'.",
   "Datacenters: running, being built and only proposed should be three figures, not one (code). A planner cannot add them together.",
   "'written, with sources': a reader asked who wrote it, a person or a model. Say so in its hover.",
   "California's evening rises of 2022 and 2024 are read an hour late (C1003-53), and its demand counts batteries charging (C1003-51). The words say the second; only data mends the first."

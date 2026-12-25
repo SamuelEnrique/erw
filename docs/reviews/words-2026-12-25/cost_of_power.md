@@ -238,7 +238,7 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 - Rows that move nothing (Years counted, Return the owners ask for) stand under 'Which setting moves the cost most' with USD 0.0000. Better left out, with one line: 'Not drawn, because they change nothing here: {list}.'
 - The menu name 'Datacenters' is Samuel's and is kept. Beside 'Datacenter tracker' a stranger cannot tell which one holds the list; 'Datacenter costs' would.
 - The three tabs above the title are written in battery.json, as are the scenario block (Copy A to B, Reset, Where A and B differ), the choices of 'Prices of' and the chart's own words. The first tab follows this title: 'What a datacenter would pay'.
-- The view 'Every place in one table' (?view=allgrids) is not in the list of pages, so nobody has written its words. A stranger said on 22 December: no, he would not send it, for he never saw a price.
+- The view 'Every place in one table' (?view=allgrids) is not in the list of pages, so nobody has written its words. It also has three open rows of the numbers check that only code or a new build can mend (C1003-57, 63 and 64). A stranger said on 22 December: no, he would not send it, for he never saw a price.
 - The film on /demos/datacenter was recorded on 30 November 2026 and shows today's words; the same holds for the battery film. The tour quotes three headings of this page (site/lib/tour.ts:38).
 - On a phone the box stands above the answer. The answer first would do more for this page than any word.
 - Left alone, because no visitor sees them: the two CSV links for signed-in staff, and the parts no longer drawn (LoadForm, LoadWaits, RulesInMotion, LoadCharts, the three cards of LoadHeadline).
