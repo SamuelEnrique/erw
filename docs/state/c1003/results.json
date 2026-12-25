@@ -57,6 +57,13 @@
    "why": "Its first sentence says how much each grid sent out and took in, and is far from EIA's own totals for California and PJM (C1003-41). With the sentence taken out it is right with named mends",
    "counts": "About 690,000 values: every tie, hour, story, price and ball agrees with its table. Each tie is counted once; signs, hour and zone are right. The fault is in which end of a tie is read",
    "publisher": "EIA's API for 24 December, 04:00 UTC: 157 of 158 ties equal, Texas and New England's nets equal, MISO and New York within 17 MW, SPP 509 against 618, California -4,892 against -5,693, PJM 3,577 against 1,124"
+  },
+  {
+   "slug": "datacenter_tracker",
+   "page": "/datacenters",
+   "verdict": "right with a named mend",
+   "counts": "89 of 89 figures of the view by grid: 47 of utilities, 22 prices, 5 of queues, 15 of grids. The list of facilities is held for a license and was not read",
+   "publisher": "SEC filings of PPL, LG&E and KU, AEP, FirstEnergy, NIPSCO, ComEd, CenterPoint, Florida Power & Light and Montana-Dakota (all equal); EIA's 2025 peak hours for ERCOT and PJM (equal). ERCOT's site could not be read"
   }
  ],
  "faults": [
@@ -579,6 +586,65 @@
    "cause": "The table was last built on 2 October, and no schedule builds it",
    "mend": "Schedule it, print the months, and name a month with no days",
    "test": "A window with an empty month says so"
+  },
+  {
+   "id": 46,
+   "slug": "datacenter_tracker",
+   "rank": 2,
+   "order": 12,
+   "title": "Two utilities with signed load are shown as \"none stated\"",
+   "says": "Signed: none stated, for ComEd and CenterPoint Houston",
+   "right": "ComEd's own deck, which the page links, says about 45 percent of about 9 GW has signed security agreements; the ERW's table holds 6,500 MW under agreement. CenterPoint's quarterly report says its 12,000 MW, shown as \"asked for\", has executed agreements. Which of ComEd's two figures to print is a choice",
+   "cause": "Lines chosen by hand in `lines_980.csv`; `UtilityFilings.tsx:56` prints \"none stated\" for any gap",
+   "mend": "Add both lines; print \"not shown\" where a figure is held and not drawn",
+   "test": "The builder refuses a company with an \"under agreement\" row and no signed line"
+  },
+  {
+   "id": 47,
+   "slug": "datacenter_tracker",
+   "rank": 2,
+   "order": 28,
+   "title": "Five companies with figures are left out and not named",
+   "says": "Missing: Google with Black Hills",
+   "right": "Arizona Public Service (5,800 MW committed), WEC in Wisconsin (3,200 and 1,300), Black Hills (over 3,000), ALLETE and Otter Tail have figures and no line",
+   "cause": "Typed words in `UtilityFilings.tsx`, and `lines_980.csv`",
+   "mend": "Draw Arizona and Wisconsin, name the rest",
+   "test": "Companies with a figure, less those drawn, equal the list named"
+  },
+  {
+   "id": 48,
+   "slug": "datacenter_tracker",
+   "rank": 2,
+   "order": 32,
+   "title": "Kentucky Power is given another company's tariff",
+   "says": "Rate DCP (in effect)",
+   "right": "Tariff I.G.S. only. Rate DCP is East Kentucky Power Cooperative's",
+   "cause": "`site/lib/datacenter/filings.ts:29`, `includes(\"Kentucky Power\")`",
+   "mend": "`startsWith`",
+   "test": "`rulesOf` gives Kentucky Power one rule"
+  },
+  {
+   "id": 49,
+   "slug": "datacenter_tracker",
+   "rank": 3,
+   "order": 15,
+   "title": "ERCOT's cheapest and dearest zones are picked across two markets",
+   "says": "2021 cheapest San Antonio 146.46; 2023 dearest Austin 60.05; last twelve months 33.91 to 38.63",
+   "right": "In real time: 2021 South 147.49, 2023 West 59.42, last twelve months 33.91 to 35.53. Day-ahead: West 144.83, West 64.68, 34.91 to 38.63",
+   "cause": "`ends()` in `site/app/datacenters/GridsView.tsx`",
+   "mend": "Compare zones of one market and name it",
+   "test": "Both ends share one market"
+  },
+  {
+   "id": 50,
+   "slug": "datacenter_tracker",
+   "rank": 4,
+   "title": "Parts beside their totals, with no word",
+   "says": "LG&E and KU 12,800 and 2,300 signed; AEP 84,000 beside AEP Texas 49,000",
+   "right": "The filing calls the 2,300 part of its pipeline, and AEP Texas is inside AEP's 84,000. \"Do not add\" stands in the next section",
+   "cause": "`lines_980.csv` has the caution for PPL Electric only",
+   "mend": "Two cautions, and \"do not add\" over that table",
+   "test": "Every line whose filing says \"of this load\" carries the caution"
   }
  ]
 }

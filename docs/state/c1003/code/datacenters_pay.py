@@ -5,7 +5,7 @@ Own arithmetic from the warehouse tables; nothing of the site's or the builder's
   datacenters_pay.py            every section
 Prices: ercot_zone_prices_history (LZ_NORTH) and ercot_all_hub_prices_history (HB_NORTH, HB_HUBAVG), 15-minute real time and hourly day-ahead,
 interval starts in UTC. Hours are counted in US Central STANDARD time (UTC less 6 hours all year), as the page says it does."""
-import math
+import json
 import os
 import sys
 os.environ.setdefault("POLARS_MAX_THREADS", "4")
@@ -15,6 +15,8 @@ import polars as pl
 
 sys.stdout.reconfigure(encoding="utf-8")
 OUT = "C:/Users/Shared/Documents/erw/warehouse/output/"
+ROOT = "C:/Users/Shared/Documents/erw-c1003/"
+SITE = ROOT + "site/"
 MW, KW_GPU, PUE = 100, 1.275, 1.56
 
 
@@ -147,6 +149,40 @@ def main():
     for y in range(2018, 2027):
         ms = {m: x for m, x in {**over, **full}.items() if m.startswith(str(y))}
         print(f"  {y}: {mean(ms.values()):.4f} over {len(ms)} months; January to November alone {mean(x for m, x in ms.items() if m[5:] != '12'):.4f}")
+
+    print("8. price_years_by_window, LZ_NORTH, real time, a flat load: each row over its own months, and the newest twelve")
+    t = scan("price_years_by_window").filter((pl.col("entity") == "ercot:LZ_NORTH") & (pl.col("x_config") == "flat_rt") & (pl.col("x_tool") == "datacenter")
+                                             & (pl.col("x_left_out") == "none")).select("x_window", "x_from", "x_to", "value").collect()
+    for w, a0, b0, v in t.iter_rows():
+        own = mean(p for m in whole if a0 <= m <= b0 for p in by[m])
+        print(f"  {w}: table {float(v):.4f}, mine {own:.4f}, {a0} to {b0}{'  STALE: the newest twelve are ' + l12[0] + ' to ' + l12[-1] if w == 'last_12' and b0 != l12[-1] else ''}")
+    print("9. Texas delivery, USD per MWh for a flat 100 MW: the page's file, and the Commission's rate reports of 1 December 2026")
+    kw, acct = 12 * 1000 / 8760, 12 / (MW * 8760)
+    d = json.load(open(SITE + "data/datacenter/texas_delivery.json", encoding="utf8"))["rows"]
+    tot = {}
+    for r in d:
+        if (r["applies"] or "").startswith("conditional"):
+            continue
+        u = r["unit"].lower().replace(" ", "")
+        x = r["value"] * (1000 if "kwh" in u else kw if "kw" in u or "kva" in u else acct)
+        k = tot.setdefault(r["utility"], {})
+        k[r["kind"]] = k.get(r["kind"], 0) + x
+    # per kW or kVA a month (every demand line summed), per account a month: ftp.puc.texas.gov .../tdu/<name>_Rate_Report.pdf, transmission class
+    puct = {"Oncor": (6.260839 + 0.163822, 258.80 + 321.63), "CenterPoint Energy Houston Electric": (5.659237, 190.55 + 732.35),
+            "AEP Texas": (5.956038 + 0.155214, 2.39 + 1288.84), "Texas-New Mexico Power": (5.751894 - 0.036620 + 0.006520 + 0.006834, 91.60 + 2140.76)}
+    for u, k in tot.items():
+        print(f"  {u}: {({a: round(b, 4) for a, b in k.items()})} total {sum(k.values()):.4f}; the Commission's report {puct[u][0] * kw + puct[u][1] * acct:.4f}")
+    print("10. public statements and ERCOT's reports: every row of the page against its table")
+    c = pl.read_csv(ROOT + "runs/c1003/pages/cost_of_power.checks.csv", infer_schema_length=0)
+    s = {r["statement_id"]: r for r in scan("large_load_public").collect().iter_rows(named=True)}
+    rows = [(k, v) for k, v, _ in c.iter_rows() if k.startswith("dcll|") and "|row:" in k and k.endswith(":mw")]
+    bad = [k for k, v in rows if (i := k.split("row:")[1][:-3]) not in s or float(s[i]["mw"] or "nan") != float(v)]
+    print(f"  megawatt rows {len(rows)}, not equal {len(bad)} {bad[:3]}")
+    ll = {(r["ts_utc"][:10], r["variable"]): float(r["value"]) for r in scan("ercot_large_load_status").collect().iter_rows(named=True)}
+    names = {"approved": "approved_to_energize_mw", "running": "observed_nonsimultaneous_peak_mw", "simultaneous": "observed_simultaneous_peak_mw",
+             "submissions": "new_submissions_count", "submissionsMw": "new_submissions_mw"}
+    rep = {(k.split("report:")[1].split(":")[0], k.split(":")[-1], float(v)) for k, v, _ in c.iter_rows() if "ll:report:" in k}
+    print(f"  report figures {len(rep)}, not equal {sum(ll.get((a0, names[b0])) != v for a0, b0, v in rep)}")
 
 
 if __name__ == "__main__":

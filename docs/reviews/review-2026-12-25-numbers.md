@@ -9,7 +9,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 **The network page (`/grid?view=network`) should not open with its first sentence.** It says PJM sent out 3,577 MW; EIA's own total for that hour is 1,124. The same way of adding is behind the
 film on `/demos/network`, which visitors can watch today (C1003-41).
 
-**So far: 8 read. Right: 0. Right with a named mend: 6. Do not open: 2.**
+**So far: 9 read. Right: 0. Right with a named mend: 7. Do not open: 2.**
 
 ## One line a page
 
@@ -23,6 +23,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/cost-of-power/battery` | **Right with a named mend** | The Texas storm case pays reserve prices that today's cap forbids (C1003-24); USD 1.64 billion supposes the 2021 storm every year for twenty years (C1003-25); California's "Price years" disagree with the page's own figures (C1003-26) |
 | `/grid?grid=ercot` | **Right with a named mend** | Records set on days when the data was misfiled (C1003-31); What is being built: nuclear shown as hybrid, hydrogen as hydro (C1003-32); California's row shows the EIA series the site says it withholds (C1003-33) |
 | `/grid (the Lower 48)` | **Right with a named mend** | "The latest day EIA has published" was two days old (C1003-38); A visitor's "other" is not EIA's, under the head "Fuel, as EIA names it" (C1003-39); Regions count authorities that closed years ago (C1003-40) |
+| `/datacenters` | **Right with a named mend** | Two utilities with signed load are shown as "none stated" (C1003-46); Five companies with figures are left out and not named (C1003-47); Kentucky Power is given another company's tariff (C1003-48) |
 
 ## The faults, worst first
 
@@ -56,7 +57,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (19)
+### A statement is untrue (22)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -114,6 +115,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `price_years_by_window` is built by hand, last on 27 November.
 - Mend: `scripts/price_years_rebuild.py --apply` before 4 January, then a daily step.
 
+**C1003-46. Two utilities with signed load are shown as "none stated"** (`/datacenters`)
+
+- It says: Signed: none stated, for ComEd and CenterPoint Houston
+- Right: ComEd's own deck, which the page links, says about 45 percent of about 9 GW has signed security agreements; the ERW's table holds 6,500 MW under agreement. CenterPoint's quarterly report says its 12,000 MW, shown as "asked for", has executed agreements. Which of ComEd's two figures to print is a choice.
+- Cause: Lines chosen by hand in `lines_980.csv`; `UtilityFilings.tsx:56` prints "none stated" for any gap.
+- Mend: Add both lines; print "not shown" where a figure is held and not drawn.
+
 **C1003-33. California's row shows the EIA series the site says it withholds** (`/grid?grid=ercot`)
 
 - It says: California: natural gas 43.5 percent, solar 22.2 percent (24 December)
@@ -135,12 +143,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `price-years.mjs:124`, `site/lib/priceyears.ts:83`.
 - Mend: Say "Every full year held, averaged".
 
+**C1003-47. Five companies with figures are left out and not named** (`/datacenters`)
+
+- It says: Missing: Google with Black Hills
+- Right: Arizona Public Service (5,800 MW committed), WEC in Wisconsin (3,200 and 1,300), Black Hills (over 3,000), ALLETE and Otter Tail have figures and no line.
+- Cause: Typed words in `UtilityFilings.tsx`, and `lines_980.csv`.
+- Mend: Draw Arizona and Wisconsin, name the rest.
+
 **C1003-14. Off-peak moves compare a holiday's 24 hours with a night's 8** (`/board`)
 
 - It says: SP15 off-peak: day -25.63, week -24.06; SPP North 7-day average 10.11
 - Right: On the same 8 hours -9.18 and -7.62. SPP North's average by hours is 13.87, as the page's week table says.
 - Cause: `board_page.py:185` gives a day of 24 off-peak hours the weight of a night of 8.
 - Mend: Weigh the averages by hours. Whether to leave a move blank between a holiday and a weekday is Samuel's to say.
+
+**C1003-48. Kentucky Power is given another company's tariff** (`/datacenters`)
+
+- It says: Rate DCP (in effect)
+- Right: Tariff I.G.S. only. Rate DCP is East Kentucky Power Cooperative's.
+- Cause: `site/lib/datacenter/filings.ts:29`, `includes("Kentucky Power")`.
+- Mend: `startsWith`.
 
 **C1003-27. "Longer than any Texas then had" is untrue at 2 and 4 hours** (`/cost-of-power/battery`)
 
@@ -191,7 +213,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (11)
+### A date, a label or a small sum is wrong (12)
+
+**C1003-49. ERCOT's cheapest and dearest zones are picked across two markets** (`/datacenters`)
+
+- It says: 2021 cheapest San Antonio 146.46; 2023 dearest Austin 60.05; last twelve months 33.91 to 38.63
+- Right: In real time: 2021 South 147.49, 2023 West 59.42, last twelve months 33.91 to 35.53. Day-ahead: West 144.83, West 64.68, 34.91 to 38.63.
+- Cause: `ends()` in `site/app/datacenters/GridsView.tsx`.
+- Mend: Compare zones of one market and name it.
 
 **C1003-34. "Today so far" is yesterday, and "the last 24 hours EIA has published" are not the last** (`/grid?grid=ercot`)
 
@@ -270,7 +299,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (11)
+### True, and unclear (12)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -348,3 +377,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: October 2025 to September 2026; SPP holds 204 of 365 days, none from December to February.
 - Cause: The table was last built on 2 October, and no schedule builds it.
 - Mend: Schedule it, print the months, and name a month with no days.
+
+**C1003-50. Parts beside their totals, with no word** (`/datacenters`)
+
+- It says: LG&E and KU 12,800 and 2,300 signed; AEP 84,000 beside AEP Texas 49,000
+- Right: The filing calls the 2,300 part of its pipeline, and AEP Texas is inside AEP's 84,000. "Do not add" stands in the next section.
+- Cause: `lines_980.csv` has the caution for PPL Electric only.
+- Mend: Two cautions, and "do not add" over that table.

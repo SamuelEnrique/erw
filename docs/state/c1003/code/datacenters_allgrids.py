@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Chain 1003, first helper, page datacenters_allgrids: recount of /cost-of-power?view=grids and ?view=allgrids.
-Own code; nothing imported from the site or the builders. Steps (argument): cache, grids, rows, queue, regions, misc.
+Own code; nothing imported from the site or the builders. Steps (argument): cache, grids, december, rows, missing, queue, cache930, regions, nwcarbon, counts, forecast, misc, rest, publisher.
 Held grids (MISO, NYISO, ISO-NE, PJM prices) are compared and only "agrees" or a percent is printed."""
 import os, sys, json, datetime as dt
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1"); os.environ.setdefault("POLARS_MAX_THREADS", "4")
@@ -145,7 +145,6 @@ def queue():
     e = scan("egrid_power_plants").select("egrid_subregion", "net_generation_mwh", "co2_tons").collect().with_columns(g=f("net_generation_mwh"), c=f("co2_tons"))
     for s in ("CAMX", "ERCT", "SPNO", "SPSO"):
         r = e.filter(pl.col("egrid_subregion") == s); lb = r["c"].sum() * 2000 / r["g"].sum(); print("eGRID", s, r.height, "lb", round(lb, 2), "kg", round(lb * 0.45359237, 2))
-    x = scan("eia861_utility_sales").filter(pl.col("entity").str.contains("eia861") if False else pl.lit(True)).limit(2).collect(); print(x.columns)
     for t, flt in (("ercot_4cp_intervals", None), ("grid_peak_vs_capacity", None), ("ercot_large_load_status", "approved")):
         z = scan(t).collect()
         z = z.filter(pl.col("variable").str.contains(flt)) if flt else z
@@ -254,6 +253,74 @@ def misc():
     print(scan("ercot_cdr_reserve_margins").filter((pl.col("variable") == "reserve_margin")).select("node", "ts_utc", "value", "vintage").collect().sort("ts_utc").head(24).rows())
     for ba in ("erco", "ciso", "swpp"):
         y = d.filter((pl.col("ba") == ba) & (pl.col("variable") == "demand_mw") & (pl.col("ts_utc") >= "2025") & (pl.col("ts_utc") < "2026")).sort("value", descending=True).head(3); print("2025 peak", ba, y.select("ts_utc", "value").rows())
+
+
+def publisher():
+    """The publishers' own files, fetched through pub.py to the scratch folder: CAISO's queue report, SPP's queue, EIA-860M for November 2026."""
+    import openpyxl, csv, io
+    wb = openpyxl.load_workbook(T + "caiso_queue.xlsx", read_only=True, data_only=True)
+    for s in wb.sheetnames:
+        rs = [r for r in wb[s].iter_rows(values_only=True)]
+        hi = next((i for i, r in enumerate(rs[:12]) if r and any(str(c or "").strip().lower().startswith("net mws") or "queue position" in str(c or "").lower() for c in r)), None)
+        if hi is None: print(s, "no head", len(rs)); continue
+        head = [" ".join(str(c or "").split()) for c in rs[hi]]; body = [r for r in rs[hi + 1:] if r and isinstance(r[1], (str, int, float)) and str(r[1]).strip() and str(r[1]).strip().split("-")[0].rstrip("ABCDWR").isdigit()]
+        k = [i for i, c in enumerate(head) if c.lower().startswith("net mw") and "grid" in c.lower()]
+        print("CAISO", s, "rows", len(body), "MW to the grid", round(sum(float(r[k[0]] or 0) for r in body), 1) if k else head[:30])
+    t = open(T + "spp_queue.csv", encoding="utf8", errors="replace").read().splitlines(); hi = next(i for i, l in enumerate(t) if "Status" in l and "MAX" in l.upper())
+    q = list(csv.DictReader(io.StringIO("\n".join(t[hi:])))); mc = next(c for c in q[0] if c and c.strip().upper() in ("CAPACITY", "MAX SUMMER MW")); by = {}
+    for r in q: by.setdefault(r["Status"], [0, 0.0]); by[r["Status"]][0] += 1; by[r["Status"]][1] += float(r[mc] or 0)
+    print("SPP", mc, len(q), {k: (v[0], round(v[1])) for k, v in by.items()}, list(q[0])[:20])
+    ws = openpyxl.load_workbook(T + "eia860m_nov.xlsx", read_only=True, data_only=True)["Planned"]; rs = ws.iter_rows(values_only=True); head = None; tot = {}
+    for r in rs:
+        if head is None:
+            if r and "Balancing Authority Code" in [str(c).strip() for c in r]: head = [str(c).strip() for c in r]
+            continue
+        d = dict(zip(head, r)); y, m = d.get("Planned Operation Year"), d.get("Planned Operation Month"); st = str(d.get("Status") or "")
+        if y and st[:4].strip("() ").split(")")[0] in ("U", "V", "TS") or st.startswith(("(U)", "(V)", "(TS)")):
+            w = f"{int(y)}-{int(m):02d}"
+            for lo, hi2 in (("2026-09", "2027-08"), ("2026-12", "2027-11")):
+                if lo <= w <= hi2 and d["Balancing Authority Code"] in ("ERCO", "CISO", "SWPP"):
+                    k = (d["Balancing Authority Code"], lo); tot.setdefault(k, [0, 0]); tot[k][0] += 1; tot[k][1] += d["Nameplate Capacity (MW)"] or 0
+    print("EIA-860M November, under construction", {k: (v[0], round(v[1])) for k, v in sorted(tot.items())})
+
+
+def december():
+    """Cost against carbon, December 2026 so far: each grid over its own hours and over the hours all three hold."""
+    q = {}
+    for iso, (ent, ba) in HUB.items():
+        e = pl.read_csv(RAW + ba + "_hours.csv", comment_prefix="#", infer_schema_length=0).select(h=pl.col("ts_utc").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"), d=pl.col("demand_mwh").cast(pl.Float64))
+        q[iso] = hourly(ent, "rtm").filter(pl.col("m") == "2026-12").join(e, on="h").drop_nulls("d").select("h", "p", "d")
+    same = set.intersection(*[set(x["h"]) for x in q.values()])
+    for iso, x in q.items():
+        y = x.filter(pl.col("h").is_in(list(same))); print(iso, x.height, "h", round((x["p"] * x["d"]).sum() / x["d"].sum(), 2), "| same hours", y.height, round((y["p"] * y["d"]).sum() / y["d"].sum(), 2))
+
+
+def rest():
+    """The four day-ahead-only ERCOT zones; Berkeley Lab's queue and waits for the markets and the plain authorities; congestion; the all-in column."""
+    import re
+    txt = open(R + "runs/c1003/pages/cost_of_power_view_allgrids.txt", encoding="utf8").read()
+    for z in ("LZ_AEN", "LZ_CPS", "LZ_LCRA", "LZ_RAYBN"):
+        p = hourly("ercot:" + z, "dam"); a = p.filter((pl.col("m") >= "2025-12") & (pl.col("m") <= "2026-11"))["p"].mean(); b = p.filter(pl.col("m").str.starts_with("2025"))["p"].mean()
+        print(z, re.search(r"ERCOT " + z + r"[^\n]*\n([\d.]+)\n[^\n]*?whole year, 2025: USD ([\d.]+)\.", txt).groups(), round(a, 2), round(b, 2))
+    blocks = re.split(r"\n(?=ERCOT (?:HB|LZ)_)", txt.split("What a datacenter load pays, when it connects")[1]); n = 0
+    for b in blocks[1:]:
+        m = re.search(r"Energy USD ([\d.]+), transmission USD ([\d.]+)", b); v = re.search(r"\n([\d.]+)\nEnergy USD", b)
+        n += bool(m and v and abs(float(m[1]) + 75.527270 * 1000 / 8760 - float(v[1])) < 0.0101)
+    print("all-in rows equal", n, "of", len(blocks) - 1)
+    tab = json.load(open(R + "site/data/siting/regions/table.json", encoding="utf8")); keys = [c["key"] for c in tab["columns"]]; page = {r["id"]: dict(zip(keys, r["v"])) for r in tab["rows"]}
+    f = lambda c: pl.col(c).cast(pl.Float64, strict=False)
+    q = scan("lbnl_interconnection_queue").select("region", "lbnl_entity", "state", "q_status", mw=f("capacity_mw"), y=f("q_year")).collect()
+    sel = {"op-caiso": pl.col("region") == "CAISO", "op-ercot": pl.col("region") == "ERCOT", "op-spp": pl.col("region") == "SPP", "op-miso": pl.col("region") == "MISO", "op-pjm": pl.col("region") == "PJM", "op-nyiso": pl.col("region") == "NYISO", "op-isone": pl.col("region") == "ISO-NE"}
+    ent = {"soco": "SOCO", "tva": "TVA", "bpat": "BPA", "fpl": "FPL", "azps": "APS", "nevp": "NVE", "psco": "PSCo", "srp": "SRP", "lgee": "LGE-KU", "sc": "S-C", "ldwp": "LADWP", "sceg": "Dominion"}
+    sel |= {"ba-" + k: (pl.col("lbnl_entity") == v) & pl.col("region").is_in(["West", "Southeast"]) for k, v in ent.items()}
+    sel |= {"ba-fpc": (pl.col("lbnl_entity") == "Duke") & (pl.col("state") == "FL"), "ba-duk": (pl.col("lbnl_entity") == "Duke") & pl.col("state").is_in(["NC", "SC"]), "ba-pace": (pl.col("lbnl_entity") == "PacifiCorp") & pl.col("state").is_in(["UT", "WY", "ID"])}
+    for i, e in sel.items():
+        r = q.filter(e); a = r.filter(pl.col("q_status") == "active")["mw"].sum(); w = r.filter(pl.col("y").is_between(2000, 2020)); o = w.filter(pl.col("q_status").is_in(["withdrawn", "operational"]))["mw"].sum()
+        s = w.filter(pl.col("q_status") == "withdrawn")["mw"].sum() / o * 100 if o else None
+        print(i, page[i]["queue.active_mw"], round(a), page[i]["queue.withdrawn_share_pct"], s and round(s, 1), "agrees" if abs((page[i]["queue.active_mw"] or 0) - a) < 1 else "DIFFERS")
+    c = scan("price_congestion_monthly").filter((pl.col("ts_utc") >= A) & (pl.col("ts_utc") < B)).select("entity", "variable", "ts_utc", pl.col("value").cast(pl.Float64)).collect().pivot(on="variable", index=["entity", "ts_utc"], values="value")
+    for e in ("caiso:TH_SP15_GEN-APND", "spp:SPPNORTH_HUB"):
+        x = c.filter(pl.col("entity") == e); print("congestion", e, round((x["congestion_mean"] * x["hours_held"]).sum() / (x["lmp_mean"] * x["hours_held"]).sum() * 100, 1))
 
 
 if __name__ == "__main__":
