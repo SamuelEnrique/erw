@@ -279,7 +279,7 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 @media (max-width: 640px) { .front .f-index li:not(:first-child) p { text-wrap: pretty; } }
 .b-move i svg:not(:first-child) { margin: 0 4px; }
 @media (min-width: 1181px) and (max-width: 1399px) { .front .f-board .b-move { font-size: 12px; } }
-.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 176px) { .front .f-board .b-range .b-move { font-size: 13px; } } @media (max-width: 385px), (min-width: 641px) and (max-width: 680px), (min-width: 761px) and (max-width: 810px), (min-width: 1181px) and (max-width: 1330px) { .front .b-w { display: none; } }
+.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 176px) { .front .f-board .b-range .b-move { font-size: 13px; } } @media (max-width: 430px), (min-width: 641px) and (max-width: 680px), (min-width: 761px) and (max-width: 860px), (min-width: 1181px) and (max-width: 1330px) { .front .b-w { display: none; } }
 /* the flows run under both columns, so the map and its demand line stand in one laptop screen */
 @media (min-width: 1181px) {
   .f-lead { grid-template-rows: auto auto; row-gap: 26px; } .f-lead-fig { grid-area: 1 / 2; } .f-under { grid-area: 2 / 1 / 3 / 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: 40px; }
