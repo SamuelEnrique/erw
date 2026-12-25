@@ -5,7 +5,7 @@ import type { Measure, Tile } from "./facts";
 import { say, unitWords } from "./words";
 
 /** Light to dark in even, round steps from the lowest price; the last colour is every price beyond them. */
-const SHADE = ["#ECE7DA", "#CBD6D3", "#9DBBC1", "#6A9AA8", "#3A7488", "#17495A"];
+const SHADE = ["#DCD4BF", "#C2D1CF", "#9DBDC4", "#78A7B5", "#34708A", "#17495A"];
 const even = (up: number[]) => { const lo = up[0], hi = up[Math.floor(0.94 * (up.length - 1))], raw = (hi - lo) / 5 || 1, p = 10 ** Math.floor(Math.log10(raw)), s = [1, 2, 2.5, 5, 10].find((k) => k * p >= raw * 0.98)! * p, a = Math.floor(lo / s + 1e-9) + 1; return [0, 1, 2, 3, 4].map((k) => Number(((a + k) * s).toPrecision(4))); };
 const Row = ({ t, name, u }: { t: Tile; name: string; u: string }) => <li><button type="button" data-price={t.id}><span>{name}{t.t && <small>{t.t.replace("*", "")}</small>}</span><b>{say(t.v, u)}</b></button></li>;
 export function States({ list, names, children }: { list: Measure[]; names: Record<string, [string, number, number]>; children: ReactNode }) {
@@ -14,12 +14,12 @@ export function States({ list, names, children }: { list: Measure[]; names: Reco
   const shade = (v: number) => cuts.filter((c) => seen(v) >= c).length, at = Object.fromEntries(m.tiles.map((t) => [t.st, { t, k: shade(t.v) }]));
   const short = (v: number) => say(v, m.u).replace(/[$\u00a2]/g, "");
   return (
-    <><header className="b-head"><p className="f-kicker">State by state</p><h2 id="states" className="f-head2">{m.head}</h2>{children}</header>
+    <><header className="b-head"><p className="f-kicker">State by state</p><h2 id="states" className="f-head2">{m.head}</h2><p className="f-text">{/^[A-Z][a-z]+( \d{4})?$/.test(m.t) ? `Averages for ${m.t}` : `Prices of ${m.t}`}.</p>{children}</header>
     <div className="t-all">
       <div className="t-pick">{groups.map((g) => <div key={g}><h3>{g}</h3><ul>{list.filter((x) => x.group === g).map((x) => <li key={x.key}><button type="button" aria-pressed={x.key === key} onClick={() => setKey(x.key)}>{x.name}</button></li>)}</ul></div>)}</div>
       <figure className="t-map">
         <figcaption><b>The price of {m.long}</b><span>{unitWords(m.u).replace(/^a /, m.u === "cents" ? "cents a " : "dollars a ")}, {m.t}</span></figcaption>
-        <ol>{Object.entries(names).map(([st, [name, x, y]]) => { const c = at[st]; return <li key={st} style={{ gridColumn: x + 1, gridRow: y + 1 }}>{c ? <button type="button" data-price={c.t.id} title={`${name}: ${say(c.t.v, m.u)}${c.t.t ? `, ${c.t.t.replace("*", "")}` : ""}`} style={{ background: SHADE[c.k], color: c.k > 3 ? "#FFFFFF" : undefined }}><small>{st}{c.t.t && "\u2020"}</small><b>{short(c.t.v)}</b></button> : <span title={`${name}: no price held`}><small>{st}</small></span>}</li>; })}</ol>
+        <ol>{Object.entries(names).map(([st, [name, x, y]]) => { const c = at[st]; return <li key={st} style={{ gridColumn: x + 1, gridRow: y + 1 }}>{c ? <button type="button" className={c.t.t ? "t-was" : undefined} data-price={c.t.id} title={`${name}: ${say(c.t.v, m.u)}${c.t.t ? `, ${c.t.t.replace("*", "")}` : ""}`} style={{ background: SHADE[c.k], color: c.k > 3 ? "#FFFFFF" : undefined }}><small>{st}{c.t.t && "\u2020"}</small><b>{short(c.t.v)}</b></button> : <span title={`${name}: no price held`}><small>{st}</small></span>}</li>; })}</ol>
         <ul className="t-key" aria-hidden="true">{[...cuts, null].map((c, k) => <li key={k}><i style={{ background: SHADE[k] }} />{k === 0 ? `under ${cuts[0]}` : c === null ? `${cuts[k - 1]} and over` : `${cuts[k - 1]} to ${c}`}</li>)}</ul>
         {(m.tiles.some((t) => t.t) || n < 51) && <p className="f-src">{m.tiles.some((t) => t.t) && <>&dagger; An older figure: {m.tiles.filter((t) => t.t).map((t) => `${names[t.st][0]}, ${t.t!.replace("*", "")}`).join("; ")}. </>}{n < 51 && <>A pale square: no price held.</>}</p>}
       </figure>

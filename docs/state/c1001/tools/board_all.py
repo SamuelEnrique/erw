@@ -7,7 +7,7 @@ Writes site/data/design1001/board_all.json:
     rows  one a price: id, g group, l name, a place, u unit, f frequency, s source, t and v newest, w m y moves [percent, change, from], lo hi a year's range, av its mean,
           b its basis (an index into bases), fx its formula, tg its tags, sp the last points [first day, days on, values] (not for the states' groups), nw points newer than the
           history file the reader opens (site/public/board/s/<id>.json, which the branch holds as of an earlier day)
-          on: of a hub's day-ahead price, the last day that every hub shown holds [day, price, week's change in percent, year's], counted as the board counts its own newest day
+          on: of a hub's day-ahead price, the last day that every hub shown holds [day, price, mean of the seven days to it, mean of the same seven weekdays 52 weeks before]
     five  gas in storage against the mean of the same week in the five years before [mean, percent]; store  the same for each of the last 53 weeks [day, stored, mean]
 A row that is not "ok" is left out, and so is every row of a grid whose prices are held, a spread against one included. Nothing is filled, scaled or estimated.
 """
@@ -89,11 +89,15 @@ def main():
             pts = {(date.fromisoformat(h["t0"]) + timedelta(days=d)).isoformat(): v for d, v in zip(h["d"], h["v"])} | dict(new)
             first = (date.fromisoformat(r["last"]["t"]) - timedelta(days=365)).isoformat()
             years[r["id"]] = [[t, pts[t]] for t in sorted(pts) if t >= first]
+    def mean7(p, t, back):
+        """The mean of the seven days to a day, or of the same seven weekdays 52 weeks before; none unless all seven are held."""
+        d = [(date.fromisoformat(t) - timedelta(days=back + k)).isoformat() for k in range(7)]
+        return round(sum(p[x] for x in d) / 7, 4) if all(x in p for x in d) else None
     last = {z: min(max(p) for i, p in hubs.items() if ("-lz-" in i) == z) for z in (False, True)}   # the load zones come later than the hubs
     for x in out:
         if p := hubs.get(x["id"]):
             common = last["-lz-" in x["id"]]
-            x["on"] = [common, p[common], moved(p, common, 7), moved(p, common, 365)]
+            x["on"] = [common, p[common], mean7(p, common, 0), mean7(p, common, 364)]
             for k, d in (("w", 7), ("y", 365)):   # where the common day is the board's own newest, the two must agree
                 if x["t"] == common and x.get(k) and x[k][0] is not None and abs((moved(p, common, d) or 0) - x[k][0]) > 0.06:
                     raise SystemExit(f"{x['id']}: {k} is {x[k]} on the board and {moved(p, common, d)} here")

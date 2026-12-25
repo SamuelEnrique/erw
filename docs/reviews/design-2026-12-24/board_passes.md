@@ -48,3 +48,24 @@ Mended:
 5. States: even, round steps with one colour for all beyond them. Pump: city against city. Refined fuels: by fuel, then place. Reserves not updated since October are folded away. A labelled switch on the phone.
 
 Not changed: carbon is not subtracted in California's margin, because the live board's figure does not subtract it either; the note says so. No local gas price is held in the warehouse's public set.
+
+## Pass 3
+
+Before: `stills/board_p2_1440.jpg`, `stills/board_p2_390.jpg`. After: `stills/board_p3_1440.jpg`, `stills/board_p3_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it open |
+|---|---|---|
+| Graphics editor | "Oil rose 12%" is a rebound from a low, and the axis said only "Dec"; the phone still set two days side by side | No |
+| Trader | The same two days on the phone; the Texas scarcity table is of 2025; California's margin without its carbon | Yes |
+| Designer | Five sections of one shape; figures dropped into a template sentence; red on every minus | (not asked) |
+
+Mended:
+
+1. **The lead says what the rise was**: from oil's lowest since July, worked out from the year of prices. The chart's axis names the three days the story turns on. The text goes from price to price; January's gas spike, which nothing on the page explains, is out of it.
+2. **On the phone each hub shows two whole days**: the newest day with its last seven days and the same seven a year before; then one day's ahead, real, and the difference. On the desktop the week and the year are prices too, seven-day means, since a percentage of a price that can go below zero misleads.
+3. **Texas at its peaks** is a table of its own: the four monthly peaks of 2025, with their megawatts and prices, and a line that says none are held for 2026.
+4. Note 3 gives the size of California's carbon charge: the last auction's price at seven million Btu, about $12 a megawatt-hour, not taken off.
+5. Pump: the chart now draws the two cities of the headline and the country; every place has its year. Refiners' costs are of one month. Storage's week is in billion cubic feet. States: a darker first step, dashed squares for older figures, the month under the headline.
+   Red is kept for the falls of the lead's list. "South over Houston", not "South hub less Houston hub". The finder gives units.
+
+Checked, and left as published: Los Angeles diesel's jump on 22 December and propane's one-day drop of 29 October stand so in EIA's daily series; cobalt's fall is from the end of a year-long plateau.

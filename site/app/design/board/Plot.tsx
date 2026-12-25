@@ -21,7 +21,7 @@ function near(d: number, q: [number, number][]) {
 }
 
 /** pct: each line as its change from one day, `zero` (its own first day where none is given), so that prices in different units stand on one scale. */
-export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, ends = false }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number; ends?: boolean }) {
+export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, ends = false, marks }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number; ends?: boolean; marks?: number[] }) {
   const [on, setOn] = useState<number | null>(null);
   const p = useMemo(() => {
     const val = lines.map((l) => l.pts.map(([d, v]) => [d, pct ? 100 * (v / l.pts[zero === undefined ? 0 : near(zero, l.pts)][1] - 1) : v] as [number, number])), all = val.flat();
@@ -55,7 +55,7 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
           {on !== null && <line x1={p.X(d)} x2={p.X(d)} y1="0" y2={H} className="q-at" />}
         </svg>
         {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : say(v, lines[0].u).replace(/\.00$/, "")}</i>)}
-        {p.ticks.map(([x, w]) => <span key={x} style={{ left: `${p.X(x) / 10}%` }}>{w}</span>)}
+        {(marks ? marks.map((x) => [x, words(x, "D").replace(/ \d{4}$/, "")] as [number, string]) : p.ticks).map(([x, w]) => <span key={x} style={{ left: `${p.X(x) / 10}%` }}>{w}</span>)}
         {on !== null && (pct || ends) && <em style={{ left: `${Math.max(8, Math.min(92, p.X(d) / 10))}%` }}>{words(d, f)}</em>}
         {tag.map((q) => <u key={q.l.name} style={{ left: `${p.X(d) / 10}%`, top: `${q.y / 3}%`, background: q.l.fill }} />)}
       </div>

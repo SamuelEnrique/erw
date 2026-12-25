@@ -13,7 +13,7 @@ const WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eigh
 const and = (a: string[]) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join(", ")} and ${a.at(-1)}`);
 
 export default function Page() {
-  const { first, from, over, usual, ago, own, sides, year, shareNow, shareCap, to, back } = lead, peak = usDemand.indexOf(Math.max(...usDemand));
+  const { first, from, over, usual, ago, own, sides, year, shareNow, shareCap, to } = lead, peak = usDemand.indexOf(Math.max(...usDemand));
   const large = exchanges[0], ids = (x: { id: string }) => x.id.split("-") as [string, string], M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], upto = M[Number(borders.to.slice(5, 7)) - 1];
   const cNow = borders.canada[borders.canada.length - 1], cWas = borders.canada[borders.canada.length - 2], tall = Math.max(...borders.moved.flatMap((r) => r.v.map((v) => Math.abs(v ?? 0)))), canTop = Math.max(...borders.canada), half = Math.ceil(borders.large.length / 2);
   const peak6 = (v: (number | null)[]) => v.reduce<number>((a, x, i) => (Math.abs(x ?? 0) > Math.abs(v[a] ?? 0) ? i : a), 0);
