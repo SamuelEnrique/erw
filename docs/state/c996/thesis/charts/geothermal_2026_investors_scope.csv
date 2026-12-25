@@ -1,118 +1,119 @@
 # Investors and funders of the 27 companies in scope, from geothermal_2026_rounds_investor.csv: the count of page 13. A company of the annex is in no count here.
 # companies_in_scope_with_the_reported_tier adds what named papers reported and is not a figure of the first tier.
+# After the proof: sources and reported_sources hold the ids of the rows of geothermal_2026_rounds_investor.csv behind each count; what_the_name_is_v6 marks the drilling contractors.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-investor,companies_in_scope_first_tier,companies_in_scope_with_the_reported_tier,which_first_tier,added_by_report,public_funder,two_or_more_in_the_first_tier
-US Department of Energy,12,12,400C Energy; AlterG Resources; Fervo Energy; GreenFire Energy; Ignis Energy; Mazama Energy; Ozark Integrated Circuits; Quaise Energy; TLS Geothermics; Teverra; XGS Energy; Zanskar,,yes,yes
-Grantham Foundation,4,6,Eden GeoPower; GTO Technologies; Rodatherm Energy; Zanskar,Hephae Energy Technology; TerraFerno,no,yes
-Nabors Industries,4,5,GA Drilling; Ignis Energy; Quaise Energy; Sage Geosystems,Hephae Energy Technology,no,yes
-Underground Ventures,4,4,Critical Energy; GA Drilling; Hephae Energy Technology; TerraFerno,,no,yes
-Helmerich & Payne,3,3,Eden GeoPower; Fervo Energy; GreenFire Energy,,no,yes
-Centaurus Capital,2,3,Fervo Energy; Mazama Energy,Hephae Energy Technology,no,yes
-TechEnergy Ventures,2,3,Eden GeoPower; Rodatherm Energy,Quaise Energy,no,yes
-Safar Partners,2,2,Quaise Energy; Zanskar,,no,yes
-alfa8,1,3,Ignis Energy,Hephae Energy Technology; TerraFerno,no,no
-Ormat Technologies,1,2,Sage Geosystems,TerraWave Energy,no,no
-ADEME Investissement,1,1,TLS Geothermics,,no,no
-ARPA-E,1,1,Eden GeoPower,,yes,no
-Active Impact Investments,1,1,Rodatherm Energy,,no,no
-Aligned Climate Capital,1,1,XGS Energy,,no,no
-Anglo American,1,1,Eden GeoPower,,no,no
-B Capital,1,1,Fervo Energy,,no,no
-BDC Capital,1,1,Eavor Technologies,,no,no
-Baker Hughes,1,1,GreenFire Energy,,no,no
-Breakthrough Energy Ventures,1,1,Fervo Energy,,no,no
-Canada Growth Fund,1,1,Eavor Technologies,,no,no
-Capricorn Investment Group,1,1,Fervo Energy,,no,no
-Carbon Direct Capital,1,1,Sage Geosystems,,no,no
-Catalyst,1,1,Fervo Energy,,no,no
-Chevron Technology Ventures,1,1,Eavor Technologies,,no,no
-Chubu Electric Power,1,1,Eavor Technologies,,no,no
-ClearSky,1,1,XGS Energy,,no,no
-Congruent Ventures,1,1,Fervo Energy,,no,no
-ConocoPhillips,1,1,Mazama Energy,,no,no
-DCVC,1,1,Fervo Energy,,no,no
-Devon Energy,1,1,Fervo Energy,,no,no
-Doerr Capital,1,1,Mazama Energy,,no,no
-Emissions Reduction Alberta,1,1,Rodatherm Energy,,no,no
-Energy Climate Capital I,1,1,Fervo Energy,,no,no
-Eversource,1,1,Eavor Technologies,,no,no
-Evok Innovations,1,1,Rodatherm Energy,,no,no
-First Star Ventures,1,1,Zanskar,,no,no
-GEOLOG,1,1,Ignis Energy,,no,no
-Gates Frontier,1,1,Mazama Energy,,no,no
-Giga Investments,1,1,Rodatherm Energy,,no,no
-Good Growth Capital,1,1,Eden GeoPower,,no,no
-H. Barton Asset Management,1,1,Mazama Energy,,no,no
-JERA Ventures,1,1,Quaise Energy,,no,no
-Japan Energy Fund,1,1,Eavor Technologies,,no,no
-Jeffrey and Marieke Rothschild Foundation,1,1,Mazama Energy,,no,no
-Just Climate,1,1,Zanskar,,no,no
-Khosla Ventures,1,1,Mazama Energy,,no,no
-Lowercarbon Capital,1,1,Zanskar,,no,no
-MCJ,1,1,Rodatherm Energy,,no,no
-MaC Venture Capital,1,1,Critical Energy,,no,no
-Mass Ventures,1,1,Eden GeoPower,,no,no
-Microsoft's Climate Innovation Fund,1,1,Eavor Technologies,,no,no
-Mitsubishi Corporation,1,1,Quaise Energy,,no,no
-Monaco Asset Management,1,1,Eavor Technologies,,no,no
-Montauk Capital,1,1,Birch Geothermal,,no,no
-Munich Re Ventures,1,1,Zanskar,,no,no
-NORIA,1,1,TLS Geothermics,,no,no
-OMV AG,1,1,Eavor Technologies,,no,no
-Obvious Ventures,1,1,Zanskar,,no,no
-Patterson-UTI,1,1,Criterion Energy Partners,,no,no
-Portfolia Green & Sustainability Fund,1,1,Eden GeoPower,,no,no
-Prelude Ventures,1,1,Quaise Energy,,no,no
-Prime Impact Fund,1,1,Zanskar,,no,no
-Renewal Funds,1,1,Rodatherm Energy,,no,no
-Shell Ventures,1,1,Mazama Energy,,no,no
-SiteGround Capital,1,1,Mazama Energy,,no,no
-Spring Lane Capital,1,1,Zanskar,,no,no
-Standard Investments,1,1,Quaise Energy,,no,no
-TDK Ventures,1,1,Rodatherm Energy,,no,no
-Temasek,1,1,Eavor Technologies,,no,no
-The Twynam Group,1,1,Ignis Energy,,no,no
-Tierra Adentro Growth Capital,1,1,Zanskar,,no,no
-Toyota Ventures,1,1,Rodatherm Energy,,no,no
-Union Square Ventures,1,1,Zanskar,,no,no
-Vallourec,1,1,GreenFire Energy,,no,no
-Valo Ventures,1,1,XGS Energy,,no,no
-Vickers Venture Partners,1,1,Eavor Technologies,,no,no
-Virya,1,1,Sage Geosystems,,no,no
-bp Ventures,1,1,Eavor Technologies,,no,no
-Susquehanna Sustainable Investments,0,2,,Hephae Energy Technology; TerraFerno,no,no
-Arch Meredith,0,1,,Sage Geosystems,no,no
-B Current Impact Investment,0,1,,XGS Energy,no,no
-Baruch Future Ventures,0,1,,Hephae Energy Technology,no,no
-Chesapeake Energy,0,1,,Sage Geosystems,no,no
-ClimateIC,0,1,,XGS Energy,no,no
-Constellation Technology Ventures,0,1,,XGS Energy,no,no
-Doral Energy-Tech Ventures,0,1,,TerraWave Energy,no,no
-Elemental Impact,0,1,,Hephae Energy Technology,no,no
-Exa Ventures,0,1,,Hephae Energy Technology,no,no
-Future Ventures,0,1,,Hephae Energy Technology,no,no
-Galvanize Climate Solutions,0,1,,Fervo Energy,no,no
-Google,0,1,,Fervo Energy,no,no
-Helium-3 Ventures,0,1,,Sage Geosystems,no,no
-HostPlus,0,1,,Quaise Energy,no,no
-Idemitsu Kosan,0,1,,Quaise Energy,no,no
-Ignis Energy,0,1,,Sage Geosystems,no,no
-JERA,0,1,,Quaise Energy,no,no
-John Arnold,0,1,,Fervo Energy,no,no
-Liberty Mutual Investments,0,1,,Fervo Energy,no,no
-MIH Capital,0,1,,XGS Energy,no,no
-Marunouchi Innovation Partners,0,1,,Fervo Energy,no,no
-Mercuria,0,1,,Fervo Energy,no,no
-Mitsubishi Heavy Industries,0,1,,Fervo Energy,no,no
-New System Ventures,0,1,,Hephae Energy Technology,no,no
-Nomadic Venture Partners,0,1,,TerraFerno,no,no
-Square One Labs,0,1,,TerraWave Energy,no,no
-Sunna Ventures,0,1,,TerraFerno,no,no
-The Engine,0,1,,Quaise Energy,no,no
-Thin Line Capital,0,1,,XGS Energy,no,no
-TomEnterprise,0,1,,GA Drilling,no,no
-True North Institute,0,1,,Hephae Energy Technology,no,no
-Trust Ventures,0,1,,TerraWave Energy,no,no
-VoLo Earth Ventures,0,1,,XGS Energy,no,no
-WovenEarth Ventures,0,1,,XGS Energy,no,no
-Xplorer Capital,0,1,,Quaise Energy,no,no
+investor,companies_in_scope_first_tier,companies_in_scope_with_the_reported_tier,which_first_tier,added_by_report,public_funder,two_or_more_in_the_first_tier,sources,reported_sources,what_the_name_is_v6
+US Department of Energy,12,12,400C Energy; AlterG Resources; Fervo Energy; GreenFire Energy; Ignis Energy; Mazama Energy; Ozark Integrated Circuits; Quaise Energy; TLS Geothermics; Teverra; XGS Energy; Zanskar,,yes,yes,"S202, S216, S217, S253, S254, S296",,a public funder
+Grantham Foundation,4,6,Eden GeoPower; GTO Technologies; Rodatherm Energy; Zanskar,Hephae Energy Technology; TerraFerno,no,yes,"S231, S236, S247, S347, S348","R4, R16",
+Nabors Industries,4,5,GA Drilling; Ignis Energy; Quaise Energy; Sage Geosystems,Hephae Energy Technology,no,yes,"S207, S220, S244, S297","R2, R3, R4, R19, R20",a drilling contractor
+Underground Ventures,4,4,Critical Energy; GA Drilling; Hephae Energy Technology; TerraFerno,,no,yes,S241,"R3, R4, R16",
+Helmerich & Payne,3,3,Eden GeoPower; Fervo Energy; GreenFire Energy,,no,yes,"S233, S247, S409",,a drilling contractor
+Centaurus Capital,2,3,Fervo Energy; Mazama Energy,Hephae Energy Technology,no,yes,"S201, S216","R4, R15",
+TechEnergy Ventures,2,3,Eden GeoPower; Rodatherm Energy,Quaise Energy,no,yes,"S231, S247",R21,
+Safar Partners,2,2,Quaise Energy; Zanskar,,no,yes,"S218, S236","R20, R21",
+alfa8,1,3,Ignis Energy,Hephae Energy Technology; TerraFerno,no,no,S297,"R4, R16",
+Ormat Technologies,1,2,Sage Geosystems,TerraWave Energy,no,no,S210,"R6, R17",
+ADEME Investissement,1,1,TLS Geothermics,,no,no,S304,,
+ARPA-E,1,1,Eden GeoPower,,yes,no,"S246, S248, S249",,a public funder
+Active Impact Investments,1,1,Rodatherm Energy,,no,no,S231,,
+Aligned Climate Capital,1,1,XGS Energy,,no,no,S211,R8,
+Anglo American,1,1,Eden GeoPower,,no,no,S247,,
+B Capital,1,1,Fervo Energy,,no,no,"S201, S205",R14,
+BDC Capital,1,1,Eavor Technologies,,no,no,"S225, S227",,
+Baker Hughes,1,1,GreenFire Energy,,no,no,"S232, S233",,
+Breakthrough Energy Ventures,1,1,Fervo Energy,,no,no,"S201, S205",R14,
+Canada Growth Fund,1,1,Eavor Technologies,,no,no,"S221, S227",R9,
+Capricorn Investment Group,1,1,Fervo Energy,,no,no,"S201, S205",R13,
+Carbon Direct Capital,1,1,Sage Geosystems,,no,no,S210,R6,
+Catalyst,1,1,Fervo Energy,,no,no,S201,,
+Chevron Technology Ventures,1,1,Eavor Technologies,,no,no,S225,,
+Chubu Electric Power,1,1,Eavor Technologies,,no,no,S226,,
+ClearSky,1,1,XGS Energy,,no,no,S212,R8,
+Congruent Ventures,1,1,Fervo Energy,,no,no,"S201, S205",,
+ConocoPhillips,1,1,Mazama Energy,,no,no,S216,R15,
+DCVC,1,1,Fervo Energy,,no,no,"S201, S205",R11,
+Devon Energy,1,1,Fervo Energy,,no,no,"S201, S205",R12,
+Doerr Capital,1,1,Mazama Energy,,no,no,S216,R15,
+Emissions Reduction Alberta,1,1,Rodatherm Energy,,no,no,S231,,
+Energy Climate Capital I,1,1,Fervo Energy,,no,no,S201,,
+Eversource,1,1,Eavor Technologies,,no,no,"S225, S227",,
+Evok Innovations,1,1,Rodatherm Energy,,no,no,S231,,
+First Star Ventures,1,1,Zanskar,,no,no,S236,,
+GEOLOG,1,1,Ignis Energy,,no,no,S297,,
+Gates Frontier,1,1,Mazama Energy,,no,no,S216,R15,
+Giga Investments,1,1,Rodatherm Energy,,no,no,S231,,
+Good Growth Capital,1,1,Eden GeoPower,,no,no,S247,,
+H. Barton Asset Management,1,1,Mazama Energy,,no,no,S216,,
+JERA Ventures,1,1,Quaise Energy,,no,no,S219,,
+Japan Energy Fund,1,1,Eavor Technologies,,no,no,S227,R9,
+Jeffrey and Marieke Rothschild Foundation,1,1,Mazama Energy,,no,no,S216,,
+Just Climate,1,1,Zanskar,,no,no,"S237, S239",,
+Khosla Ventures,1,1,Mazama Energy,,no,no,"S215, S216",R15,
+Lowercarbon Capital,1,1,Zanskar,,no,no,"S234, S235, S236",R5,
+MCJ,1,1,Rodatherm Energy,,no,no,S231,,
+MaC Venture Capital,1,1,Critical Energy,,no,no,S381,,
+Mass Ventures,1,1,Eden GeoPower,,no,no,S247,,
+Microsoft's Climate Innovation Fund,1,1,Eavor Technologies,,no,no,S227,R9,
+Mitsubishi Corporation,1,1,Quaise Energy,,no,no,S218,,
+Monaco Asset Management,1,1,Eavor Technologies,,no,no,S227,R9,
+Montauk Capital,1,1,Birch Geothermal,,no,no,S350,,
+Munich Re Ventures,1,1,Zanskar,,no,no,"S235, S236",,
+NORIA,1,1,TLS Geothermics,,no,no,S304,,
+OMV AG,1,1,Eavor Technologies,,no,no,S227,R9,
+Obvious Ventures,1,1,Zanskar,,no,no,S235,R5,
+Patterson-UTI,1,1,Criterion Energy Partners,,no,no,S313,,a drilling contractor
+Portfolia Green & Sustainability Fund,1,1,Eden GeoPower,,no,no,S247,,
+Prelude Ventures,1,1,Quaise Energy,,no,no,S218,"R1, R20, R21",
+Prime Impact Fund,1,1,Zanskar,,no,no,S236,,
+Renewal Funds,1,1,Rodatherm Energy,,no,no,S231,,
+Shell Ventures,1,1,Mazama Energy,,no,no,S216,R15,
+SiteGround Capital,1,1,Mazama Energy,,no,no,S216,,
+Spring Lane Capital,1,1,Zanskar,,no,no,"S237, S239",R5,
+Standard Investments,1,1,Quaise Energy,,no,no,S218,,
+TDK Ventures,1,1,Rodatherm Energy,,no,no,S231,,
+Temasek,1,1,Eavor Technologies,,no,no,"S225, S227",,
+The Twynam Group,1,1,Ignis Energy,,no,no,S297,,
+Tierra Adentro Growth Capital,1,1,Zanskar,,no,no,S237,,
+Toyota Ventures,1,1,Rodatherm Energy,,no,no,S231,,
+Union Square Ventures,1,1,Zanskar,,no,no,"S235, S236",R5,
+Vallourec,1,1,GreenFire Energy,,no,no,S233,,
+Valo Ventures,1,1,XGS Energy,,no,no,S214,R7,
+Vickers Venture Partners,1,1,Eavor Technologies,,no,no,"S225, S227",,
+Virya,1,1,Sage Geosystems,,no,no,S207,R19,
+bp Ventures,1,1,Eavor Technologies,,no,no,"S225, S227",,
+Susquehanna Sustainable Investments,0,2,,Hephae Energy Technology; TerraFerno,no,no,,"R4, R16",
+Arch Meredith,0,1,,Sage Geosystems,no,no,,R19,
+B Current Impact Investment,0,1,,XGS Energy,no,no,,R7,
+Baruch Future Ventures,0,1,,Hephae Energy Technology,no,no,,R4,
+Chesapeake Energy,0,1,,Sage Geosystems,no,no,,R18,
+ClimateIC,0,1,,XGS Energy,no,no,,R8,
+Constellation Technology Ventures,0,1,,XGS Energy,no,no,,R8,
+Doral Energy-Tech Ventures,0,1,,TerraWave Energy,no,no,,R17,
+Elemental Impact,0,1,,Hephae Energy Technology,no,no,,R4,
+Exa Ventures,0,1,,Hephae Energy Technology,no,no,,R4,
+Future Ventures,0,1,,Hephae Energy Technology,no,no,,R4,
+Galvanize Climate Solutions,0,1,,Fervo Energy,no,no,,R12,
+Google,0,1,,Fervo Energy,no,no,,R14,
+Helium-3 Ventures,0,1,,Sage Geosystems,no,no,,R19,
+HostPlus,0,1,,Quaise Energy,no,no,,R21,
+Idemitsu Kosan,0,1,,Quaise Energy,no,no,,R1,
+Ignis Energy,0,1,,Sage Geosystems,no,no,,R19,
+JERA,0,1,,Quaise Energy,no,no,,R1,
+John Arnold,0,1,,Fervo Energy,no,no,,R12,
+Liberty Mutual Investments,0,1,,Fervo Energy,no,no,,R12,
+MIH Capital,0,1,,XGS Energy,no,no,,R7,
+Marunouchi Innovation Partners,0,1,,Fervo Energy,no,no,,R12,
+Mercuria,0,1,,Fervo Energy,no,no,,R12,
+Mitsubishi Heavy Industries,0,1,,Fervo Energy,no,no,,R12,
+New System Ventures,0,1,,Hephae Energy Technology,no,no,,R4,
+Nomadic Venture Partners,0,1,,TerraFerno,no,no,,R16,
+Square One Labs,0,1,,TerraWave Energy,no,no,,R17,
+Sunna Ventures,0,1,,TerraFerno,no,no,,R16,
+The Engine,0,1,,Quaise Energy,no,no,,R20,
+Thin Line Capital,0,1,,XGS Energy,no,no,,R7,
+TomEnterprise,0,1,,GA Drilling,no,no,,R3,
+True North Institute,0,1,,Hephae Energy Technology,no,no,,R4,
+Trust Ventures,0,1,,TerraWave Energy,no,no,,R17,
+VoLo Earth Ventures,0,1,,XGS Energy,no,no,,R7,
+WovenEarth Ventures,0,1,,XGS Energy,no,no,,R8,
+Xplorer Capital,0,1,,Quaise Energy,no,no,,R21,

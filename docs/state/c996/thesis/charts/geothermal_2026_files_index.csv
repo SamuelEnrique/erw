@@ -58,7 +58,7 @@ geothermal_2026_seedlist_teams.csv,17,"the 27 companies in scope, or a table tha
 geothermal_2026_segments_year.csv,,the 36 of an earlier version,"earlier basis, on no page"
 geothermal_2026_sources_list.csv,2,every source id,used on page 2
 geothermal_2026_startups_card.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
-geothermal_2026_supplier_days.csv,2,"the 27 companies in scope, or a table that counts no companies",used on page 2
+geothermal_2026_supplier_days.csv,"2, 18","the 27 companies in scope, or a table that counts no companies","used on page 2, 18"
 geothermal_2026_supplier_kinds.csv,18,"the 27 companies in scope, or a table that counts no companies",used on page 18
 geothermal_2026_suppliers_proofs.csv,"2, 17","the 27 companies in scope, or a table that counts no companies","used on page 2, 17"
 geothermal_2026_tool_purchases.csv,21,"the 27 companies in scope, or a table that counts no companies",used on page 21
@@ -70,7 +70,7 @@ geothermal_2026_unit_cover.csv,8,"the 27 companies in scope, or a table that cou
 geothermal_2026_unit_downside.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
 geothermal_2026_unit_financing.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
 geothermal_2026_unit_loan.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
-geothermal_2026_unit_model.csv,2,"the 27 companies in scope, or a table that counts no companies",used on page 2
+geothermal_2026_unit_model.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
 geothermal_2026_unit_preferred.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
 geothermal_2026_ways_in.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
 geothermal_2026_wellcost_line.csv,18,"the 27 companies in scope, or a table that counts no companies",used on page 18

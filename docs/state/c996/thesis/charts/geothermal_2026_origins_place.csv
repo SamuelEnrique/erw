@@ -1,6 +1,7 @@
 # Place and year founded of the companies, and what a page says its founders did before or what it came out of.
 # From the checked startup records and the checked facts of 24 December 2026; an empty year is not given on the pages read.
 # Version 5: status_v5 is the company's status under the scope tests of geothermal_2026_map_segments.csv; the thesis counts core and 'in scope, not proven' and keeps the annex apart.
+# After the proof: where the page that would say it is the company's own site, which our reader may not open, the cell says so in the wording of page 2.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,scope,place,place_group,founded,earlier_work_or_origin,origin_group,source_of_origin,status_v5
 Zanskar,core,"Salt Lake City, Utah",Utah,2018,not given on the pages read,not given,,core
@@ -20,7 +21,7 @@ AlterG Resources,edge,"Salt Lake City, Utah",Utah,,"a team drawn from oil and ga
 Birch Geothermal,edge,Colorado (no city on its site),Colorado,,not given on the pages read,not given,,"in scope, not proven"
 Criterion Energy Partners,edge,not given,not given,,not given on the pages read,not given,,"in scope, not proven"
 Endurance Energy,edge,not readable by us,not given,,not given on the pages read,not given,,known by report only: in no first-tier count
-Mazama Energy,core,not settled by the pages read,not given,,a venture firm: incubated by Khosla Ventures,venture firm,S215,core
+Mazama Energy,core,not readable by us: its own site,not given,,a venture firm: incubated by Khosla Ventures,venture firm,S215,core
 Quaise Energy,core,"Houston, Texas",Texas,2018,a university: spun out of the MIT Plasma Science and Fusion Center,university,S218,core
 XGS Energy,core,"Palo Alto, California",California,,not given on the pages read,not given,,core
 Eavor Technologies,core,"Calgary, Alberta, Canada",outside the US,2017,not given on the pages read,not given,,core
