@@ -875,7 +875,7 @@ def map_boxes(name, headline):
 # ---------------------------------------------------------------- page 4
 
 @figure(4, "additions_annual",
-        "Contracts run ahead of plant: 1,154 MW under contract against 1,453.2 MW started in the 25 years to 2025")
+        "Contracts run ahead of plant: 1,054 MW under contract against 1,453.2 MW started in the 25 years to 2025")
 def additions_annual(name, headline):
     rows, comments = read(name, ["year", "added_nameplate_mw", "units", "table",
                                  "under_contract_to_named_buyers_mw", "under_contract_sources"])
@@ -885,7 +885,7 @@ def additions_annual(name, headline):
     units = sum(int(num(r, "units")) for r in full)
     best = max(full, key=lambda r: num(r, "added_nameplate_mw"))
     contract = {num(r, "under_contract_to_named_buyers_mw") for r in rows}
-    check(round(total, 1) == 1453.2 and len(full) == 25 and contract == {1154.0}, "1,154 against 1,453.2 MW in 25 years")
+    check(round(total, 1) == 1453.2 and len(full) == 25 and contract == {1054.0}, "1,054 against 1,453.2 MW in 25 years")
     under = contract.pop()
     totals = [
         {"label": ["Started in the %d years, %s to %s (%d units)" % (len(full), full[0]["year"], full[-1]["year"], units)],
@@ -2065,23 +2065,37 @@ def contracts_buyers(name, headline):
     # hold an R id stops the run.
     press = [r for r in rows if any(i.startswith("R") for i in ids([r["source"]]))]
     rest = [r for r in rows if r not in inn]
-    check((total, google) == (1154.0, 396.0) and not press, "396 of 1,154; no row known from a paper only")
-    bars = []
-    for r in inn + rest:
+    # After the third reading: megawatts a buyer says it is working to add, planned, for which no
+    # page read states a contract, are in the headline's wider sum and not under contract. The
+    # file's own words mark the row: it stands apart, in a lighter grey, and is labelled planned.
+    planned = [r for r in inn if "no page read states a contract" in r["what_it_is"]]
+    signed = [r for r in inn if r not in planned]
+    under = sum(num(r, "mw") for r in signed)
+    check((total, google, under) == (1154.0, 396.0, 1054.0) and not press and len(planned) == 1
+          and all("planned" in r["what_it_is"] for r in planned),
+          "396 of 1,154, of which 1,054 under contract and 100 planned; no row known from a paper only")
+    bars = [{"header": "Under contract to named buyers: %s MW" % "{:,.0f}".format(under)}]
+    for r in signed + planned + rest:
         v = num(r, "mw", blank_ok=True)
-        yes = r in inn
-        kind = ("card" if r["buyer"] == "Google" else "grey") if yes else "hatch"
+        yes = r in signed
+        kind = ("card" if r["buyer"] == "Google" else "grey") if yes else "lgrey" if r in planned else "hatch"
         text = "%d MW" % v if v else "megawatts: no page says"
+        if r in planned:
+            text = "%d MW, planned" % v
+            bars.append({"header": "Apart: planned, by the buyer's own page; no page read states a contract. "
+                                   "With them %s MW" % "{:,.0f}".format(total)})
         if rest and r is rest[0]:
             bars.append({"header": "Shown and not added"})
         bars.append({"label": wrapc("%s to %s" % (r["seller"], r["buyer"]), 60), "sub": wrapc(r["what_it_is"], 72),
                      "segs": [(v, kind)] if v else [], "text": text, "text_color": INK if yes else CAP})
     F = Fig(name, headline,
             "Megawatts of each contract, agreement or option between a company of the thesis and a named buyer, "
-            "as its page gives them, to December 2026. The two floors of the headline are worked out in another file "
-            "and are not drawn",
+            "as its page gives them, to December 2026. The headline's %s MW are the %s MW under contract and the "
+            "megawatts one buyer says it is working to add, planned. The two floors of the headline are worked out "
+            "in another file and are not drawn" % ("{:,.0f}".format(total), "{:,.0f}".format(under)),
             source(", ".join(ids(r["source"] for r in rows)), name), rows_height(bars),
-            key=[("card", "Google, in the sum of %s MW" % "{:,.0f}".format(total)), ("grey", "another buyer, in the sum"),
+            key=[("card", "Google, under contract"), ("grey", "other buyers, under contract"),
+                 ("lgrey", "planned, not a contract: in the headline's %s MW only" % "{:,.0f}".format(total)),
                  ("hatch", "shown and not added: an agreement to develop, a partnership, an offer, a memorandum")])
     draw_hbars(F, F.axes(left=5.4, right=1.0), bars, max(num(r, "mw", True) or 0 for r in rows))
     F.save()

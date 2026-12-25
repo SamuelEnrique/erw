@@ -2787,8 +2787,8 @@ z
    <g id="matplotlib.axis_6"/>
    <g id="patch_17">
     <path d="M 255.6 624.6 
-L 484.303551 624.6 
-L 484.303551 610.2 
+L 464.485219 624.6 
+L 464.485219 610.2 
 L 255.6 610.2 
 z
 " clip-path="url(#p098e599378)" style="fill: #3c6e9e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
@@ -2938,8 +2938,8 @@ z
     </g>
    </g>
    <g id="text_35">
-    <!-- 1,154 MW -->
-    <g style="fill: #2e2d29" transform="translate(490.303551 620.376074) scale(0.115 -0.115)">
+    <!-- 1,054 MW -->
+    <g style="fill: #2e2d29" transform="translate(470.485219 620.376074) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-30" d="M 5156 0 
 L 4634 0 
@@ -2994,7 +2994,7 @@ z
      </defs>
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-f" transform="translate(53.90625 0)"/>
-     <use xlink:href="#SegoeUI-14" transform="translate(75.59375 0)"/>
+     <use xlink:href="#SegoeUI-13" transform="translate(75.59375 0)"/>
      <use xlink:href="#SegoeUI-18" transform="translate(129.5 0)"/>
      <use xlink:href="#SegoeUI-17" transform="translate(183.40625 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(237.3125 0)"/>
