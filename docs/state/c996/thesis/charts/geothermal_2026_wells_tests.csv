@@ -1,12 +1,13 @@
 # one_of_the_five_flow_tests is yes for the five rows whose page gives a flow, the five the headline of page 5 counts; it is no for the circulation test begun in August 2026, which has no result on its page, and for Project Red in operation, which is a plant running and not a test.
 # Published flow tests of engineered geothermal wells in the United States: the federal test site in Utah and Fervo Energy's two projects.
 # Each row is what its page gives; the company's rows are its founders' own papers, not peer reviewed.
+# Version 7: hours_in_operation_v7 holds the 6,200 hours of the headline, the company's own figure for its pilot to September 2024 (S323).
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-site,who_ran_and_reports_it,when,days,flow,temperature,result,source,one_of_the_five_flow_tests
-"Utah FORGE, the federal test site in Utah",the project's staff at the University of Utah,July 2023,,"7 gallons a minute produced, 3% to 5% of the injection",,before stimulation with proppant,S317,yes
-Utah FORGE,the University of Utah,April 2024,9 hours,up to 344 gallons a minute produced for up to 630 injected,about 139 C (282 F),fluid efficiency 62% in the staff's paper,"S316, S317",yes
-Utah FORGE,the project's staff; raw data filed with the Department of Energy,8 August to 4 September 2024,26.8,about 378 gallons a minute (26.5 kg/s) at the end,385 F (196 C),production efficiency 90%,"S317, S318",yes
-Utah FORGE,the Department of Energy,from August 2026,,not given,not given,an extended circulation test begun; no result on the page,S319,no
-"Fervo Energy, Project Red, Nevada","the company's founders, in a preprint not peer reviewed",April and May 2023,37,up to 63 litres a second,up to 336 F,peak of 3.5 MW electric equivalent,S320,yes
-"Fervo Energy, Project Red, in operation","the company, in a paper of September 2024",October 2023 to September 2024,,not given,"341.7 F at the start, 346.8 F in September 2024","no thermal decline over the first 6,200 hours, by the company",S323,no
-"Fervo Energy, Cape Station, well Frisco 2-P","the company, in a paper of September 2024",July and August 2024,30,"120 kg/s at the start, about 93 kg/s after the first day",rising through the test,"peak over 12 MW, sustained 8 to 10 MW, estimated from the flow; no artificial lift",S323,yes
+site,who_ran_and_reports_it,when,days,flow,temperature,result,source,one_of_the_five_flow_tests,hours_in_operation_v7
+"Utah FORGE, the federal test site in Utah",the project's staff at the University of Utah,July 2023,,"7 gallons a minute produced, 3% to 5% of the injection",,before stimulation with proppant,S317,yes,
+Utah FORGE,the University of Utah,April 2024,9 hours,up to 344 gallons a minute produced for up to 630 injected,about 139 C (282 F),fluid efficiency 62% in the staff's paper,"S316, S317",yes,
+Utah FORGE,the project's staff; raw data filed with the Department of Energy,8 August to 4 September 2024,26.8,about 378 gallons a minute (26.5 kg/s) at the end,385 F (196 C),production efficiency 90%,"S317, S318",yes,
+Utah FORGE,the Department of Energy,from August 2026,,not given,not given,an extended circulation test begun; no result on the page,S319,no,
+"Fervo Energy, Project Red, Nevada","the company's founders, in a preprint not peer reviewed",April and May 2023,37,up to 63 litres a second,up to 336 F,peak of 3.5 MW electric equivalent,S320,yes,
+"Fervo Energy, Project Red, in operation","the company, in a paper of September 2024",October 2023 to September 2024,,not given,"341.7 F at the start, 346.8 F in September 2024","no thermal decline over the first 6,200 hours, by the company",S323,no,6200
+"Fervo Energy, Cape Station, well Frisco 2-P","the company, in a paper of September 2024",July and August 2024,30,"120 kg/s at the start, about 93 kg/s after the first day",rising through the test,"peak over 12 MW, sustained 8 to 10 MW, estimated from the flow; no artificial lift",S323,yes,

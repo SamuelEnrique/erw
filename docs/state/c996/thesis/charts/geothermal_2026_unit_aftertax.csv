@@ -1,0 +1,8 @@
+# The return on the whole cost of one kilowatt after federal tax, with the investment credit of 30% sold by transfer at two assumed prices; inputs from geothermal_2026_unit_inputs.csv.
+# Assumptions of ours, each named on the page: the sale's price; straight-line depreciation over 15 years on the cost less half the credit; proceeds of the sale untaxed and received when the money is spent; no loss carried from one year to another; no state tax.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+case,operating_cost_usd_per_kw_year,credit_price_usd_per_dollar,return_15_years_at_7000_percent,return_15_years_at_5500_percent,return_30_years_at_7000_percent,return_30_years_at_5500_percent
+"before tax, the credit at face (the earlier table's row)",160.0,1.00,9.6,14.1,12.5,16.2
+"after federal tax at 21%, the credit sold by transfer",160.0,0.95,7.9,11.6,10.8,13.8
+"after federal tax at 21%, the credit sold by transfer",160.0,0.90,7.6,11.2,10.5,13.5
+"after federal tax at 21%, the credit sold by transfer",386.0,0.90,2.2,5.0,6.2,8.4

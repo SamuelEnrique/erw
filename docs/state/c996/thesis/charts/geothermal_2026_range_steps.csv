@@ -2,6 +2,7 @@
 # The reported tier under one rule: where a named paper gives a company's total raised and no filing or page of the company gives a later one, the paper's total stands for the company (Zanskar USD 180 million, R29; Quaise Energy USD 280 million, R2; Hephae Energy Technology USD 24.7 million, R4; Endurance Energy USD 63 million, R22 and R23); elsewhere each reported round stands in place of or beside the first tier's.
 # The leader's own total is the 'approximately $1.2 billion in corporate-level capital' of its prospectus at 31 December 2025 (S201); USD 174.8 million of it is explained by no line of the filing. No step converts a currency: no page settles one.
 # The last two columns hold each step's sums before rounding, to three decimals. A share is worked from them and printed to one decimal: the floor's 1,012.557 / 1,897.990 is 53.349, printed 53.3, where the printed parts would give 53.4; 1,969.339 + 38.832 is 2,008.171, printed 2,008.2.
+# Version 7: one step more, the first tier with Eavor Technologies' round of 2023 converted at the memo's rate; the currency is our inference, and the step is in no other total.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 step,in_scope_total_usd_million,the_leader_usd_million,the_leaders_share_percent,tier,in_scope_total_unrounded_v6,the_leader_unrounded_v6
 "the floor: the first tier, 27 companies",1898.0,1012.6,53.3,first,1897.990,1012.557
@@ -12,3 +13,4 @@ the first tier with the leader at its own total of about USD 1.2 billion,2085.4,
 the same with the 28th company,2250.7,1200.0,53.3,"reported, the leader's own total",2250.700,1200.000
 "memo, in no step: Eavor Technologies' round of 2023 if its dollars are Canadian (our inference from two of the company's own pages, S408 and S221)",132.2,,,memo,,
 "memo, in no step: a paper's 'about USD 1.5 billion overall since 2017' for the leader (R27), a wider count than its filing's total of the same month",1500.0,,,"memo, reported",,
+"the first tier with Eavor Technologies' round of 2023 at USD 132.2 million: our inference of the currency from two of the company's own pages (S408, S221)",2030.1,1012.6,49.9,"first, with an inference of ours",2030.142,1012.557

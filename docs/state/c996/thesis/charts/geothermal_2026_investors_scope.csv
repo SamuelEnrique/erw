@@ -1,9 +1,10 @@
 # Investors and funders of the 27 companies in scope, from geothermal_2026_rounds_investor.csv: the count of page 13. A company of the annex is in no count here.
 # companies_in_scope_with_the_reported_tier adds what named papers reported and is not a figure of the first tier.
 # After the proof: sources and reported_sources hold the ids of the rows of geothermal_2026_rounds_investor.csv behind each count; what_the_name_is_v6 marks the drilling contractors.
+# Version 7: the Department of Energy stands at 14 companies, with the two that its list of 21 September 2026 names and the investors file lacked.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 investor,companies_in_scope_first_tier,companies_in_scope_with_the_reported_tier,which_first_tier,added_by_report,public_funder,two_or_more_in_the_first_tier,sources,reported_sources,what_the_name_is_v6
-US Department of Energy,12,12,400C Energy; AlterG Resources; Fervo Energy; GreenFire Energy; Ignis Energy; Mazama Energy; Ozark Integrated Circuits; Quaise Energy; TLS Geothermics; Teverra; XGS Energy; Zanskar,,yes,yes,"S202, S216, S217, S253, S254, S296",,a public funder
+US Department of Energy,14,14,400C Energy; AlterG Resources; Fervo Energy; GreenFire Energy; Ignis Energy; Invenergy Geothermal Development; Mazama Energy; Oriah Geothermal; Ozark Integrated Circuits; Quaise Energy; TLS Geothermics; Teverra; XGS Energy; Zanskar,,yes,yes,"S202, S216, S217, S253, S254, S296",,a public funder
 Grantham Foundation,4,6,Eden GeoPower; GTO Technologies; Rodatherm Energy; Zanskar,Hephae Energy Technology; TerraFerno,no,yes,"S231, S236, S247, S347, S348","R4, R16",
 Nabors Industries,4,5,GA Drilling; Ignis Energy; Quaise Energy; Sage Geosystems,Hephae Energy Technology,no,yes,"S207, S220, S244, S297","R2, R3, R4, R19, R20",a drilling contractor
 Underground Ventures,4,4,Critical Energy; GA Drilling; Hephae Energy Technology; TerraFerno,,no,yes,S241,"R3, R4, R16",

@@ -1,12 +1,15 @@
 # The open questions of the niche that carry a date, in order of date.
+# Version 7: two suppliers' dates are among the dated questions, one of them reported and marked so.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 date,question,source
 2027-01-01,"Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract? The EIA's list of November 2026 has two Cape Station units as construction complete, not yet in commercial operation, planned for January 2027","S14, S201, T5"
 2027-01-07,Does Ormat's purchase of the rest of the Puna plant close by the date set?,S51
 2027-01-16,Does Plum Acquisition Corp. IV merge with Controlled Thermal Resources or extend its deadline?,S138
+2027-02-10,"Do the papers that the staff of Hephae Energy Technology and of GA Drilling have listed for the workshop of 8 to 10 February 2027, with no day set, name a well, an operator or a run?","S389, S419, S420"
 2027-03-31,"Does Rodatherm's pilot near Milford make power in the first quarter of 2027, as its release says? The EIA's list of planned units carries Rodatherm Milford 1 for January 2028","S230, T5"
 2027-03-31,What does Nevada's commission decide on NV Energy's agreements with large customers and on Ormat's up to 150 MW?,"S42, S51"
 2027-03-31,"Does Ormat's purchase of Coso close, and at what final price?",S7
+2027-06-30,"Does Hephae Energy Technology have 18 tools by the second quarter of 2027, as a paper reported its plan? (reported)",R32
 2027-09-30,"Does Fervo elect the expansion's part of the federal loan by the date set, and does the loan close?",S148
 2027-12-31,"Does Mazama's Project Ceres demonstrate power in 2027, and does Sage's plant with Ormat in Nevada finish?","S216, S209"
 2028-06-30,"Does first power reach Google from Cape Station in the middle of 2028, with transmission for all 396 MW, and at what cost a kilowatt?","S14, S202"

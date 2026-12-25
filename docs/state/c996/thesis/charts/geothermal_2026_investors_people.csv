@@ -1,0 +1,11 @@
+# Whom a reader would call: for each lead or repeat investor, the person a page read names, with the page and a board seat where a page gives one. A blank is 'no page says'. A row or clause marked reported is a named paper's.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+investor,person_and_role,where_the_name_stands,board_seat,source,tier
+Underground Ventures,"Torsten Kolind, Co-Founder & Managing Partner; Thomas Giehm, Investment Manager",the firm's own team page,no page of the firm names a seat; Kolind is a director on Hephae's Form D of 2026; reported: Giehm will join TerraFerno's board (R16),"S418, S263","first, with one reported clause"
+alfa8,Sarah Black (reported),a paper,reported: will join TerraFerno's board (R16),,reported
+Baker Hughes,"Ajit Menon, vice president for geothermal",the investor's own release of 1 March 2022,joins GreenFire Energy's board,S232,first
+Evok Innovations,"Jane Kearns, Partner",the company's release,has joined Rodatherm Energy's board,S228,first
+TDK Ventures,"David Delfassy, Investment Director",the company's release,has joined Rodatherm Energy's board,S228,first
+Helmerich & Payne,"Chris Miller, Director of its Corporate Ventures",the company's page on its seed round,no page says,S247,first
+TechEnergy Ventures,"Alejandro Sole, Chief Investment Officer",the company's page on its seed round,"sits on Eden GeoPower's board, by its Form D","S247, S391",first
+"Grantham Foundation, Nabors Industries, Centaurus Capital, Safar Partners and the other leads",no page says,,no page says,,first

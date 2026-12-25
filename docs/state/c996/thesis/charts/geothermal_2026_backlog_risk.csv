@@ -1,4 +1,5 @@
 # One line of backlog at risk, joined: our sums on the filings' figures, each assumption named. The megawatts and the buyers under renegotiation, and the dollar size of any damages: no page says.
+# Version 7: the row that subtracted Google's 396 MW from 552 MW is mended. The release of 9 November 2026 gives GeoBlocks 4 to 11, the eight under construction beyond Phase I, to Google; so no block under construction serves the earlier contracts outside Phase I.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 date,megawatts,what_stands_behind_the_date,how,source
 2026-10-01,33,Unit 1 of Cape Station Phase I: met on 30 September 2026,the filing's block,"S14, S201"
@@ -6,5 +7,5 @@ date,megawatts,what_stands_behind_the_date,how,source
 2028-06-01,559,"by the filing the date is Phase II's, 384 MW contracted; 559 MW or more stand behind it only if every megawatt of the earlier book outside Phase I is due no sooner (our assumption; 559 if Phase I's three 33 MW blocks, 99 MW by our product where the release says approximately 100, are all in the 658 MW of earlier contracts); damages after the date and a right to end six months later; delivery under certain of these contracts is being renegotiated toward the early 2030s",658 - 99,"S201, S202"
 2028-06-01,94,megawatts of the two expanded Phase II contracts beyond the wires the prospectus gave: 384 MW contracted on about 290 MW of rights,384 - 290,S201
 "2028, the middle",96,"megawatts of Google's 396 MW beyond the rights at the next project, about 300 MW",396 - 300,S202
-no date on a page,156,"megawatts of the earlier book neither operating nor under construction, if none of Google's 396 MW has begun (an assumption)",552 - 396,"S14, S202"
+no date on a page,559,"megawatts of the earlier contracts with no block under construction, if GeoBlocks 4 to 11 are Google's, as the release of 9 November 2026 says, and Phase I's three blocks (99 MW by our product) all serve the earlier contracts (an assumption)",658 - 99: the earlier book outside Phase I,"S14, S201, S202"
 2028-06-01,6116.7,"USD million of the earlier book's approximately USD 7.2 billion of potential revenue backlog behind the Phase II date, if every megawatt of the earlier book outside Phase I is due no sooner and revenue is even across its megawatts (two assumptions)","7,200 x 559 / 658",S201

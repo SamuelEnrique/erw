@@ -1,79 +1,86 @@
 # Every file of this folder with the page of the thesis that names it, its basis (the 27 companies in scope; the 61 names put to the tests; the 36 of an earlier version) and whether a page uses it. A file on an earlier basis is kept and not renamed; lift no count from it.
+# The page column is that of the thesis of 24 pages. A page number inside an older file's own notes is that of the version that wrote the note.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 file,page,basis,used
 geothermal_2026_additions_annual.csv,4,"the 27 companies in scope, or a table that counts no companies",used on page 4
-geothermal_2026_backlog_risk.csv,10,"the 27 companies in scope, or a table that counts no companies",used on page 10
-geothermal_2026_beliefs_table.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
-geothermal_2026_capital_category.csv,"1, 7","the 27 companies in scope, or a table that counts no companies","used on page 1, 7"
-geothermal_2026_class_scope.csv,12,"the 27 companies in scope, or a table that counts no companies",used on page 12
+geothermal_2026_backlog_risk.csv,11,"the 27 companies in scope, or a table that counts no companies",used on page 11
+geothermal_2026_beliefs_table.csv,22,"the 27 companies in scope, or a table that counts no companies",used on page 22
+geothermal_2026_capital_category.csv,"1, 8","the 27 companies in scope, or a table that counts no companies","used on page 1, 8"
+geothermal_2026_class_scope.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
 geothermal_2026_committee_page.csv,"2, 6","the 27 companies in scope, or a table that counts no companies","used on page 2, 6"
 geothermal_2026_companies_key.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
 geothermal_2026_companies_leftout.csv,,the 36 of an earlier version,"earlier basis, on no page"
-geothermal_2026_companies_table.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
-geothermal_2026_comparables_outside.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
-geothermal_2026_conditions_kind.csv,21,"the 27 companies in scope, or a table that counts no companies",used on page 21
-geothermal_2026_conditions_sums.csv,21,"the 27 companies in scope, or a table that counts no companies",used on page 21
-geothermal_2026_contracts_buyers.csv,"1, 10","the 27 companies in scope, or a table that counts no companies","used on page 1, 10"
-geothermal_2026_contracts_floor.csv,10,"the 27 companies in scope, or a table that counts no companies",used on page 10
+geothermal_2026_companies_table.csv,15,"the 27 companies in scope, or a table that counts no companies",used on page 15
+geothermal_2026_comparables_outside.csv,10,"the 27 companies in scope, or a table that counts no companies",used on page 10
+geothermal_2026_conditions_kind.csv,23,"the 27 companies in scope, or a table that counts no companies",used on page 23
+geothermal_2026_conditions_sums.csv,23,"the 27 companies in scope, or a table that counts no companies",used on page 23
+geothermal_2026_contracts_buyers.csv,"1, 11","the 27 companies in scope, or a table that counts no companies","used on page 1, 11"
+geothermal_2026_contracts_floor.csv,11,"the 27 companies in scope, or a table that counts no companies",used on page 11
 geothermal_2026_cost_kw.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_exits_kind.csv,16,"the 27 companies in scope, or a table that counts no companies",used on page 16
-geothermal_2026_fervo_funding.csv,"2, 4, 7","the 27 companies in scope, or a table that counts no companies","used on page 2, 4, 7"
+geothermal_2026_exits_kind.csv,17,"the 27 companies in scope, or a table that counts no companies",used on page 17
+geothermal_2026_fervo_funding.csv,8,"the 27 companies in scope, or a table that counts no companies",used on page 8
 geothermal_2026_fervo_gap.csv,,"an earlier sum, replaced by geothermal_2026_fervo_funding.csv","earlier basis, on no page"
-geothermal_2026_fervo_shareprice.csv,6,"the 27 companies in scope, or a table that counts no companies",used on page 6
-geothermal_2026_fervo_stack.csv,7,"the 27 companies in scope, or a table that counts no companies",used on page 7
-geothermal_2026_fervo_value.csv,6,"the 27 companies in scope, or a table that counts no companies",used on page 6
+geothermal_2026_fervo_shareprice.csv,7,"the 27 companies in scope, or a table that counts no companies",used on page 7
+geothermal_2026_fervo_stack.csv,8,"the 27 companies in scope, or a table that counts no companies",used on page 8
+geothermal_2026_fervo_value.csv,7,"the 27 companies in scope, or a table that counts no companies",used on page 7
 geothermal_2026_files_index.csv,2,every file of this folder,used on page 2
-geothermal_2026_firstcheck_leads.csv,17,"the 27 companies in scope, or a table that counts no companies",used on page 17
-geothermal_2026_firstcheck_table.csv,"2, 17","the 27 companies in scope, or a table that counts no companies","used on page 2, 17"
-geothermal_2026_fleet_operators.csv,16,"the 27 companies in scope, or a table that counts no companies",used on page 16
+geothermal_2026_firstcheck_leads.csv,19,"the 27 companies in scope, or a table that counts no companies",used on page 19
+geothermal_2026_firstcheck_table.csv,19,"the 27 companies in scope, or a table that counts no companies",used on page 19
+geothermal_2026_fleet_operators.csv,17,"the 27 companies in scope, or a table that counts no companies",used on page 17
 geothermal_2026_fleet_states.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_gaps_known.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
-geothermal_2026_impair_dated.csv,11,"the 27 companies in scope, or a table that counts no companies",used on page 11
+geothermal_2026_funding_bridge.csv,8,"the 27 companies in scope, or a table that counts no companies",used on page 8
+geothermal_2026_gaps_known.csv,15,"the 27 companies in scope, or a table that counts no companies",used on page 15
+geothermal_2026_impair_dated.csv,12,"the 27 companies in scope, or a table that counts no companies",used on page 12
 geothermal_2026_investors_multi.csv,,the 36 of an earlier version,"earlier basis, on no page"
-geothermal_2026_investors_scope.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
+geothermal_2026_investors_people.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
+geothermal_2026_investors_scope.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
 geothermal_2026_map_boxes.csv,,the 36 of an earlier version,"earlier basis, on no page"
 geothermal_2026_map_segments.csv,"1, 2, 3",the 61 names,"used on page 1, 2, 3"
-geothermal_2026_map_sensitivity.csv,,the 36 of an earlier version,"earlier basis, on no page"
-geothermal_2026_memo_currency.csv,12,"the 27 companies in scope, or a table that counts no companies",used on page 12
+geothermal_2026_map_sensitivity.csv,3,the 36 of an earlier version in its first two columns; the 27 companies in scope in the two columns ending _27_v7,used on page 3
+geothermal_2026_megawatts_account.csv,4,"the 27 companies in scope, or a table that counts no companies",used on page 4
+geothermal_2026_memo_currency.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
 geothermal_2026_niche_scoreboard.csv,,the 36 of an earlier version,"earlier basis, on no page"
-geothermal_2026_open_dates.csv,22,"the 27 companies in scope, or a table that counts no companies",used on page 22
-geothermal_2026_origins_place.csv,15,"the 27 companies in scope, or a table that counts no companies",used on page 15
-geothermal_2026_ormat_fervo.csv,"2, 9","the 27 companies in scope, or a table that counts no companies","used on page 2, 9"
+geothermal_2026_open_dates.csv,24,"the 27 companies in scope, or a table that counts no companies",used on page 24
+geothermal_2026_origins_place.csv,16,"the 27 companies in scope, or a table that counts no companies",used on page 16
+geothermal_2026_ormat_fervo.csv,10,"the 27 companies in scope, or a table that counts no companies",used on page 10
 geothermal_2026_planned_units.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_plant_sales.csv,"2, 9, 16","the 27 companies in scope, or a table that counts no companies","used on page 2, 9, 16"
+geothermal_2026_plant_months.csv,5,"the 27 companies in scope, or a table that counts no companies",used on page 5
+geothermal_2026_plant_sales.csv,10,"the 27 companies in scope, or a table that counts no companies",used on page 10
 geothermal_2026_projectred_claims.csv,5,"the 27 companies in scope, or a table that counts no companies",used on page 5
 geothermal_2026_queue_entered.csv,4,"the 27 companies in scope, or a table that counts no companies",used on page 4
-geothermal_2026_raised_again.csv,12,"the 27 companies in scope, or a table that counts no companies",used on page 12
-geothermal_2026_range_steps.csv,"2, 12","the 27 companies in scope, or a table that counts no companies","used on page 2, 12"
-geothermal_2026_rounds_class.csv,"1, 2, 12","the 27 companies in scope, or a table that counts no companies","used on page 1, 2, 12"
+geothermal_2026_raised_again.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
+geothermal_2026_range_steps.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
+geothermal_2026_rounds_class.csv,"1, 13","the 27 companies in scope, or a table that counts no companies","used on page 1, 13"
 geothermal_2026_rounds_company.csv,,the 36 of an earlier version,"earlier basis, on no page"
-geothermal_2026_rounds_investor.csv,"2, 13","the 27 companies in scope, or a table that counts no companies","used on page 2, 13"
-geothermal_2026_rounds_reported.csv,"1, 2, 12","the 27 companies in scope, or a table that counts no companies","used on page 1, 2, 12"
-geothermal_2026_rounds_stage.csv,12,"the 27 companies in scope, or a table that counts no companies",used on page 12
+geothermal_2026_rounds_investor.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
+geothermal_2026_rounds_reported.csv,"1, 13","the 27 companies in scope, or a table that counts no companies","used on page 1, 13"
+geothermal_2026_rounds_stage.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
 geothermal_2026_rounds_year.csv,,the 36 of an earlier version,"earlier basis, on no page"
 geothermal_2026_scope_boxes.csv,3,"the 27 companies in scope, or a table that counts no companies",used on page 3
 geothermal_2026_scope_counts.csv,1,"the 27 companies in scope, or a table that counts no companies",used on page 1
-geothermal_2026_scope_year.csv,"2, 12","the 27 companies in scope, or a table that counts no companies","used on page 2, 12"
-geothermal_2026_seedlist_teams.csv,17,"the 27 companies in scope, or a table that counts no companies",used on page 17
+geothermal_2026_scope_year.csv,13,"the 27 companies in scope, or a table that counts no companies",used on page 13
+geothermal_2026_seedlist_teams.csv,19,"the 27 companies in scope, or a table that counts no companies",used on page 19
 geothermal_2026_segments_year.csv,,the 36 of an earlier version,"earlier basis, on no page"
 geothermal_2026_sources_list.csv,2,every source id,used on page 2
-geothermal_2026_startups_card.csv,14,"the 27 companies in scope, or a table that counts no companies",used on page 14
-geothermal_2026_supplier_days.csv,"2, 18","the 27 companies in scope, or a table that counts no companies","used on page 2, 18"
-geothermal_2026_supplier_kinds.csv,18,"the 27 companies in scope, or a table that counts no companies",used on page 18
-geothermal_2026_suppliers_proofs.csv,"2, 17","the 27 companies in scope, or a table that counts no companies","used on page 2, 17"
-geothermal_2026_tool_purchases.csv,21,"the 27 companies in scope, or a table that counts no companies",used on page 21
-geothermal_2026_toolmakers_rows.csv,"2, 19","the 27 companies in scope, or a table that counts no companies","used on page 2, 19"
-geothermal_2026_tools_meets.csv,"2, 18","the 27 companies in scope, or a table that counts no companies","used on page 2, 18"
-geothermal_2026_tools_ratings.csv,18,"the 27 companies in scope, or a table that counts no companies",used on page 18
+geothermal_2026_startups_card.csv,15,"the 27 companies in scope, or a table that counts no companies",used on page 15
+geothermal_2026_supplier_days.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
+geothermal_2026_supplier_kinds.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
+geothermal_2026_suppliers_proofs.csv,"2, 18","the 27 companies in scope, or a table that counts no companies","used on page 2, 18"
+geothermal_2026_tool_purchases.csv,23,"the 27 companies in scope, or a table that counts no companies",used on page 23
+geothermal_2026_toolmakers_rows.csv,21,"the 27 companies in scope, or a table that counts no companies",used on page 21
+geothermal_2026_tools_meets.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
+geothermal_2026_tools_ratings.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
 geothermal_2026_tools_wells.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_unit_cover.csv,8,"the 27 companies in scope, or a table that counts no companies",used on page 8
-geothermal_2026_unit_downside.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
-geothermal_2026_unit_financing.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
-geothermal_2026_unit_loan.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
-geothermal_2026_unit_model.csv,"2, 8","the 27 companies in scope, or a table that counts no companies","used on page 2, 8"
+geothermal_2026_unit_aftertax.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_cover.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_downside.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_financing.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_inputs.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_loan.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
+geothermal_2026_unit_model.csv,9,"the 27 companies in scope, or a table that counts no companies",used on page 9
 geothermal_2026_unit_preferred.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
 geothermal_2026_ways_in.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_wellcost_line.csv,18,"the 27 companies in scope, or a table that counts no companies",used on page 18
+geothermal_2026_wellcost_line.csv,20,"the 27 companies in scope, or a table that counts no companies",used on page 20
 geothermal_2026_wells_ladder.csv,,on no page: its basis was not examined again for this version,on no page: kept for the files
-geothermal_2026_wells_market.csv,"18, 21","the 27 companies in scope, or a table that counts no companies","used on page 18, 21"
+geothermal_2026_wells_market.csv,"20, 23","the 27 companies in scope, or a table that counts no companies","used on page 20, 23"
 geothermal_2026_wells_tests.csv,5,"the 27 companies in scope, or a table that counts no companies",used on page 5

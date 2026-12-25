@@ -1,12 +1,13 @@
 # The committee's page: three questions, three numbers each, the headline case and the worst case that stands on a page, each with its page. Every number is on that page with its source or its sum; none is a forecast.
+# Version 7: the page column follows the thesis of 24 pages; every return in this file is before tax and takes no credit.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 question,number,headline_case,worst_case_on_a_page,page
-what a unit costs and returns,"cost of a kilowatt, USD","5,500 targeted for the eight blocks for Google; 7,000 expected for the first three","15,585 placed in service for the first block, which the company says is not its standalone cost",7
-what a unit costs and returns,"return on the whole cost over 15 years, no credit","7.7% at USD 5,500","4.0% at USD 7,000; -3.5% with Coso's operating cost",8
-what a unit costs and returns,"cover of the federal loan's payment, times","1.47 on USD 4,300 of debt and the fifteen-year average revenue","1.10 on USD 4,800 in year 1 if the price rises 2% a year",8
-what could impair it,megawatts contracted and not begun,"552, with 550 counted ready to build","384 MW on about 290 MW of wires at Phase II, and delivery under certain contracts being renegotiated toward the early 2030s","4, 10"
-what could impair it,"cash against what Cape Station's 499 MW have left to cost, USD million",515.2 over,462.2 short,7
+what a unit costs and returns,"cost of a kilowatt, USD","5,500 targeted for the eight blocks for Google; 7,000 expected for the first three","15,585 placed in service for the first block, which the company says is not its standalone cost",8
+what a unit costs and returns,"return on the whole cost over 15 years, no credit","7.7% at USD 5,500","4.0% at USD 7,000; -3.5% with Coso's operating cost",9
+what a unit costs and returns,"cover of the federal loan's payment, times","1.47 on USD 4,300 of debt and the fifteen-year average revenue","1.10 on USD 4,800 in year 1 if the price rises 2% a year",9
+what could impair it,megawatts contracted and not begun,"552 by one subtraction and 559 by another, with 550 counted ready to build","384 MW on about 290 MW of wires at Phase II, and delivery under certain contracts being renegotiated toward the early 2030s","4, 11"
+what could impair it,"cash against what Cape Station's 499 MW have left to cost, USD million",515.2 over,"462.2 short; 1,062.2 short if Phase II costs USD 7,000 a kW",8
 what could impair it,the reservoir,"6,200 hours without thermal decline at the pilot, by the company","a decline of 24 F a year at that pilot, claimed by a short seller",5
-what comparables trade at,"the leader's business a kilowatt under contract, USD","3,629","7,713 to 9,213 with the cost still to be spent",21
-what comparables trade at,"operating geothermal plant sold or agreed, USD a kW","2,519 to 4,435 on four bases","the lowest is a field its buyer means to rebuild, bought with two battery projects and leases",9
-what comparables trade at,the listed incumbent's business,"USD 5,839 a kW and 12.3 times a year's adjusted EBITDA",storage and a products business are inside the same value,9
+what comparables trade at,"the leader's business a kilowatt under contract, USD","3,629","7,713 to 9,213 with the cost still to be spent",23
+what comparables trade at,"operating geothermal plant sold or agreed, USD a kW","2,519 to 4,435 on four bases","the lowest is a field its buyer means to rebuild, bought with two battery projects and leases",10
+what comparables trade at,the listed incumbent's business,"USD 5,839 a kW and 12.3 times a year's adjusted EBITDA",storage and a products business are inside the same value,10

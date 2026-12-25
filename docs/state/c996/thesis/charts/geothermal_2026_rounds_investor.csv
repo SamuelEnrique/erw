@@ -5,6 +5,7 @@
 # oil_and_gas_name is yes for the names this thesis classes as oil and gas companies or their venture arms: Nabors Industries; Helmerich & Payne; Baker Hughes; Vallourec; ConocoPhillips; Shell Ventures; Devon Energy; bp Ventures; Chevron Technology Ventures; Patterson-UTI; Schlumberger; OMV AG; GEOLOG; Select Energy Services.
 # Version 6 adds one row: Helmerich & Payne's own page says it was among the existing investors in Fervo Energy's round of USD 138 million (S409).
 # After the proof: no cell cites the company page whose path the closed-hosts file closes.
+# Version 7: Oriah Geothermal and Invenergy Geothermal Development are named on the Department of Energy's list of 21 September 2026 and have a row each; a recipient is counted only where a page names the company itself.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 investor,company,date,class_or_what,round_usd_million,lead,basis,source,tier,oil_and_gas_name
 Union Square Ventures,Zanskar,2022-08-26,venture equity,12.0,no,round page,S236,first,
@@ -57,7 +58,7 @@ Breakthrough Energy Ventures,Fervo Energy,2025-12,venture equity,462.0,no,round 
 Congruent Ventures,Fervo Energy,2025-12,venture equity,462.0,no,round page,"S201, S205",first,
 DCVC,Fervo Energy,2025-12,venture equity,462.0,no,round page,"S201, S205",first,
 Capricorn Investment Group,Fervo Energy,2025-12,venture equity,462.0,no,round page,"S201, S205",first,
-US Department of Energy,400C Energy,2026-09-22,grant or award,7.8,no,round page,,first,
+US Department of Energy,400C Energy,2026-09-22,"named on the Department's list of projects, which gives no sum",,no,agency list or filing,S217,first,
 Patterson-UTI,Criterion Energy Partners,2022-03-08,strategic investment,,no,round page,S313,first,yes
 Centaurus Capital,Mazama Energy,2026-09-17,venture equity,135.0,yes,round page,S216,first,
 Doerr Capital,Mazama Energy,2026-09-17,venture equity,135.0,yes,round page,S216,first,
@@ -265,3 +266,5 @@ Point72 Ventures,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R2
 First Round Capital,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R22,reported,
 Ascend,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R22,reported,
 Helmerich & Payne,Fervo Energy,"2022, late summer (the page is undated in its text)",venture equity,,no,its own page,S409,first,yes
+US Department of Energy,Oriah Geothermal,2026-09-21,named on the Department's list of projects,,no,agency list or filing,S217,first,
+US Department of Energy,Invenergy Geothermal Development,2026-09-21,named on the Department's list of projects,,no,agency list or filing,S217,first,
