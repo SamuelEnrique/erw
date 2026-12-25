@@ -17,7 +17,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   const t0 = Date.parse(days[0]), t1 = Date.parse(days[days.length - 1]);
   const x = (i: number) => 3 + ((Date.parse(days[i]) - t0) / (t1 - t0)) * 93, y = (q: number) => 46 - ((q - lo) / (hi - lo || 1)) * 42, wk = Math.max(3, 96 - (7 * 864e5 * 93) / (t1 - t0));
   const months = Math.round((t1 - t0) / 864e5 / 30.4), span = months >= 11 && months <= 13 ? "1 year" : `${months} months`;
-  // under a mouse the line gives the value and the day beneath it
+  // under a mouse the line gives the value and the day beneath it, and the week's change, which is the last week's, says which week that is
   const [pick, setPick] = useState<number | null>(null);
   const seek = (e: PointerEvent<SVGSVGElement>) => { if (e.pointerType === "touch") return; const b = e.currentTarget.getBoundingClientRect(), q = ((e.clientX - b.left) / b.width) * 100; setPick(days.reduce((m, _, i) => (Math.abs(x(i) - q) < Math.abs(x(m) - q) ? i : m), 0)); };
   const mean = r.unit === "USD/MWh" && !!r.week;   // a day's power price swings, so its week's change is the seven-day mean's, and the mean stands beside it
@@ -25,7 +25,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
       <h3><a href={`/board?s=${r.id}`}>{r.name}</a></h3><p className="b-where">{r.where}</p>
-      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !open && ", daily mean"}{open ? <span className="b-sixty">in 60 days</span> : months >= 11 && <span>{span}</span>}</p>
+      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{open && r.unit === "Bcf" ? "bn cubic feet" : UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !open && ", daily mean"}{open ? <span className="b-sixty">last 60 days</span> : months >= 11 && <span>{span}</span>}</p>
       <div className="b-line">
       <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true" onPointerMove={seek} onPointerLeave={() => setPick(null)}>
         <rect x={wk} y="0" width={100 - wk} height="50" />
@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <p className="b-ends"><span><i>high</i>{fig(open ? v[kh] : hi, whole)}</span><span><i>low</i>{fig(open ? v[kl] : lo, whole)}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{` in a week${mean ? "*" : ""}`}</i></>}</span>
+          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick === null ? " in a week" : `, week to ${short(r.last.t)}`}{mean && "*"}</i></>}</span>
         </p>
     </li>
   );

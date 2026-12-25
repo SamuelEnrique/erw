@@ -971,3 +971,25 @@ What a reader sees:
 Not changed. The plot of gas and the sun is wider than the chart above it, which has the table beside it. "Where power is cheap" ends its year in October, one month before the page's.
 
 Before: `stills/p36_1440.jpg`, `stills/p36_390.jpg`. After: `stills/p37_1440.jpg`, `stills/p37_390.jpg`.
+
+## Pass 38 (sessions 43000)
+
+Three fresh readers on pass 37, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page. All four are refinements". Venture partner: yes; its four points (datacenters first, the makers' names under the
+title, "live" over prices of 15 December, the mascot) are Samuel's, as in passes 33 to 37. Designer: five faults and two matters of taste. Fact checker: no wrong number, one wrong wording, two loose ones.
+
+What a reader sees:
+
+1. Point at a day on a price's line and the change below says which week it belongs to: "22.4%, week to 23 Dec". It stood as "22.4% in a week" under a price of 9 November. The editor and the designer both put this first.
+2. "last 60 days" in place of "in 60 days".
+3. The note under the board is two short lines in the grey of the other notes, not one line across the page.
+4. "Water" stands clear of the 200 rule on the day's chart, on the desktop and on the phone.
+5. The storage picture is headed "Total battery capacity at each year's end, GW". "Added up by start year" could be read as gigawatts added in a year. Note 6 says how it is counted.
+6. Ask's entry says in words what it was asked and what it gave. The question had been quoted as it was typed, and read as a test prompt. The build stops if the question held in the file is ever another one.
+7. "Figures without a date are from 21 to 24 December", in place of "Undated figures are of".
+8. Every entry of the index is three lines, so its four columns end together. The notes run on from column to column, so theirs do too.
+9. The bills are "at rates read by 1 October" (their rates took effect on several dates). The companies' records are "as gathered by 30 November" (the day the index was built). The day's story links to "A year by source in Every state", since that page has months and no hours.
+
+Not changed. The editor would strengthen the map's region borders: pass 36 made them fainter because the reader before found them too strong, and note 2 says what they are. The editor would write "7-day mean" in the power cells again: pass 37
+took it out at a reader's word, and the star answers it.
+
+Before: `stills/p37_1440.jpg`, `stills/p37_390.jpg`. After: `stills/p38_1440.jpg`, `stills/p38_390.jpg`.
