@@ -1,6 +1,6 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 and 25 December 2026 (last written 05:41 UTC on 25 December; **the chain is still running**, and this
+Chain 996, second window, 24 and 25 December 2026 (last written 05:42 UTC on 25 December; **the chain is still running**, and this
 page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
 `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
 
