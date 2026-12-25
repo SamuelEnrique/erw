@@ -736,3 +736,26 @@ Not changed. The Southwest is a lighter red on the map than on the page, because
 board opens on oil, the week's largest move. For Samuel: the names, the lead's stake, 24 tools, the missing prices of four regions, the character.
 
 Before: `stills/p25_1440.jpg`, `stills/p25_390.jpg`. After: `stills/p26_1440.jpg`, `stills/p26_390.jpg`.
+
+## Pass 27 (sessions 43000)
+
+Three fresh readers on pass 26, and a fourth who read the code and not the pictures. Verdicts. Graphics editor: yes, "I found no chart whose main message is false", five refinements. Venture partner: yes; every item is
+one of Samuel's choices. Designer: six faults and a matter of taste; one did not stand (two note numerals called black measure cardinal). The code reader found two faults live on this week's data, neither visible in a still.
+
+What a reader sees:
+
+1. The two figures off the Atlantic coast have a short rule to the line each one measures.
+2. All eight yearly bars, and the paragraph beside them, are counted one way, from California's own reports. This year's was the map's count, which rounds to the same figures; note 1 gives both.
+3. On the phone "Storage, filling" is clear of the zero line, with the hours under it.
+4. Congestion says what was limited: "2,003 limits on the Plains' lines and transformers". Companies has a verb. Note 6 is short sentences and not a chain of exceptions.
+5. Pointing at a flow in an hour when it has turned gives the most that went that way. It gave the most either way: 5,375 MW beside "Midwest to Mid-Atlantic", where 646 is right.
+6. A figure on the map no longer stops the pointer. Crossing one used to close the note, and a click there did nothing.
+
+Mended for weeks to come, from the code reader: names with their article ("the Carolinas"), a year in which a region took and did not send, a fall in demand, a list of one held grid, and a figure that could have
+been printed twice. `front_data.mjs` stops if gas is no longer the country's largest source. Rules and fields nothing used are gone. `docs/state/c1001/tools/try27.mjs` tries 5 and 6; both cases of missing years were drawn again.
+
+Not changed. The 60-day range under the pointer is the spec's. The foot repeats the one-line description, as the spec asks. For Samuel: the names, the lead's stake, "live", 24 tools, the character.
+
+Not tried here: VoiceOver on an iPhone. The note's link is now open to it.
+
+Before: `stills/p26_1440.jpg`, `stills/p26_390.jpg`. After: `stills/p27_1440.jpg`, `stills/p27_390.jpg`.

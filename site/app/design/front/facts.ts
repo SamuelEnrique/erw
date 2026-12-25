@@ -43,11 +43,11 @@ export const map = home.map, links = LINKS, hours = wk.hours, usDemand = wk.us_d
 /** The week's first and last day: Eastern days, as the earlier years are counted. */
 export const week = wk.days;
 
-export type Exchange = { id: string; from: string; to: string; gw: number; turned: number };
+export type Exchange = { id: string; from: string; to: string; gw: number };
 /** The week's exchanges between US regions, largest first, by the average power that crossed in the direction it mostly went. */
 export const exchanges: Exchange[] = LINKS.filter((l) => !l.abroad).map((l) => {
   const v = l.mw.filter((x): x is number => x !== null), m = mean(v), out = m >= 0;
-  return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000, turned: v.filter((x) => (out ? x < 0 : x > 0)).length };
+  return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000 };
 }).sort((p, q) => q.gw - p.gw);
 
 export const hourWord = (h: number) => (h === 0 ? "midnight" : h === 12 ? "noon" : `${h % 12}\u00a0${h < 12 ? "am" : "pm"}`);
@@ -55,26 +55,27 @@ export const hourWord = (h: number) => (h === 0 ? "midnight" : h === 12 ? "noon"
 export const lead = (() => {
   const lean = regions.filter((r) => r.demand.every((v) => v !== null)).map((r) => {
     const used = r.demand.reduce<number>((a, v) => a + (v ?? 0), 0), net = r.net.reduce((a, v) => a + v, 0);
-    return { id: r.id, name: r.name, share: -net / used, hoursIn: r.net.filter((v) => v < 0).length, gw: -net / HOURS / 1000, least: -Math.max(...r.net) / 1000, most: -Math.min(...r.net) / 1000 };
+    return { id: r.id, name: r.name, share: -net / used, hoursIn: r.net.filter((v) => v < 0).length, gw: -net / HOURS / 1000 };
   });
   const taker = [...lean].sort((p, q) => q.share - p.share)[0];
   // its largest source: the neighbor that sent it the most on average, the part of the whole that was, and what that neighbor sent away of its own use
   const from = LINKS.filter((l) => l.a === taker.id || l.b === taker.id).map((l) => ({ id: l.a === taker.id ? l.b : l.a, gw: ((l.a === taker.id ? -1 : 1) * mean(l.mw.filter((v): v is number => v !== null))) / 1000 })).sort((p, q) => q.gw - p.gw)[0];
-  const source = { name: nameOf(from.id), part: from.gw / taker.gw, sent: -(lean.find((r) => r.id === from.id)?.share ?? 0) };
+  const source = { name: nameOf(from.id), part: from.gw / taker.gw };
   // the yardstick: the same seven days of earlier years, where the file holds this region and this week's last day
   type Then = { from: string; to: string; share: number; gw: number; by: Record<string, number> };
   const old = yard.region === taker.id ? Object.entries(yard.same_week as unknown as Record<string, Then>).filter(([, w]) => w.to.slice(5) === week.to.slice(5, 10)).sort(([a], [b]) => Number(b) - Number(a)) : [];
   const now = Object.fromEntries(LINKS.filter((l) => l.a === taker.id || l.b === taker.id).map((l) => [l.a === taker.id ? l.b : l.a, ((l.a === taker.id ? -1 : 1) * mean(l.mw.filter((v): v is number => v !== null))) / 1000]));
+  // the seven days counted as the earlier years are, from the region's own reports, where the file holds them; else as the map counts
+  const like = yard.region === taker.id && yard.this_week && yard.this_week.to === week.to.slice(0, 10) ? { share: yard.this_week.share, by: yard.this_week.by as Record<string, number> } : { share: taker.share * 100, by: now as Record<string, number> };
   const past = old.length >= 3 ? (() => {
-    const was = old.map(([year, w]) => ({ year, share: w.share, by: w.by })).reverse(), all = [...was, { year: week.to.slice(0, 4), share: taker.share * 100, by: now as Record<string, number> }];
+    const was = old.map(([year, w]) => ({ year, share: w.share, by: w.by })).reverse(), all = [...was, { year: week.to.slice(0, 4), share: like.share, by: like.by }];
     const side = Object.keys(now).map((id) => { const v = was.map((w) => w.by[id] ?? 0), every = all.map((w) => w.by[id] ?? 0), s = all.map((w) => w.share), ma = mean(every), mb = mean(s);
-      return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < now[id]).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
+      return { id, name: nameOf(id), gw: like.by[id] ?? 0, lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < (like.by[id] ?? 0)).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
     // the neighbor whose sending varied most, if the share rose and fell with it; and the largest of the others
-    const less = was.filter((w) => w.share < taker.share * 100).length, more = was.length - less, ORD = ["", "second ", "third ", "fourth ", "fifth ", "sixth "];   // where this week's share stands among all of them
-    const like = yard.this_week && yard.this_week.to === week.to.slice(0, 10) ? { share: yard.this_week.share, by: yard.this_week.by as Record<string, number> } : null;   // this week counted as the earlier years are
+    const less = was.filter((w) => w.share < like.share).length, more = was.length - less, ORD = ["", "second ", "third ", "fourth ", "fifth ", "sixth "];   // where this week's share stands among all of them
     const y1 = Number(week.to.slice(0, 4)), span = Array.from({ length: y1 - Number(was[0].year) + 1 }, (_, i) => String(Number(was[0].year) + i)), gone = span.filter((y) => !all.some((w) => w.year === y));   // a year the warehouse does not hold for these seven days keeps its place among the bars, empty
     const ago = was[was.length - 1].year === String(y1 - 1) ? "a year ago" : `in ${was[was.length - 1].year}`;
-    return { all, span, gone, ago, like, place: less <= more ? `${ORD[less] ?? `${less + 1}th `}lowest` : `${ORD[more] ?? `${more + 1}th `}highest`, before: was[was.length - 1], since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
+    return { all, span, gone, ago, share: like.share, map: like.by === now ? null : { share: taker.share * 100, by: now as Record<string, number> }, place: less <= more ? `${ORD[less] ?? `${less + 1}th `}lowest` : `${ORD[more] ?? `${more + 1}th `}highest`, before: was[was.length - 1], since: was[0].year, swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
   })() : null;
   return { taker, source, past };
 })();
@@ -103,7 +104,7 @@ export type Year = (typeof years)[number];
 /** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
 /** The grids whose prices we may not publish on the day, by the regions they serve. PJM's need a license (lib/board3.ts); the others stand in the license record. */
 const shut = new Set(["pjm", ...licenseHeldGrids()]), without = ([["nyiso", "New York"], ["isone", "New England"], ["pjm", "the Mid\u2011Atlantic"], ["miso", "the Midwest"]] as const).filter(([g]) => shut.has(g)).map(([, n]) => n);
-export const unseen = without.length > 1 ? `${without.slice(0, -1).join(", ")} and ${without.at(-1)}` : "";
+export const unseen = without.length === 0 ? null : { names: (without.length > 1 ? `${without.slice(0, -1).join(", ")} and ${without.at(-1)}` : without[0]).replace(/^t/, "T"), many: without.length > 1 };   // it opens a sentence
 /** The year's cold spell, as the warehouse's own event record dates it, on the strips of the grids it names. */
 const into = (t: string) => (Date.parse(t) - Date.parse(years[0].from)) / 864e5;
 export const cold = { ...extra.cold, on: into(extra.cold.from) >= 0 && into(extra.cold.to) < 300 ? extra.cold.on : [] };
