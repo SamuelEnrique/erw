@@ -1,6 +1,7 @@
 # One kilowatt financed, every downside row carried through the loan: our sums under stated assumptions, not a forecast. Cover is the weakest year's cash after operating cost over the level payment on USD 4,300 of debt a kW (eligible costs) and on USD 4,800 (with the capitalised interest).
 # left_over_the_preferred_need sets what is left after the payment on USD 4,300 against USD 176 a kW a year: the USD 261.0 million owed to the two project preferred interests of Cape Station Phase I, spread level over 99 MW and 15 years (our example; Phase I carries a commercial loan, and no page says a preferred layer may stand beside the federal loan).
 # short_of_4300 is what a resizing at completion would take off the debt if the engineer's forecast equalled the case's first year (an assumption); the parent's guarantee is capped at USD 150 a kW of the first part (S148).
+# The last case spends again a quarter of the cost: USD 1,750 a kW at USD 7,000 (its weakest year, both covers, the cash left and the return at USD 7,000) and USD 1,375 at USD 5,500 (the return at USD 5,500, 5.8%).
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 case,weakest_year,cash_after_operating_cost_usd_per_kw,cover_on_4300,cover_on_4800,left_after_the_payment_on_4300_usd_per_kw,left_over_the_preferred_need,debt_a_kw_that_1_40_carries_in_year_1,short_of_4300_usd_per_kw,owners_return_15_years_at_7000_percent,owners_return_15_years_at_5500_percent
 "headline: flat revenue, no decline, no credit",1,631.2,1.47,1.32,201.6,1.15,4512,0,1.4,14.6

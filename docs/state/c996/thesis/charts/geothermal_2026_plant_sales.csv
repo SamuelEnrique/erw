@@ -1,6 +1,6 @@
 # Sales of operating geothermal plant read for this thesis, all with Ormat Technologies as buyer: price, megawatts on the basis named, and the price a kilowatt worked out here.
 # The bases differ (average output, net capacity, a share of a plant, plants sold with solar or with other assets): read the basis before comparing two rows.
-# Version 4 adds kind_of_row and two rows that are not sales: the value of the business of the listed incumbent and of the listed leader, each with its basis, so that the page's figure can show them beside the five sales.
+# Version 4 adds kind_of_row and two rows that are not sales: the value of the business of the listed incumbent and of the listed leader, each with its basis, so that the page's figure can show them beside the five rows of sales (three sales on four bases and a mixed portfolio).
 # Version 6: what_the_price_buys_v6 says what each price holds; the Coso price is the whole purchase's, and Enel's portfolio stands apart from the geothermal rows.
 # After the proof: two rows that are no sale hold the cost of a new gas plant, the last clause of page 9's headline.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
