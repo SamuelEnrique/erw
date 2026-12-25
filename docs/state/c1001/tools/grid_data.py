@@ -68,6 +68,17 @@ def rated():
     return {"plant": "Palo Verde", "mw": round(sum(float(r["net_winter_mw"]) for r in units)), "vintage": units[0]["vintage"], "source": "eia860m_operating_generators"}
 
 
+def closed(region_of):
+    """The nuclear plants closed since 2019, by region, as EIA-860M's list of retired generators gives them."""
+    rows, out = csv.DictReader(line for line in (MAIN / "warehouse/output/eia860m_retired_generators_all.csv").open(encoding="utf-8") if not line.startswith("#")), {}
+    for r in rows:
+        if r["technology_group"] == "nuclear" and r["retirement_date"] >= "2019" and region_of.get(r["balancing_authority"]):
+            p = out.setdefault(region_of[r["balancing_authority"]], {}).setdefault(r["name"].rstrip(" 0123456789"), {"mw": 0, "years": []})
+            p["mw"] += round(float(r["net_summer_mw"]))
+            p["years"] = sorted({*p["years"], r["retirement_date"][:4]})
+    return out
+
+
 def main():
     week, index = read(D / "week.json"), read(M / "index.json")
     H = week["hours"]
@@ -134,7 +145,10 @@ def main():
             continue
         a, b = (x["a_report_mwh"], x["hours_a"]), (x["b_report_mwh"], x["hours_b"])
         side = [v / n for v, n in (a, b) if v is not None and n]     # each side's own average over the hours it holds
-        pairs.setdefault(f"{x['a']}-{x['b']}", {})[str(x["year"])] = [round(sum(side) / len(side)), x["months_held"], max(x["hours_a"] or 0, x["hours_b"] or 0), int(len(side) == 2 and abs(side[0] - side[1]) > max(300, max(abs(side[0]), abs(side[1])) / 2))]   # 1: the two sides' reports are more than half apart
+        pairs.setdefault(f"{x['a']}-{x['b']}", {})[str(x["year"])] = [round(sum(side) / len(side)), x["months_held"], max(x["hours_a"] or 0, x["hours_b"] or 0), int(len(side) == 2 and abs(side[0] - side[1]) > max(300, max(abs(side[0]), abs(side[1])) / 3))]   # 1: the two sides' reports are more than a third apart
+    # EIA-860M writes some operators' codes its own way
+    out["closed"] = closed({**{b["code"]: b["region"] for b in index["bas"]}, "NYIS": "NY", "ISNE": "NE", "MISO": "MIDW", "PJM": "MIDA", "CISO": "CAL"})
+    print("nuclear closed since 2019:", out["closed"])
     out["pairs"], out["pairs_to"] = pairs, tm["upto"]
     p = D / "grid.json"
     p.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")

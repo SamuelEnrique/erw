@@ -36,3 +36,26 @@ Mended:
    px wide, so every tap below it missed. The builder now stops on the first, and the check measures the second.
 
 Not changed: the week shown is the home page's, 13 to 19 December, so the two agree; the trader would rather have the latest hours. On the live site it would be the last whole week.
+
+## Pass 2
+
+Before: `stills/grid_p1_1440.jpg`, `stills/grid_p1_390.jpg`. After: `stills/grid_p2_1440.jpg`, `stills/grid_p2_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "California takes the rest" does not add up: a surplus of 3.4 GW, 4.8 taken, 1.4 come in from the Northwest | No |
+| Trader | "The six borders that moved most" is false on its own table: New York to New England moved 0.1, Mid-Atlantic to Midwest fell from 5.5 to 1.9 and is left out | Yes, but would not send it on until three things are fixed |
+| Designer | The region's panel opens with the lead's own sentence; "Texas went from 32% to 47%" never says percent of what | (not asked) |
+
+Mended:
+
+1. **The lead says what was news.** California drew 4.8 GW from the Southwest, 69% more than this year's average on that border (2.8). The region's panel no longer opens with the lead's sentence.
+2. **The six borders** are the six furthest from their first year held, whatever that year is, each labelled with it. The test for a disputed year is now a third apart, not half. The ten
+   or so borders that never reached half a gigawatt fold away, and the signs are explained in a note under the table, not in its title.
+3. **A gap column**: made, less used, less sent, for every region, the Lower 48 and any hour.
+4. On the Southwest's week, the hours in which the reports give Palo Verde more than it can make are marked on the band itself, so the step on 17 December does not read as an outage.
+5. Use less wind and sun is a line for every hour. Clocks are named on every hourly chart. The handle under the map no longer draws a line at Sunday midnight while the average shows.
+6. The fuel headline is a sentence, and says why: the sun in Texas (1% to 16%), Indian Point's closing in New York (EIA-860M's retired generators). Canada's says how far it still is from 2020.
+7. The region's yearly shares carry the percent made without burning fuel; a year with no average says "not held". Phone: the map's figures stand clear of its names, the records' dates show, no gaps under headings.
+
+Not changed: "Northwest" is EIA's own region, 17 operators wide; the page says how many, and draws it as EIA does.
