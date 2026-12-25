@@ -26,7 +26,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Where and when curtailment happens (`/curtailment/where-when`) should not open as it stands.** Its SPP total takes in a new area, SPP South's rise is a change of market, and its ranking mixes two markets (C1003-126 to 128). `/curtailment` itself is right with a named mend.
 
-**So far: 25 read. Right: 0. Right with a named mend: 19. Do not open: 6.**
+**So far: 26 read. Right: 0. Right with a named mend: 20. Do not open: 6.**
 
 ## One line a page
 
@@ -57,6 +57,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/battery/customer` | **Right with a named mend** | The page as it opens (USD 11,830 a year) is right; with other sizes it can give a battery more than its power allows (C1003-116) |
 | `/congestion` | **Right with a named mend** | "The costliest limit" is one case of a line, and not the costliest element (C1003-122); SPP's 2014 counts limits that were only watched (C1003-123); "SPP prints shadow prices as negative numbers, California as positive" (C1003-124) |
 | `/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG` | **Right with a named mend** | The numbers are right today. **On 1 and 2 January their builder and ERCOT's real-time pull stop (C1003-131 to 133), three days before the site opens** |
+| `/grid/caiso/alerts` | **Right with a named mend** | Its main sentence, that it cannot say whether Flex Alerts lowered demand, holds with the hours set right |
 
 ## For Samuel to rule
 
@@ -72,7 +73,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (31)
+### A main figure or sentence is wrong (32)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -277,6 +278,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/congestion/page.tsx:164-167` leaves the contingency out.
 - Mend: Name the contingency in the sentence.
 
+**C1003-137. 15 of the 38 alert days are read an hour late** (`/grid/caiso/alerts`)
+
+- It says: -503 MW (-1,275 to 247); 6 September 2022 -1,452; 2020 +103; value USD -5.47 million
+- Right: -480 (-1,186 to 213); -525; -117; -4.36 million.
+- Cause: `flex_alert_scorecard.py:205-221` never sets the hours right, as C1003-53.
+- Mend: Move demand an hour earlier from 2022-06-14 07:00 to 2025-12-02 23:00 UTC, but for 15 June 2022; build both tables, and change the typed figures. **Do not call today's `true_hours`: it starts in 2023 and gives a worse -671**.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -291,7 +299,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (50)
+### A statement is untrue (51)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -383,6 +391,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: ComEd's own deck, which the page links, says about 45 percent of about 9 GW has signed security agreements; the ERW's table holds 6,500 MW under agreement. CenterPoint's quarterly report says its 12,000 MW, shown as "asked for", has executed agreements. Which of ComEd's two figures to print is a choice.
 - Cause: Lines chosen by hand in `lines_980.csv`; `UtilityFilings.tsx:56` prints "none stated" for any gap.
 - Mend: Add both lines; print "not shown" where a figure is held and not drawn.
+
+**C1003-138. Seven of the "38 alert days" had no Flex Alert, and only such days are valued** (`/grid/caiso/alerts`)
+
+- It says: Over 38 alert days, Flex Alerts
+- Right: 31 had one: -321 MW (-1,096 to 468); the other seven -1,332. The only four days given dollars are among the seven.
+- Cause: `page.tsx:188` and `:320`.
+- Mend: "31 of them with a Flex Alert" and "none of these four days had one".
 
 **C1003-93. "The three coldest whole days" leave out the coldest** (`/demand, consumption by state and by region`)
 
@@ -643,7 +658,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (29)
+### A date, a label or a small sum is wrong (30)
 
 **C1003-120. The example's rates end in January** (`/battery/customer`)
 
@@ -805,6 +820,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Every five minutes; 91.5 percent, with December missing; the last 24 of 154 months.
 - Cause: `where_when.py:94` and `:77`, `Decisions.tsx:15`, `page.tsx:93`; `curtailment_worth.py:442` repeats the first.
 - Mend: The three wordings.
+
+**C1003-139. The notes do not match the builder** (`/grid/caiso/alerts`)
+
+- It says: Training to 31 October 2025; 27 hours screened out; 12 July 2021 lacks its own weather
+- Right: To 26 August 2025, where the airports' weather stops; 37 hours; it lacks the day before's, at Fresno. No figure moves.
+- Cause: `Decisions.tsx:25`, `:32`, `:57`, `page.tsx:243` and `:324`.
+- Mend: The words. Say also that two of the five models' intervals leave out zero.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 

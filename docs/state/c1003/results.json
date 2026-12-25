@@ -189,6 +189,14 @@
    "why": "The numbers are right today. **On 1 and 2 January their builder and ERCOT's real-time pull stop (C1003-131 to 133), three days before the site opens**",
    "counts": "All 36,276 rows of the two tables, from 2.52 million prices of 15 minutes; 78 of 78 figures and 463 of 468 points of the explorer (the five are a build two days older); 42 of 42 cells of the hub's page",
    "publisher": "ERCOT's market monitor for 2024 (31.91, equal); EIA's price index and its North hub price for three years (within 0.6 percent). ERCOT's site was not asked"
+  },
+  {
+   "slug": "alerts",
+   "page": "/grid/caiso/alerts",
+   "verdict": "right with a named mend",
+   "why": "Its main sentence, that it cannot say whether Flex Alerts lowered demand, holds with the hours set right",
+   "counts": "1,748 of 1,749 figures by a second program, the interval too; the score is on days the model did not see. Alert levels are named rightly on all 38 days",
+   "publisher": "California's own report of emergencies (days by kind and year equal), its list of peaks, EIA's demand for eight hours, prices of 24 July 2024, Sacramento's temperature: equal, but for the hour of the 2022 peak"
   }
  ],
  "faults": [
@@ -1788,6 +1796,42 @@
    "cause": "`Decisions.tsx:32` and its \"no-cap\" entry; `site/app/prices/[entity]/page.tsx:213`",
    "mend": "Name both years beside the ratio; the hours; one sentence with both dates, after ERCOT's notice is read",
    "test": "The ratio carries its years"
+  },
+  {
+   "id": 137,
+   "slug": "alerts",
+   "rank": 1,
+   "order": 17,
+   "title": "15 of the 38 alert days are read an hour late",
+   "says": "-503 MW (-1,275 to 247); 6 September 2022 -1,452; 2020 +103; value USD -5.47 million",
+   "right": "-480 (-1,186 to 213); -525; -117; -4.36 million",
+   "cause": "`flex_alert_scorecard.py:205-221` never sets the hours right, as C1003-53",
+   "mend": "Move demand an hour earlier from 2022-06-14 07:00 to 2025-12-02 23:00 UTC, but for 15 June 2022; build both tables, and change the typed figures. **Do not call today's `true_hours`: it starts in 2023 and gives a worse -671**",
+   "test": "Each alert day fits California's own demand best with no shift (15 of 38 fail today)"
+  },
+  {
+   "id": 138,
+   "slug": "alerts",
+   "rank": 2,
+   "order": 12,
+   "title": "Seven of the \"38 alert days\" had no Flex Alert, and only such days are valued",
+   "says": "Over 38 alert days, Flex Alerts",
+   "right": "31 had one: -321 MW (-1,096 to 468); the other seven -1,332. The only four days given dollars are among the seven",
+   "cause": "`page.tsx:188` and `:320`",
+   "mend": "\"31 of them with a Flex Alert\" and \"none of these four days had one\"",
+   "test": "The count equals the days marked with a Flex Alert"
+  },
+  {
+   "id": 139,
+   "slug": "alerts",
+   "rank": 3,
+   "order": 47,
+   "title": "The notes do not match the builder",
+   "says": "Training to 31 October 2025; 27 hours screened out; 12 July 2021 lacks its own weather",
+   "right": "To 26 August 2025, where the airports' weather stops; 37 hours; it lacks the day before's, at Fresno. No figure moves",
+   "cause": "`Decisions.tsx:25`, `:32`, `:57`, `page.tsx:243` and `:324`",
+   "mend": "The words. Say also that two of the five models' intervals leave out zero",
+   "test": "They match the last day held and the log's count"
   }
  ]
 }
