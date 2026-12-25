@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The lower 48 at one moment, 1 January to 30 November of each year: the quietest hour, the hundred quietest, and the hours under 359 GW
+# Source: Form EIA-930, hourly demand of every balancing authority, ERW table eia930_ba_demand_hourly (retrieved 20261225T193748Z)
+# All authorities added in the same hour; when_utc is the hour's start. An authority with no reading is put in at its own mean for the hour of the day and month
+# quietest_at_least puts it in at its lowest reading of the year; at_least at its highest, at_most at its lowest. California, January to May 2019, raised to its operator's own level
+# 2020 is left out: Puget Sound Energy is blank nearly all year
+# Written 2026-12-25T23:35Z
+year,quietest_hour_gw,when_utc,quietest_at_least_gw,hundred_quietest_gw,hours_under_359,hours_under_359_at_least,hours_under_359_at_most,average_hour_gw,highest_hour_gw,hours_with_every_authority_read,average_share_of_load_read_pct
+2019,316.6,2019-04-22 07:00,316.6,330.3,434,398,442,460.9,710.2,1809,99.6
+2021,321.0,2021-05-16 09:00,321.0,332.8,457,450,462,459.8,719.7,6152,99.8
+2022,331.0,2022-10-02 09:00,331.0,345.3,237,237,237,472.4,742.6,7159,100.0
+2023,335.6,2023-05-28 10:00,335.6,346.2,196,191,196,466.9,741.8,6320,100.0
+2024,339.3,2024-04-14 08:00,339.3,353.1,99,97,101,478.3,745.8,7283,99.6
+2025,350.9,2025-05-11 09:00,350.9,362.2,25,24,26,490.4,760.6,7021,99.5
+2026,359.8,2026-04-19 09:00,359.5,373.3,0,0,0,505.9,753.6,5038,99.2

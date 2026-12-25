@@ -65,6 +65,14 @@ def usable(d, key, col="value"):
     return d.filter((pl.col(col) > 0) & ((pl.col(col) / pl.col("_m") - 1).abs() <= 0.25)).drop("_m")
 
 
+def moving(d, key, col="value", still=6):
+    """Leaves out readings that stand still: one value for six hours or more is a placeholder, not a meter. EIA's file holds 273 such hours in a row for
+    the Southwest Power Pool in March 2026."""
+    d = d.sort(key, "ts_utc").with_columns(_new=((pl.col(col) != pl.col(col).shift(1)) | (pl.col("ts_utc") - pl.col("ts_utc").shift(1) != pl.duration(hours=1))).over(key).fill_null(True))
+    d = d.with_columns(_run=pl.col("_new").cum_sum().over(key)).with_columns(_n=pl.len().over(key, "_run"))
+    return d.filter(pl.col("_n") < still).drop("_new", "_run", "_n")
+
+
 def clock(d, zone_of, key):
     """Adds each row's local date, year, month and hour, by the clock its region keeps (daylight time included)."""
     out = []
@@ -74,19 +82,52 @@ def clock(d, zone_of, key):
     return d.with_columns(date=pl.col("loc").dt.date(), y=pl.col("loc").dt.year(), m=pl.col("loc").dt.month(), h=pl.col("loc").dt.hour())
 
 
-def demand(mended=True):
-    """Hourly demand of the thirteen regions from 1 January to 30 November of every year, usable hours only, on each region's own clock.
+A = "eia930_ba_demand_hourly"
+BORN, ENDED = ["swpw", "bhba"], ["wacm", "wauw", "aec", "nsb"]      # authorities that took over another's customers, or handed over their own, while the record ran
 
-    EIA's file for California has two known faults (ERW table known_data_faults), and both are mended here, in every year alike:
-      its hours sit one hour late from 1 November 2023 to 2 December 2025, and are set back, as warehouse/derived/caiso_join.py does;
-      its demand of January to May 2019 stands under the grid operator's own (by 13 percent in March), so California is read from June to November.
-    mended=False gives the file as published."""
-    d = scan("eia930_region_hourly", ["ba", "variable", "ts_utc", "value"]).filter((pl.col("variable") == "demand_mw") & (pl.col("ts_utc") >= pl.datetime(2018, 12, 31))).select("ba", "ts_utc", "value").collect(engine="streaming")
-    d = d.filter(pl.col("ba").is_in(list(CLOCK)))
-    if mended:
-        late = (pl.col("ba") == "cal") & (pl.col("ts_utc") >= pl.datetime(2023, 10, 31, 23)) & (pl.col("ts_utc") < pl.datetime(2025, 12, 2, 23))
-        d = d.with_columns(ts_utc=pl.when(late).then(pl.col("ts_utc") - pl.duration(hours=1)).otherwise(pl.col("ts_utc")))
-    d = clock(usable(d, "ba"), CLOCK.get, "ba").filter(pl.col("m") <= 11)
+
+def authorities():
+    """Every balancing authority of the lower 48, usable hours of demand: ba, region, ts_utc, value.
+
+    EIA's own region totals are blank whenever one small member is, which leaves the Northwest without April and May 2026 and Florida without six weeks of
+    2019, so regions and the country are added up here from their members. California's operator sits one hour late in EIA's file from 1 November 2023 to
+    2 December 2025 (ERW table known_data_faults) and is set back, as warehouse/derived/caiso_join.py does."""
+    d = pl.scan_csv(path(A), skip_rows=head(A), infer_schema=False).filter(pl.col("variable") == "demand_mw").select("ba", pl.col("x_region").str.to_lowercase().alias("region"), "ts_utc", "value").collect(engine="streaming")
+    d = d.with_columns(pl.col("ts_utc").str.slice(0, 19).str.to_datetime("%Y-%m-%dT%H:%M:%S", strict=False), pl.col("value").cast(pl.Float64, strict=False)).drop_nulls().filter(pl.col("ts_utc") >= pl.datetime(2018, 12, 1))
+    late = (pl.col("ba") == "ciso") & (pl.col("ts_utc") >= pl.datetime(2023, 10, 31, 23)) & (pl.col("ts_utc") < pl.datetime(2025, 12, 2, 23))
+    return moving(usable(d.with_columns(ts_utc=pl.when(late).then(pl.col("ts_utc") - pl.duration(hours=1)).otherwise(pl.col("ts_utc"))), "ba"), "ba")
+
+
+def members(a=None):
+    """Every authority in every hour of 2019 to 2026 that it stood for its customers, read or not: mw as read, or else its own mean for that hour of the day and
+    month; low and high as read, or else its lowest and highest reading of the year; read says whether there was a reading."""
+    a = authorities() if a is None else a
+    a = a.with_columns(y=pl.col("ts_utc").dt.year(), m=pl.col("ts_utc").dt.month(), u=pl.col("ts_utc").dt.hour()).filter(pl.col("y") >= 2019)
+    last = a["ts_utc"].max()
+    hours = pl.DataFrame({"ts_utc": pl.datetime_range(dt.datetime(2019, 1, 1), last, "1h", eager=True)})
+    span = a.group_by("ba").agg(first=pl.col("ts_utc").min(), final=pl.col("ts_utc").max(), region=pl.col("region").last())
+    span = span.with_columns(first=pl.when(pl.col("ba").is_in(BORN)).then(pl.col("first")).otherwise(pl.lit(dt.datetime(2019, 1, 1))), final=pl.when(pl.col("ba").is_in(ENDED)).then(pl.col("final")).otherwise(pl.lit(last)))
+    g = hours.join(span, how="cross").filter(pl.col("ts_utc").is_between(pl.col("first"), pl.col("final"))).select("ba", "region", "ts_utc")
+    g = g.join(a.select("ba", "ts_utc", "value"), on=["ba", "ts_utc"], how="left").with_columns(y=pl.col("ts_utc").dt.year(), m=pl.col("ts_utc").dt.month(), u=pl.col("ts_utc").dt.hour())
+    g = g.join(a.group_by("ba", "y", "m", "u").agg(near=pl.col("value").mean()), on=["ba", "y", "m", "u"], how="left").join(a.group_by("ba", "y", "u").agg(far=pl.col("value").mean()), on=["ba", "y", "u"], how="left")
+    g = g.join(a.group_by("ba", "y").agg(least=pl.col("value").min(), most=pl.col("value").max(), usual=pl.col("value").median()), on=["ba", "y"], how="left")
+    return g.select("ba", "region", "ts_utc", "y", "m", mw=pl.coalesce("value", "near", "far"), low=pl.coalesce("value", "least"), high=pl.coalesce("value", "most"), read=pl.col("value").is_not_null(), usual="usual")
+
+
+def country(g=None):
+    """The lower 48 at one moment: every authority in the same hour, added. ts_utc, y, m, mw, low, high in MW, and the share of the usual load that was read."""
+    g = members() if g is None else g
+    return g.group_by("ts_utc", "y", "m").agg(pl.col("mw").sum(), pl.col("low").sum(), pl.col("high").sum(), share=(pl.col("usual") * pl.col("read")).sum() / pl.col("usual").sum()).sort("ts_utc")
+
+
+def demand(mended=True):
+    """Hourly demand of the thirteen regions from 1 January to 30 November of every year, on each region's own clock, each region added up from its members.
+
+    An hour counts when members with nine tenths of the region's usual load were read. EIA's file understates California from January to May 2019 (by 13
+    percent in March; ERW table known_data_faults), so California is read from June to November in every year; mended=False reads it from January."""
+    g = members()
+    d = g.group_by("region", "ts_utc").agg(value=pl.col("mw").sum(), share=(pl.col("usual") * pl.col("read")).sum() / pl.col("usual").sum()).filter(pl.col("share") >= 0.9).select(pl.col("region").alias("ba"), "ts_utc", "value")
+    d = clock(d.filter(pl.col("ba").is_in(list(CLOCK))), CLOCK.get, "ba").filter(pl.col("m") <= 11)
     return d.filter((pl.col("ba") != "cal") | (pl.col("m") >= 6)) if mended else d
 
 

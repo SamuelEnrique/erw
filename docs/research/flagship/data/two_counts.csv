@@ -5,13 +5,13 @@
 # California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
 # 2020 is blank: the Northwest's file is broken that year, so the thirteen regions do not add up to the country
 # Berkeley Lab: United States Data Center Energy Usage Report: 2025 Update, June 2026, CC BY 4.0, https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update ; cryptocurrency mining is not in it
-# Written 2026-12-25T23:04Z
+# Written 2026-12-25T23:29Z
 year,night_floor_gw,added_since_2019_gw,night_floor_without_california_gw,datacenters_twh,datacenters_average_gw,datacenters_added_since_2019_gw,datacenters_read_from
 2019,320.5,0.0,297.4,86.0,9.8,0.0,Figure 1
-2020,,,,102.9,11.7,1.9,Figure 1
+2020,311.6,-9.0,288.2,102.9,11.7,1.9,Figure 1
 2021,323.3,2.8,299.7,123.3,14.1,4.3,Figure 1
 2022,333.3,12.8,309.0,146.2,16.7,6.9,Figure 1
-2023,335.9,15.4,311.7,168.4,19.2,9.4,text: 192 / 1.14
-2024,343.4,22.9,319.5,192.0,21.9,12.0,text
-2025,350.2,29.7,326.3,234.2,26.7,16.9,"text: 192 x 1.22, partly a projection"
-2026,361.7,41.2,338.0,302.2,34.5,24.7,"text: 192 x 1.22 x 1.29, a projection"
+2023,335.8,15.3,311.7,168.4,19.2,9.4,text: 192 / 1.14
+2024,343.4,22.9,319.4,192.0,21.9,12.0,text
+2025,350.1,29.6,326.3,234.2,26.7,16.9,"text: 192 x 1.22, partly a projection"
+2026,361.7,41.1,337.9,302.2,34.5,24.7,"text: 192 x 1.22 x 1.29, a projection"

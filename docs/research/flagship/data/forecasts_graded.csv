@@ -1,0 +1,26 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Growth in yearly electricity over four years: promised by the grid's planners, and what came, percent, by the year the forecast was filed
+# Source: FERC Form 714, Part III, Schedule 2, ERW table ferc714_planning_area_forecasts (retrieved 20261112T112709Z); EIA, retail sales of electricity, ERW table eia_retail_sales_monthly (retrieved 20261223T151141Z)
+# promised: all filers' fourth year on over their first year, inside one filing. came: US retail sales over the same span; 2026 is the twelve months to October 2026
+# Written 2026-12-25T23:43Z
+filed,filers,first_year_twh,fourth_year_on_twh,promised_pct,came_pct,promised_by_the_seven_grid_operators_pct,promised_without_ercot_pct,median_filer_pct
+2007,156,4635,5005,8.0,-0.4,6.9,7.9,7.6
+2008,153,4602,4924,7.0,-1.1,6.6,6.9,7.7
+2009,151,4497,4805,6.8,3.6,7.6,6.6,6.9
+2010,125,4549,4746,4.3,0.3,2.2,4.0,6.3
+2011,125,4557,4749,4.2,0.2,3.3,3.9,5.2
+2012,120,4426,4647,5.0,1.8,4.9,4.2,4.7
+2013,119,4468,4698,5.2,0.0,5.9,4.7,4.6
+2014,116,3812,3982,4.5,2.5,4.6,4.2,4.6
+2015,97,3641,3787,4.0,1.4,3.9,3.6,3.8
+2016,96,3582,3713,3.6,-1.2,3.8,3.3,3.7
+2017,96,4208,4298,2.1,2.2,1.8,1.5,2.7
+2018,96,4213,4310,2.3,1.8,2.2,1.5,2.3
+2019,94,4280,4397,2.7,1.7,3.0,1.6,2.0
+2020,90,4221,4386,3.9,6.9,4.4,3.1,2.1
+2021,91,4195,4324,3.1,7.2,3.2,2.2,2.5
+2022,89,4239,4409,4.0,6.0,4.5,3.2,3.1
+2023,86,4260,4525,6.2,,7.0,5.3,3.3
+2024,85,4347,4776,9.9,,10.8,9.4,3.9
+2025,82,4391,5392,22.8,,28.5,15.3,4.1
+2026,84,4549,5783,27.1,,31.9,20.2,4.8

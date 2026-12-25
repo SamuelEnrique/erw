@@ -1,0 +1,16 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# What each of ERCOT's eight weather zones drew in the country's hundred quietest hours, MW
+# Source: ERCOT, Hourly Load Data Archives, ERW table ercot_zone_load_hourly (retrieved 20261212T160552Z)
+# Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
+# Lubbock joined the North zone from the neighboring grid in 2021 and 2023
+# Written 2026-12-25T23:44Z
+zone,name,2019,2021,2022,2023,2024,2025,2026,change_2019_to_2026
+system,All of ERCOT,29877,32646,35728,36678,39519,42015,43772,13894
+FWEST,Far West (Permian Basin),3056,3744,4634,5412,6215,7036,7329,4273
+NCENT,North Central (Dallas and Fort Worth),8484,8684,9402,9253,9699,10201,10816,2332
+COAST,Coast (Houston),8905,10072,10130,10367,10783,11541,11450,2545
+SCENT,South Central (Austin and San Antonio),4399,4830,5645,5664,6074,6267,6578,2178
+SOUTH,South,2479,2728,3020,2967,3374,3433,3702,1223
+NORTH,North,586,559,764,868,1134,1258,1232,646
+WEST,West,983,889,967,990,1057,1064,1376,393
+EAST,East,984,1126,1165,1157,1183,1215,1290,305

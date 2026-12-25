@@ -1,5 +1,6 @@
 """The flagship's charts, drawn from the files in ../data and from nothing else. Usage: python charts.py [name ...]   (no name: all)
-Energy Research Warehouse (ERW), chain 1004."""
+Charts 1 to 5 belong to draft.md, 6 to page_texas.md, 7 to page_forecasts.md. charts/earlier/ holds pictures of earlier drafts, drawn on
+counts that were since replaced. Energy Research Warehouse (ERW), chain 1004."""
 
 import sys
 
@@ -7,125 +8,85 @@ import common as c
 import style as s
 
 EIA = "EIA, Form EIA-930, hourly demand"
+HOURS = ([0, 3, 6, 9, 12, 15, 18, 21], ["midnight", "3 a.m.", "6 a.m.", "9 a.m.", "noon", "3 p.m.", "6 p.m.", "9 p.m."])
 
 
-def num(x):
-    return float(x) if x not in ("", None) else None
-
-
-def places():
-    """Gigawatts added since 2019 on the quietest nights, stacked by place."""
-    r = {int(q["year"]): q for q in c.read("night_floor_by_place")}
-    b = r[2019]
-    fig, ax = s.figure("Night demand added since 2019, by place",
-                       "Gigawatts, 2 to 5 a.m. on the quietest tenth of nights, January to November, less the same in 2019. Lower 48 states.",
-                       "Source: " + EIA + " by region and by PJM zone. Each place is measured on its own quietest nights. Data: data/night_floor_by_place.csv.", size=(8.4, 5.3), left=0.075, right=0.80, bottom=0.135)
+def under():
+    """Hours a year under 359 GW, with the quietest hour of each year beneath."""
+    r = {int(q["year"]): q for q in c.read("quietest_hour_of_the_year")}
+    fig, ax = s.figure("Hours a year when the lower 48 states drew less than 359 gigawatts",
+                       "All balancing authorities added hour by hour, 1 January to 30 November. Under each year: its quietest hour.",
+                       "Source: " + EIA + " of every balancing authority. 2020 has no count: one utility's record is blank nearly all year. Data: data/quietest_hour_of_the_year.csv.", size=(8.4, 5.0), left=0.065, right=0.985, bottom=0.215)
     s.rules(ax)
-    years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+    years = list(range(2019, 2027))
     for i, y in enumerate(years):
-        if y == 2019:
-            ax.text(i, 0.6, "base year\n%.0f GW" % (float(b["lower_48_mw"]) / 1000), ha="center", va="bottom", fontsize=9, color=s.GREY, linespacing=1.3)
+        if y not in r:
+            ax.text(i, 8, "no count", ha="center", va="bottom", fontsize=9, color=s.GREY)
             continue
-        if not r[y]["lower_48_mw"]:
-            ax.text(i, 0.6, "no total:\nbroken\nrecord", ha="center", va="bottom", fontsize=9, color=s.GREY, linespacing=1.3)
-            continue
-        d = lambda k: (float(r[y][k]) - float(b[k])) / 1000
-        tex, two, rest = d("texas_mw"), d("dominion_mw") + d("aep_mw"), d("everywhere_else_mw")
-        base = 0
-        for v, col in ((tex, s.CARDINAL), (two, "#C46A6A"), (rest, s.PALE)):
-            ax.bar(i, v, 0.62, bottom=base, color=col, edgecolor=s.PAGE, linewidth=1.4, zorder=2)
-            base += v
-        ax.text(i, base + 0.6, "%.1f" % base, ha="center", va="bottom", fontsize=11.5 if y == 2026 else 10, color=s.INK, fontweight="bold" if y == 2026 else "normal")
-        if y == 2026:
-            for v, lo, name in ((tex, 0, "Texas"), (two, tex, "Dominion and AEP\n(Virginia, Ohio, Indiana)"), (rest, tex + two, "Everywhere else")):
-                ax.text(i + 0.47, lo + v / 2, "%s\n%.1f" % (name, v), va="center", ha="left", fontsize=10, color=s.INK, linespacing=1.3)
-    ax.set_xticks(range(len(years)), [str(y) for y in years])
-    ax.set_ylim(0, 47)
-    ax.set_xlim(-0.5, 7.36)
-    s.save(fig, "1_night_demand_by_place")
+        v = int(r[y]["hours_under_359"])
+        ax.bar(i, v, 0.62, color=s.PALE, zorder=2)
+        last = y == 2026
+        ax.text(i, v + 7, str(v), ha="center", va="bottom", fontsize=17 if last else 11, color=s.CARDINAL if last else s.INK, fontweight="bold" if last else "normal")
+    ax.set_xticks(range(len(years)), ["%d\n%s" % (y, "%.0f GW" % float(r[y]["quietest_hour_gw"]) if y in r else "") for y in years], linespacing=1.55)
+    ax.set_yticks([0, 100, 200, 300, 400, 500])
+    ax.set_ylim(0, 505)
+    ax.set_xlim(-0.55, len(years) - 0.45)
+    s.save(fig, "1_hours_under_359")
 
 
 def shape():
-    """What was added since 2019 by hour of the day, beside the same growth in the shape of 2019's demand."""
+    """What was added since 2019 by hour of the day."""
     r = c.read("shape_of_growth")
-    h = [int(q["hour"]) for q in r]
-    a, b = [float(q["demand_2019_gw"]) for q in r], [float(q["added_gw"]) for q in r]
-    na, nb = (sum(v[i] for i in c.NIGHT) / 3 for v in (a, b))
-    same = [v * nb / na for v in a]
+    h, a, b = [int(q["hour"]) for q in r], [float(q["demand_2019_gw"]) for q in r], [float(q["added_gw"]) for q in r]
     fig, ax = s.figure("Demand added between 2019 and 2026, by hour of the day",
-                       "Gigawatts on the quietest tenth of weekdays, lower 48 states. Thin line: the same growth at night, if it had kept the daily shape that demand had in 2019.",
-                       "Source: " + EIA + " by region, each region on its own clock. Data: data/shape_of_growth.csv.", size=(8.4, 5.2), left=0.06, right=0.79, bottom=0.115)
+                       "Gigawatts on the quietest tenth of weekdays, lower 48 states, and the rise as a percentage of that hour in 2019.",
+                       "Source: " + EIA + ". Data: data/shape_of_growth.csv.", size=(8.4, 4.9), left=0.06, right=0.985, bottom=0.115)
     s.rules(ax)
     ax.axvspan(6, 19.5, color="#F7F3EA", zorder=0, lw=0)
-    ax.text(12.75, 4.2, "daylight: rooftop solar hides\npart of demand from the meters", ha="center", va="center", fontsize=9.5, color=s.GREY, linespacing=1.35)
-    ax.plot(h, same, color=s.BLUE, lw=1.6, zorder=3)
+    ax.text(12.75, 6.5, "daylight: solar panels on roofs hide\npart of demand from the grid's meters", ha="center", va="center", fontsize=9.5, color=s.GREY, linespacing=1.35)
     ax.plot(h, b, color=s.CARDINAL, lw=2.8, zorder=4)
-    ax.text(23.4, same[-1] + 1.8, "In 2019's shape", color=s.INK, fontsize=10.5, va="center")
-    ax.text(23.4, b[-1] - 1.4, "What was added", color=s.INK, fontsize=10.5, va="center", fontweight="bold")
-    for i, dy in ((3, -3.0), (20, -3.0)):
+    low = min(h, key=lambda i: b[i])
+    for i, dy in ((3, 4.4), (low, 4.4), (20, -4.2)):
         ax.plot([i], [b[i]], marker="o", ms=6, color=s.CARDINAL, mec=s.PAGE, mew=1.5, zorder=5)
-        ax.text(i, b[i] + dy, "%.0f" % b[i], ha="center", va="center", fontsize=10.5, fontweight="bold", color=s.INK)
-    ax.plot([20], [same[20]], marker="o", ms=5, color=s.BLUE, mec=s.PAGE, mew=1.5, zorder=5)
-    ax.text(20, same[20] + 2.4, "%.0f" % same[20], ha="center", va="center", fontsize=10.5, color=s.INK)
-    print("  night: 2019 %.1f GW, added %.1f; 8 p.m. %.1f, in 2019's shape %.1f; 2019 falls %.0f%% from 8 p.m. to 3 a.m." % (na, nb, b[20], same[20], 100 * (1 - a[3] / a[20])))
-    ax.set_xticks([0, 3, 6, 9, 12, 15, 18, 21], ["midnight", "3 a.m.", "6 a.m.", "9 a.m.", "noon", "3 p.m.", "6 p.m.", "9 p.m."])
-    ax.set_ylim(0, 64)
-    ax.set_xlim(-0.4, 23.2)
+        ax.text(i, b[i] + dy, "%+.0f GW, %+.0f%%" % (b[i], 100 * b[i] / a[i]), ha="center", va="center", fontsize=10.5, fontweight="bold" if i == 3 else "normal", color=s.INK)
+        print("  hour %d: 2019 %.1f, added %.1f, %.1f percent" % (i, a[i], b[i], 100 * b[i] / a[i]))
+    ax.set_xticks(*HOURS)
+    ax.tick_params(axis="x", pad=9)
+    ax.set_ylim(0, 52)
+    ax.set_xlim(-0.4, 23.4)
     s.save(fig, "2_added_by_hour")
 
 
-def records():
-    """The meters' rise beside Berkeley Lab's count of datacenters."""
-    r = c.read("two_counts")
-    y = [int(q["year"]) for q in r]
-    m = [num(q["added_since_2019_gw"]) for q in r]
-    d = [float(q["datacenters_added_since_2019_gw"]) for q in r]
-    fig, ax = s.figure("Growth since 2019: night demand on the grid, and power used by datacenters",
-                       "Gigawatts. The first is read off the grid's meters, 2 to 5 a.m. on the quietest nights. The second is worked out from servers shipped and never touches a meter.",
-                       "Source: " + EIA + "; Lawrence Berkeley National Laboratory, United States Data Center Energy Usage Report: 2025 Update (June 2026). Its 2025 is partly and its 2026 wholly a projection. "
-                       "No meter figure for 2020. Data: data/two_counts.csv.", size=(8.4, 5.5), left=0.07, right=0.76, bottom=0.165)
-    s.rules(ax)
-    mi = [(a, b) for a, b in zip(y, m) if b is not None]
-    ax.plot([mi[0][0], mi[1][0]], [mi[0][1], mi[1][1]], color=s.INK, lw=1.4, ls=(0, (2, 2)), zorder=3)
-    ax.plot([p[0] for p in mi[1:]], [p[1] for p in mi[1:]], color=s.INK, lw=2.4, marker="o", ms=5.5, zorder=4)
-    k = y.index(2024)
-    ax.fill_between(y, 0, d, color=s.CARDINAL, alpha=0.10, lw=0, zorder=1)
-    ax.plot(y[: k + 1], d[: k + 1], color=s.CARDINAL, lw=2.4, marker="o", ms=5.5, zorder=4)
-    ax.plot(y[k:], d[k:], color=s.CARDINAL, lw=2.4, ls=(0, (4, 2)), zorder=3)
-    ax.plot(y[k + 1:], d[k + 1:], color=s.CARDINAL, lw=0, marker="o", ms=5.5, mfc=s.PAGE, mew=1.8, zorder=5)
-    ax.text(2026.15, m[-1], "Night demand, metered\n%.1f" % m[-1], va="center", fontsize=10.5, color=s.INK, linespacing=1.35)
-    ax.text(2026.15, d[-1], "Datacenters, from\nservers shipped\n%.1f" % d[-1], va="center", fontsize=10.5, color=s.INK, fontweight="bold", linespacing=1.35)
-    ax.annotate("", xy=(2026, m[-1] - 0.9), xytext=(2026, d[-1] + 0.9), arrowprops=dict(arrowstyle="-", color=s.LIGHT, lw=1.2))
-    ax.text(2026.15, (m[-1] + d[-1]) / 2, "everything else: %.1f" % (m[-1] - d[-1]), va="center", fontsize=9.5, color=s.GREY)
-    ax.set_xticks(y, [str(v) for v in y])
-    ax.set_xlim(2018.7, 2026.05)
-    ax.set_ylim(0, 47)
-    s.save(fig, "3_meters_and_servers")
+def places():
+    """What every region added at the country's hundred quietest hours."""
+    r = [q for q in c.read("quietest_hours_by_region") if q["region"] != "The lower 48"][::-1]
+    names = {"Dominion's zone of PJM": "Dominion's zone (Virginia)", "AEP's zone of PJM": "AEP's zone (Virginia to Michigan)", "The rest of PJM": "The rest of PJM (New Jersey to Chicago)"}
+    fig, ax = s.figure("What each region added to the country's quietest hours since 2019",
+                       "Gigawatts added by 2026, and the rise in percent. All regions are read at the same hundred hours of each year.",
+                       "Source: " + EIA + " by balancing authority and by PJM zone. The Southeast and Florida are drawn together because customers moved from one meter to the other in 2022. "
+                       "Data: data/quietest_hours_by_region.csv.", size=(8.4, 6.0), left=0.335, right=0.97, bottom=0.095)
+    s.rules(ax, "x")
+    for i, q in enumerate(r):
+        v = float(q["change_2019_to_2026"]) / 1000
+        top = i >= len(r) - 2
+        ax.barh(i, v, 0.66, color=s.CARDINAL if top else s.PALE, zorder=2)
+        ax.text(v + 0.15, i, "%.1f" % v, va="center", ha="left", fontsize=11 if top else 10.5, color=s.INK, fontweight="bold" if top else "normal")
+        ax.text(v + (1.35 if v >= 10 else 1.02), i, "%+.0f%%" % (100 * (float(q["2026"]) / float(q["2019"]) - 1)), va="center", ha="left", fontsize=10, color=s.GREY)
+    ax.set_yticks(range(len(r)), [names.get(q["region"], q["region"]) for q in r])
+    for t in ax.get_yticklabels():
+        t.set_color(s.INK)
+        t.set_fontsize(10.5)
+    ax.set_xticks([0, 5, 10, 15])
+    ax.set_xlim(0, 16.6)
+    ax.set_ylim(-0.6, len(r) - 0.4)
+    print("  bars add up to %.1f GW" % (sum(float(q["change_2019_to_2026"]) for q in r) / 1000))
+    s.save(fig, "3_quietest_hours_by_region")
 
 
 def gas():
-    """Days a year when gas made more at night than at midday."""
-    r = c.read("gas_night_days")
-    y, v = [q["year_to_november"] for q in r], [int(q["days_night_above_midday"]) for q in r]
-    fig, ax = s.figure("Days a year when US gas plants made more power at 3 a.m. than at midday",
-                       "Days on which average gas-fired output from 2 to 5 a.m. was above that from 10 a.m. to 2 p.m. Years end on 30 November. Lower 48 states.",
-                       "Source: EIA, Form EIA-930, hourly generation by fuel; California ISO for California. 350 to 365 days held a year. Data: data/gas_night_days.csv.", size=(8.4, 4.9), left=0.07, right=0.98, bottom=0.14)
-    s.rules(ax)
-    for i, n in enumerate(v):
-        ax.bar(i, n, 0.62, color=s.CARDINAL if i == len(v) - 1 else s.PALE, zorder=2)
-        ax.text(i, n + 2.5, str(n), ha="center", va="bottom", fontsize=11.5 if i == len(v) - 1 else 10.5, color=s.INK, fontweight="bold" if i == len(v) - 1 else "normal")
-    ax.set_xticks(range(len(y)), y)
-    ax.set_yticks([0, 50, 100, 150])
-    ax.set_ylim(0, 168)
-    ax.set_xlim(-0.55, len(y) - 0.45)
-    s.save(fig, "4_gas_at_night")
-
-
-def gashours():
     """Gas-fired output by hour of the day, 2021 and 2026."""
     r = c.read("gas_by_hour")
-    h = [int(q["hour"]) for q in r]
-    a, b = [float(q["gas_2021_gw"]) for q in r], [float(q["gas_2026_gw"]) for q in r]
+    h, a, b = [int(q["hour"]) for q in r], [float(q["gas_2021_gw"]) for q in r], [float(q["gas_2026_gw"]) for q in r]
     fig, ax = s.figure("US gas-fired power by hour of the day, in 2021 and in 2026",
                        "Gigawatts, the average of every day of the year to 30 November. Lower 48 states, each region on its own clock.",
                        "Source: EIA, Form EIA-930, hourly generation by fuel; California ISO for California. Data: data/gas_by_hour.csv.", size=(8.4, 5.0), left=0.065, right=0.905, bottom=0.115)
@@ -139,10 +100,8 @@ def gashours():
         for v, col, dy, w in ((a, s.BLUE, -12, "normal"), (b, s.CARDINAL, 10, "bold")):
             ax.plot([i], [v[i]], marker="o", ms=6, color=col, mec=s.PAGE, mew=1.5, zorder=5)
             ax.text(i, v[i] + dy, "%.0f" % v[i], ha="center", va="center", fontsize=10.5, color=s.INK, fontweight=w)
-    ax.text(3, 160, "%+d" % int(b[3] - a[3] + 0.5), ha="center", va="center", fontsize=10, color=s.GREY)
-    k = [min(range(24), key=lambda i: v[i]) for v in (a, b)]
-    print("  lowest hour: 2021 at %d (%.1f), 2026 at %d (%.1f; 3 a.m. %.1f); noon %.1f and %.1f" % (k[0], a[k[0]], k[1], b[k[1]], b[3], a[12], b[12]))
-    ax.set_xticks([0, 3, 6, 9, 12, 15, 18, 21], ["midnight", "3 a.m.", "6 a.m.", "9 a.m.", "noon", "3 p.m.", "6 p.m.", "9 p.m."])
+    print("  3 a.m. %.1f to %.1f, noon %.1f to %.1f" % (a[3], b[3], a[12], b[12]))
+    ax.set_xticks(*HOURS)
     ax.tick_params(axis="x", pad=9)
     ax.set_ylim(0, 262)
     ax.set_xlim(-0.4, 23.2)
@@ -150,26 +109,65 @@ def gashours():
 
 
 def texas():
-    """How often the Texas hub price was nearly free, by night and at midday."""
-    r = c.read("texas_nights")
-    y = [int(q["year_to_november"]) for q in r]
-    n, d = [float(q["night_share_pct"]) for q in r], [float(q["midday_share_pct"]) for q in r]
-    fig, ax = s.figure("How often wholesale power in Texas was nearly free, at night and at midday",
-                       "Percentage of hours with a price under USD 5 a megawatt-hour, ERCOT hub average, real time. Years end on 30 November.",
-                       "Source: ERCOT, historical real-time hub prices. Night is midnight to 5 a.m., midday 10 a.m. to 2 p.m., Central time. Data: data/texas_nights.csv.", size=(8.4, 4.9), left=0.06, right=0.83, bottom=0.14)
+    """Nearly free hours in Texas a year, by night and by day."""
+    r = c.read("texas_free_power")
+    y, n, d = ([int(q[k]) for q in r] for k in ("year", "night_hours_under_5", "day_hours_under_5"))
+    fig, ax = s.figure("Hours when wholesale power in Texas was nearly free, by night and by day",
+                       "Hours with a price under USD 5 a megawatt-hour, ERCOT hub average, real time, 1 January to 30 November of each year.",
+                       "Source: ERCOT, historical real-time hub prices. Night is midnight to 5 a.m., day 9 a.m. to 4 p.m., Central time. Data: data/texas_free_power.csv.", size=(8.4, 4.9), left=0.06, right=0.875, bottom=0.135)
     s.rules(ax)
-    ax.plot(y, d, color=s.BLUE, lw=2.4, marker="o", ms=5, zorder=3)
-    ax.plot(y, n, color=s.CARDINAL, lw=2.6, marker="o", ms=5, zorder=4)
-    ax.text(2026.2, d[-1], "Midday\n%.0f%%" % d[-1], va="center", fontsize=10.5, color=s.INK, linespacing=1.35)
-    ax.text(2026.2, n[-1] + 0.55, "Night\n%s of 1,825 hours" % r[-1]["night_hours_under_5"], va="center", fontsize=10.5, color=s.INK, fontweight="bold", linespacing=1.35)
+    ax.plot(y, d, color=s.BLUE, lw=2.4, marker="o", ms=5, zorder=3.5, clip_on=False)
+    ax.plot(y, n, color=s.CARDINAL, lw=2.6, marker="o", ms=5, zorder=4, clip_on=False)
+    ax.text(2026.2, d[-1], "Day\n%d hours" % d[-1], va="center", fontsize=10.5, color=s.INK, linespacing=1.35)
+    ax.text(2026.2, n[-1] + 9, "Night\n%d hours" % n[-1], va="center", fontsize=10.5, color=s.INK, fontweight="bold", linespacing=1.35)
     ax.set_xticks(y, [str(v) for v in y])
-    ax.yaxis.set_major_formatter(lambda v, p: "%d%%" % v)
-    ax.set_xlim(2015.6, 2026.1)
-    ax.set_ylim(0, 14.5)
-    s.save(fig, "5_texas_nights")
+    ax.set_xlim(2014.7, 2026.15)
+    ax.set_ylim(0, 322)
+    s.save(fig, "6_texas_free_power")
 
 
-ALL = {"places": places, "shape": shape, "records": records, "gashours": gashours, "texas": texas, "gas": gas}
+def texas_hours():
+    """Nearly free hours in Texas by hour of the day: the mean of 2015 to 2020, and 2026."""
+    r = c.read("texas_free_power_by_hour")
+    h, a, b = [int(q["hour"]) for q in r], [float(q["mean_of_2015_to_2020"]) for q in r], [float(q["2026"]) for q in r]
+    fig, ax = s.figure("Nearly free hours in Texas, by the hour of the day",
+                       "Hours a year with a price under USD 5 a megawatt-hour, ERCOT hub average, real time, January to November.",
+                       "Source: ERCOT, historical real-time hub prices. Hours are named by their start, Central time. Data: data/texas_free_power_by_hour.csv.", size=(8.4, 4.7), left=0.055, right=0.985, bottom=0.135)
+    s.rules(ax)
+    for k in h:
+        ax.bar(k - 0.21, a[k], 0.38, color=s.BLUE, zorder=2)
+        ax.bar(k + 0.21, b[k], 0.38, color=s.CARDINAL, zorder=2)
+    ax.text(2.6, 37.5, "2015 to 2020, average year", ha="center", fontsize=10.5, color=s.INK)
+    ax.text(13.2, 44.6, "2026", ha="center", fontsize=11, color=s.INK, fontweight="bold")
+    ax.set_xticks(*HOURS)
+    ax.set_ylim(0, 54)
+    ax.set_xlim(-0.7, 23.7)
+    print("  night %.0f and %.0f; day %.0f and %.0f" % (sum(a[:5]), sum(b[:5]), sum(a[9:16]), sum(b[9:16])))
+    s.save(fig, "5_texas_by_hour_of_day")
+
+
+def forecasts():
+    """Promised growth and what came, by the year the forecast was filed."""
+    r = c.read("forecasts_graded")
+    y, p = [int(q["filed"]) for q in r], [float(q["promised_pct"]) for q in r]
+    g = [(int(q["filed"]), float(q["came_pct"])) for q in r if q["came_pct"] != ""]
+    fig, ax = s.figure("Four-year growth in US electricity: what planners promised, what came",
+                       "Percent, by the year the forecast was filed. The last four promises have not come due.",
+                       "Source: FERC Form 714, forecasts of 82 to 156 planning areas a year, added; EIA, retail sales of electricity. The growth promised in 2022 is graded on the twelve months to October 2026. "
+                       "Data: data/forecasts_graded.csv.", size=(8.4, 4.9), left=0.06, right=0.9, bottom=0.155)
+    s.rules(ax)
+    ax.plot(y, p, color=s.BLUE, lw=2.4, marker="o", ms=5, zorder=3)
+    ax.plot([k for k, _ in g], [v for _, v in g], color=s.CARDINAL, lw=2.6, marker="o", ms=5, zorder=4)
+    ax.text(2026.25, p[-1], "Promised\n%.0f%%" % p[-1], va="center", fontsize=10.5, color=s.INK, linespacing=1.35)
+    ax.text(2020.9, 8.5, "Came", va="center", ha="center", fontsize=10.5, color=s.INK, fontweight="bold")
+    ax.set_xticks([k for k in y if k % 2 == 0], [str(k) for k in y if k % 2 == 0])
+    ax.yaxis.set_major_formatter(lambda v, _: "%d%%" % v)
+    ax.set_xlim(2006.6, 2026.2)
+    ax.set_ylim(-2, 29.5)
+    s.save(fig, "7_forecasts_graded")
+
+
+ALL = {"under": under, "shape": shape, "places": places, "gas": gas, "texas": texas, "texas_hours": texas_hours, "forecasts": forecasts}
 
 if __name__ == "__main__":
     for k in sys.argv[1:] or ALL:

@@ -1,0 +1,29 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Hours a year with an ERCOT hub average price under USD 5 a MWh, by the hour of the day they start in, Central time, 1 January to 30 November
+# Source: ERCOT, historical real-time load zone and hub prices (NP6-785-ER), ERW table ercot_all_hub_prices_history (retrieved 20260926T000958Z)
+# Written 2026-12-25T23:33Z
+hour,mean_of_2015_to_2020,2024,2025,2026
+0,14.7,17,4,0
+1,24.7,24,2,0
+2,32.7,32,4,2
+3,33.5,32,4,1
+4,23.8,25,3,1
+5,14.2,16,1,1
+6,6.7,5,1,0
+7,4.8,6,2,0
+8,0.7,31,14,15
+9,0.5,43,33,37
+10,0.3,37,36,42
+11,0.3,38,35,47
+12,0.0,42,33,41
+13,0.3,46,33,41
+14,0.5,49,36,42
+15,0.7,46,41,40
+16,0.7,32,31,30
+17,0.2,12,15,9
+18,0.0,3,1,2
+19,0.2,0,2,0
+20,0.2,1,2,0
+21,0.7,3,1,0
+22,0.8,7,1,0
+23,8.5,13,3,0

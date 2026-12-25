@@ -1,4 +1,4 @@
-"""Who runs at night: gas-fired output of the lower 48 from 2 to 5 a.m. against 10 a.m. to 2 p.m., day by day, and the growth in every fuel's
+"""Who runs at night: gas-fired output of the lower 48 from 2 to 5 a.m. against 11 a.m. to 2 p.m., day by day, and the growth in every fuel's
 output by hour of the day. Writes data/gas_night_days.csv, data/gas_by_hour.csv and data/night_growth_by_fuel.csv.
 
     year      1 December to 30 November, named by the year it ends in
@@ -7,7 +7,7 @@ output by hour of the day. Writes data/gas_night_days.csv, data/gas_by_hour.csv 
     a day     counts when at least 11 of the 13 hold all their hours in both windows; the same regions stand on both sides
 
 A regional fuel hour is used as reported when it is above zero and within 25 percent of the median of the four hours around it (gas) or as
-reported (the other fuels). Energy Research Warehouse (ERW), chain 1004."""
+reported (the other fuels). An hour in which a region's gas reading stands still, one value for six hours or more, is left out for every fuel. Energy Research Warehouse (ERW), chain 1004."""
 
 import sys
 
@@ -36,9 +36,12 @@ def load(fuels=None):
     return d.filter(pl.col("year").is_between(2019, 2026) & (pl.col("loc") < pl.datetime(2026, 12, 1)))
 
 
+NOON = [11, 12, 13]      # three hours, as many as the night has
+
+
 def days(gas, drop=(), night=None, midday=None, least=11, margin=1.0):
     """One row a day: gas at night and at midday, GW, over the regions that hold both."""
-    night, midday = night or c.NIGHT, midday or c.MIDDAY
+    night, midday = night or c.NIGHT, midday or NOON
     a = gas.filter(~pl.col("ba").is_in(list(drop))).group_by("ba", "year", "date").agg(
         n=pl.col("value").filter(pl.col("h").is_in(night)).mean(), kn=pl.col("h").is_in(night).sum(), d=pl.col("value").filter(pl.col("h").is_in(midday)).mean(), kd=pl.col("h").is_in(midday).sum())
     a = a.filter((pl.col("kn") == len(night)) & (pl.col("kd") == len(midday)))
@@ -54,22 +57,27 @@ def count(s):
 if __name__ == "__main__":
     everything = load()
     gas = c.usable(everything.filter(pl.col("fuel") == "gas"), "ba")
+    moving = c.moving(gas, "ba")
+    still = gas.join(moving.select("ba", "ts_utc"), on=["ba", "ts_utc"], how="anti").select("ba", "ts_utc", "year")
+    print("region-hours in which gas stands still for six hours or more, left out for every fuel: %d of %d" % (still.height, gas.height), still.group_by("ba", "year").len().sort("len", descending=True).head(6).rows())
+    gas, everything = moving, everything.join(still.select("ba", "ts_utc"), on=["ba", "ts_utc"], how="anti")
     s = days(gas)
-    n = count(s)
-    print("days when gas made more from 2 to 5 a.m. than from 10 a.m. to 2 p.m.")
+    n, five = count(s), count(days(gas, margin=1.05))
+    print("days when gas made more from 2 to 5 a.m. than from 11 a.m. to 2 p.m.")
     for y, r in n.items():
         print("  %d: %d of %d days; average night %.1f GW, midday %.1f GW" % (y, r["over"], r["days"], r["night"], r["midday"]))
     ca = "California: California ISO, supply by fuel source, ERW tables caiso_fuel_supply_history and caiso_fuel_supply (retrieved %s)" % c.retrieved("caiso_fuel_supply")
     src = ["Source: Form EIA-930 hourly net generation by region and fuel, ERW table %s (retrieved %s)" % (T, c.retrieved(T)), ca, "Years run from 1 December to 30 November; hours are each region's own clock hours, named by their start"]
-    c.write("gas_night_days", ["Days a year when gas-fired power plants of the lower 48 made more power from 2 to 5 a.m. than from 10 a.m. to 2 p.m."] + src + ["A day counts when at least 11 of 13 regions hold every hour of both windows; the same regions stand on both sides"],
-            ["year_to_november", "days_night_above_midday", "days_held", "night_average_gw", "midday_average_gw"], [[y, r["over"], r["days"], round(r["night"], 1), round(r["midday"], 1)] for y, r in n.items()])
+    c.write("gas_night_days", ["Days a year when gas-fired power plants of the lower 48 made more power from 2 to 5 a.m. than from 11 a.m. to 2 p.m."] + src + ["A day counts when at least 11 of 13 regions hold every hour of both windows; the same regions stand on both sides"],
+            ["year_to_november", "days_night_above_midday", "days_night_5_percent_above", "days_held", "night_average_gw", "midday_average_gw"],
+            [[y, r["over"], five[y]["over"], r["days"], round(r["night"], 1), round(r["midday"], 1)] for y, r in n.items()])
     by_month = s.with_columns(m=pl.col("date").dt.month()).group_by("year", "m").agg(over=pl.col("over").sum(), k=pl.len())
     for y in (2021, 2026):
         x = {r["m"]: (r["over"], r["k"]) for r in by_month.filter(pl.col("year") == y).iter_rows(named=True)}
         print("  by month, year to November %d:" % y, " ".join("%d:%d/%d" % (m, *x.get(m, (0, 0))) for m in (12, *range(1, 12))))
     print("the same count under other rules, 2019 to 2026")
     for name, kw in (("without California", {"drop": ("cal",)}), ("without Texas", {"drop": ("tex",)}), ("without California and Texas", {"drop": ("cal", "tex")}), ("without Florida, New York", {"drop": ("fla", "ny")}),
-                     ("night at least 5 percent above", {"margin": 1.05}), ("3 a.m. against noon", {"night": [3], "midday": [12]}), ("1 to 5 a.m. against 9 a.m. to 3 p.m.", {"night": [1, 2, 3, 4], "midday": [9, 10, 11, 12, 13, 14]}),
+                     ("night at least 5 percent above", {"margin": 1.05}), ("against 10 a.m. to 2 p.m., an hour more", {"midday": c.MIDDAY}), ("3 a.m. against noon", {"night": [3], "midday": [12]}), ("1 to 5 a.m. against 9 a.m. to 3 p.m.", {"night": [1, 2, 3, 4], "midday": [9, 10, 11, 12, 13, 14]}),
                      ("all 13 regions", {"least": 13})):
         q = count(days(gas, **kw))
         print("  %-40s" % name, " ".join("%d/%d" % (q[y]["over"], q[y]["days"]) if y in q else "-" for y in range(2019, 2027)))
@@ -97,7 +105,7 @@ if __name__ == "__main__":
         "Each region counts on the months both years hold; Florida and New York moved plants from other to gas about January 2024, so gas and other are best read together"], ["hour"] + [f + "_gw" for f in order], rows)
     rows = [[h, round(p[(2021, h, "gas")], 1), round(p[(2026, h, "gas")], 1), round(p[(2021, h, "gas")] + p[(2021, h, "other")], 1), round(p[(2026, h, "gas")] + p[(2026, h, "other")], 1)] for h in range(24)]
     c.write("gas_by_hour", ["Gas-fired generation of the lower 48 by hour of the day, year to November 2021 and year to November 2026, GW"] + src, ["hour", "gas_2021_gw", "gas_2026_gw", "gas_and_other_2021_gw", "gas_and_other_2026_gw"], rows)
-    for name, hrs in (("2 to 5 a.m.", c.NIGHT), ("10 a.m. to 2 p.m.", c.MIDDAY), ("all hours", list(range(24)))):
+    for name, hrs in (("2 to 5 a.m.", c.NIGHT), ("11 a.m. to 2 p.m.", NOON), ("10 a.m. to 2 p.m.", c.MIDDAY), ("all hours", list(range(24)))):
         dd = {f: sum(p.get((2026, h, f), 0) - p.get((2021, h, f), 0) for h in hrs) / len(hrs) for f in order}
         tot = sum(dd.values())
         print("%-18s total %+.1f GW:" % (name, tot), " ".join("%s %+.1f" % (f, v) for f, v in dd.items()), "| gas and coal %.0f%%, with other and oil %.0f%%" % (100 * (dd["gas"] + dd["coal"]) / tot, 100 * (dd["gas"] + dd["coal"] + dd["other"] + dd["oil"]) / tot))

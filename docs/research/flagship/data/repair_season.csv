@@ -1,0 +1,13 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# US nuclear capacity out of service, GW: at the country's hundred quietest hours, and in July and August
+# Source: EIA, daily nuclear outages, ERW table eia_nuclear_outages_daily (retrieved 20261225T192803Z)
+# The hundred quietest hours are those of hundred_quietest_hours.csv. The last column counts how many of them fell in March to May or September to November
+# Written 2026-12-25T23:43Z
+year,out_at_the_hundred_quietest_hours_gw,out_in_july_and_august_gw,fleet_gw,of_the_hundred_in_spring_or_autumn
+2019,16.1,1.9,99.8,100
+2021,16.5,2.4,96.9,100
+2022,18.0,1.9,96.2,100
+2023,16.0,1.7,96.5,100
+2024,18.2,2.6,97.6,100
+2025,18.1,1.6,98.1,97
+2026,18.4,2.0,98.7,100

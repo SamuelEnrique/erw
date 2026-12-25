@@ -1,0 +1,22 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# What every region of the lower 48 drew in the country's hundred quietest hours, MW
+# Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
+# Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
+# EIA's regions, its Mid-Atlantic region (PJM) in three parts. The Southeast and Florida are given together: about a gigawatt of customers moved from the one's meter to the other's in July 2022
+# Written 2026-12-25T23:44Z
+region,2019,2021,2022,2023,2024,2025,2026,change_2019_to_2026,change_pct
+Texas,29924,32708,35888,36990,39827,42074,43840,13915,46.5
+Dominion's zone of PJM,7804,8709,9628,10034,10705,11583,12688,4885,62.6
+Plains,22552,22756,23577,23911,25042,25747,26960,4408,19.5
+Northwest,30584,31059,31654,31444,32766,33857,34413,3828,12.5
+Midwest,59810,58708,60468,59990,60498,60496,63001,3191,5.3
+AEP's zone of PJM,10721,10659,10898,10847,11430,11854,13564,2843,26.5
+Southwest,8722,9733,9610,10190,9894,11164,11011,2288,26.2
+Southeast and Florida,37869,36963,38296,38915,38186,39357,39771,1901,5.0
+The rest of PJM,46549,45490,47189,45973,47271,47045,47934,1385,3.0
+Carolinas,16715,16653,17206,17365,17462,17470,17904,1190,7.1
+California,24370,24759,25873,26309,24404,25650,25538,1168,4.8
+Tennessee,12241,12511,12703,12539,12926,13115,13394,1153,9.4
+New York,12490,12327,12591,12382,12805,12872,12968,478,3.8
+New England,9958,9728,9770,9327,9885,9870,10302,344,3.5
+The lower 48,330311,332764,345350,346217,353100,362154,373286,42976,13.0

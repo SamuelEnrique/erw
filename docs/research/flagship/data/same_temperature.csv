@@ -1,0 +1,11 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Night demand of the lower 48, 2026 less 2019, nights matched by temperature within each region, GW
+# Source: Form EIA-930, ERW table eia930_ba_demand_hourly (retrieved 20261225T193748Z); NOAA station readings, ERW tables noaa_region_station_hourly_2019 and _2026 (retrieved 20261118T024559Z), stations and weights in noaa_region_stations
+# 1 January to 7 November of both years, where the temperatures end. A night is 2 to 5 a.m. on the region's own clock
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T23:33Z
+nights,regions,at_2019_gw,rise_gw,rise_pct,fewest_matched_nights_in_a_region
+"mild nights, 45 to 65 F, in steps of 2",13,341.4,43.3,12.7,34
+"mild nights, 50 to 60 F, in steps of 2",13,334.8,42.8,12.8,14
+"mild nights, 45 to 65 F, in steps of 5",13,342.1,43.1,12.6,39
+"every night, at the same temperature, in steps of 2",13,379.8,47.7,12.6,122

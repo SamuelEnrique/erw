@@ -1,0 +1,14 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# What each place drew in the country's hundred quietest hours, MW
+# Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
+# Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
+# everywhere_else is the lower 48 less the first three. The last three columns are part of everywhere else and are not to be added to it
+# Written 2026-12-25T23:44Z
+year,texas_mw,dominion_mw,aep_mw,everywhere_else_mw,lower_48_mw,other_18_pjm_zones_mw,new_york_mw,new_england_mw
+2019,29924,7804,10721,281862,330311,44007,12490,9958
+2021,32708,8709,10659,280687,332764,43494,12327,9728
+2022,35888,9628,10898,288936,345350,44846,12591,9770
+2023,36990,10034,10847,288346,346217,43829,12382,9327
+2024,39827,10705,11430,291139,353100,45334,12805,9885
+2025,42074,11583,11854,296644,362154,44556,12872,9870
+2026,43840,12688,13564,303195,373286,46053,12968,10302
