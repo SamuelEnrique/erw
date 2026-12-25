@@ -196,5 +196,108 @@ sitting before the hand-over, for a page that disagrees with another.
 
 ## Part 6. After the gather
 
-Written by the orchestrating session once the second readers have marked the three desks: the kept files, each
-refused row with what the page really says, and what was not found.
+Written by the orchestrating session after the second readers (r28 to r35) marked the three desks.
+
+**The checked files** (the only new facts the editor may state without the added-facts route):
+`store/facts_checked_p6.md` (122 rows kept of 157; the 35 not right are listed at its end with the reason) and
+`store/reported_checked_p6.md` (22 kept of 24). The marks, with the wording that would be right for each
+refused row, are `store/g17_marks_a.md`, `_b.md`, `_c.md`, `g18_marks_a.md`, `_b.md`, `_c.md`,
+`g19_marks_a.md`, `_b.md`. `store/source_titles_p6.csv` has each source's real title, the page's own date and
+the day read in separate columns (S201 and S202 first).
+
+**A refused row comes back only in the second reader's wording**, through `thesis/v6_added.md`, and is marked
+again. The cases:
+
+- **Nine rows refused for one word, "USD" where Fervo's prospectus prints a bare "$"** (Z7 to Z14, Z16): the
+  sheet's rule was meant for Eavor's sums. They come back as written, under a convention the thesis states once
+  on page 2: a "$" in a filing made with the SEC by a company of the United States is written USD. Z7 to Z16
+  hold the leader's own total against its series: the series table totals USD 1,025.2 million of liquidation
+  preference; USD 12.6 million of the gap of USD 187.4 million is two conversions; USD 174.8 million is
+  explained by no line (Mercuria's facilities of 100.0 and 80.0 are printed and no line says they are in it).
+  Print it so: explained 12.6, unexplained 174.8, with no guess at what fills it.
+- **Z4**: the release of 3 June 2025 "announces" the commitment; no day of signing. **Z18**: "wholly owned
+  subsidiaries", two of the three notes theirs, the third the company's. **Z30**: the page prints a date,
+  05/06/2024, which cannot be told as 6 May or 5 June.
+- **X7**: "typically" and "preliminary outcomes using the model defaults" kept. **X8**: Utah FORGE is "a
+  project supported by the U.S. Department of Energy"; three University of Utah authors and a consultant.
+  **X17**: the run is of BHA 23, 6,945 ft to 7,262 ft. **X18**: "the temperature at depth", inferred, about
+  300 F; "at rest" is not the page's word. **X19**: a poster by Ozark's and Honeybee Robotics' staff; it names
+  no well and does not say where the test was made.
+- **X26**: the byline gives one address and names no employer. **X27, X28**: "the page names no member of the
+  team". **X43**: "certain of KCA Deutag's existing debt".
+- **XW4**: the paper says the money was raised "to build more tools to rent to geothermal developers": renting
+  is the stated purpose, and no rent or day rate is given. **XW16**: the page reports no trial run and names
+  no customer; "no trial has been run" is not on it.
+- **Y2**: page 110. **Y21**: "federal tax credits, including certain investment and production tax credits";
+  it intends to monetise them through partnerships and by sale and transfer; its example is the agreement of
+  10 April 2026 with Liberty Mutual Insurance Company for credits generated at Cape Station Phase I. **Y28**:
+  two assumptions, both kept. **Y39**: Nabors "funded the investment through the issuance of approximately
+  392,000 shares". **Y48**: USD 340 million is the "aggregate base purchase price" of the whole purchase (the
+  Coso complex, two battery projects and leases), "subject to customary purchase price adjustments": USD 265
+  million in cash at closing and three deferred yearly payments of USD 25 million. **Y50**: the purchase is
+  agreed and expected to close toward the end of the first quarter of 2027; "bought" is too strong.
+  **Y64, Y65**: no letter is "third" or "last"; "approximately 54.37%". **Y67, Y70, Y72**: "signed", not
+  "filed".
+- **Y78 to Y80 stay out**: month-end closes from a data vendor's page. The share's path of May to September
+  and the day of the short seller's report were not found on a page whose terms allow it.
+
+**Notes on rows marked right, to carry into the wording:**
+- XW1 to XW14 (the Canary Media article of 26 August 2026): the run at Cape Station is in the chief
+  executive's words ("for the first time commercially", earlier in 2026, and used there again since); "will
+  soon ship" to Mazama is the paper's; six tools now, 18 planned by the second quarter of 2027 and possibly 40
+  by the end of 2027 are plans, not a fleet; a cooling pause at roughly USD 500,000 to 1 million a well is the
+  chief executive's figure; Fervo declined to comment to the paper; no rent or day rate is given. XW11: "a
+  caption credited to Cleantech Group", seven drilling startups, USD 393 million since 2021 and USD 218 million
+  from January to August 2026. XW12: "a July press release announcing Hephae's fundraise", whose release is
+  not said. XW17 is stale against XW19 (a later round of USD 44.1 million, March 2026). XW19: "thrust
+  capacity", not said to be measured in the test.
+- ZW1 is stale against ZW2 (final close 28 August 2026 at USD 180 million, total funding USD 280 million).
+- X1: 267,000 bbl is the abstract's; the conclusions' 17,000 bbl is a stage's design figure. X12: Mazama's
+  staff and co-authors of Halliburton and KAPPA. X16: the next sentence says the technology must still be
+  manufactured and proved in a full-scale pilot. X45: 20 August 2025 is the agreement to sell by the same
+  report's note. X46: consideration "included" cash and shares, no total.
+- Y5, Y7, Y8: 16 December 2026 is the report's and the signing's date. Y19: the borrower is Fervo HoldCo LLC,
+  a wholly owned subsidiary; 20 November 2027 in the notes, "matures in 2027" in the liquidity section. Y24:
+  "two series" on the cover, "two classes" on page 29. Y25 is stale: the offering closed with 80,500,000
+  shares, so the prospectus's figure for that case, 286,276,919 Class A shares, is the one to use. Y30:
+  "prints no calendar date for those deadlines". Y52: the letter is on the draft submitted on 10 December
+  2025. Y59: pages 14 and 127.
+
+**What the desks found that answers the readers** (each on its row; read the rows, not this list):
+"Catalyst" is Granite Energy InvestCo, LLC in the prospectus, and no filing says who owns it (the lead
+"Breakthrough Energy Catalyst" is in no filing and stays out); the guarantee is capped at USD 60 million, 79
+if Phase 600 is elected, and covers cost overruns, reserve shortfalls and/or any loan paydown required at
+completion; capitalised interest is about USD 158 million inside the USD 1.9 billion and about USD 345 million
+inside the USD 2.9 billion (debt a kilowatt with it, USD 4,750 and 4,833, our sums, to be remade in
+`sums.py`); the release of 9 November says the USD 514.3 million "is not the standalone cost of GeoBlock 1"
+and holds a larger share of Phase I wellfield costs, shared infrastructure for all three blocks and
+capitalised interest, with no split; the project loan, USD 287.5 million drawn at SOFR plus 3.0%, matures 31
+March 2031; the quarterly report says the company is "renegotiating the delivery timing" of certain contracts;
+four staff letters and two replies (the staff asked for the power contracts as exhibits and the company
+declined); four Forms 144 and three Forms 4 of December, all under plans adopted 2 to 4 September 2026;
+Ormat's USD 92.6 per MWh for 2025; a cooperative's budgets for combined-cycle plant (USD 2,316 and 3,226 to
+3,787 a kW, our sums, to be remade); Nabors's USD 35 million for a fully diluted 14% of Quaise; Helmerich &
+Payne an existing investor in Fervo's USD 138 million round on its own page; 25 of 2,897 exploratory wells in
+the Gulf of Mexico above 350 F; Sandia's 2017 baseline of USD 1,250,000 a well for stimulation; four
+purchases since 2019.
+
+**Not found on any page open to us** (say so where it matters, in the two exact blank wordings): Mazama's
+earlier rounds and parents; Critical Energy's split, leads and place; TerraFerno's currency; the currency of
+Eavor's "$182 million" said outright (Eavor's own pages write the same fund's part as "$90m" in one place and
+"C$90 million" in another: Canadian dollars is an inference, and the thesis prints it only as "our inference
+from two of the company's own pages", in no total); who owns Granite; a split of the 514.3; gross against net
+megawatts; which tax credit is elected; the megawatts and buyers under renegotiation; any staff comment on the
+pilot's data or on seismicity; Casa Diablo's repricing; a cost a stage; a circulating temperature for the
+deeper wells; a temperature above which cooling fails; a tool's run record; the company's answer to the short
+seller in an open paper; the EIA's plant-level generation (spreadsheets only, not read); a value at each
+private round; founders of Hephae, XGS, GreenFire, 400C and TerraFerno; lead names of the federal awardees.
+
+**For point 1 of Part 3 (a best estimate beside the floor)**: with no round's currency settled and Mazama's
+earlier round on no open page, the range has only these steps: the floor; the reported tier applied one way
+(ZW rows give totals raised for Zanskar, Quaise and Hephae by named papers); and the leader on its own "about
+USD 1.2 billion". Eavor's 2023 round stays a memo line with the inference named, outside the range. The title
+keeps the floor and says it is one.
+
+**Held back for Samuel's ruling**: the Nevada record; whether a wire release read from another wire's copy
+(S216, via.ritzau.dk, a source since the first window) is a way round the first wire's closed host; month-end
+closes from a data vendor.
