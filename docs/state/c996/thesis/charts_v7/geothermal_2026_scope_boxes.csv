@@ -1,0 +1,9 @@
+# The companies in scope by box, from status_v5 of geothermal_2026_map_segments.csv. The last row is the annex, drawn apart: its names stand in names_outside_every_count and its money is in no share.
+# with_the_reported_tier_usd_million holds what named papers reported and is not a figure of the first tier; a name known by report only stands in names_outside_every_count of its box, and only that column's reported sum holds it.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+segment,core,in_scope_not_proven,companies_in_scope,first_tier_usd_million,share_of_the_in_scope_first_tier_percent,with_the_reported_tier_usd_million,core_names,not_proven_names,names_outside_every_count
+Find the resource,3,0,3,170.6,9.0,170.6,Zanskar; Ignis Energy; TLS Geothermics,,
+"Drill, complete and measure",4,4,8,89.5,4.7,89.5,GA Drilling; Hephae Energy Technology; Eden GeoPower; GTO Technologies,TerraFerno; TerraWave Energy; Ozark Integrated Circuits; Teverra,
+Build and run the wells,7,7,14,1528.8,80.6,1624.2,Fervo Energy; Mazama Energy; Quaise Energy; XGS Energy; Eavor Technologies; Rodatherm Energy; GreenFire Energy,400C Energy; AlterG Resources; Birch Geothermal; Criterion Energy Partners; Oriah Geothermal; Exceed Geo Energy; Invenergy Geothermal Development,Endurance Energy
+Convert and store,1,1,2,109.0,5.7,148.0,Sage Geosystems,Critical Energy,
+Annex: another business (in no count and no box),0,0,0,357.9,,358.2,,,Quidnet Energy; Gradient Geothermal; Geothermix; ICE Thermal Harvesting; CeraPhi Energy; Controlled Thermal Resources; EnergySource Minerals; Bedrock Energy; Dandelion Energy; Darcy Geothermal; Dig Energy

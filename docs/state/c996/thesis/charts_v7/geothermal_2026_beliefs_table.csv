@@ -1,0 +1,16 @@
+# The beliefs a backer of the niche would have to hold, in two chains, the developer's and the supplier's, and the dated fact that would settle each. The evidence for and against is in the thesis.
+# Version 6: belief D7 is settled by a company in scope; the shell merger of a company of the annex is named as outside the niche.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+chain,id,belief,what_would_settle_it
+the developer's,D1,An engineered reservoir holds its heat and its water for a contract's life,Fervo's reports on its first three blocks through 2027; the result of the federal test site's long circulation test
+the developer's,D2,"The cost of a kilowatt falls from about USD 7,000 to USD 5,500 by 2028","the cost Fervo reports for the eight blocks that serve Google, whose power is expected in four sub-tranches of 99 MW from 2028"
+the developer's,D3,"Buyers pay a premium for firm power, for 15 years",a published contract price; Nevada's decisions in early 2027
+the developer's,D4,Wires arrive when the plant does,first power to Google in the middle of 2028
+the developer's,D5,Hotter rock gives more power a well,Mazama's power demonstration in 2027
+the developer's,D6,Federal support outlasts the build,"the closing of the loan to Fervo, which has no date; 30 September 2027 is the day to elect its second part"
+the developer's,D7,There is an exit after Fervo's,"the first listing, sale or merger of a second company in scope, which no page dates; outside the niche, 16 January 2027 is the deadline of the shell that would list Controlled Thermal Resources, a company of the annex"
+the supplier's,V1,Enough wells get drilled to make a market,wells spudded for the eight blocks through 2027; Fervo's capital spending each quarter
+the supplier's,V2,The developer buys its tools from a supplier and does not build them,a supplier of the niche naming a paying developer; Fervo's next filing on its suppliers
+the supplier's,V3,A market of very few customers is still a business,"a second developer with blocks under construction: Mazama or Quaise in 2027, XGS or Sage after"
+the supplier's,V4,"A drilling contractor on the cap table is a way out, not a ceiling","the first purchase of a tool company of the niche, and who buys it"
+the supplier's,V5,The supplier's margin survives the developer's cost target,the well cost inside whatever Fervo reports for the eight blocks in 2028

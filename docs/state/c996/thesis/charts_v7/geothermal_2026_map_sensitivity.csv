@@ -1,0 +1,8 @@
+# How far the developers' share and the toolmakers' share of the first tier move when three companies are put in their secondary box.
+# Version 7: the two columns ending _27_v7 are the same shares for the 27 companies in scope; the first two columns stay on the 36 names of an earlier version.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+boxing,build_and_run_the_wells_share_percent,drill_complete_and_measure_share_percent,build_and_run_the_wells_share_percent_27_v7,drill_complete_and_measure_share_percent_27_v7
+"as boxed, by primary box",67.8,4.0,80.6,4.7
+Sage Geosystems and Zanskar with the developers,79.6,4.0,94.6,4.7
+Quaise Energy with the toolmakers,55.8,16.0,66.3,19.0
+all three moved,67.6,16.0,80.3,19.0

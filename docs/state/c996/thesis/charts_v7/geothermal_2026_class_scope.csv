@@ -1,0 +1,12 @@
+# The rows of geothermal_2026_rounds_class.csv by class, for the 27 companies in scope and, apart, for the annex. The sums are those the pages give, before the rules that keep a row out of the first tier; the first tier counts 30 of the in-scope rows.
+# Version 7: the grants in scope with a sum in US dollars are four, USD 9.8 million, and the rows with a sum 43; 400C Energy's sum is on a page not readable by us, and Rodatherm Energy's $8 million from an Alberta agency names no currency.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+class,rows_in_scope,with_a_sum_in_usd_in_scope,usd_million_in_scope_as_the_pages_give_them,rows_of_the_annex,with_a_sum_in_usd_annex,usd_million_annex
+venture equity,33,25,1685.3,11,9,224.5
+project finance,3,3,636.4,1,1,150.0
+Form D offering,9,9,451.1,7,7,138.7
+grant or award,6,4,9.8,6,5,21.7
+debt,1,1,10.0,1,1,245.0
+listed equity,1,1,2173.5,1,0,0.0
+strategic investment,5,0,0.0,1,0,0.0
+all,58,43,,28,23,

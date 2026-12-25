@@ -1,0 +1,20 @@
+# The inputs of the unit model of one kilowatt: cost, revenue, operating cost, rate, tenor and credit. sums.py reads this file for the sums after tax; change a value here and run sums.py again.
+# An input with no source is an assumption of ours and is called one on the page.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+input,value,unit,what_it_is,source
+cost_expected,7000.0,USD per kW,the cost the company expects for GeoBlocks 1 to 3,S14
+cost_target,5500.0,USD per kW,the cost the company targets for the eight blocks it calls Cape Google 400,S14
+revenue_added,4700.0,USD million,"contracted revenue added by the Google contract, by our subtraction of the release's approximately 11.9 and 7.2 billion",S14
+revenue_megawatts,396.0,MW,the megawatts of that contract,S14
+tenor_contract,15.0,years,"the contract's term, and the years of amortising repayment of the federal loan","S14, S148"
+tenor_long,30.0,years,"a useful life of at least 30 years, which the prospectus expects",S201
+operating_cost,160.0,USD per kW a year,the prospectus's assumption for an illustrative project,S201
+operating_cost_middle,386.0,USD per kW a year,"the listed incumbent's electricity business: the middle of the revenue it expects for 2026 over its 1,358 MW of geothermal and solar plant, USD 519 a kW, less its gross margin of the nine months of 2026, 25.7%: 519 x (1 - 0.257)",S21
+operating_cost_high,445.0,USD per kW a year,Coso's revenue less EBITDA of 2025 over 105 MW,S7
+rate_tax,21.0,per cent,the federal statutory rate the quarterly report names; no state tax is taken (an assumption),S202
+rate_loan,5.545,per cent,the federal loan's rate as the earlier sums work it: the 10-year Treasury yield of 22 December 2026 plus 52.5 basis points (an assumption),"T6, S148"
+credit_rate,30.0,per cent of the cost,"the investment credit at the alternative rate, the whole cost taken to qualify (an assumption)","S335, S104, S201"
+credit_price_a,0.95,USD for a dollar of credit,an assumption of ours: no page gives the price of the credit's sale,
+credit_price_b,0.9,USD for a dollar of credit,an assumption of ours: no page gives the price of the credit's sale,
+credit_basis_reduction,50.0,per cent of the credit,the investment credit reduces the depreciable basis by half of the credit,S201
+depreciation_years,15.0,years,straight-line tax depreciation over the contract's years: an assumption of ours; no page gives the company's schedule,

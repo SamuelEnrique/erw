@@ -1,0 +1,15 @@
+# The market a supplier of the niche sells into, in wells and dollars a well, worked out from cited figures.
+# Wells per block are Fervo Energy's plan; the cost a well and the share of drilling in project cost are the Department of Energy's of March 2024.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,low,high,unit,inputs_and_source
+"megawatts a well, in a 50 MW block",5.0,6.25,MW,8 to 10 wells a standardised GeoBlock [S201]; blocks of 50 MW in Phase II [S38]
+"wells for Google's 396 MW, eight blocks",64,80,wells,"8 blocks x 8 to 10 wells [S14, S201]"
+"wells for Fervo's 1,054 MW under contract, at that design",169,211,wells,"1,054 MW / 50 MW x 8 to 10 [S14, S201]"
+well spending for the 396 MW at under USD 5 million a well,320,400,"USD million, at most",the Department of Energy: under USD 5 million a well by the second commercial pilot [S324]
+"well spending for the 1,054 MW on the same figure",843,1054,"USD million, at most",the same
+drilling at 40% of the 396 MW's cost,871,1109,USD million,"40% or more of project cost [S324], at USD 5,500 and USD 7,000 per kW [S14]"
+the same a well,10.9,17.3,USD million a well,the row above over 80 and over 64 wells
+geothermal wells drilled in the United States in 2022,25,25,wells,the Department of Energy [S324]
+"oil and gas wells a year, 1990 to 2000, average",24000,24000,wells,the same [S324]
+Fervo's contracted wells as a multiple of 2022's geothermal wells,6.7,8.4,times,rows above
+and as a share of one oil and gas year,0.7,0.88,per cent,rows above

@@ -1,0 +1,32 @@
+# under_contract_to_named_buyers_mw is one sum and not a year's figure, the same on every row: the megawatts under contract to named buyers on 24 December 2026 (Fervo's two rows of geothermal_2026_contracts_buyers.csv with in_niche_sum yes; the 100 MW that Amazon says it is working with NV Energy to add from Zanskar are not in it), which page 4's headline sets against the megawatts started in 2001 to 2025; under_contract_sources holds its source ids.
+# Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.
+# Sources: ERW table geothermal_additions_annual (T1), built from EIA-860M; 2026 from eia860m_operating_generators (T4), the list as of November 2026.
+# https://www.eia.gov/electricity/data/eia860m/
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+year,added_nameplate_mw,units,table,under_contract_to_named_buyers_mw,under_contract_sources
+2001,0.0,0,T1,1054,"S14, S201, S202"
+2002,7.3,2,T1,1054,"S14, S201, S202"
+2003,24.0,2,T1,1054,"S14, S201, S202"
+2004,0.0,0,T1,1054,"S14, S201, S202"
+2005,26.0,2,T1,1054,"S14, S201, S202"
+2006,52.5,5,T1,1054,"S14, S201, S202"
+2007,51.0,5,T1,1054,"S14, S201, S202"
+2008,64.0,4,T1,1054,"S14, S201, S202"
+2009,209.8,15,T1,1054,"S14, S201, S202"
+2010,23.5,2,T1,1054,"S14, S201, S202"
+2011,6.8,5,T1,1054,"S14, S201, S202"
+2012,206.0,13,T1,1054,"S14, S201, S202"
+2013,91.0,10,T1,1054,"S14, S201, S202"
+2014,20.0,1,T1,1054,"S14, S201, S202"
+2015,71.7,5,T1,1054,"S14, S201, S202"
+2016,0.0,0,T1,1054,"S14, S201, S202"
+2017,37.0,1,T1,1054,"S14, S201, S202"
+2018,161.2,11,T1,1054,"S14, S201, S202"
+2019,26.0,1,T1,1054,"S14, S201, S202"
+2020,47.6,3,T1,1054,"S14, S201, S202"
+2021,24.8,1,T1,1054,"S14, S201, S202"
+2022,134.3,9,T1,1054,"S14, S201, S202"
+2023,116.5,5,T1,1054,"S14, S201, S202"
+2024,29.2,2,T1,1054,"S14, S201, S202"
+2025,23.0,2,T1,1054,"S14, S201, S202"
+2026 to November,43.0,1,T4,1054,"S14, S201, S202"

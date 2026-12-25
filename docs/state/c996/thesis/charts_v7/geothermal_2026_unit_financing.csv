@@ -1,0 +1,9 @@
+# One kilowatt financed, our sum: the contracted revenue of the Google contract (USD 791.2 per kW a year on average over 15 years, S14) as a flat line and as two rising lines with the same fifteen-year total, against the level payment on USD 4,300 of federal debt (USD 429.67 a year) after USD 160 of operating cost. What is held fixed is the fifteen-year total, not the first year's price; cover = (the year's revenue - 160) / the payment.
+# The 1.40 is the loan's sizing on a P90 forecast of generation for the loan's phases (S148), not a test on this revenue; the flat line is the fifteen-year average and not a first year.
+# The escalator is an assumption of this thesis at two values: the prospectus says only that some contracts may have price escalators (S201). No contract price is published.
+# After the proof: cover_year_1_on_usd_4800_of_debt_times is the first year's cash over the level payment on USD 4,800 of debt a kilowatt, the loan with its capitalised interest.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+case,revenue_year_1_usd_per_kw,revenue_year_15_usd_per_kw,cover_year_1_times,cover_year_15_times,first_year_cover_reaches_1_40,debt_a_kw_at_cover_1_40_in_year_1_usd,cover_year_1_on_usd_4800_of_debt_times
+"revenue, flat: the fifteen-year average in every year",791.2,791.2,1.47,1.47,1,4512,1.32
+"revenue, rising 1% a year (an assumption) with the same fifteen-year total",737.3,847.5,1.34,1.6,5,4127,1.20
+"revenue, rising 2% a year (an assumption) with the same fifteen-year total",686.3,905.6,1.22,1.74,7,3762,1.10

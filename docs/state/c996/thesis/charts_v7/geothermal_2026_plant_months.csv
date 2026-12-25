@@ -1,0 +1,16 @@
+# Net generation of plant 56982 of Form EIA-923 by month of 2025, from the ERW table eia923_plant_fuel_monthly (source https://www.eia.gov/electricity/data/eia923/, retrieved 2026-10-23T06:29:28Z).
+# The prospectus says the pilot's system flows geothermal energy to NGP Blue Mountain I, LLC (S201); the figures are the whole plant's. The months of 2026 are offered as workbooks, not a page, and were not read.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+month,net_generation_mwh,plant,source
+2025-01,16501,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-02,14640,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-03,15500,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-04,14880,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-05,14435,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-06,13430,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-07,12265,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-08,13172,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-09,13570,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-10,14881,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-11,14675,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7
+2025-12,15159,"plant 56982, NGP Blue Mountain I LLC, Nevada: the whole plant, not the pilot alone",T7

@@ -1,0 +1,14 @@
+# Small companies and teams with a federal research project in high-temperature well tools and no round on a page read for this thesis. They are outside the 36 companies and in no sum.
+# usd_million is the federal sum on the agency's page, where it gives one.
+# After the proof: scope_tests_v6 says that no row of this file was put through the scope tests of geothermal_2026_map_segments.csv; no count of companies in scope holds or leaves out a row.
+# Version 7: a blank is 'no page says'.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+team,place,what_it_builds,federal_project,usd_million,in_the_36_companies,round_on_a_page_read,source,scope_tests_v6
+Blade Energy Partners,Houston,an integrated well system for long-lasting superhot wells,"ARPA-E, SUPERHOT program",6.3,no,none on a page read for this thesis,S374,not put through the tests
+Downhole Emerging Technologies,Houston,an all-metal retrievable packer,"Geothermal Manufacturing Prize, 2022",0.5,no,none on a page read for this thesis,S375,not put through the tests
+Innovative Downhole Solutions,Houston,an ultrasonic tool to evaluate cement and casing in hot wells,"Department of Energy, one of five projects; no sum given",,no,none on a page read for this thesis,S368,not put through the tests
+"Ultra-High Temperature Logging Tool, a team",Houston,a heat sink that lets electronics stay downhole longer,"Geothermal Manufacturing Prize, 2022",0.5,no,none on a page read for this thesis,S375,not put through the tests
+PetroQuip Energy Services,"Waller, Texas",a locking bridge plug and an open-hole packer,"Utah FORGE, 2021 and 2023; no sum given",,no,none on a page read for this thesis,S369,not put through the tests
+Welltec,"Katy, Texas",an all-metal system to manage flow in sections of a well,"Utah FORGE, 2021 and 2023; no sum given",,no,none on a page read for this thesis,S369,not put through the tests
+"a Colorado School of Mines team, with Tejas Research and Engineering and KSWC Engineering and Machining",Colorado,a sliding sleeve for zonal isolation and a downhole tractor,"Utah FORGE, 2021; no sum given",,no,none on a page read for this thesis,S369,not put through the tests
+Global Technology Connection,no page says,seismicity monitoring,"Utah FORGE, 2023; no sum given",,no,none on a page read for this thesis,S369,not put through the tests
