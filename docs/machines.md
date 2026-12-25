@@ -568,7 +568,7 @@ Session 30103 (the owner's word of 25 December 2026) puts one step before them a
 
 - **What it asks for:** the runs of `warehouse/config/refresh.csv` that have a table whose publisher should have posted since (`warehouse/metadata/rhythms.csv`), the one furthest behind first, for `REFRESH_MINUTES` (60) at most. The rest wait for the next night. `--list` prints what is due and asks nobody.
 - **How it asks:** a saved raw file does not stand in for the publisher (`ERW_FRESH=1` in `warehouse/connectors/iso_prices.py`); each host's robots file is read first and its pause kept; two runs never share a host.
-- **What it takes:** each run writes into `runs/refresh/<run>/`, and the new table replaces the held one only when it is better: the same columns, units, sources and variables, no thinner, no shorter, and past the validator. Otherwise the held one stays and `warehouse/metadata/refresh_status.csv` says why.
+- **What it takes:** each run writes into `runs/refresh/<run>/`, and the new table replaces the held one only when it is better: the same columns, units, sources and variables, no thinner, no shorter, and past the validator. Otherwise the held one stays and `warehouse/metadata/refresh_status.csv` says why. A table built from other tables comes after them, and each is put in place before the next is built.
 - **By hand:** `python warehouse/refresh_due.py --pull-only --only '^<run>$' --all` stages and weighs without the data lock; `--take-staged` takes what is staged, under it.
 - **Tables taken but not stored** (coverage, the archive or the live set failed) wait in `runs/refresh/to_store.txt` and are stored first by the next run.
 
