@@ -20,3 +20,6 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:48 `/cost-of-power/battery`: right with a named mend, seven rows (C1003-24 to 30). Every month solved again and equal; the storm case is not possible under today's cap.
 - 21:48 `/grid` for the Lower 48: first read done, with its second helper.
 - 21:55 `/grid?grid=ercot`: right with a named mend, seven rows (C1003-31 to 37): five false records, nuclear projects shown as hybrid.
+- 21:57 `/grid?view=network`: first read done, with its second helper (the lead sentence's net flows).
+- 21:58 `/grid` for the Lower 48: right with a named mend, three rows (C1003-38 to 40).
+- 21:58 `/grid?grid=caiso`: first read done, with its second helper (demand that counts batteries charging; the clean view's 2024 and 2025).

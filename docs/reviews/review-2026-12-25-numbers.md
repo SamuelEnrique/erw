@@ -6,7 +6,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 another set's size: a Texas solar plant is shown producing and earning about a fifth too much, a California one about an eighth too little. Three separate counts agree. Texas wind, the battery
 and the gas peaker are sound. The mend is row C1003-19.
 
-**So far: 6 read. Right: 0. Right with a named mend: 5. Do not open: 1.**
+**So far: 7 read. Right: 0. Right with a named mend: 6. Do not open: 1.**
 
 ## One line a page
 
@@ -18,6 +18,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
 | `/cost-of-power/battery` | **Right with a named mend** | The Texas storm case pays reserve prices that today's cap forbids (C1003-24); USD 1.64 billion supposes the 2021 storm every year for twenty years (C1003-25); California's "Price years" disagree with the page's own figures (C1003-26) |
 | `/grid?grid=ercot` | **Right with a named mend** | Records set on days when the data was misfiled (C1003-31); What is being built: nuclear shown as hybrid, hydrogen as hydro (C1003-32); California's row shows the EIA series the site says it withholds (C1003-33) |
+| `/grid (the Lower 48)` | **Right with a named mend** | "The latest day EIA has published" was two days old (C1003-38); A visitor's "other" is not EIA's, under the head "Fuel, as EIA names it" (C1003-39); Regions count authorities that closed years ago (C1003-40) |
 
 ## The faults, worst first
 
@@ -44,7 +45,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (16)
+### A statement is untrue (18)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -137,6 +138,20 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `trader_view.py:191`; the heading at `BoardView.tsx:393`; also `Workbench.tsx:327`.
 - Mend: Say "the ten highest in each grid".
 
+**C1003-38. "The latest day EIA has published" was two days old** (`/grid (the Lower 48)`)
+
+- It says: the latest day EIA has published, so far: 2026-12-23 ... 2,012,931 MWh
+- Right: 25 December, 1,996,199 MWh, as the same page's mix view gave a second later; `/grid` itself drew all of 24 December lower down.
+- Cause: `site/components/grid/MixView.tsx:106` asks with no date, so its kept answer never changes and is served first (inferred: the answer's headers were not kept). The strip stands on every grid's mix view but California's; `app/page.tsx:52` and `:110`, `app/start/page.tsx:69` and `lib/grid.ts:127` read the same way and were not caught old.
+- Mend: `since: daysAgo(9)`, as the read beside it has.
+
+**C1003-39. A visitor's "other" is not EIA's, under the head "Fuel, as EIA names it"** (`/grid (the Lower 48)`)
+
+- It says: Fuel, as EIA names it: other 11,152 MW
+- Right: EIA's other is 3,277; for a visitor the page folds storage into it. Read from the code, not from a visitor's page.
+- Cause: `NowView.tsx:208`; the same head at `YourGrid.tsx:172`.
+- Mend: Head it "Fuel" for a visitor and say what "other" holds.
+
 **C1003-1. The California share is said to cover January to November and covers January to October** (`/curtailment`)
 
 - It says: In 2026, January to November ... 6.52 percent
@@ -158,7 +173,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (9)
+### A date, a label or a small sum is wrong (10)
 
 **C1003-34. "Today so far" is yesterday, and "the last 24 hours EIA has published" are not the last** (`/grid?grid=ercot`)
 
@@ -180,6 +195,13 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: 47.26 to November, held in the table. All seven grids' files stop at September: California 71.58 against 68.14, SPP has no 2026 bar.
 - Cause: `CleanView` in `site/components/mix/views.tsx`; nothing schedules `mix_clean.py --snapshot`. `/cost-of-power` reads these files.
 - Mend: Write the months on the bar, and schedule the step.
+
+**C1003-40. Regions count authorities that closed years ago** (`/grid (the Lower 48)`)
+
+- It says: Northwest 24, Southwest 10, Florida 10, Midwest 6, Southeast 3, Mid-Atlantic 2
+- Right: 20, 7, 9, 4, 2 and 1: EIA marks 60 active, the page counts 72. No energy sum is touched.
+- Cause: `RegionViews.tsx:67` counts every code listed, though `index.json` holds which are active; also `RegionViews.tsx:81` and `:319`, `RegionTool.tsx:38`, `AuthorityFacts.tsx:156`.
+- Mend: Count the active ones, name the retired with their dates.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 

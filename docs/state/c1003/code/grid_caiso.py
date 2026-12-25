@@ -5,7 +5,8 @@ what it prints. Every input here is public (EIA, CAISO). Parts:
   clean    the carbon-free share of 2024 and 2025 on EIA's series (what the page draws) and on CAISO's own
   tight    the twelve highest peaks and the last days: peak, evening ramp, batteries; on EIA's hours, on the hour set right, without charging
   tiles    the figures at the top, the batteries, the last seven days, the forecast's error, the queue, the notices
-usage: grid_caiso.py carbon|clean|tight|tiles"""
+  hours    the cleanest hours of each month of 2024 and 2025, and a flat load moved into them
+usage: grid_caiso.py carbon|clean|tight|tiles|hours   (from the root of the worktree)"""
 import sys, datetime as D
 import polars as pl
 pl.Config.set_tbl_rows(120); pl.Config.set_tbl_cols(20); pl.Config.set_tbl_width_chars(190)
@@ -82,4 +83,19 @@ def tiles():
     b = supply().with_columns(l=local()).with_columns(day=pl.col("l").dt.strftime("%Y-%m-%d")).group_by("day").agg(out=pl.col("batteries_mw").clip(0).sum(), taken=-pl.col("batteries_mw").clip(upper_bound=0).sum()).sort("day").tail(30); print(b.rows())
     q = pl.read_csv(O + "energy_projects.csv", comment_prefix="#", infer_schema_length=0, truncate_ragged_lines=True); print(q.columns)
     n = pl.read_csv(O + "caiso_grid_emergencies.csv", comment_prefix="#", infer_schema_length=0); print(n.height, n["event_date"].max()); c = n.group_by(y=pl.col("event_date").str.slice(0, 4), k="event_type").agg(n=pl.col("event_date").n_unique()); print(dict(((r[0], r[1]), r[2]) for r in c.rows()))
-if __name__ == "__main__": {"carbon": carbon, "clean": clean, "tight": tight, "tiles": tiles}[sys.argv[1]]()
+def hours():
+    """The four cleanest hours of each month of 2024 and 2025 on CAISO's own supply, beside the page's file; and a flat load moved into them at the rebuilt rate."""
+    import json
+    f = json.load(open("site/data/clean/caiso.json", encoding="utf8"))["months"]
+    good = pl.sum_horizontal(pl.col(c).clip(0) for c in ("nuclear_mw", "wind_mw", "solar_mw", "large_hydro_mw", "small_hydro_mw"))
+    rest = pl.sum_horizontal(pl.col(c).clip(0) for c in ("natural_gas_mw", "coal_mw", "biogas_mw", "biomass_mw", "geothermal_mw", "other_mw"))
+    cut = lambda d: d.with_columns(l=local()).with_columns(m=pl.col("l").dt.strftime("%Y-%m"), d=pl.col("l").dt.date(), h=pl.col("l").dt.hour())
+    s, x = cut(supply().with_columns(cf=good, gen=good + rest)), cut(rate_hours())
+    for y in ("2024", "2025"):
+        flat, best = [], []
+        for m in sorted(k for k in f if k[:4] == y):
+            a = s.filter(pl.col("m") == m).group_by("h").agg(v=100 * pl.col("cf").sum() / pl.col("gen").sum()).sort("v", descending=True); top = sorted(a["h"].head(4).to_list())
+            print(m, "page", sorted(int(f[m][f"cleanest_hour_{i}"]) for i in range(1, 5)), "CAISO's own", top, round(a["v"][0], 1))
+            q = x.filter((pl.col("m") == m) & pl.col("ci").is_not_null()).group_by("d").agg(n=pl.len(), a=pl.col("ci").mean(), b=pl.col("ci").filter(pl.col("h").is_in(top)).mean()).filter(pl.col("n") >= 23); flat += q["a"].to_list(); best += q["b"].to_list()
+        a, b = sum(flat) / len(flat), sum(best) / len(best); print(y, len(flat), "days; flat", round(a, 1), "10 percent moved", round(10 * (b - a) / a, 1), "20 percent", round(20 * (b - a) / a, 1))
+if __name__ == "__main__": {"hours": hours, "carbon": carbon, "clean": clean, "tight": tight, "tiles": tiles}[sys.argv[1]]()
