@@ -9,7 +9,7 @@ revenue_megawatts,396.0,MW,the megawatts of that contract,S14
 tenor_contract,15.0,years,"the contract's term, and the years of amortising repayment of the federal loan","S14, S148"
 tenor_long,30.0,years,"a useful life of at least 30 years, which the prospectus expects",S201
 operating_cost,160.0,USD per kW a year,the prospectus's assumption for an illustrative project,S201
-operating_cost_middle,386.0,USD per kW a year,"the listed incumbent's electricity revenue a kW less its gross margin of 25.7%, depreciation inside it: 519 x (1 - 0.257)",S21
+operating_cost_middle,386.0,USD per kW a year,"the listed incumbent's electricity business: the middle of the revenue it expects for 2026 over its 1,358 MW of geothermal and solar plant, USD 519 a kW, less its gross margin of the nine months of 2026, 25.7%: 519 x (1 - 0.257)",S21
 operating_cost_high,445.0,USD per kW a year,Coso's revenue less EBITDA of 2025 over 105 MW,S7
 rate_tax,21.0,per cent,the federal statutory rate the quarterly report names; no state tax is taken (an assumption),S202
 rate_loan,5.545,per cent,the federal loan's rate as the earlier sums work it: the 10-year Treasury yield of 22 December 2026 plus 52.5 basis points (an assumption),"T6, S148"

@@ -4,7 +4,7 @@
 line,phase_ii_at_5500_usd_million,phase_ii_at_7000_usd_million,how,source
 "cash and equivalents, 30 September 2026",1916.5,1916.5,"the offering's net proceeds of USD 2,031.2 million, received in May 2026, and the loans drawn are already in it",S202
 "loans drawn, already in the cash: the project loan and the corporate facility",317.5,317.5,287.5 + 30.0,S202
-commitments not drawn on those two loans,203.9,203.9,(421.4 - 287.5) + (100.0 - 30.0),S202
+"borrowing not drawn on those two loans, as the quarterly report gives it; in neither sum",152.7,152.7,"82.7 + 70.0; commitments less borrowings give 203.9, but the project facility's commitments of 421.4 hold its letter of credit facilities, which are in no sum of borrowing",S202
 capital spending expected for the fourth quarter of 2026,450 to 500,450 to 500,the company's guidance,S14
 "Phase I left, if nothing more is spent",178.7,178.7,"99 MW x 7,000 less the 514.3 placed in service","S14, S38, S202"
 "Phase II, 400 MW",2200.0,2800.0,"at USD 5,500 a kW, the company's about USD 2.2 billion through 2028; at USD 7,000 a kW, our product","S201, S202, S14"
@@ -12,7 +12,7 @@ capital spending expected for the fourth quarter of 2026,450 to 500,450 to 500,t
 cash short of the first sum,462.2,1062.2,first sum - cash,
 "left to spend: our second sum, if all of the whole company's net plant beyond the sum placed in service, 977.4, is on these megawatts (an assumption)",1401.3,2001.3,first sum - 977.4,S202
 cash over the second sum (a minus sign: short),515.2,-84.8,cash - second sum,
-"the federal loan's first part, eligible costs, if it closes",1750.0,1750.0,conditional; no closing date,S148
+"the federal loan's first part, eligible costs, if it closes",1750.0,1750.0,conditional; no closing date; setting it against Phase II is an assumption of ours: the Form 8-K names the part Phase 400 and gives no megawatts,S148
 the loan's first part less the shortfall of the first sum,1287.8,687.8,"1,750.0 - the shortfall",
 own money for Phase II beside the loan's first part,450.0,1050.0,"Phase II - 1,750.0",
 own money for 600 MW more beside the loan's second part,750.0,1650.0,"600 MW at the cost of the column - 2,550.0",S148

@@ -1,11 +1,12 @@
 # What could impair the leader's megawatts, dated: the public earthquake catalogue for the last months, the deadlines of its contracts and the one date of the federal loan. The catalogue names no cause for any event.
 # Each of the 14 events of the catalogue's answer has its row, with its day (as the answer gives it, the day alone) and its magnitude; in_the_page_table is yes for the rows page 11 prints.
 # Version 6 adds the two maturities of the leader's debt that a filing dates.
+# Version 7: in_the_page_table is no for the three earthquakes, which the page gives in a sentence and not in its table.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 day,what,figure,source,tier,in_the_page_table,kind
-2026-09-12,"earthquake, 16 km north-east of Milford, Utah, depth 3.65 km (the catalogue names no cause)",3.13,S399,first,yes,event of magnitude 3.0 or more
-2026-11-07,"earthquake, 13 km north-east of Milford, Utah, depth 3.50 km (the catalogue names no cause)",3.12,S399,first,yes,event of magnitude 3.0 or more
-2026-11-29,"earthquake, 15 km north-north-east of Milford, Utah, depth 3.94 km (the catalogue names no cause)",3.21,S399,first,yes,event of magnitude 3.0 or more
+2026-09-12,"earthquake, 16 km north-east of Milford, Utah, depth 3.65 km (the catalogue names no cause)",3.13,S399,first,no,event of magnitude 3.0 or more
+2026-11-07,"earthquake, 13 km north-east of Milford, Utah, depth 3.50 km (the catalogue names no cause)",3.12,S399,first,no,event of magnitude 3.0 or more
+2026-11-29,"earthquake, 15 km north-north-east of Milford, Utah, depth 3.94 km (the catalogue names no cause)",3.21,S399,first,no,event of magnitude 3.0 or more
 2026-09-03,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.52,S399,first,no,event of magnitude 2.5 to 2.99
 2026-09-15,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.63,S399,first,no,event of magnitude 2.5 to 2.99
 2026-10-24,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.61,S399,first,no,event of magnitude 2.5 to 2.99
