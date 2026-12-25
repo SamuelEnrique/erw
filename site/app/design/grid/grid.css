@@ -49,3 +49,5 @@
 .front .g-top .f-lead-fig { grid-area: 1 / 1; margin: 0; } .g-table { grid-area: 1 / 2; } .k-use { height: 0 !important; border-top: 2px solid var(--ink); width: 16px !important; } .g-weeks .g-key { margin: -4px 0 14px; }
 .r-pic { --tall: 312px; } .r-pic svg { height: var(--tall); } .g-few { font-size: 14px; line-height: 1.5; margin-top: 14px; max-width: 110ch; }
 @media (max-width: 1180px) { .front .g-top .f-lead-fig, .g-table { grid-area: auto; } }
+@media (min-width: 641px) { .sheet .m-say.m-sole { transform: translate(44px, -8px); } }
+.r-by tfoot .b-net > * { font-weight: 400; } .r-by .b-net td[colspan] { text-align: left; font-size: 13px; color: var(--quiet); }

@@ -3,7 +3,7 @@
 import type { Metadata } from "next";
 import { Grid } from "./Grid";
 import { Note, Sheet } from "./Sheet";
-import { big, borders, clean, day, dayYear, hours, lead, links, list, map, n0, n1, records, regions, the, us, usDemand, week } from "./facts";
+import { big, borders, clean, day, dayYear, hours, lead, links, list, map, n0, n1, plural, records, regions, the, us, usDemand, week } from "./facts";
 import { exchanges, span } from "../front/facts";
 import "./grid.css";
 
@@ -13,7 +13,7 @@ const WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eigh
 const and = (a: string[]) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join(", ")} and ${a.at(-1)}`);
 
 export default function Page() {
-  const { from, to, back, takers, most, all } = lead, many = from.name.endsWith("s"), peak = usDemand.indexOf(Math.max(...usDemand));
+  const { from, to, back, takers, most, all } = lead, many = plural(from.id), peak = usDemand.indexOf(Math.max(...usDemand));
   const large = exchanges[0], ids = (x: { id: string }) => x.id.split("-") as [string, string], M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], upto = M[Number(borders.to.slice(5, 7)) - 1];
   const cNow = borders.canada[borders.canada.length - 1], cWas = borders.canada[borders.canada.length - 2], tall = Math.max(...borders.rows.flatMap((r) => r.v.map((v) => Math.abs(v ?? 0))));
   const grew = [...records.set].filter((r) => r.growth).sort((a, b) => b.growth! - a.growth!)[0];
@@ -38,7 +38,7 @@ export default function Page() {
         <section aria-labelledby="rec">
           <p className="f-kicker">Records</p>
           <h2 id="rec" className="f-head2">{Cap(WORD[records.set.length])} of thirteen regions set a record for power use in {records.year}</h2>
-          <p className="f-text">Each had its highest hour since the count began in 2018.<Note n={4} />{grew && <> {big(the(grew.name))} {grew.name.endsWith("s") ? "use" : "uses"} {n0(grew.growth!)}% more power on average than in 2019.</>}</p>
+          <p className="f-text">Each had its highest hour since the count began in 2018.<Note n={4} />{grew && <> {big(the(grew.name))} {plural(grew.id) ? "use" : "uses"} {n0(grew.growth!)}% more power on average than in 2019.</>}</p>
           <figure className="g-rec"><figcaption>Each year&rsquo;s highest hour, as a share of the region&rsquo;s record</figcaption>
             <ol>{records.rows.map((r) => <li key={r.id}><span>{r.name}</span><i>{r.dots.map((d) => <u key={d.y} className={d.y === records.year ? "d-now" : undefined} style={{ left: `${Math.max(0, (d.pct - 75) * 4)}%` }} title={`${d.y}: ${n1(d.v)} GW, ${day(d.d)}`} />)}</i><b>{n1(r.top[0])}</b><small>{dayYear(r.top[1])}</small></li>)}</ol>
             <p className="g-axis" aria-hidden="true"><span>75%</span><span>the record</span></p>

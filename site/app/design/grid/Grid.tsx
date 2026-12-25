@@ -119,7 +119,7 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
           </figure>
           <table className="r-by"><caption>{when}</caption><thead><tr><th scope="col">Source</th><th scope="col">GW</th><th scope="col">Share</th></tr></thead>
             <tbody>{[...q.by].reverse().map((b) => { const t = sum(q.by.filter((x) => NAMED.includes(x.id)).map((x) => Math.max(0, x.mw ?? 0))); return <tr key={b.id}><th scope="row"><i style={{ background: b.fill }} />{b.name}</th><td>{b.mw === null ? "" : g1(b.mw).replace("-", "\u2212")}</td><td>{b.mw === null || !NAMED.includes(b.id) ? "" : `${Math.round((100 * Math.max(0, b.mw)) / t)}%`}</td></tr>; })}</tbody>
-            <tfoot><tr><th scope="row">Made</th><td>{q.made === null ? "" : g1(q.made)}</td><td /></tr><tr><th scope="row">Used</th><td>{q.use === null ? "" : g1(q.use)}</td><td /></tr></tfoot></table>
+            <tfoot><tr><th scope="row">Made</th><td>{q.made === null ? "" : g1(q.made)}</td><td /></tr>{q.made !== null && q.net !== null && <tr className="b-net"><th scope="row">{q.net < 0 ? "Taken in, net" : "Sent out, net"}</th><td>{g1(Math.abs(q.net))}</td><td /></tr>}<tr><th scope="row">Used</th><td>{q.use === null ? "" : g1(q.use)}</td><td /></tr>{q.made !== null && q.net !== null && q.use !== null && Math.abs(q.made - q.net - q.use) >= 100 && <tr className="b-net"><td colSpan={3}>The reports differ by {g1(Math.abs(q.made - q.net - q.use))}.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></td></tr>}</tfoot></table>
         </div>
         <div className="r-more">
           <figure className="r-near"><figcaption>Its borders, gigawatts sent (right) or taken (left)</figcaption>

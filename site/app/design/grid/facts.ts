@@ -7,7 +7,8 @@ import { SOURCES, sum, unpack, type Packed, type Region, type Src } from "./shap
 const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / (a.length || 1);
 const held = (a: (number | null)[]) => a.filter((v): v is number => v !== null);
 const big = (s: string) => s[0].toUpperCase() + s.slice(1);
-const plural = (id: string) => nameOf(id).endsWith("s");
+/** Texas ends in an s and is one; the Carolinas and the Plains are several. */
+export const plural = (id: string) => /Carolinas|Plains/.test(the(nameOf(id)));
 const whose = (id: string) => `${the(nameOf(id))}\u2019${plural(id) ? "" : "s"}`;
 /** The six sources a share is counted on: storage gives back what it took, and some operators put their batteries under other. */
 export const NAMED: Src[] = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar"], CLEAN: Src[] = ["nuclear", "wind", "hydro", "solar"];
