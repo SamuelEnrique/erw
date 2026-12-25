@@ -72,7 +72,7 @@
 @media (max-width: 640px) { .front .g-top .f-lead-fig { margin: 0 -20px; } .sheet .m-say.m-sole { transform: translate(84px, -36px); } .sheet .m-say.m-also:not(.m-east) { transform: translate(140px, 38px); } .b-all th:first-child { width: 55%; } }
 
 /* pass 2 */
-.g-table td:nth-child(n + 3) { width: 44px; } .g-table td:nth-child(2) { width: 27%; } .g-table :is(td, th):nth-child(6) { color: var(--quiet); }
+.g-table td:nth-child(n + 3) { width: 44px; } .g-table td:nth-child(2) { width: 27%; } .g-table :is(td, th):nth-child(7) { color: var(--quiet); }
 .w-lean { fill: none; stroke: var(--ink); stroke-width: 1.500; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; } .r-odd { position: absolute; left: 0; transform: translateY(-50%); padding: 0 10px; font: 500 12px/1.3 var(--sans); color: #FFFFFF; pointer-events: none; } .front .r-odd sup a { color: #FFFFFF; pointer-events: auto; }
 .r-high em { position: absolute; left: 0; right: 0; bottom: 4px; font: 400 12px/1.1 var(--sans); color: var(--quiet); } .r-years li b { font: 400 12px/1.3 var(--sans); font-variant-numeric: tabular-nums; } .r-years li:is(:first-child, :last-child) b { font-weight: 600; }
 .sheet .d-knob::after { display: none; } .b-can li span small { display: block; font-size: 12px; } .b-can ol { align-items: end; } .b-key { margin-top: 10px; } .b-small { margin-top: 14px; } .b-small summary { font-size: 14px; font-weight: 500; cursor: pointer; min-height: 24px; } .b-small .b-all { margin-top: 10px; }
@@ -119,3 +119,11 @@
 .front .n-yrs i { position: static; } .front .g-one header { align-items: start; }
 @media (min-width: 1181px) { .r-week .r-pic { --tall: 416px; } }
 .g-table thead th small { white-space: nowrap; }
+
+/* pass 8 */
+.g-table .g-bar { height: 14px; } .g-table td:nth-child(2) { width: 21%; } .g-table td:nth-child(n + 3) { width: 45px; } .g-table .c-ph { display: none; } .w-note { font-size: 12px; line-height: 1.3; color: var(--quiet); order: 3; margin-top: 2px; } .g-weeks > ol > li { display: flex; flex-direction: column; }
+.r-net rect, .r-near i i, .n-yrs > div > i > i { fill: #A8572A; background: #A8572A; } .r-net .n-in, .r-near i .n-in, .n-yrs > div > i > .n-in { fill: #D6A07C; background: #D6A07C; } .n-yrs > div > i > .n-now { background: #A8572A; } .front .r-near u { background: var(--ink); border-color: var(--ink); } .n-yrs > div { margin-bottom: 18px; } .front .n-yrs > div > i > i { position: relative; left: auto; right: auto; top: auto; } .n-yrs [data-v]::after { content: attr(data-v); position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(100% + 2px); font: 400 12px/1 var(--sans); color: var(--ink); }
+@media (max-width: 640px) { .g-table .c-ch { display: none; } .g-table .c-ph { display: block; } .g-table td:nth-child(2) { width: 17%; } .g-table td:nth-child(n + 3) { width: 41px; } }
+.g-one .r-tag { background: rgb(247 243 234 / 0.85); } .g-table .c-ch { white-space: nowrap; }
+@media (max-width: 640px) { .sheet .m-say.m-sole { transform: translate(84px, -106px); } .sheet .m-say.m-also:not(.m-east):not(.m-past) { transform: translate(25px, 17px); } }
+.front .n-yrs h4 { margin-bottom: 20px; }

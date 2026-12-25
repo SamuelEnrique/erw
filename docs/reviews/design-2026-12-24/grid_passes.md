@@ -163,3 +163,23 @@ Mended:
 3. **Heavy week or light**: under each region's use, its change on the same seven weekdays of 2025, by the region's own days, only where every hour is held. The East used less (New York and New England 11% less), the Northwest 10% more.
 4. A region's charts have short titles with the unit beneath; its table names the hours plainly. Where a region has few borders, each border's years are drawn under them.
 5. The Lower 48's bar is said to show shares only. The records' chart says why the Northwest's 2020 is off it. A new trial fails the page on any "NaN" or "undefined": this pass had one, seen by eye.
+
+## Pass 8
+
+Before: `stills/grid_p7_1440.jpg`, `stills/grid_p7_390.jpg`. After: `stills/grid_p8_1440.jpg`, `stills/grid_p8_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | One battery fleet in two colors; a flat opening chart where the years show a fall | No |
+| Trader | California's "1.9 unexplained" sits in the hours its batteries charge: is charging counted twice? | Yes |
+| Designer | Four unconnected facts under California; the same grey bars everywhere | (not asked) |
+
+Mended:
+
+1. **The gap has a cause, and the page gives it.** Tested on the hours: in the 117 hours of the week when California's batteries were not charging, its reports miss by 0.4 GW; in the 48 when they took more than 2 GW, by 7.4, while they were taking 6.5 (correlation -0.97). The 548 hours before the week and the 98 after it give the same. Texas, with charging on the same scale, has no gap. So California's reported use seems to include charging, which is also taken off what it made. The lead, note 1, the region's opening and its highest hour now say so; without it the week's use would be 29.1 GW, not 31.0. Worked out for every region by the page; only California meets the test.
+2. **One battery color**: California's "other", which is its batteries, is drawn with storage in one green, above and below zero, in the week, the November day and the table. The empty rows are gone, and a region's shares are of all it made (gas is 46%, not 48%).
+3. **The table can be read**: every bar one height, the change on 2025 in a column of its own with the Lower 48's (-3%), and "none" where hours are missing.
+4. The opening chart's caption gives the whole years: 4.8 in 2019, 3.4 in 2020, 2.8 so far in 2026. The map numbers the Northwest's 1.4 to the Southwest. On the phone no figure lies on the orange line. Flows are drawn in the color of a flow, not of gas.
+5. Regions with fewer than ten months of both years are listed apart. The Northwest, whose reports miss by 4% of its use, is named in note 1 as one to read with care.
+
+Not changed: the weather. The station table on this machine ends in September, so the East's 8 to 11% fall in use is not explained; that is for the review.

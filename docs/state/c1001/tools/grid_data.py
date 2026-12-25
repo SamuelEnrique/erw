@@ -20,6 +20,7 @@ import csv
 import json
 import pathlib
 import struct
+import subprocess
 import urllib.parse
 import urllib.request
 from calendar import monthrange
@@ -161,6 +162,14 @@ def main():
         raise SystemExit(f"the Lower 48 is not whole: sources missing {short}, hours {len(hour)} of {len(H)}")
     us = {s: [sum(hour[t].get(k) or 0 for k in ks) if t in hour else None for t in H] for s, ks in group.items()}
     us["other"] = [None if t not in hour or hour[t].get(tot) is None else hour[t][tot] - sum(us[s][i] for s in group) for i, t in enumerate(H)]
+    # the Lower 48's use on the same seven weekdays 52 weeks before, MW, from the main copy's eia930_daily_demand (reads only)
+    main = pathlib.Path(subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()).parent
+    ago = {(datetime.fromisoformat(week["days"]["from"]) + timedelta(days=i - 364)).strftime("%Y-%m-%dT00:00:00Z") for i in range(7)}
+    with open(main / "warehouse/output/eia930_daily_demand.csv", encoding="utf-8") as f:
+        then = {q[2]: float(q[3]) for q in (x.split(",", 4) for x in f if x.startswith("eia930:US48,demand_mwh,")) if q[2] in ago}
+    if len(then) != 7:
+        raise SystemExit(f"the Lower 48 a year before: {len(then)} of 7 days held")
+    out["us_ago"] = round(sum(then.values()) / 168)
     out["us"] = {s: pack(us[s]) for s in SRC}   # its use is the map's own line, in week.json
     tm = read(M / "trade_matrix.json")
     pairs = {}

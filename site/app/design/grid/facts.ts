@@ -31,11 +31,14 @@ export const list: Region[] = regions.map((r) => {
   const q = RAW[r.id], w = Object.fromEntries(Object.entries(q.week).map(([k, v]) => [k, unpack(v as string)])) as Record<string, (number | null)[]>;
   const make = hours.map((_, h) => (w.natural_gas[h] === null ? null : sum(SOURCES.map((s) => w[s.id]?.[h] ?? 0))));
   const use = mean(held(w.use)) / 1000, made = mean(held(make)) / 1000, net = mean(r.net) / 1000;
-  const src = NAMED.map((id) => ({ id, gw: mean(held(w[id] ?? [])) / 1000 || 0 })), named = sum(src.map((s) => s.gw)), first = [...src].sort((a, b) => b.gw - a.gw)[0];
+  const src = NAMED.map((id) => ({ id, gw: mean(held(w[id] ?? [])) / 1000 || 0 })), first = [...src].sort((a, b) => b.gw - a.gw)[0];
   const ys = Object.keys(q.peaks).filter((y) => y >= "2019").sort(), newest = ys[ys.length - 1], top = Object.values(q.peaks).reduce((a, p) => (p[0] > a[0] ? p : a)), record = top[2].slice(0, 4) === newest;
   const then = share(q.same.then, CLEAN), now = share(q.same.now, CLEAN);
   const missing = make.filter((v) => v === null).length, name = big(the(r.name)), it = plural(r.id) ? ["they", "their"] : ["it", "its"], verb = plural(r.id) ? "use" : "uses";
-  const called = SOURCES.find((s) => s.id === first.id)!.name, part = first.gw / named;
+  const called = SOURCES.find((s) => s.id === first.id)!.name, part = first.gw / made;
+  // does the gap open only while the batteries charge? then the reports count the charging as use as well as taking it off what was made
+  const charge = hours.map((_, h) => -Math.min(0, w.other?.[h] ?? 0) - Math.min(0, w.storage?.[h] ?? 0)), miss = hours.map((_, h) => (make[h] === null || w.use[h] === null ? null : make[h]! - w.use[h]! - r.net[h])), of = (ok: (c: number) => boolean) => hours.flatMap((_, h) => (miss[h] !== null && ok(charge[h]) ? [[miss[h]!, charge[h]]] : []));
+  const calm = of((c) => c < 200), hard = of((c) => c > 2000), twice = calm.length > 24 && hard.length > 24 && Math.abs(mean(calm.map((x) => x[0]))) < 700 && mean(hard.map((x) => x[0])) < -0.7 * mean(hard.map((x) => x[1])) ? { idle: calm.length, idleGap: mean(calm.map((x) => x[0])) / 1000, busy: hard.length, busyGap: mean(hard.map((x) => x[0])) / 1000, busyCharge: mean(hard.map((x) => x[1])) / 1000, charge: mean(charge) / 1000 } : null;
   // what is most unlike the rest about this region: the largest of these, each on a scale of its own
   const heads: [number, string][] = [
     [net > 0 ? (net / made) * 3.2 : 0, `${name} sent away ${n0((100 * net) / made)}% of the power ${it[0]} made`],
@@ -48,21 +51,22 @@ export const list: Region[] = regions.map((r) => {
   const pick = (r.id === LEAD ? heads.slice(2) : heads).reduce((a, b) => (b[0] > a[0] ? b : a));   // the lead has already told what its region sent
   const slice = (g: Partial<Record<Src, number>>, s: Src) => (100 * (g[s] ?? 0)) / NAMED.reduce((a, k) => a + (g[k] ?? 0), 0), gain = [...(now > then ? CLEAN : NAMED.filter((s) => !CLEAN.includes(s)))].sort((a, b) => slice(q.same.now, b) - slice(q.same.then, b) - (slice(q.same.now, a) - slice(q.same.then, a)))[0], gained = SOURCES.find((s) => s.id === gain)!.name;
   const deck = [
+    twice ? `The reports seem to count its batteries\u2019 charging as use: without it, use would be ${n1(use - twice.charge)} gigawatts, not ${n1(use)}.` : "",
     heads.indexOf(pick) === 5 ? `${gained === "Sun" ? "The sun" : gained} accounts for the most of it: ${n0(slice(q.same.then, gain))}% of the power then, ${n0(slice(q.same.now, gain))}% now.` : "",
-    r.id === LEAD ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
+    r.id === LEAD || twice ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
     heads.indexOf(pick) >= 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
     heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
-    heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}.`,
+    heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}${twice ? ", some of it charging" : ""}.`,
   ].filter(Boolean).join(" ");
-  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, heavy: q.heavy[0] !== null && q.heavy[1] ? 100 * (q.heavy[0] / q.heavy[1] - 1) : null, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length, q.bas.map((b) => b[0])), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
+  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, twice, heavy: q.heavy[0] !== null && q.heavy[1] ? 100 * (q.heavy[0] / q.heavy[1] - 1) : null, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length, q.bas.map((b) => b[0])), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
     near: links.filter((l) => l.a === r.id || l.b === r.id).map((l) => { const s = l.a === r.id ? 1 : -1, v = held(l.mw).map((x) => (s * x) / 1000), k = data.pairs[`${l.a}-${l.b}` as keyof typeof data.pairs] as unknown as Record<string, [number, number, number]> | undefined; const id = l.a === r.id ? l.b : l.a; return { id, name: nameOf(id), gw: mean(v), year: k ? Object.fromEntries(Object.entries(k).map(([y, x]) => [y, (s * x[0]) / 1000])) : {} }; }).sort((a, b) => Math.abs(b.gw) - Math.abs(a.gw)) };
 });
 export const byId = Object.fromEntries(list.map((r) => [r.id, r]));
-export const us = data.us as Packed;
+export const us = data.us as Packed, usHeavy = 100 * (mean(usDemand) / data.us_ago - 1);
 export { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week, big, whose };
 
 export const lead = (() => {
-  const from = byId[LEAD], over = from.over, near = [...from.near].sort((a, b) => b.gw - a.gw)[0], to = { ...near, net: byId[near.id]?.net ?? 0, use: byId[near.id]?.use ?? 0, made: byId[near.id]?.made ?? 0 }, back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
+  const from = byId[LEAD], over = from.over, near = [...from.near].sort((a, b) => b.gw - a.gw)[0], to = { ...near, net: byId[near.id]?.net ?? 0, use: byId[near.id]?.use ?? 0, made: byId[near.id]?.made ?? 0, twice: byId[near.id]?.twice ?? null }, back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
   // the same seven days of every year, all as the taking region's own operators reported them (yardstick.json, from eia930_daily_interchange); only where that file is of this region and this week
   const own = yard.region === to.id && yard.this_week.to === week.to ? [...Object.entries(yard.same_week), [week.to.slice(0, 4), yard.this_week]].map(([y, q]) => [y, (q as { by: Record<string, number> }).by[LEAD]] as [string, number]) : [];
@@ -84,9 +88,9 @@ export const records = (() => {
 })();
 /** Without burning fuel: the share from nuclear, wind, water and sun, 2019 against the newest year, over the months both hold. */
 export const clean = (() => {
-  const rows = [...list].map((r) => ({ id: r.id, name: r.name, then: r.then, now: r.now, months: r.sameMonths, base: r.base })).sort((a, b) => b.now - a.now), full = rows.filter((r) => r.months >= 6), few = rows.filter((r) => r.months < 6);
+  const rows = [...list].map((r) => ({ id: r.id, name: r.name, then: r.then, now: r.now, months: r.sameMonths, base: r.base })).sort((a, b) => b.now - a.now), full = rows.filter((r) => r.months >= 10), few = rows.filter((r) => r.months < 10);
   const up = [...full].sort((a, b) => b.now - b.then - (a.now - a.then))[0], down = [...full].sort((a, b) => a.now - a.then - (b.now - b.then))[0];
-  return { full, few, up, down, year: records.year, short: full.filter((r) => r.months < 11) };
+  return { full, few, up, down, year: records.year, short: rows.filter((r) => r.months < 11) };
 })();
 
 /** Why the two regions of the headline moved: the source that gained most in the one, and any nuclear plant closed since 2019 in the other. */
