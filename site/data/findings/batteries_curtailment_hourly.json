@@ -600,11 +600,11 @@
   "caiso_fuel_supply",
   "storage_buildout_monthly"
  ],
- "computed_at": "2026-12-23T23:30:16Z",
+ "computed_at": "2026-12-25T01:17:45Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_curtailment_hourly, BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR",
-  "Computed 2026-12-23T23:30:16Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-25T01:17:45Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per hour held (day and hour are Pacific): curtailed MW (solar plus wind), battery charging MW, net load MW (demand less solar and wind), the fleet's EIA-860M MW of the month, the largest charging hour of the 30 days before the day; a blank is not held",
   "Sources: caiso_curtailment_intervals, caiso_fuel_supply_history, caiso_fuel_supply, storage_buildout_monthly"
  ],
@@ -628,18 +628,18 @@
   "reconcile_max_abs_mwh": 0.0009843333336903015,
   "reconcile_days_within_1_mwh": 2840,
   "curtailment_last_day": "2026-12-03",
-  "supply_last_hour_utc": "2026-12-22T07:00:00Z"
+  "supply_last_hour_utc": "2026-12-23T07:00:00Z"
  },
  "downloads": {
   "csv": "erw_2026_caiso_curtailment_hourly.csv",
   "python": "batteries_curtailment_hourly.py",
   "stata": "batteries_curtailment_hourly.do"
  },
- "csv_sha256": "2d5103ff0d0ce1c115ae7abbcfe4aa15bc7d46f0bd1bc534dd7aa2782f30a11f",
+ "csv_sha256": "3be644ec1b30ba8cb0a9b801857da10103729b9f894d310afe9e534e71b963ba",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-23",
+   "name": "the findings library's cards as computed by 2026-12-25",
    "claims_tested": 20,
    "claims_passing": 14,
    "alpha": 0.05,

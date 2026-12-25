@@ -1,8 +1,8 @@
 # Energy Research Warehouse (ERW): the carbon behind What a datacenter pays; the default case's grid (session 228)
 # Balancing authority: eia930:ERCO (ERCOT). Variable intensity_demand: kg CO2 per MWh of consumed electricity (generation plus imports less exports), the ERW's from EIA-930's hourly CO2 estimates (docs/methods/emissions.md)
-# Rows: kind month, one per month held of carbon_intensity_monthly (89 rows, 2018-08 to 2026-11); kind hour, one per hour of carbon_intensity_hourly the live set holds up to the last price hour of erw_2026_datacenter_hourly.csv (10141 rows, 2025-10-19T17 to 2026-12-20T05 UTC, its rolling window of 430 days (session 245; 35 until then)). ts_utc is the month's or the hour's start
+# Rows: kind month, one per month held of carbon_intensity_monthly (89 rows, 2018-08 to 2026-11); kind hour, one per hour of carbon_intensity_hourly the live set holds up to the last price hour of erw_2026_datacenter_hourly.csv (10117 rows, 2025-10-20T17 to 2026-12-20T05 UTC, its rolling window of 430 days (session 245; 35 until then)). ts_utc is the month's or the hour's start
 # A month or an hour not in the table is not a row: nothing is filled
-# Source tables (ERW, the live set in Supabase, read with the public key at 2026-12-23T23:30:34Z): carbon_intensity_monthly, carbon_intensity_hourly (warehouse/derived/carbon_intensity.py on eia930_all_emissions)
+# Source tables (ERW, the live set in Supabase, read with the public key at 2026-12-25T01:18:03Z): carbon_intensity_monthly, carbon_intensity_hourly (warehouse/derived/carbon_intensity.py on eia930_all_emissions)
 # The page's arithmetic (method: /data/methods/cost_of_power): the load's carbon over the last twelve months is each month's energy times the month's intensity, over the months whose intensity is held; its own hours' intensity over the hourly window is the sum of weight x intensity over the sum of weights, over the hours the price and the intensity are both held
 # Written by site/scripts/write-datacenter-carbon.py; read by erw_2026_datacenter_replication.do and erw_2026_datacenter_replication.py beside erw_2026_datacenter_hourly.csv
 kind,ts_utc,kg_co2_per_mwh
@@ -95,30 +95,6 @@ month,2026-08-01T00:00:00Z,327.1712
 month,2026-09-01T00:00:00Z,340.6904
 month,2026-10-01T00:00:00Z,315.9090
 month,2026-11-01T00:00:00Z,327.3366
-hour,2025-10-19T17:00:00Z,215.3012
-hour,2025-10-19T18:00:00Z,220.8829
-hour,2025-10-19T19:00:00Z,228.4728
-hour,2025-10-19T20:00:00Z,230.9659
-hour,2025-10-19T21:00:00Z,234.0786
-hour,2025-10-19T22:00:00Z,276.9832
-hour,2025-10-19T23:00:00Z,356.7359
-hour,2025-10-20T00:00:00Z,377.6106
-hour,2025-10-20T01:00:00Z,362.5441
-hour,2025-10-20T02:00:00Z,337.2215
-hour,2025-10-20T03:00:00Z,300.9667
-hour,2025-10-20T04:00:00Z,281.8975
-hour,2025-10-20T05:00:00Z,268.8550
-hour,2025-10-20T06:00:00Z,258.1556
-hour,2025-10-20T07:00:00Z,254.4165
-hour,2025-10-20T08:00:00Z,253.8669
-hour,2025-10-20T09:00:00Z,253.6117
-hour,2025-10-20T10:00:00Z,261.4809
-hour,2025-10-20T11:00:00Z,267.1881
-hour,2025-10-20T12:00:00Z,272.9886
-hour,2025-10-20T13:00:00Z,228.0585
-hour,2025-10-20T14:00:00Z,186.7648
-hour,2025-10-20T15:00:00Z,165.3107
-hour,2025-10-20T16:00:00Z,171.0133
 hour,2025-10-20T17:00:00Z,190.0536
 hour,2025-10-20T18:00:00Z,209.3576
 hour,2025-10-20T19:00:00Z,220.1764

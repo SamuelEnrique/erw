@@ -255,7 +255,7 @@
       11.594504869377051,
       7.8258157099704455,
       11.711409035409138,
-      3.5212004629629705
+      3.534749068901311
      ],
      "hours_ge_1000": [
       0.0,
@@ -362,7 +362,7 @@
       3.0,
       1.75,
       4.0,
-      8.25,
+      8.5,
       34.0,
       15.75,
       6.75,
@@ -853,7 +853,7 @@
         11.594504869377051,
         7.8258157099704455,
         11.711409035409138,
-        3.5212004629629705
+        3.534749068901311
        ]
       },
       {
@@ -1125,11 +1125,11 @@
      },
      {
       "measure": "hours in the sample's top 1 percent",
-      "coef_per_gw": -1.6542885687639837,
-      "se": 0.7019765016933207,
-      "p": 0.020888348558635535,
+      "coef_per_gw": -1.6538146732303738,
+      "se": 0.7020242869874848,
+      "p": 0.02093224156032946,
       "n": 95,
-      "r2": 0.20433821209447356
+      "r2": 0.20430738083617206
      }
     ],
     "in_words": "ERCOT: with load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a worst-interval multiple 9.50 lower (standard error 2.09, p < 0.001).",
@@ -1238,7 +1238,7 @@
       4.269152371760578,
       3.5737469347883333,
       2.4348835375227167,
-      3.0189288324558996
+      3.2077503173348343
      ],
      "hours_ge_1000": [
       null,
@@ -1425,7 +1425,7 @@
       0.25,
       11.25,
       0.75,
-      11.25,
+      11.0,
       0.0,
       3.0,
       0.25,
@@ -1434,7 +1434,7 @@
       3.75,
       7.5,
       0.25,
-      1.25
+      1.75
      ],
      "hours_ge_250": [
       null,
@@ -1728,7 +1728,7 @@
         4.269152371760578,
         3.5737469347883333,
         2.4348835375227167,
-        3.0189288324558996
+        3.2077503173348343
        ]
       },
       {
@@ -1844,7 +1844,7 @@
       },
       "after": {
        "period": "2026",
-       "text": "13.9x"
+       "text": "13.8x"
       },
       "unit": ""
      },
@@ -1892,11 +1892,11 @@
      },
      {
       "measure": "hours in the sample's top 1 percent",
-      "coef_per_gw": -1.7674916781281884,
-      "se": 0.8471197710325865,
-      "p": 0.04688717720513371,
+      "coef_per_gw": -1.7672840138110009,
+      "se": 0.8467051592496457,
+      "p": 0.04681133601720108,
       "n": 41,
-      "r2": 0.4963715948947973
+      "r2": 0.4964191708824798
      }
     ],
     "in_words": "CAISO: with load, Henry Hub and the month of the year held fixed, the battery coefficient on the multiple is -0.77 per GW with a standard error of 0.38 (p = 0.054): flat.",
@@ -2662,8 +2662,8 @@
    "unit": ""
   }
  ],
- "why": "A battery that sells into a spike makes the spike smaller, so a big enough fleet should eat its own lunch. Texas has the fleet, 94 MW in 2019-01 and 19,655 MW in 2026-11 (EIA-860M), and its worst-interval multiple went from 126.6x in 2019 to 12.1x in 2025, its hours at or above USD 1,000 from 26 to 2. California spoils the story: its fleet grew from 6,196 MW in 2023-07 to 17,502 MW, and its multiple rose from 13.9x in 2026 to 13.9x in 2026 to date; the warehouse holds its prices from 2023-07 only, so the years in which that fleet was built are not on the chart. ERCOT: with load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a worst-interval multiple 9.50 lower (standard error 2.09, p < 0.001). Nothing here separates a fleet from the years it arrived in, and a grid with one year of prices has no before to compare.",
- "footnote": "Data: real-time prices, ERCOT HB_HUBAVG (15-minute, ercot_all_hub_prices_history and iso_rtm_hub_prices, 2019-01 to 2026-12-23, 279,648 intervals in 96 local months, America/Chicago, top 1 percent at 294.02 USD/MWh); CAISO TH_SP15_GEN-APND (15-minute, iso_hub_prices_history and iso_rtm_hub_prices, 2023-07 to 2026-12-23, 121,444 intervals in 42 local months, America/Los_Angeles, top 1 percent at 103.95 USD/MWh); SPP SPPNORTH_HUB (15-minute, iso_hub_prices_history and iso_rtm_hub_prices, 2024-09 to 2026-12-23, 80,356 intervals in 28 local months, America/Chicago, top 1 percent at 233.86 USD/MWh). A grid's panel starts where its prices start in the warehouse; nothing earlier is filled. Per grid, local month and local year: the median and the 99.9th percentile (numpy linear percentiles, no cap or exclusion), their ratio (the worst-interval multiple), hours at or above USD 1,000 and USD 250 (intervals times their length), and hours at or above the 99th percentile of every interval of that grid's own sample (one fixed threshold per grid). a grid with one full year is compared with the year to date and labeled so. Fleet: storage_buildout_monthly, battery_operating_mw of iso:ercot, iso:caiso, iso:nyiso, iso:isone and iso:spp. A unit is a generator with prime mover BA in EIA-860M's inventory; it is assigned to a grid by its balancing authority code (ERCO, CISO, NYIS, ISNE, SWPP) and counted at nameplate MW from its first operating month until the month it retired (inventory of 2026-11; months after it carry no fleet figure). Load: ERCOT from ercot_zone_load_hourly, monthly mean; the other grids from eia930_daily_demand (EIA-930 daily MWh of the balancing authority over 24, mean of the month's days, EIA's Eastern day). Gas: eia_fuel_spot_prices Henry Hub daily spot, monthly mean. Regression, per grid: OLS of each monthly spike measure on battery GW, mean load in GW, Henry Hub in USD/MMBtu and eleven month-of-year dummies (15 parameters), over the months with every regressor held, HC1 standard errors, p from Student's t: ERCOT 95 months; CAISO 41 months; SPP 27 months. No instrument, no event window: associations. MISO is paused while its terms are reviewed and PJM needs a licensed source: neither is requested, neither is data here. ISO-NE, MISO, NYISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
+ "why": "A battery that sells into a spike makes the spike smaller, so a big enough fleet should eat its own lunch. Texas has the fleet, 94 MW in 2019-01 and 19,655 MW in 2026-11 (EIA-860M), and its worst-interval multiple went from 126.6x in 2019 to 12.1x in 2025, its hours at or above USD 1,000 from 26 to 2. California spoils the story: its fleet grew from 6,196 MW in 2023-07 to 17,502 MW, and its multiple rose from 13.8x in 2026 to 13.8x in 2026 to date; the warehouse holds its prices from 2023-07 only, so the years in which that fleet was built are not on the chart. ERCOT: with load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a worst-interval multiple 9.50 lower (standard error 2.09, p < 0.001). Nothing here separates a fleet from the years it arrived in, and a grid with one year of prices has no before to compare.",
+ "footnote": "Data: real-time prices, ERCOT HB_HUBAVG (15-minute, ercot_all_hub_prices_history and iso_rtm_hub_prices, 2019-01 to 2026-12-24, 279,744 intervals in 96 local months, America/Chicago, top 1 percent at 293.94 USD/MWh); CAISO TH_SP15_GEN-APND (15-minute, iso_hub_prices_history and iso_rtm_hub_prices, 2023-07 to 2026-12-24, 121,540 intervals in 42 local months, America/Los_Angeles, top 1 percent at 103.96 USD/MWh); SPP SPPNORTH_HUB (15-minute, iso_hub_prices_history and iso_rtm_hub_prices, 2024-09 to 2026-12-23, 80,356 intervals in 28 local months, America/Chicago, top 1 percent at 233.86 USD/MWh). A grid's panel starts where its prices start in the warehouse; nothing earlier is filled. Per grid, local month and local year: the median and the 99.9th percentile (numpy linear percentiles, no cap or exclusion), their ratio (the worst-interval multiple), hours at or above USD 1,000 and USD 250 (intervals times their length), and hours at or above the 99th percentile of every interval of that grid's own sample (one fixed threshold per grid). a grid with one full year is compared with the year to date and labeled so. Fleet: storage_buildout_monthly, battery_operating_mw of iso:ercot, iso:caiso, iso:nyiso, iso:isone and iso:spp. A unit is a generator with prime mover BA in EIA-860M's inventory; it is assigned to a grid by its balancing authority code (ERCO, CISO, NYIS, ISNE, SWPP) and counted at nameplate MW from its first operating month until the month it retired (inventory of 2026-11; months after it carry no fleet figure). Load: ERCOT from ercot_zone_load_hourly, monthly mean; the other grids from eia930_daily_demand (EIA-930 daily MWh of the balancing authority over 24, mean of the month's days, EIA's Eastern day). Gas: eia_fuel_spot_prices Henry Hub daily spot, monthly mean. Regression, per grid: OLS of each monthly spike measure on battery GW, mean load in GW, Henry Hub in USD/MMBtu and eleven month-of-year dummies (15 parameters), over the months with every regressor held, HC1 standard errors, p from Student's t: ERCOT 95 months; CAISO 41 months; SPP 27 months. No instrument, no event window: associations. MISO is paused while its terms are reviewed and PJM needs a licensed source: neither is requested, neither is data here. ISO-NE, MISO, NYISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
  "numbers": {
   "ercot_first_year": "2019",
   "ercot_last_full_year": "2025",
@@ -2671,7 +2671,7 @@
   "ercot_multiple_last": 12.141762850467437,
   "ercot_hours1000_first": 26.25,
   "ercot_hours1000_last": 2.25,
-  "ercot_hours_top1_first": 84.5,
+  "ercot_hours_top1_first": 84.75,
   "ercot_hours_top1_last": 10.75,
   "ercot_p999_first": 2414.866270000294,
   "ercot_p999_last": 311.80047000000377,
@@ -2693,11 +2693,11 @@
   "ercot_reg_hours1000_coef": -1.0368490221437612,
   "ercot_reg_hours1000_se": 0.47773504392223515,
   "ercot_reg_hours1000_p": 0.032946626570323975,
-  "ercot_reg_top1_coef": -1.6542885687639837,
-  "ercot_reg_top1_se": 0.7019765016933207,
-  "ercot_reg_top1_p": 0.020888348558635535,
+  "ercot_reg_top1_coef": -1.6538146732303738,
+  "ercot_reg_top1_se": 0.7020242869874848,
+  "ercot_reg_top1_p": 0.02093224156032946,
   "ercot_n_months": 96,
-  "ercot_n_intervals": 279648,
+  "ercot_n_intervals": 279744,
   "ercot_full_years": 8,
   "ercot_reg_df": 80,
   "caiso_first_year": "2024",
@@ -2707,7 +2707,7 @@
   "caiso_first_month": "2023-07",
   "caiso_last_month": "2026-12",
   "caiso_n_months": 42,
-  "caiso_n_intervals": 121444,
+  "caiso_n_intervals": 121540,
   "caiso_fleet_first_month": "2023-07",
   "caiso_fleet_first_mw": 6195.8,
   "caiso_fleet_last_month": "2026-11",
@@ -2721,20 +2721,20 @@
   "caiso_p999_first": 226.2863615000006,
   "caiso_median_first": 32.97885,
   "caiso_share_first_pct": 100.0,
-  "caiso_multiple_last": 13.85382832592971,
+  "caiso_multiple_last": 13.79576187767439,
   "caiso_hours1000_last": 2.75,
-  "caiso_hours_top1_last": 88.75,
+  "caiso_hours_top1_last": 89.0,
   "caiso_hours250_last": 12.75,
-  "caiso_p999_last": 401.62802470003265,
-  "caiso_median_last": 28.9904,
-  "caiso_share_last_pct": 97.26027397260275,
-  "caiso_multiple_this": 13.85382832592971,
+  "caiso_p999_last": 400.132277500068,
+  "caiso_median_last": 29.004,
+  "caiso_share_last_pct": 97.53424657534246,
+  "caiso_multiple_this": 13.79576187767439,
   "caiso_hours1000_this": 2.75,
-  "caiso_hours_top1_this": 88.75,
+  "caiso_hours_top1_this": 89.0,
   "caiso_hours250_this": 12.75,
-  "caiso_p999_this": 401.62802470003265,
-  "caiso_median_this": 28.9904,
-  "caiso_share_this_pct": 97.26027397260275,
+  "caiso_p999_this": 400.132277500068,
+  "caiso_median_this": 29.004,
+  "caiso_share_this_pct": 97.53424657534246,
   "caiso_reg_n": 41,
   "caiso_reg_df": 26,
   "caiso_reg_first": "2023-07",
@@ -2747,10 +2747,10 @@
   "caiso_reg_hours1000_se": 0.024056631637053714,
   "caiso_reg_hours1000_p": 0.29457518125711046,
   "caiso_reg_hours1000_r2": 0.4569173999444769,
-  "caiso_reg_top1_coef": -1.7674916781281884,
-  "caiso_reg_top1_se": 0.8471197710325865,
-  "caiso_reg_top1_p": 0.04688717720513371,
-  "caiso_reg_top1_r2": 0.4963715948947973,
+  "caiso_reg_top1_coef": -1.7672840138110009,
+  "caiso_reg_top1_se": 0.8467051592496457,
+  "caiso_reg_top1_p": 0.04681133601720108,
+  "caiso_reg_top1_r2": 0.4964191708824798,
   "spp_first_year": "2025",
   "spp_last_full_year": "2026",
   "spp_this_year": "2026",
@@ -2887,11 +2887,11 @@
   "eia930_daily_demand",
   "eia_fuel_spot_prices"
  ],
- "computed_at": "2026-12-23T23:30:04Z",
+ "computed_at": "2026-12-25T01:17:33Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_lunch_grids, BATTERIES ATE THEIR OWN LUNCH? GRID BY GRID",
-  "Computed 2026-12-23T23:30:04Z by warehouse/analysis/findings/batteries_lunch_grids.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-25T01:17:33Z by warehouse/analysis/findings/batteries_lunch_grids.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid and local month and one per grid and local year (kind): the spike measures, the grid's battery fleet, its mean load and Henry Hub; share_of_year_pct is the share of the year's intervals held and full_year whether it is at least 90 percent. MISO and PJM are not in the file: paused, and licensed",
   "Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history, iso_zone_prices_history, storage_buildout_monthly, ercot_zone_load_hourly, eia930_daily_demand, eia_fuel_spot_prices"
  ],
@@ -2900,17 +2900,17 @@
   "first_year": 2019,
   "grids": {
    "ercot": {
-    "top1_threshold_usd_mwh": 294.0205999999994,
-    "last_interval_utc": "2026-12-23T05:45:00Z",
+    "top1_threshold_usd_mwh": 293.9369000000012,
+    "last_interval_utc": "2026-12-24T05:45:00Z",
     "first_interval_utc": "2019-01-01T06:00:00Z",
-    "n_intervals": 279648,
+    "n_intervals": 279744,
     "load_how": "ercot_zone_load_hourly, the ERCOT total row"
    },
    "caiso": {
-    "top1_threshold_usd_mwh": 103.94643899999983,
+    "top1_threshold_usd_mwh": 103.95742,
     "first_interval_utc": "2023-07-06T07:00:00Z",
-    "last_interval_utc": "2026-12-23T07:45:00Z",
-    "n_intervals": 121444,
+    "last_interval_utc": "2026-12-24T07:45:00Z",
+    "n_intervals": 121540,
     "load_how": "eia930_daily_demand, EIA's daily MWh over 24, mean of the month's days"
    },
    "nyiso": {
@@ -2921,10 +2921,10 @@
     "load_how": "eia930_daily_demand, EIA's daily MWh over 24, mean of the month's days"
    },
    "isone": {
-    "top1_threshold_usd_mwh": 289.0286230000001,
+    "top1_threshold_usd_mwh": 288.99700899999993,
     "first_interval_utc": "2024-09-01T04:00:00Z",
-    "last_interval_utc": "2026-12-23T04:45:00Z",
-    "n_intervals": 73732,
+    "last_interval_utc": "2026-12-24T04:45:00Z",
+    "n_intervals": 73828,
     "load_how": "eia930_daily_demand, EIA's daily MWh over 24, mean of the month's days"
    },
    "spp": {
@@ -2938,12 +2938,12 @@
   "ercot_card": {
    "hub": "HB_HUBAVG",
    "first_year": 2019,
-   "top1_threshold_usd_mwh": 294.0205999999994,
-   "last_interval_utc": "2026-12-23T05:45:00Z",
-   "n_intervals_all": 279648,
+   "top1_threshold_usd_mwh": 293.9369000000012,
+   "last_interval_utc": "2026-12-24T05:45:00Z",
+   "n_intervals_all": 279744,
    "load_how": "the ERCOT total row",
    "fleet_last_month": "2026-11",
-   "henry_hub_days": 1996
+   "henry_hub_days": 2001
   },
   "fleet_last_month": "2026-11"
  },
@@ -2952,11 +2952,11 @@
   "python": "batteries_lunch_grids.py",
   "stata": "batteries_lunch_grids.do"
  },
- "csv_sha256": "52a465e6fef09f3c672b4a142dfcdc74dddb56547a019b472405e54983ac7624",
+ "csv_sha256": "69ca4d6b36b441537fa1ae0ca75cf9f97b37e06864112f7342b9fb15b8571312",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-23",
+   "name": "the findings library's cards as computed by 2026-12-25",
    "claims_tested": 20,
    "claims_passing": 14,
    "alpha": 0.05,
@@ -2966,10 +2966,10 @@
    "q_bh": {
     "ercot_reg_multiple_p": 4.316956554969071e-05,
     "ercot_reg_hours1000_p": 0.05565723322975577,
-    "ercot_reg_top1_p": 0.04177669711727107,
+    "ercot_reg_top1_p": 0.04186448312065892,
     "caiso_reg_multiple_p": 0.0713864279054553,
     "caiso_reg_hours1000_p": 0.327305756952345,
-    "caiso_reg_top1_p": 0.06698168172161958,
+    "caiso_reg_top1_p": 0.06687333716743012,
     "spp_reg_multiple_p": 0.5587473748181724,
     "spp_reg_hours1000_p": 0.16243864886299833,
     "spp_reg_top1_p": 0.05565723322975577
@@ -3005,11 +3005,11 @@
      "spec": "ercot:hours_top1pct",
      "label": "ERCOT: hours in the sample's top 1 percent, per GW of batteries",
      "numbers_key": "ercot_reg_top1",
-     "coef": -1.654288568763974,
-     "se_hc1": 0.7019765016933542,
-     "p_hc1": 0.02088834855864216,
-     "se_nw": 0.7159550946085125,
-     "p_nw": 0.023431012914224177,
+     "coef": -1.653814673230364,
+     "se_hc1": 0.7020242869875544,
+     "p_hc1": 0.020932241560342436,
+     "se_nw": 0.7158836081794369,
+     "p_nw": 0.02345608556456445,
      "nw_lag": 3,
      "n": 95
     },
@@ -3041,11 +3041,11 @@
      "spec": "caiso:hours_top1pct",
      "label": "CAISO: hours in the sample's top 1 percent, per GW of batteries",
      "numbers_key": "caiso_reg_top1",
-     "coef": -1.7674916781280245,
-     "se_hc1": 0.8471197710325395,
-     "p_hc1": 0.04688717720514123,
-     "se_nw": 0.8744221710170799,
-     "p_nw": 0.05365303072224715,
+     "coef": -1.7672840138108374,
+     "se_hc1": 0.8467051592496959,
+     "p_hc1": 0.046811336017231975,
+     "se_nw": 0.8739656922087722,
+     "p_nw": 0.053562969229957444,
      "nw_lag": 3,
      "n": 41
     },
