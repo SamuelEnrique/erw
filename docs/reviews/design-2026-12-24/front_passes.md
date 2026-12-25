@@ -950,3 +950,24 @@ Not changed.
 - A correction to the ERW's own figures and an address for errors: the ERW holds no such list and the site prints no address. For Samuel.
 
 Before: `stills/p35_1440.jpg`, `stills/p35_390.jpg`. After: `stills/p36_1440.jpg`, `stills/p36_390.jpg`.
+
+## Pass 37 (sessions 43000)
+
+Three fresh readers on pass 36, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page. Three refinements". Venture partner: yes; every point is one for Samuel, as in
+passes 33 to 36. Designer: five faults and a matter of taste, and "The rest looks chosen". Fact checker: no wrong number, two links that did not carry their story on, two loose wordings.
+
+What a reader sees:
+
+1. The grey dates are gone, and no figure has lost its date. The head of the section says "Undated figures are of 21 to 24 December", computed from the five tools it speaks for; the bills and the companies have theirs in the
+   sentence. Three designers running had named the stamps; the spec wants every figure dated. Both now hold.
+2. The price board's head is a headline and one paragraph. How to read the lines is below, with the star that marks a power price's change: "* Between seven-day means".
+3. "6.6% in a week*" in place of "6.6% in 7-day mean", so that all fourteen read alike.
+4. Under the mouse the high and the low keep their size and place, and "in 60 days" stands where "1 year" stands. The still for the readers now has the pointer on the line, where the cell gives the day and its price.
+5. "Continued in Where power is cheap" opens the hubs ranked by hours below zero over a year, and "Continued in Every state" opens the country. Pass 36 had sent them to the newest prices and to Texas.
+6. The sun is a line over a pale fill, not a solid mass heavier than the gas it is set against.
+7. Research's 7 pm bar is red, as its figure is. The map's second key says "Gigawatts net, in or out" and stands clear of the row below it.
+8. Note 3 says that the refining margin is divided by three. As it stood, a reader who followed it got about $86, not $28.78.
+
+Not changed. The plot of gas and the sun is wider than the chart above it, which has the table beside it. "Where power is cheap" ends its year in October, one month before the page's.
+
+Before: `stills/p36_1440.jpg`, `stills/p36_390.jpg`. After: `stills/p37_1440.jpg`, `stills/p37_390.jpg`.

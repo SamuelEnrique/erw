@@ -204,11 +204,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? (story ? "m-say" : "m-say m-sole") : touches(l, home) ? `m-say m-also${isNext(l) ? " m-red" : ""}` : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0 }}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad && ["CAN-MIDW", "MEX-TEX"].includes(`${l.a}-${l.b}`)).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           {links.map((l, i) => { const at = BESIDE[`${l.a}-${l.b}`], v = flow(i); const rule = RULE[`${l.a}-${l.b}`], opacity = !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0; return !at || isFirst(l) || touches(l, home) || (story && touches(l, story)) || !(l.abroad || listed.includes(`${l.a}-${l.b}`)) || Math.abs(v) < 500 ? null : <g key={`e${i}`} className="m-east" style={{ opacity }}>{rule && <line x1={rule[0]} y1={rule[1]} x2={rule[2]} y2={rule[3]} />}<text x={at[0]} y={at[1]} className={l.abroad ? "m-say m-also m-east m-sky" : "m-say m-also m-east"}>{gw(v)} GW</text></g>; })}
-          <g className="m-key" transform="translate(0 479)">
+          <g className="m-key" transform="translate(0 470)">
             {story && <><rect x="0" y="-42" width="16" height="12" className="k-ground" /><text x="24" y="-31">EIA&rsquo;s {name(story)}</text></>}
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><line x1="4" x2="38" className="k-dots" style={{ strokeWidth: 1.6 + v / 1800 }} /><text x="20" y="23">{v / 1000}</text></g>)}
-            <text y="78">Net, in or out</text>
+            <text y="78">Gigawatts net, in or out</text>
             {KEY_MW.map((v, i) => { const rad = disc(v); return <circle key={v} cx={20 + i * 58} cy="102" r={rad - 0.75} />; })}
             {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="136" className="k-n">{v / 1000}</text>)}
           </g>

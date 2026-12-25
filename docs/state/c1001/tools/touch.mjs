@@ -31,7 +31,7 @@ await withBrowser(async (h) => {
   { await mouse(5, 5); const a = await text(".f-now"); await h.evaluate("document.querySelector('.f-play').focus()"); await key("ArrowRight"); const b = await text(".f-now"); say("arrow key on the panel", a !== b, `${a} then ${b}`); await h.evaluate("document.querySelector('.f-avg').click()"); await sleep(150); const c = await text(".f-now"); say("back to the average", c === a, c); }
   { const [x, y] = await mid('[data-pair]'); await mouse(x, y); const t = await text(".f-tip"); say("hover a ranked exchange", /MW on average/.test(t), t); await mouse(5, 5); }
   { const held = await h.evaluate("[...document.querySelectorAll('.front a[href]')].map((e) => e.getAttribute('href')).filter((u) => /miso|pjm|nyiso|isone/i.test(u)).join(' ')"); say("no link to a held grid", held === "", held || "none"); }
-  { const [x, y] = await mid(".f-board li:nth-child(3)"); await mouse(x, y); const t = await text(".f-board li:nth-child(3)"); say("hover a price", /in 60 days/.test(t), t); await shot("hover_price.png"); }
+  { const [x, y] = await mid(".f-board li:nth-child(3) .f-spark"); await mouse(x, y); const t = await text(".f-board li:nth-child(3)"); say("hover a price", /in 60 days/.test(t), t); await shot("hover_price.png"); }
   { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await mouse(x + 40, y); const b = await text(".f-read"); say("hover the year", a !== b, b); await shot("hover_year.png"); }
   { const [x, y] = await mid(".f-stack"); await mouse(x, y); const t = await text(".f-day table caption"); say("hover the day", /to/.test(t), t); }
 

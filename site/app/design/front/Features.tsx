@@ -113,7 +113,8 @@ export function OneDay({ mix }: { mix: Mix }) {
       <div>
         <svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
           {[100, 200].filter((g) => g * 1000 < high).map((g) => <line key={g} x1="0" x2="400" y1={100 - (1e5 * g) / high} y2={100 - (1e5 * g) / high} className="s-rule" />)}
-          <path d={`M0,100L${two[1].mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * Math.max(0, v)) / high).toFixed(1)}`).join("L")}L400,100Z`} fill={FILL.solar} />
+          <path d={`M0,100L${two[1].mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * Math.max(0, v)) / high).toFixed(1)}`).join("L")}L400,100Z`} className="s-sun" />
+          <path d={`M${two[1].mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * Math.max(0, v)) / high).toFixed(1)}`).join("L")}`} className="s-gas" style={{ stroke: FILL.solar }} />
           <path d={`M${two[0].mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * v) / high).toFixed(1)}`).join("L")}`} className="s-gas" />
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="100" className="s-two" />}
         </svg>
