@@ -33,3 +33,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **The electric car game (`/play/ev`) should not open as it stands.** It calls prices of August and early November the newest. With today's, a car pays back in 5.1 years and not 3.6, and ten places turn from worth it to not (C1003-191).
 
 **The COVID page (`/events/covid-2020`) should not open as it stands.** The country's fall is about 10.0 percent at the lowest and not 10.62, because one utility is counted in 2019 and not in 2020, and power between two regions is drawn the wrong way (C1003-198, 199).
+
+**The known faults, about and start pages (`/data/faults`, `/about`, `/start`) should not open as they stand.** The first says that it lists every fault and that fixed ones show in no table; at least seven are missing and three tables were never built again (C1003-209, 210). The other two count tables that no visitor can read, and 59 as public that the license record does not clear (C1003-212, 213).

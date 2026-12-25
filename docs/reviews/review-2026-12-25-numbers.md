@@ -38,7 +38,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The COVID page (`/events/covid-2020`) should not open as it stands.** The country's fall is about 10.0 percent at the lowest and not 10.62, because one utility is counted in 2019 and not in 2020, and power between two regions is drawn the wrong way (C1003-198, 199).
 
-**So far: 61 read. Right: 2. Right with a named mend: 47. Do not open: 12.**
+**The known faults, about and start pages (`/data/faults`, `/about`, `/start`) should not open as they stand.** The first says that it lists every fault and that fixed ones show in no table; at least seven are missing and three tables were never built again (C1003-209, 210). The other two count tables that no visitor can read, and 59 as public that the license record does not clear (C1003-212, 213).
+
+**So far: 67 read. Right: 2. Right with a named mend: 50. Do not open: 15.**
 
 ## One line a page
 
@@ -56,6 +58,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/data/methods` | **Do not open** | One or more notes hold what no visitor may see (C1003-181) |
 | `/play/ev` | **Do not open** | Its prices are those of August and early November under the word "newest", and ten places change their answer (C1003-191). One script mends it |
 | `/events/covid-2020` | **Do not open** | Its headline fall and the direction of its power between regions are wrong (C1003-198, 199), and it has the carbon and hydro faults of C1003-172 and 173 |
+| `/data/faults` | **Do not open** | It says that it lists every fault and that no table shows a wrong figure for those it calls fixed, and neither is so (C1003-209, 210) |
+| `/about` | **Do not open** | Its two counts and its sentence on copies are untrue (C1003-212 to 214). All three are words or a filter |
+| `/start` | **Do not open** | It gives the counts of C1003-212 and 213 and a link that has ended |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -103,6 +108,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research: commercial electricity in Virginia` | **Right with a named mend** | Virginia ends in 2024 beside a finding that gives 2025 (C1003-206) |
 | `Research: ERCOT's midday price` | **Right with a named mend** | The title does not name the grid (C1003-207) |
 | `Research: U.S. share of the world's oil and liquids` | **Right with a named mend** | Three years have been revised, and "liquids" is not explained (C1003-208) |
+| `/tour` | **Right with a named mend** | The paused digest (C1003-215) |
+| `/` | **Right with a named mend** | "Strongest flag of the day" is the twelfth, and a record is one new plant (C1003-216) |
+| `/ask` | **Right with a named mend** | Two sample questions meet California's demand (C1003-51) and the hybrids of C1003-57 |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 
@@ -126,7 +134,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (56)
+### A main figure or sentence is wrong (60)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -331,12 +339,40 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `generation_mix.py` calls `write_csv` (`iso_prices.py:810`), which merges, without naming the rows that are gone, so 307 rows of 27 September stand beside the new ones. Also the grid page by state, `q_generation_mix.py`, `funfact.py`, `mix_views.py`. **Any other builder that writes a whole table through `write_csv` without `gone` can keep old rows in the same way: only two files in `warehouse/` pass it. The others were not searched**.
 - Mend: Pass the dropped keys as `gone`, then build again; `mix_history.json` too.
 
+**C1003-209. Faults called fixed still stand in three tables** (`/data/faults`)
+
+- It says: 19 faults are fixed: no table shows the wrong figure
+- Right: `ba_supply_monthly` still gives PJM 4,165,723 thousand MWh for October 2021 (55,905 by the rule) and New York 12,654,357 for February 2026 (12,268,881); `ai_power_regions` gives California's carbon as 142.8 (142.2); `event_window_daily` is C1003-172.
+- Cause: `ba_supply.py`, `ai_power_regions.py` and `event_window.py` were not run after the ruling of 30 November; `faults.yaml` says fixed. The exchange view of `/grid`, a draft report, Ask and the downloads read them.
+- Mend: Run the three and load; until then call entries 2 to 9 open.
+
 **C1003-75. Choosing 2026 charges ten months as a whole year, for twenty years** (`/cost-of-power`)
 
 - It says: A year's energy: USD 24.91 million; present value USD 218.02 million
 - Right: 29.91 and about 261.8. Three labels also say "last twelve months" for any window chosen.
 - Cause: `site/app/cost-of-power/model.ts:81` (k = 1); fixed words in `LoadScenarios.tsx`. By reading, the same in `seller/model.ts` and `battery/Scenarios.tsx:96`.
 - Mend: Scale by the hours held, and take the labels from the window.
+
+**C1003-210. "Every fault" leaves out at least seven of the publishers' own** (`/data/faults`)
+
+- It says: Lists every fault
+- Right: Missing: SPP's repeated hours (C1003-66, 141), Tennessee's 43,225 MW (92), the queue file's repeats (83), California's late hour from June 2022 (137), PJM's ties (41), Oregon's class (91), and a notice's misprint (161).
+- Cause: `data/faults/page.tsx:48` and a list kept by hand.
+- Mend: Add the seven, and write "recorded so far".
+
+**C1003-212. Two in five of the tables "the tools read" cannot be read** (`/about`)
+
+- It says: The tools read 97 tables, 20,056,008 rows
+- Right: 57 are in the live set, 8,483,195 rows in the catalogue and about 1.44 million loaded. The other 40 have no row there, and Ask and the downloads refuse them.
+- Cause: `site/lib/about.ts:21` does not test `in_live_set`. Also `/start` and `/data`.
+- Mend: Count only those in the live set, or say "the catalogue lists".
+
+**C1003-213. Tables called public that the license record does not clear** (`/about`)
+
+- It says: 616 public tables, 178,828,531 rows
+- Right: 557 and 173,561,070; of the other 59, 50 read "license needed". `/data` lists 117.
+- Cause: `warehouse/metadata/build_status.py:244` counts a column of `coverage.csv`, not the verdict. Also `/start`, `/data` and `STATUS.md`.
+- Mend: Count the verdict.
 
 **C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
 
@@ -520,7 +556,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (74)
+### A statement is untrue (79)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -556,6 +592,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 93.09 from 1 January, when a surcharge has ended; 95.45 since 13 November, when a refund did. California's rates often change on 1 January too.
 - Cause: `bill_rules.json:556`: a line has no last day.
 - Mend: A last day on such lines; read the five tariffs again in January where their terms allow it.
+
+**C1003-215. A link that has ended, and daily things that have stopped** (`/start`)
+
+- It says: The review link works until the end of 17 December; one finding a day; a daily digest
+- Right: The day has passed; 14 findings and none since 17 December; the newest digest is of 12 November.
+- Cause: `site/lib/reviewer.ts:25`, `site/app/start/page.tsx:177` and `:202`; `site/lib/tour.ts`, `site/app/tour/page.tsx:23`. The same words on `/tour`, `/privacy`, `/research`, `/digest`, `/roundup` and `/subscribe`.
+- Mend: Hide the line once it has ended; date the findings; say that the digest is paused.
 
 **C1003-32. What is being built: nuclear shown as hybrid, hydrogen as hydro** (`/grid?grid=ercot`)
 
@@ -998,12 +1041,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `region_files.py:444-450` averages whichever years exist; a set of `/learn/problems` too.
 - Mend: Equal years, or name them.
 
+**C1003-211. Entries that are out of date** (`/data/faults`)
+
+- It says: California's supply lacks four days; an autumn day of its prices is not written; interchange below 500 MWh; several fixed entries say "still open"
+- Right: Five days (2 November 2025; 21 August, 22 September, 1 and 16 November 2026), and 8 March is held; all 25 hours are held; 5,000.
+- Cause: `faults.yaml`, the fields `open`, `erw_does` and `evidence`.
+- Mend: Rewrite them and take the snapshot again.
+
 **C1003-38. "The latest day EIA has published" was two days old** (`/grid (the Lower 48)`)
 
 - It says: the latest day EIA has published, so far: 2026-12-23 ... 2,012,931 MWh
 - Right: 25 December, 1,996,199 MWh, as the same page's mix view gave a second later; `/grid` itself drew all of 24 December lower down.
 - Cause: `site/components/grid/MixView.tsx:106` asks with no date, so its kept answer never changes and is served first (inferred: the answer's headers were not kept). The strip stands on every grid's mix view but California's; `app/page.tsx:52` and `:110`, `app/start/page.tsx:69` and `lib/grid.ts:127` read the same way and were not caught old.
 - Mend: `since: daysAgo(9)`, as the read beside it has.
+
+**C1003-214. The pages do keep copies** (`/about`)
+
+- It says: Never a copy of their own
+- Right: 65 of 104 pages draw files under `site/data`, some weeks older than their tables.
+- Cause: `site/app/about/page.tsx:68`.
+- Mend: "Some through files built from them, each with its date".
 
 **C1003-39. A visitor's "other" is not EIA's, under the head "Fuel, as EIA names it"** (`/grid (the Lower 48)`)
 
@@ -1012,12 +1069,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `NowView.tsx:208`; the same head at `YourGrid.tsx:172`.
 - Mend: Head it "Fuel" for a visitor and say what "other" holds.
 
+**C1003-216. "Strongest flag of the day" is the twelfth, and a record is one new plant** (`/`)
+
+- It says: Strongest flag of the day; Rhode Island's wind at a record 238,231 MWh
+- Right: The chart is the strongest not yet shown, twelfth in rank; 16 of 31 charts come from a list, not the scanner. 224,437 MWh are Revolution Wind's; without it 13,794, and no record.
+- Cause: `site/app/page.tsx:95`, `site/app/research/page.tsx:305`.
+- Mend: Print the reason the record gives; name the plant.
+
 **C1003-69. SPP's prices are two days old** (`/grid?grid=spp`)
 
 - It says: Day-ahead 23 December 5.27; real time 22 December 6.40
 - Right: 25 December, 15.93, held since 15:55 UTC that day.
 - Cause: `site/lib/grid.ts:127` asks with no date, so an old kept answer is served first (inferred), as C1003-38. Every grid page uses it; Texas and California were current.
 - Mend: `since: daysAgo(45)`.
+
+**C1003-217. Two stored answers on California's grid page are old** (`/grid?grid=caiso`)
+
+- It says: Low before 2026: 94.5725, May 2019; mean 24.2911
+- Right: 79.6187, May 2025; 24.4236 on all 743 hours.
+- Cause: `site/data/grid_ask_examples.json` is not compared after a table is built again.
+- Mend: Drop the two or ask again.
 
 **C1003-1. The California share is said to cover January to November and covers January to October** (`/curtailment`)
 

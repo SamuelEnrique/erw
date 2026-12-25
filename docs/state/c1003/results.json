@@ -459,6 +459,53 @@
    "verdict": "right with a named mend",
    "counts": "With the finding on datacenter construction",
    "publisher": "EIA: 2025 equal, 2017, 2023 and 2024 apart"
+  },
+  {
+   "slug": "data_faults",
+   "page": "/data/faults",
+   "verdict": "do not open",
+   "why": "It says that it lists every fault and that no table shows a wrong figure for those it calls fixed, and neither is so (C1003-209, 210)",
+   "counts": "Of all entries called fixed, those for Uri, the federal quarterly reports and the daily interchange were not worked",
+   "publisher": "EIA (PJM's October 2021 by day, apart from ours)"
+  },
+  {
+   "slug": "about",
+   "page": "/about",
+   "verdict": "do not open",
+   "why": "Its two counts and its sentence on copies are untrue (C1003-212 to 214). All three are words or a filter",
+   "counts": "On these six pages 107 of 108 figures and counts agree with what they are drawn from; the other EIA has revised",
+   "publisher": "EIA: ERCOT, the Lower 48, Rhode Island's wind, gas and oil prices (equal); California's price (equal)"
+  },
+  {
+   "slug": "start",
+   "page": "/start",
+   "verdict": "do not open",
+   "why": "It gives the counts of C1003-212 and 213 and a link that has ended",
+   "counts": "With `/about`; its typed prices were not worked again",
+   "publisher": "none of its own"
+  },
+  {
+   "slug": "tour",
+   "page": "/tour",
+   "verdict": "right with a named mend",
+   "why": "The paused digest (C1003-215)",
+   "counts": "With `/about`; its typed figures agree. The words \"this week's\" were not worked",
+   "publisher": "none of its own"
+  },
+  {
+   "slug": "home",
+   "page": "/",
+   "verdict": "right with a named mend",
+   "counts": "With `/about`; the live prices of ERCOT and SPP were not worked",
+   "publisher": "With `/about`"
+  },
+  {
+   "slug": "ask",
+   "page": "/ask",
+   "verdict": "right with a named mend",
+   "why": "Two sample questions meet California's demand (C1003-51) and the hybrids of C1003-57",
+   "counts": "The one stored answer, 34.18, agrees. No model was called, so no answer to a visitor's own question was tried",
+   "publisher": "none asked"
   }
  ],
  "faults": [
@@ -2920,6 +2967,114 @@
    "cause": "`eia_world_oil_monthly` was read before the revision",
    "mend": "Read again; name the parts",
    "test": "Each year equals the table"
+  },
+  {
+   "id": 209,
+   "slug": "data_faults",
+   "rank": 1,
+   "order": 7.4,
+   "title": "Faults called fixed still stand in three tables",
+   "says": "19 faults are fixed: no table shows the wrong figure",
+   "right": "`ba_supply_monthly` still gives PJM 4,165,723 thousand MWh for October 2021 (55,905 by the rule) and New York 12,654,357 for February 2026 (12,268,881); `ai_power_regions` gives California's carbon as 142.8 (142.2); `event_window_daily` is C1003-172",
+   "cause": "`ba_supply.py`, `ai_power_regions.py` and `event_window.py` were not run after the ruling of 30 November; `faults.yaml` says fixed. The exchange view of `/grid`, a draft report, Ask and the downloads read them",
+   "mend": "Run the three and load; until then call entries 2 to 9 open",
+   "test": "Every table that a fixed entry names was built after its ruling"
+  },
+  {
+   "id": 210,
+   "slug": "data_faults",
+   "rank": 1,
+   "order": 7.5,
+   "title": "\"Every fault\" leaves out at least seven of the publishers' own",
+   "says": "Lists every fault",
+   "right": "Missing: SPP's repeated hours (C1003-66, 141), Tennessee's 43,225 MW (92), the queue file's repeats (83), California's late hour from June 2022 (137), PJM's ties (41), Oregon's class (91), and a notice's misprint (161)",
+   "cause": "`data/faults/page.tsx:48` and a list kept by hand",
+   "mend": "Add the seven, and write \"recorded so far\"",
+   "test": "Each publisher's fault in `results.json` has an entry"
+  },
+  {
+   "id": 211,
+   "slug": "data_faults",
+   "rank": 2,
+   "order": 44,
+   "title": "Entries that are out of date",
+   "says": "California's supply lacks four days; an autumn day of its prices is not written; interchange below 500 MWh; several fixed entries say \"still open\"",
+   "right": "Five days (2 November 2025; 21 August, 22 September, 1 and 16 November 2026), and 8 March is held; all 25 hours are held; 5,000",
+   "cause": "`faults.yaml`, the fields `open`, `erw_does` and `evidence`",
+   "mend": "Rewrite them and take the snapshot again",
+   "test": "No fixed entry says \"not applied\""
+  },
+  {
+   "id": 212,
+   "slug": "about",
+   "rank": 1,
+   "order": 7.6,
+   "title": "Two in five of the tables \"the tools read\" cannot be read",
+   "says": "The tools read 97 tables, 20,056,008 rows",
+   "right": "57 are in the live set, 8,483,195 rows in the catalogue and about 1.44 million loaded. The other 40 have no row there, and Ask and the downloads refuse them",
+   "cause": "`site/lib/about.ts:21` does not test `in_live_set`. Also `/start` and `/data`",
+   "mend": "Count only those in the live set, or say \"the catalogue lists\"",
+   "test": "Every table counted is in the live set"
+  },
+  {
+   "id": 213,
+   "slug": "about",
+   "rank": 1,
+   "order": 7.7,
+   "title": "Tables called public that the license record does not clear",
+   "says": "616 public tables, 178,828,531 rows",
+   "right": "557 and 173,561,070; of the other 59, 50 read \"license needed\". `/data` lists 117",
+   "cause": "`warehouse/metadata/build_status.py:244` counts a column of `coverage.csv`, not the verdict. Also `/start`, `/data` and `STATUS.md`",
+   "mend": "Count the verdict",
+   "test": "`STATUS.md` equals the verdicts"
+  },
+  {
+   "id": 214,
+   "slug": "about",
+   "rank": 2,
+   "order": 45,
+   "title": "The pages do keep copies",
+   "says": "Never a copy of their own",
+   "right": "65 of 104 pages draw files under `site/data`, some weeks older than their tables",
+   "cause": "`site/app/about/page.tsx:68`",
+   "mend": "\"Some through files built from them, each with its date\"",
+   "test": "The words are gone"
+  },
+  {
+   "id": 215,
+   "slug": "start",
+   "rank": 2,
+   "order": 5.6,
+   "title": "A link that has ended, and daily things that have stopped",
+   "says": "The review link works until the end of 17 December; one finding a day; a daily digest",
+   "right": "The day has passed; 14 findings and none since 17 December; the newest digest is of 12 November",
+   "cause": "`site/lib/reviewer.ts:25`, `site/app/start/page.tsx:177` and `:202`; `site/lib/tour.ts`, `site/app/tour/page.tsx:23`. The same words on `/tour`, `/privacy`, `/research`, `/digest`, `/roundup` and `/subscribe`",
+   "mend": "Hide the line once it has ended; date the findings; say that the digest is paused",
+   "test": "With the clock at 18 December no line speaks of the link"
+  },
+  {
+   "id": 216,
+   "slug": "home",
+   "rank": 2,
+   "order": 46,
+   "title": "\"Strongest flag of the day\" is the twelfth, and a record is one new plant",
+   "says": "Strongest flag of the day; Rhode Island's wind at a record 238,231 MWh",
+   "right": "The chart is the strongest not yet shown, twelfth in rank; 16 of 31 charts come from a list, not the scanner. 224,437 MWh are Revolution Wind's; without it 13,794, and no record",
+   "cause": "`site/app/page.tsx:95`, `site/app/research/page.tsx:305`",
+   "mend": "Print the reason the record gives; name the plant",
+   "test": "A chart from the list does not say \"strongest\""
+  },
+  {
+   "id": 217,
+   "slug": "grid_caiso",
+   "rank": 2,
+   "order": 47,
+   "title": "Two stored answers on California's grid page are old",
+   "says": "Low before 2026: 94.5725, May 2019; mean 24.2911",
+   "right": "79.6187, May 2025; 24.4236 on all 743 hours",
+   "cause": "`site/data/grid_ask_examples.json` is not compared after a table is built again",
+   "mend": "Drop the two or ask again",
+   "test": "Each stored figure equals its live value"
   }
  ]
 }

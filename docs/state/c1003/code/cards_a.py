@@ -455,6 +455,16 @@ def part_hours():
         row["days"] = t.d.nunique()
         rows.append({"y": yr, **row})
     print(pd.DataFrame(rows).round(1).to_string())
+    # the full fit's charging coefficient, one year at a time (net load as delivered, then before curtailment)
+    for yr in sorted(T.y.unique()):
+        w = (T.y == yr).to_numpy()
+        mm = md[w][:, md[w].std(axis=0) > 0]
+        mm = mm[:, 1:] if yr > 2019 else mm
+        got = []
+        for a in (N, nb):
+            b, se, pv, _, _ = ols(y[w], np.column_stack([one[w], C[w], a[w], a[w] ** 2, hd[w], mm]), cluster=T.d.to_numpy()[w])
+            got.append(f"{b[1] / 1000:.3f} (se {se[1] / 1000:.3f})")
+        print("year by itself", yr, "charging coefficient", got)
     # "net load alone" truly alone (no hour, no month); the fit's mirror at night; and the daylight hours fitted by themselves
     T["pa"] = ols(y, np.column_stack([one, N, N * N]), cluster=T.d.to_numpy())[4]
     dl = ((T.h >= 7) & (T.h <= 18)).to_numpy()

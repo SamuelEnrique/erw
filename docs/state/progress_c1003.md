@@ -78,3 +78,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:48 Home, about, start, tour, known faults and ask: first read done, with their second helper.
 - 23:53 `/play/ev`: **do not open** as it stands; `/learn/problems` and `/play/battery`: right with a named mend. Seven rows (C1003-191 to 197).
 - 23:55 Storm and cold events: COVID **do not open** as it stands, the list and the other four right with a named mend; Research's first seven findings: two right, five with a named mend. Eleven rows (C1003-198 to 208).
+- 23:56 Research's last seven findings: first read done, with their second helper. The two groups of cards and proposed findings 1 to 16 are on their first read.
+- 23:58 `/data/faults`, `/about`, `/start`: **do not open** as they stand; home, tour and ask: right with a named mend. Nine rows (C1003-209 to 217).
