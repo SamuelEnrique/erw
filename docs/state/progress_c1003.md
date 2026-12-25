@@ -15,4 +15,7 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:20 The shared tools: `pub.py` (one request a host every ten seconds across all helpers, robots and terms first), `live.py` (the live set, read only).
 - 21:41 `/curtailment`: right with a named mend, six rows (C1003-1 to 6). The first six pages went out at 21:22; five are with their second helper.
 - 21:44 `/storage`: right with a named mend, four rows (C1003-7 to 10): its owners tab is September's inventory.
-- 21:47 `/board`: right with a named mend, eight rows (C1003-11 to 18). C1003-12 is urgent for window 1: the data machine's gas price table is the unmended one.
+- 21:46 `/board`: right with a named mend, eight rows (C1003-11 to 18). C1003-12 is urgent for window 1: the data machine's gas price table is the unmended one.
+- 21:47 `/cost-of-power/seller`: **do not open** as it stands, five rows (C1003-19 to 23). The two helpers differed on Texas solar, so a third count was made here (`code/seller_third.py`): 2,114 MWh per MW in 2025 by EIA's survey, 2,597 on the page.
+- 21:48 `/cost-of-power/battery`: right with a named mend, seven rows (C1003-24 to 30). Every month solved again and equal; the storm case is not possible under today's cap.
+- 21:48 `/grid` for the Lower 48: first read done, with its second helper.

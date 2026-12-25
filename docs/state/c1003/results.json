@@ -20,6 +20,21 @@
    "verdict": "right with a named mend",
    "counts": "1,114 of 1,114 rows with a value, 24,459 cells: 41 differ, all explained below. Units are right, no spread mixes days, no futures price is shown as spot",
    "publisher": "Equal: Henry Hub, WTI, Brent and nine products (EIA), SP15 of 25 December (CAISO), Treasury yields (Federal Reserve), US gasoline, Alabama retail power. Newer at the publisher: heating oil, propane, citygate gas, the World Bank's prices. ercot.com's robots file could not be read, so ERCOT was checked against the tables"
+  },
+  {
+   "slug": "seller",
+   "page": "/cost-of-power/seller",
+   "verdict": "do not open",
+   "why": "Texas solar, the page's first view, is shown producing and earning about a fifth too much; California solar about an eighth too little; California wind and SPP solar are wrong too (C1003-19). Texas wind, the battery and the gas peaker are sound",
+   "counts": "492 of 492 capture prices, 339 of 339 monthly revenues by the page's own method; the method's output per MW fails against EIA's plant survey",
+   "publisher": "EIA's plant survey for 2025 (three routes, below), EIA-930 for 15 October 2026 (equal), CAISO's own solar for the same day (162,280 MWh against EIA-930's 142,111), Henry Hub on 11 days (equal), Lazard's defaults (equal). ERCOT's site could not be read"
+  },
+  {
+   "slug": "battery",
+   "page": "/cost-of-power/battery",
+   "verdict": "right with a named mend",
+   "counts": "147 of 147 months solved again from the raw prices with another program, equal to USD 0.0001 per MW; 69 of 69 energy, reserve and total cells; headline, debt coverage, lifetime value. No stream is added twice. Not worked: the 2 and 8 hour cases, the internal rows",
+   "publisher": "CAISO's reserve prices of 20 November 2026 and day-ahead prices of 7 July 2025 (equal), its real-time prices (94 of 96 quarter hours), its market monitor's 2025 figures (equal), Lazard's defaults (equal). ERCOT's site could not be read"
   }
  ],
  "faults": [
@@ -226,6 +241,145 @@
    "cause": "The order of the file decides (`board.ts:584`)",
    "mend": "Leave out old rows and state the tie",
    "test": "Two rows at the top give a count of 2"
+  },
+  {
+   "id": 19,
+   "slug": "seller",
+   "rank": 1,
+   "order": 1,
+   "title": "Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little",
+   "says": "Texas solar 2,538 MWh per MW, USD 58.54 per kW over twelve months, debt coverage 0.65. California solar 2,046, USD 30.84, 0.26",
+   "right": "Texas 2,067 to 2,238 MWh, USD 47.73 to 51.65, coverage 0.50 to 0.55. California 2,306 to 2,329, USD 34.44 to 35.14, 0.31 to 0.32. For 2025, page against EIA's plant survey: Texas solar 2,597 and 2,114; California solar 2,080 and 2,362; SPP solar 2,334 and 2,003; California wind 3,128 and 2,361. Texas wind is right (2,902 and 2,951). The page has Texas sun ahead of California's; the survey has it behind",
+   "cause": "`warehouse/derived/merchant_revenue.py:112-116` and `:219-224` divide the hourly output of one set of plants by the nameplate of another. In Texas EIA lists 7,269 MW as not yet in commercial operation, much of it already generating: its output is counted and its size is not (this explains 2025 and 2026, less of 2023 and 2024). In California EIA-930 holds 12 percent less solar than CAISO's own supply and the survey. `page.tsx:441` says CAISO's own supply is used; it feeds only the price received",
+   "mend": "California solar: CAISO's own hours. Texas: count those plants from the month they generate, or scale each year to the survey. California wind: show none until plants and output match. Correct the source line. **If not done by 4 January, open the page without solar and without California wind, or keep it shut**",
+   "test": "For every grid and fuel offered, 2025's MWh per MW is within 8 percent of EIA-923's for plants that ran all year (four of six fail today)"
+  },
+  {
+   "id": 20,
+   "slug": "seller",
+   "rank": 1,
+   "order": 20,
+   "title": "\"Price years\" offers part of a year as a whole one",
+   "says": "California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04",
+   "right": "The page's own chart has twelve months of 2024 at 19.39; to October 2026 is 25.99, and Texas 51.74. A reader who picks California 2024 prices every year of the plant's life on four months: coverage -0.02, not 0.10",
+   "cause": "`price_years_by_window` was built on 27 November from a snapshot of 4 October, and nothing schedules it",
+   "mend": "Compute the choices from the page's own months and offer whole years only",
+   "test": "Each choice equals the page's own figure for that year"
+  },
+  {
+   "id": 21,
+   "slug": "seller",
+   "rank": 2,
+   "order": 25,
+   "title": "\"Every month held\" is only the full years",
+   "says": "Every month held: 130.80 (Texas solar), 29.66 (California)",
+   "right": "130.80 averages 84 of 100 months; all 100 give 121.51. California's is 2025 alone, 12 of 39 months",
+   "cause": "`price-years.mjs:124`, `site/lib/priceyears.ts:83`",
+   "mend": "Say \"Every full year held, averaged\"",
+   "test": "The label matches the months averaged"
+  },
+  {
+   "id": 22,
+   "slug": "seller",
+   "rank": 4,
+   "title": "The last twelve months end in October though November is held",
+   "says": "Last twelve months (November 2025 to October 2026), beside a battery pair for December to November",
+   "right": "Both are dated, so both are true. Through November: Texas solar 57.39 and California 30.38 on today's model",
+   "cause": "The snapshot's builders are switched off (`run_data_machine.sh:605-617`)",
+   "mend": "Run them, or say in one sentence that November is left out",
+   "test": "The snapshot's last month is not older than the pair's"
+  },
+  {
+   "id": 23,
+   "slug": "seller",
+   "rank": 4,
+   "title": "California's sentence on prices below zero is typed by hand",
+   "says": "32 percent and 20.5 percent, for eleven months to September 2026",
+   "right": "Right for those months; over the page's own twelve, 30.7 and 18.1",
+   "cause": "`site/app/cost-of-power/seller/page.tsx:315`",
+   "mend": "Compute it",
+   "test": "Its months equal the page's"
+  },
+  {
+   "id": 24,
+   "slug": "battery",
+   "rank": 2,
+   "order": 1,
+   "title": "The Texas storm case pays reserve prices that today's cap forbids",
+   "says": "reserve prices stood near the cap (February 2021); one repeat of that week pays USD 3,105.51 per kW",
+   "right": "The cap was 9,000 and Responsive Reserve cleared above it in 114 of 120 hours, up to 25,674. Prices are now held to the cap, 5,000, falling to 2,000 after 12 hours: the week would pay at most about 1,274 per kW. The page's lifetime value goes from -58.4 to +33.2 million with one repeat as printed, and stays below zero (-20.8) when capped",
+   "cause": "`site/app/cost-of-power/battery/page.tsx:248`, `finance.ts:96`, `Scenarios.tsx:365`",
+   "mend": "Say the prices went far above the cap; show the capped figure, or say beside it that today's rules forbid it",
+   "test": "\"Near the cap\" is gone and 5,000 is named"
+  },
+  {
+   "id": 25,
+   "slug": "battery",
+   "rank": 2,
+   "order": 10,
+   "title": "USD 1.64 billion supposes the 2021 storm every year for twenty years",
+   "says": "At 2021's prices the project's lifetime value is USD 1.64 billion",
+   "right": "The sum is right and the sentence leaves out that 2021 is repeated 20 times. 2021 once, then the last twelve months, gives 178 million. The lead and three more sentences say \"earned\" of a modeled plant",
+   "cause": "`Scenarios.tsx:537`, `:542`, `:196`; `page.tsx:214`, `:274`",
+   "mend": "\"If every year were like it\", and \"would have earned\"",
+   "test": "Both stand in the line of the years"
+  },
+  {
+   "id": 26,
+   "slug": "battery",
+   "rank": 2,
+   "order": 12,
+   "title": "California's \"Price years\" disagree with the page's own figures",
+   "says": "Last twelve months 80.12; 2026 71.68; every month 102.08",
+   "right": "81.18, 77.69 and 101.64; the page prints the first two itself. `/cost-of-power` has the same (34.07 beside 33.93)",
+   "cause": "`price_years_by_window` is built by hand, last on 27 November",
+   "mend": "`scripts/price_years_rebuild.py --apply` before 4 January, then a daily step",
+   "test": "The table's last twelve months end and value equal the page's"
+  },
+  {
+   "id": 27,
+   "slug": "battery",
+   "rank": 2,
+   "order": 35,
+   "title": "\"Longer than any Texas then had\" is untrue at 2 and 4 hours",
+   "says": "a battery longer than any Texas then had",
+   "right": "EIA lists Castle Gap, 9.9 MW and 42 MWh (4.2 hours), running since June 2019. True at 8 hours",
+   "cause": "`page.tsx:193`",
+   "mend": "\"Longer than the Texas fleet's average then (0.6 to 1.4 hours)\"",
+   "test": "`test-battery-stack.mjs:138` holds the new words"
+  },
+  {
+   "id": 28,
+   "slug": "battery",
+   "rank": 3,
+   "title": "California's year chart carries a note on Texas in 2021",
+   "says": "a battery longer than any Texas then had, and 2021 is one week of February",
+   "right": "California is held from August 2023; the note belongs to the Texas view",
+   "cause": "`page.tsx:190` asks the year and not the grid",
+   "mend": "Ask for the grid",
+   "test": "No \"Texas\" and no \"2021\" in California's note"
+  },
+  {
+   "id": 29,
+   "slug": "battery",
+   "rank": 4,
+   "title": "Texas ends in October and a visitor is not told why",
+   "says": "Twelve months to October 2026",
+   "right": "Texas's reserve prices are held to 30 October only (the ruling of 6 November); the reason is drawn in the internal view alone",
+   "cause": "`page.tsx:138`, `internal &&`",
+   "mend": "Show the line to everybody",
+   "test": "A visitor sees it for Texas and not for California"
+  },
+  {
+   "id": 30,
+   "slug": "battery",
+   "rank": 4,
+   "title": "Reserve products: one split of several, to the dollar",
+   "says": "ERCOT 2021 Regulation Up 10.66 million",
+   "right": "Any split from 10.65 to 22.84 million gives the same total; the totals are right",
+   "cause": "Equal prices in `battery_stack.py`",
+   "mend": "One sentence in the table's tip (`Income.tsx`)",
+   "test": "The sentence is there"
   }
  ]
 }

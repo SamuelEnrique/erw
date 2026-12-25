@@ -2,20 +2,39 @@
 
 For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.
 
+**The one to read first: Generators (`/cost-of-power/seller`) should not open as it stands.** You said yes to it on 22 December. Its solar figures divide one set of plants' output by
+another set's size: a Texas solar plant is shown producing and earning about a fifth too much, a California one about an eighth too little. Three separate counts agree. Texas wind, the battery
+and the gas peaker are sound. The mend is row C1003-19.
 
-**So far: 3 read. Right: 0. Right with a named mend: 3. Do not open: 0.**
+**So far: 5 read. Right: 0. Right with a named mend: 4. Do not open: 1.**
 
 ## One line a page
 
 | Page | Verdict | Why |
 |---|---|---|
+| `/cost-of-power/seller` | **Do not open** | Texas solar, the page's first view, is shown producing and earning about a fifth too much; California solar about an eighth too little; California wind and SPP solar are wrong too (C1003-19). Texas wind, the battery and the gas peaker are sound |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
+| `/cost-of-power/battery` | **Right with a named mend** | The Texas storm case pays reserve prices that today's cap forbids (C1003-24); USD 1.64 billion supposes the 2021 storm every year for twenty years (C1003-25); California's "Price years" disagree with the page's own figures (C1003-26) |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (1)
+### A main figure or sentence is wrong (3)
+
+**C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
+
+- It says: Texas solar 2,538 MWh per MW, USD 58.54 per kW over twelve months, debt coverage 0.65. California solar 2,046, USD 30.84, 0.26
+- Right: Texas 2,067 to 2,238 MWh, USD 47.73 to 51.65, coverage 0.50 to 0.55. California 2,306 to 2,329, USD 34.44 to 35.14, 0.31 to 0.32. For 2025, page against EIA's plant survey: Texas solar 2,597 and 2,114; California solar 2,080 and 2,362; SPP solar 2,334 and 2,003; California wind 3,128 and 2,361. Texas wind is right (2,902 and 2,951). The page has Texas sun ahead of California's; the survey has it behind.
+- Cause: `warehouse/derived/merchant_revenue.py:112-116` and `:219-224` divide the hourly output of one set of plants by the nameplate of another. In Texas EIA lists 7,269 MW as not yet in commercial operation, much of it already generating: its output is counted and its size is not (this explains 2025 and 2026, less of 2023 and 2024). In California EIA-930 holds 12 percent less solar than CAISO's own supply and the survey. `page.tsx:441` says CAISO's own supply is used; it feeds only the price received.
+- Mend: California solar: CAISO's own hours. Texas: count those plants from the month they generate, or scale each year to the survey. California wind: show none until plants and output match. Correct the source line. **If not done by 4 January, open the page without solar and without California wind, or keep it shut**.
+
+**C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
+
+- It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
+- Right: The page's own chart has twelve months of 2024 at 19.39; to October 2026 is 25.99, and Texas 51.74. A reader who picks California 2024 prices every year of the plant's life on four months: coverage -0.02, not 0.10.
+- Cause: `price_years_by_window` was built on 27 November from a snapshot of 4 October, and nothing schedules it.
+- Mend: Compute the choices from the page's own months and offer whole years only.
 
 **C1003-11. Texas power on the price board is a day behind, against the board's own week table** (`/board`)
 
@@ -24,7 +43,14 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (8)
+### A statement is untrue (13)
+
+**C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
+
+- It says: reserve prices stood near the cap (February 2021); one repeat of that week pays USD 3,105.51 per kW
+- Right: The cap was 9,000 and Responsive Reserve cleared above it in 114 of 120 hours, up to 25,674. Prices are now held to the cap, 5,000, falling to 2,000 after 12 hours: the week would pay at most about 1,274 per kW. The page's lifetime value goes from -58.4 to +33.2 million with one repeat as printed, and stays below zero (-20.8) when capped.
+- Cause: `site/app/cost-of-power/battery/page.tsx:248`, `finance.ts:96`, `Scenarios.tsx:365`.
+- Mend: Say the prices went far above the cap; show the capped figure, or say beside it that today's rules forbid it.
 
 **C1003-12. The data machine still holds the closed-day gas prices, and could bring them back** (`/board`)
 
@@ -40,6 +66,20 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: The step runs monthly, before EIA's release (`run_data_machine_tables.sh:142`, `:175`). October's copy was left on the branch `wip/red-dm-2026-12-04`. Ask reads the live table, which stands at October.
 - Mend: Run the step daily, build `site/data/storage_owners.json` again once, and drop "today" (`owners/view.tsx:131`).
 
+**C1003-25. USD 1.64 billion supposes the 2021 storm every year for twenty years** (`/cost-of-power/battery`)
+
+- It says: At 2021's prices the project's lifetime value is USD 1.64 billion
+- Right: The sum is right and the sentence leaves out that 2021 is repeated 20 times. 2021 once, then the last twelve months, gives 178 million. The lead and three more sentences say "earned" of a modeled plant.
+- Cause: `Scenarios.tsx:537`, `:542`, `:196`; `page.tsx:214`, `:274`.
+- Mend: "If every year were like it", and "would have earned".
+
+**C1003-26. California's "Price years" disagree with the page's own figures** (`/cost-of-power/battery`)
+
+- It says: Last twelve months 80.12; 2026 71.68; every month 102.08
+- Right: 81.18, 77.69 and 101.64; the page prints the first two itself. `/cost-of-power` has the same (34.07 beside 33.93).
+- Cause: `price_years_by_window` is built by hand, last on 27 November.
+- Mend: `scripts/price_years_rebuild.py --apply` before 4 January, then a daily step.
+
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
 - It says: Brent 116.80; LNG Japan 14.25; Europe less US 22.47, Japan less US 11.30, Japan less Europe -11.17
@@ -47,12 +87,26 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: No schedule runs `wb_pink_sheet.py`, and its line 126 would use October's saved workbook again. The 132-day limit marks the rows only from 12 January.
 - Mend: Ask for the workbook afresh, on a schedule, with a limit of about 75 days.
 
+**C1003-21. "Every month held" is only the full years** (`/cost-of-power/seller`)
+
+- It says: Every month held: 130.80 (Texas solar), 29.66 (California)
+- Right: 130.80 averages 84 of 100 months; all 100 give 121.51. California's is 2025 alone, 12 of 39 months.
+- Cause: `price-years.mjs:124`, `site/lib/priceyears.ts:83`.
+- Mend: Say "Every full year held, averaged".
+
 **C1003-14. Off-peak moves compare a holiday's 24 hours with a night's 8** (`/board`)
 
 - It says: SP15 off-peak: day -25.63, week -24.06; SPP North 7-day average 10.11
 - Right: On the same 8 hours -9.18 and -7.62. SPP North's average by hours is 13.87, as the page's week table says.
 - Cause: `board_page.py:185` gives a day of 24 off-peak hours the weight of a night of 8.
 - Mend: Weigh the averages by hours. Whether to leave a move blank between a holiday and a weekday is Samuel's to say.
+
+**C1003-27. "Longer than any Texas then had" is untrue at 2 and 4 hours** (`/cost-of-power/battery`)
+
+- It says: a battery longer than any Texas then had
+- Right: EIA lists Castle Gap, 9.9 MW and 42 MWh (4.2 hours), running since June 2019. True at 8 hours.
+- Cause: `page.tsx:193`.
+- Mend: "Longer than the Texas fleet's average then (0.6 to 1.4 hours)".
 
 **C1003-15. "The week's highest real-time intervals" is ten from each grid** (`/board`)
 
@@ -82,7 +136,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (5)
+### A date, a label or a small sum is wrong (6)
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
@@ -119,7 +173,14 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: EIA withdrew seven months of 2025, so the series is shorter and `page_keep.py:84` keeps the old row for good.
 - Mend: Apply the length rule to daily rows only.
 
-### True, and unclear (4)
+**C1003-28. California's year chart carries a note on Texas in 2021** (`/cost-of-power/battery`)
+
+- It says: a battery longer than any Texas then had, and 2021 is one week of February
+- Right: California is held from August 2023; the note belongs to the Texas view.
+- Cause: `page.tsx:190` asks the year and not the grid.
+- Mend: Ask for the grid.
+
+### True, and unclear (8)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -148,3 +209,31 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Right: Zinc, a fuel credit and both California allowances are at their tops too, two of the five on old rows.
 - Cause: The order of the file decides (`board.ts:584`).
 - Mend: Leave out old rows and state the tie.
+
+**C1003-22. The last twelve months end in October though November is held** (`/cost-of-power/seller`)
+
+- It says: Last twelve months (November 2025 to October 2026), beside a battery pair for December to November
+- Right: Both are dated, so both are true. Through November: Texas solar 57.39 and California 30.38 on today's model.
+- Cause: The snapshot's builders are switched off (`run_data_machine.sh:605-617`).
+- Mend: Run them, or say in one sentence that November is left out.
+
+**C1003-23. California's sentence on prices below zero is typed by hand** (`/cost-of-power/seller`)
+
+- It says: 32 percent and 20.5 percent, for eleven months to September 2026
+- Right: Right for those months; over the page's own twelve, 30.7 and 18.1.
+- Cause: `site/app/cost-of-power/seller/page.tsx:315`.
+- Mend: Compute it.
+
+**C1003-29. Texas ends in October and a visitor is not told why** (`/cost-of-power/battery`)
+
+- It says: Twelve months to October 2026
+- Right: Texas's reserve prices are held to 30 October only (the ruling of 6 November); the reason is drawn in the internal view alone.
+- Cause: `page.tsx:138`, `internal &&`.
+- Mend: Show the line to everybody.
+
+**C1003-30. Reserve products: one split of several, to the dollar** (`/cost-of-power/battery`)
+
+- It says: ERCOT 2021 Regulation Up 10.66 million
+- Right: Any split from 10.65 to 22.84 million gives the same total; the totals are right.
+- Cause: Equal prices in `battery_stack.py`.
+- Mend: One sentence in the table's tip (`Income.tsx`).
