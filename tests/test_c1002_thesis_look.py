@@ -185,7 +185,7 @@ class LandingPage(unittest.TestCase):
         self.assertIn(self.rows["dock"]["heatSource"], text)
 
     def test_every_figure_has_a_home(self):
-        held = read(REPORT) + read(SITE / "data" / "thesis" / "next-generation-geothermal.json")
+        held = read(REPORT) + "".join(read(SITE / "data" / "thesis" / f"{q}.json") for q in ("next-generation-geothermal", "on-site-power-for-ai-datacenters"))
         record = read(ROOT / "docs" / "state" / "c1002" / "lng_readers_record.md")
         years = {"2026", "2027", "24", "22"}
         for at, s in strings({k: v for k, v in self.words.items() if k != "about"}):

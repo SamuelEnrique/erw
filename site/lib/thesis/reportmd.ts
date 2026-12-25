@@ -66,7 +66,8 @@ function blocks(lines: string[]): Block[] {
     }
     const lead = /^(\*\*[^*]+\*\*)(?: (.*))?$/.exec(l);      // a paragraph that opens in bold: its heading, then its text
     if (lead && !/^\*\*[^*]+[^.)*]\*\* /.test(l)) { out.push({ t: "h", x: /\[(?:a|[STR]\d)/.test(lead[1]) ? inline(lead[1].slice(2, -2)) : [{ t: "text", s: lead[1].slice(2, -2) }] }); if (lead[2]) out.push({ t: "p", x: inline(lead[2]) }); continue; }
-    out.push({ t: "p", x: inline(l) });
+    const fig = /^!\[(.+)\]\([^)]+\)$/.exec(l);        // a picture the thesis was written beside: its caption, for the pages draw it anew
+    out.push({ t: "p", x: inline(fig ? `Figure: ${fig[1]}` : l) });
   }
   return out;
 }

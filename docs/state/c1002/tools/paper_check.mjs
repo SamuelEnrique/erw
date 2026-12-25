@@ -21,7 +21,7 @@ const bare = (s) => s.replace(/\s+/g, "");
 // the AI power thesis's headings are "## 1. Title" and "## Annex A. Title": its page numbers them in order (lib/thesis/aipmd.ts)
 if (aip) { let n = 0; kept.md = kept.md.replace(/^## (?!References)/gm, () => `## Page ${(n += 1)}. `).replace(/^## References/m, "## Page 99. References"); }
 const secs = Object.fromEntries(kept.md.split(/^## /m).slice(1).map((p) => [Number(p.replace(/^Page /, "").split(".")[0]), p]));
-const want = (n) => bare(secs[n].split("\n").slice(1).filter((l) => !/^\|[-|]+\|$/.test(l)).map((l) => l.replace(/^(\d+)\. /, "$1").replace(/^- /, "").replace(/^#{3,4} /, "")).join("\n").replace(/\[((?:a|[STR](?:\d+|\.\.))(?:, (?:a|[STR]\d+))*)\]/g, "$1").replace(/[|`]|\*\*/g, ""));
+const want = (n) => bare(secs[n].split("\n").slice(1).filter((l) => !/^\|[-|]+\|$/.test(l)).map((l) => l.replace(/^!\[(.+)\]\([^)]+\)$/, "Figure: $1").replace(/^(\d+)\. /, "$1").replace(/^- /, "").replace(/^#{3,4} /, "")).join("\n").replace(/\[((?:a|[STR](?:\d+|\.\.))(?:, (?:a|[STR]\d+))*)\]/g, "$1").replace(/[|`]|\*\*/g, ""));
 let bad = 0; const say = (ok, what) => { if (!ok) bad += 1; console.log(`${ok ? "ok  " : "FAIL"} ${w} ${what}`); };
 
 await withBrowser(async (h) => {

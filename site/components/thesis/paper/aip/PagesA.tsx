@@ -16,16 +16,20 @@ const pc = (v: number) => `${Math.round(v * 1e4) / 1e4}%`;
 const headOf = (w: typeof A, k: string) => (w as unknown as Record<string, { head: string }>)[k].head;
 
 /* ---- the niche */
+/** the first page's drawing, for that page and for the front page of Thesis Builder */
+export function Waits({ w, base }: P & { base?: string }) {
+  return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: at([0, 12, 24, 36, 48, 60, 72, 84]) }}
+  rows={(w.niche.one.rows as [string, number, number, string, string][]).map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} base={base} />, lead: c === "red", lanes: [{ lo, hi, c, say: span(lo, hi) }] }))} />;
+}
 export function Niche({ w }: P) {
-  const q = w.niche, rows = q.one.rows as [string, number, number, string, string][];
+  const q = w.niche;
   return (
     <>
       <header className="splash-head"><h1 className="splash" tabIndex={-1}>{q.head}</h1></header>
       <div className="cols c-48 hero first-drawn">
         <div>{q.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<p className="body drafted">{q.draft}</p></div>
         <Plate id="one" head title={q.one.title} unit={q.one.unit} colors={q.one} source={<Src s={q.one.source} />}>
-          <Ranges id="one" names={268} room={92} h={30} axis={{ lo: 0, hi: 84, ticks: at([0, 12, 24, 36, 48, 60, 72, 84]) }}
-            rows={rows.map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} />, lead: c === "red", lanes: [{ lo, hi, c, say: span(lo, hi) }] }))} />
+          <Waits w={w} />
         </Plate>
         <div className="sides a-sides">{q.sides.map(([k, t]) => <div key={k}><h2 className="kicker">{k}</h2><p><T s={t} /></p></div>)}</div>
       </div>

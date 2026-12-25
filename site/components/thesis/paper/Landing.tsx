@@ -19,13 +19,18 @@ import sampleWords from "@/data/thesis/us-lng-export-terminals.pages.json";
 import words from "@/data/thesis/landing.json";
 import geoKept from "@/data/thesis/next-generation-geothermal.json";
 import geoWords from "@/data/thesis/next-generation-geothermal.pages.json";
+import aipKept from "@/data/thesis/on-site-power-for-ai-datacenters.json";
+import aipWords from "@/data/thesis/on-site-power-for-ai-datacenters.pages.json";
 import rows from "@/data/thesis/trace_rows.json";
+import { readAip } from "@/lib/thesis/aipmd";
+import { Squares } from "./aip/Parts";
+import { Waits } from "./aip/PagesA";
 import { TABLE } from "@/lib/thesis/niche";
 import * as D from "@/lib/thesis/paper";
 import { plain, readReport, readThesis, type ReportText } from "@/lib/thesis/reportmd";
 
-const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal";
-const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" } };
+const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal", THIRD = "/thesis/on-site-power-for-ai-datacenters";
+const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" }, data_centers: { to: THIRD, niche: "On-site power for AI datacenters" } };
 const low = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 /** The head of a thesis's part of the page: its name, how far it is, and what a reader needs before its figures. */
 const Flag = ({ to, title, state, says }: { to: string; title: string; state: string; says: string }) => <header className="flag"><h2><Link href={to}>{title.split(/(?<=:) /).map((q) => <span key={q} className="turn-here">{q} </span>)}</Link></h2><p className="state">{state}</p><p className="note">{says}</p></header>;
@@ -66,6 +71,7 @@ export function Landing({ children }: { children: ReactNode }) {
   const name = Object.fromEntries(s.niche.inside.map((i) => [i.to, i.name])), to = (page: string) => `${SAMPLE}#${page}`, c = w.contents;
   const years = [2027, 2028, 2029, 2030, 2031].map((year) => ({ year, v: b.due.filter((q) => q.year === year).reduce((a, q) => a + q.v, 0) })), seen = new Set<string>(w.niches.twice);
   const g = curlyAll(geoWords), two = readThesis(geoKept.md), geo = (page: string) => `${SECOND}#${page}`, x = w.second;
+  const h = curlyAll(aipWords), three = readAip(aipKept.md, aipWords.sources.of, "The two beliefs"), z = w.third, aip = (page: string) => `${THIRD}#${page}`, so = h.trends.rows as { so: string }[], many = (k: string[]) => so.filter((q) => k.includes(q.so)).length;
   const facts = `${p.gov} of the first thesis's ${p.all} sources are company filings with the SEC or federal agencies' own pages. The other ${p.rest} are companies' pages, international bodies and the trade press. ${words.not.numbers}`.replace(/'/g, String.fromCharCode(0x2019));
   return (
     <News name="thesis-front">
@@ -77,7 +83,7 @@ export function Landing({ children }: { children: ReactNode }) {
             <p className="deck">{w.deck}</p><p className="deck" style={{ marginTop: 14 }}>{w.not_advice}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
             <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources. {w.sample.closed}</p>
-            <p className="note also-draft">{w.sample.also[0]} {g.title.charAt(0).toLowerCase() + g.title.slice(1)}{w.sample.also[1]}</p><p className="and-second"><Link href={SECOND} className="open second">{x.open}</Link></p>
+            <p className="note also-draft">{w.sample.also[0]} {g.title.charAt(0).toLowerCase() + g.title.slice(1)}{w.sample.also[1]}</p><p className="and-second"><Link href={SECOND} className="open second">{x.open}</Link></p><p className="note also-draft">{z.also}</p><p className="and-second"><Link href={THIRD} className="open second">{z.open}</Link></p>
             <nav className="way-in" aria-label={w.sample.inside}><p className="note">{w.sample.inside}</p><ul>{s.niche.inside.map((i) => <li key={i.to}><Link href={to(i.to)}>{i.name}</Link></li>)}</ul></nav>
             <div className="follow" id="traced"><h2 className="subhead">{w.trail.head}</h2><p className="body">{w.trail.deck}</p><p className="body">{w.trail.missing}</p></div>
           </div>
@@ -97,7 +103,7 @@ export function Landing({ children }: { children: ReactNode }) {
         <p><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
       </section>
       <section className="band flagged" aria-label={g.title}>
-        <Flag to={SECOND} title={`${w.sample.second}: ${g.title}`} state={`${two.written}, ${two.count} sources`} says={x.state} />
+        <Flag to={SECOND} title={`${w.sample.second}: ${g.title.charAt(0).toLowerCase() + g.title.slice(1)}`} state={`${two.written}, ${two.count} sources`} says={x.state} />
         <div className="cols c-75">
           <article className="tale plain-tale"><p className="its-name"><Link href={SECOND}>{x.names.niche}</Link></p><h3><Link href={SECOND}>{x.one}</Link></h3><Key of={g.niche.one.legend} /><div className="tale-draw"><OneCompany w={g} slim /></div><p className="plate-src"><T keep s={x.sources.niche} base={SECOND} /></p></article>
           <div>
@@ -111,6 +117,18 @@ export function Landing({ children }: { children: ReactNode }) {
           <TermsOf slim words={g.return.terms.words as TermsWords} loan={geoData.unit_cover[1].rate_percent} /><p className="plate-src"><T keep s={x.sources.return} base={SECOND} /></p></article>
         <p style={{ marginTop: 18 }}><Link href={SECOND} className="open second">{x.open}</Link></p>
       </section>
+      <section className="band flagged" aria-label={h.title}>
+        <Flag to={THIRD} title={`${w.sample.second}: ${h.title.charAt(0).toLowerCase() + h.title.slice(1)}`} state={`${three.written}, ${three.count} sources`} says={x.state} />
+        <div className="cols c-75">
+          <article className="tale plain-tale"><p className="its-name"><Link href={THIRD}>{x.names.niche}</Link></p><h3><Link href={THIRD}>{h.niche.head}</Link></h3><p className="plate-unit">{h.niche.one.unit}</p><Key of={h.niche.one.legend} /><div className="tale-draw"><Waits w={h} base={THIRD} /></div><p className="plate-src"><T keep s={h.niche.one.source} base={THIRD} /></p></article>
+          <div>
+            <article className="tale plain-tale"><p className="its-name"><Link href={aip("trends")}>{z.names.trends}</Link></p><h3><Link href={aip("trends")}>{h.trends.head}</Link></h3>
+              <div className="tale-draw"><Squares size={26} label={h.trends.head} of={[{ n: many(["late"]), c: "red" }, { n: many(["kept", "early"]), c: "ink" }, { n: so.length - many(["late", "kept", "early"]), c: "line" }]} /><Key of={z.legend} /></div></article>
+            <article className="tale plain-tale"><p className="its-name"><Link href={aip("first")}>{z.names.first}</Link></p><h3><Link href={aip("first")}>{h.first.head}</Link></h3><p className="body"><T s={h.first.deck} base={THIRD} /></p></article>
+          </div>
+        </div>
+        <p style={{ marginTop: 18 }}><Link href={THIRD} className="open second">{z.open}</Link></p>
+      </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
         <div className="cols c-75" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
         <div className="index">{[...TABLE].sort((x, y) => sector(x.label).localeCompare(sector(y.label))).map((t) => {
@@ -121,8 +139,4 @@ export function Landing({ children }: { children: ReactNode }) {
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>
         <dl className="cols c-57 rely">{w.not.of.map((side, i) => <div key={i}>{side.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className={i ? "body" : "deck"}>{t ?? facts}</dd></div>)}</div>)}</dl>
       </section>
-      <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</section>
-      <Colophon />
-    </News>
-  );
-}
+      <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</sect

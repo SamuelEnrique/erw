@@ -68,7 +68,7 @@
   "niches": {
     "kicker": "The niches",
     "head": "What it can be asked for",
-    "deck": "It takes a niche, a part of the energy system small enough for one thesis to cover, and refuses a whole sector. One is finished and one is in draft; these are others it is built for.",
+    "deck": "It takes a niche, a part of the energy system small enough for one thesis to cover, and refuses a whole sector. One is finished and two are in draft; these are others it is built for.",
     "written": "finished",
     "draft": "in draft",
     "twice": [
@@ -98,7 +98,7 @@
       [
         [
           "Who checked the facts",
-          "Six AI agents that had no part in writing the first thesis read it, each alone. One put about 45 facts against their pages, another read 44 of the pages, and none of the six found a row of its tables wrong. Not every line was put to that test. The second thesis is a draft, and its reading is not finished."
+          "Six AI agents that had no part in writing the first thesis read it, each alone. One put about 45 facts against their pages, another read 44 of the pages, and none of the six found a row of its tables wrong. Not every line was put to that test. The second and the third are drafts, and their reading is not finished."
         ]
       ],
       [
@@ -151,21 +151,39 @@
       "cost": "Cost",
       "return": "Return"
     },
-    "open": "Open the draft",
+    "open": "Open the geothermal draft",
     "block": "Fervo's first block has taken more, USD 15,585 a kilowatt, with works in it that all three blocks share [a, S14].",
-    "one": "Fervo Energy has most of the year's money and most of the contracts",
+    "one": "Fervo Energy has most of the private money and every megawatt under contract",
     "sources": {
       "cost": "Sources: Fervo [S14]; the Department of Energy [S324]; our calculation [a]",
       "first": "Sources: each company's own pages; our count [a]",
-      "niche": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the companies' own pages; our calculations [a]. Zanskar's 100 MW of contracts await Nevada's commission [S42].",
+      "niche": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the companies' own pages; our calculations [a]. Zanskar's 100 MW for Amazon are planned, with no contract on a page read, and are outside the sum [S238].",
       "return": "Sources: Fervo's costs, contract and loan [S14, S201, S202]; the tax code [S333, S335]; our calculations [a]"
     },
-    "fourteen": "Sixteen companies, three of them marked",
+    "fourteen": "Seventeen companies, three of them marked",
     "pair": [
       "Expected by Fervo, USD per kilowatt",
       "Estimated by the Department of Energy for 2023"
     ],
     "try": "Move a term and the return is worked out again, here on the page. It is the thesis's own sum, a worked illustration and not a forecast. The price it opens at is our own estimate, because the contract's price is not published."
   },
-  "not_advice": "It does not tell you to invest."
-}
+  "not_advice": "It does not tell you to invest.",
+  "third": {
+    "open": "Open the AI power draft",
+    "also": "For anyone who builds, sells or finances power beside a datacenter: on-site power for AI datacenters, a third thesis, in draft.",
+    "names": {
+      "trends": "Promises",
+      "first": "Open problems"
+    },
+    "legend": [
+      [
+        "red",
+        "Late"
+      ],
+      [
+        "ink",
+        "Kept or beaten"
+      ],
+      [
+        "line",
+        "Not yet due"
