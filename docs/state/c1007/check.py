@@ -241,6 +241,17 @@ def check(name, listed):
         bad(f"line: a number with no file: {left.strip()}")
     if figs and p["line"].get("template", "").count("{") < 2:
         bad("line: the template names no field for the figure and its date")
+    # ---- a page that stands for many (the stops of the tour, the problem sets): the same rules for each one's title and line
+    for e in p.get("each", []):
+        w = f"each {e.get('address', '?')}"
+        for k, most in (("title", 10), ("line", 36), ("look", 36)):
+            if k in e:
+                new(f"{w} {k}", e[k].get("new", ""), most)
+                old(f"{w} {k}", e[k].get("today", ""), e[k].get("at", ""))
+            elif k != "look":
+                bad(f"{w}: no {k}")
+        if not e.get("line", {}).get("figures") and re.search(r"\d", OK_NUMBER.sub("", e.get("line", {}).get("new", ""))):
+            look(f"{w}: a number with no file: {e['line']['new']}")
     # ---- the rest
     for i, c in enumerate(p["controls"] if isinstance(p["controls"], list) else []):
         w = f"control {i + 1} ({c.get('where', '')[:30]})"
