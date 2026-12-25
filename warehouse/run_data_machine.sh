@@ -131,7 +131,8 @@ META_PATHS=(warehouse/metadata/coverage.csv docs/coverage.md warehouse/metadata/
             package/llms.txt    # session 3298: the catalogue build_coverage.py rewrites (scripts/build_llms.py)
             warehouse/metadata/archive_manifest.csv warehouse/metadata/redivis_uploads.csv
             docs/grids/grid_tables.json    # session 314: the grids' tables by rule (dm_grid_tables)
-            warehouse/metadata/findings_recompute.csv)   # session 361: the daily recompute's record (dm_findings_recompute)
+            warehouse/metadata/findings_recompute.csv    # session 361: the daily recompute's record (dm_findings_recompute)
+            warehouse/metadata/refresh_status.csv)   # session 30103: when each table of the refresh list was last asked for (dm_refresh_due)
 
 # ---- where is this: the three refusals ------------------------------------------------------------------------------
 if [ "${GITHUB_ACTIONS:-}" = "true" ]; then

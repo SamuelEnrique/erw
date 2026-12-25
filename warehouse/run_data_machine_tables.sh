@@ -179,6 +179,7 @@ if [ "${1:-}" = "--list" ]; then
     IFS='|' read -r name table cadence cmd <<< "$line"
     echo "$name: $table ($cadence): python $cmd"
   done
+  echo "dm_refresh_due: python warehouse/refresh_due.py --minutes ${REFRESH_MINUTES:-60} --workers 2"
   echo "dm_live_set: python warehouse/supabase/load.py --no-vacuum --only '$LIVE_ONLY'"
   echo "dm_live_set_weekly (weekly): python warehouse/supabase/load.py --no-vacuum --only '$WEEKLY_LIVE'"
   exit 0
@@ -200,6 +201,11 @@ if [ "${WEEKLY:-0}" = "1" ] || [ ! -f "$wstamp" ]; then
   weekly=1
 fi
 SINCE="$("$PYTHON" -c "import datetime as d; print((d.datetime.now(d.timezone.utc) - d.timedelta(days=10)).date())")"
+# Session 30103 (chain 970, 25 December 2026): the public tables that no schedule asked for until now
+# (warehouse/config/refresh.csv). Each is asked on its publisher's own rhythm (warehouse/metadata/rhythms.csv), the one
+# furthest behind first, for REFRESH_MINUTES at most; it runs before the steps below, so what they derive reads the newer
+# tables. A new table that is not better than the held one is refused, and the held one stays (warehouse/refresh_due.py).
+soft_step dm_refresh_due "$PYTHON" warehouse/refresh_due.py --minutes "${REFRESH_MINUTES:-60}" --workers 2
 echo "== the tables no other schedule refreshes (session 247): the daily steps$([ "$monthly" = "1" ] && echo ", and the monthly ones ($month)")$([ "$weekly" = "1" ] && echo ", and the weekly ones ($week)")"
 for line in "${TABLE_STEPS[@]}"; do
   IFS='|' read -r name table cadence cmd <<< "$line"

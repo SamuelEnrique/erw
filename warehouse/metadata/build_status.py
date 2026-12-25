@@ -29,6 +29,8 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
+sys.path.insert(0, os.path.join(ROOT, "warehouse"))
+import freshness  # noqa: E402
 import iso_prices as ip  # noqa: E402
 import eia930  # noqa: E402
 
@@ -230,7 +232,9 @@ def main():
         print(f"health gate {'OPEN' if outside.empty else 'CLOSED'}: daily run on GitHub {day}, "
               f"{len(outside)} failed tables outside warehouse/metadata/known_gaps.csv"
               + ("" if outside.empty else ": " + ", ".join(sorted(outside["table"]))))
-        return 0 if outside.empty else 1
+        level, said = freshness.gate()  # session 30103: and no public table behind its publisher
+        print(said)
+        return 0 if outside.empty and level else 1
     now = pd.Timestamp.now(tz="UTC")
     cov = pd.read_csv(COVERAGE, dtype=str, keep_default_na=False)
     cov["n_rows"] = cov["n_rows"].astype(int)
@@ -263,6 +267,19 @@ def main():
               + " While the gate is closed, no session adds a new source or a new tool (`PRIORITIES.md`); fixing the "
               "failures, or a human adding one to the list, opens it. `python warehouse/metadata/build_status.py --gate` "
               "exits 1 while it is closed.", ""]
+    # session 30103: the gate's other half, a public table behind its publisher (warehouse/freshness.py)
+    judged, unnamed = freshness.judge_all()
+    behind = [v for v in judged if v["verdict"] == "behind"]
+    L += ["### Behind their publishers", "",
+          f"**{'Closed' if behind else 'Open'}.** {len(behind)} public tables stand behind their publisher by more than its own "
+          "rhythm allows (one period, never less than 4 days nor more than 45: `warehouse/freshness.py`, from "
+          "`warehouse/metadata/rhythms.csv`). The same `--gate` command exits 1 while there is one. "
+          f"{sum(1 for v in judged if v['verdict'] == 'publisher late')} more wait for a publisher that is itself late, and "
+          f"{sum(1 for v in judged if v['verdict'] == 'barred')} are stopped by a rule the ERW keeps.", ""]
+    if behind:
+        L += ["| Table | Days past due | Allowed | Why |", "|---|---|---|---|"]
+        L += [f"| `{v['table']}` | {v['late']} | {v['allowed']} | {v['why'].replace('|', '/')} |" for v in behind]
+        L.append("")
     L += ["### Known gaps", "", "Failures a human has accepted for now (`warehouse/metadata/known_gaps.csv`, edited by hand). "
           "A table here does not close the gate.", ""]
     if known.empty:

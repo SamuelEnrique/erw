@@ -19,9 +19,11 @@ given twice.
 A year (session 612): --year <y> reads the year's hours (hour-ending periods <y>-01-01T01 to <y+1>-01-01T00) in twelve
 monthly windows, each paged on its own, and writes warehouse/output/eia930_subba_demand_hourly_<y>.csv. Its ceiling is 89
 requests a run; a run that reaches it writes nothing, and the pages it saved answer the next run (sessions 612 and 613).
+With --since <day> only the months from that day's on are read (session 30103): the refresh, which asks every page again,
+would pass the ceiling with a whole year, and puts the held rows of the months before beside them (refresh.csv, keep).
 
     python warehouse/connectors/eia930_subba.py [--days 90] [--offline | --fresh]
-    python warehouse/connectors/eia930_subba.py --year 2025 [--offline | --fresh]
+    python warehouse/connectors/eia930_subba.py --year 2025 [--since 2025-11-20] [--offline | --fresh]
 
 Ceiling: 59 requests a run (pages of 5,000, 3 seconds apart; a page an earlier run saved in warehouse/raw is reused unless
 --fresh; --offline asks nothing). License: public (EIA, record 1 of license_reads.csv; cite "U.S. Energy Information
@@ -103,6 +105,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="EIA-930's demand by sub-region, hourly")
     ap.add_argument("--days", type=int, default=90)
     ap.add_argument("--year", type=int, help="a whole year, in twelve monthly windows, as its own table (session 612)")
+    ap.add_argument("--since", help="with --year: only the months from this day's on (YYYY-MM-DD)")
     ap.add_argument("--through", help="the run's day (UTC, YYYY-MM-DD): the window ends at its first hour (default today)")
     ap.add_argument("--offline", action="store_true", help="the pages from warehouse/raw only, no request")
     ap.add_argument("--fresh", action="store_true", help="ask every page again, even one saved in warehouse/raw")
@@ -147,9 +150,11 @@ def main(argv=None):
         if not key:
             raise RuntimeError("EIA_API_KEY is not set (.env or the environment)")
         if args.year:
-            windows = year_windows(args.year)
+            windows = [w for w in year_windows(args.year) if not args.since or w[1][:10] > args.since]
+            if not windows:
+                raise RuntimeError(f"no month of {args.year} is after {args.since}")
             first, last = windows[0][0], windows[-1][1]
-            hours = (dt.date(args.year + 1, 1, 1) - dt.date(args.year, 1, 1)).days * 24
+            hours = (dt.date(args.year + 1, 1, 1) - dt.date.fromisoformat(first[:10])).days * 24
         else:
             today = dt.date.fromisoformat(args.through) if args.through else None
             first, last = window(args.days, today)
@@ -189,7 +194,7 @@ def main(argv=None):
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
             f"Source: {SOURCE} U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), {PAGE}",
-            f"  access: {API}data/?frequency=hourly&data[]=value&start={first}&end={last}" + (" (twelve monthly windows)" if args.year else ""),
+            f"  access: {API}data/?frequency=hourly&data[]=value&start={first}&end={last}" + (f" ({len(windows)} monthly windows)" if args.year else ""),
             'License: public (a work of the U.S. government; cite "U.S. Energy Information Administration, Hourly Electric Grid Monitor").',
         ]
         ip.write_snapshot(s, name, header, log, ip.SERIES_COLS)
