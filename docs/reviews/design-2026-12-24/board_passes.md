@@ -69,3 +69,24 @@ Mended:
    Red is kept for the falls of the lead's list. "South over Houston", not "South hub less Houston hub". The finder gives units.
 
 Checked, and left as published: Los Angeles diesel's jump on 22 December and propane's one-day drop of 29 October stand so in EIA's daily series; cobalt's fall is from the end of a year-long plateau.
+
+## Pass 4
+
+Before: `stills/board_p3_1440.jpg`, `stills/board_p3_390.jpg`. After: `stills/board_p4_1440.jpg`, `stills/board_p4_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "Lowest since July" over a chart that starts in November; old prices are counted but not marked | No |
+| Trader | The finder's own example, propane in Ohio, answers with a price of 19 October and no warning | Yes |
+| Designer | The same day-ahead price twice in a row; the notes speak as a database would | (not asked) |
+
+Mended:
+
+1. **The lead's chart reaches the July it names**, with the last day Brent cost less marked and dated. The deck now says gas was lower on 7 December. The week's largest move among all the daily prices, diesel in Los Angeles, is under the list.
+2. **An old price says "old"**, in red, wherever it stands: in the tables, in the finder and in the opened price. State heating prices say "the newest held"; the page says September is the newest month held of the world prices, and that the storage count after 11 December is not in.
+3. **One day-ahead price a row**: the second is printed only where the last real-time day is another day (Texas). The trade's names stand under the plain ones: TB4, spark, DART. The heat rate has its own heading and its unit.
+4. The gas section shows gas: this autumn against last. Storage has its own small chart below.
+5. The state map stands beside its headline and is one colour, light to dark; its scale no longer stretches to Hawaii.
+6. The pump tables lose 29 near-identical lines and gain each place's distance from the country's price. Energy abroad is three tables, each in its own unit. The four grids not shown are named once, under the power table, and in note 2.
+
+Not changed: regional gas prices would make the California margin tradable; the warehouse holds none, and the page says so.

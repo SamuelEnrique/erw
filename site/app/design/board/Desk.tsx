@@ -41,7 +41,7 @@ export function Desk({ children }: { children: ReactNode }) {
           {bad ? <p className="q-wait">That price&rsquo;s history did not load. <button type="button" onClick={() => { const x = id; setId(null); setBad(false); setTimeout(() => setId(x), 0); }}>Try again</button></p> : !r || !lines ? <p className="q-wait">Loading its history</p> : <>
             <div className="q-what">
               <h2>{r.l}</h2><p className="q-where">{spot(r)}</p>
-              <p className="q-now"><b>{say(r.v, u)}</b><span>{unitWords(u)}<time className={old(r, all!.built) ? "is-old" : undefined}>{when(r.t, r.f, all!.built)}</time></span></p>
+              <p className="q-now"><b>{say(r.v, u)}</b><span>{unitWords(u)}<time className={old(r, all!.built) ? "is-old" : undefined}>{when(r.t, r.f, all!.built)}{old(r, all!.built) && ": no newer figure is held"}</time></span></p>
               <dl>{([["Week", r.w], ["Month", r.m], ["Year", r.y]] as const).filter(([, m]) => m).map(([k, m]) => <div key={k}><dt>{k}</dt><dd className={m![1] < 0 ? "is-down" : undefined}>{move(m, u) || `${m![1] < 0 ? "\u2212" : "+"}${say(Math.abs(m![1]), u)}`}</dd></div>)}</dl>
             </div>
             <div className="q-hist">
@@ -65,9 +65,9 @@ export function Find({ count }: { count: number }) {
   const step = (e: React.KeyboardEvent, by: number) => { const b = [...(box.current?.querySelectorAll<HTMLElement>("input, .q-found button") ?? [])], i = b.indexOf(document.activeElement as HTMLElement); e.preventDefault(); b[Math.max(0, Math.min(b.length - 1, i + by))]?.focus(); };
   return (
     <div className="q-find" ref={box} role="search" onKeyDown={(e) => { if (e.key === "ArrowDown") step(e, 1); else if (e.key === "ArrowUp") step(e, -1); else if (e.key === "Escape") setOn(false); }}>
-      <input type="text" enterKeyHint="search" value={q} aria-label={`Find one of ${count.toLocaleString("en-US")} prices`} placeholder="Find a price: propane Ohio" onFocus={() => { setOn(true); void file().then(setAll); }} onChange={(e) => { setQ(e.target.value); setOn(true); }} />{q && <button type="button" className="q-wipe" aria-label="Clear" onClick={() => { setQ(""); box.current?.querySelector("input")?.focus(); }}><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" /></svg></button>}
+      <input type="text" enterKeyHint="search" value={q} aria-label={`Find one of ${count.toLocaleString("en-US")} prices`} placeholder="Find a price: electricity Ohio" onFocus={() => { setOn(true); void file().then(setAll); }} onChange={(e) => { setQ(e.target.value); setOn(true); }} />{q && <button type="button" className="q-wipe" aria-label="Clear" onClick={() => { setQ(""); box.current?.querySelector("input")?.focus(); }}><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" /></svg></button>}
       {on && want.length > 0 && all && <div className="q-found"><p>{found.length === 0 ? "No price by that name" : found.length === 1 ? "One price" : `${found.length.toLocaleString("en-US")} prices${found.length > 40 ? ", the first 40" : ""}`}</p>
-        <ul>{found.slice(0, 40).map(({ id, r }) => <li key={id}><button type="button" data-price={id} onClick={() => setOn(false)}><span>{r.l}<small>{spot(r)}</small></span><b>{say(r.v, unitOf(r))}<small>{unitWords(unitOf(r))}</small></b><small>{when(r.t, r.f, all.built, true)}</small></button></li>)}</ul></div>}
+        <ul>{found.slice(0, 40).map(({ id, r }) => <li key={id}><button type="button" data-price={id} onClick={() => setOn(false)}><span>{r.l}<small>{spot(r)}</small></span><b>{say(r.v, unitOf(r))}<small>{unitWords(unitOf(r))}</small></b><small className={old(r, all.built) ? "is-old" : undefined}>{when(r.t, r.f, all.built, true)}{old(r, all.built) && <i>old</i>}</small></button></li>)}</ul></div>}
     </div>
   );
 }

@@ -8,6 +8,7 @@ Writes site/data/design1001/board_all.json:
           b its basis (an index into bases), fx its formula, tg its tags, sp the last points [first day, days on, values] (not for the states' groups), nw points newer than the
           history file the reader opens (site/public/board/s/<id>.json, which the branch holds as of an earlier day)
           on: of a hub's day-ahead price, the last day that every hub shown holds [day, price, mean of the seven days to it, mean of the same seven weekdays 52 weeks before]
+    autumn  Henry Hub over its last hundred days [day, price, the price a year before]
     five  gas in storage against the mean of the same week in the five years before [mean, percent]; store  the same for each of the last 53 weeks [day, stored, mean]
 A row that is not "ok" is left out, and so is every row of a grid whose prices are held, a spread against one included. Nothing is filled, scaled or estimated.
 """
@@ -89,6 +90,9 @@ def main():
             pts = {(date.fromisoformat(h["t0"]) + timedelta(days=d)).isoformat(): v for d, v in zip(h["d"], h["v"])} | dict(new)
             first = (date.fromisoformat(r["last"]["t"]) - timedelta(days=365)).isoformat()
             years[r["id"]] = [[t, pts[t]] for t in sorted(pts) if t >= first]
+            if r["id"] == "eia-henry-hub-spot":   # its last hundred days, and the price a year before each (the last one held, no more than five days back)
+                ago = lambda t: next((pts[x] for k in range(6) if (x := (date.fromisoformat(t) - timedelta(days=365 + k)).isoformat()) in pts), None)
+                autumn = [[t, pts[t], ago(t)] for t in sorted(pts) if t >= (date.fromisoformat(max(pts)) - timedelta(days=100)).isoformat()]
     def mean7(p, t, back):
         """The mean of the seven days to a day, or of the same seven weekdays 52 weeks before; none unless all seven are held."""
         d = [(date.fromisoformat(t) - timedelta(days=back + k)).isoformat() for k in range(7)]
@@ -108,7 +112,7 @@ def main():
     if any(re.search(r"nyiso|iso-ne|isone|pjm|miso(?!n)", json.dumps(x), re.I) for x in out):
         raise SystemExit("a held grid's name is still in a row")
     doc = {"_about": f"Written by docs/state/c1001/tools/board_all.py from site/data/board.json of main at {(ROOT / 'runs/c1001/main/commit').read_text().strip()}.", "built": b["built"], "sources": [b["sources"][i] for i in used],
-           "grids": gone, "groups": [[g, titles.get(g, g), sum(x["g"] == g for x in out)] for g in dict.fromkeys(x["g"] for x in out)], "watch": WATCH, "five": five, "store": line, "years": years, "rows": [{k: v for k, v in x.items() if k != "nw"} for x in out]}
+           "grids": gone, "groups": [[g, titles.get(g, g), sum(x["g"] == g for x in out)] for g in dict.fromkeys(x["g"] for x in out)], "watch": WATCH, "five": five, "store": line, "years": years, "autumn": autumn, "rows": [{k: v for k, v in x.items() if k != "nw"} for x in out]}
     if missing := set(WATCH) - set(years):
         raise SystemExit(f"not on the board: {missing}")
     # what the reader's browser asks for when a price is opened or looked for: every row without its small line, with the points the history file does not hold yet
