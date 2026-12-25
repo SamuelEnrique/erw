@@ -24,7 +24,7 @@ export const Swatch = ({ c }: { c: string }) => <i className="sw" data-c={c} ari
  * a bar from zero. `say` is the figure printed past its end; `tick` a second mark on the bar (a median). `open` leaves the far end off. */
 export type Lane = { lo: number; hi: number; c: string; say?: ReactNode; tick?: number; open?: boolean; name?: string };
 export type Row = { name: ReactNode; note?: ReactNode; lanes: Lane[]; lead?: boolean; id?: string; side?: ReactNode };
-export type Axis = { lo: number; hi: number; ticks: { v: number; say: ReactNode }[]; /** a rule through every row, with its words over it */ mark?: Rule | Rule[] };
+export type Axis = { lo: number; hi: number; ticks: { v: number; say: ReactNode; /** shorter words for a phone; "" for none */ sm?: string }[]; /** a rule through every row, with its words over it */ mark?: Rule | Rule[] };
 export type Rule = { v: number; say: ReactNode; red?: boolean };
 /** Ticks at these values, each printed as a number. */
 export const at = (vs: number[], unit = "") => vs.map((v) => ({ v, say: `${n(v)}${unit}` }));
@@ -36,7 +36,7 @@ export function Ranges({ id, rows, axis, room = 96, names = 300, groups, h = 14,
   const lines = axis.ticks.map((t) => <u key={String(t.v)} style={{ left: `${x(t.v)}%` }} data-zero={t.v === 0 && axis.lo < 0 ? 1 : undefined} />);
   return (
     <div className="rng" data-scale={id} style={{ "--names": `${names}px`, "--room": `${room}px`, "--side": side ? `${side}px` : undefined } as CSSProperties} data-side={side ? 1 : undefined}>
-      <div className="rng-row rng-axis" aria-hidden="true"><span /><div className="rng-track"><div className="rng-in" style={many ? { height: 28 + 19 * rules.length } : undefined}>{axis.ticks.map((t) => <span key={String(t.v)} className="rng-tick" style={{ left: `${x(t.v)}%` }} data-first={x(t.v) < 2 ? 1 : undefined}>{t.say}</span>)}{rules.map((m, i) => <span key={m.v} className="rng-mark-say" data-red={m.red ? 1 : undefined} data-left={x(m.v) > 60 ? 1 : undefined} style={{ ...(x(m.v) > 60 ? { right: `${100 - x(m.v)}%` } : { left: `${x(m.v)}%` }), ...(many ? { bottom: 26 + 19 * i } : {}) }}>{m.say}</span>)}</div></div>{side ? <span /> : null}</div>
+      <div className="rng-row rng-axis" aria-hidden="true"><span /><div className="rng-track"><div className="rng-in" style={many ? { height: 28 + 19 * rules.length } : undefined}>{axis.ticks.map((t) => <span key={String(t.v)} className="rng-tick" style={{ left: `${x(t.v)}%` }} data-first={x(t.v) < 2 ? 1 : undefined}>{t.sm === undefined ? t.say : <><span className="far">{t.say}</span><span className="near">{t.sm}</span></>}</span>)}{rules.map((m, i) => <span key={m.v} className="rng-mark-say" data-red={m.red ? 1 : undefined} data-left={x(m.v) > 60 ? 1 : undefined} style={{ ...(x(m.v) > 60 ? { right: `${100 - x(m.v)}%` } : { left: `${x(m.v)}%` }), ...(many ? { bottom: 26 + 19 * i } : {}) }}>{m.say}</span>)}</div></div>{side ? <span /> : null}</div>
       {rows.map((r, i) => { const g = groups?.find((q) => q.at === i); return (
         <div key={i} className="rng-of">
           {g ? <p className="rng-group"><b>{g.say}</b>{g.end ? <span>{g.end}</span> : null}</p> : null}
@@ -79,7 +79,7 @@ export function Stacks({ id, rows, top, room = 96, names = 300, h = 18, mark, si
 export const Squares = ({ of, label, size = 22 }: { of: { n: number; c: string }[]; label: string; size?: number }) => <p className="sqs" role="img" aria-label={label} style={{ "--sq": `${size}px` } as CSSProperties}>{of.flatMap((q, i) => Array.from({ length: q.n }, (_, k) => <i key={`${i}-${k}`} data-c={q.c} />))}</p>;
 
 /** A figure in a table drawn as a short bar beside it, on one scale for the column. */
-export const Mini = ({ v, top, c = "ink", say, wide = 90 }: { v: number; top: number; c?: string; say?: string; wide?: number }) => <span className="mini"><span className="fig">{say ?? n(v)}</span><i data-c={c} style={{ width: Math.max(1, (wide * v) / top) }} /></span>;
+export const Mini = ({ v, top, c = "ink", say, wide = 90 }: { v: number; top: number; c?: string; say?: string; wide?: number }) => <span className="mini"><span className="fig">{say ?? n(v)}</span><i data-c={c} style={{ width: `max(1px, calc(var(--mini, ${wide}px) * ${v / top}))` }} /></span>;
 
 /** A year and a month as a number of months since January 2025, for a drawing whose axis is time: "2026-08" or "2026-08-03". */
 export const month = (s: string, end = false) => { const [y, m, d] = s.split("-").map(Number), days = new Date(Date.UTC(y, m, 0)).getUTCDate(); return (y - 2025) * 12 + (m - 1) + (d ? (d - (end ? 0 : 1)) / days : end ? 1 : 0); };

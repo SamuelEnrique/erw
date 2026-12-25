@@ -12,7 +12,8 @@ export function readAip(md: string, cited: Cited[], opening: string): ReportText
   // a line only the full text cites is kept as that text writes it, so that every mark of the page opens one
   for (const [, id, s] of text.matchAll(/^- ([ST]\d+)\. (.*)$/gm)) if (new RegExp(`\\[[^\\]]*\\b${id}\\b`).test(text)) kept.set(id, { id, x: inline(s), plain: s.replace(/`/g, "").replace(/\s*https?:\/\/\S+$/, "").replace(/[.\s]+$/, "") });
   for (const q of cited) {
-    const head = q.publisher && !q.title.toLowerCase().startsWith(q.publisher.toLowerCase()) ? `${q.publisher}: ${q.title}` : q.title, line = head.replace(/[.\s]+$/, "");
+    // the publisher once: not again where the title opens with its name, and the public file's own publisher for a table of ours
+    const by = q.publisher.replace(/^Energy Research Warehouse, from /, ""), head = by && !q.title.toLowerCase().startsWith(by.split(",")[0].toLowerCase()) ? `${by}: ${q.title}` : q.title, line = head.replace(/[.\s]+$/, "");
     kept.set(q.id, { id: q.id, x: inline(`${line}. ${q.url}`), plain: line });
   }
   const all = [...kept.values()].sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1)));

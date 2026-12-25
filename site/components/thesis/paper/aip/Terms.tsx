@@ -20,7 +20,7 @@ function Curve({ q, words, years }: { q: Deal; words: TermsData["words"]; years:
   const f = monthly(q), s = running(f), paid = backAt(f), last = s.length - 1, end = s[last], low = Math.min(...s), lowAt = s.indexOf(low);
   const step = [250, 500, 1000, 2000].find((v) => (Math.max(...s) - low) / v <= 6) ?? 2000, hi = Math.max(step, Math.ceil(Math.max(...s) / step) * step), lo = Math.floor(low / step) * step;
   const span = Math.max(15, Math.ceil(last / 60) * 5), X = (m: number) => L + ((W - L - R) * m) / (12 * span), Y = (v: number) => TOP + ((H - TOP - B) * (hi - v)) / (hi - lo);
-  const right = X(last) + 80 > W, back = paid === null ? null : `${words.back} ${Math.max(1, Math.ceil(paid / 12))}`, wide = back !== null && X(paid!) - 10 - 7.2 * back.length > L;
+  const right = X(last) + 80 > W, back = paid === null ? null : words.back.replace("{n}", Math.max(0, (paid - q.build) / 12).toFixed(1)), wide = back !== null && X(paid!) - 10 - 7.2 * back.length > L;
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`${words.axis}. ${whole(low)}. ${back ?? words.never}. ${whole(end)}.`}>
       {Array.from({ length: Math.round((hi - lo) / step) + 1 }, (_, i) => lo + i * step).map((v) => <g key={v}><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke={v ? HAIR : INK} /><text x={L - 8} y={Y(v) + 4} textAnchor="end" className="n g" style={{ fontSize: 12 }}>{whole(v)}</text></g>)}

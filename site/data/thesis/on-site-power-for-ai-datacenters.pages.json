@@ -2,22 +2,26 @@
  "about": "Chain 998 (session 42120): the words and the rows of the composed pages of the on-site power thesis. Written from the checked report (docs/state/c998/agent/aipower/aipower_v4_after.md), its fifth store and the three mended editions; where they differ the editions hold. Every figure carries its mark or stands in a block whose source line does (docs/state/c998/pages/check.py); the new sums are in sums.md. Rows hold the numbers to be drawn. One line a page:\nniche: four bars on one scale of months, the measured wait beside the wait that pays, from one.rows [name, from, to, colour, note]; under it the year as a line of dates.\nwait: bars of months in two groups, from groups; then grid, a strip of the Texas study's steps beside Oncor's waits.\nsellers: one stacked bar a seller, sold and left, from rows; then slots (delivery years), deals (months to full power), bought (words), size (four bars).\nlate: a grid of nine filings by who carries a late utility (second cell: tenant, landlord, open), with three large facts; then loss, two bars.\nmap: plants as bars in four groups by state, never totalled, a null has no bar; then count, a table of who counts what.\ntrends: two bars a plant on a calendar, first told and told now, from rows, with days for the one told in days; then why, a table.\ncost: dots on one scale in four groups by what the price buys, [value, name, note, colour]; then mwh, ranges.\nreturn: a grid of three by three ranges; then price (words), length and money (ranges), and terms, a sum to run on the page: with the opening inputs it gives 12.53 percent, with build 0 it gives 14.65, with run 0 it gives 15.12 and 17.84.\ncompare: bars of years with the option in outline, the last cell true where leaving terms are filed; then leave, two stacked bars against the plant's cost, and fee, three bars.\nexit: dots or ranges of a megawatt's price; then fourteen squares, worth (ranges of months) and after, a table.\nrules: a calendar of two stops and five dates; then permits (range and median), and tables for air, states and the words of clock.\ncapital: bars in four kinds kept apart, [name, value, line kind, note]; then slide, four bars of multiples.\ninvestors: a row of marks for each of thirteen investors, from the count in the second cell.\nfirst: seven problems as a table with the firms found as names, from rows; then price, a table.\nstartups: 34 marks by rung, from rungs [rung, count, companies], and the companies one by one; then early, twelve bars by sum, and from, where founders came from.\nbuyers: bars by buyer, coloured by how far each plant has got.\nbelieve: ten beliefs in two chains; keys names the ones that break a case.\nunknown: sixteen dates on a line, from of; then gave, what was not found, with four bars.",
  "title": "On-site power for AI datacenters",
  "niche": {
-  "head": "A gas plant beside an AI datacenter earns back its cost on a long contract, or when the grid is two to six years away",
+  "head": "A gas plant beside an AI datacenter earns back its cost on a long contract, or when the grid is more than two years away",
   "deck": [
    "This thesis covers power made on site for AI datacenters: who sells it, what it costs, who pays when the grid is late, and what the plant is worth when the grid arrives.",
-   "At one Ohio plant, signed payments return the cost in 5.4 years, with an assumed tenth for running costs [S65, a]. A landlord with no such contract needs the grid to be 25 to 50 months away on the day small engines, which take 12 to 18 months to build, are ordered [S190, a]."
+   "At one Ohio plant, signed payments return the cost 5.4 years after it opens, with an assumed tenth for running costs [S65, a]. A landlord with no such contract needs the grid to be 25 to 50 months away on the day small engines, which take 12 to 18 months to build, are ordered [S190, a]."
   ],
   "one": {
    "title": "The wait for the grid, and the wait that pays for a plant",
-   "unit": "Months, on one scale. The top bar is what one Texas utility took from first request to power. The others count from the order of a plant that is worth nothing once the grid comes.",
+   "unit": "Years along the top, months beside each mark. The first line is what one Texas utility took from first request to power. The others count from the day a plant is ordered, and take it as worth nothing once the grid comes, but for the one in outline.",
    "legend": [
     [
-     "ink",
+     "dot",
      "The grid, as measured"
     ],
     [
      "red",
      "The wait that pays for a landlord's plant"
+    ],
+    [
+     "red-line",
+     "The same, with half the plant's cost recovered"
     ]
    ],
    "rows": [
@@ -34,6 +38,13 @@
      50,
      "red",
      "The maker's word of June 2026 [S190, a]"
+    ],
+    [
+     "The same engines, if half their cost comes back",
+     19,
+     35,
+     "red-line",
+     "An example, from the page Afterwards [a]"
     ],
     [
      "An order placed now, built in 24 months",
@@ -204,7 +215,7 @@
   "words": [
    [
     "Power on site",
-    "Power made at or beside a datacenter, on the customer's side of the meter. McCloud stands on the utility's side and is counted because it serves one datacenter first [S190]."
+    "Power made at or beside a datacenter, on the customer's side of the meter. McCloud is on the utility's side and is counted because it serves one datacenter first [S190]."
    ],
    [
     "A bridge",
@@ -224,14 +235,40 @@
    ],
    [
     "Runs",
-    "A page says that the plant gives a site power, as its main supply or beside the grid."
+    "Someone has said publicly that the plant supplies the site, as its main power or beside the grid."
    ]
   ],
-  "marks": "Raised numbers are the sources, and T is a table of data: press one to read its line. † is our own sum from cited figures. What only the press tells is said to be so, and has no figure and no mark."
+  "marks": "Raised numbers are the sources, and T is a table of data: press one to read its line. † is our own sum from cited figures. Where only the press reported something, we say so and give no figure.",
+  "routes": [
+   [
+    "If you back plants",
+    [
+     "cost",
+     "return",
+     "compare"
+    ]
+   ],
+   [
+    "If you own sites",
+    [
+     "wait",
+     "late",
+     "exit"
+    ]
+   ],
+   [
+    "If you back young firms",
+    [
+     "first",
+     "startups",
+     "believe"
+    ]
+   ]
+  ]
  },
  "wait": {
-  "head": "While chips stand idle, a few months of delay cost as much as a plant; for a landlord it takes one to three years",
-  "deck": "A bare gas plant costs USD 1.4 to 2.0 million a megawatt, and each megawatt of computing needs 1.34 to 1.46 of it [S73, S38, S220, S410, a]. How long a wait pays for that depends on who is waiting, and on what is lost.",
+  "head": "A seller of computing loses the price of a plant in three to seven months of delay, a landlord in 10 to 21",
+  "deck": "A gas plant without a pipeline costs USD 1.4 to 2.0 million a megawatt, and each megawatt of computing needs 1.34 to 1.46 of it [S73, S38, S220, S410, a]. How long a wait pays for that depends on who is waiting, and on what is lost.",
   "title": "The delay that costs as much as a plant, by who is waiting",
   "unit": "Months from the day the plant would start. The plant is taken as worth nothing at the end.",
   "legend": [
@@ -366,7 +403,7 @@
   "head": "One early seller's filings show over 500 MW unsold; the others have sold most of what they have, or do not say",
   "deck": "ProPetro has about 590 MW delivered or on order beyond its contracts, all due by late 2028 [S751, a]. Solaris has 400 of its 3,600 left and is in talks over them [S38].",
   "title": "What each seller has, and what is promised",
-  "unit": "MW, on one scale. Each line rests on one seller's own figures, at its own date; the lines are not to be added.",
+  "unit": "MW, on one scale, from each seller's own figures at its own date.",
   "legend": [
    [
     "ink",
@@ -393,7 +430,7 @@
     "left": 0,
     "c": "ink",
     "when": "six projects, the last in 2030",
-    "say": "All six are contracted. What it could still take on is not told [S65, S34, a]"
+    "say": "All six are contracted. It does not say how much more it could take on [S65, S34, a]"
    },
    {
     "who": "VoltaGrid, engines",
@@ -504,12 +541,12 @@
    "source": "Sources: the makers' calls, slides and answers to investors [S30, S72, S738, S556], and a trade magazine on Caterpillar's call [S750]."
   },
   "deals": {
-   "head": "Nine deals plan 18 to 48 months to full power, and every one of them is sold to somebody else",
+   "head": "Nine deals plan 18 to 48 months to full power, and every one of them is already spoken for",
    "text": [
     "None is shown to have reached full power. The first megawatts are due sooner: in month 3 to 8 for Solaris' October contract, 12 to 14 for Liberty's and 22 to 24 for Argo [S59, S85, S34, a]."
    ],
    "title": "Months from the deal to full power, as planned",
-   "unit": "Months, from the month a deal was signed or told. The ends differ: last delivery, last machine installed, or full running.",
+   "unit": "Months, from the month a deal was signed or announced. The ends differ: last delivery, last machine installed, or full running.",
    "rows": [
     [
      "ERock, Bryant Ranch, Texas",
@@ -582,7 +619,7 @@
     "to",
     "What the date is"
    ],
-   "source": "Sources: beside each line; our count of months [a]."
+   "source": "Our count of months [a]."
   },
   "bought": {
    "head": "Machines bought from other owners are one way round the makers' line, and Solaris has used it for nine turbines",
@@ -596,8 +633,8 @@
    "text": [
     "The surplus covers machines that are down. These are the sums of Wärtsilä, which sells the engines, for 99.9 percent uptime at a site of 300 MW, scaled here to 500 [S502, a]."
    ],
-   "title": "What has to be installed to serve 500 MW",
-   "unit": "MW.",
+   "title": "MW that must be installed to serve 500",
+   "unit": "",
    "rows": [
     [
      "The load",
@@ -687,40 +724,23 @@
    [
     "Hut 8, its leases in general",
     "open",
-    "Told as a risk: too little power at the start",
+    "Named as a risk: too little power at the start",
     "The rent may start late, or the lease may end [S571]"
    ],
    [
     "CleanSpark, Sandersville, Georgia",
     "open",
-    "Not told",
+    "Not said",
     "Lower rent, or an ended lease [S541]"
    ],
    [
     "WhiteFiber, a contract for computing",
     "open",
-    "Not told",
+    "Not said",
     "Damages of up to 5 percent of the contract [S544]"
    ]
   ],
   "source": "Sources: the companies' filings [S134, S560, S410, S545, S584, S570, S572, S571, S541, S544].",
-  "facts": [
-   [
-    "A late building may be bought",
-    "after 365 days",
-    "SB Energy's OpenAI affiliate in Texas, at market value [S134]"
-   ],
-   [
-    "A late phase may be left",
-    "after 270 days",
-    "Anthropic at Riot's site in Corsicana, unless Riot cures it [S545]"
-   ],
-   [
-    "An order ended",
-    "USD 3.22 billion",
-    "Microsoft's with Nscale at Loughton, United Kingdom, after the local power provider withdrew its date [S410]"
-   ]
-  ],
   "text": [
    [
     "The Ohio clause has limits",
@@ -735,7 +755,7 @@
    "head": "On a model site 120 days late, a landlord could owe USD 86 million and get 6 to 12 million back",
    "text": [
     "The model comes from a study that Foresight Works, a seller of delay forecasts, paid for. Of 99 people asked, 79 percent said that contracts and insurance cover less than half of what a delay could cost them [S745].",
-    "Yet the money may never change hands. \"Most of the time, all of those compensations never get paid\", a European site selection executive told the same study [S745]. The usual cover for a late start needs insured physical damage [S538], and no page read offers to pay because the utility is late."
+    "Yet the money may never change hands. \"Most of the time, all of those compensations never get paid\", a European site selection executive told the same study [S745]. The usual cover for a late start needs insured physical damage [S538], and we found no one who offers to pay because the utility is late."
    ],
    "title": "A 60 MW datacenter, 120 days late",
    "unit": "USD million. A model, not a case.",
@@ -764,13 +784,14 @@
     ]
    ],
    "source": "Source: the study, as Reinsurance News reports it [S745]."
-  }
+  },
+  "ended": "Microsoft ended an order worth USD 3.22 billion with Nscale at Loughton, in the United Kingdom, after the local power provider withdrew its date [S410]."
  },
  "map": {
-  "head": "The one national count found of what runs is a seller's: about 2 GW at four projects in the middle of 2026",
-  "deck": "Cleanview, which sells a tracker of such plants, counted it, most of it at xAI's two COLOSSUS sites [S722]. Line by line, ten entries here are shown running in whole or in part, mostly by the word of an owner or a maker.",
+  "head": "Ten sites are shown running in whole or in part, and the one national count, about 2 GW, comes from a firm that sells it",
+  "deck": "Cleanview, which sells a tracker of such plants, counted four projects in the middle of 2026, with most of the power at xAI's two COLOSSUS sites [S722]. For the ten sites we mostly have the word of an owner or a maker.",
   "title": "The plants, by how far each has got",
-  "unit": "MW, on one scale. A selection. The states of a megawatt differ, so the lines are never added.",
+  "unit": "MW, on one scale. A selection. Some of these plants run and some are only planned, so adding them up would mislead.",
   "legend": [
    [
     "ink",
@@ -785,15 +806,19 @@
     "Being built"
    ],
    [
+    "line",
+    "Contracted"
+   ],
+   [
     "dash",
-    "Contracted, permitted or planned"
+    "Permitted or planned"
    ]
   ],
   "cols": [
    "Site",
    "MW",
    "What the megawatts are",
-   "By whose word"
+   "Who says so"
   ],
   "groups": [
    [
@@ -803,8 +828,9 @@
      [
       "xAI, Southaven, Mississippi",
       495,
-      "at least, on 7 April 2026: 27 temporary turbines. By late September there were 59",
-      "The plaintiffs, as a court set it out [S68, S69]"
+      "27 temporary turbines on 7 April 2026. By late September there were 59",
+      "The plaintiffs, as a court set it out [S68, S69]",
+      "at least 495"
      ],
      [
       "Socrates South, New Albany, Ohio",
@@ -821,8 +847,9 @@
      [
       "Equinix, 19 datacenters in six states",
       75,
-      "fuel cells, about, in February 2025",
-      "The maker, Bloom [S586]"
+      "fuel cells, in February 2025",
+      "The maker, Bloom [S586]",
+      "about 75"
      ],
      [
       "A datacenter in the Midwest",
@@ -839,14 +866,16 @@
      [
       "xAI, COLOSSUS, Memphis, Tennessee",
       null,
-      "permanent turbines beside the grid; the size is not in the company's fact sheet",
-      "The same report, and the company [S550, S403]"
+      "permanent turbines beside the grid",
+      "The same report, and the company [S550, S403]",
+      "size not in the company's fact sheet"
      ],
      [
       "A datacenter in the Southwest",
       null,
       "gas engines",
-      "The maker, VoltaGrid, in an undated case study [S593]"
+      "The maker, VoltaGrid, in an undated case study [S593]",
+      "size not disclosed"
      ]
     ]
    ],
@@ -875,13 +904,14 @@
      [
       "xAI, Southaven, the permanent plant",
       1200,
-      "turbines, about",
-      "The company [S403]"
+      "gas turbines",
+      "The company [S403]",
+      "about 1,200"
      ],
      [
       "Cheyenne, Wyoming, for Google",
       702,
-      "fuel cells",
+      "fuel cells. Sources disagree on whether building has begun",
       "AEP, and the federal list [S98, S719]"
      ],
      [
@@ -929,7 +959,7 @@
      [
       "Monarch, West Virginia, for Anthropic",
       2000,
-      "gas engines, ordered. By the press, work is winding down until the financing closes",
+      "gas engines, ordered. The press reports work winding down until the financing closes",
       "The maker and the developer [S578, S410]"
      ],
      [
@@ -941,15 +971,15 @@
     ]
    ]
   ],
-  "source": "Sources: beside each line. Epoch AI reads satellite and drone pictures [S731].",
+  "source": "Epoch AI reads satellite and drone pictures [S731].",
   "count": {
    "head": "The federal census of power plants leaves out, by its own rules, a plant with no tie to the grid",
    "text": [
-    "The yearly form asks only for plants of 1 MW or more that can draw power from the grid or send power to it [S717]. In its file for 2025, 15 fuel cell plants at datacenters stand in service, 44.1 MW, and no gas plant under a datacenter's name [S717].",
+    "The yearly form asks only for plants of 1 MW or more that can draw power from the grid or send power to it [S717]. In its file for 2025, 15 fuel cell plants at datacenters are in service, 44.1 MW, and no gas plant under a datacenter's name [S717].",
     "Those who do count use different nets. One of them is critical of such plants, and one sells its count. The figures are set side by side here and make no total."
    ],
-   "title": "Who counts, what they count, and what they found",
-   "unit": "GW.",
+   "title": "Who counts, what they count, and how many gigawatts they found",
+   "unit": "",
    "cols": [
     "Who",
     "What is counted",
@@ -988,26 +1018,26 @@
      "the end of 2025 [S717]"
     ]
    ],
-   "source": "Sources: beside each line."
+   "source": ""
   }
  },
  "trends": {
   "head": "Of eleven dated promises two were kept or beaten, five are late, and four are not yet due",
-  "deck": "Each is judged by the first date its own firm gave. Only plants with a first and a later word on an open page are here, so this is no fair sample.",
-  "title": "The first date told, and the date told now",
-  "unit": "The pale bar is the first promise, the dark one the latest word. Each covers the time the words allow.",
+  "deck": "Each is judged by the first date its own firm gave. Only plants with a first and a later word on an open page are here, so this is no fair sample. One of the four, Socrates North, will probably miss its date this month.",
+  "title": "The first date given, and the latest",
+  "unit": "The pale bar is the first promise, the dark one the latest. Each covers the time its words allow.",
   "legend": [
    [
     "pale",
-    "First told"
+    "First date given"
    ],
    [
     "ink",
-    "Told now, or done"
+    "Latest date, or done"
    ],
    [
     "red",
-    "Told now, and late"
+    "Latest date, and late"
    ]
   ],
   "rows": [
@@ -1107,7 +1137,7 @@
      "2026-12"
     ],
     "so": "due",
-    "say": "Four turbines ran on 1 December, and Epoch AI expects all of it about three months later. By a later fact sheet, which said the third quarter, it is late [S433, S424, S731]"
+    "say": "Four turbines ran on 1 December, and Epoch AI expects all of it about three months later, which would be late. A later fact sheet had said the third quarter [S433, S424, S731]"
    },
    {
     "who": "Stateline, for xAI",
@@ -1149,7 +1179,7 @@
      "2028-12"
     ],
     "so": "due",
-    "say": "The federal list says February 2027; in October its owner still planned to start building in 2026 [S98, S719]"
+    "say": "Sources disagree: the federal list has it over half built and due in February 2027, while in October its owner still planned to start building in 2026 [S98, S719]"
    }
   ],
   "days": {
@@ -1157,9 +1187,9 @@
    "first": 90,
    "now": 55,
    "so": "beaten",
-   "say": "Days to deliver, by Bloom's own word [S219]"
+   "say": "Promised in 90 days, and there in 55, Bloom says [S219]"
   },
-  "source": "Sources: the first and the later word of each firm, beside its line. The two Socrates plants are told here by the state's rating; Williams now gives 556 MW for the pair [S65].",
+  "source": "Sources: the first and the later word of each firm, beside its line. The two Socrates plants are given at the state's rating; Williams now gives 556 MW for the pair [S65].",
   "why": {
    "head": "Where a date slipped or is still open, the machine, the permit or the money was missing",
    "text": [
@@ -1194,15 +1224,15 @@
     [
      "The money",
      "Monarch, West Virginia",
-     "No binding commitment on 12 November [S410]. By the press, work is winding down until the financing closes"
+     "No binding commitment on 12 November [S410]. The press reports work winding down until the financing closes"
     ]
    ],
-   "source": "Sources: beside each line."
+   "source": ""
   }
  },
  "cost": {
   "head": "A megawatt costs USD 0.6 to 1.25 million as a bare machine, 1.4 to 2 as a gas plant and over 3 with a pipeline",
-  "deck": "Prices of on-site power look far apart because they buy different things. Sorted by what the money buys, they fall into line, and the one fuel cell plant stands highest at 5.70 [S98, a].",
+  "deck": "Prices of on-site power look far apart because they buy different things. Sorted by what the money buys, they fall into line, and the one fuel cell plant costs most, at 5.70 [S98, a].",
   "title": "The cost of a megawatt, by what the price buys",
   "unit": "USD million a megawatt.",
   "legend": [
@@ -1253,7 +1283,7 @@
       "ink"
      ],
      [
-      2.0,
+      2,
       "Solaris, with batteries",
       "a hypothetical 300 MW, first outlay [S38, a]",
       "grey"
@@ -1278,7 +1308,7 @@
      [
       3.6,
       "Williams, both Socrates plants",
-      "556 MW [S273, S65, a]",
+      "on the owner's 556 MW; on the 400 the state approved it is 5.00 [S273, S65, S285, a]",
       "ink"
      ]
     ]
@@ -1295,10 +1325,10 @@
     ]
    ]
   ],
-  "source": "Sources: beside each line; our division of the sum by the megawatts [a].",
+  "source": "Our division of the sum by the megawatts [a].",
   "said": [
    [
-    "What Argo costs is not told, and can only be inferred",
+    "Williams has not said what Argo costs, and we can only infer it",
     "Williams names about USD 17 billion for all its power projects with Argo in them [S34]. Less the first five, by the price of the July sale, that leaves 7.5 to 8.5 billion, or 3.0 to 3.4 million a megawatt [S170, a]. The two figures are five months apart and rounded."
    ],
    [
@@ -1396,12 +1426,12 @@
      "average delivered price, October 2026 [T6]"
     ]
    ],
-   "source": "Sources: beside each line; our calculations [a]. Spare machines are counted in, at Wärtsilä's figures for 99.9 percent uptime [S502]."
+   "source": "Our calculations [a]. Spare machines are counted in, at Wärtsilä's figures for 99.9 percent uptime [S502]."
   }
  },
  "return": {
-  "head": "Ten years of signed payments at one Ohio plant return 15 to 18 percent a year, before the cost of running it",
-  "deck": "Socrates South cost about USD 1 billion with its pipeline and is due 205 million a year for ten years [S65, a]. If running it takes a tenth of that, the return is 13 to 15 percent; if a quarter, 8 to 10 [a].",
+  "head": "Ten years of signed payments at one Ohio plant return 8 to 15 percent a year, if running it takes a tenth to a quarter of them",
+  "deck": "Socrates South cost about USD 1 billion with its pipeline and is due 205 million a year for ten years [S65, a]. If running it takes a tenth of that, the return is 12.5 to 14.6 percent; if a quarter, 8 to 10. With nothing for running it would be 15 to 18 [a].",
   "title": "The owner's return, by what the plant costs to run and how long it earns",
   "unit": "Percent a year on the whole plant, before tax and debt. What it costs to run is not published, so the three rows are assumptions. A worked illustration, not a forecast.",
   "legend": [
@@ -1444,8 +1474,8 @@
    [
     "a tenth of the payments",
     [
-     13,
-     15
+     12.5,
+     14.6
     ],
     [
      14,
@@ -1501,8 +1531,8 @@
     ],
     [
      "10 years, as signed",
-     13,
-     15
+     12.5,
+     14.6
     ],
     [
      "15 years, with the option",
@@ -1526,28 +1556,19 @@
    ],
    "title": "What outside money is paid",
    "unit": "Percent a year.",
-   "legend": [
-    [
-     "ink",
-     "A loan or notes"
-    ],
-    [
-     "red",
-     "A share of the plants, its return capped"
-    ]
-   ],
+   "legend": [],
    "rows": [
     [
      "Blackstone and partners, 49 percent of five Williams plants",
      6.35,
      6.35,
-     "red",
+     "ink",
      "a target, and no share in the long-term gain [S165, S170]"
     ],
     [
      "Solaris' unsecured notes, due 2032",
-     7.0,
-     7.0,
+     7,
+     7,
      "ink",
      "the whole firm's debt [S59]"
     ],
@@ -1564,12 +1585,27 @@
   "none": {
    "head": "What this sum assumes, and what it leaves out",
    "of": [
-    "Assumed: what the plant costs to run. Federal figures for gas engines give 9 to 13 percent of the payments [S513, a], and Kodiak, which rents out generators, spent a quarter of its power revenue on running them [S172, a]",
-    "Assumed: a cost of exactly one billion, which is how the filing rounds it. Each USD 50 million more or less moves the return by one to two points [a]",
-    "Assumed: the option years are paid like the first ten",
-    "Left out: new engine cores, for which Solaris plans USD 300,000 to 350,000 a megawatt every five years [S38]",
-    "Left out: tax, debt, rent for the land, and any rise in the payments",
-    "Not known: whether the pipeline serves the second plant too. If it does, this return is too low [S65]"
+    [
+     "We assumed",
+     [
+      "What the plant costs to run. Federal figures for gas engines give 9 to 13 percent of the payments [S513, a], and Kodiak, which rents out generators, spent a quarter of its power revenue on running them [S172, a]",
+      "A cost of exactly one billion, which is how the filing rounds it. Each USD 50 million more or less moves the return by one to two points [a]",
+      "The option years are paid like the first ten"
+     ]
+    ],
+    [
+     "We left out",
+     [
+      "New engine cores, for which Solaris plans USD 300,000 to 350,000 a megawatt every five years [S38]",
+      "Tax, debt, rent for the land, and any rise in the payments"
+     ]
+    ],
+    [
+     "We do not know",
+     [
+      "Whether the pipeline serves the second plant too. If it does, this return is too low [S65]"
+     ]
+    ]
    ]
   },
   "terms": {
@@ -1638,9 +1674,9 @@
    "words": {
     "answer": "a year over {n} years, before tax and debt.",
     "never": "The payments do not return the cost",
-    "back": "Paid back in year",
+    "back": "Paid back {n} years after it opens",
     "reset": "Back to the thesis's own terms",
-    "start": "These are the thesis's own terms. Nothing you change is kept or sent.",
+    "start": "These are our figures. Move them: nothing is kept or sent.",
     "axis": "USD million, all the cash added up month by month"
    }
   }
@@ -1649,19 +1685,19 @@
   "head": "For ten of 15 deals, nobody outside can read what the buyer owes if it leaves",
   "deck": "The terms run from a bridge of up to 5 years to 20 [S187, S34]. Where the leaving terms are filed they differ widely, from a word that says the contract cannot be cancelled to half of the revenue left.",
   "title": "Fifteen deals, by their years and by what a leaving buyer owes",
-  "unit": "Years, options in outline. The megawatts are in different states and are not to be added. Liberty's is a development agreement; the others are signed for power or for a plant.",
+  "unit": "Years, options in outline. Liberty's is a development agreement; the others are signed for power or for a plant.",
   "legend": [
    [
     "ink",
-    "Years, with the leaving terms at least partly filed"
+    "Leaving terms filed, at least in part"
    ],
    [
     "grey",
-    "Years, with the leaving terms not disclosed"
+    "Leaving terms not disclosed"
    ],
    [
     "line",
-    "The customer's option, where its length is told"
+    "The customer's option, where its length is given"
    ]
   ],
   "cols": [
@@ -1809,7 +1845,7 @@
     false
    ]
   ],
-  "source": "Sources: the filings and releases beside each line. A bar with no length has no term disclosed.",
+  "source": "Sources: the filings and releases beside each line.",
   "said": [
    [
     "The strongest and the weakest terms that can be read",
@@ -1890,7 +1926,7 @@
   "head": "Machines and plants have changed hands at USD 0.24 to 1.76 million a megawatt, and none was shown to be freed by the grid",
   "deck": "The spread is sevenfold and no two sales are of the same thing [a]. What a bridge plant fetches on the day its site gets the grid is therefore still a guess.",
   "title": "What a megawatt has fetched",
-  "unit": "USD million a megawatt.",
+  "unit": "USD million a megawatt. A white line marks the low figure of a range.",
   "legend": [
    [
     "ink",
@@ -1898,7 +1934,7 @@
    ],
    [
     "line",
-    "At most, since the size is told as \"over\""
+    "At most: the size is given as \"over\""
    ],
    [
     "ring",
@@ -1932,14 +1968,14 @@
     0.82,
     0.82,
     "line",
-    "over 200 MW for 163.0; new or used is not told [S59, a]"
+    "over 200 MW for 163.0; new or used is not said [S59, a]"
    ],
    [
     "Two turbines, to Solaris, September 2026",
     1.73,
     1.73,
     "line",
-    "over 66 MW for 114.0; the same [S112, a]"
+    "over 66 MW for 114.0; new or used is not said [S112, a]"
    ],
    [
     "A rented fleet, to Kodiak",
@@ -1956,7 +1992,7 @@
     "31 to 34 MW, asking 50.88 [S465, a]"
    ]
   ],
-  "source": "Sources: beside each line; our division [a].",
+  "source": "Our division [a].",
   "text": [
    [
     "A new machine sets the ceiling only if it can be had",
@@ -1968,7 +2004,7 @@
    ]
   ],
   "fourteen": {
-   "head": "The one used sale told in full had inspections and a guarantee, and two years later four of its 14 turbines ran",
+   "head": "The one used sale we could read in full had inspections and a guarantee, and two years later four of its 14 turbines ran",
    "text": [
     "The contract lists 15 inspection reports, 14 by PPG Energy and one by GE, as exceptions to the seller's word on condition [S587]. The seller promised major maintenance on up to seven machines, if asked within twelve months, and its parent guaranteed it [S588].",
     "The outages do not show that the machines were sold bad. The regulator asks whether the upkeep it had approved money for was done, and whether anybody ever called on the promise. The answers were not found [S588]."
@@ -2011,7 +2047,7 @@
   "worth": {
    "head": "If half the plant's cost comes back when the grid arrives, the landlord's wait shrinks by six months to over a year",
    "text": [
-    "The shares are cases and no forecasts. On the sales above, any of them can be argued."
+    "These are examples, not forecasts. On the sales above, any of them can be argued."
    ],
    "title": "The wait that pays, by what comes back",
    "unit": "Months from the order until the grid, for a plant built in 12 to 18 months.",
@@ -2043,7 +2079,7 @@
    "head": "Some plants are to stay beside the grid, and what they may still do hangs on the permit and the wires",
    "cols": [
     "Plant or machine",
-    "What is told of the day the grid comes"
+    "On the day the grid comes"
    ],
    "rows": [
     [
@@ -2071,12 +2107,12 @@
      "Customers may use them only until the grid comes, or as backup after, and returns could then fall short [S505]"
     ]
    ],
-   "source": "Sources: beside each line. The last is a warning to investors."
+   "source": "The last is a warning to investors."
   }
  },
  "rules": {
   "head": "Texas stopped approvals for datacenters twice in 2026, and its next governor has said she will stop them again",
-  "deck": "The first stop held the grid's approvals from August to December, the second the air permits from September to November [S6, S94]. The third would come after 19 January 2027, and nobody knows its form yet [S94].",
+  "deck": "The first stop held the grid's approvals from August to December, which lengthens the wait that a plant on site is bought to skip. The second held the air permits from September to November, which stops the plant itself [S6, S94]. The third would come after 19 January 2027, and nobody knows its form yet [S94].",
   "title": "Two stops, and the dates ahead in Texas",
   "unit": "2026 and 2027 by month. A bar is a stop, a ring a date.",
   "legend": [
@@ -2163,7 +2199,7 @@
    "cols": [
     "Rule",
     "How long a machine may stay",
-    "Where it stands"
+    "Is it in force?"
    ],
    "rows": [
     [
@@ -2187,7 +2223,7 @@
      "In force; the agency is looking again at the 50 hours in a sister rule [S678, S682]"
     ]
    ],
-   "source": "A reading of the rules, not legal advice. Sources: beside each line."
+   "source": "A reading of the rules, not legal advice."
   },
   "states": {
    "head": "Six of fifteen states read let another firm own the plant beside the datacenter, each on its own conditions",
@@ -2224,7 +2260,7 @@
      "In a microgrid of 20 MW or more, and the customer also signs with the utility [S428]"
     ]
    ],
-   "source": "A reading of the texts, not legal advice; West Virginia's was read in the state's summary only. Sources: beside each line."
+   "source": "A reading of the texts, not legal advice; West Virginia's was read in the state's summary only."
   },
   "clock": {
    "head": "At Vineland a generator that outstays its date costs USD 4,000 a day in January, and up to 10,000 from mid-April",
@@ -2235,18 +2271,22 @@
   }
  },
  "capital": {
-  "head": "Twenty-one rounds in young firms made USD 3.4 billion in the year, and five of them took 77 percent of it",
-  "deck": "Counted are rounds whose sum and month stand on a page of the firm, a backer, a law firm or a founder's college [a]. Larger sums went to whole firms, to projects, to debt and to machines, and those are kept apart here.",
+  "head": "Young firms closed 21 rounds worth USD 3.4 billion in the year, and five of them took 77 percent",
+  "deck": "We count a round when the firm, a backer, a law firm or a founder's college gives its sum and month [a]. Larger sums went to whole firms, to projects, to debt and to machines, and those are kept apart here.",
   "title": "Large deals of the year, by what the money was for",
-  "unit": "USD million, 24 December 2025 to 24 December 2026, on one scale. A selection. The kinds are not to be added.",
+  "unit": "USD million, 24 December 2025 to 24 December 2026, on one scale. A selection.",
   "legend": [
    [
-     "red",
-     "Closed, and one of the five"
+    "red",
+    "Closed, one of the five"
    ],
    [
     "ink",
     "Closed, sold or bought"
+   ],
+   [
+    "grey",
+    "The other sixteen rounds"
    ],
    [
     "line",
@@ -2291,7 +2331,7 @@
       "Torus",
       500,
       "line",
-      "\"growth capital\" led by Magnetar; how much is debt is not told [S634]"
+      "\"growth capital\" led by Magnetar; how much of it is debt is not said [S634]"
      ],
      [
       "Giga Energy",
@@ -2362,7 +2402,8 @@
       "Kodiak buys Distributed Power Solutions",
       675,
       "ink",
-      "about; closed [S245, S172]"
+      "closed [S245, S172]",
+      "about 675"
      ],
      [
       "ERock's public offering",
@@ -2376,7 +2417,7 @@
     "Debt",
     [
      [
-      "Solaris, notes at 7.000 percent",
+      "Solaris, notes at 7 percent",
       1250,
       "ink",
       "due 2032 [S59]"
@@ -2391,7 +2432,8 @@
       "MUFG to Fermi",
       500,
       "line",
-      "up to, on turbines [S47]"
+      "on turbines [S47]",
+      "up to 500"
      ]
     ]
    ],
@@ -2414,12 +2456,13 @@
       "SpaceX, mobile turbines",
       2000,
       "line",
-      "about; agreed, and whether it closed is not told [S188]"
+      "agreed; whether it closed is not said [S188]",
+      "about 2,000"
      ]
     ]
    ]
   ],
-  "source": "Sources: beside each line; our count of the rounds [a]. The 21 rounds leave out Crusoe, VoltaGrid, Redwood, Torus and Giga, whose sums are anticipated, signed, partly older or hold debt, and a few whose page gives no month, sum or currency.",
+  "source": "Our count of the rounds [a]. The 21 rounds leave out Crusoe, VoltaGrid, Redwood, Torus and Giga, whose sums are anticipated, signed, partly older or hold debt, and a few whose page gives no month, sum or currency.",
   "slide": {
    "head": "In the Williams sale the partners' return is capped, and Williams' own picture has them repaid by year 11",
    "text": [
@@ -2443,15 +2486,28 @@
     ],
     [
      "Year 11",
-     0.0
+     0
     ]
    ],
    "source": "Source: Williams' slides on the sale, July 2026 [S165]."
+  },
+  "count": {
+   "title": "The 21 rounds, USD million",
+   "all": 3421,
+   "five": [
+    "Valar Atomics, Series B",
+    "Form Energy, Series G",
+    "Antora, Series C",
+    "Reverion, Series B",
+    "Emerald AI, Series A"
+   ],
+   "rest": "The other sixteen",
+   "others": "Not in the count: not all of the money is in, or some of it is debt or older"
   }
  },
  "investors": {
-  "head": "NVIDIA stands in nine of these companies, and twelve other investors in three or more",
-  "deck": "NVIDIA sells the chips that wait for the power, and it backs those who find land, build datacenters, store power and shift when it is used. It also agreed to guarantee up to USD 105.0 billion on about half of SB Energy's Ohio leases, payable only if the tenant defaults [S76, S134].",
+  "head": "NVIDIA has put or promised money in nine of these companies, and twelve other investors have backed three or more",
+  "deck": "NVIDIA sells the chips that wait for the power, and it backs those who find land, build datacenters, store power and shift when it is used. It also agreed to guarantee up to USD 105 billion on about half of SB Energy's Ohio leases, payable only if the tenant defaults [S76, S134].",
   "title": "The names behind three or more of the companies",
   "unit": "One mark is one company, in any round. Companies are counted, and not money.",
   "legend": [
@@ -2554,15 +2610,15 @@
   "text": [
    [
     "Crusoe is where the most of them meet",
-    "Six of the thirteen stand in Crusoe, which builds datacenters from the power up [S117, S374]. It is also a customer of others in this thesis: Redwood's batteries run at its sites [S13], and it has reserved Form's [S222]."
+    "Six of the thirteen have backed Crusoe, which builds datacenters from the power up [S117, S374]. It is also a customer of others in this thesis: Redwood's batteries run at its sites [S13], and it has reserved Form's [S222]."
    ]
   ]
  },
  "first": {
-  "head": "On seven problems around the plant, no young firm was found that sells the whole answer",
-  "deck": "Two to seven web searches were made on each, and only pages open to software were read. That is thin ground for calling a field empty.",
+  "head": "Seven problems around the plant are still open: we found no young firm that sells the whole answer to any of them",
+  "deck": "Buyers, sellers and public filings name them. Our search was short, so take this as a place to start and not as proof that a field is empty.",
   "title": "Seven problems, who is on them, and what would leave no company in each",
-  "unit": "The order goes by how much evidence stands behind the problem. The last column argues against the idea.",
+  "unit": "In the order of how much evidence there is. The last two columns are our reading, and the last argues against the idea.",
   "cols": [
    "Problem, and who names it",
    "Evidence",
@@ -2580,14 +2636,14 @@
      "nPlan",
      "Corgi"
     ],
-    "firmsNote": "Two forecast schedules [S607, S467]; Corgi, by the press, sells cover for delay",
+    "firmsNote": "Two forecast schedules [S607, S467]; Corgi, the press reports, sells cover for delay",
     "missing": "Cover that pays because the utility is late, when nothing is broken",
     "none": "Most compensation is never paid, as one executive says, makers pay for their own delays, or every landlord wins the Ohio clause [S745, S59, S134]"
    },
    {
     "problem": "The worth and state of used machines",
     "who": "Solaris may struggle to place Stateline's turbines if the lease ends early [S504]",
-    "evidence": "One sale told in full",
+    "evidence": "One sale on record in full",
     "firms": [
      "ReflowX",
      "Equiptra"
@@ -2652,12 +2708,12 @@
     "none": "The pipe arrives"
    }
   ],
-  "source": "Sources: beside each line. The last two columns are our reading.",
+  "source": "The last two columns are our reading.",
   "crowded": "Two other problems look crowded, with several young firms on each: smoothing the swings of AI training, and finding sites.",
   "price": {
-   "head": "What the failure costs is told for three of the seven; what the cure would sell for is told for none",
+   "head": "Three of the seven failures have a known cost, and none of the cures has a published price",
    "text": [
-    "No page read gives a price for any of these services, or a count of their buyers."
+    "We found no price for any of these services, and no count of their buyers."
    ],
    "cols": [
     "Problem",
@@ -2681,12 +2737,12 @@
      "New Jersey's governor [S730]"
     ]
    ],
-   "source": "Sources: beside each line."
+   "source": ""
   }
  },
  "startups": {
   "head": "Of 34 young firms, seven show something of theirs at work in a datacenter, and seven have no more than a prototype or a plan",
-  "deck": "They stand here by how far each has got, by its own pages or its backers'. The order is of progress and not of merit, and \"at work\" can mean a battery, a cabinet or software.",
+  "deck": "They are listed by how far each has got, on its own word or its backers'. The order is of progress and not of merit, and \"at work\" can mean a battery, a cabinet or software.",
   "title": "The 34, by how far they have got",
   "unit": "One mark is one company.",
   "legend": [
@@ -2708,7 +2764,7 @@
    "What it sells",
    "Customer it names",
    "Last round",
-   "Where it stands",
+   "How far it has got",
    "A hard question"
   ],
   "rungs": [
@@ -2757,7 +2813,7 @@
       "Supercapacitors for racks whose load swings",
       "",
       "Nine digits, led by Siemens",
-      "Says that its units stand in AI datacenters",
+      "Says that its units are in AI datacenters",
       "Which datacenter, and how many megawatts?",
       "[S350, S97]"
      ],
@@ -2775,7 +2831,7 @@
       "Nickel-zinc backup cabinets",
       "Corscale",
       "USD 34.5 million of notes",
-      "About 1.5 GW shipped. Its prospectus tells of substantial doubt that it can stay in business, and a datacenter owner sues over four fires, a claim it disputes",
+      "About 1.5 GW shipped. Its prospectus warns of substantial doubt that it can stay in business, and a datacenter owner sues over four fires, a claim it disputes",
       "What if the merger vote of 28 December fails?",
       "[S27, S28, S189]"
      ]
@@ -2790,7 +2846,7 @@
       "Sells the output of backup generators to the grid",
       "",
       "Seed, USD 11 million, 17 in all",
-      "Works in three power markets, by its release",
+      "Works in three power markets, it says",
       "Which air permits allow the hours?",
       "[S485]"
      ],
@@ -2817,7 +2873,7 @@
       "Movable batteries with generators, until the grid is upgraded",
       "SRG Commercial, San Diego airport",
       "Series A, USD 26 million",
-      "Kept a factory running through eight months of a utility outage, by its release",
+      "Kept a factory running through eight months of a utility outage, it says",
       "What do they earn after the upgrade?",
       "[S316, S75]"
      ],
@@ -2834,7 +2890,7 @@
       "Mainspring",
       "Linear generators",
       "Prologis; a Utah power agency, for 48 MW from 2027",
-      "Series F, USD 258 million, April 2025; a later round, by the press",
+      "Series F, USD 258 million, April 2025; a later round, the press reports",
       "Units power a truck charging site in California, by its investor",
       "What does an installed megawatt cost?",
       "[S623, S622, S625]"
@@ -2844,7 +2900,7 @@
       "Watches turbines from afar for faults",
       "",
       "Series A, USD 9.5 million",
-      "Over 1 GW of machines watched, by its page",
+      "Over 1 GW of machines watched, it says",
       "Why not the engine maker's own service?",
       "[S747, S435]"
      ],
@@ -2853,7 +2909,7 @@
       "Site search and permit reports",
       "Qcells, Demeter, onCORE",
       "Series A, USD 11 million, 2024",
-      "Nearly 200 developers use it, by its page",
+      "Nearly 200 developers use it, it says",
       "How often does the utility disagree?",
       "[S307, S308]"
      ],
@@ -2879,8 +2935,8 @@
       "Rune",
       "Small datacenters wired to solar plants",
       "",
-      "A round, by the press",
-      "Over 40,000 hours run, by its page, which does not name the site",
+      "A round, which only the press reports",
+      "Over 40,000 hours run, it says, without naming the site",
       "What runs the computers at night?",
       "[S438]"
      ],
@@ -2911,7 +2967,7 @@
      [
       "Boom",
       "A gas turbine of 42 MW",
-      "None told now; Crusoe's order ended, by the press",
+      "None now; Crusoe's order ended, the press reports",
       "Series B, USD 300 million",
       "First core built; deliveries aimed at mid-2027",
       "Who takes the first turbine?",
@@ -2921,8 +2977,8 @@
       "Equiptra",
       "Resale of surplus transformers and breakers",
       "",
-      "None told",
-      "Over USD 100 million of deals closed, by its page",
+      "None published",
+      "Over USD 100 million of deals closed, it says",
       "How many came after the firm was formed?",
       "[S439, S451]"
      ],
@@ -2945,7 +3001,7 @@
       "Arbor",
       "A gas turbine that holds back its carbon",
       "GridMarket",
-      "A round, by the press",
+      "A round, which only the press reports",
       "Up to 5 GW, by an investor's page",
       "What may GridMarket cancel?",
       "[S290, S291]"
@@ -2987,8 +3043,8 @@
       "Critical Energy",
       "Power from exhaust or geothermal heat",
       "",
-      "USD 22 million, by a headline its page lists; a seed and some debt, by the press",
-      "A test unit made over 50 kW, by its page",
+      "USD 22 million, by a headline its page lists; a seed and some debt, the press reports",
+      "A test unit made over 50 kW, it says",
       "Which on-site plant takes the first unit?",
       "[S517, S520, S521]"
      ],
@@ -3055,12 +3111,12 @@
     ]
    ]
   ],
-  "source": "Sources: beside each line; our count [a]. What only the press tells is said to be so and has no figure.",
-  "note": "The 34 are the private young firms found whose pages tell at least four of seven facts about them. Beebop, which pools the spare power of batteries and industrial sites, and Foresight Works, which forecasts building schedules, stand only in the table of early firms.",
+  "source": "Our count [a]. Where only the press reported something, we say so and give no figure.",
+  "note": "We list a private young firm when its own pages say enough to judge it by. Beebop, which pools the spare power of batteries and industrial sites, and Foresight Works, which forecasts building schedules, are only in the table of early firms.",
   "early": {
    "head": "Three of twelve early firms last raised at seed or before, and none of the twelve names a datacenter it powers",
    "text": [
-    "A private firm is here if its last round, told on an open page, is below USD 50 million, a line drawn here, and it is not about to list [a]. The press calls Critical Energy's round a seed too. No page read says that any of the twelve is raising now, and the twelve are a selection: the press tells of others."
+    "A private firm is here if its last round, published openly, is below USD 50 million, a line drawn here, and it is not about to list [a]. The press calls Critical Energy's round a seed too. We found no page that says any of the twelve is raising now, and the twelve are a selection: the press reports others."
    ],
    "title": "The last round of twelve early firms",
    "unit": "USD million. The order is by sum and is no ranking.",
@@ -3079,7 +3135,7 @@
     "Last round",
     "USD million",
     "Led by",
-    "Proven, and by whose word",
+    "Proven, and who says so",
     "Still to show"
    ],
    "rows": [
@@ -3101,10 +3157,10 @@
     ],
     [
      "Mechademy",
-     "Series A, told November 2026",
+     "Series A, announced November 2026",
      9.5,
      "Silverton Partners",
-     "Over 1 GW of machines watched, by its page",
+     "Over 1 GW of machines watched, it says",
      "A datacenter [S747, S435]"
     ],
     [
@@ -3112,7 +3168,7 @@
      "seed, August 2026",
      11,
      "Spero; MassMutual Ventures",
-     "Works in three power markets, by its release",
+     "Works in three power markets, it says",
      "Its megawatts, and the hours its permits allow [S485]"
     ],
     [
@@ -3120,7 +3176,7 @@
      "Series A, July 2024",
      11,
      "Navitas Capital",
-     "Nearly 200 developers use it, by its page",
+     "Nearly 200 developers use it, it says",
      "How often a utility disagrees [S308, S307]"
     ],
     [
@@ -3136,23 +3192,23 @@
      "Series A, December 2026",
      20,
      "Left Lane Capital",
-     "1.8 GW connected, by its release",
+     "1.8 GW connected, it says",
      "A datacenter connected this way [S540]"
     ],
     [
      "Critical Energy",
      "round not named on its page, June 2026",
      22,
-     "Not told on an open page; MaC joined",
-     "A test unit made over 50 kW, by its page",
+     "Not published; MaC joined",
+     "A test unit made over 50 kW, it says",
      "A unit at an on-site plant [S517, S520, S521]"
     ],
     [
      "Foresight Works",
      "Series A, March 2026",
      25,
-     "Not told; Macquarie joined",
-     "Nothing, on the one page read",
+     "Not published; Macquarie joined",
+     "Nothing, on the one page we found",
      "A forecast checked against a date [S607]"
     ],
     [
@@ -3160,7 +3216,7 @@
      "Series A, April 2026",
      26,
      "Conifer; Hanover",
-     "Kept a factory running through eight months of a utility outage, by its release",
+     "Kept a factory running through eight months of a utility outage, it says",
      "A datacenter customer [S316]"
     ],
     [
@@ -3180,7 +3236,7 @@
      "A datacenter owner that buys [S120]"
     ]
    ],
-   "source": "Sources: beside each line."
+   "source": ""
   },
   "from": {
    "head": "Where some of the founders came from",
@@ -3222,14 +3278,18 @@
   }
  },
  "buyers": {
-  "head": "Meta stands behind the most plants here, Microsoft has signed for the largest, and two deals over 1 GW name no buyer",
+  "head": "Meta is behind the most plants here, Microsoft has signed for the largest, and two deals over 1 GW name no buyer",
   "deck": "SpaceX, which owns xAI, builds and owns much of its own plant. The others here mostly sign with a firm that owns it.",
   "title": "Who the power is for, and how far each plant has got",
-  "unit": "MW, on one scale. The states of a megawatt differ, so a buyer's lines are not added.",
+  "unit": "MW, on one scale.",
   "legend": [
    [
     "ink",
-    "Runs, all or in part"
+    "Runs"
+   ],
+   [
+    "ink-line",
+    "Runs in part"
    ],
    [
     "grey",
@@ -3241,7 +3301,7 @@
    ],
    [
     "dash",
-    "Planned"
+    "Permitted or planned"
    ]
   ],
   "rows": [
@@ -3251,7 +3311,7 @@
      [
       "Both Socrates plants, Ohio",
       556,
-      "ink",
+      "ink-line",
       "one runs, the other in part [S65, S731]"
      ],
      [
@@ -3281,13 +3341,15 @@
       "Southaven, temporary turbines",
       495,
       "ink",
-      "at least, on 7 April 2026, by a complaint in court [S68]"
+      "on 7 April 2026, by a complaint in court [S68]",
+      "at least 495"
      ],
      [
       "Southaven, permanent plant",
       1200,
       "grey",
-      "about; its own [S403]"
+      "its own plant [S403]",
+      "about 1,200"
      ],
      [
       "Stateline",
@@ -3321,7 +3383,7 @@
       "Bloom's fuel cells",
       1200,
       "line",
-      "contracted, of up to 2,800 intended; which sites is not told [S219]"
+      "contracted, of up to 2,800 intended; the sites are not named [S219]"
      ]
     ]
    ],
@@ -3332,7 +3394,7 @@
       "Cheyenne, Wyoming",
       702,
       "grey",
-      "AEP's fuel cells, over half built by the federal list [S98, S719]"
+      "AEP's fuel cells; sources disagree on whether building has begun [S98, S719]"
      ]
     ]
    ],
@@ -3354,7 +3416,7 @@
       "Bloom's fuel cells",
       900,
       "line",
-      "several projects; how much is firmly bought is not told [S667]"
+      "several projects; how much is firmly bought is not said [S667]"
      ]
     ]
    ],
@@ -3364,7 +3426,7 @@
      [
       "Vineland, New Jersey",
       328,
-      "ink",
+      "ink-line",
       "fuel cells ordered; the first units run [S202, S203]"
      ]
     ]
@@ -3392,7 +3454,7 @@
     ]
    ]
   ],
-  "source": "Sources: beside each line. Solaris' three other large contracts, of 640, 660 and 900 MW, name no buyer either [S112, S59].",
+  "source": "Solaris' three other large contracts, of 640, 660 and 900 MW, name no buyer either [S112, S59].",
   "text": [
    [
     "Speed is what is bought",
@@ -3461,7 +3523,7 @@
     "The rules let it run",
     "Texas issues permits again [S94], and a temporary turbine has 24 months under the federal standard [S668].",
     "New Jersey is clearing 58 generators from one site [S730], and a federal court has read the exemption for trailers narrowly [S68].",
-    "Texas halts approvals again",
+    "Texas halts air permits again",
     "After 19 January 2027 [S94]"
    ],
    [
@@ -3509,7 +3571,7 @@
   "ask": {
    "head": "Four questions decide a single deal",
    "of": [
-    "How many months away is the grid, and by whose word?",
+    "How many months away is the grid, and who says so?",
     "Does the landlord's date move when the utility is late?",
     "Who owns the plant on the day the grid arrives, and who must go on paying?",
     "Is the machine in hand and the permit granted, and what does it cost to walk away?"
@@ -3636,7 +3698,7 @@
    }
   ],
   "gave": {
-   "head": "What was looked for and not found",
+   "head": "What we looked for and did not find",
    "none": [
     "What a plant fetches once its site has the grid",
     "A ruling on whether a late utility counts as force majeure in a lease that does not say so",
@@ -3646,14 +3708,14 @@
     "What the prepayment to Liberty comes to",
     "Whether Puerto Rico's power authority ever called on the promise of repairs"
    ],
-   "title": "Of the 15 deals, how many leave a thing out",
+   "title": "What the 15 deals leave out",
    "rows": [
     [
      "What a leaving buyer owes",
      10
     ],
     [
-     "The buyer's name, though the kind of buyer is told",
+     "The buyer's name, beyond the kind of buyer",
      5
     ],
     [
@@ -3670,14 +3732,14 @@
   "shut": {
    "head": "Pages that could not be read",
    "text": [
-    "Some companies' sites, research firms and the large newswires do not allow software to read them, and they were left closed. For those companies the thesis rests on filings and on the pages of partners, investors and agencies.",
-    "What only a newspaper reported is said to be so and carries no figure, unless a trade page could be opened, as on the cost of delay and ThinkLabs' round [S745, S748]. So it is with the pause at Monarch, Oracle's notice on Jupiter, the approval of Kilby's air permits in December, and brokers' prices for used turbines."
+    "Some companies' sites, research firms and the large newswires do not allow software to read them, and they were left closed. For those companies the thesis rests on filings and on the pages of partners, investors and agencies. On the seven open problems we made two to seven web searches each.",
+    "Where only a newspaper reported something, we say so and give no figure, unless a trade page could be opened, as on the cost of delay and ThinkLabs' round [S745, S748]. So it is with the pause at Monarch, Oracle's notice on Jupiter, the approval of Kilby's air permits in December, and brokers' prices for used turbines."
    ]
   }
  },
  "sources": {
   "head": "Every source, with its address",
-  "deck": "The tables are the Energy Research Warehouse's own, made from public files. The rest are filings, agencies, companies, their investors and a few trade pages.",
+  "deck": "The tables are the Energy Research Warehouse's own, made from public files. The rest are filings, agencies, companies, their investors and a few trade pages. A dropped source keeps its number, so the numbers run past the count.",
   "of": [
    {
     "id": "S5",

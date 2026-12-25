@@ -17,40 +17,43 @@ const one = (t: string[]) => (t.length === 1 ? t[0] : t);
 const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
 /* ---- the plants, by how far each has got: one scale of MW through four groups, and no total */
-type Plant = [string, number | null, string, string];
+type Plant = [site: string, mw: number | null, what: string, whose: string, printed?: string];
+/** under the last group a contract is an outline, and what is only permitted or planned a dashed one */
+const PLANNED = new Set(["GW Ranch, Pecos County, Texas", "Jupiter, New Mexico, for Oracle"]);
 const MOST = 8000;
 export function TheMap({ w }: P) {
   const m = w.map, groups = m.groups as unknown as [string, string, Plant[]][], c = m.count, rows = c.rows as unknown as [string, string, number, string][];
   return (
     <>
       <Opening head={m.head} deck={m.deck} />
-      <Plate id="plants" head title={m.title} unit={m.unit} colors={m} source={<Src s={m.source} />}>
+      <Plate id="count" head title={c.title} unit={c.unit} source={<Src s={c.source} />}>
+        <div className="b-count"><Ledger cap={c.title} cols={c.cols} rows={rows.map(([who, what, gw, as], i) => [who, what, <Mini key="gw" v={gw} top={191} wide={360} c={i ? "grey" : "red"} />, <T key="as" s={as} />])} /></div>
+      </Plate>
+      <Band><Plate id="plants" head title={m.title} unit={m.unit} colors={m} source={<Src s={m.source} />}>
         <div className="b-map" data-scale="plants">
           <div className="b-plant b-heads" aria-hidden="true">{m.cols.map((q) => <span key={q}>{q}</span>)}</div>
           {groups.map(([name, mark, of]) => (
             <section key={name}>
               <h3 className="b-group">{name}</h3>
-              {of.map(([site, mw, what, whose]) => (
+              {of.map(([site, mw, what, whose, printed]) => (
                 <div key={site} className="b-plant">
                   <p className="b-name">{site}</p>
-                  <div className="b-track">{mw === null ? null : <><i className="rng-part" data-c={mark} data-bar={mw} style={{ width: `${(100 * mw) / MOST}%`, height: 18 }} /><span className="fig">{n(mw)}</span></>}</div>
+                  <div className="b-track">{mw === null ? <span className="note">{printed}</span> : <><i className="rng-part" data-c={mark !== "dash" || PLANNED.has(site) ? mark : "line"} data-bar={mw} style={{ width: `${(100 * mw) / MOST}%`, height: 18 }} /><span className="fig">{printed || n(mw)}</span></>}</div>
                   <p className="b-what"><T s={what} /></p>
                   <p className="b-whose"><T s={whose} /></p>
                 </div>))}
             </section>))}
         </div>
-      </Plate>
-      <Band><Wide head={c.head} text={c.text} />
-        <Plate id="count" title={c.title} unit={c.unit} source={<Src s={c.source} />}>
-          <div className="b-count"><Ledger cap={c.title} cols={c.cols} rows={rows.map(([who, what, gw, as], i) => [who, what, <Mini key="gw" v={gw} top={191} wide={150} c={i ? "grey" : "red"} />, <T key="as" s={as} />])} /></div>
-        </Plate></Band>
+      </Plate></Band>
+      <Band><Wide head={c.head} text={c.text} /></Band>
     </>
   );
 }
 
 /* ---- a promise and its latest word on one calendar: what lies past the red stop is late */
-const YEARS = [2025, 2026, 2027, 2028, 2029, 2030], MONTHS = 72;
-const big = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const YEARS = [2025, 2026, 2027, 2028, 2029, 2030], MONTHS = 72, TODAY = "2026-12-24";
+const SAID: Record<string, string> = { kept: "Kept or beaten", late: "Late", due: "Not yet due" };
+const Years = ({ again }: { again?: boolean }) => <div className={`b-slip b-years${again ? " b-again" : ""}`} aria-hidden="true"><span /><div className="b-cal">{YEARS.map((q, i) => <span key={q} className="fig" style={{ left: `${(100 * i) / 6}%` }}>{q}</span>)}{again ? null : <span className="b-today-say" style={{ left: `${(100 * month(TODAY, true)) / MONTHS}%` }}>24 December 2026</span>}</div><span /></div>;
 function Told({ of, c, h = 12 }: { of: string[]; c: string; h?: number }) {
   const lo = month(of[0]), hi = month(of[1], true);
   return <i className="rng-bar" data-c={c} data-bar={hi - lo} style={{ left: `${(100 * lo) / MONTHS}%`, width: `${(100 * (hi - lo)) / MONTHS}%`, height: h }} />;
@@ -62,31 +65,24 @@ export function Promises({ w }: P) {
       <Opening head={t.head} deck={t.deck} />
       <Plate id="promises" head title={t.title} unit={t.unit} colors={t} source={<Src s={t.source} />}>
         <div className="b-slips" data-scale="promises">
-          <div className="b-slip b-years" aria-hidden="true"><span /><div className="b-cal">{YEARS.map((q, i) => <span key={q} className="fig" style={{ left: `${(100 * i) / 6}%` }}>{q}</span>)}</div><span /></div>
+          <Years />
           {of.map((so) => (
             <section key={so}>
-              <h3 className="b-group">{big(so)}</h3>
+              <h3 className="b-group">{SAID[so]}</h3><Years again />
               {t.rows.filter((r) => r.so === so).map((r) => { const late = so === "late", end = month(r.first[1], true), from = month(r.now[0]); return (
                 <div key={r.who} className="b-slip">
                   <p className="b-name">{r.who}{r.mw === null ? null : <span className="note">{n(r.mw)} MW</span>}</p>
                   <div className="b-cal">
-                    {YEARS.map((q, i) => <u key={q} style={{ left: `${(100 * i) / 6}%` }} />)}
+                    {YEARS.map((q, i) => <u key={q} style={{ left: `${(100 * i) / 6}%` }} />)}<u className="b-today" style={{ left: `${(100 * month(TODAY, true)) / MONTHS}%` }} />
                     <div className="b-lane"><Told of={r.first} c="pale" /></div>
                     <div className="b-lane">{late && from > end ? <i className="b-gap" style={{ left: `${(100 * end) / MONTHS}%`, width: `${(100 * (from - end)) / MONTHS}%` }} /> : null}<Told of={r.now} c={late ? "red" : "ink"} /></div>
                     {late ? <i className="b-stop" style={{ left: `${(100 * end) / MONTHS}%` }} /> : null}
                   </div>
                   <p className="b-what"><T s={r.say} /></p>
                 </div>); })}
+              {so === "kept" ? <div className="b-slip"><p className="b-name">{d.who}</p><p className="b-words"><T s={d.say} /></p></div> : null}
             </section>))}
         </div>
-        <section className="b-days">
-          <h3 className="b-group">{big(d.so)}</h3>
-          <div className="b-slip">
-            <p className="b-name">{d.who}</p>
-            <div data-scale="days">{[[d.first, "pale"], [d.now, "ink"]].map(([v, c]) => <div key={c} className="b-day"><i className="rng-part" data-c={c} data-bar={v} style={{ width: `${(36 * Number(v)) / 90}%`, height: 12 }} /><span className="fig">{v}</span></div>)}</div>
-            <p className="b-what"><T s={d.say} /></p>
-          </div>
-        </section>
       </Plate>
       <Band><Wide head={y.head} text={one(y.text)} />
         <div className="b-why">
@@ -158,7 +154,7 @@ export function Return({ w }: P) {
         <Plate id="money" title={o.title} unit={o.unit} colors={o} source={<Src s={o.source} />}>
           <Ranges id="money" names={330} room={96} side={340} axis={{ lo: 0, hi: 12, ticks: at([0, 2, 4, 6, 8, 10, 12], "%") }} rows={money.map(([name, lo, hi, c, note]) => ({ name, lanes: [{ lo, hi, c, say: span(lo, hi) }], side: <T s={note} /> }))} />
         </Plate></Band>
-      <Band><h2 className="head">{r.none.head}</h2><ul className="plain two-up b-none">{r.none.of.map((q) => <li key={q}><T s={q} /></li>)}</ul></Band>
+      <Band><h2 className="head">{r.none.head}</h2><div className="cols c-444 ruled b-none">{(r.none.of as unknown as [string, string[]][]).map(([k, of]) => <div key={k}><h3 className="smallhead">{k}</h3><ul className="plain">{of.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>)}</div></Band>
     </>
   );
 }

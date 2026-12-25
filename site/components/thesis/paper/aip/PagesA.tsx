@@ -18,8 +18,8 @@ const headOf = (w: typeof A, k: string) => (w as unknown as Record<string, { hea
 /* ---- the niche */
 /** the first page's drawing, for that page and for the front page of Thesis Builder */
 export function Waits({ w, base }: P & { base?: string }) {
-  return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: at([0, 12, 24, 36, 48, 60, 72, 84]) }}
-  rows={(w.niche.one.rows as [string, number, number, string, string][]).map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} base={base} />, lead: c === "red", lanes: [{ lo, hi, c, say: span(lo, hi) }] }))} />;
+  return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: [0, 1, 2, 3, 4, 5, 6, 7].map((y) => ({ v: 12 * y, say: y === 7 ? "7 years" : y })) }}
+  rows={(w.niche.one.rows as [string, number, number, string, string][]).map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} base={base} />, lead: c === "red", lanes: c === "ink" ? [{ lo, hi: lo, c: "dot", say: `${lo}, the median` }, { lo: hi, hi, c: "dot", say: `${hi}, the average` }] : [{ lo, hi, c, say: `${span(lo, hi)} months` }] }))} />;
 }
 export function Niche({ w }: P) {
   const q = w.niche;
@@ -37,7 +37,7 @@ export function Niche({ w }: P) {
         <Plate id="dates" title={q.why.title} unit={q.why.unit} colors={q.why}>
           <ol className="a-dates">{q.why.dates.map((d) => <li key={d.day} data-done={d.done ? 1 : 0}><b>{d.day}</b><span><T s={d.say} /></span></li>)}</ol>
         </Plate></Band>
-      <Band><nav aria-label={q.insideHead}><h2 className="kicker">{q.insideHead}</h2><ul className="inside by-two">{q.inside.map(([k, name]) => <li key={k}><a href={`#${k}`}><span className="to">{name}</span><span className="t">{headOf(w, k)}</span></a></li>)}</ul></nav></Band>
+      <Band><nav aria-label={q.insideHead}><h2 className="kicker">{q.insideHead}</h2><div className="cols c-444 ruled a-routes">{(q.routes as unknown as [string, string[]][]).map(([who, to]) => <p key={who}><b>{who}</b>{to.map((k) => <a key={k} href={`#${k}`}>{q.inside.find((i) => i[0] === k)?.[1]}</a>)}</p>)}</div><ul className="inside by-two">{q.inside.map(([k, name]) => <li key={k}><a href={`#${k}`}><span className="to">{name}</span><span className="t">{headOf(w, k)}</span></a></li>)}</ul></nav></Band>
       <Band><h2 className="kicker">Words used here</h2><dl className="gloss">{q.words.map(([k, v]) => <div key={k}><dt>{k}.</dt> <dd><T s={v} /></dd></div>)}</dl></Band>
     </>
   );
@@ -163,9 +163,9 @@ export function Late({ w }: P) {
               <td data-h={q.cols[1]}><span><T s={what} /></span></td><td data-h={q.cols[2]}><span><T s={may} /></span></td>
             </tr>); })}</tbody></table>
       </Plate>
-      <div className="cols ruled c-444 facts3 a-facts">{q.facts.map(([k, v, t]) => <div key={k}><h2 className="smallhead">{k}</h2><p className="big fig">{v}</p><p className="note"><T s={t} /></p></div>)}</div>
+      <p className="says-it a-ended"><T s={q.ended} /></p>
       <Band><div className="cols c-66 ruled">{q.text.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
-      <Band><div className="cols c-75">
+      <Band><div className="cols c-75 a-loss">
         <Plate id="loss" title={z.title} unit={z.unit} source={<Src s={z.source} />}>
           <Ranges id="loss" names={190} room={76} h={64} axis={{ lo: 0, hi: 90, ticks: at([0, 30, 60, 90]) }}
             rows={owed.map(([name, lo, hi, c]) => ({ name, note: (z.legend.find((l) => l[0] === c)?.[1] ?? "").replace(name, "").replace(/^, /, "") || undefined, lead: c === "red", lanes: [{ lo: 0, hi, c, say: span(lo, hi), tick: lo === hi ? undefined : lo }] }))} />

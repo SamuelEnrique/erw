@@ -7,7 +7,7 @@ import { Plate } from "@/components/news/News";
 import { Ledger } from "../Ledger";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { T } from "../Rows";
-import { at, month, n, Ranges, span, Src, Stacks } from "./Parts";
+import { at, month, n, Ranges, span, Src, Stacks, type Row } from "./Parts";
 import "./c.css";
 
 type P = { w: typeof A };
@@ -25,13 +25,13 @@ function Deals({ c }: { c: P["w"]["compare"] }) {
       <thead><tr><th scope="col">{c.cols[0]}</th><th scope="col" data-num="1">{c.cols[1]}</th><th scope="col" className="c-yrs"><span className="c-yrs-head">{c.cols[2]} + {c.cols[3].toLowerCase()}</span><span className="c-ticks" aria-hidden="true">{[0, 10, 20, 30].map((v) => <span key={v} style={{ left: `${(100 * v) / YEARS}%` }} data-first={v ? undefined : 1}>{v}</span>)}</span></th><th scope="col">{c.cols[4]}</th><th scope="col">{c.cols[5]}</th></tr></thead>
       {groups.map((of, g) => (
         <tbody key={g} data-shut={g ? 1 : undefined}>
-          <tr className="c-grp"><th scope="rowgroup" colSpan={5}><span className="sqs" aria-hidden="true">{of.map((q) => <i key={q[0]} data-c={c.legend[g][0]} />)}</span><span className="c-grp-say">{c.legend[g][1]}</span></th></tr>
+          <tr className="c-grp"><th scope="rowgroup" colSpan={5}><span className="sqs" aria-hidden="true">{of.map((q) => <i key={q[0]} data-c={g ? "red" : "ink"} />)}</span><span className="c-grp-say">{c.legend[g][1]}</span></th></tr>
           {of.map(([name, mw, years, option, buyer, leaves]) => (
             <tr key={name}>
               <th scope="row">{name}</th>
               <td data-num="1" data-h={c.cols[1]}>{n(mw)}</td>
               <td className="c-yrs"><span className="c-lines" aria-hidden="true">{[0, 10, 20, 30].map((v) => <u key={v} style={{ left: `${(100 * v) / YEARS}%` }} />)}</span>
-                {years === null ? null : <span className="c-track"><i className="rng-part" data-c={c.legend[g][0]} data-bar={years} style={{ width: `${(100 * years) / YEARS}%` }} />{option ? <i className="rng-part" data-c="line" data-bar={option} style={{ width: `${(100 * option) / YEARS}%` }} /> : null}<span className="fig">{n(years)}{option ? ` + ${n(option)}` : ""}</span></span>}</td>
+                {years === null ? <span className="c-track note">length not disclosed</span> : <span className="c-track"><i className="rng-part" data-c={c.legend[g][0]} data-bar={years} style={{ width: `${(100 * years) / YEARS}%` }} />{option ? <i className="rng-part" data-c="line" data-bar={option} style={{ width: `${(100 * option) / YEARS}%` }} /> : null}<span className="fig">{n(years)}{option ? ` + ${n(option)}` : ""}</span></span>}</td>
               <td data-say="1" data-h={c.cols[4]}><T s={buyer} /></td>
               <td data-say="1" data-h={c.cols[5]} className="c-leaves"><T s={leaves} /></td>
             </tr>))}
@@ -148,17 +148,26 @@ export function Rules({ w }: P) {
 }
 
 /* ---- the money of the year in four blocks on one scale, the kinds never added */
-type Kind = [string, [string, number, string, string][]];
+type Kind = [string, [name: string, v: number, mark: string, note: string, printed?: string][]];
 export function Capital({ w }: P) {
-  const c = w.capital, s = c.slide, parts = c.parts as unknown as Kind[], high = 2.5;
+  const c = w.capital, s = c.slide, parts = c.parts as unknown as Kind[], high = 2.5, k21 = c.count, five = new Set(k21.five);
+  const [young, ...others] = parts, inIt = k21.five.map((q) => young[1].find((r) => r[0] === q)!), sum = inIt.reduce((a, q) => a + q[1], 0), rest = k21.all - sum;
+  const scale = { lo: 0, hi: 6000, ticks: at([0, 2000, 4000, 6000]) }, row = (red: boolean) => ([name, v, mark, note, printed]: Kind[1][number]): Row => ({ name, note: <T s={note} />, lead: red, lanes: [{ lo: 0, hi: v, c: red ? "red" : mark, say: printed ?? n(v) }] });
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="money" head title={c.title} unit={c.unit} colors={c} source={<Src s={c.source} />}>
-        <div className="c-kinds">{parts.map(([kind, of], k) => (
-          <section key={kind}><h3 className="smallhead">{kind}</h3>
-            <Ranges id={`money-${k}`} names={250} room={62} axis={{ lo: 0, hi: 6000, ticks: at([0, 2000, 4000, 6000]) }}
-              rows={of.map(([name, v, mark, note]) => ({ name, note: <T s={note} />, /* the five rounds of the headline are the closed ones among the young companies */ lead: k === 0 && mark === "ink", lanes: [{ lo: 0, hi: v, c: k === 0 && mark === "ink" ? "red" : mark, say: n(v) }] }))} /></section>))}</div>
+        {/* the headline as one bar: the five in red, and what the other sixteen make together */}
+        <div className="c-count" data-scale="count"><p className="plate-title">{k21.title}</p>
+          <div className="c-count-bar">{[...inIt.map((q) => [q[0], q[1], "red"] as const), [k21.rest, rest, "grey"] as const].map(([name, v, c]) => <i key={name} className="rng-part" data-c={c} data-bar={v} style={{ width: `${(100 * v) / k21.all}%` }}>{v > 500 ? <span className="rng-inside">{name.split(" ")[0] === "The" ? k21.rest : name.split(" ")[0]} {n(v)}</span> : null}</i>)}</div>
+          <div className="c-count-say"><p style={{ width: `${(100 * sum) / k21.all}%` }}><b>Five rounds, {Math.round((100 * sum) / k21.all)} percent</b></p><p><b>Sixteen, {Math.round((100 * rest) / k21.all)} percent</b></p></div></div>
+        <div className="c-kinds">
+          <section><h3 className="smallhead">{young[0]}</h3>
+            <Ranges id="money-0" names={250} room={76} axis={scale} groups={[{ at: 6, say: k21.others }]}
+              rows={[...inIt.map(row(true)), { name: k21.rest, note: "at 150 or less each", lanes: [{ lo: 0, hi: rest, c: "grey", say: n(rest) }] }, ...young[1].filter((q) => !five.has(q[0])).map(row(false))]} /></section>
+          {others.map(([kind, of], k) => (
+            <section key={kind}><h3 className="smallhead">{kind}</h3>
+              <Ranges id={`money-${k + 1}`} names={250} room={76} axis={scale} rows={of.map(row(false))} /></section>))}</div>
       </Plate>
       <Band><div className="cols c-75"><Story head={s.head} text={s.text} />
         <Plate id="buyout" title={s.title} unit={s.unit} source={<Src s={s.source} />}>

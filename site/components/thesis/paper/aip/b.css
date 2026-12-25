@@ -61,3 +61,13 @@
   .np .b-heads + section > .b-group { padding-top: 0; } .np .b-lane-note { min-height: 0; }
   .np .b-len { padding: 8px 0 78px 34px; } .np .b-rule { left: -34px; font-size: 12.5px; } .np .b-year > .fig { font-size: 12.5px; } .np .b-len-name { width: 76px; font-size: 12.5px; }
 }
+
+/* the first read's mends (session 44105) */
+.np .b-count { --mini: 360px; } .np .b-count .mini i { height: 16px; } .np .b-track > .note { white-space: nowrap; }
+.np .b-cal > u.b-today { border-left: 1.5px solid var(--ink); } .np .b-years .b-cal > .b-today-say { font: 600 13px/1.2 var(--font-sans); color: var(--ink); top: -17px; transform: translateX(-50%); white-space: nowrap; background: #FFFFFF; } .np .b-slips { padding-top: 14px; }
+.np .b-words { grid-column: 2 / 4; font-size: 14px; line-height: 1.45; } .np .b-again { display: none; }
+@media (min-width: 900px) { .np .b-steps { --u: calc((100% - 160px) / 9); grid-template-columns: calc(2 * var(--u) + 14px) calc(3 * var(--u) + 28px) calc(3 * var(--u) + 28px) var(--u); } }
+@media (max-width: 899px) {
+  .np .b-count { --mini: 210px; } .np .b-words { grid-column: 1; } .np .b-steps { display: flex; flex-direction: column; } .np .b-aside { order: 9; padding: 22px 0 0; }
+  .np .b-slip.b-again { display: block; position: relative; border-top: 0; padding: 0; } .np .b-years:not(.b-again) .fig { visibility: hidden; } .np .b-years .b-cal > .b-today-say { top: 2px; }
+}

@@ -27,15 +27,15 @@ export function Believe({ w }: P) {
   );
 }
 
-const YEARS = [["2027-01", "January 2027"], ["2027-04", "April"], ["2027-07", "July"], ["2027-10", "October"], ["2028-01", "January 2028"], ["2028-04", "April"]];
+const YEARS = [["2027-01", "January 2027", "2027"], ["2027-04", "April", ""], ["2027-07", "July", "July"], ["2027-10", "October", ""], ["2028-01", "January 2028", "2028"], ["2028-04", "April", ""]];
 export function Unknown({ w }: P) {
   const u = w.unknown, g = u.gave;
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
       <Plate id="calendar" head title={u.title} unit={u.unit}>
-        <Ranges id="due" names={470} room={20} axis={{ lo: month("2026-12-24"), hi: month("2028-05"), ticks: YEARS.map(([v, say]) => ({ v: month(v), say })) }}
-          rows={u.of.map((q, i) => ({ lead: i === LEAD(u.of), name: q.when, note: <T s={q.text} />, lanes: [{ lo: month(q.from), hi: q.from === q.to ? month(q.from) : month(q.to, true), c: q.from === q.to ? (i === LEAD(u.of) ? "red" : "dot") : "line" }] }))} />
+        <Ranges id="due" names={470} room={20} axis={{ lo: month("2026-12-24"), hi: month("2028-05"), ticks: YEARS.map(([v, say, sm]) => ({ v: month(v), say, sm })) }}
+          rows={u.of.map((q, i) => ({ lead: i === LEAD(u.of), name: q.when, note: <T s={q.text} />, lanes: [{ lo: month(q.from), hi: q.from === q.to ? month(q.from) : month(q.to, true), c: q.from === q.to ? (i === LEAD(u.of) ? "red-ring" : "ring") : "line" }] }))} />
       </Plate>
       <Band><div className="cols c-57"><div><h2 className="head">{g.head}</h2><ul className="plain" style={{ marginTop: 14 }}>{g.none.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>
         <Plate id="gave" title={g.title} source={<Src s={g.source} />}><Stacks id="gave" top={15} names={262} room={78} rows={g.rows.map(([name, v]) => ({ name, say: `${v} of 15`, parts: [{ v: Number(v), c: "ink" }, { v: 15 - Number(v), c: "line" }] }))} /></Plate></div></Band>

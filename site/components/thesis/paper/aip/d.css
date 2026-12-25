@@ -55,3 +55,6 @@
   .np .d-sum { --full: 220px; padding: 4px 0; } .np .d-from > div { grid-template-columns: minmax(0, 1fr); }
   .np .d-buyer { grid-template-columns: minmax(0, 1fr); gap: 4px; } .np .d-plant { grid-template-columns: minmax(0, 1fr); gap: 3px; } .np .d-buyer:not(.d-axis) .d-plant { padding: 8px 0 9px; } .np .d-axis .d-plant > span, .np .d-axis > span { display: none; } .np .d-in { height: 26px; } .np .d-axis .d-in span { font-size: 12.5px; }
 }
+
+/* the first read's mends (session 44105) */
+.np .d-buyer .smallhead[data-lead] { color: var(--cardinal); } .np .d-buyer .smallhead .note { display: block; font-family: var(--font-sans); font-weight: 400; margin-top: 2px; }

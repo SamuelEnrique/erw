@@ -84,7 +84,7 @@ export function Startups({ w }: P) {
           </div>))}</div>
       </Plate>
       <div className="d-tables">
-        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : ""))])} />; return (
+        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : k === 1 ? <span key={k} className="note">none named</span> : ""))])} />; return (
           <section key={name}><h2 className="smallhead"><i className="d-sq" data-c={MARK(i)} aria-hidden="true" />{name}</h2>
             {count > 7 ? <Fold n={count} what="companies" className="d-fold">{table}</Fold> : table}</section>); })}
         <p className="plate-src"><T keep s={s.source} /></p>
@@ -107,7 +107,7 @@ const WithMarks = ({ name, src }: { name: string; src: string }) => <>{name} <T 
 
 /** Each buyer at the left, and its plants beside it as bars on one scale. */
 export function Buyers({ w }: P) {
-  const b = w.buyers, rows = b.rows as unknown as [string, [string, number, string, string][]][], top = Math.max(...rows.flatMap((r) => r[1].map((q) => q[1])));
+  const b = w.buyers, rows = b.rows as unknown as [string, [name: string, v: number, mark: string, say: string, printed?: string][]][], top = Math.max(...rows.flatMap((r) => r[1].map((q) => q[1])));
   const ticks = at([0, 500, 1000, 1500, 2000, 2500]), x = (v: number) => `${(100 * v) / top}%`;
   return (
     <>
@@ -116,10 +116,10 @@ export function Buyers({ w }: P) {
         <div className="d-buy" data-scale="buyers">
           <div className="d-buyer d-axis" aria-hidden="true"><span /><div className="d-plant"><span /><div className="d-track"><div className="d-in">{ticks.map((t) => <span key={t.v} style={{ left: x(t.v) }} data-first={t.v === 0 ? 1 : undefined}>{t.say}</span>)}</div></div><span /></div></div>
           {rows.map(([who, plants]) => (
-            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead">{who}</h3>
-              <div>{plants.map(([name, v, c, say]) => (
+            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead" data-lead={who === "Meta" ? 1 : undefined}>{who}{plants.length > 1 ? <span className="note">{plants.length === 2 ? "two" : plants.length === 3 ? "three" : "four"} here</span> : null}</h3>
+              <div>{plants.map(([name, v, c, say, printed]) => (
                 <div key={name} className="d-plant"><p className="d-name">{name}</p>
-                  <div className="d-track"><div className="d-in">{ticks.map((t) => <u key={t.v} style={{ left: x(t.v) }} />)}<i data-c={c} data-bar={v} style={{ width: x(v) }} /><span className="fig" style={{ left: `calc(${x(v)} + 8px)` }}>{n(v)}</span></div></div>
+                  <div className="d-track"><div className="d-in">{ticks.map((t) => <u key={t.v} style={{ left: x(t.v) }} />)}<i data-c={c} data-bar={v} style={{ width: x(v) }} /><span className="fig" style={{ left: `calc(${x(v)} + 8px)` }}>{printed ?? n(v)}</span></div></div>
                   <p className="note"><T s={say} /></p></div>))}</div></section>))}
         </div>
       </Plate>

@@ -53,3 +53,7 @@
 .np .belief.five { grid-template-columns: 3fr 3.1fr 3.4fr 2.6fr 1.6fr; gap: 0 32px; } .np .belief.five > * { grid-column: auto; } .np .belief.five:not(.heads) { padding: 16px 0 22px; } .np .belief.five .cell { font-size: 14px; line-height: 1.52; }
 .np .asks { margin: 0; padding: 0; list-style: none; counter-reset: q; } .np .asks li { counter-increment: q; display: grid; grid-template-columns: 34px minmax(0, 1fr); border-top: 1px solid var(--hair); padding: 12px 0 14px; font-family: var(--font-serif); font-size: 20px; line-height: 1.32; } .np .asks li::before { content: counter(q); color: var(--cardinal); }
 @media (max-width: 899px) { .np .belief.five { grid-template-columns: minmax(0, 1fr); gap: 14px; } .np .belief.five:not(.heads) { padding: 20px 0 16px; } }
+
+/* the first read's mends (session 44105) */
+.np .plate-src:empty { display: none; } .np .rng-tick .near { display: none; }
+@media (max-width: 899px) { .np .rng-tick .far { display: none; } .np .rng-tick .near { display: inline; } }

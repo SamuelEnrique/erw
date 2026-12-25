@@ -111,3 +111,14 @@ that room empty on purpose so that nothing moves. Which is better is a choice fo
 
 Still weak, and the tool's own: long first paragraphs (the queue's is eleven lines on a phone), a wall of some forty buttons on Policy, "the number on the
 left" on a phone where nothing is at the left, and Research's lead chart, which draws itself on arrival.
+
+## The front page's own head and foot (sessions 44102 and 44104, 25 December 2026)
+
+Chain 1001's front reached GitHub after the passes above, so the frame built from the prompt's words is gone. All fifteen pages now carry the front's masthead and colophon as they stand at its pass 48:
+
+- One edition strip (place and day, tables and rows, "Every number has a source"), the paper's name in cardinal between two ears, a thick and a thin rule, and nine sections. Under them stands a line of the tools in that section, so every one of the fifteen is reached from its section and no page lists all fifteen.
+- The right ear asks the warehouse a question, as on the front. On a phone it stands under the name.
+- The foot is the fog band and the red card, from edge to edge. On a phone with a bar of choices, the red card runs under the bar; there was a white strip.
+- Same faces, sizes and rules as the front. The counts in the strip are the front's own file (`site/data/design1001/count.json`).
+
+One still a page, desk beside phone: `../design-2026-12-25/stills/tools/`. The page's own figures and faults are the real page's, as before: Research's first chart is still empty until it draws itself, and Policy's week still says "0 actions" where its rows are held.
