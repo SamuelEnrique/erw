@@ -298,8 +298,12 @@ Each can be undone with one commit, or as said.
     from October 2022. 2024 goes from 15.65 to 13.06 TWh, beside SPP's Market Monitor's 13.03. April 2025's share goes from 17.8% to 15.5%. 1,580 daily and 170
     monthly rows changed, none came or went. The old rows stay in the archive.
 78. **Four rows of California's December 2019 changed with it, and I kept them.** The month's share is 3.30%, as the page and the method say; GitHub's machine lacks one
-    file and wrote 3.69% each day. Landing 81 (session 30100) stops that: a month on more hours is left as it stands. **Open, and older than this chain:** the two sources the rule picks between
+    file and wrote 3.69% each day. Landing 81 (session 30100) was to stop that and did not on 25 December: decision 81. **Open, and older than this chain:** the two sources the rule picks between
     differ by 14% in that month, and by 5 to 15% from October 2019 to January 2020 and November 2021 to October 2022. The page does not say so.
 79. **An old answer of `/ask` with SPP's double count is withdrawn, not reworded** (session 30098, landing 79). So are your two waiting findings on SPP's wind,
     items 114 and 159 of the year-end page: both are false on the corrected total.
 80. **The connector lands without its preview page** (row C997-5, landing 80). `/design/labs` is a design, so it waits on chain 997's branch for your pick.
+81. **The archive lost a value that goes back to an earlier one, and I mended it** (session 30101, landing 82). The archive skipped any row whose value it had ever seen. California's
+    December 2019 share went 3.30%, 3.69%, 3.30%: the last step was never stored, so GitHub rebuilt 3.69% on 25 December and put it in the live set. The curtailment page still says 3.30%.
+    Such a row is now stored again, but only when it was read after the table's last archive run, so an old copy on a machine never replaces a newer value. 159 of 628 tables have
+    ever changed a value and could hold such a row; tables over 500,000 rows are followed from now on, not searched back.

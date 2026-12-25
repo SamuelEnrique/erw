@@ -33,7 +33,8 @@ What a run writes, for each table in warehouse/output whose data changed since i
 and _state/<table>.npz in the bucket, the one object that is overwritten: it is an index, not the
 archive, and warehouse/archive/restore.py --state rebuilds it from the parts). A row is archived
 when its hash has never been archived, or when its key is not in the table as last archived (a
-row that comes back). Values are compared as the ERW writes them after a Redivis restore (numbers
+row that comes back), or, session 30101, when its key was last archived with another value and the row
+was read again since (a value that goes back to an earlier one). Values are compared as the ERW writes them after a Redivis restore (numbers
 as floats, true and false in lower case), so a restored table is not archived again for its
 formatting alone. The rolling-window tables (restore_before_run in warehouse/redivis/config.yaml)
 only merge, so their keys are never deleted: a key missing from a stale local copy is not a
@@ -268,10 +269,18 @@ def state_path(name):
     return os.path.join(ARCH, "_state", name + ".npz")
 
 
-def pack_state(seen, keys, run_id):
+def pack_state(seen, keys, run_id, last=None):
+    """last (session 30101): beside each of keys, the hash of the row last archived for it, 0 where that is not known."""
     buf = io.BytesIO()
-    np.savez(buf, seen=seen, keys=keys, run_id=np.array(run_id), version=np.array(HASH_VERSION))
+    more = {} if last is None else {"last": last}
+    np.savez(buf, seen=seen, keys=keys, run_id=np.array(run_id), version=np.array(HASH_VERSION), **more)
     return buf.getvalue()
+
+
+def unpack_last(data):
+    """The last array of an index, or None for one written before session 30101."""
+    z = np.load(io.BytesIO(data), allow_pickle=False)
+    return z["last"] if "last" in z.files and len(z["last"]) == len(z["keys"]) else None
 
 
 def unpack_state(data):
@@ -283,7 +292,7 @@ def unpack_state(data):
 
 
 def load_state(name, bucket, man):
-    """(seen row hashes, keys as last archived, run id) or None for a table never archived.
+    """(seen row hashes, keys as last archived, run id, last row hash of each key or None) or None for a table never archived.
     The bucket's index is the shared one; a local index is used only without the bucket."""
     data = None
     if bucket.enabled:
@@ -293,17 +302,17 @@ def load_state(name, bucket, man):
             data = f.read()
     st = unpack_state(data) if data is not None else None
     if st is not None:
-        return st
+        return (*st, unpack_last(data))
     if name in man.index:
         # archived before, but its index is gone: rebuild it from the parts rather than archive everything again
         import restore
         log(f"  {name}: no index in the {'bucket' if bucket.enabled else 'local archive'}; rebuilding it from the archive")
-        return restore.state_from_archive(name, from_bucket=bucket.enabled, bucket=bucket)
+        return (*restore.state_from_archive(name, from_bucket=bucket.enabled, bucket=bucket), None)
     return None
 
 
-def save_state(name, seen, keys, run_id, bucket):
-    data = pack_state(seen, keys, run_id)
+def save_state(name, seen, keys, run_id, bucket, last=None):
+    data = pack_state(seen, keys, run_id, last)
     os.makedirs(os.path.dirname(state_path(name)), exist_ok=True)
     with open(state_path(name), "wb") as f:
         f.write(data)
@@ -430,6 +439,45 @@ def data_sha256(path):
     return h.hexdigest()
 
 
+# Session 30101: a table of more rows than this, archived before the index knew each key's last row, is taken to stand in
+# the archive as it stands here (the rule before); a smaller one has its rows read since archived once more, which settles it
+SETTLE_MAX = 500_000
+
+
+def run_time(run_id):
+    """20261224T203155Z-local as 2026-12-24T20:31:55Z, or None."""
+    m = re.match(r"^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z", str(run_id))
+    return "{}-{}-{}T{}:{}:{}Z".format(*m.groups()) if m else None
+
+
+def last_of(keys, last, wanted):
+    """The hash of the row last archived for each wanted key; 0 where the key or its last row is not known."""
+    if last is None or not len(keys):
+        return np.zeros(len(wanted), dtype=np.uint64)
+    order = np.argsort(keys, kind="stable")
+    k, v = keys[order], last[order]
+    i = np.minimum(np.searchsorted(k, wanted), len(k) - 1)
+    return np.where(k[i] == wanted, v[i], np.uint64(0))
+
+
+def gone_back(df, rh, kcmp, st):
+    """Session 30101: True for a row whose value was archived once, then replaced in the archive, and is the table's again
+    (10, then 11, then 10). Its hash is known, so the rule of session 28 left it out and every rebuild gave 11: found on
+    25 December 2026, when California's December 2019 share, corrected on the data machine, came back wrong on GitHub's.
+    Only a row read again since the table's last archive run counts: a machine's stale copy also differs from the last
+    row archived, and must never put an old value over a new one. A key the table holds twice is left to the older rule."""
+    none = np.zeros(len(df), dtype=bool)
+    if not st or "retrieved_at" not in df.columns:
+        return none
+    seen, keys, prev, last = st
+    since = run_time(prev)
+    if since is None or (last is None and (len(seen) <= len(keys) or len(df) > SETTLE_MAX)):
+        return none  # no key ever had a second value, or too large to settle here
+    again = (df["retrieved_at"].fillna("").astype(str) > since).to_numpy()
+    once = ~pd.Series(kcmp).duplicated(keep=False).to_numpy()
+    return again & once & (last_of(keys, last, kcmp) != rh)
+
+
 def archive_table(name, run_id, now, bucket, man, runner):
     """Archive one table's new or changed rows. Returns the _runs line, or None when unchanged."""
     if name in man.index and man.loc[name, "data_sha256"] == data_sha256(os.path.join(OUT, name + ".csv")):
@@ -449,7 +497,7 @@ def archive_table(name, run_id, now, bucket, man, runner):
         kold = key_hashes(df, shape)
         if not np.isin(keys, kh).any() and np.isin(keys, kold).any():
             kcmp = kold
-    new = ~np.isin(rh, seen) | ~np.isin(kcmp, keys)
+    new = ~np.isin(rh, seen) | ~np.isin(kcmp, keys) | gone_back(df, rh, kcmp, st)
     gone = np.array([], dtype=np.uint64) if rolling(name) else np.setdiff1d(keys, kcmp)
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     month = now.strftime("%Y-%m")
@@ -476,9 +524,16 @@ def archive_table(name, run_id, now, bucket, man, runner):
         if bucket.get(copy) is None:
             with open(os.path.join(OUT, name + ".csv"), "rb") as f:
                 bucket.put(copy, gzip.compress(f.read()))
+    # session 30101: the row last archived for each key: this run's where it archived one, else what was known; for a table
+    # that never had a second value, or is too large to settle, the row it holds
+    oldkeys, oldlast = keys, (st[3] if st else None)
+    trust = oldlast is None and (st is None or len(seen) <= len(keys) or len(df) > SETTLE_MAX)
     seen = np.union1d(seen, rh[new]) if new.any() else seen
     keys = np.union1d(keys, kh) if rolling(name) else np.unique(kh)
-    save_state(name, seen, keys, run_id, bucket)
+    last = last_of(oldkeys, oldlast, keys)
+    here = np.ones(len(df), dtype=bool) if trust else new
+    last[np.searchsorted(keys, kh[here])] = rh[here]
+    save_state(name, seen, keys, run_id, bucket, last)
     man.loc[name, ["data_sha256", "rows", "run_id", "archived_at"]] = [data_sha, str(len(df)), run_id, stamp]
     return dict(run_id=run_id, archived_at=stamp, runner=runner, table=name, month=month,
                 added=int(new.sum()), deleted=int(len(gone)), table_rows=len(df), data_sha256=data_sha,
