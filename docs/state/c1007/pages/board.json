@@ -1,0 +1,1792 @@
+{
+ "page": "/board",
+ "name": "Price board",
+ "code": [
+  "site/app/board/page.tsx",
+  "site/components/board/BoardView.tsx",
+  "site/components/board/Workbench.tsx",
+  "site/lib/board.ts",
+  "site/data/board.json",
+  "site/data/board_questions.json"
+ ],
+ "data": [
+  "site/data/board.json"
+ ],
+ "question": "What do power, gas and oil cost in the United States, and which way are they moving?",
+ "menu": {
+  "today": "Price board",
+  "new": "Price board"
+ },
+ "title": {
+  "today": "Price board",
+  "at": "site/components/board/BoardView.tsx:581",
+  "new": "US power, gas and oil prices"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "A barrel of US crude oil cost 48.9 percent more on 22 December 2026 than a year before; natural gas cost less.",
+  "template": "A barrel of US crude oil cost {oil_change} percent {oil_more_or_less} on {oil_date} than a year before; natural gas cost {gas_more_or_less}.",
+  "figures": [
+   {
+    "text": "48.9",
+    "file": "site/data/board.json",
+    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['moves']['y']['pct']",
+    "raw": 48.92,
+    "date": "22 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['t']",
+    "how": "The Year column of the page's own WTI crude oil row, printed there as +48.9%: USD 86.64 a barrel on 22 December 2026 against 58.18 on 22 December 2025, EIA's daily spot price at Cushing, Oklahoma. Natural gas is the Henry Hub row beside it: USD 2.70 against 3.67 on the same two days, so 'less' is the sign of moves.y.ch. The numbers review names neither value (C1003-12 is the gas row's 12-month average, C1003-13 the World Bank's monthly oil)."
+   }
+  ]
+ },
+ "first": {
+  "today": "Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way.",
+  "at": "site/components/board/BoardView.tsx:599",
+  "new": "Pick a price you know, such as gasoline, and press its name: a chart shows how it has moved."
+ },
+ "controls": [
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "Method, sources and gaps",
+   "at": "site/components/board/BoardView.tsx:583",
+   "new": "Sources, method and what is missing",
+   "why": "'Gaps' is a builder's word."
+  },
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "ERCOT since 2015: the peak premium explorer",
+   "at": "site/components/board/BoardView.tsx:585",
+   "new": "What evening electricity has cost in Texas since 2015",
+   "why": "Says what is behind the link; 'peak premium explorer' says nothing to a newcomer."
+  },
+  {
+   "where": "beside the title",
+   "kind": "date line",
+   "today": "built 25 Dec 2026",
+   "at": "site/components/board/BoardView.tsx:587",
+   "new": "Updated {date}",
+   "why": "'Built' is a word of the workshop. The hover (The board's files were built at ...) becomes: These prices were last gathered at {time} UTC on {date}."
+  },
+  {
+   "where": "under the title",
+   "kind": "fold",
+   "today": "Tables and licenses",
+   "at": "site/app/board/page.tsx:58",
+   "new": "Sources and licenses",
+   "why": "The reader of 22 December met this first and lost the thread. The count beside it (31 tables) can go."
+  },
+  {
+   "where": "the first block of twelve numbers",
+   "kind": "heading, read aloud only",
+   "today": "The twelve numbers to check first",
+   "at": "site/components/board/BoardView.tsx:415",
+   "new": "Twelve prices to look at first",
+   "why": "Worth printing: the block has no heading for a reader who can see it."
+  },
+  {
+   "where": "the first block, each tile",
+   "kind": "hover",
+   "today": "Open in the workbench.",
+   "at": "site/components/board/BoardView.tsx:419",
+   "new": "Press to see its history",
+   "why": "No workbench on the page any more."
+  },
+  {
+   "where": "the first block, each tile",
+   "kind": "label",
+   "today": "Day",
+   "at": "site/components/board/BoardView.tsx:431",
+   "new": "Change in a day",
+   "why": "'Day +13.36' does not say what moved."
+  },
+  {
+   "where": "the first block, each tile",
+   "kind": "label",
+   "today": "Week",
+   "at": "site/components/board/BoardView.tsx:431",
+   "new": "Change in a week",
+   "why": "As the day."
+  },
+  {
+   "where": "the first block, and the first rows of the power table",
+   "kind": "price name",
+   "today": "ERCOT Hub average",
+   "at": "site/data/board.json:1",
+   "new": "Texas average (ERCOT)",
+   "why": "The place first, the grid operator second, the code (HB_HUBAVG) in the hover only."
+  },
+  {
+   "where": "the first block, and the power table",
+   "kind": "price name",
+   "today": "CAISO Southern California (SP15)",
+   "at": "site/data/board.json:1",
+   "new": "Southern California (CAISO)",
+   "why": "SP15 is a code. Northern California (NP15) and Central California (ZP26) the same way."
+  },
+  {
+   "where": "the first block, and the power table",
+   "kind": "price name",
+   "today": "SPP North hub",
+   "at": "site/data/board.json:1",
+   "new": "Central plains, north (SPP)",
+   "why": "The settled place name. SPP South hub becomes: Central plains, south (SPP)."
+  },
+  {
+   "where": "the first block, sixth tile",
+   "kind": "price name",
+   "today": "spark spread, indicative",
+   "at": "site/data/board.json:1",
+   "new": "Price of Texas power, less the gas to make it",
+   "why": "Says the sum first and the trade name after it."
+  },
+  {
+   "where": "the first block, ninth tile",
+   "kind": "price name",
+   "today": "Gasoline, conventional regular",
+   "at": "site/data/board.json:1",
+   "new": "Gasoline, wholesale, New York Harbor",
+   "why": "A visitor compares it with the pump. 'Wholesale' stops that."
+  },
+  {
+   "where": "the first block, tenth tile",
+   "kind": "price name",
+   "today": "Diesel, ultra-low sulfur No. 2",
+   "at": "site/data/board.json:1",
+   "new": "Diesel, wholesale, New York Harbor",
+   "why": "As gasoline."
+  },
+  {
+   "where": "the first block, eleventh tile",
+   "kind": "price name",
+   "today": "3-2-1 crack spread",
+   "at": "site/data/board.json:1",
+   "new": "Price of gasoline and diesel, less the crude they came from",
+   "why": "Says the sum. The trade name (3-2-1 crack spread) moves to the hover with its formula."
+  },
+  {
+   "where": "the first block, twelfth tile",
+   "kind": "price name",
+   "today": "US Treasury yield, 10-year",
+   "at": "site/data/board.json:1",
+   "new": "US government 10-year borrowing rate",
+   "why": "'Yield' needs a word of help here; the term is defined below. 'Constant maturity' moves to the hover."
+  },
+  {
+   "where": "the strip under the twelve numbers",
+   "kind": "label of two buttons",
+   "today": "Power market",
+   "at": "site/components/board/BoardView.tsx:476",
+   "new": "Which power price",
+   "why": "'Market' means a place to most people."
+  },
+  {
+   "where": "the strip, and the filter named Market in five tables",
+   "kind": "button",
+   "today": "Day-ahead",
+   "at": "site/components/board/BoardView.tsx:477",
+   "new": "Day-ahead",
+   "why": "Kept, with the settled definition as its hover."
+  },
+  {
+   "where": "the strip, and the filter named Market in five tables",
+   "kind": "button",
+   "today": "Real time",
+   "at": "site/components/board/BoardView.tsx:477",
+   "new": "Real-time",
+   "why": "Spelled as the settled term is, with its definition as the hover."
+  },
+  {
+   "where": "the strip, first cell",
+   "kind": "button",
+   "today": "Lowest of 3 grids, day-ahead",
+   "at": "site/components/board/BoardView.tsx:458",
+   "new": "Lowest of the {n} grids shown",
+   "why": "The button beside it already says day-ahead or real-time."
+  },
+  {
+   "where": "the strip, second cell",
+   "kind": "button",
+   "today": "Highest of 3 grids, day-ahead",
+   "at": "site/components/board/BoardView.tsx:459",
+   "new": "Highest of the {n} grids shown",
+   "why": "As the first cell."
+  },
+  {
+   "where": "the strip",
+   "kind": "button",
+   "today": "Henry Hub gas",
+   "at": "site/components/board/BoardView.tsx:461",
+   "new": "Natural gas at Henry Hub",
+   "why": "The fuel first."
+  },
+  {
+   "where": "the strip",
+   "kind": "button",
+   "today": "WTI crude",
+   "at": "site/components/board/BoardView.tsx:461",
+   "new": "US crude oil (WTI)",
+   "why": "The same words as the sentence under the title."
+  },
+  {
+   "where": "the strip",
+   "kind": "button",
+   "today": "Brent crude",
+   "at": "site/components/board/BoardView.tsx:461",
+   "new": "World crude oil (Brent)",
+   "why": "Says why there are two."
+  },
+  {
+   "where": "the strip",
+   "kind": "button",
+   "today": "Brent minus WTI",
+   "at": "site/components/board/BoardView.tsx:461",
+   "new": "World crude less US crude",
+   "why": "Follows from the two cells before it."
+  },
+  {
+   "where": "the strip, seventh cell",
+   "kind": "button",
+   "today": "Highest in its year's range",
+   "at": "site/components/board/BoardView.tsx:468",
+   "new": "Near its highest of the year",
+   "why": "Claims no first place. The numbers review (C1003-18) found five prices tied at the top and one of them named."
+  },
+  {
+   "where": "the strip, eighth cell",
+   "kind": "button",
+   "today": "Lowest in its year's range",
+   "at": "site/components/board/BoardView.tsx:468",
+   "new": "Near its lowest of the year",
+   "why": "As the seventh."
+  },
+  {
+   "where": "the strip, seventh and eighth cells, the note under the number",
+   "kind": "note",
+   "today": "% of the way up",
+   "at": "site/components/board/BoardView.tsx:470",
+   "new": "{n} percent of the way from the year's low to its high",
+   "why": "Up what, it did not say."
+  },
+  {
+   "where": "above the tables",
+   "kind": "label of links",
+   "today": "Jump to",
+   "at": "site/components/board/BoardView.tsx:595",
+   "new": "Jump to",
+   "why": "Kept."
+  },
+  {
+   "where": "above the tables",
+   "kind": "button",
+   "today": "Open every group",
+   "at": "site/components/board/BoardView.tsx:597",
+   "new": "Open every table",
+   "why": "A visitor sees tables, not groups."
+  },
+  {
+   "where": "above the tables",
+   "kind": "button",
+   "today": "Close every group",
+   "at": "site/components/board/BoardView.tsx:597",
+   "new": "Close every table",
+   "why": "As above."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Power, by hub and zone",
+   "at": "site/data/board.json:1",
+   "new": "Wholesale power prices, by place",
+   "why": "'Wholesale' stops a visitor comparing it with a home bill."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Power, on-peak and off-peak",
+   "at": "site/data/board.json:1",
+   "new": "Wholesale power prices, peak and off-peak hours",
+   "why": "The settled words."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Spark and dark spreads, by grid",
+   "at": "site/data/board.json:1",
+   "new": "Price of power, less the gas or coal to make it",
+   "why": "What the two spreads are. The rows keep the trade names."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Hub spreads, within and across grids",
+   "at": "site/data/board.json:1",
+   "new": "How far apart power prices are, place to place",
+   "why": "'Spread' has four meanings on this page."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Day-ahead minus real time, by hub",
+   "at": "site/data/board.json:1",
+   "new": "Day-ahead price less real-time price",
+   "why": "Names the two prices."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Battery spread, by hub",
+   "at": "site/data/board.json:1",
+   "new": "Gap between the day's cheapest and dearest hours",
+   "why": "What a battery trades on, before losses; not what it earns. 'Price spread' stays as the term."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Ancillary services, day-ahead",
+   "at": "site/data/board.json:1",
+   "new": "Reserves: what power plants and batteries are paid to stand by",
+   "why": "The settled word, and its meaning in the same breath."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "The week, by hub",
+   "at": "site/components/board/BoardView.tsx:349",
+   "new": "The week's power prices, by place",
+   "why": "Of what, it did not say."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Natural gas",
+   "at": "site/data/board.json:1",
+   "new": "Natural gas prices, day by day",
+   "why": "Four other tables hold gas; this is the daily one."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Natural gas in storage and LNG exports",
+   "at": "site/data/board.json:1",
+   "new": "Natural gas in storage, and gas shipped abroad",
+   "why": "No LNG to look up."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Natural gas by sector and state, monthly",
+   "at": "site/data/board.json:1",
+   "new": "What customers pay for gas, by state, monthly",
+   "why": "'Sector' here means homes, shops, factories and power plants."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Crude oil",
+   "at": "site/data/board.json:1",
+   "new": "Crude oil prices",
+   "why": "Says prices; the table beside it holds volumes."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Refined products, spot",
+   "at": "site/data/board.json:1",
+   "new": "Gasoline, diesel, jet fuel and propane, wholesale",
+   "why": "Names the products."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Oil spreads",
+   "at": "site/data/board.json:1",
+   "new": "Price of gasoline, diesel and jet fuel, less their crude",
+   "why": "What the rows are: crack spreads, before any cost."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Gas spreads, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Gas abroad less gas at home, monthly",
+   "why": "What the rows are."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "World energy benchmarks, monthly",
+   "at": "site/data/board.json:1",
+   "new": "World oil, coal and gas prices, monthly",
+   "why": "'Benchmark' says less than the three fuels."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Retail gasoline and diesel, weekly",
+   "at": "site/data/board.json:1",
+   "new": "Gasoline and diesel at the pump, weekly",
+   "why": "The one table every visitor can check on the way home."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Heating oil and propane, weekly",
+   "at": "site/data/board.json:1",
+   "new": "Heating oil and propane, weekly",
+   "why": "Kept."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Retail electricity by state, monthly",
+   "at": "site/data/board.json:1",
+   "new": "What customers pay for electricity, by state, monthly",
+   "why": "Sets it apart from the wholesale tables above."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Coal and gas delivered to power plants, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Coal and gas delivered to power plants, monthly",
+   "why": "Kept."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Uranium and battery metals, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Uranium, lithium, copper and other metals, monthly",
+   "why": "Lead, tin and zinc are in it and are not battery metals."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "US Treasury yields",
+   "at": "site/data/board.json:1",
+   "new": "What the US government pays to borrow",
+   "why": "Every project's loan is priced from it; the term stays in the rows."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Carbon and credits",
+   "at": "site/data/board.json:1",
+   "new": "Carbon permits and clean fuel credits",
+   "why": "'Credits' alone could be anything."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Delivery charges and transmission peaks",
+   "at": "site/data/board.json:1",
+   "new": "The Texas summer peaks that set delivery charges",
+   "why": "The two rows with figures are ERCOT's four summer peaks; the delivery charges themselves are not shown."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Capacity and equities",
+   "at": "site/data/board.json:1",
+   "new": "Payments to power plants for being ready, and energy shares",
+   "why": "The table holds five names and no figure; see the doubts."
+  },
+  {
+   "where": "a table's title, and its link in Jump to",
+   "kind": "fold",
+   "today": "Energy equities",
+   "at": "site/data/equities/board.json:1",
+   "new": "Energy company shares",
+   "why": "Plainer. The table holds thirty names and no figure; see the doubts."
+  },
+  {
+   "where": "beside each table's title",
+   "kind": "count",
+   "today": "rows",
+   "at": "site/components/board/BoardView.tsx:252",
+   "new": "{n} prices",
+   "why": "A visitor counts prices, not rows."
+  },
+  {
+   "where": "every table, first column",
+   "kind": "column head",
+   "today": "Price",
+   "at": "site/components/board/BoardView.tsx:273",
+   "new": "Name",
+   "why": "The column holds names; the number is in the next one."
+  },
+  {
+   "where": "the energy shares table, first column",
+   "kind": "column head",
+   "today": "Series",
+   "at": "site/components/board/BoardView.tsx:273",
+   "new": "Name",
+   "why": "'Series' is a table's word."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Latest",
+   "at": "site/components/board/BoardView.tsx:274",
+   "new": "Price",
+   "why": "The date beside it says how new it is; some rows are weeks old. In the table of gas stored and shipped, where the rows are volumes, the head is: Amount."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Its date",
+   "at": "site/components/board/BoardView.tsx:275",
+   "new": "Date",
+   "why": "Shorter. Its hover answers the question a stranger asks first: each market reports on its own calendar, so each price has its own date."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Day",
+   "at": "site/lib/board.ts:80",
+   "new": "Day change",
+   "why": "Says it is a change."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Week",
+   "at": "site/lib/board.ts:80",
+   "new": "Week change",
+   "why": "As above."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Month",
+   "at": "site/lib/board.ts:80",
+   "new": "Month change",
+   "why": "As above."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Year",
+   "at": "site/lib/board.ts:80",
+   "new": "Year change",
+   "why": "As above."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "YTD",
+   "at": "site/lib/board.ts:80",
+   "new": "Since New Year",
+   "why": "YTD is a banker's short form. It is measured from the last value of the year before."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "7-day avg",
+   "at": "site/components/board/BoardView.tsx:277",
+   "new": "7-day average",
+   "why": "The whole word."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "30-day avg",
+   "at": "site/components/board/BoardView.tsx:278",
+   "new": "30-day average",
+   "why": "The whole word."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "12-month avg",
+   "at": "site/components/board/BoardView.tsx:279",
+   "new": "12-month average, and distance from it",
+   "why": "The cell prints two numbers and the head named one."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "30-day low to high",
+   "at": "site/components/board/BoardView.tsx:280",
+   "new": "Lowest to highest, 30 days",
+   "why": "Plainer."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Trend",
+   "at": "site/components/board/BoardView.tsx:281",
+   "new": "Trend",
+   "why": "Kept. Its hover: the last 90 days of a daily price, a year of a weekly one, three years of a monthly one."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "One-year range",
+   "at": "site/components/board/BoardView.tsx:282",
+   "new": "Place between the year's low and high",
+   "why": "Says what the dot on the bar is."
+  },
+  {
+   "where": "the gas, crude and fuels tables",
+   "kind": "column head",
+   "today": "Futures 1 to 4",
+   "at": "site/components/board/BoardView.tsx:283",
+   "new": "Prices for the coming months (futures)",
+   "why": "The column is empty on every row; better taken out. See the doubts."
+  },
+  {
+   "where": "the power table",
+   "kind": "column head",
+   "today": "Day's high / low",
+   "at": "site/components/board/BoardView.tsx:284",
+   "new": "Highest and lowest hour of the day",
+   "why": "Each is printed with the local hour it began."
+  },
+  {
+   "where": "the power table, under the dearest and cheapest hour",
+   "kind": "note",
+   "today": "30d",
+   "at": "site/components/board/BoardView.tsx:146",
+   "new": "30 days: highest {price}; hours above 100, 250, 1,000: {n}, {n}, {n}",
+   "why": "It reads '30d 123.45, h>7/4/0'. The line for 7 days takes the same form."
+  },
+  {
+   "where": "every table, weekly, monthly and quarterly rows",
+   "kind": "mark",
+   "today": "monthly",
+   "at": "site/lib/board.ts:85",
+   "new": "monthly",
+   "why": "Kept, with weekly and quarterly."
+  },
+  {
+   "where": "a name worked out from other prices",
+   "kind": "mark",
+   "today": "A formula of other rows of the board: the formula is in the name's hover.",
+   "at": "site/components/board/BoardView.tsx:183",
+   "new": "Worked out by ERW from other prices in these tables",
+   "why": "The hover of the small f."
+  },
+  {
+   "where": "the hover of a price's name",
+   "kind": "hover",
+   "today": "Formula:",
+   "at": "site/lib/board.ts:36",
+   "new": "How it is worked out:",
+   "why": "The hover's four labels: Code, How it is worked out, What one value covers, Source."
+  },
+  {
+   "where": "the hover of a price's name",
+   "kind": "hover",
+   "today": "Interval:",
+   "at": "site/lib/board.ts:36",
+   "new": "What one value covers:",
+   "why": "As above."
+  },
+  {
+   "where": "above eleven tables",
+   "kind": "filter",
+   "today": "Grid",
+   "at": "site/data/board.json:1",
+   "new": "Grid",
+   "why": "Kept."
+  },
+  {
+   "where": "the options of Grid",
+   "kind": "filter option",
+   "today": "ERCOT",
+   "at": "site/data/board.json:1",
+   "new": "Texas (ERCOT)",
+   "why": "Place first. The same for the rest: California (CAISO), New York (NYISO), New England (ISO-NE), Central plains (SPP), Midwest (MISO), Mid-Atlantic (PJM)."
+  },
+  {
+   "where": "above five tables",
+   "kind": "filter",
+   "today": "Market",
+   "at": "site/data/board.json:1",
+   "new": "Which price",
+   "why": "Its options are the day-ahead and the real-time price, not places."
+  },
+  {
+   "where": "above most tables",
+   "kind": "filter",
+   "today": "Show",
+   "at": "site/data/board.json:1",
+   "new": "Show",
+   "why": "Kept."
+  },
+  {
+   "where": "the options of Show",
+   "kind": "filter option",
+   "today": "Main hubs",
+   "at": "site/data/board.json:1",
+   "new": "One main place for each grid",
+   "why": "A newcomer does not know a hub yet."
+  },
+  {
+   "where": "the options of Show",
+   "kind": "filter option",
+   "today": "Every hub and zone",
+   "at": "site/data/board.json:1",
+   "new": "Every hub and zone",
+   "why": "Kept: both words are defined."
+  },
+  {
+   "where": "the table of price differences, the options of Show",
+   "kind": "filter option",
+   "today": "Within a grid",
+   "at": "site/data/board.json:1",
+   "new": "Two places on one grid",
+   "why": "'Across grids' becomes: Places on two grids."
+  },
+  {
+   "where": "the peak hours table",
+   "kind": "filter",
+   "today": "Measure",
+   "at": "site/data/board.json:1",
+   "new": "Hours",
+   "why": "Its options are peak hours, off-peak hours, and the first less the second."
+  },
+  {
+   "where": "the peak hours table, the options of Hours",
+   "kind": "filter option",
+   "today": "On-peak less off-peak",
+   "at": "site/data/board.json:1",
+   "new": "Peak less off-peak",
+   "why": "The settled words."
+  },
+  {
+   "where": "the gas, electricity tables by state",
+   "kind": "filter",
+   "today": "Sector",
+   "at": "site/data/board.json:1",
+   "new": "Kind of customer",
+   "why": "Its options: all, homes, businesses, factories, power plants."
+  },
+  {
+   "where": "the gas table by state, an option of Kind of customer",
+   "kind": "filter option",
+   "today": "Citygate",
+   "at": "site/data/board.json:1",
+   "new": "Local gas utilities (citygate)",
+   "why": "Who pays it, then the trade name."
+  },
+  {
+   "where": "above six tables",
+   "kind": "filter",
+   "today": "Area",
+   "at": "site/data/board.json:1",
+   "new": "Area",
+   "why": "Kept."
+  },
+  {
+   "where": "the electricity and coal tables, an option of Area",
+   "kind": "filter option",
+   "today": "Census divisions",
+   "at": "site/data/board.json:1",
+   "new": "Groups of states",
+   "why": "The nine Census divisions; the hover can say so."
+  },
+  {
+   "where": "the heating oil table",
+   "kind": "filter",
+   "today": "Price",
+   "at": "site/data/board.json:1",
+   "new": "Who pays",
+   "why": "Its options are residential and wholesale: Homes, and Dealers (wholesale)."
+  },
+  {
+   "where": "the crude oil table, the options of Show",
+   "kind": "filter option",
+   "today": "First purchase, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Paid at the well, monthly",
+   "why": "What EIA's first purchase price is."
+  },
+  {
+   "where": "the crude oil table, the options of Show",
+   "kind": "filter option",
+   "today": "Landed cost, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Imports, delivered to the US, monthly",
+   "why": "What EIA's landed cost is."
+  },
+  {
+   "where": "the crude oil table, the options of Show",
+   "kind": "filter option",
+   "today": "F.O.B. cost, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Imports, at the port of loading, monthly",
+   "why": "What free on board means."
+  },
+  {
+   "where": "the crude oil table, the options of Show",
+   "kind": "filter option",
+   "today": "Refiner acquisition cost, monthly",
+   "at": "site/data/board.json:1",
+   "new": "Paid by refiners, monthly",
+   "why": "Plainer; the term is defined below."
+  },
+  {
+   "where": "a grid whose prices may not be shown",
+   "kind": "row name",
+   "today": "{grid}: {n} rows",
+   "at": "site/components/board/BoardView.tsx:294",
+   "new": "New York (NYISO): {n} prices",
+   "why": "Place first, and prices rather than rows."
+  },
+  {
+   "where": "a grid whose prices may not be shown",
+   "kind": "button",
+   "today": "Show the rows' names",
+   "at": "site/components/board/BoardView.tsx:299",
+   "new": "Show their names",
+   "why": "Shorter. When open: Hide their names."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Hub or zone",
+   "at": "site/components/board/BoardView.tsx:360",
+   "new": "Place",
+   "why": "One word for both."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Day-ahead, latest",
+   "at": "site/components/board/BoardView.tsx:361",
+   "new": "Day-ahead price",
+   "why": "Its date is printed beside it."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Day-ahead, week",
+   "at": "site/components/board/BoardView.tsx:364",
+   "new": "Day-ahead, week's average",
+   "why": "Says average, and week."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "On-peak DA, week",
+   "at": "site/components/board/BoardView.tsx:315",
+   "new": "Day-ahead, peak hours",
+   "why": "No DA to decode."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Off-peak DA, week",
+   "at": "site/components/board/BoardView.tsx:315",
+   "new": "Day-ahead, off-peak hours",
+   "why": "As above."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "RT minus DA, week",
+   "at": "site/components/board/BoardView.tsx:315",
+   "new": "Real-time less day-ahead",
+   "why": "No RT and DA. Another table on the page takes the other order; see the doubts."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Heat rate, week",
+   "at": "site/components/board/BoardView.tsx:315",
+   "new": "Break-even heat rate",
+   "why": "It is the power price over the gas price, not a plant's own heat rate."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Largest RT minus DA",
+   "at": "site/components/board/BoardView.tsx:365",
+   "new": "Hour when real-time ran furthest over day-ahead",
+   "why": "Says it is one hour, and what is compared."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "Hours RT over DA + 50",
+   "at": "site/components/board/BoardView.tsx:366",
+   "new": "Hours real-time ran USD 50 over day-ahead",
+   "why": "The same in words."
+  },
+  {
+   "where": "the week's table",
+   "kind": "column head",
+   "today": "30-day volatility",
+   "at": "site/components/board/BoardView.tsx:368",
+   "new": "Usual move from day to day",
+   "why": "What the number is, in USD. The hover keeps the statistic: the standard deviation of 30 daily changes."
+  },
+  {
+   "where": "under the week's table",
+   "kind": "heading",
+   "today": "The week's highest real-time intervals",
+   "at": "site/components/board/BoardView.tsx:393",
+   "new": "The week's ten highest real-time prices in each grid",
+   "why": "True, where today's is not: the list takes ten from each grid (C1003-15)."
+  },
+  {
+   "where": "the panel beside the tables",
+   "kind": "heading",
+   "today": "Markets workbench",
+   "at": "site/components/board/Workbench.tsx:200",
+   "new": "Price history",
+   "why": "A visitor asked what a workbench is."
+  },
+  {
+   "where": "Price history, under its heading",
+   "kind": "hint",
+   "today": "formula",
+   "at": "site/components/board/Workbench.tsx:203",
+   "new": "how it is worked out",
+   "why": "Plainer."
+  },
+  {
+   "where": "Price history, top right",
+   "kind": "button",
+   "today": "CSV",
+   "at": "site/components/board/Workbench.tsx:206",
+   "new": "Download (CSV)",
+   "why": "Says what it does. Its hover: the values drawn here, as a CSV file."
+  },
+  {
+   "where": "Price history, top right",
+   "kind": "button",
+   "today": "Copy link",
+   "at": "site/components/board/Workbench.tsx:207",
+   "new": "Copy link",
+   "why": "Kept. It gives no sign that it worked; 'Link copied' would help."
+  },
+  {
+   "where": "Price history, top right",
+   "kind": "button",
+   "today": "Expand",
+   "at": "site/components/board/Workbench.tsx:208",
+   "new": "Full width",
+   "why": "Says how it grows."
+  },
+  {
+   "where": "Price history, top right",
+   "kind": "button",
+   "today": "Dock",
+   "at": "site/components/board/Workbench.tsx:208",
+   "new": "Beside the tables",
+   "why": "'Dock' is a programmer's word."
+  },
+  {
+   "where": "Price history, top right",
+   "kind": "button",
+   "today": "Close",
+   "at": "site/components/board/Workbench.tsx:209",
+   "new": "Close",
+   "why": "Kept."
+  },
+  {
+   "where": "Price history, first line of choices",
+   "kind": "label",
+   "today": "View",
+   "at": "site/components/board/Workbench.tsx:215",
+   "new": "Draw",
+   "why": "Reads with its options: Draw, day by day."
+  },
+  {
+   "where": "Price history, options of Draw",
+   "kind": "button",
+   "today": "Prices",
+   "at": "site/components/board/Workbench.tsx:216",
+   "new": "Day by day",
+   "why": "All three draw prices."
+  },
+  {
+   "where": "Price history, options of Draw",
+   "kind": "button",
+   "today": "Prior years",
+   "at": "site/components/board/Workbench.tsx:217",
+   "new": "Against earlier years",
+   "why": "Says it is a comparison."
+  },
+  {
+   "where": "Price history, options of Draw",
+   "kind": "button",
+   "today": "Distribution",
+   "at": "site/components/board/Workbench.tsx:218",
+   "new": "How often each price",
+   "why": "What the bars count."
+  },
+  {
+   "where": "Price history, second line of choices",
+   "kind": "label",
+   "today": "Window",
+   "at": "site/components/board/Workbench.tsx:221",
+   "new": "Period",
+   "why": "Plainer."
+  },
+  {
+   "where": "Price history, options of Period",
+   "kind": "buttons",
+   "today": "Week",
+   "at": "site/lib/board.ts:235",
+   "new": "Week, Month, 3 months, 6 months, Year, 2 years, 5 years",
+   "why": "Kept."
+  },
+  {
+   "where": "Price history, options of Period",
+   "kind": "button",
+   "today": "All",
+   "at": "site/lib/board.ts:235",
+   "new": "Every year we have",
+   "why": "'All' of what."
+  },
+  {
+   "where": "Price history, second line of choices",
+   "kind": "date boxes",
+   "today": "from",
+   "at": "site/components/board/Workbench.tsx:223",
+   "new": "or from",
+   "why": "'or from {date} to {date}' reads on from the buttons."
+  },
+  {
+   "where": "Price history, third line of choices",
+   "kind": "label",
+   "today": "Step",
+   "at": "site/components/board/Workbench.tsx:227",
+   "new": "One point for each",
+   "why": "Reads with its options: hour, day, week or month."
+  },
+  {
+   "where": "Price history, options of One point for each",
+   "kind": "button",
+   "today": "Hourly",
+   "at": "site/components/board/Workbench.tsx:228",
+   "new": "Hour",
+   "why": "And Day, Week or Month for the other button."
+  },
+  {
+   "where": "Price history, fourth line of choices",
+   "kind": "menu",
+   "today": "Overlay",
+   "at": "site/components/board/Workbench.tsx:233",
+   "new": "Compare with",
+   "why": "What a visitor wants from it."
+  },
+  {
+   "where": "Price history, options of Compare with",
+   "kind": "menu option",
+   "today": "None",
+   "at": "site/components/board/Workbench.tsx:235",
+   "new": "Nothing",
+   "why": "Reads after 'Compare with'."
+  },
+  {
+   "where": "Price history, once two prices are drawn",
+   "kind": "label",
+   "today": "between them",
+   "at": "site/components/board/Workbench.tsx:239",
+   "new": "and draw",
+   "why": "Reads with its options."
+  },
+  {
+   "where": "Price history, once two prices are drawn",
+   "kind": "button",
+   "today": "Spread",
+   "at": "site/components/board/Workbench.tsx:240",
+   "new": "The first less the second",
+   "why": "'Spread' has four meanings on this page."
+  },
+  {
+   "where": "Price history, once two prices are drawn",
+   "kind": "button",
+   "today": "Ratio",
+   "at": "site/components/board/Workbench.tsx:241",
+   "new": "The first divided by the second",
+   "why": "Says which over which. Power over gas gives the break-even heat rate."
+  },
+  {
+   "where": "Price history, once two prices are drawn",
+   "kind": "button",
+   "today": "Off",
+   "at": "site/components/board/Workbench.tsx:242",
+   "new": "Neither",
+   "why": "Follows from the other two."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column head",
+   "today": "In the window",
+   "at": "site/components/board/Workbench.tsx:260",
+   "new": "Over this period",
+   "why": "The new name of Window."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column head",
+   "today": "Mean",
+   "at": "site/components/board/Workbench.tsx:260",
+   "new": "Average",
+   "why": "One word for it on the whole page."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column heads",
+   "today": "Low",
+   "at": "site/components/board/Workbench.tsx:260",
+   "new": "Lowest",
+   "why": "And Highest for High."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column heads",
+   "today": "On-peak",
+   "at": "site/components/board/Workbench.tsx:261",
+   "new": "Peak hours",
+   "why": "And Off-peak hours for Off-peak. The settled words."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column head",
+   "today": "Hours below 0",
+   "at": "site/components/board/Workbench.tsx:261",
+   "new": "Hours below zero",
+   "why": "In words."
+  },
+  {
+   "where": "Price history, the small table",
+   "kind": "column head",
+   "today": "Values",
+   "at": "site/components/board/Workbench.tsx:262",
+   "new": "Values counted",
+   "why": "And Hours counted for Hours."
+  },
+  {
+   "where": "Price history, under How often each price",
+   "kind": "box",
+   "today": "Threshold",
+   "at": "site/components/board/Workbench.tsx:285",
+   "new": "Count prices above",
+   "why": "Says what the number does."
+  },
+  {
+   "where": "Price history, beside Count prices above",
+   "kind": "note",
+   "today": "Default: USD 100 per MWh for a power price (the board's rule, Method note)",
+   "at": "site/components/board/Workbench.tsx:287",
+   "new": "Starts at USD 100 per megawatt-hour for power",
+   "why": "For another price it starts halfway from the average to the highest."
+  },
+  {
+   "where": "Price history, under How often each price",
+   "kind": "label",
+   "today": "Median",
+   "at": "site/components/board/Workbench.tsx:295",
+   "new": "Middle value (median)",
+   "why": "The word most people know, then the term."
+  },
+  {
+   "where": "Price history, under the small table",
+   "kind": "heading",
+   "today": "The ten highest hours in the window",
+   "at": "site/components/board/Workbench.tsx:303",
+   "new": "The ten highest hours in this period",
+   "why": "The new name of Window."
+  },
+  {
+   "where": "Price history, at the foot",
+   "kind": "heading",
+   "today": "The week's highest real-time intervals at this hub",
+   "at": "site/components/board/Workbench.tsx:327",
+   "new": "This place's hours among its grid's ten highest this week",
+   "why": "Only the grid's ten are listed, so a place's own fourth or fifth can be missing (C1003-15)."
+  },
+  {
+   "where": "the foot of the page",
+   "kind": "link",
+   "today": "The rows drawn here, as one CSV",
+   "at": "site/app/board/page.tsx:58",
+   "new": "Download every price on this page (CSV)",
+   "why": "The bracket after it becomes: each with its source; a price we may not show has no figure."
+  },
+  {
+   "where": "the foot of the page",
+   "kind": "links",
+   "today": "Python",
+   "at": "site/app/board/page.tsx:58",
+   "new": "Python",
+   "why": "Kept, with Stata. The words around them become: or read the file in Python or in Stata."
+  },
+  {
+   "where": "the foot of the page",
+   "kind": "heading",
+   "today": "Ask the board",
+   "at": "site/app/board/page.tsx:58",
+   "new": "Ask about these prices",
+   "why": "A visitor asks about prices, not a board."
+  },
+  {
+   "where": "Ask about these prices",
+   "kind": "text inside the box",
+   "today": "For example: which hub is highest today?",
+   "at": "site/app/board/page.tsx:58",
+   "new": "For example: where was power most expensive on the newest day?",
+   "why": "No 'hub', no 'today'."
+  },
+  {
+   "where": "Ask about these prices, first example",
+   "kind": "button",
+   "today": "On the price board's newest day for each hub, which hub had the highest day-ahead daily mean, and what was it in USD per MWh?",
+   "at": "site/data/board_questions.json:7",
+   "new": "Where was day-ahead power most expensive on the newest day?",
+   "why": "A question a person would type."
+  },
+  {
+   "where": "Ask about these prices, second example",
+   "kind": "button",
+   "today": "What moved most on the price board: which hub's day-ahead daily mean changed most, in percent, on its newest day against the day before, and by how much?",
+   "at": "site/data/board_questions.json:11",
+   "new": "Which day-ahead power price moved most in a day?",
+   "why": "As above."
+  },
+  {
+   "where": "Ask about these prices, third example",
+   "kind": "button",
+   "today": "Where is the spark spread widest on the price board (each hub's newest day, at the board's stated heat rate), and what is it in USD per MWh?",
+   "at": "site/data/board_questions.json:15",
+   "new": "Where is the spark spread widest?",
+   "why": "As above."
+  },
+  {
+   "where": "Ask about these prices, fourth example",
+   "kind": "button",
+   "today": "Which hub on the price board had the lowest real-time daily mean on its newest day, and what was it in USD per MWh?",
+   "at": "site/data/board_questions.json:19",
+   "new": "Where was real-time power cheapest on the newest day?",
+   "why": "As above."
+  },
+  {
+   "where": "Ask about these prices, fifth example",
+   "kind": "button",
+   "today": "On the price board, which hub's day-ahead price ran furthest from real time (day-ahead minus real time, either sign) on its newest day, and by how much in USD per MWh?",
+   "at": "site/data/board_questions.json:23",
+   "new": "Where were day-ahead and real-time prices furthest apart?",
+   "why": "As above."
+  }
+ ],
+ "terms": [
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "node",
+   "means": "one point on the grid with its own price"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "peak hours",
+   "means": "the busy daytime hours, which traders price apart from the rest"
+  },
+  {
+   "term": "off-peak hours",
+   "means": "nights and other quiet hours, which traders price apart from the rest"
+  },
+  {
+   "term": "spark spread",
+   "means": "the price of power less the cost of the gas to make it"
+  },
+  {
+   "term": "dark spread",
+   "means": "the price of power less the cost of the coal to make it"
+  },
+  {
+   "term": "heat rate",
+   "means": "the fuel a plant burns to make one megawatt-hour"
+  },
+  {
+   "term": "break-even heat rate",
+   "means": "the most gas a plant could burn per megawatt-hour and still cover its fuel"
+  },
+  {
+   "term": "price spread",
+   "means": "the gap between a day's cheapest and dearest hours"
+  },
+  {
+   "term": "reserves",
+   "means": "standby power a grid operator pays for to keep the grid steady"
+  },
+  {
+   "term": "USD/MW-hour",
+   "means": "what one megawatt is paid for standing by for one hour"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "MMBtu",
+   "means": "one million British thermal units, the unit gas is priced in"
+  },
+  {
+   "term": "Mcf",
+   "means": "one thousand cubic feet of gas"
+  },
+  {
+   "term": "WTI",
+   "means": "West Texas Intermediate, the main US crude oil price"
+  },
+  {
+   "term": "Brent",
+   "means": "the North Sea crude oil that most world prices follow"
+  },
+  {
+   "term": "spot price",
+   "means": "the price for delivery now"
+  },
+  {
+   "term": "futures",
+   "means": "prices agreed today for delivery in a later month"
+  },
+  {
+   "term": "crack spread",
+   "means": "the price of a barrel of gasoline or diesel, less a barrel of crude"
+  },
+  {
+   "term": "citygate price",
+   "means": "what gas costs where a pipeline hands it to a local utility"
+  },
+  {
+   "term": "first purchase price",
+   "means": "what the first buyer pays for crude oil at the well"
+  },
+  {
+   "term": "refiner acquisition cost",
+   "means": "what refiners pay for crude oil, delivery included"
+  },
+  {
+   "term": "LNG",
+   "means": "liquefied natural gas, chilled so that a ship can carry it"
+  },
+  {
+   "term": "PADD",
+   "means": "one of the five areas the government uses for oil figures"
+  },
+  {
+   "term": "carbon allowance",
+   "means": "a permit to release one ton of CO2, sold at auction"
+  },
+  {
+   "term": "Treasury yield",
+   "means": "the interest rate the US government pays to borrow"
+  },
+  {
+   "term": "coincident peak",
+   "means": "the quarter-hour of a summer month when Texas uses the most power"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "overdue",
+   "means": "a newer figure should have come by now and has not"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "nothing has been pressed yet: the empty panel beside the tables",
+   "today": "Click any row to open the markets workbench here.",
+   "at": "site/components/board/BoardView.tsx:40",
+   "new": "Press any name in the tables and its history is drawn here.",
+   "why": "Says what will appear, not the name of the thing."
+  },
+  {
+   "when": "a price ERW has and may not show yet (New York's and New England's)",
+   "today": "license needed",
+   "at": "site/lib/board.ts:83",
+   "new": "license needed",
+   "why": "Kept: Samuel's words."
+  },
+  {
+   "when": "the hover of license needed",
+   "today": "own terms ask for permission to republish its prices, and none is recorded yet (docs/licenses.md, site/data/license_status.json): license needed. This row is held, not shown, until a permission is recorded.",
+   "at": "site/lib/board.ts:130",
+   "new": "We have these prices and may not show them yet: {grid}'s terms ask for written permission, and we do not have it.",
+   "why": "No file names, and it says what would change it."
+  },
+  {
+   "when": "a MISO price",
+   "today": "paused while terms are reviewed",
+   "at": "site/lib/board.ts:83",
+   "new": "paused while terms are reviewed",
+   "why": "Kept: Samuel's words."
+  },
+  {
+   "when": "the hover of a MISO price",
+   "today": "MISO's prices are paused while its terms are reviewed; no MISO value is shown.",
+   "at": "site/components/board/BoardView.tsx:386",
+   "new": "MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026. No MISO price is shown until the terms are settled.",
+   "why": "Gives the reason and the day, both from the board's own note on the row."
+  },
+  {
+   "when": "a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures)",
+   "today": "licensed source needed",
+   "at": "site/lib/board.ts:83",
+   "new": "license needed",
+   "why": "One phrase for 'the publisher has not allowed it'; the hover says which case it is."
+  },
+  {
+   "when": "the hover of a PJM price",
+   "today": "PJM publishes its prices under a license the ERW does not hold.",
+   "at": "site/components/board/BoardView.tsx:387",
+   "new": "PJM gives its prices only to those who hold its license, and we do not hold one yet.",
+   "why": "The second case. For a gas hub or a futures price: Only a paid service publishes this price ({names}), and we have no license from it yet."
+  },
+  {
+   "when": "a price ERW has not gathered",
+   "today": "not held yet",
+   "at": "site/lib/board.ts:83",
+   "new": "not in ERW",
+   "why": "The settled words. The hover (The warehouse holds no value of this series yet.) becomes: We do not have this price yet."
+  },
+  {
+   "when": "a price older than it should be, and in place of its changes",
+   "today": "stale",
+   "at": "site/components/board/BoardView.tsx:217",
+   "new": "overdue",
+   "why": "The settled word. 'Stale' reads as a judgment of the price."
+  },
+  {
+   "when": "the hover of a date, for an overdue price",
+   "today": "days before the board was built on",
+   "at": "site/lib/board.ts:177",
+   "new": "{n} days old when this page was updated on {date}. A {daily power} price is overdue after {limit} days.",
+   "why": "The rule in the same breath, and no file name."
+  },
+  {
+   "when": "the hover in place of a change, for an overdue price",
+   "today": "Not shown: the series is stale",
+   "at": "site/components/board/BoardView.tsx:158",
+   "new": "No change is shown, because the price itself is overdue.",
+   "why": "Gives the reason."
+  },
+  {
+   "when": "there is no earlier value to measure a change from",
+   "today": "The value this move is measured from is not held.",
+   "at": "site/components/board/BoardView.tsx:164",
+   "new": "We have no value for the day this change would be measured from.",
+   "why": "In the cell: not in ERW."
+  },
+  {
+   "when": "a monthly price in the column of a day's change",
+   "today": "series has no move over a",
+   "at": "site/components/board/BoardView.tsx:163",
+   "new": "This price comes once a month, so it has no change over a day.",
+   "why": "The cell keeps 'monthly'. The same sentence serves the averages and the 30-day low and high."
+  },
+  {
+   "when": "a price with fewer than two values to draw",
+   "today": "A trend line needs two points held.",
+   "at": "site/components/board/BoardView.tsx:58",
+   "new": "We have only one value, and a line needs two.",
+   "why": "In the cell: too few values."
+  },
+  {
+   "when": "too little of the year to place a price in it",
+   "today": "The one-year range is drawn once enough of the last 365 days are held.",
+   "at": "site/components/board/BoardView.tsx:88",
+   "new": "Drawn once we have about half a year of this price.",
+   "why": "In the cell: too few values. The rule is 180 daily values, 26 weekly or 9 monthly."
+  },
+  {
+   "when": "a week with a day missing",
+   "today": "A week's mean needs the measure on all 7 days.",
+   "at": "site/components/board/BoardView.tsx:340",
+   "new": "A week's average needs all seven days, and we do not have every one.",
+   "why": "In the cell: not in ERW."
+  },
+  {
+   "when": "always, under the week's table",
+   "today": "Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's.",
+   "at": "site/components/board/BoardView.tsx:392",
+   "new": "Break-even heat rate: the day-ahead price of power divided by the price of gas at Henry Hub on that day, or the last trading day before it. It describes no single plant, and gas in Louisiana is not gas everywhere.",
+   "why": "Shorter, with the two limits kept."
+  },
+  {
+   "when": "a price's history is being fetched",
+   "today": "Reading the series.",
+   "at": "site/components/board/Workbench.tsx:248",
+   "new": "Loading this price's history.",
+   "why": "'Series' is a table's word."
+  },
+  {
+   "when": "a price's history could not be fetched",
+   "today": "The series could not be read:",
+   "at": "site/components/board/Workbench.tsx:247",
+   "new": "This price's history did not load. Press its name again, or reload the page.",
+   "why": "Says what to do. The address and the error number help nobody who visits."
+  },
+  {
+   "when": "the dates chosen hold nothing",
+   "today": "No value of this series is held in the window chosen.",
+   "at": "site/components/board/Workbench.tsx:249",
+   "new": "We have no value between these dates. Choose a longer period.",
+   "why": "Says what to do."
+  },
+  {
+   "when": "the price does not come by the hour",
+   "today": "Only power hubs and ancillary services are held by the hour.",
+   "at": "site/components/board/Workbench.tsx:230",
+   "new": "Only power and reserve prices come by the hour.",
+   "why": "The settled word."
+  },
+  {
+   "when": "the second price does not come by the hour",
+   "today": "The second series is not held by the hour, so both are shown by the day.",
+   "at": "site/components/board/Workbench.tsx:230",
+   "new": "The second price does not come by the hour, so both are drawn by the day.",
+   "why": "Plainer."
+  },
+  {
+   "when": "the averages of peak and off-peak hours, on a daily chart",
+   "today": "hourly step only",
+   "at": "site/components/board/Workbench.tsx:293",
+   "new": "needs hourly prices",
+   "why": "Its hover: set One point for each to Hour, on a power price."
+  },
+  {
+   "when": "always, above the question box",
+   "today": "Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date.",
+   "at": "site/app/board/page.tsx:58",
+   "new": "Ask in your own words. Every number in the answer comes from these prices, with its date.",
+   "why": "Says what the visitor does and why to trust it."
+  }
+ ],
+ "uses": [
+  {
+   "word": "spread",
+   "means_here": "four things: power less its fuel (spark and dark), one place less another (hub spreads), the day's dearest hour less its cheapest (battery spread), and any two prices subtracted (the button)",
+   "at": "site/components/board/Workbench.tsx:240",
+   "quote": "title=\"The first less the second, on the times both hold\">Spread"
+  },
+  {
+   "word": "market",
+   "means_here": "the day-ahead or the real-time auction, never a place or a grid",
+   "at": "site/components/board/BoardView.tsx:476",
+   "quote": "Power market"
+  },
+  {
+   "word": "grid",
+   "means_here": "one of the seven grid operators' areas",
+   "at": "site/components/board/BoardView.tsx:352",
+   "quote": "Grid"
+  },
+  {
+   "word": "hub",
+   "means_here": "a power price area (ERCOT Hub average), and also a place where gas is traded (Henry Hub, Waha)",
+   "at": "site/components/board/BoardView.tsx:360",
+   "quote": "Hub or zone"
+  },
+  {
+   "word": "hub average",
+   "means_here": "the average of ERCOT's four hubs, HB_HUBAVG; 'Bus average', HB_BUSAVG, is the row under it, the average over the hubs' own points",
+   "at": "site/data/board.json:1",
+   "quote": "ERCOT Hub average"
+  },
+  {
+   "word": "load zone",
+   "means_here": "a zone; the board writes 'ERCOT Houston load zone' beside 'ERCOT Houston hub', two different prices for one city",
+   "at": "site/data/board.json:1",
+   "quote": "ERCOT Houston load zone"
+  },
+  {
+   "word": "node",
+   "means_here": "one of ERCOT's price points; the rows give the middle one of a kind of plant, less the hub average",
+   "at": "site/data/board.json:1",
+   "quote": "ERCOT nodes against the hub average"
+  },
+  {
+   "word": "basis",
+   "means_here": "a point's price less the hub average (power), and a regional gas price less Henry Hub's (gas)",
+   "at": "site/data/board.json:1",
+   "quote": "median day-ahead basis"
+  },
+  {
+   "word": "heat rate",
+   "means_here": "two things: an assumed plant's 7.0 MMBtu per MWh, used in the spark spread; and the power price over the gas price, the 'implied heat rate' of the rows and of the week",
+   "at": "site/components/board/BoardView.tsx:392",
+   "quote": "Not any plant's heat rate"
+  },
+  {
+   "word": "on-peak",
+   "means_here": "hours ending 7 to 22; Monday to Saturday in California in one table and Monday to Friday in every grid in the week's table",
+   "at": "site/components/board/BoardView.tsx:321",
+   "quote": "Monday to Friday in every grid, CAISO included"
+  },
+  {
+   "word": "week",
+   "means_here": "the last seven days a grid's table holds, which can be more than seven calendar days",
+   "at": "site/components/board/BoardView.tsx:329",
+   "quote": "more than 7 calendar days when a day is missing there"
+  },
+  {
+   "word": "latest",
+   "means_here": "the newest value we have, however old: hours for power, months for some oil rows",
+   "at": "site/components/board/BoardView.tsx:274",
+   "quote": "Latest"
+  },
+  {
+   "word": "stale",
+   "means_here": "past 3 days for a daily power price, 10 for another daily price, 17 for a weekly one, 132 for a monthly one",
+   "at": "site/lib/board.ts:163",
+   "quote": "D: 10, W: 17, M: 132, Q: 135"
+  },
+  {
+   "word": "not held yet",
+   "means_here": "three things: we never had the price; we have it and not for the day the change needs; we have too few values to draw a range",
+   "at": "site/components/board/BoardView.tsx:164",
+   "quote": "The value this move is measured from is not held."
+  },
+  {
+   "word": "licensed source needed",
+   "means_here": "a price a publisher only sells or licenses and ERW does not have; but six rows with these words (RGGI's auctions, the Texas delivery charges, ISO-NE's reserves, three capacity prices) are in ERW and not shown. 'license needed' now covers both",
+   "at": "site/lib/board.ts:83",
+   "quote": "licensed source needed"
+  },
+  {
+   "word": "license needed",
+   "means_here": "a price ERW has and may not print: New York's and New England's",
+   "at": "site/lib/board.ts:83",
+   "quote": "license needed"
+  },
+  {
+   "word": "held",
+   "means_here": "both 'we have it' (not held yet) and 'we are keeping it back' (This row is held, not shown): opposite meanings a line apart",
+   "at": "site/lib/board.ts:130",
+   "quote": "This row is held, not shown"
+  },
+  {
+   "word": "row",
+   "means_here": "one price in a table",
+   "at": "site/components/board/BoardView.tsx:252",
+   "quote": "rows"
+  },
+  {
+   "word": "series",
+   "means_here": "one price through time",
+   "at": "site/components/board/Workbench.tsx:247",
+   "quote": "The series could not be read"
+  },
+  {
+   "word": "Step",
+   "means_here": "how much time one point of the chart covers",
+   "at": "site/components/board/Workbench.tsx:227",
+   "quote": "Step"
+  },
+  {
+   "word": "Window",
+   "means_here": "the dates the chart covers",
+   "at": "site/components/board/Workbench.tsx:221",
+   "quote": "Window"
+  },
+  {
+   "word": "volatility",
+   "means_here": "the standard deviation of 30 changes between one value and the next, in the price's own unit, not a percent and not a year's rate",
+   "at": "site/components/board/BoardView.tsx:368",
+   "quote": "not annualized and not a percent"
+  },
+  {
+   "word": "Price",
+   "means_here": "the head of a column of names, and in the heating oil table a filter whose options are residential and wholesale",
+   "at": "site/components/board/BoardView.tsx:273",
+   "quote": "Price"
+  },
+  {
+   "word": "mean",
+   "means_here": "the plain average; the same page also writes 'avg' and 'average'",
+   "at": "site/components/board/Workbench.tsx:260",
+   "quote": "Mean"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "The page opens on a license list and a wall of codes, says nowhere what it is about, and calls its best tool a workbench. The words can say what each number is; it stays the densest page on the site."
+ },
+ "doubts": [
+  "The Texas rows of the board were a day behind on 25 December (C1003-11), so no Texas power price is used here.",
+  "'license needed' now stands for both cases, so the hover must say which. Six rows whose mark today says a source is needed are in fact in ERW and not shown (isone-as, rggi-auction, texas-delivery, capacity, capacity-nyiso, capacity-isone): their hover takes the first sentence, not the second.",
+  "The futures column, the table 'Capacity and equities' (five names) and 'Energy equities' (thirty) hold no figure at all. Taking them off the page would help a stranger more than any new word.",
+  "One table prints day-ahead less real-time and the week's table prints real-time less day-ahead. The new heads say so; one order on the whole page would be better.",
+  "The five example questions are also the test questions of the chat's own check. New words for the buttons need the old sentences kept on the test's side.",
+  "Two names are everyday words and not exact ones, World crude oil (Brent) and US crude oil (WTI): the trade name stays in brackets.",
+  "The head 'Futures 1 to 4' stands over an empty column on every row it has; the new head is there only in case the column stays."
+ ]
+}

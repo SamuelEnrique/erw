@@ -1,0 +1,250 @@
+{
+ "page": "/research/card/gas_sets_price",
+ "name": "One research card",
+ "code": [
+  "site/app/research/card/[id]/page.tsx",
+  "site/components/analysis/FindingCard.tsx",
+  "site/components/analysis/FormChart.tsx",
+  "site/lib/chartforms.ts"
+ ],
+ "data": [
+  "site/data/findings/gas_sets_price.json"
+ ],
+ "question": "How often does wholesale power in Texas cost less than the gas to make it?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "",
+  "at": "",
+  "new": "One study, with its chart and its data"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "In 40.9 percent of the hours of 2025, wholesale power in Texas sold for less than the gas a power plant would burn to make it, by our estimate.",
+  "template": "In {percent} percent of the hours of {year}, wholesale power in Texas sold for less than the gas a power plant would burn to make it, by our estimate.",
+  "figures": [
+   {
+    "text": "40.9",
+    "file": "site/data/findings/gas_sets_price.json",
+    "expr": "d['numbers']['ercot_last']",
+    "raw": 40.89041095890411,
+    "date": "2025",
+    "date_expr": "d['numbers']['last_full_year']",
+    "how": "An estimate: it takes a plant that burns 7 MMBtu of gas for each megawatt-hour, and gas at the month's average Henry Hub price. A thriftier plant (6.5) gives 35.3 percent, a thirstier one (8.0) 52.8."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Follow the Texas bars from year to year, then press Table to read the exact numbers behind them."
+ },
+ "controls": [
+  {
+   "where": "over the study",
+   "kind": "link",
+   "today": "Research",
+   "at": "site/app/research/card/[id]/page.tsx:45",
+   "new": "All findings and studies",
+   "why": "A visitor who came by a link does not know what 'Research' leads to."
+  },
+  {
+   "where": "over the headline, on the other studies' pages (new: today there is nothing)",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "A study by ERW: one chart, its numbers and how they were worked out.",
+   "why": "The line under the title is written for this study. The others need this one until each has its own."
+  },
+  {
+   "where": "over the chart",
+   "kind": "label",
+   "today": "Shown as",
+   "at": "site/components/analysis/FormChart.tsx:76",
+   "new": "Draw it as",
+   "why": "As on /research."
+  },
+  {
+   "where": "over the chart",
+   "kind": "button",
+   "today": "Paired bars",
+   "at": "site/lib/chartforms.ts:21",
+   "new": "Bars side by side",
+   "why": "As on /research: here three bars stand together, not a pair."
+  },
+  {
+   "where": "over the chart",
+   "kind": "button",
+   "today": "Lines",
+   "at": "site/lib/chartforms.ts:19",
+   "new": "Lines",
+   "why": "Kept."
+  },
+  {
+   "where": "over the chart",
+   "kind": "button",
+   "today": "Small multiples",
+   "at": "site/lib/chartforms.ts:25",
+   "new": "One small chart each",
+   "why": "As on /research."
+  },
+  {
+   "where": "under the chart",
+   "kind": "label",
+   "today": "Method",
+   "at": "site/components/analysis/FindingCard.tsx:106",
+   "new": "Method",
+   "why": "Kept, as on every page."
+  },
+  {
+   "where": "under the study",
+   "kind": "link",
+   "today": "Downloads: data (CSV), Python, Stata do-file",
+   "at": "site/components/analysis/FindingCard.tsx:190",
+   "new": "Download: the numbers (CSV), the Python code, the Stata code",
+   "why": "As on /research."
+  },
+  {
+   "where": "under the study, after its source",
+   "kind": "note",
+   "today": "Computed {day}.",
+   "at": "site/components/analysis/FindingCard.tsx:200",
+   "new": "Worked out on {day}.",
+   "why": "As on /research."
+  }
+ ],
+ "terms": [
+  {
+   "term": "heat rate",
+   "means": "the fuel a plant burns to make one megawatt-hour"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "MMBtu",
+   "means": "one million British thermal units, the unit gas is priced in"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that any spreadsheet can open"
+  },
+  {
+   "term": "Python",
+   "means": "a programming language; the file repeats our sums in it"
+  },
+  {
+   "term": "Stata",
+   "means": "a statistics program many economists use; the file repeats our sums in it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the study leaves out the Mid-Atlantic",
+   "today": "PJM: licensed source needed",
+   "at": "site/data/findings/gas_sets_price.json:282",
+   "new": "Mid-Atlantic (PJM): license needed",
+   "why": "The settled words, with the place first."
+  },
+  {
+   "when": "the study leaves out the Midwest",
+   "today": "MISO: paused while terms are reviewed",
+   "at": "site/data/findings/gas_sets_price.json:277",
+   "new": "Midwest (MISO): paused while terms are reviewed",
+   "why": "Samuel's words kept, with the place first."
+  },
+  {
+   "when": "a study has no file of one kind",
+   "today": "Stata do-file: not held",
+   "at": "site/components/analysis/FindingCard.tsx:193",
+   "new": "Stata code: none for this study",
+   "why": "As on /research."
+  },
+  {
+   "when": "a study has no files at all",
+   "today": "Downloads: data (CSV), Python and Stata do-file: not held.",
+   "at": "site/components/analysis/FindingCard.tsx:199",
+   "new": "This study has no files to download. Its numbers are in the table under the chart.",
+   "why": "As on /research."
+  },
+  {
+   "when": "the year in the chart is not over",
+   "today": "",
+   "at": "",
+   "new": "This year so far",
+   "why": "The last bars cover a year that is still running. Nothing at the bar says so."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Downloads",
+   "means_here": "three files: the numbers, and the same sums in Python and in Stata",
+   "at": "site/components/analysis/FindingCard.tsx:190",
+   "quote": "Downloads:"
+  },
+  {
+   "word": "placeholder",
+   "means_here": "a grid named under the chart whose figures are not shown, and why",
+   "at": "site/components/analysis/FindingCard.tsx:130",
+   "quote": "MISO paused, PJM licensed: placeholders"
+  },
+  {
+   "word": "sets the price",
+   "means_here": "the price is at or above the cost of the gas a plant would burn; the study itself says it shows how often, not which plant",
+   "at": "site/data/findings/gas_sets_price.json:3",
+   "quote": "GAS SETS THE PRICE LESS OFTEN?"
+  },
+  {
+   "word": "hours held",
+   "means_here": "hours of the year for which ERW has a price",
+   "at": "site/data/findings/gas_sets_price.json:264",
+   "quote": "shares are percent of the year's held hours"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "The headline is in capitals and in the trade's words, and nothing over it says what the page is. One plain sentence with the finding in it carries a stranger to the chart. Most visitors reach this page from /research, not first."
+ },
+ "doubts": [
+  "The headline, the sentence under it and the caption are Samuel's and stay. The new title is a small line over the headline and the first words of the browser tab, not a new headline.",
+  "The line is this study's own. The page serves every study, so each needs one such sentence or the general one given under 'controls'.",
+  "Under the chart the study's own data note still says 'placeholders', 'held' and the codes of the hubs (HB_HUBAVG). It is written by the code that makes the study, and is Samuel's to change.",
+  "The fresh reader doubted the study's 'barely moved': 2021 stands at 52 percent and 2024 at 33. The new line gives one year and claims no trend."
+ ]
+}

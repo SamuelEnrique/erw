@@ -1,0 +1,574 @@
+{
+ "page": "/ask",
+ "name": "Ask",
+ "code": [
+  "site/app/ask/page.tsx",
+  "site/app/ask/AskWarehouse.tsx",
+  "site/app/ask/StoredAnswer.tsx",
+  "site/app/api/ask/route.ts",
+  "site/lib/chat/limits.ts",
+  "site/lib/chat/limits.json",
+  "site/lib/chat/spec.json",
+  "site/lib/chat/starters.ts",
+  "site/lib/chat/refused.ts"
+ ],
+ "data": [
+  "site/data/grid_ask_examples.json"
+ ],
+ "question": "Can I just ask my own question about US energy and get a sourced answer?",
+ "menu": {
+  "today": "Ask",
+  "new": "Ask"
+ },
+ "title": {
+  "today": "Ask the warehouse",
+  "at": "site/app/ask/page.tsx:39",
+  "new": "Ask a question about US energy"
+ },
+ "line": {
+  "today": "A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it.",
+  "at": "site/app/ask/page.tsx:57",
+  "new": "Ask in your own words, such as how much solar electricity California left unused in 2024, and get the figure, 3.2 million megawatt-hours, with its source.",
+  "template": "Ask in your own words, such as how much solar electricity California left unused in {year}, and get the figure, {million_mwh} million megawatt-hours, with its source.",
+  "figures": [
+   {
+    "text": "3.2",
+    "file": "site/data/grid_ask_examples.json",
+    "expr": "float([e for e in d['grids']['caiso']['examples'] if e['id'] == 's267:q13'][0]['sources'][0]['figures'][0].replace(',', ''))",
+    "raw": 3192600.0,
+    "scale": 1e-06,
+    "date": "2024",
+    "date_expr": "re.search('start=([0-9]{4})', [e for e in d['grids']['caiso']['examples'] if e['id'] == 's267:q13'][0]['sources'][0]['filter']).group(1)",
+    "how": "A stored answer of this same box, graded right: 3,192,600 MWh, the sum of California's twelve monthly figures for 2024. The page itself draws the Texas answer of the same file."
+   }
+  ]
+ },
+ "first": {
+  "today": "Type a question, or pick one below.",
+  "at": "site/app/ask/AskWarehouse.tsx:155",
+  "new": "Pick one of the questions under the box, press Ask, and read the answer with its source. It can take two minutes."
+ },
+ "controls": [
+  {
+   "where": "over the box",
+   "kind": "box",
+   "today": "Your question",
+   "at": "site/app/ask/AskWarehouse.tsx:152",
+   "new": "Your question",
+   "why": "Kept."
+  },
+  {
+   "where": "inside the empty box",
+   "kind": "box",
+   "today": "Type a question, or pick one below.",
+   "at": "site/app/ask/AskWarehouse.tsx:155",
+   "new": "Type a question, or pick one below.",
+   "why": "Kept."
+  },
+  {
+   "where": "inside the box, after a first answer",
+   "kind": "box",
+   "today": "Type the next question.",
+   "at": "site/app/ask/AskWarehouse.tsx:155",
+   "new": "Type your next question.",
+   "why": "Hardly changed: it is the visitor's."
+  },
+  {
+   "where": "under the box",
+   "kind": "button",
+   "today": "Ask",
+   "at": "site/app/ask/AskWarehouse.tsx:159",
+   "new": "Ask",
+   "why": "Kept. It is gray until something is typed, and the stranger read gray as broken: it should keep its color and say 'Type a question first' when pressed on an empty box."
+  },
+  {
+   "where": "the same button while an answer is on its way",
+   "kind": "button",
+   "today": "Reading the tables",
+   "at": "site/app/ask/AskWarehouse.tsx:159",
+   "new": "Looking it up",
+   "why": "Nobody outside knows of tables."
+  },
+  {
+   "where": "the same button after a first answer",
+   "kind": "button",
+   "today": "Ask next",
+   "at": "site/app/ask/AskWarehouse.tsx:159",
+   "new": "Ask",
+   "why": "'Ask next' reads as an order to ask about something called next."
+  },
+  {
+   "where": "under the box, after a first answer",
+   "kind": "button",
+   "today": "New conversation",
+   "at": "site/app/ask/AskWarehouse.tsx:162",
+   "new": "Start over",
+   "why": "Says what it does: the earlier questions are forgotten."
+  },
+  {
+   "where": "over the ready-made questions",
+   "kind": "heading",
+   "today": "Or start with one of these",
+   "at": "site/app/ask/AskWarehouse.tsx:170",
+   "new": "Or start with one of these",
+   "why": "Kept."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report?",
+   "at": "site/lib/chat/starters.ts:27",
+   "new": "How much power had Texas approved for datacenters and large users by June 2026?",
+   "why": "'Large loads' and 'energize' are the trade's words."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take from its interconnection request to operation?",
+   "at": "site/lib/chat/starters.ts:28",
+   "new": "How long did Texas power projects of 2025 take, from request to switching on?",
+   "why": "Twenty-five words for a short question."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "What was the average real-time price at ERCOT's Houston hub over the last 7 days?",
+   "at": "site/lib/chat/starters.ts:29",
+   "new": "What did wholesale power cost in Houston over the last seven days?",
+   "why": "As a person would ask it."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "What was CAISO's highest hourly demand in the last 30 days, and when?",
+   "at": "site/lib/chat/starters.ts:30",
+   "new": "When was California's highest demand of the last thirty days, and how high?",
+   "why": "California, not the operator's initials."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "How much solar and wind power did CAISO curtail in November 2026?",
+   "at": "site/lib/chat/starters.ts:31",
+   "new": "How much solar and wind did California leave unused in November 2026?",
+   "why": "'Curtail' is defined on this page but no stranger would ask with it."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "How many megawatts of solar are waiting in ERCOT's interconnection queue?",
+   "at": "site/lib/chat/starters.ts:32",
+   "new": "How much solar is waiting to connect to the Texas grid?",
+   "why": "The queue, said as what it is."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "What was the average real-time energy price at ERCOT's hub average in October 2026, for a datacenter drawing power around the clock?",
+   "at": "site/lib/chat/starters.ts:33",
+   "new": "What did wholesale power cost a Texas datacenter running nonstop in October 2026?",
+   "why": "'Hub average' is a trader's word."
+  },
+  {
+   "where": "a ready-made question",
+   "kind": "button",
+   "today": "Which had the higher average real-time price over the last 7 days, ERCOT's Houston hub or CAISO's SP15?",
+   "at": "site/lib/chat/starters.ts:34",
+   "new": "Was power dearer in Houston or Southern California over the last seven days?",
+   "why": "SP15 is a code."
+  },
+  {
+   "where": "under the first four ready-made questions",
+   "kind": "fold",
+   "today": "More questions: 4",
+   "at": "site/app/ask/AskWarehouse.tsx:173",
+   "new": "More questions to start with",
+   "why": "The stranger read 'More questions: 4' as a counter."
+  },
+  {
+   "where": "under the box",
+   "kind": "note",
+   "today": "Up to 15 questions a day. An answer can take up to two minutes.",
+   "at": "site/app/ask/AskWarehouse.tsx:179",
+   "new": "Up to {n} questions a day. An answer can take two minutes.",
+   "why": "Shorter."
+  },
+  {
+   "where": "beside the title",
+   "kind": "tab",
+   "today": "Ask",
+   "at": "site/app/ask/page.tsx:41",
+   "new": "Ask",
+   "why": "Kept."
+  },
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "Method note",
+   "at": "site/app/ask/page.tsx:42",
+   "new": "How answers are made",
+   "why": "Says what the note tells."
+  },
+  {
+   "where": "beside the title, when the box asks about one grid only",
+   "kind": "link",
+   "today": "Ask about the whole warehouse",
+   "at": "site/app/ask/page.tsx:43",
+   "new": "Ask about the whole country",
+   "why": "The visitor thinks in places."
+  },
+  {
+   "where": "the title, when the box asks about one grid only",
+   "kind": "heading",
+   "today": "Ask ERCOT",
+   "at": "site/app/ask/page.tsx:39",
+   "new": "Ask a question about the Texas grid",
+   "why": "'Ask ERCOT' says the visitor writes to the grid operator itself, which is untrue. The other grids take their own place name."
+  },
+  {
+   "where": "inside the empty box, when it asks about one grid only",
+   "kind": "box",
+   "today": "For example: what was ERCOT's highest demand this week?",
+   "at": "site/app/ask/page.tsx:53",
+   "new": "For example: what was the highest demand in Texas this week?",
+   "why": "The place, not the initials."
+  },
+  {
+   "where": "under the answers",
+   "kind": "fold",
+   "today": "What Ask can answer, and what it cannot",
+   "at": "site/app/ask/page.tsx:64",
+   "new": "What Ask can answer, and what it cannot",
+   "why": "Kept."
+  },
+  {
+   "where": "over the sample answer",
+   "kind": "label",
+   "today": "An answer this box gave on {day}, stored as given",
+   "at": "site/app/ask/StoredAnswer.tsx:26",
+   "new": "An answer Ask gave on {day}",
+   "why": "'Stored as given' means nothing to a visitor."
+  },
+  {
+   "where": "under the sample answer",
+   "kind": "label",
+   "today": "Source of {figures}: {tables}, {tool} with {filter}, read {day}.",
+   "at": "site/app/ask/StoredAnswer.tsx:32",
+   "new": "Where {figure} comes from: {publisher}, collected on {day}",
+   "why": "Today it prints the database's own request, 'cost_of_power_monthly, query with aggregation=mean, entity=ercot:HB_HUBAVG' among it."
+  },
+  {
+   "where": "under the sample answer",
+   "kind": "note",
+   "today": "Nothing here is sent or asked again. Ask your own in the box.",
+   "at": "site/app/ask/StoredAnswer.tsx:38",
+   "new": "This one is a sample. Type your own question in the box.",
+   "why": "The stranger could not tell what 'sent or asked again' meant."
+  },
+  {
+   "where": "over each answer",
+   "kind": "label",
+   "today": "Answered from the warehouse",
+   "at": "site/app/ask/AskWarehouse.tsx:28",
+   "new": "Answered from ERW's data",
+   "why": "Without 'the warehouse', which a stranger takes for a building."
+  },
+  {
+   "where": "beside each answer",
+   "kind": "hint",
+   "today": "how this answer was made",
+   "at": "site/app/ask/AskWarehouse.tsx:89",
+   "new": "How this answer was made",
+   "why": "Kept, with a capital."
+  },
+  {
+   "where": "the head of the list of sources under an answer",
+   "kind": "column heads",
+   "today": "Table, Source, Last read",
+   "at": "site/app/ask/AskWarehouse.tsx:49",
+   "new": "Data used, Published by, Collected on",
+   "why": "'Last read' could be the visitor's reading. The first column should show the data's plain title, not its code."
+  },
+  {
+   "where": "in the list of sources under an answer",
+   "kind": "hint",
+   "today": "what was read from cost_of_power_monthly",
+   "at": "site/app/ask/AskWarehouse.tsx:65",
+   "new": "What was looked up",
+   "why": "The code name goes."
+  }
+ ],
+ "terms": [
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt kept up for one hour"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "a rate of power, one million watts"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "generation",
+   "means": "the electricity that power plants, wind farms and solar farms make"
+  },
+  {
+   "term": "curtailment",
+   "means": "wind or solar power that was available and not taken"
+  },
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "AI model",
+   "means": "a computer program that reads your question and writes the answer"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "an answer is on its way",
+   "today": "An answer takes several queries, up to two minutes.",
+   "at": "site/app/ask/AskWarehouse.tsx:164",
+   "new": "Looking up the figures and checking each one. This can take up to two minutes.",
+   "why": "Says what the wait is for."
+  },
+  {
+   "when": "the question could not be answered this time",
+   "today": "The question could not be answered. Try again.",
+   "at": "site/app/api/ask/route.ts:177",
+   "new": "Something went wrong on our side and the question was not answered. Please press Ask again, or try a shorter question: one figure, one place, one period.",
+   "why": "Whose fault, and what to do."
+  },
+  {
+   "when": "the site answers with an error it has no words for",
+   "today": "The question could not be answered (HTTP 500).",
+   "at": "site/app/ask/AskWarehouse.tsx:128",
+   "new": "Something went wrong on our side and the question was not answered. Please press Ask again in a minute.",
+   "why": "The error's number helps only us."
+  },
+  {
+   "when": "the question never reached the site",
+   "today": "The question could not be sent. Check the connection and try again.",
+   "at": "site/app/ask/AskWarehouse.tsx:131",
+   "new": "Your question did not reach us. Please check your connection and press Ask again; the question is still in the box.",
+   "why": "Nothing typed is lost, and the visitor should know it."
+  },
+  {
+   "when": "you have asked more than an hour allows",
+   "today": "The limit is 10 questions an hour. Try again in 12 minutes.",
+   "at": "site/app/api/ask/route.ts:102",
+   "new": "You have asked {limit} questions in the last hour, which is as many as one visitor can. You can ask again in {minutes} minutes.",
+   "why": "Says that it is the visitor's own count, and when it frees up."
+  },
+  {
+   "when": "you have asked all of a day's questions",
+   "today": "You have reached today's limit of 15 questions. It starts again at midnight UTC. Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:65",
+   "new": "That was your last question for today: one visitor can ask {limit} a day. The count starts again at midnight UTC, which is afternoon or evening in the United States.",
+   "why": "Nobody knows when midnight UTC is."
+  },
+  {
+   "when": "all visitors together have used up the day's questions",
+   "today": "This tool has reached its spending limit for today, so it is not answering questions until tomorrow (UTC). Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:63",
+   "new": "Ask has answered all the questions it can afford today. Each one costs us money. It opens again at midnight UTC, this afternoon or evening in the United States. Until then, the findings under Research are already worked out.",
+   "why": "The honest reason, the hour, and somewhere to go. Many visitors will meet this one."
+  },
+  {
+   "when": "all visitors together have used up the month's questions",
+   "today": "This tool has reached its spending limit for the month, so it is not answering questions until next month. Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:64",
+   "new": "Ask has answered all the questions it can afford this month. It opens again on the first of next month. Until then, the findings under Research are already worked out.",
+   "why": "As the day's."
+  },
+  {
+   "when": "Ask is closed for another reason",
+   "today": "This tool is not answering questions right now. Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:66",
+   "new": "Ask is not answering at the moment, and we are sorry. Please try again in an hour. Every other page still works.",
+   "why": "When to come back, and that the rest is open."
+  },
+  {
+   "when": "we do not have the figure you asked for",
+   "today": "Not in the warehouse",
+   "at": "site/app/ask/AskWarehouse.tsx:29",
+   "new": "Not in ERW",
+   "why": "The settled words."
+  },
+  {
+   "when": "we lack the figure but have something close",
+   "today": "The nearest the warehouse holds",
+   "at": "site/app/ask/AskWarehouse.tsx:94",
+   "new": "The nearest thing we do have",
+   "why": "Plain, and it helps."
+  },
+  {
+   "when": "a refusal lists what was looked at",
+   "today": "The tables read",
+   "at": "site/app/ask/AskWarehouse.tsx:94",
+   "new": "What we looked at",
+   "why": "'Tables' is our word."
+  },
+  {
+   "when": "a figure in the answer could not be checked (the label)",
+   "today": "The warehouse does not hold that figure",
+   "at": "site/app/ask/AskWarehouse.tsx:30",
+   "new": "No answer: a figure could not be checked",
+   "why": "Today's label is untrue: the figure may well be there."
+  },
+  {
+   "when": "a figure in the answer could not be checked (the reason)",
+   "today": "The warehouse does not hold that figure: the numbers in my draft could not all be traced to a warehouse query. Try asking for one value, one table and one period at a time.",
+   "at": "site/lib/chat/spec.json:498",
+   "new": "We wrote an answer, but one of its figures could not be traced back to the data, and we do not show a figure we cannot trace. Please ask for one figure, one place and one period at a time.",
+   "why": "What happened, why, and what to do. A visitor has no 'table' to name."
+  },
+  {
+   "when": "the question needed too many steps",
+   "today": "No answer was written: the model reached its output limit twice before writing one, so nothing is stated here. Try asking for one value, one table and one period at a time.",
+   "at": "site/lib/chat/spec.json:500",
+   "new": "This question took more steps than Ask is allowed. Please split it up: one figure, one place and one period at a time.",
+   "why": "Shorter, and it says how."
+  },
+  {
+   "when": "the question gets no answer at all",
+   "today": "No answer",
+   "at": "site/app/ask/AskWarehouse.tsx:31",
+   "new": "No answer",
+   "why": "Kept."
+  },
+  {
+   "when": "you come from the page of a grid whose prices we may not show",
+   "today": "{grid}'s prices are held while their terms are reviewed, so this box asks about the whole warehouse. Its demand and generation, from the EIA, can still be asked.",
+   "at": "site/app/ask/page.tsx:47",
+   "new": "Prices for {place} are not shown yet: license needed. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
+   "why": "The settled words. For the Midwest: 'paused while terms are reviewed'."
+  },
+  {
+   "when": "you have asked more than one question",
+   "today": "Each question follows on from the last {n} answers.",
+   "at": "site/app/ask/AskWarehouse.tsx:190",
+   "new": "Ask remembers your last {n} questions, so you can go on with \"and in Texas?\"",
+   "why": "Shows what it is good for."
+  },
+  {
+   "when": "you open What Ask can answer, and what it cannot",
+   "today": "Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said to be missing. Hour-by-hour prices and demand cover about the last month; the daily, monthly and yearly tables go further back.",
+   "at": "site/app/ask/page.tsx:66",
+   "new": "Ask knows power prices in Texas, California and the central plains, and demand, generation and fuel prices for the country. It gives no forecasts and no advice. Hourly figures go back about a month; daily, monthly and yearly ones go further.",
+   "why": "Says what is in and what is out. Today's words say neither."
+  },
+  {
+   "when": "you point at How this answer was made",
+   "today": "Every number in an answer is checked against the results of the queries made for it; a number that is not found there is not shown.",
+   "at": "site/app/ask/AskWarehouse.tsx:89",
+   "new": "An AI model read your question, looked up the figures and wrote the answer. Each figure was checked against the data it came from. No check can tell whether your question was understood, so read what was looked up.",
+   "why": "Says a machine wrote it, and what the check cannot do, as the method note does."
+  },
+  {
+   "when": "a source has no publisher or date recorded",
+   "today": "Not stated",
+   "at": "site/app/ask/AskWarehouse.tsx:71",
+   "new": "not recorded",
+   "why": "The gap is ours, not the publisher's."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Ask",
+   "means_here": "a box that a machine answers at once; on /research the same word stands on a form that a person answers by email",
+   "at": "site/app/ask/AskWarehouse.tsx:159",
+   "quote": "Ask"
+  },
+  {
+   "word": "warehouse",
+   "means_here": "all of ERW's data",
+   "at": "site/app/ask/page.tsx:39",
+   "quote": "Ask the warehouse"
+  },
+  {
+   "word": "Table",
+   "means_here": "one named set of data, shown by its code name",
+   "at": "site/app/ask/AskWarehouse.tsx:49",
+   "quote": "Table"
+  },
+  {
+   "word": "Source",
+   "means_here": "the publisher of the figures",
+   "at": "site/app/ask/AskWarehouse.tsx:50",
+   "quote": "Source"
+  },
+  {
+   "word": "Last read",
+   "means_here": "the day the data was last brought into the site's database",
+   "at": "site/app/ask/AskWarehouse.tsx:51",
+   "quote": "Last read"
+  },
+  {
+   "word": "held",
+   "means_here": "not shown, because the publisher's terms are being reviewed; and, a few lines on, what the site has",
+   "at": "site/app/ask/page.tsx:47",
+   "quote": "prices are held while their terms are reviewed"
+  },
+  {
+   "word": "query",
+   "means_here": "one look into the database made for an answer",
+   "at": "site/app/ask/AskWarehouse.tsx:83",
+   "quote": "warehouse queries by"
+  },
+  {
+   "word": "hub average",
+   "means_here": "ERCOT's own average of its hub prices, standing for all of Texas",
+   "at": "site/lib/chat/starters.ts:33",
+   "quote": "ERCOT's hub average"
+  },
+  {
+   "word": "Method note",
+   "means_here": "a page that says how answers are made and checked",
+   "at": "site/app/ask/page.tsx:42",
+   "quote": "Method note"
+  },
+  {
+   "word": "today",
+   "means_here": "the day by UTC, which ends in the afternoon or evening in the United States",
+   "at": "site/lib/chat/limits.ts:65",
+   "quote": "You have reached today's limit"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "'Ask the warehouse' tells a stranger nothing, the sample answer is a line of database codes, and the ready-made questions name hubs and queues. In plain questions the page is the easiest one on the site to try."
+ },
+ "doubts": [
+  "How it differs from /research: there the answers are already worked out by ERW, here the visitor asks. The two titles now say it: 'Energy findings, each with its chart and data', and 'Ask a question about US energy'.",
+  "The day's ceiling for all visitors together is USD 3 (site/lib/chat/limits.json). A question to Ask ERCOT cost about USD 0.02 in October (docs/methods/ask_ercot.md); this box was not measured there. On the opening day the ceiling may be reached early, and its message is what later visitors will read.",
+  "Each ready-made question was tested in its exact words, several times. The new wordings must be asked again before they go up: 'power' for Texas and 'Southern California' for SP15 must bring back the same figures.",
+  "The sample answer on the page is stored word for word and reads as a database log ('HB_HUBAVG', 'cost_of_power_monthly'). Words around it do not mend it: ask one plain question again and store that answer.",
+  "The names of the data in the list of sources are codes. They need the plain titles the data page has.",
+  "Messages only a program meets ('send JSON', 'unknown grid') are left out, and so is the reviewer link's own limit."
+ ]
+}

@@ -1,0 +1,246 @@
+[
+ {
+  "page": "industry",
+  "who": "partner",
+  "purpose": "It lets me look up which American industries and states use the most energy, what kind of energy it is, and where the government thinks that is heading.",
+  "click": true,
+  "why": "The first line gives me a fact I could repeat in a meeting, and the ask is one pick from a list, so I would try it once. I would not stay long: 2022 looks old, nothing tells me it is the newest count, and the box I am sent to seems to sit below a monthly chart and a ranking.",
+  "after_first": "A simple chart of how much gas, coal and electricity my industry used in a year, probably in trillion Btu, next to a second industry to compare it with.",
+  "not_understood": [
+   {
+    "quote": "what Vermont's industry uses in about three weeks",
+    "why": "I have no idea what Vermont's industry uses, so I still cannot tell if a trillion Btu is a lot. A share of what all US factories use, or a rough dollar value, would tell me."
+   },
+   {
+    "quote": "HGL: propane, ethane and similar liquids taken from gas and oil",
+    "why": "It never says what the letters stand for. Energy founders say NGL to me, and I cannot tell if this is the same thing."
+   },
+   {
+    "quote": "net electricity: electricity bought, or made on site without burning fuel, less any sold",
+    "why": "I do not see where the power goes that a plant makes by burning its own gas. I guess it is counted as gas, but it does not say so, and I would have taken this number for all the electricity the plant uses."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Chemical plants took 25.3 percent of the energy US factories ran on in 2022",
+    "why": "Chemical plants also turn gas into product, and I cannot tell if that gas is in the 25.3 percent. If it is left out, say 'not counting fuel used as raw material', because people will paste this number into a deck as the whole total."
+   },
+   {
+    "quote": "Pick an industry you know under Industry A",
+    "why": "The industry I know is data centers, and your own definition of industry (factories, farms, mines, oil and gas fields, building sites) leaves them out. I would hunt through the list and find nothing. Say they are not here and where they are counted; I believe the government puts them with commercial buildings."
+   }
+  ],
+  "tone": [],
+  "one_change": "Put dollars in the first line and beside each industry, meaning what it spends on energy in a year, because I size markets in dollars and a trillion Btu means nothing to me."
+ },
+ {
+  "page": "industry",
+  "who": "student",
+  "purpose": "It lets you look up which kinds of energy American factories and other industry use, and how much, and put one industry or one state next to another.",
+  "click": true,
+  "why": "Picking one industry from a list is easy, and I would have guessed steel, not chemicals, so I want to check. I might not stay long: the only year at the top is 2022, and I cannot tell whether there is any history here for my seminar.",
+  "after_first": "I pick steel or paper and get bars or a short table of the gas, coal and electricity it used in 2022, in trillion Btu, next to whatever is already set as Industry B.",
+  "not_understood": [
+   {
+    "quote": "a trillion British thermal units: what Vermont's industry uses in about three weeks",
+    "why": "It never says what a British thermal unit is, and I have no idea how much Vermont's industry uses, so I still cannot tell a big number from a small one. A number of homes for a year would mean something to me."
+   },
+   {
+    "quote": "electricity bought, or made on site without burning fuel, less any sold",
+    "why": "I can follow the words but not the reason. If a mill burns coal to make its own electricity, why is that left out, and is it counted somewhere else? As it stands I would think the electricity figure is missing something."
+   },
+   {
+    "quote": "HGL: propane, ethane and similar liquids taken from gas and oil",
+    "why": "The three letters are never spelled out, so I could not use the term in a paper. I also know propane as a gas, so 'liquids' puzzles me."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Chemical plants took 25.3 percent of the energy US factories ran on in 2022, most of it natural gas.",
+    "why": "'Most of it' could mean the chemical plants' energy or all the factories' energy. I took it as the chemical plants'. If that is right, 'Chemical plants, which run mostly on natural gas, took a quarter of the energy US factories ran on in 2022' leaves no doubt."
+   },
+   {
+    "quote": "How US industry uses energy",
+    "why": "The page's own definition of the industrial sector takes in farms, mines, oil and gas fields and building sites, but the sentence right under this title counts factories only. Skimming, I would have told my seminar that chemical plants take a quarter of all industry's energy, which is not what it says. 'Among factories alone' at the start of that sentence would stop me. The note on what counts as industry may explain it, but only if I point at it."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say near the top how far back the figures go and what has changed since then, because 2022 is the only year I see there and a history seminar needs the change over time."
+ },
+ {
+  "page": "industry",
+  "who": "engineer",
+  "purpose": "A place to look up how much of each fuel and how much power American industries consume, set one industry or one state against another, and see what EIA projects for them.",
+  "click": true,
+  "why": "The definitions are right, net electricity above all, which most sites get wrong, so I trust it enough to test it. I know roughly what an aluminum smelter or a steel mill draws, and I would check its number against that.",
+  "after_first": "A set of 2022 figures for that industry in trillion Btu, one each for gas, coal, net electricity and the other fuels, next to whatever industry is set as B, with some cells marked \"not published\".",
+  "not_understood": [
+   {
+    "quote": "what Vermont's industry uses in about three weeks",
+    "why": "I know the unit, but I have no idea what Vermont's industry uses, so this explains one unknown with another. Say 293 GWh, or about a billion cubic feet of natural gas."
+   },
+   {
+    "quote": "not published",
+    "why": "Not published for what reason? EIA withholds a survey figure either because it would give away one company's data or because the sampling error is too large. The first can hide a big number, the second means nobody knows, and I cannot tell which I am looking at."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the energy US factories ran on in 2022",
+    "why": "Chemical plants take in gas and ethane as feedstock as well as fuel, and nothing here says whether the 25.3 percent counts that. From memory, with feedstock counted their share is well over a third, so anyone who checks against EIA may think one of you is wrong. If feedstock is left out, say: 25.3 percent of the energy US factories used as fuel and power, not counting what went into the products."
+   },
+   {
+    "quote": "see how much gas, coal and electricity it uses",
+    "why": "If the electricity figure is your \"net electricity\", it is not what the industry uses. By your own definition it leaves out power a plant makes by burning fuel, and paper mills, refineries and chemical plants make a lot of theirs that way. Say \"how much electricity it buys\"."
+   },
+   {
+    "quote": "most of it natural gas",
+    "why": "\"It\" can mean the chemical plants' energy or all factory energy. It holds for the chemical plants; for all factories gas is under half, from memory. You give a decimal for the share and then only \"most\" for the gas: give the chemical plants' gas share as a number too."
+   },
+   {
+    "quote": "How US industry uses energy",
+    "why": "To an engineer, how industry uses energy means boilers, process heat and motors. Nothing in the lists or definitions mentions those; they offer how much, which fuel and where. Right words: How much energy US industry uses, and which kinds."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say in the first sentence whether the 25.3 percent counts feedstock or only fuel and power, because I will not use or pass on a share when I do not know what it is a share of."
+ },
+ {
+  "page": "storage",
+  "who": "partner",
+  "purpose": "A running scorecard of the big batteries wired into the American power system: how much there is, where, who owns it, what is being built, and at what hours they fill up and sell back.",
+  "click": true,
+  "why": "\"Run dry in under three hours\" surprised me, and the first step is one look at one line, with how to read it already explained. It never says why Texas or what I get out of it, so after that look I would be off to \"What a battery earns\", which is the question I actually have.",
+  "after_first": "The Texas line sinking below zero around the middle of the day, when solar makes power cheap, then climbing above zero for a few hours in the evening when people get home and power costs more.",
+  "not_understood": [
+   {
+    "quote": "EIA's Lower 48 total, without California, New York and PJM",
+    "why": "A total with three big pieces taken out is not a total to me. I cannot tell whether Texas and the other rows are already inside it, so I do not know if I can add them up, and nothing I read says why those three are out."
+   },
+   {
+    "quote": "battery units on EIA's list of November 2026, counted at full power",
+    "why": "You count batteries one by one, so what is counting them at full power? I cannot tell whether the big number above it is how many batteries there are or how many megawatts they add up to."
+   },
+   {
+    "quote": "open Batteries by place, which keeps its own copy of the same EIA list",
+    "why": "None of the three tabs, nor the link under the title, has that name. I would not know where to go."
+   },
+   {
+    "quote": "balancing authority: the body that keeps supply equal to demand in one area",
+    "why": "That sounds like the grid operator's job said another way. I cannot tell if these are two bodies or one."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the batteries on the US grid could deliver 58,038 MW in November 2026",
+    "why": "When I hear batteries I think of home ones too, so I would take this as every battery in the country. As far as I know EIA's monthly list only takes sites of one megawatt and up, and nothing I read says so. Better: \"the large batteries on the US grid\", with \"home batteries are not counted\" close by."
+   },
+   {
+    "quote": "Discharged per MWh charged",
+    "why": "I would repeat this in a meeting as how efficient the batteries are. Over a single day it is not that: it is sales over purchases with no opening and closing stock, so batteries that start the day full and end it empty give back more than they took. One line saying so would fix it."
+   },
+   {
+    "quote": "a rate of power, one million watts",
+    "why": "Power is already a rate, so this says it twice, and a million watts does not help me picture it. Better: \"a unit of power, how fast electricity is delivered: one million watts\"."
+   }
+  ],
+  "tone": [],
+  "one_change": "Put the growth in the first sentence, how much that 58,038 MW is up on a year ago, because a size with nothing beside it tells me little in ten seconds."
+ },
+ {
+  "page": "storage",
+  "who": "student",
+  "purpose": "It shows how much battery storage is hooked up to the country's electricity system, where it is and who owns it, and at which hours those batteries soak electricity up and let it out again.",
+  "click": true,
+  "why": "The first thing to try tells me how to read the chart before I look at it, so I know I can do it, and \"run dry in under three hours\" surprised me enough to look. What would keep me there for the seminar is \"Growth by year\" and \"The owners\", because 58,038 MW by itself tells me nothing.",
+  "after_first": "A Texas line that sinks below zero for some hours, I would guess around midday when there is plenty of sun, and climbs above zero in the early evening when people get home: one dip and one hump in the day.",
+  "not_understood": [
+   {
+    "quote": "58,038 MW",
+    "why": "The definition says a megawatt is a rate of power, one million watts. I still cannot tell if 58,038 of them is a lot: one city, one state, a tenth of the country?"
+   },
+   {
+    "quote": "battery units on EIA's list of November 2026, counted at full power",
+    "why": "I cannot tell what is being counted, the batteries or their power. I do not know what it would mean to count a battery 'at full power'."
+   },
+   {
+    "quote": "EIA's Lower 48 total, without California, New York and PJM",
+    "why": "How is it a total with three big places left out? Nothing says why they are out, and New York and PJM are not in the legends of the hourly charts either."
+   },
+   {
+    "quote": "no charging reported",
+    "why": "It stands in the column 'Discharged per MWh charged', which I can only guess means how much comes back out of what went in. How can New England's batteries give power back if they never took any? I cannot tell if that is the batteries or the paperwork."
+   },
+   {
+    "quote": "Hour of most discharging",
+    "why": "On whose clock? UTC is the only clock the page defines, five hours ahead of New York. If the hours are in UTC, an evening in Texas would look to me like the middle of the night."
+   },
+   {
+    "quote": "or open Batteries by place, which keeps its own copy of the same EIA list",
+    "why": "The tabs are The batteries, Growth by year and The owners, and the link is What a battery earns. I see nothing called Batteries by place, so I would not know where to click."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "could deliver 58,038 MW in November 2026",
+    "why": "It reads as the amount delivered over the month of November, but the page's own definition says MW is a rate. Better: 'As of November 2026, the batteries on the US grid could together deliver 58,038 MW at any one moment; at that rate they would run dry, on average, in under three hours.'"
+   },
+   {
+    "quote": "under construction: started, or finished and waiting to enter service",
+    "why": "A finished battery is not under construction, and whoever reads only the box labelled 'Under construction' will quote the figure wrongly. Better: 'Being built, or built and not yet running'."
+   },
+   {
+    "quote": "When the next batteries are due",
+    "why": "'Due' sounds settled. By the page's own definition a planned battery is only what its developer told EIA, with no building begun, and anyone who has read about American railroads knows how many planned lines were never built. If the bars include those, 'When developers say the next batteries will open' would be fairer."
+   }
+  ],
+  "tone": [],
+  "one_change": "In the sentence under the title, set 58,038 MW beside something I can judge it by, best of all what it was ten years ago, so I see at once whether this is a small thing or a big change."
+ },
+ {
+  "page": "storage",
+  "who": "engineer",
+  "purpose": "To show how much battery power is installed across the US, where it sits and what is being built, and how those batteries charge and discharge through the day in each grid operator's area.",
+  "click": true,
+  "why": "The first sentence gives megawatts and hours together with the right units, which most sites cannot manage, and I am told what the sign of the chart means before I look at it. I would stay to see Texas, California and three other operators' batteries hour by hour in one chart.",
+  "after_first": "The Texas line below zero from mid-morning to mid-afternoon while solar is high, then a sharp rise above zero for two or three hours around sunset, perhaps with a smaller bump before the winter morning peak.",
+  "not_understood": [
+   {
+    "quote": "battery units on EIA's list of November 2026, counted at full power",
+    "why": "Is the large number megawatts or a number of units? You count units and you add up megawatts. The error messages then call it 'the count of batteries', which does not help. I would write: 'total nameplate power, in MW, of the battery units EIA lists as operating'."
+   },
+   {
+    "quote": "EIA's Lower 48 total, without California, New York and PJM",
+    "why": "It does not say why these three are missing. Do they not report batteries to EIA, or did the site take them out? California comes back with its own figures, but New York and PJM are in neither chart's legend, and a total without California is not a national total."
+   },
+   {
+    "quote": "A day of charging and discharging, by grid, in MW",
+    "why": "Which day: one date, or an average of many? The table head 'Grid, and the day shown' suggests each grid may have a different date, and then the lines cannot be compared. The title also does not say whose clock the hours are on, local or UTC."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "megawatt (MW): a rate of power, one million watts",
+    "why": "False. Power is already a rate, so 'a rate of power' would be a ramp, in MW per minute. Write: 'a unit of power, the rate at which energy is delivered; one million watts'."
+   },
+   {
+    "quote": "At full power, the batteries on the US grid could deliver 58,038 MW in November 2026 and, on average, would run dry in under three hours.",
+    "why": "Two conditions are left out. EIA's monthly list only takes sites of 1 MW and more, so home and small business batteries, thousands of MW by now, are not in the figure. And the hours hold only if every battery starts full. Write 'the large batteries (sites of 1 MW and more)' and 'starting full'."
+   },
+   {
+    "quote": "charging: taking power from the grid to store it",
+    "why": "What is stored is energy, not power, and the page never uses the word energy for it. Many batteries also charge from the solar plant beside them, not from the grid. Write 'taking in energy to store it, from the grid or from a plant on the same site'. The same slip is in discharging: 'stored power' should be 'stored energy'."
+   },
+   {
+    "quote": "Discharged per MWh charged",
+    "why": "The ratio is labelled correctly, but people will read it as the battery's efficiency. Over one day it is not, because batteries seldom end the day as full as they began it, so it can come out too high or too low. Take it over the last 30 days, or say this beside the column."
+   },
+   {
+    "quote": "What each grid's batteries did in one day",
+    "why": "Loose, and a smaller point than the others. The title speaks of one US grid and the first chart of five. MISO, SPP and ISO New England each run part of the same Eastern grid, so they are not grids of their own. The page already has the right term: 'by grid operator'."
+   }
+  ],
+  "tone": [],
+  "one_change": "In the first sentence, give the stored energy in MWh beside the 58,038 MW and the average duration as a number to one decimal, because five digits of power followed by 'under three hours' leaves out the half I need."
+ }
+]

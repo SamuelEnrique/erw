@@ -1,0 +1,146 @@
+[
+ {
+  "page": "industry",
+  "who": "partner",
+  "purpose": "A reference page for looking up how much energy each kind of American factory uses, what it runs on and in which states, plus where the government thinks that is heading.",
+  "click": false,
+  "why": "The first line tells me chemicals was the biggest user in 2022 and gives me no reason to care about that four years later. The thing to try wants an industry I know, and mine are software and data centers, which I doubt are in a list about factories; I would save the link for the day I am sizing a market that sells to factories.",
+  "after_first": "A split of that industry's energy by source, so much gas, so much electricity, so much coal, with a second industry next to it to compare.",
+  "not_understood": [
+   {
+    "quote": "the energy US factories used as fuel",
+    "why": "I read it twice. Used as fuel, as opposed to what? And I do not call electricity a fuel, so I cannot tell if the 25.3 percent counts it, and electricity is the part I care about most."
+   },
+   {
+    "quote": "Why the two totals differ",
+    "why": "Which two totals? The line under the title gives me one percentage and no total, so I do not know what is about to be explained to me."
+   },
+   {
+    "quote": "one of the futures EIA works out, each with its own assumptions",
+    "why": "EIA is never spelled out. I think it is the government's energy statistics office, but I am guessing. And futures are contracts to me, so I had to start the sentence again."
+   },
+   {
+    "quote": "a very large unit of energy, used to add different fuels together",
+    "why": "How large? I still could not tell you whether one trillion Btu is a factory, a town or a state, so a figure in TBtu means nothing to me except next to another one."
+   },
+   {
+    "quote": "coke and breeze: baked coal, burned mostly to make steel",
+    "why": "That explains coke. I still do not know what breeze is."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Energy use by US industry",
+    "why": "To an investor, by industry means every sector, so I expect software, retail and data centers. It seems to be factories, with farms, mines and building sites added in the wider count. 'How US factories use energy' would set me straight."
+   },
+   {
+    "quote": "more than any other industry",
+    "why": "It is only ahead of other factories. On a quick read I would walk into my next meeting saying chemicals is the biggest energy user in the country, which is not what this shows. Say 'more than any other kind of factory'."
+   },
+   {
+    "quote": "industrial sector: factories, farms, mines and building sites, counted together",
+    "why": "I would take this to leave out oil and gas wells, which is the first thing I would ask about. I believe the government counts them under mining; if so, say 'mines, oil and gas wells'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Set Industry A to one you know",
+    "why": "Sounds like a settings panel or an algebra problem. A person would say 'Pick an industry you know'."
+   }
+  ],
+  "one_change": "Make the line under the title about something I could put money behind, such as how much of what factories use is gas, how much is electricity, and which way that is moving."
+ },
+ {
+  "page": "industry",
+  "who": "student",
+  "purpose": "It is a look-up page for finding out which kinds of American factories use the most energy, what they burn, how the states compare, and what is forecast for later.",
+  "click": true,
+  "why": "The first line gives me a fact I could repeat in class, and it asks me to do one small thing with an industry I already know, such as steel or paper. I did pause at \"Why the two totals differ\", because I had been given one percentage and no totals.",
+  "after_first": "A chart that splits steel's energy into coal, gas, electricity and so on, next to some Industry B I did not choose, though I suspect I must press Show first and the instruction does not say so.",
+  "not_understood": [
+   {
+    "quote": "Why the two totals differ",
+    "why": "Which two? It sits under the title, where I have been given one percentage and no totals, so it answers a question I do not have yet."
+   },
+   {
+    "quote": "the energy US factories used as fuel",
+    "why": "As opposed to what? It sounds as if some energy is not used as fuel and has been left out. I also cannot tell whether electricity counts, since a list further down says \"Fuel or power\" as if they were two things."
+   },
+   {
+    "quote": "one of the futures EIA works out",
+    "why": "Nothing here spells out EIA. I do not know if it is a government office, a company or a lobby, and that decides whether I can cite it. In an infrastructure class I would first read it as environmental impact assessment."
+   },
+   {
+    "quote": "trillion Btu (TBtu): a very large unit of energy",
+    "why": "Btu is not spelled out, and \"very large\" gives me no scale. Is one of these a town's use for a year, or a whole state's?"
+   },
+   {
+    "quote": "the electricity a plant took in, less any it sold",
+    "why": "On a page about energy I read \"plant\" as a power station, and then the sentence makes no sense. If it means a factory, say factory. I also did not know that factories sell electricity."
+   },
+   {
+    "quote": "coke and breeze",
+    "why": "I know coke from reading about Pittsburgh. The definition never says what breeze is, or why the two are counted together."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "baked coal, burned mostly to make steel",
+    "why": "Loose rather than flatly false. Coke goes into the blast furnace, which turns ore into iron, and steel is made from that iron afterwards. \"Baked coal, burned mostly to smelt the iron that becomes steel\" would be right."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Set Industry A to one you know",
+    "why": "A small thing, but \"set A to\" is how you talk to a calculator. \"Pick an industry you know\" is how a person would say it."
+   }
+  ],
+  "one_change": "Say in the line under the title how many years back the figures go, because the only date I can see is 2022 and for a history seminar I need to see change over time."
+ },
+ {
+  "page": "industry",
+  "who": "engineer",
+  "purpose": "It is for looking up which fuels and how much electricity each US industry uses, putting two industries or two states side by side, and seeing where EIA thinks it goes from here.",
+  "click": true,
+  "why": "The first line says percent of what, whose and which year, and \"used as fuel\" is the careful phrase, which is better than most energy sites manage. I have had paper mills on my system, so I would pick paper and see whether the page agrees with what I know.",
+  "after_first": "Once I have also pressed Show, which the line does not mention, I expect the paper industry's energy for 2022 split by source in TBtu, with natural gas, wood waste and net electricity each shown separately, beside whatever Industry B is set to.",
+  "not_understood": [
+   {
+    "quote": "Why the two totals differ",
+    "why": "Which two totals? The line under the title gives me one percentage and no total."
+   },
+   {
+    "quote": "the energy US factories used as fuel",
+    "why": "The right phrase, but no definition goes with it. I take it to leave out oil and gas turned into products, and I cannot tell whether bought electricity is in the 25.3 percent."
+   },
+   {
+    "quote": "What to project",
+    "why": "Who is projecting, me or EIA? The chart is EIA's outlook, so I suppose I am only picking which of its figures to see, and the label gives no hint what they are. 'What to show' would be plainer."
+   },
+   {
+    "quote": "coke and breeze: baked coal, burned mostly to make steel",
+    "why": "That explains coke. It never says what breeze is."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Fuel or power",
+    "why": "Power is a rate, in MW. What a state's industry uses over a year is energy. Write 'Fuel or electricity', which is also the word the page uses in 'net electricity'."
+   },
+   {
+    "quote": "see which fuels it runs on",
+    "why": "Electricity is not a fuel, and it is what an arc furnace or an aluminum smelter mostly runs on. Write 'see which fuels it burns and how much electricity it uses'."
+   },
+   {
+    "quote": "net electricity: the electricity a plant took in, less any it sold",
+    "why": "Right as far as it goes, but people will read it as all the electricity the plant used. EIA's figure also adds power made on site from sun, wind or water, and leaves out power made on site by burning fuel, because that is already counted as the fuel. Without that, paper and chemicals look lighter on electricity than they are. Better: 'electricity bought, or made on site from sun, wind or water, less any sold; power a plant makes by burning fuel is counted as that fuel'."
+   },
+   {
+    "quote": "industrial sector: factories, farms, mines and building sites, counted together",
+    "why": "Oil and gas fields are in there too, because EIA files them under mining, and they are a big user. Nobody reads 'mines' and thinks of a gas field. Write 'factories, farms, mines, oil and gas fields and building sites'."
+   }
+  ],
+  "tone": [],
+  "one_change": "Show electricity in GWh beside the TBtu, and put the size in the definition instead of \"a very large unit\" (1 TBtu is about 293 GWh), so I can set an industry against load I know."
+ }
+]

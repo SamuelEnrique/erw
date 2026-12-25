@@ -43,59 +43,69 @@ def same(a, b):
     return cell(a).lower().strip(" .") == cell(b).lower().strip(" .")
 
 
-def table(p):
-    out = ["| Where | Words today | New words | Yes or no |", "|---|---|---|---|"]
+HEAD = ["| No. | Where | Words today | New words | Yes or no |", "|---|---|---|---|---|"]
 
-    def add(where, today, new):
-        out.append(f"| {cell(where)} | {cell(today, 330) or '(nothing)'} | {cell(new)} | |")
-    if not same(p["menu"].get("today"), p["menu"].get("new")):
-        add("Menu", p["menu"].get("today"), p["menu"].get("new"))
+
+def table(p, no):
+    """The rows of a page: the ones a visitor meets first, then the labels and messages; and what is kept as it is."""
+    first, rest, kept, seen = [], [], [], set()
+
+    def add(into, where, today, new):
+        into.append((cell(where), cell(today, 330) or "(nothing)", cell(new)))
     for k, w in (("title", "**Title**"), ("line", "**Under the title**"), ("first", "**Try first**")):
         if p[k].get("new"):
-            add(w, p[k].get("today"), "(no change)" if same(p[k].get("today"), p[k]["new"]) else p[k]["new"])
+            add(first, w, p[k].get("today"), "(no change)" if same(p[k].get("today"), p[k]["new"]) else p[k]["new"])
+    if not same(p["menu"].get("today"), p["menu"].get("new")):
+        add(first, "**Menu**", p["menu"].get("today"), p["menu"].get("new"))
     for e in p.get("each", []):
-        for k in ("title", "line", "look"):
+        for k, w in (("title", "title"), ("line", "line"), ("look", "what to look at")):
             if e.get(k) and not same(e[k].get("today"), e[k]["new"]):
-                add(f"{e['address']}, {k}", e[k].get("today"), e[k]["new"])
-    kept, seen = [], set()
+                add(first, f"`{e['address']}`, {w}", e[k].get("today"), e[k]["new"])
     for c in p["controls"]:
-        if same(c.get("today"), c["new"]):
-            if c["new"] not in kept:
-                kept.append(cell(c["new"]))
-            continue
         key = (cell(c.get("where")), cell(c.get("today")), cell(c["new"]))
-        if key not in seen:
-            add(c.get("where"), c.get("today"), c["new"])
+        if same(c.get("today"), c["new"]):
+            if cell(c["new"]) not in kept:
+                kept.append(cell(c["new"]))
+        elif key not in seen:
+            add(rest, c.get("where"), c.get("today"), c["new"])
         seen.add(key)
     for m in p["messages"]:
+        when = str(m.get("when", ""))
         if same(m.get("today"), m["new"]):
             kept.append(f"\"{cell(m['new'])}\"")
         else:
-            add(f"When {m.get('when')}" if not str(m.get("when", "")).lower().startswith(("when", "while", "before", "after")) else m["when"], m.get("today"), m["new"])
-    return out, kept
+            add(rest, "Message, " + (when if when.lower().startswith(("when", "while", "before", "after", "always")) else f"when {when}"), m.get("today"), m["new"])
+
+    def lines(got, start):
+        return HEAD + [f"| {no}.{i} | {w} | {t} | {n} | |" for i, (w, t, n) in enumerate(got, start)]
+    out = lines(first, 1) + [""]
+    if rest:
+        k = len(first) + 1
+        out += [f"<details><summary>Labels and messages: {len(rest)} rows, {no}.{k} to {no}.{k + len(rest) - 1}</summary>", ""] + lines(rest, k) + ["", "</details>", ""]
+    return out, kept, len(first) + len(rest)
 
 
-def page(name, meta, five):
+def page(name, meta, five, no):
     with open(os.path.join(HERE, "pages", name + ".json"), encoding="utf-8") as f:
         p = json.load(f)
-    out = [f"#### {meta['name']} (`{p['page']}`)", ""]
+    out = [f"#### {no}. {meta['name']} (`{p['page']}`)", ""]
     if name in five:
         out += [f"**Why it gains:** {five[name]}", ""]
     out += [f"Answers: {cell(p['question'])}", ""]
-    t, kept = table(p)
-    out += t + [""]
+    t, kept, n = table(p, no)
+    out += t
     notes = []
     for g in p["line"].get("figures", []):
         notes.append(f"Figure: {cell(g['text'])}, {cell(g.get('date'))}, from `{g['file']}`" + (f". {cell(g['how'])}" if g.get("how") else "."))
     if p["line"].get("no_file"):
         notes.append(f"No figure: {cell(p['line']['no_file'])}")
     if p["terms"]:
-        notes.append("Defined here: " + ", ".join(cell(t["term"]) for t in p["terms"]) + ".")
+        notes.append("Defined on this page: " + ", ".join(cell(t["term"]) for t in p["terms"]) + ".")
     if kept:
         notes.append("Kept as they are: " + "; ".join(kept) + ".")
     for d in p["doubts"]:
         notes.append(f"To know: {cell(d)}")
-    return out + [f"- {n}" for n in notes] + [""]
+    return out + [f"- {x}" for x in notes] + [""], n
 
 
 def main():
@@ -107,28 +117,37 @@ def main():
     odd = set(meta) ^ set(listed)
     if odd:
         sys.exit(f"review: in one list and not the other: {sorted(odd)}")
+    number = {n: i for i, n in enumerate(list(five) + [n for n in listed if n not in five], 1)}
+    marks = 0
     with open(os.path.join(HERE, "review_top.md"), encoding="utf-8") as f:
         out = [f.read().rstrip(), ""]
     out += ["## The five pages that gain most", ""]
     for n in five:
-        out += page(n, meta[n], five)
+        t, k = page(n, meta[n], five, number[n])
+        out += t
+        marks += k
     out += ["## Every other page, in the order of the menu", ""]
     for title, names in zip(GROUPS, groups):
         out += [f"### {title}", ""]
         for n in names:
             if n in five:
-                out += [f"#### {meta[n]['name']}: among the five above", ""]
-            else:
-                out += page(n, meta[n], five)
+                out += [f"#### {number[n]}. {meta[n]['name']}: among the five above", ""]
+                continue
+            t, k = page(n, meta[n], five, number[n])
+            out += t
+            marks += k
+    settled = rows("clashes_settled.csv")
     out += ["## One word, one meaning", "", "Each row is a clash found on today's pages, or between two of the new ones, and how it is settled everywhere.", "",
-            "| The word | What it means today, and where | Settled | Yes or no |", "|---|---|---|---|"]
-    out += [f"| {cell(r['word'])} | {cell(r['today'])} | {cell(r['settled'])} | |" for r in rows("clashes_settled.csv")]
-    out += ["", "## The definitions, one for the whole site", "", "| Word | What it means, in under fifteen words | Yes or no |", "|---|---|---|"]
-    out += [f"| {cell(r['term'])} | {cell(r['means'])} | |" for r in sorted(rows("terms.csv"), key=lambda r: r["term"].lower())]
+            "| No. | The word | What it means today, and where | Settled | Yes or no |", "|---|---|---|---|---|"]
+    out += [f"| W{i} | {cell(r['word'])} | {cell(r['today'])} | {cell(r['settled'])} | |" for i, r in enumerate(settled, 1)]
+    terms = sorted(rows("terms.csv"), key=lambda r: r["term"].lower())
+    out += ["", "## The definitions, one for the whole site", "", "| No. | Word | What it means, in under fifteen words | Yes or no |", "|---|---|---|---|"]
+    out += [f"| D{i} | {cell(r['term'])} | {cell(r['means'])} | |" for i, r in enumerate(terms, 1)]
     text = "\n".join(out) + "\n"
+    text = text.replace("{{PAGES}}", str(len(listed))).replace("{{ROWS}}", f"{marks + len(settled) + len(terms):,}")
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    print(f"review: {len(listed)} pages, {text.count(chr(10))} lines, {len(text) // 1000} KB, {text.count(' | |')} rows to mark")
+    print(f"review: {len(listed)} pages, {text.count(chr(10))} lines, {len(text) // 1000} KB, {marks} rows of pages, {len(settled)} clashes, {len(terms)} definitions")
 
 
 if __name__ == "__main__":

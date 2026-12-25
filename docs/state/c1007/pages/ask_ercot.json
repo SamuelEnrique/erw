@@ -1,0 +1,427 @@
+{
+ "page": "/ask/ercot",
+ "name": "Ask ERCOT",
+ "code": [
+  "site/app/ask/ercot/page.tsx",
+  "site/components/ask/AskPanel.tsx",
+  "site/components/ask/AnswerSources.tsx",
+  "site/app/api/ask/route.ts",
+  "site/lib/chat/limits.ts",
+  "site/lib/chat/ready.ts"
+ ],
+ "data": [
+  "site/data/grid_ask_examples.json"
+ ],
+ "question": "Can I ask about power in Texas and get the figure, its source and a chart?",
+ "menu": {
+  "today": "Ask ERCOT",
+  "new": "Ask about Texas"
+ },
+ "title": {
+  "today": "Ask ERCOT",
+  "at": "site/app/ask/ercot/page.tsx:28",
+  "new": "Ask a question about the Texas grid"
+ },
+ "line": {
+  "today": "A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse.",
+  "at": "site/app/ask/ercot/page.tsx:30",
+  "new": "Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025. Ask for a figure like that in your own words, and get it with its source and often a chart.",
+  "template": "Wholesale power in Texas cost {cents_per_kwh} cents a kilowatt-hour in {month}. Ask for a figure like that in your own words, and get it with its source and often a chart.",
+  "figures": [
+   {
+    "text": "3.4",
+    "file": "site/data/grid_ask_examples.json",
+    "expr": "float([e for e in d['grids']['ercot']['examples'] if e['id'] == 's302:q02'][0]['sources'][0]['figures'][0])",
+    "raw": 34.18,
+    "scale": 0.1,
+    "date": "July 2025",
+    "date_expr": "re.search('start=([0-9]{4}-[0-9]{2})', [e for e in d['grids']['ercot']['examples'] if e['id'] == 's302:q02'][0]['sources'][0]['filter']).group(1)",
+    "how": "A stored answer of this site, graded right: USD 34.18 per megawatt-hour, the average real-time price in Texas weighted by demand. Ten dollars a megawatt-hour is one cent a kilowatt-hour, the unit of a home bill."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Type \"How are power prices set in Texas?\" and press Ask. The answer comes in a few seconds, right under the box."
+ },
+ "controls": [
+  {
+   "where": "beside the box",
+   "kind": "box",
+   "today": "Ask ERCOT",
+   "at": "site/components/ask/AskPanel.tsx:246",
+   "new": "Your question about Texas power",
+   "why": "'Ask ERCOT' says the visitor writes to the grid operator itself, which is untrue."
+  },
+  {
+   "where": "inside the empty box",
+   "kind": "box",
+   "today": "For example: how does ERCOT set prices? What was the Hub Average price yesterday?",
+   "at": "site/components/ask/AskPanel.tsx:248",
+   "new": "For example: how are power prices set in Texas?",
+   "why": "Two examples are cut off on a phone, and 'Hub Average' is a trader's word. One plain question fits."
+  },
+  {
+   "where": "inside the box, after a first answer",
+   "kind": "box",
+   "today": "Ask the next question: it is read as a continuation",
+   "at": "site/components/ask/AskPanel.tsx:248",
+   "new": "Go on from the last answer, for example: and the year before?",
+   "why": "Shows what 'a continuation' is."
+  },
+  {
+   "where": "beside the box",
+   "kind": "button",
+   "today": "Ask",
+   "at": "site/components/ask/AskPanel.tsx:251",
+   "new": "Ask",
+   "why": "Kept. It is faded until something is typed, and the stranger took it for broken: it should keep its color and say 'Type a question first' when pressed on an empty box."
+  },
+  {
+   "where": "the same button while an answer is on its way",
+   "kind": "button",
+   "today": "Answering",
+   "at": "site/components/ask/AskPanel.tsx:251",
+   "new": "Looking it up",
+   "why": "The same words as on /ask."
+  },
+  {
+   "where": "the same button after a first answer",
+   "kind": "button",
+   "today": "Ask next",
+   "at": "site/components/ask/AskPanel.tsx:251",
+   "new": "Ask",
+   "why": "As on /ask: 'Ask next' reads as an order to ask about something called next."
+  },
+  {
+   "where": "beside the box, after a first answer",
+   "kind": "button",
+   "today": "New conversation",
+   "at": "site/components/ask/AskPanel.tsx:254",
+   "new": "Start over",
+   "why": "As on /ask."
+  },
+  {
+   "where": "under the box",
+   "kind": "link",
+   "today": "Method note",
+   "at": "site/components/ask/AskPanel.tsx:257",
+   "new": "How answers are made",
+   "why": "As on /ask."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "the general chat",
+   "at": "site/app/ask/ercot/page.tsx:32",
+   "new": "Ask about the whole country instead",
+   "why": "Says where it leads. 'The general chat' names our own division."
+  },
+  {
+   "where": "under the box, before anything is asked (new: today there is nothing)",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "How has the wholesale power price moved over the last thirty days?",
+   "why": "More than half of the first screen is blank. The stranger asked for questions to press. This one brings a chart."
+  },
+  {
+   "where": "under the box, before anything is asked (new: today there is nothing)",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "What was the highest demand Texas has ever had, and when?",
+   "why": "A question anyone in Texas would ask. The tool answered it with a figure and a date in its October test."
+  },
+  {
+   "where": "under the box, before anything is asked (new: today there is nothing)",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "How much of the electricity made this week came from wind and solar?",
+   "why": "Brings a table by source."
+  },
+  {
+   "where": "over the questions the answer suggests",
+   "kind": "heading",
+   "today": "Ask next",
+   "at": "site/components/ask/AskPanel.tsx:143",
+   "new": "You could ask next",
+   "why": "'Ask next' is today also the name of the button."
+  },
+  {
+   "where": "under an answer's chart",
+   "kind": "label",
+   "today": "{n} rows",
+   "at": "site/components/ask/AskPanel.tsx:81",
+   "new": "{n} figures drawn",
+   "why": "A reader sees points, not rows."
+  },
+  {
+   "where": "under an answer's chart, when some figures have no place on it",
+   "kind": "label",
+   "today": "{n} of {n} rows",
+   "at": "site/components/ask/AskPanel.tsx:81",
+   "new": "{n} of {n} figures drawn; the table has them all",
+   "why": "Says where the rest are."
+  },
+  {
+   "where": "under an answer's chart",
+   "kind": "fold",
+   "today": "Table: {n} rows",
+   "at": "site/components/ask/AskPanel.tsx:86",
+   "new": "The numbers as a table",
+   "why": "The same words as on /research."
+  },
+  {
+   "where": "the head of an answer's table",
+   "kind": "column heads",
+   "today": "value, rows",
+   "at": "site/components/ask/AskPanel.tsx:92",
+   "new": "Figure, How many readings it is made of",
+   "why": "'Rows' over a column of numbers says nothing."
+  },
+  {
+   "where": "under an answer",
+   "kind": "label",
+   "today": "Source: ERW table {name}, source report {code}",
+   "at": "site/components/ask/AnswerSources.tsx:42",
+   "new": "Source: {publisher}, collected on {day}",
+   "why": "The publisher and the day are what a reader can repeat; the codes belong on hover."
+  },
+  {
+   "where": "under an answer",
+   "kind": "label",
+   "today": "Read: {table}, {place}, {variable}, every row held",
+   "at": "site/components/ask/AnswerSources.tsx:56",
+   "new": "Looked up: {what}, {place}, {from} to {to}",
+   "why": "In words, with the dates."
+  },
+  {
+   "where": "under an answer's chart",
+   "kind": "label",
+   "today": "Computed from {n} rows.",
+   "at": "site/components/ask/AskPanel.tsx:110",
+   "new": "Worked out from {n} readings.",
+   "why": "Plainer."
+  },
+  {
+   "where": "under an answer",
+   "kind": "label",
+   "today": "Answered in {s} seconds, {n} reads of the warehouse.",
+   "at": "site/components/ask/AskPanel.tsx:140",
+   "new": "Answered in {s} seconds.",
+   "why": "The second number means nothing outside."
+  }
+ ],
+ "terms": [
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "the Texas average",
+   "means": "one price for Texas: the average of its main trading areas"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "an answer is on its way",
+   "today": "{question}: thinking",
+   "at": "site/components/ask/AskPanel.tsx:260",
+   "new": "Looking it up. Most answers take a few seconds.",
+   "why": "'Thinking' is said of a person. In the October test half of the questions about numbers were answered in under five seconds."
+  },
+  {
+   "when": "an answer is on its way and figures are being looked up",
+   "today": "{question}: reading {table} ({n} so far)",
+   "at": "site/components/ask/AskPanel.tsx:260",
+   "new": "Looking up the figures: {what}. A long question can take half a minute.",
+   "why": "Today it prints the code name of a table."
+  },
+  {
+   "when": "no answer came",
+   "today": "no answer: {error}",
+   "at": "site/components/ask/AskPanel.tsx:265",
+   "new": "Something went wrong on our side and the question was not answered. Please press Ask again; the question is still in the box.",
+   "why": "Today it can print an error of the browser or a bare number."
+  },
+  {
+   "when": "the answer broke off on its way",
+   "today": "the answer did not arrive whole; ask again",
+   "at": "site/components/ask/AskPanel.tsx:226",
+   "new": "Only part of the answer arrived, so it is not shown. Please press Ask again.",
+   "why": "Says why the half is missing."
+  },
+  {
+   "when": "you have asked more than an hour allows",
+   "today": "The limit is 10 questions an hour. Try again in {n} minutes.",
+   "at": "site/app/api/ask/route.ts:102",
+   "new": "You have asked {limit} questions in the last hour, which is as many as one visitor can. You can ask again in {minutes} minutes.",
+   "why": "One message for both boxes; written in ask.json."
+  },
+  {
+   "when": "you have asked all of a day's questions",
+   "today": "You have reached today's limit of {n} questions. It starts again at midnight UTC. Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:65",
+   "new": "That was your last question for today: one visitor can ask {limit} a day. The count starts again at midnight UTC, which is afternoon or evening in the United States.",
+   "why": "One message for both boxes; written in ask.json."
+  },
+  {
+   "when": "all visitors together have used up the day's questions",
+   "today": "This tool has reached its spending limit for today, so it is not answering questions until tomorrow (UTC). Your question was not sent to the model.",
+   "at": "site/lib/chat/limits.ts:63",
+   "new": "Ask has answered all the questions it can afford today. Each one costs us money. It opens again at midnight UTC, this afternoon or evening in the United States. Until then, the findings under Research are already worked out.",
+   "why": "One message for both boxes; written in ask.json."
+  },
+  {
+   "when": "we do not have the figure you asked for",
+   "today": "Not in the warehouse",
+   "at": "site/components/ask/AskPanel.tsx:52",
+   "new": "Not in ERW",
+   "why": "The settled words."
+  },
+  {
+   "when": "we lack the figure but have something close",
+   "today": "The nearest thing the warehouse does hold",
+   "at": "site/components/ask/AskPanel.tsx:129",
+   "new": "The nearest thing we do have",
+   "why": "As on /ask."
+  },
+  {
+   "when": "a refusal lists what was looked at",
+   "today": "The tables read for this question",
+   "at": "site/components/ask/AskPanel.tsx:129",
+   "new": "What we looked at",
+   "why": "As on /ask."
+  },
+  {
+   "when": "a figure in the answer could not be checked",
+   "today": "The warehouse does not hold that figure",
+   "at": "site/components/ask/AskPanel.tsx:53",
+   "new": "No answer: a figure could not be checked",
+   "why": "As on /ask. Today's label is untrue: the figure may well be there."
+  },
+  {
+   "when": "the question gets no answer at all",
+   "today": "No answer",
+   "at": "site/components/ask/AskPanel.tsx:54",
+   "new": "No answer",
+   "why": "Kept."
+  },
+  {
+   "when": "the question takes for granted something the data does not show",
+   "today": "The question assumes something the tables do not show.",
+   "at": "site/components/ask/AskPanel.tsx:124",
+   "new": "One thing in your question does not match the data.",
+   "why": "Kinder, and it leads into the sentence after it."
+  },
+  {
+   "when": "you ask about another grid or something Ask does not cover",
+   "today": "Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers.",
+   "at": "site/lib/chat/ready.ts:104",
+   "new": "This box answers for Texas. For other parts of the country it knows four things only: unused wind and solar, what a datacenter pays for power, what wind and solar earn, and where the natural resources are. For the rest, use Ask.",
+   "why": "'Capture price' and 'resource layers' lost the stranger."
+  },
+  {
+   "when": "you came here from another page",
+   "today": "Opened from {view} ({title}), set to: {settings}. A question that names no period or setting of its own uses these.",
+   "at": "site/components/ask/AskPanel.tsx:241",
+   "new": "You came from {title}. Unless your question says otherwise, it is answered for what you were looking at there: {settings}.",
+   "why": "The same promise without the code name of the page."
+  },
+  {
+   "when": "one line of an answer's table is empty",
+   "today": "not held",
+   "at": "site/components/ask/AskPanel.tsx:100",
+   "new": "not in ERW",
+   "why": "The settled words. If the publisher left it blank, 'not published'."
+  }
+ ],
+ "uses": [
+  {
+   "word": "ERCOT",
+   "means_here": "the grid operator; and, in the title, a question box of this site",
+   "at": "site/app/ask/ercot/page.tsx:28",
+   "quote": "Ask ERCOT"
+  },
+  {
+   "word": "the general chat",
+   "means_here": "the page /ask",
+   "at": "site/app/ask/ercot/page.tsx:32",
+   "quote": "the general chat covers the whole warehouse"
+  },
+  {
+   "word": "resource layers",
+   "means_here": "maps of sunshine, wind, heat in the ground, oil and gas",
+   "at": "site/app/ask/ercot/page.tsx:31",
+   "quote": "the resource layers"
+  },
+  {
+   "word": "capture price",
+   "means_here": "the average price wind or solar gets for what it makes",
+   "at": "site/app/ask/ercot/page.tsx:31",
+   "quote": "the capture price"
+  },
+  {
+   "word": "rows",
+   "means_here": "figures in an answer; and, in the last column, how many readings one figure is made of",
+   "at": "site/components/ask/AskPanel.tsx:93",
+   "quote": "rows"
+  },
+  {
+   "word": "reads",
+   "means_here": "how many times the database was asked for one answer",
+   "at": "site/components/ask/AskPanel.tsx:140",
+   "quote": "reads of the warehouse"
+  },
+  {
+   "word": "not held",
+   "means_here": "the database has no figure for this line, whatever the reason",
+   "at": "site/components/ask/AskPanel.tsx:100",
+   "quote": "not held"
+  },
+  {
+   "word": "Hub Average",
+   "means_here": "ERCOT's own average of its hub prices, used for all of Texas",
+   "at": "site/components/ask/AskPanel.tsx:248",
+   "quote": "What was the Hub Average price yesterday?"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today the title says you will be talking to the grid operator, the text under it lists what the box will not answer, and the rest of the screen is blank. A figure in a home bill's unit and three questions to press give a stranger something to do."
+ },
+ "doubts": [
+  "The panel is a shared piece, and the shared pieces are in another file. The words here and in ask.json are meant to be one set; where the shared file differs, one of the two must give way.",
+  "/ask?grid=ercot gives the general box for Texas under the same new title as this page. One of the two addresses should lead to the other.",
+  "The three questions to press are new. The first is in the tool's own list of question kinds (docs/methods/ask_ercot.md) and the second was answered in its October test; each must be asked once in these words before they go up.",
+  "'A few seconds' and 'half a minute' rest on that October test: a median of 4.6 seconds for questions about numbers, and 28 seconds for the slowest.",
+  "'The menu' has no line for this page today; the name is a proposal for any link to it."
+ ]
+}

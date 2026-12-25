@@ -17,6 +17,12 @@ KINDS = {"menu": "a list to choose from", "button": "a button", "box": "a box to
          "hint": "words to point at", "hover": "words to point at", "link": "a link", "checkbox": "a box to tick", "slider": "a slider", "select": "a list to choose from"}
 
 
+def settled():
+    """The settled definitions (terms.csv) stand over a page's own copy, which may be older."""
+    with open(os.path.join(HERE, "terms.csv"), encoding="utf-8", newline="") as f:
+        return {r["term"].strip().lower(): r["means"] for r in csv.DictReader(f)}
+
+
 def sheet(p):
     out = ["The words of one page of a website called Energy Research Warehouse (ERW). Its charts and tables are not shown here.", ""]
     if p["menu"].get("new"):
@@ -40,7 +46,7 @@ def sheet(p):
         out.append("")
     if p["terms"]:
         out.append("WORDS YOU CAN POINT AT FOR A DEFINITION")
-        out += [f"- {t['term']}: {t['means']}" for t in p["terms"]]
+        out += [f"- {t['term']}: {settled().get(t['term'].strip().lower(), t['means'])}" for t in p["terms"]]
         out.append("")
     if p["messages"]:
         out.append("WHAT IT SAYS WHEN SOMETHING IS MISSING OR GOES WRONG")

@@ -23,3 +23,4 @@ Times UTC. Model spend USD 0 (no model API called; the helpers and the readers a
 - 22:00 UTC 25 December: `held.py` runs main's own `held_public` over this worktree's `docs/` in three parts side by side (20 seconds, 87 in one piece): exit 0, nothing new.
 - 22:13 UTC 25 December: the brief for the six helpers, 57 settled words (terms.csv), the page list (pages.csv), the checker, and /industry finished as the example.
 - 22:19 UTC 25 December: six helpers at work since 22:15; the readers' setup tried on /industry (three readers, each alone, seeing only the new words).
+- 22:29 UTC 25 December: ten pages written by the helpers; nine readers on /industry and /storage: six of the last six would click; five settled definitions mended from the engineer's faults (a megawatt is not a rate of power); homes.py gives the megawatt a scale from the site's own file.

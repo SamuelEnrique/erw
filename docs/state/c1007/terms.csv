@@ -1,58 +1,70 @@
-term,means,instead_of
-demand,the power customers are using at one moment,load; system load
-grid operator,the body that runs a region's power system and its market,ISO; RTO; market operator
-ERCOT,"Electric Reliability Council of Texas, the grid operator for most of Texas",
-CAISO,"California Independent System Operator, the grid operator for most of California",
-SPP,"Southwest Power Pool, the grid operator from North Dakota to Oklahoma",
-MISO,"Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana",
-PJM,"PJM Interconnection, the grid operator from New Jersey to Illinois",
-NYISO,"New York Independent System Operator, the grid operator for New York State",
-ISO-NE,"ISO New England, the grid operator for the six New England states",
-EIA,"U.S. Energy Information Administration, the federal government's energy statistics office",
-Lower 48,the United States without Alaska and Hawaii,US48
-region,one of the thirteen areas EIA splits the Lower 48 into,
-balancing authority,the body that keeps supply equal to demand in one area,BA; authority
-megawatt (MW),"a rate of power, one million watts",
-gigawatt (GW),one thousand megawatts,
-megawatt-hour (MWh),one megawatt kept up for one hour,
-kilowatt-hour (kWh),the unit on a home power bill; a thousand make one megawatt-hour,
-USD per megawatt-hour,the wholesale price of power; ten of these is one cent a kilowatt-hour,USD/MWh in a sentence
-wholesale price,"what power costs before a utility delivers it, not what a home pays",
-day-ahead price,the price set the day before for each hour's power,DAM; day ahead
-real-time price,the price set minutes before the power is used,RTM; spot power
-local price,the price of power at one place on the grid,LMP; locational marginal price
-hub,a group of points whose average price stands for an area,
-zone,an area whose buyers pay one average price for power,load zone
-node,one point on the grid with its own price,settlement point; resource node
-congestion,full lines that keep cheap power from reaching some places,
-line at its limit,a line or transformer carrying all the power it safely can,constraint; binding constraint
-price spread,the gap between a day's cheapest and dearest hours,TB2; TB4; top-bottom spread
-spark spread,the price of power less the cost of the gas to make it,
-heat rate,the fuel a plant burns to make one megawatt-hour,
-peak hours,"the busy daytime hours, which traders price apart from the rest",on-peak; 5x16
-off-peak hours,"nights and other quiet hours, which traders price apart from the rest",
-peak demand,"the highest demand of a day, a season or a year",peak load
-capacity,the most power a plant or battery can deliver at once,nameplate; installed capacity
-battery hours,how many hours a full battery lasts at full power,duration
-round-trip efficiency,the share of stored energy a battery gives back,RTE
-perfect foresight,as if every price had been known in advance,
-reserves,standby power a grid operator pays for to keep the grid steady,ancillary services; AS
-award,the amount a grid operator agreed to buy from a battery or plant,
-net present value,"what future income is worth today, less the cost of building",NPV
-curtailment,wind or solar power that was available and not taken,
-interconnection queue,projects waiting for permission to connect to the grid,
-power exchange,power crossing between one grid and its neighbors,interchange; net interchange
-net demand,the demand left after wind and solar,net load; residual load
-peaker,a gas plant that runs only when prices are high,CT
-carbon intensity,the CO2 released for each megawatt-hour made,emission rate; emissions intensity
-Henry Hub,the Louisiana pipeline junction whose gas price the country quotes,
-WTI,"West Texas Intermediate, the main US crude oil price",
-Brent,the North Sea crude oil that most world prices follow,
-MMBtu,"one million British thermal units, the unit gas is priced in",
-spot price,the price for delivery now,
-severance tax,a state tax on oil and gas as it leaves the ground,
-backtest,a forecast method tried on past days it had not seen,
-Flex Alert,a call from California's grid operator to use less power for some hours,
-license needed,we have this figure; its publisher has not yet let us show it,held; withheld
-not in ERW,we do not have this figure,not held
-overdue,a newer figure should have come by now and has not,stale
+term,means,instead_of,how
+demand,the power customers are using at one moment,load; system load,
+grid operator,the body that runs a region's power system and its market,ISO; RTO; market operator,
+ERCOT,"Electric Reliability Council of Texas, the grid operator for most of Texas",,
+CAISO,"California Independent System Operator, the grid operator for most of California",,
+SPP,"Southwest Power Pool, the grid operator from North Dakota to Oklahoma",,
+MISO,"Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana",,
+PJM,"PJM Interconnection, the grid operator from New Jersey to Illinois",,
+NYISO,"New York Independent System Operator, the grid operator for New York State",,
+ISO-NE,"ISO New England, the grid operator for the six New England states",,
+EIA,"U.S. Energy Information Administration, the federal government's energy statistics office",,
+Lower 48,the United States without Alaska and Hawaii,US48,
+region,one of the thirteen areas EIA splits the Lower 48 into,,
+balancing authority,whoever keeps supply equal to demand in one area; the largest are grid operators,BA; authority,
+megawatt (MW),"one million watts of power, the average use of about eight hundred US homes",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 MW is the mean use of 827 homes"
+gigawatt (GW),one thousand megawatts,,
+megawatt-hour (MWh),"one megawatt for one hour, about what a US home uses in five weeks",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 MWh lasts a home 4.9 weeks"
+kilowatt-hour (kWh),the unit on a home power bill; a thousand make one megawatt-hour,,
+USD per megawatt-hour,the wholesale price of power; ten of these is one cent a kilowatt-hour,USD/MWh in a sentence,
+wholesale price,"what power costs before a utility delivers it, not what a home pays",,
+day-ahead price,the price set the day before for each hour's power,DAM; day ahead,
+real-time price,the price set minutes before the power is used,RTM; spot power,
+local price,the price of power at one place on the grid,LMP; locational marginal price,
+hub,a group of points whose average price stands for an area,,
+zone,an area whose buyers pay one average price for power,load zone,
+node,one point on the grid with its own price,settlement point; resource node,
+congestion,full lines that keep cheap power from reaching some places,,
+line at its limit,a line or transformer carrying all the power it safely can,constraint; binding constraint,
+price spread,the gap between a day's cheapest and dearest hours,TB2; TB4; top-bottom spread,
+spark spread,the price of power less the cost of the gas to make it,,
+heat rate,the fuel a plant burns to make one megawatt-hour,,
+peak hours,"the busy daytime hours, which traders price apart from the rest",on-peak; 5x16,
+off-peak hours,"nights and other quiet hours, which traders price apart from the rest",,
+peak demand,"the highest demand of a day, a season or a year",peak load,
+capacity,the most power a plant or battery can deliver at once,nameplate; installed capacity,
+battery hours,how many hours a full battery lasts at full power,duration,
+round-trip efficiency,the share of stored energy a battery gives back,RTE,
+perfect foresight,as if every price had been known in advance,,
+reserves,standby power a grid operator pays for to keep the grid steady,ancillary services; AS,
+award,the amount a grid operator agreed to buy from a battery or plant,,
+net present value,"what future income is worth today, less the cost of building",NPV,
+curtailment,wind or solar power that was available and not taken,,
+interconnection queue,projects waiting for permission to connect to the grid,,
+power exchange,power crossing between one grid and its neighbors,interchange; net interchange,
+net demand,the demand left after wind and solar,net load; residual load,
+peaker,a gas plant that runs only when prices are high,CT,
+carbon intensity,the CO2 released for each megawatt-hour made,emission rate; emissions intensity,
+Henry Hub,the Louisiana pipeline junction whose gas price the country quotes,,
+WTI,"West Texas Intermediate, the main US crude oil price",,
+Brent,the North Sea crude oil that most world prices follow,,
+MMBtu,"one million British thermal units, the unit gas is priced in",,
+spot price,the price for delivery now,,
+severance tax,a state tax on oil and gas as it leaves the ground,,
+backtest,a forecast method tried on past days it had not seen,,
+Flex Alert,a call from California's grid operator to use less power for some hours,,
+license needed,the publisher's permission is needed before this figure can be shown here,held; withheld; licensed source needed,
+not in ERW,we do not have this figure,not held,
+overdue,a newer figure should have come by now and has not,stale,
+charging,"taking in energy to store it, from the grid or a plant beside it",,
+discharging,giving stored energy back to the grid,,
+UTC,"the world's standard clock, five hours ahead of New York in winter",,
+futures,prices agreed today for delivery in a later month,,
+LNG,"liquefied natural gas, chilled so that a ship can carry it",,
+PADD,one of the five areas the government uses for oil figures,,
+median,"the middle value, with half of the others above it and half below",,
+break-even heat rate,the most gas a plant could burn per megawatt-hour and still cover its fuel,implied heat rate; market heat rate,
+battery unit,one battery on EIA's list; a site may have several,,
+grid,"here, the area one grid operator runs, such as Texas or California",,
+trillion Btu (TBtu),"a trillion British thermal units, a year's electricity for about twenty-eight thousand homes",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 trillion Btu (293.1 GWh at 3,412 Btu a kWh) is a year of 27,659 homes"
+terawatt-hour (TWh),one million megawatt-hours,,

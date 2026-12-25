@@ -1,0 +1,574 @@
+{
+ "page": "/storage",
+ "name": "Storage: the fleet",
+ "code": [
+  "site/app/storage/page.tsx",
+  "site/lib/storagefleet.ts",
+  "site/lib/tabs.ts",
+  "site/lib/tiers.ts"
+ ],
+ "data": [
+  "site/data/storage/places.json"
+ ],
+ "question": "How many large batteries are on the US grid, where are they, and when do they run?",
+ "menu": {
+  "today": "Storage",
+  "new": "Storage"
+ },
+ "title": {
+  "today": "Battery storage",
+  "at": "site/app/storage/page.tsx:354",
+  "new": "Large batteries on the US power grid"
+ },
+ "line": {
+  "today": "The US battery fleet from EIA's monthly generator inventory, and how the batteries charge and discharge each hour from EIA-930. Method. What a battery earns doing it is on What a battery earns. How much has been built, and of what duration, is on the build-out; who reports each plant is on the owners.",
+  "at": "site/app/storage/page.tsx:355",
+  "new": "On a full charge, the large batteries on the US grid could deliver 58,038 MW for almost three hours in November 2026, over a hundred times the power of ten years before.",
+  "template": "On a full charge, the large batteries on the US grid could deliver {operating_mw} MW for {average_hours_in_words} in {inventory_month}, {times_in_words} the power of ten years before.",
+  "figures": [
+   {
+    "text": "58,038",
+    "file": "site/data/storage/places.json",
+    "expr": "d['us']['operating_mw']",
+    "raw": 58038.3,
+    "date": "November 2026",
+    "date_expr": "d['vintage']",
+    "how": "The page's own headline number, which it adds up from the database; this file is /storage/places' copy of the same EIA inventory, and the numbers review of 25 December found the two equal. The hours: 158,179 MWh over the 57,170 MW of the batteries that report their energy, 2.77 on average (the Growth by year tab prints the same). Ten years before: 461 MW at the end of 2016, on the Growth by year tab's own table (docs/findings/generation_pipeline/battery-fleet-mw-us-fleet-battery-operating-mw.csv, from the September inventory), so 126 times; no file has the figure of a year before. The page can take the row of 120 months before from storage_buildout_monthly."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Watch Texas, which has the most battery power, in the first chart: below zero the batteries are filling up, above zero they are emptying."
+ },
+ "controls": [
+  {
+   "where": "the three tabs",
+   "kind": "tab",
+   "today": "The fleet",
+   "at": "site/lib/tabs.ts:23",
+   "new": "The batteries",
+   "why": "Fleet is a trade word for all of them together."
+  },
+  {
+   "where": "the three tabs",
+   "kind": "tab",
+   "today": "The build-out",
+   "at": "site/lib/tabs.ts:23",
+   "new": "Growth by year",
+   "why": "Build-out is a trade word; the tab shows how much there was at each year's end."
+  },
+  {
+   "where": "the three tabs",
+   "kind": "tab",
+   "today": "The owners",
+   "at": "site/lib/tabs.ts:23",
+   "new": "The owners",
+   "why": "Kept."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "What a battery earns",
+   "at": "site/app/storage/page.tsx:355",
+   "new": "What a battery earns",
+   "why": "Kept, on a line of its own after the sentence. The links to the other two tabs can go: the tabs stand above."
+  },
+  {
+   "where": "the large number",
+   "kind": "headline",
+   "today": "Batteries operating in the US",
+   "at": "site/app/storage/page.tsx:359",
+   "new": "Batteries operating in the US",
+   "why": "Kept."
+  },
+  {
+   "where": "under the large number, after the count",
+   "kind": "headline note",
+   "today": "units in EIA's monthly generator inventory (EIA-860M) of November 2026, nameplate power.",
+   "at": "site/app/storage/page.tsx:360",
+   "new": "the full power of {count} batteries on the federal list of {month}, added up",
+   "why": "The readers could not tell a count from megawatts. The form's number belongs on the source line."
+  },
+  {
+   "where": "under the large number, second sentence",
+   "kind": "headline note",
+   "today": "",
+   "at": "",
+   "new": "Only sites of one megawatt and more; batteries in homes are not counted.",
+   "why": "EIA's form covers plants of 1 MW and above and leaves out batteries behind a customer's meter (docs/methods/storage_buildout.md, 'Utility scale'); this tab does not say so."
+  },
+  {
+   "where": "the first chart",
+   "kind": "chart title",
+   "today": "The last 24 hours, by grid, MW",
+   "at": "site/app/storage/page.tsx:364",
+   "new": "Batteries filling and emptying, by grid operator: the 24 hours to {hour} UTC, {date}",
+   "why": "Which day, and whose clock. The hours are the newest EIA has published, which can be days old. The axis carries the unit, MW."
+  },
+  {
+   "where": "both hourly charts, and the rows of the tables",
+   "kind": "legend",
+   "today": "ERCOT",
+   "at": "site/app/storage/page.tsx:36",
+   "new": "Texas (ERCOT)",
+   "why": "The place first, as the energy mix page already writes it."
+  },
+  {
+   "where": "both hourly charts, and the rows of the tables",
+   "kind": "legend",
+   "today": "CAISO (CAISO's data)",
+   "at": "site/app/storage/page.tsx:335",
+   "new": "California (CAISO)",
+   "why": "The note under the chart says whose figures they are."
+  },
+  {
+   "where": "both hourly charts, and the rows of the tables",
+   "kind": "legend",
+   "today": "ISO-NE",
+   "at": "site/app/storage/page.tsx:37",
+   "new": "New England (ISO-NE)",
+   "why": "As Texas."
+  },
+  {
+   "where": "both hourly charts, and the rows of the tables",
+   "kind": "legend",
+   "today": "MISO",
+   "at": "site/app/storage/page.tsx:38",
+   "new": "Midwest (MISO)",
+   "why": "As Texas. Four letters tell a stranger nothing."
+  },
+  {
+   "where": "both hourly charts, and the rows of the tables",
+   "kind": "legend",
+   "today": "SPP",
+   "at": "site/app/storage/page.tsx:39",
+   "new": "Central plains (SPP)",
+   "why": "As Texas."
+  },
+  {
+   "where": "the first block of figures",
+   "kind": "heading",
+   "today": "The fleet",
+   "at": "site/app/storage/page.tsx:369",
+   "new": "Batteries by stage",
+   "why": "Says how the four boxes divide them."
+  },
+  {
+   "where": "the first block of figures",
+   "kind": "box label",
+   "today": "Operating",
+   "at": "site/app/storage/page.tsx:94",
+   "new": "Operating",
+   "why": "Kept. It includes a few that stand by or are out of service, so not 'running'."
+  },
+  {
+   "where": "the first block of figures",
+   "kind": "box label",
+   "today": "Under construction",
+   "at": "site/app/storage/page.tsx:95",
+   "new": "Being built, or built and not yet running",
+   "why": "EIA's code for a finished battery that has not started is counted here too, and a reader would quote the box wrongly."
+  },
+  {
+   "where": "the first block of figures",
+   "kind": "box label",
+   "today": "Planned",
+   "at": "site/app/storage/page.tsx:96",
+   "new": "Planned, not started",
+   "why": "On the other two tabs 'planned' includes those under construction; here it does not."
+  },
+  {
+   "where": "the first block of figures",
+   "kind": "box label",
+   "today": "Retired",
+   "at": "site/app/storage/page.tsx:97",
+   "new": "Recently shut down",
+   "why": "The box counts only those shut in the list's own year or the year before; 'Retired' reads as all that ever closed. The hover gives the two years."
+  },
+  {
+   "where": "the two tables of places",
+   "kind": "heading",
+   "today": "By ISO",
+   "at": "site/app/storage/page.tsx:375",
+   "new": "By grid operator",
+   "why": "ISO is an insider's initial."
+  },
+  {
+   "where": "the two tables of places",
+   "kind": "column head",
+   "today": "ISO (the unit's balancing authority)",
+   "at": "site/app/storage/page.tsx:134",
+   "new": "Grid operator",
+   "why": "The bracket is a method note."
+  },
+  {
+   "where": "the two tables of places",
+   "kind": "row label",
+   "today": "Outside the seven ISOs",
+   "at": "site/app/storage/page.tsx:128",
+   "new": "The rest of the country",
+   "why": "A stranger does not know there are seven."
+  },
+  {
+   "where": "the two tables of places",
+   "kind": "column head",
+   "today": "State (the 15 with the most operating MW)",
+   "at": "site/app/storage/page.tsx:166",
+   "new": "The fifteen states with the most",
+   "why": "Shorter."
+  },
+  {
+   "where": "the bars by year",
+   "kind": "heading",
+   "today": "Planned additions by year",
+   "at": "site/app/storage/page.tsx:385",
+   "new": "When developers say the next batteries will open",
+   "why": "The dates are the developers' own and slip; 'planned' alone sounds settled. It holds those being built as well."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "heading",
+   "today": "The daily cycle",
+   "at": "site/app/storage/page.tsx:389",
+   "new": "What the batteries did in one day, by grid operator",
+   "why": "Cycle is a trade word."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "column head",
+   "today": "Balancing authority, newest local day shown",
+   "at": "site/app/storage/page.tsx:246",
+   "new": "Grid operator, and its newest whole day",
+   "why": "Each row prints its own day, and they can differ."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "column head with a hover",
+   "today": "Discharged MWh",
+   "at": "site/app/storage/page.tsx:247",
+   "new": "Discharged, MWh",
+   "why": "Kept. Its hover is cut from 130 words to: 'The batteries' output above zero, added hour by hour, as each grid reports it.' The rest belongs under Method."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "column head with a hover",
+   "today": "Out over in",
+   "at": "site/app/storage/page.tsx:249",
+   "new": "Discharged per MWh charged that day",
+   "why": "Three small words that lost the reader of 22 December. Hover: 'Not efficiency: a battery rarely ends a day as full as it began.'"
+  },
+  {
+   "where": "the table of one day",
+   "kind": "column head",
+   "today": "Peak discharge hour",
+   "at": "site/app/storage/page.tsx:250",
+   "new": "Hour of most discharging, local time",
+   "why": "'Peak' is this site's word for the hours of highest demand, and only a note under the table says whose clock."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "column head",
+   "today": "Peak charge hour",
+   "at": "site/app/storage/page.tsx:251",
+   "new": "Hour of most charging, local time",
+   "why": "As above."
+  },
+  {
+   "where": "the table of one day",
+   "kind": "row label with a hover",
+   "today": "US Lower 48",
+   "at": "site/app/storage/page.tsx:35",
+   "new": "Every area that reports its batteries hourly to EIA",
+   "why": "Not a national total. Hover: 'California, New York and the Mid-Atlantic do not report theirs. The other rows are part of it.' (LOWER48_WORDS on this page.)"
+  },
+  {
+   "where": "the table of one day",
+   "kind": "tag",
+   "today": "CAISO's data",
+   "at": "site/app/storage/page.tsx:209",
+   "new": "California's own figures",
+   "why": "Says the same without the initials."
+  },
+  {
+   "where": "after three headings",
+   "kind": "tag with a hover",
+   "today": "derived",
+   "at": "site/lib/tiers.ts:5",
+   "new": "worked out by ERW",
+   "why": "'Derived' is a table's word. Hover: 'ERW added this up from the publisher's figures; Method says how.' Its twin 'source' reads 'as published'."
+  },
+  {
+   "where": "the last charts",
+   "kind": "heading",
+   "today": "Hour by hour, the last 30 days",
+   "at": "site/app/storage/page.tsx:393",
+   "new": "Hour by hour, the last 30 days",
+   "why": "Kept."
+  },
+  {
+   "where": "the last chart",
+   "kind": "legend",
+   "today": "US Lower 48 (EIA-930, without CAISO, NYISO and PJM)",
+   "at": "site/app/storage/page.tsx:48",
+   "new": "Every area that reports its batteries hourly to EIA",
+   "why": "The same name as the table's row."
+  }
+ ],
+ "terms": [
+  {
+   "term": "large battery",
+   "means": "a battery at a site of one megawatt or more, not one at home",
+   "how": "docs/methods/storage_buildout.md, 'Utility scale': EIA's form covers plants of 1 MW and above, and no battery behind a customer's meter."
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "a unit of power, how fast electricity is delivered: one million watts"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt kept up for one hour"
+  },
+  {
+   "term": "capacity",
+   "means": "the most power a plant or battery can deliver at once"
+  },
+  {
+   "term": "charging",
+   "means": "taking in energy to store it, from the grid or a plant beside it"
+  },
+  {
+   "term": "discharging",
+   "means": "giving stored energy back to the grid"
+  },
+  {
+   "term": "battery unit",
+   "means": "one battery on EIA's list; a site may have several"
+  },
+  {
+   "term": "under construction",
+   "means": "being built, or built and not yet running"
+  },
+  {
+   "term": "planned, not started",
+   "means": "reported to the federal government by its developer, with no building begun"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "balancing authority",
+   "means": "whoever keeps supply equal to demand in one area; the largest are grid operators"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "hybrid plant",
+   "means": "a solar or wind farm with a battery at the same site"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the hourly figures could not be read, or none came back",
+   "today": "no data for the last 24 hours: no rows",
+   "at": "site/app/storage/page.tsx:347",
+   "new": "The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the figures below do not depend on them."
+  },
+  {
+   "when": "the count of batteries could not be read",
+   "today": "no data for the fleet: {reason}",
+   "at": "site/app/storage/page.tsx:370",
+   "new": "The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy."
+  },
+  {
+   "when": "the same, in the table of grid operators, the table of states and the bars by year",
+   "today": "no data for the fleet by ISO; the fleet by state; planned additions",
+   "at": "site/app/storage/page.tsx:381",
+   "new": "This part needs the list of batteries, which could not be read. Reload the page in a few minutes."
+  },
+  {
+   "when": "no grid has a whole day of battery use in the days read",
+   "today": "no data for the daily cycle: storage_daily_cycle returned no rows",
+   "at": "site/app/storage/page.tsx:390",
+   "new": "No grid has reported a complete day of battery use in the last six weeks. The hourly chart below draws whatever has come in."
+  },
+  {
+   "when": "no hourly figure in the last month",
+   "today": "no data for the hourly series: eia930_all_storage returned no rows in the last 30 days",
+   "at": "site/app/storage/page.tsx:401",
+   "new": "The federal statistics office has published no hourly battery figures for the last month. The figures above still stand."
+  },
+  {
+   "when": "energy of batteries not yet built",
+   "today": "MWh: EIA-860M gives none",
+   "at": "site/app/storage/page.tsx:117",
+   "new": "MWh not published: EIA gives it only once a battery is built.",
+   "why": "Says whose gap it is and why."
+  },
+  {
+   "when": "a grid operator reports what its batteries give back and not what they take in (New England, the central plains)",
+   "today": "-",
+   "at": "site/app/storage/page.tsx:267",
+   "new": "charging not reported to EIA",
+   "why": "A dash looks broken. It is the paperwork, not the batteries. In the row of every area: 'charging reported in part'."
+  },
+  {
+   "when": "a grid has no figure of this kind for the day",
+   "today": "none",
+   "at": "site/app/storage/page.tsx:231",
+   "new": "none reported",
+   "why": "'None' alone reads as zero."
+  },
+  {
+   "when": "too few days for the small line",
+   "today": "fewer than 2 days",
+   "at": "site/components/InlineSpark.tsx:20",
+   "new": "Too few days to draw a line yet"
+  }
+ ],
+ "uses": [
+  {
+   "word": "fleet",
+   "means_here": "every battery on EIA's list, whatever its stage",
+   "at": "site/app/storage/page.tsx:369",
+   "quote": "title=\"The fleet\""
+  },
+  {
+   "word": "planned",
+   "means_here": "reported to EIA and not yet started; the build-out and owners tabs count those under construction in the same word",
+   "at": "site/app/storage/page.tsx:96",
+   "quote": "[\"Planned\", \"planned\"]"
+  },
+  {
+   "word": "planned",
+   "means_here": "under construction and planned together, on this same tab, in the bars by year",
+   "at": "site/app/storage/page.tsx:385",
+   "quote": "Units under construction or planned, by the year of EIA's planned operation date."
+  },
+  {
+   "word": "operating",
+   "means_here": "on EIA's operating list, which also has batteries on standby and out of service",
+   "at": "site/app/storage/page.tsx:63",
+   "quote": "which also counts units on standby and units out of service"
+  },
+  {
+   "word": "retired",
+   "means_here": "retired in the list's own year or the year before, not all that ever closed",
+   "at": "site/app/storage/page.tsx:63",
+   "quote": "Retired holds only the units retired in the inventory's year and the year before"
+  },
+  {
+   "word": "unit",
+   "means_here": "one battery on EIA's list; a site can have several",
+   "at": "site/app/storage/page.tsx:108",
+   "quote": "units"
+  },
+  {
+   "word": "storage",
+   "means_here": "batteries only: pumped water and gas storage are not in it",
+   "at": "site/app/storage/page.tsx:354",
+   "quote": "Battery storage"
+  },
+  {
+   "word": "ISO",
+   "means_here": "one of the seven grid operators, New England's among them, whose own name begins with ISO",
+   "at": "site/app/storage/page.tsx:134",
+   "quote": "ISO (the unit's balancing authority)"
+  },
+  {
+   "word": "balancing authority",
+   "means_here": "a row of the table of one day, one of which is a national total and not an authority",
+   "at": "site/app/storage/page.tsx:246",
+   "quote": "Balancing authority, newest local day shown"
+  },
+  {
+   "word": "peak",
+   "means_here": "the hour the batteries discharge or charge most, not the hour of highest demand",
+   "at": "site/app/storage/page.tsx:250",
+   "quote": "Peak discharge hour"
+  },
+  {
+   "word": "Lower 48",
+   "means_here": "EIA's national battery total, which leaves out California, New York and PJM",
+   "at": "site/app/storage/page.tsx:47",
+   "quote": "The Lower 48 row is EIA-930's national total, which leaves out CAISO, NYISO and PJM"
+  },
+  {
+   "word": "the last 24 hours",
+   "means_here": "the 24 hours that end at the newest hour EIA has published for a whole day, which can be days ago",
+   "at": "site/app/storage/page.tsx:364",
+   "quote": "The last 24 hours, by grid, MW"
+  },
+  {
+   "word": "duration",
+   "means_here": "energy over power, in hours",
+   "at": "site/app/storage/page.tsx:355",
+   "quote": "How much has been built, and of what duration"
+  },
+  {
+   "word": "derived",
+   "means_here": "worked out by ERW from a publisher's figures",
+   "at": "site/lib/tiers.ts:5",
+   "quote": "derived: \"derived\""
+  },
+  {
+   "word": "source",
+   "means_here": "a figure as its publisher printed it (a tag)",
+   "at": "site/lib/tiers.ts:4",
+   "quote": "source: \"source\""
+  },
+  {
+   "word": "none",
+   "means_here": "no figure of this kind that day (in the table); elsewhere 'none' means zero",
+   "at": "site/app/storage/page.tsx:231",
+   "quote": "none"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "Today's title is plain, but five sentences and four links stand before the one large number, and nothing says that a line below zero means charging. The new sentence gives the size, its limit and its growth."
+ },
+ "doubts": [
+  "Menu: 'Storage' stands beside 'Datacenter tracker', where a stranger may read data storage or gas storage. Kept because 'Batteries' already names What a battery earns; 'Grid batteries' would settle it.",
+  "The first chart can end earlier for California than for the others (row C1003-9: 8 hours of 24 on 24 December). Its note should name California's last hour when it differs.",
+  "The figure is read from /storage/places' file because this page reads the database. When the two are of different months the page's own must win.",
+  "After 'no data for the fleet:' the page prints the database's own error text to a visitor (NoData, a shared piece). The new messages leave it out.",
+  "Two of the first three readers asked how much has been added in a year. No committed file has that figure; the Growth by year tab prints it from the database ('Added over the last twelve months'), and this tab could repeat it."
+ ]
+}

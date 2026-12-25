@@ -1,0 +1,428 @@
+{
+ "page": "/prices",
+ "name": "Prices",
+ "code": [
+  "site/app/prices/page.tsx",
+  "site/lib/tabs.ts",
+  "site/lib/pricehub.ts",
+  "site/lib/pricecompare.ts",
+  "site/data/markets.json"
+ ],
+ "data": [
+  "site/data/board.json"
+ ],
+ "question": "What does wholesale power cost at this hour in each part of the country?",
+ "menu": {
+  "today": "Prices",
+  "new": "Power prices"
+ },
+ "title": {
+  "today": "Power prices",
+  "at": "site/app/prices/page.tsx:92",
+  "new": "US wholesale power prices, hour by hour"
+ },
+ "line": {
+  "today": "The newest real-time and day-ahead power prices at every public hub and zone of six ISOs, refreshed every 15 minutes, from each ISO's market data.",
+  "at": "site/app/prices/page.tsx:96",
+  "new": "Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026; each grid sets its own price, every few minutes.",
+  "template": "Wholesale power cost {times} times as much in {dear_place} as in {cheap_place} on {date}; each grid sets its own price, every few minutes.",
+  "figures": [
+   {
+    "text": "4.8",
+    "file": "site/data/board.json",
+    "expr": "next(w for w in d['week'] if w['hub'] == 'caiso-th-np15-gen-apnd')['last_da']['v'] / next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['v']",
+    "raw": 4.793,
+    "date": "25 December 2026",
+    "date_expr": "next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['t']",
+    "how": "One division of two numbers the price board prints for the same day, in its table of the week: the day's average day-ahead price, USD 44.93 in Northern California (NP15) and USD 9.37 for the Texas average (HB_HUBAVG). The numbers review calls 9.37 the right figure for 25 December (C1003-11). This page reads a database, so the two come from the board's own file. The two places are fixed; {dear_place} is whichever is dearer on the day."
+   }
+  ]
+ },
+ "first": {
+  "today": "Select a hub or zone for its last 30 days.",
+  "at": "site/app/prices/page.tsx:102",
+  "new": "Press the name of the place nearest you to see its last month of prices, hour by hour."
+ },
+ "controls": [
+  {
+   "where": "above the title",
+   "kind": "tab",
+   "today": "Every hub and zone",
+   "at": "site/lib/tabs.ts:23",
+   "new": "Newest prices, every place",
+   "why": "Says what the tab holds before the visitor knows a hub from a zone."
+  },
+  {
+   "where": "above the title",
+   "kind": "tab",
+   "today": "ERCOT",
+   "at": "site/lib/tabs.ts:23",
+   "new": "Texas (ERCOT), evening against midday",
+   "why": "The tab is not Texas prices in general; it is what the evening costs over the middle of the day."
+  },
+  {
+   "where": "under the title",
+   "kind": "fold",
+   "today": "Tables and licenses",
+   "at": "site/app/prices/page.tsx:94",
+   "new": "Sources and licenses",
+   "why": "The same words as on the price board. The count beside it can go."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "where power is cheap",
+   "at": "site/app/prices/page.tsx:99",
+   "new": "Compare every place over the last month or the last year",
+   "why": "The whole sentence before it (Each hub over the last whole month and the last twelve months, side by side) folds into the link."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "Method",
+   "at": "site/app/prices/page.tsx:103",
+   "new": "How these prices are gathered",
+   "why": "'Method' of what, it did not say."
+  },
+  {
+   "where": "above each grid's table",
+   "kind": "heading",
+   "today": "ERCOT",
+   "at": "site/data/markets.json:1",
+   "new": "Texas (ERCOT)",
+   "why": "Place first. The rest: California (CAISO), New York (NYISO), Midwest (MISO), Central plains (SPP), New England (ISO-NE). The page draws the operator's initials alone (page.tsx line 118)."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Hub or zone",
+   "at": "site/app/prices/page.tsx:149",
+   "new": "Place",
+   "why": "One word for both; the terms say what each is."
+  },
+  {
+   "where": "every table, first column",
+   "kind": "link",
+   "today": "HB_HUBAVG",
+   "at": "site/data/markets.json:1",
+   "new": "Texas average",
+   "why": "The page prints the operator's code and keeps the name for the hover. Turn that round, on every row: the name printed, the code in the hover."
+  },
+  {
+   "where": "California's table, first column",
+   "kind": "link",
+   "today": "TH_SP15_GEN-APND",
+   "at": "site/data/markets.json:1",
+   "new": "Southern California",
+   "why": "And Northern California for TH_NP15_GEN-APND, Central California for TH_ZP26_GEN-APND. The last one lost the reader of 22 December."
+  },
+  {
+   "where": "the central plains' table, first column",
+   "kind": "link",
+   "today": "SPPNORTH_HUB",
+   "at": "site/data/markets.json:1",
+   "new": "Central plains, north",
+   "why": "And Central plains, south for SPPSOUTH_HUB."
+  },
+  {
+   "where": "Texas's table, first column",
+   "kind": "link",
+   "today": "Houston load zone",
+   "at": "site/lib/pricecompare.ts:113",
+   "new": "Houston, price buyers pay",
+   "why": "LZ_HOUSTON stands beside HB_HOUSTON, which becomes: Houston, price sellers trade at. Two prices for one city need two plain names. The other zones and hubs the same way."
+  },
+  {
+   "where": "every table, beside one place",
+   "kind": "mark",
+   "today": "main",
+   "at": "site/app/prices/page.tsx:168",
+   "new": "the price quoted for this grid",
+   "why": "'Main' after a name read as part of it."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Real time, USD/MWh",
+   "at": "site/app/prices/page.tsx:150",
+   "new": "Real-time price, USD per megawatt-hour",
+   "why": "The settled term, with its definition as the hover."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Interval start (UTC)",
+   "at": "site/app/prices/page.tsx:151",
+   "new": "From this time (UTC)",
+   "why": "An interval is a word of the trade. The local time beside it would help most: see the doubts."
+  },
+  {
+   "where": "every table, after the time",
+   "kind": "note",
+   "today": "15-minute settlement point price",
+   "at": "site/lib/pricehub.ts:57",
+   "new": "for 15 minutes",
+   "why": "Reads on from the time: 07:30, for 15 minutes. The others: for 5 minutes, for one hour, 15-minute average."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Day-ahead, this hour or the newest held, USD/MWh",
+   "at": "site/app/prices/page.tsx:152",
+   "new": "Day-ahead price for this hour, USD per megawatt-hour",
+   "why": "The settled term. When the hour is an older one, the mark beside it says so."
+  },
+  {
+   "where": "every table",
+   "kind": "column head",
+   "today": "Hour start (UTC)",
+   "at": "site/app/prices/page.tsx:153",
+   "new": "Hour starting (UTC)",
+   "why": "Plainer."
+  },
+  {
+   "where": "every table, beside the hour",
+   "kind": "mark",
+   "today": "(newest held)",
+   "at": "site/app/prices/page.tsx:190",
+   "new": "(an earlier hour, the newest we have)",
+   "why": "'Held' means two opposite things on this page."
+  }
+ ],
+ "terms": [
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the title: the grid with no table",
+   "today": "prices are licensed for internal use and are not shown.",
+   "at": "site/app/prices/page.tsx:102",
+   "new": "Prices for the Mid-Atlantic (PJM) are missing because PJM gives them only to those who hold its license, and we do not hold one yet.",
+   "why": "Says where the gap is and why, before a visitor from Philadelphia looks for it."
+  },
+  {
+   "when": "New York and New England: both price cells",
+   "today": "license needed",
+   "at": "site/lib/license.ts:15",
+   "new": "license needed",
+   "why": "Kept: Samuel's words. The hover becomes: We have these prices and may not show them until {grid} gives its permission in writing."
+  },
+  {
+   "when": "the Midwest (MISO): both price cells",
+   "today": "license needed",
+   "at": "site/lib/license.ts:15",
+   "new": "paused while terms are reviewed",
+   "why": "Samuel's words for MISO, which the price board prints and this table does not. Hover: MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026."
+  },
+  {
+   "when": "the read of the newest prices failed",
+   "today": "real-time prices",
+   "at": "site/app/prices/page.tsx:105",
+   "new": "The real-time prices did not load. Reload the page in a minute; the day-ahead prices below are not affected.",
+   "why": "Says what happened and what to do. The reason from the database helps nobody who visits."
+  },
+  {
+   "when": "the read of one grid's day-ahead prices failed",
+   "today": "day-ahead",
+   "at": "site/app/prices/page.tsx:119",
+   "new": "The day-ahead prices for {grid} did not load. Reload the page in a minute.",
+   "why": "As above."
+  },
+  {
+   "when": "a grid with no price at all in the last day",
+   "today": "rows in latest_prices or",
+   "at": "site/app/prices/page.tsx:143",
+   "new": "We have no price for {grid} from the last day. The operator may be late, or our reading of it may have failed; each place's page still has its last month.",
+   "why": "No table names, both causes, and somewhere to go."
+  },
+  {
+   "when": "a place with no real-time price",
+   "today": "no data: not in latest_prices",
+   "at": "site/app/prices/page.tsx:176",
+   "new": "no real-time price yet",
+   "why": "A table's name told a visitor nothing."
+  },
+  {
+   "when": "a place with no day-ahead price in the last day",
+   "today": "row since",
+   "at": "site/app/prices/page.tsx:36",
+   "new": "no day-ahead price since {time} UTC",
+   "why": "The same fact without the table's name."
+  },
+  {
+   "when": "the hover of an earlier hour's day-ahead price",
+   "today": "no data: this hour is not in",
+   "at": "site/app/prices/page.tsx:38",
+   "new": "The day-ahead price for this hour has not reached us yet. The newest we have is for the hour starting {time} UTC.",
+   "why": "The words that filled the column for the reader of 22 December, made into one sentence on hover."
+  }
+ ],
+ "uses": [
+  {
+   "word": "ISO",
+   "means_here": "a grid operator; the page says 'six ISOs' and draws tables with prices for three",
+   "at": "site/app/prices/page.tsx:96",
+   "quote": "every public hub and zone of six"
+  },
+  {
+   "word": "hub",
+   "means_here": "a traded average of points; the same page prints it as a code (HB_HOUSTON), as 'Houston hub' on hover, and calls the Texas average a hub too",
+   "at": "site/lib/pricecompare.ts:111",
+   "quote": "\"ercot:HB_HOUSTON\": \"Houston hub\""
+  },
+  {
+   "word": "zone",
+   "means_here": "where buyers pay: 'load zone' in Texas, plain 'zone' in New York and New England",
+   "at": "site/lib/pricecompare.ts:113",
+   "quote": "Houston load zone"
+  },
+  {
+   "word": "node",
+   "means_here": "the code after the colon of any place, hub and zone included; elsewhere a node is one single point",
+   "at": "site/lib/format.ts:33",
+   "quote": "The node part of an entity"
+  },
+  {
+   "word": "main",
+   "means_here": "the one place whose price stands for its grid (the Texas average, Southern California, the northern plains)",
+   "at": "site/app/prices/page.tsx:168",
+   "quote": "main"
+  },
+  {
+   "word": "Hub Average",
+   "means_here": "the simple average of the four Texas hubs, HB_HUBAVG; 'Bus Average hub', HB_BUSAVG, is another average of the same four",
+   "at": "site/lib/pricecompare.ts:111",
+   "quote": "\"ercot:HB_HUBAVG\": \"Hub Average\""
+  },
+  {
+   "word": "real time",
+   "means_here": "the newest interval an operator has published, five or fifteen minutes long and up to half an hour old",
+   "at": "site/lib/decisions.ts:319",
+   "quote": "so a price can be up to about half an hour old when the page is read"
+  },
+  {
+   "word": "this hour",
+   "means_here": "the hour in which the page was last drawn, which can be fifteen minutes before it is read",
+   "at": "site/app/prices/page.tsx:152",
+   "quote": "Day-ahead, this hour or the newest held, USD/MWh"
+  },
+  {
+   "word": "interval",
+   "means_here": "the five or fifteen minutes one real-time price covers",
+   "at": "site/app/prices/page.tsx:151",
+   "quote": "Interval start (UTC)"
+  },
+  {
+   "word": "held",
+   "means_here": "'we have it' in 'newest held'; elsewhere on the site 'we are keeping it back'",
+   "at": "site/app/prices/page.tsx:190",
+   "quote": "(newest held)"
+  },
+  {
+   "word": "no data",
+   "means_here": "three things: the read failed, the operator has not published the hour, or the place is not in the table",
+   "at": "site/app/prices/page.tsx:176",
+   "quote": "no data: not in latest_prices"
+  },
+  {
+   "word": "public",
+   "means_here": "a hub or zone whose price its operator publishes; in the data catalogue 'public' is a license",
+   "at": "site/app/prices/page.tsx:96",
+   "quote": "every public hub and zone"
+  },
+  {
+   "word": "license needed",
+   "means_here": "also printed for MISO here, where the price board prints 'paused while terms are reviewed'",
+   "at": "site/lib/license.ts:15",
+   "quote": "license needed"
+  },
+  {
+   "word": "Prices",
+   "means_here": "wholesale power prices only; the Price board next to it in the menu holds gas and oil too",
+   "at": "site/lib/pages.ts:48",
+   "quote": "Prices"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Codes such as TH_ZP26_GEN-APND stand where names should, and a column of 'no data' names our tables. A stranger cannot find the nearest city; with names, a figure and one instruction they can."
+ },
+ "doubts": [
+  "Menu: 'Prices' sits beside 'Price board' and is read as the same thing, so 'Power prices' is offered. Samuel chose the old name; his word decides.",
+  "The Texas hubs and zones: 'price sellers trade at' and 'price buyers pay' are true to how ERCOT settles them (generators and traders at hubs, customers at load zones), and are this file's own words. If they are too long for a row, 'Houston hub' and 'Houston zone' do, with the terms beside them.",
+  "All times are in UTC. A visitor in Dallas reads 07:30 and is wrong by six hours; the place's own time, which the page can already work out (whenWords in site/lib/pricehub.ts), would help more than any word here.",
+  "On a day when the cheaper of the two places has a price at or below zero, the ratio in the line means nothing: print instead 'cost USD {gap} more per megawatt-hour in {dear_place} than in {cheap_place}'.",
+  "The table of MISO prints 'license needed' because its rows go through the same gate as New York's; the words for MISO are Samuel's own and are already on the price board."
+ ]
+}

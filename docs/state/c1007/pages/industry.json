@@ -9,7 +9,7 @@
  "data": [
   "site/data/industry.json"
  ],
- "question": "Which American industries use the most energy, and what do they run on?",
+ "question": "Which US factories use the most energy, and what do they run on?",
  "menu": {
   "today": "Industry",
   "new": "Industry"
@@ -17,13 +17,13 @@
  "title": {
   "today": "Energy use by industry",
   "at": "site/app/industry/page.tsx:137",
-  "new": "Energy use by US industry"
+  "new": "How much energy US industry uses, and which kinds"
  },
  "line": {
   "today": "How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different things.",
   "at": "site/app/industry/page.tsx:138",
-  "new": "Making chemicals took 25.3 percent of the energy US factories used as fuel in 2022, more than any other industry.",
-  "template": "Making {industry} took {share} percent of the energy US factories used as fuel in {survey_year}, more than any other industry.",
+  "new": "Among US factories, chemical plants used the most energy in 2022, the newest federal survey: 25.3 percent, not counting the oil and gas that became their products.",
+  "template": "Among US factories, {industry} used the most energy in {survey_year}, the newest federal survey: {share} percent, not counting the oil and gas that became their products.",
   "figures": [
    {
     "text": "25.3",
@@ -32,14 +32,14 @@
     "raw": 25.26,
     "date": "2022",
     "date_expr": "d['industries']['survey_year']",
-    "how": "The Share column of the page's own table, worked out as the page works it out (shareOfSum in site/lib/industry.ts). 2022 is the newest survey."
+    "how": "The Share column of the page's own table, worked out as the page works it out (shareOfSum in site/lib/industry.ts). The survey's table counts energy used as fuel and leaves out raw materials, which is what the last clause says."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Set Industry A to one you know and see which fuels it runs on."
+  "new": "Pick an industry you know, such as food or paper, under Industry A, and see what it runs on."
  },
  "controls": [
   {
@@ -51,12 +51,12 @@
    "why": "The choice is a first year, not a set of months. Its options read 1973, 1990 and so on, without 'From'."
   },
   {
-   "where": "every form",
+   "where": "every form, needed only when a browser runs no scripts",
    "kind": "button",
    "today": "Show",
    "at": "site/app/industry/page.tsx:73",
    "new": "Show",
-   "why": "Kept. The menus act by themselves; the button is for a browser with no script."
+   "why": "Kept. Two of three readers thought they had to press it: better hidden when scripts run."
   },
   {
    "where": "above the ranking",
@@ -95,8 +95,8 @@
    "kind": "menu",
    "today": "Source",
    "at": "site/app/industry/page.tsx:218",
-   "new": "Fuel or power",
-   "why": "'Source' is also this site's word for where a figure comes from."
+   "new": "Fuel or electricity",
+   "why": "'Source' is also this site's word for where a figure comes from; and electricity is not a fuel."
   },
   {
    "where": "the comparison of states",
@@ -127,7 +127,7 @@
    "kind": "menu",
    "today": "Series",
    "at": "site/app/industry/page.tsx:262",
-   "new": "What to project",
+   "new": "What to show",
    "why": "'Series' is a table's word."
   },
   {
@@ -151,8 +151,8 @@
    "kind": "hint",
    "today": "The industrial sector and the survey count different things",
    "at": "site/app/industry/page.tsx:141",
-   "new": "Why the two totals differ",
-   "why": "Says what the reader gets by pointing at it."
+   "new": "What counts as industry here",
+   "why": "Says what the reader gets by pointing at it, before any total is on the screen."
   },
   {
    "where": "above the ranking",
@@ -174,11 +174,12 @@
  "terms": [
   {
    "term": "trillion Btu (TBtu)",
-   "means": "a very large unit of energy, used to add different fuels together"
+   "means": "a trillion British thermal units, a year's electricity for about twenty-eight thousand homes",
+   "how": "terms.csv"
   },
   {
    "term": "industrial sector",
-   "means": "factories, farms, mines and building sites, counted together"
+   "means": "factories, farms, mines, oil and gas fields and building sites, counted together"
   },
   {
    "term": "manufacturing",
@@ -186,7 +187,7 @@
   },
   {
    "term": "net electricity",
-   "means": "the electricity a plant took in, less any it sold"
+   "means": "electricity bought or made without burning fuel, less sales; the rest counts as fuel"
   },
   {
    "term": "electrical system losses",
@@ -194,15 +195,19 @@
   },
   {
    "term": "HGL",
-   "means": "propane, ethane and similar liquids taken from gas and oil"
+   "means": "hydrocarbon gas liquids: propane, ethane and others that turn liquid under pressure"
   },
   {
    "term": "coke and breeze",
-   "means": "baked coal, burned mostly to make steel"
+   "means": "coke is baked coal for making iron; breeze is its small pieces"
   },
   {
    "term": "scenario",
-   "means": "one of the futures EIA works out, each with its own assumptions"
+   "means": "one way the years ahead could go, worked out from stated assumptions"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   }
  ],
  "messages": [
@@ -211,7 +216,14 @@
    "today": "not held",
    "at": "site/app/industry/page.tsx:52",
    "new": "not published",
-   "why": "We have the table; EIA left the cell blank. The hover keeps EIA's own reasons."
+   "why": "We have the table; EIA left the cell blank."
+  },
+  {
+   "when": "someone points at such a cell",
+   "today": "EIA prints no figure for this cell. It marks such a cell * (an estimate under 0.5 in the table's unit), D (withheld to avoid disclosure), NA (not available) or Q (withheld, its relative standard error above 50 percent); the file does not keep which, so the cell has no figure here.",
+   "at": "site/app/industry/page.tsx:44",
+   "new": "EIA left this blank: too small to count, too uncertain, or it would give away one company's figure. Its file does not say which.",
+   "why": "The same four reasons without their codes."
   }
  ],
  "uses": [
@@ -245,6 +257,8 @@
   "why": "Today's title is plain, and the lead is four lines long with no figure: a stranger learns what the tables are and nothing about industry."
  },
  "doubts": [
-  "The headline numbers above the first chart give a month's total in TBtu, which no stranger can picture. The share in the new sentence does that work; the three stay as they are."
+  "The three figures above the first chart are in trillion Btu, which no stranger can picture. The new sentence and the definition's comparison do that work; the three stay as they are.",
+  "The button 'Show' stands beside menus that act by themselves. Hide it when scripts run: readers thought the page waited for it.",
+  "A venture partner and a student both wanted to see change over the years. The page has it (monthly since 1973), lower down: the chart could stand first."
  ]
 }

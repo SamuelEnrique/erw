@@ -1,0 +1,739 @@
+{
+ "page": "/research",
+ "name": "Research",
+ "code": [
+  "site/app/research/page.tsx",
+  "site/components/research/Views.tsx",
+  "site/components/research/Daily.tsx",
+  "site/components/research/Library.tsx",
+  "site/components/research/motion/Stage.tsx",
+  "site/components/analysis/FindingCard.tsx",
+  "site/components/analysis/FormChart.tsx",
+  "site/components/analysis/AskForm.tsx",
+  "site/lib/chartforms.ts",
+  "site/lib/researchrules.ts"
+ ],
+ "data": [
+  "site/data/findings/daily/findings.json",
+  "site/data/findings/gas_sets_price.json"
+ ],
+ "question": "What has ERW already worked out from the energy data, and can I check it?",
+ "menu": {
+  "today": "Research",
+  "new": "Research"
+ },
+ "title": {
+  "today": "Research",
+  "at": "site/app/research/page.tsx:216",
+  "new": "Energy findings, each with its chart and data"
+ },
+ "line": {
+  "today": "One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note.",
+  "at": "site/app/research/page.tsx:170",
+  "new": "The typical power plant that started up in 2025 had asked to connect to the grid 5.4 years earlier: one of the findings worked out here, each with its chart, source and data.",
+  "template": "The typical power plant that started up in {year} had asked to connect to the grid {years} years earlier: one of the findings worked out here, each with its chart, source and data.",
+  "figures": [
+   {
+    "text": "5.4",
+    "file": "site/data/findings/daily/findings.json",
+    "expr": "[f for f in d if f['id'] == 'queue_wait_to_operation'][0]['csv']['rows'][-1][1]",
+    "raw": 5.44,
+    "date": "2025",
+    "date_expr": "[f for f in d if f['id'] == 'queue_wait_to_operation'][0]['csv']['rows'][-1][0]",
+    "how": "The finding of 13 December 2026 (Berkeley Lab's count, the median of 163 dated plants), as its own sentence prints it. 'Typical' stands for the median."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick a topic you care about, such as fuel prices, press Show studies, and see what the data says about it."
+ },
+ "controls": [
+  {
+   "where": "beside the title",
+   "kind": "tab",
+   "today": "Today",
+   "at": "site/components/research/Views.tsx:59",
+   "new": "Finding of the day",
+   "why": "On a day with no new finding the newest one stands there with an older date, so 'Today' is untrue. The new name also says what kind of thing it opens."
+  },
+  {
+   "where": "beside the title",
+   "kind": "tab",
+   "today": "Library",
+   "at": "site/components/research/Views.tsx:59",
+   "new": "Longer studies",
+   "why": "The stranger said 'Library', 'From the library', 'Findings library' and 'The days before it' blur together. The page holds two kinds of thing, so two names: a finding (one chart, one sentence) and a study (a chart with its method, data and code)."
+  },
+  {
+   "where": "over the two lists that lead to the studies",
+   "kind": "heading",
+   "today": "Find a finding",
+   "at": "site/components/research/Views.tsx:95",
+   "new": "Find a study",
+   "why": "The two lists open the studies, never a finding of the day. The stranger looked for the day's coal finding under 'Topic' and found no coal."
+  },
+  {
+   "where": "under Find a study",
+   "kind": "menu",
+   "today": "Topic",
+   "at": "site/components/research/Views.tsx:96",
+   "new": "Topic",
+   "why": "Kept."
+  },
+  {
+   "where": "under Find a study, the first choice in the list",
+   "kind": "menu",
+   "today": "All topics",
+   "at": "site/components/research/Views.tsx:98",
+   "new": "Any topic",
+   "why": "One study covers one or two topics, not all of them."
+  },
+  {
+   "where": "under Find a study",
+   "kind": "menu",
+   "today": "Grid",
+   "at": "site/components/research/Views.tsx:102",
+   "new": "Part of the country",
+   "why": "A visitor who has never heard of a grid operator still knows where Texas is."
+  },
+  {
+   "where": "under Find a study, the first choice in the list",
+   "kind": "menu",
+   "today": "All grids",
+   "at": "site/components/research/Views.tsx:104",
+   "new": "Anywhere",
+   "why": "Goes with 'Part of the country'."
+  },
+  {
+   "where": "in the list of parts of the country",
+   "kind": "menu",
+   "today": "ERCOT",
+   "at": "site/lib/researchrules.ts:38",
+   "new": "Texas (ERCOT)",
+   "why": "The place first, the operator after it."
+  },
+  {
+   "where": "in the list of parts of the country",
+   "kind": "menu",
+   "today": "CAISO",
+   "at": "site/lib/researchrules.ts:39",
+   "new": "California (CAISO)",
+   "why": "As Texas."
+  },
+  {
+   "where": "in the list of parts of the country",
+   "kind": "menu",
+   "today": "SPP",
+   "at": "site/lib/researchrules.ts:42",
+   "new": "Central plains (SPP)",
+   "why": "As Texas."
+  },
+  {
+   "where": "in the list of parts of the country",
+   "kind": "menu",
+   "today": "No single grid",
+   "at": "site/lib/researchrules.ts:46",
+   "new": "Across the country",
+   "why": "The studies filed here cover every region, such as the wait to connect. 'No single grid' says what they are not."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Interchange",
+   "at": "site/lib/researchrules.ts:56",
+   "new": "Power exchange",
+   "why": "The settled word."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Events",
+   "at": "site/lib/researchrules.ts:57",
+   "new": "Storms and heat waves",
+   "why": "'Events' reads as conferences."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Generators",
+   "at": "site/lib/researchrules.ts:58",
+   "new": "Power plants",
+   "why": "A generator is the machine in a garage to most people."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Other tables",
+   "at": "site/lib/researchrules.ts:63",
+   "new": "Everything else",
+   "why": "'Tables' is our word."
+  },
+  {
+   "where": "under Find a study",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/components/research/Views.tsx:108",
+   "new": "Show studies",
+   "why": "The stranger could not tell what 'Show' would search. This button is needed: the two lists do nothing until it is pressed."
+  },
+  {
+   "where": "in the list of links under the title",
+   "kind": "link",
+   "today": "Today's finding",
+   "at": "site/app/research/page.tsx:226",
+   "new": "Finding of the day",
+   "why": "The tab's name."
+  },
+  {
+   "where": "in the list of links under the title",
+   "kind": "link",
+   "today": "The days before it",
+   "at": "site/app/research/page.tsx:228",
+   "new": "Earlier findings",
+   "why": "Says what the link opens."
+  },
+  {
+   "where": "in the list of links under the title",
+   "kind": "link",
+   "today": "Findings library",
+   "at": "site/app/research/page.tsx:229",
+   "new": "Longer studies",
+   "why": "The tab's name."
+  },
+  {
+   "where": "over the finding, on a day that has a new one",
+   "kind": "heading",
+   "today": "Today's finding",
+   "at": "site/components/research/Daily.tsx:123",
+   "new": "Finding of the day",
+   "why": "The date stands on the next line."
+  },
+  {
+   "where": "over the finding, on a day with no new one",
+   "kind": "heading",
+   "today": "The finding of {day}",
+   "at": "site/components/research/Daily.tsx:123",
+   "new": "The newest finding, of {day}",
+   "why": "A visitor should learn at once that nothing newer waits elsewhere."
+  },
+  {
+   "where": "under the moving chart",
+   "kind": "button",
+   "today": "Replay",
+   "at": "site/components/research/motion/Stage.tsx:140",
+   "new": "Play again",
+   "why": "Plainer."
+  },
+  {
+   "where": "under the chart, the finding's facts",
+   "kind": "label",
+   "today": "Table",
+   "at": "site/components/research/Daily.tsx:52",
+   "new": "Taken from",
+   "why": "The words beside it should be the table's plain title, not its code."
+  },
+  {
+   "where": "under the chart, the finding's facts",
+   "kind": "label",
+   "today": "Publisher",
+   "at": "site/components/research/Daily.tsx:53",
+   "new": "Published by",
+   "why": "Reads on into the name beside it."
+  },
+  {
+   "where": "under the chart, the finding's facts",
+   "kind": "label",
+   "today": "Read {day} from the warehouse; taken from the publisher on {day}",
+   "at": "site/components/research/Daily.tsx:54",
+   "new": "Collected from the publisher on {day}",
+   "why": "Two dates for one thing. The day the figures left the publisher is the one a reader needs."
+  },
+  {
+   "where": "under the chart, the finding's facts",
+   "kind": "link",
+   "today": "Data CSV, {n} rows",
+   "at": "site/components/research/Daily.tsx:55",
+   "new": "Download the numbers (CSV, {n} rows)",
+   "why": "A link says what pressing it does."
+  },
+  {
+   "where": "under the finding's facts",
+   "kind": "fold",
+   "today": "The values as a table",
+   "at": "site/components/research/Daily.tsx:60",
+   "new": "The numbers as a table",
+   "why": "'Values' is a programmer's word."
+  },
+  {
+   "where": "under the finding, when a film of it exists",
+   "kind": "heading",
+   "today": "The film of this finding, as posted {day}",
+   "at": "site/components/research/Daily.tsx:74",
+   "new": "This finding as a short film, posted {day}",
+   "why": "Says what the film is."
+  },
+  {
+   "where": "over an earlier finding",
+   "kind": "button",
+   "today": "Back to today's finding, or Back to the newest finding",
+   "at": "site/components/research/Daily.tsx:135",
+   "new": "Back to the newest finding",
+   "why": "True on every day, so one label serves."
+  },
+  {
+   "where": "over the cards of earlier findings",
+   "kind": "heading",
+   "today": "The days before it",
+   "at": "site/components/research/Daily.tsx:150",
+   "new": "Earlier findings",
+   "why": "The heading should name the things, not the days."
+  },
+  {
+   "where": "over the short list of studies under the finding",
+   "kind": "heading",
+   "today": "From the library",
+   "at": "site/app/research/page.tsx:189",
+   "new": "Longer studies",
+   "why": "One name for them everywhere."
+  },
+  {
+   "where": "the head of the list of studies",
+   "kind": "column heads",
+   "today": "Finding, What it found, Grids",
+   "at": "site/app/research/page.tsx:193",
+   "new": "Study, What it found, Where",
+   "why": "Follows the two names."
+  },
+  {
+   "where": "under the list of studies",
+   "kind": "note",
+   "today": "Each opens in the Library with its chart, its data and its method.",
+   "at": "site/app/research/page.tsx:206",
+   "new": "Each opens with its chart, its data and how it was worked out.",
+   "why": "Shorter, and 'the Library' is gone."
+  },
+  {
+   "where": "over the studies",
+   "kind": "heading",
+   "today": "Findings library",
+   "at": "site/app/research/page.tsx:249",
+   "new": "Longer studies",
+   "why": "One name for them everywhere."
+  },
+  {
+   "where": "over the studies, two rows of buttons",
+   "kind": "button",
+   "today": "By grid",
+   "at": "site/components/research/Library.tsx:63",
+   "new": "By place",
+   "why": "The buttons read Texas, California, Central plains."
+  },
+  {
+   "where": "over the studies, two rows of buttons",
+   "kind": "button",
+   "today": "By topic",
+   "at": "site/components/research/Library.tsx:63",
+   "new": "By topic",
+   "why": "Kept."
+  },
+  {
+   "where": "the first button of each row",
+   "kind": "button",
+   "today": "All",
+   "at": "site/components/research/Library.tsx:64",
+   "new": "All",
+   "why": "Kept."
+  },
+  {
+   "where": "beside the studies, the list of their titles",
+   "kind": "heading",
+   "today": "Card index, {n} of {n}",
+   "at": "site/components/research/Library.tsx:78",
+   "new": "Showing {n} of {n} studies",
+   "why": "'Card index' is a library drawer. The new words say what the two numbers are."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "label",
+   "today": "Shown as",
+   "at": "site/components/analysis/FormChart.tsx:76",
+   "new": "Draw it as",
+   "why": "The buttons after it act."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "button",
+   "today": "Lines",
+   "at": "site/lib/chartforms.ts:19",
+   "new": "Lines",
+   "why": "Kept."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "button",
+   "today": "Paired bars",
+   "at": "site/lib/chartforms.ts:21",
+   "new": "Bars side by side",
+   "why": "'Paired' is wrong with three of them."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "button",
+   "today": "Stacked bars",
+   "at": "site/lib/chartforms.ts:23",
+   "new": "Stacked bars",
+   "why": "Kept."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "button",
+   "today": "Small multiples",
+   "at": "site/lib/chartforms.ts:25",
+   "new": "One small chart each",
+   "why": "'Small multiples' is a designer's term."
+  },
+  {
+   "where": "over a study's chart",
+   "kind": "button",
+   "today": "Points with a fitted line",
+   "at": "site/lib/chartforms.ts:27",
+   "new": "Dots with a line through them",
+   "why": "'Fitted' is a statistician's word."
+  },
+  {
+   "where": "under a study",
+   "kind": "fold",
+   "today": "Method and estimates",
+   "at": "site/components/analysis/FindingCard.tsx:106",
+   "new": "Method and estimates",
+   "why": "Kept, as 'Method' is on every page."
+  },
+  {
+   "where": "under a study",
+   "kind": "link",
+   "today": "Downloads: data (CSV), Python, Stata do-file",
+   "at": "site/components/analysis/FindingCard.tsx:190",
+   "new": "Download: the numbers (CSV), the Python code, the Stata code",
+   "why": "Says what each file is. 'Do-file' is known only to Stata's users."
+  },
+  {
+   "where": "under a study, after its source",
+   "kind": "note",
+   "today": "Computed {day}.",
+   "at": "site/components/analysis/FindingCard.tsx:200",
+   "new": "Worked out on {day}.",
+   "why": "Plainer."
+  }
+ ],
+ "terms": [
+  {
+   "term": "finding",
+   "means": "one fact worked out from the data, with its chart and its source"
+  },
+  {
+   "term": "study",
+   "means": "a longer piece of work: a chart, its method, its numbers and its code"
+  },
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "curtailment",
+   "means": "wind or solar power that was available and not taken"
+  },
+  {
+   "term": "power exchange",
+   "means": "power crossing between one grid and its neighbors"
+  },
+  {
+   "term": "transmission charges",
+   "means": "what customers pay for the high-voltage lines, apart from the power itself"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "short ton",
+   "means": "the American ton, two thousand pounds; the coal findings count in these"
+  },
+  {
+   "term": "nominal dollars",
+   "means": "dollars as they were spent that year, with nothing taken off for inflation"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that any spreadsheet can open"
+  },
+  {
+   "term": "Python",
+   "means": "a programming language; the file repeats our sums in it"
+  },
+  {
+   "term": "Stata",
+   "means": "a statistics program many economists use; the file repeats our sums in it"
+  },
+  {
+   "term": "standard error (SE)",
+   "means": "how far an estimate could be off by chance alone"
+  },
+  {
+   "term": "p-value (p)",
+   "means": "the chance of so large a result if nothing real were there"
+  }
+ ],
+ "messages": [
+  {
+   "when": "no study covers both the place and the topic you chose",
+   "today": "No card matches both. Choose All in one row.",
+   "at": "site/components/research/Library.tsx:86",
+   "new": "No study covers both that place and that topic yet. Press All in either row to see more.",
+   "why": "Says what happened and which button to press."
+  },
+  {
+   "when": "no study has been published at all",
+   "today": "No card yet: no finding has run (data/findings/ is empty).",
+   "at": "site/app/research/page.tsx:251",
+   "new": "No study is ready to read yet. The findings of the day are in the other tab.",
+   "why": "Today's words name a folder of ours."
+  },
+  {
+   "when": "a study has no file of one kind",
+   "today": "Stata do-file: not held",
+   "at": "site/components/analysis/FindingCard.tsx:193",
+   "new": "Stata code: none for this study",
+   "why": "'Not held' sounds like a refusal. The same words serve for the numbers and the Python code."
+  },
+  {
+   "when": "a study has no files at all",
+   "today": "Downloads: data (CSV), Python and Stata do-file: not held.",
+   "at": "site/components/analysis/FindingCard.tsx:199",
+   "new": "This study has no files to download. Its numbers are in the table under the chart.",
+   "why": "Says where the numbers are instead."
+  },
+  {
+   "when": "a study leaves out the Mid-Atlantic",
+   "today": "PJM: licensed source needed",
+   "at": "site/data/findings/gas_sets_price.json:282",
+   "new": "Mid-Atlantic (PJM): license needed",
+   "why": "The settled words, with the place first."
+  },
+  {
+   "when": "a study leaves out the Midwest",
+   "today": "MISO: paused while terms are reviewed",
+   "at": "site/data/findings/gas_sets_price.json:277",
+   "new": "Midwest (MISO): paused while terms are reviewed",
+   "why": "Samuel's words kept, with the place first."
+  }
+ ],
+ "later": {
+  "controls": [
+   {
+    "where": "the question form",
+    "kind": "box",
+    "today": "Your question: what should the warehouse analyse?",
+    "at": "site/components/analysis/AskForm.tsx:47",
+    "new": "Your question: what would you like us to work out?",
+    "why": "A person answers it by email, so a person asks."
+   },
+   {
+    "where": "the question form, the example inside the box",
+    "kind": "box",
+    "today": "For example: how often did ERCOT's real-time price fall below zero in each month of 2025, and in which hours?",
+    "at": "site/components/analysis/AskForm.tsx:49",
+    "new": "For example: how often did Texas power sell for less than nothing?",
+    "why": "The same question in words a stranger can picture. The month and the hours are the asker's to add."
+   },
+   {
+    "where": "the question form",
+    "kind": "box",
+    "today": "The tables to read (optional, up to 10): the public tables of the live set, by name. What each holds.",
+    "at": "site/components/analysis/AskForm.tsx:53",
+    "new": "Data to use, if you know which (you may leave this empty)",
+    "why": "'Tables' and 'live set' are our words, and most people should skip it."
+   },
+   {
+    "where": "the question form",
+    "kind": "box",
+    "today": "Find a table by name",
+    "at": "site/components/analysis/AskForm.tsx:54",
+    "new": "Search the data by name",
+    "why": "Follows the label over it."
+   },
+   {
+    "where": "the question form",
+    "kind": "box",
+    "today": "Your email, for the answer",
+    "at": "site/components/analysis/AskForm.tsx:64",
+    "new": "Your email, so we can send the answer",
+    "why": "Says who writes to whom."
+   },
+   {
+    "where": "the question form",
+    "kind": "button",
+    "today": "Ask the warehouse",
+    "at": "site/components/analysis/AskForm.tsx:70",
+    "new": "Send the question",
+    "why": "A person reads it. 'Ask' on this site is the box that answers at once."
+   }
+  ],
+  "messages": [
+   {
+    "when": "the question form finds no data of that name",
+    "today": "No table of that name.",
+    "at": "site/components/analysis/AskForm.tsx:56",
+    "new": "Nothing by that name. Leave this empty and we will find the right data.",
+    "why": "A word of help."
+   },
+   {
+    "when": "the question in the form is too short to send",
+    "today": "A question of at least ten characters",
+    "at": "site/components/analysis/AskForm.tsx:72",
+    "new": "Please write your question first.",
+    "why": "Nobody counts characters."
+   },
+   {
+    "when": "the form still lacks an email address",
+    "today": "and an email address",
+    "at": "site/components/analysis/AskForm.tsx:72",
+    "new": "Please add your email, so the answer can reach you.",
+    "why": "Says why it is asked for."
+   },
+   {
+    "when": "the form explains what happens to the email address",
+    "today": "Stored with the request and used to send the answer; nothing else is done with it, and it is shown to no visitor.",
+    "at": "site/components/analysis/AskForm.tsx:66",
+    "new": "We keep it with your question and use it only to send the answer. No visitor can see it.",
+    "why": "The same promise in shorter sentences."
+   },
+   {
+    "when": "the question in the form has been sent",
+    "today": "Asked at {time} (request {id}). The answer comes by email; the request is listed below with the others.",
+    "at": "site/components/analysis/AskForm.tsx:37",
+    "new": "Your question is in. A person will read it and answer by email.",
+    "why": "The number of the request helps only us."
+   },
+   {
+    "when": "the form has taken all it can that day",
+    "today": "Today's requests are used up.",
+    "at": "site/app/api/analysis/route.ts:64",
+    "new": "We have taken as many questions as we can answer today. Please send yours tomorrow, or try Ask, which answers at once.",
+    "why": "Says why, and what to do next."
+   },
+   {
+    "when": "the form could not send the question",
+    "today": "the queue could not be written: {reason}",
+    "at": "site/app/api/analysis/route.ts:66",
+    "new": "Your question did not reach us. Nothing was lost: please press Send the question again.",
+    "why": "Today's words print an error of the database."
+   }
+  ]
+ },
+ "uses": [
+  {
+   "word": "finding",
+   "means_here": "one sentence with one chart, a new one each day; and also each longer card of the library, with its method and code",
+   "at": "site/app/research/page.tsx:226",
+   "quote": "Today's finding"
+  },
+  {
+   "word": "card",
+   "means_here": "one study of the library: title, chart, three figures, method and downloads",
+   "at": "site/components/research/Library.tsx:78",
+   "quote": "Card index, {shown.length} of {items.length}"
+  },
+  {
+   "word": "library",
+   "means_here": "all the longer studies, on the second tab",
+   "at": "site/components/research/Views.tsx:59",
+   "quote": "label: \"Library\""
+  },
+  {
+   "word": "Today",
+   "means_here": "a tab: the newest approved finding, whatever its date",
+   "at": "site/components/research/Views.tsx:59",
+   "quote": "label: \"Today\""
+  },
+  {
+   "word": "grid",
+   "means_here": "one of the seven grid operators' areas, named by its initials",
+   "at": "site/components/research/Views.tsx:102",
+   "quote": "Grid"
+  },
+  {
+   "word": "Events",
+   "means_here": "a topic: studies that read the tables of storms and heat waves",
+   "at": "site/lib/researchrules.ts:57",
+   "quote": "label: \"Events\""
+  },
+  {
+   "word": "Generators",
+   "means_here": "a topic: power plants in EIA's list",
+   "at": "site/lib/researchrules.ts:58",
+   "quote": "label: \"Generators\""
+  },
+  {
+   "word": "Interchange",
+   "means_here": "a topic: power crossing between grids",
+   "at": "site/lib/researchrules.ts:56",
+   "quote": "label: \"Interchange\""
+  },
+  {
+   "word": "Read",
+   "means_here": "the day ERW took the figures from its own store, beside the day they left the publisher",
+   "at": "site/components/research/Daily.tsx:54",
+   "quote": "Read ... from the warehouse"
+  },
+  {
+   "word": "Table",
+   "means_here": "the code name of ERW's own table behind the finding; elsewhere on the page, the figures set out in rows",
+   "at": "site/components/research/Daily.tsx:52",
+   "quote": "<dt>Table</dt>"
+  },
+  {
+   "word": "not held",
+   "means_here": "a file the site does not have (the Stata code of a study)",
+   "at": "site/components/analysis/FindingCard.tsx:193",
+   "quote": "Stata do-file: not held"
+  },
+  {
+   "word": "Show",
+   "means_here": "a button that opens the library filtered by the two lists; the lists do nothing without it",
+   "at": "site/components/research/Views.tsx:108",
+   "quote": "Show"
+  },
+  {
+   "word": "Computed",
+   "means_here": "the day a study was last worked out from the data",
+   "at": "site/components/analysis/FindingCard.tsx:200",
+   "quote": "Computed {computedDay}."
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today's page opens with the one word 'Research' and no sentence under it, then uses four names for two things. A stranger learns what the page is from one title, and meets a figure worth repeating before the first scroll."
+ },
+ "doubts": [
+  "The question form on this page is for the internal view only; its words wait under 'later'.",
+  "The newest approved finding is of 17 December 2026. If none is approved before 4 January, the page opens on it: the new heading gives its date and does not say 'today'.",
+  "'Finding' (daily) and 'study' (library) are proposals. If Samuel wants one word, the two tabs need two others.",
+  "The place names beside the operators' initials (Texas, California, Central plains) must be the same on every page that lists grids.",
+  "Under each finding stands the code name of our table. The label 'Taken from' needs the table's plain title beside it.",
+  "The headlines and captions of the findings and studies are Samuel's and are left as they are. The request flow, the week's chart and the chart archive are for the internal view and are not written here."
+ ]
+}
