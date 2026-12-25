@@ -15,16 +15,18 @@ const { withBrowser, sleep } = await import(pathToFileURL(path.join(ROOT, "site"
 const flag = (k, d) => { const i = process.argv.indexOf(k); return i < 0 ? d : process.argv[i + 1]; };
 const BASE = flag("--base", "http://localhost:3902"), w = Number(flag("--w", 1440)), phone = w < 600, PAGE = flag("--page", "/thesis/us-lng-export-terminals");
 const TOKEN = process.env.INTERNAL_COSTS_TOKEN ?? "c1002-local-only";
-const geo = /geothermal/.test(PAGE);
+const geo = /geothermal/.test(PAGE), aip = /on-site-power/.test(PAGE), TABS = aip ? 20 : geo ? 17 : 9;
 const kept = JSON.parse(fs.readFileSync(path.join(ROOT, "site", "data", "thesis", `${path.basename(PAGE)}.json`), "utf-8"));
 const bare = (s) => s.replace(/\s+/g, "");
+// the AI power thesis's headings are "## 1. Title" and "## Annex A. Title": its page numbers them in order (lib/thesis/aipmd.ts)
+if (aip) { let n = 0; kept.md = kept.md.replace(/^## (?!References)/gm, () => `## Page ${(n += 1)}. `).replace(/^## References/m, "## Page 99. References"); }
 const secs = Object.fromEntries(kept.md.split(/^## /m).slice(1).map((p) => [Number(p.replace(/^Page /, "").split(".")[0]), p]));
 const want = (n) => bare(secs[n].split("\n").slice(1).filter((l) => !/^\|[-|]+\|$/.test(l)).map((l) => l.replace(/^(\d+)\. /, "$1").replace(/^- /, "").replace(/^#{3,4} /, "")).join("\n").replace(/\[((?:a|[STR](?:\d+|\.\.))(?:, (?:a|[STR]\d+))*)\]/g, "$1").replace(/[|`]|\*\*/g, ""));
 let bad = 0; const say = (ok, what) => { if (!ok) bad += 1; console.log(`${ok ? "ok  " : "FAIL"} ${w} ${what}`); };
 
 await withBrowser(async (h) => {
   await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*"] });
-  const shut = await fetch(BASE + PAGE); say(shut.status === 404 || !(await shut.text()).match(/Sabine Pass|Fervo/), `no cookie: ${shut.status}, and no word of the report`);
+  const shut = await fetch(BASE + PAGE); say(shut.status === 404 || !(await shut.text()).match(/Sabine Pass|Fervo|Socrates/), `no cookie: ${shut.status}, and no word of the report`);
   await h.send("Network.setCookie", { name: "erw_internal", value: createHash("sha256").update(`erw-internal-view:${TOKEN}`).digest("hex"), url: BASE, httpOnly: true });
   await h.send("Network.setCookie", { name: "erw_view", value: "internal", url: BASE });
   await h.send("Emulation.setDeviceMetricsOverride", { width: w, height: phone ? 844 : 900, deviceScaleFactor: 1, mobile: phone });
@@ -42,7 +44,7 @@ await withBrowser(async (h) => {
   };
   const key = async (k, code) => { for (const type of ["rawKeyDown", "keyUp"]) await h.send("Input.dispatchKeyEvent", { type, key: k, code: k, windowsVirtualKeyCode: code }); await sleep(250); };
   const tabs = await h.evaluate("[...document.querySelectorAll('[role=tab]')].map((t) => t.id.slice(4))");
-  say(tabs.length === (/geothermal/.test(PAGE) ? 17 : 9), `${tabs.length} pages: ${tabs.join(", ")}`);
+  say(tabs.length === TABS, `${tabs.length} pages: ${tabs.join(", ")}`);
   for (const t of tabs) {
     await h.evaluate(`location.hash = '${t}'; scrollTo(0, 0); 1`); await sleep(t === tabs[0] ? 2500 : 260);
     const r = await h.evaluate(`(() => { const p = document.getElementById('panel-${t}'), W = document.documentElement.clientWidth, N = document.querySelector('.np'), cs = getComputedStyle(N), nb = N.getBoundingClientRect(), lo = nb.left + parseFloat(cs.paddingLeft), hi = nb.right - parseFloat(cs.paddingRight), vis = (e) => e.getClientRects().length > 0;
@@ -61,7 +63,7 @@ await withBrowser(async (h) => {
     say(r.shown && r.heads === 1 && !r.side && !faults.length, `${t}: ${r.marks} marks, ${r.scales} scaled drawings, "${r.title.split(":")[0]}"${r.side ? ", SIDEWAYS" : ""}${r.heads === 1 ? "" : `, ${r.heads} headlines`}${faults.length ? ` | ${faults.join(" | ")}` : ""}`);
   }
   const full = await h.evaluate("Object.fromEntries([...document.querySelectorAll('#panel-full section[id^=section-]')].map((s) => { const c = s.cloneNode(true); for (const e of c.querySelectorAll('h2, caption, .sr, .sr-only')) e.remove(); return [s.id.slice(8), c.textContent]; }))");
-  const off = Object.keys(secs).map(Number).filter((n) => n && (geo || n !== 12) && bare(full[n] ?? "") !== want(n));
+  const off = Object.keys(secs).map(Number).filter((n) => n && (aip ? n !== 99 : geo || n !== 12) && bare(full[n] ?? "") !== want(n));
   say(!off.length, `the full text is the report's, letter for letter${off.length ? `: not sections ${off.join(", ")}` : ""}`);
   if (off.length) { const n = off[0], a = bare(full[n] ?? ""), b = want(n); let i = 0; while (a[i] === b[i] && i < b.length) i += 1; console.log("     page:", a.slice(Math.max(0, i - 30), i + 60), "\n     report:", b.slice(Math.max(0, i - 30), i + 60)); }
 
@@ -82,12 +84,17 @@ await withBrowser(async (h) => {
   await press("#panel-niche .turn .next"); const turned = await h.evaluate("({ page: document.querySelector('[data-report-tab]').dataset.reportTab, focus: document.activeElement?.tagName, top: scrollY })");
   say(turned.page === tabs[1] && turned.focus === "H1" && turned.top < 260, `the page's foot turns the page: ${JSON.stringify(turned)}`);
   if (phone) {
-    await press(".pages-open"); const n = await h.evaluate("[...document.querySelectorAll('[role=tab]')].filter((e) => e.getClientRects().length).length"); say(n === (geo ? 17 : 9), `the menu shows ${n} pages`);
-    await press(geo ? "#tab-startups" : "#tab-companies"); say(await h.evaluate(`document.querySelector('[data-report-tab]').dataset.reportTab === '${geo ? "startups" : "companies"}' && ![...document.querySelectorAll('[role=tab]')].some((e) => e.getClientRects().length)`), "a page of the menu opens, and the menu shuts");
-    if (!geo) { await h.evaluate("location.hash = 'unit'; 1"); await sleep(300);
+    await press(".pages-open"); const n = await h.evaluate("[...document.querySelectorAll('[role=tab]')].filter((e) => e.getClientRects().length).length"); say(n === TABS, `the menu shows ${n} pages`);
+    await press(geo || aip ? "#tab-startups" : "#tab-companies"); say(await h.evaluate(`document.querySelector('[data-report-tab]').dataset.reportTab === '${geo || aip ? "startups" : "companies"}' && ![...document.querySelectorAll('[role=tab]')].some((e) => e.getClientRects().length)`), "a page of the menu opens, and the menu shuts");
+    if (!geo && !aip) { await h.evaluate("location.hash = 'unit'; 1"); await sleep(300);
     const b = await h.evaluate("[...document.querySelectorAll('#panel-unit .sale')].filter((e) => e.getClientRects().length).length"); await press("#panel-unit .more"); const a = await h.evaluate("[...document.querySelectorAll('#panel-unit .sale')].filter((e) => e.getClientRects().length).length"); say(b === 5 && a > 12, `the buyers open from ${b} to ${a}`); }
   } else {
     await h.evaluate("document.querySelector('[role=tab][aria-selected=true]').focus(); 1"); const was = await h.evaluate("location.hash"); await key("ArrowRight", 39); const now = await h.evaluate("({ hash: location.hash, focus: document.activeElement?.id })"); say(now.hash !== was && now.focus === `tab-${now.hash.slice(1)}`, `the arrow keys turn the pages: ${JSON.stringify(now)}`);
+    if (aip) {
+      const at = () => h.evaluate("document.querySelector('#panel-return .answer b')?.textContent"); await h.evaluate("location.hash = 'return'; 1"); await sleep(300); const was = await at();
+      await h.evaluate("document.querySelector('#panel-return .slide input').focus(); 1"); await key("ArrowLeft", 37); const now = await at(); say(was === "12.5%" && now !== was, `the terms move the return: ${was} to ${now}`);
+      await press("#panel-return .reset button"); say((await at()) === was, "and it goes back"); return 0;
+    }
     if (geo) { await h.evaluate("location.hash = 'map'; 1"); await sleep(300); await press("#panel-map .nm a"); const c = await h.evaluate("({ page: document.querySelector('[data-report-tab]').dataset.reportTab, top: document.getElementById(location.hash.slice(1))?.getBoundingClientRect().top })"); say(c.page === "startups" && c.top > -5 && c.top < 400, `a name on the map opens its profile: ${JSON.stringify(c)}`); return 0; }
     await h.evaluate("location.hash = 'trends'; 1"); await sleep(300); await h.evaluate("document.querySelector('#panel-trends [role=group]').focus(); 1"); await key("ArrowRight", 39); await key("ArrowRight", 39);
     const read = await h.evaluate("document.querySelector('#panel-trends [role=status]')?.innerText.replace(/\\s+/g, ' ')"); say(/^Feb 11\.12|Feb.*11\.19/.test(read ?? ""), `the arrow keys read a month: ${read}`);

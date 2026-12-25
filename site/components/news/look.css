@@ -4,7 +4,7 @@
  * their own classes, as app/tokens.css does for the brand: the title, the standfirst, a section, a panel of inputs, a field,
  * a table, a chart's frame and the little button that gives a source. The words, figures and controls are the tool's.
  */
-.np.look { padding-bottom: 40px; }
+.np .paper-mast { margin-bottom: 30px; }
 .np.look .brand-a {
   --font-serif: var(--np-serif), Georgia, "Times New Roman", serif; --font-sans: var(--np-sans), system-ui, "Segoe UI", sans-serif; --font-mono: var(--np-mono), ui-monospace, Consolas, monospace;
   --color-rule: var(--hair); --color-paper: #FFFFFF; --color-muted: #6B675F; --chart-blue: #175E54; --chart-light: #958F83; font-family: var(--font-sans);
@@ -13,18 +13,6 @@
 .np.look .brand-a [class*="text-[1"]:not([class*="text-[16"]):not([class*="text-[17"]):not([class*="text-[18"]) { font-size: 12px; }
 /* the price board is as wide as the window on the live site; in the paper it keeps the paper's columns */
 .np.look [data-board] { left: 0; width: 100%; translate: none; padding: 0; display: flex; flex-direction: column; } .np.look [data-board] > * { width: 100%; } .np.look [data-board] > [data-licenses] { order: 9; border-top: 1px solid var(--hair); padding-top: 14px; }
-/* ---- the masthead: the paper's name, its line, the sections */
-.np.look :is(.paper-mast, .colophon) p { margin: 0; } .np.look .paper-mast .paper-line { margin: 9px 0 14px; }
-.np .paper-mast { padding: 22px 0 0; margin-bottom: 34px; }
-.np .paper-name { font-family: var(--font-serif); font-weight: 660; letter-spacing: -0.02em; line-height: 1; text-decoration: none; color: var(--ink); }
-.np .paper-mast .paper-name { font-size: clamp(27px, 3.6vw, 46px); }
-.np .paper-line { font-size: 13px; color: var(--grey); margin: 9px 0 14px; }
-.np .paper-mast nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); }
-.np .paper-mast nav a { font-size: 14px; padding: 9px 0; text-decoration: none; margin-bottom: -1px; border-bottom: 3px solid transparent; }
-.np .paper-mast nav a[aria-current="page"] { color: var(--cardinal); font-weight: 600; border-bottom-color: var(--cardinal); }
-/* ---- the colophon */
-.np .colophon { border-top: 3px solid var(--ink); margin-top: 56px; padding-top: 16px; display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 10px 40px; font-size: 13px; line-height: 1.5; color: var(--grey); }
-.np .colophon .paper-name { font-size: 20px; line-height: 1.15; } .np .colophon p:last-child { text-align: right; } .np .colophon a:not(.paper-name) { margin-left: 14px; color: var(--grey); }
 /* ---- the words */
 .np.look .brand-a h1 { font-size: clamp(33px, 4vw, 56px); line-height: 1.05; font-weight: 640; letter-spacing: -0.02em; max-width: 30ch; margin: 0; }
 .np.look .brand-a h1 + p.max-w-3xl { font-family: var(--font-serif); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 64ch; margin: 16px 0 34px; }
@@ -65,9 +53,7 @@
 .np.look .brand-a svg text { font-family: var(--font-sans); }
 .np.look .brand-a details { border-color: var(--hair); } .np.look .brand-a summary { text-decoration: none; }
 @media (max-width: 899px) {
-  .np.look { padding: 0 18px 32px; } .np .paper-mast { padding-top: 16px; margin-bottom: 24px; }
-  .np .paper-mast nav { flex-wrap: nowrap; justify-content: flex-start; gap: 0 20px; overflow-x: auto; scrollbar-width: none; } .np .paper-mast nav a { white-space: nowrap; }
-  .np .colophon { grid-template-columns: minmax(0, 1fr); } .np .colophon p:last-child { text-align: left; } .np .colophon a:not(.paper-name) { margin: 0 14px 0 0; }
+  .np .paper-mast { margin-bottom: 22px; }
 }
 /* ---- the family's EV: the answer is wider than the questions */
 @media (min-width: 1024px) { .np.look [data-ev-one-screen] { grid-template-columns: 350px minmax(0, 1fr); gap: 0 64px; } .np.look [data-ev-results] table { max-width: none; } }
@@ -206,7 +192,6 @@
 .np.look .brand-a details.border-y { border-bottom-width: 0; } .np.look .brand-a :has(> details.border-y:last-child):not(:has(+ * > details.border-y)) > details.border-y:last-child { border-bottom-width: 1px; } .np.look .brand-a :has(> details.border-y:only-child):has(+ * > details.border-y) { margin-bottom: 0; } .np.look .brand-a :has(> details.border-y) + :has(> details.border-y:first-child) { margin-top: 0; }
 /* ---- on a phone: a row of tabs and the line of sections start on a whole word, and tables of sentences are read down and not across */
 @media (max-width: 899px) {
-  .np .paper-mast nav { scroll-snap-type: x proximity; } .np .paper-mast nav a { scroll-snap-align: start; }
   .np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], nav[data-views], h1 + div > nav[aria-label="Views"]) { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], nav[data-views], h1 + div > nav[aria-label="Views"]) > * { flex: none; white-space: nowrap; }
   .np.look .brand-a .research-from-table, .np.look .brand-a .research-from-table :is(tbody, tr, th, td) { display: block; min-width: 0; width: 100%; } .np.look .brand-a .research-from-table thead { display: none; } .np.look .brand-a .research-from-table tr { border-top: 1px solid var(--hair); padding: 10px 0; } .np.look .brand-a .research-from-table :is(th, td) { border: 0 !important; padding: 0 0 3px !important; white-space: normal; } .np.look .brand-a .research-from-table td:last-child { color: var(--grey); font-size: 13px; }
   .np[data-design="look-policy"] .brand-a table:has([data-week-row]), .np[data-design="look-policy"] .brand-a table:has([data-week-row]) :is(tbody, tr, td) { display: block; min-width: 0; width: 100%; } .np[data-design="look-policy"] .brand-a table:has([data-week-row]) thead { display: none; } .np[data-design="look-policy"] .brand-a tr[data-week-row] { border-top: 1px solid var(--ink); padding: 10px 0 12px; } .np[data-design="look-policy"] .brand-a tr[data-week-row] > td { border: 0 !important; padding: 0 0 5px !important; }

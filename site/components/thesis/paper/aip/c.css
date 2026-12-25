@@ -1,0 +1,63 @@
+/*
+ * Energy Research Warehouse (ERW) site, chain 1002 (session 44101): the drawings of four pages of the AI power thesis (PagesC.tsx): the
+ * fifteen deals, the price of a megawatt, the Texas calendar and its permits, and the money of the year. The fills are aip.css.
+ */
+.np :is(.c-deals, .c-prices, .c-time, .c-permits, .c-fourteen) [data-c] { box-sizing: border-box; forced-color-adjust: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+
+/* the fifteen deals */
+.np .c-deals .c-yrs { position: relative; }
+.np .c-lines, .np .c-ticks { position: absolute; inset: 0 106px 0 0; } .np .c-lines u { position: absolute; top: 0; bottom: 0; border-left: 1px solid #E9E5DC; }
+.np .c-ticks > span { position: absolute; bottom: 8px; transform: translateX(-50%); font-family: var(--font-mono); } .np .c-ticks > span[data-first] { transform: none; } .np .c-yrs-head { display: block; padding-bottom: 22px; }
+.np .c-track { position: relative; display: flex; align-items: center; margin-right: 84px; height: 20px; } .np .c-track .rng-part { height: 16px; } .np .c-track .fig { margin-left: 8px; white-space: nowrap; }
+.np .ledger .c-grp th { border-top: 0; border-bottom: 1px solid var(--ink); padding: 14px 0 9px; font-family: var(--font-serif); font-size: 19px; font-weight: 640; }
+.np .ledger tbody + tbody .c-grp th { padding-top: 34px; } .np .ledger .c-grp + tr > * { border-top: 0; }
+.np .c-grp .sqs { display: inline-flex; vertical-align: -4px; margin-right: 14px; --sq: 20px; } .np .c-deals [data-shut] .c-leaves { color: var(--grey); }
+@media (min-width: 900px) { .np .c-deals { table-layout: fixed; } .np .c-w1 { width: 19%; } .np .c-w2 { width: 6%; } .np .c-w3 { width: 32%; } .np .c-w4 { width: 21%; } }
+@media (max-width: 899px) { .np .ledger .c-grp th { display: block; font-size: 18px; } .np .c-grp .sqs { display: flex; margin: 0 0 6px; } .np .c-lines { right: 72px; } .np .c-track { margin-right: 72px; } }
+
+/* what a megawatt has fetched */
+.np .c-prices { position: relative; --tall: 330px; padding-top: 34px; } .np .c-prices ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0 22px; padding-left: 46px; position: relative; }
+.np .c-prices li { display: flex; flex-direction: column; min-width: 0; } .np .c-name { order: 2; padding-top: 10px; font-size: 14px; line-height: 1.36; } .np .c-name b { display: block; font-weight: 600; } .np .c-name .note { display: block; margin-top: 4px; }
+.np .c-levels { position: absolute; top: 34px; left: 0; right: 0; height: var(--tall); } .np .c-levels > span { position: absolute; left: 0; right: 0; border-bottom: 1px solid #E9E5DC; } .np .c-levels > span:first-child { border-bottom-color: var(--ink); } .np .c-levels b { position: absolute; left: 0; bottom: 3px; font: 400 13px/1 var(--font-mono); color: var(--grey); }
+.np .c-col { height: var(--tall); } .np .c-col-in { position: relative; height: 100%; } .np .c-col i { position: absolute; }
+.np .c-fill { left: 0; bottom: 0; width: 76px; height: calc(var(--hi) * 100%); } .np .c-fill[data-c="line"] { border-bottom: 0; } .np .c-cut { left: 0; width: 76px; height: 2px; bottom: calc(var(--lo) * 100%); background: #FFFFFF; }
+.np .c-stem { left: 37px; bottom: 0; height: calc(var(--hi) * 100%); border-left: 1px solid var(--ink); } .np .c-col .rng-pt { left: 38px; margin-bottom: -6px; } .np .c-at-lo { bottom: calc(var(--lo) * 100%); } .np .c-at-hi { bottom: calc(var(--hi) * 100%); }
+.np .c-price { position: absolute; left: 0; bottom: calc(var(--hi) * 100% + 9px); font-size: 18px; line-height: 1; white-space: nowrap; background: #FFFFFF; padding: 1px 4px 1px 0; }
+@media (max-width: 1199px) { .np .c-price { font-size: 15px; } }
+@media (max-width: 899px) {
+  .np .c-prices { padding-top: 0; } .np .c-levels { display: none; } .np .c-prices ol { grid-template-columns: minmax(0, 1fr); padding: 0; } .np .c-prices li { border-top: 1px solid var(--hair); padding: 9px 0 13px; } .np .c-name { order: 0; padding: 0 0 7px; }
+  .np .c-col { height: 16px; } .np .c-col-in { margin-right: 104px; } .np .c-fill { height: 100%; width: calc(var(--hi) * 100%); } .np .c-fill[data-c="line"] { border-bottom: 1.5px solid var(--ink); border-left: 0; } .np .c-cut { bottom: 0; height: 100%; width: 2px; left: calc(var(--lo) * 100%); }
+  .np .c-stem { left: 0; bottom: 7px; height: 0; width: calc(var(--hi) * 100%); border-left: 0; border-top: 1px solid var(--ink); } .np .c-col .rng-pt { bottom: 2px; margin-bottom: 0; } .np .c-col .c-at-lo { left: calc(var(--lo) * 100%); } .np .c-col .c-at-hi { left: calc(var(--hi) * 100%); }
+  .np .c-price { left: calc(var(--hi) * 100% + 10px); bottom: 1px; font-size: 14px; }
+}
+.np .c-fourteen { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 0 5px; } .np .c-fourteen .sqs { display: grid; gap: 5px; } .np .c-fourteen .sqs i { width: auto; height: auto; aspect-ratio: 1; }
+.np .c-under { margin-top: 9px; font-size: 14px; line-height: 1.3; } .np .c-under b { display: block; font-size: 24px; font-weight: 400; line-height: 1.15; }
+@media (max-width: 899px) { .np .c-under { font-size: 12.5px; } }
+
+/* the Texas calendar */
+.np .c-axis { position: relative; height: 26px; border-bottom: 1px solid var(--ink); } .np .c-axis span { position: absolute; bottom: 0; padding: 0 0 5px 6px; border-left: 1px solid var(--ink); font-size: 13px; line-height: 1.2; color: var(--grey); white-space: nowrap; } .np .c-axis span[data-year] { color: var(--ink); font-weight: 600; }
+.np .c-time ul { list-style: none; margin: 0; padding: 0; } .np .c-time li { font-size: 14px; line-height: 1.42; }
+.np .c-time b { font-weight: 600; } .np .c-words { padding: 7px 18px 0 0; } .np .c-words > * { display: block; } .np .c-days { color: var(--cardinal); } .np .c-words .note { margin-top: 2px; } .np .c-due > b { display: block; }
+.np .c-line { position: relative; height: 20px; } .np .c-line .rng-bar { height: 20px; left: calc(var(--s) / var(--zone) * 100%); width: calc(var(--len) / var(--zone) * 100%); }
+@media (min-width: 900px) {
+  .np .c-time-in { display: grid; grid-template-columns: var(--zones); --zone: var(--left); } .np .c-stops { padding-top: 14px !important; } .np .c-stops li + li { margin-top: 26px; } .np .c-words { margin-left: calc(var(--s) / var(--zone) * 100%); }
+  .np .c-dues { display: grid; grid-template-columns: var(--cuts); } .np .c-dues li { display: contents; }
+  .np .c-lead { position: relative; border-left: 1px solid var(--ink); } .np .c-lead .rng-pt { top: -6px; left: -0.5px; } .np .c-due { padding: 26px 16px 0 11px; max-width: 520px; font-size: 14px; line-height: 1.42; } .np .c-due[data-back] { text-align: right; padding: 26px 11px 0 0; }
+}
+@media (max-width: 899px) {
+  .np .c-axis span:not([data-year]) { display: none; } .np .c-time-in { --zone: var(--all); } .np .c-time li { padding: 12px 0 11px; border-bottom: 1px solid var(--hair); } .np .c-line, .np .c-line .rng-bar { height: 14px; }
+  .np .c-lead { display: block; position: relative; height: 14px; } .np .c-lead::before { content: ""; position: absolute; left: 0; right: 0; top: 6.5px; border-top: 1px solid var(--hair); } .np .c-lead .rng-pt { top: 1px; left: calc(var(--s) / var(--all) * 100%); } .np .c-due { padding-top: 5px; }
+}
+/* the permits: the median is what the headline says */
+.np .c-permit { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 4px 24px; align-items: end; border-top: 1px solid var(--hair); padding: 10px 0 14px; font-size: 14px; line-height: 1.38; } .np .c-permit b { font-weight: 600; } .np .c-permit:first-child { border-top: 0; }
+.np .c-permit-in { position: relative; height: 62px; margin-right: 96px; } .np .c-permit-in .rng-bar { bottom: 0; height: 20px; } .np .c-median { position: absolute; bottom: 27px; margin-left: -1.5px; color: var(--cardinal); font-size: 30px; line-height: 1; letter-spacing: -0.04em; } .np .c-median-at { position: absolute; bottom: -4px; height: 30px; width: 3px; margin-left: -1.5px; background: var(--cardinal); outline: 1.5px solid #FFFFFF; } .np .c-ends { position: absolute; bottom: 0; line-height: 20px; white-space: nowrap; }
+@media (max-width: 899px) { .np .c-permit { grid-template-columns: minmax(0, 1fr); } .np .c-permit-in { height: 54px; margin-right: 88px; } }
+
+/* four kinds of money */
+.np .c-kinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 44px; } .np .c-kinds .rng-name b { line-height: 1.3; }
+@media (max-width: 899px) { .np .c-kinds { grid-template-columns: minmax(0, 1fr); } }
+.np .c-fall { list-style: none; margin: 0; padding: 26px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); } .np .c-fall li > div { height: 190px; display: flex; flex-direction: column; justify-content: flex-end; border-bottom: 1px solid var(--ink); padding-right: 14px; } .np .c-fall i { display: block; flex: none; background: var(--ink); print-color-adjust: exact; } .np .c-fall .fig { font-size: 20px; line-height: 1.5; } .np .c-fall .fig[data-end] { color: var(--cardinal); } .np .c-fall p { font-size: 14px; margin-top: 7px; }
+/* two short drawings of tall bars: the name stands level with its bar, and the rule needs no words over it, since the first row is what it marks */
+.np :is([data-scale="leave"], [data-scale="fee"], [data-scale="worth"]) .rng-row { align-items: center; } .np [data-scale="leave"] > .rng-axis { display: none; }
+.np .c-track .fig { background: #FFFFFF; position: relative; padding-right: 3px; }
+@media (max-width: 899px) { .np .ledger .c-grp + tr { border-top: 0; } }

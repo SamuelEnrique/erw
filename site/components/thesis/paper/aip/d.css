@@ -1,0 +1,57 @@
+/*
+ * Energy Research Warehouse (ERW) site, chain 1002 (session 44101): the drawings of PagesD.tsx (investors, first, startups, buyers) in the AI
+ * power thesis, inside .np like all of the look. The fills are those of aip.css.
+ */
+.np :is(.d-cell i, .d-squares i, .d-sq, .d-sum i, .d-in i, .d-firms i) { display: block; box-sizing: border-box; flex: none; background: var(--ink); forced-color-adjust: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.np :is(.d-squares i, .d-sq, .d-sum i)[data-c="red"], .np .d-grid [data-lead] .d-cell i { background: var(--cardinal); }
+.np .d-firms i { background: var(--quiet); }
+.np :is(.d-squares i, .d-sq, .d-in i)[data-c="line"] { background: #FFFFFF; border: 1.5px solid var(--ink); }
+.np .d-in i[data-c="dash"] { background: #FFFFFF; border: 1.5px dashed var(--ink); } .np .d-in i[data-c="grey"] { background: var(--quiet); }
+.np .d-floor { margin-top: 20px; max-width: 44em; }
+
+/* investors by companies */
+.np .d-grid { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; line-height: 1.35; }
+.np .d-grid th, .np .d-grid td { text-align: left; font-weight: 400; padding: 0; border-top: 1px solid var(--hair); } .np .d-grid thead th { border-top: 0; border-bottom: 1px solid var(--ink); font-size: 13px; color: var(--grey); vertical-align: bottom; padding-bottom: 7px; }
+.np .d-grid thead .d-who { width: 238px; } .np .d-grid thead .d-n { width: 84px; } .np .d-grid tbody .d-who { padding: 9px 12px 10px 0; font-weight: 600; } .np .d-grid tbody .d-n { font-size: 19px; } .np .d-grid tbody :is(th, td) { vertical-align: middle; }
+.np .d-grid [data-lead] .d-who, .np .d-grid [data-lead] .d-n { color: var(--cardinal); }
+.np .d-grid .d-co-head span { display: block; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; margin: 0 auto; width: 18px; line-height: 18px; color: var(--ink); } .np .d-co-head a { text-decoration: none; } .np .d-co-head a:hover { text-decoration: underline; }
+.np .d-grid tbody .d-cell { border-left: 1px solid #E9E5DC; } .np .d-cell i { width: 18px; height: 18px; margin: 0 auto; } .np .d-phone { display: none; }
+
+/* seven problems */
+.np .d-prob { display: grid; grid-template-columns: 3.5fr 1.9fr 2.2fr 2.5fr 2.7fr; gap: 0 30px; border-top: 1px solid var(--hair); padding: 16px 0 20px; font-size: 14px; line-height: 1.5; }
+.np .d-prob-heads { border-top: 0; border-bottom: 1px solid var(--ink); padding: 0 0 7px; font-size: 13px; color: var(--grey); align-items: end; } .np .d-prob-heads + .d-prob { border-top: 0; }
+.np .d-prob .subhead { font-size: 23px; } .np .d-by-whom { margin-top: 7px; } .np .d-only { display: none; }
+.np .d-firms { list-style: none; margin: 0 0 7px; padding: 0; } .np .d-firms li { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 600; line-height: 1.3; padding: 2px 0 5px; } .np .d-firms i { width: 16px; height: 16px; }
+.np .d-missing { font-family: var(--font-serif); font-size: 18px; line-height: 1.32; color: var(--cardinal); } .np .d-crowded { margin-top: 32px; }
+.np .d-cost { font-family: var(--font-serif); font-size: 19px; line-height: 1.35; } .np .d-price .ledger th:first-child { width: 22%; } .np .d-price .ledger th:last-child { width: 28%; }
+
+/* the 34 in one line: a square is as wide in a group of three as in one of thirteen */
+.np .d-line { display: flex; gap: 26px; padding-top: 6px; } .np .d-line > div { flex: var(--k) var(--k) calc((var(--k) - 1) * 5px); min-width: 0; }
+.np .d-squares { display: flex; gap: 5px; } .np .d-squares i { flex: 1 1 0; min-width: 0; aspect-ratio: 1; }
+.np .d-rung { margin-top: 9px; font-size: 14px; line-height: 1.32; } .np .d-rung b { display: block; font-weight: 400; font-size: 34px; line-height: 1.15; letter-spacing: -0.05em; } .np .d-rung[data-c="red"] b { color: var(--cardinal); }
+.np .d-tables { margin-top: 26px; } .np .d-tables section { padding-top: 24px; } .np .d-tables .smallhead { font-size: 22px; margin-bottom: 8px; } .np .d-tables .smallhead .d-sq { display: inline-block; width: 15px; height: 15px; margin-right: 10px; }
+.np .d-sum { --full: 110px; display: flex; align-items: center; gap: 8px; } .np .d-sum i { height: 14px; }
+.np .d-from { margin: 0; } .np .d-from > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 0 20px; border-top: 1px solid var(--hair); padding: 9px 0 10px; font-size: 15px; line-height: 1.45; } .np .d-from dt { font-weight: 600; } .np .d-from dd { margin: 0; } .np .d-from > div:first-child { border-top: 0; padding-top: 4px; }
+
+/* a buyer and its plants */
+.np .d-buyer { display: grid; grid-template-columns: 178px minmax(0, 1fr); gap: 0 24px; border-top: 1px solid var(--ink); padding: 9px 0 12px; } .np .d-buyer .smallhead { padding-top: 4px; }
+.np .d-plant { display: grid; grid-template-columns: 206px minmax(0, 1fr) 270px; gap: 0 20px; align-items: center; font-size: 14px; line-height: 1.38; } .np .d-buyer:not(.d-axis) .d-plant { min-height: 44px; } .np .d-plant + .d-plant { border-top: 1px solid var(--hair); }
+.np .d-track { align-self: stretch; } .np .d-in { position: relative; height: 100%; min-height: 26px; margin-right: 58px; } .np .d-in u { position: absolute; top: 0; bottom: 0; border-left: 1px solid #E9E5DC; text-decoration: none; }
+.np .d-in i { position: absolute; left: 0; top: 50%; height: 20px; margin-top: -10px; } .np .d-in .fig { position: absolute; top: 50%; transform: translateY(-50%); background: #FFFFFF; font-size: 15px; line-height: 1.2; padding-right: 3px; }
+.np .d-axis { border-top: 0; padding: 0; } .np .d-axis .d-in span { position: absolute; bottom: 4px; transform: translateX(-50%); font-family: var(--font-mono); font-size: 13px; letter-spacing: -0.02em; color: var(--grey); } .np .d-axis .d-in span[data-first] { transform: none; }
+
+@media (min-width: 900px) {
+  .np .d-tables .ledger { table-layout: fixed; } .np .d-tables .ledger th:nth-child(1) { width: 13%; } .np .d-tables .ledger :is(th, td):nth-child(2) { width: 18%; } .np .d-tables .ledger thead th:nth-child(3) { width: 16%; } .np .d-tables .ledger thead th:nth-child(4) { width: 15%; } .np .d-tables .ledger thead th:nth-child(5) { width: 21%; }
+  .np .d-early .ledger thead th:nth-child(3) { width: 160px; }
+}
+@media (min-width: 900px) and (max-width: 1199px) { .np .d-grid thead .d-who { width: 190px; } .np .d-cell i { width: 14px; height: 14px; } .np .d-prob { gap: 0 20px; } .np .d-buyer { grid-template-columns: 130px minmax(0, 1fr); } .np .d-plant { grid-template-columns: 150px minmax(0, 1fr) 190px; } }
+@media (max-width: 899px) {
+  .np .d-grid, .np .d-grid tbody { display: block; } .np .d-grid thead { display: none; } .np .d-grid tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 18px; border-top: 1px solid var(--hair); padding: 10px 0 11px; } .np .d-grid tr:first-child { border-top-color: var(--ink); }
+  .np .d-grid tbody :is(.d-who, .d-n, .d-cell) { border: 0; padding: 0; } .np .d-grid tbody .d-who { flex: 1 0 calc(100% - 46px); } .np .d-grid tbody .d-n { margin-left: auto; } .np .d-cell { display: none; } .np .d-cell[data-in] { display: flex; align-items: center; gap: 8px; min-height: 28px; font-size: 14px; } .np .d-grid tr .d-cell[data-in] { padding: 0; }
+  .np .d-cell i { width: 15px; height: 15px; margin: 0; } .np .d-wide { display: none; } .np .d-phone { display: inline; }
+  .np .d-prob { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 16px 0 20px; border-top-color: var(--ink); } .np .d-prob-heads { display: none; } .np .d-only { display: block; font-size: 13px; color: var(--grey); margin-bottom: 2px; }
+  .np .d-line { display: block; } .np .d-line > div { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--hair); padding: 9px 0 11px; } .np .d-rung { order: -1; margin: 0 0 7px; display: flex; align-items: baseline; gap: 10px; font-size: 15px; } .np .d-rung b { font-size: 24px; min-width: 30px; }
+  .np .d-squares i { flex: 0 0 19px; } .np .d-fold[data-fold="1"] tbody tr:nth-child(n + 6):not(:target) { display: none; } .np .d-price .ledger :is(th, td) { width: auto !important; }
+  .np .d-sum { --full: 220px; padding: 4px 0; } .np .d-from > div { grid-template-columns: minmax(0, 1fr); }
+  .np .d-buyer { grid-template-columns: minmax(0, 1fr); gap: 4px; } .np .d-plant { grid-template-columns: minmax(0, 1fr); gap: 3px; } .np .d-buyer:not(.d-axis) .d-plant { padding: 8px 0 9px; } .np .d-axis .d-plant > span, .np .d-axis > span { display: none; } .np .d-in { height: 26px; } .np .d-axis .d-in span { font-size: 12.5px; }
+}
