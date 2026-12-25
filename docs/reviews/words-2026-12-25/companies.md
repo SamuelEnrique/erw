@@ -37,7 +37,7 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 | 51.29 | under the table | Previous {50}; Next {50} | Previous 50; Next 50 | |
 | 51.30 | beside the first sentence | Built from the warehouse's own tables and nothing else: no figure is typed in and no model is asked. | One entry for each EIA number, or for each name without one. | |
 | 51.31 | the source line at the foot | Built {day} from the public rows of {8} of the {13} tables it reads ({5} held for a license add nothing) | From EIA's lists, Texas's list of waiting projects and the nuclear regulator's; dates differ | |
-| 51.32 | Message: the list could not be read | The company database's file could not be read; the tables are on Data and methods. | The list of companies did not arrive. Reload the page in a few minutes. | |
+| 51.32 | Message: the list could not be read | The company database's file could not be read; the tables are on Data and methods. | The list of companies did not load. Reload the page in a minute. | |
 | 51.33 | Message: no company fits what was typed or picked | No listed company matches. Every company. | No company fits. Try one word of its full name, as EIA writes it: Consolidated Edison, not Con Ed. Or go back to every company. | |
 | 51.34 | Message: a choice we may not show | {Deals} (license needed) | {Deals}: not shown without the publishers' permission | |
 | 51.35 | Message: a company with nothing of that kind | 0 | none | |
@@ -46,8 +46,8 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 
 **Defined on this page, on pointing at the word:**
 
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- utility: the company or agency that delivers power to an area's homes and businesses
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- utility: a company or agency that sells power or runs the wires in one area
 - independent power producer: a company that makes power to sell and has no homes to serve
 - power marketer: a company that buys and resells power, often with no plants of its own
 - developer: a company that finds sites, builds on them, and often sells them on
@@ -58,9 +58,9 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 - part-owned: the company's share of a plant that has more than one owner
 - nuclear regulator (NRC): U.S. Nuclear Regulatory Commission, the federal agency that licenses reactors
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

@@ -17,13 +17,13 @@
  "title": {
   "today": "In review",
   "at": "site/app/in-review/page.tsx:35",
-  "new": "Not open yet"
+  "new": "The page you asked for is not open yet"
  },
  "line": {
   "today": "This tool is in review and will open when it is approved.",
   "at": "site/app/in-review/page.tsx:36",
-  "new": "We are still checking this page, and it will open when that is done. The ones below are open to everyone.",
-  "template": "We are still checking this page, and it will open when that is done. The ones below are open to everyone.",
+  "new": "We are still checking this page, and it will open when that is done. The pages below are open now.",
+  "template": "We are still checking this page, and it will open when that is done. The pages below are open now.",
   "figures": [],
   "no_file": "The page stands for any address that is shut; no figure belongs to it."
  },
@@ -38,16 +38,16 @@
    "kind": "browser tab",
    "today": "In review",
    "at": "site/app/in-review/page.tsx:20",
-   "new": "Not open yet",
-   "why": "'In review' is what we do; the visitor wants to know what he can do."
+   "new": "The page you asked for is not open yet",
+   "why": "With no subject, 'Not open yet' said that the whole site had not opened."
   },
   {
    "where": "over the list of open pages",
    "kind": "heading",
    "today": "Open now",
    "at": "site/app/in-review/page.tsx:40",
-   "new": "Open to everyone",
-   "why": "The same words as on the counts of our data."
+   "new": "Open now",
+   "why": "Kept. 'Open to everyone' was read as the free part of a paid site."
   },
   {
    "where": "the first link of the list",
@@ -72,8 +72,8 @@
    "when": "only a few pages are open to visitors, as before 4 January",
    "today": "Open now",
    "at": "site/app/in-review/page.tsx:40",
-   "new": "These pages are open so far. More open on 4 January 2027.",
-   "why": "Until the opening the list is four films long; a date turns a shut door into an appointment. To be taken down on the day."
+   "new": "These pages are open so far. More will open on 4 January 2027, and this may be one of them.",
+   "why": "'More open' was read as a door left wider, and all three asked whether their own page opens that day."
   }
  ],
  "uses": [
@@ -144,7 +144,7 @@
    "line": {
     "today": "State production taxes on a month of oil, gas or condensate in Texas, Louisiana and New Mexico: the base rate, the reduced rates and exemptions, and",
     "at": "site/lib/pages.ts:55",
-    "new": "What three states take from a month of oil and gas, and what their exemptions save."
+    "new": "What Texas, Louisiana and New Mexico take in tax from an oil or gas well."
    }
   },
   {
@@ -157,7 +157,7 @@
    "line": {
     "today": "Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter,",
     "at": "site/lib/pages.ts:58",
-    "new": "The jobs and taxes a new power plant or datacenter could bring where it is built."
+    "new": "An estimate of the local jobs and taxes from a new power plant or datacenter."
    }
   },
   {
@@ -170,7 +170,7 @@
    "line": {
     "today": "What a grid battery of your size and duration earned in ERCOT and CAISO from energy and ancillary services together, by year and by stream, and",
     "at": "site/lib/pages.ts:68",
-    "new": "What a grid battery could have earned, and whether that would repay its cost."
+    "new": "What a grid battery could have earned by buying power cheap and selling it later, and whether that repays its cost."
    }
   },
   {
@@ -196,7 +196,7 @@
    "line": {
     "today": "What a MWh costs to buy at each ISO's main hub, weighted by when the grid uses it; when power is cheap by hour of day; cost against carbon; and what",
     "at": "site/lib/pages.ts:71",
-    "new": "What a large datacenter would have paid for its electricity, grid by grid."
+    "new": "What a large datacenter would have paid for its electricity, region by region."
    }
   },
   {
@@ -235,7 +235,14 @@
    "line": {
     "today": "Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity",
     "at": "site/lib/pages.ts:91",
-    "new": "How close a grid came to running short, hour by hour, on any day."
+    "new": "How close each big grid came to running short of power, on any day since July 2018.",
+    "figures": [
+     {
+      "text": "July 2018",
+      "file": "site/data/conditions/index.json",
+      "how": "The first day of the record of each of the seven grid operators."
+     }
+    ]
    }
   },
   {
@@ -300,7 +307,7 @@
    "line": {
     "today": "Wind and solar output curtailed, by grid, by day, month and hour, as a share of available output; where power is priced under USD 5 per MWh, by hub",
     "at": "site/lib/pages.ts:99",
-    "new": "Wind and solar power that was available and not taken, month by month."
+    "new": "How much wind and solar electricity went unused each month, and the reason given."
    }
   },
   {
@@ -313,7 +320,7 @@
    "line": {
     "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each",
     "at": "site/lib/pages.ts:101",
-    "new": "The places and hours in which wind and solar power went unused, or sold below zero."
+    "new": "The places and hours in which sellers paid to have their power taken."
    }
   },
   {
@@ -326,7 +333,7 @@
    "line": {
     "today": "Every EIA generator and ISO queue position on one US map, with filters; and, on the Resources tab, the natural resource itself: wind, sun, geothermal",
     "at": "site/lib/pages.ts:112",
-    "new": "Every US power plant and large battery, running or planned, on one map."
+    "new": "US power plants and large batteries on the federal list, running or planned, on one map."
    }
   },
   {
@@ -339,7 +346,7 @@
    "line": {
     "today": "Datacenter facilities from the news, nine operators' site lists and the ISO queues: operator, place, MW, status.",
     "at": "site/lib/pages.ts:113",
-    "new": "The datacenters built and planned, added up grid by grid."
+    "new": "How much power datacenters and other large users have asked for, signed for and are using."
    }
   },
   {
@@ -352,7 +359,7 @@
    "line": {
     "today": "The US battery fleet by ISO, state and planned year, and how the batteries charge and discharge each hour and day; on the build-out tab, how much",
     "at": "site/lib/pages.ts:116",
-    "new": "The large batteries on the US grid: how many, where, and how they are used."
+    "new": "How many large batteries the US grid has, and when they fill and empty."
    }
   },
   {
@@ -391,7 +398,7 @@
    "line": {
     "today": "The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and",
     "at": "site/lib/pages.ts:130",
-    "new": "How much new power is waiting to connect in the West and the Southeast."
+    "new": "Power plants and batteries waiting to be connected in the West and the Southeast, utility by utility."
    }
   },
   {
@@ -404,7 +411,7 @@
    "line": {
     "today": "Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when",
     "at": "site/lib/pages.ts:131",
-    "new": "Which states have the most battery power, and where more is planned."
+    "new": "The large batteries of any two states side by side, and those still planned."
    }
   },
   {
@@ -443,7 +450,7 @@
    "line": {
     "today": "What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids,",
     "at": "site/lib/pages.ts:142",
-    "new": "Winter storms, heat waves and other hard days on the grid, hour by hour."
+    "new": "What winter storms and heat waves did to power prices and to demand."
    }
   },
   {
@@ -521,7 +528,7 @@
    "line": {
     "today": "Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the",
     "at": "site/lib/pages.ts:165",
-    "new": "Sets of questions for a class, each worked from this site's data."
+    "new": "Eleven sets of questions for a class, each worked from this site's data."
    }
   },
   {
@@ -534,7 +541,7 @@
    "line": {
     "today": "For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every",
     "at": "site/lib/pages.ts:167",
-    "new": "What driving costs in your state on gasoline and on electricity, for a family to work out."
+    "new": "What a year of driving costs in your state, on gasoline and on electricity."
    }
   },
   {
@@ -547,7 +554,7 @@
    "line": {
     "today": "Every public table with its dates, rows, source and license; the data standard and the methods.",
     "at": "site/lib/pages.ts:174",
-    "new": "Where every figure comes from, with its download and the line to cite."
+    "new": "Where our figures come from, with the tables to download and cite."
    }
   },
   {
@@ -578,7 +585,7 @@
   }
  ],
  "doubts": [
-  "A stranger wanted to know which page was shut, what it would show and when. Samuel's word of 4 December 2026 keeps the heading one generic line for every address, and I kept to it.",
+  "All three readers wanted to know which page was shut and the day it opens. Samuel's word of 4 December 2026 keeps the heading one generic line for every address, and I kept to it. The line under it could still say more without naming the page: the code knows which addresses open on 4 January 2027, and for those it can read 'It opens on 4 January 2027.'",
   "The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.",
   "The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.",
   "The date in the message is the day named for the opening. If it moves, the message must move with it."

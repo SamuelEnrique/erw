@@ -32,7 +32,7 @@ A visitor asks: What has wholesale power cost in Texas over the last thirty days
 | 14.24 | the comparison table | A less B, USD/MWh | {Texas} minus {Southern California}, USD per megawatt-hour | |
 | 14.25 | the comparison table | Hours | Hours compared | |
 | 14.26 | the comparison table | Hours below zero | Hours when {Texas} was cheaper | |
-| 14.27 | Message: always, under the title | (nothing) | This is the plain average of four of ERCOT's hubs: North, South, Houston and West. The last 30 days, in Texas time. | |
+| 14.27 | Message: always, under the title | (nothing) | This is the plain average of four of ERCOT's hubs: North, South, Houston and West. The last 30 days, in Central time. | |
 | 14.28 | Message: always, under the newest price | The chart and table below are filled once a day, to the end of the last full day. | This price is read every 15 minutes. The chart and the table are filled once a day, so they can end up to a day earlier. | |
 | 14.29 | Message: a grid whose real-time prices are not drawn | this page draws no | We have no real-time history for {grid}. The price above is the newest one published. | |
 | 14.30 | Message: the real-time prices did not load | real time | The real-time prices did not load. Reload the page in a minute. | |
@@ -47,18 +47,19 @@ A visitor asks: What has wholesale power cost in Texas over the last thirty days
 **Defined on this page, on pointing at the word:**
 
 - hub: a set of points on the wires whose average price stands for an area
-- zone: an area whose utilities pay one average price; hubs are for trading
+- zone: an area where everyone buying power for customers pays one average price
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
-- peak hours: 6 a.m. to 10 p.m. on working days; in California, Saturdays too
+- peak hours: 6 a.m. to 10 p.m. on working days; California's market adds Saturdays
 - off-peak hours: nights, Sundays, holidays and, outside California, Saturdays
 - median: the middle value, with half of the others above it and half below
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 

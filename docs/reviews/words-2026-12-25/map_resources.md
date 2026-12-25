@@ -60,14 +60,14 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 | 44.52 | under the map | Interconnection queue by county, MW asked for | Projects that asked to connect, MW asked for, by county | |
 | 44.53 | under the map | {count} classes of the source, each named on hover | {count} classes, one color each; point at a place to read which | |
 | 44.54 | under the map | one mark a row of the source | each mark is one place on the publisher's list | |
-| 44.55 | the foot | Method note | Method | |
+| 44.55 | the foot | Method note | How these figures are worked out | |
 | 44.56 | in that part | Layers not held | What ERW does not have | |
 | 44.57 | in that part | Vintage; The source's grain; How it was reduced; On hover | Which years; How fine the source is; How we simplified it; What pointing shows | |
 | 44.58 | Message: the layer has no value at that place | no value in the source here | no figure for this spot | |
 | 44.59 | Message: nothing that is ticked lies under the pointer | No layer has anything here. | Nothing you ticked covers this spot. Try another place, or tick another layer. | |
 | 44.60 | Message: a layer is on its way | reading | on its way | |
 | 44.61 | Message: a layer did not arrive | not read | did not arrive: untick it and tick it again | |
-| 44.62 | Message: the list of layers itself could not be read | layers not read | The list of layers could not be read. Reload the page in a few minutes. | |
+| 44.62 | Message: the list of layers itself could not be read | layers not read | The list of layers did not load. Reload the page in a minute. | |
 | 44.63 | Message: a layer ERW does not have | not held | not on this map | |
 | 44.64 | Message: on that word, for the gross capacity factor | Not fetched: no gross capacity factor was found among the files the laboratory (NLR, until 2025 NREL) offers without a key | The laboratory gives this layer only to registered users, so it is not on this map. | |
 | 44.65 | Message: on that word, for uranium and critical minerals | Not fetched: USGS's mineral deposit databases are served from mrdata.usgs.gov, whose robots file disallows every path to every agent | The U.S. Geological Survey publishes these maps, but its site blocks automatic downloads, so they are not on this one. | |
@@ -80,9 +80,9 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 **Defined on this page, on pointing at the word:**
 
 - geothermal: power made with the heat of the earth
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - Lower 48: the United States without Alaska and Hawaii
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
@@ -96,7 +96,7 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 - critical minerals: minerals the federal government calls essential, whose supply could be cut off
 - square of the map: the map is made of squares, each with one average value
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- license needed: the publisher's permission is needed before this figure can be shown here
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

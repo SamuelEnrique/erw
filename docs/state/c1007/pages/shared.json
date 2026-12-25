@@ -851,24 +851,24 @@
    "kind": "label",
    "today": "Rows in the warehouse",
    "at": "site/components/look/WarehouseCounts.tsx:31",
-   "new": "Rows of data",
-   "why": "'The warehouse' is our name for a set of tables."
+   "new": "Rows of data we hold, open or not",
+   "why": "The count takes in rows no visitor may see; it is said beside the number."
   },
   {
    "where": "the counts of our data",
    "kind": "label",
    "today": "Tables",
    "at": "site/components/look/WarehouseCounts.tsx:35",
-   "new": "Tables",
-   "why": "Kept."
+   "new": "Tables we hold",
+   "why": "As the count before it."
   },
   {
    "where": "the counts of our data",
    "kind": "label",
    "today": "Public",
    "at": "site/components/look/WarehouseCounts.tsx:39",
-   "new": "Open to everyone",
-   "why": "'Public' beside a count of rows could mean publicly owned."
+   "new": "Of these, free to publish",
+   "why": "'Open to everyone' beside a number was read as a number of what, and not all of it can be opened here."
   },
   {
    "where": "after a table's name: the publisher's own figures",
@@ -1340,6 +1340,7 @@
   "why": "These lines stand on every page. Today they say 'held', 'live set', 'status file' and the names of tables and suppliers; a stranger meets them wherever something is missing, which is where he decides whether to trust the rest."
  },
  "doubts": [
+  "Third count, 'Public' (616 tables, 178,828,531 rows on 25 December 2026): it takes in 59 tables, 5,267,461 rows, that the site's own license record (site/data/table_verdicts.json) calls unsettled, 50 of them 'license needed'. Free to publish are 557 tables with 173,561,070 rows. warehouse/metadata/build_status.py should count by the license record before the opening; until it does, the new label is not true either.",
   "The one-line description keeps Samuel's sentence of 18 October 2026 whole and trades the eleven nouns after it for three plain clauses. All three readers stopped at 'live' (the labels say 'collected on {date}') and at 'the record', which they take for EIA's. If he agrees: 'Published figures on the US energy system, each with its source: what power, gas and oil cost, how electricity is made and used, and what is being built.'",
   "The words of the Ask panel stand in ask_ercot.json, and those of the scenarios, the price years and the three scales in battery.json. They serve every page that draws the same piece, and are not repeated here.",
   "'Source: {publisher}, {name of its report}' needs both names where the page has only a table's name today. The Data and methods page has them for every table.",

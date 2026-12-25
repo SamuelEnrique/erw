@@ -24,10 +24,10 @@ A visitor asks: What happened to the power in California in the heat wave of Sep
 
 - Flex Alert: a call from California's grid operator to use less power for some hours
 - highest emergency: the third of the three levels a grid operator can declare
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - earlier years: the same weekdays of the two years before, averaged
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into
@@ -47,3 +47,5 @@ A visitor asks: What happened to the power in California in the heat wave of Sep
 **What its last readers took it for:**
 
 - The venture partner, who would not click: It is a look back at ten very hot days in 2022 for California's grid: how much electricity people used, and what the people running the grid told everyone to do about it.
+- The graduate student, who would click: It is a short record of one crisis: how much electricity California used during ten very hot days in 2022, and when the people who run its grid asked the public to cut back or declared an emergency.
+- The grid engineer, who would click: A look back at the ten-day heat wave of 2022: how high the load went on the California ISO's system compared with the two years before, and which alerts and emergency notices the operator sent out each day.

@@ -7,7 +7,7 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 64.1 | **Title** | Winter Storm Elliott: six grids, December 2022 | What happened to power during Winter Storm Elliott | |
-| 64.2 | **Under the title** | This page sets the demand served by six grids, their peak hour each day and the carbon intensity of their generation over 2022-12-19 to 2022-12-29 against the same weekdays 364 and 728 days earlier, with ERCOT's hub prices. PJM's prices are not public in the warehouse. | At the storm's worst moment, in December 2022, 90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak. Blackouts were ordered in the Southeast. | |
+| 64.2 | **Under the title** | This page sets the demand served by six grids, their peak hour each day and the carbon intensity of their generation over 2022-12-19 to 2022-12-29 against the same weekdays 364 and 728 days earlier, with ERCOT's hub prices. PJM's prices are not public in the warehouse. | At the storm's worst moment, in December 2022, 90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak. | |
 | 64.3 | **Try first** | (nothing) | Go down to Tennessee and the Carolinas, hour by hour: blackouts were ordered there, and none in Texas. | |
 | 64.4 | the lines of the charts, the small headings and the tables: two of the six places | PJM; MISO | Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO) | |
 | 64.5 | the lines of the charts, the small headings and the tables: two more | SPP; ERCOT | Central plains (SPP); Texas (ERCOT) | |
@@ -25,11 +25,11 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 
 - earlier years: the same weekdays of the two years before, averaged
 - ordered blackout: some customers cut off on purpose, to keep the whole grid from failing
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- capacity: the most power a plant or battery can deliver at once
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- grid operator: the body that runs a region's power system and its market
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- capacity: the most power a plant or battery can deliver at any one moment
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -37,9 +37,9 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- FERC: Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states
+- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
 - NERC: North American Electric Reliability Corporation, which sets the grid's reliability rules
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 
 **Where the figure comes from:**
 

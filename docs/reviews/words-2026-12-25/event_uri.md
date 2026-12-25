@@ -7,7 +7,7 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 63.1 | **Title** | Winter Storm Uri: ERCOT, February 2021 | What happened to power in Texas during Winter Storm Uri | |
-| 63.2 | **Under the title** | In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the ... (64 words in all) | From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour, against about two cents in earlier years. | |
+| 63.2 | **Under the title** | In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the ... (64 words in all) | From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour. | |
 | 63.3 | **Try first** | (nothing) | Point at or touch the highest stretch of the first chart: for three days the price lies almost flat at its ceiling. | |
 | 63.4 | over the title | Events | All storms and heat waves | |
 | 63.5 | over the first chart | Price: ERCOT hub average, real-time | The real-time wholesale price of power in Texas, each day's average | |
@@ -39,7 +39,7 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 | 63.31 | on every event page: over the part on the rest of the country | The whole country | The same days in every region of the Lower 48 | |
 | 63.32 | on every event page: in the first words on the regions | the baseline | earlier years | |
 | 63.33 | on every event page: after those words | Six regions are new to the site | Six regions most pages of this site leave out | |
-| 63.34 | on every event page: after those words | How a figure here is formed | How these figures are added up | |
+| 63.34 | on every event page: after those words | How a figure here is formed | How these figures are worked out | |
 | 63.35 | on every event page: over the table of regions | Each region across the event | Each region, compared with earlier years | |
 | 63.36 | on every event page: the table of regions, its first five columns | Region; Demand, GWh; On the baseline, percent; Highest hour, MW; When | Region; Electricity used, GWh; Against earlier years, percent; Highest hour, MW; When | |
 | 63.37 | on every event page: the table of regions, its sixth column | Baseline that hour, MW | The same hour in earlier years, MW | |
@@ -104,13 +104,13 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 
 - rotating outages: blackouts ordered to keep the whole grid from failing, meant to move between areas
 - ceiling: the highest price the rules then allowed, nine dollars a kilowatt-hour
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
 - hub: a set of points on the wires whose average price stands for an area
 - earlier years: the same dates of the two years before, averaged
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - gigawatt-hour (GWh): one thousand megawatt-hours
 - carbon intensity: the CO2 released for each megawatt-hour made
@@ -119,12 +119,11 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 
 **Where the figure comes from:**
 
 - 86, 15 February 2021, from `site/lib/eventstudy.ts`. The quarter hours of 15 to 19 February 2021 in which the Texas average price stood at USD 8,900 per megawatt-hour or more: 345 of them, 86.25 hours, counted in the grid operator's own prices. The ceiling was USD 9,000. EIA says about 77 hours at or near it.
-- about two cents, 15 February 2021, from `docs/reviews/events-model-audit-2026-11-26.md`. What the same days of 2019 and 2020 lead one to expect: near USD 23 a megawatt-hour, 2.3 cents a kilowatt-hour. The storm added USD 2,293.84, which is 9,850 percent of it.
 
 **To know:**
 

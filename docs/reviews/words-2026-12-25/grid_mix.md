@@ -40,7 +40,7 @@ A visitor asks: What is US electricity made from, and how has that changed?
 | 28.32 | the table of months | 12 months to | Twelve months to {month} | |
 | 28.33 | the table of months | Solar (utility scale) | Solar farms, no rooftops | |
 | 28.34 | the table of months | Oil, other gases and other | Oil, other gases and the rest | |
-| 28.35 | the table of months | Not itemized by EIA | Not named by EIA | |
+| 28.35 | the table of months | Not itemized by EIA | Source not named by EIA | |
 | 28.36 | The average day | Generation by fuel, by hour: the average day of | The average day of {month}, hour by hour | |
 | 28.37 | The average day | Shares of generation by source | What made the electricity in {month} | |
 | 28.38 | The average day | Solar and wind at their peak hour of the average day | The hour solar and wind give most | |
@@ -66,7 +66,7 @@ A visitor asks: What is US electricity made from, and how has that changed?
 | 28.58 | State by state | shares of net generation | {state}: what share each source made | |
 | 28.59 | under the nine views | Generation mix, as a table | The grids side by side, {date} | |
 | 28.60 | that table | Region | Grid | |
-| 28.61 | beside the section's title | Method, sources and gaps | Sources, method and what is missing | |
+| 28.61 | beside the section's title | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 28.62 | one of the thirteen regions | The latest hour held | The hour from {hour} on {date} | |
 | 28.63 | one of the thirteen regions | Net generation | Power being made | |
 | 28.64 | one of the thirteen regions | Net imports | Taken in from its neighbors | |
@@ -78,7 +78,7 @@ A visitor asks: What is US electricity made from, and how has that changed?
 | 28.70 | Message: no hour of the day is published yet | EIA publishes fuel data a day or more after the hour, and no complete hour is held yet. | not published yet: EIA gives what made the power a day or more after the hour. | |
 | 28.71 | Message: no whole day in the last nine | No complete day is held in the last 9 days. | not published: EIA has given no whole day for {place} in the last nine. | |
 | 28.72 | Message: a state without months | No month is held. | We have no months for {state}. Choose another state above. | |
-| 28.73 | Message: the figures did not load | The table could not be read just now: | This part could not be loaded. Reload the page in a minute. | |
+| 28.73 | Message: the figures did not load | The table could not be read just now: | This part did not load. Reload the page in a minute. | |
 | 28.74 | Message: California by the hour | EIA's hourly generation series for California changed on and is not drawn. California's mix from CAISO's own data is in the views beside this one. | Not shown: EIA's hourly count for California changed on 16 December 2025 and no longer agrees with the state's grid operator. The operator's own count is under The average day. | |
 | 28.75 | Message: a figure is missing from a table | This figure is not in the table for this grid and period. | we have no figure | |
 | 28.76 | Message: a year with too many gaps | is not written for: more than one of its months is missing. | {year} is left out for {place}: EIA published too little of it. | |
@@ -89,7 +89,7 @@ A visitor asks: What is US electricity made from, and how has that changed?
 | 28.81 | Message: a season with too few hours | a season needs at least 60 held hours in every hour of the day. | {season} {year} has too few published hours. Choose another season or year above. | |
 | 28.82 | Message: grids with no forecast, New York and New England | No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026). | We have no forecasts for this grid: no public file was found when we looked on 6 October 2026. | |
 | 28.83 | Message: a grid with no forecast, the central plains | SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look. | We have no forecasts for the central plains: they were not where we looked on 6 October 2026. | |
-| 28.84 | Message: a grid with no forecast, the Mid-Atlantic | PJM publishes its data under a license and an account the ERW does not hold. | we need a license | |
+| 28.84 | Message: a grid with no forecast, the Mid-Atlantic | PJM publishes its data under a license and an account the ERW does not hold. | not shown without its publisher's permission | |
 | 28.85 | Message: a source a state does not have | EIA lists no generation of this fuel in this state that year. | none that year | |
 | 28.86 | Message: the table of grids, a grid without the day | no data for this day | not published for this day | |
 | 28.87 | Message: the fold under that table | Share of the day's net generation (MWh) by fuel. | Percent of the electricity made that day. A blank means the grid reports no such source. | |
@@ -102,20 +102,20 @@ A visitor asks: What is US electricity made from, and how has that changed?
 
 - net demand: the demand left after wind and solar
 - net generation: the electricity made, less what the power stations use themselves
-- capacity: the most power a plant or battery can deliver at once
+- capacity: the most power a plant or battery can deliver at any one moment
 - hardest hours: the hundred hours of a year with most demand left after wind and solar
 - dark, windless hour: an hour when wind and solar gave under a tenth of what is built
 - solar farm: ground covered with solar panels that sells its power to the grid
 - biomass: wood, waste and gas from landfills burned to make power
 - peak demand: the highest demand of a day, a season or a year
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - carbon intensity: the CO2 released for each megawatt-hour made
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- UTC: the world's standard clock, five hours ahead of New York in winter
-- we need a license: the publisher's permission is needed before we can show this figure
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 
 **Where the figure comes from:**

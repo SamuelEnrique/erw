@@ -33,8 +33,8 @@
  "line": {
   "today": "What a grid battery earned from energy and from ancillary services together, by year and by stream, whether that covers its debt, and whether it is worth building. The battery is split hour by hour between the two, so nothing is counted twice.",
   "at": "site/app/cost-of-power/battery/page.tsx:214",
-  "new": "Even with every price known in advance, a hundred-megawatt, 4-hour battery in Texas would have taken in USD 8.04 million in the twelve months to October 2026, too little to repay its owners within twenty years.",
-  "template": "Even with every price known in advance, a {size}, {hours}-hour battery in {grid} would have taken in USD {taken_in} in the twelve months to {month}, {verdict} within {life} years.",
+  "new": "With every price known in advance, a hundred-megawatt, 4-hour Texas battery could have made USD 8.04 million, after paying to charge, in the year to October 2026; even twenty such years would not repay its owners.",
+  "template": "With every price known in advance, a {size}, {hours}-hour {Texas} battery could have made USD {income}, after paying to charge, in the year to {month}; even {life} such years {would_or_not} its owners.",
   "figures": [
    {
     "text": "8.04",
@@ -43,14 +43,14 @@
     "raw": 8.040161,
     "date": "October 2026",
     "date_expr": "d['cases']['ercot|foresight|4']['last']",
-    "how": "The page's own calculation (lastTwelve and sumOf, site/lib/batterystack.ts): the twelve months to October 2026, USD 80.40 per kilowatt, times the default size of 100 MW. The page prints it as 'USD 8.04 million for 100 MW, 4-hour' under its first figure. The numbers check of 25 December solved all 147 months again and found them equal. The verdict is the page's own too: at its starting costs (1,110 per kilowatt to build, 22 a year to run, a fifth borrowed at 8 percent, tax at 21) the cash left for the owners after twenty years is still 406 per kilowatt short of what they put in, before any return on their money. The numbers check says the same of the film (C1003-73): over twenty years it loses money."
+    "how": "The page's own calculation (lastTwelve and sumOf, site/lib/batterystack.ts): the twelve months to October 2026, USD 80.40 per kilowatt, times the default size of 100 MW. The page prints it as 'USD 8.04 million for 100 MW, 4-hour' under its first figure. The numbers check of 25 December solved all 147 months again and found them equal. The verdict is the page's own too: at its starting costs (1,110 per kilowatt to build, 22 a year to run, a fifth borrowed at 8 percent, tax at 21) the cash left for the owners after twenty years is still 406 per kilowatt short of what they put in, before any return on their money. The numbers check says the same of the film (C1003-73): over twenty years it loses money. 'Twenty such years' holds with no wear at all: 80.40 less 22 of yearly costs and 22.61 of loan payments is 35.79 a year, 716 in twenty years before tax, against the 888 the owners put in."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press 8 hours instead of 4 and see whether the extra income keeps up with the extra cost."
+  "new": "Press 8 hours instead of 4 and see whether the extra income keeps up with the extra cost to build."
  },
  "controls": [
   {
@@ -122,16 +122,24 @@
    "kind": "options",
    "today": "PJM, NYISO, ISO-NE, MISO, SPP",
    "at": "site/lib/batterystack.ts:38",
-   "new": "Mid-Atlantic (PJM); New York (NYISO); New England (ISO-NE); Midwest (MISO); Central plains (SPP)",
-   "why": "The place names settled for every page."
+   "new": "PJM; NYISO; ISO-NE; MISO; SPP",
+   "why": "Kept short, with each reason beside it. The place names go in the hover."
+  },
+  {
+   "where": "the box, hover on each of the five",
+   "kind": "hover",
+   "today": "",
+   "at": "",
+   "new": "Mid-Atlantic to Illinois; New York; New England; Midwest to Louisiana; central plains",
+   "why": "Says where each grid is, for whoever does not know its initials."
   },
   {
    "where": "the box, the small words after Texas",
    "kind": "note",
    "today": "HB_HUBAVG, from 2018",
    "at": "site/lib/batterystack.ts:36",
-   "new": "at the average price of the Texas hubs, from 2018",
-   "why": "An engineer asked: the average of what? Texas publishes several."
+   "new": "at the Texas average price, from 2018",
+   "why": "'Hubs' was not explained."
   },
   {
    "where": "the box, under Grid, the first of three links after 'Where in a grid'",
@@ -210,8 +218,8 @@
    "kind": "hint",
    "today": "Day-ahead schedule: the battery is scheduled against day-ahead energy and ancillary prices and paid those prices, with no real-time trading; its offers are assumed to clear.",
    "at": "site/app/cost-of-power/battery/BatteryForm.tsx:17",
-   "new": "It sells at the prices set the day before, and every offer is taken.",
-   "why": "The same two facts, without 'clear'."
+   "new": "As if it knew the day-ahead prices before making its offers: still generous.",
+   "why": "Offers go in before those prices are known, so this choice is foresight too, only milder. The hover did not say so."
   },
   {
    "where": "the box, a number",
@@ -226,8 +234,8 @@
    "kind": "note",
    "today": "MW sells more regulation than ERCOT buys",
    "at": "site/app/cost-of-power/battery/BatteryForm.tsx:103",
-   "new": "At {size} MW it would sell more regulation than Texas buys in many hours",
-   "why": "Regulation only: the page's own hover counts 47 percent of the hours at 500 MW. Texas buys thousands of megawatts of the other reserves."
+   "new": "In many hours Texas buys less Regulation Up or Down than {size} MW",
+   "why": "'Regulation' was read as government rules, and 'in many hours' two ways."
   },
   {
    "where": "under Size. Grid, Prices known in advance and Size wait for it; the hours do not",
@@ -274,8 +282,8 @@
    "kind": "options",
    "today": "Every month held; Every month held, less Winter Storm Uri (February 2021)",
    "at": "site/lib/priceyears.ts:83",
-   "new": "An average year; An average year without {event}",
-   "why": "'Held' is our word. The value is an average of every month we have, by calendar month."
+   "new": "All months since {month}, as an average year; the same without {event}",
+   "why": "'An average year' of which years?"
   },
   {
    "where": "the choices of Prices of, a year not yet full",
@@ -370,8 +378,8 @@
    "kind": "result",
    "today": "Toll for 1.25 times coverage",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:203",
-   "new": "Monthly hiring fee a bank would lend against",
-   "why": "'Toll' is the trade's word for a fixed monthly fee from a company that hires the battery and runs it. All three readers asked who pays whom, so the term is explained too."
+   "new": "Monthly hiring fee that covers the debt payments 1.25 times",
+   "why": "All three asked what the bank wants. Now it says so, in the words of the power plant page."
   },
   {
    "where": "result tile 7, and its tick box",
@@ -530,8 +538,8 @@
    "kind": "box",
    "today": "Hurdle rate, percent a year",
    "at": "site/lib/battery/finance.ts:79",
-   "new": "Return the owners ask for, percent a year",
-   "why": "What a hurdle rate is. The hover keeps the term."
+   "new": "Return the owners ask for (hurdle rate), percent a year",
+   "why": "The plain words, and the trade's in brackets."
   },
   {
    "where": "Costs and debt, a box",
@@ -642,7 +650,7 @@
    "kind": "fold",
    "today": "Sensitivity",
    "at": "site/app/cost-of-power/battery/Settings.tsx:113",
-   "new": "The chart 'What matters most'",
+   "new": "The chart 'Which setting moves the result most'",
    "why": "Names the thing it sets, which stands at the foot of the page."
   },
   {
@@ -722,8 +730,8 @@
    "kind": "hint",
    "today": "one column for each span: the last twelve months, each calendar year held, and your own window",
    "at": "site/app/cost-of-power/battery/Income.tsx:68",
-   "new": "Two reserves that pay the same can trade places; the total does not change.",
-   "why": "The columns name themselves. This is the one thing the table hides (row C1003-30)."
+   "new": "Where two reserves pay the same, the split between them is arbitrary.",
+   "why": "'Can trade places' was not understood by two of three."
   },
   {
    "where": "above the income table, a switch of two",
@@ -890,8 +898,8 @@
    "kind": "box",
    "today": "Stress test: scenario A repeats Winter Storm Uri, February 2021, 0 times over its life",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:363",
-   "new": "What if it lived through {event} again? Times over its life",
-   "why": "The question a person would ask. Its warning is under `messages`."
+   "new": "If {event} came again: how many times in its life",
+   "why": "People died in that storm; a battery does not 'live through' it."
   },
   {
    "where": "the table of A and B, first row",
@@ -914,8 +922,8 @@
    "kind": "result",
    "today": "Merchant tail after the debt and the contract",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:406",
-   "new": "What the years after the debt are worth",
-   "why": "A 'merchant tail' is a phrase of lenders."
+   "new": "What the years after the loan is repaid are worth today",
+   "why": "Nobody knew what it was, or when."
   },
   {
    "where": "the table of A and B, the line under the results",
@@ -930,8 +938,8 @@
    "kind": "heading",
    "today": "What matters most",
    "at": "site/app/cost-of-power/battery/page.tsx:328",
-   "new": "What matters most",
-   "why": "Kept."
+   "new": "Which setting moves the result most",
+   "why": "Two readers of the datacenter page called 'What matters most' a magazine heading."
   },
   {
    "where": "the title of its chart",
@@ -985,7 +993,7 @@
   },
   {
    "term": "reserves",
-   "means": "standby power a grid operator pays for to keep the grid steady"
+   "means": "standby power, and fine adjustments, that a grid operator pays for"
   },
   {
    "term": "income",
@@ -993,11 +1001,11 @@
   },
   {
    "term": "monthly hiring fee (toll)",
-   "means": "a fixed monthly payment from a company that hires the battery and runs it"
+   "means": "a fixed monthly payment for the right to decide when it charges and sells"
   },
   {
    "term": "capacity payment",
-   "means": "what some grids pay a battery for being there, used or not"
+   "means": "what some grids pay for a promise to be there when power is short"
   },
   {
    "term": "Regulation Up and Regulation Down",
@@ -1040,6 +1048,10 @@
    "means": "what the owners' future cash is worth today, less what they put in"
   },
   {
+   "term": "worth today (present value)",
+   "means": "later money, marked down each year by the return the owners ask for"
+  },
+  {
    "term": "return the owners ask for (hurdle rate)",
    "means": "the yearly return below which the owners would rather not build"
   },
@@ -1053,7 +1065,7 @@
   },
   {
    "term": "fixed yearly costs (fixed O&M)",
-   "means": "staff and upkeep, paid whether it runs or not; not fuel, not debt"
+   "means": "what operating, maintaining and insuring it costs each year, used or not"
   },
   {
    "term": "Lazard",
@@ -1105,8 +1117,8 @@
    "when": "the answer in one sentence, above the tiles",
    "today": "Over the last twelve months a 100 MW, 4-hour battery in ERCOT would have earned USD 80.40 per kW with perfect foresight of prices, 33 percent of it from ancillary services, and would have covered its debt 2.58 times.",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:216",
-   "new": "A {size} battery in {grid} would have taken in USD {total} in the twelve months to {month}, USD {amount} for each kilowatt, had every price been known in advance. That covers its debt payments {times} times, but does not repay its owners within {life} years.",
-   "why": "Both units, so that nobody takes 80.40 for a second answer beside 8.04 million. A reader of 22 December wanted a plain verdict, and found it far below. When there is a payback year: 'and repays its owners in year {year}'."
+   "new": "It would cost USD {cost} to build, by {Lazard's} figures. What it made that year, less yearly costs, covers its debt payments {times} times. But only {share} percent is borrowed, and after wear and tax {life} years like it leave the owners short.",
+   "why": "All six readers of two rounds looked for the cost to build beside the income. The cost follows the battery hours by itself, so this sentence answers the first thing to try. The first line has the income."
   },
   {
    "when": "the sentence under the table of A and B",
@@ -1133,8 +1145,8 @@
    "when": "the note under the income table",
    "today": "Energy is priced at ERCOT's HB_HUBAVG hub, not the battery's own node; reserves are paid for being held and are assumed never called.",
    "at": "site/app/cost-of-power/battery/page.tsx:273",
-   "new": "Electricity is priced at the Texas average, not at the battery's own spot. Reserves are paid for standing by. What happens when they are called on, the electricity moved and the wear, is left out.",
-   "why": "No code, no 'node'. For California: 'at the Southern California price'."
+   "new": "Electricity is priced at the Texas average, not at the point where the battery connects, which may pay more or less. Reserves are paid for standing by. What happens when they are called on, the electricity moved and the wear, is left out.",
+   "why": "'The battery's own spot' was read as the spot market."
   },
   {
    "when": "one month outweighs the rest (Texas, February 2021)",
@@ -1168,7 +1180,7 @@
    "when": "why Texas stops at October 2026; shown today to signed-in staff only",
    "today": "ERCOT's last twelve months end with October 2026 and stay there for now. The model needs ERCOT's day-ahead ancillary prices, which the warehouse holds to 30 October 2026: ERCOT publishes them on paths its robots file disallows",
    "at": "site/app/cost-of-power/battery/page.tsx:313",
-   "new": "Texas stops at {month}. The sum needs the grid operator's reserve prices, and it asks automated readers to stay off the pages that carry the newer ones. We do.",
+   "new": "Texas stops at {month}. The calculation needs the grid operator's reserve prices, and it asks automated readers to stay off the pages that carry the newer ones. We do.",
    "why": "Row C1003-29: show it to everybody."
   },
   {
@@ -1182,7 +1194,7 @@
    "when": "how to read the chart What matters most",
    "today": "Each row moves one assumption of scenario A to its published low case and its published high case, holds the others, and draws where NPV lands from the scenario's own NPV (the line); the longest bars are the assumptions that matter most.",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:596",
-   "new": "Each row changes one setting of scenario {A} and leaves the rest alone. The longer the bar, the more that setting matters. The line down the middle is the scenario as you set it.",
+   "new": "Each row changes one setting of scenario {A} and leaves the rest alone. The longer the bar, the more that setting moves the result. The line down the middle is the scenario as you set it.",
    "why": "One idea a sentence."
   },
   {
@@ -1224,8 +1236,8 @@
    "when": "SPP in the list of grids",
    "today": "coming",
    "at": "site/lib/batterystack.ts:43",
-   "new": "not open yet",
-   "why": "'Coming' promises."
+   "new": "being checked, not open yet",
+   "why": "'Not open yet' was no reason, and the sentence under the list promises one."
   },
   {
    "when": "under the list of grids",
@@ -1459,12 +1471,12 @@
  },
  "doubts": [
   "The words 'at most' stand nowhere: with quarter-hour prices and a charge kept past midnight the same battery makes about 9 percent more (docs/methods/battery_earns_algorithm.md, 4.11: 88.81 against 81.40). That real batteries earn less is borne out by every published figure in that note.",
-  "The line's last clause must follow the reader's settings: 'too little to repay its owners' whenever the cash left for them never adds up to what they put in. At the starting costs that is so in every case but one, a 2-hour California battery with every price known, repaid in year 18: there it says 'enough to repay its owners in {year} years'.",
-  "With 'Only the day-ahead prices' chosen, the line's first clause becomes: 'Selling at the prices set the day before,'.",
+  "The line's last clause must follow the reader's settings: 'even twenty such years would not repay its owners' whenever the cash left for them never adds up to what they put in. At the starting costs that is so in every case but one, a 2-hour California battery with every price known, repaid in year 18: there it says '{year} such years would repay its owners'.",
+  "With 'Only the day-ahead prices' chosen, the line's first clause becomes: 'With each day's prices known the day before,'.",
   "The fold's new name 'Your battery' needs a word from Samuel: his ruling of 15 October named the box 'Assumptions', and the fold inside it took the same name.",
   "PJM says one thing in the list of grids and another in the sentence under it ('licensed and not held'). The list's words are kept.",
   "The numbers check of 25 December has two more rows that words cannot mend: the choices of Prices of for California are a month or more behind (C1003-26), and California's chart carries the note on Texas in 2021 (C1003-28).",
-  "All three readers would click. One asks for what real Texas batteries took in, beside the USD 8.04 million: we have that for reserves only (/cost-of-power/battery/awards).",
+  "All six readers of two rounds would click. The cost to build would do well as a ninth result, beside the income. One asks for what real Texas batteries took in, beside the USD 8.04 million: we have that for reserves only (/cost-of-power/battery/awards). One would open with how a battery makes money: it is the first row of the income table.",
   "Each entry for ScenarioBlock.tsx, Tabs.tsx, PriceYearsChoice.tsx and SeriesChart.tsx serves the seller and datacenter pages too. They are written here once.",
   "Left alone, because no visitor sees them: the after-tax panel, the reserve bounds, the CO2 rows and 'Record this comparison'."
  ]

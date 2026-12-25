@@ -7,7 +7,7 @@ A visitor asks: Is there homework on US energy with real data and worked answers
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 75.1 | **Title** | Problem sets | Eleven problem sets on US energy, with worked answers | |
-| 75.2 | **Under the title** | Questions for an undergraduate class, answered from the warehouse's own tables. Each question names its tables, and each answer opens to a worked solution with the actual numbers and a line on why it matters. | In October 2026 the real-time wholesale price of power in Texas averaged USD 40.81 a megawatt-hour higher at seven in the evening than at eleven in the morning. Students work out such figures themselves. | |
+| 75.2 | **Under the title** | Questions for an undergraduate class, answered from the warehouse's own tables. Each question names its tables, and each answer opens to a worked solution with the actual numbers and a line on why it matters. | Students work out figures such as this one: in October 2026 wholesale power in Texas averaged USD 40.81 a megawatt-hour more at seven in the evening than at eleven in the morning. | |
 | 75.3 | **Try first** | (nothing) | Open Power prices and a home bill: a worked example stands first, and five questions follow with their answers folded away. | |
 | 75.4 | over the list | Sets | The eleven sets | |
 | 75.5 | under each set, the first of three | The live set | With the newest figures | |
@@ -26,9 +26,10 @@ A visitor asks: Is there homework on US energy with real data and worked answers
 - problem set: a few questions on one subject, each answered from data a student can download
 - worked answer: the answer with every step that leads to it, and why it matters
 - students' copy: the questions with that day's figures, which never change, and no answers
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- real-time price: the price set minutes before the power is used
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 
@@ -37,5 +38,5 @@ A visitor asks: Is there homework on US energy with real data and worked answers
 **To know:**
 
 - The set on the forecast's report card has no dated copy yet. The other ten have those of 21 November 2026.
-- The dated copies of 21 November hold three answers that rest on a part day of battery data, mended since. A new copy before 4 January would put them right.
+- In the dated copies of 21 November four answers rest on a part day of battery data (14 November), marked as mended since. A new copy before 4 January should put them right.
 - If a twelfth set is approved, the title changes with it: the page can count them.

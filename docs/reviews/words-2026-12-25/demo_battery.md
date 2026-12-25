@@ -24,7 +24,7 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 - battery hours: how many hours a full battery lasts at full power
 - perfect foresight: as if every price had been known in advance
 - day-ahead price: the price an auction sets the day before for each hour's power
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 
 **Where the figure comes from:**
 

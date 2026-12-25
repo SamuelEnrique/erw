@@ -44,9 +44,9 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 | 47.36 | after three headings | derived | worked out by ERW | |
 | 47.37 | on that tag | Computed by the ERW from other tables; method in the methods pages | ERW added this up from the publisher's own figures; Method says how. | |
 | 47.38 | the last chart | US Lower 48 (EIA-930, without CAISO, NYISO and PJM) | Every area that reports its batteries hourly to EIA | |
-| 47.39 | Message: the hourly figures could not be read, or none came back | no data for the last 24 hours: no rows | The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the figures below do not depend on them. | |
-| 47.40 | Message: the count of batteries could not be read | no data for the fleet: {reason} | The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy. | |
-| 47.41 | Message: the same, in the table of grid operators, the table of states and the bars by year | no data for the fleet by ISO; the fleet by state; planned additions | This part needs the list of batteries, which could not be read. Reload the page in a few minutes. | |
+| 47.39 | Message: the hourly figures could not be read, or none came back | no data for the last 24 hours: no rows | The hourly figures did not arrive, so there is no chart. Reload the page in a minute; the figures below do not depend on them. | |
+| 47.40 | Message: the count of batteries could not be read | no data for the fleet: {reason} | The list of batteries did not load. Reload the page in a minute, or open Batteries by place in the menu, which keeps its own copy. | |
+| 47.41 | Message: the same, in the table of grid operators, the table of states and the bars by year | no data for the fleet by ISO; the fleet by state; planned additions | This part needs the list of batteries, which did not load. Reload the page in a minute. | |
 | 47.42 | Message: no grid has a whole day of battery use in the days read | no data for the daily cycle: storage_daily_cycle returned no rows | No grid has reported a complete day of battery use in the last six weeks. The hourly chart below draws whatever has come in. | |
 | 47.43 | Message: no hourly figure in the last month | no data for the hourly series: eia930_all_storage returned no rows in the last 30 days | The federal statistics office has published no hourly battery figures for the last month. The figures above still stand. | |
 | 47.44 | Message: energy of batteries not yet built | MWh: EIA-860M gives none | MWh not published: EIA gives it only once a battery is built. | |
@@ -59,16 +59,16 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 **Defined on this page, on pointing at the word:**
 
 - large battery: a battery at a site of one megawatt or more, not one at home
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- capacity: the most power a plant or battery can deliver at once
+- capacity: the most power a plant or battery can deliver at any one moment
 - charging: taking in energy to store it, from the grid or a plant beside it
 - discharging: giving stored energy back to the grid
-- battery unit: one battery on EIA's list; a site may have several
+- battery unit: one entry on EIA's list, from a single container to a whole site
 - under construction: being built, or built and not yet in commercial operation
 - planned, not started: reported to the federal government by its developer, with no building begun
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
@@ -78,7 +78,7 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - hybrid plant: a solar or wind farm with a battery at the same site
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - the rest of the country: everywhere no large grid operator runs the system, such as Florida or Arizona
 
 **Where the figure comes from:**
@@ -95,6 +95,6 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A running scorecard of the big batteries wired into the American power system: how much there is, where, who owns it, what is being built, and at what hours they fill up and sell back.
-- The graduate student, who would click: It shows how much battery storage is hooked up to the country's electricity system, where it is and who owns it, and at which hours those batteries soak electricity up and let it out again.
-- The grid engineer, who would click: To show how much battery power is installed across the US, where it sits and what is being built, and how those batteries charge and discharge through the day in each grid operator's area.
+- The venture partner, who would click: It sizes up the US grid-storage market: how much battery has been built, where, who owns it, what is in the pipeline, and which hours the batteries actually run.
+- The graduate student, who would click: It shows how much battery storage has been hooked up to the American electricity system, where it is, who owns it and what is coming next, and how those batteries soak up power and give it back over a day.
+- The grid engineer, who would click: It keeps count of US battery storage at sites of one megawatt and up (in service, being built, planned, where, and who owns it) and shows hour by hour how those fleets charged and discharged, for the operators that publish it.

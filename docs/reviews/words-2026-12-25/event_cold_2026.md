@@ -7,7 +7,7 @@ A visitor asks: What happened to demand for power in the cold spell of January 2
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 71.1 | **Title** | The late January 2026 cold: six grids | What happened to power in the January 2026 cold | |
-| 71.2 | **Under the title** | In the winter of 2025 to 2026 (November to March in EIA's hourly data), five of the six grids served their highest winter hour of demand inside this window: ERCOT and SPP on 26 January 2026, ISO-NE on 25 January, MISO on 27 January and PJM on 29 January; NYISO's came on 7 February, outside it. | Texas used 50 percent more electricity on 25 January 2026 than on the same weekday of the two years before. Its highest demand of the winter came the next morning. | |
+| 71.2 | **Under the title** | In the winter of 2025 to 2026 (November to March in EIA's hourly data), five of the six grids served their highest winter hour of demand inside this window: ERCOT and SPP on 26 January 2026, ISO-NE on 25 January, MISO on 27 January and PJM on 29 January; NYISO's came on 7 February, outside it. | Texas used 50 percent more electricity on 25 January 2026 than on the same weekday of the two years before. | |
 | 71.3 | **Try first** | (nothing) | In the chart of Texas prices, compare two lines: the day-ahead price peaked two days before the real-time price did. | |
 | 71.4 | the lines of the charts, the small headings and the tables: two of the six places | PJM; MISO | Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO) | |
 | 71.5 | the lines of the charts, the small headings and the tables: two more | SPP; ERCOT | Central plains (SPP); Texas (ERCOT) | |
@@ -21,11 +21,11 @@ A visitor asks: What happened to demand for power in the cold spell of January 2
 **Defined on this page, on pointing at the word:**
 
 - earlier years: the same weekdays of the two years before, averaged
-- demand: the power customers are using at one moment
-- day-ahead price: the price set the day before for each hour's power
-- real-time price: the price set minutes before the power is used
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- day-ahead price: the price an auction sets the day before for each hour's power
+- real-time price: the price set every few minutes as the power is used
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana

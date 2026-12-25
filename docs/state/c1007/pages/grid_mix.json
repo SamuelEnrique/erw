@@ -28,8 +28,8 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "Natural gas made 40.8 percent of US electricity in 2025, more than twice its share at the start of the century.",
-  "template": "{source} made {share} percent of {place} electricity in {year}, {change_in_words} its share in {first_year}.",
+  "new": "Natural gas made 40.8 percent of the electricity from US power plants in 2025, up from 17.1 percent in 2001.",
+  "template": "{source} made {share} percent of the electricity from {place} power plants in {year}, up from {earlier share} percent in {first year}.",
   "figures": [
    {
     "text": "40.8",
@@ -39,13 +39,22 @@
     "date": "2025",
     "date_expr": "max(y for y, r in d['states']['US'].items() if r['months'] == 12)",
     "how": "The view 'Since 2001' prints this share: natural gas over all sources, for the last year with twelve months. 'More than twice': the same sum gives 17.1 percent for 2001, the file's first year. Coal went the other way, from 51.0 to 16.6 percent. Rooftop solar is not counted."
+   },
+   {
+    "text": "17.1",
+    "file": "site/data/mix_history.json",
+    "expr": "100 * d['states']['US']['2001']['natural_gas'] / sum(v for k, v in d['states']['US']['2001'].items() if k != 'months')",
+    "raw": 17.1,
+    "date": "2001",
+    "date_expr": "min(y for y, r in d['states']['US'].items() if r['months'] == 12)",
+    "how": "The same sum for the first whole year in the file. Rooftop panels are in neither figure."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press State by state, then your state, to see what has made its electricity each year since 2001."
+  "new": "Press State by state, then your state, to see what its power plants have made electricity from each year since 2001."
  },
  "controls": [
   {
@@ -61,8 +70,8 @@
    "kind": "tab",
    "today": "Now and by state",
    "at": "site/lib/mixpage.ts:10",
-   "new": "The last week",
-   "why": "Never 'now': the newest hour is a day or two old. The months of one state stand under it."
+   "new": "The last week by grid, months by state",
+   "why": "Never 'now': the newest hour is a day or two old. The view holds both, and the label says both."
   },
   {
    "where": "the row of nine views",
@@ -85,16 +94,16 @@
    "kind": "tab",
    "today": "Records",
    "at": "site/lib/mixpage.ts:10",
-   "new": "Records",
-   "why": "Kept. Some of Texas's are false (numbers review): do not open them before they are mended."
+   "new": "Record highs and lows",
+   "why": "Records may be files. Some of Texas's are false (numbers review, C1003-31): do not open them before they are mended."
   },
   {
    "where": "the row of nine views",
    "kind": "tab",
    "today": "How clean, and when",
    "at": "site/lib/mixpage.ts:10",
-   "new": "How clean, hour by hour",
-   "why": "It opens the tab How clean; the words should lead there."
+   "new": "Carbon-free power, hour by hour",
+   "why": "The view counts nuclear, wind, solar and hydropower; CO2 is on the tab How clean (CO2), and this one leads there."
   },
   {
    "where": "the row of nine views",
@@ -109,8 +118,8 @@
    "kind": "tab",
    "today": "Availability by source",
    "at": "site/lib/mixpage.ts:11",
-   "new": "How much each source delivers",
-   "why": "Output against what is built, in plain words."
+   "new": "How close to full each source runs",
+   "why": "Two readers expected megawatt-hours. The view gives the percent of its capacity each source used."
   },
   {
    "where": "the row of nine views",
@@ -141,8 +150,8 @@
    "kind": "button",
    "today": "Select grids",
    "at": "site/components/grid/MixView.tsx:59",
-   "new": "Show only",
-   "why": "Here a press takes the others away."
+   "new": "Show only these grids",
+   "why": "'Show only' was left hanging. Here a press takes the others away."
   },
   {
    "where": "a grid that cannot be added",
@@ -177,7 +186,7 @@
    "why": "Kept, with Year and Month."
   },
   {
-   "where": "above How much each source delivers",
+   "where": "above How close to full each source runs",
    "kind": "button",
    "today": "Autumn",
    "at": "site/lib/mixpage.ts:16",
@@ -205,8 +214,8 @@
    "kind": "label",
    "today": "Add factors",
    "at": "site/components/grid/MixView.tsx:79",
-   "new": "Lay over it",
-   "why": "A factor is a statistician's word."
+   "new": "Add a line for",
+   "why": "What the choice does: it draws one more line on the chart."
   },
   {
    "where": "Lay over it",
@@ -241,7 +250,7 @@
    "why": "Beside: Million MWh, kept."
   },
   {
-   "where": "above The last week",
+   "where": "above the first of the nine views",
    "kind": "menu",
    "today": "Grid operator (hourly)",
    "at": "site/components/grid/MixView.tsx:125",
@@ -249,7 +258,7 @@
    "why": "Reads as a sentence with the place chosen."
   },
   {
-   "where": "above The last week",
+   "where": "above the first of the nine views",
    "kind": "menu",
    "today": "State (monthly)",
    "at": "site/components/grid/MixView.tsx:126",
@@ -265,7 +274,7 @@
    "why": "Kept."
   },
   {
-   "where": "The last week",
+   "where": "the first of the nine views",
    "kind": "heading",
    "today": "the latest day EIA has published, so far",
    "at": "site/components/grid/MixView.tsx:137",
@@ -273,7 +282,7 @@
    "why": "The numbers review: the 'latest day' was two days old. The date is enough."
   },
   {
-   "where": "The last week",
+   "where": "the first of the nine views",
    "kind": "caption",
    "today": "MWh net generation",
    "at": "site/components/mix/Now.tsx:90",
@@ -281,7 +290,7 @@
    "why": "Today it takes two lines and three clocks."
   },
   {
-   "where": "The last week",
+   "where": "the first of the nine views",
    "kind": "heading",
    "today": "hourly mix, last 7 days",
    "at": "site/components/grid/MixView.tsx:141",
@@ -289,7 +298,7 @@
    "why": "Dates in place of 'last'."
   },
   {
-   "where": "The last week",
+   "where": "the first of the nine views",
    "kind": "heading",
    "today": "monthly mix since 2001",
    "at": "site/components/grid/MixView.tsx:149",
@@ -341,8 +350,8 @@
    "kind": "row label",
    "today": "Not itemized by EIA",
    "at": "site/components/mix/Now.tsx:52",
-   "new": "Not named by EIA",
-   "why": "Leave the row out where it is zero in every column: two readers asked what it was."
+   "new": "Left over: EIA's total less the rows above",
+   "why": "What the row is, by the method. Leave it out where it is zero in every column: two readers asked what it was."
   },
   {
    "where": "The average day",
@@ -417,11 +426,11 @@
    "why": "What other plants must add in a few hours."
   },
   {
-   "where": "Records",
+   "where": "Record highs and lows",
    "kind": "heading",
    "today": "the records",
    "at": "site/components/mix/views.tsx:212",
-   "new": "{place}: its records since {year}",
+   "new": "{place}: record highs and lows since {year}",
    "why": "Since when."
   },
   {
@@ -429,8 +438,8 @@
    "kind": "heading",
    "today": "The largest evening ramp of each year, as a share of peak demand",
    "at": "site/components/mix/views.tsx:313",
-   "new": "The steepest evening climb of each year, percent of peak demand",
-   "why": "Kept in substance; 'ramp' is the trade's."
+   "new": "Largest evening climb in net demand each year, within one hour and three",
+   "why": "Of what, and over how long. By the method it is the largest rise between two in the afternoon and ten at night, in one hour and over three; the figures are a percent of peak demand."
   },
   {
    "where": "The hardest hours",
@@ -445,32 +454,32 @@
    "kind": "heading",
    "today": "dark, calm stretches, by year",
    "at": "site/components/mix/views.tsx:339",
-   "new": "{place}: dark, windless stretches, by year",
-   "why": "Calm of what, a reader may ask."
+   "new": "{place}: stretches with little wind or sun, by year",
+   "why": "'Dark, windless' says none at all; the table counts hours under a tenth of capacity."
   },
   {
    "where": "The hardest hours, the last table",
    "kind": "heading",
    "today": "The seven grids",
    "at": "site/components/mix/views.tsx:350",
-   "new": "The three grids open here, {year}",
-   "why": "Visitors see three. The count comes from the table."
+   "new": "Texas, California and the central plains, {year}",
+   "why": "Their names say which three. The heading must follow the table when a fourth opens."
   },
   {
-   "where": "How much each source delivers",
+   "where": "How close to full each source runs",
    "kind": "heading",
    "today": "Output as a share of installed capacity, by hour",
    "at": "site/components/mix/views.tsx:377",
-   "new": "Percent of its capacity each source used, by hour, {season} {year}",
+   "new": "How much of its capacity each source used, by hour, {season} {year}",
    "why": "The settled word capacity, with its definition on hover."
   },
   {
-   "where": "How much each source delivers",
+   "where": "How close to full each source runs",
    "kind": "heading",
    "today": "Installed capacity by source, by month",
    "at": "site/components/mix/views.tsx:397",
-   "new": "What was built, by source, month by month",
-   "why": "Plainer."
+   "new": "Capacity standing in each month, by source, MW",
+   "why": "'What was built' was read as new building in that month. Capacity has its definition on hover."
   },
   {
    "where": "Wind and solar against forecast",
@@ -493,7 +502,7 @@
    "kind": "column head",
    "today": "Mean error, MW",
    "at": "site/components/mix/views.tsx:447",
-   "new": "Forecast less real, MW",
+   "new": "Forecast minus actual, MW",
    "why": "The sum itself: above zero, too much was forecast."
   },
   {
@@ -620,15 +629,15 @@
   },
   {
    "term": "capacity",
-   "means": "the most power a plant or battery can deliver at once"
+   "means": "the most power a plant or battery can deliver at any one moment"
   },
   {
    "term": "hardest hours",
    "means": "the hundred hours of a year with most demand left after wind and solar"
   },
   {
-   "term": "dark, windless hour",
-   "means": "an hour when wind and solar gave under a tenth of what is built"
+   "term": "hour with little wind or sun",
+   "means": "an hour when wind and solar together gave under a tenth of their capacity"
   },
   {
    "term": "solar farm",
@@ -644,7 +653,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "carbon intensity",
@@ -652,11 +661,11 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -670,15 +679,19 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
   }
  ],
  "messages": [
@@ -686,7 +699,7 @@
    "when": "the Lower 48 is chosen above, and a view is drawn grid by grid",
    "today": "(the Lower 48 is not a grid of this view)",
    "at": "site/components/grid/MixView.tsx:164",
-   "new": "{place} is shown: this view exists for single grids only. Choose others below.",
+   "new": "There is no Lower 48 version of this view, so {place} is shown. Choose other grids below.",
    "why": "What the visitor sees, then why, then what to do."
   },
   {
@@ -700,14 +713,14 @@
    "when": "no whole day in the last nine",
    "today": "No complete day is held in the last 9 days.",
    "at": "site/components/mix/Now.tsx:109",
-   "new": "not published: EIA has given no whole day for {place} in the last nine.",
+   "new": "EIA has not published a complete day for {place} in the past nine days.",
    "why": "Whose gap it is."
   },
   {
    "when": "a state without months",
    "today": "No month is held.",
    "at": "site/components/mix/Now.tsx:140",
-   "new": "We have no months for {state}. Choose another state above.",
+   "new": "We have no monthly figures for {state}. Choose another state above.",
    "why": "The settled words, then the way on."
   },
   {
@@ -721,8 +734,8 @@
    "when": "California by the hour",
    "today": "EIA's hourly generation series for California changed on and is not drawn. California's mix from CAISO's own data is in the views beside this one.",
    "at": "site/components/grid/MixView.tsx:110",
-   "new": "Not shown: EIA's hourly count for California changed on 16 December 2025 and no longer agrees with the state's grid operator. The operator's own count is under The average day.",
-   "why": "Names the view to press."
+   "new": "Not shown: since 16 December 2025 EIA's hourly count for California shows less sun and wind than the state's grid operator (CAISO) does. The operator's own count is under The average day.",
+   "why": "Says what is wrong with it, and names the view to press."
   },
   {
    "when": "a figure is missing from a table",
@@ -756,8 +769,8 @@
    "when": "the views by grid stay closed under State by state",
    "today": "This view is by state: EIA's record since 2001 is not kept by grid.",
    "at": "site/lib/mixpage.ts:40",
-   "new": "EIA's record since 2001 is by state, not by grid. Choose states below.",
-   "why": "What to do."
+   "new": "EIA's figures since 2001 are by state, not by grid. Choose states below.",
+   "why": "'Record' was read as a record high."
   },
   {
    "when": "a record that cannot be ranked",
@@ -777,22 +790,22 @@
    "when": "grids with no forecast, New York and New England",
    "today": "No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026).",
    "at": "site/components/mix/views.tsx:413",
-   "new": "We have no forecasts for this grid: no public file was found when we looked on 6 October 2026.",
-   "why": "Shown as words; today 'not held yet' with the reason on hover."
+   "new": "We have no wind or solar forecasts for this grid yet.",
+   "why": "One reader of the trade says New England's operator posts them; we did not find a file when we looked on 6 October 2026. So the words claim nothing about the operator."
   },
   {
    "when": "a grid with no forecast, the central plains",
    "today": "SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look.",
    "at": "site/components/mix/views.tsx:415",
-   "new": "We have no forecasts for the central plains: they were not where we looked on 6 October 2026.",
-   "why": "'Working on it' promises; an error number tells a visitor nothing."
+   "new": "We have no wind or solar forecasts for the central plains yet: we could not get its operator's file when we tried on 6 October 2026.",
+   "why": "'They were not where we looked' sounded like a joke. An error number tells a visitor nothing."
   },
   {
    "when": "a grid with no forecast, the Mid-Atlantic",
    "today": "PJM publishes its data under a license and an account the ERW does not hold.",
    "at": "site/components/mix/views.tsx:417",
-   "new": "we need a license",
-   "why": "The settled words; today 'licensed source needed'."
+   "new": "We may not show PJM's forecasts without its written permission, which we do not have yet.",
+   "why": "A whole sentence, as this stands alone in the place of a chart."
   },
   {
    "when": "a source a state does not have",
@@ -923,9 +936,11 @@
  "doubts": [
   "/grid and /grid?view=mix are one page: the tab is the one that opens. Its frame and first blocks are in grid_us48.json; this file has the section below them. Where one title is wanted for both, take the one in grid_us48.",
   "The title 'What makes US electricity' is for the section heading of the Lower 48. For Texas: What makes Texas electricity; for the central plains, the electricity of the central plains.",
-  "Records of the Texas grid are false in part (numbers review, C1003-31). The view should stay closed for Texas until they are mended.",
+  "Records of the Texas grid are false in part (numbers review, C1003-31), and so is the central plains' wind record (C1003-68). The view should stay closed for the two until they are mended.",
   "California's row in the table of grids shows the very count the page withholds elsewhere (numbers review, C1003-33). The words cannot mend that.",
   "The chart of seven days shows red blocks below zero on every read. If they stay, one line is needed: Below zero: storage taking power in, or an hour EIA later corrects.",
-  "Label State by state: today's opening view also has a list of states. If both stay, the months could move under State by state."
+  "State by state is the last of nine tabs, and the page's first step leads there: put it first or second (code). The months since 2001 of the first view belong under it.",
+  "Storage needs a row of its own in every table of sources (code); until then 'other' can fall below zero.",
+  "Wind and solar forecasts of New England and the central plains: a reader of the trade says both operators post them. Look again before saying they do not."
  ]
 }

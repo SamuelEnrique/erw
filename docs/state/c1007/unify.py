@@ -15,6 +15,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+PAGES = os.environ.get("C1007_PAGES") or os.path.join(HERE, "pages")
 
 
 def main():
@@ -23,8 +24,8 @@ def main():
     with open(os.path.join(HERE, "labels.csv"), encoding="utf-8", newline="") as f:
         rules = list(csv.DictReader(f))
     used = [0] * len(rules)
-    for name in sorted(os.listdir(os.path.join(HERE, "pages"))):
-        path = os.path.join(HERE, "pages", name)
+    for name in sorted(os.listdir(PAGES)):
+        path = os.path.join(PAGES, name)
         with open(path, encoding="utf-8") as f:
             p = json.load(f)
         page, changed = name[:-5], False

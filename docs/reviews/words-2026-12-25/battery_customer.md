@@ -20,7 +20,7 @@ A visitor asks: How much would a battery take off my business's power bill?
 | 22.12 | the fourth box | Energy rate, off-peak hours | Price of electricity in the other hours, USD per kWh | |
 | 22.13 | the fourth box, under it | The rate in the hours the battery would charge, in dollars. | The price when the battery would charge, in dollars | |
 | 22.14 | the fifth box | Battery power | Battery size, kW | |
-| 22.15 | the fifth box, under it | How fast it can discharge. | How much power it can give at once | |
+| 22.15 | the fifth box, under it | How fast it can discharge. | How much power it can give at any one moment | |
 | 22.16 | the sixth box | Battery energy | How much electricity it stores, kWh | |
 | 22.17 | the sixth box, under it | How much it holds. Energy over power is its duration. | Divided by the box above, this is how many hours it lasts | |
 | 22.18 | the seventh box. It starts at 4 hours | How long your peak lasts | How long your peak lasts, hours | |
@@ -68,13 +68,13 @@ A visitor asks: How much would a battery take off my business's power bill?
 
 - demand charge: the part of a business's bill set by its highest use of the month
 - peak: here, the hours of the month when the business uses the most power
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - battery hours: how many hours a full battery lasts at full power
 - round-trip efficiency: the share of the electricity used to charge a battery that it gives back
 - peak hours on a bill: the hours when your utility charges its higher price
-- utility: the company or city office that delivers electricity and sends the bill
+- utility: a company or agency that sells power or runs the wires in one area
 
 **Where the figure comes from:**
 

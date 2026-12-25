@@ -22,7 +22,7 @@ A visitor asks: What do you promise, and what may I do with this?
 **Defined on this page, on pointing at the word:**
 
 - license: what a publisher allows others to do with its figures
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - IP address: the number by which your connection is known on the internet
 - cookie: a small note a website leaves in your browser
 

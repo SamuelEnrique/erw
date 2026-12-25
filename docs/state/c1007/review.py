@@ -18,6 +18,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+PAGES = os.environ.get("C1007_PAGES") or os.path.join(HERE, "pages")
 REVIEWS = os.path.abspath(os.path.join(HERE, "..", "..", "reviews"))
 OUT = os.path.join(REVIEWS, "review-2026-12-25-words.md")
 LISTS = "words-2026-12-25"
@@ -121,7 +122,7 @@ def listing(name, meta, no, p, got, readers):
 
 def page(name, meta, five, no, readers):
     """The page's part of the review; how many rows to mark; how many labels and messages it has."""
-    path = os.path.join(HERE, "pages", name + ".json")
+    path = os.path.join(PAGES, name + ".json")
     out = [f"{'###' if name in five else '####'} {no}. {meta['name']} (`{meta['address']}`)", ""]
     if not os.path.exists(path):
         return out + ["Not written yet.", ""], 0, 0

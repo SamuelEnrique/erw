@@ -22,7 +22,7 @@ A visitor asks: What becomes of the requests to connect new power plants to the 
 | 54.14 | in that menu | Storage (batteries alone) | Batteries alone | |
 | 54.15 | the four large numbers | Active capacity | Waiting to connect | |
 | 54.16 | under that number | Suspended, and not counted here: {count} requests, {mw} MW. | {count} requests. On hold, and not counted here: {count} requests, {mw} MW. | |
-| 54.17 | under that number | (nothing) | MW here: the most each plant could put out at once, not its average. | |
+| 54.17 | under that number | (nothing) | MW here: the most each plant could put out, not its average. | |
 | 54.18 | under that number, for the whole country | (nothing) | Berkeley Lab's total, about 2,061,000 MW, adds an estimate for unsized batteries. | |
 | 54.19 | under that number | More of it entered in {year} than in any other year (by the MW still active; the year in which the most MW or the most requests entered can be another). | The largest part of these MW is in requests made in {year}. | |
 | 54.20 | the four large numbers | Reached operation, of {first year} to {last year} | Built and running, of requests made {first year} to {last year} | |
@@ -53,7 +53,7 @@ A visitor asks: What becomes of the requests to connect new power plants to the 
 | 54.45 | both tables | Withdrawn, percent; Median years to operation | Dropped out, percent; Median years from request to running | |
 | 54.46 | the second table | {tech.name}: every grid | {fuel or technology}, in every part of the country | |
 | 54.47 | the foot | What the file does not hold | What the record leaves out | |
-| 54.48 | the foot | How it is computed | How it is worked out | |
+| 54.48 | the foot | How it is computed | How these figures are worked out | |
 | 54.49 | Message: the record has no request of this kind in this place | no data: the file holds no {tech.noun} in {grid.place}. | The record shows no request of this kind here. Pick another fuel, or another part of the country. | |
 | 54.50 | Message: a share or a wait rests on too few requests | not held | too few to say | |
 | 54.51 | Message: New England's wait | ISO-NE's requests that reached operation carry no operation date in the file, so ISO-NE has no wait to give, in any technology. | no start dates | |
@@ -70,13 +70,13 @@ A visitor asks: What becomes of the requests to connect new power plants to the 
 
 **Defined on this page, on pointing at the word:**
 
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - request: an application to connect a plant or battery; one plant may have several
 - dropped out (withdrawn): taken off the list by its developer, or struck off by whoever keeps it
 - on hold (suspended): paused by its developer, and still on the list
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - median: the middle value, with half of the others above it and half below
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois

@@ -33,9 +33,9 @@ A visitor asks: How often does wholesale power in Texas cost less than the gas t
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
 - MMBtu: one million British thermal units, the unit gas is priced in
-- real-time price: the price set minutes before the power is used
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- hub: a group of points whose average price stands for an area
+- real-time price: the price set every few minutes as the power is used
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- hub: a set of points on the wires whose average price stands for an area
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle

@@ -12,7 +12,7 @@
   "site/components/grid/AskExamples.tsx"
  ],
  "data": [
-  "docs/digest/2026-11-12.md"
+  "site/data/mix_history.json"
  ],
  "question": "How much electricity is the United States using, and what is making it?",
  "menu": {
@@ -22,29 +22,38 @@
  "title": {
   "today": "The Lower 48 states",
   "at": "site/app/grid/page.tsx:160",
-  "new": "US electricity, hour by hour"
+  "new": "US electricity, hour by hour and year by year"
  },
  "line": {
   "today": "What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works.",
   "at": "site/app/grid/page.tsx:84",
-  "new": "The Lower 48 states used 488,034 MW of power at their busiest hour on 11 November 2026, the one that began at six in the evening in New York.",
-  "template": "The Lower 48 states used {peak_mw} MW of power at their busiest hour on {date}, the one that began at {hour_in_words} in New York.",
+  "new": "US power plants made 4.43 billion megawatt-hours of electricity in 2025, more than in any other year since 2001.",
+  "template": "US power plants made {total} billion megawatt-hours of electricity in {year}, more than in any other year since {first year}.",
   "figures": [
    {
-    "text": "488,034",
-    "file": "docs/digest/2026-11-12.md",
-    "expr": "re.search('US48 demand peaked at ([0-9,]+) MW in the hour starting', d).group(1)",
-    "raw": "488,034",
-    "date": "11 November 2026",
-    "date_expr": "re.search('US48 demand peaked at [0-9,]+ MW in the hour starting ([0-9-]+)', d).group(1)",
-    "how": "The page reads a database. ERW's own digest of the next day printed the same figure the page's second block prints as the day's peak demand: EIA's hourly demand, by UTC day. The hour began at 23:00 UTC, which is six in the evening in New York."
+    "text": "4.43",
+    "file": "site/data/mix_history.json",
+    "expr": "sum(v for k, v in d['states']['US']['2025'].items() if k != 'months') / 1e9",
+    "raw": 4.429501603,
+    "date": "2025",
+    "date_expr": "max(y for y, r in d['states']['US'].items() if r['months'] == 12)",
+    "how": "Every source of the last year with twelve months, added up: 4,429,501,603 MWh. It is the highest of the 25 whole years in the file; 2024 is next with 4.31 billion. The view State by state, on this same page, draws it. Rooftop panels are not counted, and all fifty states are."
+   },
+   {
+    "text": "2001",
+    "file": "site/data/mix_history.json",
+    "expr": "d['first']",
+    "raw": "2001",
+    "date": "2025",
+    "date_expr": "max(y for y, r in d['states']['US'].items() if r['months'] == 12)",
+    "how": "The first year of EIA's record by month."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Pick a grid, press Texas to see how much power one state is using and what makes it."
+  "new": "Under Pick a grid, press Texas (ERCOT) to see how much power most of Texas is using and what makes it."
  },
  "controls": [
   {
@@ -52,32 +61,32 @@
    "kind": "tab",
    "today": "Mix",
    "at": "site/lib/gridtool.ts:33",
-   "new": "Use and sources",
-   "why": "The tab the page opens on. It holds how much power is used as well as what makes it."
+   "new": "Power used and what makes it",
+   "why": "The tab the page opens on. It holds how much power is used as well as what makes it. 'Sources' was read as a list of references."
   },
   {
    "where": "beside the title, the four tabs",
    "kind": "tab",
    "today": "Clean",
    "at": "site/lib/gridtool.ts:33",
-   "new": "How clean",
-   "why": "The reader of 22 December could not guess what 'Clean' opens."
+   "new": "How clean (CO2)",
+   "why": "Clean by what measure, readers of two pages asked. CO2 is what the tab counts."
   },
   {
    "where": "beside the title, the four tabs",
    "kind": "tab",
    "today": "Network",
    "at": "site/lib/gridtool.ts:33",
-   "new": "Flow map",
-   "why": "Says that it shows power moving, and no longer shares its name with a button inside the tab."
+   "new": "Map of power flows",
+   "why": "Says that it is a map, and of what. It no longer shares its name with a button inside the tab."
   },
   {
    "where": "beside the title, the four tabs",
    "kind": "tab",
    "today": "Gravity",
    "at": "site/lib/gridtool.ts:33",
-   "new": "Imports and exports",
-   "why": "Gravity is a figure of speech for how the drawing is laid out. Nobody who read it knew what it opens."
+   "new": "Imports and exports by grid",
+   "why": "Gravity is a figure of speech for how the drawing is laid out. 'By grid' tells it from the map beside it: this tab has each grid's own totals."
   },
   {
    "where": "under the title",
@@ -196,8 +205,8 @@
    "kind": "menu option",
    "today": "Central",
    "at": "site/components/grid/RegionViews.tsx:75",
-   "new": "Central plains",
-   "why": "EIA's name for it is Central, which could be anywhere. The other twelve names stay as EIA writes them."
+   "new": "Central plains (SPP and one small neighbor)",
+   "why": "EIA's name for it is Central, which could be anywhere. Readers met the central plains twice and asked whether the two are one place: this one adds a small federal power agency's area. The other twelve names stay as EIA writes them."
   },
   {
    "where": "inside the fold of regions; this list waits for the button",
@@ -228,7 +237,7 @@
    "kind": "browser title",
    "today": "The grid",
    "at": "site/app/grid/page.tsx:76",
-   "new": "US electricity, hour by hour",
+   "new": "US electricity, hour by hour and year by year",
    "why": "Today it reads 'The grid: US48, Mix'. Let it repeat the title, with the grid's place where one is picked."
   },
   {
@@ -260,15 +269,15 @@
    "kind": "headline",
    "today": "Net import",
    "at": "site/components/grid/NowView.tsx:120",
-   "new": "Taken in from its neighbors",
-   "why": "Net import is a trade word. The figure stays positive, because the label turns with it."
+   "new": "Taken in from its neighbors, less what it sent out",
+   "why": "Net import is a trade word; 'less what it sent out' says the same. The figure stays positive, because the label turns with it."
   },
   {
    "where": "beside the first figure, for a grid",
    "kind": "headline",
    "today": "Net export",
    "at": "site/components/grid/NowView.tsx:120",
-   "new": "Sent out to its neighbors",
+   "new": "Sent out to its neighbors, less what it took in",
    "why": "As above."
   },
   {
@@ -372,8 +381,8 @@
    "kind": "headline",
    "today": "Day-ahead forecast for that hour",
    "at": "site/components/grid/Conditions.tsx:175",
-   "new": "What was forecast the day before",
-   "why": "Day-ahead is a trade word."
+   "new": "What the grid operators forecast the day before",
+   "why": "Day-ahead is a trade word, and two readers asked whose forecast it is. On one grid's page: What its operator forecast the day before."
   },
   {
    "where": "the second block",
@@ -420,8 +429,8 @@
    "kind": "fold",
    "today": "About these answers",
    "at": "site/app/grid/page.tsx:232",
-   "new": "Where the answers come from",
-   "why": "Says what is in it. The box itself is helper A's."
+   "new": "Who answers, and from what",
+   "why": "A reader asked whether a person or a program answers. The first line of the fold says it. The box itself is helper A's."
   },
   {
    "where": "beside the page, under the question box",
@@ -447,7 +456,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "Lower 48",
@@ -455,7 +464,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -475,7 +484,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "region",
@@ -487,7 +496,7 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "ERCOT",
@@ -518,8 +527,8 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   }
  ],
  "messages": [
@@ -531,18 +540,25 @@
    "why": "'Latest hours held' and 'the mix' are ours, not the visitor's."
   },
   {
+   "when": "under the row of grids, always there",
+   "today": "",
+   "at": "",
+   "new": "Not here yet: New York, New England and the Mid-Atlantic to Illinois, whose operators have not given us permission to show their figures, and the Midwest to Louisiana, while we review its operator's terms. How much power all four use is under Demand growth.",
+   "why": "The row looks complete and is not: two readers looked for New York and the Mid-Atlantic in it. The hourly demand of all four is EIA's and public."
+  },
+  {
    "when": "someone opens the address of a grid whose operator has not given permission",
    "today": "Its operator's terms ask for permission before its data is published again, and the ERW does not have it.",
    "at": "site/app/grid/page.tsx:113",
-   "new": "We need a license: this grid's operator asks for written permission before anyone publishes its data again, and we do not have it yet. Texas, California, the central plains and the Lower 48 are open in full.",
-   "why": "The settled words first, then where to go. The page's heading should be the grid's place, not 'The grid'."
+   "new": "Not shown yet. This page has figures from the grid's own operator, who asks for written permission before anyone else publishes them, and we do not have it. Texas, California, the central plains and the Lower 48 are open in full.",
+   "why": "What is missing, whose it is, then where to go. EIA's figures for the same grid are public; a reader asked whose data this is about. The page's heading should be the grid's place, not 'The grid'."
   },
   {
    "when": "someone opens the Midwest's address",
    "today": "The ERW stopped asking its operator for data while the operator's terms are reviewed.",
    "at": "site/app/grid/page.tsx:113",
-   "new": "Not shown while we review MISO's terms: we have stopped asking the operator for data in the meantime. Texas, California, the central plains and the Lower 48 are open in full.",
-   "why": "Keeps the settled words and says what can be read instead."
+   "new": "Not shown while we review MISO's terms; MISO runs this grid. Texas, California, the central plains and the Lower 48 are open in full.",
+   "why": "The settled words, who MISO is, and what can be read instead."
   },
   {
    "when": "under those two",
@@ -555,8 +571,8 @@
    "when": "the page of a region no big operator runs, such as Florida",
    "today": "None of the seven grids is among its balancing authorities.",
    "at": "site/app/grid/RegionTool.tsx:94",
-   "new": "No regional grid operator runs this area: its power companies each balance their own.",
-   "why": "Says what it means for the reader. Today's hover tells the site's own history and can go."
+   "new": "No regional grid operator runs this area: the utilities here each keep supply equal to demand in their own part of it.",
+   "why": "Says what it means for the reader. For Tennessee: one federal utility, the Tennessee Valley Authority, keeps supply equal to demand here. Today's hover tells the site's own history and can go."
   },
   {
    "when": "the list of regions did not load",
@@ -576,14 +592,14 @@
    "when": "the newest hour of demand cannot be read (the sentence)",
    "today": "The latest hour of demand could not be read just now.",
    "at": "site/components/grid/NowView.tsx:137",
-   "new": "The newest hour of demand could not be loaded. Reload the page in a minute; the rest of it is right as it stands.",
-   "why": "What happened, what to do, and that the rest can be trusted."
+   "new": "The newest hour of demand could not be loaded. Reload the page in a minute; the rest of the page is not affected.",
+   "why": "What happened, what to do, and what it does not touch."
   },
   {
    "when": "EIA has published no hour of demand for nine days",
    "today": "No hour of demand in the last nine days.",
    "at": "site/components/grid/NowView.tsx:149",
-   "new": "EIA has published no hour of demand for this grid in nine days. It will be drawn here once EIA does.",
+   "new": "EIA has not published this grid's demand for nine days. It will show here again when EIA publishes it.",
    "why": "Says whose silence it is."
   },
   {
@@ -597,8 +613,8 @@
    "when": "no neighbor of a grid has reported the hour",
    "today": "No tie of {grid} reported in the hour starting, the newest hour every reporting pair holds; nothing stands in for it.",
    "at": "site/components/grid/NowView.tsx:154",
-   "new": "No line between this grid and a neighbor was reported for the hour from {hour}, so no figure is given.",
-   "why": "'Tie' and 'pair' are ours."
+   "new": "No flow between this grid and any neighbor was reported for the hour from {hour}, so we give no figure.",
+   "why": "'Tie' and 'pair' are ours. It is the flow that is reported, not the line."
   },
   {
    "when": "no estimate of CO2 for a week",
@@ -611,8 +627,8 @@
    "when": "the note on CO2, always there",
    "today": "Of generation, hour starting: an average over all the power made, not what an added MWh would emit.",
    "at": "site/components/grid/NowView.tsx:156",
-   "new": "The average over all the power made in that hour. One more megawatt-hour of use could release more or less than this.",
-   "why": "The caution is right and worth keeping; this says it to a reader who has never met it."
+   "new": "The average over all the power made in that hour. One more megawatt-hour of use could release more or less than this: it depends on which power plant is turned up to make it.",
+   "why": "The caution is right and worth keeping; a reader asked why the next unit should differ."
   },
   {
    "when": "the sources are of an older hour than the demand above them",
@@ -639,15 +655,15 @@
    "when": "a note to add under the table of sources",
    "today": "",
    "at": "",
-   "new": "Other: every source EIA does not list by name, with power given back by storage added.",
-   "why": "The numbers review of 25 December asks that the page say what its 'other' holds."
+   "new": "Other: sources EIA does not name, plus what batteries and pumped water give back, less what they take in. They store power and make none, so this row can fall below zero.",
+   "why": "The numbers review of 25 December asks that the page say what its 'other' holds: today the code adds storage to it. All three readers stumbled on the first wording."
   },
   {
    "when": "the fold on the hours",
    "today": "The exchange is read from the network's hourly snapshot of the interchange table; demand is that snapshot's where its hour is newer than the daily table's, and the same hour a week earlier is the daily table's. Hours are hour starts.",
    "at": "site/components/grid/NowView.tsx:223",
-   "new": "Each figure is of the newest hour EIA has published for it: demand first, sources and flows a day or two later, CO2 last. An hour is named by the minute it begins.",
-   "why": "What a reader wants to know, without our tables."
+   "new": "Each figure is of the newest hour EIA has published for it: demand first, sources and flows a day or two later, CO2 last. Six in the evening means six to seven; EIA's own files name that hour by its end.",
+   "why": "What a reader wants to know, without our tables. Whoever checks a figure against EIA would otherwise be an hour out."
   },
   {
    "when": "the hint on the day shown",
@@ -660,8 +676,8 @@
    "when": "the fold on how the day is counted",
    "today": "Peak demand and when it came, how far EIA's day-ahead demand forecast missed, the generation mix, and the last seven days of demand, from EIA's Hourly Electric Grid Monitor (Form EIA-930). Days are UTC days, as EIA publishes them",
    "at": "site/components/grid/Conditions.tsx:269",
-   "new": "The day runs from midnight to midnight on the UTC clock, as EIA publishes it: in New York, from seven in the evening to seven the next evening in winter. The hour of highest demand is also given in local time.",
-   "why": "The one thing the reader cannot guess, with a clock they know."
+   "new": "We count a day from midnight to midnight UTC: in New York, from seven in the evening to seven the next evening in winter. So an evening's highest hour can fall on the next date. That hour is also given in local time.",
+   "why": "The choice of day is ours and the words say so, with the one consequence a reader has to know."
   },
   {
    "when": "no forecast for the hour of highest demand",
@@ -681,7 +697,7 @@
    "when": "no full day in ten",
    "today": "has no complete UTC day in the last 10 days",
    "at": "site/components/grid/Conditions.tsx:102",
-   "new": "EIA has published no full day for this grid in the last ten days. The block returns with the next one.",
+   "new": "EIA has published no full day for this grid in the last ten days. The last full day will show here again once it does.",
    "why": "What happened and what comes next."
   },
   {
@@ -709,8 +725,8 @@
    "when": "the fold on where answers come from",
    "today": "Reads the public tables of the site's live set only, through four read-only tools; the tables held for a license, and the held grids' rows of a table held by grid, are not read.",
    "at": "site/app/grid/page.tsx:237",
-   "new": "Answers are built only from data this site may show. Figures that need a license are left out, and an answer says so when it needed one.",
-   "why": "'Live set', 'tools' and 'held' are the workshop's."
+   "new": "An AI model answers from our data and shows its source. Figures we may not show are left out, and the answer says so when it needed one.",
+   "why": "Who answers, first. 'Live set', 'tools' and 'held' are the workshop's."
   },
   {
    "when": "the same fold, second line",
@@ -737,8 +753,8 @@
    "when": "a stored answer used figures that need a license now",
    "today": "The stored answer read, which is held for today, so it is not shown.",
    "at": "site/components/grid/AskExamples.tsx:33",
-   "new": "We need a license: this answer used figures whose publisher has not yet let us show them.",
-   "why": "The settled words."
+   "new": "This answer used figures whose publisher has not yet given us permission to show them.",
+   "why": "A whole sentence in place of 'held for today'."
   },
   {
    "when": "a stored answer with no figure",
@@ -841,11 +857,14 @@
  "doubts": [
   "/grid and /grid?view=mix are one page: the tool opens on the Mix tab. This file holds the frame, the first figures and the full-day block; grid_mix holds the section under them.",
   "The code prints one title on all four tabs (page.tsx:160) and no line under it. These files give each tab its own title and line; both need a place.",
-  "The title says US and the figures leave out Alaska and Hawaii. The line says so with 'the Lower 48 states'.",
+  "The line counts all fifty states; the large figure under it counts the Lower 48. Alaska and Hawaii are the difference.",
   "Texas (ERCOT) stands in the row of grids and Texas in the list of regions, one place under two names; California differs between the two by five balancing authorities. The regions' fold says why.",
   "The numbers review counts 60 active balancing authorities where the regions' fold counts 72. Count the active ones.",
-  "Samuel ruled on 4 December that no word names storage to a visitor, and the numbers review asks that 'other' say it holds storage. I wrote the note; drop its last clause if the ruling stands at the opening.",
+  "Storage needs a row of its own in every table of sources (code). Until then the note on 'Other' names batteries and pumped water, against Samuel's ruling of 4 December that no word names storage to a visitor: his to decide.",
   "The seven-day chart of hourly sources drops to zero about once a day in red blocks. The reader of 22 December thought the site was broken. No words mend that.",
-  "The four tabs read best in this order: Use and sources, How clean, Flow map, Imports and exports. Today the one that opens is second."
+  "The four tabs read best in this order: Power used and what makes it, How clean (CO2), Map of power flows, Imports and exports by grid. Today the one that opens is second.",
+  "The full day is cut at midnight UTC, seven in the evening in New York, so its highest hour can be the last before the cut and not the evening's own. Close each day at local midnight (code).",
+  "'More than in any other year' must be worked out each year. In a year that is not the highest: {total} billion megawatt-hours in {year}, against {highest} in {year of the highest}.",
+  "The Lower 48 is no grid: it is three, joined by a few small links. Its hover in the row of grids should say: All the grids of the Lower 48 taken together."
  ]
 }

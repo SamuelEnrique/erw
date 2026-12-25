@@ -7,7 +7,7 @@ A visitor asks: What happened to demand for power in the cold spell of January 2
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 69.1 | **Title** | The January 2025 cold: six grids | What happened to power in the January 2025 cold | |
-| 69.2 | **Under the title** | In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data. | On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before. From the Midwest to New England the winter's peak came then or a day before. | |
+| 69.2 | **Under the title** | In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data. | On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before. | |
 | 69.3 | **Try first** | (nothing) | Follow Texas in the first chart, then read what its wholesale power cost on the same days. | |
 | 69.4 | the lines of the charts, the small headings and the tables: two of the six places | PJM; MISO | Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO) | |
 | 69.5 | the lines of the charts, the small headings and the tables: two more | SPP; ERCOT | Central plains (SPP); Texas (ERCOT) | |
@@ -21,11 +21,11 @@ A visitor asks: What happened to demand for power in the cold spell of January 2
 **Defined on this page, on pointing at the word:**
 
 - earlier years: the same weekdays of the two years before, averaged
-- demand: the power customers are using at one moment
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
@@ -44,3 +44,9 @@ A visitor asks: What happened to demand for power in the cold spell of January 2
 - The labels and messages this page shares with the other event pages are in event_uri.
 - The year is in the title because two January cold spells stand side by side; it cannot go out of date.
 - Demand moved most in Texas, and the regions further down begin with the Mid-Atlantic. Beginning with Texas would follow the opening line.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It looks back at the cold week of late January 2025 and shows how much more electricity six big US grids had to supply than in the two years before, and, for Texas and the central plains only, what that electricity cost wholesale.
+- The graduate student, who would click: It shows how much more electricity big regions of the United States used during a cold spell in late January 2025 than in the same days of the two Januaries before, and what that electricity cost on the wholesale market in Texas and the plains.
+- The grid engineer, who would click: It sets the hourly electricity demand of six US grids over ten cold days in January 2025 against the same dates in 2023 and 2024, and adds market prices for the two grids whose prices the site can show.

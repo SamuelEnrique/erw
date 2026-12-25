@@ -24,3 +24,8 @@ Peak demand,(?:Highest demand of the day|The busiest hour),The busiest hour,cont
 ,\bReload the page in (?:a few minutes|a minute|a little while)\b,Reload the page in a minute,all,,one advice for one fault
 ,\bReload it in (?:a few minutes|a minute)\b,Reload it in a minute,all,,
 ,\b(did|could) not (?:be loaded|be read|arrive)\b(?=\. Reload),did not load,all,,one name for one fault
+,\bTexas time \(Central\),Central time,all,,"there is no Texas time: El Paso keeps Mountain time, and the label stands under a California price"
+,\bTexas time\b,Central time,all,,the same
+,"\bcould put out at once, not its average\b","could put out, not its average",all,,'at once' was read as 'immediately'
+,\b((?:deliver|give|put out)(?: more power)?) at once\b,\1 at any one moment,all,,the same
+,\bhow much at once\b,how much at any one moment,all,,the same

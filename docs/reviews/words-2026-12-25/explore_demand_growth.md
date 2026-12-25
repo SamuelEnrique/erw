@@ -38,9 +38,9 @@ A visitor asks: At what time of day is electricity use growing most?
 | 38.30 | Message: the address asks for a grid or a time that does not exist | The address asked for a the table does not hold; the page shows the default in its place. | We do not know that grid or time, so this shows Texas over the whole year. Pick another above. | |
 | 38.31 | Message: under the first chart | One bar a grid, at its last whole year, largest first | Fastest growth first. A grid without a bar has no figure for this time. | |
 | 38.32 | Message: a missing figure | not held | we have no figure | |
-| 38.33 | Message: the figures did not load | the table returned no rows | The figures could not be loaded. Reload the page in a minute, or open Demand growth, which has the same ones. | |
+| 38.33 | Message: the figures did not load | the table returned no rows | The figures did not load. Reload the page in a minute, or open Demand growth, which has the same ones. | |
 | 38.34 | Message: California's batteries, how it is worked out | demand counts what California's batteries draw when they charge; the last column takes the charging off. | The federal count of California's use includes the power batteries take in to give back later. The last column leaves it out. | |
-| 38.35 | Message: California's batteries, no figures | data could not be read, so no growth without the charging is shown | The grid operator's battery figures could not be loaded. Reload the page in a minute. | |
+| 38.35 | Message: California's batteries, no figures | data could not be read, so no growth without the charging is shown | The grid operator's battery figures did not load. Reload the page in a minute. | |
 | 38.36 | Message: at the foot, the way to the other page | The same table is drawn on Demand growth, with the map of where the growth sits by month and hour of the day | Demand growth shows every month and hour of one grid at once, and ranks the grids. | |
 | 38.37 | Message: at the foot, on forecasts | The table holds no forecast. | Nothing here is a forecast. What the grid operators themselves expect is under Cost of power, all grids. | |
 
@@ -48,11 +48,11 @@ A visitor asks: At what time of day is electricity use growing most?
 
 **Defined on this page, on pointing at the word:**
 
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - busiest hour: the hour of the year when customers used the most power
 - grid: here, the area one grid operator runs, such as Texas or California
 - Lower 48: the United States without Alaska and Hawaii
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - charging: taking in energy to store it, from the grid or a plant beside it
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - we have no figure: nobody has published one that we have found, or we have not collected it

@@ -14,6 +14,7 @@
   "site/lib/networkV3.ts"
  ],
  "data": [
+  "site/public/network/story_uri_2021.json",
   "site/data/grid_network.json"
  ],
  "question": "Which parts of the country send power to which, hour by hour?",
@@ -29,17 +30,17 @@
  "line": {
   "today": "The 70 balancing authorities of EIA-930's network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange.",
   "at": "site/components/grid/NetworkView.tsx:112",
-  "new": "New York counted 2,224 MW coming in from the Mid-Atlantic at six in the evening on 23 December 2026, more than a tenth of its demand.",
-  "template": "{taker} counted {mw} MW coming in from {giver} at {hour} on {date}, {share_in_words} of its demand.",
+  "new": "Most of Texas has its own grid: in the freeze of February 2021 it drew at most 1,197 MW from its neighbors, about a fiftieth of its demand.",
+  "template": "Most of Texas has its own grid: in the freeze of {month} it drew at most {mw} MW from its neighbors, {share in words} of its demand.",
   "figures": [
    {
-    "text": "2,224",
-    "file": "site/data/grid_network.json",
-    "expr": "abs(next(l for l in d['links'] if l['a'] == 'NYIS' and l['b'] == 'PJM')['mw'][-1])",
-    "raw": 2224,
-    "date": "23 December 2026",
-    "date_expr": "d['hours'][-1][:10]",
-    "how": "The largest flow of that hour between two of the seven big grids. The hour is 23:00 UTC, six in the evening in New York. 'More than a tenth': New York's demand in the same hour is 18,650 MW in the same file, so 11.9 percent. The flow is as New York reported it to EIA; the Mid-Atlantic's operator reports the same lines lower over a month, which is why the sentence says 'New York counted'. The page draws the same tie with the same figure. EIA's flows of these two grids are public."
+    "text": "1,197",
+    "file": "site/public/network/story_uri_2021.json",
+    "expr": "max(sum((-l['mw'][h] if l['a'] == 'ERCO' else l['mw'][h]) for l in d['links'] if 'ERCO' in (l['a'], l['b']) and l['mw'][h] is not None) for h in range(len(d['hours'])))",
+    "raw": 1197.0,
+    "date": "February 2021",
+    "date_expr": "d['window'][0][:7]",
+    "how": "The very file the button The Texas freeze of February 2021 plays, 7 to 24 February: the Texas grid's two links added up, hour by hour. The highest hour is six in the evening of 13 February, Texas time, when its demand was 60,139 MW: 1.99 percent. On the 15th, when the outages began, at most 1,196 MW."
    }
   ]
  },
@@ -78,16 +79,16 @@
    "kind": "button",
    "today": "Network",
    "at": "site/app/network/Network.tsx:608",
-   "new": "Balls and lines",
-   "why": "The tab had the same name; on 22 December the two could not be told apart."
+   "new": "Circles and lines",
+   "why": "The tab had the same name; on 22 December the two could not be told apart. Three readers laughed at balls."
   },
   {
    "where": "above the picture",
    "kind": "button",
    "today": "Gravity",
    "at": "site/app/network/Network.tsx:608",
-   "new": "Importers at the center",
-   "why": "Nobody could say what Gravity shows. This says it."
+   "new": "Circles, importers at the center",
+   "why": "Nobody could say what Gravity shows. This says what is drawn, and why some circles sit in the middle."
   },
   {
    "where": "above the picture",
@@ -134,8 +135,8 @@
    "kind": "button",
    "today": "Play the year",
    "at": "site/app/network/Network.tsx:623",
-   "new": "Play that year day by day",
-   "why": "Says what plays and how fast."
+   "new": "Play {year} day by day",
+   "why": "Says what plays and how fast. Each step is one whole day."
   },
   {
    "where": "under them",
@@ -174,8 +175,8 @@
    "kind": "caption",
    "today": "Showing:",
    "at": "site/app/network/Network.tsx:641",
-   "new": "Now playing: {name}, {date} to {date}",
-   "why": "Dates in words. For the week: The week to {date}."
+   "new": "Showing {name}, {date} to {date}",
+   "why": "It stands there before anything plays. For the week: Showing the week to {date}."
   },
   {
    "where": "above the picture",
@@ -246,8 +247,8 @@
    "kind": "menu option",
    "today": "That day's four dearest less four cheapest hours",
    "at": "site/components/grid/MapPrice.tsx:15",
-   "new": "Daily price spread, four hours",
-   "why": "The settled term; the hover gives the sum."
+   "new": "Average of the day's four most expensive hours less its four cheapest",
+   "why": "The sum itself: the settled 'daily price spread' is the gap between one highest and one lowest hour, which is another figure."
   },
   {
    "where": "the map's price menu",
@@ -262,8 +263,8 @@
    "kind": "menu option",
    "today": "Hours below zero, 30 days",
    "at": "site/components/grid/MapPrice.tsx:18",
-   "new": "Share of hours below zero, 30 days",
-   "why": "It is a percentage, not a count. The same for twelve months."
+   "new": "Share of hours with a price below zero, 30 days",
+   "why": "It is a percentage, not a count, and of the price. The same for twelve months."
   },
   {
    "where": "on the map",
@@ -318,7 +319,7 @@
    "kind": "hint",
    "today": "Drag to rotate, scroll or pinch to zoom, click or tap a grid; it turns slowly until touched.",
    "at": "site/app/network/Network.tsx:788",
-   "new": "Drag to turn it. Press a ball to see who supplies that area.",
+   "new": "Drag to turn it. Press a circle to see who supplies that area.",
    "why": "The one gesture worth learning is the second."
   },
   {
@@ -342,8 +343,8 @@
    "kind": "legend",
    "today": "Sphere: demand (the seven ISOs) or interchange volume (the others)",
    "at": "site/app/network/Network.tsx:794",
-   "new": "Size: demand for the seven big grids, power traded for the rest",
-   "why": "Two scales, said as two."
+   "new": "Size: demand for the seven grid operators; power sent and taken for the others",
+   "why": "Two scales, said as two. Size would be better by demand for all of them (doubts)."
   },
   {
    "where": "under the picture, with prices shown",
@@ -414,8 +415,8 @@
    "kind": "label",
    "today": "Hub price this hour",
    "at": "site/app/network/Network.tsx:707",
-   "new": "Wholesale price this hour",
-   "why": "Plainer."
+   "new": "Wholesale price this hour, at its main trading hub",
+   "why": "A grid has hundreds of prices; this is one of them."
   },
   {
    "where": "the panel of an area",
@@ -502,8 +503,8 @@
    "kind": "label",
    "today": "Whom it trades with",
    "at": "site/components/grid/AuthorityFacts.tsx:104",
-   "new": "Who it traded with in {year}",
-   "why": "With its year."
+   "new": "Who it sent power to and took it from, {year}",
+   "why": "These are flows on the lines, not sales."
   },
   {
    "where": "the panel of an area",
@@ -542,16 +543,16 @@
    "kind": "fold",
    "today": "A grid's neighbours, last twelve months",
    "at": "site/app/network/Network.tsx:805",
-   "new": "What it traded with each neighbor, {month} to {month}",
-   "why": "The months in place of 'last'."
+   "new": "What it sent to and took from each neighbor, {month} to {month}",
+   "why": "The months in place of 'last', and flows, not trade."
   },
   {
    "where": "that table",
    "kind": "column head",
    "today": "Net imports, MWh",
    "at": "site/app/network/Network.tsx:809",
-   "new": "Taken in, MWh",
-   "why": "A line under the table: Below zero, it sent that neighbor more than it took."
+   "new": "Taken in, less what it sent back, MWh",
+   "why": "The figure is what came in less what went out: readers of the next tab took 'taken in' for all that came in. Below zero, it sent that neighbor more than it took."
   },
   {
    "where": "that table",
@@ -566,8 +567,8 @@
    "kind": "heading",
    "today": "The seven grids, the hour shown",
    "at": "site/components/grid/NetworkFigures.tsx:39",
-   "new": "The seven big grids, {hour} on {date}",
-   "why": "The hour in words. For one grid: {place} and its neighbors, {hour} on {date}."
+   "new": "The seven grids whose operator runs a market, {hour} on {date}",
+   "why": "They are not the seven biggest: two utilities of the Southeast are larger than New England. For one grid: {place} and its neighbors, {hour} on {date}."
   },
   {
    "where": "that table",
@@ -575,15 +576,15 @@
    "today": "Net export, MW",
    "at": "site/components/grid/NetworkFigures.tsx:40",
    "new": "Sent out less taken in, MW",
-   "why": "The exchange tab counts the same thing the other way round. One of the two should turn."
+   "why": "The next tab counts the same thing the other way round, taken in less sent out. One of the two should turn (code)."
   },
   {
    "where": "that table",
    "kind": "column head",
    "today": "Ties reporting",
    "at": "site/components/grid/NetworkFigures.tsx:40",
-   "new": "Neighbors that reported",
-   "why": "Two readers stopped at it."
+   "new": "Neighbors with figures for this hour",
+   "why": "All readers asked: reported what, to whom? Leave the column out where every neighbor has one."
   },
   {
    "where": "under that table",
@@ -645,7 +646,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -655,7 +656,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "carbon intensity",
@@ -663,11 +664,7 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
-  },
-  {
-   "term": "daily price spread",
-   "means": "the gap between a day's lowest and highest hourly prices"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "Lower 48",
@@ -679,15 +676,35 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "peak hours",
+   "means": "6 a.m. to 10 p.m. on working days; California's market adds Saturdays"
+  },
+  {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
   }
  ],
  "messages": [
@@ -695,36 +712,36 @@
    "when": "the sentence above the picture, the Lower 48",
    "today": "Of the seven big grids, CAISO took in the most: MW more than it sent out",
    "at": "site/components/grid/NetworkView.tsx:98",
-   "new": "In that hour the largest flow between two of the seven big grids was {mw} MW, from {giver} to {taker}, as {taker} counted it.",
-   "why": "The numbers review found today's sentence untrue: added up from single lines, most of the seven differ from EIA's own totals. A single line agrees with EIA."
+   "new": "In that hour the largest flow between two of the seven grids whose operator runs a market was {mw} MW, from {giver} to {taker}, by {taker}'s count. Each side counts for itself, and the two can differ.",
+   "why": "The numbers review found today's sentence untrue: added up from single lines, most of the seven differ from EIA's own totals. The flow between two neighbors agrees with EIA. For the Mid-Atlantic's side in a sentence: Pennsylvania, New Jersey and the rest of PJM's area."
   },
   {
    "when": "the sentence above the picture, one grid",
    "today": "MW more than it sent out in the hour starting, the newest that every reporting pair holds.",
    "at": "site/components/grid/NetworkView.tsx:103",
-   "new": "{place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand, most of it from {neighbor}.",
-   "why": "What the reader of 22 December asked for. Texas agrees with EIA's total; the central plains did not (509 against 618 MW), so use EIA's own total there."
+   "new": "{place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand. The largest flow in came from {neighbor}.",
+   "why": "What the reader of 22 December asked for. 'Most of it from' means little when some neighbors send and others take. Texas agrees with EIA's total; the central plains did not (509 against 618 MW), so use EIA's own total there."
   },
   {
    "when": "under that sentence",
    "today": "The balancing authorities of EIA-930's network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange.",
    "at": "site/components/grid/NetworkView.tsx:112",
-   "new": "The US grid is kept in balance area by area: seven big grid operators and some sixty smaller ones, most of them utilities. They trade power every hour, with Canada and Mexico too.",
-   "why": "What the balls are, before the picture. The two readers never learned it."
+   "new": "The Lower 48 is three grids, East, West and Texas, joined by a few small links. Inside them seven regional grid operators and some sixty others each keep one area in balance, and pass power to their neighbors every hour.",
+   "why": "What the circles are, before the picture, and why the Texas story matters: without the three grids it makes no sense. Said once, here."
   },
   {
    "when": "the hover beside it",
    "today": "Watch a story, replay any day since",
    "at": "site/components/grid/NetworkView.tsx:112",
-   "new": "The address of the page changes with what you look at. Copy it to send someone this very hour.",
+   "new": "The address of the page changes with what you look at. Copy it to show someone the same hour.",
    "why": "The rest is on the buttons."
   },
   {
    "when": "the key above the picture",
    "today": "Each ball is one balancing authority: larger where more power is used or traded, green where its power carries less CO2 and red where it carries more. A line is a trade between two, and the dots on it run from the one sending power to the one taking it.",
    "at": "site/app/network/Network.tsx:659",
-   "new": "Each ball is one area: green where its power released less CO2, red where more, gray where not published. Dots run from the area sending power to the one taking it. The seven big balls show demand, the others trade: never compare the two.",
-   "why": "The numbers review: two scales of size in one picture."
+   "new": "Each circle is one area: green where its power released less CO2, red where more, gray where not published. Dots run from the area sending power to the one taking it. The seven grid operators' circles show demand, the others power sent and taken.",
+   "why": "The numbers review: two scales of size in one picture. The caution never to compare them was a lecture."
   },
   {
    "when": "how far behind the figures are",
@@ -744,21 +761,21 @@
    "when": "EIA is late",
    "today": "EIA has published nothing newer",
    "at": "site/components/grid/NetworkView.tsx:126",
-   "new": "EIA has published no flows after {hour} on {date}. New ones appear here within the hour.",
-   "why": "Without 'the last good hour held'."
+   "new": "EIA has published no flows after {hour} on {date}. New ones appear here within an hour of EIA publishing them.",
+   "why": "Without 'the last good hour held'. 'Within the hour' alone was read as a promise of news in an hour."
   },
   {
    "when": "the fold on missing hours",
    "today": "The latest week held: refreshed",
    "at": "site/components/grid/NetworkView.tsx:134",
-   "new": "The week opens on the last hour that every pair of neighbors reported: {hour} on {date}. Later hours are on the slider, with some pairs missing. Silent for two days or more: {pairs}.",
+   "new": "The slider starts at the last hour with every pair of neighbors reporting: {hour} on {date}. Later hours are there too, with some pairs missing. Silent for two days or more: {pairs}.",
    "why": "The same facts in the order a reader needs them."
   },
   {
    "when": "the yearly figures did not load",
    "today": "The last twelve months could not be read, so the panel shows none:",
    "at": "site/components/grid/NetworkView.tsx:145",
-   "new": "The yearly figures could not be loaded; the hour's are right. Reload the page in a minute.",
+   "new": "The yearly figures could not be loaded; the hour's are not affected. Reload the page in a minute.",
    "why": "Without our error text."
   },
   {
@@ -814,8 +831,8 @@
    "when": "the panel, a price that needs a license",
    "today": "Not shown: PJM's prices are licensed",
    "at": "site/app/network/Network.tsx:708",
-   "new": "we need a license",
-   "why": "The settled words, as for New York and New England. The Midwest keeps: paused while terms are reviewed."
+   "new": "not shown without its publisher's permission",
+   "why": "The settled words, as for New York and New England. The Midwest keeps: not shown while we review MISO's terms."
   },
   {
    "when": "the panel, an area with no market price",
@@ -828,15 +845,15 @@
    "when": "the panel, a share is not shown",
    "today": "Not held: a share needs the grid's demand, which this view gives for ERCOT, CAISO and SPP only",
    "at": "site/app/network/Network.tsx:128",
-   "new": "Shown for Texas, California and the central plains only.",
-   "why": "Says where to look."
+   "new": "Worked out for Texas, California and the central plains only so far.",
+   "why": "'Shown for' sounded like a choice. It says where to look."
   },
   {
    "when": "the panel, three counts differ",
    "today": "The three measures disagree",
    "at": "site/app/network/Network.tsx:734",
-   "new": "EIA's figures can be added up in three ways, and they give {low} to {high} percent. The method says why.",
-   "why": "Which three, the reader asks."
+   "new": "EIA's figures can be added up in three ways: neighbor by neighbor, by the area's own total, or as what it used less what it made. They give {low} to {high} percent.",
+   "why": "Which three, two readers asked. By site/lib/basupply.ts:8."
   },
   {
    "when": "the panel, how many days stand behind the year",
@@ -863,14 +880,14 @@
    "when": "the table of neighbors, nothing picked",
    "today": "Click a grid, or choose one above.",
    "at": "site/app/network/Network.tsx:821",
-   "new": "Press a ball in the picture, or pick an area by name above.",
+   "new": "Press a circle in the picture, or pick an area by name above.",
    "why": "The two ways, in the words of the controls."
   },
   {
    "when": "the table of neighbors, an area without a year",
    "today": "the neighbours' twelve months need a grid's demand, which the table behind them",
    "at": "site/app/network/Network.tsx:820",
-   "new": "Shown for Texas, California and the central plains only. Pick one of them above.",
+   "new": "Worked out for Texas, California and the central plains only so far. Pick one of them above.",
    "why": "Today it names one of our tables."
   },
   {
@@ -891,8 +908,8 @@
    "when": "the map, areas without a color",
    "today": "Blank: (license needed or paused), and areas with no public price",
    "at": "site/components/grid/MapPrice.tsx:94",
-   "new": "Blank: {places}, where a license is needed or the terms are under review, and areas with no public price.",
-   "why": "Place names, not initials."
+   "new": "Blank: {places}, whose prices we may not show, and areas with no public price.",
+   "why": "Place names, not initials, and one clause in place of two reasons."
   },
   {
    "when": "the panel's facts have not arrived or do not exist",
@@ -1040,10 +1057,10 @@
  "doubts": [
   "The first sentence of today's page must not open: sums of single ties are far from EIA's totals (numbers review: California 4,892 against 5,693 MW). My line and message use one tie, which agrees with EIA.",
   "The table of the seven grids under the picture prints the same sums. Its words are mended here, its figures are not.",
-  "'Some sixty smaller ones': the page counts 70 areas with Canada's and Mexico's; the numbers review counts 68. The exact number should come from the corrected data.",
-  "The picture opens as balls with no name on them. The words name seven big balls; the seven should carry their place names in the picture.",
+  "'Some sixty others': the page counts 70 areas with Canada's and Mexico's; the numbers review counts 68 (C1003-41). The exact number should come from the corrected data.",
+  "The picture opens as circles with no name on them. The seven of the grid operators should carry their place names (code), and all circles be sized by demand: EIA has it for all but the areas of power plants alone.",
   "'Any day since 2019' is given with its year; take the first year of the index.",
-  "New York and the Mid-Atlantic stand in the line. Their flows and demand are EIA's and public; their prices are not used.",
+  "The line is a story of the past and stays true. Its daily form, if wanted: {taker} counted {mw} MW coming in from {giver} at {hour} on {date}, {share in words} of its demand.",
   "The two buttons on batteries and California's evening are drawn for us only, so they have no entry here."
  ]
 }

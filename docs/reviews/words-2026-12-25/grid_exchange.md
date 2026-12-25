@@ -63,14 +63,14 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 
 - imports and exports: power crossing between one grid and its neighbors; the trade says interchange
 - taken in less sent out: power received from all neighbors, minus power sent to them, in the same hour
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - Lower 48: the United States without Alaska and Hawaii
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - we have no figure: nobody has published one that we have found, or we have not collected it
 
 **Where the figure comes from:**

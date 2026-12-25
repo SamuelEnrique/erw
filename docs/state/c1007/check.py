@@ -23,7 +23,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TREE = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
-PAGES = os.path.join(HERE, "pages")
+PAGES = os.environ.get("C1007_PAGES") or os.path.join(HERE, "pages")
 EM = chr(0x2014)
 MONTHS = "January February March April May June July August September October November December".split()
 HYPE = re.compile(r"(?i)\b(explore|discover|dive|deep[- ]dive|unlock\w*|unleash\w*|empower\w*|leverag\w*|seamless\w*|robust|comprehensive\w*|cutting[- ]edge|state[- ]of[- ]the[- ]art|"

@@ -145,7 +145,7 @@
    "kind": "label",
    "today": "Net present value, {n} years",
    "at": "site/app/play/ev/EvGame.tsx:212",
-   "new": "Better or worse off after {8} years, in today's money",
+   "new": "Better or worse off after {8} years, as one sum paid today",
    "why": "The same thing in words a parent uses. The trade's name stays in its meaning."
   },
   {
@@ -215,7 +215,7 @@
    "means": "the unit on a home power bill; a thousand make one megawatt-hour"
   },
   {
-   "term": "today's money",
+   "term": "as one sum paid today",
    "means": "what later savings are worth now, since money can earn interest while you wait"
   },
   {
@@ -240,14 +240,14 @@
    "when": "the electric car comes out ahead (the first sentence of the game)",
    "today": "Yes, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} better off, in today's money.",
    "at": "site/app/play/ev/EvGame.tsx:154",
-   "new": "Yes, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {3,887} better off, in today's money.",
+   "new": "Yes, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {3,887} better off, as one sum paid today.",
    "why": "Says what is counted. Electricity is not a fuel."
   },
   {
    "when": "the gasoline car comes out ahead",
    "today": "No, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} worse off, in today's money.",
    "at": "site/app/play/ev/EvGame.tsx:154",
-   "new": "No, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {2,720} worse off, in today's money.",
+   "new": "No, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {2,720} worse off, as one sum paid today.",
    "why": "The same sentence, the other way."
   },
   {

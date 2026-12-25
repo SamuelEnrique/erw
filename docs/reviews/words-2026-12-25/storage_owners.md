@@ -28,22 +28,23 @@ A visitor asks: Which company names are the large US batteries listed under, and
 | 49.20 | the second table | Operating MW today | MW already operating | |
 | 49.21 | every number | series/storage_owners_monthly/{company}/{grid}_{figure}/{month} | From EIA's list of generators, {month} | |
 | 49.22 | the folds at the foot | What an owner is here | Whose name is on the list | |
-| 49.23 | Message: the place chosen has no battery | no data: {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. Pick another part of the country. | |
-| 49.24 | Message: a cell the federal list leaves blank | not held | not published | |
-| 49.25 | Message: a company with plans and no battery yet | none | none yet | |
-| 49.26 | Message: nothing planned in the place chosen | No planned battery storage in {grid.name} in EIA's inventory of {month}. | No large battery was being built or planned here on EIA's list of {month}. | |
-| 49.27 | Message: under the third large number: the energy of batteries not yet built | EIA's planned inventory gives no MWh. | EIA's list does not give the MWh of a battery until it is in service. | |
+| 49.23 | the folds at the foot | What is counted | What these figures count | |
+| 49.24 | Message: the place chosen has no battery | no data: {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. Pick another part of the country. | |
+| 49.25 | Message: a cell the federal list leaves blank | not held | not published | |
+| 49.26 | Message: a company with plans and no battery yet | none | none yet | |
+| 49.27 | Message: nothing planned in the place chosen | No planned battery storage in {grid.name} in EIA's inventory of {month}. | No large battery was being built or planned here on EIA's list of {month}. | |
+| 49.28 | Message: under the third large number: the energy of batteries not yet built | EIA's planned inventory gives no MWh. | EIA's list does not give the MWh of a battery until it is in service. | |
 
-**Kept as they are:** What is counted; "none".
+**Kept as they are:** "none".
 
 **Defined on this page, on pointing at the word:**
 
 - company name: the company that reports a site to EIA, its owner or its operator
 - large battery: a battery at a site of one megawatt or more, not one at home
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - battery hours: how many hours a full battery lasts at full power
-- battery unit: one battery on EIA's list; a site may have several
+- battery unit: one entry on EIA's list, from a single container to a whole site
 - being built or planned: on EIA's list and not yet in service; some are never built
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
@@ -55,7 +56,7 @@ A visitor asks: Which company names are the large US batteries listed under, and
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - parent company: a company that owns other companies; one parent may have many names here
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - the rest of the country: everywhere no large grid operator runs the system, such as Florida or Arizona
 
 **Where the figure comes from:**
@@ -72,6 +73,6 @@ A visitor asks: Which company names are the large US batteries listed under, and
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It ranks the companies behind the big grid batteries in the US, both running and in the pipeline, so I can see region by region who the main players are and how scattered the market is.
-- The graduate student, who would click: It shows which company names the big grid batteries are registered under with the federal government, for the whole country or one region, and how much each name has running or on the way.
-- The grid engineer, who would click: It takes the government's monthly list of generators, keeps the batteries, and ranks the companies that reported them by megawatts, for the whole country or for one grid operator's area, with what each has planned next to what it has running.
+- The venture partner, who would click: To look up which companies have the big grid batteries in the US, ranked by size, for the whole country or one region, as far as a federal register shows it, plus what each one still has in the works.
+- The graduate student, who would click: It lets you look up, for the whole country or one region, which companies the government has on file for the giant batteries that feed the electric grid, how much each has running and how much more each plans.
+- The grid engineer, who would click: It ranks the companies that report US grid batteries to the federal energy statistics office by megawatts, both in service and still to come, for the whole country or one grid region.

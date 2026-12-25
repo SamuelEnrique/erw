@@ -7,9 +7,9 @@ A visitor asks: Is there more or less gas and oil in store than usual at this ti
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 17.1 | **Title** | Supply and trade | US gas and oil supply against a normal year | |
-| 17.2 | **Under the title** | Tighter or looser than last week, last year and normal for the season | The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before, and less than at that time of year in any of the five years before. | |
+| 17.2 | **Under the title** | Tighter or looser than last week, last year and normal for the season | The US emergency oil reserve held 36.2 percent less crude on 11 December 2026 than a year before. | |
 | 17.3 | **Try first** | (nothing) | Press the second card, Crude oil in companies' tanks: a chart sets this year against the five years before. | |
-| 17.4 | beside the title | Method, sources and gaps | Sources, method and what is missing | |
+| 17.4 | beside the title | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 17.5 | beside the title | built 22 Dec 2026 | Updated {date}; weekly figures to {the newest week's date} | |
 | 17.6 | beside the title, the hover of the date | The page's file was built at {time}. | These figures were last gathered at {time} UTC on {date} | |
 | 17.7 | the five cards: their heading | Tighter or looser than last week, last year and normal for the season | What is in store, against a week before, a year before and usual | |
@@ -103,7 +103,7 @@ A visitor asks: Is there more or less gas and oil in store than usual at this ti
 | 17.95 | the box under the table of fuel burned, on hover | Two grids' fuel burned for power set side by side over the weeks both hold. | Compares two grids over the same weeks; in the table above, dates can differ | |
 | 17.96 | the box under the table of fuel burned, the first menu | Grid A | First grid | |
 | 17.97 | the box under the table of fuel burned, the second menu | Grid B | Second grid | |
-| 17.98 | the box under the table of fuel burned, both menus before a choice | Choose | Choose a grid | |
+| 17.98 | the box under the table of fuel burned, both menus before a choice | Choose | Pick a grid | |
 | 17.99 | the box under the table of fuel burned; it must be pressed | Side by side | Compare them | |
 | 17.100 | the comparison of two grids, the second head | Common week | Newest week both have | |
 | 17.101 | the comparison of two grids, the fifth head | A less B | Difference, first minus second | |
@@ -113,9 +113,9 @@ A visitor asks: Is there more or less gas and oil in store than usual at this ti
 | 17.105 | the second half, under its heading | each side's report | both sides' own counts | |
 | 17.106 | the second half, under its heading | Six regions are new to the site | Six regions have no grid operator of the seven above | |
 | 17.107 | the second half, under its heading | How a figure here is formed | How these figures are worked out | |
-| 17.108 | the second half, the first menu | Region A | First region | |
+| 17.108 | the second half, the first menu | Region A | First place | |
 | 17.109 | the second half, the second menu | Region B | Second region | |
-| 17.110 | the second half, the second menu, its first choice | None | No second region | |
+| 17.110 | the second half, the second menu, its first choice | None | No other place | |
 | 17.111 | both menus, the choice Central | Central | Central plains | |
 | 17.112 | the second half, beside the menus | The regions and the year drawn first | Why these two regions and this year come first | |
 | 17.113 | the second half, its first part | Net imports by month and by neighbour | What each region brings in from its neighbors | |

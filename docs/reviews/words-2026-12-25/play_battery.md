@@ -7,7 +7,7 @@ A visitor asks: Could I make money with a battery at home, if I could buy and se
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 77.1 | **Title** | The home battery game | Run a home battery for a day of real prices | |
-| 77.2 | **Under the title** | You own one home battery. A real day of wholesale power prices goes by in about 90 seconds, fifteen minutes at a time: charge when power is cheap, sell when it is dear, and see what a battery that knew every price would have earned. | On 10 August 2023, a hot day in Texas, a home battery trading at wholesale prices could have earned USD 60.97, had every price been known in advance. Play the same day yourself. | |
+| 77.2 | **Under the title** | You own one home battery. A real day of wholesale power prices goes by in about 90 seconds, fifteen minutes at a time: charge when power is cheap, sell when it is dear, and see what a battery that knew every price would have earned. | On 10 August 2023, a hot day in Texas, a home battery trading at wholesale prices could have earned USD 60.97, had every price been known in advance. | |
 | 77.3 | **Try first** | (nothing) | Keep Easy, choose A hot August day and press Start. Charge while the line is low, sell when it is high. | |
 | 77.4 | under those buttons | The day | Day | |
 | 77.5 | Day: the two groups of the list | ERCOT (Texas), Central time; CAISO SP15 (Southern California), Pacific time | Texas (ERCOT), Central time; Southern California, Pacific time | |
@@ -61,15 +61,16 @@ A visitor asks: Could I make money with a battery at home, if I could buy and se
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - the perfect battery: the same battery, run as if every price had been known in advance
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
-- USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour
+- USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - it gives back: the share of the electricity used to charge a battery that it gives back
 - wear: what a battery loses in value each time it is used
 - call: an hour when the grid pays many home batteries extra to sell
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 

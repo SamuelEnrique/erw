@@ -92,7 +92,7 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 | 4.84 | Message: the browser cannot draw the picture | This browser cannot draw 3D (WebGL is not available), so the network is not shown. | Your browser cannot draw this picture. Choose Map above: it shows the same flows. | |
 | 4.85 | Message: the panel, an area's demand is missing | its demand for this hour is not held | we have no figure for its demand in that hour | |
 | 4.86 | Message: the panel, no neighbor reported | no tie reported this hour | no flow published for this hour | |
-| 4.87 | Message: the panel, a price that needs a license | Not shown: PJM's prices are licensed | we need a license | |
+| 4.87 | Message: the panel, a price that needs a license | Not shown: PJM's prices are licensed | not shown without its publisher's permission | |
 | 4.88 | Message: the panel, an area with no market price | No public hub price in the warehouse | we have no figure: this area has no public market price | |
 | 4.89 | Message: the panel, a share is not shown | Not held: a share needs the grid's demand, which this view gives for ERCOT, CAISO and SPP only | Shown for Texas, California and the central plains only. | |
 | 4.90 | Message: the panel, three counts differ | The three measures disagree | EIA's figures can be added up in three ways, and they give {low} to {high} percent. The method says why. | |
@@ -102,7 +102,7 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 | 4.94 | Message: the table of neighbors, nothing picked | Click a grid, or choose one above. | Press a ball in the picture, or pick an area by name above. | |
 | 4.95 | Message: the table of neighbors, an area without a year | the neighbours' twelve months need a grid's demand, which the table behind them | Shown for Texas, California and the central plains only. Pick one of them above. | |
 | 4.96 | Message: the map, prices on their way | Reading the prices... | Loading the prices | |
-| 4.97 | Message: the map, prices did not load | The price file is not on the site yet. | The prices could not be loaded. Reload the page in a minute, or color the map by CO2. | |
+| 4.97 | Message: the map, prices did not load | The price file is not on the site yet. | The prices did not load. Reload the page in a minute, or color the map by CO2. | |
 | 4.98 | Message: the map, areas without a color | Blank: (license needed or paused), and areas with no public price | Blank: {places}, where a license is needed or the terms are under review, and areas with no public price. | |
 | 4.99 | Message: the panel's facts have not arrived or do not exist | Not held: the server has no facts file for | We have no figures yet on this area's plants or demand. | |
 | 4.100 | Message: the panel's facts, an area that sends out more than it takes | It sent out, net, power equal to percent of its demand. | On balance it sent out electricity equal to {share} percent of what it used. | |
@@ -117,16 +117,16 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 - area: the part of the grid that one balancing authority keeps in balance
 - imports and exports: power crossing between one grid and its neighbors; the trade says interchange
 - tie: the power lines that join two areas, counted as one
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - carbon intensity: the CO2 released for each megawatt-hour made
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - daily price spread: the gap between a day's lowest and highest hourly prices
 - Lower 48: the United States without Alaska and Hawaii
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- UTC: the world's standard clock, five hours ahead of New York in winter
-- we need a license: the publisher's permission is needed before we can show this figure
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 
 **Where the figure comes from:**

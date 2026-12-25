@@ -31,7 +31,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Under One form for every source, see a price as three grid operators publish it, then as it stands here."
+  "new": "Under One format for every source, see how three grid operators each publish their own prices, then the same prices in one table."
  },
  "controls": [
   {
@@ -63,32 +63,32 @@
    "kind": "label",
    "today": "Rows in the warehouse",
    "at": "site/components/look/WarehouseCounts.tsx:32",
-   "new": "Rows of data",
-   "why": "As in shared.json."
+   "new": "Rows of data we hold, open or not",
+   "why": "The count takes in rows no visitor may see; all three readers asked to have it said beside the number."
   },
   {
    "where": "the three counts",
    "kind": "label",
    "today": "Tables",
    "at": "site/components/look/WarehouseCounts.tsx:36",
-   "new": "Tables",
-   "why": "Kept."
+   "new": "Tables we hold",
+   "why": "As the count before it."
   },
   {
    "where": "the three counts",
    "kind": "label",
    "today": "Public",
    "at": "site/components/look/WarehouseCounts.tsx:40",
-   "new": "Open to everyone",
-   "why": "As in shared.json."
+   "new": "Of these, free to publish",
+   "why": "'Open to everyone' beside a number was read as a number of what."
   },
   {
    "where": "the first section",
    "kind": "heading",
    "today": "One shape",
    "at": "site/app/about/page.tsx:86",
-   "new": "One form for every source",
-   "why": "A shape is what we call a set of columns; a visitor pictures a circle."
+   "new": "One format for every source",
+   "why": "A form is something to fill in."
   },
   {
    "where": "under that heading, the first table",
@@ -103,8 +103,8 @@
    "kind": "caption",
    "today": "The same price as each grid publishes it",
    "at": "site/components/about/BeforeAfter.tsx:59",
-   "new": "One kind of price, in the words and columns of each grid operator",
-   "why": "They are three prices, of three places and three days; 'the same price' is not so."
+   "new": "Real-time prices at three trading hubs, each as its operator publishes it",
+   "why": "Which kind of price, an engineer asked; and they are three prices, of three places and three days."
   },
   {
    "where": "the first table",
@@ -127,32 +127,32 @@
    "kind": "caption",
    "today": "The same prices in the ERW's table",
    "at": "site/components/about/BeforeAfter.tsx:96",
-   "new": "The same prices, in one table of ours",
-   "why": "Kept, without the initials."
+   "new": "The same prices in one table of ours, by the quarter hour",
+   "why": "Two of the three publish every five minutes; the table holds the average of a quarter hour, so 'the same rows' was not so (site/data/about_sample.json)."
   },
   {
    "where": "the second table",
    "kind": "column heads",
    "today": "entity, ts_utc, value, unit",
    "at": "site/components/about/BeforeAfter.tsx:97",
-   "new": "Place, Time (UTC), Price, Unit",
-   "why": "Four names from inside a database file stood on the page."
+   "new": "Place, Quarter hour beginning (UTC), Price, Unit",
+   "why": "A price belongs to a stretch of time, and some operators stamp its end."
   },
   {
    "where": "the first section",
    "kind": "heading",
    "today": "One context layer",
    "at": "site/app/about/page.tsx:92",
-   "new": "The same tables for every tool",
-   "why": "Nobody outside knows what a context layer is."
+   "new": "One set of tables behind every page",
+   "why": "'The same tables for every tool' was denied by the drawing under it, where each has its own."
   },
   {
    "where": "the map of tools and tables",
    "kind": "text",
    "today": "Choose a tool to see the tables it reads, or a table to see every tool that reads it.",
    "at": "site/app/about/page.tsx:94",
-   "new": "Pick a tool to see its tables, or a table to see its tools.",
-   "why": "Kept, shorter."
+   "new": "Pick a page to see its tables, or a table to see its pages.",
+   "why": "'Tool' is our word for a page."
   },
   {
    "where": "the second section",
@@ -175,16 +175,8 @@
    "kind": "text",
    "today": "Reshape: Its rows become one of three shapes, in UTC and standard units.",
    "at": "site/app/about/page.tsx:30",
-   "new": "Its rows are set out in one form, one clock and the same units.",
+   "new": "Its rows are put into one format, on one clock, in the same units.",
    "why": "Says what for."
-  },
-  {
-   "where": "its five steps",
-   "kind": "text",
-   "today": "Check: Every table is checked by code. One that fails is not published.",
-   "at": "site/app/about/page.tsx:31",
-   "new": "A program checks every table. One that fails is not published.",
-   "why": "Kept."
   },
   {
    "where": "its five steps",
@@ -199,8 +191,8 @@
    "kind": "text",
    "today": "Serve: The table is loaded for the tools and kept for a numbered release.",
    "at": "site/app/about/page.tsx:33",
-   "new": "This site's pages read it, and it is kept for the public release.",
-   "why": "'Loaded for the tools' is a builder's picture."
+   "new": "The site's pages read it; Data and methods says if it can be downloaded.",
+   "why": "'Kept for the public release': which release, and when, asked all three."
   },
   {
    "where": "under the steps",
@@ -231,8 +223,8 @@
    "kind": "link",
    "today": "How the Digest and the Roundup are made: their method.",
    "at": "site/app/about/page.tsx:164",
-   "new": "How the Digest and the Roundup are made",
-   "why": "To be left out while the two stay shut."
+   "new": "How the Digest, our daily energy news, and the weekly Roundup are made",
+   "why": "Two names nobody had met. To be left out while the two stay shut."
   }
  ],
  "terms": [
@@ -250,15 +242,27 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
+  },
+  {
+   "term": "live",
+   "means": "updated every day, and the newest power prices every fifteen minutes"
+  },
+  {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "filing",
+   "means": "a document that a company or a utility must hand to its regulator"
   }
  ],
  "messages": [
@@ -266,8 +270,8 @@
    "when": "always, under How the data is put together",
    "today": "Two things. Every source is standardized and consolidated into one shape. And one context layer: the tools below read the same tables, never a copy of their own.",
    "at": "site/app/about/page.tsx:67",
-   "new": "Every source is put into one form, so that a price from Texas can stand beside one from California. And every tool on this site reads the same tables, never a copy of its own.",
-   "why": "Says why the two things matter."
+   "new": "Every source is put into one format, so that a price from Texas can stand beside one from California. Every page draws on the same tables, so that a figure is the same wherever you meet it.",
+   "why": "'Never a copy of its own' sounded like one engineer reassuring another."
   },
   {
    "when": "the count of our data did not load",
@@ -275,6 +279,13 @@
    "at": "site/app/about/page.tsx:77",
    "new": "The count of our data did not load: our database did not answer. Please open the page again in a few minutes.",
    "why": "As in shared.json."
+  },
+  {
+   "when": "always, under the counts of our data",
+   "today": "The site's tools read {n} tables with public rows, {n} rows, from {n} publishers and {n} source reports.",
+   "at": "site/components/look/WarehouseCounts.tsx:48",
+   "new": "The figures on this site come from {reports} reports by {publishers} publishers.",
+   "why": "The number of tables and rows is our stock-taking; a reader judges a source by who published it."
   },
   {
    "when": "always, under the counts",
@@ -287,22 +298,22 @@
    "when": "the reader points at the i beside the counts",
    "today": "A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included.",
    "at": "site/app/about/page.tsx:82",
-   "new": "We count a table when at least some of it may be shown. All its rows are counted, older ones too. Publishers and reports are those outside ERW; grids whose figures we may not show, and news outlets, are left out.",
-   "why": "The same rule in plain words."
+   "new": "We hold more than we may show. The first two counts take in everything; the last is what publishers allow us to publish, older figures included. ERW's own work, news outlets and grids we may not show are not counted among the publishers.",
+   "why": "A gross number was shown as if it were net, said an investor."
   },
   {
    "when": "always, over the two tables of prices",
    "today": "The real-time price at a trading hub, as three grids publish it and as one table holds it.",
    "at": "site/app/about/page.tsx:88",
-   "new": "Three grid operators publish the price of power minute by minute, each with its own column names, clock and codes. Below are a few of their rows, then the same rows in our one table.",
-   "why": "The stranger of 22 December found the two tables the most convincing part of the page; the sentence should lead him in."
+   "new": "Each grid operator publishes a price of power every five or fifteen minutes, under its own column names, clock and codes. Below are rows from Texas, California and the central plains, then the same prices in one table, averaged over each quarter hour.",
+   "why": "'Minute by minute' was not so: California and the central plains publish every five minutes, Texas every fifteen."
   },
   {
    "when": "always, over the map of tools and tables",
    "today": "Two tools name the tables they read, shown here. Ask queries the public tables a question needs, each Research finding names its own table, and Thesis Builder charts EIA series from the warehouse.",
    "at": "site/app/about/page.tsx:98",
-   "new": "Two tools are drawn here. Ask reads whichever tables a question needs, and every finding under Research names its own.",
-   "why": "Thesis Builder stays shut and is left out."
+   "new": "The drawing shows {the pages drawn}. Ask, which answers questions, picks the tables each question needs; every article under Research names the table its figures come from.",
+   "why": "Two of what, and its own what, asked all three."
   },
   {
    "when": "the map of tools and tables did not load",
@@ -312,11 +323,18 @@
    "why": "As in shared.json."
   },
   {
+   "when": "always, the third of the five steps",
+   "today": "Check: Every table is checked by code. One that fails is not published.",
+   "at": "site/app/about/page.tsx:31",
+   "new": "A program checks every table for missing columns, wrong units, repeated rows and times out of step. One that fails is not published. Whether a published figure is right is a harder question: the errors we have found have their own page.",
+   "why": "All three asked what it is checked for, and whether passing means the figures are right. It does not (warehouse/validate/erw_validate.py); the errors stand at /data/faults, which should be linked here."
+  },
+  {
    "when": "always, under the five steps",
    "today": "Of the {n} tables, {n} are computed by the ERW from other tables and {n} hold fields a model read from filings or news. Each table says which.",
    "at": "site/app/about/page.tsx:119",
-   "new": "Of the {tables} tables, we worked out {derived} from other tables, and in {read} an AI model read something from filings or news. Each table says which.",
-   "why": "'Hold fields a model read' took two readings."
+   "new": "Of the {tables} tables these pages draw on, we worked out {derived} from other tables, and in {read} an AI model took details such as a name, a date or a price from filings, news or web pages. Each table says which.",
+   "why": "'Read something': did it read the figure itself, or a name and a date?"
   },
   {
    "when": "always, under the five steps",
@@ -370,7 +388,8 @@
   "why": "Few people come here in their first ten seconds, but those who decide whether to trust the site do. The page explained how it was built; it now says so in words they have."
  },
  "doubts": [
-  "The line under the title is Samuel's and stays. A stranger stopped at 'harmonized reservoir' and at 'GSE' and 'Doerr', which is why all three are defined. If he would change it: 'Public figures on US energy, collected from their publishers and put into one form, built at Stanford's schools of education, sustainability and engineering.'",
+  "The line under the title is Samuel's and stays, word for word. All six readers of two rounds stopped at it: a warehouse that is also a reservoir, 'live' heard as second by second, 'GSE' read as Fannie Mae. If he would change it: 'Public figures on US energy, collected from their publishers and put into one format, so that a price from Texas can stand beside one from California. Built at Stanford's schools of education, sustainability and engineering.'",
+  "Third count, 'Public' (616 tables, 178,828,531 rows on 25 December 2026): it takes in 59 tables, 5,267,461 rows, that the site's own license record (site/data/table_verdicts.json) calls unsettled, 50 of them 'license needed'. Free to publish are 557 tables with 173,561,070 rows. warehouse/metadata/build_status.py should count by the license record before the opening; until it does, the new label is not true either.",
   "A stranger's one wish: near the top, what the data covers and two or three questions it answers, each with its link. Three that the other pages already answer: what homes in your state pay, what a grid battery could have earned, where electricity use is growing.",
   "The glossary (site/lib/glossary.ts) has its own older definitions. It must take those of terms.csv, or two pages will explain one word in two ways.",
   "The page prints four counts of our own data one under another. One line of them is enough."

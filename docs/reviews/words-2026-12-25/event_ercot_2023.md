@@ -7,7 +7,7 @@ A visitor asks: What happened to the power in Texas in the heat of August and Se
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 67.1 | **Title** | The summer 2023 heat: ERCOT | What happened to power in the Texas heat of 2023 | |
-| 67.2 | **Under the title** | This page sets ERCOT's demand served, its peak hour each day, the carbon intensity of its generation and its hub prices over 2023-08-01 to 2023-09-10 against the same weekdays 364 and 728 days earlier. | The real-time wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, the day the grid operator declared an emergency. It ordered no blackouts. | |
+| 67.2 | **Under the title** | This page sets ERCOT's demand served, its peak hour each day, the carbon intensity of its generation and its hub prices over 2023-08-01 to 2023-09-10 against the same weekdays 364 and 728 days earlier. | The real-time wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, in an emergency that ended without blackouts. | |
 | 67.3 | **Try first** | (nothing) | Set the price chart beside the chart of demand: the emergency did not come on the day of the highest demand. | |
 | 67.4 | the lines of the charts, the small headings and the tables | ERCOT | Texas (ERCOT) | |
 | 67.5 | Message: always, under the opening line | On September 6, 2023 ERCOT issued an Energy Emergency Alert Level 2; that evening it exited emergency operations, and wrote that "No power outages associated with the ERCOT power grid were necessary". ERCOT's chief executive named the cause: "High demand, lower wind generation, and the declining solar generation during sunset ... (58 words in all) | The emergency was of the second of three levels and was over the same evening. The grid operator's chief executive gave the cause as high demand, less wind, and solar power fading at sunset. No outages were necessary, it wrote. | |
@@ -18,14 +18,14 @@ A visitor asks: What happened to the power in Texas in the heat of August and Se
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
-- demand: the power customers are using at one moment
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
+- demand: the power the grid has to supply, averaged over each hour
 - earlier years: the same weekdays of the two years before, averaged
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- grid operator: the body that runs a region's power system and its market
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
@@ -37,3 +37,9 @@ A visitor asks: What happened to the power in Texas in the heat of August and Se
 
 - The labels and messages this page shares with the other event pages are in event_uri.
 - The year is in the title because the site has other summers; it cannot go out of date.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It looks back at one bad evening on the Texas power grid, 6 September 2023, when electricity got absurdly expensive and the grid came close to running short, even though people had used more power on other days.
+- The graduate student, who would click: It uses charts of price and use to show how the Texas electricity system got into trouble on one evening in September 2023, which was not the day people used the most.
+- The grid engineer, who would click: It uses that summer's price and load on the ERCOT grid to show that the one close call came on a September evening, not on the August day when load was highest.

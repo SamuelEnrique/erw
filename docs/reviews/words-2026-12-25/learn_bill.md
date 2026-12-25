@@ -7,7 +7,7 @@ A visitor asks: What am I paying for on my electricity bill, and how much of it 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 74.1 | **Title** | What is on an electricity bill | What a home power bill pays for | |
-| 74.2 | **Under the title** | A home's electricity bill pays for much more than the power itself: the wires and poles on the street, the high-voltage grid, meters, state programs and credits. | At September 2026 wholesale prices, the electricity itself is 11.7 percent of a San Francisco home's power bill. The local wires cost more than three times as much. | |
+| 74.2 | **Under the title** | A home's electricity bill pays for much more than the power itself: the wires and poles on the street, the high-voltage grid, meters, state programs and credits. | At September 2026 wholesale prices, the electricity itself is 11.7 percent of a San Francisco home's power bill; the local wires cost three times as much. | |
 | 74.3 | **Try first** | (nothing) | Under Build a bill open the line Distribution, the largest of all: it pays for the wires and poles in the street. | |
 | 74.4 | **In the menu** | What is on a bill | What a power bill pays for | |
 | 74.5 | over the five bills | The default bills (600 kWh a month, an assumption) | Five homes, each using {600} kilowatt-hours in a month | |
@@ -41,7 +41,7 @@ A visitor asks: What am I paying for on my electricity bill, and how much of it 
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - generation: what the utility pays to make or buy the electricity
 - distribution: the local wires, poles and transformers that reach each home
@@ -50,7 +50,7 @@ A visitor asks: What am I paying for on my electricity bill, and how much of it 
 - income tier: the group, by household income, that sets the fixed daily charge
 - climate credit: money California takes off every home's power bill twice a year
 - price list: the prices a state has approved for a utility; the trade says tariff
-- real-time price: the price set minutes before the power is used
+- real-time price: the price set every few minutes as the power is used
 
 **Where the figure comes from:**
 

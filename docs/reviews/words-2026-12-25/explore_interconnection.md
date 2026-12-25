@@ -7,13 +7,13 @@ A visitor asks: How do the grid operators' waiting lists compare, in requests or
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 56.1 | **Title** | Interconnection queues | Requests to join the grid, operators side by side | |
-| 56.2 | **Under the title** | An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words. | In 2021 developers asked to connect about 106,000 MW to California's grid, more than everything already built there. By October 2026 almost none of it was running. | |
+| 56.2 | **Under the title** | An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words. | Of the 106,000 MW that developers asked to connect to California's grid in 2021, more than everything already built there, almost none was running by October 2026. | |
 | 56.3 | **Try first** | (nothing) | Pick MW asked for under Count them by: the tallest bar in California's chart is that year. | |
 | 56.4 | above the charts | Queue | Grid operator | |
 | 56.5 | in that menu | CAISO, ERCOT, NYISO, MISO, SPP, ISO-NE | California (CAISO), Texas (ERCOT), New York (NYISO): not shown, and so on | |
 | 56.6 | above the charts | Count | Count them by | |
 | 56.7 | in that menu | Positions; MW | Requests; MW asked for | |
-| 56.8 | under the charts, counted in MW | (nothing) | MW here: the most each plant could put out at once, not its average. | |
+| 56.8 | under the charts, counted in MW | (nothing) | MW here: the most each plant could put out, not its average. | |
 | 56.9 | above the charts | First entry year | First year of requests | |
 | 56.10 | above the charts | Last entry year | Last year of requests | |
 | 56.11 | in both year menus | {year} (partial) | {year} (not over) | |
@@ -52,21 +52,21 @@ A visitor asks: How do the grid operators' waiting lists compare, in requests or
 | 56.44 | Message: the link asked for the Mid-Atlantic | The ERW holds no table of PJM's own list; Berkeley Lab's Queued Up counts PJM on the interconnection queue page. | We have no copy of PJM's own list, which covers New Jersey to Illinois. Berkeley Lab's yearly count for it is on the page of the whole country. | |
 | 56.45 | Message: the page stops at an earlier year because the later ones are nearly empty | Opened to {opensOn}. {name}'s queue lists fewer than {ENOUGH} positions for {the later years}, too few for a share to mean much | {Place}'s public list shows only a handful of requests after {year}, so the charts stop there. Pick a later year under Last year of requests to see them. | |
 | 56.46 | Message: a cell the grid operator's list cannot fill | not held | not published | |
-| 56.47 | Message: the other grid operators' figures could not be read | The other queues could not be read. | The other grid operators' figures did not arrive. Reload the page in a few minutes. | |
-| 56.48 | Message: the page cannot tell how old the counts are | The table's header could not be read, so whether these counts are still its first build's is not known. | We cannot tell how old these counts are. Reload the page in a few minutes. | |
+| 56.47 | Message: the other grid operators' figures could not be read | The other queues could not be read. | The other grid operators' figures did not load. Reload the page in a minute. | |
+| 56.48 | Message: the page cannot tell how old the counts are | The table's header could not be read, so whether these counts are still its first build's is not known. | We cannot tell how old these counts are. Reload the page in a minute. | |
 | 56.49 | Message: the counts are from the first, faulty version | These counts are the table's first build. Its read cut a row of the queue tables at a "#" inside a cell and lost those rows' queue dates, most of them ERCOT's | These counts are from an early version that lost some dates, most of them in Texas. They stay until the table is built again. | |
 
 **Defined on this page, on pointing at the word:**
 
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - request: an application to connect a plant or battery; one plant may have several
 - dropped out (withdrawn): taken off the list by its developer, or struck off by the grid operator
 - running (operating): built and at work, by the grid operator's own list
 - still waiting: on the list, neither running nor dropped out; some are on hold
 - developer: a company that finds sites, builds on them, and often sells them on
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - median: the middle value, with half of the others above it and half below
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -74,7 +74,7 @@ A visitor asks: How do the grid operators' waiting lists compare, in requests or
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

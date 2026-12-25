@@ -15,7 +15,7 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.7 | the chart's three colors | Energy, net of charging | Electricity, less the cost of charging; Reserves; Some days missing | |
 | 21.8 | the hover on a bar | USD per kW awarded day-ahead | {month}: electricity {a}, reserves {b}, USD per kilowatt | |
 | 21.9 | the first table's title | By month | Each month, beside perfect timing | |
-| 21.10 | both tables, a column | Days held | Days we have | |
+| 21.10 | both tables, a column | Days held | Days counted | |
 | 21.11 | the first table, a column | Resources | Batteries | |
 | 21.12 | both tables, a column | Energy, USD per kW | Electricity, USD per kW | |
 | 21.13 | both tables, a column | Ancillary services, USD per kW | Reserves, USD per kW | |
@@ -54,10 +54,10 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.46 | a title inside the last part | How much of what the fleet did was sold day-ahead | How much of their electricity was sold a day ahead | |
 | 21.47 | the table of electricity, its columns | Discharged in real time, MWh | Given back to the grid, MWh; Sold a day ahead, MWh; Share | |
 | 21.48 | the table of electricity, the other columns | Charged in real time, MWh | Used to charge, MWh; Bought a day ahead, MWh | |
-| 21.49 | the table of electricity, the last column | Node less hub, day-ahead | Price at the batteries' own spots less the Texas average, USD per MWh | |
+| 21.49 | the table of electricity, the last column | Node less hub, day-ahead | Price at the batteries' own points less the Texas average, USD per MWh | |
 | 21.50 | a title inside the last part | Real-time ancillary awards: held, and not valued | Reserves bought in real time, in megawatts only | |
 | 21.51 | the table of real-time reserves, its columns | Awarded in real time | Reserve; Bought in real time; Bought a day ahead; Difference | |
-| 21.52 | a title inside the last part | What the hub price misses: | How prices at the batteries' own spots differ | |
+| 21.52 | a title inside the last part | What the hub price misses: | How prices at the batteries' own points differ | |
 | 21.53 | the box at the foot, its title | Two points side by side | Compare two places where batteries stand | |
 | 21.54 | the hover on that title | its four dearest hours a day of real-time prices less its four cheapest, averaged | Each day's four most expensive hours less its four cheapest, averaged over {days} days | |
 | 21.55 | the box at the foot, two menus | Point | Place A; Place B | |
@@ -71,7 +71,7 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.63 | Message: in the box of explanations, on the batteries counted | Every Energy Storage Resource in ERCOT's file for the month, one that was out or testing included. | Batteries: every one on the list that ERCOT, the Texas grid operator, published for the month, also those out of service or being tested. | |
 | 21.64 | Message: in the box of explanations, on size | The sum of each resource's highest limit (its High Sustained Limit) in the month. | Megawatts: the most each battery could deliver in the month, added up. | |
 | 21.65 | Message: the hover on size: the storage page has another count | The storage page (its build-out tab) counts this fleet another way: the EIA's monthly inventory (Form EIA-860M) of batteries | The storage page shows {eia} megawatts for {month}, this page {ercot}. That one is EIA's list of batteries their owners say are running; this one is the grid operator's, with batteries still being tested. | |
-| 21.66 | Message: in the box of explanations, on electricity | Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off. | Electricity: what each battery sold a day ahead, at the price of its own spot on the grid, less what it paid to charge. | |
+| 21.66 | Message: in the box of explanations, on electricity | Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off. | Electricity: what each battery sold a day ahead, at the price of its own point on the grid, less what it paid to charge. | |
 | 21.67 | Message: in the box of explanations, on reserves | Each award times that service's clearing price for capacity. | Reserves: the megawatts the grid operator bought to stand by, at the price of that hour. | |
 | 21.68 | Message: in the box of explanations, on the figure per kilowatt | The month's sum over the fleet's MW. A resource with no award adds nothing to the sum and is still counted in the MW. | Per kilowatt: the month's total divided by the size of all the batteries, those that sold nothing included. | |
 | 21.69 | Message: in the box of explanations, on missing days | Nothing is filled for a day that is not held. A month whose days are not all held is marked partial and is the held days' sum only. | Missing days: none is filled in. A month that lacks some shows only the days we have, and says so. | |
@@ -83,9 +83,9 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.75 | Message: on electricity offered at very high prices | So the energy that was offered and not awarded was offered at a price the day-ahead market did not reach. | {share} percent of the electricity offered was priced above USD {price} per megawatt-hour. Most of what found no buyer asked for more than the market paid. | |
 | 21.76 | Message: under the table of reserves | Per kW a month that is | All five reserves together paid USD {a} per kilowatt a month. Perfect timing would have brought USD {b}, {times} times as much. | |
 | 21.77 | Message: two cautions on the last column of reserves | Do not add the last column up. A block can be priced for several services and awarded to one | The last column cannot be added up: one megawatt may be offered for several reserves and is counted under each. Nor would all of it have been paid, since more sales would have lowered the price. | |
-| 21.78 | Message: what real-time figures leave out | It is still not what any battery earned. Not in these files, and so not in any figure below: | Not counted, because no public file has it: private contracts, the price at each battery's own spot in real time, what reserves were paid in real time, and the grid operator's charges. | |
+| 21.78 | Message: what real-time figures leave out | It is still not what any battery earned. Not in these files, and so not in any figure below: | Not counted, because no public file has it: private contracts, the real-time price at each battery's own point on the grid, what reserves were paid in real time, and the grid operator's charges. | |
 | 21.79 | Message: which days the real-time part covers | The disclosure from 6 December on is larger than this pull's download ceiling, so the most recent months that fit were taken and the earlier weeks were not | {days} days, from {first} to {last}. The grid operator publishes each day sixty days later. The weeks before {first} are missing: we have not collected those files. | |
-| 21.80 | Message: how prices at the batteries' own spots differ | At the storage settlement points the median was USD | Over {days} days, the gap between a day's four cheapest and four most expensive hours averaged USD {a} at the Texas average and USD {b} at the median battery: a battery's own spot is worth more to it. | |
+| 21.80 | Message: how prices at the batteries' own spots differ | At the storage settlement points the median was USD | Over {days} days, the gap between a day's four cheapest and four most expensive hours averaged USD {a} at the Texas average and USD {b} at the median battery: where the batteries stand, that gap is wider. | |
 | 21.81 | Message: the database did not answer, in any part | The table could not be read, so no number is shown: | Our database did not answer, so there is nothing to show. Please open the page again in a minute. | |
 | 21.82 | Message: a figure is missing in a table | not held | we have no figure | |
 | 21.83 | Message: an address asks for a place that is not on the list | is not one of the | We have no place called "{asked}". Choose one from the list above. | |
@@ -95,15 +95,15 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 
 - perfect timing: one battery that knew every day-ahead price and sold in each hour that paid
 - sold a day ahead: promised to the grid operator the day before, at that day's set price
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
-- reserves: standby power a grid operator pays for to keep the grid steady
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
+- reserves: standby power, and fine adjustments, that a grid operator pays for
 - award: the amount a grid operator agreed to buy from a battery or plant
 - battery hours: how many hours a full battery lasts at full power
 - charging: taking in energy to store it, from the grid or a plant beside it
 - discharging: giving stored energy back to the grid
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - median: the middle value, with half of the others above it and half below

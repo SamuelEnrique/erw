@@ -14,6 +14,7 @@ import sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+PAGES = os.environ.get("C1007_PAGES") or os.path.join(HERE, "pages")
 # a term's old name -> its settled name
 CLOSED = "not shown without its publisher's permission"
 NAMES = {"license needed": CLOSED, "we need a license": CLOSED, "needs the publisher's permission": CLOSED, "not in erw": "we have no figure",
@@ -48,8 +49,8 @@ def main():
     with open(os.path.join(HERE, "terms.csv"), encoding="utf-8", newline="") as f:
         settled = {r["term"].strip().lower(): r for r in csv.DictReader(f)}
     defs, words, files = Counter(), [], 0
-    for name in sorted(os.listdir(os.path.join(HERE, "pages"))):
-        path = os.path.join(HERE, "pages", name)
+    for name in sorted(os.listdir(PAGES)):
+        path = os.path.join(PAGES, name)
         with open(path, encoding="utf-8") as f:
             p = json.load(f)
         before = json.dumps(p, sort_keys=True)

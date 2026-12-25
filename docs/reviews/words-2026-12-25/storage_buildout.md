@@ -13,10 +13,10 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 | 48.5 | the panel | Grid | Part of the country | |
 | 48.6 | the panel, and the table at the foot | CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP | California (CAISO), Texas (ERCOT), Midwest to Louisiana (MISO), and so on | |
 | 48.7 | the panel | Measure | Count them by | |
-| 48.8 | the panel | Power, MW; Energy, MWh | Power (MW): how much at once; Energy (MWh): how much in all | |
+| 48.8 | the panel | Power, MW; Energy, MWh | Power (MW): how much at any one moment; Energy (MWh): how much in all | |
 | 48.9 | under the panel's choices | Power is how fast the batteries can discharge. Energy is how much they hold. Energy over power is duration, in hours. | Energy over power is the hours a full battery runs at full power. | |
 | 48.10 | under the panel, after the Reset link | the United States, in power (MW). | the whole United States, by power | |
-| 48.11 | the three large numbers | Operating power | The most they can deliver at once | |
+| 48.11 | the three large numbers | Operating power | The most they can deliver at any one moment | |
 | 48.12 | the three large numbers | Operating energy | What they store when full | |
 | 48.13 | the three large numbers | Added over the last twelve months, net of retirements | Added in the year to {month}, less any shut down | |
 | 48.14 | the first chart | Operating storage by year, by duration | Batteries at each year's end, by hours on a full charge | |
@@ -36,7 +36,7 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 | 48.28 | the folds at the foot | How generators are assigned to a grid, and how many were not | How we decide which part of the country a battery is in | |
 | 48.29 | the folds at the foot | What EIA-860M covers and misses | What EIA's list of generators leaves out | |
 | 48.30 | the folds at the foot | The newest month held | Why the latest figures get revised | |
-| 48.31 | Message: the yearly figures could not be read | no data for the storage build-out: {reason} | The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy of the newest list. | |
+| 48.31 | Message: the yearly figures could not be read | no data for the storage build-out: {reason} | The yearly figures did not load. Reload the page in a minute, or open Batteries by place in the menu, which keeps its own copy of the newest list. | |
 | 48.32 | Message: the place chosen has no battery | {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. | |
 | 48.33 | Message: one figure of the summary is missing | The summary is not held for {grid.name}: the table lacks a value it needs for {month}. | One of the figures for {place} in {month} is missing, so there is no summary. The charts below draw the ones we have. | |
 | 48.34 | Message: a cell has no figure (mostly a year before the place had any battery, when hours cannot be worked out) | not held | none yet | |
@@ -48,15 +48,15 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 **Defined on this page, on pointing at the word:**
 
 - large battery: a battery at a site of one megawatt or more, not one at home
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - battery hours: how many hours a full battery lasts at full power
 - full solar output: what every large solar farm would make at once under a perfect sun
 - being built or planned: on EIA's list and not yet in service; some are never built
-- battery unit: one battery on EIA's list; a site may have several
+- battery unit: one entry on EIA's list, from a single container to a whole site
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
@@ -79,6 +79,6 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It shows how quickly big grid batteries are being built in the US, in which regions, and for how many hours they can run, using the federal government's own count.
-- The graduate student, who would click: It shows how fast big batteries have been added to the American power system, year by year and region by region, and how many hours they can run before they are empty.
-- The grid engineer, who would click: It tracks how much grid-scale battery storage the US has, year by year and region by region, how many hours it can run at full power, and how it compares with the solar fleet.
+- The venture partner, who would click: It shows how fast big battery sites are being added to the American power system, region by region, and how long those batteries last before they run flat.
+- The graduate student, who would click: It shows how fast the country has been installing giant batteries that hold electricity for the power system, year by year and region by region, and how long they could keep going before they run out.
+- The grid engineer, who would click: It shows how much battery storage has been added to the US power system year by year, in MW and MWh, region by region, and how that stacks up against the solar built there.

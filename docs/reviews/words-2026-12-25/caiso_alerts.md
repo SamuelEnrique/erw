@@ -52,7 +52,7 @@ A visitor asks: When California asks people to use less power, do they?
 | 33.44 | Message: above the chart of the model's misses | Each dot is one of the hottest non-alert days, predicted by the model fitted without it | Each dot is a hot day without an alert, which the model had not seen. Below zero, the model expected more power than was used; on an alert day the same miss would look like a saving. | |
 | 33.45 | Message: the first limit | It is the combined demand-side effect of an alert day, not the Flex Alert message alone. | It is the whole day, not the message alone. On the same days the state pays some customers to use less, and on 14 and 15 August 2020 power was cut to whole neighborhoods. | |
 | 33.46 | Message: the last limit, no alert since | it lists no Flex Alert or emergency notice after | The operator's own list runs to {date} and has no Flex Alert after {last_day}. | |
-| 33.47 | Message: the page's data did not load | The scorecard's tables could not be read: | The figures could not be loaded. Reload the page in a minute, or see the days since 1998 with a public warning on California's grid page. | |
+| 33.47 | Message: the page's data did not load | The scorecard's tables could not be read: | The figures did not load. Reload the page in a minute, or see the days since 1998 with a public warning on California's grid page. | |
 
 **Kept as they are:** Year by year.
 
@@ -63,9 +63,9 @@ A visitor asks: When California asks people to use less power, do they?
 - energy emergency alert: a grid operator's warning that supply may not cover demand, in three rising levels
 - model: a calculation of the power people would have used on such a day
 - range: the span the true figure lies in nine times out of ten
-- demand: the power customers are using at one moment
-- day-ahead price: the price set the day before for each hour's power
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- day-ahead price: the price an auction sets the day before for each hour's power
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - rotating outage: power cut on purpose to one neighborhood after another, to save the rest
 - we have no figure: nobody has published one that we have found, or we have not collected it
 

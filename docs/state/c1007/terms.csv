@@ -3,7 +3,7 @@ demand,"the power the grid has to supply, averaged over each hour",load; system 
 grid operator,"whoever runs a region's high-voltage grid; in seven regions, also its market",ISO; RTO; market operator,Three engineers: the Southeast and most of the West have no market operator
 ERCOT,"Electric Reliability Council of Texas, the grid operator for most of Texas",,
 CAISO,"California Independent System Operator, the grid operator for most of California",,
-SPP,"Southwest Power Pool, grid operator from North Dakota to the Texas Panhandle, partly in the Rockies",,docs/methods/ba_boundaries.md: its western expansion of April 2026
+SPP,"Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle",,since April 2026 also in parts of the Rockies (docs/methods/ba_boundaries.md); our prices are of the older area
 MISO,"Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana",,
 PJM,"PJM Interconnection, the grid operator from New Jersey to Illinois",,
 NYISO,"New York Independent System Operator, the grid operator for New York State",,
@@ -12,35 +12,35 @@ EIA,"U.S. Energy Information Administration, the federal government's energy sta
 Lower 48,the United States without Alaska and Hawaii,US48,
 region,one of the thirteen areas EIA splits the Lower 48 into,,
 balancing authority,whoever keeps supply equal to demand in one area; the largest are grid operators,BA; authority,
-megawatt (MW),"one million watts; used around the clock, about what eight hundred US homes use",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 MW is the mean use of 827 homes"
+megawatt (MW),"one million watts; while it flows, enough for about eight hundred US homes",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 MW is the mean use of 827 homes. Four readers took 'used around the clock' for what a battery does"
 gigawatt (GW),one thousand megawatts,,
 megawatt-hour (MWh),"one megawatt for one hour, about what a US home uses in five weeks",,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1 MWh lasts a home 4.9 weeks"
 kilowatt-hour (kWh),the unit on a home power bill; a thousand make one megawatt-hour,,
 USD per megawatt-hour,the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour,USD/MWh in a sentence,Fourteen readers: a unit is not a price
-wholesale price,"what power costs before a utility delivers it, not what a home pays",,
+wholesale price,"what power costs before a utility delivers it, not what most homes pay",,A few Texas homes were on plans tied to it in 2021
 day-ahead price,the price an auction sets the day before for each hour's power,DAM; day ahead,
 real-time price,the price set every few minutes as the power is used,RTM; spot power,
-local price,the price of power at one place on the grid,LMP; locational marginal price,
+local price,the wholesale price of power at one point on the grid,LMP; locational marginal price,Without 'wholesale' an engineer read it as what a town pays
 hub,a set of points on the wires whose average price stands for an area,,Eight readers: points of what?
-zone,an area whose utilities pay one average price; hubs are for trading,load zone,
+zone,an area where everyone buying power for customers pays one average price,load zone,"In Texas retailers buy, not utilities"
 node,one point on the grid with its own price,settlement point; resource node,
 congestion,full lines that keep cheap power from reaching some places,,
 line at its limit,a line or transformer carrying all the power it safely can,constraint; binding constraint,
 daily price spread,the gap between a day's lowest and highest hourly prices,price spread; TB2; TB4; top-bottom spread,
 spark spread,the price of power less the cost of the gas to make it,,
 heat rate,the fuel a plant burns to make one megawatt-hour,,
-peak hours,"6 a.m. to 10 p.m. on working days; in California, Saturdays too",on-peak; 5x16; 6x16,"docs/methods/price_board.md:230: hours ending 7 to 22 local, Monday to Friday (CAISO Monday to Saturday), NERC holidays off-peak"
+peak hours,6 a.m. to 10 p.m. on working days; California's market adds Saturdays,on-peak; 5x16; 6x16,"docs/methods/price_board.md:230: hours ending 7 to 22 local, Monday to Friday (CAISO Monday to Saturday), NERC holidays off-peak"
 off-peak hours,"nights, Sundays, holidays and, outside California, Saturdays",,docs/methods/price_board.md:230
 peak demand,"the highest demand of a day, a season or a year",peak load,
-capacity,the most power a plant or battery can deliver at once,nameplate; installed capacity,
+capacity,the most power a plant or battery can deliver at any one moment,nameplate; installed capacity,'At once' was read as 'immediately' by three readers
 battery hours,how many hours a full battery lasts at full power,duration,
 round-trip efficiency,the share of the electricity used to charge a battery that it gives back,RTE,
 perfect foresight,as if every price had been known in advance,,
-reserves,standby power a grid operator pays for to keep the grid steady,ancillary services; AS,
+reserves,"standby power, and fine adjustments, that a grid operator pays for",ancillary services; AS,"Regulation moves energy the whole hour, so 'standby' alone was wrong"
 award,the amount a grid operator agreed to buy from a battery or plant,,
 net present value,"what the owners' future cash is worth today, less what they put in",NPV,
 curtailment,wind or solar power that was available and not taken,,
-interconnection queue,projects that have asked to connect to the grid and are not running yet,,Many already have permission and wait for money or equipment
+interconnection queue,"projects that asked to connect and still wait, neither running nor dropped out",,Six readers: the older words took in whoever dropped out
 imports and exports,power crossing between one grid and its neighbors; the trade says interchange,power exchange; interchange; net interchange,"All three readers of round 2 took a power exchange for a marketplace, which is what the trade means by it"
 net demand,the demand left after wind and solar,net load; residual load,
 peaker,"a power plant, usually gas, run only when demand and prices are highest",CT,
@@ -49,8 +49,8 @@ Henry Hub,the Louisiana pipeline junction whose gas price the country quotes,,
 WTI,"West Texas Intermediate, the main US crude oil price",,
 Brent,the North Sea crude oil that most world prices follow,,
 MMBtu,"one million British thermal units, the unit gas is priced in",,
-spot price,the price for delivery now,,
-severance tax,a state tax on oil and gas as it leaves the ground,,
+spot price,"the price for delivery within days, not at a later date",,"Henry Hub is for the next day, crude oil for the weeks after: 'now' was wrong"
+severance tax,"a state tax on oil, gas, coal and other minerals taken from the ground",,"Kentucky, West Virginia, Wyoming and Montana tax coal this way: three readers"
 backtest,a forecast method tried on past days it had not seen,,
 Flex Alert,a call from California's grid operator to use less power for some hours,,
 not shown without its publisher's permission,"its publisher must agree in writing before we show it, and has not yet",license needed; licensed source needed; we need a license; held; withheld,Nine readers asked of 'license needed' whose license; one read 'we need a license' as a legal fault of ours; MISO's 'not shown while ...' was called the better line
@@ -64,7 +64,7 @@ LNG,"liquefied natural gas, chilled so that a ship can carry it",,
 PADD,"one of five federal oil regions, such as the Gulf Coast or East Coast",,
 median,"the middle value, with half of the others above it and half below",,
 break-even heat rate,the most gas a plant could burn per megawatt-hour and still cover its fuel,implied heat rate; market heat rate,
-battery unit,one battery on EIA's list; a site may have several,,
+battery unit,"one entry on EIA's list, from a single container to a whole site",,Three readers: 'unit' was explained by 'battery'
 grid,"here, the area one grid operator runs, such as Texas or California",,
 trillion Btu (TBtu),"a trillion British thermal units, about the energy in 28,000 homes' yearly electricity",,"docs/state/c1007/homes.py over site/data/states/us.json: 293.1 GWh at 3,412 Btu a kWh, a year of 27,659 homes"
 terawatt-hour (TWh),one million megawatt-hours,,
@@ -78,3 +78,7 @@ natural gas,"a gas, mostly methane, from underground wells; burned for heat and 
 net electricity,"electricity bought or made without fuel, less sales; power from fuel counts as fuel",,docs/methods/industry_page.md
 industrial sector,"factories, farms, mines, oil and gas fields and building sites; not datacenters",,docs/methods/crosschecks/datacenter_tracker.md: EIA sees datacenters inside commercial sales
 Texas average (ERCOT),the plain average of prices at Texas's four main trading hubs,hub average,"site/lib/pricecompare.ts:111: the simple average of the four hubs, HB_HUBAVG"
+utility,a company or agency that sells power or runs the wires in one area,,Three readers: Bonneville and TVA deliver to no homes
+FERC,"Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power",,Wholesale sales inside one state are FERC's too
+CPUC,"California Public Utilities Commission, which sets what the state's private utilities may charge",,Los Angeles and Sacramento set their own
+rest of the country,"everywhere outside the seven grids that run a market, such as Florida or Arizona",,TVA and Southern Company run big grids too: 'no large grid operator' was wrong

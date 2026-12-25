@@ -11,40 +11,41 @@ A visitor asks: Where no big grid operator runs the system, which utilities have
 | 55.3 | **Try first** | (nothing) | Pick Florida Power & Light under Second utility and see its waiting list beside Bonneville's, year by year. | |
 | 55.4 | **In the menu** | Queues outside the seven grids | Waiting to connect, by utility | |
 | 55.5 | above the title | Interconnection queues | What becomes of requests to join the US grid | |
-| 55.6 | on that word | Each queue owner under LBNL's own name; MW is LBNL's capacity of the entry; nothing matched by name. | The requests Berkeley Lab could collect, added up by utility and by state. | |
-| 55.7 | under the first sentences | License: public (LBNL). {vintage}; file built {day}. | From Berkeley Lab's record through {year}, free to use with credit | |
-| 55.8 | above the first table | Queue A | First utility | |
-| 55.9 | above the first table | Queue B | Second utility | |
-| 55.10 | in both menus | {owner}, {region} | {Utility}, {West or Southeast} | |
-| 55.11 | the first table | Two queues side by side | Two waiting lists side by side | |
-| 55.12 | the first table | Entries, every status | Requests ever made | |
-| 55.13 | the first table | Active, MW; Suspended, MW; Operational, MW; Withdrawn, MW; Status unknown, MW | Waiting; On hold; Running; Dropped out; Not known (each in MW) | |
-| 55.14 | under the first table | (nothing) | MW here: the most each plant could put out at once, not its average. | |
-| 55.15 | the first table | Active {type}, MW | Waiting, {fuel or technology}, MW | |
-| 55.16 | the first table | Years entered | Years of its first and last request | |
-| 55.17 | the first table | States named | States where they would be built | |
-| 55.18 | the chart | Active MW by the year each entry entered the queue | MW still waiting, by year of request | |
-| 55.19 | the second table | Every queue owner | Every utility with a waiting list | |
-| 55.20 | the second table | Owner; Region; Active MW | Utility; Region; Waiting, MW | |
-| 55.21 | the second table | Operational MW; Withdrawn MW; Entries | Running, MW; Dropped out, MW; Requests ever made | |
-| 55.22 | under the second table | (nothing) | The record gives no reason why a request dropped out. | |
-| 55.23 | on a name in that table | {code} in the laboratory's file | {code} in Berkeley Lab's own record | |
-| 55.24 | the third table | States with people outside the seven grids | States with people outside the big grid operators' areas | |
-| 55.25 | the third table | State; People outside the seven grids; Entries | State; People outside those areas, percent; Requests ever made | |
-| 55.26 | the third table | Active MW; Queue owners | Waiting, MW; Utilities with a list there | |
-| 55.27 | under the third table | A share is of the state's people by county (eia_county_region and the Census Bureau's county estimates). | The percent counts people county by county, from Census Bureau estimates. | |
-| 55.28 | the source line at the foot | LBNL's entries counted and summed by owner and state; nothing estimated. | Berkeley Lab's requests, added up by utility and state; nothing estimated. | |
-| 55.29 | Message: a utility has no request of that kind or standing | not held | none | |
-| 55.30 | Message: the hover on such a cell | No active entry of this type. | No request of this kind is waiting here. | |
-| 55.31 | Message: a state that none of these utilities has a request in | no public queue in the compilation | none in the record | |
-| 55.32 | Message: the sentence under the third table, when every state has a request | Every state with people outside the seven grids is named by at least one entry of LBNL's West or Southeast. | Every state in this table has at least one request on some utility's list. | |
+| 55.6 | after the first sentences | What is counted | What these figures count | |
+| 55.7 | on that word | Each queue owner under LBNL's own name; MW is LBNL's capacity of the entry; nothing matched by name. | The requests Berkeley Lab could collect, added up by utility and by state. | |
+| 55.8 | under the first sentences | License: public (LBNL). {vintage}; file built {day}. | From Berkeley Lab's record through {year}, free to use with credit | |
+| 55.9 | above the first table | Queue A | First utility | |
+| 55.10 | above the first table | Queue B | Second utility | |
+| 55.11 | in both menus | {owner}, {region} | {Utility}, {West or Southeast} | |
+| 55.12 | the first table | Two queues side by side | Two waiting lists side by side | |
+| 55.13 | the first table | Entries, every status | Requests ever made | |
+| 55.14 | the first table | Active, MW; Suspended, MW; Operational, MW; Withdrawn, MW; Status unknown, MW | Waiting; On hold; Running; Dropped out; Not known (each in MW) | |
+| 55.15 | under the first table | (nothing) | MW here: the most each plant could put out, not its average. | |
+| 55.16 | the first table | Active {type}, MW | Waiting, {fuel or technology}, MW | |
+| 55.17 | the first table | Years entered | Years of its first and last request | |
+| 55.18 | the first table | States named | States where they would be built | |
+| 55.19 | the chart | Active MW by the year each entry entered the queue | MW still waiting, by year of request | |
+| 55.20 | the second table | Every queue owner | Every utility with a waiting list | |
+| 55.21 | the second table | Owner; Region; Active MW | Utility; Region; Waiting, MW | |
+| 55.22 | the second table | Operational MW; Withdrawn MW; Entries | Running, MW; Dropped out, MW; Requests ever made | |
+| 55.23 | under the second table | (nothing) | The record gives no reason why a request dropped out. | |
+| 55.24 | on a name in that table | {code} in the laboratory's file | {code} in Berkeley Lab's own record | |
+| 55.25 | the third table | States with people outside the seven grids | States with people outside the big grid operators' areas | |
+| 55.26 | the third table | State; People outside the seven grids; Entries | State; People outside those areas, percent; Requests ever made | |
+| 55.27 | the third table | Active MW; Queue owners | Waiting, MW; Utilities with a list there | |
+| 55.28 | under the third table | A share is of the state's people by county (eia_county_region and the Census Bureau's county estimates). | The percent counts people county by county, from Census Bureau estimates. | |
+| 55.29 | the source line at the foot | LBNL's entries counted and summed by owner and state; nothing estimated. | Berkeley Lab's requests, added up by utility and state; nothing estimated. | |
+| 55.30 | Message: a utility has no request of that kind or standing | not held | none | |
+| 55.31 | Message: the hover on such a cell | No active entry of this type. | No request of this kind is waiting here. | |
+| 55.32 | Message: a state that none of these utilities has a request in | no public queue in the compilation | none in the record | |
+| 55.33 | Message: the sentence under the third table, when every state has a request | Every state with people outside the seven grids is named by at least one entry of LBNL's West or Southeast. | Every state in this table has at least one request on some utility's list. | |
 
-**Kept as they are:** What is counted; Show.
+**Kept as they are:** Show.
 
 **Defined on this page, on pointing at the word:**
 
-- interconnection queue: projects waiting for permission to connect to the grid
-- utility: the company or agency that delivers power to an area's homes and businesses
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
+- utility: a company or agency that sells power or runs the wires in one area
 - the big grid operators: those of California, Texas, the Plains, the Midwest, the Mid-Atlantic, New York, New England
 - Bonneville Power Administration: a federal agency that sells the power of dams in the Northwest
 - West and Southeast: here, the parts of both where no big grid operator runs the system
@@ -54,8 +55,8 @@ A visitor asks: Where no big grid operator runs the system, which utilities have
 - running (operational): built and at work, by the utility's own list
 - developer: a company that finds sites, builds on them, and often sells them on
 - Berkeley Lab: Lawrence Berkeley National Laboratory, a federal research laboratory in California
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- grid operator: the body that runs a region's power system and its market
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - request: an application to connect a plant or battery; one plant may have several
 
 **Where the figure comes from:**

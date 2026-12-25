@@ -7,13 +7,13 @@ A visitor asks: Can I just ask my own question about US energy and get a sourced
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 60.1 | **Title** | Ask the warehouse | Ask for a figure on US electricity | |
-| 60.2 | **Under the title** | A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it. | Ask in your own words, such as how much solar power California's grid turned away in 2024. You get the figure, 3.2 million megawatt-hours, and who published it. | |
+| 60.2 | **Under the title** | A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it. | Ask in your own words, such as how much solar power California's grid turned away in 2024: the answer is 3.2 million megawatt-hours, and it comes with who published it. | |
 | 60.3 | **Try first** | Type a question, or pick one below. | Pick one of the questions under the box and press Ask. The answer, with its source, can take two minutes. | |
 | 60.4 | under the box, first line (new: today it stands in a fold under the answers) | (nothing) | It knows US electricity: demand, sources, and what crude oil and natural gas cost. | |
 | 60.5 | under the box, second line (new) | (nothing) | Power prices only for Texas (ERCOT), California (CAISO) and the central plains (SPP). | |
 | 60.6 | inside the box, after a first answer | Type the next question. | Type your next question. | |
 | 60.7 | the same button while an answer is on its way | Reading the tables | Looking it up | |
-| 60.8 | the same button after a first answer | Ask next | Ask | |
+| 60.8 | the same button after a first answer | Ask next | You could ask next | |
 | 60.9 | under the box, after a first answer | New conversation | Start over | |
 | 60.10 | a ready-made question | How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report? | How many megawatts of large users had ERCOT approved to start by June 2026? | |
 | 60.11 | a ready-made question | By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take from its interconnection request to operation? | How long did Texas power plants opened in 2025 take, from request to opening? | |
@@ -62,18 +62,18 @@ A visitor asks: Can I just ask my own question about US energy and get a sourced
 **Defined on this page, on pointing at the word:**
 
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- demand: the power customers are using at one moment
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- demand: the power the grid has to supply, averaged over each hour
 - generation: the electricity that power plants, wind farms and solar farms make
 - curtailment: wind or solar power that was available and not taken
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - AI model: a computer program trained to read and write text
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
-- UTC: the world's standard clock, five hours ahead of New York in winter
-- real-time price: the price set minutes before the power is used
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
+- real-time price: the price set every few minutes as the power is used
 - large users: datacenters, factories and others whose demand is as big as a town's
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California

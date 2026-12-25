@@ -412,7 +412,7 @@
    "kind": "column",
    "today": "Node less hub, day-ahead",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:128",
-   "new": "Price at the batteries' own spots less the Texas average, USD per MWh",
+   "new": "Price at the batteries' own points less the Texas average, USD per MWh",
    "why": "Two figures in one cell, sold and bought: two columns would be clearer."
   },
   {
@@ -436,7 +436,7 @@
    "kind": "title",
    "today": "What the hub price misses:",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:164",
-   "new": "How prices at the batteries' own spots differ",
+   "new": "How prices at the batteries' own points differ",
    "why": ""
   },
   {
@@ -515,7 +515,7 @@
   },
   {
    "term": "reserves",
-   "means": "standby power a grid operator pays for to keep the grid steady"
+   "means": "standby power, and fine adjustments, that a grid operator pays for"
   },
   {
    "term": "award",
@@ -608,7 +608,7 @@
    "when": "in the box of explanations, on electricity",
    "today": "Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off.",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:180",
-   "new": "Electricity: what each battery sold a day ahead, at the price of its own spot on the grid, less what it paid to charge.",
+   "new": "Electricity: what each battery sold a day ahead, at the price of its own point on the grid, less what it paid to charge.",
    "why": ""
   },
   {
@@ -692,7 +692,7 @@
    "when": "what real-time figures leave out",
    "today": "It is still not what any battery earned. Not in these files, and so not in any figure below:",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:38",
-   "new": "Not counted, because no public file has it: private contracts, the price at each battery's own spot in real time, what reserves were paid in real time, and the grid operator's charges.",
+   "new": "Not counted, because no public file has it: private contracts, the real-time price at each battery's own point on the grid, what reserves were paid in real time, and the grid operator's charges.",
    "why": "The five long paragraphs belong in the method note."
   },
   {
@@ -706,7 +706,7 @@
    "when": "how prices at the batteries' own spots differ",
    "today": "At the storage settlement points the median was USD",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:176",
-   "new": "Over {days} days, the gap between a day's four cheapest and four most expensive hours averaged USD {a} at the Texas average and USD {b} at the median battery: a battery's own spot is worth more to it.",
+   "new": "Over {days} days, the gap between a day's four cheapest and four most expensive hours averaged USD {a} at the Texas average and USD {b} at the median battery: where the batteries stand, that gap is wider.",
    "why": "Turn the last clause round when the median is lower."
   },
   {

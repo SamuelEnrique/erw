@@ -147,12 +147,12 @@ A visitor asks: How many jobs and how much tax would a power plant or a datacent
 - capacity factor: the share of its full output a plant really makes over a year
 - tax break for datacenters: a state law that waives sales tax on a large datacenter's servers
 - median: the middle value, with half of the others above it and half below
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - heat rate: the fuel a plant burns to make one megawatt-hour
 - MMBtu: one million British thermal units, the unit gas is priced in
-- severance tax: a state tax on oil and gas as it leaves the ground
+- severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 
 **Where the figure comes from:**
 

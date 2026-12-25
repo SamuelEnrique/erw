@@ -23,8 +23,8 @@
  "line": {
   "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side.",
   "at": "site/app/curtailment/where-when/page.tsx:148",
-  "new": "In the south of the central plains, sellers paid to have their power taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
-  "template": "In {place}, sellers paid to have their power taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
+  "new": "On the southern central plains, around Oklahoma, sellers of wholesale power paid to have it taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
+  "template": "{In or on the place}, sellers of wholesale power paid to have it taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
   "figures": [
    {
     "text": "17.1",
@@ -34,7 +34,7 @@
     "date": "January to mid-December 2026",
     "date_expr": "d['ranked_negative'][0]['year']",
     "date_how": "The file gives the year, 2026. Its count of hours for this place is full from January to October, one day short in November, and has seventeen days of December for each hour of the day.",
-    "how": "The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer."
+    "how": "The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer. 'Around Oklahoma' is the site's own word for SPP's South hub (docs/methods/siting.md, row 13)."
    }
   ]
  },
@@ -105,16 +105,16 @@
    "kind": "option",
    "today": "HB_WEST; LZ_WEST",
    "at": "site/data/curtailment/where_when.json:1",
-   "new": "West Texas, price sellers trade at; West Texas, price buyers pay",
-   "why": "Two prices for one place need two names. These are the words of /prices."
+   "new": "West Texas hub; West Texas zone",
+   "why": "The names of /prices. A hub is where traders deal, a zone is what the area's utilities pay; both stood here as codes, one letter apart."
   },
   {
    "where": "the list Place, the two averages",
    "kind": "option",
    "today": "(an average)",
    "at": "site/app/curtailment/where-when/page.tsx:129",
-   "new": "Texas average; Texas average, point by point",
-   "why": "HB_HUBAVG and HB_BUSAVG, as the price pages name them."
+   "new": "Texas average; Texas average over single points",
+   "why": "The names settled for the two averages."
   },
   {
    "where": "above the first chart",
@@ -344,11 +344,11 @@
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area whose utilities pay one average price; hubs are for trading"
   },
   {
    "term": "grid",
@@ -356,7 +356,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "ERCOT",
@@ -388,11 +388,11 @@
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -497,14 +497,14 @@
    "when": "under What is missing, New York's and New England's prices",
    "today": "license needed",
    "at": "site/data/curtailment/where_when.json:1",
-   "new": "We need a license to show prices for New York and New England.",
+   "new": "Prices for New York and New England are not shown without their publishers' permission.",
    "why": "The settled words in a sentence."
   },
   {
    "when": "under What is missing, prices from the Mid-Atlantic to Illinois",
    "today": "licensed source needed",
    "at": "site/data/curtailment/where_when.json:1",
-   "new": "We need a license to show prices for the Mid-Atlantic to Illinois.",
+   "new": "Prices for the Mid-Atlantic to Illinois are not shown without their publisher's permission.",
    "why": "As above."
   },
   {
@@ -525,7 +525,7 @@
    "when": "under What is missing, wind and solar left unused elsewhere",
    "today": "no curtailment figure of PJM is held; ISO-NE's monthly undelivered energy is held internal under its legal notice and not shown",
    "at": "site/data/curtailment/where_when.json:1",
-   "new": "New England publishes a monthly figure that we need a license to show. For New York, the Mid-Atlantic and the Midwest we have no figure.",
+   "new": "New England publishes a monthly figure, which we may not show without its permission. For New York, the Mid-Atlantic and the Midwest we have no figure.",
    "why": "Plain, and one sentence for three."
   }
  ],
@@ -613,6 +613,6 @@
   "The file has a better story than the page tells: in Southern California prices fell below zero almost only in daylight, on the central plains half the time between 10 pm and 6 am (2026). It needs a line of code, or a second place chosen from the start.",
   "2026 stands as a whole year while it is not over; the words say January to mid-December, and the code must write the last day.",
   "On a phone the chart shows the hours to 9 am only, so California's midday is off the screen.",
-  "The file does not say where the southern hub lies, so no state is named."
+  "The file does not say where the southern hub lies. 'Around Oklahoma' is from the site's own list of sites, where SPP's South hub stands for that state."
  ]
 }

@@ -45,7 +45,7 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 | 25.37 | the calculator's table, column 2 | Flat load, USD | Running in every hour, USD | |
 | 25.38 | the calculator's table, column 4 | Cheapest 80% of hours, USD | Off in the most expensive fifth of the day, USD | |
 | 25.39 | the calculator's table, columns 3 and 5 | USD/MWh | USD per MWh | |
-| 25.40 | the calculator's table, column 6 | Month | Prices of | |
+| 25.40 | the calculator's table, column 6 | Month | Month of the prices | |
 | 25.41 | Message: under the first chart, which grids are missing and why | (nothing) | Three grids are shown. New York, New England and Mid-Atlantic to Illinois (PJM): not shown without their publishers' permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and the West have no such market. | |
 | 25.42 | Message: under the first chart, every hour of the month has a price | is complete for every ISO. | {month}. No hour is missing on any of these grids. | |
 | 25.43 | Message: under the first chart, a few hours of the month are missing | grey bars are partial months | {month}. A paler bar lacks some hours of the month. | |
@@ -65,21 +65,21 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
 - steady user: one that uses the same amount of electricity in every hour, day and night
 - grid: here, the area one grid operator runs, such as Texas or California
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour
+- USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - carbon intensity: the CO2 released for each megawatt-hour made
 - we have no figure: nobody has published one that we have found, or we have not collected it
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

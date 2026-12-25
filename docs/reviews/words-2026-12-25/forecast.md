@@ -7,7 +7,7 @@ A visitor asks: How much power will your region need the next day, and how far o
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 39.1 | **Title** | ERW forecast | Next-day power forecasts, and how they did | |
-| 39.2 | **Under the title** | The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened. | Tested afterwards on the days from 24 November to 23 December 2026, our next-day forecast of power demand in Texas missed by 4.68 percent on average; the grid operator's own missed by 1.11 percent. | |
+| 39.2 | **Under the title** | The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened. | Tested afterwards on the days from 24 November to 23 December 2026, our next-day forecast of power demand in Texas missed by 4.68 percent on average, four times the grid operator's miss. | |
 | 39.3 | **Try first** | (nothing) | Under Place, pick a region you know, such as New York: the sentence above the chart says how far off we were there. | |
 | 39.4 | in the sentence under the title | What it is | What this is, and is not | |
 | 39.5 | in the sentence under the title | the band | what the shaded range means | |
@@ -149,7 +149,7 @@ A visitor asks: How much power will your region need the next day, and how far o
 - Lower 48: the United States without Alaska and Hawaii
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
@@ -158,11 +158,11 @@ A visitor asks: How much power will your region need the next day, and how far o
 - our formula: a calculation fitted to the two years before, and fitted again every day
 - backtest: a forecast method tried on past days it had not seen
 - National Weather Service: the federal government's weather forecaster
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 
 - 4.68, 24 November to 23 December 2026, from `site/data/predict/region-tex.json`. The page's own sentence above the charts and its table The last 30 days, Texas, column ERW forecast, printed there as 4.68: the average gap between forecast and demand, as a percent of each hour's demand, over 720 hours. All thirty days were run afterwards, as if the day before (numbers review C1003-106), and the sentence says so. The review calls Texas's comparison right. Where the page's own check marks one of these months, as for California, the second half of the template is left out.
-- 1.11, 24 November to 23 December 2026, from `site/data/predict/region-tex.json`. The same sentence and row, column Operator, printed there as 1.11: the Texas grid operator's day-ahead forecast as filed with EIA, on the same 720 hours. The page's own check finds that filing sound for these months (99.8 and 100.5 percent of demand).
 
 **To know:**
 

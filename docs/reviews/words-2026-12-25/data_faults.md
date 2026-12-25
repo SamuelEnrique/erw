@@ -7,7 +7,7 @@ A visitor asks: Can I trust the published figures, and what is wrong with them?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 80.1 | **Title** | Known data faults | Errors and gaps in US energy data | |
-| 80.2 | **Under the title** | What the ERW's sources publish is not always right. This page lists every fault an ERW session has found in a publisher's data: values that are wrong, missing, shifted in time or impossible. | For two years every figure for California's electricity stood under the wrong hour in the federal record: one of the 30 errors we had found by 24 December 2026. | |
+| 80.2 | **Under the title** | What the ERW's sources publish is not always right. This page lists every fault an ERW session has found in a publisher's data: values that are wrong, missing, shifted in time or impossible. | By 24 December 2026 we had found 30 faults in published figures: for two years the federal record of California's electricity ran an hour late. | |
 | 80.3 | **Try first** | (nothing) | Press an entry in the list to see the proof, the days it covers, and what we do about it. | |
 | 80.4 | `/data/faults#eia930_ciso_generation_break`, title | EIA's California generation changed in one hour on 16 December 2025 | California's electricity by source changed in one night | |
 | 80.5 | `/data/faults#eia930_ciso_generation_break`, line | EIA-930's generation for California (CISO) steps in one hour, the hour starting 2025-12-16 08:00 UTC. Natural gas falls from a daily mean of 251.7 GWh (2025-06-02 to | At midnight on 16 December 2025 California's electricity in the federal record (EIA's) fell by almost a fifth, gas by more than half. Since then we use the grid operator's own figures (CAISO's). | |
@@ -120,7 +120,7 @@ A visitor asks: Can I trust the published figures, and what is wrong with them?
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
-- FERC: Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states
+- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
 
 **Where the figure comes from:**
 

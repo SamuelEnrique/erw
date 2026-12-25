@@ -20,7 +20,7 @@ A visitor asks: What do you record about me?
 - cookie: a small note a website leaves in your browser
 - IP address: the number by which your connection is known on the internet
 - user agent: the line in which a browser names itself and its version
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 
 **To know:**
 

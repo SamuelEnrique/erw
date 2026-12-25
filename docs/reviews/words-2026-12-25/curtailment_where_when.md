@@ -7,16 +7,16 @@ A visitor asks: When and where is there more electricity than buyers want?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 42.1 | **Title** | Where and when power is spare | Where and when there is power to spare | |
-| 42.2 | **Under the title** | Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side. | In the south of the central plains, sellers paid to have their power taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six. | |
+| 42.2 | **Under the title** | Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side. | On the southern central plains, around Oklahoma, sellers of wholesale power paid to have it taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six. | |
 | 42.3 | **Try first** | (nothing) | Press Central plains, south, first in the ranking: a chart shows at which hours of which months its price fell below zero. | |
 | 42.4 | **In the menu** | Where and when power is spare | Spare power | |
 | 42.5 | in the sentence under the title | What a battery earns | What a battery could have earned | |
-| 42.6 | under the title | What it does not say | What this does not tell you | |
+| 42.6 | under the title | What it does not say | What this cannot tell you | |
 | 42.7 | under the title | License: public. File built {date}. | From the grid operators' public reports. Updated {date} | |
 | 42.8 | the list Place, the two whole grids | CAISO, the whole system: curtailment | California: wind and solar left unused | |
 | 42.9 | the list Place, the hubs and zones | CAISO TH_SP15_GEN-APND: hours below zero | Southern California: hours priced below zero | |
-| 42.10 | the list Place, West Texas and the other Texas names that stand twice | HB_WEST; LZ_WEST | West Texas, price sellers trade at; West Texas, price buyers pay | |
-| 42.11 | the list Place, the two averages | (an average) | Texas average; Texas average, point by point | |
+| 42.10 | the list Place, West Texas and the other Texas names that stand twice | HB_WEST; LZ_WEST | West Texas hub; West Texas zone | |
+| 42.11 | the list Place, the two averages | (an average) | Texas average; Texas average over single points | |
 | 42.12 | above the first chart | Side by side with | Compare with | |
 | 42.13 | the list Compare with, first choice | No second place | No other place | |
 | 42.14 | the list Year, first choice | Every year held | All years together | |
@@ -53,11 +53,11 @@ A visitor asks: When and where is there more electricity than buyers want?
 | 42.45 | Message: the hover of a year with too few days | Fewer than 90 percent of the year's days are held. | {2026} is not complete yet, or too many of its days are missing for a total. | |
 | 42.46 | Message: the hover of a year before the figures begin | No day of the year is held. | Our figures for {place} begin in {year}. | |
 | 42.47 | Message: always, above the ranking | (nothing) | The choices at the top do not change this list. The two Texas averages are left out, for they are no place of their own. | |
-| 42.48 | Message: under What is missing, New York's and New England's prices | license needed | We need a license to show prices for New York and New England. | |
-| 42.49 | Message: under What is missing, prices from the Mid-Atlantic to Illinois | licensed source needed | We need a license to show prices for the Mid-Atlantic to Illinois. | |
+| 42.48 | Message: under What is missing, New York's and New England's prices | license needed | Prices for New York and New England are not shown without their publishers' permission. | |
+| 42.49 | Message: under What is missing, prices from the Mid-Atlantic to Illinois | licensed source needed | Prices for the Mid-Atlantic to Illinois are not shown without their publisher's permission. | |
 | 42.50 | Message: under What is missing, prices from the Midwest to Louisiana | paused while terms are reviewed. Its places: {places} | Prices from the Midwest to Louisiana are not shown while we review MISO's terms. | |
 | 42.51 | Message: under What is missing, wind and solar left unused in Texas | ERCOT publishes no curtailment figure; the curtailment page's ERCOT figure is the ERW's arithmetic (output against the limits ERCOT publishes) and is not drawn here | The Texas grid operator publishes no figure for this. Our own estimate for Texas is on the page Curtailment. | |
-| 42.52 | Message: under What is missing, wind and solar left unused elsewhere | no curtailment figure of PJM is held; ISO-NE's monthly undelivered energy is held internal under its legal notice and not shown | New England publishes a monthly figure that we need a license to show. For New York, the Mid-Atlantic and the Midwest we have no figure. | |
+| 42.52 | Message: under What is missing, wind and solar left unused elsewhere | no curtailment figure of PJM is held; ISO-NE's monthly undelivered energy is held internal under its legal notice and not shown | New England publishes a monthly figure, which we may not show without its permission. For New York, the Mid-Atlantic and the Midwest we have no figure. | |
 
 **Kept as they are:** Curtailment; Place; Year; Show; Place, Grid, Year.
 
@@ -65,10 +65,10 @@ A visitor asks: When and where is there more electricity than buyers want?
 
 - price below zero: a time when sellers pay to have their electricity taken
 - curtailment: wind or solar power that was available and not taken
-- hub: a group of points whose average price stands for an area
-- zone: an area whose buyers pay one average price for power
+- hub: a set of points on the wires whose average price stands for an area
+- zone: an area where everyone buying power for customers pays one average price
 - grid: here, the area one grid operator runs, such as Texas or California
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -76,15 +76,15 @@ A visitor asks: When and where is there more electricity than buyers want?
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - gigawatt-hour (GWh): one thousand megawatt-hours, a year's use of about ninety-four US homes
 - standard time: the winter clock, kept all year without the summer hour
 
 **Where the figure comes from:**
 
-- 17.1, January to mid-December 2026, from `site/data/curtailment/where_when.json`. The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer.
+- 17.1, January to mid-December 2026, from `site/data/curtailment/where_when.json`. The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer. 'Around Oklahoma' is the site's own word for SPP's South hub (docs/methods/siting.md, row 13).
 
 **To know:**
 
@@ -93,4 +93,4 @@ A visitor asks: When and where is there more electricity than buyers want?
 - The file has a better story than the page tells: in Southern California prices fell below zero almost only in daylight, on the central plains half the time between 10 pm and 6 am (2026). It needs a line of code, or a second place chosen from the start.
 - 2026 stands as a whole year while it is not over; the words say January to mid-December, and the code must write the last day.
 - On a phone the chart shows the hours to 9 am only, so California's midday is off the screen.
-- The file does not say where the southern hub lies, so no state is named.
+- The file does not say where the southern hub lies. 'Around Oklahoma' is from the site's own list of sites, where SPP's South hub stands for that state.

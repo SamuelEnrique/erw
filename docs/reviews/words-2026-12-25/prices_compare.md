@@ -11,50 +11,51 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 | 15.3 | **Try first** | (nothing) | Under Sort by, press Hours below zero: the places where sellers most often paid to have their power taken come first. | |
 | 15.4 | under the title | prices by hub | the newest price at every place we show | |
 | 15.5 | under the title | what a battery earns | what a battery could have earned | |
-| 15.6 | the panel on the left | Choose | Choose what to compare | |
+| 15.6 | the panel on the left | Choose | Pick what to compare | |
 | 15.7 | under Period | Twelve months to | The twelve months to {month} | |
 | 15.8 | under Period | hubs and zones | {month} alone | |
 | 15.9 | the panel on the left | Market | Which price | |
-| 15.10 | under Sort by, and the table's fourth column | Hours above USD 200 | Hours above USD 200 per MWh | |
-| 15.11 | under Sort by, and the table's fifth column | Spread, dearest four hours less cheapest four | Gap: the average day's four most expensive hours minus its four cheapest | |
-| 15.12 | under Sort by | Lowest first: show highest first | Show the highest first | |
-| 15.13 | the three large numbers | Most hours below zero | Most often below zero | |
-| 15.14 | the three large numbers | Widest daily spread | Widest gap on the average day | |
-| 15.15 | under the large numbers | A and B, side by side | Two places, side by side | |
-| 15.16 | Two places, side by side | A | First place | |
-| 15.17 | the first option of both menus | none | Choose a place | |
-| 15.18 | Two places, side by side; this one must be pressed | Set side by side | Compare them | |
-| 15.19 | Two places, side by side, the table | B less A | Difference, second minus first | |
-| 15.20 | Two places, side by side, the table | Hours held | Hours counted | |
-| 15.21 | the table | Hub or zone | Place | |
-| 15.22 | the table, last column | Hours held | Hours counted | |
-| 15.23 | the table and the chart, a place's name | South hub | Central plains, south (SPP South hub) | |
-| 15.24 | the table, the hover of the Texas average | the simple average of the prices of its four trading hubs, North, South, Houston and West | The plain average of four of ERCOT's hubs: North, South, Houston and West | |
-| 15.25 | the table, a grid with carbon and no prices | , the grid | {grid}, carbon only | |
-| 15.26 | near the foot | Held, not shown | Places we cannot show | |
-| 15.27 | near the foot | How it is computed | How these figures are worked out | |
-| 15.28 | near the foot | What this does not tell you | What this cannot tell you | |
-| 15.29 | Message: always, under the line | are named in the table with no figure: license needed. | Most of Texas and California and the central plains are compared. New York, New England and the Mid-Atlantic are not shown without their publishers' permission, the Midwest while we review MISO's terms; most of the Southeast and West have no such market. | |
-| 15.30 | Message: always, above the tool | A hub is not a site. A hub or zone price is an average over many points of a grid. The price at one substation differs from it by congestion and losses, sometimes by a lot | These are averages over whole areas, not prices at an address. One substation can differ by a lot, and a bill adds delivery and other charges that are not here. | |
-| 15.31 | Message: only when the month lists a place that the year does not; at present both list the same | Twelve months of history are held for | A place appears when we have nearly every hour of the period, so the month can list more places than the year. | |
-| 15.32 | Message: no two places chosen yet | Choose A and B to set two hubs or zones side by side over | Choose two places and press Compare them: both prices, how often each fell below zero, and the difference. | |
-| 15.33 | Message: a figure left out for want of hours | Fewer than 95 percent of the period's hours are held | Too many hours of the period are missing for a fair average, so none is given. | |
-| 15.34 | Message: a grid whose prices may not be shown | license needed | not shown without its publisher's permission | |
-| 15.35 | Message: a place chosen that has no year of history | not in this period | We do not have a full year of prices for this place. Pick {month} alone, and it appears. | |
-| 15.36 | Message: no price at all for the choices made | price for | We have no {real-time} prices for {period}. Choose the other price or the other period. | |
-| 15.37 | Message: places left out of the table for want of hours | Not held for | Left out, with too many hours missing: {places}. | |
-| 15.38 | Message: a grid without a carbon intensity | not held for this period: | No carbon intensity for {grid} in this period: too many days are missing. | |
-| 15.39 | Message: the list of places that cannot be shown, one line each | Held, not shown: license needed. | {grid}: not shown without its publisher's permission, which we do not have yet. | |
-| 15.40 | Message: always, under the table | It is not the mean of each day's own spread, which is larger, since the dearest and the cheapest hours move from day to day. | The gap is read off the average day of the period. Worked out day by day and then averaged, it would be wider, because the most expensive hours move. | |
+| 15.10 | under Which price | Day-ahead | Day-ahead price | |
+| 15.11 | under Sort by, and the table's fourth column | Hours above USD 200 | Hours above USD 200 per MWh | |
+| 15.12 | under Sort by, and the table's fifth column | Spread, dearest four hours less cheapest four | Gap: the average day's four most expensive hours minus its four cheapest | |
+| 15.13 | under Sort by | Lowest first: show highest first | Show the highest first | |
+| 15.14 | the three large numbers | Most hours below zero | Most often below zero | |
+| 15.15 | the three large numbers | Widest daily spread | Widest gap on the average day | |
+| 15.16 | under the large numbers | A and B, side by side | Two places, side by side | |
+| 15.17 | Two places, side by side | A | First place | |
+| 15.18 | the first option of both menus | none | Pick a place | |
+| 15.19 | Two places, side by side; this one must be pressed | Set side by side | Compare them | |
+| 15.20 | Two places, side by side, the table | B less A | Difference, second minus first | |
+| 15.21 | Two places, side by side, the table | Hours held | Hours counted | |
+| 15.22 | the table | Hub or zone | Place | |
+| 15.23 | the table, last column | Hours held | Hours counted | |
+| 15.24 | the table and the chart, a place's name | South hub | Central plains, south (SPP South hub) | |
+| 15.25 | the table, the hover of the Texas average | the simple average of the prices of its four trading hubs, North, South, Houston and West | The plain average of four of ERCOT's hubs: North, South, Houston and West | |
+| 15.26 | the table, a grid with carbon and no prices | , the grid | {grid}, carbon only | |
+| 15.27 | near the foot | Held, not shown | Places we cannot show | |
+| 15.28 | near the foot | How it is computed | How these figures are worked out | |
+| 15.29 | near the foot | What this does not tell you | What this cannot tell you | |
+| 15.30 | Message: always, under the line | are named in the table with no figure: license needed. | Most of Texas, most of California and the central plains are compared. New York, New England and the Mid-Atlantic are not shown without their publishers' permission, the Midwest while we review MISO's terms; most of the Southeast and West have no such market. | |
+| 15.31 | Message: always, above the tool | A hub is not a site. A hub or zone price is an average over many points of a grid. The price at one substation differs from it by congestion and losses, sometimes by a lot | These are averages over whole areas, not prices at an address. One substation can differ by a lot, and a bill adds delivery and other charges that are not here. | |
+| 15.32 | Message: only when the month lists a place that the year does not; at present both list the same | Twelve months of history are held for | A place appears when we have nearly every hour of the period, so the month can list more places than the year. | |
+| 15.33 | Message: no two places chosen yet | Choose A and B to set two hubs or zones side by side over | Choose two places and press Compare them: both prices, how often each fell below zero, and the difference. | |
+| 15.34 | Message: a figure left out for want of hours | Fewer than 95 percent of the period's hours are held | Too many hours of the period are missing for a fair average, so none is given. | |
+| 15.35 | Message: a grid whose prices may not be shown | license needed | not shown without its publisher's permission | |
+| 15.36 | Message: a place chosen that has no year of history | not in this period | We do not have a full year of prices for this place. Pick {month} alone, and it appears. | |
+| 15.37 | Message: no price at all for the choices made | price for | We have no {real-time} prices for {period}. Choose the other price or the other period. | |
+| 15.38 | Message: places left out of the table for want of hours | Not held for | Left out, with too many hours missing: {places}. | |
+| 15.39 | Message: a grid without a carbon intensity | not held for this period: | No carbon intensity for {grid} in this period: too many days are missing. | |
+| 15.40 | Message: the list of places that cannot be shown, one line each | Held, not shown: license needed. | {grid}: not shown without its publisher's permission, which we do not have yet. | |
+| 15.41 | Message: always, under the table | It is not the mean of each day's own spread, which is larger, since the dearest and the cheapest hours move from day to day. | The gap is read off the average day of the period. Worked out day by day and then averaged, it would be wider, because the most expensive hours move. | |
 
-**Kept as they are:** Period; Day-ahead; Sort by; Average price; Hours below zero; The grid's carbon intensity; Lowest average price.
+**Kept as they are:** Period; Sort by; Average price; Hours below zero; The grid's carbon intensity; Lowest average price.
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - hub: a set of points on the wires whose average price stands for an area
 - Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs
-- zone: an area whose utilities pay one average price; hubs are for trading
+- zone: an area where everyone buying power for customers pays one average price
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
@@ -64,6 +65,7 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 - grid: here, the area one grid operator runs, such as Texas or California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 

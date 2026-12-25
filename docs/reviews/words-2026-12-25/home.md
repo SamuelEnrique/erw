@@ -7,7 +7,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 1.1 | **Title** | The live, citable record of the US energy system. | US energy in numbers you can check | |
-| 1.2 | **Under the title** | (nothing) | The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. Every figure here can be traced to public data. | |
+| 1.2 | **Under the title** | (nothing) | The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. | |
 | 1.3 | **Try first** | (nothing) | Pick your own state, and see what homes there pay for electricity and what its power plants run on. | |
 | 1.4 | on the figure in the sentence under the title | (nothing) | From the federal energy statistics office (EIA): the average for all US homes | |
 | 1.5 | the first words of what to try first | (nothing) | Pick your own state | |
@@ -19,7 +19,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.11 | the strip: gas | Henry Hub natural gas | Natural gas at Henry Hub | |
 | 1.12 | the strip: US oil | WTI crude, Cushing | US crude oil (WTI) | |
 | 1.13 | the strip: world oil | Brent crude | World crude oil (Brent) | |
-| 1.14 | under each power price | real time, the interval from {time} | Real-time price, {time} Texas time, {date} | |
+| 1.14 | under each power price | real time, the interval from {time} | Real-time price, {time} Central time, {date} | |
 | 1.15 | under each fuel price | daily spot, {date} | Spot price, {date} | |
 | 1.16 | under the strip; the words price board are the link | Each figure opens the price board, which holds every price with its moves. | Press a price to see on the price board how it has moved. | |
 | 1.17 | under the strip | Prices as each ISO and EIA publish them. | Published by the grid operators and EIA. Power is wholesale, before delivery. | |
@@ -42,14 +42,14 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.34 | Grid, in its line | the network of balancing authorities and the power they trade | the power that crosses from one region to the next | |
 | 1.35 | Grid, in its line | demand growth | where demand is growing | |
 | 1.36 | Grid, in its line | curtailment | wind and solar power that went unused | |
-| 1.37 | Grid: the words beside its figure | ERCOT's demand at {time} UTC on {date}, the newest hour held. | What most of Texas was using at {time} Texas time, {date} (EIA) | |
+| 1.37 | Grid: the words beside its figure | ERCOT's demand at {time} UTC on {date}, the newest hour held. | What most of Texas was using at {time} Central time, {date} (EIA) | |
 | 1.38 | Infrastructure: how its line begins | What is built, where and by whom | What is being built, where and by whom | |
 | 1.39 | Infrastructure, in its line | the project map | power plants and batteries on a map | |
 | 1.40 | Infrastructure, in its line | the datacenter tracker | datacenters and other very large customers | |
 | 1.41 | Infrastructure, in its line | the battery fleet | the country's large batteries | |
 | 1.42 | Infrastructure, in its line | the deals | the deals behind them | |
 | 1.43 | Infrastructure, in its line, a new last part | (nothing) | your own state | |
-| 1.44 | Infrastructure: the words beside its figure | Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory. | What US batteries could deliver at once, by EIA's list of {month} | |
+| 1.44 | Infrastructure: the words beside its figure | Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory. | What US batteries could deliver at any one moment, by EIA's list of {month} | |
 | 1.45 | Analysis: how its line begins | Every answer from the tables | What the figures show | |
 | 1.46 | Analysis, in its line | research on demand | findings with their data | |
 | 1.47 | Analysis, in its line | a warehouse you can ask | an AI model that answers your question from our data and shows its source | |
@@ -62,7 +62,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.54 | Games, in its line | the tour | take the ten-minute tour | |
 | 1.55 | Games, in its line | a bill built line by line | read an electric bill line by line | |
 | 1.56 | Games, in its line | eleven problem sets for a class | use the problem sets in class | |
-| 1.57 | Games: the words beside its figure | Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own. | What large batteries on Texas's main grid could deliver at once (EIA) | |
+| 1.57 | Games: the words beside its figure | Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own. | What large batteries on Texas's main grid could deliver at any one moment (EIA) | |
 | 1.58 | at the foot; Data and methods is the link | Every figure of the strip and the groups is read from the ERW's tables and checked against them, and today's chart from its table | Where each figure comes from, and how it is worked out: Data and methods | |
 | 1.59 | Message: always, one line in place of the empty prices of the strip | license needed | New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and West have no such market. | |
 | 1.60 | Message: the newest price of a grid has not arrived | latest_prices has no row for ercot:HB_HUBAVG | The newest price here has not reached us yet. Press to see the earlier ones. | |
@@ -76,10 +76,10 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 **Defined on this page, on pointing at the word:**
 
 - Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - real-time price: the price set every few minutes as the power is used
-- spot price: the price for delivery now
+- spot price: the price for delivery within days, not at a later date
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
 - MMBtu: one million British thermal units, the unit gas is priced in
 - WTI: West Texas Intermediate, the main US crude oil price
@@ -93,10 +93,10 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - demand: the power the grid has to supply, averaged over each hour
-- needs the publisher's permission: we may show this figure only once its publisher agrees in writing
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

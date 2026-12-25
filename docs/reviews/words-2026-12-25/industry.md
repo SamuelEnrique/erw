@@ -26,9 +26,9 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 **Defined on this page, on pointing at the word:**
 
 - trillion Btu (TBtu): a trillion British thermal units, about the energy in 28,000 homes' yearly electricity
-- industrial sector: factories, farms, mines, oil and gas fields and building sites, counted together
+- industrial sector: factories, farms, mines, oil and gas fields and building sites; not datacenters
 - manufacturing: factories alone, oil refineries among them
-- net electricity: electricity bought, plus any made from sun, wind or water, less what is sold
+- net electricity: electricity bought or made without fuel, less sales; power from fuel counts as fuel
 - electrical system losses: energy lost making electricity and carrying it to the customer
 - HGL: hydrocarbon gas liquids: propane, ethane and others that turn liquid under pressure
 - coke and breeze: coke is baked coal for making iron; breeze is its small pieces
@@ -50,6 +50,6 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is for looking up which fuels, and how much electricity, American factories, farms and mines depend on, one trade or state against another, and where the government thinks that is heading.
-- The graduate student, who would click: It lets me look up which fuels American factories, farms and mines depend on, and set one line of business or one state against another.
-- The grid engineer, who would click: It shows how much gas, petroleum, coal, electricity and so on American factories, farms, mines and building sites use, lets you set one industry or state against another, and ends with EIA's projections.
+- The venture partner, who would click: It is a lookup for which kinds of energy American factories, farms and mines depend on, so I can set one sector or state against another and see where the government thinks it is heading.
+- The graduate student, who would click: It lets me look up what kinds of energy American factories, farms and mines use, compare two industries or two states, see how that has changed since 1973, and see where the government thinks it is heading.
+- The grid engineer, who would click: It lets you look up how much gas, oil, coal and electricity American factories, farms, mines and building sites use, put two industries or two states side by side, and see what EIA projects for them.

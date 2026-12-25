@@ -57,7 +57,7 @@ A visitor asks: How much of my oil or gas does the state take, and could it be l
 
 **Defined on this page, on pointing at the word:**
 
-- severance tax: a state tax on oil and gas as it leaves the ground
+- severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - lease: the right to drill on someone's land, and the wells drilled under it
 - royalty: the landowner's share of what the wells bring in
 - barrel: the unit oil is sold in, forty-two gallons

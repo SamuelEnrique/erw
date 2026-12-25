@@ -64,7 +64,7 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 
 - finding: one fact worked out from the data, with its chart and its source
 - study: a longer piece of work: a chart, its method, its numbers and its code
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - curtailment: wind or solar power that was available and not taken
 - imports and exports: power crossing between one grid and its neighbors; the trade says interchange
 - transmission charges: what customers pay for the high-voltage lines, apart from the power itself
@@ -100,3 +100,4 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 
 - The venture partner, who would click: A reference shelf on US electricity: quick facts and deeper write-ups, each showing where the number came from, with the spreadsheet there so I can check it.
 - The graduate student, who would click: It is a place to read short facts about American electricity and fuel, look at the graph behind each one, and go on to longer write-ups whose figures I could download and cite.
+- The grid engineer, who would click: A place to look up short facts and longer analyses about the US power system, and to take away the figures behind them so you can check them yourself.

@@ -795,6 +795,81 @@
  },
  {
   "page": "curtailment",
+  "who": "partner",
+  "purpose": "It lets you look up how much wind and solar power gets thrown away in California, the central plains and Texas, when and why it happens, and how much of it batteries might have saved.",
+  "click": true,
+  "why": "Yes, for one press: in five seconds I knew the subject and had a number I could repeat, and wasted power is what battery founders pitch me on. It nearly lost me because nothing at the top says whether this is getting worse or what it costs in dollars.",
+  "after_first": "The page switches to the single worst month, I would guess a sunny spring one, with bars by hour of the day that swell around noon and a second chart that splits the waste between full power lines and too much power for the whole state.",
+  "not_understood": [
+   {
+    "quote": "From {January to November 2026} California left unused {x} MWh of solar electricity and {y} MWh of wind.",
+    "why": "The line under the title stops in October and this one runs to November. Nothing beside it says why, so I first took one of them for a mistake; only much lower down do I gather that the percentage runs a month behind."
+   },
+   {
+    "quote": "Hours when power cost under USD 5, {Southern California}",
+    "why": "Five dollars for how much power, and at wholesale or on a bill? I can only guess from the price table that it is per megawatt-hour, which is half a cent a kilowatt-hour. The label should say so."
+   },
+   {
+    "quote": "How plants were stopped, told since 2026",
+    "why": "Told by whom? I guess the grid operator only began to report this in 2026, but it reads as if a word is missing."
+   },
+   {
+    "quote": "The unused electricity {4}-hour batteries could have caught, as a share of that",
+    "why": "A share of what? 'That' has nothing to point at in its own line, and I cannot tell how many batteries are meant."
+   },
+   {
+    "quote": "What a steady buyer would have paid in those hours",
+    "why": "Which hours, the ones below zero or all the ones with waste? And is it a price or a whole bill? I read the definition of steady buyer and still cannot say why he is on a card about wasted power."
+   },
+   {
+    "quote": "Made less or more than they said they could, by hour, MWh",
+    "why": "The page says plants report the most they could make. How does a plant make more than its most? Nothing explains it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the charts show which hours went unused and why",
+    "why": "Hours do not go unused, electricity does. This is the first thing I am asked to do, so it should be right. Say: the charts show at what hours the electricity went unused, and why."
+   },
+   {
+    "quote": "Share left unused while batteries were charging",
+    "why": "At the top, 'share left unused' is a percentage of everything the plants could have made. Here, by the page's own sentence, it is a percentage of the wasted power only, so a high number reads as if most of the sun and wind were thrown away. Say: part of the unused electricity that fell in hours when batteries were charging. 'Share left unused in hours priced below zero' looks like the same problem."
+   },
+   {
+    "quote": "Out of all that was made and all that could have been",
+    "why": "This note explains the main number and seems to count the same power twice, since what could have been made already includes what was made. Say: out of what was made plus what was left unused."
+   },
+   {
+    "quote": "California left unused 6.52 percent of the electricity its wind and solar plants could have made",
+    "why": "It reads as an official figure, to two decimals. Lower down the page says the share is its own and the grid operator's is higher, so I could be corrected if I quote it in a meeting. Say 'about 6.5 percent, by our count', and print the operator's figure next to yours in the note."
+   },
+   {
+    "quote": "earlier ones are not open to anyone",
+    "why": "'Nobody can get this data' is the claim I check first, and I doubt this one. From memory, not checked: the Texas operator's public data service keeps an archive of past reports, and data firms sell that history. Say: we did not collect earlier ones."
+   },
+   {
+    "quote": "The grid operator gave no reasons before 2022.",
+    "why": "I believe, without having checked, that California's operator already gave a reason in its daily reports from about 2016. If so, the true line is: the file we use gives no reasons before 2022."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Press See that month, under Highest month on record",
+    "why": "Two labels run together in one sentence, like the manual of a machine, and I read it twice before I saw what to press. Unless the names stand out on the page, say: open the worst month on record. Better still, make this line the button, so I need not hunt for the card on a phone."
+   },
+   {
+    "quote": "A battery that lasts",
+    "why": "On its own this is the slogan on a pack of AA batteries. 'Hours the battery lasts' would do. I also do not see why I should pick a battery before I have seen the waste."
+   },
+   {
+    "quote": "we ask for nineteen hours in twenty",
+    "why": "It sounds like a schoolmaster's rule, and the sentence starts in days and ends in hours. Say: we need 95 percent of the hours."
+   }
+  ],
+  "one_change": "In the sentence under the title, put the same months of last year beside the 6.52 percent, because whether it is rising is the first thing I would ask."
+ },
+ {
+  "page": "curtailment",
   "who": "student",
   "purpose": "It keeps count of how much power California, Texas and the Plains states could have got from wind and sun but turned away, and lets you look up when it happened, the reason, and roughly what it would have sold for.",
   "click": true,
@@ -867,6 +942,69 @@
    }
   ],
   "one_change": "In the sentence under the title, tell me whether 6.52 percent is a lot by setting it beside the same months ten years ago, since change over time is what I would bring to a history seminar and the page already has every month since 2014."
+ },
+ {
+  "page": "curtailment",
+  "who": "engineer",
+  "purpose": "It reports how much wind and solar output was held back on the California, SPP and Texas systems, at which hours and for what cause, what it would have sold for, and how much of it batteries could have stored.",
+  "click": true,
+  "why": "The first sentence names a place, a period and the right denominator, which few energy sites manage, and a record month split by hour and by cause is worth one click. I would not pass it on until \"USD 5\" has a unit and the share has one base.",
+  "after_first": "The page moves to the record month, probably a spring one, with the unused MWh heaped between mid-morning and late afternoon, nearly all solar, and split between full lines and oversupply.",
+  "not_understood": [
+   {
+    "quote": "How plants were stopped, told since 2026",
+    "why": "Told by whom? I take it to mean the operator has published this split since 2026, but I am guessing. And most of these plants were turned down, not stopped."
+   },
+   {
+    "quote": "The unused electricity {4}-hour batteries could have caught, as a share of that",
+    "why": "A share of what? Nothing in the label says what 'that' is. Four hours is also a duration, not a size: with no MW given I cannot tell how many MWh such a battery could take in."
+   },
+   {
+    "quote": "What a steady buyer would have paid in those hours",
+    "why": "By your definition a steady buyer uses the same in every hour, so 'those hours' fights with it. I cannot tell if this is the average price of all hours or only of the hours when electricity went unused."
+   },
+   {
+    "quote": "a year's supply for about half a million homes",
+    "why": "Whose homes? A California home uses roughly 6 to 7 MWh a year and the average US home between 10 and 11, so the count moves by half or so, and the sentence gives no MWh to check it with."
+   },
+   {
+    "quote": "The operator's daily report divides by a smaller output, so its share for the same month is higher.",
+    "why": "Smaller how? If the official share is higher than yours, I need to know which output it leaves out and how far apart the two figures are."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Out of all that was made and all that could have been",
+    "why": "What could have been made already includes what was made, so this counts the output twice. The right words are 'out of what was made plus what was left unused'. The source note then says 'out of metered output', which is another base again: 6.52 percent of what could have been made is 6.97 percent of metered output."
+   },
+   {
+    "quote": "Hours when power cost under USD 5",
+    "why": "Five dollars for what? It is USD 5 per MWh, half a cent per kWh, and four labels leave the unit off. The definition of USD per megawatt-hour also calls it 'the wholesale price of power'; it is the unit that price is quoted in, not the price."
+   },
+   {
+    "quote": "for the rest, {b} MWh, the whole state had too much",
+    "why": "CAISO is not the whole state, as your own definition says: Los Angeles, Sacramento and the Imperial Valley run their own systems. CAISO's 'system' reason means oversupply across its own area. Write 'the whole CAISO grid had too much', and fix the chart key and the card the same way."
+   },
+   {
+    "quote": "The grid operator gave no reasons before 2022.",
+    "why": "It did. CAISO's daily curtailment reports split the amount into local and system, and into economic, self-schedule cut and exceptional dispatch, from about 2016 as I remember them. If it is your yearly file that lacks the column, write 'The file we use gives no reasons before 2022'."
+   },
+   {
+    "quote": "earlier ones are not open to anyone",
+    "why": "This tells people the Texas history cannot be had. ERCOT's 60-Day SCED Disclosure is public, goes back years, and gives every unit's output and its High Sustained Limit, which is your 'what plants said they could make'. Write 'ERCOT takes this report down after about nine days; plant-by-plant data follows 60 days later and we have not used it'. The ERCOT market monitor also prints a yearly curtailment figure, so 'Texas publishes no figure' goes too far."
+   },
+   {
+    "quote": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle",
+    "why": "Out of date since April 2026, when SPP began running parts of Colorado, Wyoming and Utah too; your own note on its western area gives that date. Write 'from North Dakota to the Texas Panhandle and, since April 2026, parts of the Mountain West'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "we ask for nineteen hours in twenty",
+    "why": "Reads like a riddle, straight after a count of days. Say '95 percent of the hours'."
+   }
+  ],
+  "one_change": "Put the amount in TWh beside the 6.52 percent in the first sentence, for the same ten months, because the large sentence below counts to November while the share stops in October."
  },
  {
   "page": "data",

@@ -7,7 +7,7 @@ A visitor asks: Would an electric car cost my family less than one that runs on 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 78.1 | **Title** | Should your family get an EV? | What an electric car would cost your family, against gasoline | |
-| 78.2 | **Under the title** | What driving costs where you live, on gasoline and on electricity, and how long an EV takes to pay back what it costs more to buy. Change any number; point at or tap a small square to see where a number comes from. | At average US prices on 9 November 2026, charging a small electric SUV for a year cost USD 1,375 less than filling its gasoline twin. The car itself costs more. | |
+| 78.2 | **Under the title** | What driving costs where you live, on gasoline and on electricity, and how long an EV takes to pay back what it costs more to buy. Change any number; point at or tap a small square to see where a number comes from. | At average US prices on 9 November 2026, charging a small electric SUV for a year cost USD 1,375 less than filling its gasoline twin; the car itself costs more. | |
 | 78.3 | **Try first** | (nothing) | Under Your state choose your own, then Hawaii: with the same two cars, the answer there is no. | |
 | 78.4 | **In the menu** | The EV game | Electric or gasoline car | |
 | 78.5 | the first list, and its first choice | Your state; United States (average) | Your state; The whole country, on average | |
@@ -19,15 +19,15 @@ A visitor asks: Would an electric car cost my family less than one that runs on 
 | 78.11 | under the sliders | Federal tax credit for the EV | Count a federal tax credit for the electric car | |
 | 78.12 | under a number the family has changed | changed by you; Reset {label} | changed by you; Put our figure back | |
 | 78.13 | the first result | Payback | Years until the electric car has paid for itself | |
-| 78.14 | the second result | Net present value, {n} years | Better or worse off after {8} years, in today's money | |
+| 78.14 | the second result | Net present value, {n} years | Better or worse off after {8} years, as one sum paid today | |
 | 78.15 | the small table of one year | A year of gasoline; A year of electricity; Saved a year with the EV; Extra a year with the EV | A year of gasoline; A year of electricity; Saved each year; Extra each year | |
 | 78.16 | over the chart | What each car has cost, year by year | What each car has cost you by the end of each year | |
 | 78.17 | the two lines of the chart, and the point where they meet | Gasoline car; EV; they cross at {n} years | Gasoline car; Electric car; even after {3.6} years | |
 | 78.18 | under the chart | Every number, for your parents | Every number and where it comes from, for your parents | |
 | 78.19 | beside that button | How it works | how this was worked out | |
 | 78.20 | at the foot of the page | Decisions in this game (each with its default and its source on hover) | Choices we made in this game | |
-| 78.21 | Message: the electric car comes out ahead (the first sentence of the game) | Yes, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} better off, in today's money. | Yes, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {3,887} better off, in today's money. | |
-| 78.22 | Message: the gasoline car comes out ahead | No, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} worse off, in today's money. | No, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {2,720} worse off, in today's money. | |
+| 78.21 | Message: the electric car comes out ahead (the first sentence of the game) | Yes, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} better off, in today's money. | Yes, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {3,887} better off, as one sum paid today. | |
+| 78.22 | Message: the gasoline car comes out ahead | No, on the cars' prices and their fuel alone. Over {n} years the EV leaves you {n} worse off, in today's money. | No, counting what the two cars cost to buy and to drive. Over {8} years the electric car leaves you USD {2,720} worse off, as one sum paid today. | |
 | 78.23 | Message: always, after that sentence | Repairs, insurance, a home charger, state incentives and what each car sells for are not counted. | Not counted: repairs, insurance, a charger at home, help from your state, and what each car would sell for. | |
 | 78.24 | Message: a reader points at Your state | Each state's newest prices from the warehouse's copies of two EIA tables. Before you choose, the game uses the average of the whole country. | The game takes your state's prices for electricity and gasoline. Until you choose, it takes the average of the whole country. | |
 | 78.25 | Message: a reader points at the price of electricity | Default {n} cents: the average price homes paid in {state} in {month}, the newest month EIA has published. Table {table}, entity {code}. | {18.16} cents is what homes in {place} paid on average in {August 2026}, from EIA. Your own bill may say more or less. | |
@@ -47,7 +47,7 @@ A visitor asks: Would an electric car cost my family less than one that runs on 
 
 - electric car: a car that runs on a battery alone and is charged from the grid
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- today's money: what later savings are worth now, since money can earn interest while you wait
+- as one sum paid today: what later savings are worth now, since money can earn interest while you wait
 - paid for itself: when the money saved on gasoline equals what the car cost more to buy
 - interest rate: what your money would earn each year if you kept it instead
 - starting price: the maker's lowest list price, before delivery to the dealer

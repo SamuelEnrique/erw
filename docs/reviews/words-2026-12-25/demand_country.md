@@ -7,7 +7,7 @@ A visitor asks: Is my part of the country using more electricity than it did?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 37.1 | **Title** | Demand growth | How electricity use has changed in your region | |
-| 37.2 | **Under the title** | Demand in each of EIA's thirteen regions of the lower 48 and in every balancing authority that files with EIA: day by day, year by year since 2019, by month and hour of the day, and for a region with the weather taken out. | The Southwest, from Arizona to El Paso, used 17.1 percent more electricity in 2025 than in 2019, while New York used 2.7 percent less. | |
+| 37.2 | **Under the title** | Demand in each of EIA's thirteen regions of the lower 48 and in every balancing authority that files with EIA: day by day, year by year since 2019, by month and hour of the day, and for a region with the weather taken out. | The Southwest, from Arizona to El Paso, used 17.1 percent more electricity in 2025 than in 2019, while New York used less. | |
 | 37.3 | **Try first** | (nothing) | Under First place, pick Southwest to see in which months and hours of the day its use grew most. | |
 | 37.4 | above the charts | Place A | First place | |
 | 37.5 | above the charts | Place B | Compare with | |
@@ -16,7 +16,7 @@ A visitor asks: Is my part of the country using more electricity than it did?
 | 37.8 | both menus of places | , generation only | {name}, power plants only | |
 | 37.9 | above the charts | Days drawn | Days to show | |
 | 37.10 | the menu Days to show | Every day held | All days since July 2018 | |
-| 37.11 | above the charts | How a figure here is formed | How these figures are made | |
+| 37.11 | above the charts | How a figure here is formed | How these figures are worked out | |
 | 37.12 | above each place's name | Place | First place | |
 | 37.13 | beside the name of a big grid | as metered | {grid} under Growth by grid | |
 | 37.14 | the first section | Demand by day | Power used, day by day | |
@@ -56,9 +56,9 @@ A visitor asks: Is my part of the country using more electricity than it did?
 - local grid: the area one balancing authority runs, often a single utility's
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - Lower 48: the United States without Alaska and Hawaii
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - gigawatt-hour (GWh): one thousand megawatt-hours
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - give or take: the most the method was off by, on years it had not seen
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - we have no figure: nobody has published one that we have found, or we have not collected it
@@ -66,7 +66,6 @@ A visitor asks: Is my part of the country using more electricity than it did?
 **Where the figure comes from:**
 
 - 17.1 percent, 2025, from `site/data/regions/demand/sw.json`. The average hour went from 11,942.6 to 13,987.4 MW. EIA's region Southwest is six utilities and agencies here, those of Phoenix, Tucson, New Mexico and El Paso among them.
-- 2.7 percent, 2025, from `site/data/regions/demand/ny.json`. The file has it as minus 2.73; 'less' says the minus.
 - 2019, 2019, from `site/data/regions/demand/sw.json`. 
 
 **To know:**

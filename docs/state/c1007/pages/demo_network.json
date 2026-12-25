@@ -25,8 +25,8 @@
  "line": {
   "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
   "at": "site/lib/demos.ts:11",
-  "new": "California as evening comes, then Texas in the great winter storm: on the morning of 15 February 2021 wholesale power there cost USD 8,910 per megawatt-hour, and almost none came from its neighbors.",
-  "template": "California as evening comes, then Texas in the great winter storm: on the morning of {date} wholesale power there cost USD {price} per megawatt-hour, and almost none came from its neighbors.",
+  "new": "California's evening, then Texas in a winter storm: on the morning of 15 February 2021 wholesale power there cost USD 8,910 per megawatt-hour, and its few lines to other grids brought almost none.",
+  "template": "California's evening, then Texas in a winter storm: on the morning of {date} wholesale power there cost USD {price} per megawatt-hour, and its few lines to other grids brought almost none.",
   "figures": [
    {
     "text": "8,910",
@@ -42,7 +42,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Watch California as evening comes: beside the map, the list shows which neighbors send it electricity."
+  "new": "Watch California as evening comes: beside the map, the list shows which neighboring grids send it electricity."
  },
  "controls": [
   {
@@ -58,8 +58,8 @@
    "kind": "caption",
    "today": "Recorded from the page on {date}; its figures are that day's.",
    "at": "site/app/demos/DemoVideo.tsx:17",
-   "new": "Filmed from this site as it stood on {30 November 2026}",
-   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture. 'That day's figures' read as the figures of one day."
+   "new": "Filmed {30 November 2026}: California on {26 November 2026}, Texas on {15 February 2021}",
+   "why": "All three found three dates and could not tell which one they were looking at. It should stand above the film as well."
   },
   {
    "where": "read aloud in place of the film",
@@ -97,7 +97,7 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -110,6 +110,10 @@
   {
    "term": "demand",
    "means": "the power the grid has to supply, averaged over each hour"
+  },
+  {
+   "term": "neighboring grid",
+   "means": "the area next door, run by another grid operator or a utility"
   }
  ],
  "messages": [
@@ -117,8 +121,8 @@
    "when": "always, right under the film",
    "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
    "at": "site/lib/demos.ts:11",
-   "new": "At 6 p.m. on Thanksgiving, 26 November 2026, California's grid took in 7,434 MW by its own report, 31.5 percent of its demand, and 6,931 an hour before. The film uses some neighbors' reports and shows less: 6,740 and 6,337.",
-   "why": "The numbers review of 25 December 2026 (row C1003-72) wrote this line: without it the film says something that is not so. It now gives the film's own two figures beside the right ones, and names the holiday: three readers asked 'more than what?'"
+   "new": "The film shows California's imports too low: 6,337 MW at 5 p.m. and 6,740 at 6 p.m. on Thanksgiving, 26 November 2026, where its own grid operator counted 6,931 and 7,434. It used some neighbors' figures, which were lower.",
+   "why": "'Reported more' did not say than what. The wrong figure comes first now, and why."
   },
   {
    "when": "the film does not start by itself, as on a phone that saves data",

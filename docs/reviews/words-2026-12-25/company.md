@@ -42,7 +42,7 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 | 52.34 | under a long table | The newest {50} of {241} by date; every row is in the download. | The newest {50} of {241}; all of them are in the download. | |
 | 52.35 | the foot | Its names | How each list spells its name | |
 | 52.36 | the source line at the foot | Built {day}; the method is docs/methods/companies.md. | Put together on {day} | |
-| 52.37 | Message: the company's file could not be read | The company database's file could not be read; the tables are on Data and methods. | This company's page did not arrive. Reload it in a few minutes, or go back to all companies. | |
+| 52.37 | Message: the company's file could not be read | The company database's file could not be read; the tables are on Data and methods. | This company's page did not load. Reload it in a minute, or go back to all companies. | |
 | 52.38 | Message: the first sentence, for a company that runs no plant and plans one | {A developer}. Its rows name {Texas}. | {Company} ran no power plant in {month}. It had {planned} MW planned, {most of it} {solar}. | |
 | 52.39 | Message: the first sentence, for a company that only waits in Texas | {A developer}. Its rows name {Texas}. | {Company} runs no power plant. It had {waiting} MW waiting for permission to connect in Texas in {month}. | |
 | 52.40 | Message: the first sentence, for a company that only owns part of a plant | {A company}. Its rows name {New Jersey}. | {Company} runs no power plant itself. It owned part of {count} generators in {year}, {megawatts} MW by its share. | |
@@ -54,8 +54,8 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 
 **Defined on this page, on pointing at the word:**
 
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- utility: the company or agency that delivers power to an area's homes and businesses
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- utility: a company or agency that sells power or runs the wires in one area
 - independent power producer: a company that makes power to sell and has no homes to serve
 - power marketer: a company that buys and resells power, often with no plants of its own
 - developer: a company that finds sites, builds on them, and often sells them on
@@ -67,9 +67,9 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 - generator: one machine that makes power; a plant may have several
 - nuclear regulator (NRC): U.S. Nuclear Regulatory Commission, the federal agency that licenses reactors
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

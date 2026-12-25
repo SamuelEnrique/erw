@@ -7,7 +7,7 @@ A visitor asks: How close did my grid come to running short of power?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 31.1 | **Title** | Grid conditions | What strained each US grid, day by day | |
-| 31.2 | **Under the title** | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis. | On 6 September 2022 California used 51,104 MW, its most in eight years of records, with 13,216 MW of its power plants out of service or cut back. | |
+| 31.2 | **Under the title** | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis. | On 6 September 2022 California used 51,104 MW of power, its most in eight years of records. | |
 | 31.3 | **Try first** | (nothing) | Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see that day hour by hour. | |
 | 31.4 | the browser's tab | Grid conditions | Grid conditions: what strained each US grid | |
 | 31.5 | above the charts | Operator | Grid | |
@@ -40,7 +40,7 @@ A visitor asks: How close did my grid come to running short of power?
 | 31.32 | under the charts | Rows of alerts and notices listed | What the operator told the public, {date} to {date} | |
 | 31.33 | the table of warnings | Kind, as the operator words it | In the operator's words | |
 | 31.34 | under the charts | What is held for each grid | What we can show for each grid | |
-| 31.35 | under the title | What it does not say | What it cannot tell you | |
+| 31.35 | under the title | What it does not say | What this cannot tell you | |
 | 31.36 | Message: under the title | The page shows what the operators and EIA published. It makes no estimate of its own and gives no advice. | It shows what the grid operators and the federal energy statistics office published. It does not say how much spare power was left: no operator whose terms we can meet publishes that over time. | |
 | 31.37 | Message: over the charts, which days are shown | Day by day (no hourly figures are kept for this window: they are kept for the newest days and the nine events). | {date} to {date}, by the clock of {place}. Hours are shown for the last five weeks and for the events in the menu; other days have one figure each. | |
 | 31.38 | Message: the last days have a forecast and no demand yet | EIA's demand is held to; the days after it carry the forecast only. | Power used runs to {date}. The days after it have only a forecast so far. | |
@@ -52,32 +52,31 @@ A visitor asks: How close did my grid come to running short of power?
 | 31.44 | Message: above the table of warnings | Each row is one notice, region and day it covers, as the operator lists it | A warning that covers three days stands on three rows, and one issued again is listed again. Texas's rows include the notices that end a warning. | |
 | 31.45 | Message: no warning in the days chosen | None held in this window | No warning listed from {date} to {date}. The operator's list, as we last read it, ends on {date}. | |
 | 31.46 | Message: a chart we cannot draw, no open source | Out of service: source needed | We have no figure for Texas's {what}: its operator publishes it only where automated reading is not allowed. | |
-| 31.47 | Message: a chart we cannot draw, the operator's permission is needed | is drawn blank with the reason on hover | We need a license: this operator's written permission is needed before its {what} can be shown. | |
+| 31.47 | Message: a chart we cannot draw, the operator's permission is needed | is drawn blank with the reason on hover | We need this operator's permission before its {what} can be shown. | |
 | 31.48 | Message: a chart we cannot draw, the Midwest | is drawn blank with the reason on hover | Not shown while we review MISO's terms. | |
 | 31.49 | Message: a chart that does not exist for a grid | Scarcity adder | {place} publishes no extra price for scarcity. | |
 | 31.50 | Message: at the foot, on downloads | this page's five tables are not offered one by one yet. | The figures behind each chart are in one file per grid, by day since July 2018. The hourly tables they come from cannot be downloaded yet. | |
 
 **Defined on this page, on pointing at the word:**
 
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - grid: here, the area one grid operator runs, such as Texas or California
-- grid operator: the body that runs a region's power system and its market
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - out of service: power plants that cannot run, for repairs or after a breakdown
 - line at its limit: a line or transformer carrying all the power it safely can
 - what the tightest one cost: how much cheaper the region's power would be with one more megawatt of room
 - extra price for scarcity: what Texas added to its price when standby power ran low
-- reserves: standby power a grid operator pays for to keep the grid steady
+- reserves: standby power, and fine adjustments, that a grid operator pays for
 - Flex Alert: a call from California's grid operator to use less power for some hours
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 
 **Where the figure comes from:**
 
 - 51,104, 6 September 2022, from `site/data/conditions/caiso.json`. The highest of the daily peaks in the file, which runs from 1 July 2018 to 23 December 2026, eight years and a half. EIA's hourly count.
-- 13,216, 6 September 2022, from `site/data/conditions/caiso.json`. The most megawatts out in any hour of that day, column out_max. California's report counts plants out of service and plants running below their full power.
 
 **To know:**
 

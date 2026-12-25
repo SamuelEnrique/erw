@@ -7,7 +7,7 @@ A visitor asks: How much less electricity did the country use in the first sprin
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 68.1 | **Title** | COVID-19: demand in the seven ISO grids, spring 2020 | US electricity use in the first spring of COVID-19 | |
-| 68.2 | **Under the title** | This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018. | In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather. | |
+| 68.2 | **Under the title** | This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018. | In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, part of it perhaps the weather's doing. | |
 | 68.3 | **Try first** | (nothing) | Find your part of the country in the first chart, then its own chart below it: some fell far more than others. | |
 | 68.4 | over the first chart | Weekly demand against the same weeks of earlier years, all grids | Electricity used each week, compared with earlier years | |
 | 68.5 | over the charts of each place | Each grid: daily demand served, 2020 and the same weekday of 2019 and 2018 | Each place: electricity used each day, beside the same weekday of earlier years | |
@@ -29,9 +29,9 @@ A visitor asks: How much less electricity did the country use in the first sprin
 - Lower 48: the United States without Alaska and Hawaii
 - earlier years: the matching weeks of the year before, or of the two years before, averaged
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - CAISO: California Independent System Operator, the grid operator for most of California
@@ -51,3 +51,9 @@ A visitor asks: How much less electricity did the country use in the first sprin
 - The labels and messages this page shares with the other event pages are in event_uri.
 - The opening figure is not proof of what the pandemic did: the weather is still in it, and the line says so.
 - The first charts follow seven grid operators and the Lower 48, the tables further down EIA's thirteen regions. A reader has to change maps halfway.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows how far power use fell, across the country and on seven big regional grids, when people were sent home between March and May 2020.
+- The graduate student, who would click: It shows how far Americans' use of power sank when the country shut down in spring 2020, week by week and region by region, set against the year or two before.
+- The grid engineer, who would click: It shows how far the load on the US grid ran below the same weeks of 2018 and 2019 between March and May 2020, for the Lower 48 and for seven grid operators, with Texas power prices added at the end.

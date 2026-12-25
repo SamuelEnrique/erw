@@ -20,8 +20,8 @@
  "line": {
   "today": "What the ERW's sources publish is not always right. This page lists every fault an ERW session has found in a publisher's data: values that are wrong, missing, shifted in time or impossible.",
   "at": "site/app/data/faults/page.tsx:48",
-  "new": "For two years every figure for California's electricity stood under the wrong hour in the federal record: one of the 30 errors we had found by 24 December 2026.",
-  "template": "For two years every figure for California's electricity stood under the wrong hour in the federal record: one of the {number} errors we had found by {date}.",
+  "new": "For two years every hourly figure for California's electricity stood under the wrong hour in the federal record: one of the 30 errors we had found by 24 December 2026.",
+  "template": "For two years every hourly figure for California's electricity stood under the wrong hour in the federal record: one of the {number} errors we had found by {date}.",
   "figures": [
    {
     "text": "30",
@@ -312,7 +312,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states"
+   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
   }
  ],
  "messages": [

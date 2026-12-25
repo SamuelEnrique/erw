@@ -42,14 +42,14 @@ A visitor asks: What does wholesale power cost at this hour in Texas, California
 
 **Defined on this page, on pointing at the word:**
 
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - real-time price: the price set every few minutes as the power is used
 - day-ahead price: the price an auction sets the day before for each hour's power
 - Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - hub: a set of points on the wires whose average price stands for an area
-- zone: an area whose utilities pay one average price; hubs are for trading
+- zone: an area where everyone buying power for customers pays one average price
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas

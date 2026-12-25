@@ -25,8 +25,8 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "Wholesale power cost USD 26.61 per megawatt-hour in Southern California on 25 December 2026; a barrel of US crude oil cost USD 86.64 on 22 December 2026, 48.9 percent more than a year before.",
-  "template": "Wholesale power cost USD {power_price} per megawatt-hour in Southern California on {power_date}; a barrel of US crude oil cost USD {oil_price} on {oil_date}, {oil_change} percent {more_or_less} than a year before.",
+  "new": "Day-ahead wholesale power averaged USD 26.61 per megawatt-hour in Southern California on 25 December 2026; a barrel of US crude oil cost USD 86.64 on 22 December 2026, 48.9 percent more than a year before.",
+  "template": "Day-ahead wholesale power averaged USD {power_price} per megawatt-hour in Southern California on {power_date}; a barrel of US crude oil cost USD {oil_price} on {oil_date}, {oil_change} percent {more_or_less} than a year before.",
   "figures": [
    {
     "text": "26.61",
@@ -156,7 +156,7 @@
    "kind": "price name",
    "today": "spark spread, indicative",
    "at": "site/data/board.json:1",
-   "new": "Price of Texas power, less its fuel at Henry Hub's gas price",
+   "new": "Price of Texas power, minus its fuel at Henry Hub's gas price",
    "why": "Says which gas: Louisiana's price, not what a Texas plant pays. The trade name, spark spread, comes after it."
   },
   {
@@ -180,7 +180,7 @@
    "kind": "price name",
    "today": "3-2-1 crack spread",
    "at": "site/data/board.json:1",
-   "new": "Price of gasoline and diesel, less the crude they came from",
+   "new": "Price of gasoline and diesel, minus the crude they came from",
    "why": "Says the sum. The trade name (3-2-1 crack spread) moves to the hover with its formula."
   },
   {
@@ -260,7 +260,7 @@
    "kind": "button",
    "today": "Brent minus WTI",
    "at": "site/components/board/BoardView.tsx:461",
-   "new": "World crude less US crude",
+   "new": "World crude minus US crude",
    "why": "Follows from the two cells before it."
   },
   {
@@ -332,7 +332,7 @@
    "kind": "fold",
    "today": "Spark and dark spreads, by grid",
    "at": "site/data/board.json:1",
-   "new": "Price of power, less the gas or coal to make it",
+   "new": "Price of power, minus the gas or coal to make it",
    "why": "What the two spreads are. The rows keep the trade names."
   },
   {
@@ -348,7 +348,7 @@
    "kind": "fold",
    "today": "Day-ahead minus real time, by hub",
    "at": "site/data/board.json:1",
-   "new": "Day-ahead less real-time: above zero, day-ahead cost more",
+   "new": "Day-ahead minus real-time: above zero, day-ahead cost more",
    "why": "Names the two prices and what a plus sign means. The week's table subtracts the other way."
   },
   {
@@ -428,7 +428,7 @@
    "kind": "fold",
    "today": "Oil spreads",
    "at": "site/data/board.json:1",
-   "new": "Price of gasoline, diesel and jet fuel, less their crude",
+   "new": "Price of gasoline, diesel and jet fuel, minus their crude",
    "why": "What the rows are: crack spreads, before any cost."
   },
   {
@@ -812,7 +812,7 @@
    "kind": "filter option",
    "today": "On-peak less off-peak",
    "at": "site/data/board.json:1",
-   "new": "Peak less off-peak",
+   "new": "Peak minus off-peak",
    "why": "The settled words."
   },
   {
@@ -948,7 +948,7 @@
    "kind": "column head",
    "today": "RT minus DA, week",
    "at": "site/components/board/BoardView.tsx:315",
-   "new": "Real-time less day-ahead: above zero, real-time cost more",
+   "new": "Real-time minus day-ahead: above zero, real-time cost more",
    "why": "No RT and DA, and it says what a plus sign means. Another table on the page takes the other order; see the doubts."
   },
   {
@@ -1164,7 +1164,7 @@
    "kind": "button",
    "today": "Spread",
    "at": "site/components/board/Workbench.tsx:240",
-   "new": "The first less the second",
+   "new": "The first minus the second",
    "why": "'Spread' has four meanings on this page."
   },
   {
@@ -1351,11 +1351,11 @@
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area whose utilities pay one average price; hubs are for trading"
   },
   {
    "term": "node",
@@ -1363,11 +1363,11 @@
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -1375,7 +1375,7 @@
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "peak hours",
@@ -1402,8 +1402,8 @@
    "means": "the most gas a plant could burn per megawatt-hour and still cover its fuel"
   },
   {
-   "term": "price spread",
-   "means": "the gap between a day's cheapest and dearest hours"
+   "term": "daily price spread",
+   "means": "the gap between a day's lowest and highest hourly prices"
   },
   {
    "term": "reserves",
@@ -1463,7 +1463,7 @@
   },
   {
    "term": "PADD",
-   "means": "one of the five areas the government uses for oil figures"
+   "means": "one of five federal oil regions, such as the Gulf Coast or East Coast"
   },
   {
    "term": "carbon permit",
@@ -1519,12 +1519,12 @@
    "means": "a newer figure should have come by now and has not"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   },
   {
    "term": "clean fuel credit",
@@ -1559,7 +1559,7 @@
    "when": "a price ERW has and may not show yet (New York's and New England's)",
    "today": "license needed",
    "at": "site/lib/board.ts:83",
-   "new": "license needed",
+   "new": "not shown without its publisher's permission",
    "why": "Kept: Samuel's words."
   },
   {
@@ -1573,7 +1573,7 @@
    "when": "a MISO price",
    "today": "paused while terms are reviewed",
    "at": "site/lib/board.ts:83",
-   "new": "paused while terms are reviewed",
+   "new": "not shown while we review MISO's terms",
    "why": "Kept: Samuel's words."
   },
   {
@@ -1587,7 +1587,7 @@
    "when": "a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures)",
    "today": "licensed source needed",
    "at": "site/lib/board.ts:83",
-   "new": "license needed",
+   "new": "not shown without its publisher's permission",
    "why": "One phrase for 'the publisher has not allowed it'; the hover says which case it is."
   },
   {
@@ -1601,7 +1601,7 @@
    "when": "a price ERW has not gathered",
    "today": "not held yet",
    "at": "site/lib/board.ts:83",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The settled words. The hover (The warehouse holds no value of this series yet.) becomes: We do not have this price yet."
   },
   {
@@ -1876,6 +1876,8 @@
  },
  "doubts": [
   "The Texas rows of the board were a day behind on 25 December (C1003-11), so Southern California leads the line and not Texas.",
+  "C1003-100: the row for natural gas in storage has the fault of /supply, a comparison with 'normal' that steps 364 days and is not EIA's. No word here leans on it.",
+  "C1003-13, 14, 16 and 17: sixteen world prices, Montana's gas and the heating oil table are months old, and a change of the off-peak price sets a holiday beside a night. The date beside each price is all the warning a visitor has.",
   "'license needed' now stands for both cases, so the hover must say which. Six rows whose mark today says a source is needed are in fact in ERW and not shown (isone-as, rggi-auction, texas-delivery, capacity, capacity-nyiso, capacity-isone): their hover takes the first sentence, not the second.",
   "The futures column, the table 'Capacity and equities' (five names) and 'Energy equities' (thirty) hold no figure at all. Taking them off the page would help a stranger more than any new word.",
   "One table prints day-ahead less real-time and the week's table prints real-time less day-ahead. The new heads say so; one order on the whole page would be better.",

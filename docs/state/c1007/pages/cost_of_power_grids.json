@@ -346,7 +346,7 @@
    "kind": "column",
    "today": "Month",
    "at": "site/app/cost-of-power/GridsView.tsx:235",
-   "new": "Prices of",
+   "new": "Month of the prices",
    "why": "The words of the datacenter page. 'Month' could be the month it runs."
   }
  ],

@@ -57,7 +57,7 @@ A visitor asks: How much power have datacenters asked for, who has signed, and h
 | 46.49 | the first four columns of that table | Site; Grid; County, state; Queue position | Project; Region; County, state; Its request to connect | |
 | 46.50 | the last four columns of that table | MW asked to connect; Point of interconnection; Load zone; Queue date, in service | Megawatts; Where it joins the wires; Price area; Asked on, starts on | |
 | 46.51 | the table of prices under it | What a flat load paid in {grid}, by load zone | What steady use paid for wholesale electricity in {place}, area by area | |
-| 46.52 | the columns of that table | Load zone; Bought in; Twelve months; USD per MWh | Area; Prices of; Twelve months; USD per MWh | |
+| 46.52 | the columns of that table | Load zone; Bought in; Twelve months; USD per MWh | Area; Which price; Twelve months; USD per MWh | |
 | 46.53 | once the sites may be shown: the first large figure | Facilities held | Datacenter sites on our list | |
 | 46.54 | once the sites may be shown: the second large figure | Megawatts stated | Megawatts their sources give | |
 | 46.55 | once the sites may be shown: the third large figure | First reported this week | First in the news this week | |
@@ -108,19 +108,20 @@ A visitor asks: How much power have datacenters asked for, who has signed, and h
 - approved to take power: cleared by the grid operator to switch on, which it may not have done
 - seen running: what the approved sites took, each at its own highest hour that month
 - signed: the customer has an agreement with the utility; nothing need be built yet
-- utility: the company that brings power to the homes and businesses of an area
+- utility: a company or agency that sells power or runs the wires in one area
 - filing: a report a company must give the federal Securities and Exchange Commission
 - steady use: the same amount of power every hour, day and night
 - forecast to spare: how far power plants are expected to exceed the highest demand, in percent
 - median: the middle value, with half of the others above it and half below
 - area: part of a region whose utilities pay one average price; the trade says zone
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - gigawatt (GW): one thousand megawatts
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 

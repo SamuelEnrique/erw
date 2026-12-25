@@ -335,6 +335,57 @@
   "one_change": "Under the title, say how many people lost power and what the official report blamed, in place of a percentage about 18 August, a day with no ordered outages at all."
  },
  {
+  "page": "event_caiso_2020",
+  "who": "engineer",
+  "purpose": "It records the August 2020 load shedding in California: which evenings CAISO had customers cut off, how far demand ran above 2018 and 2019, and how solar was dropping at those hours.",
+  "click": true,
+  "why": "It sends me straight to what mattered, solar dropping off while demand was still high, and it says openly what its figures leave out. I would stay to check the hourly curves against what I remember of those two evenings.",
+  "after_first": "Hourly lines for 14 and 15 August with solar falling from late afternoon to nothing by about eight, gas and imports climbing to replace it, and the outage hours sitting on the steep part of that fall.",
+  "not_understood": [
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "Same dates or same weekdays? 18 August 2020 was a Tuesday; that date was a Saturday in 2018 and a Sunday in 2019. If you matched dates, part of the 23.5 percent is only weekday against weekend. Say which."
+   },
+   {
+    "quote": "California (CAISO)",
+    "why": "Two different areas in one label. EIA's California region also takes in Los Angeles, Sacramento and Imperial, which run their own balancing areas; CAISO is only about four fifths of the state's load. I cannot tell which of the two the lines show."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The report expected far larger shortfalls from {17} to {19 August}.",
+    "why": "The report was written months after the event, so it expected nothing. The grid operator's forecasts at the time did. Right words: 'The report says the grid operator had forecast far larger shortfalls for 17 to 19 August', and give the megawatts."
+   },
+   {
+    "quote": "The emergencies came in the evening, from {6:36} to {8:38} and from {6:27} to {6:48}",
+    "why": "Those are the Stage 3 hours only. As I remember it, a Stage 2 emergency was already declared in mid-afternoon on the 14th. Right words: 'The Stage 3 emergencies, the level at which outages are ordered, ran from 6:36 to 8:38 pm on the 14th and from 6:27 to 6:48 pm on the 15th.'"
+   },
+   {
+    "quote": "the chart leaves out those who had no power",
+    "why": "Placed under the peak figures, it reads as if the outages pulled the day's peak down. As I remember it, both days peaked before six in the afternoon, before any load was shed, so the peaks are not lowered. What the outages cut is demand in the hours after the peak."
+   },
+   {
+    "quote": "peak demand stood {10.7} and {21.6} percent above earlier years",
+    "why": "This makes the 15th look twice as hard as the 14th. In megawatts the 14th, a Friday, was the higher day: close to 47,000 against about 45,000 on the Saturday, if I remember right. The percentage moves with the weather on the two days you compare against, so put the megawatts beside it."
+   },
+   {
+    "quote": "in winter six hours ahead of Texas, eight of California",
+    "why": "True in winter, but this page is about August, when UTC is seven hours ahead of California and five ahead of Texas. Anyone converting these hours with eight is an hour off, and this event turns on the hour."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Peak demand stood furthest above earlier years three days later",
+    "why": "Reads like a filled-in template. 'Earlier years three days later' took me two readings, and no date has been given yet for it to be later than. Say: 'The biggest gap over the two years before came on 18 August, three days after the second outage: 23.5 percent.'"
+   },
+   {
+    "quote": "The furthest came later",
+    "why": "Furthest what? It sounds machine-made. A person would write 'The widest gap came later'."
+   }
+  ],
+  "one_change": "Put the size of the outages in the opening lines, with their dates: how many megawatts were shed on 14 and 15 August and what the peak was each day, not only percentages."
+ },
+ {
   "page": "event_caiso_2022",
   "who": "partner",
   "purpose": "It is a look back at ten very hot days in 2022 for California's grid: how much electricity people used, and what the people running the grid told everyone to do about it.",
@@ -384,6 +435,803 @@
    }
   ],
   "one_change": "Tell me in the first sentence whether the lights went out and how close it came, for example 'declared its highest emergency, but ordered no blackouts', then send me to the hour-by-hour of that evening instead of a list whose ending I already know."
+ },
+ {
+  "page": "event_caiso_2022",
+  "who": "student",
+  "purpose": "It is a short record of one crisis: how much electricity California used during ten very hot days in 2022, and when the people who run its grid asked the public to cut back or declared an emergency.",
+  "click": true,
+  "why": "I would scroll down, because dated notices taken from the grid operator's own record are a source I could use in the seminar. I would not stay long, though: the title makes me ask whether the lights went out, and no sentence on the page answers.",
+  "after_first": "Ten dated entries, from 31 August to 9 September, each with a request to the public to use less power, and on 6 September the steps up to a level 3 emergency.",
+  "not_understood": [
+   {
+    "quote": "highest emergency: the third of the three levels a grid operator can declare",
+    "why": "This gives me its rank, not its meaning. I still do not know what level 3 means for people: is power being cut, about to be cut, or only short?"
+   },
+   {
+    "quote": "the highest hour in the eight years we have",
+    "why": "Eight years of what, and which ones? I cannot tell whether this is the record for all time or only since this site began collecting. I need the years themselves."
+   },
+   {
+    "quote": "That was {n} percent above earlier years; the furthest above them was {day}, by {n} percent.",
+    "why": "I had to read it twice. Is one hour set against the same hour, the whole day, or the highest hour of those years? And 'the same days' could mean dates or weekdays, which matters here: 6 September was a Tuesday in 2022, a Sunday in 2020 and Labor Day in 2021."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "A market in what, and between whom? Nothing on the page says that electricity is traded, so this half of the definition only gives me a new question."
+   },
+   {
+    "quote": "Emergency on the high-voltage lines",
+    "why": "It is not among the definitions. I cannot tell whether lines failed, burned or were overloaded, or how this differs from levels 1 to 3."
+   },
+   {
+    "quote": "We have no California prices for {2022}, so there is no price chart.",
+    "why": "Prices of what: the household bill, or something companies pay each other? Nothing before this line made me expect a price chart."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the grid operator declared its highest emergency",
+    "why": "Left like this, most readers will assume there were blackouts. As I remember it, the grid operator ordered none that evening. Better: 'declared its highest level of emergency, but did not order blackouts'."
+   },
+   {
+    "quote": "demand for power in California reached 51,104 MW",
+    "why": "Its own definition says this grid operator covers 'most of California', not all of it; Los Angeles and Sacramento, for example, have their own public utilities outside it. Better: 'demand on the grid that serves most of California'."
+   },
+   {
+    "quote": "reached 51,104 MW, the highest hour in the eight years we have",
+    "why": "As I remember the news, the figure was 52,061 MW, the momentary peak, and it was the all-time record for that grid. This number is an average over an hour, so if I quote it in class I will be contradicted, and the event sounds less rare than it was. Better: 'averaged 51,104 MW over its highest hour', with the operator's own peak beside it."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use",
+    "why": "Not false, but it misleads on the very number this page is about. I multiplied: 51,104 times 800 is about 41 million homes, in a state of 39 million people. The rule is for an average home over a whole year, not a hot evening with shops and offices on top. How far above a usual September day it was would tell me more."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "In the sentence under the chart, 'earlier years' sounds like a long run, right after 'the eight years we have'. It is only two. Say 'the two years before' in the sentence itself."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "California comes first, because the charts above are about California.",
+    "why": "A machine explaining itself. It goes in a circle and answers a question I would never have asked."
+   },
+   {
+    "quote": "Go down to the list of what the grid operator asked, day by day: it called for saving power on all ten days.",
+    "why": "An order to scroll that gives away the result before I get there. I read 'all ten days' before any line told me the heat lasted ten, and nobody says 'called for saving power'; 'asked people to save power' is how people talk."
+   },
+   {
+    "quote": "On each of them California's grid operator asked people to use less power, and on one evening it declared its highest emergency.",
+    "why": "The two lines I had just read already told me both facts, so this sounds like a machine repeating itself. This is the place to say what came of it."
+   }
+  ],
+  "one_change": "Say in the first sentence whether the lights went out, because the title makes me ask and the page never tells me."
+ },
+ {
+  "page": "event_caiso_2022",
+  "who": "engineer",
+  "purpose": "A look back at the ten-day heat wave of 2022: how high the load went on the California ISO's system compared with the two years before, and which alerts and emergency notices the operator sent out each day.",
+  "click": true,
+  "why": "I would stay for the list: a day-by-day record taken from the operator's own log is worth a scroll, above all the climb to level 3 on 6 September. But the first line calls the California ISO's area \"California\", so I would check every other figure before I quoted it.",
+  "after_first": "Ten dates with a Flex Alert against each, and the watches and level 1, 2 and 3 emergencies on the worst days, I hope with the clock time each one began and ended.",
+  "not_understood": [
+   {
+    "quote": "That was {n} percent above earlier years; the furthest above them was {day}, by {n} percent.",
+    "why": "Percent above what? The same hour, the highest hour of the same day, or the day's average? The definition of 'earlier years' gives me the days but not the figure being compared."
+   },
+   {
+    "quote": "Emergency on the high-voltage lines",
+    "why": "I take this to be what the operator calls a Transmission Emergency, but I am guessing from a paraphrase. Put the official name beside yours so I can match the list to the operator's log."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand for power in California reached 51,104 MW",
+    "why": "That is the California ISO's area, not California. The ISO carries about four fifths of the state's load; Los Angeles, Sacramento, Imperial and Turlock run their own systems, and EIA's California region counts them on top. Your own definition of CAISO says 'most of California'. Write: 'demand on the California ISO's grid, which covers most of the state, reached 51,104 MW averaged over the hour'."
+   },
+   {
+    "quote": "the grid operator declared its highest emergency",
+    "why": "It stops half way. Level 3 means the operator can no longer hold its required reserves and rolling power cuts are about to start or have started, so a reader will assume the lights went out. The ISO ordered no rolling cuts that evening, and nothing in these words says so. Write: 'declared a level 3 emergency (EEA 3), the highest, but ordered no rolling power cuts'."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "If that means the same dates, it is a bad yardstick. 6 September was a Sunday in 2020 and Labor Day in 2021, set against a working Tuesday in 2022, and 2020 had its own Labor Day heat wave. No planner would quote a percentage from that. Match the weekdays, use more years, and name them."
+   },
+   {
+    "quote": "the highest hour in the eight years we have",
+    "why": "It undersells the day and will look like an error. The operator's published peak that afternoon was 52,061 MW, a momentary value just before 5 pm, and it was the highest ever on its system, above the 50,270 MW of 2006. Yours is an hourly average, which is fair, but say so in the sentence and put the official figure beside it. Also say which eight years."
+   },
+   {
+    "quote": "Repairs to be put off",
+    "why": "Wrong word. The notice, Restricted Maintenance Operations, tells plant and line owners to put off routine maintenance so that everything stays in service. A broken unit you want repaired as fast as possible. Write: 'Routine maintenance to be put off'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "California comes first, because the charts above are about California.",
+    "why": "It goes round in a circle, like a machine explaining its own sort order. First in what? It tells me nothing."
+   },
+   {
+    "quote": "it called for saving power on all ten days",
+    "why": "Stiff, like a translation. It gives away the answer before I have looked, and at that point nobody has told me there were ten days. Lower down the page says it properly: 'asked people to use less power'."
+   }
+  ],
+  "one_change": "Say in the opening sentence how it ended: level 3 is the step where rolling power cuts are about to begin, and the operator ordered none, which is the first thing anyone will ask."
+ },
+ {
+  "page": "event_cold_2025",
+  "who": "partner",
+  "purpose": "It looks back at the cold week of late January 2025 and shows how much more electricity six big US grids had to supply than in the two years before, and, for Texas and the central plains only, what that electricity cost wholesale.",
+  "click": true,
+  "why": "Yes, for one scroll: 48 percent in Texas is a big number, I have money in energy, and it makes me want to see what the price did. But it is a week from almost two years ago with no \"so what\", so if the price chart does not answer me at once, I am gone.",
+  "after_first": "I expect the Texas line to climb to a peak on 22 January, far above its line for earlier years, and then a price chart where Texas jumps to several times its usual price on the same days, although the page has not told me that it did.",
+  "not_understood": [
+   {
+    "quote": "peaked 48 percent above earlier years",
+    "why": "Is that the top hour against the top hour of those same dates, or the top hour against an average of them? The definition says \"averaged\" and leaves me to guess, and the two would give very different numbers."
+   },
+   {
+    "quote": "no other hour of the winter was higher",
+    "why": "Higher than what? The sentence starts with ten days and ends with an hour. I guess it means the winter's top hour fell inside these days, but I had to work that out, and it leaves out Texas, which is the place I was told to follow."
+   },
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "This is what I get when I ask why it comes first, and it only repeats that it does. I was sent to look at Texas, and the sentence under that first chart is about the Mid-Atlantic and the Midwest, so I still do not know why they lead."
+   },
+   {
+    "quote": "its publisher must agree in writing before we show it, and has not yet",
+    "why": "Who is the publisher of a price: the grid operator, an exchange, a data vendor? It never says. I would understand \"PJM has not given us a licence to show its prices\"."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Demand for power in Texas peaked 48 percent above earlier years on 22 January 2025.",
+    "why": "The next sentence is about the winter's highest demand, so I take 22 January as the top of the Texas winter too. From memory it was not: Texas went higher about a month later, on 20 February 2025, at a little over 80,000 MW. Check it, and say it right there: \"Texas went higher still in February.\""
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "In the opening line \"earlier years\" sounds like a normal winter, five or ten years of them. It is two, and I only find out if I tap the word, which I would not do on my phone. Some of the 48 percent must also be Texas simply growing, and nothing here says so. Write \"48 percent above the same days of 2023 and 2024\"."
+   },
+   {
+    "quote": "had cold days of their own, so a small difference does not mean a mild week. We have no temperatures for these days.",
+    "why": "It tells me the earlier years had cold days, then says it has no temperatures. So how does it know? I also remember January 2023 as a mild month in much of the country, which would make the 48 percent look bigger. Say only what you can show: \"We have no temperatures, so we cannot say how cold the earlier years were.\""
+   },
+   {
+    "quote": "What happened to power in the January 2025 cold",
+    "why": "After the Texas blackouts of 2021, \"what happened to power\" in a freeze makes me expect that the lights went out. As far as I remember the grids held that week, and nothing here says either way. Closer to what the page does: \"How much power the January 2025 cold snap took, and what it cost in Texas\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "We chose these days from EIA's hourly figures, not from the news",
+    "why": "Defensive. Nobody accused you of taking it from the news; it answers a critic I cannot see."
+   },
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "A machine's answer: I ask why, and it says because it does. I would never have asked in the first place."
+   },
+   {
+    "quote": "so a small difference does not mean a mild week",
+    "why": "A small lecture in a double negative, and it warns me about small differences just after showing me one of 48 percent."
+   }
+  ],
+  "one_change": "Put the Texas price in the opening line, right beside the 48 percent, as what power cost at the peak against an ordinary day that month, because the price is the part I would forward to someone."
+ },
+ {
+  "page": "event_cold_2025",
+  "who": "student",
+  "purpose": "It shows how much more electricity big regions of the United States used during a cold spell in late January 2025 than in the same days of the two Januaries before, and what that electricity cost on the wholesale market in Texas and the plains.",
+  "click": true,
+  "why": "It is one event with a place, a date and a number in the first line, and it tells me exactly which line to follow, so I would give it a couple of minutes. I would still leave without what I came for, because nothing here says whether anyone lost power.",
+  "after_first": "The Texas line rising to a high point on 22 January, well above a second line for 2023 and 2024, and then a Texas price that jumps on the same day.",
+  "not_understood": [
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "I still cannot tell what the 48 percent is measured against: the highest hour of those days, the same hour of the day, or the average of whole days. One peak hour set against a daily average would make the gap look bigger than it is."
+   },
+   {
+    "quote": "from the Midwest to New England, no other hour of the winter was higher",
+    "why": "Higher than what? I think it means each of those regions had its highest hour of the winter inside these ten days, but it reads like one hour shared by all of them. It also does not say which months count as the winter."
+   },
+   {
+    "quote": "we need the publisher's permission: its publisher must agree in writing before we show it, and has not yet",
+    "why": "To me a publisher puts out books and newspapers. The definition repeats the word and never says who publishes a price of electricity; I am guessing it is the grid operator."
+   },
+   {
+    "quote": "Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO)",
+    "why": "Illinois is in the Midwest, so I do not know which of the two lines it is on, or whether it is on both. The opening line then says 'From the Midwest to New England', and I cannot tell which of the six places that counts."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What happened to power in the January 2025 cold",
+    "why": "Anyone who remembers Texas in 2021 will read this as 'did the lights go out?', and the page never says. What it covers is how much power was used and, for two of six places, what it cost. Either the title should say that or one line should answer the question."
+   },
+   {
+    "quote": "Demand for power in Texas peaked 48 percent above earlier years",
+    "why": "It reads as if Texas beat every earlier year by almost half, a huge record. It is only the average of the same days in 2023 and 2024, and I learn that only if I point at the words. Better: '48 percent above the average for the same days of 2023 and 2024'."
+   },
+   {
+    "quote": "From the Midwest to New England, the winter's highest demand came that day or the day before.",
+    "why": "Coming straight after the Texas sentence, it left me thinking 22 January was the highest day of the winter in Texas too. Texas and the central plains are left out without a word, so I cannot tell whether they had a higher day at another time. If they did, say so."
+   },
+   {
+    "quote": "The same weeks of {2024} and {2023} had cold days of their own, so a small difference does not mean a mild week. We have no temperatures for these days.",
+    "why": "It tells me those weeks had cold days and then says it has no temperatures. The first thing I would be asked in a seminar is how it knows. The claim needs a source."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "Sounds like a machine. I pointed at it to find out why the Mid-Atlantic is first and was told that it is first."
+   }
+  ],
+  "one_change": "Tell me in the first two lines whether anyone lost power, in Texas above all, because that is the question the title puts in my head."
+ },
+ {
+  "page": "event_cold_2025",
+  "who": "engineer",
+  "purpose": "It sets the hourly electricity demand of six US grids over ten cold days in January 2025 against the same dates in 2023 and 2024, and adds market prices for the two grids whose prices the site can show.",
+  "click": true,
+  "why": "The units and most of the definitions are sound, which is rare, and no single operator's site gives me six grids over the same ten days. But I would stay mainly to check the 48 percent, because the line does not say which hours it compares or how many megawatts that is.",
+  "after_first": "A Texas line climbing to a sharp peak on 22 January, well above a second line for the two earlier years, and then real-time and day-ahead prices for the same days, so I can see whether the price rose with the demand.",
+  "not_understood": [
+   {
+    "quote": "peaked 48 percent above earlier years",
+    "why": "Which hours are compared? The highest hour against the same hour, against the highest hour of those days, or against their average gives three different percentages. The definition of 'earlier years' tells me the days, not the hour."
+   },
+   {
+    "quote": "no other hour of the winter was higher",
+    "why": "Higher than what? No hour has been named. I think you mean that each of the four grids had its highest hour of the winter inside these ten days. Then write that."
+   },
+   {
+    "quote": "we need the publisher's permission",
+    "why": "Who is the publisher? PJM, NYISO and ISO-NE post these prices themselves, on public pages. If you mean the grid operators, say so; the definition does not either."
+   },
+   {
+    "quote": "The prices here are those of Texas and the central plains.",
+    "why": "Neither market has one price. ERCOT and SPP price power at thousands of points and quote hubs and zones. Nothing in these words says which hub, zone or average I am looking at."
+   },
+   {
+    "quote": "{n} percent above earlier years; from the Midwest to Louisiana, {n} MW on {day}",
+    "why": "PJM gets a percentage and MISO gets none. I cannot tell whether it is missing, small or forgotten."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Demand for power in Texas peaked 48 percent above earlier years on 22 January 2025.",
+    "why": "It reads as a record and as the winter's peak. As I remember it, it was neither: ERCOT's highest demand that winter came on 20 February 2025, above 80,000 MW, and 16 January 2024 was higher than this day too. Right words: 'On 22 January 2025 demand in Texas reached {n} MW, 48 percent above the average for the same date in 2023 and 2024. The winter's highest came a month later.'"
+   },
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "Same dates are not same days. 22 January was a Wednesday in 2025, a Monday in 2024 and a Sunday in 2023, and Sunday demand is low in any weather. Two years of demand growth are in the gap as well. Right words: 'the same dates in 2023 and 2024, averaged; weekdays and weekends are not matched'. If you did match them, say that."
+   },
+   {
+    "quote": "The same weeks of {2024} and {2023} had cold days of their own, so a small difference does not mean a mild week. We have no temperatures for these days.",
+    "why": "The second sentence removes the ground for the first: with no temperatures you cannot say which days were cold. As I remember it, January 2023 was the warmest on record in New England and mild well into the Midwest. So half of the comparison is low and the percentages come out high. That is the warning a reader needs, and it is the opposite of this one."
+   },
+   {
+    "quote": "We chose these days from EIA's hourly figures, not from the news: from the Midwest to New England, no other hour of the winter was higher.",
+    "why": "That reason covers four of the six grids. It leaves out Texas and the central plains, which as I remember it both peaked on 20 February, and Texas is the place the page opens with. Say that those two peaked later."
+   },
+   {
+    "quote": "What happened to power in the January 2025 cold",
+    "why": "Most people will read this as 'did the lights go out', and the page never answers. As far as I recall, no grid operator had to cut customers off that week. The page is about demand and prices. Right words: 'Power demand and prices in the January 2025 cold'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "A machine's answer. I ask why it comes first and am told that it comes first. If the reason is that PJM has the largest demand of the six, say so. The page has just sent me to Texas, which stands fourth."
+   },
+   {
+    "quote": "We chose these days from EIA's hourly figures, not from the news",
+    "why": "It defends itself against a charge nobody made. Give the reason and stop."
+   }
+  ],
+  "one_change": "Put the megawatts in the first line and say what they are compared with: Texas reached so many MW in its highest hour on 22 January 2025, against so many MW on the same date in 2023 and 2024, and it was not the winter's peak."
+ },
+ {
+  "page": "event_covid",
+  "who": "partner",
+  "purpose": "It shows how far power use fell, across the country and on seven big regional grids, when people were sent home between March and May 2020.",
+  "click": true,
+  "why": "Yes, for a minute: it is one number in plain English, and I want to see whether California or New York fell harder. I would not go past the first chart, because this is 2020 news and nothing tells me why it matters to anything I am deciding now.",
+  "after_first": "California's line dropping below zero from late March, by a percent I can read off, and further down a daily chart where 2020 runs under 2019 and 2018, with its worst week written beneath.",
+  "not_understood": [
+   {
+    "quote": "the deepest weekly drop after California's stay-at-home order",
+    "why": "Why is a national number counted from California's order, and was there a deeper week before it? The word 'after' sounds as if there was, and that would tell me what weather does on its own."
+   },
+   {
+    "quote": "Where that came before the week of {22 March}, the deepest after it stands beside it",
+    "why": "I read it three times and still had to guess what 'that' and each 'it' point to. I think it means some charts give two worst weeks, one for the whole spring and one from 22 March on."
+   },
+   {
+    "quote": "The Lower 48 is compared with {2019} alone, because EIA's figures for it do not reach further back; every other place with {2019} and {2018}.",
+    "why": "How can the parts go back to 2018 and the whole not? I would bet the government has a national total for 2018, so say which figures you mean, and where the numbers for the other seven places come from."
+   },
+   {
+    "quote": "The wholesale price of power in Texas over the same weeks",
+    "why": "I know the words, but not why Texas alone gets a price chart when the page covers eight places, or what I should notice in it. It is the one chart about money, and no sentence goes with it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "because a drop before the first order cannot be put down to the pandemic",
+    "why": "Not true. Offices, schools and the NBA were shutting from about 11 March, and the Bay Area counties ordered people home on 16 March, three days before the governor did. The cut-off even counts the week of 15 March as 'before', though the governor's order fell in it. Better: 'a drop before the first statewide order is harder to put down to the pandemic'."
+   },
+   {
+    "quote": "In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order.",
+    "why": "By 17 May Texas, Georgia and Florida had begun to reopen, so a low point that late smells of weather, not of people staying home. It is also the worst of ten weeks, and people will repeat it as 'COVID cut power use by 10.6 percent'. Give the average of those weeks first, and this one as the worst."
+   },
+   {
+    "quote": "Find your part of the country in the first chart",
+    "why": "Florida, Atlanta, Seattle and Phoenix are in none of the seven places listed, so many readers will look for a line that is not there. Say 'if it is one of the seven here', and say which parts are missing."
+   },
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "The note says the Lower 48 is set against 2019 only, so this is wrong for the very number at the top, and the lines in one chart are not measured against the same thing. 'The same days' also sounds like the same dates, while the charts say same weekday. Better: 'the matching weekdays of 2018 and 2019, averaged; for the Lower 48, 2019 alone'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "A week with a day missing has no point.",
+    "why": "I first read it as 'is pointless', a joke nobody meant. 'Is left off the chart' would do."
+   }
+  ],
+  "one_change": "Next to the 10.6 percent, tell me how much a week normally swings from one year to the next, so that I can tell the pandemic from the weather."
+ },
+ {
+  "page": "event_covid",
+  "who": "student",
+  "purpose": "It shows how far Americans' use of power sank when the country shut down in spring 2020, week by week and region by region, set against the year or two before.",
+  "click": true,
+  "why": "The title tells me at once what this is, it fits the seminar, and finding my own region is a small enough thing to try. A page that admits the weather may be in its number is also one I am inclined to trust.",
+  "after_first": "I expect a line for my own region sinking below zero from late March, and further down that region's daily chart with 2020 running lower than 2019 and 2018, so I can say whether we fell more or less than New York or Texas.",
+  "not_understood": [
+   {
+    "quote": "California comes first, because the weeks are counted from its stay-at-home order.",
+    "why": "This answers my question with itself. Why measure the whole country from one state's order, as the opening sentence already does? Only the words 'the first order', far down the page, let me guess that California was first. And nothing seems to be counted: the weeks carry dates and start on 1 March, before the order."
+   },
+   {
+    "quote": "the grid operator for most of California",
+    "why": "All seven of these entries say 'grid operator' and none says what one is. A power company, a government office, something else? For a seminar on infrastructure that is what I would most want to know, and it might explain why New Jersey and Illinois share a line."
+   },
+   {
+    "quote": "The wholesale price of power in Texas over the same weeks",
+    "why": "I can follow the definitions of the prices, but not why Texas is the only place that gets a price chart, or what I am supposed to notice in it. After all the regions it comes out of nowhere."
+   },
+   {
+    "quote": "The weekly figures leave the weather in, and Easter fell in different weeks.",
+    "why": "I take the first half to mean nobody corrected for warm or cool weeks. The Easter half just stops. Does a holiday push use up or down, and which weeks should I distrust?"
+   },
+   {
+    "quote": "Midwest to Louisiana (MISO); Mid-Atlantic to Illinois (PJM)",
+    "why": "Illinois is in the Midwest. Somebody in Chicago cannot tell from these names, or from the definitions, which of the two lines is theirs."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "a drop before the first order cannot be put down to the pandemic",
+    "why": "It can. The national emergency was declared on 13 March, schools and colleges were already closing, and the Bay Area counties ordered people home on 16 March, three days before the state did. So California's was the first statewide order, not the first order. The cut-off is also the week of 22 March, so the first days after the 19 March order land on the 'before' side. Better: 'a drop before the first statewide order is less likely to be the pandemic's doing'."
+   },
+   {
+    "quote": "Find your part of the country in the first chart",
+    "why": "Not everybody can. I see no name for Florida, Georgia, Arizona, Colorado or Washington State, and nothing says they are left out. The page's own definition counts thirteen regions, and I count seven here plus the whole. Better: 'Find your part of the country, if it is one of the seven here', and then name the parts that are missing."
+   },
+   {
+    "quote": "the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
+    "why": "Somebody in a hurry will take 10.6 percent as what COVID did. But by mid-May most states had begun to reopen, and the page's own note allows that a place may have had its deepest drop before any shutdown, so the weather may have done a lot of this. Say it plainly up here: 'not corrected for the weather, so not the pandemic's effect alone'."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "Not for the Lower 48, which is set against 2019 alone, and that is the line the opening sentence is about. In the charts of each place 2019 and 2018 are two separate lines, so nothing is averaged there either. 'The same days' also sounds like the same dates, when the charts pair weekdays. Better: 'the same weeks of 2018 and 2019, averaged; for the Lower 48, 2019 alone'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "the deepest after it stands beside it",
+    "why": "I read this sentence three times to work out what 'that', 'it' and the second 'it' meant. With 'Under each chart stands' just before it, it sounds like a translated manual. 'If the biggest drop came before the shutdowns, we also give the biggest one after' would do."
+   },
+   {
+    "quote": "A week with a day missing has no point.",
+    "why": "An accidental pun: it reads as if the week were pointless. A small thing, but I stopped on it. 'If a day is missing, that week is left blank' avoids it."
+   }
+  ],
+  "one_change": "Right beside 'Find your part of the country', say which parts are not here, or better, draw them, because anyone from Florida, Georgia, Arizona or Washington State will hunt for a line that does not exist and leave."
+ },
+ {
+  "page": "event_covid",
+  "who": "engineer",
+  "purpose": "It shows how far the load on the US grid ran below the same weeks of 2018 and 2019 between March and May 2020, for the Lower 48 and for seven grid operators, with Texas power prices added at the end.",
+  "click": true,
+  "why": "The opening gives a number, a week, an area and a base year, and it admits the weather, which most sites do not. I worked through that spring and would check my own operator's line against what I remember.",
+  "after_first": "One line per grid operator, in percent, with mine a few points to ten points below zero from late March to the end of May, then a daily chart of my own area with 2020 mostly under 2019 and 2018 and its worst week written beneath.",
+  "not_understood": [
+   {
+    "quote": "region: one of the thirteen areas EIA splits the Lower 48 into",
+    "why": "The lines carry grid operators' names, so I cannot tell what a region is doing here. EIA's California region also takes in the Los Angeles and Sacramento public utilities, which are outside CAISO. Is the California line CAISO's own load or EIA's region?"
+   },
+   {
+    "quote": "The wholesale price of power in Texas over the same weeks",
+    "why": "Which price? ERCOT has hubs, load zones and resource nodes, each with its own price, and the page names none. It also does not say why a page about use ends with a price, or why Texas alone."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "because a drop before the first order cannot be put down to the pandemic",
+    "why": "False, and it trips over its own dates. The order came on Thursday 19 March, inside the week of 15 March, so that week is not before it. The San Francisco Bay Area counties had already ordered people home on 16 March, and schools, offices and sports were shutting from about 12 March. Right words: \"22 March starts the first full week after California's order; a drop in early March is more likely the weather.\""
+   },
+   {
+    "quote": "because EIA's figures for it do not reach further back",
+    "why": "Not true of EIA. Its hourly grid data, Form EIA-930, has demand for the Lower 48 from July 2015. If the file used here starts in 2019, say that: \"the EIA series used here starts in 2019\"."
+   },
+   {
+    "quote": "Find your part of the country in the first chart",
+    "why": "Many readers cannot. The lines are seven grid operators and the total, so Miami, Atlanta, Phoenix, Denver and Seattle have none, and nothing on the page says so. Name what is missing: the Southeast, the Northwest, the Rockies and the desert Southwest."
+   },
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "Wrong for the Lower 48, which the page itself compares with 2019 alone, so that line has a different base from the other seven on the same chart. \"Same days\" also reads as same dates, while the charts match weekdays. Right words: \"the matching weekdays of 2018 and 2019, averaged; for the Lower 48, 2019 only\"."
+   },
+   {
+    "quote": "the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
+    "why": "Under a COVID-19 title, 10.6 percent will be quoted as the lockdown effect. It is one week against one week of 2019 with no temperature correction, in the month air conditioning starts in the South, and by 17 May most states were already reopening. Say it outright: \"not adjusted for weather\", and \"the deepest of the ten weeks from 22 March to 30 May\"."
+   },
+   {
+    "quote": "Electricity used each week, compared with earlier years",
+    "why": "What a grid operator measures is load on its system, not everything used: rooftop solar used at home is not in it. California added a lot of that between 2018 and 2020, so part of its drop is neither virus nor weather. Say \"electricity drawn from the grid\" and name rooftop solar beside the weather and Easter."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Under each chart stands its deepest weekly drop. Where that came before the week of {22 March}, the deepest after it stands beside it",
+    "why": "Sounds like a machine reading out a rule. I read it twice and still had to ask: after the drop, or after 22 March? Say \"Each chart gives its deepest weekly drop, and the deepest since 22 March if the first came earlier.\""
+   },
+   {
+    "quote": "Each place: electricity used each day, beside the same weekday of earlier years",
+    "why": "A field name from a database, not a heading. \"Daily use in each area, 2020 against 2019 and 2018\" says the same thing."
+   }
+  ],
+  "one_change": "Put each week's temperature, or a weather-adjusted line, beside the raw drop, so I can tell a locked-down week from a mild one."
+ },
+ {
+  "page": "event_ercot_2023",
+  "who": "partner",
+  "purpose": "It looks back at one bad evening on the Texas power grid, 6 September 2023, when electricity got absurdly expensive and the grid came close to running short, even though people had used more power on other days.",
+  "click": true,
+  "why": "USD 5.08 is something like thirty times what a home pays, and an emergency that missed the day of highest demand is a surprise I could use with the battery companies that pitch me. I would give it a minute of scrolling and no more, because it is a three-year-old event and nothing at the top says why it matters now.",
+  "after_first": "Two charts over the same weeks, one above the other on my phone, with demand topping out on 10 August and the price shooting up on 6 September.",
+  "not_understood": [
+   {
+    "quote": "Set the price chart beside the chart of demand",
+    "why": "Is this something I do with my finger, or do you just mean compare them? I see no button for it, and on a phone nothing sits beside anything."
+   },
+   {
+    "quote": "The emergency was of the second of three levels",
+    "why": "Is three the worst or the mildest, and what happens there? If three means rolling blackouts, this was one step away from them, and that is the line I would remember."
+   },
+   {
+    "quote": "The wholesale price of power in Texas reached USD 5.08 a kilowatt-hour",
+    "why": "Your definitions give me two wholesale prices, real-time and day-ahead. This does not say which one it is, or whether it lasted five minutes or the whole evening."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "Seven regions of what, the US? And I cannot tell whether Texas is one of the seven."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "By the grid operator's count, which was not yet final, Texas set its record for demand on {10 August 2023}, at {85,464} MW",
+    "why": "This was three years ago, so a final count must exist. From memory, the figure quoted since is 85,508 MW. Handing me the provisional number and saying so makes me wonder what else was never updated."
+   },
+   {
+    "quote": "USD {n} per megawatt-hour, the highest of all these days",
+    "why": "The top of the page is per kilowatt-hour and this is per megawatt-hour. If it is the same price, it will read about 5,080 just after I was told 5.08, and at a glance I would take them for two different prices. Say it once with both: USD 5.08 a kilowatt-hour (USD 5,080 per megawatt-hour)."
+   },
+   {
+    "quote": "used around the clock, about what eight hundred US homes use",
+    "why": "Fine as a year-round average, but it misleads next to a heat-wave peak. I multiplied it by your 85,464 MW and got 68 million homes, in a state of about 30 million people. For a hot Texas afternoon the figure I have heard is 200 to 250 homes, and the grid feeds offices and factories too."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas comes first, because the charts above are about Texas.",
+    "why": "A machine explaining its own sorting. Nobody would ask, and the answer only repeats the question."
+   },
+   {
+    "quote": "No outages were necessary, it wrote.",
+    "why": "Press-office wording, and the top of the page already told me no blackouts were ordered. The 'it' also comes right after the chief executive, so a person reads as an 'it'."
+   },
+   {
+    "quote": "The emergency did not come on the day of the highest demand.",
+    "why": "Word for word what the line on what to try first has just told me. The second time it sounds like a teacher repeating the lesson."
+   }
+  ],
+  "one_change": "Put the ordinary price for those same days right next to USD 5.08 in the first line, so I see in one second whether this was ten times normal or a hundred."
+ },
+ {
+  "page": "event_ercot_2023",
+  "who": "student",
+  "purpose": "It uses charts of price and use to show how the Texas electricity system got into trouble on one evening in September 2023, which was not the day people used the most.",
+  "click": true,
+  "why": "An emergency that did not fall on the busiest day is a real puzzle, and one I could bring to the seminar. The first sentence alone would not have kept me: it does not say whether USD 5.08 is a lot, and it ends with no blackouts, so I could not see what was at stake.",
+  "after_first": "The price line shooting up on 6 September, while the demand line has its highest point almost four weeks earlier, on 10 August.",
+  "not_understood": [
+   {
+    "quote": "the day the grid operator declared an emergency",
+    "why": "The page turns on this word and never defines it. \"The second of three levels\" does not help: I cannot tell whether three is the worst, or what the operator does at level two if nobody is cut off."
+   },
+   {
+    "quote": "reached USD 5.08 a kilowatt-hour",
+    "why": "I know what a kilowatt-hour is now, but not whether this is a lot, because the sentence puts no ordinary price next to it. I also cannot tell if it lasted a few minutes, an hour or the whole day."
+   },
+   {
+    "quote": "Set the price chart beside the chart of demand",
+    "why": "Do I move a chart, or only look from one to the other? \"Set\" sounds like something to drag, and no button for it is listed."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "It does not say whether Texas is one of the seven, or whether that market is where the price on the chart comes from."
+   },
+   {
+    "quote": "Texas comes first, because the charts above are about Texas.",
+    "why": "First in what? Maybe in a table I was not shown, but in the words I have, Texas is the only place named."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "By the grid operator's count, which was not yet final, Texas set its record for demand on {10 August 2023}, at {85,464} MW",
+    "why": "This was three years ago, so a final count must exist, and if I quote this number in a seminar I may be quoting one that was later corrected. It also does not say whether the record still stands. (Not as the student: I recall 85,508 MW as the operator's final figure for that day; I have not checked it.)"
+   },
+   {
+    "quote": "The price shows the emergency: USD {n} per megawatt-hour, the highest of all these days.",
+    "why": "The top of the page gave the price as 5.08 per kilowatt-hour. Here what I take to be the same price must be a number in the thousands, and on a quick read I would think it a second, far bigger price. One unit for the whole page, or both side by side, would fix it."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The emergency did not come on the day of the highest demand.",
+    "why": "Like a machine repeating itself: it is word for word the line that sent me to the chart. When I get there I want the reason, less wind and the sun going down, not the same line again."
+   },
+   {
+    "quote": "No outages were necessary, it wrote.",
+    "why": "It sounds like a press release, and \"it\" comes right after a sentence about the chief executive, so for a moment a person is an \"it\"."
+   },
+   {
+    "quote": "and its record for any September on {8 September}, at {84,182} MW",
+    "why": "It reads like a statistics bulletin: one more record on one more date, and that date is not the day the page is about. I would skip it."
+   }
+  ],
+  "one_change": "Put an ordinary day's price next to USD 5.08 in the first sentence, so I can see at once how extreme it was."
+ },
+ {
+  "page": "event_ercot_2023",
+  "who": "engineer",
+  "purpose": "It uses that summer's price and load on the ERCOT grid to show that the one close call came on a September evening, not on the August day when load was highest.",
+  "click": true,
+  "why": "The first line gives me a date, a number and a flat \"no blackouts\", and the thing to try is the point most energy sites get wrong: trouble does not wait for peak load. I would stay mainly to check their numbers, because the words get looser further down.",
+  "after_first": "Load topping out on 10 August, the price topping out near USD 5,000 per megawatt-hour on 6 September with load somewhat lower, and some August evenings with prices in the thousands and no emergency.",
+  "not_understood": [
+   {
+    "quote": "The wholesale price of power in Texas reached USD 5.08 a kilowatt-hour",
+    "why": "Which price? You define real-time and day-ahead, and then the headline number says neither. It also does not say at which hub, or whether it held for fifteen minutes or an hour. There is no single price for Texas."
+   },
+   {
+    "quote": "Set the price chart beside the chart of demand",
+    "why": "Do I drag something, press something, or only look at both? No button in the list does it. If you mean 'compare the two charts', say that."
+   },
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "Same dates or same weekdays? If it is dates, 6 September 2021 was Labor Day, so the comparison for the very day of the emergency is half a holiday and its demand sits too low."
+   },
+   {
+    "quote": "No outages were necessary, it wrote.",
+    "why": "Who is 'it'? The sentence before is about the chief executive. Write 'ERCOT wrote'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The price shows the emergency: USD {n} per megawatt-hour, the highest of all these days.",
+    "why": "It shows scarcity, not an emergency. ERCOT's price rose by rule as reserves ran down, and the offer cap was USD 5,000 per megawatt-hour, which is about where it stood that evening. It also ran into the thousands on August evenings when no emergency was declared. Say 'The price was at about its cap that evening', and give the cap."
+   },
+   {
+    "quote": "The grid operator's chief executive gave the cause as high demand, less wind, and solar power fading at sunset.",
+    "why": "It stops one step short. As I remember his statement, he went on to say that these ran reserves down and pulled the frequency low, and that this brought on the level 2 declaration. For anyone from a control room that is the actual trigger. Add 'which ran down reserves and pulled the grid's frequency low'."
+   },
+   {
+    "quote": "Demand in the charts is EIA's count and can differ a little from the grid operator's own.",
+    "why": "EIA does not count it. ERCOT reports its own hourly load to EIA on Form EIA-930 and EIA publishes it. Say 'Demand in the charts is what ERCOT reported to EIA; the figures ERCOT publishes itself can differ a little'."
+   },
+   {
+    "quote": "Texas set its record for demand on {10 August 2023}",
+    "why": "ERCOT did, not Texas. El Paso, much of the Panhandle and parts of East Texas are on other grids, and your own definition says ERCOT runs 'most of Texas'. Say 'ERCOT set its record'."
+   },
+   {
+    "quote": "By the grid operator's count, which was not yet final, Texas set its record for demand on {10 August 2023}, at {85,464} MW",
+    "why": "That was an early figure from 2023. The count has been final for years, and the number I know ERCOT uses for that day is 85,508 MW. Do not publish a provisional number with a caveat when the settled one exists."
+   },
+   {
+    "quote": "USD 5.08 a kilowatt-hour",
+    "why": "Wholesale power is quoted per megawatt-hour, and your own note under the chart does so. The same price in two units on one page makes the reader shift the decimal point three places to match them. Write USD 5,080 per megawatt-hour, with USD 5.08 per kilowatt-hour in brackets for the home reader."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The emergency was of the second of three levels",
+    "why": "Reads like a translation. An operator says 'It was a level 2 emergency, out of 3'. Give its real name too, Energy Emergency Alert, so a reader can look it up."
+   },
+   {
+    "quote": "The emergency did not come on the day of the highest demand.",
+    "why": "I was already told this, in the same words, in the line on what to try first. The second time it sounds like a machine filling a slot."
+   }
+  ],
+  "one_change": "Add wind and solar output hour by hour for 6 September, because going by the labels you chart only price and demand, which shows that peak load was not the reason but never shows what was."
+ },
+ {
+  "page": "event_heat_2025",
+  "who": "partner",
+  "purpose": "It shows how hard a few very hot days in June 2025 pushed the power grids in the eastern half of the US, and how fast they calmed down again.",
+  "click": true,
+  "why": "Forty percent more power for two days and then gone is the problem every battery pitch I hear claims to solve, so I would look at that one chart. I would leave right after it: it is an old event, my next question is what it cost, and the page says there are no prices.",
+  "after_first": "Four lines, one per grid: New England spiking to about 40 percent above normal around 23 and 24 June with New York a little under it, both back to normal by the 26th, and the two bigger grids moving much less.",
+  "not_understood": [
+   {
+    "quote": "on the same weekday of the two years before",
+    "why": "One matching day in each year, or every Tuesday for two years? The definition says 'the same days', which could also mean the same dates, and the whole 39.9 percent hangs on it."
+   },
+   {
+    "quote": "they stand highest for two days",
+    "why": "Highest in what? The grid from New Jersey to Illinois must be far bigger than New England's, so it cannot be the amount of power. I guess it is percent above earlier years, but I had to work that out myself."
+   },
+   {
+    "quote": "we need the publisher's permission",
+    "why": "Who is the publisher: the grid operator, or a company that sells the data? The definition says it must agree in writing but never says who it is."
+   },
+   {
+    "quote": "the CO2 released for each megawatt-hour made",
+    "why": "The page explains a megawatt but not a megawatt-hour. I hear both all the time and could not swear to the difference."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand reached its highest hour in a year",
+    "why": "It may be true, but it undersells it. From memory, the news that week said New England's peak was its highest since 2013 and PJM's its highest since 2011. Check that and say it if it holds. 'In a year' sounds like any summer, and it does not say which year."
+   },
+   {
+    "quote": "New England used 39.9 percent more electricity on 24 June 2025",
+    "why": "This reads as the whole day's use, but the line under the first chart is about peak demand, which is one hour. If 39.9 is the peak, write 'New England's peak demand was 39.9 percent higher'. If it is the day's total, say 'over the whole day' so nobody mixes the two."
+   },
+   {
+    "quote": "the East's June 2025 heat",
+    "why": "One of the four places runs from the Midwest to Louisiana, which nobody I know calls the East. 'The eastern half of the US' would be right."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "We chose these days from EIA's hourly figures, not from the news",
+    "why": "Nobody asked. It sounds like an answer to a critic, not something said to me."
+   },
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "Sounds like a machine. I point at it to learn why it comes first, and it tells me that it comes first."
+   }
+  ],
+  "one_change": "Put one line under the title that says why those two days matter in money or risk: what they cost, or how close the grid came to running short."
+ },
+ {
+  "page": "event_heat_2025",
+  "who": "student",
+  "purpose": "It shows how far electricity use jumped in four parts of the country during a few very hot days in late June 2025, set against the same time in 2023 and 2024, and how fast the jump passed.",
+  "click": true,
+  "why": "Forty percent more electricity in one day is a striking fact, and the page tells me exactly which two lines to follow, so I would go to that chart. I would not stay long unless it also told me whether the grid coped, which is what my seminar would ask.",
+  "after_first": "Two lines, New England and New York, rising well above the other two on about 23 and 24 June, New England to roughly 40 percent over the earlier years, then dropping to about zero by the 26th.",
+  "not_understood": [
+   {
+    "quote": "the same days of the two years before, averaged",
+    "why": "The opening line says \"the same weekday\", this says \"the same days\". Is 24 June 2025 compared with 24 June 2024 and 2023, one of which was a Saturday, or with the nearest Tuesday? I cannot tell, and it matters for the 39.9 percent."
+   },
+   {
+    "quote": "Peak demand stood furthest above earlier years in New England",
+    "why": "\"Demand\" is defined but \"peak\" is not. I guess it is the highest hour of the day. Then is the 39.9 percent in the opening line that one hour, or all the electricity used that day?"
+   },
+   {
+    "quote": "the CO2 released for each megawatt-hour made",
+    "why": "Megawatt is explained, megawatt-hour is not, so the definition of carbon intensity rests on a word I do not have."
+   },
+   {
+    "quote": "There are no prices here.",
+    "why": "Prices of what? The rate on a household bill, or something power companies pay each other? I cannot tell what I am missing."
+   },
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "This is meant to tell me why it comes first, and it only repeats that it does. First by size, by date, by the map?"
+   },
+   {
+    "quote": "demand reached its highest hour in a year",
+    "why": "The twelve months before, or the whole of 2025? It is also an odd way to put it: demand does not reach an hour."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What happened to power",
+    "why": "In a heat wave I first took this to mean the power went out. The page is about how much was used. \"How much more electricity people used in the June 2025 heat\" would not send me looking for a blackout."
+   },
+   {
+    "quote": "the East's June 2025 heat",
+    "why": "One of the four places runs from Minnesota to Louisiana, which is not the East to me, while Georgia and Florida are missing without a word. Say \"from New England to the Midwest\", or say why the Southeast is left out."
+   },
+   {
+    "quote": "Two days later it was back to usual.",
+    "why": "\"Usual\" here is only the average of two earlier years, and further down the page says those weeks had hot days of their own. \"Back to the level of the two years before\" is what it can show."
+   },
+   {
+    "quote": "then fall back at once",
+    "why": "The sentence just above says it took two days. \"Fall back within two days\" would agree with it."
+   },
+   {
+    "quote": "From the Mid-Atlantic to Illinois it reached {n} MW, on {day}.",
+    "why": "The two places before it are given in percent and this one in megawatts, so a very big number will look like the biggest jump. Give its percent too."
+   }
+  ],
+  "tone": [],
+  "one_change": "Say in the opening lines whether the lights stayed on and what the grids ran to carry the extra load, because that is what the title made me want to know."
+ },
+ {
+  "page": "event_heat_2025",
+  "who": "engineer",
+  "purpose": "It shows how far the heat of late June 2025 pushed electricity demand in PJM, MISO, New York and New England above the matching days of 2023 and 2024, and how fast it came down again.",
+  "click": true,
+  "why": "I know that week, the first line gives a dated figure I can check, and four operators measured the same way side by side is something their own reports do not give me. I would stay for the first chart to check it, not yet to trust it: the base is two days and there are no temperatures.",
+  "after_first": "Four lines for 20 to 28 June in percent above 2023 and 2024, with New England near 40 percent and New York close under it on the 24th, both near zero by the 26th, and PJM and MISO lower and flatter.",
+  "not_understood": [
+   {
+    "quote": "they stand highest for two days, then fall back at once",
+    "why": "Highest in what, and which two days? In megawatts PJM towers over the rest at about 160,000 and New England is the smallest of the four at about 26,000, so this is only true if the chart is in percent above earlier years, and the line does not say so. If the two days are the 23rd and 24th, 'at once' also clashes with the line under the title, which has New England back to usual only on the 26th."
+   },
+   {
+    "quote": "New England used 39.9 percent more electricity on 24 June 2025",
+    "why": "Is this the energy of the whole day or the highest hour? The words say energy, but the note under the first chart gives a percent for peak demand in the same place. Those are two different quantities, MWh and MW, and I cannot tell which one the chart draws."
+   },
+   {
+    "quote": "region: one of the thirteen areas EIA splits the Lower 48 into",
+    "why": "Thirteen is right, but the page shows four grid operators, and MISO is not one of the thirteen: EIA's Midwest region also holds Associated Electric and LG&E and KU. So I do not know whether the MISO line is MISO itself or EIA's Midwest."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "earlier years: the same days of the two years before, averaged",
+    "why": "The line under the title says same weekday, this says same days, and those are not the same thing. 24 June was a Tuesday in 2025, a Monday in 2024 and a Saturday in 2023, and nobody compares a Tuesday's load with a Saturday's. Right words: the average of the matching weekday in the same week of 2023 and 2024, for example Tuesday 24 June 2025 against Tuesday 25 June 2024 and Tuesday 27 June 2023."
+   },
+   {
+    "quote": "The same weeks of {2024} and {2023} had hot days of their own, so a small difference does not mean a cool week. We have no temperatures for these days.",
+    "why": "You cannot tell me those weeks had hot days and then say you have no temperatures. As I remember it, late June 2023 was mild in the Northeast. Either name the weather source or say only what the demand figures show."
+   },
+   {
+    "quote": "Two days later it was back to usual.",
+    "why": "The 'usual' here is the average of two days, one in 2023 and one in 2024. That is a comparison, not a normal. Right words: back to the level of those two years. A base that thin does not carry a decimal either, so write about 40 percent, not 39.9."
+   },
+   {
+    "quote": "What happened to power in the East's June 2025 heat",
+    "why": "'What happened to power' reads like an outage story, and what the page measures is mostly demand. MISO, from Minnesota to Louisiana, is not what people call the East, and the Southeast, which is, is not here. Right words: What the June 2025 heat did to electricity demand, from the Midwest to New England."
+   },
+   {
+    "quote": "demand reached its highest hour in a year on {23} or {24 June}",
+    "why": "Demand does not reach an hour, it peaks, and 'in a year' could mean 2025 or the last twelve months. Right words: each recorded its highest hourly demand of 2025. As I remember it, this was the highest in more than ten years for PJM and New England, so 'in a year' also undersells it."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "We chose these days from EIA's hourly figures, not from the news",
+    "why": "Nobody accused you of it. It sounds like an answer to a critic I cannot see. Say how the days were picked and stop."
+   },
+   {
+    "quote": "The Mid-Atlantic comes first, as in the charts above.",
+    "why": "A machine reading out its own sort order. I wanted to know why and got 'because it does'. If the reason is that PJM is the largest of the four, say that, or say nothing."
+   }
+  ],
+  "one_change": "Put one daily high temperature per place beside the demand, since the weather service's figures are free for anyone to use: a page about heat without them shows that demand rose, not what the heat did."
  },
  {
   "page": "explore_interconnection",

@@ -7,7 +7,7 @@ A visitor asks: I know little about US energy: where do I start, and how long wi
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 7.1 | **Title** | The tour | A ten-minute tour of US electricity | |
-| 7.2 | **Under the title** | 16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page. | US power plants made 41 percent of their electricity from natural gas in the year to October 2026. The stops show what power costs, who uses it and where new plants are going up. | |
+| 7.2 | **Under the title** | 16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page. | The stops run from what makes US electricity, 41 percent of it natural gas in the year to October 2026, to where new plants are going up. | |
 | 7.3 | **Try first** | (nothing) | Press Start the tour. Each stop names one thing to look for; open its page, look, then come back and press Next. | |
 | 7.4 | the browser's tab | The tour | A ten-minute tour of US electricity | |
 | 7.5 | under the row of bars | {n} stops | {n} stops, about {minutes} minutes | |

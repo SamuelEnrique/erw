@@ -7,7 +7,7 @@ A visitor asks: What does it cost when power lines are full?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 32.1 | **Title** | Congestion | Where full power lines raise the price of electricity | |
-| 32.2 | **Under the title** | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion. | In 2026, to 24 December, full lines added USD 2.03 to the average megawatt-hour in the north of the central plains, and took USD 3.31 off it in the south. | |
+| 32.2 | **Under the title** | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion. | In 2026, to 24 December, full lines added USD 2.03 to the average megawatt-hour in the north of the central plains, and made it cheaper in the south. | |
 | 32.3 | **Try first** | (nothing) | Press South hub in the table of places to see the hours and months when full lines cut its price most. | |
 | 32.4 | the browser's tab | Congestion | Congestion: where full power lines raise the price | |
 | 32.5 | above the tables | Operator | Grid | |
@@ -41,13 +41,13 @@ A visitor asks: What does it cost when power lines are full?
 | 32.33 | the last block | Two places side by side | {place}, month by month | |
 | 32.34 | the last block | Mean congestion part of the day-ahead price, by month (USD/MWh) | What full lines did to the price, USD per megawatt-hour | |
 | 32.35 | the last block | Share of the price that was congestion, by month | The same, as a share of the price | |
-| 32.36 | under the title | What it does not say | What it cannot tell you | |
+| 32.36 | under the title | What it does not say | What this cannot tell you | |
 | 32.37 | Message: the sentence over the lists of lines | day-ahead market, the costliest limit was: its shadow price summed to USD per MWh over the hours it bound. The limit that bound most was | The most expensive limit was the {line}: full for {hours} hours of {year}, to {date}. Room for one more megawatt would have saved USD {price} in an average one of them. The {other line} was full longest, {n} hours. | |
 | 32.38 | Message: under that sentence | constraints bound in constraint-hours over days held in | {n} lines and other equipment reached their limit in {year}, to {date}. The year is not whole. | |
 | 32.39 | Message: what is counted as one line | A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it | A line has a limit in ordinary times and another for each breakdown the operator plans for. Each limit has its own row, so one line can stand on two. | |
 | 32.40 | Message: what the price part is measured against | Each operator splits its price against its own reference | Each grid operator splits its own price into energy, full lines and losses. The part for full lines is above or below that grid's reference price, so compare places of one grid, never of two. | |
 | 32.41 | Message: above the central plains' lists | SPP's market took in its western area on 1 April 2026 | The central plains' market took in a western area on 1 April 2026. Figures from then on may be those of a larger market than before. | |
-| 32.42 | Message: grids with no figures here | Not drawn: | Only the central plains and California publish this openly. For New York, New England and the Mid-Atlantic we need a license; for Texas we have no figure; the Midwest is not shown while we review MISO's terms. | |
+| 32.42 | Message: grids with no figures here | Not drawn: | Only the central plains and California publish this openly. For New York, New England and the Mid-Atlantic we need the publisher's permission; for Texas we have no figure; the Midwest is not shown while we review MISO's terms. | |
 | 32.43 | Message: under the table of hours and months, a line | The darkest cell is the grid's largest figure | The darker, the more hours at the limit. The darkest square is {hours} hours, all years together. Grey: no figure. | |
 | 32.44 | Message: under the table of hours and months, a place | Positive (adds to the price) in the accent color, negative (takes off) in the second color. | Green: full lines raised the price. Blue: they cut it. The darkest square is USD {price} per megawatt-hour. | |
 | 32.45 | Message: how the hours are numbered | Hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1; hour 17 is hour ending 18. | Hours are named by their start, on the grid's own clock: 17 is the hour from 5 to 6 p.m. | |
@@ -64,24 +64,24 @@ A visitor asks: What does it cost when power lines are full?
 
 - congestion: full lines that keep cheap power from reaching some places
 - line at its limit: a line or transformer carrying all the power it safely can
-- wholesale price: what power costs before a utility delivers it, not what a home pays
-- day-ahead price: the price set the day before for each hour's power
-- USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour
-- hub: a group of points whose average price stands for an area
-- zone: an area whose buyers pay one average price for power
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
+- day-ahead price: the price an auction sets the day before for each hour's power
+- USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
+- hub: a set of points on the wires whose average price stands for an area
+- zone: an area where everyone buying power for customers pays one average price
 - worth of one more megawatt: what an hour's power would cost less if the line could carry more
 - transformer: equipment that joins lines of different voltage
 - flow control: equipment that steers how much power a line carries; engineers say phase shifter
 - backup case: a breakdown the operator plans for, such as the loss of another line
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - CAISO: California Independent System Operator, the grid operator for most of California
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**
 
 - USD 2.03, 2026, from `site/data/conditions/congestion.json`. The part of the day-ahead price that the grid operator itself puts down to full lines, averaged over 8,592 hours; the average price there was USD 33.74.
-- USD 3.31, 2026, from `site/data/conditions/congestion.json`. The file has it as minus 3.31; 'took off' says the minus. The average price there was USD 27.68.
 - 24 December, 2026, from `site/data/conditions/congestion.json`. The last hour in the file is 11 p.m. on 24 December 2026 by the central plains' clock.
 
 **To know:**

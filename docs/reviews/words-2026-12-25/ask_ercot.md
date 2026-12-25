@@ -7,14 +7,14 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 61.1 | **Title** | Ask ERCOT | Ask a question about the Texas grid | |
-| 61.2 | **Under the title** | A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse. | The real-time wholesale price of power in Texas averaged 3.7 cents a kilowatt-hour in October 2026. Ask for such a figure, or how something works: an AI model answers from our data and shows its source. | |
+| 61.2 | **Under the title** | A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse. | Ask for a figure such as this one: the real-time wholesale price of power in Texas averaged 3.7 cents a kilowatt-hour in October 2026. | |
 | 61.3 | **Try first** | (nothing) | Press "What was the highest demand the Texas grid has ever had, and when?" The answer comes in seconds, under the box. | |
 | 61.4 | **In the menu** | Ask ERCOT | Ask about Texas | |
 | 61.5 | beside the box | Ask ERCOT | Your question about Texas power | |
 | 61.6 | inside the empty box | For example: how does ERCOT set prices? What was the Hub Average price yesterday? | For example: how are power prices set in Texas? | |
 | 61.7 | inside the box, after a first answer | Ask the next question: it is read as a continuation | Go on from the last answer, for example: and the year before? | |
 | 61.8 | the same button while an answer is on its way | Answering | Looking it up | |
-| 61.9 | the same button after a first answer | Ask next | Ask | |
+| 61.9 | the same button after a first answer | Ask next | You could ask next | |
 | 61.10 | beside the box, after a first answer | New conversation | Start over | |
 | 61.11 | under the box | Method note | How answers are made | |
 | 61.12 | under the title | the general chat | Ask about the whole country | |
@@ -52,11 +52,11 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 **Defined on this page, on pointing at the word:**
 
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
-- grid operator: the body that runs a region's power system and its market
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- demand: the power customers are using at one moment
-- the Texas average: one price for Texas: the plain average of the prices at its trading hubs
+- demand: the power the grid has to supply, averaged over each hour
+- Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 

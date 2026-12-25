@@ -33,7 +33,7 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 | 62.25 | at the foot of each card, after the names of the regions | The whole country | See every region | |
 | 62.26 | after the cards | Across many events: the Flex Alert scorecard | When California asks people to use less power | |
 | 62.27 | in the words under that heading | The Flex Alert scorecard | The record of every Flex Alert since {2018} | |
-| 62.28 | after the first sentences | Method | How this was worked out | |
+| 62.28 | after the first sentences | Method | How these figures are worked out | |
 | 62.29 | Message: a reader points at the names of the regions on a card | A region is counted when its demand over the window ({start} to {end}) stood {n} percent or more from the baseline, above or below. Default: {n} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: {list}. Source: EIA Form EIA-930, by region. | A region is counted when the electricity it used from {first day} to {last day} was at least {five} percent above or below earlier years. The {five} percent is our own choice. Every region, in percent: {list}. Source: EIA. | |
 | 62.30 | Message: a region is left out of that count because too few of its hours are known | Not counted, the file holding fewer than nine tenths of the window's hours of their demand: {names}. | Left out, because we have too few hours of their demand: {names}. | |
 | 62.31 | Message: the regions of an event have not been worked out | Regions reached: not built yet | The regions this event touched have not been worked out yet. | |
@@ -43,14 +43,14 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 **Defined on this page, on pointing at the word:**
 
 - earlier years: the matching days of the two years before, averaged
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - Lower 48: the United States without Alaska and Hawaii
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - Flex Alert: a call from California's grid operator to use less power for some hours
 

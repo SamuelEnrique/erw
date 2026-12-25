@@ -7,7 +7,7 @@ A visitor asks: What happened to the power in California in the heat wave of Aug
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 65.1 | **Title** | The August 2020 heat wave: CAISO | What happened to power in California's August 2020 heat wave | |
-| 65.2 | **Under the title** | CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of "the two rotating outages in the CAISO footprint on August 14 and 15, 2020". This page sets CAISO's demand served, its peak hour each day and the carbon intensity of its generation over 2020-08-10 to 2020-08-24 against the same weekdays ... (60 words in all) | California's grid operator ordered rotating outages on two evenings of this heat wave. Peak demand stood furthest above earlier years three days later: 23.5 percent, on 18 August 2020. | |
+| 65.2 | **Under the title** | CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of "the two rotating outages in the CAISO footprint on August 14 and 15, 2020". This page sets CAISO's demand served, its peak hour each day and the carbon intensity of its generation over 2020-08-10 to 2020-08-24 against the same weekdays ... (60 words in all) | On 18 August 2020 demand in California peaked 23.5 percent above earlier years, three days after the second evening of ordered blackouts. | |
 | 65.3 | **Try first** | (nothing) | In the charts of California hour by hour, follow solar power as it fades each evening: the outages came at that time. | |
 | 65.4 | the lines of the charts, the small headings and the tables | CAISO | California (CAISO) | |
 | 65.5 | Message: always, under the opening line | CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of "the two rotating outages in the CAISO footprint on August 14 and 15, 2020" | The outages came on {14} and {15 August 2020}. The state's grid operator and two state agencies, the utilities commission and the energy commission, wrote the official report on them. | |
@@ -23,14 +23,14 @@ A visitor asks: What happened to the power in California in the heat wave of Aug
 - rotating outages: blackouts ordered to keep the whole grid from failing, meant to move between areas
 - peak demand: the highest demand of a day, a season or a year
 - earlier years: the same weekdays of the two years before, averaged
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- grid operator: the body that runs a region's power system and its market
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - carbon intensity: the CO2 released for each megawatt-hour made
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 
 **Where the figure comes from:**
 
@@ -46,3 +46,4 @@ A visitor asks: What happened to the power in California in the heat wave of Aug
 
 - The venture partner, who would click: It goes back over the California blackouts of August 2020 with hourly electricity data, to show that the lights went out at dusk, when solar drops off, and not on the day people used the most.
 - The graduate student, who would click: To let someone who wasn't there see, hour by hour, how much electricity California needed and where it came from in the days of August 2020 when parts of the state were switched off on purpose.
+- The grid engineer, who would click: It records the August 2020 load shedding in California: which evenings CAISO had customers cut off, how far demand ran above 2018 and 2019, and how solar was dropping at those hours.

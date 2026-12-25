@@ -9,68 +9,69 @@ A visitor asks: What does each state make its electricity from, and what do its 
 | 53.1 | **Title** | Every state | How every state makes its electricity, and what it pays | |
 | 53.2 | **Under the title** | What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who operates its grid, and its emissions: one state, or two side by side, from EIA's monthly and annual figures. | Homes in Hawaii paid 45.9 cents for a kilowatt-hour of electricity in the year to October 2026, almost four times what homes in North Dakota paid. | |
 | 53.3 | **Try first** | (nothing) | Pick your own state under State, and a second under Side by side with, to see who pays more. | |
-| 53.4 | in that menu | No second place | No second state | |
-| 53.5 | in the first sentences | Choose a second place under the first; every table and chart below then shows both, or the two in one chart. | Pick a second state, and every table and chart below shows both. | |
-| 53.6 | under the first sentences | License: public (EIA and the Census Bureau). Files built {day}. | From EIA and the Census Bureau, free to use with credit | |
-| 53.7 | the large numbers | Net generation, last twelve months | Electricity made in twelve months | |
-| 53.8 | the large numbers | Largest source | Its largest source | |
-| 53.9 | under that number | {Natural gas}, of the twelve months' generation | {Natural gas}, percent of all it made | |
-| 53.10 | the large numbers | Average retail price, all sectors | Average price, all buyers | |
-| 53.11 | under that number | the last twelve months | {November 2025} to {October 2026} | |
-| 53.12 | the large numbers | CO2 from power, {year} | CO2 from its power plants, {year} | |
-| 53.13 | under that number | {rate} kg per MWh generated | {rate} kilograms for each megawatt-hour made | |
-| 53.14 | under the large numbers | Monthly, not hourly: no public source gives a state's generation by the hour. | By the month: nobody publishes a state's electricity by the hour. | |
-| 53.15 | under the large numbers | the Grid tool, at {Texas}'s largest authority's region | Hour by hour, for the grid around {Texas} | |
-| 53.16 | the first section | What it runs on | What makes its electricity | |
-| 53.17 | the first section | Months drawn | Start the monthly chart in | |
-| 53.18 | the first section | {Texas}: net generation by source, TWh a year | {Texas}: electricity made, by source, TWh a year | |
-| 53.19 | the first section | {Texas}: net generation by source, GWh a month | {Texas}: electricity made, by source, GWh a month | |
-| 53.20 | beside those titles | (source) | Source | |
-| 53.21 | on that word | A source can be below zero: pumped storage uses more than it makes, and it is counted in Oil and other (EIA's code HPS), so that line can fall below zero. | Solar is solar farms only, not roofs. Oil and other can fall below zero. | |
-| 53.22 | the first table | Source; TWh; Share | Source; TWh; Percent of the total | |
-| 53.23 | in the tables and charts | Not itemized by EIA | Source not named by EIA | |
-| 53.24 | the second section | How that changed since 2001 | How that has changed since 2001 | |
-| 53.25 | the second section | {Texas}: each source's share of the year's net generation | {Texas}: each source's percent of the year's electricity | |
-| 53.26 | the second section | Source | Chart this source | |
-| 53.27 | the second section | {Natural gas}'s share of net generation, by whole year | {Natural gas}, percent of each year's electricity | |
-| 53.28 | the third section | Sector; Sold (TWh); Paid; Average price (cents a kWh); Customers, {month} | Buyer; Bought, TWh; Paid; Cents a kilowatt-hour; Customers, {month} | |
-| 53.29 | the third section | Homes (residential); Businesses (commercial); Industry; Transportation; All sectors | Homes; Businesses; Industry; Transportation; All buyers | |
-| 53.30 | the third section | Price of | Chart the price for | |
-| 53.31 | the third section | Average retail price, {homes}, cents a kWh | What {homes} pay, cents a kilowatt-hour | |
-| 53.32 | the third section | {Texas}: electricity sold by sector, GWh a month | {Texas}: electricity sold, by kind of buyer, GWh a month | |
-| 53.33 | the fourth section | What is built and what is coming | Its power plants, built and planned | |
-| 53.34 | the fourth section | {Texas}: operating capacity by source, EIA-860M of {month} | {Texas}: power plants already built, by source, {month} | |
-| 53.35 | the fourth section | Source; Nameplate (MW); Net summer (MW); Generators | Source; Full power, MW; Full power in summer heat, MW; Generators | |
-| 53.36 | that table | Plant; Mostly; Nameplate (MW); County; Operator; Balancing authority | Plant; Mostly runs on; Full power, MW; County; Run by; Balancing authority | |
-| 53.37 | the fourth section | What is coming: planned and under construction, by planned year (MW) | Being built or planned, by the year it is due to start (MW) | |
-| 53.38 | the fourth section | What is going: planned retirements by year (MW) | Due to shut down, by year (MW) | |
-| 53.39 | under that table | Retired already, in EIA-860M's retired sheet: {years and MW} | Already shut down: {years and MW} | |
-| 53.40 | the fifth section | Who operates its grid | Who runs the grid its people live on | |
-| 53.41 | the fifth section | Balancing authority; One of the seven grids; Counties; Share of the people | Balancing authority; Big grid operator, if any; Counties; Percent of its people | |
-| 53.42 | the fifth section | {Texas}: where its electricity came from and went, the state profile | {Texas}: where its electricity came from and went | |
-| 53.43 | that table | Net generation in the state; Sold by full-service providers; Sold by energy-only providers | Made in the state; sold by full-service utilities; sold by energy-only sellers | |
-| 53.44 | that table | Net interstate trade (out less in); Estimated losses | Sent to other states, less taken in; lost on the way, an estimate | |
-| 53.45 | the sixth section | Its emissions | The CO2 its power plants release | |
-| 53.46 | the seventh section | Natural gas and total energy | Its natural gas, and all the energy it uses | |
-| 53.47 | the seventh section | Marketed production | Produced and sold | |
-| 53.48 | the seventh section | {Texas}: total energy consumed, {year} (trillion Btu) | {Texas}: all the energy it used, {year}, trillion Btu | |
-| 53.49 | the seventh section | Electricity sold to customers (already counted in the total) | Electricity sold (already in the total) | |
-| 53.50 | the eighth section | Large loads and severance tax | Laws on very large power users, and taxes on oil and gas | |
-| 53.51 | the eighth section | Law; Status; Date; Threshold | Law; Where it stands; Date; Whom it covers | |
-| 53.52 | the eighth section | the severance tool holds {Texas}'s rules | What {Texas} takes from oil and gas as they leave the ground | |
-| 53.53 | on every number | {publisher}, as the ERW's table {table} holds it (newest: {month}). | From {publisher}, {month} | |
-| 53.54 | Message: the pages' files have not arrived | The page's files are not on this server yet. | The states' figures did not arrive. Reload the page in a few minutes. | |
-| 53.55 | Message: one state's file has not arrived | This place's file is not on this server. | The figures for this state did not arrive. Reload the page, or pick another state. | |
-| 53.56 | Message: a whole section has no figure for the place chosen | Not held for this place: {reason}. | We have no figure for {place} here: {reason}. | |
-| 53.57 | Message: a figure EIA left out | not held | not published | |
-| 53.58 | Message: Texas's law on very large power users | Texas's S.B. 6 is not listed, because an official copy that may be read automatically has not been found | Texas has a law on very large power users, S.B. 6. It is not on our list yet: we have not found an official copy we may read. | |
-| 53.59 | Message: no plant is being built or planned there | EIA-860M lists no planned generator here | EIA's list has no plant being built or planned here. | |
-| 53.60 | Message: no plant is due to shut down there | EIA-860M lists no planned retirement here | EIA's list has no plant due to shut down here. | |
-| 53.61 | Message: a kind of buyer that bought nothing | No sales in these months, so no price. | Nothing was sold in these months, so there is no price. | |
-| 53.62 | Message: a county whose authority is not known | No authority named | none named | |
-| 53.63 | Message: a law that gives no size | not stated | not stated in the law | |
+| 53.4 | above the large numbers | Side by side with | Compare with | |
+| 53.5 | in that menu | No second place | No second state | |
+| 53.6 | in the first sentences | Choose a second place under the first; every table and chart below then shows both, or the two in one chart. | Pick a second state, and every table and chart below shows both. | |
+| 53.7 | under the first sentences | License: public (EIA and the Census Bureau). Files built {day}. | From EIA and the Census Bureau, free to use with credit | |
+| 53.8 | the large numbers | Net generation, last twelve months | Electricity made in twelve months | |
+| 53.9 | the large numbers | Largest source | Its largest source | |
+| 53.10 | under that number | {Natural gas}, of the twelve months' generation | {Natural gas}, percent of all it made | |
+| 53.11 | the large numbers | Average retail price, all sectors | Average price, all buyers | |
+| 53.12 | under that number | the last twelve months | {November 2025} to {October 2026} | |
+| 53.13 | the large numbers | CO2 from power, {year} | CO2 from its power plants, {year} | |
+| 53.14 | under that number | {rate} kg per MWh generated | {rate} kilograms for each megawatt-hour made | |
+| 53.15 | under the large numbers | Monthly, not hourly: no public source gives a state's generation by the hour. | By the month: nobody publishes a state's electricity by the hour. | |
+| 53.16 | under the large numbers | the Grid tool, at {Texas}'s largest authority's region | Hour by hour, for the grid around {Texas} | |
+| 53.17 | the first section | What it runs on | What makes its electricity | |
+| 53.18 | the first section | Months drawn | Start the monthly chart in | |
+| 53.19 | the first section | {Texas}: net generation by source, TWh a year | {Texas}: electricity made, by source, TWh a year | |
+| 53.20 | the first section | {Texas}: net generation by source, GWh a month | {Texas}: electricity made, by source, GWh a month | |
+| 53.21 | beside those titles | (source) | Source | |
+| 53.22 | on that word | A source can be below zero: pumped storage uses more than it makes, and it is counted in Oil and other (EIA's code HPS), so that line can fall below zero. | Solar is solar farms only, not roofs. Oil and other can fall below zero. | |
+| 53.23 | the first table | Source; TWh; Share | Source; TWh; Percent of the total | |
+| 53.24 | in the tables and charts | Not itemized by EIA | Source not named by EIA | |
+| 53.25 | the second section | How that changed since 2001 | How that has changed since 2001 | |
+| 53.26 | the second section | {Texas}: each source's share of the year's net generation | {Texas}: each source's percent of the year's electricity | |
+| 53.27 | the second section | Source | Chart this source | |
+| 53.28 | the second section | {Natural gas}'s share of net generation, by whole year | {Natural gas}, percent of each year's electricity | |
+| 53.29 | the third section | Sector; Sold (TWh); Paid; Average price (cents a kWh); Customers, {month} | Buyer; Bought, TWh; Paid; Cents a kilowatt-hour; Customers, {month} | |
+| 53.30 | the third section | Homes (residential); Businesses (commercial); Industry; Transportation; All sectors | Homes; Businesses; Industry; Transportation; All buyers | |
+| 53.31 | the third section | Price of | Chart the price for | |
+| 53.32 | the third section | Average retail price, {homes}, cents a kWh | What {homes} pay, cents a kilowatt-hour | |
+| 53.33 | the third section | {Texas}: electricity sold by sector, GWh a month | {Texas}: electricity sold, by kind of buyer, GWh a month | |
+| 53.34 | the fourth section | What is built and what is coming | Its power plants, built and planned | |
+| 53.35 | the fourth section | {Texas}: operating capacity by source, EIA-860M of {month} | {Texas}: power plants already built, by source, {month} | |
+| 53.36 | the fourth section | Source; Nameplate (MW); Net summer (MW); Generators | Source; Full power, MW; Full power in summer heat, MW; Generators | |
+| 53.37 | that table | Plant; Mostly; Nameplate (MW); County; Operator; Balancing authority | Plant; Mostly runs on; Full power, MW; County; Run by; Balancing authority | |
+| 53.38 | the fourth section | What is coming: planned and under construction, by planned year (MW) | Being built or planned, by the year it is due to start (MW) | |
+| 53.39 | the fourth section | What is going: planned retirements by year (MW) | Due to shut down, by year (MW) | |
+| 53.40 | under that table | Retired already, in EIA-860M's retired sheet: {years and MW} | Already shut down: {years and MW} | |
+| 53.41 | the fifth section | Who operates its grid | Who runs the grid its people live on | |
+| 53.42 | the fifth section | Balancing authority; One of the seven grids; Counties; Share of the people | Balancing authority; Big grid operator, if any; Counties; Percent of its people | |
+| 53.43 | the fifth section | {Texas}: where its electricity came from and went, the state profile | {Texas}: where its electricity came from and went | |
+| 53.44 | that table | Net generation in the state; Sold by full-service providers; Sold by energy-only providers | Made in the state; sold by full-service utilities; sold by energy-only sellers | |
+| 53.45 | that table | Net interstate trade (out less in); Estimated losses | Sent to other states, less taken in; lost on the way, an estimate | |
+| 53.46 | the sixth section | Its emissions | The CO2 its power plants release | |
+| 53.47 | the seventh section | Natural gas and total energy | Its natural gas, and all the energy it uses | |
+| 53.48 | the seventh section | Marketed production | Produced and sold | |
+| 53.49 | the seventh section | {Texas}: total energy consumed, {year} (trillion Btu) | {Texas}: all the energy it used, {year}, trillion Btu | |
+| 53.50 | the seventh section | Electricity sold to customers (already counted in the total) | Electricity sold (already in the total) | |
+| 53.51 | the eighth section | Large loads and severance tax | Laws on very large power users, and taxes on oil and gas | |
+| 53.52 | the eighth section | Law; Status; Date; Threshold | Law; Where it stands; Date; Whom it covers | |
+| 53.53 | the eighth section | the severance tool holds {Texas}'s rules | What {Texas} takes from oil and gas as they leave the ground | |
+| 53.54 | on every number | {publisher}, as the ERW's table {table} holds it (newest: {month}). | From {publisher}, {month} | |
+| 53.55 | Message: the pages' files have not arrived | The page's files are not on this server yet. | The states' figures did not load. Reload the page in a minute. | |
+| 53.56 | Message: one state's file has not arrived | This place's file is not on this server. | The figures for this state did not load. Reload the page, or pick another state. | |
+| 53.57 | Message: a whole section has no figure for the place chosen | Not held for this place: {reason}. | We have no figure for {place} here: {reason}. | |
+| 53.58 | Message: a figure EIA left out | not held | not published | |
+| 53.59 | Message: Texas's law on very large power users | Texas's S.B. 6 is not listed, because an official copy that may be read automatically has not been found | Texas has a law on very large power users, S.B. 6. It is not on our list yet: we have not found an official copy we may read. | |
+| 53.60 | Message: no plant is being built or planned there | EIA-860M lists no planned generator here | EIA's list has no plant being built or planned here. | |
+| 53.61 | Message: no plant is due to shut down there | EIA-860M lists no planned retirement here | EIA's list has no plant due to shut down here. | |
+| 53.62 | Message: a kind of buyer that bought nothing | No sales in these months, so no price. | Nothing was sold in these months, so there is no price. | |
+| 53.63 | Message: a county whose authority is not known | No authority named | none named | |
+| 53.64 | Message: a law that gives no size | not stated | not stated in the law | |
 
-**Kept as they are:** State; Side by side with; Show; What its homes, businesses and industry buy and pay; The ten largest plants; "none".
+**Kept as they are:** State; Show; What its homes, businesses and industry buy and pay; The ten largest plants; "none".
 
 **Defined on this page, on pointing at the word:**
 
@@ -78,7 +79,7 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - terawatt-hour (TWh): one million megawatt-hours
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - full power (nameplate): the most its maker says a plant can deliver at once
 - full power in summer heat: the most it can deliver on a hot day, when plants lose some power
 - full-service and energy-only: a full-service utility sells and delivers power; an energy-only seller only sells it
@@ -87,8 +88,8 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - being built or planned: on EIA's list and not yet in service; some are never built
 - nominal dollars: dollars as they were spent that year, not adjusted for inflation
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
-- grid operator: the body that runs a region's power system and its market
-- severance tax: a state tax on oil and gas as it leaves the ground
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - trillion Btu (TBtu): a trillion British thermal units, about the energy in 28,000 homes' yearly electricity
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 

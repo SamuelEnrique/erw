@@ -16,7 +16,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 | 43.8 | under the panel's title | The map, the totals and the table follow these choices, and the address keeps them, so a view can be shared. Nothing you choose leaves this page. | The map and totals follow. Copy the page's address to share your view. | |
 | 43.9 | the panel at the left (first on a phone) | Kind | What to draw | |
 | 43.10 | in that list | Operating units | Plants and batteries already built | |
-| 43.11 | in that list | Planned units | Planned or being built | |
+| 43.11 | in that list | Planned units | Being built or planned | |
 | 43.12 | in that list | Queue positions | Projects that asked to connect to the grid | |
 | 43.13 | the panel at the left (first on a phone) | Grid | Grid operator | |
 | 43.14 | in that list | ERCOT, CAISO, PJM, MISO, SPP, NYISO, ISO-NE | Texas (ERCOT), California (CAISO), Mid-Atlantic to Illinois (PJM), and so on | |
@@ -105,11 +105,11 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 **Defined on this page, on pointing at the word:**
 
 - generator or battery (unit): one entry on EIA's list: a turbine, or a block of panels or batteries
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
-- capacity: the most power a plant or battery can deliver at once
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
+- capacity: the most power a plant or battery can deliver at any one moment
 - planned: reported to the federal government by its developer; some are never built
-- interconnection queue: projects waiting for permission to connect to the grid
-- grid operator: the body that runs a region's power system and its market
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -122,7 +122,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - pumped water storage: water pumped uphill when power is cheap, then let down to make power
 - geothermal: power made with the heat of the earth
 - kilovolt (kV): a thousand volts; a line of higher voltage can carry more power
-- license needed: the publisher's permission is needed before this figure can be shown here
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - the rest of the country: everywhere no large grid operator runs the system, such as Florida or Arizona
 - commercial operation: running for good and selling its power, once its tests are over
 

@@ -7,7 +7,7 @@ A visitor asks: What happened to demand for power in the eastern heat wave of Ju
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 70.1 | **Title** | The June 2025 heat: four eastern grids | What happened to power in the East's June 2025 heat | |
-| 70.2 | **Under the title** | PJM, NYISO and ISO-NE each served their highest hour of demand of September 2024 to August 2025 on June 23 or 24, 2025, in EIA's hourly data. | New England used 39.9 percent more electricity on 24 June 2025 than on the same weekday of the two years before. Two days later it was back to usual. | |
+| 70.2 | **Under the title** | PJM, NYISO and ISO-NE each served their highest hour of demand of September 2024 to August 2025 on June 23 or 24, 2025, in EIA's hourly data. | New England used 39.9 percent more electricity on 24 June 2025 than on the same weekday of the two years before, and was back to usual two days later. | |
 | 70.3 | **Try first** | (nothing) | In the first chart, follow New England and New York: they stand highest for two days, then fall back at once. | |
 | 70.4 | the lines of the charts, the small headings and the tables: two of the four places | PJM; MISO | Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO) | |
 | 70.5 | the lines of the charts, the small headings and the tables: the other two | NYISO; ISO-NE | New York (NYISO); New England (ISO-NE) | |
@@ -20,8 +20,8 @@ A visitor asks: What happened to demand for power in the eastern heat wave of Ju
 **Defined on this page, on pointing at the word:**
 
 - earlier years: the same weekdays of the two years before, averaged
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - carbon intensity: the CO2 released for each megawatt-hour made
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into
@@ -40,3 +40,9 @@ A visitor asks: What happened to demand for power in the eastern heat wave of Ju
 - The labels and messages this page shares with the other event pages are in event_uri.
 - The page still speaks of its prices, and no price of these four grids may be drawn. The new words say so.
 - New England moved most, and the regions further down begin with the Mid-Atlantic. Beginning with New England would follow the opening line.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It shows how hard a few very hot days in June 2025 pushed the power grids in the eastern half of the US, and how fast they calmed down again.
+- The graduate student, who would click: It shows how far electricity use jumped in four parts of the country during a few very hot days in late June 2025, set against the same time in 2023 and 2024, and how fast the jump passed.
+- The grid engineer, who would click: It shows how far the heat of late June 2025 pushed electricity demand in PJM, MISO, New York and New England above the matching days of 2023 and 2024, and how fast it came down again.

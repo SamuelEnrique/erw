@@ -47,13 +47,13 @@ A visitor asks: Is electricity use really growing, or was it just a hot year?
 
 **Defined on this page, on pointing at the word:**
 
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - busiest hour: the hour of the year when customers used the most power
 - give or take: the most the method was off by, on years it had not seen
 - what the weather explains: the change that hotter, colder or more humid hours brought in earlier years
 - dew point: a measure of how humid the air is
 - grid: here, the area one grid operator runs, such as Texas or California
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**

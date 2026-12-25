@@ -7,7 +7,7 @@ A visitor asks: Can I work out for myself how the Texas and California power gri
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 76.1 | **Title** | Know your grid: ERCOT and CAISO side by side | Two power grids compared, Texas and California | |
-| 76.2 | **Under the title** | Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data. | On 19 November 2026 demand for power peaked at 53,325 megawatts in Texas, and nearly two fifths lower in California. Students learn to read such days and compare two grids. | |
+| 76.2 | **Under the title** | Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data. | Demand for power peaked at 53,325 megawatts in Texas on 19 November 2026; students read that day's curve and set California's beside it. | |
 | 76.3 | **Try first** | (nothing) | Read the worked example at the top, then try the first question before you press Show answer. | |
 | 76.4 | `/learn/problems/know-your-grid`, title | Know your grid: ERCOT and CAISO side by side | Two power grids compared, Texas and California | |
 | 76.5 | `/learn/problems/know-your-grid`, line | Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data. | After it a student can read a grid's demand, fuels, batteries and carbon hour by hour, and say how two grids differ. | |
@@ -49,12 +49,12 @@ A visitor asks: Can I work out for myself how the Texas and California power gri
 
 **Defined on this page, on pointing at the word:**
 
-- demand: the power customers are using at one moment
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- demand: the power the grid has to supply, averaged over each hour
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - carbon intensity: the CO2 released for each megawatt-hour made
 - discharging: giving stored energy back to the grid
-- UTC: the world's standard clock, five hours ahead of New York in winter
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
@@ -67,5 +67,5 @@ A visitor asks: Can I work out for myself how the Texas and California power gri
 
 - The questions themselves are full of our own words, such as 'the latest day both are held'. They need the same care, set by set.
 - Question 3 of Networks and money names the area that sent out most power, a sum of flows between neighbors. Our review of the figures doubts such sums. Please have it checked before 4 January.
-- The copy of 21 November still holds a part day: Texas's batteries on 14 November. Three answers rest on it, two here and one in Storage and taxes. The data are mended, so a new copy would put them right.
+- The copy of 21 November still holds a part day: Texas's batteries on 14 November. Questions 2 and 5 here rest on it, and questions 1 and 2 of Storage and taxes. Our review marks the data as mended, so a new copy should put them right.
 - A twelfth set, on an oil company's accounts, waits for approval and is not in this list.

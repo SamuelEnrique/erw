@@ -52,7 +52,7 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 | 29.44 | Message: a cell EIA left empty | not held | not published | |
 | 29.45 | Message: the fold under the ranking | Of generation: the CO2 EIA estimates for the power made in the ISO | A grid that takes in clean power looks cleaner by what it uses than by what it makes. Both are averages of the hour. They do not say how much CO2 one more customer adds: that depends on which plant runs for it. | |
 | 29.46 | Message: no hour in the last week | has no row in the last 7 days | EIA has published no CO2 figures for the last seven days. The months since 2018 are below. | |
-| 29.47 | Message: no months | returned no rows | The months could not be loaded. Reload the page in a minute. | |
+| 29.47 | Message: no months | returned no rows | The months did not load. Reload the page in a minute. | |
 | 29.48 | Message: the fold on the clock | Hover a figure for its table, entity and hour. | Hours are in UTC and name the start of the hour. New York is five hours behind in winter, four in summer. | |
 | 29.49 | Message: the fold on gaps | for UTC months whose every day is complete; a month with a missing day is left out, so a line can have gaps. | A month with a missing day is left out, so a line can have gaps. The first and the last whole month are given in figures below the chart. | |
 | 29.50 | Message: months left out of the chart | Left out of this chart: months the table still holds. | {n} months are left out: {months}. EIA's file is wrong for them, among others because California's hydropower is missing from October 2019 to July 2020. We leave a gap and correct nothing. | |
@@ -76,11 +76,11 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 - power used there: what its customers used, whether made there or taken in from neighbors
 - covered in the same hour: clean power that arrived in the very hour the customer was using it
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour
-- grid operator: the body that runs a region's power system and its market
+- USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- UTC: the world's standard clock, five hours ahead of New York in winter
-- we need a license: the publisher's permission is needed before we can show this figure
+- UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 
 **Where the figure comes from:**

@@ -22,9 +22,9 @@ A visitor asks: What would a large datacenter pay for its power?
 
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
-- wholesale price: what power costs before a utility delivers it, not what a home pays
+- wholesale price: what power costs before a utility delivers it, not what most homes pay
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- megawatt (MW): one million watts; used around the clock, about what eight hundred US homes use
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 
 **Where the figure comes from:**
 

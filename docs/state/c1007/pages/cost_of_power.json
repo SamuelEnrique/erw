@@ -28,13 +28,13 @@
  "title": {
   "today": "Datacenters",
   "at": "site/app/cost-of-power/page.tsx:139",
-  "new": "What a datacenter would pay for electricity"
+  "new": "What a datacenter would pay for wholesale electricity"
  },
  "line": {
   "today": "What a large load pays for power, grid by grid",
   "at": "site/app/cost-of-power/page.tsx:143",
-  "new": "A hundred-megawatt datacenter in North Texas would have paid USD 29.72 million for wholesale electricity in the twelve months to November 2026, delivery left out: about seven cents an hour for each AI chip.",
-  "template": "A {size} datacenter in {place} would have paid {usd} for wholesale electricity in the twelve months to {month}, delivery left out: about {cents} cents an hour for each AI chip.",
+  "new": "At each hour's real-time wholesale price, with no contract, a hundred-megawatt datacenter in North Texas would have paid USD 29.72 million for electricity in the twelve months to November 2026, before delivery, taxes and fees.",
+  "template": "At each hour's {real-time} wholesale price, with no contract, a {size} datacenter in {place} would have paid {usd} for electricity in the twelve months to {month}, before delivery, taxes and fees.",
   "figures": [
    {
     "text": "29.72",
@@ -43,14 +43,14 @@
     "raw": 29.7227,
     "date": "November 2026",
     "date_expr": "d['end_month']",
-    "how": "The figure in the page's own sentence. The page adds up the 8,760 hourly prices of North Texas from December 2025 to November 2026 (site/data/datacenter/ercot_2025.json and ercot_2026.json: a mean of USD 33.93 a megawatt-hour) and multiplies by 100 megawatts: USD 29.72 million. That takes two files and the checker reads one, so it reads the same mean from the curtailment page's file, made on the same day from the same prices. Seven cents is the page's own third figure, 'Power per GPU-hour', USD 0.0675: 33.93 x 1.275 kilowatts a chip x 1.56 for cooling and other overhead."
+    "how": "The figure in the page's own sentence. The page adds up the 8,760 hourly prices of North Texas from December 2025 to November 2026 (site/data/datacenter/ercot_2025.json and ercot_2026.json: a mean of USD 33.93 a megawatt-hour) and multiplies by 100 megawatts: USD 29.72 million. That takes two files and the checker reads one, so it reads the same mean from the curtailment page's file, made on the same day from the same prices."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick California (CAISO) under Grid and see what the same datacenter would have paid there."
+  "new": "Pick California (CAISO) under Grid and see what the same electricity would have cost at wholesale prices there."
  },
  "controls": [
   {
@@ -138,8 +138,8 @@
    "kind": "options",
    "today": "Load zones; Trading hubs",
    "at": "site/app/cost-of-power/LoadPanel.tsx:49",
-   "new": "Price buyers pay in a zone; Average price of an area",
-   "why": "Says which of the two a datacenter would pay: the first."
+   "new": "Zones: the price buyers pay there; Trading hubs: an average, for comparison",
+   "why": "Two readers could not tell the two apart. A datacenter would pay the first."
   },
   {
    "where": "the places of Texas under Where it buys",
@@ -174,20 +174,36 @@
    "why": "Kept."
   },
   {
-   "where": "the first two choices of How it runs",
+   "where": "the first choice of How it runs",
    "kind": "options",
-   "today": "Flat: the same in every hour; Flexible: off in the most expensive hours of each year",
+   "today": "Flat: the same in every hour",
    "at": "site/lib/datacenter.ts:32",
-   "new": "The same in every hour; Off in some hours, picked from day-ahead prices",
+   "new": "The same in every hour",
+   "why": "'Flat' says less than the words after it."
+  },
+  {
+   "where": "the second choice of How it runs",
+   "kind": "option",
+   "today": "Flexible: off in the most expensive hours of each year",
+   "at": "site/lib/datacenter.ts:33",
+   "new": "Off in up to {n} hours a year, picked from day-ahead prices",
    "why": "'Off in the most expensive hours' is not true (numbers check, C1003-76): the rule decides from the prices set the day before, and catches 38 of the 100 most expensive hours."
   },
   {
-   "where": "the other two choices of How it runs",
+   "where": "the third choice of How it runs",
    "kind": "options",
-   "today": "Flexible: off in a share of hours; Shifting: part of each day's energy moved to its cheapest hours",
+   "today": "Flexible: off in a share of hours",
    "at": "site/lib/datacenter.ts:34",
-   "new": "Off in a share of hours; Moves some work to cheaper hours each day",
-   "why": "As above."
+   "new": "Off in up to {n} percent of hours, picked the same way",
+   "why": "All three readers asked how it differs from the choice before it: one is set as a number of hours, the other as a percent."
+  },
+  {
+   "where": "the fourth choice of How it runs",
+   "kind": "option",
+   "today": "Shifting: part of each day's energy moved to its cheapest hours",
+   "at": "site/lib/datacenter.ts:35",
+   "new": "Moves some work to cheaper hours each day",
+   "why": "Says what is moved: work."
   },
   {
    "where": "the first fold of the box, and its value when nothing is cut",
@@ -242,8 +258,8 @@
    "kind": "fold",
    "today": "Price years",
    "at": "site/app/cost-of-power/page.tsx:237",
-   "new": "Prices of (scenarios A and B only)",
-   "why": "The large figures stay on the last twelve months whatever is chosen here, and today nothing says so before the click."
+   "new": "Years of prices for 'Which of two choices costs less?'",
+   "why": "All three readers stopped on 'Prices of' and on A and B, which they had not met. This names the part it serves, further down the page."
   },
   {
    "where": "the third fold of the box, Texas only",
@@ -274,8 +290,8 @@
    "kind": "fold",
    "today": "Power per GPU",
    "at": "site/app/cost-of-power/page.tsx:249",
-   "new": "Power drawn by one AI chip",
-   "why": "'GPU' is explained by the words themselves."
+   "new": "Power for each AI chip, its share of the server",
+   "why": "It is a whole server's rated power shared among its chips, not what one chip draws."
   },
   {
    "where": "the value of that fold",
@@ -330,8 +346,8 @@
    "kind": "tile",
    "today": "A bad month",
    "at": "site/app/cost-of-power/page.tsx:278",
-   "new": "A bad month: {n} of {of} cost this or more",
-   "why": "The count was only in a hover. Samuel asked on 4 December for the count, not 'one in ten'."
+   "new": "A bad month: in {n} of {of} months it paid this or more",
+   "why": "The count, as Samuel asked on 4 December, in a sentence a person would say."
   },
   {
    "where": "the third figure",
@@ -450,24 +466,24 @@
    "kind": "hover",
    "today": "The same load with its hours chosen knowing every price of the year in advance: the most it could have saved. No operator knows them in advance",
    "at": "site/app/cost-of-power/model.ts:54",
-   "new": "Nobody knows every price in advance. This is what perfect timing would have given.",
-   "why": "Drops 'the most it could have saved'."
+   "new": "What perfect timing would have given, had every price been known in advance.",
+   "why": "Two readers called 'Nobody knows every price in advance' a lecture."
   },
   {
    "where": "the cost table, for a zone",
    "kind": "row",
    "today": "The hub beside it, a flat load",
    "at": "site/app/cost-of-power/page.tsx:335",
-   "new": "The same at the {area} average price",
-   "why": "'Hub' needs explaining, and this row is only a comparison."
+   "new": "Electricity at the {area} average price",
+   "why": "'The same' sent a reader back up the table for its noun."
   },
   {
    "where": "the cost table",
    "kind": "row",
    "today": "A bad month",
    "at": "site/app/cost-of-power/page.tsx:337",
-   "new": "A bad month: {n} of {of} cost this or more",
-   "why": "As the second figure."
+   "new": "A bad month: in {n} of {of} months it paid this or more",
+   "why": "The count, as Samuel asked on 4 December, in a sentence a person would say."
   },
   {
    "where": "the cost table",
@@ -530,8 +546,8 @@
    "kind": "hover",
    "today": "A load settles at its load zone; a site behind a generator's meter is paid and charged at that generator's node.",
    "at": "site/app/cost-of-power/page.tsx:359",
-   "new": "A site behind a power plant's meter pays that plant's own local price.",
-   "why": "Says for whom it matters."
+   "new": "A power plant that sells to a datacenter beside it gives up this price.",
+   "why": "What such a datacenter pays is in its contract with the plant. The local price is what the plant could have had from the grid."
   },
   {
    "where": "inside that fold, a list that opens",
@@ -674,8 +690,8 @@
    "kind": "table",
    "today": "The two counts: the price level, and the grid's own signal",
    "at": "site/app/cost-of-power/LoadAnswers.tsx:97",
-   "new": "Tight hours counted two ways: by price, and by the operator's own warnings",
-   "why": "'Signal' is not a word a visitor would use for a warning."
+   "new": "Two counts: very high prices, and the grid operator's own sign of shortage",
+   "why": "In Texas the second is a charge inside the price, in California a warning: 'warnings' fitted only one."
   },
   {
    "where": "the heads of that table",
@@ -778,8 +794,8 @@
    "kind": "tile",
    "today": "Its own hours against the grid's average",
    "at": "site/app/cost-of-power/LoadAnswers.tsx:185",
-   "new": "Its own hours against the grid's average hour",
-   "why": "Leave it out when it never cuts back: a reader met '305.98 against 305.98'."
+   "new": "CO2 per megawatt-hour, its own hours against the grid's average, kilograms",
+   "why": "The label did not say it was about CO2. Leave it out when it never cuts back: a reader met '305.98 against 305.98'."
   },
   {
    "where": "the table of that part",
@@ -834,7 +850,7 @@
    "kind": "table",
    "today": "large load reports",
    "at": "site/app/cost-of-power/LoadAnswers.tsx:322",
-   "new": "Texas's reports on large new users, month by month",
+   "new": "Texas's reports on large new users, month by month, megawatts",
    "why": "Says whose reports."
   },
   {
@@ -842,8 +858,8 @@
    "kind": "table",
    "today": "Report; Approved to energize, MW; Observed running, MW; Simultaneous peak, MW; New submissions",
    "at": "site/app/cost-of-power/LoadAnswers.tsx:322",
-   "new": "Report; Approved, MW; Running, MW; Running at one moment, MW; New requests",
-   "why": "As the figures above."
+   "new": "Report; Approved; Each at its own peak; All at one moment; New requests",
+   "why": "Two of the columns said 'running' and nothing said why they differ."
   },
   {
    "where": "a fold in that part",
@@ -970,7 +986,7 @@
    "kind": "box",
    "today": "Power per GPU; kW",
    "at": "site/lib/datacenter/finance.ts:56",
-   "new": "Power drawn by one AI chip, kW",
+   "new": "Power for each AI chip, its share of the server, kW",
    "why": "As the fold of the box."
   },
   {
@@ -1018,8 +1034,8 @@
    "kind": "box",
    "today": "Cost of capital: a generator's WACC, Lazard; percent a year",
    "at": "site/lib/datacenter/finance.ts:75",
-   "new": "Return the owners ask for, percent a year",
-   "why": "As on the battery and power plant pages."
+   "new": "Return the owners ask for (hurdle rate), percent a year",
+   "why": "The plain words, and the trade's in brackets: an investor had to translate them back."
   },
   {
    "where": "settings of A and B, a box",
@@ -1038,12 +1054,12 @@
    "why": "The partner of 'The contract pays' on the power plant page: here the reader is the buyer."
   },
   {
-   "where": "under Power drawn by one AI chip",
+   "where": "under Power for each AI chip",
    "kind": "note",
    "today": "NVIDIA DGX H100 system: 8 H100 GPUs and a maximum system power of 10.2 kW",
    "at": "site/lib/datacenter.ts:45",
-   "new": "Starts at {value}: NVIDIA's DGX H100 server, shared among its eight chips.",
-   "why": "The source in one line; the datasheet is the link."
+   "new": "Starts at {value}: an NVIDIA DGX H100 server's rated power, shared by eight chips.",
+   "why": "'Rated' matters: it is the server's highest draw, not its usual one."
   },
   {
    "where": "under All power over the computers' power",
@@ -1122,24 +1138,24 @@
    "kind": "row",
    "today": "A bad month; the top tenth of the last 36 months by nearest rank",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:139",
-   "new": "A bad month: {n} of {of} cost this or more",
-   "why": "As the second figure."
+   "new": "A bad month: in {n} of {of} months it paid this or more",
+   "why": "The count, as Samuel asked on 4 December, in a sentence a person would say."
   },
   {
    "where": "the table of A and B",
    "kind": "row",
    "today": "Hours off, and the breakeven value of a GPU-hour",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:141",
-   "new": "What a chip must earn in an hour to be worth running",
-   "why": "The question a datacenter's owner asks. The hours off go in the note beside it."
+   "new": "In the hours off: what a chip must earn to pay for its electricity",
+   "why": "'Worth running' was read as the price of the chip too. It counts electricity alone, and only the hours it was off."
   },
   {
    "where": "the table of A and B",
    "kind": "row",
    "today": "Present value of the cost, at the hurdle rate",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:147",
-   "new": "The cost of all years, in today's money",
-   "why": "What present value means, said."
+   "new": "The cost of all years, as one sum paid today",
+   "why": "'In today's money' was read as 'corrected for inflation'."
   },
   {
    "where": "the table of A and B",
@@ -1162,16 +1178,16 @@
    "kind": "heading",
    "today": "What matters most",
    "at": "site/app/cost-of-power/page.tsx:465",
-   "new": "What matters most",
-   "why": "Kept."
+   "new": "Which setting moves the cost most",
+   "why": "Two readers called 'What matters most' a magazine heading. The same change on the battery and power plant pages."
   },
   {
    "where": "the heads of the chart's table",
    "kind": "table",
    "today": "Per GPU-hour, lowered; Per GPU-hour, raised",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:98",
-   "new": "One chip's hour, setting lowered; One chip's hour, setting raised",
-   "why": "Says what is lowered."
+   "new": "Cost of one chip's hour: after one step down; after one step up",
+   "why": "All three asked 'lowered by how much?'. The step stands beside each setting."
   },
   {
    "where": "at the foot, after 'The default case hour by hour'",
@@ -1276,8 +1292,8 @@
    "means": "the yearly return below which the owners would rather not build"
   },
   {
-   "term": "in today's money (present value)",
-   "means": "what later payments are worth now, at the return the owners ask for"
+   "term": "as one sum paid today (present value)",
+   "means": "later payments, marked down each year by the return the owners ask for"
   },
   {
    "term": "Lazard",
@@ -1321,8 +1337,8 @@
    "when": "the answer in one sentence, under the three figures",
    "today": "over the last twelve months; per MWh less than a flat load",
    "at": "site/app/cost-of-power/page.tsx:281",
-   "new": "A {size} datacenter in {place} would have paid USD {usd} over the twelve months to {month}, at {market} prices, before delivery and fees.",
-   "why": "The same words as the line under the title, so that the two are seen to agree."
+   "new": "On average USD {price} a megawatt-hour, or {cents} cents an hour for each AI chip, its share of the server and of the cooling included. No contract is counted: every hour is bought at that hour's {real-time} price in {place}.",
+   "why": "The first line gives the total, so this gives what a person in the trade checks and what everybody else can hold on to. The two must not stand far apart."
   },
   {
    "when": "the same sentence, when the datacenter cuts back",
@@ -1332,11 +1348,18 @@
    "why": "The settled phrase, in the place of 'if perfectly foreseen'."
   },
   {
+   "when": "under the figures, once California or the central plains is picked",
+   "today": "",
+   "at": "",
+   "new": "A site in {place} usually pays its utility's rate, not this price. In {month} factories and other industrial customers in California paid USD {paid} a megawatt-hour, delivery included; the wholesale price was USD {wholesale}.",
+   "why": "A reader from a control room would not pass over it. Both figures are in the page's own table of published prices (docs/methods/datacenter_pays_algorithm.md, Cross-checks: 251.10 against 39.47 in July 2026). For the central plains, the first sentence alone."
+  },
+  {
    "when": "a datacenter set to run in fewer than one hour in ten",
    "today": "of the hours held, fewer than one in ten: its price is the cheapest hours' alone, and a load that runs more would pay more.",
    "at": "site/app/cost-of-power/page.tsx:289",
-   "new": "This one would have run in only {percent} percent of the hours, and those the cheapest. A datacenter that runs more pays more.",
-   "why": "Nearly kept."
+   "new": "This one would have run in only {percent} percent of the hours, and those the cheapest. A datacenter that runs in more hours pays a higher average price.",
+   "why": "All three readers took the last sentence for a proverb."
   },
   {
    "when": "fewer than twelve months in a row",
@@ -1447,8 +1470,8 @@
    "when": "the answer to How much new demand is already approved, Texas",
    "today": "own report of, the newest the ERW holds, MW of large load was approved to energize and MW was observed running at the non-simultaneous peak",
    "at": "site/app/cost-of-power/LoadAnswers.tsx:307",
-   "new": "By {date} Texas's grid operator had approved {approved} megawatts of large new demand and had seen {running} megawatts running. It gives no waiting time; {n} other public documents do, listed below.",
-   "why": "Answers the question a visitor brings, how long, by saying who does."
+   "new": "By {date} Texas's grid operator had approved {approved} megawatts of large new demand and had seen {running} megawatts running, each site counted at its own peak. It gives no waiting time; {n} other public documents do, listed below.",
+   "why": "Says which of the two running figures it is: they never all ran at once."
   },
   {
    "when": "the same, where the grid operator publishes no such report",
@@ -1538,8 +1561,8 @@
    "when": "the sentence under the table of A and B",
    "today": "at a hurdle rate of percent, years of power cost today, per GPU-hour.",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:190",
-   "new": "At the prices of those twelve months, {years} years of electricity for {size} would cost USD {pv} in today's money.",
-   "why": "Drops the hurdle rate, which its own box explains."
+   "new": "If every year cost what {period} did, {years} years of electricity for {size} would come to USD {pv} as one sum paid today, at the {rate} percent a year the owners ask for.",
+   "why": "Says what is assumed and at which rate. 'In today's money' was read as 'corrected for inflation'."
   },
   {
    "when": "the link asks for a place for B that we do not have",
@@ -1552,8 +1575,8 @@
    "when": "how to read the chart What matters most",
    "today": "Each row moves one assumption of scenario down and up by the step named, holds the other nine, and draws where the levelized power per GPU-hour lands from the scenario's own figure (the line); the longest bars are the assumptions that matter most.",
    "at": "site/app/cost-of-power/LoadScenarios.tsx:206",
-   "new": "Each row changes one setting of scenario {A} and leaves the rest alone. The longer the bar, the more that setting matters. The line down the middle is the scenario as you set it.",
-   "why": "As on the battery page."
+   "new": "Each row moves one setting of scenario {A} down and up by the step written beside it, and leaves the rest alone. The longer the bar, the more that setting moves the cost. The line down the middle is the scenario as you set it.",
+   "why": "Says by how much a setting is moved."
   },
   {
    "when": "that chart has nothing to move",
@@ -1566,8 +1589,8 @@
    "when": "at the foot, how the figures compare with published ones",
    "today": "Compared with",
    "at": "site/app/cost-of-power/page.tsx:477",
-   "new": "Checked against {n} published figures. Two for California and one for New England agree within USD 1 a megawatt-hour. None of the {n} is for Texas.",
-   "why": "Today it says '3 agree within USD 1' and names no grid, while the page opens on Texas (numbers check, C1003-82)."
+   "new": "Three of {n} published figures are wholesale prices, two for California and one for New England: ours agree within USD 1 a megawatt-hour. Three are what industrial customers pay, delivery included, and are far higher. We have compared no wholesale price for Texas.",
+   "why": "Today it says '3 agree within USD 1' and names no grid, while the page opens on Texas (numbers check, C1003-82). The page's own table has all eight: three wholesale, three retail (Texas among them), two assumptions."
   }
  ],
  "uses": [
@@ -1688,22 +1711,27 @@
  ],
  "gain": {
   "score": 4,
-  "why": "Today the page is called 'Datacenters', which promises a list of buildings, and its first line speaks of a large load. The new title says whose bill it is, and the sentence gives the bill in dollars and then in cents an hour for one AI chip, which a stranger can repeat."
+  "why": "Today the page is called 'Datacenters', which promises a list of buildings, and its first line speaks of a large load. The new title says whose bill it is, and the sentence gives the bill in dollars. The next one gives it in cents an hour for one AI chip, which a stranger can repeat."
  },
  "doubts": [
-  "The line carries one figure and says it a second time in words: 'about seven cents an hour for each AI chip' is the page's own 'Power per GPU-hour' (USD 0.0675). It rests on two starting values, 1.275 kilowatts a chip and 1.56 for overhead, so the page must work it out again when either changes. If Samuel wants one number only, end the sentence at 'delivery left out'.",
+  "The two figures of the first answer (dollars a megawatt-hour, cents an hour for each chip) are the page's own: USD 33.93 and USD 0.0675. The second rests on two starting values, 1.275 kilowatts a chip and 1.56 for cooling and the rest, so the page must work it out again when either changes.",
   "The numbers check calls the page right with three mends. Words can carry two: cutting back is no longer said to be in 'the most expensive' hours (C1003-76), and A and B name their period. Code must mend the third: with 2026 chosen, ten months are charged as a whole year for twenty years (C1003-75). Until then 2026 should not be a choice.",
   "'Had every price been known in advance' stands beside a figure that is off for 119 hours, not the 100 asked for (C1003-76). The hover should say so, or the figure keep to 100.",
-  "Two Texas delivery charges are out of date (C1003-78). The table needs the date of each tariff in its head: 'as of {date}'. The twelve months of 'Prices of' end a month before the large figure (C1003-77).",
+  "Two Texas delivery charges are out of date (C1003-78). The table needs the date of each tariff in its head: 'as of {date}'. The last twelve months in the fold 'Years of prices' end a month before the large figure (C1003-77).",
   "The word 'scenario' stands in three answers before the page has said what A and B are. Leave it out of them while A and B are the same.",
   "'How soon?' is renamed because the part never says how soon. If a wait is ever measured, the old question can come back.",
   "'A bad month' prints its count ({n} of {of}), as Samuel asked on 4 December 2026. The battery page says 'about one in ten' of the same kind of figure.",
-  "Rows that move nothing (Years counted, Return the owners ask for) stand under What matters most with USD 0.0000. Better left out, with one line: 'Not drawn, because they change nothing here: {list}.'",
+  "Rows that move nothing (Years counted, Return the owners ask for) stand under 'Which setting moves the cost most' with USD 0.0000. Better left out, with one line: 'Not drawn, because they change nothing here: {list}.'",
   "The menu name 'Datacenters' is Samuel's and is kept. Beside 'Datacenter tracker' a stranger cannot tell which one holds the list; 'Datacenter costs' would.",
   "The three tabs above the title are written in battery.json, as are the scenario block (Copy A to B, Reset, Where A and B differ), the choices of 'Prices of' and the chart's own words. The first tab follows this title: 'What a datacenter would pay'.",
-  "The view 'Every place in one table' (?view=allgrids) is not in the list of pages, so nobody has written its words. A stranger said on 22 December: no, he would not send it, for he never saw a price.",
+  "The view 'Every place in one table' (?view=allgrids) is not in the list of pages, so nobody has written its words. It also has three open rows of the numbers check that only code or a new build can mend (C1003-57, 63 and 64). A stranger said on 22 December: no, he would not send it, for he never saw a price.",
   "The film on /demos/datacenter was recorded on 30 November 2026 and shows today's words; the same holds for the battery film. The tour quotes three headings of this page (site/lib/tour.ts:38).",
   "On a phone the box stands above the answer. The answer first would do more for this page than any word.",
-  "Left alone, because no visitor sees them: the two CSV links for signed-in staff, and the parts no longer drawn (LoadForm, LoadWaits, RulesInMotion, LoadCharts, the three cards of LoadHeadline)."
+  "Left alone, because no visitor sees them: the two CSV links for signed-in staff, and the parts no longer drawn (LoadForm, LoadWaits, RulesInMotion, LoadCharts, the three cards of LoadHeadline).",
+  "The three readers would click. One asks what the same chip rents for in an hour, beside the seven cents; we have no such price. One asks for the same datacenter in another year beside the total: code could add it from the page's own files.",
+  "A reader says the starting chip, NVIDIA's H100, is of 2022 and that newer ones draw more. A newer datasheet would serve better.",
+  "Our notes do not say who may buy at the wholesale price outside Texas, so the message for California and the central plains says 'usually'. In Austin and San Antonio too the city's utility is the seller, says a reader: worth the same sentence once a source is on file.",
+  "Texas ended its shortage charge on 4 December 2025, so its row covers four days of the twelve months and will soon cover none. Better left out, or the Texas operator's own notices counted instead (code).",
+  "The foot says that no wholesale price for Texas has been compared, while the page opens on Texas. A reader says the state's market monitor prints a yearly average for each zone: one row more in the method note would mend it."
  ]
 }

@@ -102,7 +102,7 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 | 41.94 | Message: always, whose figure it is, New York | NYISO prints a monthly figure in a report, as a document and not as data. Not in the ERW. | New York's grid operator prints a monthly figure in a report, not as data. We have not collected it. | |
 | 41.95 | Message: New England or New York is chosen | {grid}: no curtailment figure is in the ERW. | We have no figure to show for {New England}. California, the central plains and Texas have one: choose one of them on the left. | |
 | 41.96 | Message: the hover beside the two closed names, the Midwest | paused while terms are reviewed | not shown while we review MISO's terms | |
-| 41.97 | Message: the hover beside the two closed names, the Mid-Atlantic | licensed source needed | we need a license | |
+| 41.97 | Message: the hover beside the two closed names, the Mid-Atlantic | licensed source needed | not shown without its publisher's permission | |
 | 41.98 | Message: the site's database did not answer | The table could not be read, so no number of it is shown: {reason} | The daily and monthly figures did not load. Reload the page in a minute; the rest of the page is not affected. | |
 | 41.99 | Message: a grid has no daily figures | {grid}, by day: not held yet; {table} holds {n} day in the live set | We have no daily figures for {place} yet. | |
 | 41.100 | Message: always, under the chart by month | Share of available output: {x} percent in {month}; the highest month held is {month}, {y} percent. {n} months have a share; {n} are not held yet. | The newest month with a share is {October 2026}, at {x} percent; the highest is {April 2026}, at {y} percent. {150} months have a share, and {1} has too few days for one. | |
@@ -126,9 +126,9 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 
 - curtailment: wind or solar power that was available and not taken
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - grid: here, the area one grid operator runs, such as Texas or California
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
@@ -138,12 +138,12 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - congestion: full lines that keep cheap power from reaching some places
-- USD per megawatt-hour: the wholesale price of power; ten of these is one cent a kilowatt-hour
-- real-time price: the price set minutes before the power is used
-- day-ahead price: the price set the day before for each hour's power
+- USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
+- real-time price: the price set every few minutes as the power is used
+- day-ahead price: the price an auction sets the day before for each hour's power
 - price below zero: a time when sellers pay to have their electricity taken
-- hub: a group of points whose average price stands for an area
-- zone: an area whose buyers pay one average price for power
+- hub: a set of points on the wires whose average price stands for an area
+- zone: an area where everyone buying power for customers pays one average price
 - steady buyer: a customer who uses the same amount of power in every hour
 - charging: taking in energy to store it, from the grid or a plant beside it
 - battery hours: how many hours a full battery lasts at full power
@@ -168,4 +168,6 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 
 **What its last readers took it for:**
 
+- The venture partner, who would click: It lets you look up how much wind and solar power gets thrown away in California, the central plains and Texas, when and why it happens, and how much of it batteries might have saved.
 - The graduate student, who would click: It keeps count of how much power California, Texas and the Plains states could have got from wind and sun but turned away, and lets you look up when it happened, the reason, and roughly what it would have sold for.
+- The grid engineer, who would click: It reports how much wind and solar output was held back on the California, SPP and Texas systems, at which hours and for what cause, what it would have sold for, and how much of it batteries could have stored.

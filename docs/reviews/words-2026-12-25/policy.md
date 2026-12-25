@@ -12,7 +12,7 @@ A visitor asks: Which energy rules and laws are coming, and can I still have a s
 | 72.4 | under the title: the view a visitor lands on | The monitor | Rules, and what comes next | |
 | 72.5 | under the title: the second view | What changed this week | New this week | |
 | 72.6 | under the title: the third view, which a visitor finds closed | Every action, scored | Every federal document, rated | |
-| 72.7 | beside the views | Method, sources and gaps | How this was worked out, and what is missing | |
+| 72.7 | beside the views | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 72.8 | Rules, and what comes next: on a phone, over the list | Filters; Hide the filters | Choose what to see; Hide the choices | |
 | 72.9 | Rules, and what comes next: the names of the lists to tick | Body; Instrument; Status; Sector; Grid; State | Agency; Kind of document; Status; Subject; Grid operator; State | |
 | 72.10 | Rules, and what comes next: the choices under Status | Proposed; Final; In effect; Stayed; Vacated; Withdrawn; Filed; Open for comment; Scheduled; Issued; Announced | Proposed; Final; In effect; Withdrawn; Filed; Open for comment; Scheduled; Issued; Announced | |
@@ -70,14 +70,14 @@ A visitor asks: Which energy rules and laws are coming, and can I still have a s
 - comment: a letter anyone may send an agency before it decides
 - proposed rule: a rule an agency has drafted and must ask the public about
 - case: one matter before an agency, under one file number, with all its documents
-- FERC: Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states
+- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
 - NRC: Nuclear Regulatory Commission, which licenses the nation's nuclear plants
 - EPA: Environmental Protection Agency, which sets the limits on pollution
 - DOE: Department of Energy, which sets energy policy and licenses exports of power and gas
 - BLM: Bureau of Land Management, which leases federal land for oil, gas and solar
-- CPUC: California Public Utilities Commission, which sets what the state's utilities may charge
+- CPUC: California Public Utilities Commission, which sets what the state's private utilities may charge
 - large users: datacenters, factories and others whose demand is as big as a town's
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - importance: an AI model's rating from zero to ten, by rules we wrote
 - AI model: a computer program trained to read and write text
 

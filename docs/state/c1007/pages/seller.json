@@ -657,8 +657,8 @@
    "kind": "box",
    "today": "Hurdle rate, percent a year",
    "at": "site/lib/seller/finance.ts:106",
-   "new": "Return the owners ask for, percent a year",
-   "why": "As on the battery page."
+   "new": "Return the owners ask for (hurdle rate), percent a year",
+   "why": "The plain words, and the trade's in brackets."
   },
   {
    "where": "Costs and debt, a box",
@@ -801,8 +801,8 @@
    "kind": "heading",
    "today": "What matters most",
    "at": "site/app/cost-of-power/seller/page.tsx:430",
-   "new": "What matters most",
-   "why": "Kept."
+   "new": "Which setting moves the result most",
+   "why": "Two readers of the datacenter page called 'What matters most' a magazine heading. The same words on the battery page."
   },
   {
    "where": "the two heads of its table",
@@ -896,7 +896,7 @@
   },
   {
    "term": "reserves",
-   "means": "standby power a grid operator pays for to keep the grid steady"
+   "means": "standby power, and fine adjustments, that a grid operator pays for"
   },
   {
    "term": "net present value",
@@ -916,7 +916,7 @@
   },
   {
    "term": "fixed yearly costs (fixed O&M)",
-   "means": "staff and upkeep, paid whether it runs or not; not fuel, not debt"
+   "means": "what operating, maintaining and insuring it costs each year, used or not"
   },
   {
    "term": "federal tax credit for producing",
@@ -1068,7 +1068,7 @@
    "when": "how to read the chart What matters most",
    "today": "Each row moves one assumption of scenario A down and up by the step named, holds the others, and draws where NPV lands from the scenario's own NPV (the line); the longest bars are the assumptions that matter most.",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:341",
-   "new": "Each row changes one setting of scenario {A}, down and up by the step beside its name, and leaves the rest alone. The longer the bar, the more that setting matters.",
+   "new": "Each row changes one setting of scenario {A}, down and up by the step beside its name, and leaves the rest alone. The longer the bar, the more that setting moves the result.",
    "why": "As on the battery page."
   },
   {

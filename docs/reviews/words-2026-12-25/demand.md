@@ -38,7 +38,7 @@ A visitor asks: Where is electricity use growing fastest in the United States?
 | 34.30 | California only | California across the break of December 2025 | Did the federal count of California change in December 2025 | |
 | 34.31 | California only, the table | The second over the first | After, as a share of before | |
 | 34.32 | under the title | the interconnection queue | projects waiting to connect | |
-| 34.33 | under the title | Method, sources and gaps | Sources, method and what is missing | |
+| 34.33 | under the title | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 34.34 | Message: the sentence over the three figures | average demand went from MW to MW, a change of percent, and its highest hour from MW to MW | {grid} used {percent} percent more electricity in {year} than in 2019. Its busiest hour grew {percent} percent, to {mw} MW. A hot or a cold year moves both: the weather is not taken out here. | |
 | 34.35 | Message: under that sentence | Weather is not removed. Growth with the weather taken out is the second view; it is measured against the mean of to, not against alone | Without the weather shows how much of the growth a hot or cold year explains. | |
 | 34.36 | Message: under that sentence, on sales | Demand at the grid is not retail sales. | This counts what the grid delivered, hour by hour. Sales by state counts what customers were billed for, month by month. The two are close and never the same. | |
@@ -57,12 +57,12 @@ A visitor asks: Where is electricity use growing fastest in the United States?
 
 **Defined on this page, on pointing at the word:**
 
-- demand: the power customers are using at one moment
+- demand: the power the grid has to supply, averaged over each hour
 - average hour: a year's electricity divided by its hours
 - busiest hour: the hour of the year when customers used the most power
 - grid: here, the area one grid operator runs, such as Texas or California
 - Lower 48: the United States without Alaska and Hawaii
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - median: the middle value, with half of the others above it and half below

@@ -453,8 +453,8 @@
    "kind": "column",
    "today": "Load zone; Bought in; Twelve months; USD per MWh",
    "at": "site/app/datacenters/PowerSide.tsx:93",
-   "new": "Area; Prices of; Twelve months; USD per MWh",
-   "why": "'Prices of' says day-ahead or real-time, as on the calculators."
+   "new": "Area; Which price; Twelve months; USD per MWh",
+   "why": "The column says day-ahead or real-time."
   },
   {
    "where": "once the sites may be shown: the first large figure",

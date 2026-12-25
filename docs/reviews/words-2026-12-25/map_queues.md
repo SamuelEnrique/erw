@@ -31,32 +31,32 @@ A visitor asks: What became of the requests to join one grid, year by year?
 | 45.23 | the table | Entry year; Entered; Operating; Withdrawn; Still waiting | Year of request; Requests; Running; Dropped out; Still waiting | |
 | 45.24 | the table | Status not stated; Withdrawn, share of entered; Median wait, years | Not known; Dropped out, percent; Median years from request to running | |
 | 45.25 | the table | Waits counted; MW entered | Requests that median counts; MW asked for | |
-| 45.26 | on the last of those | (nothing) | MW here: the most each plant could put out at once, not its average. | |
+| 45.26 | on the last of those | (nothing) | MW here: the most each plant could put out, not its average. | |
 | 45.27 | under the table | A position with no queue date is in no year (the table's header counts them). A recent year's positions have had less time to reach operation or to be withdrawn: its shares are not final. | A request with no date on the list is in no year. | |
 | 45.28 | the source line at the foot | Derived by the ERW from the six ISOs' queue tables | Counted by ERW from each grid operator's own list | |
 | 45.29 | Message: the grid operator's list may not be shown | {label}'s queue is held: {LICENSE_NEEDED}. Its figures are not shown. | {Place}'s own list is not shown without its publisher's permission. Berkeley Lab's yearly count for {place} is free to see, on the page of the whole country. | |
-| 45.30 | Message: the figures could not be read | The table could not be read, so no number is shown{read && !read.ok ? `: ${read.reason}` : ""}. | These figures did not arrive. Reload the page in a few minutes. | |
+| 45.30 | Message: the figures could not be read | The table could not be read, so no number is shown{read && !read.ok ? `: ${read.reason}` : ""}. | These figures did not load. Reload the page in a minute. | |
 | 45.31 | Message: no year has a figure for the grid chosen | No year is held for {label}. | We have no figure for {place} yet. Pick another grid operator. | |
 | 45.32 | Message: a cell the grid operator's list cannot fill | not held | not published | |
 
 **Defined on this page, on pointing at the word:**
 
-- interconnection queue: projects waiting for permission to connect to the grid
+- interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - request: an application to connect a plant or battery; one plant may have several
 - dropped out (withdrawn): taken off the list by its developer, or struck off by the grid operator
 - running (operating): built and at work, by the grid operator's own list
 - still waiting: on the list, neither running nor dropped out; some are on hold
 - developer: a company that finds sites, builds on them, and often sells them on
-- megawatt (MW): one million watts of power, the average use of about eight hundred US homes
+- megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - median: the middle value, with half of the others above it and half below
-- grid operator: the body that runs a region's power system and its market
+- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 
