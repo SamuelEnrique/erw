@@ -2,6 +2,9 @@
 
 For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.
 
+**The four `/demos` pages are public today, and each film says something that is not so.** No film has to come down: one line under each makes it true, and the three lines are written in rows C1003-71 to 73.
+**The branch `wip/c970-demos`, which waits for your word, would print two of the same faults as text. It should not land as written.**
+
 **The one to read first: Generators (`/cost-of-power/seller`) should not open as it stands.** You said yes to it on 22 December. Its solar figures divide one set of plants' output by
 another set's size: a Texas solar plant is shown producing and earning about a fifth too much, a California one about an eighth too little. Three separate counts agree. Texas wind, the battery
 and the gas peaker are sound. The mend is row C1003-19.
@@ -14,7 +17,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
 
-**So far: 12 read. Right: 0. Right with a named mend: 9. Do not open: 3.**
+**So far: 14 read. Right: 0. Right with a named mend: 11. Do not open: 3.**
 
 ## One line a page
 
@@ -32,10 +35,33 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/datacenters` | **Right with a named mend** | Two utilities with signed load are shown as "none stated" (C1003-46); Five companies with figures are left out and not named (C1003-47); Kentucky Power is given another company's tariff (C1003-48) |
 | `/cost-of-power?view=allgrids and view=grids` | **Right with a named mend** | Rebuild `headroom.json` before it opens (C1003-57) |
 | `/grid?grid=spp` | **Right with a named mend** | No grid page may open before C1003-65 is mended |
+| `/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)` | **Right with a named mend** | One line under each film makes it true; no film has to come down (C1003-71 to 73) |
+| `/cost-of-power` | **Right with a named mend** | Choosing 2026 charges ten months as a whole year, for twenty years (C1003-75); "Off in the 100 most expensive hours of each year" (C1003-76); A method note prints figures of prices held for a license (C1003-81) |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (9)
+### A main figure or sentence is wrong (13)
+
+**C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
+
+- It says: Turns off in the 100 most expensive hours of each year: USD 31.80 per MWh, 2.27 saved, 4.37 "if perfectly foreseen"
+- Right: The load follows a rule on day-ahead prices, and 38 of its 100 hours are among the 100 dearest. The true 100 give 30.10, 3.97 saved; the "foreseen" figure turns off 125 hours.
+- Cause: `site/lib/datacenter.ts:280`, and `weights()`, whose 100 hours start again each calendar year. Also `/cost-of-power` and `/start`.
+- Mend: Under the film: "The load follows a rule using day-ahead prices; it caught 38 of the 100 dearest hours. Avoiding all 100 would give USD 30.10. The foreseen figure turns off 125 hours." Then the tool's own sentence.
+
+**C1003-72. Public now, the network film: California's imports are short of EIA's total** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
+
+- It says: Net imports 6,337 MW at 17:00 and 6,740 MW at 18:00 (28.52 percent of demand)
+- Right: 6,931 and 7,434 (31.46 percent), by California's own filing. Every other figure of the film stands.
+- Cause: As C1003-41: Arizona's report of one tie is read (1,646 MW), not California's (2,329).
+- Mend: Under the film: "California's net imports here use some neighbors' reports. The California operator's own report to EIA is higher: 6,931 MW at 17:00 and 7,434 MW at 18:00 (31.46 percent of demand).".
+
+**C1003-73. Public now, the battery film: "earned" is a model, and the plant loses money** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
+
+- It says: Earned USD 80.40 per kW; covered its debt 2.58 times
+- Right: A model that knows each price ahead (the last case is a day-ahead schedule), with debt at 20 percent of cost. Over 20 years at the page's own costs all three cases lose: USD 58.4, 24.6 and 28.4 million after tax, for 100 MW.
+- Cause: The film was made before the tool's words became "would have earned" (22 December).
+- Mend: Under the film: "A model, not a real battery; the first two results know every price ahead. Debt is 20 percent of cost. Over 20 years at these revenues, all three lose money.".
 
 **C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
 
@@ -86,6 +112,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: EIA repeats whole hours for days (243 hours in January 2026), and `flags()` (`warehouse/derived/mix_profile.py:245`) counts them as real. Also the clean view, `/cost-of-power/seller`, the Central region and `carbon_intensity_monthly`.
 - Mend: **A choice for Samuel:** SPP's own file for the shares (better), or leave repeated hours out, which blanks five of the last 14 months.
 
+**C1003-75. Choosing 2026 charges ten months as a whole year, for twenty years** (`/cost-of-power`)
+
+- It says: A year's energy: USD 24.91 million; present value USD 218.02 million
+- Right: 29.91 and about 261.8. Three labels also say "last twelve months" for any window chosen.
+- Cause: `site/app/cost-of-power/model.ts:81` (k = 1); fixed words in `LoadScenarios.tsx`. By reading, the same in `seller/model.ts` and `battery/Scenarios.tsx:96`.
+- Mend: Scale by the hours held, and take the labels from the window.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -100,7 +133,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (30)
+### A statement is untrue (31)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -108,6 +141,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The cap was 9,000 and Responsive Reserve cleared above it in 114 of 120 hours, up to 25,674. Prices are now held to the cap, 5,000, falling to 2,000 after 12 hours: the week would pay at most about 1,274 per kW. The page's lifetime value goes from -58.4 to +33.2 million with one repeat as printed, and stays below zero (-20.8) when capped.
 - Cause: `site/app/cost-of-power/battery/page.tsx:248`, `finance.ts:96`, `Scenarios.tsx:365`.
 - Mend: Say the prices went far above the cap; show the capped figure, or say beside it that today's rules forbid it.
+
+**C1003-76. "Off in the 100 most expensive hours of each year"** (`/cost-of-power`)
+
+- It says: Off in the 100 most expensive hours of each year: USD 31.66 against 33.93
+- Right: The figures are right and the words are not: the hours are picked from day-ahead prices and 38 are among the 100 dearest. Hindsight with 100 hours saves 4.04, not 2.27; the page's "foreseen" 4.34 uses 119 hours.
+- Cause: `model.ts:170`, `site/lib/datacenter.ts:33` and `:280`, as C1003-71.
+- Mend: "Off in up to 100 hours a year, chosen from day-ahead prices".
 
 **C1003-31. Records set on days when the data was misfiled** (`/grid?grid=ercot`)
 
@@ -312,7 +352,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (16)
+### A date, a label or a small sum is wrong (21)
+
+**C1003-81. A method note prints figures of prices held for a license** (`/cost-of-power`)
+
+- It says: Nothing to a visitor today; `/data/methods` is in review
+- Right: None. The lines are in `runs/c1003/held_page_files.md` on lab-desktop, not here.
+- Cause: The held-data check does not know them, and `coverage.csv` still marks the tables public.
+- Mend: Take the figures out before `/data/methods` opens, and the differences that give them back.
 
 **C1003-61. Capacity "coming" is counted from a past month** (`/cost-of-power?view=allgrids and view=grids`)
 
@@ -327,6 +374,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 498 of 744 hours for ERCOT, 496 for California, 378 for SPP, unsaid. The newest month held for all is October.
 - Cause: `GridsView.tsx:119`, and the three "cheapest hour" lines.
 - Mend: The newest month at least 90 percent held.
+
+**C1003-77. "The last twelve months" of Price years are a month behind the headline** (`/cost-of-power`)
+
+- It says: The last twelve months, November 2025 to October 2026: 34.07 ... the page's own figure
+- Right: 33.93, to November; 27 of 33 choices are behind.
+- Cause: `price_years_by_window` was last built by hand on 27 November, as C1003-20 and C1003-26.
+- Mend: Put it in the daily run.
+
+**C1003-78. Two Texas delivery charges are out of date** (`/cost-of-power`)
+
+- It says: TNMP 7.09, CenterPoint 7.67
+- Right: 7.88, and 7.77 since a refund ended on 13 November; the commission's reports of 1 December.
+- Cause: The table was read on 7 October with TNMP's sheet of September 2025 (`texas_delivery_charges.py:147`). Also the hover at `AllGridsView.tsx:172`, and `tables.csv`.
+- Mend: Read the commission's reports, or print the dates.
 
 **C1003-63. "The last 90 days" ended on 20 November** (`/cost-of-power?view=allgrids and view=grids`)
 
@@ -369,6 +430,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The live table holds none of California's ten. Eight can now be computed from CAISO's own supply (May 2020: 111.1).
 - Cause: `YourGrid.tsx:293`, `Emissions.tsx:93`; the list, `carbon_left_out.json`, is of 5 October.
 - Mend: "No whole-month figure", and build the list again.
+
+**C1003-79. The hourly CO2 lacks 98 hours** (`/cost-of-power`)
+
+- It says: 9,994 hours, 306.08 kg per MWh
+- Right: 10,092 and 306.19.
+- Cause: Likely, not seen: `site/lib/supabase.ts` keeps each 1,000 rows apart while the table's window slides.
+- Mend: Read between fixed dates.
+
+**C1003-80. Day-ahead prices of the six ERCOT hubs lack 7 and 8 November** (`/cost-of-power`)
+
+- It says: Hub day-ahead stops at October: HB_NORTH 34.77
+- Right: 34.54 to November, once the two days are in.
+- Cause: The two days are in ERCOT's workbook on the machine and not in the table. Also C1003-64, and by search the battery page, `/prices/compare` and the board.
+- Mend: **A question for Samuel:** the default since 17 November is not to fill them, because the path to them was closed. ERCOT's yearly workbook, already on the machine, holds them now: may they be filled from it? Until then, say that two days are missing.
 
 **C1003-40. Regions count authorities that closed years ago** (`/grid (the Lower 48)`)
 
@@ -426,7 +501,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (15)
+### True, and unclear (17)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -532,3 +607,17 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 71 of them, 14,054 MW, are in SPP's western expansion; demand, mix and price leave that area out.
 - Cause: `docs/grids/spp.md`; the queue's note in `YourGrid.tsx`.
 - Mend: One sentence in each.
+
+**C1003-74. The datacenter film's GPU figures are on an older power per GPU** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
+
+- It says: USD 0.0691 and 0.0645 per GPU-hour; 49,310 GPUs (1.3 kW each, which the film states)
+- Right: 0.0678, 0.0633 and 50,277 at the 1.275 kW the tool uses since 4 December.
+- Cause: The film is older than the change.
+- Mend: A clause, or the next recording.
+
+**C1003-82. "3 agree within USD 1" names no grid, and Texas is not one** (`/cost-of-power`)
+
+- It says: 3 agree within USD 1
+- Right: Two are California's and one New England's, day-ahead peak hours, January to September. The summer peaks also leave out 2021, unsaid.
+- Cause: `crossWords` in `crosschecks.ts:70`.
+- Mend: Name them; one clause for 2021.

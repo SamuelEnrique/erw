@@ -88,6 +88,21 @@
    "why": "No grid page may open before C1003-65 is mended",
    "counts": "Every monthly share and share record agrees with EIA's file (720 shares, 88 carbon-free months), and the queue and batteries with theirs. The fault is in EIA's file, which repeats hours. The western area is in no total of demand, mix or price. Not worked: the Stress, Availability and Forecasts views",
    "publisher": "EIA's API (demand, forecast, nine fuels, net export of 509 MW, all equal); SPP's own five-minute mix (October 2025 to November 2026: apart by up to 6 points where EIA repeats); SPP's own forecast"
+  },
+  {
+   "slug": "demos",
+   "page": "/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)",
+   "verdict": "right with a named mend",
+   "why": "One line under each film makes it true; no film has to come down (C1003-71 to 73)",
+   "counts": "141 figures on screen, 138 worked out again and equal; the other three are splits of a tied total",
+   "publisher": "EIA's own totals for California, 26 November (apart), its demand and 11 ties (equal), Texas on 15 February 2021 (equal to 1 MW); 1,488 hours of California's day-ahead prices (equal); the Texas commission's transmission rate (equal). ERCOT's site could not be read"
+  },
+  {
+   "slug": "datacenters_pay",
+   "page": "/cost-of-power",
+   "verdict": "right with a named mend",
+   "counts": "The headline (USD 33.93 per MWh flat, USD 29.72 million for 100 MW), all years, summer peaks and yearly CO2 agree; 419,784 hours of prices, 38 of 38 figures of ERCOT's report, 72 of 72 statement megawatts. The price is a flat load's and the page says so. Not worked: what the rules in motion say, the GPU and overhead defaults",
+   "publisher": "The Texas commission's rates of 1 December 2026 (Oncor 8.81 and AEP 8.39 equal, two others apart), EIA's Texas industrial price for July 2026 (equal). ERCOT's site could not be read, so the last twelve months' price is not checked against ERCOT"
   }
  ],
  "faults": [
@@ -906,6 +921,148 @@
    "cause": "`docs/grids/spp.md`; the queue's note in `YourGrid.tsx`",
    "mend": "One sentence in each",
    "test": "Both name the western area"
+  },
+  {
+   "id": 71,
+   "slug": "demos",
+   "rank": 1,
+   "order": 0,
+   "title": "Public now, the datacenter film: \"the 100 most expensive hours\" are not",
+   "says": "Turns off in the 100 most expensive hours of each year: USD 31.80 per MWh, 2.27 saved, 4.37 \"if perfectly foreseen\"",
+   "right": "The load follows a rule on day-ahead prices, and 38 of its 100 hours are among the 100 dearest. The true 100 give 30.10, 3.97 saved; the \"foreseen\" figure turns off 125 hours",
+   "cause": "`site/lib/datacenter.ts:280`, and `weights()`, whose 100 hours start again each calendar year. Also `/cost-of-power` and `/start`",
+   "mend": "Under the film: \"The load follows a rule using day-ahead prices; it caught 38 of the 100 dearest hours. Avoiding all 100 would give USD 30.10. The foreseen figure turns off 125 hours.\" Then the tool's own sentence",
+   "test": "The line holds 38, 30.10 and 125, equal to a recount"
+  },
+  {
+   "id": 72,
+   "slug": "demos",
+   "rank": 1,
+   "order": 0.1,
+   "title": "Public now, the network film: California's imports are short of EIA's total",
+   "says": "Net imports 6,337 MW at 17:00 and 6,740 MW at 18:00 (28.52 percent of demand)",
+   "right": "6,931 and 7,434 (31.46 percent), by California's own filing. Every other figure of the film stands",
+   "cause": "As C1003-41: Arizona's report of one tie is read (1,646 MW), not California's (2,329)",
+   "mend": "Under the film: \"California's net imports here use some neighbors' reports. The California operator's own report to EIA is higher: 6,931 MW at 17:00 and 7,434 MW at 18:00 (31.46 percent of demand).\"",
+   "test": "The line holds both of EIA's totals"
+  },
+  {
+   "id": 73,
+   "slug": "demos",
+   "rank": 1,
+   "order": 0.2,
+   "title": "Public now, the battery film: \"earned\" is a model, and the plant loses money",
+   "says": "Earned USD 80.40 per kW; covered its debt 2.58 times",
+   "right": "A model that knows each price ahead (the last case is a day-ahead schedule), with debt at 20 percent of cost. Over 20 years at the page's own costs all three cases lose: USD 58.4, 24.6 and 28.4 million after tax, for 100 MW",
+   "cause": "The film was made before the tool's words became \"would have earned\" (22 December)",
+   "mend": "Under the film: \"A model, not a real battery; the first two results know every price ahead. Debt is 20 percent of cost. Over 20 years at these revenues, all three lose money.\"",
+   "test": "The line holds \"model\" and \"lose money\""
+  },
+  {
+   "id": 74,
+   "slug": "demos",
+   "rank": 4,
+   "title": "The datacenter film's GPU figures are on an older power per GPU",
+   "says": "USD 0.0691 and 0.0645 per GPU-hour; 49,310 GPUs (1.3 kW each, which the film states)",
+   "right": "0.0678, 0.0633 and 50,277 at the 1.275 kW the tool uses since 4 December",
+   "cause": "The film is older than the change",
+   "mend": "A clause, or the next recording",
+   "test": "None needed while the film states its 1.3 kW"
+  },
+  {
+   "id": 75,
+   "slug": "datacenters_pay",
+   "rank": 1,
+   "order": 7.5,
+   "title": "Choosing 2026 charges ten months as a whole year, for twenty years",
+   "says": "A year's energy: USD 24.91 million; present value USD 218.02 million",
+   "right": "29.91 and about 261.8. Three labels also say \"last twelve months\" for any window chosen",
+   "cause": "`site/app/cost-of-power/model.ts:81` (k = 1); fixed words in `LoadScenarios.tsx`. By reading, the same in `seller/model.ts` and `battery/Scenarios.tsx:96`",
+   "mend": "Scale by the hours held, and take the labels from the window",
+   "test": "2026 gives about 8,760 MWh per MW"
+  },
+  {
+   "id": 76,
+   "slug": "datacenters_pay",
+   "rank": 2,
+   "order": 1,
+   "title": "\"Off in the 100 most expensive hours of each year\"",
+   "says": "Off in the 100 most expensive hours of each year: USD 31.66 against 33.93",
+   "right": "The figures are right and the words are not: the hours are picked from day-ahead prices and 38 are among the 100 dearest. Hindsight with 100 hours saves 4.04, not 2.27; the page's \"foreseen\" 4.34 uses 119 hours",
+   "cause": "`model.ts:170`, `site/lib/datacenter.ts:33` and `:280`, as C1003-71",
+   "mend": "\"Off in up to 100 hours a year, chosen from day-ahead prices\"",
+   "test": "No label of the rule says \"most expensive hours of each year\""
+  },
+  {
+   "id": 77,
+   "slug": "datacenters_pay",
+   "rank": 3,
+   "order": 7,
+   "title": "\"The last twelve months\" of Price years are a month behind the headline",
+   "says": "The last twelve months, November 2025 to October 2026: 34.07 ... the page's own figure",
+   "right": "33.93, to November; 27 of 33 choices are behind",
+   "cause": "`price_years_by_window` was last built by hand on 27 November, as C1003-20 and C1003-26",
+   "mend": "Put it in the daily run",
+   "test": "It equals the headline"
+  },
+  {
+   "id": 78,
+   "slug": "datacenters_pay",
+   "rank": 3,
+   "order": 8,
+   "title": "Two Texas delivery charges are out of date",
+   "says": "TNMP 7.09, CenterPoint 7.67",
+   "right": "7.88, and 7.77 since a refund ended on 13 November; the commission's reports of 1 December",
+   "cause": "The table was read on 7 October with TNMP's sheet of September 2025 (`texas_delivery_charges.py:147`). Also the hover at `AllGridsView.tsx:172`, and `tables.csv`",
+   "mend": "Read the commission's reports, or print the dates",
+   "test": "Each equals the newest report"
+  },
+  {
+   "id": 79,
+   "slug": "datacenters_pay",
+   "rank": 3,
+   "order": 38,
+   "title": "The hourly CO2 lacks 98 hours",
+   "says": "9,994 hours, 306.08 kg per MWh",
+   "right": "10,092 and 306.19",
+   "cause": "Likely, not seen: `site/lib/supabase.ts` keeps each 1,000 rows apart while the table's window slides",
+   "mend": "Read between fixed dates",
+   "test": "A mix of old and new parts gives each hour once"
+  },
+  {
+   "id": 80,
+   "slug": "datacenters_pay",
+   "rank": 3,
+   "order": 39,
+   "title": "Day-ahead prices of the six ERCOT hubs lack 7 and 8 November",
+   "says": "Hub day-ahead stops at October: HB_NORTH 34.77",
+   "right": "34.54 to November, once the two days are in",
+   "cause": "The two days are in ERCOT's workbook on the machine and not in the table. Also C1003-64, and by search the battery page, `/prices/compare` and the board",
+   "mend": "**A question for Samuel:** the default since 17 November is not to fill them, because the path to them was closed. ERCOT's yearly workbook, already on the machine, holds them now: may they be filled from it? Until then, say that two days are missing",
+   "test": "No operating day is missing"
+  },
+  {
+   "id": 81,
+   "slug": "datacenters_pay",
+   "rank": 3,
+   "order": 4,
+   "title": "A method note prints figures of prices held for a license",
+   "says": "Nothing to a visitor today; `/data/methods` is in review",
+   "right": "None. The lines are in `runs/c1003/held_page_files.md` on lab-desktop, not here",
+   "cause": "The held-data check does not know them, and `coverage.csv` still marks the tables public",
+   "mend": "Take the figures out before `/data/methods` opens, and the differences that give them back",
+   "test": "No line of a method note gives a held grid's price"
+  },
+  {
+   "id": 82,
+   "slug": "datacenters_pay",
+   "rank": 4,
+   "title": "\"3 agree within USD 1\" names no grid, and Texas is not one",
+   "says": "3 agree within USD 1",
+   "right": "Two are California's and one New England's, day-ahead peak hours, January to September. The summer peaks also leave out 2021, unsaid",
+   "cause": "`crossWords` in `crosschecks.ts:70`",
+   "mend": "Name them; one clause for 2021",
+   "test": "The sentence names each grid that agrees"
   }
  ]
 }
