@@ -1,0 +1,1 @@
+cd /c/Users/lossa/Documents/erw-c1002; cp runs/c1002/tsconfig.geo.json site/tsconfig.geo.tmp.json; (cd site; node --max-old-space-size=1900 node_modules/typescript/bin/tsc --noEmit -p tsconfig.geo.tmp.json > ../runs/c1002/tsc.out 2>&1; echo tsc=$?); rm site/tsconfig.geo.tmp.json; grep "error TS" runs/c1002/tsc.out | cut -c1-300 | head

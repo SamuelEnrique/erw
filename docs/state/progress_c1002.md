@@ -50,3 +50,8 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 17:49 UTC. s44055 to s44062 (16:29 to 17:12 UTC): geothermal's keys in place of gray lines, pass 8 read and mended; the tool pages' fifth pass; stills pass10 and look-latest.
 - 17:49 UTC. s44063 to s44067 (17:22 to 17:49 UTC): geothermal passes 9 and 10 read by six fresh readers and mended; the tool pages' sixth pass; thesis_passes.md, look_pages.md and the review page brought up to date. The last scores of geothermal are 6.5, 7.5 and 7, 6.5, before the mends.
 - 21:15 UTC, 25 December. s44100: second window. Inputs read, AI power's data copied in, the return sum written and equal to the thesis's eight cases; the laptop slept from 11:18 to 21:09 UTC; stopped at the deadline.
+- 21:12 UTC, 25 December. Samuel lifted the stop: the window goes on to 07:00 UTC on 26 December, five steps in the same order.
+- 21:38 UTC. s44101 and s44102: step 1. The shared chart parts, then the twenty AI power pages drawn by helpers four pages each, pushed as they came; the first full version is `572df66a06`; the browser check passes at both widths from 21:44.
+- 22:15 UTC. s44103 and s44104: step 2, geothermal version 7 in place of the draft, 22 pages, tests on version 7; step 3, the theses and the fifteen tools in the front's masthead, colophon and type at its pass 48 (`ee17ce0ae6`); chain 1001's later passes have not changed those files.
+- 22:45 UTC. s44105 to s44107: step 4, AI power pass 1 read by three (7; 7.5 and 6.5; 6) and mended; the review page rewritten, a still of every page.
+- 23:05 UTC. s44108: AI power pass 2 read by three (7; 7.5 and 6.5; 7) and mended; browser check passes at both widths; pass 3's three readers sent out at 23:09.
