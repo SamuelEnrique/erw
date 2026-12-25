@@ -3,7 +3,7 @@
 import type { Metadata } from "next";
 import { Grid } from "./Grid";
 import { Note, Sheet } from "./Sheet";
-import { big, borders, clean, day, dayYear, hours, lead, links, list, map, n0, n1, plural, why, records, regions, whose, the, us, usDemand, week } from "./facts";
+import { big, borders, clean, day, dayYear, hours, lead, links, list, map, n0, n1, nameOf, plural, why, records, regions, gaps, whose, the, us, usDemand, week } from "./facts";
 import { exchanges, span } from "../front/facts";
 import "./grid.css";
 
@@ -13,7 +13,7 @@ const WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eigh
 const and = (a: string[]) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join(", ")} and ${a.at(-1)}`);
 
 export default function Page() {
-  const { from, over, usual, to, back, takers, most, all } = lead, peak = usDemand.indexOf(Math.max(...usDemand));
+  const { from, over, usual, ago, to, back, takers, most, all } = lead, peak = usDemand.indexOf(Math.max(...usDemand));
   const large = exchanges[0], ids = (x: { id: string }) => x.id.split("-") as [string, string], M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], upto = M[Number(borders.to.slice(5, 7)) - 1];
   const cNow = borders.canada[borders.canada.length - 1], cWas = borders.canada[borders.canada.length - 2], tall = Math.max(...borders.moved.flatMap((r) => r.v.map((v) => Math.abs(v ?? 0)))), canTop = Math.max(...borders.canada), half = Math.ceil(borders.large.length / 2);
   const signed = (v: number | null) => (v === null ? "" : Math.abs(v) < 0.05 ? "0.0" : n1(v).replace("-", "\u2212"));
@@ -21,7 +21,7 @@ export default function Page() {
   return (
     <Sheet at="/grid" title="The Grid" line={<>Who makes the country&rsquo;s power, who uses it and who sends it to whom, hour by hour</>}
       notes={[
-        <>Each hour&rsquo;s power as the grid operators report it to EIA, the federal energy agency, on Form EIA&#8209;930, {span(week.from, week.to)} {week.to.slice(0, 4)}, midnight to midnight, Eastern time. What a region sends or takes adds up the ties between pairs of operators, each tie from one side&rsquo;s report. EIA counts power made, power used and power sent separately, so the three do not balance.{over && <> One plant is known to be over-reported: EIA rates {over.plant}, the Southwest&rsquo;s only nuclear plant, at {over.mw.toLocaleString("en-US")} megawatts in winter, and in {over.hours} of the week&rsquo;s {hours.length} hours the reports gave it more, up to {over.most.toLocaleString("en-US")}.</>}</>,
+        <>Each hour&rsquo;s power as the grid operators report it to EIA, the federal energy agency, on Form EIA&#8209;930, {span(week.from, week.to)} {week.to.slice(0, 4)}, midnight to midnight, Eastern time. What a region sends or takes adds up the ties between pairs of operators, each tie from one side&rsquo;s report. EIA counts power made, power used and power sent separately, so the three do not balance{gaps.length > 0 && <>; the largest gaps this week were {and(gaps.slice(0, 3).map((g) => `${the(g.name)}\u2019s, ${n1(Math.abs(g.gw))} gigawatts ${g.gw < 0 ? "short" : "over"}`))}, and the reports do not say why</>}.{borders.doubt.length > 0 && <> &dagger; On the map: the two sides&rsquo; reports of that border are more than a third apart this year, so take its figure as one side&rsquo;s word ({and(borders.doubt.map((k) => k.split("-").map((x) => the(nameOf(x))).join(" and ")))}).</>}{ago.length === 2 && <> A year before, the two sides put the headline&rsquo;s border at {n1(Math.min(...ago))} and {n1(Math.max(...ago))}; {n1(usual!)} is the mean.</>}{over && <> One plant is known to be over-reported: EIA rates {over.plant}, the Southwest&rsquo;s only nuclear plant, at {over.mw.toLocaleString("en-US")} megawatts in winter, and in {over.hours} of the week&rsquo;s {hours.length} hours the reports gave it more, up to {over.most.toLocaleString("en-US")}.</>}</>,
         <>A region&rsquo;s use is the sum of its operators&rsquo; reports, and is missing when one of them is.{list.filter((r) => r.missing > 0).length > 0 && <> This week that left out {and(list.filter((r) => r.missing > 0).map((r) => `${n0(r.missing)} hours of ${the(r.name)}`))}; averages are over the hours held, so the regions do not add up to the Lower 48.</>} The Lower 48 is EIA&rsquo;s own total, and the thirteen regions are EIA&rsquo;s, drawn on the map as it draws them.</>,
         <>Shares are of the six named sources. &ldquo;Everything else&rdquo; is oil, geothermal, waste and what operators put under other. Storage is below zero while it fills. California&rsquo;s main grid puts its batteries under other, which is why that band falls below zero there at midday; New York and the Mid&#8209;Atlantic do not list storage. Panels on rooftops are not counted.</>,
         <>A record is the highest hour of use since July 2018, when EIA&rsquo;s hourly count begins, to {dayYear(records.to)}. Days are local.</>,
@@ -30,10 +30,10 @@ export default function Page() {
       ]}
       tables={<p>Hours: <code>eia930_region_fuel_hourly</code>, <code>eia930_ba_demand_hourly</code>, <code>eia930_all_interchange</code>, <code>eia930_all_demand</code>, <code>eia930_all_generation</code>. Years and records: the same, with <code>interchange_pair_monthly</code>. Outlines: <code>ba_boundaries</code>. The regions are the thirteen of EIA&rsquo;s hourly grid monitor.</p>}>
       <div id="lead" className="f-wrap g-head">
-        <div><p className="f-kicker">The last whole week, {span(week.from, week.to)}</p><h2 className="f-head">{big(the(to.name))} drew {n1(to.gw)} gigawatts from {the(from.name)}{Math.abs(to.gw / usual - 1) >= 0.05 ? <>, {n0(100 * Math.abs(to.gw / usual - 1))}% {to.gw > usual ? "more" : "less"} than this year&rsquo;s average</> : <>, about this year&rsquo;s average</>}</h2></div>
+        <div><p className="f-kicker">The last whole week, {span(week.from, week.to)}</p><h2 className="f-head">{big(the(to.name))} drew {n1(to.gw)} gigawatts from {the(from.name)}{usual !== null && (Math.min(...ago.map((v) => Math.abs(to.gw - v))) > 0.3 ? <>, {to.gw > usual ? "up" : "down"} from {n1(usual)} in the same week of {Number(records.year) - 1}</> : <>, about what it drew in the same week of {Number(records.year) - 1}</>)}</h2></div>
         <p className="f-deck">{big(the(from.name))} made {n1(from.made)} gigawatts, used {n1(from.use)}{back ? <> and took in {n1(-back.gw)} from {the(back.name)}</> : null}. {Cap(WORD[takers.length])} of the thirteen regions took in more power than they sent.<Note n={1} /> {big(the(most.name))} made the most, {n0((100 * most.made) / all)}% of the country&rsquo;s.</p>
       </div>
-      <Grid regions={list} places={regions} us={us} hours={hours} demand={usDemand} links={links} map={{ outline: map.outline, states: map.states }} story={from.id} largest={ids(large)} start={peak} title={`Power between regions, ${span(week.from, week.to)}`} listed={exchanges.slice(0, 8).map((x) => x.id)} span={span(week.from, week.to)} newest={records.year} />
+      <Grid regions={list} places={regions} us={us} hours={hours} demand={usDemand} links={links} map={{ outline: map.outline, states: map.states }} story={from.id} largest={ids(large)} start={peak} doubt={borders.doubt} title={`Power between regions, ${span(week.from, week.to)}`} listed={exchanges.slice(0, 8).map((x) => x.id)} span={span(week.from, week.to)} newest={records.year} />
 
       <div className="f-wrap f-two g-two">
         <section aria-labelledby="rec">
@@ -44,7 +44,7 @@ export default function Page() {
             <p className="g-cols" aria-hidden="true"><span /><span /><span>GW</span><span>Record set</span></p>
             <ol>{records.rows.map((r) => <li key={r.id}><span>{r.name}</span><i>{r.dots.map((d) => <u key={d.y} className={d.y === records.year ? "d-now" : undefined} style={{ left: `${Math.max(0, (d.pct - 75) * 4)}%` }} title={`${d.y}: ${n1(d.v)} GW, ${day(d.d)}`} />)}</i><b>{n1(r.top[0])}</b><small>{dayYear(r.top[1])}</small></li>)}</ol>
             <p className="g-axis" aria-hidden="true"><span>75%</span><span>80</span><span>85</span><span>90</span><span>95</span><span>100</span></p>
-            <p className="g-legend"><i className="d-now" />{records.year}<i />{records.years[0]} to {Number(records.year) - 1}</p></figure>
+            <p className="g-legend"><i className="d-now" />{records.year}<i />Earlier years, from 2018</p></figure>
         </section>
         <section aria-labelledby="cln">
           <p className="f-kicker">Without burning fuel</p>
@@ -61,15 +61,15 @@ export default function Page() {
       <section className="f-wrap g-bord" aria-labelledby="brd">
         <header className="f-sec"><h2 id="brd">Year by year, who sends it to whom</h2><p>Each year&rsquo;s average flow, {borders.years[0]} to {upto} {records.year}, in gigawatts.<Note n={6} /></p></header>
         <div className="b-top">
-          <figure className="b-can"><h3 className="f-head2">Canada sent {n1(cNow)} gigawatts this year: {cNow > cWas ? "more" : "less"} than {Number(records.year) - 1}&rsquo;s {n1(cWas)}, {cNow < canTop / 2 ? "less than half of" : cNow < canTop ? "still under" : "and above"} {borders.years[borders.canada.indexOf(canTop)]}&rsquo;s {n1(canTop)}</h3>
-            <figcaption>From Canada to the Lower 48, all borders, less what went back</figcaption>
-            <ol>{borders.canada.map((v, i) => <li key={borders.years[i]} className={i === borders.canada.length - 1 ? "h-now" : undefined}><b>{n1(v)}</b><i style={{ height: `${(150 * Math.max(0, v)) / canTop}px` }} /><span>{borders.years[i]}{i === borders.canada.length - 1 && <small>to {upto.slice(0, 3)}.</small>}</span></li>)}</ol></figure>
-          <div className="b-six"><h3>The six borders inside the country furthest from their first year held</h3>
+          <figure className="b-can"><h3 className="f-head2">{cNow > cWas ? "Canada\u2019s exports recover" : "Canada\u2019s exports fall again"}, {cNow > cWas ? "but to " : "to "}{cNow < canTop / 2 ? "less than half" : cNow < canTop ? "less than" : "more than"} their {borders.years[borders.canada.indexOf(canTop)]} level</h3>
+            <figcaption>From Canada to the Lower 48, all borders, less what went back; {records.year} is to {upto}</figcaption>
+            <ol>{borders.canada.map((v, i) => <li key={borders.years[i]} className={i === borders.canada.length - 1 ? "h-now" : undefined}><b>{n1(v)}</b><i style={{ height: `${(150 * Math.max(0, v)) / canTop}px` }} /><span>{borders.years[i]}</span></li>)}</ol></figure>
+          <div className="b-six"><h3>Where the flows inside the country have changed most</h3>
             <ol>{borders.moved.map((r) => <li key={r.id}><h4>{r.from} <span>to</span> {r.to}</h4>
-              <i aria-hidden="true">{r.v.map((v, i) => <i key={i} className={v !== null && v < 0 ? "b-under" : undefined} style={{ height: v === null ? 0 : `${Math.max(1, (64 * Math.abs(v)) / tall)}px` }} />)}</i>
+              <i aria-hidden="true">{r.v.map((v, i) => <i key={i} className={v !== null && v < 0 ? "b-under" : undefined} style={{ height: v === null ? undefined : `${Math.max(1, (64 * Math.abs(v)) / tall)}px` }} data-odd={r.odd[i] || undefined}>{r.odd[i] ? "\u2020" : null}</i>)}</i>
               <p><span>{borders.years[r.first]}<b>{signed(r.v[r.first])}</b></span><span><b>{signed(r.v[r.v.length - 1])}</b>{records.year}</span></p></li>)}</ol></div>
         </div>
-        <div className="b-all">{[borders.large.slice(0, half), borders.large.slice(half)].map((rows, k) => <table key={k}>{k === 0 ? <caption>The larger borders, every year</caption> : <caption aria-hidden="true">&nbsp;</caption>}
+        <div className="b-all">{[borders.large.slice(0, half), borders.large.slice(half)].map((rows, k) => <table key={k}>{k === 0 ? <caption>The larger borders, <span className="b-wide">every year</span><span className="b-thin">{borders.years[0]} and the last two years</span></caption> : <caption aria-hidden="true">&nbsp;</caption>}
           <thead><tr><th scope="col">From, to</th>{borders.years.map((y) => <th scope="col" key={y}>{y}</th>)}</tr></thead>
           <tbody>{rows.map((r) => <tr key={r.id}><th scope="row">{r.from} to {r.to}</th>{r.v.map((v, i) => <td key={i}>{r.odd[i] ? <span title="The two sides&rsquo; reports disagree">&dagger;</span> : signed(v)}</td>)}</tr>)}</tbody></table>)}</div>
         <p className="f-src b-key">A minus sign: that year it ran the other way. &dagger; The two sides&rsquo; reports are more than a third apart, so no figure is given.</p>

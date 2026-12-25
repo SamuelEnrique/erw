@@ -45,8 +45,8 @@ export const list: Region[] = regions.map((r) => {
   const pick = (r.id === LEAD ? heads.slice(2) : heads).reduce((a, b) => (b[0] > a[0] ? b : a));   // the lead has already told what its region sent
   const deck = [
     r.id === LEAD ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
-    heads.indexOf(pick) === 4 ? "" : `${called} made the most, ${n0(100 * part)}%.`,
-    heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `${big(it[1])} highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
+    heads.indexOf(pick) === 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
+    heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
     heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}.`,
   ].filter(Boolean).join(" ");
   return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
@@ -56,13 +56,15 @@ export const byId = Object.fromEntries(list.map((r) => [r.id, r]));
 export const us = data.us as Packed;
 export { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week, big, whose };
 
-const records_year = list[0].peaks[list[0].peaks.length - 1][0];
 export const lead = (() => {
   const from = byId[LEAD], over = from.over, to = [...from.near].sort((a, b) => b.gw - a.gw)[0], back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
-  const usual = Math.abs(to.year[records_year] ?? 0);   // this year's average on the same border
-  return { from, over, usual, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
+  const k = [LEAD, to.id].sort().join("-"), ago = ((data.ago as unknown as Record<string, [number, number]>)[k] ?? []).map((v) => Math.abs(v) / 1000), usual = ago.length ? mean(ago) : null;   // the same week a year before, as each side reported it, and the mean
+  return { from, over, usual, ago, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
 })();
+
+/** What is made, less what is used and sent, for each region: the largest gaps, which the reports do not explain. */
+export const gaps = list.map((r) => ({ id: r.id, name: r.name, gw: r.made - r.use - r.net })).filter((r) => Math.abs(r.gw) >= 1).sort((a, b) => Math.abs(b.gw) - Math.abs(a.gw));
 
 /** The records: which regions set their highest hour in the newest year, and the years beside it. */
 export const records = (() => {
@@ -92,5 +94,6 @@ export const borders = (() => {
   const first = (r: (typeof rows)[number]) => r.v.findIndex((v) => v !== null), far = (r: (typeof rows)[number]) => Math.abs((r.v[r.v.length - 1] ?? 0) - (r.v[first(r)] ?? 0));
   const moved = rows.filter((r) => !r.abroad && r.v[r.v.length - 1] !== null).sort((a, b) => far(b) - far(a)).slice(0, 6).map((r) => ({ ...r, first: first(r) }));   // the six whose flow is furthest from that of the first year held
   const large = rows.filter((r) => Math.max(...r.v.map((v) => Math.abs(v ?? 0))) >= 0.45), small = rows.filter((r) => !large.includes(r));
-  return { years, large, small, moved, canada, to: data.pairs_to };
+  const doubt = Object.entries(P).filter(([, v]) => v[years[years.length - 1]]?.[3] === 1).map(([k]) => k);   // the borders whose two sides disagree this year
+  return { years, large, small, doubt, moved, canada, to: data.pairs_to };
 })();

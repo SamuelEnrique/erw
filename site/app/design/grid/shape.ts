@@ -22,6 +22,7 @@ export function unpack(b64: string): (number | null)[] {
   return out;
 }
 export type Series = { use: (number | null)[]; by: { id: Src; name: string; fill: string; mw: (number | null)[] }[] };
+/** The week by source. What fills below zero under "other" is batteries, which California's main grid files there: it is painted as storage. */
 export const series = (w: Packed, use?: number[]): Series => ({ use: use ?? unpack(w.use!), by: SOURCES.flatMap((s) => (w[s.id] ? [{ ...s, mw: unpack(w[s.id]!) }] : [])) });
 
 /** The stacked picture of a series: each source's band up from zero, what fills or draws down from zero, and the scale both stand on. */
@@ -34,7 +35,7 @@ export function stack(s: Series, W: number, H: number, head = 1.06) {
   const area = (line: number[]) => runs.map(([a, b]) => `M${X(a).toFixed(1)},${Y(0).toFixed(1)}L${line.slice(a, b + 1).map((v, i) => `${X(a + i).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${X(b).toFixed(1)},${Y(0).toFixed(1)}Z`).join("");
   // painted from the top band down, so each needs only its own upper edge
   const base = new Array<number>(n).fill(0), bands = s.by.map((b) => { b.mw.forEach((v, h) => { base[h] += Math.max(0, v ?? 0); }); return { id: b.id, name: b.name, fill: b.fill, d: area([...base]) }; }).reverse();
-  const under = new Array<number>(n).fill(0), below = low < 0 ? s.by.filter((b) => b.mw.some((v) => v !== null && v < 0)).map((b) => { b.mw.forEach((v, h) => { under[h] += Math.min(0, v ?? 0); }); return { id: b.id, name: b.name, fill: b.fill, d: area([...under]) }; }).reverse() : [];
+  const under = new Array<number>(n).fill(0), below = low < 0 ? s.by.filter((b) => b.mw.some((v) => v !== null && v < 0)).map((b) => { b.mw.forEach((v, h) => { under[h] += Math.min(0, v ?? 0); }); return { id: b.id, name: b.name, fill: b.id === "other" ? SOURCES.find((x) => x.id === "storage")!.fill : b.fill, d: area([...under]) }; }).reverse() : [];
   let use = "", pen = false; s.use.forEach((v, h) => { if (v === null) { pen = false; return; } use += `${pen ? "L" : "M"}${X(h).toFixed(1)},${Y(v).toFixed(1)}`; pen = true; });
   const gaps: [number, number][] = []; ok.forEach((v, h) => { if (v) return; if (gaps.length && gaps[gaps.length - 1][1] === h - 1) gaps[gaps.length - 1][1] = h; else gaps.push([h, h]); });
   return { bands, below, use, X, Y, top, low, gaps, up };

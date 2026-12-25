@@ -59,3 +59,25 @@ Mended:
 7. The region's yearly shares carry the percent made without burning fuel; a year with no average says "not held". Phone: the map's figures stand clear of its names, the records' dates show, no gaps under headings.
 
 Not changed: "Northwest" is EIA's own region, 17 operators wide; the page says how many, and draws it as EIA does.
+
+## Pass 3
+
+Before: `stills/grid_p2_1440.jpg`, `stills/grid_p2_390.jpg`. After: `stills/grid_p3_1440.jpg`, `stills/grid_p3_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The red 2026 bar for Canada floats above the common baseline; the map prints a flow (Mid-Atlantic to Midwest) that the page's own table withholds | No |
+| Trader | The same flow; then a December week set against a January to November mean | No, not yet |
+| Designer | Four unrelated facts in a row under the headline; the Canada bar; "furthest from their first year held" is a sort rule printed as a title | (not asked) |
+
+Mended:
+
+1. **Like against like in the headline.** 4.8 GW against 3.9 in the same seven days of 2025 (the two sides' reports that week: 3.7 and 4.1, from `eia930_daily_interchange`), not against the
+   year's mean. "69% more" was mostly the season.
+2. **A border whose two sides disagree is marked on the map** (a dagger, and note 1 names them), as the yearly table already did. The largest gaps in the balance are named in the same note.
+3. **Every Canada bar stands on one baseline**; the headline says the finding (a recovery, to less than half of 2020). Withheld years in the six small charts print a dagger, not a blank.
+4. The space between what is made and what is used is named "taken in" where it is wide. What fills below zero in California is painted as storage; its discharge stays in "everything else", as reported.
+5. The region's yearly shares come first of its five small charts, with the fuels burned on top, so the headline's percent can be seen. The week's chart says how far Eastern time is ahead of the region.
+6. The records' key says "earlier years, from 2018" (New York's stands from then). Phone: 1.4 GW sits by its own line; the Palo Verde warning is back; the table's title says which years it shows.
+
+Not changed: California's batteries are not split out by hour from CAISO's own table: the page is one source, EIA-930, and mixing two counts of the same hour would put a false step in the stack.
