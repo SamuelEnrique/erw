@@ -1,0 +1,65 @@
+== bills | item 8: New England against the South, 2025, homes
+['customers' 'retail_sales']{12: 52}
+South states 17 rows 204 of 204 customers 58.57m kWh 13106 price c 14.89 bill $1952
+New England states 6 rows 72 of 72 customers 6.69m kWh 7393 price c 28.84 bill $2133
+AL states 1 rows 12 of 12 customers 2.42m kWh 13745 price c 16.09 bill $2212
+MA states 1 rows 12 of 12 customers 2.92m kWh 7146 price c 30.41 bill $2173
+== outage | item 6: minutes without power, 2015 to 2025, customers weighted
+dups 0
+2015 with 3.49 without 1.95 customers 114m utilities 644
+2016 with 4.48 without 2.00 customers 116m utilities 691
+2017 with 8.43 without 1.95 customers 118m utilities 732
+2018 with 5.82 without 2.02 customers 117m utilities 773
+2019 with 4.93 without 2.16 customers 120m utilities 811
+2020 with 7.60 without 2.07 customers 121m utilities 690
+2021 with 8.22 without 2.38 customers 125m utilities 705
+2022 with 7.80 without 2.48 customers 127m utilities 714
+2023 with 6.34 without 2.34 customers 128m utilities 734
+2024 with 11.74 without 2.51 customers 131m utilities 746
+2025 with 5.09 without 2.46 customers 133m utilities 754
+{'AK': 9.4, 'MI': 10.1, 'VA': 12.7, 'WV': 16.9, 'PR': 59.1}{'DC': 0.8, 'AZ': 1.1, 'FL': 1.2}
+variable                       entity  st     y  ieee_customers  ieee_saidi_with_med  ieee_saidi_without_med
+7045       eia861_reliability:6779:NE  NE  2025         16688.0              3080.76                   18.42
+2441      eia861_reliability:15497:PR  PR  2025       1468223.0              3547.28                 2151.06
+5598      eia861_reliability:38084:MI  MI  2025        133028.0              4400.69                  315.42
+956       eia861_reliability:12532:TN  TN  2025          8535.0             12532.00                     NaN
+== gasbill | item 29: January 2026, gas bill of a home with gas against the average electricity bill
+gas MMcf 974032.0 price 13.96 homes
+      y            v   k
+0  2022  145050086.0  52
+1  2023  146550310.0  52
+2  2024  147438128.0  52
+has US row 1 bill per home 92.2
+                    entity      variable            v
+0     eia:customers:US:RES     customers  144634481.0
+1  eia:retail_sales:US:RES  retail_sales  145127876.9
+       v
+0  174.5
+Jan gas bills by year at 2024 customers {2019: 61, 2020: 53, 2021: 58, 2022: 78, 2023: 85, 2024: 75, 2025: 87, 2026: 92}
+== txsun | item 36: Texas sun and coal, January to September
+['NUC', 'BIO', 'OTH', 'ALL', 'WND', 'OOG', 'NG', 'PET', 'HYC', 'SUN', 'COW', 'DPV']
+              sum                          count
+f             COW         DPV          SUN   COW  DPV  SUN
+y
+2021  69340353.57  1750047.39  11290053.85   9.0  9.0  9.0
+2022  66411298.55  2268922.24  18170585.62   9.0  9.0  9.0
+2023  55005676.01  3168612.73  22205846.69   9.0  9.0  9.0
+2024  48838131.72  3862605.92  30858404.13   9.0  9.0  9.0
+2025  52513570.07  4228755.81  51385738.78   9.0  9.0  9.0
+2026  50219721.67  4563385.84  64844653.83   9.0  9.0  9.0
+== ussun | item 43: US wind and solar farms against nuclear
+              sum                             count
+f             NUC           SUN           WND   NUC SUN WND
+y
+2023  582325547.0  1.318510e+08  3.106377e+08     9   9   9
+2024  589987812.0  1.735639e+08  3.326523e+08     9   9   9
+2025  589437167.0  2.413158e+08  3.354236e+08     9   9   9
+2026  595750466.0  2.883772e+08  3.670144e+08     9   9   9
+              sum                             count
+f             NUC           SUN           WND   NUC SUN WND
+y
+2024  781865310.0  2.198339e+08  4.519044e+08    12  12  12
+2025  785304392.0  3.003029e+08  4.615766e+08    12  12  12
+2026  595750466.0  2.883772e+08  3.670144e+08     9   9   9
+== coal | item 31: units closed January to October 2026
+ERR APIError [400 invalid_request] Unrecognized name: planned_retirement_year; Did you mean planned_retirement_date? at [1:270]

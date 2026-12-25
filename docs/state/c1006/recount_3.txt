@@ -1,0 +1,150 @@
+== coal | item 31: coal closures in 2026, by every 860M file held
+eia860m_retired_generators
+   vintage            g   n      mw        last
+0  2026-10        other   2     6.3  2026-06-01
+1  2026-10      storage   1    10.0  2026-02-01
+2  2026-10        hydro   2     5.0  2026-09-01
+3  2026-10      biomass  17    24.1  2026-08-01
+4  2026-10  natural_gas  18  2178.0  2026-10-01
+5  2026-10         wind   9     1.5  2026-06-01
+6  2026-10    petroleum   5     5.7  2026-09-01
+7  2026-10        solar   2     3.2  2026-06-01
+eia860m_retired_generators_all
+   vintage            g   n     mw        last
+0  2026-08        other   2    6.3  2026-06-01
+1  2026-08      storage   1   10.0  2026-02-01
+2  2026-08      biomass   9   14.5  2026-08-01
+3  2026-08  natural_gas  14  872.3  2026-08-01
+4  2026-08         wind   9    1.5  2026-06-01
+5  2026-08    petroleum   3    2.1  2026-05-01
+6  2026-08        solar   2    3.2  2026-06-01
+         m            g                 technology  n      mw        v
+0  2026-11         coal    Conventional Steam Coal  3  1560.8  2026-10
+1  2026-11  natural_gas  Natural Gas Steam Turbine  2   782.0  2026-10
+2  2026-11    petroleum          Petroleum Liquids  3   170.1  2026-10
+3  2026-12         coal    Conventional Steam Coal  6  2558.4  2026-10
+4  2026-12  natural_gas  Natural Gas Steam Turbine  4  1333.0  2026-10
+5  2026-12    petroleum          Petroleum Liquids  2     1.4  2026-10
+6  2026-12        solar         Solar Photovoltaic  3     1.1  2026-10
+7  2027-01  natural_gas  Natural Gas Steam Turbine  2  1612.0  2026-10
+              g     n        mw
+0   natural_gas  6847  583402.5
+1          coal   448  182158.0
+2         solar  8436  175074.7
+3          wind  1587  168148.3
+4       nuclear    96  103698.4
+5         hydro  4001   80158.4
+6       storage  1324   79153.3
+7     petroleum  3978   36067.1
+8       biomass  1750   12507.9
+9    geothermal   164    4092.2
+10        other   148    3596.1
+11         None     1      60.5
+       y    n       mw
+0   2025    8   2626.0
+1   2024   12   4460.0
+2   2023   25   9522.9
+3   2022   41  15124.6
+4   2021   24   6398.0
+5   2020   40  12130.5
+6   2019   61  14455.6
+7   2018   38  14611.8
+8   2017   30   6947.8
+9   2016   63   8695.7
+10  2015  115  16676.4
+11  2014   55   4849.4
+12  2013   60   6713.5
+13  2012   90  11444.7
+== pub | item 140: is the 102.9 private electric plus public power?
+2019 {'public:power': np.float64(4.7), 'private:electric': np.float64(48.5), 'private:data_center': np.float64(5.6)}
+2025 {'public:power': np.float64(13.6), 'private:electric': np.float64(84.6), 'private:data_center': np.float64(31.9)}
+2026 {'public:power': np.float64(13.2), 'private:electric': np.float64(89.7), 'private:data_center': np.float64(45.2)}
+== outage | item 6: without Puerto Rico
+[(2015, np.float64(3.49), np.float64(1.95), 113), (2016, np.float64(4.48), np.float64(2.0), 115), (2017, np.float64(8.43), np.float64(1.95), 117), (2018, np.float64(5.82), np.float64(2.02), 116), (2019, np.float64(4.93), np.float64(2.04), 119), (2020, np.float64(7.6), np.float64(1.93), 120), (2021, np.float64(7.94), np.float64(2.09), 123), (2022, np.float64(5.55), np.float64(2.18), 124), (2023, np.float64(6.11), np.float64(2.07), 126), (2024, np.float64(11.04), np.float64(2.19), 129), (2025, np.float64(4.49), np.float64(2.09), 131)]
+== batt | item 34: 7 to 8 pm Pacific, batteries against gas, by day
+dups 0
+2025 days 342 won 130 (38.0%) batt 6362 gas 8034 imports 3985 last 2025-12-10 same value next day 0 zero 0 by month [[1, 31], [5, 28], [19, 30], [28, 30], [19, 31], [21, 30], [13, 31], [6, 31], [8, 30], [9, 31], [1, 29], [0, 10]]
+2026 days 340 won 198 (58.2%) batt 7741 gas 7233 imports 3981 last 2026-12-10 same value next day 0 zero 0 by month [[17, 31], [22, 28], [28, 31], [30, 30], [31, 31], [30, 30], [13, 31], [5, 30], [18, 29], [4, 31], [0, 28], [0, 10]]
+== quakes | item 67: earthquakes of 2.5 and over
+             s     y     n     u   m3  other                 last    mn
+0   New Mexico  2010     7     7    5      0  2010-12-18 06:55:27  2.80
+1   New Mexico  2011    10    10    3      0  2011-10-17 16:38:51  2.60
+2   New Mexico  2012     5     5    2      0  2012-12-26 09:32:33  2.50
+3   New Mexico  2013     7     7    4      0  2013-11-16 01:35:34  2.60
+4   New Mexico  2014     5     5    2      0  2014-05-16 18:15:13  2.50
+5   New Mexico  2015    12    12    7      0  2015-09-16 19:34:08  2.60
+6   New Mexico  2016     3     3    2      0  2016-12-23 19:31:12  2.60
+7   New Mexico  2017     9     9    3      0  2017-12-12 07:25:07  2.60
+8   New Mexico  2018    19    19    6      0  2018-12-26 00:25:48  2.50
+9   New Mexico  2019    45    45    7      0  2019-12-30 03:01:14  2.50
+10  New Mexico  2020   141   141   32      0  2020-12-24 10:53:52  2.50
+11  New Mexico  2021   355   355  122      0  2021-12-31 22:56:50  2.50
+12  New Mexico  2022   392   392  119      0  2022-12-29 10:54:13  2.50
+13  New Mexico  2023   322   322   96      0  2023-12-26 19:15:23  2.50
+14  New Mexico  2024   253   253   69      0  2024-12-27 01:09:13  2.50
+15  New Mexico  2025   301   301   83      0  2025-12-31 17:19:56  2.50
+16  New Mexico  2026   281   281   95      0  2026-10-22 05:48:51  2.50
+17    Oklahoma  2010   141   141   41      0  2010-12-31 11:52:17  2.50
+18    Oklahoma  2011   149   149   63      0  2011-12-31 08:07:17  2.50
+19    Oklahoma  2012    80    80   34      0  2012-12-16 16:46:07  2.50
+20    Oklahoma  2013   254   254  103      0  2013-12-31 19:25:31  2.50
+21    Oklahoma  2014  1883  1883  585      0  2014-12-31 14:11:43  2.50
+22    Oklahoma  2015  2764  2764  885      0  2015-12-31 20:31:14  2.50
+23    Oklahoma  2016  2003  2003  639      0  2016-12-31 20:49:10  2.50
+24    Oklahoma  2017   924   924  264      0  2017-12-31 19:09:31  2.50
+25    Oklahoma  2018   572   572  164      0  2018-12-29 08:48:44  2.50
+26    Oklahoma  2019   217   217   55      0  2019-12-30 05:57:55  2.50
+27    Oklahoma  2020   126   126   36      0  2020-12-23 21:28:14  2.50
+28    Oklahoma  2021   117   117   27      0  2021-12-30 19:21:07  2.50
+29    Oklahoma  2022    75    75   15      0  2022-12-31 08:52:11  2.50
+30    Oklahoma  2023    53    53   16      0  2023-11-28 01:20:34  2.50
+31    Oklahoma  2024    65    65   23      0  2024-12-25 01:13:47  2.51
+32    Oklahoma  2025    28    28    6      0  2025-12-03 16:49:58  2.50
+33    Oklahoma  2026    37    37    8      0  2026-10-18 01:41:24  2.53
+34       Texas  2010    17    17    9      0  2010-12-21 13:53:18  2.50
+35       Texas  2011    41    41   20      0  2011-12-29 11:48:08  2.50
+36       Texas  2012    28    28   11      0  2012-12-22 17:55:12  2.50
+37       Texas  2013    49    49   17      0  2013-12-23 13:11:34  2.50
+38       Texas  2014    37    37   10      0  2014-12-31 22:06:21  2.50
+39       Texas  2015    61    61   22      0  2015-12-26 18:25:21  2.50
+40       Texas  2016    16    16    9      0  2016-12-13 06:04:59  2.50
+41       Texas  2017    57    57   17      0  2017-12-27 23:50:37  2.50
+42       Texas  2018   103   103   29      0  2018-12-26 04:23:59  2.50
+43       Texas  2019   120   120   22      0  2019-12-28 12:41:31  2.50
+44       Texas  2020   166   166   55      0  2020-12-31 20:44:20  2.50
+45       Texas  2021   327   327   98      0  2021-12-31 13:52:50  2.50
+46       Texas  2022   456   456  116      0  2022-12-28 23:05:27  2.50
+47       Texas  2023   443   443  123      0  2023-12-31 04:52:22  2.50
+48       Texas  2024   414   414  126      0  2024-12-28 19:52:22  2.50
+49       Texas  2025   255   255   67      0  2025-12-30 08:01:52  2.50
+50       Texas  2026   232   232   53      0  2026-10-21 13:10:41  2.50
+== ireland | item 65
+['eurostat_electricity_capacity_annual', 'eurostat_electricity_consumption_annual', 'eurostat_electricity_monthly', 'eurostat_electricity_production_annual', 'eurostat_electricity_trade_annual', 'eurostat_electrification_rate_annual']2725
+== host | item 158: hosting firms against power companies, revenue
+                     v                              n
+entity census_qss:2211 census_qss:518 census_qss:2211 census_qss:518
+y
+2003               NaN           14.6             NaN            1.0
+2004               NaN           55.4             NaN            4.0
+2005               NaN           59.4             NaN            4.0
+2006               NaN           66.0             NaN            4.0
+2007               NaN           66.7             NaN            4.0
+2008               NaN           74.3             NaN            4.0
+2009               NaN           77.3             NaN            4.0
+2010             428.5           85.2             4.0            4.0
+2011             443.9           95.2             4.0            4.0
+2012             430.1          108.0             4.0            4.0
+2013             445.8          116.3             4.0            4.0
+2014             470.7          121.0             4.0            4.0
+2015             462.8          130.8             4.0            4.0
+2016             459.9          138.1             4.0            4.0
+2017             461.9          157.5             4.0            4.0
+2018             470.9          182.7             4.0            4.0
+2019             471.7          201.6             4.0            4.0
+2020             460.1          219.9             4.0            4.0
+2021             495.3          271.2             4.0            4.0
+2022             562.4          308.3             4.0            4.0
+2023             563.1          329.6             4.0            4.0
+2024             579.3          374.9             4.0            4.0
+== oil | item 72: years of oil left
+45 45 1977 11.1 2021 10.7 min 1986 9.0 max 2011 14.5; reserves 31780000.0 41151000.0; pumped 78-21 111.4bn = 3.50x; pumped p2021 3834000.0 missing years set()

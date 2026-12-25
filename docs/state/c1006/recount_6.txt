@@ -1,0 +1,76 @@
+== aeo | item 76: electricity use in each case, 2025 to 2050
+Electricity : Electric Power Sector : Net Available to the Grid: cases 11 2025 4227 growth 22.3 (alttrnp) to 48.1 (higheldmd) base 36.336810495250084
+Electricity : Electric Power Sector : Power Only : Total: cases 11 2025 4107 growth 23.3 (alttrnp) to 49.8 (higheldmd) base 37.735412517199805
+Electricity : Electric Power Sector : Total Net Generation: cases 11 2025 4248 growth 22.2 (alttrnp) to 47.8 (higheldmd) base 36.088390240689506
+Electricity : Electricity Sales by Sector : Total: cases 11 2025 4069 growth 23.3 (alttrnp) to 48.6 (higheldmd) base 36.99766430019711
+Electricity : Total Electricity Generation: cases 11 2025 4516 growth 25.8 (alttrnp) to 50.0 (higheldmd) base 38.86415720108105
+Electricity : Total Electricity Use: cases 11 2025 4297 growth 26.5 (alttrnp) to 50.5 (higheldmd) base 39.47960571790872
+Electricity : Total Net Generation to the Grid: cases 11 2025 4288 growth 22.7 (alttrnp) to 48.1 (higheldmd) base 36.47627048077007
+== ercotpeak | items 73 and 133: ERCOT's busiest hour, and growth without Texas
+['caiso_outlook_demand', 'eia861_demand_response', 'eia930_all_demand', 'eia930_ba_demand_hourly', 'eia930_ba_interchange_hourly_2018', 'eia930_ba_interchange_hourly_2019', 'eia930_ba_interchange_hourly_2020', 'eia930_ba_interchange_hourly_2021', 'eia930_ba_interchange_hourly_2022', 'eia930_ba_interchange_hourly_2023', 'eia930_ba_interchange_hourly_2024', 'eia930_ba_interchange_hourly_2025', 'eia930_ba_interchange_hourly_2026', 'eia930_ba_supply_hourly', 'eia930_ba_wind_solar_hourly', 'eia930_daily_demand', 'eia930_demand_growth', 'eia930_demand_weather', 'eia930_iso_hourly_demand_2019_2025', 'eia930_subba_demand_hourly', 'eia930_subba_demand_hourly_2019', 'eia930_subba_demand_hourly_2020', 'eia930_subba_demand_hourly_2021', 'eia930_subba_demand_hourly_2022', 'eia930_subba_demand_hourly_2023', 'eia930_subba_demand_hourly_2024', 'eia930_subba_demand_hourly_2025', 'eia930_subba_demand_hourly_2026', 'elexon_gb_demand_daily', 'emi_nz_generation_demand_monthly', 'ieso_ontario_demand_hourly', 'predict_demand_backtest', 'predict_demand_forecasts', 'subregion_demand_growth']         entity        variable     y        v
+0   eia930:ERCO  peak_demand_mw  2019  74533.0
+1   eia930:ERCO   avg_demand_mw  2019  43797.6
+2   eia930:ERCO  peak_demand_mw  2020  74166.0
+3   eia930:ERCO   avg_demand_mw  2020  43376.7
+4   eia930:ERCO  peak_demand_mw  2021  73476.0
+5   eia930:ERCO   avg_demand_mw  2021  44808.2
+6   eia930:ERCO   avg_demand_mw  2022  49156.2
+7   eia930:ERCO  peak_demand_mw  2022  79830.0
+8   eia930:ERCO   avg_demand_mw  2023  51007.2
+9   eia930:ERCO  peak_demand_mw  2023  85432.0
+10  eia930:ERCO  peak_demand_mw  2024  85544.0
+11  eia930:ERCO   avg_demand_mw  2024  52779.8
+12  eia930:ERCO   avg_demand_mw  2025  55717.2
+13  eia930:ERCO  peak_demand_mw  2025  83597.0
+       y       entity            v    n         mn  z
+0   2019  eia930:ERCO   383.666757  365   789774.0  0
+1   2020  eia930:ERCO   381.013992  366   814330.0  0
+2   2021  eia930:ERCO   392.525390  365   789075.0  0
+3   2022  eia930:ERCO   430.610847  365   890501.0  0
+4   2023  eia930:ERCO   446.818397  365   899540.0  0
+5   2024  eia930:ERCO   463.778812  366   942285.0  0
+6   2025  eia930:ERCO   488.797772  365  1028433.0  0
+7   2026  eia930:ERCO   480.952326  341  1067321.0  0
+8   2019  eia930:US48  4016.801008  365  8548276.0  0
+9   2020  eia930:US48  3895.444348  366  8423056.0  0
+10  2021  eia930:US48  4011.345772  365  8709149.0  0
+11  2022  eia930:US48  4141.997204  365  9156676.0  0
+12  2023  eia930:US48  4078.596150  365  9032772.0  0
+13  2024  eia930:US48  4196.017965  366  9190332.0  0
+14  2025  eia930:US48  4298.308007  365  9666608.0  0
+15  2026  eia930:US48  4127.516312  341  9644620.0  0
+['peak_demand_mw', 'ytd_peak_demand_mw', 'peak_demand_growth_since_2019_pct', 'ytd_peak_demand_growth_since_2019_pct', 'peak_demand_growth_since_2019_mw']
+== ercotretail | item 133, a second source: sales to customers in the whole of Texas and the US, 2019 and 2025
+     geo                   entity     y            v   n
+0  US-TX  eia:retail_sales:TX:ALL  2019   429.343404  12
+1  US-TX  eia:retail_sales:TX:ALL  2025   533.260493  12
+2     US  eia:retail_sales:US:ALL  2019  3811.150463  12
+3     US  eia:retail_sales:US:ALL  2025  4079.909354  12
+== homeuse | item 14
+{2008: 11042, 2009: 10900, 2010: 11500, 2011: 11279, 2012: 10837, 2013: 10916, 2014: 10936, 2015: 10816, 2016: 10766, 2017: 10399, 2018: 10972, 2019: 10649, 2020: 10715, 2021: 10632, 2022: 10791, 2023: 10263, 2024: 10359, 2025: 10491}
+== gulf | item 124: who cut, February to May 2026
+{'Saudi Arabia, Crude oil including lease condensate': -4130.0, 'Iraq, Crude oil including lease condensate': -3141.0, 'Kuwait, Crude oil including lease condensate': -2055.0, 'United Arab Emirates, Crude oil including lease condensate': -1352.0, 'Qatar, Crude oil including lease condensate': -1073.0, 'Iran, Crude oil including lease condensate': -970.0, 'Russia, Crude oil including lease condensate': -260.0, 'Norway, Crude oil including lease condensate': -253.0, 'Canada, Crude oil including lease condensate': -178.0, 'Bahrain, Crude oil including lease condensate': -161.0} rises {'Nigeria, Crude oil including lease condensate': 126.0, 'Venezuela, Crude oil including lease condensate': 180.0, 'Brazil, Crude oil including lease condensate': 240.0, 'Kazakhstan, Crude oil including lease condensate': 297.0} sum of all -12797 first eight -13234
+== lngten | item 48: January to July, both years, and 2024
+2023 LNG 4.34 homes 4.52 ratio 0.960 | Jan-Jul 0.839
+2024 LNG 4.36 homes 4.39 ratio 0.993 | Jan-Jul 0.882
+2025 LNG 5.48 homes 4.84 ratio 1.132 | Jan-Jul 0.961
+2026 LNG 4.70 homes 2.89 ratio 1.629 | Jan-Jul 1.267
+            variable     y          v                                                                                         node
+0  exports_intransit  2024  7736035.0                                             U.S. Natural Gas International Deliveries (MMcf)
+1  exports_intransit  2024        0.0  Federal Offshore--Gulf of America Natural Gas International Deliveries (Million Cubic Feet)
+== realprice | items 2 and 4: after inflation
+diesel in 2026 dollars {2008: 5.88, 2012: 5.75, 2011: 5.68, 2022: 5.67, 2013: 5.6, 2014: 5.38, 2026: 5.2, 2007: 4.63}; CPI 2025 {'v': 3.219619090909091, 'n': 11.0} 2026 {'v': 3.3273136574166666, 'n': 12.0}
+== old | item 51, plants marked operating
+OP 1402 new 270.9 old 276.9 to 1975 263.4
+== gasbuilt | item 62: gas switched on, by year
+      y      gw
+0  2019  8.7617
+1  2020  7.1533
+2  2021  7.3702
+3  2022  7.0563
+4  2023  9.8818
+5  2024  2.4380
+6  2025  5.2583
+7  2026  5.0355
+== newbatt | item 34: 11 December on, live set
+

@@ -1,0 +1,129 @@
+== aeo | item 76: total electricity use in each case
+            s                                          nm
+0     altelec                     Alternative Electricity
+1     alttrnp                  Alternative Transportation
+2      cb2026                Counterfactual Baseline case
+3    electrnp  Alternative Electricity and Transportation
+4     highZTC            High Zero-Carbon Technology Cost
+5   higheldmd                     High Electricity Demand
+6     highogs                     High Oil and Gas Supply
+7      hm2026                        High Economic Growth
+8      lm2026                         Low Economic Growth
+9      lowZTC             Low Zero-Carbon Technology Cost
+10     lowogs                      Low Oil and Gas Supply
+Empty DataFrame
+Columns: [e, node, s, unit]
+Index: []
+== ell | item 73
+                      t                          variable         v           m                                       f
+0   2026-03-13 00:00:00           approved_to_energize_mw    9042.0        None                    March-TAC-Report.pdf
+1   2026-03-13 00:00:00             new_submissions_count     137.0        None                    March-TAC-Report.pdf
+2   2026-03-13 00:00:00                new_submissions_mw  140000.0        None                    March-TAC-Report.pdf
+3   2026-03-13 00:00:00  observed_nonsimultaneous_peak_mw    3883.0  March 2025                    March-TAC-Report.pdf
+4   2026-03-13 00:00:00     observed_simultaneous_peak_mw    3801.0  March 2025                    March-TAC-Report.pdf
+5   2026-03-26 00:00:00           approved_to_energize_mw    9042.0        None  March-TAC-Report-Updated_03262026.pptx
+6   2026-03-26 00:00:00  observed_nonsimultaneous_peak_mw    4004.0  March 2026  March-TAC-Report-Updated_03262026.pptx
+7   2026-03-26 00:00:00     observed_simultaneous_peak_mw    3522.0  March 2026  March-TAC-Report-Updated_03262026.pptx
+8   2026-04-24 00:00:00           approved_to_energize_mw    9042.0        None        April-24-LLWG-Report_042426.pptx
+9   2026-04-24 00:00:00  observed_nonsimultaneous_peak_mw    4008.0  March 2026        April-24-LLWG-Report_042426.pptx
+10  2026-04-24 00:00:00     observed_simultaneous_peak_mw    3701.0  March 2026        April-24-LLWG-Report_042426.pptx
+11  2026-05-21 00:00:00           approved_to_energize_mw    9062.0        None                 May-21-LLWG-Report.pptx
+12  2026-05-21 00:00:00  observed_nonsimultaneous_peak_mw    3900.0    May 2026                 May-21-LLWG-Report.pptx
+13  2026-05-21 00:00:00     observed_simultaneous_peak_mw    3701.0    May 2026                 May-21-LLWG-Report.pptx
+14  2026-06-19 00:00:00           approved_to_energize_mw    8927.0        None                June-19-LLWG-Report.pptx
+15  2026-06-19 00:00:00  observed_nonsimultaneous_peak_mw    3900.0   June 2026                June-19-LLWG-Report.pptx
+16  2026-06-19 00:00:00     observed_simultaneous_peak_mw    3675.0   June 2026                June-19-LLWG-Report.pptx
+== sub | item 161: growth 2019 to 2025 by sub-region, with coverage
+areas 71 >=10: 10 fell 35 median 0.1 weighted 3.9 coverage<95%: 0
+                                                                               g       a19       a25   c19   c25
+entity                 node
+eia930_subba:SWPP:GRDA Grand River Dam Authority (Southwest Power Pool)    42.19    673.49    957.62  0.99  0.99
+eia930_subba:SWPP:OPPD Omaha Public Power District (Southwest Power Pool)  39.28   1360.04   1894.23  0.99  0.99
+eia930_subba:PJM:DOM   Dominion Virginia Power zone (PJM Interconnecti...  31.79  11686.61  15401.86  1.00  1.00
+eia930_subba:SWPP:OKGE Oklahoma Gas and Electric Co. (Southwest Power ...  20.16   3865.85   4645.08  0.99  0.99
+eia930_subba:SWPP:NPPD Nebraska Public Power District (Southwest Power...  16.72   1865.19   2176.99  0.99  0.99
+eia930_subba:SWPP:WAUE Western Area Power Upper Great Plains East (Sou...  16.01   3497.63   4057.71  0.99  0.99
+eia930_subba:PJM:RECO  Rockland Electric (East) zone (PJM Interconnect...  14.20    150.73    172.14  1.00  1.00
+eia930_subba:PNM:PNM   PNM System Firm Load (Public Service Company of...  12.89   1038.69   1172.53  1.00  0.99
+eia930_subba:SWPP:SPS  Southwestern Public Service Company (Southwest ...  11.31   3868.58   4305.97  0.99  0.99
+eia930_subba:PJM:EKPC  East Kentucky Power Cooperative zone (PJM Inter...  11.03   1512.44   1679.21  1.00  1.00
+eia930_subba:SWPP:SECI Sunflower Electric (Southwest Power Pool)            9.93    660.99    726.63  0.99  0.99
+eia930_subba:PJM:AEP   American Electric Power zone (PJM Interconnecti...   9.21  14747.51  16106.28  1.00  1.00
+eia930_subba:SWPP:MPS  KCP&L Greater Missouri Operations (Southwest Po...   7.71   1013.00   1091.11  0.99  0.99
+                                                                                                         g      a19      a25   c19   c25
+entity                 node
+eia930_subba:PNM:TSGT  Tri-State Generation and Transmission (Public Service Company of New Mexico)  -9.33   304.67   276.26  1.00  0.99
+eia930_subba:PNM:Jica  Jicarilla Apache Nation (Public Service Company of New Mexico)               -15.20     2.71     2.30  0.97  0.95
+== vepco | item 139
+              entity                          node              variable     y  n             v
+2   eia861m:19876:NC  Virginia Electric & Power Co  commercial_customers  2019  7  1.278440e+05
+8   eia861m:19876:NC  Virginia Electric & Power Co  commercial_customers  2025  7  1.356720e+05
+9   eia861m:19876:NC  Virginia Electric & Power Co  commercial_customers  2026  7  1.362420e+05
+12  eia861m:19876:VA  Virginia Electric & Power Co  commercial_customers  2019  7  1.819418e+06
+18  eia861m:19876:VA  Virginia Electric & Power Co  commercial_customers  2025  7  1.895801e+06
+19  eia861m:19876:VA  Virginia Electric & Power Co  commercial_customers  2026  7  1.902987e+06
+22  eia861m:19876:NC  Virginia Electric & Power Co    commercial_revenue  2019  7  5.390204e+07
+28  eia861m:19876:NC  Virginia Electric & Power Co    commercial_revenue  2025  7  6.114655e+07
+29  eia861m:19876:NC  Virginia Electric & Power Co    commercial_revenue  2026  7  6.481643e+07
+32  eia861m:19876:VA  Virginia Electric & Power Co    commercial_revenue  2019  7  2.055718e+09
+38  eia861m:19876:VA  Virginia Electric & Power Co    commercial_revenue  2025  7  3.235969e+09
+39  eia861m:19876:VA  Virginia Electric & Power Co    commercial_revenue  2026  7  4.409407e+09
+42  eia861m:19876:NC  Virginia Electric & Power Co      commercial_sales  2019  7  5.441070e+05
+48  eia861m:19876:NC  Virginia Electric & Power Co      commercial_sales  2025  7  5.707935e+05
+49  eia861m:19876:NC  Virginia Electric & Power Co      commercial_sales  2026  7  5.730114e+05
+52  eia861m:19876:VA  Virginia Electric & Power Co      commercial_sales  2019  7  2.569167e+07
+58  eia861m:19876:VA  Virginia Electric & Power Co      commercial_sales  2025  7  3.430475e+07
+59  eia861m:19876:VA  Virginia Electric & Power Co      commercial_sales  2026  7  3.735344e+07
+== poor | item 7
+                            variable   n      l         b
+0      electricity_cost_avg:ami_0_30  52  state     0-30%
+1   electricity_cost_avg:ami_100_150  52  state  100-150%
+2    electricity_cost_avg:ami_150_up  52  state     150%+
+3     electricity_cost_avg:ami_30_60  52  state    30-60%
+4     electricity_cost_avg:ami_60_80  52  state    60-80%
+5    electricity_cost_avg:ami_80_100  52  state   80-100%
+6       electricity_cost_avg:ami_all  52  state       all
+7             energy_burden:ami_0_30  52  state     0-30%
+8          energy_burden:ami_100_150  52  state  100-150%
+9           energy_burden:ami_150_up  52  state     150%+
+10           energy_burden:ami_30_60  52  state    30-60%
+11           energy_burden:ami_60_80  52  state    60-80%
+12          energy_burden:ami_80_100  52  state   80-100%
+13             energy_burden:ami_all  52  state       all
+14          energy_cost_avg:ami_0_30  52  state     0-30%
+15       energy_cost_avg:ami_100_150  52  state  100-150%
+16        energy_cost_avg:ami_150_up  52  state     150%+
+17         energy_cost_avg:ami_30_60  52  state    30-60%
+18         energy_cost_avg:ami_60_80  52  state    60-80%
+19        energy_cost_avg:ami_80_100  52  state   80-100%
+20           energy_cost_avg:ami_all  52  state       all
+21             gas_cost_avg:ami_0_30  52  state     0-30%
+22          gas_cost_avg:ami_100_150  52  state  100-150%
+23           gas_cost_avg:ami_150_up  52  state     150%+
+24            gas_cost_avg:ami_30_60  52  state    30-60%
+25            gas_cost_avg:ami_60_80  52  state    60-80%
+26           gas_cost_avg:ami_80_100  52  state   80-100%
+27              gas_cost_avg:ami_all  52  state       all
+28               households:ami_0_30  52  state     0-30%
+29            households:ami_100_150  52  state  100-150%
+30             households:ami_150_up  52  state     150%+
+31              households:ami_30_60  52  state    30-60%
+32              households:ami_60_80  52  state    60-80%
+33             households:ami_80_100  52  state   80-100%
+34                households:ami_all  52  state       all
+35               income_avg:ami_0_30  52  state     0-30%
+36            income_avg:ami_100_150  52  state  100-150%
+37             income_avg:ami_150_up  52  state     150%+
+38              income_avg:ami_30_60  52  state    30-60%
+39              income_avg:ami_60_80  52  state    60-80%
+40             income_avg:ami_80_100  52  state   80-100%
+41                income_avg:ami_all  52  state       all
+42      other_fuel_cost_avg:ami_0_30  52  state     0-30%
+43   other_fuel_cost_avg:ami_100_150  52  state  100-150%
+44    other_fuel_cost_avg:ami_150_up  52  state     150%+
+45     other_fuel_cost_avg:ami_30_60  52  state    30-60%
+46     other_fuel_cost_avg:ami_60_80  52  state    60-80%
+47    other_fuel_cost_avg:ami_80_100  52  state   80-100%
+48       other_fuel_cost_avg:ami_all  52  state       all
+== prices | item 2: homes' price January to September, 2026 against 2025, by state
+areas 49 DC in True not full ['US-CO', 'US-NM'] rose 48 fell {'US-CT': -9.2} top {'US-OH': 12.7, 'US-NH': 14.1, 'US-HI': 15.6, 'US-DC': 16.4} low {'US-CT': -9.2, 'US-MA': 0.2, 'US-OR': 0.4, 'US-RI': 0.4} US {2025: 171.39, 2026: 181.86} 6.11% OH 12.7

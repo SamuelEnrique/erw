@@ -1,0 +1,138 @@
+== aeo | item 76: total electricity use in each case, 2025 to 2050
+ERR APIError [400 invalid_request] No matching signature for operator = for argument types: INT64, STRING
+  Signature: T1 = T1
+    Unable to find common supertype for templated argument <T1>
+      Input types for <T1>: {INT64, STRING} at [1:259]
+== ireland | item 65: Ireland's data centres, homes and all use, 2024
+      y      v
+0  2020  3.027
+1  2021  4.010
+2  2022  5.271
+3  2023  6.336
+4  2024  6.969
+                           variable                                                                                             node unit     y           v
+0              agriculture_forestry        IE electricity, Final consumption - other sectors - agriculture and forestry - energy use  MWh  2020    572997.0
+1              agriculture_forestry        IE electricity, Final consumption - other sectors - agriculture and forestry - energy use  MWh  2024    491747.0
+2   available_for_final_consumption                                                  IE electricity, Available for final consumption  MWh  2020  28512179.0
+3   available_for_final_consumption                                                  IE electricity, Available for final consumption  MWh  2024  32669671.0
+4        commercial_public_services  IE electricity, Final consumption - other sectors - commercial and public services - energy use  MWh  2020  12732458.0
+5        commercial_public_services  IE electricity, Final consumption - other sectors - commercial and public services - energy use  MWh  2024  16634083.0
+6                 energy_sector_use                                                       IE electricity, Energy sector - energy use  MWh  2020    137947.0
+7                 energy_sector_use                                                       IE electricity, Energy sector - energy use  MWh  2024     59151.0
+8                 final_consumption                                                                IE electricity, Final consumption  MWh  2020  28759051.0
+9                 final_consumption                                                                IE electricity, Final consumption  MWh  2024  32917009.0
+10                          fishing                         IE electricity, Final consumption - other sectors - fishing - energy use  MWh  2020         0.0
+11                          fishing                         IE electricity, Final consumption - other sectors - fishing - energy use  MWh  2024         0.0
+12                       households                      IE electricity, Final consumption - other sectors - households - energy use  MWh  2020   8682858.0
+13                       households                      IE electricity, Final consumption - other sectors - households - energy use  MWh  2024   8370999.0
+14                         industry                                 IE electricity, Final consumption - industry sector - energy use  MWh  2020   6536901.0
+15                         industry                                 IE electricity, Final consumption - industry sector - energy use  MWh  2024   6932918.0
+16                           losses                                                                           IE electricity, Losses  MWh  2020   2311936.0
+17                           losses                                                                           IE electricity, Losses  MWh  2024   2569305.0
+18              other_not_specified         IE electricity, Final consumption - other sectors - not elsewhere specified - energy use  MWh  2020         0.0
+19              other_not_specified         IE electricity, Final consumption - other sectors - not elsewhere specified - energy use  MWh  2024         0.0
+20          statistical_differences                                                          IE electricity, Statistical differences  MWh  2020   -246872.0
+21          statistical_differences                                                          IE electricity, Statistical differences  MWh  2024   -247338.0
+22                        transport                                IE electricity, Final consumption - transport sector - energy use  MWh  2020     95890.0
+23                        transport                                IE electricity, Final consumption - transport sector - energy use  MWh  2024    428111.0
+== poor | item 7: share of income on home energy, 2022, weighted by homes
+51
+ami_0_30 homes 16.4m cost 1999 income 12388 share 16.1% nulls 0
+ami_100_150 homes 27.8m cost 2676 income 129044 share 2.1% nulls 0
+ami_150_up homes 35.0m cost 2813 income 206768 share 1.4% nulls 0
+ami_30_60 homes 21.0m cost 2196 income 36149 share 6.1% nulls 0
+ami_60_80 homes 13.4m cost 2305 income 56224 share 4.1% nulls 0
+ami_80_100 homes 12.7m cost 2411 income 76666 share 3.1% nulls 0
+ami_all homes 126.2m cost 2499 income 109660 share 2.3% nulls 0
+== diesel | item 4: diesel by year, with the live set's newest weeks
+       mean  count
+2012  3.968     53
+2023  4.214     52
+2022  4.989     52
+2026  5.196     51
+same part of year {2022: np.float64(4.998), 2025: np.float64(3.663), 2026: np.float64(5.196)} last 2026-12-21 4.786 high week 2026-09-21 6.529
+             entity                                        node
+0  eia_steo:CICPIUS  Consumer Price Index (all urban consumers)
+== cpi |
+             entity     y         v   n
+0  eia_steo:CICPIUS  2008  2.152543  12
+1  eia_steo:CICPIUS  2011  2.249230  12
+2  eia_steo:CICPIUS  2012  2.295861  12
+3  eia_steo:CICPIUS  2014  2.367150  12
+4  eia_steo:CICPIUS  2022  2.926264  12
+5  eia_steo:CICPIUS  2025  3.219619  11
+6  eia_steo:CICPIUS  2026  3.327314  12
+== homeuse | item 14: what the average home buys
+ERR OverflowError cannot convert float infinity to integer
+== worldoil | item 124: world crude output, the falls over three months
+{Timestamp('2025-10-01 00:00:00'): 86281.0, Timestamp('2025-11-01 00:00:00'): 86250.0, Timestamp('2025-12-01 00:00:00'): 86134.0, Timestamp('2026-01-01 00:00:00'): 84634.0, Timestamp('2026-02-01 00:00:00'): 86783.0, Timestamp('2026-03-01 00:00:00'): 76407.0, Timestamp('2026-04-01 00:00:00'): 75390.0, Timestamp('2026-05-01 00:00:00'): 73986.0, Timestamp('2026-06-01 00:00:00'): 78371.0}
+t
+2026-05-01   -12797.187586
+2020-06-01   -12096.433849
+2020-07-01   -10914.879303
+2020-05-01   -10728.336609
+2026-03-01    -9726.739063
+dtype: float64
+first 1973-01-01 00:00:00 n 642 1y before [82460.0, 83603.0, 83087.0, 83188.0, 84235.0, 84624.0]
+== wb | item 154: Brent up, US gas down
+                                entity                          node       unit
+0              wb_pink:crude_oil_brent              Crude oil, Brent    USD/bbl
+1  wb_pink:liquefied_natural_gas_japan  Liquefied natural gas, Japan  USD/MMBtu
+2           wb_pink:natural_gas_europe           Natural gas, Europe  USD/MMBtu
+3               wb_pink:natural_gas_us               Natural gas, US  USD/MMBtu
+wb_pink:crude_oil_brent n 7 7 101.16 69.03 46.5% last 2026-09-01
+wb_pink:liquefied_natural_gas_japan n 7 7 13.59 12.13 12.0% last 2026-09-01
+wb_pink:natural_gas_europe n 7 7 18.46 11.82 56.2% last 2026-09-01
+wb_pink:natural_gas_us n 7 7 2.93 3.25 -9.8% last 2026-09-01
+== imports | item 21: crude imports, Canada and the Gulf, January to September
+                entity     y          v  n
+0  eia:MCRIM_NUS-NPM_2  2026  25.000000  2
+1  eia:MCRIM_NUS-NPP_2  2001   2.444444  9
+== old | item 51: capacity 50 years old against capacity from 2021 on
+all 1428 rows 28780 28780 new 271.6 19.0% old 289.3 20.3% new by {'biomass': 0.1, 'coal': 0.0, 'geothermal': 0.4, 'hydro': 0.1, 'natural_gas': 37.0, 'nuclear': 2.2, 'other': 0.2, 'petroleum': 0.3, 'solar': 126.3, 'storage': 55.2, 'wind': 49.7} old by {'biomass': 2.0, 'coal': 71.3, 'geothermal': 0.4, 'hydro': 63.9, 'natural_gas': 87.5, 'nuclear': 32.1, 'other': 1.0, 'petroleum': 20.2, 'storage': 10.9}
+== gasplans | item 62: gas units planned for 2027 to 2030 and built 2021 to 2026
+['entity_id', 'entity_type', 'name', 'geo', 'lat', 'lon', 'capacity_mw', 'status', 'status_date', 'operator', 'source', 'source_url', 'retrieved_at', 'vintage', 'plant_id', 'generator_id', 'utility_id', 'state', 'county', 'balancing_authority', 'sector', 'technology', 'technology_group', 'prime_mover', 'prime_mover_label', 'energy_source', 'energy_source_label', 'nameplate_mw', 'net_summer_mw', 'net_winter_mw', 'eia_status', 'eia_status_label', 'planned_operation_date', 'energy_capacity_mwh', '_IMPORT_ID', '_IMPORT_NAME']
+                                                                   l     y       gw    n
+0         Construction complete, but not yet in commercial operation  2026   1.1662    9
+1                  Under construction, more than 50 percent complete  2026   0.1936   15
+2         Construction complete, but not yet in commercial operation  2027   0.0200    2
+3   Planned for installation, but regulatory approvals not initiated  2027   4.7859   42
+4               Regulatory approvals pending. Not under construction  2027   0.3638   10
+5              Regulatory approvals received. Not under construction  2027   0.6196    9
+6      Under construction, less than or equal to 50 percent complete  2027   2.5959   24
+7                  Under construction, more than 50 percent complete  2027   2.3578   29
+8   Planned for installation, but regulatory approvals not initiated  2028   8.7326   69
+9               Regulatory approvals pending. Not under construction  2028   7.3373   36
+10             Regulatory approvals received. Not under construction  2028   0.3400    3
+11     Under construction, less than or equal to 50 percent complete  2028   3.2893   14
+12  Planned for installation, but regulatory approvals not initiated  2029   7.7274   41
+13              Regulatory approvals pending. Not under construction  2029   3.7502   17
+14             Regulatory approvals received. Not under construction  2029   2.8250    8
+15     Under construction, less than or equal to 50 percent complete  2029   1.4450    2
+16  Planned for installation, but regulatory approvals not initiated  2030  16.1203  149
+17              Regulatory approvals pending. Not under construction  2030   0.7590    2
+18             Regulatory approvals received. Not under construction  2030   1.2547    2
+19  Planned for installation, but regulatory approvals not initiated  2031   2.3409    6
+20              Regulatory approvals pending. Not under construction  2034   0.5000    1
+21             Regulatory approvals received. Not under construction  2034   0.5000    1
+22     Under construction, less than or equal to 50 percent complete  2034   0.7778    2
+== grids | item 133: electricity served in 2025 against 2019, by grid operator
+                  v              n          pct
+y              2019    2025   2019   2025
+entity
+eia930:CISO   214.2   224.0  365.0  365.0   4.6
+eia930:ERCO   383.7   488.8  365.0  365.0  27.4
+eia930:PJM    800.3   842.8  365.0  365.0   5.3
+eia930:SWPP   269.5   300.3  365.0  365.0  11.4
+eia930:US48  4016.8  4298.3  365.0  365.0   7.0
+== jobs | item 22
+                                                                                                                                                                           entity             v        s                                                                                                                                                      sub      i
+51                                                                                                                                             useer2026:US:storage:nuclear:total  1.503669e+02  storage                                                                                                                                                  nuclear  total
+53                                                                                                                                   useer2026:US:storage:other_liquid_fuel:total  1.617469e+02  storage                                                                                                                                        other_liquid_fuel  total
+54                                                                                                                                       useer2026:US:storage:other_storage:total  2.197376e+02  storage                                                                                                                                            other_storage  total
+69                                                                                                                                               useer2026:US:storage:other:total  3.103001e+02  storage                                                                                                                                                    other  total
+52                                                                                                                                           useer2026:US:storage:other_gas:total  4.141220e+02  storage                                                                                                                                                other_gas  total
+47                                                                                                                                       useer2026:US:storage:compressed_ng:total  4.931912e+02  storage                                                                                                                                            compressed_ng  total
+63                                                                                                                                                useer2026:US:storage:coal:total  5.353602e+02  storage                                                                                                                                                     coal  total
+48                                                                                                                                           useer2026:US:storage:crude_oil:total  5.353602e+02  storage                                                                                                                                                crude_oil  total
+57                                                                                                                         useer2026:US:storage:refined_petrol_fuels_liquid:total  6.110660e+02  storage

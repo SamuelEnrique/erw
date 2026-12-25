@@ -1,0 +1,26 @@
+== peak | item 73: ERCOT's busiest hours
+      y      v
+0  2018  74379
+1  2019  75610
+2  2020  75646
+3  2021  76783
+4  2022  81476
+5  2023  86895
+6  2024  87055
+7  2025  85282
+8  2026  92091
+             variable       entity     y        v
+0  ytd_peak_demand_mw  eia930:ERCO  2019  74533.0
+1  ytd_peak_demand_mw  eia930:ERCO  2020  74166.0
+2  ytd_peak_demand_mw  eia930:ERCO  2021  73476.0
+3  ytd_peak_demand_mw  eia930:ERCO  2022  79830.0
+4  ytd_peak_demand_mw  eia930:ERCO  2023  85432.0
+5  ytd_peak_demand_mw  eia930:ERCO  2024  85544.0
+6  ytd_peak_demand_mw  eia930:ERCO  2025  83597.0
+7  ytd_peak_demand_mw  eia930:ERCO  2026  91075.0
+== gasnow | item 154: Henry Hub since September, live set and draft
+['eia:henry_hub', 'eia:brent', 'eia:wti_cushing']
+eia:henry_hub {'2025-09': 2.97, '2025-10': 3.2, '2025-11': 3.79, '2025-12': 4.26, '2026-01': 7.72, '2026-02': 3.62, '2026-03': 3.04, '2026-04': 2.77, '2026-05': 2.94, '2026-06': 3.14, '2026-07': 2.91, '2026-08': 2.79, '2026-09': 2.95, '2026-10': 2.99, '2026-11': 3.03, '2026-12': 3.01} last 2026-12-22; Mar to 2026-12-22 2026 2.95 against 3.38
+eia:brent {'2025-09': 67.99, '2025-10': 64.54, '2025-11': 63.8, '2025-12': 62.54, '2026-01': 66.6, '2026-02': 70.89, '2026-03': 103.13, '2026-04': 117.29, '2026-05': 107.14, '2026-06': 85.4, '2026-07': 83.76, '2026-08': 91.08, '2026-09': 114.16, '2026-10': 123.93, '2026-11': 95.66, '2026-12': 92.81} last 2026-12-22; Mar to 2026-12-22 2026 101.49 against 67.60
+== lic | public or not
+{'wb_commodity_prices_monthly': (None, False, True), 'eia860m_planned_generators': (None, False, True), 'eia860m_retired_generators': (None, False, True), 'eurostat_electricity_consumption_annual': (None, False, True), 'eurostat_data_centre_electricity_annual': (None, False, True), 'ercot_large_load_status': (None, False, True), 'eia930_daily_demand': (None, False, True), 'eia_petroleum_stocks_weekly': (None, False, True), 'caiso_fuel_supply': (None, False, True), 'usgs_comcat_earthquakes_south_central': (None, False, True)}

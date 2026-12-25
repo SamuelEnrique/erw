@@ -1,0 +1,78 @@
+== lng | item 48: LNG shipped abroad against gas homes burned
+            sum  count
+t
+2021  4716660.0     12
+2022  4964255.0     12
+2023  4524344.0     12
+2024  4389002.0     12
+2025  4842571.0     12
+2026  2886921.0      7
+            sum  count
+y
+2022  3861908.0     75
+2023  4341241.0     83
+2024  4359795.0     85
+2025  5480892.0     96
+2026  4702327.0     78
+y
+2024    12
+2025    12
+2026     9
+Name: t, dtype: int64
+Empty DataFrame
+Columns: [entity, variable, node]
+Index: []
+Empty DataFrame
+Columns: [entity, t, v]
+Index: []
+                       entity           variable
+0              gas_balance:US        consumption
+1              gas_balance:US     dry_production
+2              gas_balance:US            exports
+3            gas_storage:east  five_year_avg_bcf
+4         gas_storage:lower48  five_year_avg_bcf
+..                        ...                ...
+60       gas_storage:mountain    working_gas_bcf
+61        gas_storage:nonsalt    working_gas_bcf
+62        gas_storage:pacific    working_gas_bcf
+63           gas_storage:salt    working_gas_bcf
+64  gas_storage:south_central    working_gas_bcf
+
+[65 rows x 2 columns]
+2886921.0
+== spr | item 1: the emergency reserve, live set
+n 2308 first 1982-08-20 270455.0 last 2026-12-18 259447.0 min 2026-12-18 259447.0 max 2010-01-01 726617.0 max2026 2026-03-06 415442.0 prev low before 2026 1982-08-20 270455.0 min 1983-2025 1983-01-07 294818.0 gaps {7.0: 2303, 14.0: 3, 28.0: 1} weeks lower than last 0
+2026-11-27    270458.0
+2026-12-04    267072.0
+2026-12-11    263108.0
+2026-12-18    259447.0
+dtype: float64
+== easter | item 5: quietest day of each year, lower 48
+['eia930:US48']
+2019 days 365 easter 2019-04-21 rank 1 8548276.0 xmas rank 25 9385768.0 lowest [('2019-04-21', 'Sun', 8548276), ('2019-04-20', 'Sat', 8861247), ('2019-04-07', 'Sun', 8924678), ('2019-10-13', 'Sun', 8939941), ('2019-03-30', 'Sat', 8967219)] areas [['2019-04-01 00:00:00', 68], ['2019-04-21 00:00:00', 68]]
+2020 days 366 easter 2020-04-12 rank 5 8562729.0 xmas rank 231 10802898.0 lowest [('2020-04-05', 'Sun', 8423056), ('2020-04-11', 'Sat', 8478374), ('2020-05-10', 'Sun', 8516915), ('2020-04-19', 'Sun', 8544296), ('2020-04-12', 'Sun', 8562729)] areas [['2020-04-01 00:00:00', 68], ['2020-04-12 00:00:00', 68]]
+2021 days 365 easter 2021-04-04 rank 1 8709149.0 xmas rank 20 9238457.0 lowest [('2021-04-04', 'Sun', 8709149), ('2021-03-14', 'Sun', 8784344), ('2021-04-18', 'Sun', 8821573), ('2021-10-17', 'Sun', 8885818), ('2021-04-11', 'Sun', 8925474)] areas [['2021-04-01 00:00:00', 68], ['2021-04-04 00:00:00', 68]]
+2022 days 365 easter 2022-04-17 rank 4 9249083.0 xmas rank 301 12760795.0 lowest [('2022-10-30', 'Sun', 9156676), ('2022-03-20', 'Sun', 9224343), ('2022-10-29', 'Sat', 9243187), ('2022-04-17', 'Sun', 9249083), ('2022-10-02', 'Sun', 9340748)] areas [['2022-04-01 00:00:00', 67], ['2022-04-17 00:00:00', 67]]
+2023 days 365 easter 2023-04-09 rank 1 9032772.0 xmas rank 19 9609666.0 lowest [('2023-04-09', 'Sun', 9032772), ('2023-10-15', 'Sun', 9177497), ('2023-04-23', 'Sun', 9220739), ('2023-04-30', 'Sun', 9261391), ('2023-10-08', 'Sun', 9265006)] areas [['2023-04-01 00:00:00', 67], ['2023-04-09 00:00:00', 67]]
+2024 days 366 easter 2024-03-31 rank 1 9190332.0 xmas rank 91 10406140.0 lowest [('2024-03-31', 'Sun', 9190332), ('2024-04-13', 'Sat', 9277407), ('2024-04-21', 'Sun', 9329026), ('2024-03-17', 'Sun', 9334511), ('2024-04-14', 'Sun', 9346167)] areas [['2024-03-31 00:00:00', 67], ['2024-04-01 00:00:00', 67]]
+2025 days 365 easter 2025-04-20 rank 1 9666608.0 xmas rank 23 9992574.0 lowest [('2025-04-20', 'Sun', 9666608), ('2025-03-09', 'Sun', 9682263), ('2025-05-04', 'Sun', 9692172), ('2025-03-16', 'Sun', 9743444), ('2025-03-29', 'Sat', 9755811)] areas [['2025-04-01 00:00:00', 67], ['2025-04-20 00:00:00', 67]]
+2026 days 341 easter 2026-04-05 rank 5 9779238.0 xmas rank None None lowest [('2026-03-08', 'Sun', 9644620), ('2026-05-03', 'Sun', 9709452), ('2026-04-19', 'Sun', 9715017), ('2026-05-02', 'Sat', 9755465), ('2026-04-05', 'Sun', 9779238)] areas [['2026-04-01 00:00:00', 68], ['2026-04-05 00:00:00', 67]]
+== china | item 145: China's added generation
+China {Timestamp('2012-01-01 00:00:00'): 4973.0, Timestamp('2013-01-01 00:00:00'): 5424.0, Timestamp('2014-01-01 00:00:00'): 5786.0, Timestamp('2015-01-01 00:00:00'): 5821.0, Timestamp('2016-01-01 00:00:00'): 6145.0, Timestamp('2017-01-01 00:00:00'): 6656.0, Timestamp('2018-01-01 00:00:00'): 7085.0, Timestamp('2019-01-01 00:00:00'): 7446.0, Timestamp('2020-01-01 00:00:00'): 7726.0, Timestamp('2021-01-01 00:00:00'): 8321.0, Timestamp('2022-01-01 00:00:00'): 8665.0, Timestamp('2023-01-01 00:00:00'): 9483.0, Timestamp('2024-01-01 00:00:00'): 10162.0}
+US {Timestamp('2012-01-01 00:00:00'): 4054.0, Timestamp('2013-01-01 00:00:00'): 4074.0, Timestamp('2014-01-01 00:00:00'): 4105.0, Timestamp('2015-01-01 00:00:00'): 4093.0, Timestamp('2016-01-01 00:00:00'): 4096.0, Timestamp('2017-01-01 00:00:00'): 4059.0, Timestamp('2018-01-01 00:00:00'): 4211.0, Timestamp('2019-01-01 00:00:00'): 4166.0, Timestamp('2020-01-01 00:00:00'): 4051.0, Timestamp('2021-01-01 00:00:00'): 4159.0, Timestamp('2022-01-01 00:00:00'): 4292.0, Timestamp('2023-01-01 00:00:00'): 4257.0, Timestamp('2024-01-01 00:00:00'): 4393.0}
+added 4375 US2024 4393; Chinas 9 yr 4341
+== c30 | item 140: data centres against power construction, private
+['census_c30:federal:power', 'census_c30:public:power', 'census_c30:state_local:power', 'census_c30:private:data_center', 'census_c30:private:computer_electronic_electrical', 'census_c30:private:electric', 'census_c30:private:power_inc_gas_and_oil']
+2014 n 8 dc 1.2 electric 47.7 ratio 0.024 vs power incl gas 0.017
+2015 n 8 dc 1.8 electric 44.8 ratio 0.039 vs power incl gas 0.028
+2016 n 8 dc 2.7 electric 46.1 ratio 0.059 vs power incl gas 0.047
+2017 n 8 dc 2.9 electric 44.0 ratio 0.067 vs power incl gas 0.048
+2018 n 8 dc 4.5 electric 47.4 ratio 0.095 vs power incl gas 0.070
+2019 n 8 dc 5.6 electric 48.5 ratio 0.115 vs power incl gas 0.083
+2020 n 8 dc 6.1 electric 58.7 ratio 0.104 vs power incl gas 0.083
+2021 n 8 dc 6.4 electric 59.6 ratio 0.108 vs power incl gas 0.087
+2022 n 8 dc 8.0 electric 60.1 ratio 0.132 vs power incl gas 0.108
+2023 n 8 dc 12.2 electric 70.3 ratio 0.174 vs power incl gas 0.142
+2024 n 8 dc 21.2 electric 80.9 ratio 0.262 vs power incl gas 0.219
+2025 n 8 dc 31.9 electric 84.6 ratio 0.377 vs power incl gas 0.318
+2026 n 8 dc 45.2 electric 89.7 ratio 0.504 vs power incl gas 0.427
