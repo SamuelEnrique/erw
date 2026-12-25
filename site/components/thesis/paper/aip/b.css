@@ -75,3 +75,7 @@
 
 /* the second read's mends (session 44108) */
 @media (max-width: 899px) { .np .b-slip .b-what { margin-top: 5px; } }
+
+/* the third read's mends (session 44109): the ten sites, before anybody's count of gigawatts */
+.np .b-ten { display: flex; flex-wrap: wrap; gap: 14px 44px; padding: 8px 0 26px; } .np .b-ten p + p { font-size: 15px; margin-top: 8px; } .np .b-ten p b { font-size: 26px; font-weight: 400; letter-spacing: -0.03em; margin-right: 8px; } .np .b-ten + * { margin-top: 0; }
+@media (max-width: 899px) { .np .b-ten .sqs { --sq: 26px !important; } }

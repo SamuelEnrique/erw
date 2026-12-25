@@ -72,7 +72,7 @@ export function First({ w }: P) {
 const MARK = (i: number) => (i === 0 ? "red" : i === 1 ? "ink" : "line");
 /** The 34 in one line, by how far each has got, then a table for every rung. */
 export function Startups({ w }: P) {
-  const s = w.startups, e = s.early, all = rungs(w), named = namer(w), rounds = e.rows as unknown as [string, string, number, string, string, string][], top = Math.max(...rounds.map((q) => q[2]));
+  const s = w.startups, e = s.early, all = rungs(w), named = namer(w), rounds = e.rows as unknown as [string, string, number, string, string][], top = Math.max(...rounds.map((q) => q[2]));
   return (
     <>
       <Opening head={s.head} deck={s.deck} />
@@ -84,7 +84,7 @@ export function Startups({ w }: P) {
           </div>))}</div>
       </Plate>
       <div className="d-tables">
-        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : ""))])} />; return (
+        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : k === 1 ? <span key={k} className="note">none named</span> : ""))])} />; return (
           <section key={name} data-again={i ? 1 : undefined}><h2 className="smallhead"><i className="d-sq" data-c={MARK(i)} aria-hidden="true" />{name}</h2>
             {count > 7 ? <Fold n={count} what="companies" className="d-fold">{table}</Fold> : table}</section>); })}
         <p className="plate-src"><T keep s={s.source} /></p>
@@ -93,8 +93,8 @@ export function Startups({ w }: P) {
       <Band><Wide head={e.head} text={one(e.text)} />
         <Plate id="early" title={e.title} unit={e.unit} colors={e} source={<Src s={e.source} />}>
           <div data-scale="early"><Fold n={rounds.length} what="firms" className="d-fold d-early">
-            <Ledger cap={e.title} cols={e.cols} say={[3, 5]} rows={rounds.map(([name, round, v, led, proven, still]) => [<Fragment key="n">{named(name)}</Fragment>, <T key="r" s={round} />,
-              <span key="v" className="d-sum"><i data-c={/^(pre-)?seed/.test(round) ? "red" : "ink"} data-bar={v} style={{ width: `calc(var(--full) * ${v / top})` }} /><span className="fig">{n(v)}</span></span>, <T key="l" s={led} />, <T key="p" s={proven} />, <T key="s" s={still} />])} />
+            <Ledger cap={e.title} cols={e.cols} say={[3]} rows={rounds.map(([name, round, v, led, src]) => [<Fragment key="n">{named(name)} <T s={src} /></Fragment>, <T key="r" s={round} />,
+              <span key="v" className="d-sum"><i data-c={/^(pre-)?seed/.test(round) ? "red" : "ink"} data-bar={v} style={{ width: `calc(var(--full) * ${v / top})` }} /><span className="fig">{n(v)}</span></span>, <T key="l" s={led} />])} />
           </Fold></div>
         </Plate></Band>
       <Band><div className="cols c-48"><div><h2 className="head">{s.from.head}</h2><p className="note" style={{ marginTop: 10 }}><T s={s.from.note} /></p></div>
@@ -116,14 +116,14 @@ export function Buyers({ w }: P) {
         <div className="d-buy" data-scale="buyers">
           <div className="d-buyer d-axis" aria-hidden="true"><span /><div className="d-plant"><span /><div className="d-track"><div className="d-in">{ticks.map((t) => <span key={t.v} style={{ left: x(t.v) }} data-first={t.v === 0 ? 1 : undefined}>{t.say}</span>)}</div></div><span /></div></div>
           {rows.map(([who, plants]) => (
-            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead" data-lead={who === "Meta" ? 1 : undefined}>{who}</h3>
+            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead" data-lead={b.head.includes(who) ? 1 : undefined}>{who}</h3>
               <div>{plants.map(([name, v, c, say, printed]) => (
                 <div key={name} className="d-plant"><p className="d-name">{name}</p>
                   <div className="d-track"><div className="d-in">{ticks.map((t) => <u key={t.v} style={{ left: x(t.v) }} />)}<i data-c={c} data-bar={v} style={{ width: x(v) }} /><span className="fig" style={{ left: `calc(${x(v)} + 8px)` }}>{printed ?? n(v)}</span></div></div>
                   <p className="note"><T s={say} /></p></div>))}</div></section>))}
         </div>
       </Plate>
-      <Band><div className="cols ruled c-66">{b.text.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
+      <Band><div className="cols ruled c-66">{b.text.map(([head, text]) => <Story key={head} small head={head} text={text} />)}</div></Band>
     </>
   );
 }

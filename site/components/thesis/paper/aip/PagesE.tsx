@@ -41,7 +41,7 @@ export function Unknown({ w }: P) {
       </Plate>
       <Band><div className="cols c-57"><div><h2 className="head">{g.head}</h2><ul className="plain" style={{ marginTop: 14 }}>{g.none.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>
         <Plate id="gave" title={g.title} source={<Src s={g.source} />}><Stacks id="gave" top={15} names={262} room={78} rows={g.rows.map(([name, v]) => ({ name, say: `${v} of 15`, parts: [{ v: Number(v), c: name === g.rows[0][0] ? "red" : "grey" }, { v: 15 - Number(v), c: "line" }] }))} /></Plate></div></Band>
-      <Band><Wide head={u.shut.head} text={u.shut.text} /></Band>
+      <Band><h2 className="head">{u.close.head}</h2><div className="cols c-444 ruled e-close">{u.close.of.map(([who, text]) => <div key={who}><h3 className="smallhead">{who}</h3><p className="e-last"><T s={text} /></p></div>)}</div></Band>
     </>
   );
 }

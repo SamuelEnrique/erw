@@ -2,3 +2,6 @@
 .np .e-when { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; } .np .e-when > section { border-top: 1px solid var(--ink); padding-top: 10px; } .np .e-when .smallhead { min-height: 82px; } .np .e-when .smallhead .fig { display: block; font-size: 34px; line-height: 1.15; font-weight: 400; letter-spacing: -0.05em; }
 .np .e-when ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 14px; line-height: 1.45; } .np .e-when li { border-top: 1px solid var(--hair); padding: 9px 0 11px; } .np .e-when li > b { display: block; font-weight: 600; } .np .e-when li[data-lead] > b { color: var(--cardinal); }
 @media (max-width: 899px) { .np .e-when { grid-template-columns: minmax(0, 1fr); gap: 26px; } .np .e-when .smallhead { min-height: 0; display: flex; align-items: baseline; gap: 10px; } }
+
+/* the last word (session 44109) */
+.np .e-close { margin-top: 18px; } .np .e-last { font-family: var(--font-serif); font-size: 19px; line-height: 1.42; margin-top: 8px; }

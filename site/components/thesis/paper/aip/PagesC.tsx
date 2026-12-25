@@ -45,10 +45,10 @@ export function Compare({ w }: P) {
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="deals" head title={c.title} unit={c.unit} colors={{ legend: c.marks }} source={<Src s={c.source} />}><Deals c={c} /></Plate>
-      <Band><div className="cols ruled c-66">{c.said.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
+      <Band><div className="cols ruled c-66">{c.said.map(([head, text]) => <Story key={head} small head={head} text={text} />)}</div></Band>
       <Band><Wide head={l.head} text={l.text} />
         <Plate id="leave" title={l.title} unit={l.unit} colors={l} source={<Src s={l.source} />}>
-          <Stacks id="leave" top={1400} names={230} room={70} h={34} mark={{ v: cost, say: null }} rows={[{ name: l.mark[0], parts: [{ v: cost, c: "line" }], say: n(cost) },
+          <Stacks id="leave" top={1400} names={230} room={70} h={34} mark={{ v: cost, say: null }} rows={[{ name: l.mark[0], parts: [{ v: cost, c: "grey" }], say: n(cost) },
             ...l.rows.map(([name, paid, fee, back]) => ({ name, parts: [{ v: Number(paid), c: "ink", say: fee ? n(Number(paid)) : undefined }, { v: Number(fee), c: "red", say: n(Number(fee)) }], say: n(Number(back)) }))]} />
         </Plate></Band>
       <Band><div className="cols c-57"><Story head={f.head} text={f.text} />
@@ -80,7 +80,7 @@ export function Exit({ w }: P) {
     <>
       <Opening head={e.head} deck={e.deck} />
       <Plate id="prices" head title={e.title} unit={e.unit} colors={e} source={<Src s={e.source} />}><Prices rows={e.rows as unknown as Sale[]} /></Plate>
-      <Band><div className="cols ruled c-66">{e.text.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
+      <Band><div className="cols ruled c-66">{e.text.map(([head, text]) => <Story key={head} small head={head} text={text} />)}</div></Band>
       <Band><div className="cols c-57"><Story head={m.head} text={m.text} />
         <Plate id="fourteen" title={m.title} unit={m.unit} source={<Src s={m.source} />}>
           <div className="c-fourteen">{m.rows.map(([name, k, c]) => (
@@ -115,7 +115,7 @@ function Calendar({ r }: { r: P["w"]["rules"] }) {
         <ul className="c-dues" style={vars({ "--cuts": x.map((_, i) => `minmax(0, ${cuts[i + 1] - cuts[i]}fr)`).join(" ") })}>{r.dates.map(([iso, say, text], i) => (
           <li key={iso} style={vars({ "--s": x[i] })}>
             <span className="c-lead" style={{ gridColumn: i + 1, gridRow: `1 / ${DEPTH[i] + 1}` }}><i className="rng-pt" data-c={r.legend[1][0]} /></span>
-            <p className="c-due" data-back={i === 4 ? 1 : undefined} style={{ gridColumn: i < 3 ? `${i + 1} / 4` : "4 / 5", gridRow: DEPTH[i] }}><b>{say}</b><span><T s={text} /></span></p>
+            <p className="c-due" data-back={i === 4 ? 1 : undefined} style={{ gridColumn: i < 3 ? `${i + 1} / 4` : "4 / 5", gridRow: DEPTH[i] }}><b>{say}<span className="near"> {iso.slice(0, 4)}</span></b><span><T s={text} /></span></p>
           </li>))}</ul>
       </div>
     </div>
@@ -152,23 +152,23 @@ type Kind = [string, [name: string, v: number, mark: string, note: string, print
 export function Capital({ w }: P) {
   const c = w.capital, s = c.slide, parts = c.parts as unknown as Kind[], high = 2.5, k21 = c.count, five = new Set(k21.five);
   const [young, ...others] = parts, inIt = k21.five.map((q) => young[1].find((r) => r[0] === q)!), sum = inIt.reduce((a, q) => a + q[1], 0), rest = k21.all - sum;
-  const scale = { lo: 0, hi: 6000, ticks: at([0, 2000, 4000, 6000]) }, row = ([name, v, mark, note, printed]: Kind[1][number]): Row => ({ name, note: <T s={note} />, lanes: [{ lo: 0, hi: v, c: mark, say: printed ?? n(v) }] });
+  const scale = { lo: 0, hi: 6000, ticks: at([0, 2000, 4000, 6000]) }, row = ([name, v, mark, note, printed]: Kind[1][number]): Row => ({ name, note: <T s={note} />, lead: mark === "red", lanes: [{ lo: 0, hi: v, c: mark, say: printed ?? n(v) }] });
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="count" head title={k21.title}>
         {/* the headline as one bar: the five in red, and what the other sixteen make together */}
         <div className="c-count" data-scale="count">
-          <div className="c-count-bar">{[...inIt.map((q) => [q[0], q[1], "red"] as const), [k21.rest, rest, "grey"] as const].map(([name, v, c]) => <i key={name} className="rng-part" data-c={c} data-bar={v} style={{ width: `${(100 * v) / k21.all}%` }}>{v > 500 ? <span className="rng-inside">{name.split(" ")[0] === "The" ? k21.rest : name.split(/[ ,]/)[0]} <span className="fig">{n(v)}</span></span> : null}</i>)}</div>
+          <div className="c-count-bar">{[...inIt.map((q) => [q[0], q[1], "red"] as const), [k21.rest, rest, "pale"] as const].map(([name, v, c]) => <i key={name} className="rng-part" data-c={c} data-bar={v} style={{ width: `${(100 * v) / k21.all}%` }}><span className={v > 500 ? "rng-inside" : "rng-inside far c-slim"}>{name.split(" ")[0] === "The" ? k21.rest : name.split(/[ ,]/)[0]}</span></i>)}</div>
           <div className="c-count-say"><p style={{ width: `${(100 * sum) / k21.all}%` }}><b>Five rounds, {Math.round((100 * sum) / k21.all)} percent</b></p><p><b>Sixteen, {Math.round((100 * rest) / k21.all)} percent</b></p></div>
           <ul className="c-five">{inIt.map(([name, v, , note]) => <li key={name}><b>{name}</b><span className="fig">{n(v)}</span><span className="note"><T s={note} /></span></li>)}<li data-rest="1"><b>{k21.rest}</b><span className="fig">{n(rest)}</span><span className="note">{k21.restNote}</span></li></ul></div>
       </Plate>
-      <Band><Plate id="money" head title={c.title} unit={c.unit} colors={c} source={<Src s={c.source} />}>
-        <div className="c-kinds">
+      <Band><Wide head={c.deal.head} text={c.deal.text} /><Plate id="money" title={c.title} unit={c.unit} colors={c} source={<Src s={c.source} />}>
+        <div className="c-kinds">{/* debt under the young companies, orders under the whole firms: the two columns then end near one another */}
           <section><h3 className="smallhead">{k21.others}</h3>
             <Ranges id="money-0" names={250} room={76} axis={scale} rows={young[1].filter((q) => !five.has(q[0])).map(row)} /></section>
-          {others.map(([kind, of], k) => (
-            <section key={kind}><h3 className="smallhead">{kind}</h3>
+          {[others[1], others[0], others[2]].map(([kind, of], k) => (
+            <section key={kind} className={k ? undefined : "c-turn"}><h3 className="smallhead">{kind}</h3>
               <Ranges id={`money-${k + 1}`} names={250} room={76} axis={scale} rows={of.map(row)} /></section>))}</div>
       </Plate></Band>
       <Band><div className="cols c-75"><Story head={s.head} text={s.text} />

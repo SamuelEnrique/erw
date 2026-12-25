@@ -80,3 +80,8 @@
 }
 @media (max-width: 899px) { .np .c-deals .c-track { margin-right: 112px; } .np .c-deals .c-track.c-none { margin-right: 0; } }
 .np .ledger .c-shut::before { content: none !important; }
+
+/* the third read's mends (session 44109) */
+@media (min-width: 900px) { .np .c-axis { height: 34px; } .np .c-axis span { padding-bottom: 13px; } .np .c-deals .c-track { top: 3px; } .np .c-kinds { display: block; columns: 2; column-gap: 44px; } .np .c-kinds > section { break-inside: avoid; margin-bottom: 30px; } .np .c-kinds > .c-turn { break-after: column; } }
+.np .c-count [data-c="pale"] { background: var(--pale); } .np .c-count .c-slim { font-size: 12.5px; left: 5px; } .np .c-count .rng-inside { font-weight: 600; }
+@media (max-width: 899px) { .np .c-deals td:has(+ .c-shut) { display: inline; } }

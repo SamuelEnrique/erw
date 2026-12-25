@@ -7,7 +7,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { T } from "../Rows";
 import "./aip.css";
 
-export type Mark = "ink" | "red" | "grey" | "pale" | "line" | "red-line" | "dash" | "ink-line" | "ring" | "red-ring" | "dot";
+export type Mark = "ink" | "red" | "grey" | "pale" | "line" | "red-line" | "dash" | "firm" | "ink-line" | "ring" | "red-ring" | "dot";
 const POINT = new Set<string>(["ring", "red-ring", "dot"]);
 export const n = (v: number, d?: number) => `${v < 0 ? String.fromCharCode(8722) : ""}${Math.abs(v).toLocaleString("en-US", d === undefined ? { maximumFractionDigits: 4 } : { minimumFractionDigits: d, maximumFractionDigits: d })}`;
 /** "25 to 50", or one figure where both ends are the same */
@@ -32,7 +32,7 @@ export const at = (vs: number[], unit = "") => vs.map((v) => ({ v, say: `${n(v)}
 /** Rows of ranges, bars or points on one scale. `room` is the space kept at the right for the last figure, `names` the width of the first
  * column, `groups` puts a ruled heading before a row (index of the first row of each group). */
 export function Ranges({ id, rows, axis, room = 96, names = 300, groups, h = 14, side }: { id: string; rows: Row[]; axis: Axis; room?: number; names?: number; groups?: { at: number; say: ReactNode; end?: ReactNode }[]; h?: number; side?: number }) {
-  const w = axis.hi - axis.lo, x = (v: number) => (100 * (v - axis.lo)) / w, rules = axis.mark ? [axis.mark].flat() : [], many = rules.length > 1;
+  const w = axis.hi - axis.lo, x = (v: number) => (100 * (v - axis.lo)) / w, rules = axis.mark ? [axis.mark].flat() : [], /* a rule's words stand on a line of their own, over the axis's numbers */ many = rules.some((m) => m.say !== "");
   const lines = axis.ticks.map((t) => <u key={String(t.v)} style={{ left: `${x(t.v)}%` }} data-zero={t.v === 0 && axis.lo < 0 ? 1 : undefined} />);
   return (
     <div className="rng" data-scale={id} style={{ "--names": `${names}px`, "--room": `${room}px`, "--side": side ? `${side}px` : undefined } as CSSProperties} data-side={side ? 1 : undefined}>

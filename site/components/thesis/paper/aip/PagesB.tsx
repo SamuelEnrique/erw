@@ -7,7 +7,7 @@ import { Plate } from "@/components/news/News";
 import { Ledger } from "../Ledger";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { T } from "../Rows";
-import { at, Mini, month, n, Ranges, span, Src, type Row } from "./Parts";
+import { at, Mini, month, n, Ranges, span, Src, Squares, type Row } from "./Parts";
 import { TermsOf, type TermsData } from "./Terms";
 import "./b.css";
 
@@ -26,7 +26,10 @@ export function TheMap({ w }: P) {
   return (
     <>
       <Opening head={m.head} deck={m.deck} />
-      <Plate id="count" head title={c.title} unit={c.unit} source={<Src s={c.source} />}>
+      <Plate id="ten" head title={m.ten.title}>
+        <div className="b-ten">{[[groups[0][2].length, "ink", m.ten.runs] as const, [groups[1][2].length, "ink-line", m.ten.part] as const].map(([k, mark, say]) => <div key={say}><Squares size={34} label={`${k} sites ${say}`} of={[{ n: k, c: mark }]} /><p><b>{k}</b>{say}</p></div>)}</div>
+      </Plate>
+      <Plate id="count" title={c.title} unit={c.unit} source={<Src s={c.source} />}>
         <div className="b-count"><Ledger cap={c.title} cols={c.cols} rows={rows.map(([who, what, gw, as], i) => [who, what, <Mini key="gw" v={gw} top={191} wide={360} c={i ? "grey" : "red"} />, <T key="as" s={as} />])} /></div>
       </Plate>
       <Band><Wide head={m.far.head} text={m.far.text} /><Plate id="plants" title={m.title} unit={m.unit} colors={m} source={<Src s={m.source} />}>
@@ -38,7 +41,7 @@ export function TheMap({ w }: P) {
               {of.map(([site, mw, what, whose, printed]) => (
                 <div key={site} className="b-plant">
                   <p className="b-name">{site}</p>
-                  <div className="b-track">{mw === null ? <span className="note">{printed}</span> : <><i className="rng-part" data-c={mark !== "dash" || PLANNED.has(site) ? mark : "line"} data-bar={mw} style={{ width: `${(100 * mw) / MOST}%`, height: 18 }} /><span className="fig">{printed || n(mw)}</span></>}</div>
+                  <div className="b-track">{mw === null ? <span className="note">{printed}</span> : <><i className="rng-part" data-c={mark !== "dash" || PLANNED.has(site) ? mark : "firm"} data-bar={mw} style={{ width: `${(100 * mw) / MOST}%`, height: 18 }} /><span className="fig">{printed || n(mw)}</span></>}</div>
                   <p className="b-what"><T s={what} /></p>
                   <p className="b-whose"><T s={whose} /></p>
                 </div>))}
@@ -127,7 +130,7 @@ export function Cost({ w }: P) {
       <Band><Wide head={argo[0]} text={argo[1]} /></Band>
       <Band><Wide head={m.head} text={one(m.text)} />
         <Plate id="mwh" title={m.title} unit={m.unit} colors={m} source={<Src s={m.source} />}>
-          <Ranges id="mwh" names={270} room={86} side={330} axis={{ lo: 0, hi: 125, ticks: at([0, 25, 50, 75, 100, 125]), mark: { v: texas[1], say: `Texas industry pays ${texas[1]}` } }} rows={line} />
+          <Ranges id="mwh" names={270} room={86} side={330} axis={{ lo: 0, hi: 125, ticks: at([0, 25, 50, 75, 100, 125]).map((t) => ({ ...t, sm: t.v % 50 ? "" : t.say })), mark: { v: texas[1], say: `Texas industry pays ${texas[1]}` } }} rows={line} />
         </Plate></Band>
     </>
   );
@@ -143,16 +146,16 @@ export function Return({ w }: P) {
       <Opening head={r.head} deck={r.deck} />
       <Plate id="return" head title={r.title} unit={r.unit} colors={r} source={<Src s={r.source} />}>
         <Ranges id="return" names={250} room={84} h={18} axis={{ lo: 0, hi: 25, ticks: at([0, 5, 10, 15, 20, 25], "%") }} groups={[{ at: 0, say: r.cols[0] }]}
-          rows={rows.map(([name, a, b, c, src]) => ({ name: <T s={`${name} ${src}`} />, lanes: [a, b, c].map(([lo, hi], i) => ({ lo, hi, /* the headline is about a tenth and a quarter: the case with nothing for running is no part of it */ c: i === 0 && name === "nothing" ? "red-line" : r.legend[i][0], say: span(lo, hi) })) }))} />
+          rows={rows.map(([name, a, b, c, src]) => ({ name: <T s={`${name} ${src}`} />, lanes: [a, b, c].map(([lo, hi], i) => ({ lo, hi, c: r.legend[i][0], say: span(lo, hi) })) }))} />
       </Plate>
       <Band><Wide head={t.head} text={one(t.text)} />
         <TermsOf data={t as unknown as TermsData} />
         <div className="cols c-57 b-how"><p className="note"><T s={t.how} /></p><p className="note"><Src s={t.source} /></p></div></Band>
       <Band><div className="cols c-57"><Story head={l.head} text={l.text} /><Plate id="length" title={l.title} unit={l.unit} source={<Src s={l.source} />}><Lengths rows={l.rows as unknown as [string, number, number][]} /></Plate></div></Band>
-      <Band><div className="cols c-66 ruled"><Story head={r.price.head} text={r.price.text} /><Story head={r.told.head} text={r.told.text} /></div></Band>
+      <Band><div className="cols c-66 ruled"><Story small head={r.price.head} text={r.price.text} /><Story small head={r.told.head} text={r.told.text} /></div></Band>
       <Band><Wide head={o.head} text={one(o.text)} />
         <Plate id="money" title={o.title} unit={o.unit} colors={o} source={<Src s={o.source} />}>
-          <Ranges id="money" names={330} room={96} side={340} axis={{ lo: 0, hi: 12, ticks: at([0, 2, 4, 6, 8, 10, 12], "%") }} rows={money.map(([name, lo, hi, c, note]) => ({ name, lanes: [{ lo, hi, c, say: span(lo, hi) }], side: <T s={note} /> }))} />
+          <Ranges id="money" names={330} room={96} side={340} axis={{ lo: 0, hi: 16, ticks: at([0, 4, 8, 12, 16], "%") }} rows={money.map(([name, lo, hi, c, note]) => ({ name, lanes: [{ lo, hi, c, say: span(lo, hi) }], side: <T s={note} /> }))} />
         </Plate></Band>
       <Band><h2 className="head">{r.none.head}</h2><div className="cols c-444 ruled b-none">{(r.none.of as unknown as [string, string[]][]).map(([k, of]) => <div key={k}><h3 className="smallhead">{k}</h3><ul className="plain">{of.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>)}</div></Band>
     </>

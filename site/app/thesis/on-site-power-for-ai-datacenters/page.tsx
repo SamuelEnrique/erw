@@ -49,7 +49,7 @@ export default async function ReportPage() {
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
     ...words.niche.inside.map(([key]) => ({ key, label: label[key], head: (w as unknown as Record<string, { head: string }>)[key].head, body: body[key] })),
-    { key: "sources", label: "Sources", body: <Sources r={r} w={w} /> },
+    { key: "sources", label: "Sources", head: w.sources.head, body: <Sources r={r} w={w} /> },
     { key: "full", label: "Full text", body: (
       <>
         <header className="opening cols c-84"><h1 className="banner" tabIndex={-1}>{w.full.head}</h1><p className="body">{w.full.note}</p></header>

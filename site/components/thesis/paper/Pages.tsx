@@ -190,11 +190,12 @@ export function Unknown({ r, w }: P) {
 }
 
 /* ---- the sources */
-export function Sources({ r, w }: { r: ReportText; w: { sources: { head: string; deck?: string } } }) {
+export function Sources({ r, w }: { r: ReportText; w: { sources: { head: string; deck?: string; /** what a reader should know was not opened */ shut?: { head: string; text: string[] } } } }) {
   const host = (s: string) => /https?:\/\/(?:www\.)?([^/\s]+)/.exec(s)?.[1] ?? "";
   return (
     <>
       <Opening head={w.sources.head} deck={w.sources.deck} />
+      {w.sources.shut ? <Wide head={w.sources.shut.head} text={w.sources.shut.text} /> : null}
       {r.sources.map((g) => (
         <section key={g.title} aria-label={g.title} className="rule-thick" style={{ paddingTop: 12, marginBottom: 36 }}>
           <h2 className="head" style={{ marginBottom: 10 }}>{g.title}</h2>
