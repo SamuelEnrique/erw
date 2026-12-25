@@ -1406,7 +1406,7 @@
   "unit": "Percent a year on the whole plant, before tax and debt. What it costs to run is not published, so the three rows are assumptions. A worked illustration, not a forecast.",
   "legend": [
    [
-    "ink",
+    "red",
     "Ten years, and nothing left"
    ],
    [
@@ -1414,7 +1414,7 @@
     "Ten years, and a quarter of the cost back"
    ],
    [
-    "red",
+    "line",
     "Fifteen years, the customer's option used"
    ]
   ],
@@ -1918,7 +1918,7 @@
     0.75,
     0.88,
     "ink",
-    "306.6 in all, by the makers' ratings and by the regulator's [S587, S588, a]"
+    "USD 306.6 million in all, by the makers' ratings and by the regulator's [S587, S588, a]"
    ],
    [
     "Siemens turbines never fired, to Hallador",
@@ -2240,6 +2240,10 @@
   "title": "Large deals of the year, by what the money was for",
   "unit": "USD million, 24 December 2025 to 24 December 2026, on one scale. A selection. The kinds are not to be added.",
   "legend": [
+   [
+     "red",
+     "Closed, and one of the five"
+   ],
    [
     "ink",
     "Closed, sold or bought"

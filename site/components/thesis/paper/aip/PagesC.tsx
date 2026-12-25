@@ -158,7 +158,7 @@ export function Capital({ w }: P) {
         <div className="c-kinds">{parts.map(([kind, of], k) => (
           <section key={kind}><h3 className="smallhead">{kind}</h3>
             <Ranges id={`money-${k}`} names={250} room={62} axis={{ lo: 0, hi: 6000, ticks: at([0, 2000, 4000, 6000]) }}
-              rows={of.map(([name, v, mark, note]) => ({ name, note: <T s={note} />, /* the five rounds of the headline are the closed ones among the young companies */ lead: k === 0 && mark === "ink", lanes: [{ lo: 0, hi: v, c: mark, say: n(v) }] }))} /></section>))}</div>
+              rows={of.map(([name, v, mark, note]) => ({ name, note: <T s={note} />, /* the five rounds of the headline are the closed ones among the young companies */ lead: k === 0 && mark === "ink", lanes: [{ lo: 0, hi: v, c: k === 0 && mark === "ink" ? "red" : mark, say: n(v) }] }))} /></section>))}</div>
       </Plate>
       <Band><div className="cols c-75"><Story head={s.head} text={s.text} />
         <Plate id="buyout" title={s.title} unit={s.unit} source={<Src s={s.source} />}>

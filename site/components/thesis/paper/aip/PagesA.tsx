@@ -159,7 +159,7 @@ export function Late({ w }: P) {
               <td data-h={q.cols[1]}><span><T s={what} /></span></td><td data-h={q.cols[2]}><span><T s={may} /></span></td>
             </tr>); })}</tbody></table>
       </Plate>
-      <div className="cols ruled c-444 facts3">{q.facts.map(([k, v, t]) => <div key={k}><h2 className="smallhead">{k}</h2><p className="big fig">{v}</p><p className="note"><T s={t} /></p></div>)}</div>
+      <div className="cols ruled c-444 facts3 a-facts">{q.facts.map(([k, v, t]) => <div key={k}><h2 className="smallhead">{k}</h2><p className="big fig">{v}</p><p className="note"><T s={t} /></p></div>)}</div>
       <Band><div className="cols c-66 ruled">{q.text.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
       <Band><div className="cols c-75">
         <Plate id="loss" title={z.title} unit={z.unit} source={<Src s={z.source} />}>

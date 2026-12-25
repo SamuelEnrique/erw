@@ -49,7 +49,7 @@
 .np .a-lane-say { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (min-width: 900px) and (max-width: 1199px) {
-  .np .a-sold-row { grid-template-columns: 170px minmax(0, 1fr) 250px; } .np .a-deal { grid-template-columns: 190px 50px 56px 30px minmax(0, 1fr) 200px; gap: 0 14px; } .np .a-slots-row { grid-template-columns: 200px minmax(0, 1fr); } .np .a-line li > p { width: 122px; } .np .a-line { height: 300px; } .np .a-lanes thead th.a-lane { width: 11%; }
+  .np .a-sold-row { grid-template-columns: 170px minmax(0, 1fr) 250px; } .np .a-deal { grid-template-columns: 190px 50px 56px 30px minmax(0, 1fr) 200px; gap: 0 14px; } .np .a-slots-row { grid-template-columns: 200px minmax(0, 1fr); } .np .a-line li > p { width: 122px; } .np .a-line { height: 300px; } .np .a-line li[data-c="ring"] > p { bottom: 190px; } .np .a-facts.facts3 .big { font-size: 27px; } .np .a-lanes thead th.a-lane { width: 11%; }
 }
 @media (max-width: 899px) {
   .np .a-dates { display: block; } .np .a-dates li, .np .a-dates li[data-done="0"] { border-top: 0; border-left: 1.5px solid var(--ink); padding: 0 0 20px 20px; margin-left: 6px; } .np .a-dates li[data-done="0"] { border-left: 1.5px dashed var(--quiet); } .np .a-dates li:last-child { padding-bottom: 0; } .np .a-dates li::before { left: -7px; top: 3px; }
