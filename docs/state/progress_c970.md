@@ -410,4 +410,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 22:05 30100, landing 81: GitHub's machine lacks `caiso_fuel_supply_history` and wrote California's December 2019 share on 720 of 744 hours each day. It now leaves
   a month alone where the table holds more hours. Its run of 25 December may still write 3.69% if it starts before 81 is live.
 - 23:05 **Landings 80 and 81 live, 0 differences each. The queue is empty.** The nightly run is still at work; no step of it has failed.
-- **Next:** when the nightly run has pushed, read SPP's April 2025 in `site/data/curtailment/shares.json` on main: 15.48%, not 17.76%. Then the checks of 25 December, above.
+- 02:12, 25 December: **the nightly run is done** (started 20:34; 15,456 tests; pushed at the first try as `bbf932fbfb`; no step failed). The curtailment page's file says
+  15.48% for SPP in April 2025. The live pages after it: 0 differences in 29. The price board is built again too.
+- **Next, after GitHub's run of 25 December (14:00 to about 18:30 UTC):** no price for 7 September 2026 in `eia_fuel_spot_prices` (C997-2); `board_tests ok`;
+  `build_status.py --gate`; SPP's 2024 still 13.06 TWh in the live set (`runs/c970/live_spp.py`); California's December 2019 share still 3.30%.
