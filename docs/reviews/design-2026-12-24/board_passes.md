@@ -90,3 +90,22 @@ Mended:
 6. The pump tables lose 29 near-identical lines and gain each place's distance from the country's price. Energy abroad is three tables, each in its own unit. The four grids not shown are named once, under the power table, and in note 2.
 
 Not changed: regional gas prices would make the California margin tradable; the warehouse holds none, and the page says so.
+
+## Pass 5
+
+Before: `stills/board_p4_1440.jpg`, `stills/board_p4_390.jpg`. After: `stills/board_p5_1440.jpg`, `stills/board_p5_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The headline's week is a sliver of a six-month chart rebased to percent | No |
+| Trader | "Largest move" leaves power out; peak and off-peak at three places only | Yes |
+| Designer | Every section one mold; a column of blanks headed "if another day" | (not asked) |
+
+Mended:
+
+1. **The lead is two charts in dollars**, Brent and Henry Hub, five weeks each, the week shaded, both scales the same percent above and below the price the week began from. The July day Brent last cost less is in the text with its price.
+2. **One hub, one row, on the phone too.** 25 December has a column of its own and says "not yet" where a grid has not published. The column "if another day" is gone: Texas's real time, of 23 December, is set against that day's own day-ahead, which the note prints. The page still stops if any hub's two prices do not subtract. Battery and gas plant margins have a table of their own, with Henry Hub's price and day and California's $12 for carbon under it.
+3. **The state map**: Hawaii (49.7 cents) has a class to itself, older figures are grey and out of the scale, the key carries its unit, and the heating prices say their survey's later weeks are not in yet.
+4. "8.6 times" is written so, not as "nearly nine"; metals carry their unit and month in columns; the short tables run in columns.
+
+Not changed: peak and off-peak at every hub. The warehouse works them out for three hubs only, and the page says so. The IMF's lithium row does not name its grade in our files, so none is claimed.
