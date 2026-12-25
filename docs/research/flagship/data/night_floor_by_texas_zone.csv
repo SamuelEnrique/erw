@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The night floor of ERCOT's eight weather zones, MW
+# Source: ERCOT, Hourly Load Data Archives, ERW table ercot_zone_load_hourly (retrieved 20261212T160552Z)
+# 2 to 5 a.m. Central, the quietest tenth of each zone's own nights of 1 January to 30 November. Lubbock joined the North zone from the neighboring grid in 2021 and 2023, about 450 MW at night
+# Written 2026-12-25T22:56Z
+zone,name,2019,2020,2021,2022,2023,2024,2025,2026,change_2019_to_2026
+system,All of ERCOT,28804,29717,30674,32995,34429,36728,39578,41465,12660
+FWEST,Far West (Permian Basin),2937,3181,3026,4164,5080,5951,6712,6837,3900
+NCENT,North Central (Dallas and Fort Worth),8237,8007,8317,8659,8793,9104,9549,10081,1844
+COAST,Coast (Houston),8233,8700,8639,9216,8824,9472,10364,10535,2302
+SCENT,South Central (Austin and San Antonio),4161,4250,4484,4932,5286,5476,5709,5933,1772
+SOUTH,South,2261,2275,2220,2441,2602,2695,2952,3155,893
+NORTH,North,571,530,536,726,811,1046,1100,1077,506
+WEST,West,922,847,847,903,926,976,997,1210,288
+EAST,East,947,975,1076,1083,1102,1112,1141,1193,247

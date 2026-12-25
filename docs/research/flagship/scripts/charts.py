@@ -24,7 +24,7 @@ def places():
     years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
     for i, y in enumerate(years):
         if y == 2019:
-            ax.text(i, 0.6, "base year\n319 GW", ha="center", va="bottom", fontsize=9, color=s.GREY, linespacing=1.3)
+            ax.text(i, 0.6, "base year\n%.0f GW" % (float(b["lower_48_mw"]) / 1000), ha="center", va="bottom", fontsize=9, color=s.GREY, linespacing=1.3)
             continue
         if not r[y]["lower_48_mw"]:
             ax.text(i, 0.6, "no total:\nbroken\nrecord", ha="center", va="bottom", fontsize=9, color=s.GREY, linespacing=1.3)
@@ -121,6 +121,34 @@ def gas():
     s.save(fig, "4_gas_at_night")
 
 
+def gashours():
+    """Gas-fired output by hour of the day, 2021 and 2026."""
+    r = c.read("gas_by_hour")
+    h = [int(q["hour"]) for q in r]
+    a, b = [float(q["gas_2021_gw"]) for q in r], [float(q["gas_2026_gw"]) for q in r]
+    fig, ax = s.figure("US gas-fired power by hour of the day, in 2021 and in 2026",
+                       "Gigawatts, the average of every day of the year to 30 November. Lower 48 states, each region on its own clock.",
+                       "Source: EIA, Form EIA-930, hourly generation by fuel; California ISO for California. Data: data/gas_by_hour.csv.", size=(8.4, 5.0), left=0.065, right=0.905, bottom=0.115)
+    s.rules(ax)
+    ax.fill_between(h, a, b, color=s.CARDINAL, alpha=0.08, lw=0, zorder=1)
+    ax.plot(h, a, color=s.BLUE, lw=2.2, zorder=3)
+    ax.plot(h, b, color=s.CARDINAL, lw=2.8, zorder=4)
+    ax.text(23.4, a[-1], "2021", color=s.INK, fontsize=11, va="center")
+    ax.text(23.4, b[-1], "2026", color=s.INK, fontsize=11, va="center", fontweight="bold")
+    for i in (3, 12):
+        for v, col, dy, w in ((a, s.BLUE, -12, "normal"), (b, s.CARDINAL, 10, "bold")):
+            ax.plot([i], [v[i]], marker="o", ms=6, color=col, mec=s.PAGE, mew=1.5, zorder=5)
+            ax.text(i, v[i] + dy, "%.0f" % v[i], ha="center", va="center", fontsize=10.5, color=s.INK, fontweight=w)
+    ax.text(3, 160, "%+d" % int(b[3] - a[3] + 0.5), ha="center", va="center", fontsize=10, color=s.GREY)
+    k = [min(range(24), key=lambda i: v[i]) for v in (a, b)]
+    print("  lowest hour: 2021 at %d (%.1f), 2026 at %d (%.1f; 3 a.m. %.1f); noon %.1f and %.1f" % (k[0], a[k[0]], k[1], b[k[1]], b[3], a[12], b[12]))
+    ax.set_xticks([0, 3, 6, 9, 12, 15, 18, 21], ["midnight", "3 a.m.", "6 a.m.", "9 a.m.", "noon", "3 p.m.", "6 p.m.", "9 p.m."])
+    ax.tick_params(axis="x", pad=9)
+    ax.set_ylim(0, 262)
+    ax.set_xlim(-0.4, 23.2)
+    s.save(fig, "4_gas_by_hour")
+
+
 def texas():
     """How often the Texas hub price was nearly free, by night and at midday."""
     r = c.read("texas_nights")
@@ -141,7 +169,7 @@ def texas():
     s.save(fig, "5_texas_nights")
 
 
-ALL = {"places": places, "shape": shape, "records": records, "gas": gas, "texas": texas}
+ALL = {"places": places, "shape": shape, "records": records, "gashours": gashours, "texas": texas, "gas": gas}
 
 if __name__ == "__main__":
     for k in sys.argv[1:] or ALL:

@@ -1,0 +1,14 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The night floor, the average hour and the highest hour of the lower 48, 1 January to 30 November, GW; each region's own, added
+# Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# 2020 is left out: the Northwest's file is broken that year
+# Written 2026-12-25T23:03Z
+year,night_floor_gw,average_hour_gw,ten_highest_days_gw,highest_hour_gw
+2019,320.5,463.2,733.2,762.6
+2021,323.3,462.7,744.8,763.6
+2022,333.3,475.2,761.7,787.2
+2023,335.9,468.9,764.0,793.0
+2024,343.4,481.3,774.3,804.1
+2025,350.2,492.7,782.3,817.5
+2026,361.7,509.3,807.3,839.0

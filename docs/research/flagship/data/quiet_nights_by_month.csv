@@ -1,0 +1,14 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# In which months the quietest tenth of nights fall: region-nights, twelve regions (California is read from June and left out here)
+# Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T23:03Z
+year,1,2,3,4,5,6,7,8,9,10,11
+2019,8,10,51,112,89,13,0,0,5,90,11
+2020,9,9,43,121,116,9,0,0,10,22,24
+2021,10,14,51,102,103,8,3,0,25,59,18
+2022,15,11,40,69,61,7,0,0,41,115,36
+2023,23,15,23,96,91,8,0,0,19,95,26
+2024,0,28,58,104,63,4,0,0,29,82,28
+2025,6,26,68,83,92,12,0,2,18,67,22
+2026,14,24,47,99,85,4,0,0,31,58,25

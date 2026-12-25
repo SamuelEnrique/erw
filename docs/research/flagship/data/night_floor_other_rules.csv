@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The night floor's rise from 2019 to 2026 under other rules, GW
+# Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
+# 2 to 5 a.m. on each region's own clock, the quietest tenth of its nights of 1 January to 30 November; a night counts when all three hours are usable (above zero and within 25 percent of the median of the four hours around)
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T23:04Z
+rule,floor_2019_gw,floor_2026_gw,rise_gw,regions
+the rule used: the quietest tenth of nights,320.5,361.7,41.2,13
+the quietest 5 percent of nights,315.3,356.6,41.3,13
+the quietest 20 percent of nights,327.0,368.1,41.1,13
+every night,385.3,434.3,49.0,13
+California as EIA publishes it,318.9,361.3,42.4,13
+"the quietest tenth of the nights of March, April, May, October and November",315.0,357.1,42.0,13
+the quietest tenth of the nights of June to September,347.7,394.2,46.6,13
+without California,297.4,338.0,40.6,12

@@ -74,6 +74,25 @@ def clock(d, zone_of, key):
     return d.with_columns(date=pl.col("loc").dt.date(), y=pl.col("loc").dt.year(), m=pl.col("loc").dt.month(), h=pl.col("loc").dt.hour())
 
 
+def demand(mended=True):
+    """Hourly demand of the thirteen regions from 1 January to 30 November of every year, usable hours only, on each region's own clock.
+
+    EIA's file for California has two known faults (ERW table known_data_faults), and both are mended here, in every year alike:
+      its hours sit one hour late from 1 November 2023 to 2 December 2025, and are set back, as warehouse/derived/caiso_join.py does;
+      its demand of January to May 2019 stands under the grid operator's own (by 13 percent in March), so California is read from June to November.
+    mended=False gives the file as published."""
+    d = scan("eia930_region_hourly", ["ba", "variable", "ts_utc", "value"]).filter((pl.col("variable") == "demand_mw") & (pl.col("ts_utc") >= pl.datetime(2018, 12, 31))).select("ba", "ts_utc", "value").collect(engine="streaming")
+    d = d.filter(pl.col("ba").is_in(list(CLOCK)))
+    if mended:
+        late = (pl.col("ba") == "cal") & (pl.col("ts_utc") >= pl.datetime(2023, 10, 31, 23)) & (pl.col("ts_utc") < pl.datetime(2025, 12, 2, 23))
+        d = d.with_columns(ts_utc=pl.when(late).then(pl.col("ts_utc") - pl.duration(hours=1)).otherwise(pl.col("ts_utc")))
+    d = clock(usable(d, "ba"), CLOCK.get, "ba").filter(pl.col("m") <= 11)
+    return d.filter((pl.col("ba") != "cal") | (pl.col("m") >= 6)) if mended else d
+
+
+CALIFORNIA = "California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)"
+
+
 def write(name, head_lines, fields, rows):
     """data/<name>.csv: # lines that say what it is and where it came from, then the rows."""
     os.makedirs(OUT, exist_ok=True)

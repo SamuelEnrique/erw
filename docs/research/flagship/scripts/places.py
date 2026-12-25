@@ -43,7 +43,7 @@ if __name__ == "__main__":
     for q in j.iter_rows(named=True):
         print("  %d zones %.0f region %.0f: %.3f (%d hours)" % (q["y"], q["zones"], q["region"], q["region"] / q["zones"], q["hours"]))
     src = ["Source: Form EIA-930 hourly demand, ERW tables eia930_region_hourly (retrieved %s) and eia930_subba_demand_hourly with its yearly parts (retrieved %s)" % (c.retrieved("eia930_region_hourly"), c.retrieved("eia930_subba_demand_hourly")),
-           "2 to 5 a.m., the quietest tenth of each place's own nights of 1 January to 30 November, three usable hours a night"]
+           "2 to 5 a.m., the quietest tenth of each place's own nights of 1 January to 30 November, three usable hours a night", c.CALIFORNIA]
     rows = []
     for y in range(2019, 2027):
         if ("nw", y) not in f or y == 2020:

@@ -17,9 +17,7 @@ YEARS = [2019, 2021, 2026]
 
 
 def days():
-    d = c.scan(T, ["ba", "variable", "ts_utc", "value"]).filter((pl.col("variable") == "demand_mw") & (pl.col("ts_utc") >= pl.datetime(2018, 12, 31))).select("ba", "ts_utc", "value").collect(engine="streaming")
-    d = d.filter(pl.col("ba").is_in(list(c.CLOCK)))
-    d = c.clock(c.usable(d, "ba"), c.CLOCK.get, "ba").filter(pl.col("y").is_in(YEARS) & (pl.col("m") <= 11) & (pl.col("date").dt.weekday() <= 5))
+    d = c.demand().filter(pl.col("y").is_in(YEARS) & (pl.col("date").dt.weekday() <= 5))
     d = d.unique(subset=["ba", "date", "h"], keep="first")
     k = d.group_by("ba", "y", "date").agg(mean=pl.col("value").mean(), n=pl.len()).filter(pl.col("n") == 24)
     k = k.with_columns(rank=pl.col("mean").rank("ordinal").over("ba", "y"), held=pl.len().over("ba", "y"))
@@ -31,7 +29,7 @@ def profile(d, share, months=None):
     if months:
         x = x.filter(pl.col("m").is_in(months))
     p = x.group_by("ba", "y", "h").agg(mw=pl.col("value").mean()).group_by("y", "h").agg(gw=pl.col("mw").sum() / 1000, regions=pl.len())
-    assert p["regions"].min() == len(c.CLOCK), "a region is missing"
+    assert p["regions"].min() >= len(c.CLOCK) - (1 if months and max(months) < 6 else 0), "a region is missing"
     return p.pivot(on="y", index="h", values="gw").sort("h")
 
 
@@ -49,7 +47,7 @@ if __name__ == "__main__":
     rows = [[r["h"], round(r["2019"], 1), round(r["2026"], 1), round(r["added"], 1)] for r in p.iter_rows(named=True)]
     c.write("shape_of_growth", ["Demand of the lower 48 by hour of the day on the quietest weekdays, 2019 and 2026, GW",
                                 "Source: Form EIA-930 hourly demand by region, ERW table %s (retrieved %s)" % (T, c.retrieved(T)),
-                                "The quietest tenth of each region's weekdays of 1 January to 30 November by the day's mean, thirteen regions added by their own clock hour; an hour is named by its start"],
+                                "The quietest tenth of each region's weekdays of 1 January to 30 November by the day's mean, thirteen regions added by their own clock hour; an hour is named by its start", c.CALIFORNIA],
             ["hour", "demand_2019_gw", "demand_2026_gw", "added_gw"], rows)
     for r in rows:
         print("%02d  %6.1f %6.1f %+6.1f" % tuple(r))

@@ -2,7 +2,8 @@
 # The quietest hour of 2026 beside the average hour of 2019, MW, 1 January to 30 November of both years
 # Source: Form EIA-930 hourly demand, ERW tables eia930_region_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # An hour is used when above zero and within 25 percent of the median of the four hours around it. lowest_hour_at is the place's own clock
-# Written 2026-12-25T22:46Z
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T22:55Z
 place,average_2019_mw,lowest_2019_mw,lowest_2026_mw,lowest_hour_at,tenth_lowest_2026_mw,average_2026_mw,hours_2019,hours_2026,lowest_2026_over_average_2019
 Dominion,11669,7167,11885,2026-04-06 02:00,12070,16582,7991,7967,1.019
 Region: Texas,44217,27661,39711,2026-04-20 03:00,40594,58922,8016,8016,0.898
@@ -14,6 +15,7 @@ Region: Midwest,80976,56026,60069,2026-05-10 03:00,61186,84574,8016,8016,0.742
 Rockland,151,103,107,2026-04-12 11:00,110,174,7991,7967,0.709
 FirstEnergy Ohio (ATSI),7624,4932,5337,2026-04-05 03:00,5521,7836,7991,7967,0.7
 Region: Southwest,12065,7206,8336,2026-11-27 12:00,8830,14499,8010,8013,0.691
+Region: California,33006,21675,22671,2026-11-15 04:00,23078,35713,4392,4393,0.687
 Region: Tennessee,18263,11431,12470,2026-04-19 03:00,12690,19861,8015,8015,0.683
 Allegheny Power,5829,3705,3961,2026-04-19 04:00,3991,5811,7991,7967,0.68
 ComEd,11112,7298,7375,2026-05-10 08:00,7590,10974,7991,7967,0.664
@@ -29,7 +31,6 @@ Met-Ed,1791,543,1074,2026-05-25 03:00,1097,1760,7991,7967,0.6
 Region: Florida,28430,13714,17019,2026-03-22 04:00,17577,31716,7035,7729,0.599
 Pepco,3478,2042,2043,2026-05-03 13:00,2074,3268,7991,7967,0.587
 PPL,4683,2811,2750,2026-10-11 03:00,2975,4768,7991,7967,0.587
-Region: California,30278,19335,17041,2026-03-07 12:00,21843,32852,7997,8015,0.563
 Region: New England,13432,9149,7312,2026-04-12 12:00,7610,13209,8016,8016,0.544
 East Kentucky,1504,818,808,2026-09-27 04:00,857,1653,7991,7967,0.537
 PSE&G,4932,3212,2629,2026-04-12 12:00,2797,4931,7991,7967,0.533

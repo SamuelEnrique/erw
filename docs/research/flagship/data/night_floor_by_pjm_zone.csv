@@ -2,7 +2,8 @@
 # The night floor of PJM's twenty zones, MW
 # Source: Form EIA-930 hourly demand, ERW tables eia930_region_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # 2 to 5 a.m., the quietest tenth of each place's own nights of 1 January to 30 November, three usable hours a night
-# Written 2026-12-25T22:41Z
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T22:55Z
 zone,name,2019,2020,2021,2022,2023,2024,2025,2026,change_2019_to_2026
 DOM,Dominion,7592,7904,8522,9207,9793,10376,11263,12351,4759
 AEP,AEP,10368,9810,10438,10571,10594,10994,11581,13017,2649

@@ -2,7 +2,8 @@
 # Night floor by EIA region, MW
 # Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
 # 2 to 5 a.m. on each region's own clock, the quietest tenth of its nights of 1 January to 30 November; a night counts when all three hours are usable (above zero and within 25 percent of the median of the four hours around)
-# Written 2026-12-25T22:30Z
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
+# Written 2026-12-25T23:04Z
 year,region,name,night_floor_mw,nights_held,nights_kept
 2019,ne,New England,9471,333,33
 2019,ny,New York,12291,333,33
@@ -16,7 +17,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2019,tex,Texas,28826,333,33
 2019,sw,Southwest,8012,334,33
 2019,nw,Northwest,29391,317,31
-2019,cal,California,21517,333,33
+2019,cal,California,23092,183,18
 2020,ne,New England,9109,334,33
 2020,ny,New York,11994,334,33
 2020,mida,Mid-Atlantic (PJM),62436,334,33
@@ -28,7 +29,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2020,cent,Plains,21226,334,33
 2020,tex,Texas,29698,334,33
 2020,sw,Southwest,8122,335,33
-2020,cal,California,22325,334,33
+2020,cal,California,23347,183,18
 2021,ne,New England,9418,333,33
 2021,ny,New York,12165,333,33
 2021,mida,Mid-Atlantic (PJM),64678,333,33
@@ -41,7 +42,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2021,tex,Texas,30638,333,33
 2021,sw,Southwest,8502,303,30
 2021,nw,Northwest,29740,333,33
-2021,cal,California,23217,333,33
+2021,cal,California,23558,183,18
 2022,ne,New England,9368,333,33
 2022,ny,New York,12332,333,33
 2022,mida,Mid-Atlantic (PJM),66824,333,33
@@ -54,7 +55,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2022,tex,Texas,33108,333,33
 2022,sw,Southwest,8903,334,33
 2022,nw,Northwest,30221,333,33
-2022,cal,California,23518,333,33
+2022,cal,California,24319,183,18
 2023,ne,New England,9186,333,33
 2023,ny,New York,12240,333,33
 2023,mida,Mid-Atlantic (PJM),66676,333,33
@@ -67,7 +68,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2023,tex,Texas,34703,333,33
 2023,sw,Southwest,9216,332,33
 2023,nw,Northwest,30480,333,33
-2023,cal,California,24137,332,33
+2023,cal,California,24216,182,18
 2024,ne,New England,9554,334,33
 2024,ny,New York,12436,334,33
 2024,mida,Mid-Atlantic (PJM),68106,334,33
@@ -80,7 +81,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2024,tex,Texas,37017,334,33
 2024,sw,Southwest,9397,335,33
 2024,nw,Northwest,31716,334,33
-2024,cal,California,23375,333,33
+2024,cal,California,23985,182,18
 2025,ne,New England,9402,333,33
 2025,ny,New York,12562,333,33
 2025,mida,Mid-Atlantic (PJM),69471,333,33
@@ -93,7 +94,7 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2025,tex,Texas,39607,333,33
 2025,sw,Southwest,10317,334,33
 2025,nw,Northwest,32515,333,33
-2025,cal,California,23859,333,33
+2025,cal,California,23854,183,18
 2026,ne,New England,9705,333,33
 2026,ny,New York,12466,333,33
 2026,mida,Mid-Atlantic (PJM),73151,333,33
@@ -106,4 +107,4 @@ year,region,name,night_floor_mw,nights_held,nights_kept
 2026,tex,Texas,41492,333,33
 2026,sw,Southwest,9898,334,33
 2026,nw,Northwest,33325,268,26
-2026,cal,California,23318,333,33
+2026,cal,California,23738,183,18

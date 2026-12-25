@@ -2,14 +2,15 @@
 # The night floor by place, MW
 # Source: Form EIA-930 hourly demand, ERW tables eia930_region_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # 2 to 5 a.m., the quietest tenth of each place's own nights of 1 January to 30 November, three usable hours a night
+# California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
 # 2020 has no total: the Northwest's file is broken that year. The last column is part of everywhere else and is not to be added to it
-# Written 2026-12-25T22:41Z
+# Written 2026-12-25T22:55Z
 year,texas_mw,dominion_mw,aep_mw,everywhere_else_mw,lower_48_mw,other_18_pjm_zones_mw
-2019,28826,7592,10368,272145,318931,42438
+2019,28826,7592,10368,273720,320507,42438
 2020,29698,7904,9810,,,40773
-2021,30638,8522,10438,273360,322958,42352
-2022,33108,9207,10571,279614,332500,42843
-2023,34703,9793,10594,280761,335852,42470
-2024,37017,10376,10994,284443,342831,43260
-2025,39607,11263,11581,287715,350165,42845
-2026,41492,12351,13017,294454,361315,43865
+2021,30638,8522,10438,273701,323300,42352
+2022,33108,9207,10571,280416,333302,42843
+2023,34703,9793,10594,280840,335931,42470
+2024,37017,10376,10994,285053,343441,43260
+2025,39607,11263,11581,287710,350160,42845
+2026,41492,12351,13017,294874,361735,43865

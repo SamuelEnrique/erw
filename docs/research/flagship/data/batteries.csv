@@ -1,0 +1,7 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Grid batteries of the lower 48 in EIA's list of operating generators, November 2026
+# Source: EIA, Form EIA-860M, ERW table eia860m_operating_generators (retrieved 20261225T154212Z)
+# units_without_energy give a power and no energy; their energy is not guessed. Units out of service are in EIA's list and are counted
+# Written 2026-12-25T23:01Z
+units,power_gw,energy_gwh,units_without_energy,power_of_those_gw
+1166,57.4,156.4,21,0.87

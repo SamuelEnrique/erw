@@ -1,0 +1,14 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Small-scale solar generation of the lower 48, years to October
+# Source: EIA's estimate by state and month, ERW table eia_state_generation_monthly (retrieved 20261223T151141Z)
+# The United States less Alaska and Hawaii. The grid's hourly demand does not include it
+# Written 2026-12-25T23:08Z
+year_to_october,twh,average_gw
+2019,33.3,3.8
+2020,39.4,4.5
+2021,46.9,5.3
+2022,58.4,6.7
+2023,70.3,8.0
+2024,81.4,9.3
+2025,90.3,10.3
+2026,101.0,11.5
