@@ -1060,3 +1060,28 @@ What a reader sees:
 Not changed. The table of the eight largest flows stays on the desktop, where the editor would cut it: the spec asks for it. The red capitals over the stories stay, for the same reason.
 
 Before: `stills/p40_1440.jpg`, `stills/p40_390.jpg`. After: `stills/p41_1440.jpg`, `stills/p41_390.jpg`.
+
+## Pass 42 (sessions 43000)
+
+Three fresh readers on pass 41, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing here stops the page. I found no chart a reader cannot decode", five refinements. Venture partner: yes, "a serious institution, not a template";
+its five points ("live" over prices of 15 December, the makers' names, the power prices we may not publish, Forecast's place in the menu, the mascot) are Samuel's. Designer: five faults and a matter of taste. Fact checker: no wrong number, **three
+wrong wordings, all made in pass 41**, and four loose ones.
+
+What a reader sees:
+
+1. Brent's fall is put in its place: "The week began with a one-day jump from $95.19 to $101.36." The $18.03 is counted from that day, and the page had not said so. The sentence comes by itself when the first day of the week moved a twentieth or more the
+   other way, and not otherwise.
+2. The twenty small entries of the index are written again, one by one, as sentences: "On 14 October we asked how much solar California's main grid switched off in 2024. The answer: 3.2 million MWh." The old one read as if the power had been cut that day.
+3. Three things said too much, and no longer do. The price board is 1,114 prices with a figure, not "all" we follow, and the fourteen are among them, not "its short list". Power prices has the hubs of Texas, California and the Plains, not "each hub".
+4. Policy's link opens the view that holds the 1,647 records. The bare address opens on a list we hold back.
+5. "6.6% in 7-day mean": the number first, as in the other eleven prices. With the pointer on the line, "22.4%, mean to 23 Dec".
+6. The six notes stand whole, two to a column, each column opening with its number. Notes 1 and 2 are a third shorter; what they lost is in the fine print.
+7. On the phone the storage that fills has a line to its shape, and "Water" stands where its band is widest, with no patch behind it.
+8. "Against 5.7 a year earlier", for "against 5.7 then". "2.6 GW" stands beside its own line. "75% of such hours".
+9. No price's words run past their cell. I found it by eye at 1280 pixels, in my own mend of point 5; a new check, `cells.mjs`, then found it at seven widths, older faults of the same kind at 1181 and 360, and four small chart titles at 641. It reads
+   19 widths, still and under the pointer, and runs in every pass from here.
+
+Not changed. The lead's headline: the editor would lead on the fall of four-fifths. It is in the review as a choice for Samuel. The tagline and the first line of the red foot say the same thing, because the spec asks for the one-line description in both places.
+The notes were whole in pass 20 and ran on from pass 38 so that their columns ended level. Now they are whole and level, because two of them are shorter.
+
+Before: `stills/p41_1440.jpg`, `stills/p41_390.jpg`. After: `stills/p42_1440.jpg`, `stills/p42_390.jpg`.

@@ -88,6 +88,9 @@ export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ??
 export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
 const moves = board14.filter((r) => r.daily && r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && r.week).sort((a, b) => Number(a.late) - Number(b.late) || Math.abs(b.week!.pct) - Math.abs(a.week!.pct));
+/** The day the week's move is counted from, when that day was itself a jump the other way of a twentieth or more: the fall is then partly the jump undone, and the page says so. */
+const jumpAt = moves[0] ? moves[0].days.findIndex((_, i) => i > 0 && Date.parse(moves[0].last.t) - Date.parse(moves[0].days[i]) <= 7 * 864e5) : -1;
+export const spike = jumpAt > 0 && Math.abs(moves[0].v[jumpAt] - moves[0].week!.v) < 1e-6 && (moves[0].v[jumpAt] - moves[0].v[jumpAt - 1]) * moves[0].week!.ch < 0 && Math.abs(moves[0].v[jumpAt] / moves[0].v[jumpAt - 1] - 1) >= 0.05 ? { from: moves[0].v[jumpAt - 1], to: moves[0].v[jumpAt] } : null;
 export const mover = moves[0];   // if every one is late, the largest of the late ones: the sentence gives its date
 /** The oil and fuel prices that stand at the bottom (or the top) of the three months their lines draw, on the mover's own day: the board's plainest fact, when three or more do. */
 const CALL: Record<string, string> = { "Oil, world": "Brent", "Oil, US": "US oil" };

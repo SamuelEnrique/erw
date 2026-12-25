@@ -23,7 +23,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   const mean = r.unit === "USD/MWh" && !!r.week;   // a day's power price swings, so its week's change is the seven-day mean's, and the mean stands beside it
   const path = (a: number, b: number) => v.slice(a, b).map((q, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)},${y(q).toFixed(1)}`).join("");
   return (
-    <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
+    <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") { setOpen(false); setPick(null); } }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
       <h3><a href={`/board?s=${r.id}`}>{r.name}</a></h3><p className="b-where">{r.where}</p>
       <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{sixty && r.unit === "Bcf" ? "bn cubic feet" : UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !sixty && ", daily mean"}{sixty ? <span className="b-sixty">last 60 days</span> : months >= 11 && <span>{span}</span>}</p>
       <div className="b-line">
@@ -37,7 +37,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <p className="b-ends"><span><i>high</i>{fig(sixty ? v[kh] : hi, whole)}</span><span><i>low</i>{fig(sixty ? v[kl] : lo, whole)}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{mean && pick === null && "7-day mean, "}{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick !== null ? `, week to ${short(r.last.t)}` : mean ? "" : " in a week"}</i></>}</span>
+          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} ${pick === null ? "points" : "pt"}` : `${Math.abs(r.week.pct).toFixed(1)}%`}{pick !== null ? `, ${mean ? "mean" : "week"} to ${short(r.last.t)}` : mean ? " in 7-day mean" : " in a week"}</i></>}</span>
         </p>
     </li>
   );

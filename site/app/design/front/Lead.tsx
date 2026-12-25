@@ -51,7 +51,7 @@ const disc = (mw: number) => Math.max(3, Math.sqrt(Math.abs(mw) / 1000) * 5.8);
 /** Where the eastern lines' figures stand, clear of the names and of each other, on the map's own scale. */
 /** A figure that stands clear of its line has a short rule to it: from x, y to x, y. */
 const RULE: Record<string, [number, number, number, number]> = { "CAR-SE": [788, 414, 752, 399], "CAR-MIDA": [867, 311, 808, 311] };
-const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316], "CAN-MIDW": [588, 130] };
+const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [638, 254], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316], "CAN-MIDW": [588, 130] };
 export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed }: { other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
