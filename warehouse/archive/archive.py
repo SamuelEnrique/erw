@@ -13,6 +13,8 @@ This script keeps every version of every row where no rewrite can reach it.
     python warehouse/archive/archive.py status              # months, parts and bytes, locally and in the bucket
     python warehouse/archive/archive.py reindex             # rebuild every index from the month files
     python warehouse/archive/archive.py seed-consolidated   # session 29, once per consolidated table
+    python warehouse/archive/archive.py settle --tables NAME [--apply]   # session 30102, by hand: where a rebuild differs
+                                                            # from this machine's table; --apply archives those rows
 
 What a run writes, for each table in warehouse/output whose data changed since its last archive
 (warehouse/metadata/archive_manifest.csv):
@@ -699,6 +701,67 @@ def reindex(tables_re, use_bucket):
     return 1 if bad else 0
 
 
+def differing(name, use_bucket, bucket=None):
+    """Session 30102: (header, table, its keys, the rows a rebuild from the archive gives wrongly, the rows it gives later).
+    A row is wrong when the last row archived for its key has another value and was not read later than the table's own;
+    one the archive read later is this machine's copy being behind, and is left alone. A key held twice is left out."""
+    import restore
+    header, _, df = read_table(os.path.join(OUT, name + ".csv"))
+    if "retrieved_at" not in df.columns or restore.members_of(name):
+        raise RuntimeError("a table without retrieved_at, or a consolidated one, cannot be settled")
+    rev = keeps_revisions(header)
+    kh = key_hashes(df, shape_of(df.columns), rev)
+    got, _ = restore.replay(name, None, use_bucket, bucket)
+    got = got.reindex(columns=["_key_sha"] + list(df.columns)).fillna("").drop_duplicates("_key_sha", keep="last").set_index("_key_sha")
+    held = got.reindex(hexes(kh))
+    known = held[df.columns[0]].notna().to_numpy()
+    held = held.fillna("").reset_index(drop=True)
+    off = known & ~pd.Series(kh).duplicated(keep=False).to_numpy() & (row_hashes(held) != row_hashes(df))
+    later = (held["retrieved_at"].astype(str).to_numpy() > df["retrieved_at"].fillna("").astype(str).to_numpy())
+    return header, df, kh, off & ~later, off & later
+
+
+def settle(tables_re, use_bucket, apply=False, now=None):
+    """Session 30102, by hand: archive again the rows of a named table that a rebuild gives wrongly. The daily rule
+    (gone_back) sees a value that goes back when its row was read again; a correction that keeps the time a row was read
+    (the curtailment connector's --retotal) it cannot tell from a stale copy, so a person says which copy is right by
+    naming the table here. Without --apply nothing is written. No key is deleted and the manifest is left as it is."""
+    now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    runner = "github" if os.environ.get("GITHUB_ACTIONS") == "true" else "local"
+    run_id, stamp, month = now.strftime("%Y%m%dT%H%M%SZ") + "-" + runner, now.strftime("%Y-%m-%dT%H:%M:%SZ"), now.strftime("%Y-%m")
+    bucket, bad = Bucket(use_bucket), 0
+    for name in sorted(os.path.splitext(f)[0] for f in os.listdir(OUT) if f.endswith(".csv")):
+        if not tables_re or not any(re.fullmatch(p, name) for p in tables_re):
+            continue
+        try:
+            header, df, kh, off, later = differing(name, bucket.enabled, bucket if bucket.enabled else None)
+            log(f"{name}: a rebuild gives {int(off.sum()):,} of {len(df):,} rows wrongly; {int(later.sum()):,} more were read later by another run and are left")
+            for r in df[off].head(40).itertuples(index=False):
+                log("  " + ", ".join(str(x) for x in r[:4]))
+            if not apply or not off.any():
+                continue
+            st = load_state(name, bucket, read_manifest())
+            up = df[off].copy()
+            for col, v in (("_key_sha", hexes(kh[off])), ("_op", "upsert"), ("_archived_at", stamp), ("_run_id", run_id)):
+                up.insert(0, col, v)
+            path = os.path.join(ARCH, name, month + ".csv")
+            cols = month_columns(path) if os.path.exists(path) else FIXED + list(df.columns) + [EXTRA]
+            lines = to_month_columns(up, cols)
+            if bucket.enabled:
+                put_part(bucket, f"{name}/{month}", run_id, lines)
+            append_lines(path, lines, month_header(name, month, header))
+            seen, keys, prev, last = st
+            if last is not None:
+                now_last = dict(zip(kh[off].tolist(), row_hashes(df)[off].tolist()))
+                last = np.array([now_last.get(k, v) for k, v in zip(keys.tolist(), last.tolist())], dtype=np.uint64)
+            save_state(name, np.union1d(seen, row_hashes(df)[off]), keys, prev, bucket, last)
+            log(f"{name}: {int(off.sum()):,} rows archived again (run {run_id})")
+        except Exception as exc:
+            bad += 1
+            log(f"FAIL settle {name}: {type(exc).__name__}: {exc}")
+    return 1 if bad else 0
+
+
 def seed_consolidated(tables_re, use_bucket, now=None):
     """Session 29: a consolidated table's history is archived under its members' old names, which are never
     rewritten or renamed; restore.py reaches it through warehouse/metadata/table_migrations.csv. So that the
@@ -762,11 +825,12 @@ def seed_consolidated(tables_re, use_bucket, now=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW append-only archive (session 28)")
-    ap.add_argument("command", choices=["write", "sync", "pull", "status", "reindex", "seed-consolidated"])
-    ap.add_argument("--tables", action="append", metavar="REGEX", help="write: only tables matching")
+    ap.add_argument("command", choices=["write", "sync", "pull", "status", "reindex", "seed-consolidated", "settle"])
+    ap.add_argument("--tables", action="append", metavar="REGEX", help="write: only tables matching; settle: the tables, by their whole names")
+    ap.add_argument("--apply", action="store_true", help="settle: archive the rows shown; without it nothing is written")
     ap.add_argument("--no-bucket", action="store_true", help="local files only (tests, DRY_STORES=1)")
     args = ap.parse_args(argv)
-    if args.command in ("write", "reindex", "seed-consolidated", "sync"):  # session 59: archive writes take the data lock
+    if args.command in ("write", "reindex", "seed-consolidated", "sync") or (args.command == "settle" and args.apply):  # session 59: archive writes take the data lock
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
         import lock
         lock.require(what=f"archive {args.command}")
@@ -776,6 +840,8 @@ def main(argv=None):
         return reindex(args.tables, not args.no_bucket)
     if args.command == "seed-consolidated":
         return seed_consolidated(args.tables, not args.no_bucket)
+    if args.command == "settle":
+        return settle(args.tables, not args.no_bucket, args.apply)
     if args.command == "sync":
         return sync()
     if args.command == "pull":
