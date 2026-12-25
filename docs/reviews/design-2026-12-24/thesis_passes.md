@@ -522,3 +522,23 @@ Not done, and why:
 - The wait of a plant that needs its own pipeline: 55 to 88 months from the order by the partner's own sum. The thesis has no such figure, so the page says only that the wait is far longer.
 - The Ohio plant's 5.4 years in the first drawing: it counts from the opening and the other bars from the order, so it would be read wrong.
 - Column names again over each group on Companies: pass 2 asked for them once, pass 3 for all. They stay once.
+
+## The AI power thesis, pass 4, the last (session 44110, 25 December, read 23:36 to 23:40 UTC, mended by 23:53)
+
+Three new readers, each alone (`readers/a4_*.md`): venture partner **7.5**, design director **8** at the desk and **7** on a phone, machine-made reader **7.5**. The same scores as pass 3. The mends below came after the reading, so no reader has scored them.
+
+The three worst, and what was done:
+
+1. **The first headline was half drawn, and joined two different plants.** Partner and director both put it first. The headline now says which plant is which: an Ohio plant rests on its buyer's ten years, and a landlord without one needs a grid three to five years away. Over the drawing of the wait stands a second one: the ten years, a cell each, gray until the cost is back at 5.4 and red after. The text says that the Ohio plant's cost includes its pipeline. On a phone both drawings come right after the first paragraph.
+2. **Afterwards took a ceiling for a price.** The 1.73 is two turbines whose size the seller gives only as "over 66 MW". The headline now takes only the machines of a known size, 0.75 to 0.98, in red; the two "at most" sales, the asked price and the two whole firms follow. Contracts sets the same 0.75 to 0.98 beside the 1.4 to 1.9 the machines would have to fetch if a buyer left early.
+3. **One number in three colors, and black on what is not signed.** On Return the years of the headline (five and seven) are red and the other two gray. The makers' delivery years for new orders are outlines. The four turbines that ran are black and the ten that did not are gray and pale.
+
+Also: What runs has its ten sites beside the counts, with what is in service first and the 2 GW large and red; the Texas price line on Cost is no longer cut by figures, which stand to the left of a bar that ends before it; Return says that its seven years assume a tenth for running, and that 1.9 times compares two plants that both get half back; Promises says what "kept" means; Not known has a headline that is still true in January, and two Texas dates that stood only on Rules, 12 and 29 January; Boom, whose one order ended, stands under Prototype and not under Sold; Investors has the companies outside the 34 in gray; Beliefs says which case each red belief breaks.
+
+Not done, and why:
+
+- A column on Companies that says which open problem each firm works on (the partner's fourth). It would be a new judgment on 34 firms that the thesis does not make.
+- Reasons for the two delays that the table on Promises leaves out: the thesis gives none.
+- Fewer headlines that begin with a count (the machine-made reader's first). They are the thesis's findings, and rewriting eleven of them is a question for Samuel.
+- The third stop in Texas as an open bar on Rules, a count under each buyer's name, deals sorted one way on Contracts, and column names again on Companies.
+- "None named" thirteen times on a phone: pass 3's readers took the blank for a slip, and pass 4's took the words for a form.
