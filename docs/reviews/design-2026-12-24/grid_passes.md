@@ -124,3 +124,24 @@ Mended:
 5. Northwest's row says how far that region reaches: 17 operators, to Nevada and Colorado.
 
 Not changed: the discharge of California's batteries cannot be parted from "other" in EIA's hourly table; the key, the table and note 4 say so.
+
+## Pass 6
+
+Before: `stills/grid_p5_1440.jpg`, `stills/grid_p5_390.jpg`. After: `stills/grid_p6_1440.jpg`, `stills/grid_p6_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "Up from 4.1" makes news of an ordinary week; every region's bar is as long as every other's | No |
+| Trader | The map prints one side of a border whose two sides disagree | Yes, would send it to a colleague |
+| Designer | The same headline; one style for the marks of notes; the regions' two orders | (not asked) |
+
+Mended:
+
+1. **The headline is the week's own finding**: California took in 5.9 GW, the most of any region, mostly from the Southwest. It is read from the table beside it and seen on the map under it. The years of the same week stay as the chart, with the yearly fall said.
+2. **A region's bar has the area of its power**: as wide as the mix, as tall as what it makes. New England no longer looks like the Mid-Atlantic.
+3. **A disputed border gives both figures.** `both_sides.py` adds up this week from each side's own reports (`both.json`, from the archive's `eia930_daily_interchange`): Mid-Atlantic to Midwest is 0.8 GW by one side and 1.9 by the other, and the map says so. On the
+   headline's border the two agree within 0.1.
+4. **Use, less wind and sun, has its own strip** under the region's chart, with its height; it no longer crosses the colours of the fuels. California's evening bulge is named: batteries giving back.
+5. On the phone the time chart follows the map, before the key and the list. The small weeks say that they run west to east. The records' chart says which year is left off its scale. One red for this year, one size for notes' marks.
+
+Not changed: the scale of the country's chart starts at 400 GW, as it says; from zero the days' shape is lost at this height.

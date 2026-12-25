@@ -21,9 +21,9 @@ function now(r: Full, h: number | null) {
   return { by, made: known ? sum(by.map((b) => b.mw ?? 0)) : null, use: of(r.s.use), net: r.place ? (h === null ? mean(r.place.net) : r.place.net[h]) : null };
 }
 /** One hundred percent of what a region made, by the six named sources. */
-function Bar({ by }: { by: { id: Src; name: string; fill: string; mw: number | null }[] }) {
+function Bar({ by, tall }: { tall?: number; by: { id: Src; name: string; fill: string; mw: number | null }[] }) {
   const q = NAMED.map((id) => by.find((b) => b.id === id)).filter((b) => b && (b.mw ?? 0) > 0) as { id: Src; name: string; fill: string; mw: number }[], all = sum(q.map((b) => b.mw));
-  return <span className="g-bar" aria-hidden="true">{q.map((b) => <i key={b.id} style={{ width: `${(100 * b.mw) / all}%`, background: b.fill }} />)}</span>;
+  return <span className="g-bar" aria-hidden="true" style={tall ? { height: `${Math.max(2, 32 * tall)}px` } : undefined}>{q.map((b) => <i key={b.id} style={{ width: `${(100 * b.mw) / all}%`, background: b.fill }} />)}</span>;
 }
 const words = (by: { id: Src; name: string; mw: number | null }[]) => { const q = by.filter((b) => NAMED.includes(b.id) && (b.mw ?? 0) > 0), all = sum(q.map((b) => b.mw!)); return q.sort((a, b) => b.mw! - a.mw!).map((b) => `${b.name} ${Math.round((100 * b.mw!) / all)}%`).join(", "); };
 
@@ -64,8 +64,8 @@ function Days({ r }: { r: Full }) {
   return <figure className="r-days"><figcaption>The average {m} day, gigawatts, local time</figcaption><div>{one(a, r.base)}{one(b, y)}</div></figure>;
 }
 
-export type Props = { regions: Region[]; places: Place[]; us: Packed; hours: string[]; demand: number[]; links: Link[]; map: { outline: string; states: string }; story: string; largest: [string, string]; start: number; title: string; listed: string[]; span: string; newest: string; doubt: string[] };
-export function Grid({ regions, places, us, hours, demand, links, map, story, largest, start, title, listed, span, newest, doubt }: Props) {
+export type Props = { regions: Region[]; places: Place[]; us: Packed; hours: string[]; demand: number[]; links: Link[]; map: { outline: string; states: string }; story: string; largest: [string, string]; start: number; title: string; listed: string[]; span: string; newest: string; doubt: string[]; two: Record<string, string> };
+export function Grid({ regions, places, us, hours, demand, links, map, story, largest, start, title, listed, span, newest, doubt, two }: Props) {
   const all = useMemo<Full[]>(() => regions.map((r) => ({ ...r, s: series(r.week), place: places.find((p) => p.id === r.id)! })), [regions, places]);
   const whole = useMemo<Full>(() => ({ id: "US", name: "The Lower 48", s: series(us, demand), place: null } as unknown as Full), [us, demand]);
   const abroad = useMemo(() => { const out = links.filter((l) => [l.a, l.b].some((x) => x === "CAN" || x === "MEX")); return hours.map((_, i) => sum(out.map((l) => (l.b === "CAN" || l.b === "MEX" ? 1 : -1) * (l.mw[i] ?? 0)))); }, [links, hours]);
@@ -86,8 +86,8 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
   const net = r.place!.net, nHi = Math.max(0, ...net), nLo = Math.min(0, ...net), nY = (v: number) => (64 * (nHi - v)) / (nHi - nLo || 1);
   const peakBy = Object.fromEntries(r.peaks.map((p) => [p[0], p])), useBy = Object.fromEntries(r.useBy), wind = q.by.filter((b) => b.id === "wind" || b.id === "solar").reduce((a, b) => a + (b.mw ?? 0), 0);
   // use less wind and sun, hour by hour; and the last hour in which the one plant was reported above what it can make
-  const gust = r.s.by.filter((b) => b.id === "wind" || b.id === "solar"); let lean = "", pen = false;
-  r.s.use.forEach((v, i) => { if (v === null || gust.some((b) => b.mw[i] === null)) { pen = false; return; } lean += `${pen ? "L" : "M"}${big.X(i).toFixed(1)},${big.Y(v - sum(gust.map((b) => b.mw[i]!))).toFixed(1)}`; pen = true; });
+  const gust = r.s.by.filter((b) => b.id === "wind" || b.id === "solar"); let lean = "", pen = false; const rest = r.s.use.map((v, i) => (v === null || gust.some((b) => b.mw[i] === null) ? null : v - sum(gust.map((b) => b.mw[i]!)))), top3 = Math.max(...rest.map((v) => v ?? 0), 1), low3 = Math.min(0, ...rest.map((v) => v ?? 0)), rY = (v: number) => 62 - (60 * (v - low3)) / (top3 - low3);
+  r.s.use.forEach((v, i) => { if (v === null || gust.some((b) => b.mw[i] === null)) { pen = false; return; } lean += `${pen ? "L" : "M"}${big.X(i).toFixed(1)},${rY(rest[i]!).toFixed(1)}`; pen = true; });
   const nuc = r.s.by.find((b) => b.id === "nuclear"), late = r.over && r.over.hours > 0 && nuc ? nuc.mw.findLastIndex((v) => v !== null && v > r.over!.mw) : -1;
   const ahead = (24 + clock(hours[0]).h - Number(new Intl.DateTimeFormat("en-GB", { timeZone: r.tz, hour: "2-digit", hourCycle: "h23" }).format(new Date(hours[0])))) % 24;
   const near = [...r.near], far = Math.max(...near.flatMap((x) => [Math.abs(x.gw), Math.abs(x.year[newest] ?? 0)]), 0.1), shown = near.map((x) => { const l = links.find((k) => (k.a === r.id && k.b === x.id) || (k.b === r.id && k.a === x.id))!; return { ...x, gw: h === null ? x.gw : ((l.a === r.id ? 1 : -1) * (l.mw[h] ?? 0)) / 1000 }; }), wide = Math.max(far, ...shown.map((x) => Math.abs(x.gw)));
@@ -100,23 +100,23 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
   const taken = widest(r.s, big.up, big.top);
   return (<>
     <div className="f-wrap g-top">
-      <Chart join={join} onHour={onHour} onPick={choose} picked={pick} outline={map.outline} states={map.states} regions={places} links={links} hours={hours} demand={demand} start={start} first={largest} home={story} story={null} other={null} listed={listed} doubt={doubt} apart={null} title={title} />
+      <Chart join={join} onHour={onHour} onPick={choose} picked={pick} outline={map.outline} states={map.states} regions={places} links={links} hours={hours} demand={demand} start={start} first={largest} home={story} story={null} other={null} listed={listed} doubt={doubt} two={two} apart={null} title={title} />
       <section className="g-table" aria-labelledby="g-t">
         <h2 id="g-t">Who makes it, who uses it</h2>
-        <p className="g-when">{when}, gigawatts</p>
+        <div className="g-cap"><p className="g-when">{when}, gigawatts</p><p>The taller a region&rsquo;s bar, the more it makes</p></div>
         <ul className="g-key" aria-hidden="true">{SOURCES.filter((s) => NAMED.includes(s.id)).map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}</li>)}</ul>
         <table>
           <thead><tr><th scope="col">Region</th><th scope="col">Its mix</th><th scope="col">Makes</th><th scope="col">Uses</th><th scope="col">Net sent</th><th scope="col">Gap</th></tr></thead>
-          <tbody>{rows.map((x) => { const v = now(x, h); if (x.id === "US") v.net = h === null ? mean(abroad) : abroad[h]; return <tr data-part={x.missing >= 24 || undefined} key={x.id} className={x.id === "US" ? "t-all" : x.id === pick ? "t-on" : undefined}>
+          <tbody>{rows.map((x) => { const v = now(x, h), most = Math.max(...all.map((y) => now(y, h).made ?? 0)); if (x.id === "US") v.net = h === null ? mean(abroad) : abroad[h]; return <tr data-part={x.missing >= 24 || undefined} key={x.id} className={x.id === "US" ? "t-all" : x.id === pick ? "t-on" : undefined}>
             <th scope="row">{x.id === "US" ? x.name : <><button type="button" onClick={() => choose(x.id)}>{x.name}</button><small>{x.missing < 24 ? x.who : <>{x.missing} hours missing<sup><a href="#note-3" aria-label="Note 3">3</a></sup></>}</small></>}</th>
-            <td>{v.made === null ? <span className="t-none">not reported</span> : <><Bar by={v.by} /><span className="sr-only">{words(v.by)}</span></>}</td><td>{v.made === null ? "" : g1(v.made)}</td><td>{v.use === null ? "" : g1(v.use)}</td><td>{v.net === null ? "" : signed(v.net)}</td><td>{v.net === null || v.made === null || v.use === null ? "" : signed(v.made - v.use - v.net)}</td></tr>; })}</tbody>
+            <td>{v.made === null ? <span className="t-none">not reported</span> : <><Bar by={v.by} tall={x.id === "US" ? undefined : v.made / most} /><span className="sr-only">{words(v.by)}</span></>}</td><td>{v.made === null ? "" : g1(v.made)}</td><td>{v.use === null ? "" : g1(v.use)}</td><td>{v.net === null ? "" : signed(v.net)}</td><td>{v.net === null || v.made === null || v.use === null ? "" : signed(v.made - v.use - v.net)}</td></tr>; })}</tbody>
         </table>
         <p className="f-src">Net sent: what crossed its borders outward, less what came in; a minus is power taken in. Gap: made, less used and sent; the three are reported separately.<sup><a href="#note-1" aria-label="Note 1">1</a></sup></p>
       </section>
     </div>
 
     <section className="f-wrap g-weeks" aria-labelledby="g-w">
-      <header className="f-sec"><h2 id="g-w">The week in every region</h2><p>What each made, by source; the line is what it used. Gigawatts, each on its own scale, Eastern time.<sup><a href="#note-3" aria-label="Note 3">3</a></sup></p><p className="g-clock" style={h === null ? { visibility: "hidden" } : undefined}><b>{when}</b><button type="button" onClick={() => bus.current?.rest()}>Average</button></p></header>
+      <header className="f-sec"><h2 id="g-w">The week in every region</h2><p>What each made, by source; the line is what it used. West to east; gigawatts, each on its own scale, Eastern time.<sup><a href="#note-3" aria-label="Note 3">3</a></sup></p><p className="g-clock" style={h === null ? { visibility: "hidden" } : undefined}><b>{when}</b><button type="button" onClick={() => bus.current?.rest()}>Average</button></p></header>
       {Key}
       <ol>{[whole, ...all].map((x) => <Small key={x.id} r={x} at={h} on={x.id === pick} seek={seek} pick={() => (x.id === "US" ? undefined : choose(x.id))} />)}</ol>
     </section>
@@ -131,13 +131,16 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
               <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
                 {big.bands.map((b) => <path key={b.id} d={b.d} fill={b.fill} />)}{big.below.map((b) => <path key={`u${b.id}`} d={b.d} fill={b.fill} />)}{big.gaps.map(([a, b]) => <rect key={a} x={big.X(a)} width={Math.max(2, big.X(b) - big.X(a))} y="0" height="300" className="w-gap" />)}
                 {ticks.map((v) => <line key={v} x1="0" x2="1000" y1={big.Y(v)} y2={big.Y(v)} className={v ? "w-tick" : "w-zero"} />)}{days.map((d) => <line key={d.i} x1={big.X(d.i)} x2={big.X(d.i)} y1="0" y2="300" className="r-mid" />)}
-                <path d={lean} className="w-case" /><path d={lean} className="w-lean" /><path d={big.use} className="w-use" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="300" className="w-at" />}
+                <path d={big.use} className="w-use" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="300" className="w-at" />}
               </svg>
+              <svg className="r-net r-rest" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">{days.map((d) => <line key={d.i} x1={big.X(d.i)} x2={big.X(d.i)} y1="0" y2="64" className="r-mid" />)}<line x1="0" x2="1000" y1={rY(0)} y2={rY(0)} className="w-zero" /><path d={lean} className="w-use" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="64" className="w-at" />}</svg>
+              <b className="n-say n-rest">Use, less wind and sun, up to {g1(top3)}</b>
               <svg className="r-net" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">{net.map((v, i) => <rect key={i} x={((i - 0.5) / (n - 1)) * 1000} width={1000 / (n - 1) - 1} y={v >= 0 ? nY(v) : nY(0)} height={Math.max(0.5, Math.abs(nY(v) - nY(0)))} className={v < 0 ? "n-in" : undefined} />)}<line x1="0" x2="1000" y1={nY(0)} y2={nY(0)} className="w-zero" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="64" className="w-at" />}</svg>
               <b className="n-say">{nHi > 0 && nLo < 0 ? "Sent out (dark) or taken in (light)" : nHi > 0 ? "Sent out" : "Taken in"}, net, up to {g1(Math.max(nHi, -nLo))}</b>
               {ticks.map((v) => <i key={v} style={{ top: `calc(${(big.Y(v) / 300).toFixed(4)} * var(--tall))` }}>{v / 1000}</i>)}{big.gaps.filter(([a, b]) => b - a > 12).map(([a, b]) => <em key={a} style={{ left: `${big.X((a + b) / 2) / 10}%` }}>not reported</em>)}
               {late > 0 && <strong className="r-odd" style={{ width: `${big.X(late) / 10}%`, top: `calc(${(big.Y(r.over!.mw * 0.5) / 300).toFixed(4)} * var(--tall))` }}>To {local(hours[late], r.tz).day}: reported above what the one plant, {r.over!.plant}, can make<sup><a href="#note-5" aria-label="Note 5">5</a></sup></strong>}
-              {tag !== null && <><strong className="r-tag" style={{ left: `${big.X(tag) / 10}%`, top: `calc(${(big.Y(r.s.use[tag]!) / 300).toFixed(4)} * var(--tall))` }}>use</strong><strong className="r-tag r-low" style={{ left: `${big.X(tag) / 10}%`, top: `calc(${(big.Y(r.s.use[tag]! - sum(gust.map((b) => b.mw[tag]!))) / 300).toFixed(4)} * var(--tall))` }}>use less wind and sun</strong></>}
+              {tag !== null && <><strong className="r-tag" style={{ left: `${big.X(tag) / 10}%`, top: `calc(${(big.Y(r.s.use[tag]!) / 300).toFixed(4)} * var(--tall))` }}>use</strong></>}
+              {r.id === "CAL" && (() => { const o = r.s.by.find((b) => b.id === "other")!, st = o.mw.map((v, i) => (i < n * 0.25 || i > n * 0.75 ? -1 : v ?? -1)), k = st.indexOf(Math.max(...st)), under = sum(r.s.by.slice(0, r.s.by.indexOf(o)).map((b) => Math.max(0, b.mw[k] ?? 0))); return st[k] > 0.1 * big.top ? <strong className="r-in" style={{ left: `${big.X(k) / 10}%`, top: `calc(${(big.Y(under + st[k] / 2) / 300).toFixed(4)} * var(--tall))` }}>batteries giving back</strong> : null; })()}
               {taken !== null && <strong className="r-in" style={{ left: `${big.X(taken) / 10}%`, top: `calc(${((big.Y(r.s.use[taken]!) + big.Y(big.up[taken])) / 600).toFixed(4)} * var(--tall))` }}>taken in</strong>}
               {days.slice(0, 7).map((d) => <span key={d.i} style={{ left: `${big.X(d.i) / 10}%` }}>{d.c.day.slice(0, 3)}<u> {d.c.day.slice(4)}</u></span>)}
             </div>

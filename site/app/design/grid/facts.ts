@@ -1,6 +1,7 @@
 // Chain 1001 (session 43500): every figure and finding of the grid page, worked out from its data files. No number of the page is typed:
 // grid.json (docs/state/c1001/tools/grid_data.py) holds each region's hours, years, records and trade; the map, the week's flows and the words' small tools are the front page's.
 import data from "@/data/design1001/grid.json";
+import both from "@/data/design1001/both.json";
 import yard from "@/data/design1001/yardstick.json";
 import { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week } from "../front/facts";
 import { SOURCES, sum, unpack, type Over, type Packed, type Region, type Src } from "./shape";
@@ -61,14 +62,15 @@ export const us = data.us as Packed;
 export { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week, big, whose };
 
 export const lead = (() => {
-  const from = byId[LEAD], over = from.over, to = [...from.near].sort((a, b) => b.gw - a.gw)[0], back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
+  const from = byId[LEAD], over = from.over, near = [...from.near].sort((a, b) => b.gw - a.gw)[0], to = { ...near, net: byId[near.id]?.net ?? 0, use: byId[near.id]?.use ?? 0 }, back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
   // the same seven days of every year, all as the taking region's own operators reported them (yardstick.json, from eia930_daily_interchange); only where that file is of this region and this week
   const own = yard.region === to.id && yard.this_week.to === week.to ? [...Object.entries(yard.same_week), [week.to.slice(0, 4), yard.this_week]].map(([y, q]) => [y, (q as { by: Record<string, number> }).by[LEAD]] as [string, number]) : [];
   const year = Object.entries(to.year).map(([y, v]) => [y, Math.abs(v)] as [string, number]).sort(), usual = own.length > 1 ? own[own.length - 2][1] : null, k = [LEAD, to.id].sort().join("-"), ago = ((data.ago as unknown as Record<string, [number, number]>)[k] ?? []).map((v) => Math.abs(v) / 1000);
   // the plant over its rating: what the week's nuclear share would be if no hour were above it
   const mix = NAMED.map((s) => mean(held(unpack(from.week[s] ?? "")))), nuc = held(unpack(from.week.nuclear ?? "")), capped = over ? mean(nuc.map((v) => Math.min(v, over.mw))) : 0, all6 = sum(mix), shareNow = (100 * mix[0]) / all6, shareCap = (100 * capped) / (all6 - mix[0] + capped);
-  return { from, over, usual, ago, own, year, shareNow, shareCap, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
+  const first = [...list].sort((a, b) => a.net - b.net)[0].id === to.id;   // the region that takes in more than any other, net
+  return { first, from, over, usual, ago, own, sides: ((both.to === week.to && (both.pairs as unknown as Record<string, [number, number]>)[k]) || []).map(Math.abs), year, shareNow, shareCap, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
 })();
 
 /** What is made, less what is used and sent, for each region: the largest gaps, which the reports do not explain. */
@@ -103,5 +105,7 @@ export const borders = (() => {
   const moved = rows.filter((r) => !r.abroad && r.v[r.v.length - 1] !== null).sort((a, b) => far(b) - far(a)).slice(0, 6).map((r) => ({ ...r, first: first(r) }));   // the six whose flow is furthest from that of the first year held
   const large = rows.filter((r) => Math.max(...r.v.map((v) => Math.abs(v ?? 0))) >= 0.45), small = rows.filter((r) => !large.includes(r));
   const doubt = Object.entries(P).filter(([, v]) => v[years[years.length - 1]]?.[3] === 1).map(([k]) => k);   // the borders whose two sides disagree this year
-  return { years, large, small, doubt, moved, canada, to: data.pairs_to };
+  // this week's figure by each side (both.json), where the two are more than a third, and 0.3 gigawatts, apart
+  const two = Object.fromEntries(both.to !== week.to ? [] : Object.entries(both.pairs as unknown as Record<string, [number, number]>).filter(([, [a, b]]) => Math.abs(a - b) > Math.max(0.3, Math.max(Math.abs(a), Math.abs(b)) / 3)).map(([k, v]) => [k, [...v].map(Math.abs).sort((a, b) => a - b).map(n1).join(" or ")])), week2 = Object.keys(two);
+  return { years, large, small, doubt, two, week2, moved, canada, to: data.pairs_to };
 })();
