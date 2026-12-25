@@ -1,3 +1,6 @@
+**Before 1 January.** Run with the clock moved, ERCOT's real-time prices stop on 2 January, and the price explorer's builder and ERCOT's hub history stop on 1 January; two of EIA's hourly tables are not rebuilt until EIA posts its files of 2027.
+The daily run itself goes on. The mends are rows C1003-131 to 133 and are wanted before the year turns, not before the 4th.
+
 **The four `/demos` pages are public today, and each film says something that is not so.** No film has to come down: one line under each makes it true, and the three lines are written in rows C1003-71 to 73.
 **The branch `wip/c970-demos`, which waits for your word, would print two of the same faults as text. It should not land as written.**
 
@@ -16,3 +19,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **The supply page (`/supply`) should not open as it stands.** Gas in storage reads 265 Bcf over normal and is 221 by EIA's own method, which the page says it follows; its oil, gas and production rows are a report behind (C1003-100 to 102).
 
 **The forecast page (`/forecast`) should not open as it stands.** It says the ERW beat the operator in 19 places and the claim stands in 2; the operators of California and SPP are closer than the ERW. The mend is words and one condition (C1003-105).
+
+**Where and when curtailment happens (`/curtailment/where-when`) should not open as it stands.** Its SPP total takes in a new area, SPP South's rise is a change of market, and its ranking mixes two markets (C1003-126 to 128). `/curtailment` itself is right with a named mend.

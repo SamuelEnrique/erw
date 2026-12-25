@@ -7,3 +7,5 @@
 4. **ComEd's signed load** (C1003-46): about 45 percent of 9 GW from its deck, or the 6,500 MW under agreement in the ERW's table?
 5. **The board's off-peak change across a holiday** (C1003-14): leave it blank when one of the two days is a holiday and the other is not?
 6. **EIA's archive of state sales.** EIA's robots file now refuses `/electricity/data/eia861m/archive/`, which `eia861m_sales.py` reads. The copy held stays good; the connector should not ask again without your word.
+7. **The customer's battery under four hours** (C1003-121): your decision of 29 November makes 399 kWh save more than 400. Put 85 percent at every length, or keep it with a warning?
+8. **The price explorer's first sentence** (C1003-135): it says evening prices run "wider" than midday's, and midday's were the wider in 7 of 12 years. The new words are in the row.

@@ -2,6 +2,9 @@
 
 For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.
 
+**Before 1 January.** Run with the clock moved, ERCOT's real-time prices stop on 2 January, and the price explorer's builder and ERCOT's hub history stop on 1 January; two of EIA's hourly tables are not rebuilt until EIA posts its files of 2027.
+The daily run itself goes on. The mends are rows C1003-131 to 133 and are wanted before the year turns, not before the 4th.
+
 **The four `/demos` pages are public today, and each film says something that is not so.** No film has to come down: one line under each makes it true, and the three lines are written in rows C1003-71 to 73.
 **The branch `wip/c970-demos`, which waits for your word, would print two of the same faults as text. It should not land as written.**
 
@@ -21,7 +24,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The forecast page (`/forecast`) should not open as it stands.** It says the ERW beat the operator in 19 places and the claim stands in 2; the operators of California and SPP are closer than the ERW. The mend is words and one condition (C1003-105).
 
-**So far: 21 read. Right: 0. Right with a named mend: 16. Do not open: 5.**
+**Where and when curtailment happens (`/curtailment/where-when`) should not open as it stands.** Its SPP total takes in a new area, SPP South's rise is a change of market, and its ranking mixes two markets (C1003-126 to 128). `/curtailment` itself is right with a named mend.
+
+**So far: 25 read. Right: 0. Right with a named mend: 19. Do not open: 6.**
 
 ## One line a page
 
@@ -32,6 +37,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/grid?grid=caiso` | **Do not open** | California's demand counts batteries charging under the words "how much power customers use", its forecast error and evening ramps are therefore not real (C1003-51), and the clean view's 2024 and 2025 lack the CO2 rate you ruled (C1003-52) |
 | `/supply` | **Do not open** | Its first figure, gas in storage against normal, is not worked the way EIA does, and the page says it is (C1003-100); half its rows are a report behind |
 | `/forecast` | **Do not open** | It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer |
+| `/curtailment/where-when` | **Do not open** | SPP's 2026 adds a new area, its rise is a change of market, and its ranking mixes two markets (C1003-126 to 128) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -48,6 +54,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/demand, consumption by state and by region` | **Right with a named mend** | "Oregon +17.3 percent" heads a list and is not growth (C1003-91) |
 | `/prices, /prices?tab=ercot, /prices/compare` | **Right with a named mend** | The comparison of hubs is a month old, and a name changes (C1003-95); The page says it prices more than it does (C1003-96); One hub's December stops three days early (C1003-97) |
 | `/cost-of-power/battery/awards` | **Right with a named mend** | The fleet does not beat the model once both pay for charging alike (C1003-112). The site has no page of public grants or contracts |
+| `/battery/customer` | **Right with a named mend** | The page as it opens (USD 11,830 a year) is right; with other sizes it can give a battery more than its power allows (C1003-116) |
+| `/congestion` | **Right with a named mend** | "The costliest limit" is one case of a line, and not the costliest element (C1003-122); SPP's 2014 counts limits that were only watched (C1003-123); "SPP prints shadow prices as negative numbers, California as positive" (C1003-124) |
+| `/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG` | **Right with a named mend** | The numbers are right today. **On 1 and 2 January their builder and ERCOT's real-time pull stop (C1003-131 to 133), three days before the site opens** |
 
 ## For Samuel to rule
 
@@ -58,10 +67,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 4. **ComEd's signed load** (C1003-46): about 45 percent of 9 GW from its deck, or the 6,500 MW under agreement in the ERW's table?
 5. **The board's off-peak change across a holiday** (C1003-14): leave it blank when one of the two days is a holiday and the other is not?
 6. **EIA's archive of state sales.** EIA's robots file now refuses `/electricity/data/eia861m/archive/`, which `eia861m_sales.py` reads. The copy held stays good; the connector should not ask again without your word.
+7. **The customer's battery under four hours** (C1003-121): your decision of 29 November makes 399 kWh save more than 400. Put 85 percent at every length, or keep it with a warning?
+8. **The price explorer's first sentence** (C1003-135): it says evening prices run "wider" than midday's, and midday's were the wider in 7 of 12 years. The new words are in the row.
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (23)
+### A main figure or sentence is wrong (31)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -83,6 +94,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: A model that knows each price ahead (the last case is a day-ahead schedule), with debt at 20 percent of cost. Over 20 years at the page's own costs all three cases lose: USD 58.4, 24.6 and 28.4 million after tax, for 100 MW.
 - Cause: The film was made before the tool's words became "would have earned" (22 December).
 - Mend: Under the film: "A model, not a real battery; the first two results know every price ahead. Debt is 20 percent of cost. Over 20 years at these revenues, all three lose money.".
+
+**C1003-131. Before 1 January: ERCOT's real-time prices will stop on 2 January** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: Nothing yet. Run with the clock at 2 January, the pull fails, and `/prices`, the hubs' pages and the explorer stand at 31 December
+- Right: The daily report holds the days; only the yearly workbook is missing until ERCOT posts it, on Sunday 3 January at the earliest.
+- Cause: `iso_prices.py:1471-1473` asks for a workbook of 2027 and stops before it reads the daily report. It stops this pull, not the daily run.
+- Mend: With no workbook for the running year, log it and read the daily report alone; an earlier year with none must still fail.
+
+**C1003-132. Before 1 January: the explorer's builder and ERCOT's hub history stop** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: Run at 1 January: "HB_HUBAVG 2027: no intervals" and "no member of ercot_all_hub_prices_history for 2027"
+- Right: Both go on. The builder heals when prices come; the history fails every day until mended, and loses nothing for about four months.
+- Cause: `warehouse/derived/ercot_peak_premium.py:201-203`; `append_ercot` in `hub_history.py`, and `table_migrations.csv` with no 2027 rows (asked in session 271).
+- Mend: Skip a year with no interval yet (tried: it builds, and still stops when days are missing). Add the two rows **and** start an empty file for the year: the rows alone do not mend it.
+
+**C1003-133. Before 1 January: EIA's files of 2027 are read as data when they are a web page** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: EIA answers for a file not yet posted with a web page and no error
+- Right: The tables of regions, fuels and interchange are then not rebuilt, 31 December included, and `forecast_error.py` and `authority_facts.py` fail on the page that was saved. `interchange_pairs.py:50` holds a list of years to 2026 and would leave 2027 out without a word.
+- Cause: `eia930_region_hourly.py:122` and the interchange download; `YEARS = range(2018, 2027)`, also in `q_interchange_year.py:32`, `hourly930.py:40`, `release_v1.py:453`.
+- Mend: Keep no saved copy that is not the CSV, go on with the half year that came, and take the years from the tables held.
 
 **C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
 
@@ -139,6 +171,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 430,233 MW and 1,639 requests, as `/datacenters` prints for the same queue. SPP's and California's are two months old and dated.
 - Cause: Signed agreements were counted as completed. The connector was mended on 16 November; `iso_queue_snapshot_summary` (6 November) and `headroom.json` (22 October) were not built again, and nothing schedules them.
 - Mend: Build both, in that order, and put them in the daily run.
+
+**C1003-126. SPP's curtailment of 2026 has its new western area in it** (`/curtailment/where-when`)
+
+- It says: 2026: 11,848 GWh, solar 384; 2025: 11,600
+- Right: The same area as 2025 gives 11,603 to 23 December, solar 185. `/curtailment` says 959,363 MWh for November where this page says 980,500.
+- Cause: `where_when.py:98` adds the areas.
+- Mend: One row for each area.
+
+**C1003-127. The jump in SPP South's hours below zero is a change of market** (`/curtailment/where-when`)
+
+- It says: 4.42 percent in 2023, 13.18 in 2024
+- Right: The first is day-ahead, the second real time. In real time: 11.56 and 13.18; day-ahead: 4.42 and 5.98.
+- Cause: The market is chosen year by year, and `iso_hub_prices_history_2018` is not read.
+- Mend: Read it, and one market for a place.
+
+**C1003-128. The ranking of places mixes day-ahead and real time, unmarked** (`/curtailment/where-when`)
+
+- It says: 17 places in one order
+- Right: Four of Texas's are day-ahead and 13 real time. All on day-ahead, California's SP15 passes SPP South and Houston's two fall to last.
+- Cause: `ranks()` in `where_when.py` drops the market. By reading, "Where free energy is" on `/curtailment` does the same for Texas, said on hover only.
+- Mend: Two lists.
 
 **C1003-66. SPP's wind and carbon-free shares are up to six points low** (`/grid?grid=spp`)
 
@@ -210,6 +263,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/predict/run.py:447`.
 - Mend: Say so, and give the count and the error of those made ahead.
 
+**C1003-116. A battery can put out more than its power allows** (`/battery/customer`)
+
+- It says: With 800 kWh typed in the example: 800 kWh out in the peak hours, USD 18,193 a year
+- Right: 100 kW gives at most 400 kWh in four hours: USD 11,830.
+- Cause: `site/lib/customerbattery.ts:113-114` limits by the building only.
+- Mend: Add power times hours to the limit, with its own sentence.
+
+**C1003-122. "The costliest limit" is one case of a line, and not the costliest element** (`/congestion`)
+
+- It says: The costliest limit was the line from Russett to S. Brown, 331,253
+- Right: That is the line under one contingency. Taken whole the line is 355,949, and the Duncan transformer leads with 453,027.
+- Cause: `site/app/congestion/page.tsx:164-167` leaves the contingency out.
+- Mend: Name the contingency in the sentence.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -224,7 +291,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (42)
+### A statement is untrue (50)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -352,6 +419,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `siting_regions.py:1296` divides the whole region's CO2 by 91.4 percent of its demand; 2021 to 2025 are high too.
 - Mend: Divide by the demand in EIA's workbook.
 
+**C1003-129. "The newest whole year" is not over** (`/curtailment/where-when`)
+
+- It says: 2026, in all 17 rows
+- Right: 8,400 to 8,568 of 8,760 hours. In 2025 SPP North is second, here sixth. It heals on 1 January and returns each December.
+- Cause: `where_when.py:148` and `:104`.
+- Mend: Whole only once the year has ended.
+
 **C1003-68. SPP's highest hour of wind is not the highest** (`/grid?grid=spp`)
 
 - It says: 24,779 MW, 3 September 2026
@@ -401,12 +475,33 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:158-159` and `:201`, `RealTime.tsx`; `tests/test_session115_page.py:112` and `:121` ask for the word.
 - Mend: "One part of market revenue; real time can add or take away".
 
+**C1003-117. A visitor's own bill keeps Seattle's 26 days** (`/battery/customer`)
+
+- It says: On your numbers
+- Right: With all six bill and battery numbers typed over, the days stay 26: a Monday to Friday customer reads 12,028 where 21 days give 10,774.
+- Cause: `Calc.tsx:20` and `:40`.
+- Mend: Count the days among the example's numbers.
+
+**C1003-118. The footer says every number is read from the ERW's tables** (`/battery/customer`)
+
+- It says: Every number on this site is read from the ERW tables
+- Right: Untrue here ("No ERW table is read on this page") and on `/severance`, `/learn/bill`, `/play/battery`, `/play/ev`, `/impact` and the `/cost-of-power` pages, which take typed or cited numbers. It is on every page, the public `/demos` too.
+- Cause: `site/app/layout.tsx:47`.
+- Mend: Add: "unless the page says that a number is typed, assumed or from a cited document".
+
 **C1003-21. "Every month held" is only the full years** (`/cost-of-power/seller`)
 
 - It says: Every month held: 130.80 (Texas solar), 29.66 (California)
 - Right: 130.80 averages 84 of 100 months; all 100 give 121.51. California's is 2025 alone, 12 of 39 months.
 - Cause: `price-years.mjs:124`, `site/lib/priceyears.ts:83`.
 - Mend: Say "Every full year held, averaged".
+
+**C1003-123. SPP's 2014 counts limits that were only watched** (`/congestion`)
+
+- It says: 501 constraints, 49,355 constraint-hours
+- Right: 467 and 32,759: SPP marks 16,596 rows MONITORED, all with a price of zero, March to August 2014. The second of "bound most" never bound.
+- Cause: `congestion_page.py:170` and `:172` never read the state; also `constraints_binding_monthly`.
+- Mend: Leave those rows out.
 
 **C1003-54. A stored answer of Ask is no longer true** (`/grid?grid=caiso`)
 
@@ -471,6 +566,34 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:193`.
 - Mend: "Longer than the Texas fleet's average then (0.6 to 1.4 hours)".
 
+**C1003-119. "No figure for a commercial customer's battery was read"** (`/battery/customer`)
+
+- It says: No figure was read; both are figures for batteries on the grid
+- Right: The Lazard page it cites gives 88 to 92 percent for commercial batteries: 12,031 to 12,407 a year in the example.
+- Cause: `Decisions.tsx`, `round-trip`, and the method note; `test-battery-customer-read.mjs:114` holds the sentence.
+- Mend: State both.
+
+**C1003-124. "SPP prints shadow prices as negative numbers, California as positive"** (`/congestion`)
+
+- It says: One sign each
+- Right: In 2026, 11.4 percent of SPP's are positive and 20.6 percent of California's negative. No figure moves.
+- Cause: `Decisions.tsx:23`, `congestion_page.py:292`, the method note.
+- Mend: "Most".
+
+**C1003-134. "Last computed today" stands beside figures two days older** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: Last computed on 25 December 2026 (today); spread at the peak in 2026, 24.955
+- Right: The figures are of 23 December's build; today's is 24.81, and December's midday median 12.83, not 13.33.
+- Cause: `Freshness` in `site/components/explore/Explore.tsx:58` takes the day from the catalogue and the figures from the page's older read. `/explore/interconnection` can do the same.
+- Mend: The day from the rows drawn.
+
+**C1003-135. "How much wider than at midday" is not what is measured** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: How much higher and how much wider the price runs from 16:00 to 21:00 than at midday
+- Right: The spread is the evening's own. Midday's was the wider in 7 of 12 years, 2015 among them (9.33 against 7.64).
+- Cause: The first sentence, and `docs/methods/ercot_peak_premium.md:112` and `:199`. It was kept by default on 17 November, without this count.
+- Mend: **For Samuel:** "how much higher the price runs from 16:00 to 21:00 than at midday, and how widely it ranges in those hours".
+
 **C1003-15. "The week's highest real-time intervals" is ten from each grid** (`/board`)
 
 - It says: The week's highest real-time intervals
@@ -520,7 +643,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (27)
+### A date, a label or a small sum is wrong (29)
+
+**C1003-120. The example's rates end in January** (`/battery/customer`)
+
+- It says: Seattle's rates, read 16 November 2026
+- Right: True to 31 December. The council adopted an average rise of 9.5 percent for 2027.
+- Cause: `customerbattery.ts:41-44`.
+- Mend: "Rates of 2026, replaced in January 2027", then type the new ones.
 
 **C1003-81. A method note prints figures of prices held for a license** (`/cost-of-power`)
 
@@ -669,6 +799,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:212`.
 - Mend: "The 8 farthest of 21".
 
+**C1003-130. Three sentences on what is held** (`/curtailment/where-when`)
+
+- It says: SPP publishes by day; California's 2026, fewer than 90 percent of days; every month held
+- Right: Every five minutes; 91.5 percent, with December missing; the last 24 of 154 months.
+- Cause: `where_when.py:94` and `:77`, `Decisions.tsx:15`, `page.tsx:93`; `curtailment_worth.py:442` repeats the first.
+- Mend: The three wordings.
+
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
 - It says: the last 88 days
@@ -711,7 +848,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (23)
+### True, and unclear (26)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -873,3 +1010,24 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 243 of 365; sales equal to 33 percent (matched by battery and hour, 23); 31.8 and 263 for August, the month the page shows.
 - Cause: `storageawards.ts:124`, `RealTime.tsx:120-121`, `Decisions.tsx`.
 - Mend: The words, and the notes filled from the rows.
+
+**C1003-121. A battery of just under four hours saves more than one of four** (`/battery/customer`)
+
+- It says: 399 kWh: USD 12,763; 400 kWh: 11,830
+- Right: By the decision of 29 November (85 percent of power from four hours up, all of it below), which does not mention this. The 85 percent was also found with the next 48 hours known.
+- Cause: `customerbattery.ts:105-106`.
+- Mend: A warning under four hours, or by ruling 85 percent at every length.
+
+**C1003-125. Hours without a price, and a part of California's price, are not said on the face** (`/congestion`)
+
+- It says: Sooner 7,756 hours; energy, congestion and losses
+- Right: 6,861 of them have a price (California's first: 5,355 of 7,306). Since 1 May 2026 California's price has a greenhouse gas part, 5.91 USD on average, named on hover only.
+- Cause: `congestion_page.py`; the page's words.
+- Mend: Show priced hours where they differ; one sentence on the part.
+
+**C1003-136. Three words that will age** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
+
+- It says: Grew 4.47 times; up to 36 hours after real time; the price cap
+- Right: From 2 January the page opens on 2015 against 2026, about 3.2 times; day-ahead runs 24 hours ahead as a rule and 48 at most; the cap fell from 9,000 to 5,000 USD in 2022, which cuts 2021's mean from 148 to 104, and a new real-time market began on 5 December 2025: neither is told.
+- Cause: `Decisions.tsx:32` and its "no-cap" entry; `site/app/prices/[entity]/page.tsx:213`.
+- Mend: Name both years beside the ratio; the hours; one sentence with both dates, after ERCOT's notice is read.

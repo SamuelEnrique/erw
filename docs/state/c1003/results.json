@@ -158,6 +158,37 @@
    "why": "The fleet does not beat the model once both pay for charging alike (C1003-112). The site has no page of public grants or contracts",
    "counts": "All 274 figures follow from the tables. Not worked: the model's schedule (read on the battery page)",
    "publisher": "EIA: 18,204.5 MW and 259 batteries in ERCOT, August 2026 (equal); ERCOT's market monitor, 1.83 hours (equal); ERCOT's own files on this machine, 60 sums (equal). ERCOT's site was not asked"
+  },
+  {
+   "slug": "battery_customer",
+   "page": "/battery/customer",
+   "verdict": "right with a named mend",
+   "why": "The page as it opens (USD 11,830 a year) is right; with other sizes it can give a battery more than its power allows (C1003-116)",
+   "counts": "All 323 numbers of the calculator's 11 test cases, and the example's nine. Energy and demand savings count no kWh twice. It gives no cost, payback or tax credit",
+   "publisher": "Seattle City Light's rates of today (equal), the national laboratory's 85 percent (quoted rightly, its condition unsaid), Lazard's page 43 (it has the figure the page says was not read)"
+  },
+  {
+   "slug": "congestion",
+   "page": "/congestion",
+   "verdict": "right with a named mend",
+   "counts": "222,603 values of the page's files and 248 of 248 figures drawn agree; no limit is added twice over causes or intervals. Only the default views were read as drawn",
+   "publisher": "SPP for 20 November (740 limits, both hubs' price parts) and California for 1 December (108 limits, two places), all equal"
+  },
+  {
+   "slug": "curtailment_where_when",
+   "page": "/curtailment/where-when",
+   "verdict": "do not open",
+   "why": "SPP's 2026 adds a new area, its rise is a change of market, and its ranking mixes two markets (C1003-126 to 128)",
+   "counts": "All 4,574 values for California and 306 of 308 months for SPP agree with their tables; the double count mended on 24 December is mended here too",
+   "publisher": "SPP's curtailment of 20 November, both areas (equal)"
+  },
+  {
+   "slug": "prices_ercot",
+   "page": "/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG",
+   "verdict": "right with a named mend",
+   "why": "The numbers are right today. **On 1 and 2 January their builder and ERCOT's real-time pull stop (C1003-131 to 133), three days before the site opens**",
+   "counts": "All 36,276 rows of the two tables, from 2.52 million prices of 15 minutes; 78 of 78 figures and 463 of 468 points of the explorer (the five are a build two days older); 42 of 42 cells of the hub's page",
+   "publisher": "ERCOT's market monitor for 2024 (31.91, equal); EIA's price index and its North hub price for three years (within 0.6 percent). ERCOT's site was not asked"
   }
  ],
  "faults": [
@@ -1508,6 +1539,255 @@
    "cause": "`storageawards.ts:124`, `RealTime.tsx:120-121`, `Decisions.tsx`",
    "mend": "The words, and the notes filled from the rows",
    "test": "The notes' month is the page's"
+  },
+  {
+   "id": 116,
+   "slug": "battery_customer",
+   "rank": 1,
+   "order": 15,
+   "title": "A battery can put out more than its power allows",
+   "says": "With 800 kWh typed in the example: 800 kWh out in the peak hours, USD 18,193 a year",
+   "right": "100 kW gives at most 400 kWh in four hours: USD 11,830",
+   "cause": "`site/lib/customerbattery.ts:113-114` limits by the building only",
+   "mend": "Add power times hours to the limit, with its own sentence",
+   "test": "800 kWh gives 400 out and USD 11,830.26"
+  },
+  {
+   "id": 117,
+   "slug": "battery_customer",
+   "rank": 2,
+   "order": 23,
+   "title": "A visitor's own bill keeps Seattle's 26 days",
+   "says": "On your numbers",
+   "right": "With all six bill and battery numbers typed over, the days stay 26: a Monday to Friday customer reads 12,028 where 21 days give 10,774",
+   "cause": "`Calc.tsx:20` and `:40`",
+   "mend": "Count the days among the example's numbers",
+   "test": "Six numbers changed, days 26: the example's note still stands"
+  },
+  {
+   "id": 118,
+   "slug": "battery_customer",
+   "rank": 2,
+   "order": 24,
+   "title": "The footer says every number is read from the ERW's tables",
+   "says": "Every number on this site is read from the ERW tables",
+   "right": "Untrue here (\"No ERW table is read on this page\") and on `/severance`, `/learn/bill`, `/play/battery`, `/play/ev`, `/impact` and the `/cost-of-power` pages, which take typed or cited numbers. It is on every page, the public `/demos` too",
+   "cause": "`site/app/layout.tsx:47`",
+   "mend": "Add: \"unless the page says that a number is typed, assumed or from a cited document\"",
+   "test": "No page holds both sentences"
+  },
+  {
+   "id": 119,
+   "slug": "battery_customer",
+   "rank": 2,
+   "order": 35,
+   "title": "\"No figure for a commercial customer's battery was read\"",
+   "says": "No figure was read; both are figures for batteries on the grid",
+   "right": "The Lazard page it cites gives 88 to 92 percent for commercial batteries: 12,031 to 12,407 a year in the example",
+   "cause": "`Decisions.tsx`, `round-trip`, and the method note; `test-battery-customer-read.mjs:114` holds the sentence",
+   "mend": "State both",
+   "test": "That test turns"
+  },
+  {
+   "id": 120,
+   "slug": "battery_customer",
+   "rank": 3,
+   "order": 3,
+   "title": "The example's rates end in January",
+   "says": "Seattle's rates, read 16 November 2026",
+   "right": "True to 31 December. The council adopted an average rise of 9.5 percent for 2027",
+   "cause": "`customerbattery.ts:41-44`",
+   "mend": "\"Rates of 2026, replaced in January 2027\", then type the new ones",
+   "test": "The example's year is the year of today"
+  },
+  {
+   "id": 121,
+   "slug": "battery_customer",
+   "rank": 4,
+   "title": "A battery of just under four hours saves more than one of four",
+   "says": "399 kWh: USD 12,763; 400 kWh: 11,830",
+   "right": "By the decision of 29 November (85 percent of power from four hours up, all of it below), which does not mention this. The 85 percent was also found with the next 48 hours known",
+   "cause": "`customerbattery.ts:105-106`",
+   "mend": "A warning under four hours, or by ruling 85 percent at every length",
+   "test": "The saving never falls as kWh rise"
+  },
+  {
+   "id": 122,
+   "slug": "congestion",
+   "rank": 1,
+   "order": 16,
+   "title": "\"The costliest limit\" is one case of a line, and not the costliest element",
+   "says": "The costliest limit was the line from Russett to S. Brown, 331,253",
+   "right": "That is the line under one contingency. Taken whole the line is 355,949, and the Duncan transformer leads with 453,027",
+   "cause": "`site/app/congestion/page.tsx:164-167` leaves the contingency out",
+   "mend": "Name the contingency in the sentence",
+   "test": "A first row that has a contingency prints it"
+  },
+  {
+   "id": 123,
+   "slug": "congestion",
+   "rank": 2,
+   "order": 25,
+   "title": "SPP's 2014 counts limits that were only watched",
+   "says": "501 constraints, 49,355 constraint-hours",
+   "right": "467 and 32,759: SPP marks 16,596 rows MONITORED, all with a price of zero, March to August 2014. The second of \"bound most\" never bound",
+   "cause": "`congestion_page.py:170` and `:172` never read the state; also `constraints_binding_monthly`",
+   "mend": "Leave those rows out",
+   "test": "A watched row counts no hours"
+  },
+  {
+   "id": 124,
+   "slug": "congestion",
+   "rank": 2,
+   "order": 36,
+   "title": "\"SPP prints shadow prices as negative numbers, California as positive\"",
+   "says": "One sign each",
+   "right": "In 2026, 11.4 percent of SPP's are positive and 20.6 percent of California's negative. No figure moves",
+   "cause": "`Decisions.tsx:23`, `congestion_page.py:292`, the method note",
+   "mend": "\"Most\"",
+   "test": "No sentence of one sign while both are held"
+  },
+  {
+   "id": 125,
+   "slug": "congestion",
+   "rank": 4,
+   "title": "Hours without a price, and a part of California's price, are not said on the face",
+   "says": "Sooner 7,756 hours; energy, congestion and losses",
+   "right": "6,861 of them have a price (California's first: 5,355 of 7,306). Since 1 May 2026 California's price has a greenhouse gas part, 5.91 USD on average, named on hover only",
+   "cause": "`congestion_page.py`; the page's words",
+   "mend": "Show priced hours where they differ; one sentence on the part",
+   "test": "Sooner 2026 shows 6,861"
+  },
+  {
+   "id": 126,
+   "slug": "curtailment_where_when",
+   "rank": 1,
+   "order": 6.5,
+   "title": "SPP's curtailment of 2026 has its new western area in it",
+   "says": "2026: 11,848 GWh, solar 384; 2025: 11,600",
+   "right": "The same area as 2025 gives 11,603 to 23 December, solar 185. `/curtailment` says 959,363 MWh for November where this page says 980,500",
+   "cause": "`where_when.py:98` adds the areas",
+   "mend": "One row for each area",
+   "test": "November equals `/curtailment`'s"
+  },
+  {
+   "id": 127,
+   "slug": "curtailment_where_when",
+   "rank": 1,
+   "order": 6.6,
+   "title": "The jump in SPP South's hours below zero is a change of market",
+   "says": "4.42 percent in 2023, 13.18 in 2024",
+   "right": "The first is day-ahead, the second real time. In real time: 11.56 and 13.18; day-ahead: 4.42 and 5.98",
+   "cause": "The market is chosen year by year, and `iso_hub_prices_history_2018` is not read",
+   "mend": "Read it, and one market for a place",
+   "test": "One market in each line"
+  },
+  {
+   "id": 128,
+   "slug": "curtailment_where_when",
+   "rank": 1,
+   "order": 6.7,
+   "title": "The ranking of places mixes day-ahead and real time, unmarked",
+   "says": "17 places in one order",
+   "right": "Four of Texas's are day-ahead and 13 real time. All on day-ahead, California's SP15 passes SPP South and Houston's two fall to last",
+   "cause": "`ranks()` in `where_when.py` drops the market. By reading, \"Where free energy is\" on `/curtailment` does the same for Texas, said on hover only",
+   "mend": "Two lists",
+   "test": "One market in a list"
+  },
+  {
+   "id": 129,
+   "slug": "curtailment_where_when",
+   "rank": 2,
+   "order": 16,
+   "title": "\"The newest whole year\" is not over",
+   "says": "2026, in all 17 rows",
+   "right": "8,400 to 8,568 of 8,760 hours. In 2025 SPP North is second, here sixth. It heals on 1 January and returns each December",
+   "cause": "`where_when.py:148` and `:104`",
+   "mend": "Whole only once the year has ended",
+   "test": "With the clock at 25 December, 2026 is not whole"
+  },
+  {
+   "id": 130,
+   "slug": "curtailment_where_when",
+   "rank": 3,
+   "order": 46,
+   "title": "Three sentences on what is held",
+   "says": "SPP publishes by day; California's 2026, fewer than 90 percent of days; every month held",
+   "right": "Every five minutes; 91.5 percent, with December missing; the last 24 of 154 months",
+   "cause": "`where_when.py:94` and `:77`, `Decisions.tsx:15`, `page.tsx:93`; `curtailment_worth.py:442` repeats the first",
+   "mend": "The three wordings",
+   "test": "The caption's count equals the rows drawn"
+  },
+  {
+   "id": 131,
+   "slug": "prices_ercot",
+   "rank": 1,
+   "order": 0.3,
+   "title": "Before 1 January: ERCOT's real-time prices will stop on 2 January",
+   "says": "Nothing yet. Run with the clock at 2 January, the pull fails, and `/prices`, the hubs' pages and the explorer stand at 31 December",
+   "right": "The daily report holds the days; only the yearly workbook is missing until ERCOT posts it, on Sunday 3 January at the earliest",
+   "cause": "`iso_prices.py:1471-1473` asks for a workbook of 2027 and stops before it reads the daily report. It stops this pull, not the daily run",
+   "mend": "With no workbook for the running year, log it and read the daily report alone; an earlier year with none must still fail",
+   "test": "The pull at 2 January with a list that lacks 2027 writes its rows"
+  },
+  {
+   "id": 132,
+   "slug": "prices_ercot",
+   "rank": 1,
+   "order": 0.4,
+   "title": "Before 1 January: the explorer's builder and ERCOT's hub history stop",
+   "says": "Run at 1 January: \"HB_HUBAVG 2027: no intervals\" and \"no member of ercot_all_hub_prices_history for 2027\"",
+   "right": "Both go on. The builder heals when prices come; the history fails every day until mended, and loses nothing for about four months",
+   "cause": "`warehouse/derived/ercot_peak_premium.py:201-203`; `append_ercot` in `hub_history.py`, and `table_migrations.csv` with no 2027 rows (asked in session 271)",
+   "mend": "Skip a year with no interval yet (tried: it builds, and still stops when days are missing). Add the two rows **and** start an empty file for the year: the rows alone do not mend it",
+   "test": "The builder at 1 January, 19:30 UTC; the append with rows of 1 January and no file of 2027"
+  },
+  {
+   "id": 133,
+   "slug": "prices_ercot",
+   "rank": 1,
+   "order": 0.5,
+   "title": "Before 1 January: EIA's files of 2027 are read as data when they are a web page",
+   "says": "EIA answers for a file not yet posted with a web page and no error",
+   "right": "The tables of regions, fuels and interchange are then not rebuilt, 31 December included, and `forecast_error.py` and `authority_facts.py` fail on the page that was saved. `interchange_pairs.py:50` holds a list of years to 2026 and would leave 2027 out without a word",
+   "cause": "`eia930_region_hourly.py:122` and the interchange download; `YEARS = range(2018, 2027)`, also in `q_interchange_year.py:32`, `hourly930.py:40`, `release_v1.py:453`",
+   "mend": "Keep no saved copy that is not the CSV, go on with the half year that came, and take the years from the tables held",
+   "test": "`saved_copy` when the newest answer was a web page; pairs from a folder with a table of 2027"
+  },
+  {
+   "id": 134,
+   "slug": "prices_ercot",
+   "rank": 2,
+   "order": 37,
+   "title": "\"Last computed today\" stands beside figures two days older",
+   "says": "Last computed on 25 December 2026 (today); spread at the peak in 2026, 24.955",
+   "right": "The figures are of 23 December's build; today's is 24.81, and December's midday median 12.83, not 13.33",
+   "cause": "`Freshness` in `site/components/explore/Explore.tsx:58` takes the day from the catalogue and the figures from the page's older read. `/explore/interconnection` can do the same",
+   "mend": "The day from the rows drawn",
+   "test": "Rows of 23 December with a catalogue of 25 December print 23 December"
+  },
+  {
+   "id": 135,
+   "slug": "prices_ercot",
+   "rank": 2,
+   "order": 38,
+   "title": "\"How much wider than at midday\" is not what is measured",
+   "says": "How much higher and how much wider the price runs from 16:00 to 21:00 than at midday",
+   "right": "The spread is the evening's own. Midday's was the wider in 7 of 12 years, 2015 among them (9.33 against 7.64)",
+   "cause": "The first sentence, and `docs/methods/ercot_peak_premium.md:112` and `:199`. It was kept by default on 17 November, without this count",
+   "mend": "**For Samuel:** \"how much higher the price runs from 16:00 to 21:00 than at midday, and how widely it ranges in those hours\"",
+   "test": "No \"wider than at midday\" while no midday spread is drawn"
+  },
+  {
+   "id": 136,
+   "slug": "prices_ercot",
+   "rank": 4,
+   "title": "Three words that will age",
+   "says": "Grew 4.47 times; up to 36 hours after real time; the price cap",
+   "right": "From 2 January the page opens on 2015 against 2026, about 3.2 times; day-ahead runs 24 hours ahead as a rule and 48 at most; the cap fell from 9,000 to 5,000 USD in 2022, which cuts 2021's mean from 148 to 104, and a new real-time market began on 5 December 2025: neither is told",
+   "cause": "`Decisions.tsx:32` and its \"no-cap\" entry; `site/app/prices/[entity]/page.tsx:213`",
+   "mend": "Name both years beside the ratio; the hours; one sentence with both dates, after ERCOT's notice is read",
+   "test": "The ratio carries its years"
   }
  ]
 }

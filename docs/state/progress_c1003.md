@@ -55,3 +55,6 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:03 `/grid/caiso/alerts`: first read done, with its second helper.
 - 23:03 For under a minute seven helpers ran, one over the limit of six: the newest (the states' pages) was stopped and is next in the queue.
 - 23:03 `/cost-of-power/battery/awards`: right with a named mend, four rows (C1003-112 to 115); a question for Samuel on ERCOT's paths.
+- 23:06 `/battery/customer`: right with a named mend, six rows (C1003-116 to 121).
+- 23:08 `/congestion`: right with a named mend, four rows (C1003-122 to 125). `/curtailment/where-when`: **do not open** as it stands, five rows (C1003-126 to 130).
+- 23:08 ERCOT's prices by hour: right with a named mend, six rows (C1003-131 to 136). **C1003-131 to 133 are wanted before 1 January.**
