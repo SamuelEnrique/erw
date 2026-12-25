@@ -24,7 +24,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
       <h3><a href={`/board?s=${r.id}`}>{r.name}</a></h3><p className="b-where">{r.where}</p>
-      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && !open && ", daily mean"}{(open || months >= 11) && <span>{open ? "last 60 days" : span}</span>}</p>
+      <p className="b-value" data-pick={pick !== null || undefined}>{fig(pick === null ? r.last.v : v[pick], whole)}<time dateTime={pick === null ? r.last.t : days[pick]}>{short(pick === null ? r.last.t : days[pick])}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}{r.unit === "USD/MWh" && ", daily mean"}{months >= 11 && <span>{span}</span>}</p>
       <div className="b-line">
       <svg viewBox="0 0 100 50" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true" onPointerMove={seek} onPointerLeave={() => setPick(null)}>
         <rect x={wk} y="0" width={100 - wk} height="50" />
@@ -33,11 +33,11 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         {pick !== null && <><line x1={x(pick)} x2={x(pick)} y1="0" y2="50" /><circle cx={x(pick)} cy={y(v[pick])} r="3" /></>}
         {pick === null && <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />}
       </svg>
-        <p className="b-ends"><span><i>{open ? <><span className="sr-only">high, </span>{short(days[kh])}</> : "high"}</i>{fig(open ? v[kh] : hi, whole)}</span><span><i>{open ? <><span className="sr-only">low, </span>{short(days[kl])}</> : "low"}</i>{fig(open ? v[kl] : lo, whole)}</span></p>
+        <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
       </div>
         <p className={r.unit === "USD/MWh" && r.week ? "b-range b-two" : "b-range"}>
-          {pick === null && r.unit === "USD/MWh" && r.week && <span>7-day mean {fig(r.week.v + r.week.ch, whole)}</span>}
-          <span className="b-move">{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{" in a week"}</>}</span>
+          <span className="b-move">{open ? <>60 days: {fig(v[kl], whole)} to {fig(v[kh], whole)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{" in a week"}</>}</span>
+          {r.unit === "USD/MWh" && r.week && <span>{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : <>{open ? "7-day mean " : "by 7-day mean, now "}{fig(r.week.v + r.week.ch, whole)}</>}</span>}
         </p>
     </li>
   );

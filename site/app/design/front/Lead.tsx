@@ -49,7 +49,7 @@ const KEY_MW = [1000, 3000, 6000];
 /** Where the eastern lines' figures stand, clear of the names and of each other, on the map's own scale. */
 /** A figure that stands clear of its line has a short rule to it: from x, y to x, y. */
 const RULE: Record<string, [number, number, number, number]> = { "CAR-SE": [788, 414, 752, 399], "CAR-MIDA": [867, 311, 808, 311] };
-const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316] };
+const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316], "CAN-MIDW": [588, 130] };
 export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed }: { other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
@@ -153,7 +153,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     if (!on) return null;
     if ("r" in on) {
       const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = net(r);   // the net is over every hour, as the flows are; a share of its use is given only where that use is held for every hour
-      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${avg ? " on average" : ""}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d && (!avg || held.length === n) && Math.abs(v) / d >= 0.005 ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
+      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${avg ? " on average" : ""}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d && (!avg || held.length === n) && Math.abs(v) / d >= 0.005 ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Use missing for ${n - held.length} of ${n} hours`] : [])] };
     }
     const l = links[on.l], v = flow(on.l), a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, (q ?? 0) * (v >= 0 ? 1 : -1)), 0);   // the most that way: a line that turns has another figure for the other
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
@@ -200,7 +200,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : isNext(l) ? "m-head h-next" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
           {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? (story ? "m-say" : "m-say m-sole") : touches(l, home) ? `m-say m-also${isNext(l) ? " m-red" : ""}` : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
-          {links.map((l, i) => { const at = BESIDE[`${l.a}-${l.b}`], v = flow(i); const rule = RULE[`${l.a}-${l.b}`], opacity = !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3; return !at || isFirst(l) || touches(l, home) || (story && touches(l, story)) || !listed.includes(`${l.a}-${l.b}`) || Math.abs(v) < 500 ? null : <g key={`e${i}`} className="m-east" style={{ opacity }}>{rule && <line x1={rule[0]} y1={rule[1]} x2={rule[2]} y2={rule[3]} />}<text x={at[0]} y={at[1]} className="m-say m-also m-east">{gw(v)} GW</text></g>; })}
+          {links.map((l, i) => { const at = BESIDE[`${l.a}-${l.b}`], v = flow(i); const rule = RULE[`${l.a}-${l.b}`], opacity = !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3; return !at || isFirst(l) || touches(l, home) || (story && touches(l, story)) || !(l.abroad || listed.includes(`${l.a}-${l.b}`)) || Math.abs(v) < 500 ? null : <g key={`e${i}`} className="m-east" style={{ opacity }}>{rule && <line x1={rule[0]} y1={rule[1]} x2={rule[2]} y2={rule[3]} />}<text x={at[0]} y={at[1]} className={l.abroad ? "m-say m-also m-east m-sky" : "m-say m-also m-east"}>{gw(v)} GW</text></g>; })}
           <g className="m-key" transform="translate(0 479)">
             {story && <><rect x="0" y="-42" width="16" height="12" className="k-ground" /><text x="24" y="-31">EIA&rsquo;s {name(story)}</text></>}
             <text y="0">Gigawatts crossing</text>
@@ -221,9 +221,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li><i className="k-gives" />Sends out more</li>
         <li><i className="k-takes" />Takes in more</li>
         {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
-        <li>{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
-        {other && <li>{dots("#F08A80")}{name(other)} and {name(home)}</li>}
-        <li className={other ? "k-land" : undefined}>{dots("#6FB1C9")}Canada and Mexico</li>
+        <li className="k-line">{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
+        {other && <li className="k-line">{dots("#F08A80")}{name(other)} and {name(home)}</li>}
+        <li className={other ? "k-line k-land" : "k-line"}>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
         {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); rouse.current(); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Thicker lines carry more, up to {gw(Math.max(...links.map((_, i) => Math.abs(flow(i)))))} GW. Bigger circles send or take more, net.{story && ` The lighter area is EIA\u2019s ${name(story)}.`}</li>

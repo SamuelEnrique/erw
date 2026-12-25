@@ -759,3 +759,24 @@ Not changed. The 60-day range under the pointer is the spec's. The foot repeats 
 Not tried here: VoiceOver on an iPhone. The note's link is now open to it.
 
 Before: `stills/p26_1440.jpg`, `stills/p26_390.jpg`. After: `stills/p27_1440.jpg`, `stills/p27_390.jpg`.
+
+## Pass 28 (sessions 43000)
+
+Three fresh readers on pass 27, and a fact checker who recomputed every figure. Verdicts. Graphics editor: yes, seven refinements, "nothing stops the page". Venture partner: yes; the same four items, all Samuel's.
+Designer: seven faults; one did not stand (the note marks called black are cardinal, measured in the picture's own pixels). Fact checker: no wrong number; one sentence the files contradict, two that could mislead, two small.
+
+What a reader sees:
+
+1. A power cell's change stands directly under the rule, as in every other cell, with the seven-day mean below it. The empty line in the other four is gone.
+2. Pointing at a price keeps the cell's high, low and unit. The 60-day range the spec asks for is a line of its own. It used to replace the three-month figures, so one price seemed to have two highs.
+3. The ranking runs to eight, so the lead's own flow, Northwest to California, stands in its true place. As a "comparison" under six it read as the seventh. The spec says six; the list goes back to six when the
+   lead's flow is among them or far below.
+4. The map gives Canada's flow to the Midwest its figure, 1.3 GW. "New England" is beside its circle in two lines. The note of a region is narrower and no longer clips "Southwest".
+5. "Storage, filling" has a line to its shape. The phone's key gives each colored line a row. Note 6 is a list, a line for each tool.
+6. The captions of three index charts say "average", "used" and "by the year they opened".
+7. Words the files did not bear: 27% of the companies have no plant or plan matched, so the entry says "each with the public records that name it"; SPP's limits count a line once for each outage and reach past
+   the Plains since April, so the entry names SPP and note 6 says how they are counted; the forecast's errors are from a test, and now say so.
+
+Not changed. The Southwest is lighter on ink than on paper: the page's red cannot be read there. For Samuel: the names, the lead's stake, "live", 24 tools.
+
+Before: `stills/p27_1440.jpg`, `stills/p27_390.jpg`. After: `stills/p28_1440.jpg`, `stills/p28_390.jpg`.
