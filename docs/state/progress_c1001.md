@@ -27,7 +27,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
   this file said it had passed, which was wrong. The page's own files and all they import: exit 0
   (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
-- C: passes 1 to 47 done, each logged in `front_passes.md` with its stills.
+- C: passes 1 to 48 done, each logged in `front_passes.md` with its stills.
 - D: every row shows its date; a daily row more than 14 days behind is named under the board by itself. Row C1001-1 in
   `docs/state/landing_request_window1.md` asked window 1 to check the two feeds. Answered 24 December, 21:04 UTC: neither feed was behind. EIA gives the oil, gas and fuel prices out once
   a week (at 15 December from the 17th to the 23rd, at 22 December in the run of the 24th), and design985's `board.json` is a design file no daily step writes.

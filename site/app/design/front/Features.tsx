@@ -127,7 +127,7 @@ export function OneDay({ mix, aside }: { aside: ReactNode; mix: Mix }) {
         <b className="s-by-sun" style={{ ["--at" as string]: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%` }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
       </div>
       <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
-      <p className="f-src">Hours are Eastern standard time. Shares are rounded. EIA, Form EIA&#8209;930.</p>
+      <p className="f-src">Shares are rounded. EIA, Form EIA&#8209;930.</p>
     </figure>
   </>);
 }

@@ -279,7 +279,7 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 @media (max-width: 640px) { .front .f-index li:not(:first-child) p { text-wrap: pretty; } }
 .b-move i svg:not(:first-child) { margin: 0 4px; }
 @media (min-width: 1181px) and (max-width: 1399px) { .front .f-board .b-move { font-size: 12px; } }
-.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 176px) { .front .f-board .b-range .b-move { font-size: 13px; } } @container (max-width: 158px) { .front .b-w { display: none; } }
+.b-range { container-type: inline-size; } .b-w { display: inline; } @container (max-width: 176px) { .front .f-board .b-range .b-move { font-size: 13px; } } @media (max-width: 385px), (min-width: 641px) and (max-width: 680px), (min-width: 761px) and (max-width: 810px), (min-width: 1181px) and (max-width: 1330px) { .front .b-w { display: none; } }
 /* the flows run under both columns, so the map and its demand line stand in one laptop screen */
 @media (min-width: 1181px) {
   .f-lead { grid-template-rows: auto auto; row-gap: 26px; } .f-lead-fig { grid-area: 1 / 2; } .f-under { grid-area: 2 / 1 / 3 / 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: 40px; }
@@ -292,5 +292,15 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 .k-few { color: #BDB6A6; margin-left: 6px; } @media (max-width: 800px) { .f-key .k-few { display: none; } }
 @media (min-width: 1400px), (min-width: 761px) and (max-width: 1180px) { .front .h-br { display: inline-block; width: 321px; } }
 .front .f-board .b-move svg { width: 8px; margin-right: 5px; } .front .f-board .b-move i svg:not(:first-child) { margin: 0 3px 0 2px; }
-@media (max-width: 640px) { .f-name[data-r="SE"] { transform: translate(-70%, 8px); } .f-map { margin-bottom: 168px; } }
+@media (max-width: 640px) { .f-name[data-r="SE"] { transform: translate(-60%, 9px); } .f-name[data-r="TEX"] { transform: translate(6px, -100%); } }
 @media (min-width: 761px) and (max-width: 790px) { .front .f-board .b-line { grid-template-columns: 58px minmax(0, 1fr); } }
+
+/* pass 48: each caveat once; heads over the flows' figures; a handle on the demand line */
+.f-net ol { column-gap: 24px; } @media (max-width: 640px) { .f-net ol { column-gap: 21px; } .f-net li span, .f-net li b { white-space: nowrap; margin-inline: -4px; } } .f-net li i u { position: absolute; left: calc(100% + 2px); bottom: -1px; font-size: 12px; line-height: 13px; color: var(--ink); } .f-net li .n-swing { position: relative; } .f-net li i u::after { display: none; }
+.r-head { display: flex; justify-content: flex-end; font-size: 12px; line-height: 1.3; color: var(--quiet); padding-top: 8px; } .r-head span { width: 50px; text-align: right; } .r-two { display: none; } .f-rank { margin-top: 3px; }
+@media (min-width: 1181px) { .f-under { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .front .f-under .f-label { grid-area: 1 / 1 / 2 / 3; } .f-under .f-src { justify-self: end; } .r-head { grid-area: 2 / 1; padding-top: 4px; } .r-two { display: flex; grid-area: 2 / 2; } .f-under .f-rank { grid-area: 3 / 1 / 4 / 3; margin-top: 3px; } }
+.front .f-track .d-knob { position: absolute; left: 0; top: 0; bottom: 20px; display: flex; align-items: flex-start; gap: 6px; margin-left: -11px; font: 500 13px/1 var(--sans); color: var(--fog); white-space: nowrap; pointer-events: none; } .front .f-track .d-knob svg { position: static; width: 22px; height: 22px; } .d-knob circle { fill: var(--ink); stroke: #F39A1F; stroke-width: 1.5; } .d-knob path { fill: #F39A1F; } .d-knob::after { content: ""; position: absolute; left: 10px; top: 22px; bottom: 0; width: 2px; background: #F39A1F; } .front .f-track .d-knob .d-ask { position: static; padding: 5px 0 0; font-size: 13px; color: var(--fog); }
+.f-hint sup a { color: var(--fog); }
+.front .f-sec-b > .b-when { font-size: 13px; line-height: 1.45; color: var(--quiet); text-wrap: pretty; }
+@media (min-width: 1101px) { .f-sec-b { grid-template-rows: auto auto 1fr; } .f-sec-b > p { grid-row: 1 / 4; } .f-sec-b > .b-when { grid-area: 2 / 1 / 3 / 2; max-width: 300px; } .f-sec-b > a { grid-area: 3 / 1; } .f-sec-b .f-oils { grid-row: 1 / 4; } }
+@media (max-width: 1100px) { .f-sec-b > .b-when { flex: 0 0 100%; order: 5; margin-top: 4px; } }

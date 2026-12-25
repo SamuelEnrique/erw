@@ -1192,3 +1192,24 @@ What a reader sees:
 Not changed. The board's story is still oil's, nine days old and dated: the editor would lead with the northern Plains' power, whose mean moves this much in many weeks. It is on Samuel's list, with the lead's subject, the names and the word "live".
 
 Before: `stills/p46_1440.jpg`, `stills/p46_390.jpg`. After: `stills/p47_1440.jpg`, `stills/p47_390.jpg`.
+
+## Pass 48 (sessions 43000)
+
+Three fresh readers on pass 47, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing here stops the page. I found no chart whose drawing misstates its numbers", four refinements. Venture partner: yes, "a serious institution, not a template".
+Designer: six faults and one matter of taste, and one sentence that decided this pass: "take the page's self-explanations out of the captions and cards, and leave each caveat once, in the notes". Fact checker: no wrong number, one wrong wording and three loose ones.
+
+What a reader sees:
+
+1. **Each caveat is said once.** Earlier readers had asked for these explanations one at a time, and together they argued with the reader. The phone's card has a note mark where it had a sentence about the bars; the storage paragraph beside the day's chart is two sentences and a note mark; "Eastern time" is gone from the day's foot; a data point is gone from the bars' key.
+2. The demand line has a handle, an orange ring with two arrows on a line, with "Drag for any hour" beside it. The words had stood alone at the far right, and nothing on the line looked as if it could be dragged. It goes when the reader takes hold.
+3. The flows' two figures have heads, "Average" and "Highest", and the title says "each flow's own highest hour", because the index uses "the week's highest hour" for the whole country.
+4. Under "The price board" stands what the board can and cannot give: power each day, oil and fuels once a week, and no power price for New York, New England, the Mid-Atlantic and the Midwest. That was a grey line at the foot, which partner after partner had found too late or not at all.
+5. The board's text names the four at three-month lows with Brent: US oil, diesel, gasoline and jet fuel.
+6. 0.1 stands beside its own sliver in 2023. The bars are narrower to make room.
+7. On the phone map "Texas" and "Southeast" are apart.
+8. Note 1 describes the map's lines rightly: each adds up ties between pairs of operators. The calendars say "from March to November clocks ran an hour ahead", and the text's "8 am to 5 pm" says standard time.
+9. The price board's entry in the index is one line, and Grid conditions' is shorter.
+
+Not changed: the lead's subject, the names, "live", the mascot, and a figure in most entries of the index. They are Samuel's.
+
+Before: `stills/p47_1440.jpg`, `stills/p47_390.jpg`. After: `stills/p48_1440.jpg`, `stills/p48_390.jpg`.
