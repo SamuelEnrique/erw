@@ -14,3 +14,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:17 106 addresses of production read once with the internal view open (one unlock), to `runs/c1003/pages/` (not in git).
 - 21:20 The shared tools: `pub.py` (one request a host every ten seconds across all helpers, robots and terms first), `live.py` (the live set, read only).
 - 21:41 `/curtailment`: right with a named mend, six rows (C1003-1 to 6). The first six pages went out at 21:22; five are with their second helper.
+- 21:44 `/storage`: right with a named mend, four rows (C1003-7 to 10): its owners tab is September's inventory.
+- 21:47 `/board`: right with a named mend, eight rows (C1003-11 to 18). C1003-12 is urgent for window 1: the data machine's gas price table is the unmended one.

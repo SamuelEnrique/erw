@@ -1,29 +1,231 @@
-{"pages": [
- {"slug": "curtailment", "page": "/curtailment", "verdict": "right with a named mend",
-  "counts": "about 9,100 figures worked again; every sum agrees; SPP's mended total is right wherever it shows. Not worked: Texas by zone (internal), the monthly fleet bars, most hours of Below the system",
-  "publisher": "CAISO's 2026 MWh (5,599,140 against 5,599,122), EIA's SPP wind and solar for November (equal), SPP's file of 11 November (equal), CAISO's SP15 prices of 20 November (within USD 0.36)"}
-],
-"faults": [
- {"id": 1, "slug": "curtailment", "rank": 2, "title": "The California share is said to cover January to November and covers January to October",
-  "says": "In 2026, January to November ... 6.52 percent", "right": "The MWh cover eleven months, the share ten. With the 28 days of November held it is 6.44 percent",
-  "cause": "`site/app/curtailment/page.tsx:291` writes the months of the MWh beside a share with fewer. November will not fill by waiting: CAISO's Outlook lacks the clock-change day and 16 November",
-  "mend": "Name the share's own months in the sentence", "test": "A year whose share holds fewer months than its MWh must name the share's months"},
- {"id": 2, "slug": "curtailment", "rank": 2, "title": "SPP's western area: a reason that is not true",
-  "says": "no hourly wind and solar output is held", "right": "It is held since 1 April 2026 (`eia930_ba_wind_solar_hourly`, `eia930:SWPW`). What falls short is SPP's own curtailment, with 24 days missing; only August passes the 95 percent rule, at 2.89 percent",
-  "cause": "A fixed sentence at `warehouse/derived/curtailment_shares.py:298`; it is also in `shares.json`, in Ask (`pagefiles.ts:395`) and in `docs/methods/curtailment.md:99`",
-  "mend": "Give the true reason, or compute the share for the months that pass", "test": "The reason may not say \"not held\" while the table holds the area"},
- {"id": 3, "slug": "curtailment", "rank": 3, "title": "Texas, \"the last 88 days\" are 88 of 97",
-  "says": "the last 88 days", "right": "19 September to 24 December is 97 days; nine are missing (15, 30, 31 October; 1, 5, 6, 7, 8, 16 November) and the axis hides the gaps. The sums are right for the 88",
-  "cause": "`site/app/curtailment/page.tsx:98` and `:117`, on `ercot_wind_solar_hsl_daily`",
-  "mend": "Draw every calendar day and write \"88 of 97 days\" in the title", "test": "A list of days with a hole keeps the hole and counts it"},
- {"id": 4, "slug": "curtailment", "rank": 3, "title": "Texas, November 2026: one hour's wind limit is counted double",
-  "says": "7.53 percent", "right": "7.49 percent; wind below its limit 642,712 MWh, not 649,105; 1 November alone 4.53 percent, not 5.84",
-  "cause": "ERCOT's limit for the second 01:00 hour of the clock change (11,385.93 MW) looks like both hours added. `build()` in `warehouse/derived/ercot_estimate_page.py` keeps it because it filters each fuel alone. `docs/reviews/curtailment-faults-2026-11-16.md` row 3 says the day \"enters no month\"; it does. Also `ercot_wind_solar_hsl_monthly` and Ask",
-  "mend": "Keep only hours that both fuels hold; correct the faults file; name the hour in the site's known faults", "test": "An hour with a wind limit and no solar limit enters no sum"},
- {"id": 5, "slug": "curtailment", "rank": 4, "title": "Texas zones: day-ahead and real-time prices in one table, unmarked",
-  "says": "Cheapest against dearest place ... LZ WEST 35.53", "right": "The card is right for real-time prices. The table shows LZ AEN at 38.63 and three more zones above it, which are day-ahead prices",
-  "cause": "The hub and zone table in `site/app/curtailment/Sections.tsx` has no column for the market", "mend": "A Market column", "test": "Each row names its market"},
- {"id": 6, "slug": "curtailment", "rank": 4, "title": "California's share is ERW's own and the page does not say so",
-  "says": "15.81 percent for April 2026", "right": "Right by CAISO's metered output (15.89 in its monthly report). CAISO's daily report prints 18.44 for the same month, so a reader who looks it up finds another figure",
-  "cause": "The line for CAISO at `site/lib/freeenergy.ts:35`; the question still stands open in `docs/methods/curtailment.md`", "mend": "One clause: ERW's share, over metered output; CAISO's daily report uses a smaller one", "test": "CAISO's line names whose share it is"}
-]}
+{
+ "pages": [
+  {
+   "slug": "curtailment",
+   "page": "/curtailment",
+   "verdict": "right with a named mend",
+   "counts": "about 9,100 figures worked again; every sum agrees; SPP's mended total is right wherever it shows. Not worked: Texas by zone (internal), the monthly fleet bars, most hours of Below the system",
+   "publisher": "CAISO's 2026 MWh (5,599,140 against 5,599,122), EIA's SPP wind and solar for November (equal), SPP's file of 11 November (equal), CAISO's SP15 prices of 20 November (within USD 0.36)"
+  },
+  {
+   "slug": "storage",
+   "page": "/storage",
+   "verdict": "right with a named mend",
+   "counts": "Fleet 72 of 72, daily cycle 25 of 25, build-out 209 of 209 by the page's method, about 4,600 chart points; the owners agree with September's inventory, not with today's",
+   "publisher": "EIA-860M November workbook (58,038.3 MW, 1,197 units, 158,179 MWh: equal), EIA-930 for 21 December (equal), CAISO's storage file of 23 December (equal), EIA's September inventory (equal)"
+  },
+  {
+   "slug": "board",
+   "page": "/board",
+   "verdict": "right with a named mend",
+   "counts": "1,114 of 1,114 rows with a value, 24,459 cells: 41 differ, all explained below. Units are right, no spread mixes days, no futures price is shown as spot",
+   "publisher": "Equal: Henry Hub, WTI, Brent and nine products (EIA), SP15 of 25 December (CAISO), Treasury yields (Federal Reserve), US gasoline, Alabama retail power. Newer at the publisher: heating oil, propane, citygate gas, the World Bank's prices. ercot.com's robots file could not be read, so ERCOT was checked against the tables"
+  }
+ ],
+ "faults": [
+  {
+   "id": 1,
+   "slug": "curtailment",
+   "rank": 2,
+   "title": "The California share is said to cover January to November and covers January to October",
+   "says": "In 2026, January to November ... 6.52 percent",
+   "right": "The MWh cover eleven months, the share ten. With the 28 days of November held it is 6.44 percent",
+   "cause": "`site/app/curtailment/page.tsx:291` writes the months of the MWh beside a share with fewer. November will not fill by waiting: CAISO's Outlook lacks the clock-change day and 16 November",
+   "mend": "Name the share's own months in the sentence",
+   "test": "A year whose share holds fewer months than its MWh must name the share's months"
+  },
+  {
+   "id": 2,
+   "slug": "curtailment",
+   "rank": 2,
+   "title": "SPP's western area: a reason that is not true",
+   "says": "no hourly wind and solar output is held",
+   "right": "It is held since 1 April 2026 (`eia930_ba_wind_solar_hourly`, `eia930:SWPW`). What falls short is SPP's own curtailment, with 24 days missing; only August passes the 95 percent rule, at 2.89 percent",
+   "cause": "A fixed sentence at `warehouse/derived/curtailment_shares.py:298`; it is also in `shares.json`, in Ask (`pagefiles.ts:395`) and in `docs/methods/curtailment.md:99`",
+   "mend": "Give the true reason, or compute the share for the months that pass",
+   "test": "The reason may not say \"not held\" while the table holds the area"
+  },
+  {
+   "id": 3,
+   "slug": "curtailment",
+   "rank": 3,
+   "title": "Texas, \"the last 88 days\" are 88 of 97",
+   "says": "the last 88 days",
+   "right": "19 September to 24 December is 97 days; nine are missing (15, 30, 31 October; 1, 5, 6, 7, 8, 16 November) and the axis hides the gaps. The sums are right for the 88",
+   "cause": "`site/app/curtailment/page.tsx:98` and `:117`, on `ercot_wind_solar_hsl_daily`",
+   "mend": "Draw every calendar day and write \"88 of 97 days\" in the title",
+   "test": "A list of days with a hole keeps the hole and counts it"
+  },
+  {
+   "id": 4,
+   "slug": "curtailment",
+   "rank": 3,
+   "title": "Texas, November 2026: one hour's wind limit is counted double",
+   "says": "7.53 percent",
+   "right": "7.49 percent; wind below its limit 642,712 MWh, not 649,105; 1 November alone 4.53 percent, not 5.84",
+   "cause": "ERCOT's limit for the second 01:00 hour of the clock change (11,385.93 MW) looks like both hours added. `build()` in `warehouse/derived/ercot_estimate_page.py` keeps it because it filters each fuel alone. `docs/reviews/curtailment-faults-2026-11-16.md` row 3 says the day \"enters no month\"; it does. Also `ercot_wind_solar_hsl_monthly` and Ask",
+   "mend": "Keep only hours that both fuels hold; correct the faults file; name the hour in the site's known faults",
+   "test": "An hour with a wind limit and no solar limit enters no sum"
+  },
+  {
+   "id": 5,
+   "slug": "curtailment",
+   "rank": 4,
+   "title": "Texas zones: day-ahead and real-time prices in one table, unmarked",
+   "says": "Cheapest against dearest place ... LZ WEST 35.53",
+   "right": "The card is right for real-time prices. The table shows LZ AEN at 38.63 and three more zones above it, which are day-ahead prices",
+   "cause": "The hub and zone table in `site/app/curtailment/Sections.tsx` has no column for the market",
+   "mend": "A Market column",
+   "test": "Each row names its market"
+  },
+  {
+   "id": 6,
+   "slug": "curtailment",
+   "rank": 4,
+   "title": "California's share is ERW's own and the page does not say so",
+   "says": "15.81 percent for April 2026",
+   "right": "Right by CAISO's metered output (15.89 in its monthly report). CAISO's daily report prints 18.44 for the same month, so a reader who looks it up finds another figure",
+   "cause": "The line for CAISO at `site/lib/freeenergy.ts:35`; the question still stands open in `docs/methods/curtailment.md`",
+   "mend": "One clause: ERW's share, over metered output; CAISO's daily report uses a smaller one",
+   "test": "CAISO's line names whose share it is"
+  },
+  {
+   "id": 7,
+   "slug": "storage",
+   "rank": 2,
+   "order": 10,
+   "title": "The owners tab is two inventories old, under the words \"Operating MW today\"",
+   "says": "56,121 MW, 662 companies, ten largest hold 18.1 percent; Florida Power & Light fifth with 1,014.5 MW",
+   "right": "November's inventory, which the other two tabs show: 58,038 MW, 682 companies, ten largest 18.9 percent; Florida Power & Light second with 1,834.0 MW",
+   "cause": "The step runs monthly, before EIA's release (`run_data_machine_tables.sh:142`, `:175`). October's copy was left on the branch `wip/red-dm-2026-12-04`. Ask reads the live table, which stands at October",
+   "mend": "Run the step daily, build `site/data/storage_owners.json` again once, and drop \"today\" (`owners/view.tsx:131`)",
+   "test": "The month in `storage_owners.json` equals the month in `storage/places.json`"
+  },
+  {
+   "id": 8,
+   "slug": "storage",
+   "rank": 2,
+   "title": "Early batteries: energy called unreported that EIA reports",
+   "says": "that list has no energy column; energy not reported 113, 126, 114, 112, 111, 106, 97, 40 and 39 MW for 2015 to 2023",
+   "right": "EIA's retired list has the column, filled for 46 of 50 batteries. Unreported: 0 MW to 2020, then 1, 1 and 6. Average hours in 2015 are 0.74, not 0.61; in 2021 2.63, not 2.66. No MW total moves, and nothing from 2024 on",
+   "cause": "`warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise",
+   "mend": "Carry the column, build and load `storage_buildout_monthly` again, correct the words",
+   "test": "The connector's `build()` returns `energy_capacity_mwh`"
+  },
+  {
+   "id": 9,
+   "slug": "storage",
+   "rank": 3,
+   "title": "\"The last 24 hours\": California's line holds 8 of them",
+   "says": "The last 24 hours, to 23:00 UTC",
+   "right": "ERCOT, ISO-NE, MISO and SPP hold all 24 hours of 24 December; California ends at 07:00 UTC. The 30-day chart is short the same way (705 of 721 hours)",
+   "cause": "CAISO's 24 December had 287 of 288 intervals, so the day was left out; `site/app/storage/page.tsx:335` never compares the two ends",
+   "mend": "When California ends earlier, both notes name its last hour",
+   "test": "A California series ending 16 hours early gives the sentence; an equal end gives none"
+  },
+  {
+   "id": 10,
+   "slug": "storage",
+   "rank": 3,
+   "title": "Nine shares of the largest owners are 0.1 too high",
+   "says": "ten largest 18.1 percent; ERCOT's five largest 22.8",
+   "right": "18.0 (18.045) and 22.7 on the same inventory; seven others alike",
+   "cause": "Rounded twice: `storage_owners.py:70-74` keeps two decimals, `owners/view.tsx:90, 98, 99, 122` prints one",
+   "mend": "Keep four decimals in the table, or print two",
+   "test": "No share is printed with fewer decimals than the table keeps"
+  },
+  {
+   "id": 11,
+   "slug": "board",
+   "rank": 1,
+   "order": 60,
+   "title": "Texas power on the price board is a day behind, against the board's own week table",
+   "says": "ERCOT day-ahead 27.88, 24 December, day +13.36; spark spread 8.98",
+   "right": "9.37 for 25 December, day -18.51, spark spread -9.53; the tables held it an hour before the build and the page's own week table prints 9.37. 62 daily power rows are behind",
+   "cause": "`page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December",
+   "mend": "Join the new days to the held series and work the row out again",
+   "test": "No hub row is older than its last day-ahead day in the week table (8 of 11 fail today)"
+  },
+  {
+   "id": 12,
+   "slug": "board",
+   "rank": 2,
+   "order": 5,
+   "title": "The data machine still holds the closed-day gas prices, and could bring them back",
+   "says": "Henry Hub, 12-month mean 3.38",
+   "right": "3.39 on 249 trading days; the board's series holds 7 closed days, 3 July and 7 September 2026 among them. The live set is mended",
+   "cause": "`scripts/sync.py:159` calls the longer, unmended local `eia_fuel_spot_prices` \"ahead\" and never replaces it; its log advises uploading it, which would undo the mend. Inferred, not seen: after EIA's next release the table reads as \"diverged\" and Henry Hub and the spark rows could stand at 22 December across the opening",
+   "mend": "**Before the next nightly run: do not upload it; build `eia_fuel_spot_prices` from the archive on the data machine.** Then let the later retrieval win in `classify`",
+   "test": "No closed exchange day stands in the board's file (7 today)"
+  },
+  {
+   "id": 13,
+   "slug": "board",
+   "rank": 2,
+   "order": 20,
+   "title": "World Bank prices stop at September and are not marked old",
+   "says": "Brent 116.80; LNG Japan 14.25; Europe less US 22.47, Japan less US 11.30, Japan less Europe -11.17",
+   "right": "November is published: Brent 95.3, LNG Japan 16.66 (September itself revised to 16.26), spreads 25.43, 13.72 and -11.71. 16 rows",
+   "cause": "No schedule runs `wb_pink_sheet.py`, and its line 126 would use October's saved workbook again. The 132-day limit marks the rows only from 12 January",
+   "mend": "Ask for the workbook afresh, on a schedule, with a limit of about 75 days",
+   "test": "A second run asks for the workbook again; a row of 1 September is marked old in a build of 25 December"
+  },
+  {
+   "id": 14,
+   "slug": "board",
+   "rank": 2,
+   "order": 30,
+   "title": "Off-peak moves compare a holiday's 24 hours with a night's 8",
+   "says": "SP15 off-peak: day -25.63, week -24.06; SPP North 7-day average 10.11",
+   "right": "On the same 8 hours -9.18 and -7.62. SPP North's average by hours is 13.87, as the page's week table says",
+   "cause": "`board_page.py:185` gives a day of 24 off-peak hours the weight of a night of 8",
+   "mend": "Weigh the averages by hours. Whether to leave a move blank between a holiday and a weekday is Samuel's to say",
+   "test": "SPP North's row equals the week table"
+  },
+  {
+   "id": 15,
+   "slug": "board",
+   "rank": 2,
+   "order": 40,
+   "title": "\"The week's highest real-time intervals\" is ten from each grid",
+   "says": "The week's highest real-time intervals",
+   "right": "18 of its 30 are among the week's true top 30; 235 higher intervals are left out, the first NP15 on 23 December at 96.47",
+   "cause": "`trader_view.py:191`; the heading at `BoardView.tsx:393`; also `Workbench.tsx:327`",
+   "mend": "Say \"the ten highest in each grid\"",
+   "test": "The heading says so, or the list equals a recount"
+  },
+  {
+   "id": 16,
+   "slug": "board",
+   "rank": 3,
+   "title": "Montana's gas price for power plants is stuck at July",
+   "says": "2.40, July, stale",
+   "right": "2.21, October: held in the table, and EIA's newest",
+   "cause": "EIA withdrew seven months of 2025, so the series is shorter and `page_keep.py:84` keeps the old row for good",
+   "mend": "Apply the length rule to daily rows only",
+   "test": "23 newer points replace 27 older ones"
+  },
+  {
+   "id": 17,
+   "slug": "board",
+   "rank": 4,
+   "title": "Heating oil, propane and citygate gas stopped in October",
+   "says": "Heating oil 6.190 (19 October), propane 2.689, citygate gas 5.43 (July), each marked stale",
+   "right": "EIA has 4.756 and 2.818 for 21 December and 5.30 for September",
+   "cause": "No schedule reads either table. Refreshing them is question 1 of the 17 December rulings, with no answer found",
+   "mend": "A weekly step",
+   "test": "Every table of the board has a scheduled connector or is listed as closed"
+  },
+  {
+   "id": 18,
+   "slug": "board",
+   "rank": 4,
+   "title": "\"Highest in its year's range\" names uranium, one of five that tie",
+   "says": "Highest in its year's range: Uranium",
+   "right": "Zinc, a fuel credit and both California allowances are at their tops too, two of the five on old rows",
+   "cause": "The order of the file decides (`board.ts:584`)",
+   "mend": "Leave out old rows and state the tie",
+   "test": "Two rows at the top give a count of 2"
+  }
+ ]
+}
