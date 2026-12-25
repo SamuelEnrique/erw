@@ -1,0 +1,16 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The night floor of the lower 48 and Berkeley Lab's count of datacenters, 2019 to 2026
+# Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
+# 2 to 5 a.m. on each region's own clock, the quietest tenth of its nights of 1 January to 30 November; a night counts when all three hours are usable (above zero and within 25 percent of the median of the four hours around)
+# 2020 is blank: the Northwest's file is broken that year, so the thirteen regions do not add up to the country
+# Berkeley Lab: United States Data Center Energy Usage Report: 2025 Update, June 2026, CC BY 4.0, https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update ; cryptocurrency mining is not in it
+# Written 2026-12-25T22:30Z
+year,night_floor_gw,added_since_2019_gw,night_floor_without_california_gw,datacenters_twh,datacenters_average_gw,datacenters_added_since_2019_gw,datacenters_read_from
+2019,318.9,0.0,297.4,86.0,9.8,0.0,Figure 1
+2020,,,,102.9,11.7,1.9,Figure 1
+2021,323.0,4.0,299.7,123.3,14.1,4.3,Figure 1
+2022,332.5,13.6,309.0,146.2,16.7,6.9,Figure 1
+2023,335.9,16.9,311.7,168.4,19.2,9.4,text: 192 / 1.14
+2024,342.8,23.9,319.5,192.0,21.9,12.0,text
+2025,350.2,31.2,326.3,234.2,26.7,16.9,"text: 192 x 1.22, partly a projection"
+2026,361.3,42.4,338.0,302.2,34.5,24.7,"text: 192 x 1.22 x 1.29, a projection"

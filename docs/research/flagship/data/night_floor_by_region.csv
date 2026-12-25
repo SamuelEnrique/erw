@@ -1,0 +1,109 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Night floor by EIA region, MW
+# Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
+# 2 to 5 a.m. on each region's own clock, the quietest tenth of its nights of 1 January to 30 November; a night counts when all three hours are usable (above zero and within 25 percent of the median of the four hours around)
+# Written 2026-12-25T22:30Z
+year,region,name,night_floor_mw,nights_held,nights_kept
+2019,ne,New England,9471,333,33
+2019,ny,New York,12291,333,33
+2019,mida,Mid-Atlantic (PJM),64439,333,33
+2019,car,Carolinas,16292,333,33
+2019,fla,Florida,15610,288,28
+2019,se,Southeast,18892,333,33
+2019,ten,Tennessee,12156,333,33
+2019,midw,Midwest,59855,333,33
+2019,cent,Plains,22179,333,33
+2019,tex,Texas,28826,333,33
+2019,sw,Southwest,8012,334,33
+2019,nw,Northwest,29391,317,31
+2019,cal,California,21517,333,33
+2020,ne,New England,9109,334,33
+2020,ny,New York,11994,334,33
+2020,mida,Mid-Atlantic (PJM),62436,334,33
+2020,car,Carolinas,15685,334,33
+2020,fla,Florida,15993,332,33
+2020,se,Southeast,17796,334,33
+2020,ten,Tennessee,11630,334,33
+2020,midw,Midwest,55998,334,33
+2020,cent,Plains,21226,334,33
+2020,tex,Texas,29698,334,33
+2020,sw,Southwest,8122,335,33
+2020,cal,California,22325,334,33
+2021,ne,New England,9418,333,33
+2021,ny,New York,12165,333,33
+2021,mida,Mid-Atlantic (PJM),64678,333,33
+2021,car,Carolinas,16466,333,33
+2021,fla,Florida,16056,332,33
+2021,se,Southeast,18209,333,33
+2021,ten,Tennessee,12466,333,33
+2021,midw,Midwest,58984,333,33
+2021,cent,Plains,22419,333,33
+2021,tex,Texas,30638,333,33
+2021,sw,Southwest,8502,303,30
+2021,nw,Northwest,29740,333,33
+2021,cal,California,23217,333,33
+2022,ne,New England,9368,333,33
+2022,ny,New York,12332,333,33
+2022,mida,Mid-Atlantic (PJM),66824,333,33
+2022,car,Carolinas,16762,333,33
+2022,fla,Florida,16649,333,33
+2022,se,Southeast,18749,333,33
+2022,ten,Tennessee,12519,333,33
+2022,midw,Midwest,60321,333,33
+2022,cent,Plains,23227,327,32
+2022,tex,Texas,33108,333,33
+2022,sw,Southwest,8903,334,33
+2022,nw,Northwest,30221,333,33
+2022,cal,California,23518,333,33
+2023,ne,New England,9186,333,33
+2023,ny,New York,12240,333,33
+2023,mida,Mid-Atlantic (PJM),66676,333,33
+2023,car,Carolinas,16952,333,33
+2023,fla,Florida,17526,332,33
+2023,se,Southeast,18340,333,33
+2023,ten,Tennessee,12452,333,33
+2023,midw,Midwest,60335,333,33
+2023,cent,Plains,23608,333,33
+2023,tex,Texas,34703,333,33
+2023,sw,Southwest,9216,332,33
+2023,nw,Northwest,30480,333,33
+2023,cal,California,24137,332,33
+2024,ne,New England,9554,334,33
+2024,ny,New York,12436,334,33
+2024,mida,Mid-Atlantic (PJM),68106,334,33
+2024,car,Carolinas,16985,334,33
+2024,fla,Florida,17268,334,33
+2024,se,Southeast,18695,334,33
+2024,ten,Tennessee,12773,334,33
+2024,midw,Midwest,60687,334,33
+2024,cent,Plains,24823,334,33
+2024,tex,Texas,37017,334,33
+2024,sw,Southwest,9397,335,33
+2024,nw,Northwest,31716,334,33
+2024,cal,California,23375,333,33
+2025,ne,New England,9402,333,33
+2025,ny,New York,12562,333,33
+2025,mida,Mid-Atlantic (PJM),69471,333,33
+2025,car,Carolinas,17153,331,33
+2025,fla,Florida,17612,333,33
+2025,se,Southeast,18590,333,33
+2025,ten,Tennessee,13009,333,33
+2025,midw,Midwest,60678,333,33
+2025,cent,Plains,25392,332,33
+2025,tex,Texas,39607,333,33
+2025,sw,Southwest,10317,334,33
+2025,nw,Northwest,32515,333,33
+2025,cal,California,23859,333,33
+2026,ne,New England,9705,333,33
+2026,ny,New York,12466,333,33
+2026,mida,Mid-Atlantic (PJM),73151,333,33
+2026,car,Carolinas,17473,322,32
+2026,fla,Florida,18219,320,32
+2026,se,Southeast,19050,333,33
+2026,ten,Tennessee,13368,333,33
+2026,midw,Midwest,63066,333,33
+2026,cent,Plains,26784,333,33
+2026,tex,Texas,41492,333,33
+2026,sw,Southwest,9898,334,33
+2026,nw,Northwest,33325,268,26
+2026,cal,California,23318,333,33

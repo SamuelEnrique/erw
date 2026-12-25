@@ -13,8 +13,13 @@ Energy Research Warehouse (ERW). Sessions 46000 to 46999 (checked free on 25 Dec
 
 ## Where it stands
 
-- 21:26 UTC, 25 December 2026: branch cut, this note written. Step A (five helpers, ten candidate findings) is next.
+- 21:26 UTC, 25 December 2026: branch cut, this note written, step A begun (five helpers, brief in `docs/research/flagship/brief_helpers.md`).
+- 22:32 UTC: four of the five helpers have reported (night demand; two places and the forecasts; prices; who generates at night). Candidates 1 to 7 are in `docs/research/flagship/candidates.md`. The fifth (place, imports, batteries, hours of joint stress) is still counting. The hostile helper has begun on 1 to 7 (brief in `brief_hostile.md`).
+- The lead's own second counts so far: candidate 1 by a different route (+42.4 GW against the helper's +41.0), candidate 5 from its sentence alone (157 days against 155).
+- `scripts/night_floor.py` makes the night floor by region and the comparison with Berkeley Lab straight from the table, in 14 seconds.
 
 ## If this window stops here
 
-Nothing is found yet. Start at step A: the brief for the helpers is `docs/research/flagship/brief_helpers.md` once it is written; the prompt's five steps are A (ten candidates), B (a hostile helper, best three kept), C (the piece in full), D (a blind recount, then up to four passes of three fresh readers), E (two one-page finalists and `docs/reviews/review-2026-12-25-flagship.md`).
+1. Read `runs/c1004/h5/report.md` if it is there and add its candidates to `candidates.md`. Read `runs/c1004/hostile/verdicts.md` if it is there; write `docs/research/flagship/verdicts.md` from it and keep the best three. If either is missing, that helper was cut off: give it the same brief again.
+2. The leading candidate for the full piece is number 1 with its rider (the night floor beside Berkeley Lab's count), joined to 5 or 4 (gas carries the night). Nothing is chosen until the verdicts are in.
+3. Then steps C (the piece in full), D (a blind recount, then up to four passes of three fresh readers) and E (two finalists as one page each, and `docs/reviews/review-2026-12-25-flagship.md`).
