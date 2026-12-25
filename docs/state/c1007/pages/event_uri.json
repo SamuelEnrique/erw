@@ -1,0 +1,877 @@
+{
+ "page": "/events/uri-2021",
+ "name": "Event: Winter Storm Uri, 2021",
+ "code": [
+  "site/app/events/uri-2021/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx",
+  "site/app/events/Decisions.tsx",
+  "site/lib/eventstudy.ts"
+ ],
+ "data": [
+  "site/lib/eventstudy.ts",
+  "docs/methods/events.md",
+  "site/data/regions/events/uri_2021.json"
+ ],
+ "question": "What happened to the power in Texas in the winter storm of February 2021?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Winter Storm Uri: ERCOT, February 2021",
+  "at": "site/app/events/uri-2021/page.tsx:87",
+  "new": "What happened to power in Texas during Winter Storm Uri"
+ },
+ "line": {
+  "today": "In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the operating days 2021-02-07 to 2021-02-24 against the same calendar days of 2019 and 2020.",
+  "at": "site/app/events/uri-2021/page.tsx:91",
+  "new": "Rotating outages began in Texas on 15 February 2021, and over five days the wholesale price of power stood at or near its ceiling for about 86 hours.",
+  "template": "Rotating outages began in Texas on {day}, and over five days the wholesale price of power stood at or near its ceiling for about {hours} hours.",
+  "figures": [
+   {
+    "text": "86",
+    "file": "site/lib/eventstudy.ts",
+    "expr": "float(re.search('intervals: 345, hours: ([0-9.]+)', d).group(1))",
+    "raw": 86.25,
+    "date": "15 February 2021",
+    "date_expr": "re.search('byDay: .{0,4}([0-9-]{10})', d).group(1)",
+    "how": "The quarter hours of 15 to 19 February 2021 in which the Texas average price stood at USD 8,900 per megawatt-hour or more: 345 of them, 86.25 hours, counted in the grid operator's own prices. The ceiling was USD 9,000. EIA says about 77 hours at or near it."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Point at the first chart and follow the line of the storm: for three days the price lies almost flat at its ceiling."
+ },
+ "controls": [
+  {
+   "where": "over the title",
+   "kind": "link",
+   "today": "Events",
+   "at": "site/app/events/uri-2021/page.tsx:86",
+   "new": "All storms and heat waves",
+   "why": "Says where the link goes. The same on every event page."
+  },
+  {
+   "where": "over the first chart",
+   "kind": "heading",
+   "today": "Price: ERCOT hub average, real-time",
+   "at": "site/app/events/uri-2021/page.tsx:106",
+   "new": "The wholesale price of power in Texas, each day's average",
+   "why": "'Hub average' and 'real-time' say nothing to a stranger."
+  },
+  {
+   "where": "the lines of the first four charts",
+   "kind": "legend",
+   "today": "2021 (Uri); 2020; 2019",
+   "at": "site/app/events/uri-2021/page.tsx:37",
+   "new": "{2021}, the storm; {2020}; {2019}",
+   "why": "Says which line to follow."
+  },
+  {
+   "where": "beside the count of hours near the ceiling",
+   "kind": "hint",
+   "today": "the intervals at the cap",
+   "at": "site/app/events/uri-2021/page.tsx:116",
+   "new": "how the hours were counted",
+   "why": "Says what the hint answers."
+  },
+  {
+   "where": "over the second chart",
+   "kind": "heading",
+   "today": "Demand served",
+   "at": "site/app/events/uri-2021/page.tsx:124",
+   "new": "Electricity delivered each day",
+   "why": "'Demand served' is not known. What was delivered leaves out those without power, and the word says so."
+  },
+  {
+   "where": "over the third chart",
+   "kind": "heading",
+   "today": "Net generation",
+   "at": "site/app/events/uri-2021/page.tsx:133",
+   "new": "Electricity made in Texas each day",
+   "why": "Plain words, and the place."
+  },
+  {
+   "where": "over the fourth chart",
+   "kind": "heading",
+   "today": "Carbon intensity of generation",
+   "at": "site/app/events/uri-2021/page.tsx:142",
+   "new": "Carbon intensity: CO2 for each megawatt-hour made",
+   "why": "Keeps the settled word and says what it is."
+  },
+  {
+   "where": "on every other event page: over the first chart",
+   "kind": "heading",
+   "today": "Peak hour of demand against the same weekdays of earlier years, all grids",
+   "at": "site/app/events/EventWindow.tsx:82",
+   "new": "The day's highest demand, compared with earlier years",
+   "why": "Shorter, with one term that is explained."
+  },
+  {
+   "where": "on every other event page: the scale of the first chart",
+   "kind": "units",
+   "today": "% vs baseline",
+   "at": "site/app/events/EventWindow.tsx:83",
+   "new": "percent above or below earlier years",
+   "why": "'Baseline' is a word of the trade."
+  },
+  {
+   "where": "on every other event page: over the second set of charts",
+   "kind": "heading",
+   "today": "Each grid: the peak hour each day, the event and the same weekdays of earlier years",
+   "at": "site/app/events/EventWindow.tsx:92",
+   "new": "Each place: the highest demand of every day, beside earlier years",
+   "why": "'Place' covers Texas, California and the rest."
+  },
+  {
+   "where": "on every other event page: the lines of those charts",
+   "kind": "legend",
+   "today": "{year}; 364 days earlier; 728 days earlier",
+   "at": "site/app/events/EventWindow.tsx:105",
+   "new": "{2022}; the same weekday a year earlier; the same weekday two years earlier",
+   "why": "Nobody counts a year as 364 days. The weekday is the reason, so it is said."
+  },
+  {
+   "where": "on every other event page: under each of those charts",
+   "kind": "note",
+   "today": "Days: {tz}. Baseline days are drawn on the event day they are compared with.",
+   "at": "site/app/events/EventWindow.tsx:115",
+   "new": "Days run midnight to midnight, {Central time}.",
+   "why": "The second sentence is what a reader already expects."
+  },
+  {
+   "where": "on every other event page: over the chart of carbon",
+   "kind": "heading",
+   "today": "Carbon intensity of generation, all grids",
+   "at": "site/app/events/EventWindow.tsx:123",
+   "new": "Carbon intensity: CO2 for each megawatt-hour made",
+   "why": "The same words as on this page."
+  },
+  {
+   "where": "on the pages that show Texas prices: over the chart",
+   "kind": "heading",
+   "today": "Price: ERCOT hub average",
+   "at": "site/app/events/EventWindow.tsx:129",
+   "new": "The wholesale price of power in Texas",
+   "why": "The place in place of the hub."
+  },
+  {
+   "where": "on the pages that show Texas prices: the first two lines",
+   "kind": "legend",
+   "today": "Real-time, daily mean; Real-time, highest 15 minutes",
+   "at": "site/app/events/EventWindow.tsx:132",
+   "new": "Real-time price, the day's average; Real-time price, the dearest quarter of an hour",
+   "why": "Settled names, in words."
+  },
+  {
+   "where": "on the pages that show Texas prices: the other two lines",
+   "kind": "legend",
+   "today": "Day-ahead, daily mean; Real-time mean, 364 days earlier",
+   "at": "site/app/events/EventWindow.tsx:134",
+   "new": "Day-ahead price, the day's average; Real-time price a year earlier",
+   "why": "Settled names, in words."
+  },
+  {
+   "where": "on the pages that show the central plains' prices: over the chart",
+   "kind": "heading",
+   "today": "Price: {hubs}",
+   "at": "site/app/events/EventWindow.tsx:153",
+   "new": "The wholesale price of power in the northern part of the central plains",
+   "why": "The place in place of 'SPP North Hub', the one price of this list the site may show."
+  },
+  {
+   "where": "on every event page: over our estimate",
+   "kind": "heading",
+   "today": "What the estimates say",
+   "at": "site/components/EventStudy.tsx:106",
+   "new": "Our estimate: demand compared with what was expected",
+   "why": "Says whose estimate, and of what."
+  },
+  {
+   "where": "on every event page: beside the words on the weather",
+   "kind": "hint",
+   "today": "why no share is given",
+   "at": "site/components/EventStudy.tsx:121",
+   "new": "why we do not say how much",
+   "why": "Reads on from the sentence before it."
+  },
+  {
+   "where": "on every event page: at the end of the words on the estimate",
+   "kind": "link",
+   "today": "Method and replication",
+   "at": "site/components/EventStudy.tsx:136",
+   "new": "How this was worked out, with the code",
+   "why": "'Replication' is a word of researchers. The note leads to the code."
+  },
+  {
+   "where": "on every event page: over the chart of the estimate",
+   "kind": "heading",
+   "today": "{name}: the effect of each event day on daily demand served, MWh, with its 95 percent interval",
+   "at": "site/components/EventStudy.tsx:138",
+   "new": "{Texas}: electricity delivered each day, above or below what was expected, MWh",
+   "why": "Says what the dots are. The range is explained in the words above."
+  },
+  {
+   "where": "on every event page: under the chart of the estimate",
+   "kind": "note",
+   "today": "Filled: the day's interval excludes zero. Open: it includes zero.",
+   "at": "site/components/EventStudy.tsx:140",
+   "new": "Filled dot: clearly different from earlier years. Open dot: it could be chance.",
+   "why": "Says what the two dots mean, not the test behind them."
+  },
+  {
+   "where": "on every event page: the table of the estimate, its first four columns",
+   "kind": "column heads",
+   "today": "Grid; Outcome; Pooled effect; 95 percent interval",
+   "at": "site/components/EventStudy.tsx:143",
+   "new": "Place; What is measured; Average difference a day; Likely range",
+   "why": "'Pooled effect' and '95 percent interval' are words of statistics."
+  },
+  {
+   "where": "on every event page: the table of the estimate, its last three columns",
+   "kind": "column heads",
+   "today": "Percent of expected; Days; Controlling for temperature",
+   "at": "site/components/EventStudy.tsx:143",
+   "new": "As a percent of what was expected; Days counted; Allowing for the weather",
+   "why": "Plain words."
+  },
+  {
+   "where": "on every event page: in that table",
+   "kind": "label",
+   "today": "daily demand served, MWh a day; daily mean real-time price, USD/MWh",
+   "at": "site/components/EventStudy.tsx:23",
+   "new": "electricity delivered, MWh a day; average real-time price, USD per MWh",
+   "why": "The words of the headings above."
+  },
+  {
+   "where": "on every event page: under that table",
+   "kind": "fold",
+   "today": "Each event day's estimate, {name}, demand served (MWh)",
+   "at": "site/components/EventStudy.tsx:160",
+   "new": "{Texas}: the estimate for each day, MWh",
+   "why": "Shorter."
+  },
+  {
+   "where": "on every event page: inside that fold",
+   "kind": "column heads",
+   "today": "Day; Effect; 95 percent interval",
+   "at": "site/components/EventStudy.tsx:165",
+   "new": "Day; Difference; Likely range",
+   "why": "As in the table above."
+  },
+  {
+   "where": "on every event page: over the part on the rest of the country",
+   "kind": "heading",
+   "today": "The whole country",
+   "at": "site/app/events/WholeCountry.tsx:127",
+   "new": "The same days in every region of the Lower 48",
+   "why": "Alaska and Hawaii are not in it."
+  },
+  {
+   "where": "on every event page: in the first words on the regions",
+   "kind": "hint",
+   "today": "the baseline",
+   "at": "site/app/events/WholeCountry.tsx:240",
+   "new": "earlier years",
+   "why": "One word for one thing on all nine pages."
+  },
+  {
+   "where": "on every event page: after those words",
+   "kind": "hint",
+   "today": "Six regions are new to the site",
+   "at": "site/app/events/WholeCountry.tsx:241",
+   "new": "Six regions have none of the seven grid operators we follow",
+   "why": "What is new to the site matters to us, not to a visitor. Why they were missing above does."
+  },
+  {
+   "where": "on every event page: after those words",
+   "kind": "hint",
+   "today": "How a figure here is formed",
+   "at": "site/app/events/WholeCountry.tsx:242",
+   "new": "How these figures are added up",
+   "why": "Plainer."
+  },
+  {
+   "where": "on every event page: over the table of regions",
+   "kind": "heading",
+   "today": "Each region across the event",
+   "at": "site/app/events/WholeCountry.tsx:245",
+   "new": "Each region, compared with earlier years",
+   "why": "Says what is compared."
+  },
+  {
+   "where": "on every event page: the table of regions, its first five columns",
+   "kind": "column heads",
+   "today": "Region; Demand, GWh; On the baseline, percent; Highest hour, MW; When",
+   "at": "site/app/events/WholeCountry.tsx:248",
+   "new": "Region; Electricity used, GWh; Against earlier years, percent; Highest hour, MW; When",
+   "why": "GWh is electricity used over the days; demand is a rate."
+  },
+  {
+   "where": "on every event page: the table of regions, its sixth column",
+   "kind": "column head",
+   "today": "Baseline that hour, MW",
+   "at": "site/app/events/WholeCountry.tsx:253",
+   "new": "The same hour in earlier years, MW",
+   "why": "'Baseline' goes."
+  },
+  {
+   "where": "on every event page: the table of regions, its last three columns",
+   "kind": "column heads",
+   "today": "Net imports, mean MW; Baseline, mean MW; Hours held",
+   "at": "site/app/events/WholeCountry.tsx:254",
+   "new": "Power brought in, average MW; In earlier years, average MW; Hours we have",
+   "why": "'Net imports' and 'held' are ours."
+  },
+  {
+   "where": "on every event page: over the table of sources",
+   "kind": "heading",
+   "today": "Generation by source, the event less the baseline, GWh",
+   "at": "site/app/events/WholeCountry.tsx:260",
+   "new": "Electricity by source: more or less than in earlier years, GWh",
+   "why": "Says what the plus and the minus mean."
+  },
+  {
+   "where": "on every event page: the last column of the table of sources",
+   "kind": "column head",
+   "today": "Net generation",
+   "at": "site/app/events/WholeCountry.tsx:263",
+   "new": "All electricity made",
+   "why": "Plain words."
+  },
+  {
+   "where": "on every event page: under the table of sources, when some regions report fewer hours",
+   "kind": "hint",
+   "today": "Why",
+   "at": "site/app/events/WholeCountry.tsx:271",
+   "new": "Why some rows do not add up",
+   "why": "A hint of one word asks nothing."
+  },
+  {
+   "where": "on every event page: over the table of power between regions",
+   "kind": "heading",
+   "today": "Power between regions, pair by pair",
+   "at": "site/app/events/WholeCountry.tsx:275",
+   "new": "Power sent from one region to another",
+   "why": "Says what the table answers."
+  },
+  {
+   "where": "on every event page: the table of power between regions, its first four columns",
+   "kind": "column heads",
+   "today": "Sent; Took; Mean, MW; Over the window, GWh",
+   "at": "site/app/events/WholeCountry.tsx:279",
+   "new": "From; To; Average, MW; Over all these days, GWh",
+   "why": "'From' and 'To' need no key."
+  },
+  {
+   "where": "on every event page: the table of power between regions, the other columns",
+   "kind": "column heads",
+   "today": "In the baseline; Baseline mean, MW; Hours held",
+   "at": "site/app/events/WholeCountry.tsx:283",
+   "new": "Direction in earlier years; Average in earlier years, MW; Hours we have",
+   "why": "Says what each earlier figure is."
+  },
+  {
+   "where": "on every event page: in that table, when as much went one way as the other",
+   "kind": "label",
+   "today": "no net flow",
+   "at": "site/app/events/WholeCountry.tsx:228",
+   "new": "none on balance",
+   "why": "Plain words."
+  },
+  {
+   "where": "on every event page: over the two menus",
+   "kind": "heading",
+   "today": "A region hour by hour",
+   "at": "site/app/events/WholeCountry.tsx:290",
+   "new": "Look at one region hour by hour, or two side by side",
+   "why": "Says what the two menus are for."
+  },
+  {
+   "where": "on every event page: the first menu",
+   "kind": "menu",
+   "today": "Region A",
+   "at": "site/app/events/WholeCountry.tsx:292",
+   "new": "Region",
+   "why": "'A' and 'B' are letters for a form, not for a person."
+  },
+  {
+   "where": "on every event page: the second menu, and its first choice",
+   "kind": "menu",
+   "today": "Region B; None",
+   "at": "site/app/events/WholeCountry.tsx:293",
+   "new": "Compare with; Nothing",
+   "why": "Says what the menu does."
+  },
+  {
+   "where": "on every event page: the choices of both menus",
+   "kind": "menu",
+   "today": "California; Carolinas; Central; Florida; Mid-Atlantic; Midwest; New England; Northwest; New York; Southeast; Southwest; Tennessee; Texas",
+   "at": "site/lib/countryfiles.ts:16",
+   "new": "The thirteen regions by name, with Central written as Central plains",
+   "why": "Kept, but for one: 'Central' alone does not say where."
+  },
+  {
+   "where": "on every event page: beside the menus, only in a browser without scripts (the menus act by themselves)",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/events/WholeCountry.tsx:294",
+   "new": "Show",
+   "why": "Kept. Most visitors never see it."
+  },
+  {
+   "where": "on every event page: beside the menus",
+   "kind": "hint",
+   "today": "The regions drawn first",
+   "at": "site/app/events/WholeCountry.tsx:295",
+   "new": "Why this region comes first",
+   "why": "Says what the hint answers."
+  },
+  {
+   "where": "on every event page: the region's charts",
+   "kind": "heading",
+   "today": "Demand, MW; Generation by source, MW; Net imports, MW",
+   "at": "site/app/events/WholeCountry.tsx:110",
+   "new": "Demand, MW; Power by source, MW; Power brought in, MW",
+   "why": "Plain words for the last two."
+  },
+  {
+   "where": "on every event page: the lines of the region's charts",
+   "kind": "legend",
+   "today": "The event; The baseline",
+   "at": "site/app/events/WholeCountry.tsx:98",
+   "new": "{2021}; Earlier years",
+   "why": "The year says it."
+  },
+  {
+   "where": "on every event page: under the region's charts",
+   "kind": "hint",
+   "today": "Drawn by day; Drawn by hour",
+   "at": "site/app/events/WholeCountry.tsx:307",
+   "new": "One point for each day; One point for each hour",
+   "why": "Says what a point is."
+  }
+ ],
+ "terms": [
+  {
+   "term": "rotating outages",
+   "means": "blackouts ordered in one area after another, to keep the whole grid from failing"
+  },
+  {
+   "term": "ceiling",
+   "means": "the highest price the rules then allowed, nine dollars a kilowatt-hour"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "gigawatt-hour (GWh)",
+   "means": "one thousand megawatt-hours"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "likely range",
+   "means": "a range that should contain the true figure nineteen times in twenty"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "Demand here is demand served. During the rotating outages, customers whose power was cut used nothing, so demand served is less than what Texans would have used. Days are ERCOT operating days (Central time).",
+   "at": "site/app/events/uri-2021/page.tsx:97",
+   "new": "These charts show the electricity customers got. Homes and businesses without power used none, so Texans would have used more than the charts show. Days run midnight to midnight, Central time.",
+   "why": "The one thing a reader can get wrong on this page, in plain words."
+  },
+  {
+   "when": "always, under the price chart",
+   "today": "On 16 to 18 February the hub's daily mean real-time price stood within one percent of the day's highest 15-minute price: the price hardly moved for three days, held at the market's ceiling (the price cap of USD 9,000 per MWh, below). A price at a ceiling is set by the ceiling, not by what buyers would have paid, so the price figures here, and the price's estimate further down, measure the ceiling's reach as much as the scarcity.",
+   "at": "site/app/events/uri-2021/page.tsx:35",
+   "new": "From {16} to {18 February} the price hardly moved, because it stood at its ceiling of USD {9,000} per megawatt-hour. A ceiling is set by rule, not by what buyers would pay, so these prices do not show how scarce power really was.",
+   "why": "Moved from above the first chart to under it, where the flat line raises the question."
+  },
+  {
+   "when": "always, under the price chart, before the count of hours",
+   "today": "Highest 15-minute real-time price: {n} on {day}; the highest on the same days of 2019 and 2020 was {n} ({day}).",
+   "at": "site/app/events/uri-2021/page.tsx:109",
+   "new": "The highest price of any quarter of an hour was USD {n} per megawatt-hour, on {day}. On the same days of {2019} and {2020} the highest was USD {n}, on {day}.",
+   "why": "Whole sentences, and the unit in words."
+  },
+  {
+   "when": "always, after that",
+   "today": "The hub average stood at or above USD {n} per MWh in {n} fifteen-minute intervals, about {n} hours, from 15 to 19 February; EIA says prices were \"at or near the ${n}/MWh ERCOT price cap for approximately {n} hours\"",
+   "at": "site/app/events/uri-2021/page.tsx:114",
+   "new": "The Texas average stood at USD {8,900} per megawatt-hour or more for about {86} hours, from {15} to {19 February}. EIA counts approximately {77} hours at or near the ceiling; it uses other prices and draws the line elsewhere.",
+   "why": "A stranger saw two numbers and no reason. The last sentence is the reason the page's own hint gives."
+  },
+  {
+   "when": "always, under the chart of electricity delivered",
+   "today": "Lowest hour of demand served in the window: {n} on {day}, after the storm. On 2021-02-15, the first day of rotating outages, the lowest hour was {n}.",
+   "at": "site/app/events/uri-2021/page.tsx:127",
+   "new": "The lowest hour of these days was {n} MW, on {day}, after the storm. On {15 February 2021}, the first day of the outages, it was {n} MW.",
+   "why": "Plain words and dates."
+  },
+  {
+   "when": "always, under the chart of electricity made",
+   "today": "Largest day-to-day fall: {n} on {day}. Largest shortfall against the 2019 and 2020 average for the same day: {n} on {day}, after the storm; during the outages net generation stayed above that average.",
+   "at": "site/app/events/uri-2021/page.tsx:136",
+   "new": "The largest fall from one day to the next was {n} MWh, on {day}. During the outages Texas still made more electricity than on the same days of earlier years; it fell furthest below them on {day}, by {n} MWh, after the storm.",
+   "why": "Puts first what surprises: more was made than in earlier years, and it was not enough."
+  },
+  {
+   "when": "always, under the chart of carbon intensity",
+   "today": "Highest daily carbon intensity in 2021's window: {n} kg CO2 per MWh generated, on {day}.",
+   "at": "site/app/events/uri-2021/page.tsx:145",
+   "new": "The highest day was {day}, at {n} kilograms of CO2 for each megawatt-hour made.",
+   "why": "A whole sentence."
+  },
+  {
+   "when": "always, on every other event page, under its first chart",
+   "today": "Each point is a day: its highest hour of demand served over the mean of the highest hours of the same weekday 364 and 728 days earlier, minus one, in percent. A day with a missing hour, in any of the three years, has no point.",
+   "at": "site/app/events/EventWindow.tsx:85",
+   "new": "Each point is one day: its highest hour of demand, as a percent above or below the same weekday one and two years before. A day with an hour missing has no point.",
+   "why": "The same rule, without the sum."
+  },
+  {
+   "when": "always, on every other event page, under each place's chart",
+   "today": "The highest peak against the baseline: {n}% on {day} ({n} MW). The highest hour of the window: {n} MW on {day}. The highest carbon intensity: {n} kg CO2/MWh on {day}.",
+   "at": "site/app/events/EventWindow.tsx:112",
+   "new": "Furthest above earlier years: {n} percent on {day} ({n} MW). Highest hour of all these days: {n} MW, on {day}. Highest carbon intensity: {n} kilograms of CO2 for each megawatt-hour, on {day}.",
+   "why": "'Baseline' and 'window' go; the figures stay."
+  },
+  {
+   "when": "always, on the pages that show Texas prices, under the chart",
+   "today": "The highest 15-minute real-time price: {n} USD/MWh on {day}; the highest daily mean {n} on {day}; the highest day-ahead hour {n} on {day}.",
+   "at": "site/app/events/EventWindow.tsx:143",
+   "new": "The dearest quarter of an hour cost USD {n} per megawatt-hour, on {day}. The dearest day averaged USD {n}, on {day}. The dearest hour of the day-ahead price was USD {n}, on {day}.",
+   "why": "Three figures, each with what it is."
+  },
+  {
+   "when": "always, on the pages that show the central plains' prices, under the chart",
+   "today": "Each point is a day's mean real-time price at the hub, on its grid's local day. The warehouse holds these hubs from 2024-09-01, so there are no baseline days to draw against: the price lines are the event days only.",
+   "at": "site/app/events/EventWindow.tsx:159",
+   "new": "Each point is one day's average real-time price. Our prices for this area begin in {September 2024}, so there are no earlier years to set beside them.",
+   "why": "Says the reason in one breath."
+  },
+  {
+   "when": "always, first in our estimate",
+   "today": "Over the {n} days of the event window, {name}'s daily demand served was {n} MWh a day above what its baseline days predict (95 percent interval {n} to {n}), {n} percent of the {n} MWh a day expected.",
+   "at": "site/components/EventStudy.tsx:108",
+   "new": "Over these {18} days, {Texas} used {n} MWh a day {more} than expected from the same days of earlier years: {n} percent. The likely range is {n} to {n} MWh a day.",
+   "why": "The answer first, then its range."
+  },
+  {
+   "when": "the likely range does not take in zero",
+   "today": "The interval excludes zero.",
+   "at": "site/components/EventStudy.tsx:113",
+   "new": "The difference is larger than chance alone would explain.",
+   "why": "Says what follows from the test."
+  },
+  {
+   "when": "the likely range takes in zero",
+   "today": "The interval includes zero: the effect cannot be told apart from the baseline days' own variation.",
+   "at": "site/components/EventStudy.tsx:113",
+   "new": "The difference could be chance: earlier years differ from one another as much as this.",
+   "why": "Says what follows from the test."
+  },
+  {
+   "when": "we have weather readings for the place",
+   "today": "Controlling for temperature (the day's heating and cooling degree days at {name}'s weather stations, and their squares), the effect is {n} MWh a day (95 percent interval {n} to {n}).",
+   "at": "site/components/EventStudy.tsx:117",
+   "new": "Allowing for how cold or hot each day was, the difference is {n} MWh a day (likely range {n} to {n}).",
+   "why": "The formula is in the method note."
+  },
+  {
+   "when": "allowing for the weather makes the difference smaller",
+   "today": "The weather terms account for {n} percent of the estimate without them.",
+   "at": "site/components/EventStudy.tsx:123",
+   "new": "That is {n} percent smaller than without the weather.",
+   "why": "Says what was done, and claims no cause."
+  },
+  {
+   "when": "some days were colder or hotter than any day of the earlier years",
+   "today": "No share of the estimate is put down to weather",
+   "at": "site/components/EventStudy.tsx:121",
+   "new": "We do not say how much of the difference is the weather.",
+   "why": "Plain, and who does not say it."
+  },
+  {
+   "when": "a reader points at the reason",
+   "today": "{n} of the window's {n} days were colder than any baseline day (heating degree days to {n}, against at most {n} on a baseline day). No baseline day says what the grid's demand is at such a temperature, so no share is given.",
+   "at": "site/components/EventStudy.tsx:40",
+   "new": "{n} of the {n} days were {colder} than any of the earlier days we compare with. Those days cannot tell us how much power people use at such a temperature.",
+   "why": "The reason, without degree days."
+  },
+  {
+   "when": "allowing for the weather does not make the difference smaller",
+   "today": "With the weather terms the estimate is not smaller in size or keeps no sign in common with the one without them, so no share of it can be put down to weather.",
+   "at": "site/components/EventStudy.tsx:125",
+   "new": "Allowing for the weather does not make the difference smaller, so none of it can be put down to the weather.",
+   "why": "One plain sentence."
+  },
+  {
+   "when": "always, after the words on the weather",
+   "today": "The weather terms here are fitted on the event days and the baseline days together, while each event day's estimate below fits them on the baseline days alone, so the two can differ widely; and where an event day was colder or hotter than any baseline day, the curve is carried beyond the days it was fitted on, so no share is given there. A share, where one is given, is a property of this one fit, not a measured part of the effect that the weather caused.",
+   "at": "site/components/EventStudy.tsx:33",
+   "new": "The figures for single days, below, allow for the weather in another way, so the two can differ widely. Neither measures how much the weather caused.",
+   "why": "Seventy words of statistics in two sentences; the rest is in the method note."
+  },
+  {
+   "when": "we have no weather readings for the place",
+   "today": "No weather station is held for {name}, so there is no temperature-controlled estimate.",
+   "at": "site/components/EventStudy.tsx:130",
+   "new": "We have no weather readings for {the Lower 48}, so there is no estimate that allows for the weather.",
+   "why": "Plain words. In the table the cell reads 'no weather readings'."
+  },
+  {
+   "when": "always, last in our estimate",
+   "today": "A regression of each day's value on the event days, the day of the week and the year, fitted to the baseline days (the same days of earlier years); robust standard errors. The first estimate does not control for temperature; the second adds the day's heating and cooling degree days at the grid's weather stations (NOAA). Neither controls for anything else that happened in the same days.",
+   "at": "site/components/EventStudy.tsx:133",
+   "new": "Expected means what the same days of earlier years would lead us to, allowing for the day of the week and the year. Nothing else that happened in those days is taken into account.",
+   "why": "Defines 'expected', and keeps the honest limit."
+  },
+  {
+   "when": "always, first in the part on the regions",
+   "today": "EIA's thirteen regions of the lower 48 over {start} to {end}, each against the baseline.",
+   "at": "site/app/events/WholeCountry.tsx:239",
+   "new": "The thirteen regions of the federal energy statistics office (EIA), from {7} to {24 February 2021}, each beside its earlier years.",
+   "why": "Says whose regions they are."
+  },
+  {
+   "when": "a reader points at the words earlier years",
+   "today": "The file's own words: {words}. Offsets in days: {n}. For each hour of the window the baseline is the mean of the same hour at each offset that holds it. Source: the event's window and baseline days as the page above uses them",
+   "at": "site/app/events/WholeCountry.tsx:240",
+   "new": "For each hour, the average of the same hour on {the same days of 2019 and 2020}.",
+   "why": "One line. On the other pages the days read 'the same weekday one and two years before'."
+  },
+  {
+   "when": "a reader points at the six regions",
+   "today": "{names}: none of the seven grids of the sections above is in them, so no page drew them before 19 November 2026.",
+   "at": "site/app/events/WholeCountry.tsx:241",
+   "new": "The Southeast, Florida, the Carolinas, Tennessee, the Northwest and the Southwest: none of the seven grid operators on this site is in them, so the charts above leave them out.",
+   "why": "The date they joined the site is of no use to a visitor."
+  },
+  {
+   "when": "a reader points at how the figures are added up",
+   "today": "Each figure is a sum or a mean over the hours of the window that the file holds for both the event and the baseline; MW over an hour is MWh, shown as GWh (1,000 MWh). Hours are the file's, in UTC: {n} steps of {n} hour each, from {hour}. Nothing is filled or estimated. A region's figure is EIA's sum of its balancing authorities, so it is not the figure of a grid above even where they cover nearly the same ground.",
+   "at": "site/app/events/WholeCountry.tsx:242",
+   "new": "Each figure adds up, or averages, the hours we have for both these days and the earlier years. Nothing is filled in. A region is not quite the same area as a grid operator's, so its figure differs from the ones above.",
+   "why": "Answers the one question a careful reader has."
+  },
+  {
+   "when": "a reader points at the column of power brought in",
+   "today": "The mean of the region's net imports over the hours both hold: EIA's total interchange with its sign turned, so above zero the region imported and below zero it exported.",
+   "at": "site/app/events/WholeCountry.tsx:254",
+   "new": "The average over these days. Above zero, the region took power from its neighbors; below zero, it sent power to them.",
+   "why": "Says what the sign means."
+  },
+  {
+   "when": "a reader points at the column of that hour in earlier years",
+   "today": "The baseline's demand at the same hour of the window: the mean of that hour at each baseline offset. The sections above take each baseline day's own highest hour, so this is not the same comparison.",
+   "at": "site/app/events/WholeCountry.tsx:253",
+   "new": "Demand at that same hour in earlier years, in MW. The charts higher up take each earlier day's own highest hour instead, so the two do not match.",
+   "why": "The reason two numbers on the page differ."
+  },
+  {
+   "when": "a reader points at the column of when",
+   "today": "The start of that hour, in UTC as the file writes it. Hover a time for the same hour in the region's own time.",
+   "at": "site/app/events/WholeCountry.tsx:252",
+   "new": "The hour's start, in UTC. Point at a time to read it in the region's own time.",
+   "why": "Shorter."
+  },
+  {
+   "when": "a reader points at storage, among the sources",
+   "today": "Storage is negative while it charges.",
+   "at": "site/app/events/WholeCountry.tsx:262",
+   "new": "Batteries take in power as well as giving it back, so this can be below zero.",
+   "why": "Says why a source can be negative."
+  },
+  {
+   "when": "some regions report their sources for fewer hours",
+   "today": "Fewer hours than the window's {n}: {name}'s sources rest on {n} hours",
+   "at": "site/app/events/WholeCountry.tsx:267",
+   "new": "Some regions report their sources for only part of these {n} hours: {Texas}, {n} hours.",
+   "why": "A sentence with a subject."
+  },
+  {
+   "when": "a reader points at why some rows do not add up",
+   "today": "EIA's files leave some hours of a region's generation by source empty while they hold its net generation, so the sources in that row are summed over fewer hours and do not add up to the net generation beside them. Nothing is filled: each cell's hover gives the hours it rests on.",
+   "at": "site/app/events/WholeCountry.tsx:271",
+   "new": "For some hours EIA gives a region's total but not its sources. The sources are then added up over fewer hours, and come to less than the total beside them. We fill nothing in.",
+   "why": "The same, for a reader."
+  },
+  {
+   "when": "a region has too few hours for a total",
+   "today": "The file holds {n} of the window's {n} hours of demand for {name}, fewer than nine tenths: too few for a figure of the whole window.",
+   "at": "site/app/events/WholeCountry.tsx:180",
+   "new": "We have {n} of the {n} hours for {the Northwest}: too few for a figure of all these days.",
+   "why": "Plain words."
+  },
+  {
+   "when": "a reader points at why Texas comes first",
+   "today": "Texas is drawn first: the page above is about ERCOT, the one balancing authority of EIA's Texas region.",
+   "at": "site/app/events/uri-2021/page.tsx:156",
+   "new": "Texas comes first, because the charts above are about Texas.",
+   "why": "Short. Each event page has its own."
+  },
+  {
+   "when": "a reader points at the words under a region's charts",
+   "today": "Each point is one hour of the file, in UTC. An hour the file does not hold has no point, and the line breaks there. A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice",
+   "at": "site/app/events/WholeCountry.tsx:307",
+   "new": "Times are in UTC. The line breaks where we have no figure. More than {21} days are drawn day by day, so that the lines can be read.",
+   "why": "What a reader of the chart needs."
+  },
+  {
+   "when": "the regions of an event have not been worked out",
+   "today": "not built yet",
+   "at": "site/app/events/WholeCountry.tsx:136",
+   "new": "The regions have not been worked out for this event yet.",
+   "why": "'Not built' is a word of the workshop."
+  },
+  {
+   "when": "the charts of an event cannot be drawn",
+   "today": "no data for the event window",
+   "at": "site/app/events/EventWindow.tsx:79",
+   "new": "The figures for these days did not load. The fault is ours, not yours. Please open the page again in a few minutes.",
+   "why": "Says whose fault it is and what to do."
+  },
+  {
+   "when": "a figure is missing",
+   "today": "not held",
+   "at": "site/app/events/EventWindow.tsx:32",
+   "new": "not in ERW",
+   "why": "The settled words."
+  }
+ ],
+ "uses": [
+  {
+   "word": "demand served",
+   "means_here": "the electricity customers got, which leaves out those whose power was cut",
+   "at": "site/app/events/uri-2021/page.tsx:124",
+   "quote": "Demand served"
+  },
+  {
+   "word": "the baseline",
+   "means_here": "on this page the same calendar days of 2019 and 2020; on the other event pages the same weekday 364 and 728 days earlier",
+   "at": "site/app/events/WholeCountry.tsx:240",
+   "quote": "the baseline"
+  },
+  {
+   "word": "window",
+   "means_here": "the days of an event, from the first to the last",
+   "at": "site/app/events/EventWindow.tsx:112",
+   "quote": "The highest hour of the window"
+  },
+  {
+   "word": "hub average",
+   "means_here": "the average wholesale price of Texas's hubs",
+   "at": "site/app/events/uri-2021/page.tsx:106",
+   "quote": "Price: ERCOT hub average, real-time"
+  },
+  {
+   "word": "net generation",
+   "means_here": "all electricity made, less what the plants use themselves",
+   "at": "site/app/events/uri-2021/page.tsx:133",
+   "quote": "Net generation"
+  },
+  {
+   "word": "net imports",
+   "means_here": "power a region took from its neighbors less what it sent them",
+   "at": "site/app/events/WholeCountry.tsx:114",
+   "quote": "Net imports, MW"
+  },
+  {
+   "word": "pooled effect",
+   "means_here": "the average difference a day over all the days of the event",
+   "at": "site/components/EventStudy.tsx:143",
+   "quote": "Pooled effect"
+  },
+  {
+   "word": "Grid",
+   "means_here": "a grid operator's area, or the whole Lower 48",
+   "at": "site/components/EventStudy.tsx:143",
+   "quote": "Grid"
+  },
+  {
+   "word": "cap",
+   "means_here": "the highest price the market's rules allowed",
+   "at": "site/app/events/uri-2021/page.tsx:116",
+   "quote": "the intervals at the cap"
+  },
+  {
+   "word": "the whole country",
+   "means_here": "the thirteen regions of the Lower 48, without Alaska and Hawaii",
+   "at": "site/app/events/WholeCountry.tsx:127",
+   "quote": "The whole country"
+  },
+  {
+   "word": "operating day",
+   "means_here": "midnight to midnight, Central time",
+   "at": "site/app/events/uri-2021/page.tsx:98",
+   "quote": "Days are ERCOT operating days (Central time)"
+  },
+  {
+   "word": "held",
+   "means_here": "a figure or an hour that is in our data",
+   "at": "site/app/events/WholeCountry.tsx:256",
+   "quote": "Hours held"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "The best-known failure of a US grid, and a price at its ceiling for days, stand behind two paragraphs about operating days, table names and a regression."
+ },
+ "doubts": [
+  "The labels and messages every event page shares are written here once; the other eight files leave them out.",
+  "The page gives two counts of the hours near the ceiling: about 86 (ours) and about 77 (EIA's). The words now say why, on the strength of our own note; EIA's rule is in no file I could read.",
+  "People died in this storm and the page does not say so. A sentence needs a source, and ERW's files have none.",
+  "'Our estimate' is for a specialist, and stands between the charts and the regions. Folded shut, it would let a stranger pass to the regions."
+ ]
+}

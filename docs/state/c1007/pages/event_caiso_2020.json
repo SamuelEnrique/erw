@@ -1,0 +1,188 @@
+{
+ "page": "/events/caiso-heat-2020",
+ "name": "Event: California heat, 2020",
+ "code": [
+  "site/app/events/caiso-heat-2020/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/methods/events.md",
+  "site/data/regions/events/caiso_heat_2020.json"
+ ],
+ "question": "What happened to the power in California in the heat wave of August 2020?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "The August 2020 heat wave: CAISO",
+  "at": "site/app/events/caiso-heat-2020/page.tsx:35",
+  "new": "What happened to power in California's August 2020 heat wave"
+ },
+ "line": {
+  "today": "CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of \"the two rotating outages in the CAISO footprint on August 14 and 15, 2020\". This page sets CAISO's demand served, its peak hour each day and the carbon intensity of its generation over 2020-08-10 to 2020-08-24 against the same weekdays 364 and 728 days earlier.",
+  "at": "site/app/events/caiso-heat-2020/page.tsx:42",
+  "new": "California's grid operator ordered rotating outages on two evenings of this heat wave. Peak demand stood furthest above earlier years three days later: 23.5 percent, on 18 August 2020.",
+  "template": "California's grid operator ordered rotating outages on two evenings of this heat wave. Peak demand stood furthest above earlier years three days later: {percent} percent, on {day}.",
+  "figures": [
+   {
+    "text": "23.5",
+    "file": "docs/methods/events.md",
+    "expr": "float(re.search('highest peak hour against the baseline was on ([0-9-]{10}) \\\\(\\\\+([0-9.]+) percent, 46,643', d).group(2))",
+    "raw": 23.5,
+    "date": "18 August 2020",
+    "date_expr": "re.search('highest peak hour against the baseline was on ([0-9-]{10}) \\\\(\\\\+([0-9.]+) percent, 46,643', d).group(1)",
+    "how": "The highest hour of that day in the grid operator's area, against the average of the highest hours of the same weekday 364 and 728 days earlier (EIA's hourly demand). The evenings of 14 and 15 August stood 10.74 and 21.58 percent above."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "In the charts of California hour by hour, follow solar power as it fades each evening: the outages came at that time."
+ },
+ "controls": [
+  {
+   "where": "the lines of the charts, the small headings and the tables",
+   "kind": "legend",
+   "today": "CAISO",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:39",
+   "new": "California (CAISO)",
+   "why": "The settled name: the place, then the initials."
+  }
+ ],
+ "terms": [
+  {
+   "term": "rotating outages",
+   "means": "blackouts ordered in one area after another, to keep the whole grid from failing"
+  },
+  {
+   "term": "peak demand",
+   "means": "the highest demand of a day, a season or a year"
+  },
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of \"the two rotating outages in the CAISO footprint on August 14 and 15, 2020\"",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:42",
+   "new": "The outages came on {14} and {15 August 2020}. The state's grid operator and two state agencies, the utilities commission and the energy commission, wrote the official report on them.",
+   "why": "Dates first, then who studied it. The report stays linked."
+  },
+  {
+   "when": "always, after that",
+   "today": "Demand here is demand served: during the rotating outages, customers whose power was cut used nothing. CAISO's prices for 2020 are not in the warehouse, so this page has no price chart. Days are Pacific time.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:49",
+   "new": "Homes and businesses without power used none, so people would have used more than these charts show. California's prices for {2020} are not in ERW, so there is no price chart. Days run midnight to midnight, Pacific time.",
+   "why": "The one thing a reader can get wrong here, and why there is no price."
+  },
+  {
+   "when": "always, in place of the chart of carbon intensity",
+   "today": "No carbon intensity of CAISO is drawn for the event's window: EIA's figures for CAISO hold no hydro from October 2019 to the morning of 24 August 2020, and its net generation leaves the hydro out too, so each day of the window would divide the CO2 by a net generation without it, while the baseline days of 2018 and 2019 hold it. The warehouse's own rule for those hours leaves them out (since 30 November 2026), so the highest carbon intensity below is not held and the carbon chart has no line.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:27",
+   "new": "There is no chart of carbon intensity here. EIA's figures for California leave out water power from {October 2019} to {August 2020}, so the CO2 for each megawatt-hour would come out too high beside earlier years.",
+   "why": "Eighty words in two sentences, standing where the empty chart is and not above the first one."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "Not on the outage days. On 2020-08-14 and 15, the days of the rotating outages, the peak hour was {n}% and {n}% above the baseline; the highest came later, {n}% on {day}.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:60",
+   "new": "On {14} and {15 August}, the days of the outages, peak demand stood {10.7} and {21.6} percent above earlier years. The furthest came later: {23.5} percent, on {18 August}.",
+   "why": "The surprise of the page, in plain words."
+  },
+  {
+   "when": "always, after that",
+   "today": "Read it with care: the comparison is each day's highest hour of demand served against its own baseline days. On 14 and 15 August load was being shed, and demand served leaves that load out; and CAISO's notices put the Stage 3 emergencies at 18:36 to 20:38 on the 14th and 18:27 to 18:48 on the 15th (Pacific time), in the evening as solar output fell. So these figures do not show that the grid was less stretched on the outage days: demand less solar and wind, the measure of the evening hours the outages came in, is not on this page.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:20",
+   "new": "That does not make the outage days easier for the grid. The emergencies came in the evening, from {6:36} to {8:38} and from {6:27} to {6:48}, as solar power faded, and the chart leaves out those who had no power.",
+   "why": "Keeps the warning, which matters, at a third of the length."
+  },
+  {
+   "when": "always, after that too",
+   "today": "The same report says \"August 17 through 19 were projected to have much higher supply shortfalls\", and that without a statewide mitigation effort and consumer conservation California was at risk of further rotating outages on those days. The warehouse holds no weather or supply data to say more.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:61",
+   "new": "The report expected far larger shortfalls from {17} to {19 August}. It says that, had the state not acted and people not used less, those days too were at risk of outages.",
+   "why": "Says who claims it. The last sentence of today, on our own data, helps nobody."
+  },
+  {
+   "when": "a reader points at why California comes first",
+   "today": "California is drawn first: the page above is about CAISO, which is among California's balancing authorities.",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:74",
+   "new": "California comes first, because the charts above are about California.",
+   "why": "The reason in one line."
+  }
+ ],
+ "uses": [
+  {
+   "word": "peak hour",
+   "means_here": "the highest hour of demand of a day, not a busy hour of the price tables",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:60",
+   "quote": "the peak hour was"
+  },
+  {
+   "word": "load was being shed",
+   "means_here": "customers were cut off by order",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:20",
+   "quote": "load was being shed"
+  },
+  {
+   "word": "footprint",
+   "means_here": "the area the grid operator runs",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:42",
+   "quote": "in the CAISO footprint"
+  },
+  {
+   "word": "not held",
+   "means_here": "left out on purpose, because EIA's figures lack water power",
+   "at": "site/app/events/caiso-heat-2020/page.tsx:27",
+   "quote": "the highest carbon intensity below is not held"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "California's blackouts of 2020 are still argued about. Today they stand behind initials, a gap in a data file and a warning of ninety words."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The year is in the title because two California heat waves stand side by side; it cannot go out of date.",
+  "The strain came from demand less solar and wind, in the evening, and the page has no chart of that. Until it has, the first thing to try sends the reader to California's solar power hour by hour."
+ ]
+}

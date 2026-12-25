@@ -1,0 +1,518 @@
+{
+ "page": "/tour/1 and on",
+ "name": "One stop of the tour",
+ "code": [
+  "site/app/tour/[stop]/page.tsx",
+  "site/app/tour/TourBar.tsx",
+  "site/lib/tour.ts",
+  "site/scripts/check-tour.mjs"
+ ],
+ "data": [
+  "none: a stop is three sentences written in site/lib/tour.ts"
+ ],
+ "question": "What should I look at here, and where do I go next?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "What a battery earns",
+  "at": "site/lib/tour.ts:23",
+  "new": "What a grid battery could earn"
+ },
+ "line": {
+  "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
+  "at": "site/lib/tour.ts:24",
+  "new": "A large battery buys power when it is cheap and sells it when it is dear: what that could have earned in Texas or California, and whether it would pay for the battery.",
+  "template": "{the line of the stop, from the list below}",
+  "figures": [],
+  "no_file": "The words above are the first stop's. A stop carries no figure, by design (site/lib/tour.ts): the page it opens gives its own, with its date, and a second copy here would fall behind it."
+ },
+ "first": {
+  "today": "Read \"What did it earn?\", then \"Is it worth building?\". Change the battery's hours under \"Assumptions\" and watch both move.",
+  "at": "site/lib/tour.ts:25",
+  "new": "Open the page, pick a longer-lasting battery under Battery hours, and see how much more it could have earned."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "The tour, stop {n}: {title}",
+   "at": "site/app/tour/[stop]/page.tsx:18",
+   "new": "{title}, stop {n} of the tour",
+   "why": "The subject first: a tab shows its first two or three words."
+  },
+  {
+   "where": "above the row of bars",
+   "kind": "link",
+   "today": "The tour",
+   "at": "site/app/tour/[stop]/page.tsx:28",
+   "new": "All the stops",
+   "why": "Says where the link goes."
+  },
+  {
+   "where": "the row of bars, one for each stop",
+   "kind": "hover",
+   "today": "Stop {i + 1}: {s.title}",
+   "at": "site/app/tour/TourBar.tsx:17",
+   "new": "Stop {n}: {title}",
+   "why": "Kept, and shown on pointing: today only a reader who has the page read aloud learns what a bar is."
+  },
+  {
+   "where": "under the row of bars",
+   "kind": "label",
+   "today": "Stop {at} of {n}",
+   "at": "site/app/tour/TourBar.tsx:23",
+   "new": "Stop {n} of {total}",
+   "why": "Kept."
+  },
+  {
+   "where": "under the row of bars",
+   "kind": "link",
+   "today": "Back",
+   "at": "site/app/tour/TourBar.tsx:26",
+   "new": "Back",
+   "why": "Kept. It goes to the stop before; the first stop's goes to the list."
+  },
+  {
+   "where": "under the row of bars",
+   "kind": "link",
+   "today": "Next",
+   "at": "site/app/tour/TourBar.tsx:27",
+   "new": "Next",
+   "why": "Kept."
+  },
+  {
+   "where": "under the row of bars, on the last stop, in place of Next",
+   "kind": "link",
+   "today": "The tour's first page",
+   "at": "site/app/tour/TourBar.tsx:27",
+   "new": "All the stops",
+   "why": "The same link as above the bars, so the same words."
+  },
+  {
+   "where": "over the instruction",
+   "kind": "heading",
+   "today": "What to look at",
+   "at": "site/app/tour/[stop]/page.tsx:33",
+   "new": "Try this",
+   "why": "Each stop now asks for one thing to do. A stranger said there were too many steps to remember."
+  },
+  {
+   "where": "under the instruction",
+   "kind": "text",
+   "today": "About {n} seconds. Come back with the browser's Back button, or open the page in a new tab.",
+   "at": "site/app/tour/[stop]/page.tsx:35",
+   "new": "About {n} seconds. Your browser's Back button brings you back here.",
+   "why": "One way back is enough."
+  },
+  {
+   "where": "under the instruction",
+   "kind": "button",
+   "today": "Open {title}",
+   "at": "site/app/tour/[stop]/page.tsx:40",
+   "new": "Open the page",
+   "why": "'Open Every region of the grid' read like a form somebody forgot to fill in."
+  },
+  {
+   "where": "at the foot",
+   "kind": "link",
+   "today": "Next: {title}.",
+   "at": "site/app/tour/[stop]/page.tsx:42",
+   "new": "Next stop: {title}",
+   "why": "Kept, with one word more."
+  },
+  {
+   "where": "at the foot of the last stop",
+   "kind": "text",
+   "today": "The last stop. After the tour: the home page shows the five groups of tools, and data and methods says how every number is built.",
+   "at": "site/app/tour/[stop]/page.tsx:42",
+   "new": "That was the last stop. The home page has every tool.",
+   "why": "A visitor who has come this far wants one place to go."
+  }
+ ],
+ "terms": [
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "peaker",
+   "means": "a gas plant that runs only when prices are high"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the page of this stop is still shut",
+   "today": "in review",
+   "at": "site/components/SiteLink.tsx:58",
+   "new": "This page is not open yet. Press Next for the following stop.",
+   "why": "Today the button is a grey word and the visitor is stuck."
+  },
+  {
+   "when": "an address names a stop that does not exist (/tour/40)",
+   "today": "No page at this address",
+   "at": "site/app/not-found.tsx:15",
+   "new": "There is no page at this address",
+   "why": "The site's one page for that (not_found.json)."
+  }
+ ],
+ "uses": [
+  {
+   "word": "network",
+   "means_here": "the map of who sends power to whom, a tab of the grid page",
+   "at": "site/lib/tour.ts:75",
+   "quote": "the map of every balancing authority under the network view"
+  },
+  {
+   "word": "region",
+   "means_here": "one of the thirteen areas EIA reports",
+   "at": "site/lib/tour.ts:75",
+   "quote": "the thirteen regions EIA reports"
+  },
+  {
+   "word": "baseline",
+   "means_here": "the same days of earlier years, which a storm is compared with",
+   "at": "site/lib/tour.ts:83",
+   "quote": "what ran against the baseline"
+  },
+  {
+   "word": "strips",
+   "means_here": "charts drawn one under another on one row of hours",
+   "at": "site/lib/tour.ts:129",
+   "quote": "Read \"The strips\" for California"
+  },
+  {
+   "word": "event",
+   "means_here": "one of nine storms, heat waves and the like",
+   "at": "site/lib/tour.ts:128",
+   "quote": "for any day or for one of the nine events"
+  },
+  {
+   "word": "fleet",
+   "means_here": "all the machines of a company that run AI; on other pages, all the batteries of a grid",
+   "at": "site/lib/tour.ts:116",
+   "quote": "a company's whole fleet with AI among the rest"
+  },
+  {
+   "word": "resource",
+   "means_here": "wind, sun, coal, oil or gas where nature put it, not a power plant",
+   "at": "site/lib/tour.ts:103",
+   "quote": "A resource is not a power plant."
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "A stranger at stop 8 could not tell which seven grids were meant, and gave up at the third instruction. Each stop now says one thing in everyday words and asks for one thing to do."
+ },
+ "each": [
+  {
+   "address": "/tour/1",
+   "title": {
+    "today": "What a battery earns",
+    "at": "site/lib/tour.ts:23",
+    "new": "What a grid battery could earn"
+   },
+   "line": {
+    "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
+    "at": "site/lib/tour.ts:24",
+    "new": "A large battery buys power when it is cheap and sells it when it is dear: what that could have earned in Texas or California, and whether it would pay for the battery."
+   },
+   "look": {
+    "today": "Read \"What did it earn?\", then \"Is it worth building?\". Change the battery's hours under \"Assumptions\" and watch both move.",
+    "at": "site/lib/tour.ts:25",
+    "new": "Pick a longer-lasting battery under Battery hours, and see how much more it could have earned."
+   }
+  },
+  {
+   "address": "/tour/2",
+   "title": {
+    "today": "What a generator earns",
+    "at": "site/lib/tour.ts:29",
+    "new": "What a power plant could earn"
+   },
+   "line": {
+    "today": "The other side of every price: what a solar farm, a wind farm, a battery or a gas peaker earns at a grid's main hub, month by month.",
+    "at": "site/lib/tour.ts:30",
+    "new": "The same prices from the seller's side: what a wind farm or a gas plant could earn, month by month, if it sold at the market's price."
+   },
+   "look": {
+    "today": "Read \"What did it earn?\", then switch the plant under \"Your plant\" from solar to a gas peaker and compare.",
+    "at": "site/lib/tour.ts:31",
+    "new": "Pick Gas peaker under Kind of plant, and see what running only when prices are high could earn."
+   }
+  },
+  {
+   "address": "/tour/3",
+   "title": {
+    "today": "What a datacenter pays",
+    "at": "site/lib/tour.ts:35",
+    "new": "What a datacenter pays for power"
+   },
+   "line": {
+    "today": "A large load of your size on a grid: what its power will cost, whether the power will be there, how clean it is and how soon it can connect.",
+    "at": "site/lib/tour.ts:36",
+    "new": "What it costs to run a datacenter around the clock at market prices, how often power was scarce, how clean it was, and how long a new one waits to connect."
+   },
+   "look": {
+    "today": "Read \"What will it pay?\", then \"How soon?\".",
+    "at": "site/lib/tour.ts:37",
+    "new": "Change the size of the datacenter, and see what a year of its power would have cost."
+   }
+  },
+  {
+   "address": "/tour/4",
+   "title": {
+    "today": "The grid",
+    "at": "site/lib/tour.ts:41",
+    "new": "Texas electricity, hour by hour"
+   },
+   "line": {
+    "today": "One grid at a time, ERCOT first: what it is doing now, where its power comes from, who runs it and what it costs.",
+    "at": "site/lib/tour.ts:42",
+    "new": "One grid close up: how much power Texas uses in each hour of a day, what it is made from, and what the grid expected the day before."
+   },
+   "look": {
+    "today": "Read \"The mix in that hour\" and \"Today so far: demand\", then pick another grid at the top.",
+    "at": "site/lib/tour.ts:44",
+    "new": "Press How clean, beside the title, to see which hours of the day bring Texas its cleanest power."
+   }
+  },
+  {
+   "address": "/tour/5",
+   "title": {
+    "today": "Research",
+    "at": "site/lib/tour.ts:48",
+    "new": "What the data has shown so far"
+   },
+   "line": {
+    "today": "Ask for an analysis of the warehouse's data, and read today's chart, this week's and the library of findings, each with its data and its code.",
+    "at": "site/lib/tour.ts:49",
+    "new": "Questions already answered, such as how long a new power plant waits to connect to the grid, each with its chart, its source and its data."
+   },
+   "look": {
+    "today": "Read \"Today's chart\", then open the \"Findings library\".",
+    "at": "site/lib/tour.ts:50",
+    "new": "Pick a topic you care about, such as fuel prices, press Show studies, and see what the data says about it."
+   }
+  },
+  {
+   "address": "/tour/6",
+   "title": {
+    "today": "The price board",
+    "at": "site/lib/tour.ts:54",
+    "new": "What power, gas and oil cost"
+   },
+   "line": {
+    "today": "Every price the warehouse holds on one screen: power by hub and zone, gas, oil and refined products, with the day's moves.",
+    "at": "site/lib/tour.ts:55",
+    "new": "Power, natural gas, oil and gasoline prices on one page, each with its date and how far it has moved."
+   },
+   "look": {
+    "today": "Read \"Power, by hub and zone\", then \"Natural gas\".",
+    "at": "site/lib/tour.ts:56",
+    "new": "Pick a price you know, such as gasoline, and press its name: a chart shows how it has moved."
+   }
+  },
+  {
+   "address": "/tour/7",
+   "title": {
+    "today": "The Energy Digest",
+    "at": "site/lib/tour.ts:60",
+    "new": "The day's energy news in brief"
+   },
+   "line": {
+    "today": "The weekday brief: the day's energy news, scored and ranked, with the day's numbers from the warehouse and a chart.",
+    "at": "site/lib/tour.ts:61",
+    "new": "The news of US energy, the weightiest stories first. It is paused at the moment; every past issue can still be read."
+   },
+   "look": {
+    "today": "Read today's issue; when there is none yet, open the newest the page names, or the newest under \"Archive\", and read its opening number, then its numbers.",
+    "at": "site/lib/tour.ts:64",
+    "new": "Open the newest issue in the list and read its first story."
+   }
+  },
+  {
+   "address": "/tour/8",
+   "title": {
+    "today": "Every region of the grid",
+    "at": "site/lib/tour.ts:74",
+    "new": "Where a region's power comes from"
+   },
+   "line": {
+    "today": "The Grid tool beyond the seven grids: the thirteen regions EIA reports, each with its mix, its trade and the balancing authorities inside it, and the map of every balancing authority under the network view.",
+    "at": "site/lib/tour.ts:75",
+    "new": "The country in thirteen regions, from the Northwest to Florida: what each one's electricity is made from, and how much each one uses."
+   },
+   "look": {
+    "today": "Pick Tennessee, or any of the thirteen regions, in the region list at the top; open its Network tab, then press Map for the map; then read \"Ask\", beside the tool on a wide screen and under it on a phone.",
+    "at": "site/lib/tour.ts:78",
+    "new": "Open Or pick another part of the country, choose Tennessee, and see where its power comes from."
+   }
+  },
+  {
+   "address": "/tour/9",
+   "title": {
+    "today": "A storm across the country",
+    "at": "site/lib/tour.ts:82",
+    "new": "A winter storm across the country"
+   },
+   "line": {
+    "today": "An event page now follows the storm beyond one grid: each region across the event, what ran against the baseline, and the power that moved between regions.",
+    "at": "site/lib/tour.ts:83",
+    "new": "Winter Storm Elliott, just before Christmas: how much power each region used as the cold reached it, and what its neighbors sent."
+   },
+   "look": {
+    "today": "Read \"The whole country\", then \"Power between regions, pair by pair\".",
+    "at": "site/lib/tour.ts:84",
+    "new": "Find your own region, and compare the storm's days with the same days of other years."
+   }
+  },
+  {
+   "address": "/tour/10",
+   "title": {
+    "today": "Demand in every region",
+    "at": "site/lib/tour.ts:88",
+    "new": "Where electricity use is growing"
+   },
+   "line": {
+    "today": "How much power each place uses, year by year since 2019, for the grids and the regions and balancing authorities of the whole country, two places side by side.",
+    "at": "site/lib/tour.ts:89",
+    "new": "Which parts of the country use more electricity than a few years ago, how much more, and at which hours of the day."
+   },
+   "look": {
+    "today": "Read \"Year by year\", then \"Where the growth is\".",
+    "at": "site/lib/tour.ts:90",
+    "new": "Put Texas beside your own part of the country, and see which has grown faster."
+   }
+  },
+  {
+   "address": "/tour/11",
+   "title": {
+    "today": "Who trades with whom",
+    "at": "site/lib/tour.ts:94",
+    "new": "Which regions send power to which"
+   },
+   "line": {
+    "today": "Supply and trade for the whole country: each region's net imports by month and by neighbour, and the pairs that trade, with the gap where the two sides' reports differ.",
+    "at": "site/lib/tour.ts:95",
+    "new": "Power crosses from region to region at every hour of the day: how much each one took from its neighbors, month by month."
+   },
+   "look": {
+    "today": "Read \"The whole country\", then \"Who trades with whom\".",
+    "at": "site/lib/tour.ts:96",
+    "new": "Find your region, and see which neighbor it takes the most from. Where two neighbors report different amounts, the gap is shown."
+   }
+  },
+  {
+   "address": "/tour/12",
+   "title": {
+    "today": "What is under the ground and in the wind",
+    "at": "site/lib/tour.ts:102",
+    "new": "Where the wind, sun, oil and gas are"
+   },
+   "line": {
+    "today": "The resource map: where the coal, the gas, the sun and the wind are, each layer in its own unit, beside what is built or planned. A resource is not a power plant.",
+    "at": "site/lib/tour.ts:103",
+    "new": "What nature offers, place by place, on one map of the country, with the power plants already built laid over it."
+   },
+   "look": {
+    "today": "Read \"What is built or planned\", then open \"Method note\" under the map and read \"How the map is drawn\".",
+    "at": "site/lib/tour.ts:104",
+    "new": "Look at the wind first, then put the power plants on top, and see how closely the wind farms follow it."
+   }
+  },
+  {
+   "address": "/tour/13",
+   "title": {
+    "today": "Where energy goes",
+    "at": "site/lib/tour.ts:109",
+    "new": "What US factories run on"
+   },
+   "line": {
+    "today": "Energy by industry, by fuel and by state: who uses the country's energy, as the publishers count it.",
+    "at": "site/lib/tour.ts:110",
+    "new": "How much energy each kind of factory uses, how much of it is gas, coal or electricity, and which states use the most."
+   },
+   "look": {
+    "today": "Read \"The industrial sector, month by month\", then \"States, year by year\".",
+    "at": "site/lib/tour.ts:111",
+    "new": "Pick an industry you know, such as food or paper, under Industry A, and see what it runs on."
+   }
+  },
+  {
+   "address": "/tour/14",
+   "title": {
+    "today": "Energy per AI query",
+    "at": "site/lib/tour.ts:115",
+    "new": "How much energy AI uses"
+   },
+   "line": {
+    "today": "Energy figures as each publisher printed them: an AI query, a training run, or a company's whole fleet with AI among the rest, with who measured it and how.",
+    "at": "site/lib/tour.ts:116",
+    "new": "What companies and researchers have published on the energy of one question to an AI, of training one, and of all the machines behind it."
+   },
+   "look": {
+    "today": "Read \"Every figure, as printed\", then \"The publishers\".",
+    "at": "site/lib/tour.ts:117",
+    "new": "Find a figure for one question to an AI, then read who measured it and what they left out."
+   }
+  },
+  {
+   "address": "/tour/15",
+   "title": {
+    "today": "Every state",
+    "at": "site/lib/tour.ts:121",
+    "new": "Electricity in your own state"
+   },
+   "line": {
+    "today": "One state, or two side by side: what it runs on and how that changed since 2001, what its homes, businesses and industry pay, what is built and coming, and who operates its grid.",
+    "at": "site/lib/tour.ts:122",
+    "new": "What a state's electricity is made from, what homes and businesses there pay for it, and what is being built."
+   },
+   "look": {
+    "today": "Read \"What it runs on\", then \"What its homes, businesses and industry buy and pay\".",
+    "at": "site/lib/tour.ts:123",
+    "new": "Pick your state, put a neighbor beside it, and see which of the two pays more for electricity."
+   }
+  },
+  {
+   "address": "/tour/16",
+   "title": {
+    "today": "Grid conditions",
+    "at": "site/lib/tour.ts:127",
+    "new": "When a grid runs short"
+   },
+   "line": {
+    "today": "Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events.",
+    "at": "site/lib/tour.ts:128",
+    "new": "A hard day on a grid, hour by hour: how much power was needed, how much was out of service, and which warnings went out."
+   },
+   "look": {
+    "today": "Read \"The strips\" for California, then choose ERCOT and Winter Storm Uri under Event; then read \"What is held for each grid\".",
+    "at": "site/lib/tour.ts:129",
+    "new": "Choose Texas and Winter Storm Uri, and follow the charts from top to bottom through the coldest night."
+   }
+  }
+ ],
+ "doubts": [
+  "Stop 7, the Digest, sends a visitor to a page that stays shut. It must leave the tour on the day; its new words are here only in case Samuel opens it.",
+  "Stop 2 must not lead to the solar view until row C1003-19 is mended: Texas and California solar are drawn wrong there. The new words ask for the gas plant, which is sound.",
+  "The instructions name buttons and lists by the new labels of the other pages (Battery hours, Kind of plant, How clean, Show studies, Industry A). They must be matched again once Samuel has said yes or no to those, and check-tour.mjs, which looks for the old headings, must be given the new ones.",
+  "Stop 8 no longer says 'then the network, then the map'. The map's sums are doubted this week (row C1003-41), and three steps were two too many.",
+  "Two more stops wait in the code: the forecast (site/lib/tour.ts:141) and energy shares (:149). If the forecast joins the tour: 'How well tomorrow's demand can be foretold', and 'Our own forecast of the next day's demand, the grid operator's beside it, and how far each one missed.'",
+  "A stranger's one wish for these pages was a picture of the page to come. A small still of each, with its date, would do more than the words."
+ ]
+}

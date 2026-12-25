@@ -1,0 +1,931 @@
+{
+ "page": "/grid?view=mix",
+ "name": "The grid: the mix",
+ "code": [
+  "site/app/grid/page.tsx",
+  "site/components/grid/MixView.tsx",
+  "site/components/mix/Now.tsx",
+  "site/components/mix/views.tsx",
+  "site/components/grid/Conditions.tsx",
+  "site/components/grid/RegionViews.tsx",
+  "site/lib/mixpage.ts",
+  "site/lib/mix2.ts"
+ ],
+ "data": [
+  "site/data/mix_history.json"
+ ],
+ "question": "What is US electricity made from, and how has that changed?",
+ "menu": {
+  "today": "The grid",
+  "new": "The grid"
+ },
+ "title": {
+  "today": "Energy mix",
+  "at": "site/components/grid/MixView.tsx:177",
+  "new": "What makes US electricity",
+  "template": "What makes {place} electricity"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "Natural gas made 40.8 percent of US electricity in 2025, more than twice its share at the start of the century.",
+  "template": "{source} made {share} percent of {place} electricity in {year}, {change_in_words} its share in {first_year}.",
+  "figures": [
+   {
+    "text": "40.8",
+    "file": "site/data/mix_history.json",
+    "expr": "100 * d['states']['US']['2025']['natural_gas'] / sum(v for k, v in d['states']['US']['2025'].items() if k != 'months')",
+    "raw": 40.8,
+    "date": "2025",
+    "date_expr": "max(y for y, r in d['states']['US'].items() if r['months'] == 12)",
+    "how": "The view 'Since 2001' prints this share: natural gas over all sources, for the last year with twelve months. 'More than twice': the same sum gives 17.1 percent for 2001, the file's first year. Coal went the other way, from 51.0 to 16.6 percent. Rooftop solar is not counted."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press State by state, then your state, to see what has made its electricity each year since 2001."
+ },
+ "controls": [
+  {
+   "where": "the row of nine views",
+   "kind": "label",
+   "today": "Views of the mix",
+   "at": "site/components/grid/MixView.tsx:181",
+   "new": "Look at",
+   "why": "Read aloud only. Printed before the nine, it says that they are choices and not more tabs."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Now and by state",
+   "at": "site/lib/mixpage.ts:10",
+   "new": "The last week",
+   "why": "Never 'now': the newest hour is a day or two old. The months of one state stand under it."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "The average day",
+   "at": "site/lib/mixpage.ts:10",
+   "new": "The average day",
+   "why": "Kept."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Year after year",
+   "at": "site/lib/mixpage.ts:10",
+   "new": "How solar changed the day",
+   "why": "The view lays the same month of each year over the last: the dip at midday is the story."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Records",
+   "at": "site/lib/mixpage.ts:10",
+   "new": "Records",
+   "why": "Kept. Some of Texas's are false (numbers review): do not open them before they are mended."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "How clean, and when",
+   "at": "site/lib/mixpage.ts:10",
+   "new": "How clean, hour by hour",
+   "why": "It opens the tab How clean; the words should lead there."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "How hard the system works",
+   "at": "site/lib/mixpage.ts:11",
+   "new": "The hardest hours",
+   "why": "Shorter, and it is hours that are ranked."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Availability by source",
+   "at": "site/lib/mixpage.ts:11",
+   "new": "How much each source delivers",
+   "why": "Output against what is built, in plain words."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Wind and solar forecasts",
+   "at": "site/lib/mixpage.ts:11",
+   "new": "Wind and solar against forecast",
+   "why": "The view is about the miss, not the next days."
+  },
+  {
+   "where": "the row of nine views",
+   "kind": "tab",
+   "today": "Since 2001",
+   "at": "site/lib/mixpage.ts:11",
+   "new": "State by state",
+   "why": "The only view a visitor can open on his own state; it deserves to stand second."
+  },
+  {
+   "where": "above a view",
+   "kind": "button",
+   "today": "Select grids",
+   "at": "site/components/grid/MixView.tsx:56",
+   "new": "Compare up to four grids",
+   "why": "Says why one would press more than one. Three are open to visitors."
+  },
+  {
+   "where": "above the last week and the forecasts",
+   "kind": "button",
+   "today": "Select grids",
+   "at": "site/components/grid/MixView.tsx:59",
+   "new": "Show only",
+   "why": "Here a press takes the others away."
+  },
+  {
+   "where": "a grid that cannot be added",
+   "kind": "hover",
+   "today": "grids at once: take one off first.",
+   "at": "site/components/grid/MixView.tsx:57",
+   "new": "Four at most. Press a chosen one to take it off.",
+   "why": "What to do."
+  },
+  {
+   "where": "the only grid chosen",
+   "kind": "hover",
+   "today": "The last grid stays.",
+   "at": "site/components/grid/MixView.tsx:57",
+   "new": "Choose another before taking this one off.",
+   "why": "What to do."
+  },
+  {
+   "where": "a grid's name",
+   "kind": "hover",
+   "today": "Show every grid again.",
+   "at": "site/components/grid/MixView.tsx:60",
+   "new": "Show all of them again.",
+   "why": "Kept in substance; the first press says: Show {place} alone."
+  },
+  {
+   "where": "above a view",
+   "kind": "button",
+   "today": "Whole year",
+   "at": "site/components/grid/MixView.tsx:67",
+   "new": "Whole year",
+   "why": "Kept, with Year and Month."
+  },
+  {
+   "where": "above How much each source delivers",
+   "kind": "button",
+   "today": "Autumn",
+   "at": "site/lib/mixpage.ts:16",
+   "new": "Fall",
+   "why": "The US word. Season, Winter, Spring and Summer are kept."
+  },
+  {
+   "where": "above a view",
+   "kind": "label",
+   "today": "Scale",
+   "at": "site/components/grid/MixView.tsx:78",
+   "new": "Show as",
+   "why": "Then: MW, or Percent of peak demand."
+  },
+  {
+   "where": "above a view",
+   "kind": "button",
+   "today": "Share of peak",
+   "at": "site/components/grid/MixView.tsx:78",
+   "new": "Percent of peak demand",
+   "why": "Says of which peak. Its hover: So that a small grid can stand beside a large one."
+  },
+  {
+   "where": "above a view",
+   "kind": "label",
+   "today": "Add factors",
+   "at": "site/components/grid/MixView.tsx:79",
+   "new": "Lay over it",
+   "why": "A factor is a statistician's word."
+  },
+  {
+   "where": "Lay over it",
+   "kind": "menu option",
+   "today": "None",
+   "at": "site/lib/mixpage.ts:14",
+   "new": "Nothing",
+   "why": "The others: Wholesale price, Demand, Temperature, CO2 per megawatt-hour, Power from neighbors."
+  },
+  {
+   "where": "above Wind and solar against forecast",
+   "kind": "label",
+   "today": "Source",
+   "at": "site/components/grid/MixView.tsx:82",
+   "new": "Forecast of",
+   "why": "'Source' is also where a figure comes from."
+  },
+  {
+   "where": "above State by state",
+   "kind": "label",
+   "today": "Select states",
+   "at": "site/components/grid/MixView.tsx:85",
+   "new": "Compare up to four states",
+   "why": "As for grids. The name of each state is on hover already."
+  },
+  {
+   "where": "above State by state",
+   "kind": "button",
+   "today": "Share of generation",
+   "at": "site/components/grid/MixView.tsx:87",
+   "new": "Percent of the total",
+   "why": "Beside: Million MWh, kept."
+  },
+  {
+   "where": "above The last week",
+   "kind": "menu",
+   "today": "Grid operator (hourly)",
+   "at": "site/components/grid/MixView.tsx:125",
+   "new": "The week in",
+   "why": "Reads as a sentence with the place chosen."
+  },
+  {
+   "where": "above The last week",
+   "kind": "menu",
+   "today": "State (monthly)",
+   "at": "site/components/grid/MixView.tsx:126",
+   "new": "The months since 2001 in",
+   "why": "As above."
+  },
+  {
+   "where": "beside the two menus; only a browser without scripts needs it, the menus act by themselves",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/components/grid/MixView.tsx:127",
+   "new": "Show",
+   "why": "Kept."
+  },
+  {
+   "where": "The last week",
+   "kind": "heading",
+   "today": "the latest day EIA has published, so far",
+   "at": "site/components/grid/MixView.tsx:137",
+   "new": "{place}, {date}: the hours published so far",
+   "why": "The numbers review: the 'latest day' was two days old. The date is enough."
+  },
+  {
+   "where": "The last week",
+   "kind": "caption",
+   "today": "MWh net generation",
+   "at": "site/components/mix/Now.tsx:90",
+   "new": "{mwh} MWh made in the {n} hours to {hour} UTC",
+   "why": "Today it takes two lines and three clocks."
+  },
+  {
+   "where": "The last week",
+   "kind": "heading",
+   "today": "hourly mix, last 7 days",
+   "at": "site/components/grid/MixView.tsx:141",
+   "new": "{place}, hour by hour, {date} to {date}",
+   "why": "Dates in place of 'last'."
+  },
+  {
+   "where": "The last week",
+   "kind": "heading",
+   "today": "monthly mix since 2001",
+   "at": "site/components/grid/MixView.tsx:149",
+   "new": "{state}, month by month since 2001",
+   "why": "'Mix' is ours."
+  },
+  {
+   "where": "the table of months",
+   "kind": "column head",
+   "today": "Fuel group",
+   "at": "site/components/mix/Now.tsx:182",
+   "new": "Made from",
+   "why": "Sun and water are not fuels."
+  },
+  {
+   "where": "the table of months",
+   "kind": "column head",
+   "today": "12 months to",
+   "at": "site/components/mix/Now.tsx:159",
+   "new": "Twelve months to {month}",
+   "why": "The month in words."
+  },
+  {
+   "where": "the table of months",
+   "kind": "row label",
+   "today": "Solar (utility scale)",
+   "at": "site/components/mix/Now.tsx:48",
+   "new": "Solar farms, no rooftops",
+   "why": "What the visitor would otherwise get wrong."
+  },
+  {
+   "where": "the table of months",
+   "kind": "row label",
+   "today": "Geothermal and biomass",
+   "at": "site/components/mix/Now.tsx:50",
+   "new": "Geothermal and biomass",
+   "why": "Kept."
+  },
+  {
+   "where": "the table of months",
+   "kind": "row label",
+   "today": "Oil, other gases and other",
+   "at": "site/components/mix/Now.tsx:145",
+   "new": "Oil, other gases and the rest",
+   "why": "'Other' twice in one name."
+  },
+  {
+   "where": "the table of months",
+   "kind": "row label",
+   "today": "Not itemized by EIA",
+   "at": "site/components/mix/Now.tsx:52",
+   "new": "Not named by EIA",
+   "why": "Leave the row out where it is zero in every column: two readers asked what it was."
+  },
+  {
+   "where": "The average day",
+   "kind": "heading",
+   "today": "Generation by fuel, by hour: the average day of",
+   "at": "site/components/mix/views.tsx:95",
+   "new": "The average day of {month}, hour by hour",
+   "why": "One idea."
+  },
+  {
+   "where": "The average day",
+   "kind": "heading",
+   "today": "Shares of generation by source",
+   "at": "site/components/mix/views.tsx:114",
+   "new": "What made the electricity in {month}",
+   "why": "The question of the page."
+  },
+  {
+   "where": "The average day",
+   "kind": "heading",
+   "today": "Solar and wind at their peak hour of the average day",
+   "at": "site/components/mix/views.tsx:119",
+   "new": "The hour solar and wind give most",
+   "why": "Shorter."
+  },
+  {
+   "where": "several tables",
+   "kind": "column head",
+   "today": "Days held",
+   "at": "site/components/mix/views.tsx:120",
+   "new": "Days counted",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "How solar changed the day",
+   "kind": "heading",
+   "today": "Net load by hour",
+   "at": "site/components/mix/views.tsx:153",
+   "new": "Demand left after wind and solar, by hour in {month}, each year",
+   "why": "The definition is as short as the term."
+  },
+  {
+   "where": "How solar changed the day",
+   "kind": "heading",
+   "today": "Solar by hour",
+   "at": "site/components/mix/views.tsx:170",
+   "new": "Solar power, by hour in {month}, each year",
+   "why": "As above."
+  },
+  {
+   "where": "the table of How solar changed the day",
+   "kind": "column head",
+   "today": "Net load's midday low, MW",
+   "at": "site/components/mix/views.tsx:186",
+   "new": "Lowest at midday, MW",
+   "why": "The heading has said of what."
+  },
+  {
+   "where": "the table of How solar changed the day",
+   "kind": "column head",
+   "today": "Net load's evening high, MW",
+   "at": "site/components/mix/views.tsx:186",
+   "new": "Highest in the evening, MW",
+   "why": "As above."
+  },
+  {
+   "where": "the table of How solar changed the day",
+   "kind": "column head",
+   "today": "The ramp between them, MW",
+   "at": "site/components/mix/views.tsx:186",
+   "new": "Climb between the two, MW",
+   "why": "What other plants must add in a few hours."
+  },
+  {
+   "where": "Records",
+   "kind": "heading",
+   "today": "the records",
+   "at": "site/components/mix/views.tsx:212",
+   "new": "{place}: its records since {year}",
+   "why": "Since when."
+  },
+  {
+   "where": "The hardest hours",
+   "kind": "heading",
+   "today": "The largest evening ramp of each year, as a share of peak demand",
+   "at": "site/components/mix/views.tsx:313",
+   "new": "The steepest evening climb of each year, percent of peak demand",
+   "why": "Kept in substance; 'ramp' is the trade's."
+  },
+  {
+   "where": "The hardest hours",
+   "kind": "heading",
+   "today": "what each fuel gave in the tightest hours",
+   "at": "site/components/mix/views.tsx:334",
+   "new": "{place}: what each source gave in the hundred hardest hours of {year}",
+   "why": "Says how many, and of what year."
+  },
+  {
+   "where": "The hardest hours",
+   "kind": "heading",
+   "today": "dark, calm stretches, by year",
+   "at": "site/components/mix/views.tsx:339",
+   "new": "{place}: dark, windless stretches, by year",
+   "why": "Calm of what, a reader may ask."
+  },
+  {
+   "where": "The hardest hours, the last table",
+   "kind": "heading",
+   "today": "The seven grids",
+   "at": "site/components/mix/views.tsx:350",
+   "new": "The three grids open here, {year}",
+   "why": "Visitors see three. The count comes from the table."
+  },
+  {
+   "where": "How much each source delivers",
+   "kind": "heading",
+   "today": "Output as a share of installed capacity, by hour",
+   "at": "site/components/mix/views.tsx:377",
+   "new": "Percent of its capacity each source used, by hour, {season} {year}",
+   "why": "The settled word capacity, with its definition on hover."
+  },
+  {
+   "where": "How much each source delivers",
+   "kind": "heading",
+   "today": "Installed capacity by source, by month",
+   "at": "site/components/mix/views.tsx:397",
+   "new": "What was built, by source, month by month",
+   "why": "Plainer."
+  },
+  {
+   "where": "Wind and solar against forecast",
+   "kind": "heading",
+   "today": "forecast a day ahead against actual",
+   "at": "site/components/mix/views.tsx:437",
+   "new": "{place}: {source} as forecast the day before, and as it came",
+   "why": "'Actual' as a noun is the trade's."
+  },
+  {
+   "where": "Wind and solar against forecast",
+   "kind": "heading",
+   "today": "forecast error by month",
+   "at": "site/components/mix/views.tsx:443",
+   "new": "{place}: how far off the forecast was, by month",
+   "why": "As on the first screen of the grid."
+  },
+  {
+   "where": "the table of forecasts",
+   "kind": "column head",
+   "today": "Mean error, MW",
+   "at": "site/components/mix/views.tsx:447",
+   "new": "Forecast less real, MW",
+   "why": "The sum itself: above zero, too much was forecast."
+  },
+  {
+   "where": "the table of forecasts",
+   "kind": "column head",
+   "today": "Mean absolute error, MW",
+   "at": "site/components/mix/views.tsx:447",
+   "new": "Average miss, up or down, MW",
+   "why": "Plainer."
+  },
+  {
+   "where": "the table of forecasts",
+   "kind": "column head",
+   "today": "Error as a share of mean actual",
+   "at": "site/components/mix/views.tsx:447",
+   "new": "Average miss, percent of output",
+   "why": "Plainer."
+  },
+  {
+   "where": "State by state",
+   "kind": "heading",
+   "today": "Net generation by fuel, by year since",
+   "at": "site/components/mix/views.tsx:477",
+   "new": "Electricity made each year since {year}, by source",
+   "why": "Plainer."
+  },
+  {
+   "where": "State by state",
+   "kind": "heading",
+   "today": "shares of net generation",
+   "at": "site/components/mix/views.tsx:482",
+   "new": "{state}: what share each source made",
+   "why": "Plainer."
+  },
+  {
+   "where": "under the nine views",
+   "kind": "heading",
+   "today": "Generation mix, as a table",
+   "at": "site/components/grid/Conditions.tsx:294",
+   "new": "The grids side by side, {date}",
+   "why": "What the table lets one do."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Region",
+   "at": "site/components/grid/Conditions.tsx:299",
+   "new": "Grid",
+   "why": "'Region' is EIA's word for another thing."
+  },
+  {
+   "where": "beside the section's title",
+   "kind": "link",
+   "today": "Method, sources and gaps",
+   "at": "site/components/grid/MixView.tsx:178",
+   "new": "Sources, method and what is missing",
+   "why": "One name for this link on the whole site."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "heading",
+   "today": "The latest hour held",
+   "at": "site/components/grid/RegionViews.tsx:146",
+   "new": "The hour from {hour} on {date}",
+   "why": "The hour in words."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "label",
+   "today": "Net generation",
+   "at": "site/components/grid/RegionViews.tsx:152",
+   "new": "Power being made",
+   "why": "Beside: Power being used (demand)."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "label",
+   "today": "Net imports",
+   "at": "site/components/grid/RegionViews.tsx:153",
+   "new": "Taken in from its neighbors",
+   "why": "As on the first screen; 'Sent out to its neighbors' below zero."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "heading",
+   "today": "Generation by source, hour by hour: the last days",
+   "at": "site/components/grid/RegionViews.tsx:167",
+   "new": "What made the power, hour by hour, {date} to {date}",
+   "why": "Dates in place of 'last'."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "heading",
+   "today": "Year after year: net load by hour in",
+   "at": "site/components/grid/RegionViews.tsx:222",
+   "new": "Demand left after wind and solar, by hour in {month}, each year",
+   "why": "As for a grid."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "button",
+   "today": "Calendar month",
+   "at": "site/components/grid/RegionViews.tsx:223",
+   "new": "Month",
+   "why": "Shorter."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "heading",
+   "today": "The rest of the Mix tab",
+   "at": "site/components/grid/RegionViews.tsx:240",
+   "new": "What we have for grids but not for {region}",
+   "why": "Says what the table lists."
+  }
+ ],
+ "terms": [
+  {
+   "term": "net demand",
+   "means": "the demand left after wind and solar"
+  },
+  {
+   "term": "net generation",
+   "means": "the electricity made, less what the power stations use themselves"
+  },
+  {
+   "term": "capacity",
+   "means": "the most power a plant or battery can deliver at once"
+  },
+  {
+   "term": "hardest hours",
+   "means": "the hundred hours of a year with most demand left after wind and solar"
+  },
+  {
+   "term": "dark, windless hour",
+   "means": "an hour when wind and solar gave under a tenth of what is built"
+  },
+  {
+   "term": "solar farm",
+   "means": "ground covered with solar panels that sells its power to the grid"
+  },
+  {
+   "term": "biomass",
+   "means": "wood, waste and gas from landfills burned to make power"
+  },
+  {
+   "term": "peak demand",
+   "means": "the highest demand of a day, a season or a year"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the Lower 48 is chosen above, and a view is drawn grid by grid",
+   "today": "(the Lower 48 is not a grid of this view)",
+   "at": "site/components/grid/MixView.tsx:164",
+   "new": "{place} is shown: this view exists for single grids only. Choose others below.",
+   "why": "What the visitor sees, then why, then what to do."
+  },
+  {
+   "when": "no hour of the day is published yet",
+   "today": "EIA publishes fuel data a day or more after the hour, and no complete hour is held yet.",
+   "at": "site/components/mix/Now.tsx:67",
+   "new": "not published yet: EIA gives what made the power a day or more after the hour.",
+   "why": "The words show, not only the hover."
+  },
+  {
+   "when": "no whole day in the last nine",
+   "today": "No complete day is held in the last 9 days.",
+   "at": "site/components/mix/Now.tsx:109",
+   "new": "not published: EIA has given no whole day for {place} in the last nine.",
+   "why": "Whose gap it is."
+  },
+  {
+   "when": "a state without months",
+   "today": "No month is held.",
+   "at": "site/components/mix/Now.tsx:140",
+   "new": "We have no months for {state}. Choose another state above.",
+   "why": "The settled words, then the way on."
+  },
+  {
+   "when": "the figures did not load",
+   "today": "The table could not be read just now:",
+   "at": "site/components/grid/MixView.tsx:111",
+   "new": "This part could not be loaded. Reload the page in a minute.",
+   "why": "Today a visitor sees 'working on it' and an error text on hover."
+  },
+  {
+   "when": "California by the hour",
+   "today": "EIA's hourly generation series for California changed on and is not drawn. California's mix from CAISO's own data is in the views beside this one.",
+   "at": "site/components/grid/MixView.tsx:110",
+   "new": "Not shown: EIA's hourly count for California changed on 16 December 2025 and no longer agrees with the state's grid operator. The operator's own count is under The average day.",
+   "why": "Names the view to press."
+  },
+  {
+   "when": "a figure is missing from a table",
+   "today": "This figure is not in the table for this grid and period.",
+   "at": "site/components/mix/views.tsx:31",
+   "new": "we have no figure",
+   "why": "The settled words, in the cell."
+  },
+  {
+   "when": "a year with too many gaps",
+   "today": "is not written for: more than one of its months is missing.",
+   "at": "site/components/grid/MixView.tsx:67",
+   "new": "{year} is left out for {place}: EIA published too little of it.",
+   "why": "'Written' is ours."
+  },
+  {
+   "when": "a month with too many gaps",
+   "today": "is not held for the grids chosen.",
+   "at": "site/components/grid/MixView.tsx:69",
+   "new": "{month} is left out for these grids: too few whole days.",
+   "why": "As above."
+  },
+  {
+   "when": "the average day of a period with too many gaps",
+   "today": "holds no: a month is written when at least 90 percent of its days are complete, a year when at most one month is missing.",
+   "at": "site/components/mix/views.tsx:98",
+   "new": "{period} is left out for {place}. A month needs nine days in ten complete, a year eleven months. Choose another period above.",
+   "why": "The rule kept, and the way on."
+  },
+  {
+   "when": "the views by grid stay closed under State by state",
+   "today": "This view is by state: EIA's record since 2001 is not kept by grid.",
+   "at": "site/lib/mixpage.ts:40",
+   "new": "EIA's record since 2001 is by state, not by grid. Choose states below.",
+   "why": "What to do."
+  },
+  {
+   "when": "a record that cannot be ranked",
+   "today": "The grid's file reports nothing to rank for this record",
+   "at": "site/components/mix/views.tsx:210",
+   "new": "no record: {place} does not report this source",
+   "why": "Short enough for the cell."
+  },
+  {
+   "when": "a season with too few hours",
+   "today": "a season needs at least 60 held hours in every hour of the day.",
+   "at": "site/components/mix/views.tsx:379",
+   "new": "{season} {year} has too few published hours. Choose another season or year above.",
+   "why": "The count of sixty stays in the method."
+  },
+  {
+   "when": "grids with no forecast, New York and New England",
+   "today": "No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026).",
+   "at": "site/components/mix/views.tsx:413",
+   "new": "We have no forecasts for this grid: no public file was found when we looked on 6 October 2026.",
+   "why": "Shown as words; today 'not held yet' with the reason on hover."
+  },
+  {
+   "when": "a grid with no forecast, the central plains",
+   "today": "SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look.",
+   "at": "site/components/mix/views.tsx:415",
+   "new": "We have no forecasts for the central plains: they were not where we looked on 6 October 2026.",
+   "why": "'Working on it' promises; an error number tells a visitor nothing."
+  },
+  {
+   "when": "a grid with no forecast, the Mid-Atlantic",
+   "today": "PJM publishes its data under a license and an account the ERW does not hold.",
+   "at": "site/components/mix/views.tsx:417",
+   "new": "we need a license",
+   "why": "The settled words; today 'licensed source needed'."
+  },
+  {
+   "when": "a source a state does not have",
+   "today": "EIA lists no generation of this fuel in this state that year.",
+   "at": "site/components/mix/views.tsx:485",
+   "new": "none that year",
+   "why": "Nothing is missing here: the state made none by EIA's list."
+  },
+  {
+   "when": "the table of grids, a grid without the day",
+   "today": "no data for this day",
+   "at": "site/components/grid/Conditions.tsx:319",
+   "new": "not published for this day",
+   "why": "Whose gap it is."
+  },
+  {
+   "when": "the fold under that table",
+   "today": "Share of the day's net generation (MWh) by fuel.",
+   "at": "site/components/grid/Conditions.tsx:329",
+   "new": "Percent of the electricity made that day. A blank means the grid reports no such source.",
+   "why": "Two sentences in place of a note."
+  },
+  {
+   "when": "a region without its file",
+   "today": "not built yet",
+   "at": "site/components/grid/RegionViews.tsx:105",
+   "new": "We have no figures yet on what made {region}'s power. Its demand is on this page, and single grids have both.",
+   "why": "'Not built yet' reads as a site under construction."
+  },
+  {
+   "when": "a region, months left out",
+   "today": "of the months from are not held",
+   "at": "site/components/grid/RegionViews.tsx:188",
+   "new": "{n} of {m} months are left out: fewer than nine days in ten were published whole.",
+   "why": "One line; the months stay on hover."
+  }
+ ],
+ "uses": [
+  {
+   "word": "mix",
+   "means_here": "what a grid's power is made from",
+   "at": "site/components/grid/MixView.tsx:177",
+   "quote": "Energy mix"
+  },
+  {
+   "word": "net load",
+   "means_here": "the demand left after wind and solar",
+   "at": "site/components/mix/views.tsx:153",
+   "quote": "Net load by hour"
+  },
+  {
+   "word": "source",
+   "means_here": "what the power is made from",
+   "at": "site/components/mix/views.tsx:115",
+   "quote": "head={[\"Source\""
+  },
+  {
+   "word": "fuel",
+   "means_here": "the same thing, sun and water included",
+   "at": "site/components/mix/views.tsx:95",
+   "quote": "Generation by fuel, by hour"
+  },
+  {
+   "word": "Fuel group",
+   "means_here": "the same thing again",
+   "at": "site/components/mix/Now.tsx:182",
+   "quote": "Fuel group"
+  },
+  {
+   "word": "Region",
+   "means_here": "a grid operator's area, or the Lower 48",
+   "at": "site/components/grid/Conditions.tsx:299",
+   "quote": "Region"
+  },
+  {
+   "word": "peak",
+   "means_here": "the highest hour of demand of the average day",
+   "at": "site/components/grid/MixView.tsx:78",
+   "quote": "Share of peak"
+  },
+  {
+   "word": "peak",
+   "means_here": "the hour a source gives most",
+   "at": "site/components/mix/views.tsx:119",
+   "quote": "Solar and wind at their peak hour of the average day"
+  },
+  {
+   "word": "ramp",
+   "means_here": "how much demand left after wind and solar climbs toward the evening",
+   "at": "site/components/mix/views.tsx:186",
+   "quote": "The ramp between them, MW"
+  },
+  {
+   "word": "availability",
+   "means_here": "output as a share of what is built",
+   "at": "site/lib/mixpage.ts:11",
+   "quote": "Availability by source"
+  },
+  {
+   "word": "latest day",
+   "means_here": "a day about two days before the visit",
+   "at": "site/components/grid/MixView.tsx:137",
+   "quote": "the latest day EIA has published, so far"
+  },
+  {
+   "word": "Now",
+   "means_here": "the last published week",
+   "at": "site/lib/mixpage.ts:10",
+   "quote": "Now and by state"
+  },
+  {
+   "word": "Other",
+   "means_here": "every source EIA does not name, with storage added; it can fall below zero",
+   "at": "site/components/mix/Now.tsx:35",
+   "quote": "label: \"Other\""
+  },
+  {
+   "word": "not held yet",
+   "means_here": "one of six ways this section says a figure is missing: also not drawn, not held, not built yet, working on it, licensed source needed",
+   "at": "site/components/mix/Now.tsx:20",
+   "quote": "not held yet"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "A second title, nine more tabs and a second list of grids begin here, and the best of it, your own state since 2001, is the ninth tab."
+ },
+ "doubts": [
+  "/grid and /grid?view=mix are one page: the tab is the one that opens. Its frame and first blocks are in grid_us48.json; this file has the section below them. Where one title is wanted for both, take the one in grid_us48.",
+  "The title 'What makes US electricity' is for the section heading of the Lower 48. For Texas: What makes Texas electricity; for the central plains, the electricity of the central plains.",
+  "Records of the Texas grid are false in part (numbers review, C1003-31). The view should stay closed for Texas until they are mended.",
+  "California's row in the table of grids shows the very count the page withholds elsewhere (numbers review, C1003-33). The words cannot mend that.",
+  "The chart of seven days shows red blocks below zero on every read. If they stay, one line is needed: Below zero: storage taking power in, or an hour EIA later corrects.",
+  "Label State by state: today's opening view also has a list of states. If both stay, the months could move under State by state."
+ ]
+}

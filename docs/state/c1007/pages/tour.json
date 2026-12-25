@@ -1,0 +1,148 @@
+{
+ "page": "/tour",
+ "name": "The tour",
+ "code": [
+  "site/app/tour/page.tsx",
+  "site/app/tour/TourBar.tsx",
+  "site/lib/tour.ts"
+ ],
+ "data": [
+  "site/data/states/us.json",
+  "the page itself reads no data: its stops are written in site/lib/tour.ts"
+ ],
+ "question": "I know little about US energy: where do I start, and how long will it take?",
+ "menu": {
+  "today": "The tour",
+  "new": "The tour"
+ },
+ "title": {
+  "today": "The tour",
+  "at": "site/app/tour/page.tsx:20",
+  "new": "A ten-minute tour of US energy"
+ },
+ "line": {
+  "today": "16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page.",
+  "at": "site/app/tour/page.tsx:22",
+  "new": "Natural gas made 41.0 percent of US electricity in the twelve months to October 2026; see in ten minutes what that costs, who uses it and what is being built.",
+  "template": "{largest_source} made {share} percent of US electricity in the twelve months to {month}; see in ten minutes what that costs, who uses it and what is being built.",
+  "figures": [
+   {
+    "text": "41.0",
+    "file": "site/data/states/us.json",
+    "expr": "d['generation']['last12']['share_pct']['natural_gas']",
+    "raw": 41.04,
+    "date": "October 2026",
+    "date_expr": "d['generation']['last12']['to']",
+    "how": "Stands in the file as it is: the share of natural gas in the electricity made in the United States over twelve months, the same figure the States page draws (EIA, Electric Power Monthly). The tour has no data of its own; this is the figure a newcomer needs first."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press Start the tour: each stop names one thing to look for, then opens the page where it is."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "The tour",
+   "at": "site/app/tour/page.tsx:12",
+   "new": "A ten-minute tour of US energy",
+   "why": "In a search result 'The tour' says neither of what nor how long."
+  },
+  {
+   "where": "under the first instruction, above the list of stops",
+   "kind": "button",
+   "today": "Start the tour",
+   "at": "site/app/tour/page.tsx:38",
+   "new": "Start the tour",
+   "why": "Kept, and moved: it stands under sixteen paragraphs today, and a stranger found it only after reading them all."
+  },
+  {
+   "where": "under the row of bars",
+   "kind": "label",
+   "today": "{n} stops",
+   "at": "site/app/tour/TourBar.tsx:23",
+   "new": "{n} stops, about {minutes} minutes",
+   "why": "The row of blank bars looked like something that had not loaded. This says what they are; the bars themselves are better left off this first page."
+  },
+  {
+   "where": "on each bar",
+   "kind": "hover",
+   "today": "Stop {i + 1}: {s.title}",
+   "at": "site/app/tour/TourBar.tsx:17",
+   "new": "Stop {n}: {title}",
+   "why": "Kept, and shown on pointing as well as read aloud."
+  },
+  {
+   "where": "the list of stops",
+   "kind": "link",
+   "today": "{n}. {title}",
+   "at": "site/app/tour/page.tsx:30",
+   "new": "{n}. {title}",
+   "why": "Kept. The new titles stand in tour_stop.json."
+  },
+  {
+   "where": "the list of stops",
+   "kind": "label",
+   "today": "about {n} seconds",
+   "at": "site/app/tour/page.tsx:31",
+   "new": "about {n} seconds",
+   "why": "Kept: the kindest words on the page."
+  },
+  {
+   "where": "under the list",
+   "kind": "link",
+   "today": "After the tour: the home page shows the five groups of tools, and data and methods says how every number is built.",
+   "at": "site/app/tour/page.tsx:41",
+   "new": "Afterwards: the home page has every tool, Data and methods every source.",
+   "why": "Shorter, and it promises what the two pages hold."
+  }
+ ],
+ "terms": [
+  {
+   "term": "natural gas",
+   "means": "a fuel from underground, burned for heat and to make electricity"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the page of a stop is still shut",
+   "today": "in review",
+   "at": "site/components/SiteLink.tsx:58",
+   "new": "not open yet",
+   "why": "As on every shut link (shared.json). Better still: leave a stop out of the list until its page opens."
+  }
+ ],
+ "uses": [
+  {
+   "word": "the three tools",
+   "means_here": "what a battery earns, what a generator earns, what a datacenter pays: the first three stops",
+   "at": "site/app/tour/page.tsx:22",
+   "quote": "the three tools, the grid, research, the price board and the daily digest"
+  },
+  {
+   "word": "stop",
+   "means_here": "one page of the tour, which leads to one page of the site",
+   "at": "site/app/tour/page.tsx:22",
+   "quote": "stops through the Energy Research Warehouse for a first visit"
+  },
+  {
+   "word": "groups",
+   "means_here": "the menus of the site (Economics, Grid, and so on)",
+   "at": "site/app/tour/page.tsx:41",
+   "quote": "shows the five groups of tools"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "A stranger read a paragraph listing sixteen things and sixteen blank bars before finding the button. The new top is a title that says how long, one fact to carry away, and the button."
+ },
+ "doubts": [
+  "The Digest is a stop today (number 7) and stays shut. It must leave the list on the day; the count and the minutes then change by themselves (15 stops, still about ten minutes: 565 seconds).",
+  "'Ten-minute' in the title is worked out from the stops' seconds (MINUTES in site/lib/tour.ts) and must follow them.",
+  "The definition of natural gas is this file's own: no other page has needed one.",
+  "If the tour's first page may show one picture, the States page's chart of what makes US electricity is the one this sentence speaks of."
+ ]
+}

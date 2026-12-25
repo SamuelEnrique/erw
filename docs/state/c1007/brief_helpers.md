@@ -38,7 +38,7 @@ ERW speaks as an institution of record: **authoritative, plain, warm, a little d
 - No hype, no filler, no clever titles, no exclamation mark, no rhetorical question on the page, no "explore", "discover", "insights", "at a glance", "not just X but Y", no lists of three for rhythm, no sentence that would fit any website.
 - **No em dash anywhere, in any file.** Do not type one, and do not type its escape either. Use a comma, a colon or a period.
 - Never begin by talking about the page ("This page shows", "Here you can"). Begin with the subject.
-- Say what a figure is. "Texas batteries could have earned at most ..., had every price been known in advance" is honest; "batteries earned" is not, when it is worked out with perfect foresight.
+- Say what a figure is. "A Texas battery could have earned ..., had every price been known in advance" is honest; "batteries earned" is not, and nor is "at most" or "the most": a finer model earns about 9 percent more (docs/methods/battery_earns_algorithm.md, 4.11).
 - ERW never says what will happen, what to buy, or why something happened unless its source does.
 - US spelling (color, gray, neighbor, canceled). "Datacenter" is one word. Power is in MW, energy in MWh, prices in USD.
 - In a sentence: "22 December 2026", "September 2026", "USD 43.54 per megawatt-hour", "25.3 percent". Never a code (`HB_HUBAVG`, `eia860m`, `TH_SP15_GEN-APND`): say "the Texas average", "Southern California".

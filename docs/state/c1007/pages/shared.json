@@ -1,0 +1,1320 @@
+{
+ "page": "every page",
+ "name": "The header, the menu, the footer and the pieces every page shares",
+ "code": [
+  "site/app/layout.tsx",
+  "site/lib/pages.ts",
+  "site/components/Nav.tsx",
+  "site/components/SiteLink.tsx",
+  "site/components/tool/ToolPage.tsx",
+  "site/components/tool/DecisionsBlock.tsx",
+  "site/components/tool/TableDownloads.tsx",
+  "site/components/tool/TableLicenses.tsx",
+  "site/components/tool/HeldRows.tsx",
+  "site/components/tool/InReview.tsx",
+  "site/components/tool/SeriesChart.tsx",
+  "site/components/tool/GroupedBars.tsx",
+  "site/components/tool/BarsHover.tsx",
+  "site/components/tool/Tabs.tsx",
+  "site/components/tool/PriceYearsChoice.tsx",
+  "site/components/look/SentenceInputs.tsx",
+  "site/components/look/WarehouseCounts.tsx",
+  "site/components/look/YearBars.tsx",
+  "site/components/decisions/ScenarioBlock.tsx",
+  "site/components/TimeChart.tsx",
+  "site/components/svgchart.tsx",
+  "site/components/InlineSpark.tsx",
+  "site/components/NoData.tsx",
+  "site/components/Cite.tsx",
+  "site/components/Related.tsx",
+  "site/components/CopyLine.tsx",
+  "site/components/AskErcotLink.tsx",
+  "site/components/CaisoBreakNote.tsx",
+  "site/components/CaisoMixWithheld.tsx",
+  "site/components/ask/AskPanel.tsx",
+  "site/components/ask/AnswerSources.tsx",
+  "site/lib/license.ts",
+  "site/lib/tiers.ts",
+  "site/lib/glossary.ts",
+  "site/lib/supabase.ts"
+ ],
+ "data": [],
+ "question": "What is this site, and where do I find what I came for?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "ERW",
+  "at": "site/app/layout.tsx:16",
+  "new": "Energy Research Warehouse"
+ },
+ "line": {
+  "today": "The live, citable record of the US energy system: prices, flows, projects, deals and policy across power, gas, oil, nuclear, renewables, storage and transmission.",
+  "at": "site/app/layout.tsx:19",
+  "new": "The live, citable record of the US energy system: what power, gas and oil cost, how electricity is made and used, and what is being built.",
+  "template": "",
+  "figures": []
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Point at a word with a dotted line under it, and its meaning appears."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab, on a page with no title of its own",
+   "kind": "browser tab",
+   "today": "ERW",
+   "at": "site/app/layout.tsx:16",
+   "new": "Energy Research Warehouse",
+   "why": "To many readers ERW means enhanced rock weathering, and to the rest it means nothing."
+  },
+  {
+   "where": "the browser's tab, and the title a search engine prints, on every page",
+   "kind": "browser tab",
+   "today": "{title} | ERW",
+   "at": "site/app/layout.tsx:16",
+   "new": "{the page's title} | Energy Research Warehouse",
+   "why": "The page's own new title comes first, then the name in full. This is what a search engine shows."
+  },
+  {
+   "where": "the first stop for a reader who uses the keyboard",
+   "kind": "link",
+   "today": "Skip to content",
+   "at": "site/app/layout.tsx:33",
+   "new": "Skip to content",
+   "why": "Kept: the words those readers know from every site."
+  },
+  {
+   "where": "the mark at the top left, read aloud",
+   "kind": "link",
+   "today": "ERW, home",
+   "at": "site/app/layout.tsx:39",
+   "new": "Energy Research Warehouse, home page",
+   "why": "Three letters read aloud say nothing."
+  },
+  {
+   "where": "the menu at the top, read aloud",
+   "kind": "label",
+   "today": "Site",
+   "at": "site/components/Nav.tsx:60",
+   "new": "Main menu",
+   "why": "Says what it is."
+  },
+  {
+   "where": "the groups of the menu",
+   "kind": "menu",
+   "today": "Economics, Grid, Infrastructure, Analysis, Games, About",
+   "at": "site/lib/pages.ts:43",
+   "new": "Economics, Grid, Infrastructure, Analysis, Games, About",
+   "why": "Kept: decided by Samuel."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Price board",
+   "at": "site/lib/pages.ts:46",
+   "new": "Price board",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Prices",
+   "at": "site/lib/pages.ts:48",
+   "new": "Power prices",
+   "why": "As in prices.json, which says why."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Supply and trade",
+   "at": "site/lib/pages.ts:51",
+   "new": "Supply and trade",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Severance tax",
+   "at": "site/lib/pages.ts:55",
+   "new": "Severance tax",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Local impact",
+   "at": "site/lib/pages.ts:58",
+   "new": "Local impact",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics",
+   "kind": "link",
+   "today": "Energy equities",
+   "at": "site/lib/pages.ts:63",
+   "new": "Energy company shares",
+   "why": "The page stays shut. 'Equities' is a trader's word."
+  },
+  {
+   "where": "the menu, Economics: the heading over its last names",
+   "kind": "heading",
+   "today": "Infrastructure Economics",
+   "at": "site/lib/pages.ts:66",
+   "new": "Project costs and earnings",
+   "why": "It stands beside a group named Infrastructure and is read as the same thing. What it holds: what batteries and plants earn, what a datacenter pays."
+  },
+  {
+   "where": "the menu, Economics, under Project costs and earnings",
+   "kind": "link",
+   "today": "Batteries",
+   "at": "site/lib/pages.ts:68",
+   "new": "Batteries",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics, under Project costs and earnings",
+   "kind": "link",
+   "today": "Generators",
+   "at": "site/lib/pages.ts:70",
+   "new": "Power plants",
+   "why": "As in seller.json, which says why."
+  },
+  {
+   "where": "the menu, Economics, under Project costs and earnings",
+   "kind": "link",
+   "today": "Datacenters",
+   "at": "site/lib/pages.ts:71",
+   "new": "Datacenters",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics, under Project costs and earnings",
+   "kind": "link",
+   "today": "What a battery saves a customer",
+   "at": "site/lib/pages.ts:74",
+   "new": "What a battery saves a customer",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Economics, under Project costs and earnings",
+   "kind": "link",
+   "today": "The shoulder hours",
+   "at": "site/lib/pages.ts:77",
+   "new": "The evening hours",
+   "why": "The page stays shut. 'Shoulder' means nothing outside a control room."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "The grid",
+   "at": "site/lib/pages.ts:89",
+   "new": "The grid",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Grid conditions",
+   "at": "site/lib/pages.ts:91",
+   "new": "Grid conditions",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Congestion",
+   "at": "site/lib/pages.ts:92",
+   "new": "Congestion",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Demand growth",
+   "at": "site/lib/pages.ts:95",
+   "new": "Demand growth",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Forecast",
+   "at": "site/lib/pages.ts:97",
+   "new": "Forecast",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Industry",
+   "at": "site/lib/pages.ts:98",
+   "new": "Industry",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Curtailment",
+   "at": "site/lib/pages.ts:99",
+   "new": "Curtailment",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Grid",
+   "kind": "link",
+   "today": "Spare power",
+   "at": "site/lib/pages.ts:101",
+   "new": "Spare power",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Project map",
+   "at": "site/lib/pages.ts:112",
+   "new": "Project map",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Datacenter tracker",
+   "at": "site/lib/pages.ts:113",
+   "new": "Datacenter tracker",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Storage",
+   "at": "site/lib/pages.ts:116",
+   "new": "Storage",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Deals",
+   "at": "site/lib/pages.ts:118",
+   "new": "Deals",
+   "why": "Kept. The page stays shut."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Companies",
+   "at": "site/lib/pages.ts:120",
+   "new": "Companies",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure",
+   "kind": "link",
+   "today": "Capital flows",
+   "at": "site/lib/pages.ts:122",
+   "new": "Money raised",
+   "why": "The page stays shut. 'Capital flows' reads as money crossing borders."
+  },
+  {
+   "where": "the menu, Infrastructure: the heading over its last names",
+   "kind": "heading",
+   "today": "States and authorities",
+   "at": "site/lib/pages.ts:127",
+   "new": "By state and place",
+   "why": "'Authorities' reads as governments; these are the bodies that balance a grid."
+  },
+  {
+   "where": "the menu, Infrastructure, under By state and place",
+   "kind": "link",
+   "today": "States",
+   "at": "site/lib/pages.ts:129",
+   "new": "States",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure, under By state and place",
+   "kind": "link",
+   "today": "Queues by place",
+   "at": "site/lib/pages.ts:130",
+   "new": "Queues by place",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Infrastructure, under By state and place",
+   "kind": "link",
+   "today": "Batteries by place",
+   "at": "site/lib/pages.ts:131",
+   "new": "Batteries by place",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Analysis",
+   "kind": "link",
+   "today": "Research",
+   "at": "site/lib/pages.ts:140",
+   "new": "Research",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Analysis",
+   "kind": "link",
+   "today": "Ask",
+   "at": "site/lib/pages.ts:141",
+   "new": "Ask",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Analysis",
+   "kind": "link",
+   "today": "Events",
+   "at": "site/lib/pages.ts:142",
+   "new": "Events",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Analysis",
+   "kind": "link",
+   "today": "Policy",
+   "at": "site/lib/pages.ts:143",
+   "new": "Policy",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Analysis",
+   "kind": "link",
+   "today": "AI energy use",
+   "at": "site/lib/pages.ts:147",
+   "new": "AI energy use",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Games",
+   "kind": "link",
+   "today": "Home battery game",
+   "at": "site/lib/pages.ts:158",
+   "new": "Home battery game",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Games",
+   "kind": "link",
+   "today": "The tour",
+   "at": "site/lib/pages.ts:161",
+   "new": "The tour",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Games",
+   "kind": "link",
+   "today": "What is on a bill",
+   "at": "site/lib/pages.ts:163",
+   "new": "What is on a bill",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Games",
+   "kind": "link",
+   "today": "Problem sets",
+   "at": "site/lib/pages.ts:165",
+   "new": "Problem sets",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, Games",
+   "kind": "link",
+   "today": "The EV game",
+   "at": "site/lib/pages.ts:167",
+   "new": "The EV game",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, About",
+   "kind": "link",
+   "today": "Data and methods",
+   "at": "site/lib/pages.ts:174",
+   "new": "Data and methods",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, About",
+   "kind": "link",
+   "today": "About",
+   "at": "site/lib/pages.ts:175",
+   "new": "About",
+   "why": "Kept."
+  },
+  {
+   "where": "the menu, About",
+   "kind": "link",
+   "today": "Terms",
+   "at": "site/lib/pages.ts:176",
+   "new": "Terms",
+   "why": "Kept."
+  },
+  {
+   "where": "a link to a page that is still shut",
+   "kind": "label",
+   "today": "in review",
+   "at": "site/components/SiteLink.tsx:58",
+   "new": "not open yet",
+   "why": "'In review' says what we are doing; the reader wants to know whether the link works."
+  },
+  {
+   "where": "the foot of every page",
+   "kind": "text",
+   "today": "Every number on this site is read from the ERW tables and names the table it came from. Public tables only.",
+   "at": "site/app/layout.tsx:52",
+   "new": "Every number here names the public source it came from.",
+   "why": "The promise is the source, not our tables. 'Public tables only' answers a question no visitor has."
+  },
+  {
+   "where": "the foot of every page",
+   "kind": "link",
+   "today": "Data and methods, Terms, Privacy",
+   "at": "site/app/layout.tsx:48",
+   "new": "Data and methods, Terms, Privacy",
+   "why": "Kept."
+  },
+  {
+   "where": "the small i beside a title or a label, read aloud",
+   "kind": "hint",
+   "today": "About {label}",
+   "at": "site/components/tool/ToolPage.tsx:34",
+   "new": "What this means: {label}",
+   "why": "'About' is also a page of the menu."
+  },
+  {
+   "where": "under a page's choices, once one has been changed",
+   "kind": "link",
+   "today": "Reset to the defaults: {defaults}",
+   "at": "site/components/tool/ToolPage.tsx:119",
+   "new": "Reset to {the first choices, in words}",
+   "why": "'Defaults' is a programmer's word; the choices themselves say more."
+  },
+  {
+   "where": "beside one choice, once it has been changed",
+   "kind": "button",
+   "today": "Reset",
+   "at": "site/components/tool/ParamChoice.tsx:26",
+   "new": "Reset",
+   "why": "Kept."
+  },
+  {
+   "where": "beside menus that act by themselves; needed only when a browser runs no scripts",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/components/look/SentenceInputs.tsx:38",
+   "new": "Show",
+   "why": "Kept, but hidden when scripts run: readers thought they had to press it."
+  },
+  {
+   "where": "the foot of a page",
+   "kind": "text",
+   "today": "Source: ERW tables {names}.",
+   "at": "site/components/tool/ToolPage.tsx:175",
+   "new": "Source: {publisher}, {name of its report}",
+   "why": "A visitor can check a publisher's report. The names of our tables are for those who download them, and stand beside the download."
+  },
+  {
+   "where": "the foot of a page",
+   "kind": "fold",
+   "today": "Decisions on this page",
+   "at": "site/app/cost-of-power/page.tsx:475",
+   "new": "Choices we made on this page",
+   "why": "A decision could be a regulator's or the reader's. This says whose it is."
+  },
+  {
+   "where": "the foot of a page",
+   "kind": "fold",
+   "today": "Decisions on this page (each with its default and its source on hover)",
+   "at": "site/app/curtailment/page.tsx:404",
+   "new": "Choices we made on this page",
+   "why": "One name on every page. The small i beside each line says for itself that there is more."
+  },
+  {
+   "where": "beside each choice we made",
+   "kind": "hint",
+   "today": "this choice's default and source",
+   "at": "site/components/tool/DecisionsBlock.tsx:22",
+   "new": "What we use, and why",
+   "why": "Plainer."
+  },
+  {
+   "where": "inside that hint",
+   "kind": "label",
+   "today": "Default:",
+   "at": "site/components/tool/DecisionsBlock.tsx:23",
+   "new": "We use:",
+   "why": "'Default' reads as a debt not paid on a page about money."
+  },
+  {
+   "where": "inside that hint",
+   "kind": "label",
+   "today": "Source:",
+   "at": "site/components/tool/DecisionsBlock.tsx:24",
+   "new": "Source:",
+   "why": "Kept."
+  },
+  {
+   "where": "wherever a page leads to its method",
+   "kind": "link",
+   "today": "the method note",
+   "at": "site/components/tool/HeldRows.tsx:27",
+   "new": "how this was worked out",
+   "why": "Says what the reader finds there. Ask keeps its own: How answers are made."
+  },
+  {
+   "where": "the line of downloads",
+   "kind": "label",
+   "today": "Download the tables:",
+   "at": "site/components/tool/TableDownloads.tsx:26",
+   "new": "Download the data:",
+   "why": "The visitor came for the data, not for a table."
+  },
+  {
+   "where": "the line of downloads",
+   "kind": "link",
+   "today": "every public table is on Data and methods",
+   "at": "site/components/tool/TableDownloads.tsx:31",
+   "new": "the rest of our data is on Data and methods",
+   "why": "In step with the label."
+  },
+  {
+   "where": "the line of downloads",
+   "kind": "link",
+   "today": "CSV, Python, Stata, R",
+   "at": "site/components/tool/TableDownloads.tsx:45",
+   "new": "Spreadsheet (CSV), Python, Stata, R",
+   "why": "Most visitors want the first and do not know its name."
+  },
+  {
+   "where": "the line of downloads, for data too large for this site",
+   "kind": "label",
+   "today": "on Redivis",
+   "at": "site/components/tool/TableDownloads.tsx:51",
+   "new": "not released yet",
+   "why": "The link leads to a data library where our first release is not open, so a visitor finds nothing there. It can come back on the day of that release."
+  },
+  {
+   "where": "on those words",
+   "kind": "hover",
+   "today": "Not in the site's live set: on Redivis, version 1 pending release",
+   "at": "site/components/tool/TableDownloads.tsx:51",
+   "new": "Too large for this site; it will be in the public data library Redivis",
+   "why": "Says why and where, in words a visitor has."
+  },
+  {
+   "where": "above the list of a page's data",
+   "kind": "label",
+   "today": "Tables read, with their licenses:",
+   "at": "site/components/tool/TableLicenses.tsx:14",
+   "new": "Data used here, and what its publishers allow:",
+   "why": "'License' alone is a lawyer's word."
+  },
+  {
+   "where": "beside data anyone may use",
+   "kind": "label",
+   "today": "public",
+   "at": "site/lib/license.ts:180",
+   "new": "public",
+   "why": "Kept: the legal word, and the short one."
+  },
+  {
+   "where": "beside data some of which waits for permission",
+   "kind": "label",
+   "today": "held for {grids}: license needed",
+   "at": "site/lib/license.ts:181",
+   "new": "{New York (NYISO)}: we need a license",
+   "why": "'Held' reads as 'we have it', which is the one thing the visitor cannot use."
+  },
+  {
+   "where": "beside data that waits for permission",
+   "kind": "label",
+   "today": "held: license needed",
+   "at": "site/lib/license.ts:182",
+   "new": "we need a license",
+   "why": "The settled words alone."
+  },
+  {
+   "where": "a row of tabs, read aloud",
+   "kind": "label",
+   "today": "{t.name}: tabs",
+   "at": "site/components/tool/Tabs.tsx:11",
+   "new": "{name}: choose a view",
+   "why": "Says what the tabs do."
+  },
+  {
+   "where": "above a chart",
+   "kind": "switch",
+   "today": "Chart; Table",
+   "at": "site/components/tool/SeriesChart.tsx:203",
+   "new": "Chart; Table",
+   "why": "Kept."
+  },
+  {
+   "where": "above a chart",
+   "kind": "switch",
+   "today": "Linear; Log; Adjusted",
+   "at": "site/components/tool/SeriesChart.tsx:36",
+   "new": "Even scale; Log scale; Tallest bar cut short",
+   "why": "An investor and an engineer asked for the word they know, log; the other two are said in plain words, and each has its hover."
+  },
+  {
+   "where": "on Even scale",
+   "kind": "hover",
+   "today": "every value to one scale",
+   "at": "site/components/tool/SeriesChart.tsx:36",
+   "new": "Twice as tall means twice as much",
+   "why": "What the reader's eye assumes, said."
+  },
+  {
+   "where": "on Log scale",
+   "kind": "hover",
+   "today": "base 10: equal steps are equal ratios; drawn only when every value is above zero",
+   "at": "site/components/tool/SeriesChart.tsx:37",
+   "new": "Each step up is ten times the one below: small bars can be read",
+   "why": "Says why anyone would choose it."
+  },
+  {
+   "where": "on Tallest bar cut short",
+   "kind": "hover",
+   "today": "a period more than 2.5 times the next is drawn to the top of the scale with a break and its value written",
+   "at": "site/components/tool/SeriesChart.tsx:38",
+   "new": "A bar far taller than the rest is cut and its value written in",
+   "why": "The rule of 2.5 times belongs in the method."
+  },
+  {
+   "where": "under a striped bar",
+   "kind": "label",
+   "today": "Incomplete period",
+   "at": "site/components/tool/SeriesChart.tsx:96",
+   "new": "Part of the period only",
+   "why": "'Incomplete' sounds like a fault; the year is simply not over, or some months are missing."
+  },
+  {
+   "where": "under a striped bar of a year",
+   "kind": "label",
+   "today": "Incomplete year",
+   "at": "site/components/tool/GroupedBars.tsx:60",
+   "new": "Part of the year only",
+   "why": "As above."
+  },
+  {
+   "where": "the key of a chart with striped bars",
+   "kind": "label",
+   "today": "{partialWords}: hatched",
+   "at": "site/components/tool/SeriesChart.tsx:247",
+   "new": "Striped: {part of the year only}",
+   "why": "'Hatched' is a draftsman's word."
+  },
+  {
+   "where": "a chart by the hour, under its axis",
+   "kind": "text",
+   "today": "",
+   "at": "",
+   "new": "Times are in UTC, the world's standard clock",
+   "why": "New. The hours on the axis carry no mark at all, and a reader in Texas is wrong by six hours (row C1003-35). Local time would be better still."
+  },
+  {
+   "where": "under a table of many rows",
+   "kind": "label",
+   "today": "Rows {a} to {b} of {n}.",
+   "at": "site/components/TimeChart.tsx:276",
+   "new": "Rows {a} to {b} of {n}",
+   "why": "Kept."
+  },
+  {
+   "where": "under a table of many rows",
+   "kind": "button",
+   "today": "Earlier",
+   "at": "site/components/TimeChart.tsx:277",
+   "new": "Earlier",
+   "why": "Kept."
+  },
+  {
+   "where": "under a table of many rows",
+   "kind": "button",
+   "today": "Later",
+   "at": "site/components/TimeChart.tsx:278",
+   "new": "Later",
+   "why": "Kept."
+  },
+  {
+   "where": "a bar chart, read aloud",
+   "kind": "label",
+   "today": "Bar chart: the left and right arrows read each group's figures; Escape hides them",
+   "at": "site/components/tool/BarsHover.tsx:44",
+   "new": "Bar chart. The left and right arrow keys read each bar; Escape closes.",
+   "why": "Shorter to hear."
+  },
+  {
+   "where": "a chart of years, under it",
+   "kind": "text",
+   "today": "Arrow keys read each year.",
+   "at": "site/components/look/YearBars.tsx:157",
+   "new": "The arrow keys read each year.",
+   "why": "A small word that makes it a sentence."
+  },
+  {
+   "where": "a chart of years, the year not yet over",
+   "kind": "label",
+   "today": "{year}, to date",
+   "at": "site/components/look/YearBars.tsx:54",
+   "new": "{year} so far",
+   "why": "Plainer."
+  },
+  {
+   "where": "a chart of years, on a year with months missing",
+   "kind": "hover",
+   "today": "{n} of 12 months held",
+   "at": "site/components/look/YearBars.tsx:145",
+   "new": "{n} of its twelve months",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "the same chart as a table",
+   "kind": "column heads",
+   "today": "Year, Months held",
+   "at": "site/components/look/YearBars.tsx:213",
+   "new": "Year, Months counted",
+   "why": "As above."
+  },
+  {
+   "where": "a tiny line of a price's history that cannot be drawn",
+   "kind": "label",
+   "today": "fewer than 2 days",
+   "at": "site/components/InlineSpark.tsx:17",
+   "new": "too few days to draw",
+   "why": "Says why there is no line."
+  },
+  {
+   "where": "the menu of price years, its first choice",
+   "kind": "menu",
+   "today": "The last twelve months (default)",
+   "at": "site/components/tool/PriceYearsChoice.tsx:19",
+   "new": "The twelve months to {month}",
+   "why": "The month says it; 'default' says nothing."
+  },
+  {
+   "where": "two scenarios side by side, the bars of what matters most",
+   "kind": "label",
+   "today": "Lowered by the step; Raised by the step",
+   "at": "site/components/decisions/ScenarioBlock.tsx:125",
+   "new": "Set a little lower; Set a little higher",
+   "why": "'The step' was explained nowhere near it."
+  },
+  {
+   "where": "the same chart as a table",
+   "kind": "column heads",
+   "today": "Assumption, Step",
+   "at": "site/components/decisions/ScenarioBlock.tsx:167",
+   "new": "Setting, Change tried",
+   "why": "As above."
+  },
+  {
+   "where": "two scenarios on a phone, read aloud",
+   "kind": "label",
+   "today": "The scenario in view",
+   "at": "site/components/decisions/ScenarioBlock.tsx:227",
+   "new": "The scenario you are looking at",
+   "why": "Plainer."
+  },
+  {
+   "where": "two scenarios side by side, the last column",
+   "kind": "label",
+   "today": "B against A",
+   "at": "site/components/decisions/ScenarioBlock.tsx:304",
+   "new": "B compared with A",
+   "why": "They are not at war."
+  },
+  {
+   "where": "the counts of our data (Data and methods, About)",
+   "kind": "label",
+   "today": "Rows in the warehouse",
+   "at": "site/components/look/WarehouseCounts.tsx:31",
+   "new": "Rows of data",
+   "why": "'The warehouse' is our name for a set of tables."
+  },
+  {
+   "where": "the counts of our data",
+   "kind": "label",
+   "today": "Tables",
+   "at": "site/components/look/WarehouseCounts.tsx:35",
+   "new": "Tables",
+   "why": "Kept."
+  },
+  {
+   "where": "the counts of our data",
+   "kind": "label",
+   "today": "Public",
+   "at": "site/components/look/WarehouseCounts.tsx:39",
+   "new": "Open to everyone",
+   "why": "'Public' beside a count of rows could mean publicly owned."
+  },
+  {
+   "where": "after a table's name: the publisher's own figures",
+   "kind": "label",
+   "today": "source",
+   "at": "site/lib/tiers.ts:4",
+   "new": "as published",
+   "why": "'Source' is also the word for where a figure comes from."
+  },
+  {
+   "where": "on as published",
+   "kind": "hover",
+   "today": "As the publisher published it, reshaped only",
+   "at": "site/lib/tiers.ts:10",
+   "new": "The publisher's own figures; only the layout is ours",
+   "why": "Plainer."
+  },
+  {
+   "where": "after a table's name: figures we computed",
+   "kind": "label",
+   "today": "derived",
+   "at": "site/lib/tiers.ts:5",
+   "new": "worked out by ERW",
+   "why": "The same words as on the storage page."
+  },
+  {
+   "where": "on worked out by ERW",
+   "kind": "hover",
+   "today": "Computed by the ERW from other tables; method in the methods pages",
+   "at": "site/lib/tiers.ts:11",
+   "new": "Worked out by us from published figures; Data and methods says how",
+   "why": "Says who and where."
+  },
+  {
+   "where": "after a table's name: figures a program read out of documents",
+   "kind": "label",
+   "today": "model-extracted",
+   "at": "site/lib/tiers.ts:6",
+   "new": "read by an AI model",
+   "why": "'Model' alone could be any model."
+  },
+  {
+   "where": "on read by an AI model",
+   "kind": "hover",
+   "today": "At least one field was written by a model reading news, filings or the web, not published by a source; check it against the linked source",
+   "at": "site/lib/tiers.ts:12",
+   "new": "An AI model read this from news or filings; check the linked source",
+   "why": "The warning in half the words."
+  },
+  {
+   "where": "under a figure or a table",
+   "kind": "label",
+   "today": "Source: {publisher}, ERW table {name} (source report {code})",
+   "at": "site/components/Cite.tsx:45",
+   "new": "Source: {publisher}, {name of its report}, collected on {date}",
+   "why": "As in an answer of Ask. A report's code and our table's name go in the hover."
+  },
+  {
+   "where": "above links to other pages",
+   "kind": "label",
+   "today": "Related:",
+   "at": "site/components/Related.tsx:11",
+   "new": "See also:",
+   "why": "The usual words."
+  },
+  {
+   "where": "beside a citation or a line of code",
+   "kind": "button",
+   "today": "Copy; Copied",
+   "at": "site/components/CopyLine.tsx:19",
+   "new": "Copy; Copied",
+   "why": "Kept."
+  },
+  {
+   "where": "beside a chart of Texas",
+   "kind": "link",
+   "today": "Ask ERCOT about this view",
+   "at": "site/components/AskErcotLink.tsx:17",
+   "new": "Ask a question about this chart",
+   "why": "Nobody asks ERCOT: our own box answers. A visitor could think the grid operator does."
+  },
+  {
+   "where": "an answer of the Ask panel, under its chart",
+   "kind": "text",
+   "today": "Every row fetched is a point of the chart.",
+   "at": "site/components/ask/AskPanel.tsx:80",
+   "new": "The chart draws every figure that was looked up.",
+   "why": "No machine words. The panel's other words stand in ask_ercot.json."
+  },
+  {
+   "where": "an answer of the Ask panel, under its chart",
+   "kind": "text",
+   "today": "Not on the chart, and in the table: {names}",
+   "at": "site/components/ask/AskPanel.tsx:80",
+   "new": "In the table but not on the chart: {names}",
+   "why": "Easier to read."
+  },
+  {
+   "where": "a refusal of the Ask panel: where it points instead",
+   "kind": "link",
+   "today": "the written page about {grid}; the price board and Supply and trade; the list of tables",
+   "at": "site/components/ask/AskPanel.tsx:209",
+   "new": "our page about {Texas}; the price board, and Supply and trade; all our data",
+   "why": "Names the reader can choose between."
+  },
+  {
+   "where": "the sources of an answer",
+   "kind": "label",
+   "today": "Written page; Price board; Supply and trade; ERW table",
+   "at": "site/components/ask/AnswerSources.tsx:16",
+   "new": "Our own notes; Price board; Supply and trade; Our data",
+   "why": "'Written page' said nothing of who wrote it."
+  },
+  {
+   "where": "the sources of an answer, the span that was read",
+   "kind": "label",
+   "today": "the first row; the newest row; every row held; the end not included",
+   "at": "site/components/ask/AnswerSources.tsx:26",
+   "new": "the earliest figure; the newest; all we have; up to {date}",
+   "why": "A row is a table's, not a reader's."
+  }
+ ],
+ "terms": [
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "local price",
+   "means": "the price of power at one place on the grid"
+  },
+  {
+   "term": "PADD",
+   "means": "one of the five areas the government uses for oil figures"
+  },
+  {
+   "term": "capacity market",
+   "means": "yearly auctions that pay power plants to be ready in years to come"
+  },
+  {
+   "term": "available wind and solar output",
+   "means": "what a wind or solar farm could make in the weather it has"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that any spreadsheet can open"
+  },
+  {
+   "term": "Python",
+   "means": "a programming language; the file reads the data into it"
+  },
+  {
+   "term": "Stata",
+   "means": "a statistics program many economists use; the file reads the data into it"
+  },
+  {
+   "term": "R",
+   "means": "a free statistics program; the file reads the data into it"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "overdue",
+   "means": "a newer figure should have come by now and has not"
+  },
+  {
+   "term": "log scale",
+   "means": "a scale on which each step up is ten times the one below"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a figure waits for its publisher's permission",
+   "today": "license needed",
+   "at": "site/lib/license.ts:15",
+   "new": "we need a license",
+   "why": "Kept: decided by Samuel."
+  },
+  {
+   "when": "the reader points at we need a license",
+   "today": "the publisher's own page asks for permission; none is recorded yet",
+   "at": "site/lib/license.ts:45",
+   "new": "The publisher asks for written permission before its figures are shown here, and we do not have it yet.",
+   "why": "Says who must act. A stranger asked whose license it was."
+  },
+  {
+   "when": "a part of a page cannot be drawn",
+   "today": "no data for {what}: {reason}",
+   "at": "site/components/NoData.tsx:15",
+   "new": "No figure for {what}: {reason, in plain words}",
+   "why": "The reasons are program messages today. The next lines give the plain ones."
+  },
+  {
+   "when": "the reason: our database did not answer",
+   "today": "Supabase {table}: request failed",
+   "at": "site/lib/supabase.ts:217",
+   "new": "our database did not answer. Please open the page again in a few minutes.",
+   "why": "A visitor cannot use the name of our supplier or of a table."
+  },
+  {
+   "when": "the reason: our database answered with an error",
+   "today": "Supabase {table}: HTTP {status}",
+   "at": "site/lib/supabase.ts:227",
+   "new": "our database did not answer. Please open the page again in a few minutes.",
+   "why": "As above: one sentence for both."
+  },
+  {
+   "when": "the reason: the site is not connected to its database",
+   "today": "SUPABASE_URL or SUPABASE_ANON_KEY is not set on the server",
+   "at": "site/lib/supabase.ts:123",
+   "new": "the site is not connected to its data. The fault is ours, and we are told of it.",
+   "why": "The names of our settings must not be printed to visitors."
+  },
+  {
+   "when": "a page fails altogether",
+   "today": "",
+   "at": "",
+   "new": "This page did not load. The fault is ours, not yours. Please try again in a minute; the other pages still work.",
+   "why": "New. The site has no page of its own for this, so a visitor would read the framework's words: Application error, a server-side exception has occurred."
+  },
+  {
+   "when": "a cell of a table or a point of a chart is empty because we do not have the figure",
+   "today": "not held",
+   "at": "site/components/tool/SeriesChart.tsx:224",
+   "new": "we have no figure",
+   "why": "The settled words. 'Held' means two opposite things on the site: we have it, and we may not show it."
+  },
+  {
+   "when": "the same, in a drawing read aloud",
+   "today": "no value held",
+   "at": "site/components/svgchart.tsx:480",
+   "new": "we have no figure",
+   "why": "As above."
+  },
+  {
+   "when": "some rows of a list wait for a license",
+   "today": "Some rows are held for a license. {n} rows of {table} rest on a source whose own page asks for permission, which is not yet recorded, and are held from {date}. The {n} shown each rest on a source whose terms the ERW reads as public; each names its source.",
+   "at": "site/components/tool/HeldRows.tsx:19",
+   "new": "Not every line is here. {n} more come from publishers who have not yet let us show them. The {shown} below each name their source.",
+   "why": "One idea a sentence, and the count that matters first."
+  },
+  {
+   "when": "a page is read by our own people before it opens",
+   "today": "This page is in review and reads the site's own copy of {copy}.",
+   "at": "site/components/tool/InReview.tsx:11",
+   "new": "This page is not open yet. It reads our own copy of {data}.",
+   "why": "In step with the label on a shut link. Once the page is open only the second sentence is drawn: 'It reads our own copy of {data}.' Leave that out too."
+  },
+  {
+   "when": "the log scale is chosen for figures at or below zero",
+   "today": "The log scale is not drawn: a value here is at or below zero, so the chart is linear.",
+   "at": "site/components/tool/SeriesChart.tsx:297",
+   "new": "One of these values is zero or less, which a log scale cannot draw, so the chart keeps the even scale.",
+   "why": "The new names of the two scales."
+  },
+  {
+   "when": "a page offers no download",
+   "today": "this page's tables are not offered as downloads yet",
+   "at": "site/components/tool/TableDownloads.tsx:35",
+   "new": "The data behind this page cannot be downloaded yet.",
+   "why": "Plainer."
+  },
+  {
+   "when": "a file waits for its publisher's permission",
+   "today": "held: license needed",
+   "at": "site/components/tool/TableDownloads.tsx:42",
+   "new": "we need a license",
+   "why": "The settled words alone."
+  },
+  {
+   "when": "the menu of price years, for a case with no other year",
+   "today": "None is held for this case.",
+   "at": "site/components/tool/PriceYearsChoice.tsx:24",
+   "new": "We have no other years for this case.",
+   "why": "The rest of this menu's words stand in battery.json."
+  },
+  {
+   "when": "a number was typed that the box does not take",
+   "today": "{x} was typed: the field runs from {a} to {b}, so {u} is used.",
+   "at": "site/components/decisions/ScenarioBlock.tsx:93",
+   "new": "You typed {x}. This box takes {a} to {b}, so {u} is used.",
+   "why": "Speaks to the person who typed."
+  },
+  {
+   "when": "the counts of our data could not be read",
+   "today": "The warehouse's status file was not read for this build, so its counts are not shown.",
+   "at": "site/components/look/WarehouseCounts.tsx:44",
+   "new": "The count of our data did not load, so it is not shown.",
+   "why": "A visitor knows neither the file nor the build."
+  },
+  {
+   "when": "always, under the counts of our data",
+   "today": "The site's tools read {n} tables with public rows, {n} rows, from {n} publishers and {n} source reports.",
+   "at": "site/components/look/WarehouseCounts.tsx:48",
+   "new": "The pages of this site draw on {tables} of those tables: {rows} rows, from {reports} reports by {publishers} publishers.",
+   "why": "The second count is a part of the first, which today's sentence leaves unsaid."
+  },
+  {
+   "when": "always, under the counts of our data",
+   "today": "Source: the warehouse's status file (STATUS.md), generated {date} from its coverage list; the site's counts from its live catalogue.",
+   "at": "site/components/look/WarehouseCounts.tsx:57",
+   "new": "Counted on {date}.",
+   "why": "The date is all a visitor can use."
+  },
+  {
+   "when": "a figure of California's carbon intensity stands above",
+   "today": "California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from {date}, and EIA's CO2 over EIA's generation in the years before the days named next, joined and not blended.",
+   "at": "site/components/CaisoBreakNote.tsx:20",
+   "new": "California's carbon intensity is counted two ways. From {date} we divide by the electricity its own grid operator reports; before that, by the federal count (EIA's), which has run low since. How this was worked out.",
+   "why": "Says what changed and why, once."
+  },
+  {
+   "when": "California's electricity by source is drawn from the federal count",
+   "today": "California's generation by fuel here is EIA-930's, whose solar and wind have read below CAISO's own supply since {date}",
+   "at": "site/components/CaisoBreakNote.tsx:21",
+   "new": "California: this is the federal count (EIA's). Since {date} it has shown less wind and solar than the state's own grid operator does.",
+   "why": "No form numbers."
+  },
+  {
+   "when": "California's electricity by source is left out",
+   "today": "Not shown: {what}. Since {date} the generation EIA-930 reports for California is not the series it was, and this page reads only EIA-930.",
+   "at": "site/components/CaisoMixWithheld.tsx:21",
+   "new": "Not shown: {California's electricity by source}. Since {date} the federal count (EIA's), the only one this page uses, has been too low for California. The state's own figures are under The grid.",
+   "why": "Ends with where to go."
+  }
+ ],
+ "uses": [
+  {
+   "word": "held",
+   "means_here": "we have it and may not show it (license needed)",
+   "at": "site/lib/license.ts:182",
+   "quote": "held: license needed"
+  },
+  {
+   "word": "not held",
+   "means_here": "we do not have it",
+   "at": "site/components/tool/SeriesChart.tsx:224",
+   "quote": "not held"
+  },
+  {
+   "word": "held",
+   "means_here": "a month for which we have a figure",
+   "at": "site/components/look/YearBars.tsx:145",
+   "quote": "of 12 months held"
+  },
+  {
+   "word": "source",
+   "means_here": "a table that holds a publisher's figures as published, as against one we computed",
+   "at": "site/lib/tiers.ts:4",
+   "quote": "source: \"source\""
+  },
+  {
+   "word": "Source",
+   "means_here": "where a figure or a choice comes from",
+   "at": "site/components/tool/DecisionsBlock.tsx:24",
+   "quote": "Source:"
+  },
+  {
+   "word": "Default",
+   "means_here": "the value the page starts with",
+   "at": "site/components/tool/DecisionsBlock.tsx:23",
+   "quote": "Default:"
+  },
+  {
+   "word": "public",
+   "means_here": "a table whose publisher's terms let anyone use it",
+   "at": "site/lib/license.ts:180",
+   "quote": "public"
+  },
+  {
+   "word": "in review",
+   "means_here": "the page is shut to visitors",
+   "at": "site/components/SiteLink.tsx:58",
+   "quote": "in review"
+  },
+  {
+   "word": "Decisions",
+   "means_here": "the choices ERW made in working out a page's figures, not a regulator's",
+   "at": "site/app/cost-of-power/page.tsx:475",
+   "quote": "Decisions on this page"
+  },
+  {
+   "word": "ISO",
+   "means_here": "a grid operator",
+   "at": "site/lib/glossary.ts:5",
+   "quote": "Independent system operator"
+  },
+  {
+   "word": "Method note",
+   "means_here": "the page that says how a figure was worked out",
+   "at": "site/components/ask/AskPanel.tsx:257",
+   "quote": "Method note"
+  },
+  {
+   "word": "model",
+   "means_here": "an AI model that read documents, where other pages mean a model of a battery or a market",
+   "at": "site/lib/tiers.ts:12",
+   "quote": "At least one field was written by a model reading news, filings or the web"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "These lines stand on every page. Today they say 'held', 'live set', 'status file' and the names of tables and suppliers; a stranger meets them wherever something is missing, which is where he decides whether to trust the rest."
+ },
+ "doubts": [
+  "The one-line description keeps Samuel's sentence of 18 October 2026 whole and trades the eleven nouns after it for three plain clauses.",
+  "The words of the Ask panel stand in ask_ercot.json, and those of the scenarios, the price years and the three scales in battery.json. They serve every page that draws the same piece, and are not repeated here.",
+  "'Source: {publisher}, {name of its report}' needs both names where the page has only a table's name today. The Data and methods page has them for every table.",
+  "The glossary (site/lib/glossary.ts) should take the settled definitions as they are. Its entry ISO becomes 'grid operator'; DAM, RTM and LMP become day-ahead, real-time and local price; HSL and RPM have plain names in the terms above.",
+  "The site has no page of its own for a failure (no error.tsx in site/app). The words for one are under messages.",
+  "A few pages end with 'reads the site's own copy of ...'. It says nothing a visitor can use.",
+  "Two sub-groups of the menu get new names (Project costs and earnings; By state and place). Samuel's word settles them; the six groups keep theirs.",
+  "Six of the first readers' remarks were on 'license needed': they took it for a paywall and asked whose license, theirs or ours. The words are Samuel's and are kept; the hover must therefore always be there. If he would change them: 'we may not show this yet'."
+ ]
+}

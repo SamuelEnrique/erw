@@ -1,0 +1,350 @@
+{
+ "page": "/events",
+ "name": "Events",
+ "code": [
+  "site/app/events/page.tsx",
+  "site/app/events/WholeCountry.tsx",
+  "site/app/events/Decisions.tsx"
+ ],
+ "data": [
+  "docs/methods/events.md",
+  "site/data/regions/events/uri_2021.json"
+ ],
+ "question": "What did the big storms and heat waves do to power prices and demand?",
+ "menu": {
+  "today": "Events",
+  "new": "Storms and heat waves"
+ },
+ "title": {
+  "today": "Events",
+  "at": "site/app/events/page.tsx:64",
+  "new": "How the power grid coped with storms and heat waves"
+ },
+ "line": {
+  "today": "What happened to a grid during a major event, day by day, set against the same days of earlier years. Every figure is read from the warehouse's table event_window_daily. Method.",
+  "at": "site/app/events/page.tsx:66",
+  "new": "In Winter Storm Uri, wholesale power in Texas reached USD 9.05 a kilowatt-hour on 17 February 2021. See each storm and heat wave beside the same days of earlier years.",
+  "template": "In Winter Storm Uri, wholesale power in Texas reached USD {price} a kilowatt-hour on {day}. See each storm and heat wave beside the same days of earlier years.",
+  "figures": [
+   {
+    "text": "9.05",
+    "file": "docs/methods/events.md",
+    "expr": "float(re.search('highest 15-minute prices of ([0-9,.]+), ([0-9,.]+) and ([0-9,.]+)', d).group(2).replace(',', ''))",
+    "raw": 9051.55,
+    "scale": 0.001,
+    "date": "17 February 2021",
+    "date_expr": "'2021-02-' + re.search('On ([0-9]+), ([0-9]+) and ([0-9]+) February the hub', d).group(2)",
+    "how": "The highest price of any quarter of an hour in the storm, for the Texas average: USD 9,051.55 a megawatt-hour, which is USD 9.05 a kilowatt-hour. The card of the storm prints the same figure from the database."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Open Winter Storm Uri: the grid operator ordered blackouts, and for days the price stood near the highest the rules allowed."
+ },
+ "controls": [
+  {
+   "where": "over the nine cards",
+   "kind": "heading",
+   "today": "Events in the warehouse",
+   "at": "site/app/events/page.tsx:69",
+   "new": "Choose a storm, a heat wave or a cold spell",
+   "why": "'The warehouse' is our word for our data. A visitor chooses an event, not a table."
+  },
+  {
+   "where": "the card of Winter Storm Uri, 2021",
+   "kind": "link",
+   "today": "Winter Storm Uri: ERCOT, February 2021",
+   "at": "site/app/events/page.tsx:27",
+   "new": "Winter Storm Uri, Texas, February 2021",
+   "why": "The place, not the grid operator's initials. The same on every card."
+  },
+  {
+   "where": "the card of the first months of COVID-19, 2020",
+   "kind": "link",
+   "today": "COVID-19: demand in the seven ISO grids, spring 2020",
+   "at": "site/app/events/page.tsx:29",
+   "new": "The first spring of COVID-19, all of the Lower 48, 2020",
+   "why": "'Seven ISO grids' means nothing outside the trade, and the card's own figure is for the whole Lower 48."
+  },
+  {
+   "where": "the card of the California heat of 2020",
+   "kind": "link",
+   "today": "The August 2020 heat wave: CAISO",
+   "at": "site/app/events/page.tsx:33",
+   "new": "Heat wave, California, August 2020",
+   "why": "The place in place of the initials."
+  },
+  {
+   "where": "the card of the California heat of 2022",
+   "kind": "link",
+   "today": "The September 2022 heat wave: CAISO",
+   "at": "site/app/events/page.tsx:36",
+   "new": "Heat wave, California, September 2022",
+   "why": "The place in place of the initials."
+  },
+  {
+   "where": "the card of Winter Storm Elliott, 2022",
+   "kind": "link",
+   "today": "Winter Storm Elliott: six grids, December 2022",
+   "at": "site/app/events/page.tsx:38",
+   "new": "Winter Storm Elliott, Texas to New England, December 2022",
+   "why": "Says where the six grids are."
+  },
+  {
+   "where": "the card of the Texas heat of 2023",
+   "kind": "link",
+   "today": "The summer 2023 heat: ERCOT",
+   "at": "site/app/events/page.tsx:40",
+   "new": "Heat, Texas, August and September 2023",
+   "why": "The place, and the two months it covers."
+  },
+  {
+   "where": "the card of the cold of January 2025",
+   "kind": "link",
+   "today": "The January 2025 cold: six grids",
+   "at": "site/app/events/page.tsx:43",
+   "new": "Cold spell, Texas to New England, January 2025",
+   "why": "Says where."
+  },
+  {
+   "where": "the card of the heat of June 2025",
+   "kind": "link",
+   "today": "The June 2025 heat: four eastern grids",
+   "at": "site/app/events/page.tsx:45",
+   "new": "Heat wave, Midwest to New England, June 2025",
+   "why": "Says where."
+  },
+  {
+   "where": "the card of the cold of January 2026",
+   "kind": "link",
+   "today": "The late January 2026 cold: six grids",
+   "at": "site/app/events/page.tsx:48",
+   "new": "Cold spell, Texas to New England, January 2026",
+   "why": "Says where."
+  },
+  {
+   "where": "under each card's name: its days and its places",
+   "kind": "label",
+   "today": "{dates}. {grids}.",
+   "at": "site/app/events/page.tsx:77",
+   "new": "{7 to 24 February 2021}. {Texas}.",
+   "why": "Days as a person writes them. The six places read: Texas, central plains, Midwest, Mid-Atlantic, New York, New England."
+  },
+  {
+   "where": "the card's figure: Winter Storm Uri, and Texas in 2023",
+   "kind": "label",
+   "today": "Highest 15-minute real-time price",
+   "at": "site/app/events/page.tsx:28",
+   "new": "Highest price in any quarter of an hour, Texas",
+   "why": "Plain words, and the place."
+  },
+  {
+   "where": "the card's figure: the first spring of COVID-19",
+   "kind": "label",
+   "today": "Lower 48, deepest weekly drop from the week of 2020-03-22",
+   "at": "site/app/events/page.tsx:32",
+   "new": "Deepest weekly drop in electricity used, from the week of 22 March",
+   "why": "Says a drop in what. The date is the first whole week after California's order to stay home."
+  },
+  {
+   "where": "the card's figure: California in 2020",
+   "kind": "label",
+   "today": "Peak hour, highest against the baseline",
+   "at": "site/app/events/page.tsx:34",
+   "new": "Furthest above earlier years, in a day's highest hour",
+   "why": "'The baseline' is not explained on the card. 'Earlier years' is a term with its meaning."
+  },
+  {
+   "where": "the card's figure: California in 2022",
+   "kind": "label",
+   "today": "CAISO's highest hour of demand served",
+   "at": "site/app/events/page.tsx:37",
+   "new": "Highest demand in any hour, California",
+   "why": "Plain words, and the place."
+  },
+  {
+   "where": "the card's figure: Elliott, and the cold and heat of 2025 and 2026",
+   "kind": "label",
+   "today": "PJM's highest hour of demand served",
+   "at": "site/app/events/page.tsx:39",
+   "new": "Highest demand in any hour, Mid-Atlantic (PJM)",
+   "why": "The card names six places and prints one figure: it has to say whose it is."
+  },
+  {
+   "where": "after the figures of the cards",
+   "kind": "units",
+   "today": "USD/MWh; % above the baseline; % against the same weeks of 2019; MW",
+   "at": "site/app/events/page.tsx:34",
+   "new": "USD per megawatt-hour; percent above earlier years; percent against 2019; MW",
+   "why": "Units in words where there is room."
+  },
+  {
+   "where": "at the foot of each card",
+   "kind": "label",
+   "today": "Reached {n} of {n} regions:",
+   "at": "site/app/events/WholeCountry.tsx:77",
+   "new": "Demand moved by five percent or more in {n} of {n} regions:",
+   "why": "'Reached' was never explained. This says what is counted."
+  },
+  {
+   "where": "at the foot of each card, after the names of the regions",
+   "kind": "link",
+   "today": "The whole country",
+   "at": "site/app/events/WholeCountry.tsx:83",
+   "new": "See every region",
+   "why": "Says what the link opens."
+  },
+  {
+   "where": "after the cards",
+   "kind": "heading",
+   "today": "Across many events: the Flex Alert scorecard",
+   "at": "site/app/events/page.tsx:94",
+   "new": "When California asks people to use less power",
+   "why": "'Scorecard' and 'Flex Alert' are not known to a stranger. The words under it name the alert."
+  },
+  {
+   "where": "in the words under that heading",
+   "kind": "link",
+   "today": "The Flex Alert scorecard",
+   "at": "site/app/events/page.tsx:96",
+   "new": "The record of every Flex Alert since {2018}",
+   "why": "Says what is there."
+  },
+  {
+   "where": "after the first sentences",
+   "kind": "link",
+   "today": "Method",
+   "at": "site/app/events/page.tsx:67",
+   "new": "How this was worked out",
+   "why": "The words every page now uses for its note on method."
+  }
+ ],
+ "terms": [
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "Flex Alert",
+   "means": "a call from California's grid operator to use less power for some hours"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a reader points at the names of the regions on a card",
+   "today": "A region is counted when its demand over the window ({start} to {end}) stood {n} percent or more from the baseline, above or below. Default: {n} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: {list}. Source: EIA Form EIA-930, by region.",
+   "at": "site/app/events/WholeCountry.tsx:79",
+   "new": "A region is counted when the electricity it used from {first day} to {last day} was at least {five} percent above or below earlier years. The {five} percent is our own choice. Every region, in percent: {list}. Source: EIA.",
+   "why": "The same facts, without 'window', 'baseline', 'default' and the name of the form."
+  },
+  {
+   "when": "a region is left out of that count because too few of its hours are known",
+   "today": "Not counted, the file holding fewer than nine tenths of the window's hours of their demand: {names}.",
+   "at": "site/app/events/WholeCountry.tsx:74",
+   "new": "Left out, because we have too few hours of their demand: {names}.",
+   "why": "One plain reason."
+  },
+  {
+   "when": "the regions of an event have not been worked out",
+   "today": "Regions reached: not built yet",
+   "at": "site/app/events/WholeCountry.tsx:60",
+   "new": "The regions this event touched have not been worked out yet.",
+   "why": "'Not built' is a word of the workshop."
+  },
+  {
+   "when": "a card's figure is missing",
+   "today": "not held",
+   "at": "site/app/events/page.tsx:82",
+   "new": "not in ERW",
+   "why": "The settled words."
+  },
+  {
+   "when": "always, under the heading about California's calls to save power",
+   "today": "Each page above studies one window. The Flex Alert scorecard takes every CAISO alert day since 2018 at once and asks how far demand in the alert hours fell below a weather-and-calendar model, with intervals and a wholesale value.",
+   "at": "site/app/events/page.tsx:96",
+   "new": "On its hottest evenings California's grid operator asks people to use less power: a Flex Alert. The record sets demand in the hours of every alert since {2018} beside what the weather and the calendar would lead us to expect.",
+   "why": "Says what an alert is, and what is compared, in words a visitor has."
+  }
+ ],
+ "uses": [
+  {
+   "word": "event",
+   "means_here": "a storm, a heat wave, a cold spell or the spring of 2020, with a page of its own",
+   "at": "site/app/events/page.tsx:64",
+   "quote": "Events"
+  },
+  {
+   "word": "the baseline",
+   "means_here": "the average of the same days one year and two years before",
+   "at": "site/app/events/page.tsx:34",
+   "quote": "Peak hour, highest against the baseline"
+  },
+  {
+   "word": "reached",
+   "means_here": "a region whose demand over the event stood five percent or more from earlier years",
+   "at": "site/app/events/WholeCountry.tsx:77",
+   "quote": "Reached"
+  },
+  {
+   "word": "demand served",
+   "means_here": "the electricity customers got, which leaves out those who were cut off",
+   "at": "site/app/events/page.tsx:37",
+   "quote": "CAISO's highest hour of demand served"
+  },
+  {
+   "word": "scorecard",
+   "means_here": "the record of every call to save power and what demand did",
+   "at": "site/app/events/page.tsx:94",
+   "quote": "the Flex Alert scorecard"
+  },
+  {
+   "word": "held",
+   "means_here": "a figure that is in our data",
+   "at": "site/app/events/page.tsx:82",
+   "quote": "not held"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Nine well-known storms and heat waves stand behind a one-word title, a table's name and initials. The Texas price of 2021 is a figure people retell."
+ },
+ "doubts": [
+  "The menu says 'Events', which a stranger may read as talks and conferences. 'Storms and heat waves' says what is there; the spring of 2020 is the one page that is neither. If you keep 'Events', nothing else here changes.",
+  "The cards of six places show one place's demand, the Mid-Atlantic's, whatever the storm. For Elliott and the two cold spells Texas moved most: its figure would say more.",
+  "The cards are not in order of date. By date, newest first, would be easier to follow."
+ ]
+}

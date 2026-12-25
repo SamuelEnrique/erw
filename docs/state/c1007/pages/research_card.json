@@ -151,7 +151,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "EIA",
@@ -221,7 +221,7 @@
   {
    "word": "placeholder",
    "means_here": "a grid named under the chart whose figures are not shown, and why",
-   "at": "site/components/analysis/FindingCard.tsx:130",
+   "at": "site/data/findings/gas_sets_price.json:248",
    "quote": "MISO paused, PJM licensed: placeholders"
   },
   {
@@ -233,7 +233,7 @@
   {
    "word": "hours held",
    "means_here": "hours of the year for which ERW has a price",
-   "at": "site/data/findings/gas_sets_price.json:264",
+   "at": "site/data/findings/gas_sets_price.json:248",
    "quote": "shares are percent of the year's held hours"
   }
  ],

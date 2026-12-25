@@ -22,8 +22,8 @@
  "line": {
   "today": "Operating and planned battery storage by the company that reports each plant, on each US grid, from the monthly generator inventory of the US Energy Information Administration. How much has been built is on the build-out; what a battery earns is on What a battery earns. Method.",
   "at": "site/app/storage/owners/view.tsx:61",
-  "new": "In September 2026 the large batteries on the US grid stood under 662 company names, and the biggest, Engie North America, had less than four percent.",
-  "template": "In {inventory_month} the large batteries {in_the_place_chosen} stood under {owners_operating} company names, and the biggest, {largest_company}, had {share_in_words}.",
+  "new": "In September 2026 the large batteries on the US grid stood under 662 company names, and the biggest, Engie North America, had less than four percent of their power.",
+  "template": "In {inventory_month} the large batteries {in_the_place_chosen} stood under {owners_operating} company names, and the biggest, {largest_company}, had {share_in_words} of their power.",
   "figures": [
    {
     "text": "662",
@@ -39,7 +39,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Texas under Part of the country and see which companies have the most batteries there."
+  "new": "Pick Texas under Part of the country and see which companies have the most battery power there."
  },
  "controls": [
   {
@@ -95,8 +95,8 @@
    "kind": "headline",
    "today": "Operating",
    "at": "site/app/storage/owners/view.tsx:94",
-   "new": "Batteries operating",
-   "why": "Says what is operating."
+   "new": "Battery power operating",
+   "why": "Says what is operating, and that it is megawatts, not a count."
   },
   {
    "where": "the three large numbers",
@@ -111,7 +111,7 @@
    "kind": "headline",
    "today": "Planned",
    "at": "site/app/storage/owners/view.tsx:101",
-   "new": "Under construction or planned",
+   "new": "Being built or planned",
    "why": "It holds both; on the first tab 'planned' does not."
   },
   {
@@ -159,7 +159,7 @@
    "kind": "column head",
    "today": "Planned MW",
    "at": "site/app/storage/owners/view.tsx:112",
-   "new": "Under construction or planned, MW",
+   "new": "Being built or planned, MW",
    "why": "As the large number."
   },
   {
@@ -167,7 +167,7 @@
    "kind": "heading",
    "today": "Planned: the largest owners",
    "at": "site/app/storage/owners/view.tsx:128",
-   "new": "Under construction or planned: the biggest names",
+   "new": "Being built or planned: the biggest names",
    "why": "As above."
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "a unit of power, how fast electricity is delivered: one million watts"
+   "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
-   "means": "one megawatt kept up for one hour"
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "battery hours",
@@ -234,7 +234,7 @@
    "means": "one battery on EIA's list; a site may have several"
   },
   {
-   "term": "under construction or planned",
+   "term": "being built or planned",
    "means": "reported to the federal government by its developer; some are never built"
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "NYISO",
@@ -305,7 +305,7 @@
    "when": "nothing planned in the place chosen",
    "today": "No planned battery storage in {grid.name} in EIA's inventory of {month}.",
    "at": "site/app/storage/owners/view.tsx:141",
-   "new": "No large battery was under construction or planned here on the federal list of {month}."
+   "new": "No large battery was being built or planned here on the federal list of {month}."
   },
   {
    "when": "under the third large number: the energy of batteries not yet built",

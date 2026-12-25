@@ -1,0 +1,480 @@
+{
+ "page": "/prices?tab=ercot",
+ "name": "Prices: ERCOT",
+ "code": [
+  "site/app/prices/page.tsx",
+  "site/lib/tabs.ts",
+  "site/app/explorer/ercot-peak-premium/view.tsx",
+  "site/app/explorer/ercot-peak-premium/Explorer.tsx",
+  "site/components/AskErcotLink.tsx"
+ ],
+ "data": [
+  "docs/reviews/explore-model-audit-2026-11-26/ercot_tab_first_state.html"
+ ],
+ "question": "How much more does power cost in Texas in the evening than at midday?",
+ "menu": {
+  "today": "ERCOT",
+  "new": "Texas (ERCOT), evening against midday"
+ },
+ "title": {
+  "today": "ERCOT peak premium",
+  "at": "site/app/explorer/ercot-peak-premium/view.tsx:33",
+  "new": "Texas power prices, evening against midday"
+ },
+ "line": {
+  "today": "real-time prices spread across the day, for each hub and each year since 2015, from ERCOT's settlement point prices.",
+  "at": "site/app/explorer/ercot-peak-premium/view.tsx:37",
+  "new": "Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025, comparing the middle price of each.",
+  "template": "Evening power in {place} cost USD {gap} more per megawatt-hour than midday power in {year}, comparing the middle price of each.",
+  "figures": [
+   {
+    "text": "14.52",
+    "file": "docs/reviews/explore-model-audit-2026-11-26/ercot_tab_first_state.html",
+    "expr": "float(re.search('ercot:HB_HUBAVG.peak_minus_midday_median.2025-01-01T00:00:00Z. data-raw=.([-0-9.]+)', d).group(1))",
+    "raw": 14.52,
+    "date": "2025",
+    "date_expr": "re.search('ercot:HB_HUBAVG.peak_minus_midday_median.([0-9]{4})-01-01T00:00:00Z. data-raw=.14.52', d).group(1)",
+    "how": "The tile 'Peak minus midday median' of the tab as it opens (the Texas average, 2025): 37.04 from 4 to 9 pm less 22.52 from noon to 4 pm. The tab reads a database, so the figure is copied from the tab's own page as an audit saved it on 26 November 2026. The year 2025 is complete, and the reader of 22 December saw the same 14.52. The numbers review does not name this page."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under Place, pick Houston or West Texas: the boxes show how far its evening price ran above midday's."
+ },
+ "controls": [
+  {
+   "where": "above the title",
+   "kind": "tab",
+   "today": "Every hub and zone",
+   "at": "site/lib/tabs.ts:23",
+   "new": "Newest prices, every place",
+   "why": "As on the first tab of this page."
+  },
+  {
+   "where": "above the title",
+   "kind": "tab",
+   "today": "ERCOT",
+   "at": "site/lib/tabs.ts:23",
+   "new": "Texas (ERCOT), evening against midday",
+   "why": "'ERCOT' alone promises Texas prices in general."
+  },
+  {
+   "where": "above the title",
+   "kind": "label",
+   "today": "Explorer",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:32",
+   "new": "Power prices",
+   "why": "'Explorer' is our name for a kind of page."
+  },
+  {
+   "where": "under the title",
+   "kind": "fold",
+   "today": "Tables and licenses",
+   "at": "site/app/prices/page.tsx:70",
+   "new": "Sources and licenses",
+   "why": "The same words as on the first tab."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "Ask ERCOT about this view",
+   "at": "site/components/AskErcotLink.tsx:17",
+   "new": "Ask a question about these prices",
+   "why": "'Ask ERCOT' reads as writing to the grid operator. It also lay on top of the line below it on 22 December."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "Method",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:42",
+   "new": "How these figures are worked out",
+   "why": "Says what is behind it."
+  },
+  {
+   "where": "top of the tool",
+   "kind": "menu",
+   "today": "Hub",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:104",
+   "new": "Place",
+   "why": "A visitor picks a place."
+  },
+  {
+   "where": "the options of Place",
+   "kind": "menu option",
+   "today": "HB_HUBAVG",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:61",
+   "new": "Texas average",
+   "why": "The options are codes. The others: HB_HOUSTON Houston, HB_NORTH North Texas, HB_SOUTH South Texas, HB_WEST West Texas, HB_BUSAVG Texas average, point by point."
+  },
+  {
+   "where": "top of the tool",
+   "kind": "menu",
+   "today": "Year",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:114",
+   "new": "Year",
+   "why": "Kept."
+  },
+  {
+   "where": "the options of Year, and the heading",
+   "kind": "mark",
+   "today": "(partial)",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:119",
+   "new": "so far",
+   "why": "'2026 so far' says why the year is short."
+  },
+  {
+   "where": "the first box",
+   "kind": "figure label",
+   "today": "Median, all intervals",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:23",
+   "new": "Middle price, whole day",
+   "why": "Everyday words for a median. The term stays in the hover."
+  },
+  {
+   "where": "the second box",
+   "kind": "figure label",
+   "today": "99.9th percentile",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:24",
+   "new": "Price that one quarter-hour in a thousand passed",
+   "why": "The same thing in words."
+  },
+  {
+   "where": "the third box",
+   "kind": "figure label",
+   "today": "Worst-interval multiple (P99.9 / median)",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:25",
+   "new": "That price, as a multiple of the middle price",
+   "why": "It never was the worst one, and the reader of 22 December stopped here."
+  },
+  {
+   "where": "the fourth box",
+   "kind": "figure label",
+   "today": "Peak-block IQR",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:26",
+   "new": "Range of evening prices, middle half",
+   "why": "An IQR in words: a quarter of the prices lie below it and a quarter above."
+  },
+  {
+   "where": "the fifth box",
+   "kind": "figure label",
+   "today": "All-interval IQR",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:27",
+   "new": "Range of all prices, middle half",
+   "why": "As above."
+  },
+  {
+   "where": "the sixth box",
+   "kind": "figure label",
+   "today": "Peak minus midday median",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:28",
+   "new": "Evening price less midday price",
+   "why": "This is the page's subject: it should be the first box and the largest."
+  },
+  {
+   "where": "the seventh box",
+   "kind": "figure label",
+   "today": "Midday minimum",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:29",
+   "new": "Lowest midday price",
+   "why": "Plainer."
+  },
+  {
+   "where": "the eighth box",
+   "kind": "figure label",
+   "today": "Intervals at or above 1,000 USD/MWh",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:30",
+   "new": "Quarter-hours at USD 1,000 or more",
+   "why": "Says how long an interval is."
+  },
+  {
+   "where": "the ninth box",
+   "kind": "figure label",
+   "today": "Intervals at or below 0",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:31",
+   "new": "Quarter-hours when power was free, or less than free",
+   "why": "What a price at or below zero means. An exact zero counts."
+  },
+  {
+   "where": "the tenth box",
+   "kind": "figure label",
+   "today": "Intervals in the period",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:32",
+   "new": "Quarter-hours counted",
+   "why": "Plainer. It could stand under the boxes as a note."
+  },
+  {
+   "where": "above the first chart",
+   "kind": "heading",
+   "today": "Distribution by time of day, USD/MWh",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:157",
+   "new": "How far prices ranged, by time of day",
+   "why": "'Distribution' is a word of statistics."
+  },
+  {
+   "where": "the first chart and the rows under it",
+   "kind": "row name",
+   "today": "Peak",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:18",
+   "new": "Evening, 4 to 9 pm",
+   "why": "'Peak' on the rest of the site is the sixteen busy hours of a weekday; here it is five hours of every day."
+  },
+  {
+   "where": "the first chart and the rows under it",
+   "kind": "row name",
+   "today": "Midday",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:17",
+   "new": "Midday, noon to 4 pm",
+   "why": "The hours beside the word."
+  },
+  {
+   "where": "the first chart and the rows under it",
+   "kind": "row name",
+   "today": "Overnight",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:16",
+   "new": "Night and morning, 9 pm to noon",
+   "why": "It holds the whole morning, which 'overnight' hides."
+  },
+  {
+   "where": "the first chart and the rows under it",
+   "kind": "row name",
+   "today": "All intervals",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:19",
+   "new": "Whole day",
+   "why": "Plainer."
+  },
+  {
+   "where": "the rows under the first chart",
+   "kind": "column heads",
+   "today": "Q1",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:177",
+   "new": "Lowest, Lower quarter, Middle, Upper quarter, Highest",
+   "why": "For min, Q1, median, Q3 and max. The small numbers at the chart's right edge need the same words."
+  },
+  {
+   "where": "above the second chart",
+   "kind": "heading",
+   "today": "by year",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:199",
+   "new": "{place}, year by year",
+   "why": "The place's name, not its code."
+  },
+  {
+   "where": "above the third chart",
+   "kind": "heading",
+   "today": "by month: median price by block",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:206",
+   "new": "{place}, month by month, by time of day",
+   "why": "No 'block'."
+  },
+  {
+   "where": "the third chart's lines",
+   "kind": "line name",
+   "today": "Peak median",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:94",
+   "new": "Evening",
+   "why": "And Midday, and Night and morning. The heading says that each is a middle price."
+  }
+ ],
+ "terms": [
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "evening premium",
+   "means": "how much more power costs in the evening than at midday"
+  },
+  {
+   "term": "middle half",
+   "means": "the half of all prices nearest the middle, leaving a quarter on either side"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the year chosen is not over",
+   "today": "intervals: the year is not over, and the figures cover only the intervals so far.",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:133",
+   "new": "The year is not over: these figures cover {n} of its {total} quarter-hours.",
+   "why": "Shorter, in quarter-hours."
+  },
+  {
+   "when": "always, under the title",
+   "today": "Last input interval:",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:28",
+   "new": "Prices counted up to {time} on {date}, Texas time.",
+   "why": "It printed the line of a file: 2026-12-20T05:45:00Z."
+  },
+  {
+   "when": "one figure is missing for the place and year chosen",
+   "today": "row for this hub and year",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:150",
+   "new": "not in ERW",
+   "why": "The settled words, with no name of a column."
+  },
+  {
+   "when": "no figure at all for the place and year chosen",
+   "today": "no block summaries for this hub and year",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:159",
+   "new": "We have no prices for {place} in {year}. Choose another year.",
+   "why": "Says what to do."
+  },
+  {
+   "when": "a time of day lacks one of its five figures",
+   "today": "statistics",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:173",
+   "new": "A price is missing for this time of day, so its bar is not drawn.",
+   "why": "Says what the reader sees."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "Box: Q1 to Q3, accent mark the median, whiskers to the min and max. The price axis is drawn around the boxes; a whisker that reaches past it stops at its edge.",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:190",
+   "new": "Half of all prices lie inside the box, and the line in it is the middle price. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. The rows give every figure.",
+   "why": "A chart few visitors have seen before, explained in the order the eye takes it."
+  },
+  {
+   "when": "always, under the second chart",
+   "today": "Each point is one ERCOT operating year; the last year is partial.",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:201",
+   "new": "One point a year; the last covers the year so far.",
+   "why": "Plainer."
+  },
+  {
+   "when": "always, in the note under a chart",
+   "today": "Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:54",
+   "new": "Hours by the clock in Texas, every day of the year, weekends and holidays included.",
+   "why": "The hours now stand beside each name."
+  },
+  {
+   "when": "the yearly prices did not load",
+   "today": "the table returned no rows",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:48",
+   "new": "The Texas prices did not load. Reload the page in a minute.",
+   "why": "Says what happened and what to do."
+  },
+  {
+   "when": "the monthly prices did not load",
+   "today": "ercot_peak_premium_monthly",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:208",
+   "new": "The monthly prices did not load. Reload the page in a minute; the yearly figures above are not affected.",
+   "why": "As above."
+  }
+ ],
+ "uses": [
+  {
+   "word": "peak",
+   "means_here": "16:00 to 21:00 on every day of the year, weekends included; on the price board and a hub's page 'on-peak' is 06:00 to 22:00 on working days",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:18",
+   "quote": "label: \"Peak\", hours: \"16:00 to 21:00\""
+  },
+  {
+   "word": "premium",
+   "means_here": "the middle evening price less the middle midday price, in USD per megawatt-hour, not a percent",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:33",
+   "quote": "ERCOT peak premium"
+  },
+  {
+   "word": "overnight",
+   "means_here": "21:00 to 12:00, so the whole morning too",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:16",
+   "quote": "label: \"Overnight\", hours: \"21:00 to 12:00\""
+  },
+  {
+   "word": "midday",
+   "means_here": "12:00 to 16:00",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:17",
+   "quote": "label: \"Midday\", hours: \"12:00 to 16:00\""
+  },
+  {
+   "word": "block",
+   "means_here": "one of the three parts of the day",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:206",
+   "quote": "by month: median price by block"
+  },
+  {
+   "word": "interval",
+   "means_here": "a quarter-hour",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:41",
+   "quote": "every 15-minute settlement interval"
+  },
+  {
+   "word": "worst interval",
+   "means_here": "not the worst: the price that one quarter-hour in a thousand passes",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:25",
+   "quote": "Worst-interval multiple (P99.9 / median)"
+  },
+  {
+   "word": "scarcity",
+   "means_here": "a quarter-hour at or above USD 1,000 per megawatt-hour, the page's own line and not ERCOT's",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:41",
+   "quote": "scarcity and negative-price intervals"
+  },
+  {
+   "word": "negative price",
+   "means_here": "at or below zero: an exact zero counts",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:31",
+   "quote": "Intervals at or below 0"
+  },
+  {
+   "word": "hub",
+   "means_here": "four trading hubs and two averages of them, all in one menu",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:104",
+   "quote": "Hub"
+  },
+  {
+   "word": "partial",
+   "means_here": "a year not over yet",
+   "at": "site/app/explorer/ercot-peak-premium/Explorer.tsx:119",
+   "quote": "(partial)"
+  },
+  {
+   "word": "Ask ERCOT",
+   "means_here": "ask this site's own question box about Texas, not the grid operator",
+   "at": "site/components/AskErcotLink.tsx:17",
+   "quote": "Ask ERCOT about this view"
+  },
+  {
+   "word": "Explorer",
+   "means_here": "a page where the visitor sets a place and a year; the word stands above the title of several pages",
+   "at": "site/app/explorer/ercot-peak-premium/view.tsx:32",
+   "quote": "Explorer"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "'Peak-block IQR' and 'Worst-interval multiple (P99.9 / median)' ended the visit on 22 December. The answer, evening less midday, is one plain sentence and was the sixth of ten equal boxes."
+ },
+ "doubts": [
+  "This tab and /explore/ercot-peak-premium draw the same two tables for the same six places. One of them would do; the other page compares two years and is the better one.",
+  "The chart 'year by year' draws the range of evening prices and the middle price, and not evening less midday, which the title promises. That figure is in the same table, for every year.",
+  "'Quarter-hours when power was free, or less than free' is a wholesale price at or below zero: no home was paid. If that is too loose, use 'Quarter-hours at zero or below'.",
+  "'Evening' starts at 4 pm. In a Texas summer that is afternoon; the hours stand beside the word everywhere."
+ ]
+}

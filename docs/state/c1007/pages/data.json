@@ -1,0 +1,575 @@
+{
+ "page": "/data",
+ "name": "Data and methods",
+ "code": [
+  "site/app/data/page.tsx",
+  "site/components/look/WarehouseCounts.tsx",
+  "site/lib/datasources.ts",
+  "site/lib/about.ts",
+  "site/lib/packages.ts",
+  "site/app/api/download/route.ts"
+ ],
+ "data": [
+  "warehouse/metadata/coverage.csv",
+  "warehouse/metadata/sources.csv",
+  "warehouse/metadata/license_verdicts.csv",
+  "the site's database, for the list of tables a visitor sees"
+ ],
+ "question": "Where does a figure come from, may I use it, and how do I cite it?",
+ "menu": {
+  "today": "Data and methods",
+  "new": "Data and methods"
+ },
+ "title": {
+  "today": "Data and methods",
+  "at": "site/app/data/page.tsx:165",
+  "new": "Find, download and cite our energy data"
+ },
+ "line": {
+  "today": "Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows.",
+  "at": "site/app/data/page.tsx:173",
+  "new": "Find the public report behind a figure, download its table, and copy the line that cites it. US crude oil imports, for one, are here month by month since 1920.",
+  "template": "Find the public report behind a figure, download its table, and copy the line that cites it. {US crude oil imports}, for one, are here month by month since {year}.",
+  "figures": [
+   {
+    "text": "1920",
+    "file": "warehouse/metadata/coverage.csv",
+    "expr": "int([x['ts_min'] for x in d if x['table'] == 'eia_crude_imports_by_country'][0][:4])",
+    "raw": 1920,
+    "date": "1920",
+    "date_expr": "[x['ts_min'] for x in d if x['table'] == 'eia_crude_imports_by_country'][0][:4]",
+    "how": "The first month of EIA's record of US crude oil imports, January 1920, all origins together; by country it begins in 1973 (docs/methods/eia_crude_imports_by_country.md). The table is public and on the site (warehouse/supabase/live_set.yaml:213). A figure of how far back the data goes, not a count of our own tables."
+   }
+  ]
+ },
+ "first": {
+  "today": "To cite a table today, copy the line that begins # Cite: at the top of its CSV.",
+  "at": "site/app/data/page.tsx:182",
+  "new": "Open Every table and press Download beside one: the line to cite stands at the top of the file."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "Data and methods",
+   "at": "site/app/data/page.tsx:31",
+   "new": "Find, download and cite our energy data",
+   "why": "In a search result 'Data and methods' says neither whose data nor what one can do with it."
+  },
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "About, Data and methods, Terms",
+   "at": "site/app/data/page.tsx:167",
+   "new": "About, Data and methods, Terms",
+   "why": "Kept."
+  },
+  {
+   "where": "three counts under the title",
+   "kind": "label",
+   "today": "Rows in the warehouse",
+   "at": "site/components/look/WarehouseCounts.tsx:32",
+   "new": "Rows of data",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "three counts under the title",
+   "kind": "label",
+   "today": "Tables",
+   "at": "site/components/look/WarehouseCounts.tsx:36",
+   "new": "Tables",
+   "why": "Kept."
+  },
+  {
+   "where": "three counts under the title",
+   "kind": "label",
+   "today": "Public",
+   "at": "site/components/look/WarehouseCounts.tsx:40",
+   "new": "Open to everyone",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "under the counts",
+   "kind": "heading",
+   "today": "What {Cost of power} reads, and where it comes from",
+   "at": "site/app/data/page.tsx:195",
+   "new": "An example: where the figures of {What a datacenter pays} come from",
+   "why": "A stranger asked why this one tool stands on a page about all of them. Said as an example, it teaches how to read the rest."
+  },
+  {
+   "where": "that example",
+   "kind": "column heads",
+   "today": "Table, Last read, Kind",
+   "at": "site/app/data/page.tsx:73",
+   "new": "Table, Last updated, Published or worked out",
+   "why": "'Kind' says nothing; 'last read' is ours, 'last updated' is the reader's."
+  },
+  {
+   "where": "that example, the cells of the last column",
+   "kind": "label",
+   "today": "Source, Derived",
+   "at": "site/app/data/page.tsx:145",
+   "new": "as published; worked out by ERW",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "that example, a table with no date",
+   "kind": "label",
+   "today": "not stated",
+   "at": "site/app/data/page.tsx:148",
+   "new": "no date recorded",
+   "why": "The same words as in the long table below, where it says 'not recorded'."
+  },
+  {
+   "where": "the row of links down the page",
+   "kind": "link",
+   "today": "Method notes, Tables, Sources, Access, Python, Stata, R, Data dictionary",
+   "at": "site/app/data/page.tsx:203",
+   "new": "Tables, Publishers, How figures are worked out, Python, Stata and R, Full history",
+   "why": "In the order people need them. 'What each column means' follows as the last link."
+  },
+  {
+   "where": "the list of methods",
+   "kind": "heading",
+   "today": "Method notes, by tool",
+   "at": "site/app/data/page.tsx:208",
+   "new": "How each page's figures are worked out",
+   "why": "A method note is a word of the trade."
+  },
+  {
+   "where": "the list of tables",
+   "kind": "heading",
+   "today": "Tables",
+   "at": "site/app/data/page.tsx:221",
+   "new": "Every table, with its download",
+   "why": "Most visitors come for this and should see it named; it should stand above the methods."
+  },
+  {
+   "where": "beside that heading",
+   "kind": "label",
+   "today": "{n} tables: {n} with public rows, {n} held whole for a license",
+   "at": "site/app/data/page.tsx:221",
+   "new": "{n} tables: {n} open, {n} waiting for the publisher's permission",
+   "why": "'Held whole for a license' was read by a stranger as a fault."
+  },
+  {
+   "where": "the list of tables",
+   "kind": "fold",
+   "today": "Every table: its dates, rows, source report, license and download",
+   "at": "site/app/data/page.tsx:227",
+   "new": "Every table: the years it covers, who published it, and the download",
+   "why": "Says what a reader decides by."
+  },
+  {
+   "where": "the long table",
+   "kind": "column heads",
+   "today": "Table, Sector, Interval, First (UTC), Last (UTC), Last updated (UTC)",
+   "at": "site/app/data/page.tsx:232",
+   "new": "Table, Subject, How often, From, To, Last updated",
+   "why": "Six heads in everyday words; that the days are counted in UTC goes to the note under the table."
+  },
+  {
+   "where": "the long table",
+   "kind": "column heads",
+   "today": "Rows, Source report, License, Tier, Download, Code",
+   "at": "site/app/data/page.tsx:238",
+   "new": "Rows, Published report, License, Published or worked out, Download, Code",
+   "why": "'Tier' is the builders' word."
+  },
+  {
+   "where": "the long table, a table with no date",
+   "kind": "label",
+   "today": "not recorded",
+   "at": "site/app/data/page.tsx:260",
+   "new": "no date recorded",
+   "why": "Says what was not recorded."
+  },
+  {
+   "where": "on no date recorded",
+   "kind": "hover",
+   "today": "coverage.csv records no run for this table",
+   "at": "site/app/data/page.tsx:260",
+   "new": "We have no record of the day this table was last updated",
+   "why": "A file name and 'run' were shown to a visitor."
+  },
+  {
+   "where": "on we need a license",
+   "kind": "hover",
+   "today": "the publisher's own page asks for permission; none is recorded yet",
+   "at": "site/app/data/page.tsx:271",
+   "new": "{Publisher} asks for written permission, and we do not have it yet",
+   "why": "Says who asks and whose turn it is."
+  },
+  {
+   "where": "on a license not yet settled",
+   "kind": "hover",
+   "today": "The license record has not settled this table's terms; it is not public until it does",
+   "at": "site/app/data/page.tsx:273",
+   "new": "We are still reading its publisher's terms, so it is not open yet",
+   "why": "Same fact, in a sentence a person would say."
+  },
+  {
+   "where": "the Download column",
+   "kind": "link",
+   "today": "Download CSV",
+   "at": "site/app/data/page.tsx:292",
+   "new": "Download",
+   "why": "The column's head and the note say it is a spreadsheet file (CSV)."
+  },
+  {
+   "where": "the Download column, a table open in part",
+   "kind": "label",
+   "today": "Held in part",
+   "at": "site/app/data/page.tsx:286",
+   "new": "open in part",
+   "why": "'Held' means nothing to a visitor."
+  },
+  {
+   "where": "the Download column, a table that is not open",
+   "kind": "label",
+   "today": "Held",
+   "at": "site/app/data/page.tsx:288",
+   "new": "not open yet",
+   "why": "The same words as on a page that is still shut."
+  },
+  {
+   "where": "the Download column, before downloads are open to visitors",
+   "kind": "label",
+   "today": "On this site",
+   "at": "site/app/data/page.tsx:292",
+   "new": "shown on this site only",
+   "why": "Under the head Download, 'On this site' read like a link that did not work."
+  },
+  {
+   "where": "the Download column, a table too large for this site",
+   "kind": "label",
+   "today": "Not yet released",
+   "at": "site/app/data/page.tsx:294",
+   "new": "not released yet",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "on not released yet",
+   "kind": "hover",
+   "today": "Not in the site's live set; Redivis version 1 is pending release",
+   "at": "site/app/data/page.tsx:294",
+   "new": "Too large for this site; it will be in the public data library Redivis",
+   "why": "As in shared.json: it answers where, without builders' words."
+  },
+  {
+   "where": "the Code column, a table that is not open",
+   "kind": "fold",
+   "today": "Not public ({status})",
+   "at": "site/app/data/page.tsx:301",
+   "new": "Not open yet ({status})",
+   "why": "The same words as in the column beside it."
+  },
+  {
+   "where": "the Code column",
+   "kind": "fold",
+   "today": "Show the code",
+   "at": "site/app/data/page.tsx:306",
+   "new": "Show the code",
+   "why": "Kept."
+  },
+  {
+   "where": "under the long table",
+   "kind": "label",
+   "today": "About the columns: tier, downloads, how to cite a table",
+   "at": "site/app/data/page.tsx:326",
+   "new": "About the columns: published or worked out, downloads, how to cite",
+   "why": "How to cite must not hide behind a small i as well: the first instruction now says it."
+  },
+  {
+   "where": "the list of publishers",
+   "kind": "heading",
+   "today": "Sources, by publisher",
+   "at": "site/app/data/page.tsx:355",
+   "new": "Who publishes the figures",
+   "why": "A person would say it so."
+  },
+  {
+   "where": "beside that heading",
+   "kind": "label",
+   "today": "{n} names in the source registry",
+   "at": "site/app/data/page.tsx:355",
+   "new": "{n} publishers",
+   "why": "The registry is ours; the publishers are what is counted."
+  },
+  {
+   "where": "the list of publishers",
+   "kind": "fold",
+   "today": "Every publisher: its tables, source reports and license",
+   "at": "site/app/data/page.tsx:357",
+   "new": "Every publisher: its reports, its tables here and its license",
+   "why": "Kept, in plainer words."
+  },
+  {
+   "where": "the list of publishers",
+   "kind": "column heads",
+   "today": "Publisher, Reports, License, where not public, Tables, Last updated",
+   "at": "site/app/data/page.tsx:86",
+   "new": "Publisher, Reports, License, if not free to use, Tables, Last updated",
+   "why": "'Where not public' reads as a place."
+  },
+  {
+   "where": "under that list",
+   "kind": "fold",
+   "today": "Other publishers: {n}, with no table in the list above",
+   "at": "site/app/data/page.tsx:364",
+   "new": "Other publishers: {n}, whose tables are not in the list above",
+   "why": "Kept, a word clearer."
+  },
+  {
+   "where": "the note on the full history",
+   "kind": "heading",
+   "today": "Access",
+   "at": "site/app/data/page.tsx:373",
+   "new": "The full history",
+   "why": "The section says only this: what the site keeps, and where the rest will be."
+  },
+  {
+   "where": "the three packages",
+   "kind": "heading",
+   "today": "Use the ERW in your tools",
+   "at": "site/app/data/page.tsx:390",
+   "new": "In Python, Stata or R",
+   "why": "'Your tools' could be anything; these are three programs."
+  },
+  {
+   "where": "the three packages",
+   "kind": "link",
+   "today": "Method note",
+   "at": "site/app/data/page.tsx:392",
+   "new": "How the packages work",
+   "why": "Says where the link goes."
+  },
+  {
+   "where": "the three packages",
+   "kind": "fold",
+   "today": "Python, Stata and R: the calls for each package",
+   "at": "site/app/data/page.tsx:395",
+   "new": "Python, Stata and R: the lines to type",
+   "why": "'Calls' is a programmer's word; the lines are what one copies."
+  },
+  {
+   "where": "under the three packages",
+   "kind": "label",
+   "today": "The citation each package writes:",
+   "at": "site/app/data/page.tsx:420",
+   "new": "The packages write this citation for you:",
+   "why": "Says what the reader gains."
+  },
+  {
+   "where": "the last section",
+   "kind": "heading",
+   "today": "Data dictionary",
+   "at": "site/app/data/page.tsx:434",
+   "new": "What each column means",
+   "why": "It is what the section answers."
+  },
+  {
+   "where": "the last section",
+   "kind": "text",
+   "today": "Every ERW table is one of three shapes: series, entities, events.",
+   "at": "site/app/data/page.tsx:436",
+   "new": "Three kinds of table: figures over time, lists of things, and dated events.",
+   "why": "The three builders' names are put in words; they can follow in the table itself."
+  },
+  {
+   "where": "the last section",
+   "kind": "fold",
+   "today": "The data standard: every column of the three shapes",
+   "at": "site/app/data/page.tsx:440",
+   "new": "Every column of the three kinds of table",
+   "why": "'The data standard' names a document of ours."
+  }
+ ],
+ "terms": [
+  {
+   "term": "table",
+   "means": "one set of rows and columns, such as US crude oil imports by month"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that any spreadsheet can open"
+  },
+  {
+   "term": "Redivis",
+   "means": "a public library of research data, where the full history will be open"
+  },
+  {
+   "term": "Python",
+   "means": "a programming language; the file reads the data into it"
+  },
+  {
+   "term": "Stata",
+   "means": "a statistics program many economists use; the file reads the data into it"
+  },
+  {
+   "term": "R",
+   "means": "a free statistics program; the file reads the data into it"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the title: how to cite",
+   "today": "To cite a table today, copy the line that begins # Cite: at the top of its CSV. It names the publisher's report, the table and the day you downloaded it. When version 1 is released, a citation will also name the Redivis dataset and its version.",
+   "at": "site/app/data/page.tsx:182",
+   "new": "To cite one figure, name the publisher and the report beside it, then \"via the Energy Research Warehouse\" and the day you read it. To cite a table, copy the line marked \"Cite\" at the top of the file you download.",
+   "why": "A stranger came to cite one figure and could not find in two minutes a line to paste. Most people cite a figure, not a table."
+  },
+  {
+   "when": "the reader points at the i beside the line",
+   "today": "The tables in the site's catalogue, open or held for a license. Tables licensed for internal use only are not listed, and neither is a public table the site does not yet carry: coverage.csv lists every table of the warehouse.",
+   "at": "site/app/data/page.tsx:174",
+   "new": "The list holds every table this site can give you, and those waiting for a publisher's permission. Tables whose license keeps them to ourselves, and public ones not yet on this site, are left out.",
+   "why": "Same facts without the catalogue, the warehouse and a file name."
+  },
+  {
+   "when": "always, under the example of one page's figures",
+   "today": "A source table holds a publisher's own figures in the ERW's shape. A derived table is computed from source tables, and its method note says how. Source: the tables the {page} page names, the ERW's catalogue of its own tables and its source registry.",
+   "at": "site/app/data/page.tsx:197",
+   "new": "They come from: {reports}. \"As published\" means the publisher's own figures. \"Worked out by ERW\" means we computed them from published ones; press the words to read how.",
+   "why": "Defines the two words the table uses, and says where the method is."
+  },
+  {
+   "when": "the list of tables could not be read",
+   "today": "no data for the coverage table: {reason}",
+   "at": "site/app/data/page.tsx:223",
+   "new": "The list of tables did not load: our database did not answer. Please open the page again in a few minutes.",
+   "why": "As in shared.json; 'coverage' is our word."
+  },
+  {
+   "when": "always, under the long table",
+   "today": "Source: the ERW's catalogue of its own tables. Interval is the time between rows; snapshot is a table with one row a thing. First and Last are the first and last row; Last updated is the day the table was last refreshed.",
+   "at": "site/app/data/page.tsx:322",
+   "new": "How often is the time from one row to the next; \"snapshot\" marks a list with one row for each thing. From and To are the first and last dates in the table, by UTC.",
+   "why": "Explains the new heads, and the one odd word left in the cells."
+  },
+  {
+   "when": "the reader points at the i beside published or worked out",
+   "today": "Tier is where a table's numbers come from: source, as the publisher published them; derived, computed by the ERW from other tables, with a method in the methods pages; or model-extracted, where at least one field was written by a model reading news, filings or the web, not published by a source.",
+   "at": "site/app/data/page.tsx:328",
+   "new": "As published: the publisher's own figures. Worked out by ERW: computed from published figures by a method you can read. Read by an AI model: at least one column was taken from news or filings by a program; cite the document it links to.",
+   "why": "Three meanings in three sentences, with the warning that matters."
+  },
+  {
+   "when": "the reader points at the i beside downloads",
+   "today": "Download CSV, where a row offers it, gives the rows this site holds, up to 500,000 rows; for prices, the last 35 days. A row that reads On this site has no download open yet. Full history is on Redivis only for the tables version 1 lists, and version 1 is pending release.",
+   "at": "site/app/data/page.tsx:335",
+   "new": "A download gives the rows kept on this site, up to 500,000 of them; for power prices, the last 35 days. The full history will be in the public data library Redivis. It is not released yet.",
+   "why": "The two limits first, for they are what surprises."
+  },
+  {
+   "when": "the reader points at the i beside how to cite",
+   "today": "How to cite a table: the publisher, the report, then via the Energy Research Warehouse (ERW), table {name}, Redivis dataset energy_research_warehouse, version v1, with the date of the release. Version: v1, pending release; each table's own line is in the release's table list.",
+   "at": "site/app/data/page.tsx:342",
+   "new": "Name the publisher and its report, then \"via the Energy Research Warehouse (ERW), table {name}\" and the day you downloaded it. The top of each file has this line ready to copy. Once a first version is released, name the version too.",
+   "why": "Today's tip names two datasets, neither of which can be opened."
+  },
+  {
+   "when": "a file is downloaded: the line to cite, at its top",
+   "today": "# Cite: {report} Via the Energy Research Warehouse (ERW), table {table}, the live set, fetched {time}.",
+   "at": "site/app/api/download/route.ts:256",
+   "new": "# Cite: {publisher and report}. Via the Energy Research Warehouse (ERW), table {name}, downloaded {22 December 2026}.",
+   "why": "'The live set, fetched' would end up in somebody's footnote."
+  },
+  {
+   "when": "always, in the section on the full history",
+   "today": "Version 1 awaits release; until then the dataset is not open. This site holds part of the warehouse: the last 35 days of power prices, demand, generation and emissions, and the smaller tables whole.",
+   "at": "site/app/data/page.tsx:381",
+   "new": "This site keeps the last 35 days of power prices, demand, generation and emissions, and the smaller tables whole. The full history will be open in Redivis, a public library of research data. Its first version is not released yet.",
+   "why": "What a visitor can have comes first, what is to come after."
+  },
+  {
+   "when": "a visitor opens the packages before they are open to everyone",
+   "today": "The install lines name the ERW's code repository, which this copy of the page does not link.",
+   "at": "site/app/data/page.tsx:80",
+   "new": "These packages cannot be installed by everyone yet. The lines below show how they will be used. Until then, download a table and open the file.",
+   "why": "Today's sentence is about our copy of a page; the reader wants to know what to do."
+  },
+  {
+   "when": "always, under the packages",
+   "today": "The site's own download (Download CSV, above) opens with the table's provenance header, each line beginning with # (the source report, its address, when it was retrieved), then the line # Downloaded from the ERW site's live set (Supabase) at the time, with the rows counted.",
+   "at": "site/app/data/page.tsx:426",
+   "new": "A downloaded file opens with a few lines marked \"#\": the report, its address, the day it was read, and the line to cite. The columns follow. The packages skip those lines by themselves; in a spreadsheet, start below them.",
+   "why": "Adds the one thing a person with a spreadsheet will trip on."
+  }
+ ],
+ "uses": [
+  {
+   "word": "catalogue",
+   "means_here": "our own list of tables",
+   "at": "site/app/data/page.tsx:173",
+   "quote": "Every table in the site's catalogue"
+  },
+  {
+   "word": "source",
+   "means_here": "a publisher's report; also a table with the publisher's own figures",
+   "at": "site/app/data/page.tsx:197",
+   "quote": "A source table holds a publisher's own figures in the ERW's shape."
+  },
+  {
+   "word": "held",
+   "means_here": "kept from visitors until a publisher gives permission",
+   "at": "site/app/data/page.tsx:221",
+   "quote": "held whole for a license"
+  },
+  {
+   "word": "tier",
+   "means_here": "where a table's numbers come from",
+   "at": "site/app/data/page.tsx:328",
+   "quote": "Tier is where a table's numbers come from"
+  },
+  {
+   "word": "snapshot",
+   "means_here": "a list with one row for each thing, not one for each day",
+   "at": "site/app/data/page.tsx:322",
+   "quote": "snapshot is a table with one row a thing"
+  },
+  {
+   "word": "live set",
+   "means_here": "the tables kept in the site's own database",
+   "at": "site/app/data/page.tsx:294",
+   "quote": "Not in the site's live set"
+  },
+  {
+   "word": "shape",
+   "means_here": "the set of columns a table has",
+   "at": "site/app/data/page.tsx:436",
+   "quote": "Every ERW table is one of three shapes"
+  },
+  {
+   "word": "retrieved, read, fetched, refreshed, updated",
+   "means_here": "five words for the day we took the figures from their publisher",
+   "at": "site/app/data/page.tsx:73",
+   "quote": "Last read"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Whoever wants to use a figure ends here, and today meets row counts, 'tier' and 'held whole for a license' first. The three things people come to do, find, download and cite, now stand in the title, in that order."
+ },
+ "doubts": [
+  "The list needs a search box and a plain name beside each code more than it needs words: eia_crude_imports_by_country is not a name a visitor can look for. One sentence for every table is already written in docs/redivis/codebook/tables.csv ('One month's U.S. crude oil imports from one country of origin').",
+  "The order should be: how to cite, every table, publishers, methods, packages, full history, columns. Today the methods of thirty tools stand above the tables.",
+  "The titles in the list of methods come from the notes themselves and carry file paths and '(platform tool 10)'. They need plain titles; no page of this list covers the notes (/data/methods).",
+  "The instruction works only once visitors may download (decided on 22 December 2026 for the opening). If downloads stay shut: 'Open Every table to see who published it, how far back it goes and what its license allows.'",
+  "The count of our rows and tables is the largest thing on the page and answers no visitor's question. I left it, in plainer words, and would put it at the foot.",
+  "The example block shows a table of battery or datacenter figures by its code name. If it stays, it should name them in words.",
+  "The packages print another dataset's name (datapages.erw) in their citation than the page does. Nobody can open either today; the two should be made one before the first release."
+ ]
+}

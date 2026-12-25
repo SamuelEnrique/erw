@@ -50,7 +50,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick a longer-lasting battery under Battery hours and see how much more it would have earned."
+  "new": "Pick a longer-lasting battery under Battery hours and see how much more it could have earned."
  },
  "controls": [
   {
@@ -506,7 +506,7 @@
    "kind": "menu",
    "today": "Cycles a day, at most, full cycles",
    "at": "site/lib/battery/finance.ts:72",
-   "new": "Full charges a day, at most",
+   "new": "Full charges a day, up to",
    "why": "A cycle is one charge and one discharge; everyone knows a charge."
   },
   {
@@ -522,8 +522,8 @@
    "kind": "box",
    "today": "Project life, years",
    "at": "site/lib/battery/finance.ts:77",
-   "new": "Years in service, years",
-   "why": "Says what is counted. The unit after the label can go here."
+   "new": "Time in service, years",
+   "why": "Says what is counted."
   },
   {
    "where": "Costs and debt, a box",
@@ -546,8 +546,8 @@
    "kind": "box",
    "today": "Investment tax credit, percent of capital cost",
    "at": "site/lib/battery/finance.ts:86",
-   "new": "Federal tax credit, percent of the cost to build",
-   "why": "Says who gives it and on what."
+   "new": "Federal tax credit for building, percent of the cost",
+   "why": "Says who gives it and for what. The generator page has a second one, for producing."
   },
   {
    "where": "Costs and debt, the heading of four boxes",
@@ -682,8 +682,8 @@
    "kind": "heading",
    "today": "What did it earn?",
    "at": "site/app/cost-of-power/battery/page.tsx:242",
-   "new": "What would it have earned?",
-   "why": "No battery earned this. The tour quotes the heading (site/lib/tour.ts:26), so change both."
+   "new": "What could it have earned?",
+   "why": "No battery earned this: it is worked out with every price known in advance. The tour quotes the heading (site/lib/tour.ts:26), so change both."
   },
   {
    "where": "the chart's title, and its two colors",
@@ -969,15 +969,15 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "a unit of power, how fast electricity is delivered: one million watts"
+   "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
    "term": "kilowatt (kW)",
-   "means": "a unit of power, one thousandth of a megawatt"
+   "means": "one thousand watts of power; a US home uses 1.2 on average"
   },
   {
    "term": "megawatt-hour (MWh)",
-   "means": "one megawatt kept up for one hour"
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -1021,11 +1021,11 @@
   },
   {
    "term": "round-trip efficiency",
-   "means": "the share of stored energy a battery gives back"
+   "means": "the share of the electricity used to charge a battery that it gives back"
   },
   {
    "term": "net present value",
-   "means": "what future income is worth today, less the cost of building"
+   "means": "what the owners' future cash is worth today, less what they put in"
   },
   {
    "term": "return the owners ask for (hurdle rate)",
@@ -1069,7 +1069,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "NYISO",
@@ -1093,8 +1093,8 @@
    "when": "the answer in one sentence, above the tiles",
    "today": "Over the last twelve months a 100 MW, 4-hour battery in ERCOT would have earned USD 80.40 per kW with perfect foresight of prices, 33 percent of it from ancillary services, and would have covered its debt 2.58 times.",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:216",
-   "new": "Knowing every price in advance, a {size} battery in {grid} would have earned USD {amount} per kilowatt in the twelve months to {month}, {share} percent from reserves. It covers its debt payments {times} times, but does not repay its owners within {life} years.",
-   "why": "A reader of 22 December wanted a plain verdict, and found it far below. The page already works out the payback year. When there is one: 'and repays its owners in year {year}'."
+   "new": "A {size} battery in {grid} could have earned USD {amount} per kilowatt in the twelve months to {month}, had every price been known in advance. That covers its debt payments {times} times, but does not repay its owners within {life} years.",
+   "why": "A reader of 22 December wanted a plain verdict, and found it far below. The page already works out the payback year. When there is one: 'and repays its owners in year {year}'. The share from reserves can stand under the first tile."
   },
   {
    "when": "the sentence under the table of A and B",

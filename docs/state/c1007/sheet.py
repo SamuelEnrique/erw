@@ -9,9 +9,12 @@ No word of today, no question, no reason, no place in the code: a reader who saw
 import csv
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from sync import NAMES, WORDS  # noqa: E402  the settled wordings, put in here as sync.py puts them into the files
 PAGES = os.path.join(HERE, "pages")
 KINDS = {"menu": "a list to choose from", "button": "a button", "box": "a box to type in", "input": "a box to type in", "tab": "a tab", "fold": "a part that opens",
          "hint": "words to point at", "hover": "words to point at", "link": "a link", "checkbox": "a box to tick", "slider": "a slider", "select": "a list to choose from"}
@@ -46,13 +49,16 @@ def sheet(p):
         out.append("")
     if p["terms"]:
         out.append("WORDS YOU CAN POINT AT FOR A DEFINITION")
-        out += [f"- {t['term']}: {settled().get(t['term'].strip().lower(), t['means'])}" for t in p["terms"]]
+        out += [f"- {t['term']}: {settled().get(NAMES.get(t['term'].strip().lower(), t['term'].strip().lower()), t['means'])}" for t in p["terms"]]
         out.append("")
     if p["messages"]:
         out.append("WHAT IT SAYS WHEN SOMETHING IS MISSING OR GOES WRONG")
         out += [f"- when {m.get('when', '')}: \"{m['new']}\"" for m in p["messages"]]
         out.append("")
-    return "\n".join(out)
+    text = "\n".join(out)
+    for old, new in WORDS:
+        text = re.sub(old, new, text)
+    return text
 
 
 def main():

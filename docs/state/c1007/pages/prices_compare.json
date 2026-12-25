@@ -1,0 +1,517 @@
+{
+ "page": "/prices/compare",
+ "name": "Where power is cheap",
+ "code": [
+  "site/app/prices/compare/page.tsx",
+  "site/lib/pricecompare.ts",
+  "site/data/price_compare.json"
+ ],
+ "data": [
+  "site/data/price_compare.json"
+ ],
+ "question": "Where in the country is wholesale power cheapest?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Where power is cheap",
+  "at": "site/app/prices/compare/page.tsx:196",
+  "new": "Where wholesale power is cheapest"
+ },
+ "line": {
+  "today": "side by side: the average price, how often it falls below zero or climbs above USD 200, how far the dearest hours of the day stand above the cheapest, and how clean the grid behind it is.",
+  "at": "site/app/prices/compare/page.tsx:197",
+  "new": "Of the places shown, wholesale power was cheapest on the southern central plains, at USD 28.95 per megawatt-hour over the twelve months to October 2026, a quarter less than in Austin.",
+  "template": "Of the places shown, wholesale power was cheapest {cheap_place}, at USD {price} per megawatt-hour over the twelve months to {month}, {difference} than {dear_place}.",
+  "figures": [
+   {
+    "text": "28.95",
+    "file": "site/data/price_compare.json",
+    "expr": "min(r['dam_avg_price'] for r in d['year'] if r['grid'] in ('ERCOT', 'CAISO', 'SPP'))",
+    "raw": 28.95,
+    "date": "October 2026",
+    "date_expr": "d['end_month']",
+    "how": "The page's own first headline number, 'Lowest average price', as the page opens: the day-ahead price of the SPP South hub, averaged over every hour from 1 November 2025 to 31 October 2026. 'A quarter less than in Austin' compares it with the dearest place in the same table, 39.01 at the Austin Energy load zone. The numbers review does not name this page."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press the heading Hours below zero, to see where sellers most often paid to have their power taken."
+ },
+ "controls": [
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "prices by hub",
+   "at": "site/app/prices/compare/page.tsx:198",
+   "new": "the newest price at every place",
+   "why": "Says what is on the other side."
+  },
+  {
+   "where": "under the title",
+   "kind": "link",
+   "today": "what a battery earns",
+   "at": "site/app/prices/compare/page.tsx:198",
+   "new": "what a battery could have earned",
+   "why": "That page works it out as if every price had been known in advance."
+  },
+  {
+   "where": "the panel on the left",
+   "kind": "heading",
+   "today": "Choose",
+   "at": "site/app/prices/compare/page.tsx:205",
+   "new": "Choose what to compare",
+   "why": "Finishes the sentence."
+  },
+  {
+   "where": "the panel on the left",
+   "kind": "label of two links",
+   "today": "Period",
+   "at": "site/app/prices/compare/page.tsx:207",
+   "new": "Period",
+   "why": "Kept."
+  },
+  {
+   "where": "under Period",
+   "kind": "link",
+   "today": "Twelve months to",
+   "at": "site/app/prices/compare/page.tsx:208",
+   "new": "The twelve months to {month}",
+   "why": "The count of places after it can go."
+  },
+  {
+   "where": "under Period",
+   "kind": "link",
+   "today": "hubs and zones",
+   "at": "site/app/prices/compare/page.tsx:209",
+   "new": "{month} alone",
+   "why": "Reads against the line above it."
+  },
+  {
+   "where": "the panel on the left",
+   "kind": "label of two links",
+   "today": "Market",
+   "at": "site/app/prices/compare/page.tsx:212",
+   "new": "Which price",
+   "why": "A market is a place to most people, and two lines up the page uses the word that way."
+  },
+  {
+   "where": "under Which price",
+   "kind": "link",
+   "today": "Day-ahead",
+   "at": "site/lib/pricecompare.ts:27",
+   "new": "Day-ahead",
+   "why": "Kept, with Real-time. Each has its settled definition as the hover."
+  },
+  {
+   "where": "the panel on the left",
+   "kind": "label of five links",
+   "today": "Sort by",
+   "at": "site/app/prices/compare/page.tsx:216",
+   "new": "Sort by",
+   "why": "Kept."
+  },
+  {
+   "where": "under Sort by, and the table's second column",
+   "kind": "link",
+   "today": "Average price",
+   "at": "site/lib/pricecompare.ts:29",
+   "new": "Average price",
+   "why": "Kept. The table's head adds: USD per megawatt-hour."
+  },
+  {
+   "where": "under Sort by, and the table's third column",
+   "kind": "link",
+   "today": "Hours below zero",
+   "at": "site/lib/pricecompare.ts:30",
+   "new": "Hours below zero",
+   "why": "Kept. The table's head adds: percent of hours. The reader of 22 December took 11.70 for a count."
+  },
+  {
+   "where": "under Sort by, and the table's fourth column",
+   "kind": "link",
+   "today": "Hours above USD 200",
+   "at": "site/lib/pricecompare.ts:31",
+   "new": "Hours above USD 200",
+   "why": "Kept. The table's head, which reads 'Hours above 200, %', becomes: Hours above USD 200, percent of hours."
+  },
+  {
+   "where": "under Sort by, and the table's fifth column",
+   "kind": "link",
+   "today": "Spread, dearest four hours less cheapest four",
+   "at": "site/lib/pricecompare.ts:32",
+   "new": "Gap between the day's four dearest hours and its four cheapest",
+   "why": "The table's head, which reads 'Spread, 4 hours', becomes: Gap within a day, USD per megawatt-hour."
+  },
+  {
+   "where": "under Sort by, and the table's sixth column",
+   "kind": "link",
+   "today": "The grid's carbon intensity",
+   "at": "site/lib/pricecompare.ts:33",
+   "new": "The grid's carbon intensity",
+   "why": "Kept. The table's head, which reads 'Grid carbon', becomes: Carbon intensity of the grid, kg of CO2 per megawatt-hour."
+  },
+  {
+   "where": "under Sort by",
+   "kind": "link",
+   "today": "Lowest first: show highest first",
+   "at": "site/app/prices/compare/page.tsx:218",
+   "new": "Show the highest first",
+   "why": "One thing at a time. The other way: Show the lowest first."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "figure label",
+   "today": "Lowest average price",
+   "at": "site/app/prices/compare/page.tsx:237",
+   "new": "Lowest average price",
+   "why": "Kept."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "figure label",
+   "today": "Most hours below zero",
+   "at": "site/app/prices/compare/page.tsx:238",
+   "new": "Most often below zero",
+   "why": "The number under it is a percent, not a count."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "figure label",
+   "today": "Widest daily spread",
+   "at": "site/app/prices/compare/page.tsx:239",
+   "new": "Widest gap within a day",
+   "why": "The same words as the column."
+  },
+  {
+   "where": "under the large numbers",
+   "kind": "heading",
+   "today": "A and B, side by side",
+   "at": "site/app/prices/compare/page.tsx:118",
+   "new": "Two places, side by side",
+   "why": "Nobody knows A or B yet."
+  },
+  {
+   "where": "Two places, side by side",
+   "kind": "menu",
+   "today": "A",
+   "at": "site/app/prices/compare/page.tsx:126",
+   "new": "First place",
+   "why": "And Second place for B."
+  },
+  {
+   "where": "the first option of both menus",
+   "kind": "menu option",
+   "today": "none",
+   "at": "site/app/prices/compare/page.tsx:128",
+   "new": "Choose a place",
+   "why": "Two boxes that said 'none' read as broken."
+  },
+  {
+   "where": "Two places, side by side; this one must be pressed",
+   "kind": "button",
+   "today": "Set side by side",
+   "at": "site/app/prices/compare/page.tsx:133",
+   "new": "Compare them",
+   "why": "Shorter."
+  },
+  {
+   "where": "Two places, side by side, the table",
+   "kind": "column head",
+   "today": "B less A",
+   "at": "site/app/prices/compare/page.tsx:142",
+   "new": "Second less first",
+   "why": "The new names. The other two heads print the place alone, with no letter."
+  },
+  {
+   "where": "Two places, side by side, the table",
+   "kind": "row name",
+   "today": "Hours held",
+   "at": "site/app/prices/compare/page.tsx:147",
+   "new": "Hours counted",
+   "why": "'Held' is our word."
+  },
+  {
+   "where": "the table",
+   "kind": "column head",
+   "today": "Hub or zone",
+   "at": "site/app/prices/compare/page.tsx:256",
+   "new": "Place",
+   "why": "One word for both, as on /prices."
+  },
+  {
+   "where": "the table, last column",
+   "kind": "column head",
+   "today": "Hours held",
+   "at": "site/app/prices/compare/page.tsx:259",
+   "new": "Hours counted",
+   "why": "As above."
+  },
+  {
+   "where": "the table and the chart, a place's name",
+   "kind": "row name",
+   "today": "South hub",
+   "at": "site/lib/pricecompare.ts:120",
+   "new": "Central plains, south",
+   "why": "The names of /prices on every row: Texas average, Houston, West Texas, Southern California, Austin (load zone). The grid's initials follow in brackets."
+  },
+  {
+   "where": "the table, the hover of the Texas average",
+   "kind": "hover",
+   "today": "the simple average of the prices of its four trading hubs, North, South, Houston and West",
+   "at": "site/lib/pricecompare.ts:86",
+   "new": "The average of ERCOT's four trading hubs: North, South, Houston and West",
+   "why": "No section number of a rule book."
+  },
+  {
+   "where": "the table, a grid with carbon and no prices",
+   "kind": "row name",
+   "today": ", the grid",
+   "at": "site/app/prices/compare/page.tsx:265",
+   "new": "{grid}, carbon only",
+   "why": "Says why the other cells are empty."
+  },
+  {
+   "where": "near the foot",
+   "kind": "heading",
+   "today": "Held, not shown",
+   "at": "site/app/prices/compare/page.tsx:275",
+   "new": "Places we cannot show",
+   "why": "One line by default, the list behind a click: thirty rows of refusals are longer than the results."
+  },
+  {
+   "where": "near the foot",
+   "kind": "fold",
+   "today": "How it is computed",
+   "at": "site/app/prices/compare/page.tsx:285",
+   "new": "How these figures are worked out",
+   "why": "The same words as on the Texas tab."
+  },
+  {
+   "where": "near the foot",
+   "kind": "fold",
+   "today": "What this does not tell you",
+   "at": "site/app/prices/compare/page.tsx:290",
+   "new": "What this does not tell you",
+   "why": "Kept."
+  }
+ ],
+ "terms": [
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "price below zero",
+   "means": "an hour when sellers pay buyers to take power, as when wind outruns demand"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "congestion",
+   "means": "full lines that keep cheap power from reaching some places"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the line",
+   "today": "are named in the table with no figure: license needed.",
+   "at": "site/app/prices/compare/page.tsx:234",
+   "new": "Texas, California and the central plains are compared here. New York, New England, the Midwest and the Mid-Atlantic are missing: their prices need a license or are paused.",
+   "why": "'Cheapest' must say among whom before a visitor quotes it."
+  },
+  {
+   "when": "always, above the tool",
+   "today": "A hub is not a site. A hub or zone price is an average over many points of a grid. The price at one substation differs from it by congestion and losses, sometimes by a lot",
+   "at": "site/app/prices/compare/page.tsx:200",
+   "new": "These are averages over whole areas, not prices at an address. One substation can differ by a lot, and a bill adds delivery and other charges that are not here.",
+   "why": "The same warning in half the words."
+  },
+  {
+   "when": "always, in the panel on the left",
+   "today": "Twelve months of history are held for",
+   "at": "site/app/prices/compare/page.tsx:205",
+   "new": "A place appears when we have nearly every hour of the period, so the month can list more places than the year.",
+   "why": "The rule, without the counts."
+  },
+  {
+   "when": "no two places chosen yet",
+   "today": "Choose A and B to set two hubs or zones side by side over",
+   "at": "site/app/prices/compare/page.tsx:136",
+   "new": "Choose two places and press Compare them: both prices, how often each fell below zero, and the difference.",
+   "why": "Says what the visitor will get."
+  },
+  {
+   "when": "a figure left out for want of hours",
+   "today": "Fewer than 95 percent of the period's hours are held",
+   "at": "site/app/prices/compare/page.tsx:30",
+   "new": "Too many hours of the period are missing for a fair average, so none is given.",
+   "why": "The hover. The cell says: too few hours."
+  },
+  {
+   "when": "a grid whose prices may not be shown",
+   "today": "license needed",
+   "at": "site/app/prices/compare/page.tsx:33",
+   "new": "license needed",
+   "why": "Kept: Samuel's words. For the Midwest (MISO): paused while terms are reviewed."
+  },
+  {
+   "when": "a place chosen that has no year of history",
+   "today": "not in this period",
+   "at": "site/app/prices/compare/page.tsx:101",
+   "new": "We do not have a full year of prices for this place. Choose {month} alone, and it appears.",
+   "why": "The hover. The cell keeps: not in this period."
+  },
+  {
+   "when": "no price at all for the choices made",
+   "today": "price for",
+   "at": "site/app/prices/compare/page.tsx:225",
+   "new": "We have no {real-time} prices for {period}. Choose the other price or the other period.",
+   "why": "It named a table. Now it says what to do."
+  },
+  {
+   "when": "places left out of the table for want of hours",
+   "today": "Not held for",
+   "at": "site/app/prices/compare/page.tsx:269",
+   "new": "Left out, with too many hours missing: {places}.",
+   "why": "Shorter."
+  },
+  {
+   "when": "a grid without a carbon intensity",
+   "today": "not held for this period:",
+   "at": "site/app/prices/compare/page.tsx:270",
+   "new": "No carbon intensity for {grid} in this period: too many days are missing.",
+   "why": "Gives the reason."
+  },
+  {
+   "when": "the list of places that cannot be shown, one line each",
+   "today": "Held, not shown: license needed.",
+   "at": "site/app/prices/compare/page.tsx:281",
+   "new": "{grid}: license needed. Its publisher asks for written permission before its prices appear anywhere else, and we do not have it yet.",
+   "why": "One line a grid instead of one a hub. For the Mid-Atlantic (PJM): its prices go only to those who hold its license."
+  },
+  {
+   "when": "always, under the table",
+   "today": "It is not the mean of each day's own spread, which is larger, since the dearest and the cheapest hours move from day to day.",
+   "at": "site/app/prices/compare/page.tsx:253",
+   "new": "The gap is read off the average day of the period. On any single day it is usually wider, because the dearest hours move.",
+   "why": "Plainer, with the caution kept."
+  }
+ ],
+ "uses": [
+  {
+   "word": "market",
+   "means_here": "the day-ahead or the real-time price in the panel, and a place in the warning above it ('This page compares markets')",
+   "at": "site/app/prices/compare/page.tsx:201",
+   "quote": "This page compares markets; it does not price a location."
+  },
+  {
+   "word": "Hours below zero",
+   "means_here": "the percent of hours with a price below zero; on a hub's page the same words count the hours one place was cheaper than another",
+   "at": "site/lib/pricecompare.ts:30",
+   "quote": "name: \"Hours below zero\", unit: \"percent\""
+  },
+  {
+   "word": "spread",
+   "means_here": "the four dearest hours of the average day less its four cheapest; on the price board 'battery spread' is one hour less one hour of a real day",
+   "at": "site/lib/pricecompare.ts:32",
+   "quote": "Spread, dearest four hours less cheapest four"
+  },
+  {
+   "word": "cheap",
+   "means_here": "the lowest plain average of day-ahead prices among the places shown",
+   "at": "site/app/prices/compare/page.tsx:196",
+   "quote": "Where power is cheap"
+  },
+  {
+   "word": "average price",
+   "means_here": "every hour counted once, as a buyer with the same use at every hour would pay; not weighted by demand",
+   "at": "site/app/prices/compare/page.tsx:252",
+   "quote": "what a flat load, the same every hour, would pay at the hub or zone"
+  },
+  {
+   "word": "held",
+   "means_here": "'we have it' (Hours held), 'too few to use' (not held) and 'we may not show it' (Held, not shown), on one page",
+   "at": "site/app/prices/compare/page.tsx:275",
+   "quote": "Held, not shown"
+  },
+  {
+   "word": "load zone",
+   "means_here": "one of ERCOT's eight areas where buyers settle; California's and the plains' rows are hubs only",
+   "at": "site/app/prices/compare/page.tsx:297",
+   "quote": "ERCOT's eight load zones are compared here"
+  },
+  {
+   "word": "the grid",
+   "means_here": "the whole area of one grid operator, whose carbon every hub in it shares",
+   "at": "site/app/prices/compare/page.tsx:265",
+   "quote": ", the grid"
+  },
+  {
+   "word": "real-time hour",
+   "means_here": "the average of four quarter-hour prices, counted only when all four are there",
+   "at": "site/app/prices/compare/page.tsx:286",
+   "quote": "A real-time hour is the mean of its four 15-minute prices"
+  },
+  {
+   "word": "A and B",
+   "means_here": "any two places the visitor picks; on a hub's page A is always the page's own place",
+   "at": "site/app/prices/compare/page.tsx:118",
+   "quote": "A and B, side by side"
+  },
+  {
+   "word": "Built",
+   "means_here": "the day the file was made; the prices end with an earlier month",
+   "at": "site/app/prices/compare/page.tsx:302",
+   "quote": "Built"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "The first screen was clear to the reader of 22 December. What misled was the missing half of the country, percents that read as hours, and thirty rows of refusals; the words mend all three."
+ },
+ "doubts": [
+  "'Cheapest' covers Texas, California and the central plains only. If the title must stand alone, as in a shared link, 'Where wholesale power is cheapest' claims more than the page can show.",
+  "The heading for the central plains is this chain's settled name; the SPP South hub stands for Oklahoma and parts of the states around it.",
+  "'Sellers paid to have their power taken' is what a price below zero means at the hub. Many wind plants still earn a tax credit on that hour; the page does not say so, and nor do these words.",
+  "'As when wind outruns demand' is one common cause, given as an example. The page itself names none.",
+  "The file ends with October 2026 and was made on 30 November. The line moves only when the file is made again."
+ ]
+}

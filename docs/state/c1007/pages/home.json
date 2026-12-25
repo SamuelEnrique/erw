@@ -1,0 +1,706 @@
+{
+ "page": "/",
+ "name": "Home",
+ "code": [
+  "site/app/page.tsx",
+  "site/components/tool/ToolPage.tsx",
+  "site/lib/pages.ts",
+  "site/lib/openpages.ts",
+  "site/lib/pricecompare.ts",
+  "site/data/markets.json",
+  "site/components/NoData.tsx"
+ ],
+ "data": [
+  "site/data/states/us.json",
+  "docs/digest/charts/ (one record a day)",
+  "the database: latest prices, fuel prices, demand, the battery list, what a battery earns"
+ ],
+ "question": "What is happening to US energy, and where can I find numbers I can trust?",
+ "menu": {
+  "today": "Home",
+  "new": "Home"
+ },
+ "title": {
+  "today": "The live, citable record of the US energy system.",
+  "at": "site/app/page.tsx:233",
+  "new": "US energy in numbers you can check"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026; every figure here, from oil to batteries, names its public source.",
+  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}; every figure here, from oil to batteries, names its public source.",
+  "figures": [
+   {
+    "text": "32.6",
+    "file": "site/data/states/us.json",
+    "expr": "100 * d['retail']['price_usd_per_mwh']['residential'][-1] / d['retail']['price_usd_per_mwh']['residential'][d['retail']['months'].index(str(int(d['retail']['months'][-1][:4]) - 5) + d['retail']['months'][-1][4:])] - 100",
+    "raw": 32.57,
+    "date": "October 2026",
+    "date_expr": "d['retail']['months'][-1]",
+    "how": "EIA's average price of electricity to homes: 18.64 cents a kilowatt-hour in October 2026 and 14.06 in October 2021 (186.4 and 140.6 USD per MWh in the file). Worked out here from two figures of the States page's own file; not adjusted for inflation, which the hover on the figure says. The home page reads no committed file but the daily chart's, whose subject changes every day, so it would read this one."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick your own state, and see what homes there pay for electricity and what it is made from."
+ },
+ "controls": [
+  {
+   "where": "above the title",
+   "kind": "text",
+   "today": "Energy Research Warehouse",
+   "at": "site/app/page.tsx:233",
+   "new": "Energy Research Warehouse",
+   "why": "Kept: the one place on the page that says the name in full."
+  },
+  {
+   "where": "on the figure in the sentence under the title",
+   "kind": "hover",
+   "today": "",
+   "at": "",
+   "new": "The federal energy statistics office's (EIA's) average, not adjusted for inflation",
+   "why": "New. The sentence promises a source for every figure; its own comes first. A reader who knows prices asks about inflation at once."
+  },
+  {
+   "where": "the first words of what to try first",
+   "kind": "link",
+   "today": "",
+   "at": "",
+   "new": "Pick your own state",
+   "why": "New: these words open States. No other page on the site answers a question about the reader."
+  },
+  {
+   "where": "over the strip of prices",
+   "kind": "heading",
+   "today": "Right now",
+   "at": "site/app/page.tsx:55",
+   "new": "Power, gas and oil prices",
+   "why": "The fuel prices in the strip were a week older than the power prices when a stranger read it, and he trusted the strip less for the word 'now'. Each price carries its own date."
+  },
+  {
+   "where": "the strip: Texas",
+   "kind": "label",
+   "today": "ERCOT, Hub Average",
+   "at": "site/lib/pricecompare.ts:113",
+   "new": "Texas average (ERCOT)",
+   "why": "A place, not a code. The same name as on the price board, which the figure opens."
+  },
+  {
+   "where": "the strip: California",
+   "kind": "label",
+   "today": "CAISO, SP15 hub (south)",
+   "at": "site/lib/pricecompare.ts:117",
+   "new": "Southern California (CAISO)",
+   "why": "As above."
+  },
+  {
+   "where": "the strip: the plains",
+   "kind": "label",
+   "today": "SPP, North hub",
+   "at": "site/lib/pricecompare.ts:123",
+   "new": "Central plains, north (SPP)",
+   "why": "As above."
+  },
+  {
+   "where": "one line in place of the three empty prices",
+   "kind": "text",
+   "today": "license needed",
+   "at": "site/components/NoData.tsx:10",
+   "new": "New York, New England: we need a license. Midwest: paused while terms are reviewed.",
+   "why": "Half the strip read 'license needed' and looked broken. One line says it once, in the settled words, and gives the room back to the prices."
+  },
+  {
+   "where": "the strip: gas",
+   "kind": "label",
+   "today": "Henry Hub natural gas",
+   "at": "site/data/markets.json:111",
+   "new": "Natural gas at Henry Hub",
+   "why": "The thing first, then the place. The same name as on the price board."
+  },
+  {
+   "where": "the strip: US oil",
+   "kind": "label",
+   "today": "WTI crude, Cushing",
+   "at": "site/data/markets.json:115",
+   "new": "US crude oil (WTI)",
+   "why": "As on the price board."
+  },
+  {
+   "where": "the strip: world oil",
+   "kind": "label",
+   "today": "Brent crude",
+   "at": "site/data/markets.json:119",
+   "new": "World crude oil (Brent)",
+   "why": "As on the price board."
+  },
+  {
+   "where": "under each power price",
+   "kind": "text",
+   "today": "real time, the interval from {time}",
+   "at": "site/app/page.tsx:65",
+   "new": "Real-time price, {time} UTC, {date}",
+   "why": "'Interval' is a market's word. The date is written out: 22 December 2026, not 2026-12-22."
+  },
+  {
+   "where": "under each fuel price",
+   "kind": "text",
+   "today": "daily spot, {date}",
+   "at": "site/app/page.tsx:71",
+   "new": "Spot price, {date}",
+   "why": "Says price; the date says the day."
+  },
+  {
+   "where": "under the strip; the words price board are the link",
+   "kind": "link",
+   "today": "Each figure opens the price board, which holds every price with its moves.",
+   "at": "site/app/page.tsx:74",
+   "new": "Press a price to see on the price board how it has moved.",
+   "why": "Says what to do and what comes of it."
+  },
+  {
+   "where": "under the strip",
+   "kind": "text",
+   "today": "Prices as each ISO and EIA publish them.",
+   "at": "site/app/page.tsx:74",
+   "new": "Published by the grid operators and EIA. Power is wholesale, before delivery.",
+   "why": "A visitor compares the price with the one on a home bill unless told otherwise."
+  },
+  {
+   "where": "over the daily chart",
+   "kind": "heading",
+   "today": "Today's chart",
+   "at": "site/app/page.tsx:84",
+   "new": "Chart of the day",
+   "why": "There is no chart on some days, and the one shown is then of an earlier day; its date stands under it."
+  },
+  {
+   "where": "under the daily chart",
+   "kind": "text",
+   "today": "Drawn by code from the scanner's strongest flag of the day",
+   "at": "site/app/page.tsx:95",
+   "new": "Chosen and drawn by our software: a record, or a large recent change.",
+   "why": "A stranger did not know what a scanner or a flag is, and the sentence is untrue on most days: 14 of the last 15 charts came from the list of large changes."
+  },
+  {
+   "where": "under the daily chart",
+   "kind": "text",
+   "today": "Source: EIA, ERW table eia_retail_fuel_prices",
+   "at": "site/app/page.tsx:95",
+   "new": "Source: {publisher}, {name of its report}",
+   "why": "The publisher's name is a source; the name of our table is not."
+  },
+  {
+   "where": "under the daily chart",
+   "kind": "link",
+   "today": "today's and every day's chart",
+   "at": "site/app/page.tsx:95",
+   "new": "More findings, each with its chart and data",
+   "why": "Research shows a visitor the findings; the file of old daily charts is open to the site's own people only."
+  },
+  {
+   "where": "over the five groups of tools",
+   "kind": "heading",
+   "today": "The five groups",
+   "at": "site/app/page.tsx:172",
+   "new": "What you can find here",
+   "why": "'Groups' of what? The word is the menu's, not the visitor's."
+  },
+  {
+   "where": "the names of the five groups, each a link",
+   "kind": "link",
+   "today": "Economics, Grid, Infrastructure, Analysis, Games",
+   "at": "site/app/page.tsx:152",
+   "new": "Economics, Grid, Infrastructure, Analysis, Games",
+   "why": "Kept: Samuel's names. Each opens only the first page of its group (Economics opens the price board)."
+  },
+  {
+   "where": "Economics: how its line begins",
+   "kind": "text",
+   "today": "What energy costs and earns",
+   "at": "site/app/page.tsx:152",
+   "new": "What energy costs, and who earns from it",
+   "why": "Energy earns nothing; people do."
+  },
+  {
+   "where": "Economics, in its line",
+   "kind": "text",
+   "today": "every price on one board",
+   "at": "site/app/page.tsx:152",
+   "new": "power, gas and oil prices",
+   "why": "Says which prices."
+  },
+  {
+   "where": "Economics, in its line",
+   "kind": "text",
+   "today": "the cost of power",
+   "at": "site/app/page.tsx:152",
+   "new": "what a datacenter pays for power",
+   "why": "The page is about a datacenter, and the word brings in the reader who came for it."
+  },
+  {
+   "where": "Economics, in its line",
+   "kind": "text",
+   "today": "what a battery earns",
+   "at": "site/app/page.tsx:152",
+   "new": "what a large battery could earn",
+   "why": "The figure is a model's, worked out as if every price had been known in advance."
+  },
+  {
+   "where": "Economics, in its line",
+   "kind": "text",
+   "today": "what a generator earns",
+   "at": "site/app/page.tsx:152",
+   "new": "what a new power plant could earn",
+   "why": "To most people a generator stands behind a house and runs on gasoline."
+  },
+  {
+   "where": "Economics, in its line",
+   "kind": "text",
+   "today": "the tax on a barrel",
+   "at": "site/app/page.tsx:152",
+   "new": "how states tax oil and gas",
+   "why": "'Barrel' alone names nothing."
+  },
+  {
+   "where": "Economics: the words beside its figure",
+   "kind": "text",
+   "today": "What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices",
+   "at": "site/app/page.tsx:122",
+   "new": "What a Texas battery could have earned per kilowatt, {month} to {month}",
+   "why": "A stranger asked: which model? Never 'at most': the method note (docs/methods/battery_earns_algorithm.md, 4.11) says a finer model earns about 9 percent more."
+  },
+  {
+   "where": "Economics: the same sentence goes on",
+   "kind": "text",
+   "today": "with perfect foresight of prices",
+   "at": "site/app/page.tsx:122",
+   "new": "had every price been known in advance",
+   "why": "What 'perfect foresight' means, in the settled words, so that nobody takes the figure for money paid."
+  },
+  {
+   "where": "Economics: on that figure",
+   "kind": "hover",
+   "today": "4-hour battery",
+   "at": "site/app/page.tsx:122",
+   "new": "A large battery that lasts four hours at full power",
+   "why": "The size of the battery, for the reader who asks."
+  },
+  {
+   "where": "Grid: how its line begins",
+   "kind": "text",
+   "today": "The grid as it runs",
+   "at": "site/app/page.tsx:154",
+   "new": "How electricity is made, moved and used",
+   "why": "Says what is counted."
+  },
+  {
+   "where": "Grid, in its line",
+   "kind": "text",
+   "today": "one grid at a time",
+   "at": "site/app/page.tsx:154",
+   "new": "the whole country, or one grid at a time",
+   "why": "The page opens on the Lower 48."
+  },
+  {
+   "where": "Grid, in its line",
+   "kind": "text",
+   "today": "the network of balancing authorities and the power they trade",
+   "at": "site/app/page.tsx:154",
+   "new": "the power that crosses from one region to the next",
+   "why": "'Balancing authority' lost both strangers who met it."
+  },
+  {
+   "where": "Grid, in its line",
+   "kind": "text",
+   "today": "demand growth",
+   "at": "site/app/page.tsx:155",
+   "new": "where demand is growing",
+   "why": "Plainer."
+  },
+  {
+   "where": "Grid, in its line",
+   "kind": "text",
+   "today": "curtailment",
+   "at": "site/app/page.tsx:155",
+   "new": "wind and solar power turned away",
+   "why": "Says what the word means instead of using it."
+  },
+  {
+   "where": "Grid: the words beside its figure",
+   "kind": "text",
+   "today": "ERCOT's demand at {time} UTC on {date}, the newest hour held.",
+   "at": "site/app/page.tsx:128",
+   "new": "What Texas was using at {time} UTC on {date}",
+   "why": "'Held' is ours. The hour is the newest EIA has, which can be two days old: its date is enough."
+  },
+  {
+   "where": "Infrastructure: how its line begins",
+   "kind": "text",
+   "today": "What is built, where and by whom",
+   "at": "site/app/page.tsx:156",
+   "new": "What is being built, where and by whom",
+   "why": "The pages show what stands and what is planned."
+  },
+  {
+   "where": "Infrastructure, in its line",
+   "kind": "text",
+   "today": "the project map",
+   "at": "site/app/page.tsx:156",
+   "new": "power plants and batteries on a map",
+   "why": "'Project' of what?"
+  },
+  {
+   "where": "Infrastructure, in its line",
+   "kind": "text",
+   "today": "the datacenter tracker",
+   "at": "site/app/page.tsx:156",
+   "new": "datacenters and other very large customers",
+   "why": "Says what is tracked. The list of single datacenters stays shut until its license is settled."
+  },
+  {
+   "where": "Infrastructure, in its line",
+   "kind": "text",
+   "today": "the battery fleet",
+   "at": "site/app/page.tsx:157",
+   "new": "the country's large batteries",
+   "why": "'Fleet' makes a stranger think of vehicles."
+  },
+  {
+   "where": "Infrastructure, in its line",
+   "kind": "text",
+   "today": "the deals",
+   "at": "site/app/page.tsx:157",
+   "new": "the deals behind them",
+   "why": "Deals for what? Not drawn on 4 January: the Deals pages stay shut."
+  },
+  {
+   "where": "Infrastructure, in its line, a new last part",
+   "kind": "text",
+   "today": "",
+   "at": "",
+   "new": "your own state",
+   "why": "New: States is the page every reader has a reason to open, and the home page does not name it."
+  },
+  {
+   "where": "Infrastructure: the words beside its figure",
+   "kind": "text",
+   "today": "Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory.",
+   "at": "site/app/page.tsx:136",
+   "new": "What US batteries could deliver at once, by EIA's list of {month}",
+   "why": "One plain sentence for four qualifications. A few on the list stand idle, so 'could'."
+  },
+  {
+   "where": "Analysis: how its line begins",
+   "kind": "text",
+   "today": "Every answer from the tables",
+   "at": "site/app/page.tsx:159",
+   "new": "Answers you can check",
+   "why": "The tables are ours; the checking is the reader's. It echoes the title."
+  },
+  {
+   "where": "Analysis, in its line",
+   "kind": "text",
+   "today": "research on demand",
+   "at": "site/app/page.tsx:159",
+   "new": "findings with their data",
+   "why": "'On demand' reads two ways on a page about electricity demand."
+  },
+  {
+   "where": "Analysis, in its line",
+   "kind": "text",
+   "today": "a warehouse you can ask",
+   "at": "site/app/page.tsx:159",
+   "new": "a box for your own question",
+   "why": "Nobody asks a warehouse."
+  },
+  {
+   "where": "Analysis, in its line",
+   "kind": "text",
+   "today": "events",
+   "at": "site/app/page.tsx:159",
+   "new": "storms and heat waves hour by hour",
+   "why": "'Events' reads as conferences."
+  },
+  {
+   "where": "Analysis, in its line",
+   "kind": "text",
+   "today": "policy",
+   "at": "site/app/page.tsx:160",
+   "new": "what regulators propose and decide",
+   "why": "Says whose policy."
+  },
+  {
+   "where": "Analysis: the words beside its figure",
+   "kind": "text",
+   "today": "Analyses you can run in the research library, each with the inputs you choose: seven findings, three of them in two versions, and the impact study.",
+   "at": "site/app/page.tsx:144",
+   "new": "longer studies, which you can run again with your own choices",
+   "why": "'Three of them in two versions' is our bookkeeping. Research calls these studies."
+  },
+  {
+   "where": "Games: how its line begins",
+   "kind": "text",
+   "today": "Learn by playing",
+   "at": "site/app/page.tsx:161",
+   "new": "Learn by playing",
+   "why": "Kept: the best line of the five."
+  },
+  {
+   "where": "Games, in its line",
+   "kind": "text",
+   "today": "the battery game",
+   "at": "site/app/page.tsx:161",
+   "new": "run a battery for a day",
+   "why": "Says what the player does."
+  },
+  {
+   "where": "Games, in its line",
+   "kind": "text",
+   "today": "the EV game",
+   "at": "site/app/page.tsx:161",
+   "new": "see whether an electric car would pay for itself",
+   "why": "'EV' spelled out, and the question it answers."
+  },
+  {
+   "where": "Games, in its line",
+   "kind": "text",
+   "today": "the tour",
+   "at": "site/app/page.tsx:161",
+   "new": "take the tour",
+   "why": "In step with the parts beside it."
+  },
+  {
+   "where": "Games, in its line",
+   "kind": "text",
+   "today": "a bill built line by line",
+   "at": "site/app/page.tsx:162",
+   "new": "read an electric bill line by line",
+   "why": "Bill could mean a law."
+  },
+  {
+   "where": "Games, in its line",
+   "kind": "text",
+   "today": "eleven problem sets for a class",
+   "at": "site/app/page.tsx:162",
+   "new": "use the problem sets in class",
+   "why": "The count changes; the use does not."
+  },
+  {
+   "where": "Games: the words beside its figure",
+   "kind": "text",
+   "today": "Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own.",
+   "at": "site/app/page.tsx:139",
+   "new": "What Texas's batteries could deliver at once. The game gives you one.",
+   "why": "A stranger found 'real batteries a strange headline for games'. The second sentence ties the two."
+  },
+  {
+   "where": "at the foot; Data and methods is the link",
+   "kind": "link",
+   "today": "Every figure of the strip and the groups is read from the ERW's tables and checked against them, and today's chart from its table",
+   "at": "site/app/page.tsx:239",
+   "new": "Where each figure comes from, and how it is worked out: Data and methods",
+   "why": "One line in place of seven table names and a description of our checks."
+  }
+ ],
+ "terms": [
+  {
+   "term": "the Texas average",
+   "means": "one price for Texas: the average of its main trading areas"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "spot price",
+   "means": "the price for delivery now"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "MMBtu",
+   "means": "one million British thermal units, the unit gas is priced in"
+  },
+  {
+   "term": "WTI",
+   "means": "West Texas Intermediate, the main US crude oil price"
+  },
+  {
+   "term": "Brent",
+   "means": "the North Sea crude oil that most world prices follow"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "kilowatt (kW)",
+   "means": "a unit of power, one thousandth of a megawatt"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the newest price of a grid has not arrived",
+   "today": "latest_prices has no row for ercot:HB_HUBAVG",
+   "at": "site/app/page.tsx:64",
+   "new": "The newest price here has not reached us yet. Press to see the earlier ones.",
+   "why": "Says what happened and where to go. The table's name and the code helped nobody."
+  },
+  {
+   "when": "the newest price of a fuel has not arrived",
+   "today": "eia_fuel_spot_prices has no row for eia:henry_hub",
+   "at": "site/app/page.tsx:70",
+   "new": "EIA's newest price has not reached us yet. Press to see the earlier ones.",
+   "why": "As above."
+  },
+  {
+   "when": "no daily chart has been drawn",
+   "today": "No daily chart is held yet (docs/digest/charts/ is empty).",
+   "at": "site/app/page.tsx:100",
+   "new": "No chart to show just now. One is drawn on most weekdays; the prices above do not wait for it.",
+   "why": "A folder's name was printed to visitors."
+  },
+  {
+   "when": "a group's figure cannot be read",
+   "today": "the table was read and holds no row for this figure",
+   "at": "site/app/page.tsx:182",
+   "new": "No figure to show just now. The pages of this group are open all the same.",
+   "why": "Says what still works."
+  },
+  {
+   "when": "the Digest's page is open while the Digest is paused (it stays shut, so this is not drawn)",
+   "today": "Paused: no Digest is written for now. The newest is of {date}: read it and the archive. Every past Roundup stays too.",
+   "at": "site/app/page.tsx:206",
+   "new": "Our brief of energy news, the Digest, is paused. The last one is of {date}, and every past issue can still be read.",
+   "why": "Says what the Digest is before saying it is paused."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Grid",
+   "means_here": "the group of pages about how electricity is made, moved and used; not one grid operator",
+   "at": "site/app/page.tsx:154",
+   "quote": "The grid as it runs"
+  },
+  {
+   "word": "the grid",
+   "means_here": "one grid operator's system, one at a time",
+   "at": "site/app/page.tsx:154",
+   "quote": "one grid at a time"
+  },
+  {
+   "word": "real time",
+   "means_here": "the price of the newest quarter hour or hour a grid operator has published",
+   "at": "site/app/page.tsx:65",
+   "quote": "real time, the interval from"
+  },
+  {
+   "word": "held",
+   "means_here": "there is a row for it in our tables",
+   "at": "site/app/page.tsx:128",
+   "quote": "the newest hour held"
+  },
+  {
+   "word": "operating",
+   "means_here": "on EIA's list of running units, a few standby and out-of-service ones included",
+   "at": "site/app/page.tsx:136",
+   "quote": "Batteries EIA lists as operating in the US, a few standby and out-of-service units among them"
+  },
+  {
+   "word": "fleet",
+   "means_here": "all the batteries on EIA's list in one place",
+   "at": "site/app/page.tsx:139",
+   "quote": "the real fleet the battery game sets beside your own"
+  },
+  {
+   "word": "analyses",
+   "means_here": "the studies of the Research library, which a visitor can run again; Research calls them findings and studies",
+   "at": "site/app/page.tsx:143",
+   "quote": "unit: \"analyses\""
+  },
+  {
+   "word": "earned",
+   "means_here": "what a model works out with every price known in advance, not money anyone was paid",
+   "at": "site/app/page.tsx:122",
+   "quote": "would have earned with perfect foresight of prices"
+  },
+  {
+   "word": "events",
+   "means_here": "storms and heat waves that strained a grid",
+   "at": "site/app/page.tsx:159",
+   "quote": "[\"/events\", \"events\"]"
+  },
+  {
+   "word": "today",
+   "means_here": "the day of the newest daily chart, which may be some days back",
+   "at": "site/app/page.tsx:84",
+   "quote": "Today's chart"
+  },
+  {
+   "word": "generator",
+   "means_here": "a power plant selling to the market",
+   "at": "site/app/page.tsx:153",
+   "quote": "what a generator earns"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Four strangers read the page on 10 December and all four lost the thread within fifteen seconds: the title is followed by nine prices under codes, three of them blank. The new top says what the site is, gives a figure that touches every household, and sends the reader to their own state."
+ },
+ "doubts": [
+  "The title. Samuel chose today's line on 18 October 2026. It is kept, lightly mended, as the site's one-line description (shared.json), so the page may take the new title without losing it. Only 'citable' says something the new title leaves out.",
+  "The first instruction needs the States page open and the words 'Pick your own state' made a link. If States stays shut on the day: 'Press a price you know, such as natural gas, and see how it has moved.'",
+  "In the new design (docs/design/front_spec.md on wip/c1001-front): the title goes in the left ear of the masthead, in place of today's line there. The sentence under the title is not needed at the top, where that design prints a finding of the week; it can open the index 'Inside the warehouse'. The first instruction goes under the Ask box or at the head of that index. The strip's names are for its price board, the group lines for the four heads of its index, the source line for its last section. The chart of the day has no place there.",
+  "Each group's line names tools and links none of them: only the group's name is a link, and it opens the first page of its group. Every part should be a link. That would do more than any word here.",
+  "A stranger found that the five large figures have nothing to do with the words beside them. The new notes tie them; the one under Games would still be better left out.",
+  "The daily chart's own title and sentence come from the program that draws it. On 25 December the title was RECORD HIGH, of what it did not say. A pattern a person can read: 'Diesel cost USD 5.01 a gallon in the week to 20 December 2026, down USD 0.28 in a week. Only six of the 104 weekly changes before it were as large.'",
+  "The sentence on the Thesis Builder (site/app/page.tsx:164) should not be drawn to a visitor until that tool opens.",
+  "The strip names the grid operators in the order ERCOT, CAISO, NYISO, MISO, SPP, ISO-NE and never names PJM. The new single line leaves out the Mid-Atlantic for the same reason: no price of it is on this page.",
+  "'The deals behind them' (Infrastructure) is written for the day the Deals pages open. They stay shut on 4 January, so that part is not drawn until then."
+ ]
+}

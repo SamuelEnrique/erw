@@ -1,0 +1,726 @@
+{
+ "page": "/map?tab=resources",
+ "name": "Project map, resources",
+ "code": [
+  "site/app/resources/view.tsx",
+  "site/app/resources/ResourceMap.tsx",
+  "site/lib/resources.ts",
+  "site/data/resources/manifest.json",
+  "site/data/resources/manifest_added.json"
+ ],
+ "data": [
+  "site/data/resources/manifest.json",
+  "site/data/resources/layers/"
+ ],
+ "question": "Where in the US are the best wind and sun, and the oil, gas, coal and heat underground?",
+ "menu": {
+  "today": "Project map",
+  "new": "Project map"
+ },
+ "title": {
+  "today": "Where the resources are",
+  "at": "site/app/resources/view.tsx:81",
+  "new": "Where the US has wind, sun, water, heat and fuel"
+ },
+ "line": {
+  "today": "The project map shows what is built; this shows the natural resource itself: switch a layer on and point at the map for the value there.",
+  "at": "site/app/resources/view.tsx:82",
+  "new": "Hot water in the ground around California's Salton Sea could supply an estimated 2,210 MW of power, about as much as two nuclear reactors, a federal survey found in 2008.",
+  "template": "Hot water in the ground around {place} could supply an estimated {power_mw} MW of power, about as much as {number_in_words} nuclear reactors, a federal survey found in {survey_year}.",
+  "figures": [
+   {
+    "text": "2,210",
+    "file": "site/data/resources/manifest.json",
+    "expr": "[l for l in d['layers'] if l['id'] == 'geothermal_hydrothermal_sites'][0]['legend']['max']",
+    "raw": 2209.9,
+    "date": "2008",
+    "date_expr": "re.search(r'[0-9]{4}', [l for l in d['layers'] if l['id'] == 'geothermal_hydrothermal_sites'][0]['vintage']).group(0)",
+    "how": "The largest value of the layer of known hot water (U.S. Geological Survey, its mean estimate; the row 'Salton Sea area'): what a visitor reads when he points there; the survey gives a range of 886 to 3,984. Two reactors: the 96 US reactors operating are 103,698 MW together, 1,080 each (site/data/map.json)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Point at your own town on the map to read how hard the wind blows there, then tick Sunlight on flat ground."
+ },
+ "controls": [
+  {
+   "where": "the panel",
+   "kind": "heading",
+   "today": "The resource",
+   "at": "site/app/resources/ResourceMap.tsx:816",
+   "new": "Natural resources",
+   "why": "Alone, 'the resource' says nothing."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Solar",
+   "at": "site/lib/resources.ts:105",
+   "new": "Sun",
+   "why": "The plain word, beside Wind."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Geothermal",
+   "at": "site/lib/resources.ts:106",
+   "new": "Heat of the earth",
+   "why": "What the word means."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Hydropower",
+   "at": "site/lib/resources.ts:108",
+   "new": "Water power",
+   "why": "As above."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Biomass",
+   "at": "site/lib/resources.ts:109",
+   "new": "Plant and wood waste",
+   "why": "As above."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Offshore wind",
+   "at": "site/lib/resources.ts:110",
+   "new": "Wind at sea",
+   "why": "As above."
+  },
+  {
+   "where": "the panel",
+   "kind": "group heading",
+   "today": "Critical minerals",
+   "at": "site/lib/resources.ts:117",
+   "new": "Critical minerals",
+   "why": "Kept, with a definition: it is the government's own term."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Wind speed at 100 m",
+   "at": "site/data/resources/manifest.json:7",
+   "new": "Wind speed, 100 meters up",
+   "why": "Reads aloud."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The average speed of the wind 100 meters above the ground, modelled over 2007 to 2013.",
+   "at": "site/lib/resources.ts:161",
+   "new": "Average for 2007 to 2013, about as high as a turbine's hub.",
+   "why": "Why 100 meters. The file's own turbine has its hub at 115."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Wind capacity factor (supply curve sites)",
+   "at": "site/data/resources/manifest.json:122",
+   "new": "Share of full output a wind turbine would average",
+   "why": "Two trade terms in one name."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The share of its full output a wind turbine of 2035 would average at each site, by the laboratory's model.",
+   "at": "site/lib/resources.ts:162",
+   "new": "For a turbine of 2035, averaged over the year, by a federal laboratory's model.",
+   "why": "Says which laboratory it is."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Global Horizontal Irradiance",
+   "at": "site/data/resources/manifest.json:177",
+   "new": "Sunlight on flat ground",
+   "why": "The line under it stays: 'The sunlight a flat, level surface receives in an average day.'"
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Direct Normal Irradiance",
+   "at": "site/data/resources/manifest.json:467",
+   "new": "Direct sun on a surface that turns to face it",
+   "why": "The line under it stays."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Identified hydrothermal systems",
+   "at": "site/data/resources/manifest.json:753",
+   "new": "Hot water already found",
+   "why": "What the survey mapped."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "Each natural hot-water system already found, and the electric power it is estimated to be able to supply.",
+   "at": "site/lib/resources.ts:165",
+   "new": "Each place found by 2008, and the power it could supply, by federal estimate.",
+   "why": "The year matters."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Hydrothermal favorability (western states)",
+   "at": "site/data/resources/manifest.json:814",
+   "new": "Where more hot water is likely (western states)",
+   "why": "Plainer."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Deep enhanced geothermal favorability",
+   "at": "site/data/resources/manifest.json:910",
+   "new": "Where the deep rock is hot enough to use",
+   "why": "Plainer."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "How well deep hot rock suits an engineered geothermal reservoir, from class 1 (most) to class 5 (least).",
+   "at": "site/lib/resources.ts:167",
+   "new": "How well deep hot rock suits drilling, from 1 (best) to 5 (worst).",
+   "why": "Plainer."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Sedimentary basins",
+   "at": "site/data/resources/manifest.json:992",
+   "new": "Rock basins that hold shale",
+   "why": "Says why they are on the map."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Tight oil and shale gas plays",
+   "at": "site/data/resources/manifest.json:1040",
+   "new": "Areas of shale oil and gas",
+   "why": "'Play' has another meaning."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The general area of each tight oil and shale gas play, and its area.",
+   "at": "site/lib/resources.ts:169",
+   "new": "Roughly where each one lies, and its size in square miles.",
+   "why": "'Area' stands twice."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Hydropower potential at non-powered dams",
+   "at": "site/data/resources/manifest.json:1088",
+   "new": "Dams with no generator",
+   "why": "The line under it stays: what each could supply if one were added."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Hydropower potential of new stream-reach development",
+   "at": "site/data/resources/manifest.json:1172",
+   "new": "Rivers with no dam",
+   "why": "A trade term."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The power that could be built on stretches of river with no dam today, summed by watershed.",
+   "at": "site/lib/resources.ts:171",
+   "new": "The power that could be built there, added up by watershed.",
+   "why": "Shorter."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Solid biomass resources by county",
+   "at": "site/data/resources/manifest.json:1261",
+   "new": "Farm, forest and wood waste, by county",
+   "why": "What it is."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Offshore wind lease areas",
+   "at": "site/data/resources/manifest.json:1326",
+   "new": "Sea areas leased for wind",
+   "why": "Plainer."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "The outline of each ocean lease issued for wind, and its area: a right to propose a project, not a wind farm.",
+   "at": "site/lib/resources.ts:173",
+   "new": "A lease is the right to propose a wind farm, not a wind farm.",
+   "why": "Kept its best part."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Offshore wind planning areas (rescinded July 30, 2025)",
+   "at": "site/data/resources/manifest.json:1384",
+   "new": "Sea areas once studied for wind, dropped in July 2025",
+   "why": "'Rescinded' is a lawyer's word."
+  },
+  {
+   "where": "the panel",
+   "kind": "heading",
+   "today": "What is built or planned",
+   "at": "site/app/resources/ResourceMap.tsx:838",
+   "new": "What is built or planned",
+   "why": "Kept."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Plants, operating",
+   "at": "site/lib/resources.ts:352",
+   "new": "Power plants and batteries, operating",
+   "why": "'Plants' stands two lines under crop waste."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Plants, planned or under construction",
+   "at": "site/lib/resources.ts:353",
+   "new": "Power plants and batteries, planned or being built",
+   "why": "As above."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "box to tick",
+   "today": "Interconnection queue, by county",
+   "at": "site/lib/resources.ts:354",
+   "new": "Projects waiting to connect to the grid, by county",
+   "why": "Says what a queue is."
+  },
+  {
+   "where": "under those boxes",
+   "kind": "count",
+   "today": "{count} operating units",
+   "at": "site/app/resources/ResourceMap.tsx:848",
+   "new": "{count} generators and batteries operating",
+   "why": "As on the first tab."
+  },
+  {
+   "where": "under those boxes",
+   "kind": "count",
+   "today": "{count} queue rows in {count} counties; {count} not drawn",
+   "at": "site/app/resources/ResourceMap.tsx:855",
+   "new": "{count} projects in {count} counties; {count} more with no county given",
+   "why": "'Rows' and 'drawn' are ours."
+  },
+  {
+   "where": "under those boxes",
+   "kind": "count",
+   "today": "{g.label} {count}",
+   "at": "site/app/resources/ResourceMap.tsx:865",
+   "new": "Texas {count}",
+   "why": "The place, as on every page. The rest: California, central plains."
+  },
+  {
+   "where": "above the map",
+   "kind": "buttons with no words",
+   "today": "Zoom in, Zoom out, Move west, Move north, Move south, Move east",
+   "at": "site/app/resources/ResourceMap.tsx:889",
+   "new": "Zoom in, Zoom out, Move west, Move north, Move south, Move east",
+   "why": "Kept: read aloud to those who cannot see the arrows."
+  },
+  {
+   "where": "above the map",
+   "kind": "button",
+   "today": "Contiguous states",
+   "at": "site/lib/resources.ts:319",
+   "new": "Lower 48",
+   "why": "The settled words."
+  },
+  {
+   "where": "above the map",
+   "kind": "buttons",
+   "today": "Alaska, Hawaii",
+   "at": "site/lib/resources.ts:320",
+   "new": "Alaska, Hawaii",
+   "why": "Kept."
+  },
+  {
+   "where": "the card at the pointer",
+   "kind": "note",
+   "today": "Cell of {size} degrees. Vintage: {vintage}. {publisher}",
+   "at": "site/app/resources/ResourceMap.tsx:680",
+   "new": "Average over a square {miles} miles wide. {publisher}, {years}",
+   "why": "'Cell' and 'vintage' are ours. One line, not the file's paragraph."
+  },
+  {
+   "where": "the card at the pointer",
+   "kind": "heading",
+   "today": "Interconnection queue",
+   "at": "site/app/resources/ResourceMap.tsx:712",
+   "new": "Waiting to connect to the grid",
+   "why": "As above."
+  },
+  {
+   "where": "the card at the pointer",
+   "kind": "note",
+   "today": "A county, not a site. Queue reports held, {first} to {last}.",
+   "at": "site/app/resources/ResourceMap.tsx:712",
+   "new": "For the whole county, not one site. Lists of {month}.",
+   "why": "Plainer."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend unit",
+   "today": "m/s",
+   "at": "site/data/resources/manifest.json:107",
+   "new": "meters a second",
+   "why": "Written out."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend unit",
+   "today": "ratio",
+   "at": "site/data/resources/manifest.json:136",
+   "new": "percent of full output",
+   "why": "Then print 54, not 0.54."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend unit",
+   "today": "kWh/m2/day",
+   "at": "site/data/resources/manifest.json:278",
+   "new": "kilowatt-hours a square meter, each day",
+   "why": "Written out."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend unit",
+   "today": "MWe",
+   "at": "site/data/resources/manifest.json:768",
+   "new": "MW of electricity",
+   "why": "Written out."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend unit",
+   "today": "dry metric tons/year",
+   "at": "site/data/resources/manifest.json:1275",
+   "new": "metric tons a year, dried",
+   "why": "Written out."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "Plants, MW, EIA-860M of {plants.vintage}",
+   "at": "site/app/resources/ResourceMap.tsx:959",
+   "new": "Power plants and batteries, MW, {month}",
+   "why": "No form number."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend that acts",
+   "today": "{fuel}",
+   "at": "site/app/resources/ResourceMap.tsx:964",
+   "new": "{fuel}",
+   "why": "Kept. Pressing one hides or shows it; say so: 'Press a fuel to hide it.'"
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "A dot: operating. A ring: planned or under construction. Larger: more MW.",
+   "at": "site/app/resources/ResourceMap.tsx:967",
+   "new": "Dot: operating. Ring: planned or being built. The bigger, the more MW.",
+   "why": "Plainer."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "Interconnection queue by county, MW asked for",
+   "at": "site/app/resources/ResourceMap.tsx:974",
+   "new": "Projects waiting to connect, MW asked for, by county",
+   "why": "As above."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "a facility the table places",
+   "at": "site/app/resources/ResourceMap.tsx:984",
+   "new": "one datacenter",
+   "why": "Plainer."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "{count} classes of the source, each named on hover",
+   "at": "site/app/resources/ResourceMap.tsx:949",
+   "new": "{count} classes; point at a place to read its class",
+   "why": "Says what to do."
+  },
+  {
+   "where": "under the map",
+   "kind": "legend",
+   "today": "one mark a row of the source",
+   "at": "site/app/resources/ResourceMap.tsx:951",
+   "new": "one mark, one place",
+   "why": "Plainer."
+  },
+  {
+   "where": "the foot",
+   "kind": "a part that opens",
+   "today": "Method note",
+   "at": "site/app/resources/view.tsx:91",
+   "new": "Method",
+   "why": "The name it has on every other page."
+  },
+  {
+   "where": "in that part",
+   "kind": "heading",
+   "today": "Layers not held",
+   "at": "site/app/resources/view.tsx:109",
+   "new": "What ERW does not have",
+   "why": "The settled words."
+  },
+  {
+   "where": "in that part",
+   "kind": "row labels",
+   "today": "Vintage; The source's grain; How it was reduced; On hover",
+   "at": "site/app/resources/view.tsx:51",
+   "new": "Which years; How fine; How ERW made it smaller; When you point",
+   "why": "Four words of ours."
+  }
+ ],
+ "terms": [
+  {
+   "term": "geothermal",
+   "means": "power made with the heat of the earth"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "shale",
+   "means": "a tight rock that gives up its oil or gas only when cracked"
+  },
+  {
+   "term": "rock basin",
+   "means": "a wide dip in the earth's crust, filled with layers of rock"
+  },
+  {
+   "term": "watershed",
+   "means": "all the land that drains into one river"
+  },
+  {
+   "term": "lease",
+   "means": "the government's grant of an area for a term of years"
+  },
+  {
+   "term": "generator",
+   "means": "the machine in a power plant that makes the electricity"
+  },
+  {
+   "term": "critical minerals",
+   "means": "minerals the federal government lists as needed and hard to come by"
+  },
+  {
+   "term": "square of the map",
+   "means": "the map is made of squares, each with one average value"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the layer has no value at that place",
+   "today": "no value in the source here",
+   "at": "site/app/resources/ResourceMap.tsx:48",
+   "new": "no figure for this spot",
+   "why": "The publisher left it blank."
+  },
+  {
+   "when": "nothing that is ticked lies under the pointer",
+   "today": "No layer has anything here.",
+   "at": "site/app/resources/ResourceMap.tsx:916",
+   "new": "Nothing you ticked covers this spot. Try another place, or tick another layer."
+  },
+  {
+   "when": "a layer is on its way",
+   "today": "reading",
+   "at": "site/app/resources/ResourceMap.tsx:800",
+   "new": "on its way"
+  },
+  {
+   "when": "a layer did not arrive",
+   "today": "not read",
+   "at": "site/app/resources/ResourceMap.tsx:801",
+   "new": "did not arrive: untick it and tick it again"
+  },
+  {
+   "when": "the list of layers itself could not be read",
+   "today": "layers not read",
+   "at": "site/app/resources/ResourceMap.tsx:817",
+   "new": "The list of layers could not be read. Reload the page in a few minutes."
+  },
+  {
+   "when": "a layer ERW does not have",
+   "today": "not held",
+   "at": "site/lib/resources.ts:182",
+   "new": "not in ERW"
+  },
+  {
+   "when": "on that word, for the gross capacity factor",
+   "today": "Not fetched: no gross capacity factor was found among the files the laboratory (NLR, until 2025 NREL) offers without a key",
+   "at": "site/data/resources/manifest.json:1448",
+   "new": "Its publisher gives it only to people who sign up by name, and ERW has not."
+  },
+  {
+   "when": "on that word, for uranium and critical minerals",
+   "today": "Not fetched: USGS's mineral deposit databases are served from mrdata.usgs.gov, whose robots file disallows every path to every agent",
+   "at": "site/data/resources/manifest_added.json:64",
+   "new": "The U.S. Geological Survey maps these, and does not allow automated reading of its files."
+  },
+  {
+   "when": "a grid operator's waiting list cannot be drawn",
+   "today": "ISO-NE: license needed; MISO: paused while terms are reviewed",
+   "at": "site/lib/resources.ts:373",
+   "new": "New England: license needed; New York: license needed; Midwest: paused while terms are reviewed",
+   "why": "The Midwest's words are Samuel's own and stay."
+  },
+  {
+   "when": "a place, a lease or a dam has no name in its publisher's file",
+   "today": "not named in the source",
+   "at": "site/app/resources/ResourceMap.tsx:689",
+   "new": "no name published"
+  },
+  {
+   "when": "the method document is missing from the build",
+   "today": "The method document docs/methods/resources.md was not in the repository when this page was built.",
+   "at": "site/app/resources/view.tsx:122",
+   "new": "The longer note did not come with this copy of the page. Look for Resources under Methods."
+  }
+ ],
+ "uses": [
+  {
+   "word": "resource",
+   "means_here": "wind, sun, water, heat or fuel in the ground",
+   "at": "site/app/resources/view.tsx:81",
+   "quote": "Where the resources are"
+  },
+  {
+   "word": "resource",
+   "means_here": "the panel's word for all the layers but the plants",
+   "at": "site/app/resources/ResourceMap.tsx:816",
+   "quote": "The resource"
+  },
+  {
+   "word": "layer",
+   "means_here": "one thing drawn over the map, switched on by a box",
+   "at": "site/app/resources/view.tsx:82",
+   "quote": "switch a layer on"
+  },
+  {
+   "word": "plant",
+   "means_here": "a power plant; two lines above, crops",
+   "at": "site/lib/resources.ts:352",
+   "quote": "Plants, operating"
+  },
+  {
+   "word": "queue",
+   "means_here": "projects waiting for permission to connect",
+   "at": "site/lib/resources.ts:354",
+   "quote": "Interconnection queue, by county"
+  },
+  {
+   "word": "potential",
+   "means_here": "power that could be built, not power there is",
+   "at": "site/data/resources/manifest.json:1088",
+   "quote": "Hydropower potential at non-powered dams"
+  },
+  {
+   "word": "vintage",
+   "means_here": "the years or the edition of the publisher's data",
+   "at": "site/app/resources/ResourceMap.tsx:664",
+   "quote": "Vintage:"
+  },
+  {
+   "word": "source",
+   "means_here": "the publisher's file",
+   "at": "site/app/resources/ResourceMap.tsx:48",
+   "quote": "no value in the source here"
+  },
+  {
+   "word": "held",
+   "means_here": "in ERW",
+   "at": "site/lib/resources.ts:182",
+   "quote": "not held"
+  },
+  {
+   "word": "capacity factor",
+   "means_here": "the share of full output a turbine would average",
+   "at": "site/data/resources/manifest.json:122",
+   "quote": "Wind capacity factor (supply curve sites)"
+  },
+  {
+   "word": "reading",
+   "means_here": "a file on its way to the browser",
+   "at": "site/app/resources/ResourceMap.tsx:800",
+   "quote": "reading"
+  },
+  {
+   "word": "play",
+   "means_here": "an area where shale oil or gas is found",
+   "at": "site/data/resources/manifest.json:1040",
+   "quote": "Tight oil and shale gas plays"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today's line explains the map's machinery, and the names of the layers ('Global Horizontal Irradiance', 'supply curve sites') are the laboratories' own. The new ones say what each layer is, and the sentence is a fact worth repeating."
+ },
+ "doubts": [
+  "The sentence is about one layer, underground heat, while the map opens on wind. The windiest land left to build on (southern Wyoming, 54 percent of full output, 2024 edition) was the other choice; its turbine is one imagined for 2035, which takes too long to say.",
+  "Three layers ERW does not have stand in the list as gray boxes. A stranger read them as unfinished; naming them only under Method would lose nothing.",
+  "The names, units and texts of the layers come from the data files, not from the page's code.",
+  "On a phone the map comes after the whole list of layers, so 'point at your own town' has nothing to point at on the first screen. The map should come first.",
+  "The word 'modelled' under Wind speed is British spelling."
+ ]
+}

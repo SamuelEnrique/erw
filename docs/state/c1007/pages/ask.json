@@ -301,11 +301,11 @@
  "terms": [
   {
    "term": "megawatt-hour (MWh)",
-   "means": "one megawatt kept up for one hour"
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "megawatt (MW)",
-   "means": "a rate of power, one million watts"
+   "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
    "term": "wholesale price",

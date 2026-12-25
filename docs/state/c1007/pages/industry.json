@@ -17,22 +17,22 @@
  "title": {
   "today": "Energy use by industry",
   "at": "site/app/industry/page.tsx:137",
-  "new": "How much energy US industry uses, and which kinds"
+  "new": "What US industry runs on, by fuel, industry and state"
  },
  "line": {
   "today": "How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different things.",
   "at": "site/app/industry/page.tsx:138",
-  "new": "Among US factories, chemical plants used the most energy in 2022, the newest federal survey: 25.3 percent, not counting the oil and gas that became their products.",
-  "template": "Among US factories, {industry} used the most energy in {survey_year}, the newest federal survey: {share} percent, not counting the oil and gas that became their products.",
+  "new": "Natural gas supplied 42.2 percent of all the energy US industry used in 2025, more than oil, electricity or coal.",
+  "template": "{first_source} supplied {share} percent of all the energy US industry used in {last_whole_year}, more than {the_next_ones}.",
   "figures": [
    {
-    "text": "25.3",
+    "text": "42.2",
     "file": "site/data/industry.json",
-    "expr": "100 * d['industries']['industries']['325']['by_region']['us']['total'] / sum(d['industries']['industries'][n]['by_region']['us']['total'] for n in d['industries']['ranked_3_digit'])",
-    "raw": 25.26,
-    "date": "2022",
-    "date_expr": "d['industries']['survey_year']",
-    "how": "The Share column of the page's own table, worked out as the page works it out (shareOfSum in site/lib/industry.ts). The survey's table counts energy used as fuel and leaves out raw materials, which is what the last clause says."
+    "expr": "100 * sum(v for m, v in zip(d['monthly']['months'], d['monthly']['by_source']['natural_gas']) if m[:4] == '2025') / sum(v for m, v in zip(d['monthly']['months'], d['monthly']['by_source']['end_use_total']) if m[:4] == '2025')",
+    "raw": 42.2,
+    "date": "2025",
+    "date_expr": "max(m[:4] for m in d['monthly']['months'] if m[5:] == '12')",
+    "how": "The year's twelve months of the page's own first chart (EIA's Monthly Energy Review, Table 2.4), the source over the end-use total: fuel, raw materials and electricity as they reached industry, without the energy lost in making the electricity."
    }
   ]
  },
@@ -152,7 +152,7 @@
    "today": "The industrial sector and the survey count different things",
    "at": "site/app/industry/page.tsx:141",
    "new": "What counts as industry here",
-   "why": "Says what the reader gets by pointing at it, before any total is on the screen."
+   "why": "Says what the reader gets by pointing at it. The words that open should add: 'Datacenters are not here; EIA counts them with offices and shops.' (EIA's surveys see them inside commercial sales: docs/methods/crosschecks/datacenter_tracker.md)"
   },
   {
    "where": "above the ranking",
@@ -174,7 +174,7 @@
  "terms": [
   {
    "term": "trillion Btu (TBtu)",
-   "means": "a trillion British thermal units, a year's electricity for about twenty-eight thousand homes",
+   "means": "a trillion British thermal units, about the energy in 28,000 homes' yearly electricity",
    "how": "terms.csv"
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "term": "manufacturing",
-   "means": "factories alone"
+   "means": "factories alone, oil refineries among them"
   },
   {
    "term": "net electricity",
-   "means": "electricity bought or made without burning fuel, less sales; the rest counts as fuel"
+   "means": "electricity bought, plus any made from sun, wind or water, less what is sold"
   },
   {
    "term": "electrical system losses",
@@ -222,7 +222,7 @@
    "when": "someone points at such a cell",
    "today": "EIA prints no figure for this cell. It marks such a cell * (an estimate under 0.5 in the table's unit), D (withheld to avoid disclosure), NA (not available) or Q (withheld, its relative standard error above 50 percent); the file does not keep which, so the cell has no figure here.",
    "at": "site/app/industry/page.tsx:44",
-   "new": "EIA left this blank: too small to count, too uncertain, or it would give away one company's figure. Its file does not say which.",
+   "new": "EIA printed no figure here: it rounds to zero, is too uncertain, or would give away one company's. The file we use does not say which.",
    "why": "The same four reasons without their codes."
   }
  ],
@@ -254,11 +254,12 @@
  ],
  "gain": {
   "score": 3,
-  "why": "Today's title is plain, and the lead is four lines long with no figure: a stranger learns what the tables are and nothing about industry."
+  "why": "Today's title is plain, and the lead is four lines long with no figure: a stranger learns what the tables are and nothing about industry. The new line answers the title."
  },
  "doubts": [
-  "The three figures above the first chart are in trillion Btu, which no stranger can picture. The new sentence and the definition's comparison do that work; the three stay as they are.",
+  "The three figures above the first chart are in trillion Btu, which no stranger can picture. The new sentence does that work with shares; the three stay as they are.",
   "The button 'Show' stands beside menus that act by themselves. Hide it when scripts run: readers thought the page waited for it.",
-  "A venture partner and a student both wanted to see change over the years. The page has it (monthly since 1973), lower down: the chart could stand first."
+  "Coal supplied 15.0 percent in 1973 and 3.1 in 2025 (the same sums): the chart starts in 2015 by default, and starting it in 1973 would let a reader see it.",
+  "Readers asked what share of the whole country's energy industry uses. The page's file does not hold the country's total."
  ]
 }

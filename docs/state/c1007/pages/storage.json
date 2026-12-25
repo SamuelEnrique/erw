@@ -80,8 +80,8 @@
    "kind": "headline",
    "today": "Batteries operating in the US",
    "at": "site/app/storage/page.tsx:359",
-   "new": "Batteries operating in the US",
-   "why": "Kept."
+   "new": "Battery power operating in the US",
+   "why": "The number is megawatts, not a count of batteries: two readers of three asked which."
   },
   {
    "where": "under the large number, after the count",
@@ -185,7 +185,15 @@
    "today": "Retired",
    "at": "site/app/storage/page.tsx:97",
    "new": "Recently shut down",
-   "why": "The box counts only those shut in the list's own year or the year before; 'Retired' reads as all that ever closed. The hover gives the two years."
+   "why": "The box counts only two years, and 'Retired' reads as all that ever closed."
+  },
+  {
+   "where": "the first block of figures, on that box",
+   "kind": "hover",
+   "today": "Retired holds only the units retired in the inventory's year and the year before, not every battery ever retired.",
+   "at": "site/app/storage/page.tsx:63",
+   "new": "Only those shut down in the list's own year or the year before.",
+   "why": "It stands today in the small print under the boxes."
   },
   {
    "where": "the two tables of places",
@@ -245,19 +253,35 @@
   },
   {
    "where": "the table of one day",
-   "kind": "column head with a hover",
+   "kind": "column head",
    "today": "Discharged MWh",
    "at": "site/app/storage/page.tsx:247",
    "new": "Discharged, MWh",
-   "why": "Kept. Its hover is cut from 130 words to: 'The batteries' output above zero, added hour by hour, as each grid reports it.' The rest belongs under Method."
+   "why": "Kept."
+  },
+  {
+   "where": "the table of one day, on that column head",
+   "kind": "hover",
+   "today": "The day's battery output above zero, added hour by hour: each grid's battery net generation as reported to EIA-930 (CAISO: its own Today's Outlook).",
+   "at": "site/lib/storagefleet.ts:34",
+   "new": "The batteries' output above zero, added hour by hour, as each grid reports it.",
+   "why": "Cut from 130 words. The rest belongs under Method."
   },
   {
    "where": "the table of one day",
-   "kind": "column head with a hover",
+   "kind": "column head",
    "today": "Out over in",
    "at": "site/app/storage/page.tsx:249",
    "new": "Discharged per MWh charged that day",
-   "why": "Three small words that lost the reader of 22 December. Hover: 'Not efficiency: a battery rarely ends a day as full as it began.'"
+   "why": "Three small words that lost the reader of 22 December."
+  },
+  {
+   "where": "the table of one day, on that column head",
+   "kind": "hover",
+   "today": "Out over in is the day's energy discharged over energy charged as reported, not a measured efficiency: charge carried across midnight moves it.",
+   "at": "site/app/storage/page.tsx:285",
+   "new": "Not efficiency: a battery rarely ends a day as full as it began.",
+   "why": "It stands today in small print under the table, three notes down."
   },
   {
    "where": "the table of one day",
@@ -277,11 +301,19 @@
   },
   {
    "where": "the table of one day",
-   "kind": "row label with a hover",
+   "kind": "row label",
    "today": "US Lower 48",
    "at": "site/app/storage/page.tsx:35",
    "new": "Every area that reports its batteries hourly to EIA",
-   "why": "Not a national total. Hover: 'California, New York and the Mid-Atlantic do not report theirs. The other rows are part of it.' (LOWER48_WORDS on this page.)"
+   "why": "It is not a national total: three of the largest grids are not in it."
+  },
+  {
+   "where": "the table of one day, on that row",
+   "kind": "hover",
+   "today": "The Lower 48 row is EIA-930's national total, which leaves out CAISO, NYISO and PJM: their batteries report no series to EIA-930",
+   "at": "site/app/storage/page.tsx:47",
+   "new": "California, New York and the Mid-Atlantic report no battery hours to EIA.",
+   "why": "The reason, where the question arises. California's own row comes from its grid operator; the other rows are inside this one."
   },
   {
    "where": "the table of one day",
@@ -293,11 +325,19 @@
   },
   {
    "where": "after three headings",
-   "kind": "tag with a hover",
+   "kind": "tag",
    "today": "derived",
    "at": "site/lib/tiers.ts:5",
    "new": "worked out by ERW",
-   "why": "'Derived' is a table's word. Hover: 'ERW added this up from the publisher's figures; Method says how.' Its twin 'source' reads 'as published'."
+   "why": "'Derived' is a table's word. Its twin 'source' reads 'as published'."
+  },
+  {
+   "where": "on that tag",
+   "kind": "hover",
+   "today": "Computed by the ERW from other tables; method in the methods pages",
+   "at": "site/lib/tiers.ts:11",
+   "new": "ERW added this up from the publisher's own figures; Method says how.",
+   "why": "Plainer."
   },
   {
    "where": "the last charts",
@@ -324,11 +364,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "a unit of power, how fast electricity is delivered: one million watts"
+   "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
-   "means": "one megawatt kept up for one hour"
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "capacity",
@@ -380,7 +420,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "ISO-NE",

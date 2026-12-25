@@ -462,7 +462,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "short ton",
@@ -470,7 +470,7 @@
   },
   {
    "term": "nominal dollars",
-   "means": "dollars as they were spent that year, with nothing taken off for inflation"
+   "means": "dollars as they were spent that year, not adjusted for inflation"
   },
   {
    "term": "median",
@@ -490,11 +490,11 @@
   },
   {
    "term": "standard error (SE)",
-   "means": "how far an estimate could be off by chance alone"
+   "means": "how far off an estimate typically is, by chance alone"
   },
   {
    "term": "p-value (p)",
-   "means": "the chance of so large a result if nothing real were there"
+   "means": "how often chance alone would give a result this large; small is strong evidence"
   }
  ],
  "messages": [

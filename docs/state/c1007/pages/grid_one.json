@@ -1,0 +1,912 @@
+{
+ "page": "/grid?grid=ercot",
+ "name": "The grid: one grid (Texas)",
+ "code": [
+  "site/app/grid/page.tsx",
+  "site/components/grid/YourGrid.tsx",
+  "site/components/grid/NowView.tsx",
+  "site/components/grid/Conditions.tsx",
+  "site/components/grid/Reliability.tsx",
+  "site/components/CaisoBreakNote.tsx",
+  "site/components/CaisoMixWithheld.tsx",
+  "site/components/AskErcotLink.tsx",
+  "site/lib/tiers.ts",
+  "docs/grids/grids.json",
+  "docs/grids/ercot.md"
+ ],
+ "data": [
+  "site/data/regions/demand/tex.json",
+  "site/data/regions/demand/ba/ciso.json",
+  "site/data/regions/demand/ba/swpp.json"
+ ],
+ "question": "How much electricity is Texas using, what makes it, and what does it cost?",
+ "menu": {
+  "today": "The grid",
+  "new": "The grid"
+ },
+ "title": {
+  "today": "ERCOT: Electric Reliability Council of Texas",
+  "at": "site/lib/gridtool.ts:17",
+  "new": "Texas electricity, hour by hour",
+  "template": "{place} electricity, hour by hour",
+  "names": {
+   "ercot": "Texas",
+   "caiso": "California",
+   "spp": "Central plains",
+   "miso": "Midwest",
+   "pjm": "Mid-Atlantic",
+   "nyiso": "New York",
+   "isone": "New England"
+  }
+ },
+ "line": {
+  "today": "What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works.",
+  "at": "site/app/grid/page.tsx:84",
+  "new": "At the busiest hour of 23 December 2026, Texas used 60,255 MW of power, two thirds of the peak of the summer before.",
+  "template": "At the busiest hour of {date}, {place} used {peak_mw} MW of power, {share_in_words} of the peak of the summer before.",
+  "names": {
+   "ercot": "Texas",
+   "caiso": "California",
+   "spp": "the central plains",
+   "miso": "the Midwest",
+   "pjm": "the Mid-Atlantic",
+   "nyiso": "New York",
+   "isone": "New England"
+  },
+  "figures": [
+   {
+    "text": "60,255",
+    "file": "site/data/regions/demand/tex.json",
+    "expr": "d['daily']['peak_mw'][d['daily']['days'].index('2026-12-23')]",
+    "raw": 60255.0,
+    "date": "23 December 2026",
+    "date_expr": "d['daily']['days'][-1]",
+    "how": "The page prints the day's highest hour from a database. EIA's Texas region is ERCOT alone, so the region's file holds the same hours: this is its newest day, counted in Texas time. 'Two thirds': the same file's highest hour of the summer is 91,075 MW, on 22 July 2026. The same day in the other two open grids: California 30,761 MW of 49,959, the central plains 40,669 of 57,964 (site/data/regions/demand/ba/)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press How clean, beside the title, to see which hours of the day bring Texas its cleanest power."
+ },
+ "controls": [
+  {
+   "where": "above the first block, once questions about Texas are open to visitors",
+   "kind": "button",
+   "today": "Ask ERCOT about this view",
+   "at": "site/components/AskErcotLink.tsx:17",
+   "new": "Ask a question about Texas power",
+   "why": "'Ask ERCOT' reads as writing to the grid operator."
+  },
+  {
+   "where": "above the first block",
+   "kind": "fold",
+   "today": "About ERCOT's blocks",
+   "at": "site/components/grid/YourGrid.tsx:484",
+   "new": "What is below, and in which clock",
+   "why": "Says what is in it."
+  },
+  {
+   "where": "the first block",
+   "kind": "heading",
+   "today": "Today so far: demand",
+   "at": "site/components/grid/YourGrid.tsx:491",
+   "new": "Demand through the day, {date}",
+   "why": "The numbers review: 'today' stood over the day before. The date is right whatever the day."
+  },
+  {
+   "where": "the first block",
+   "kind": "chart line",
+   "today": "so far",
+   "at": "site/components/grid/YourGrid.tsx:93",
+   "new": "{date}",
+   "why": "The date alone; a day still running is seen to stop."
+  },
+  {
+   "where": "the first block",
+   "kind": "chart line",
+   "today": "Same day last week",
+   "at": "site/components/grid/YourGrid.tsx:94",
+   "new": "A week before",
+   "why": "Shorter, and true when the day shown is not this week's."
+  },
+  {
+   "where": "the first block",
+   "kind": "label",
+   "today": "The daily table's newest hour",
+   "at": "site/components/grid/YourGrid.tsx:102",
+   "new": "Newest hour here, {hour} on {date}",
+   "why": "Whose table it is means nothing to a visitor."
+  },
+  {
+   "where": "the first block",
+   "kind": "label",
+   "today": "The same hour a week earlier",
+   "at": "site/components/grid/YourGrid.tsx:105",
+   "new": "The same hour a week before",
+   "why": "As on the first screen."
+  },
+  {
+   "where": "the first block",
+   "kind": "label",
+   "today": "Highest hour so far on",
+   "at": "site/components/grid/YourGrid.tsx:107",
+   "new": "Highest hour of {date} so far",
+   "why": "Kept in substance. The bracket 'Central time' goes behind the hour itself."
+  },
+  {
+   "where": "the first block",
+   "kind": "fold",
+   "today": "About this block",
+   "at": "site/components/grid/YourGrid.tsx:116",
+   "new": "How to read this chart",
+   "why": "Four folds on the page have this name today."
+  },
+  {
+   "where": "the second block",
+   "kind": "heading",
+   "today": "Who runs this grid",
+   "at": "site/components/grid/YourGrid.tsx:492",
+   "new": "Who runs this grid",
+   "why": "Kept. The reader of 22 December liked it best of the page."
+  },
+  {
+   "where": "California's page only",
+   "kind": "heading",
+   "today": "Reliability",
+   "at": "site/components/grid/YourGrid.tsx:507",
+   "new": "When California's supply ran short",
+   "why": "The block lists public warnings and the tightest days; reliability is the trade's word for both."
+  },
+  {
+   "where": "California's page only",
+   "kind": "link",
+   "today": "The Flex Alert scorecard",
+   "at": "site/components/grid/Reliability.tsx:82",
+   "new": "What 38 days of Flex Alerts did to demand",
+   "why": "Names the question the page answers. The count comes from that page's own data."
+  },
+  {
+   "where": "California's page only",
+   "kind": "heading",
+   "today": "Every notice since 1998: days per year",
+   "at": "site/components/grid/Reliability.tsx:86",
+   "new": "Days with a public warning, by year since 1998",
+   "why": "Notice of what, the reader asks."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "RMO",
+   "at": "site/components/grid/Reliability.tsx:19",
+   "new": "Put off maintenance",
+   "why": "What the notice asks for. The initials go in the hover."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "EEA Watch",
+   "at": "site/components/grid/Reliability.tsx:19",
+   "new": "Emergency watch",
+   "why": "EEA stands for energy emergency alert. EEA 1, 2 and 3 become Emergency 1, 2 and 3."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Stage 1",
+   "at": "site/components/grid/Reliability.tsx:20",
+   "new": "Stage 1, until 2022",
+   "why": "The older names of the same warnings; Alert and Warning likewise take 'until 2022'."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Transmission",
+   "at": "site/components/grid/Reliability.tsx:20",
+   "new": "Power line emergency",
+   "why": "Transmission alone names no trouble."
+  },
+  {
+   "where": "California's page only",
+   "kind": "fold",
+   "today": "How the notices are counted",
+   "at": "site/components/grid/Reliability.tsx:108",
+   "new": "How the warnings are counted",
+   "why": "One word for them throughout."
+  },
+  {
+   "where": "California's page only",
+   "kind": "heading",
+   "today": "The latest notices",
+   "at": "site/components/grid/Reliability.tsx:115",
+   "new": "The last twelve warnings",
+   "why": "'Latest' tells no date; twelve is what it lists."
+  },
+  {
+   "where": "California's page only",
+   "kind": "heading",
+   "today": "How tight was it: the twelve highest peaks since 2018",
+   "at": "site/components/grid/Reliability.tsx:122",
+   "new": "The twelve days of highest demand since 2018",
+   "why": "Says what is ranked."
+  },
+  {
+   "where": "California's page only",
+   "kind": "heading",
+   "today": "The latest fourteen days held",
+   "at": "site/components/grid/Reliability.tsx:130",
+   "new": "The last fourteen days we have",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "those two tables",
+   "kind": "column head",
+   "today": "Evening ramp, MW",
+   "at": "site/components/grid/Reliability.tsx:44",
+   "new": "Evening climb, MW",
+   "why": "How far demand rises from the early afternoon to its evening peak."
+  },
+  {
+   "where": "those two tables",
+   "kind": "column head",
+   "today": "CAISO's notices that day",
+   "at": "site/components/grid/Reliability.tsx:45",
+   "new": "Warnings that day",
+   "why": "As above."
+  },
+  {
+   "where": "California's page only",
+   "kind": "fold",
+   "today": "What these tables leave out",
+   "at": "site/components/grid/Reliability.tsx:132",
+   "new": "What these tables leave out",
+   "why": "Kept."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "heading",
+   "today": "What it costs",
+   "at": "site/components/grid/YourGrid.tsx:498",
+   "new": "What power costs before it is delivered",
+   "why": "A visitor reads 'what it costs' as the price on a home bill, which is several times this one."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "ERCOT Hub Average (HB_HUBAVG)",
+   "at": "docs/grids/grids.json:14",
+   "new": "The Texas average, USD per megawatt-hour",
+   "why": "No code on the page. California: Southern California. The central plains: the northern plains."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "Day-ahead",
+   "at": "site/components/grid/YourGrid.tsx:327",
+   "new": "Day-ahead price, {date}",
+   "why": "The settled term, with its definition on hover."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "Real-time",
+   "at": "site/components/grid/YourGrid.tsx:328",
+   "new": "Real-time price, {date}",
+   "why": "As above."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "Day-ahead peak",
+   "at": "site/components/grid/YourGrid.tsx:329",
+   "new": "Peak hours, day-ahead, {date}",
+   "why": "The settled term, peak hours."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "Day-ahead off-peak, same day",
+   "at": "site/components/grid/YourGrid.tsx:330",
+   "new": "Off-peak hours, day-ahead, same day",
+   "why": "As above."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "label",
+   "today": "Day-ahead daily mean, 30 days",
+   "at": "site/components/grid/YourGrid.tsx:333",
+   "new": "Day-ahead price over 30 days, {average} on average",
+   "why": "One 'average' in place of a mean and an average."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "fold",
+   "today": "About these prices",
+   "at": "site/components/grid/YourGrid.tsx:336",
+   "new": "How these differ from a home bill",
+   "why": "The one thing a visitor needs before quoting them."
+  },
+  {
+   "where": "the block of prices",
+   "kind": "link",
+   "today": "What a large load pays for energy here, load-weighted by month and by hour of day",
+   "at": "site/components/grid/YourGrid.tsx:502",
+   "new": "What a datacenter would pay for electricity here, month by month",
+   "why": "'Large load' and 'load-weighted' are the trade's. The link is the sentence."
+  },
+  {
+   "where": "the block of projects",
+   "kind": "heading",
+   "today": "What is being built",
+   "at": "site/components/grid/YourGrid.tsx:508",
+   "new": "Projects asking to connect",
+   "why": "The table is the waiting list. Most of it is not being built, and much of it never will be."
+  },
+  {
+   "where": "the table of projects",
+   "kind": "column head",
+   "today": "Kind of project",
+   "at": "site/components/grid/YourGrid.tsx:378",
+   "new": "Kind of project",
+   "why": "Kept."
+  },
+  {
+   "where": "the table of projects",
+   "kind": "column head",
+   "today": "Waiting (active)",
+   "at": "site/components/grid/YourGrid.tsx:378",
+   "new": "Still waiting",
+   "why": "'Active' reads as running."
+  },
+  {
+   "where": "the table of projects",
+   "kind": "column head",
+   "today": "Active MW",
+   "at": "site/components/grid/YourGrid.tsx:378",
+   "new": "Their size, MW",
+   "why": "As above."
+  },
+  {
+   "where": "the table of projects",
+   "kind": "column head",
+   "today": "Completed",
+   "at": "site/components/grid/YourGrid.tsx:378",
+   "new": "Agreement signed",
+   "why": "For Texas only: there 'Completed' counts projects with a signed agreement, built or not (docs/methods/energy_projects.md). In California and the central plains it means running: there write Running."
+  },
+  {
+   "where": "the block of projects",
+   "kind": "fold",
+   "today": "About the queue",
+   "at": "site/components/grid/YourGrid.tsx:391",
+   "new": "What it means to wait for a connection",
+   "why": "Queue has not been said yet."
+  },
+  {
+   "where": "the block of projects",
+   "kind": "label",
+   "today": "Datacenter facilities mapped to ERCOT",
+   "at": "site/components/grid/YourGrid.tsx:403",
+   "new": "Datacenters in Texas",
+   "why": "'Mapped to' is a builder's word; the fold says who is counted."
+  },
+  {
+   "where": "the block of projects",
+   "kind": "label",
+   "today": "Facilities",
+   "at": "site/components/grid/YourGrid.tsx:406",
+   "new": "{n} sites; {mw} MW where a source gives a size",
+   "why": "One line in place of two half sentences."
+  },
+  {
+   "where": "the block of projects",
+   "kind": "fold",
+   "today": "How facilities are counted",
+   "at": "site/components/grid/YourGrid.tsx:410",
+   "new": "How datacenters are counted",
+   "why": "Plainer."
+  },
+  {
+   "where": "the block of news",
+   "kind": "heading",
+   "today": "In the news",
+   "at": "site/components/grid/YourGrid.tsx:509",
+   "new": "In the news",
+   "why": "Kept."
+  },
+  {
+   "where": "the block of news",
+   "kind": "label",
+   "today": "scored stories since",
+   "at": "site/components/grid/YourGrid.tsx:445",
+   "new": "{n} stories since {date} that name Texas or its grid",
+   "why": "What was scored, and by whom, is in the fold."
+  },
+  {
+   "where": "each story",
+   "kind": "label",
+   "today": "significance",
+   "at": "site/components/grid/YourGrid.tsx:453",
+   "new": "weight {n} of 10",
+   "why": "The scale is part of the number."
+  },
+  {
+   "where": "the block of news",
+   "kind": "fold",
+   "today": "About these stories",
+   "at": "site/components/grid/YourGrid.tsx:461",
+   "new": "Who wrote the headlines",
+   "why": "A model did, and the label should not hide it."
+  },
+  {
+   "where": "the last block",
+   "kind": "heading",
+   "today": "About ERCOT",
+   "at": "site/components/grid/YourGrid.tsx:511",
+   "new": "How the Texas grid works",
+   "why": "Its own parts are how prices are set, what makes it different, and its history."
+  },
+  {
+   "where": "lower down, the block of sources",
+   "kind": "heading",
+   "today": "Where the power comes from",
+   "at": "site/components/grid/YourGrid.tsx:524",
+   "new": "Where the power comes from",
+   "why": "Kept."
+  },
+  {
+   "where": "the block of sources",
+   "kind": "chart title",
+   "today": "The last 24 hours EIA has published, by fuel, MW",
+   "at": "site/components/grid/YourGrid.tsx:163",
+   "new": "What made the power, 24 hours to {hour} on {date}",
+   "why": "The numbers review found later hours on the same page; the end of the chart is what is certain."
+  },
+  {
+   "where": "the block of sources",
+   "kind": "caption",
+   "today": "The mix over 30 UTC days",
+   "at": "site/components/grid/YourGrid.tsx:166",
+   "new": "What made the electricity from {date} to {date}, {mwh} MWh",
+   "why": "The dates in words; no 'mix', no 'net'."
+  },
+  {
+   "where": "the table of sources",
+   "kind": "column head",
+   "today": "Fuel (as EIA names it)",
+   "at": "site/components/grid/YourGrid.tsx:172",
+   "new": "Made from",
+   "why": "Untrue for 'other', as on the Lower 48's page."
+  },
+  {
+   "where": "the table of sources",
+   "kind": "column head",
+   "today": "MWh, 30 days",
+   "at": "site/components/grid/YourGrid.tsx:172",
+   "new": "MWh in 30 days",
+   "why": "Plainer."
+  },
+  {
+   "where": "the table of sources",
+   "kind": "column head",
+   "today": "Hours held",
+   "at": "site/components/grid/YourGrid.tsx:172",
+   "new": "Hours published",
+   "why": "It is EIA that leaves hours out."
+  },
+  {
+   "where": "after a heading, a small label that opens the data standard",
+   "kind": "label",
+   "today": "source",
+   "at": "site/lib/tiers.ts:4",
+   "new": "as published",
+   "why": "Says what the label vouches for. Its hover: Straight from the publisher, only rearranged."
+  },
+  {
+   "where": "after a heading, a small label that opens the data standard",
+   "kind": "label",
+   "today": "derived",
+   "at": "site/lib/tiers.ts:5",
+   "new": "worked out by ERW",
+   "why": "Its hover: Worked out from published figures; the method says how."
+  },
+  {
+   "where": "after a heading, a small label that opens the data standard",
+   "kind": "label",
+   "today": "model-extracted",
+   "at": "site/lib/tiers.ts:6",
+   "new": "read by a model",
+   "why": "Its hover: A model read this in news or filings; check it against the link."
+  },
+  {
+   "where": "after a heading, a small label that opens the data standard",
+   "kind": "label",
+   "today": "written, cited",
+   "at": "site/components/grid/YourGrid.tsx:51",
+   "new": "written, with sources",
+   "why": "Its hover: Written for this page, with its sources named."
+  },
+  {
+   "where": "the full-day block, its chart",
+   "kind": "chart line",
+   "today": "Temperature",
+   "at": "site/components/grid/Conditions.tsx:148",
+   "new": "Temperature in Dallas, right-hand scale",
+   "why": "Today it reads 'Temperature, KDFW', an airport code. Los Angeles for California, Oklahoma City for the central plains."
+  },
+  {
+   "where": "under that chart",
+   "kind": "caption",
+   "today": "Degree days at",
+   "at": "site/components/grid/Conditions.tsx:195",
+   "new": "How hot or cold each day was, in degree days",
+   "why": "CDD and HDD become 'hot' and 'cold': 4.2 cold, 1.1 hot."
+  },
+  {
+   "where": "California's page, in place of its sources",
+   "kind": "link",
+   "today": "the energy mix, version 2",
+   "at": "site/components/CaisoMixWithheld.tsx:25",
+   "new": "See California's sources by its grid operator's own count",
+   "why": "Our version numbers say nothing, and the link is the way out."
+  },
+  {
+   "where": "California's page, in place of its sources",
+   "kind": "link",
+   "today": "The fault",
+   "at": "site/components/CaisoMixWithheld.tsx:26",
+   "new": "What went wrong with the figures",
+   "why": "'The fault' could be anyone's."
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "peak demand",
+   "means": "the highest demand of a day, a season or a year"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "peak hours",
+   "means": "6 a.m. to 10 p.m. on working days; in California, Saturdays too"
+  },
+  {
+   "term": "off-peak hours",
+   "means": "nights, Sundays, holidays and, outside California, Saturdays"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "agreement signed",
+   "means": "the project has a contract to connect; it may not be built yet"
+  },
+  {
+   "term": "net generation",
+   "means": "the electricity made, less what the power stations use themselves"
+  },
+  {
+   "term": "degree day",
+   "means": "one degree by which a day's average is above or below sixty-five Fahrenheit"
+  },
+  {
+   "term": "Flex Alert",
+   "means": "a call from California's grid operator to use less power for some hours"
+  },
+  {
+   "term": "energy emergency alert",
+   "means": "a grid operator's warning that supply may not cover demand, in three rising levels"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the fold on what is below",
+   "today": "Who runs this grid, where its power comes from, what it costs, how clean it is, what is being built and what makes it different. Numbers come from the warehouse's tables, each with its source; the text is written for this page and cites its sources.",
+   "at": "site/components/grid/YourGrid.tsx:485",
+   "new": "Every figure names its source beside it. Hours are Texas time unless they say UTC. How power crosses the state line is on two other tabs: Imports and exports, and Flow map.",
+   "why": "The list of headings said what the eye sees. Until the hourly charts carry their own label, add: The charts' own scale is in UTC (numbers review, C1003-35)."
+  },
+  {
+   "when": "a kind of data we do not have for this grid",
+   "today": "Not in the warehouse yet",
+   "at": "site/components/grid/YourGrid.tsx:64",
+   "new": "We have no figure for {what}. The publisher has it here: {link}.",
+   "why": "The settled words, then the way to it."
+  },
+  {
+   "when": "the hour a week before is missing",
+   "today": "not held",
+   "at": "site/components/grid/YourGrid.tsx:106",
+   "new": "not published",
+   "why": "EIA left the hour out; its table is with us."
+  },
+  {
+   "when": "a price is missing",
+   "today": "none",
+   "at": "site/components/grid/YourGrid.tsx:75",
+   "new": "no price for this day yet",
+   "why": "'None' beside a unit read as broken on 22 December."
+  },
+  {
+   "when": "the fold on the first chart",
+   "today": "Demand is how much power customers use each hour. EIA publishes each grid's hourly demand an hour or so after the hour; this block draws the daily table, whose newest hour can be a day or more older than the hourly snapshot's above. Last week's line is moved forward seven days so the two days line up.",
+   "at": "site/components/grid/YourGrid.tsx:117",
+   "new": "Demand is how much power customers use each hour. This chart is filled once a day, so it can end some hours before the figure at the top. The gray line is the same day a week before, laid over it.",
+   "why": "The two hours the reader will notice, explained once."
+  },
+  {
+   "when": "a grid's prices need its operator's permission",
+   "today": "hub prices: paused while terms are reviewed",
+   "at": "site/components/grid/YourGrid.tsx:315",
+   "new": "We need a license: the operator's written permission, before its prices can be shown here. Texas, California and the central plains show theirs.",
+   "why": "The Midwest keeps its own words: Paused while terms are reviewed."
+  },
+  {
+   "when": "the fold on prices",
+   "today": "Wholesale prices, what power plants are paid, not what a household pays. Day-ahead is the price agreed the day before; real-time is the price at the moment. Peak hours are the busy daytime hours of working days, as the price board's method defines them; off-peak is the rest.",
+   "at": "site/components/grid/YourGrid.tsx:337",
+   "new": "This is what power plants are paid. A home bill adds the wires, the utility and taxes. Most power is sold at the day-ahead price; the real-time price settles what changes on the day.",
+   "why": "The difference from a bill first. The two times are defined on hover."
+  },
+  {
+   "when": "the waiting list needs a license",
+   "today": "",
+   "at": "",
+   "new": "We need a license: this operator's permission, before its waiting list can be shown here.",
+   "why": "Today the cell holds the two words and no more."
+  },
+  {
+   "when": "the waiting list could not be loaded",
+   "today": "No position of ERCOT's interconnection queue could be read for this page. ERCOT publishes the queue:",
+   "at": "site/components/grid/YourGrid.tsx:364",
+   "new": "The list of projects could not be loaded. Reload the page in a minute, or see the operator's own list: {link}.",
+   "why": "What to do, twice."
+  },
+  {
+   "when": "the fold on the waiting list",
+   "today": "The interconnection queue is the waiting list of projects asking to connect to the grid; many never get built. Withdrawn projects are left out.",
+   "at": "site/components/grid/YourGrid.tsx:392",
+   "new": "Anyone who wants to build a power plant asks the grid operator for a connection first. Many ask and never build. Projects that have given up are left out.",
+   "why": "Kept in substance, begun from the builder's side."
+  },
+  {
+   "when": "the fold on datacenters",
+   "today": "A facility from ERCOT's interconnection queue, or whose utility is one of ERCOT's, is counted here; any other is counted by its state, for the states wholly or mostly inside",
+   "at": "site/components/grid/YourGrid.tsx:411",
+   "new": "A datacenter counts here if it asked this grid for a connection or buys from one of its utilities; failing both, by its state. Many come from news stories read by a model, so check each against its link.",
+   "why": "Same rule, plainer. The caution stays."
+  },
+  {
+   "when": "datacenters need a license to be shown",
+   "today": "",
+   "at": "",
+   "new": "We need a license: the sources behind these counts have not yet let us show them.",
+   "why": "On 22 December this read 'license needed facilities'. The sentence takes the place of the whole line."
+  },
+  {
+   "when": "news needs a license",
+   "today": "The scored stories are held for a license (license needed).",
+   "at": "site/components/grid/YourGrid.tsx:436",
+   "new": "We need a license: the news outlets' permission, before their stories can be listed here.",
+   "why": "One line with the settled words; the hover can go."
+  },
+  {
+   "when": "no story matched",
+   "today": "No story in the last 14 days matched.",
+   "at": "site/components/grid/YourGrid.tsx:459",
+   "new": "No story of the last 14 days names Texas or its grid.",
+   "why": "Matched what, the reader asks."
+  },
+  {
+   "when": "the fold on stories",
+   "today": "Headlines and scores are written by a model reading each story; the link goes to the outlet.",
+   "at": "site/components/grid/YourGrid.tsx:461",
+   "new": "A model reads each story, writes the headline and weighs it from 0 to 10. The link goes to the outlet.",
+   "why": "Kept, with the scale."
+  },
+  {
+   "when": "some of the page's data did not load",
+   "today": "Reads that failed",
+   "at": "site/components/grid/YourGrid.tsx:515",
+   "new": "Part of this page could not be loaded: {parts}. Reload it in a minute; what you see is right as it stands.",
+   "why": "Today it lists our own error texts."
+  },
+  {
+   "when": "the fold under the table of sources",
+   "today": "A reviewer's \"other\" row holds every fuel EIA reports outside the six named ones.",
+   "at": "site/components/grid/YourGrid.tsx:187",
+   "new": "Other: every source EIA does not list by name, with power given back by storage added. A source with fewer hours than the rest is one EIA left out of some hours.",
+   "why": "'A reviewer's' is printed to every visitor today. It must go before the opening."
+  },
+  {
+   "when": "a day's degree days cannot be worked out",
+   "today": "not computed",
+   "at": "site/components/grid/Conditions.tsx:204",
+   "new": "too few hours of temperature",
+   "why": "Today it names a table and a count."
+  },
+  {
+   "when": "California's page, in place of what made its power",
+   "today": "the generation EIA-930 reports for California is not the series it was, and this page reads only EIA-930.",
+   "at": "site/components/CaisoMixWithheld.tsx:21",
+   "new": "Not shown: what made California's power, by EIA's count. That count changed on 16 December 2025 and no longer agrees with the state's own grid operator. The operator's count is one press away:",
+   "why": "What happened, since when, and where to go."
+  },
+  {
+   "when": "California's page, above its CO2",
+   "today": "California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from",
+   "at": "site/components/CaisoBreakNote.tsx:20",
+   "new": "Since 12 December 2023 California's CO2 for each megawatt-hour is worked out by ERW from its own grid operator's count of power, because EIA's count for the state went wrong. For the years before, it is EIA's. The method gives the steps.",
+   "why": "What changed, since when and why. The second step, from 16 December 2025, stays in the method note."
+  },
+  {
+   "when": "California's page, the introduction to its warnings",
+   "today": "When California's grid runs short, CAISO says so in public",
+   "at": "site/components/grid/Reliability.tsx:75",
+   "new": "When supply runs short, California's grid operator says so in public. A Flex Alert asks people to use less power in the evening. An energy emergency alert means supply may not cover demand; at level three, outages by turns are near.",
+   "why": "Kept in substance; one idea a sentence."
+  },
+  {
+   "when": "California's page, the warnings did not load",
+   "today": "The notices could not be read",
+   "at": "site/components/grid/Reliability.tsx:107",
+   "new": "The list of warnings could not be loaded. Reload the page in a minute.",
+   "why": "Without our error text."
+  },
+  {
+   "when": "California's page, a day without a figure",
+   "today": "not held",
+   "at": "site/components/grid/Reliability.tsx:52",
+   "new": "not published",
+   "why": "EIA left the day short of hours."
+  }
+ ],
+ "uses": [
+  {
+   "word": "today",
+   "means_here": "the newest local day the daily table holds, a day or two old",
+   "at": "site/components/grid/YourGrid.tsx:491",
+   "quote": "Today so far: demand"
+  },
+  {
+   "word": "Completed",
+   "means_here": "in Texas, a signed agreement to connect, built or not; in California and the central plains, running",
+   "at": "site/components/grid/YourGrid.tsx:378",
+   "quote": "Completed"
+  },
+  {
+   "word": "being built",
+   "means_here": "asking to connect",
+   "at": "site/components/grid/YourGrid.tsx:508",
+   "quote": "What is being built"
+  },
+  {
+   "word": "large load",
+   "means_here": "a datacenter or other big customer",
+   "at": "site/components/grid/YourGrid.tsx:502",
+   "quote": "What a large load pays for energy here"
+  },
+  {
+   "word": "peak",
+   "means_here": "the busy hours traders price together",
+   "at": "site/components/grid/YourGrid.tsx:329",
+   "quote": "Day-ahead peak"
+  },
+  {
+   "word": "peak",
+   "means_here": "the one highest hour of demand of a day",
+   "at": "site/components/grid/Reliability.tsx:43",
+   "quote": "Peak demand, MW"
+  },
+  {
+   "word": "demand served",
+   "means_here": "demand, on California's page",
+   "at": "site/components/grid/Reliability.tsx:125",
+   "quote": "Each day's highest hour of demand served"
+  },
+  {
+   "word": "source",
+   "means_here": "a label that vouches for a table: the figure is as its publisher printed it",
+   "at": "site/lib/tiers.ts:4",
+   "quote": "source: \"source\""
+  },
+  {
+   "word": "facility",
+   "means_here": "a datacenter site",
+   "at": "site/components/grid/YourGrid.tsx:403",
+   "quote": "Datacenter facilities mapped to"
+  },
+  {
+   "word": "hub",
+   "means_here": "one area average a grid's prices are quoted at, a different place in each grid",
+   "at": "site/components/grid/YourGrid.tsx:325",
+   "quote": "g.hub.label"
+  },
+  {
+   "word": "held",
+   "means_here": "kept back for a license",
+   "at": "site/components/grid/YourGrid.tsx:436",
+   "quote": "The scored stories are held for a license"
+  },
+  {
+   "word": "held",
+   "means_here": "hours that EIA published",
+   "at": "site/components/grid/YourGrid.tsx:172",
+   "quote": "Hours held"
+  },
+  {
+   "word": "not held",
+   "means_here": "EIA published no figure for that hour or day",
+   "at": "site/components/grid/Reliability.tsx:52",
+   "quote": "not held"
+  },
+  {
+   "word": "notice",
+   "means_here": "a public warning from California's grid operator",
+   "at": "site/components/grid/Reliability.tsx:86",
+   "quote": "Every notice since 1998"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today the title spells out four letters and never says electricity, and the first heading says 'today' over a day that is one or two days old."
+ },
+ "doubts": [
+  "The same words serve every grid: 'title.names' and 'line.names' give the place for each. Demand of other grids is EIA's and public, so the line can stand on a held grid's page if one opens.",
+  "Texas: the column 'Completed' counts signed agreements, built or not (docs/methods/energy_projects.md). It is an untrue word on the page today, beside the kinds the numbers review found wrong (nuclear shown as hybrid, hydrogen as hydro). I used no figure of that table.",
+  "The records of the Texas grid are not used: the numbers review found days filed under the wrong source among them.",
+  "The line says 'the summer before'. In the summer itself the template should compare with the summer of the year before, or drop the clause.",
+  "The hourly charts run in UTC and the words in Texas time. The words cannot mend that; the axis must say it.",
+  "The written part of the page (docs/grids/ercot.md) prints its web addresses in full after each paragraph. They would read better as named links."
+ ]
+}

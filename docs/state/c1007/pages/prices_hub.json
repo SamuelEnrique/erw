@@ -1,0 +1,448 @@
+{
+ "page": "/prices/ercot%3AHB_HUBAVG",
+ "name": "One hub's prices",
+ "code": [
+  "site/app/prices/[entity]/page.tsx",
+  "site/lib/pricehub.ts",
+  "site/lib/hubpair.ts",
+  "site/lib/peakblock.ts",
+  "site/lib/pricecompare.ts"
+ ],
+ "data": [
+  "site/data/board.json"
+ ],
+ "question": "What has power cost in Texas over the last month, hour by hour?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "ERCOT, Hub Average",
+  "at": "site/lib/pricecompare.ts:111",
+  "new": "Texas average power price, hour by hour"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "The day-ahead price of power in Texas averaged USD 9.37 per megawatt-hour on 25 December 2026, a third of what it was the day before.",
+  "template": "The day-ahead price of power in {place} averaged USD {price} per megawatt-hour on {date}, {change} the day before.",
+  "figures": [
+   {
+    "text": "9.37",
+    "file": "site/data/board.json",
+    "expr": "next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['v']",
+    "raw": 9.3729,
+    "date": "25 December 2026",
+    "date_expr": "next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['t']",
+    "how": "The Texas average (HB_HUBAVG) in the price board's table of the week, the figure the numbers review calls right for 25 December (C1003-11). 'A third' is 9.37 over 27.88, the day before's average, which stands in the same file (row ercot-hb-hubavg-da) and which the review names with the change of 18.51. This page reads a database, so both are copied from the board's own file."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick a second place under Compare with: a table shows how far apart the two prices ran over the month."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab, and a search result",
+   "kind": "page name",
+   "today": "prices",
+   "at": "site/app/prices/[entity]/page.tsx:35",
+   "new": "{place} power price",
+   "why": "It reads 'HB_HUBAVG prices', which is what a search engine will print. For this page: Texas average power price."
+  },
+  {
+   "where": "above the title",
+   "kind": "link",
+   "today": "Prices",
+   "at": "site/app/prices/[entity]/page.tsx:99",
+   "new": "Power prices",
+   "why": "The new name of that page. After it: Texas (ERCOT), for ERCOT."
+  },
+  {
+   "where": "under the title",
+   "kind": "note",
+   "today": "The operator's code:",
+   "at": "site/app/prices/[entity]/page.tsx:104",
+   "new": "{grid operator} calls it {code}. The last 30 days, times in UTC.",
+   "why": "Keeps the code for those who trade by it, once, and drops 'entity ercot:HB_HUBAVG'."
+  },
+  {
+   "where": "above the chart",
+   "kind": "figure label",
+   "today": "Latest real-time interval:",
+   "at": "site/app/prices/[entity]/page.tsx:109",
+   "new": "Real-time price at {time} UTC",
+   "why": "The time in the label, so that the number needs no second clause."
+  },
+  {
+   "where": "the chart's lines",
+   "kind": "line name",
+   "today": "Day-ahead, hourly settlement point price",
+   "at": "site/lib/pricehub.ts:58",
+   "new": "Day-ahead price",
+   "why": "The settled term. A second name for the same price helps nobody."
+  },
+  {
+   "where": "the chart's lines",
+   "kind": "line name",
+   "today": "Real time, 15-minute settlement point price",
+   "at": "site/lib/pricehub.ts:57",
+   "new": "Real-time price",
+   "why": "As above."
+  },
+  {
+   "where": "under the chart",
+   "kind": "note",
+   "today": "Real time is the accent line, day-ahead the stepped grey line",
+   "at": "site/app/prices/[entity]/page.tsx:127",
+   "new": "The colored line is the real-time price, the gray steps the day-ahead price",
+   "why": "'Accent' is a designer's word."
+  },
+  {
+   "where": "the table",
+   "kind": "column head",
+   "today": "Market",
+   "at": "site/app/prices/[entity]/page.tsx:133",
+   "new": "Price",
+   "why": "Its rows are the real-time and the day-ahead price."
+  },
+  {
+   "where": "the table",
+   "kind": "column head",
+   "today": "Table",
+   "at": "site/app/prices/[entity]/page.tsx:134",
+   "new": "Source",
+   "why": "It prints names such as iso_rtm_hub_prices. Better taken out: the source line stands under the chart."
+  },
+  {
+   "where": "the table",
+   "kind": "column head",
+   "today": "Intervals",
+   "at": "site/app/prices/[entity]/page.tsx:135",
+   "new": "Prices counted",
+   "why": "What the number counts."
+  },
+  {
+   "where": "the hover of Prices counted",
+   "kind": "hover",
+   "today": "intervals from",
+   "at": "site/app/prices/[entity]/page.tsx:154",
+   "new": "{n} of the {total} prices published in the period. Days with none: {days}",
+   "why": "No step, no PT15M."
+  },
+  {
+   "where": "the table",
+   "kind": "column heads",
+   "today": "Min",
+   "at": "site/app/prices/[entity]/page.tsx:136",
+   "new": "Lowest",
+   "why": "And Average for Mean, Highest for Max: the words of the price board."
+  },
+  {
+   "where": "the hover of the lowest and the highest price",
+   "kind": "hover",
+   "today": "The lowest interval starts",
+   "at": "site/app/prices/[entity]/page.tsx:158",
+   "new": "The lowest price came at {local time}, {time} UTC",
+   "why": "The place's own clock first."
+  },
+  {
+   "where": "the table",
+   "kind": "column heads",
+   "today": "From",
+   "at": "site/app/prices/[entity]/page.tsx:139",
+   "new": "From",
+   "why": "Kept, with To."
+  },
+  {
+   "where": "the table, a row",
+   "kind": "row name",
+   "today": "on-peak",
+   "at": "site/app/prices/[entity]/page.tsx:178",
+   "new": "Real-time, peak hours",
+   "why": "The settled word. The same for the other three: Real-time, off-peak hours; Day-ahead, peak hours; Day-ahead, off-peak hours."
+  },
+  {
+   "where": "the hover of peak hours",
+   "kind": "hover",
+   "today": "Hours ending 7 to 22 local (06:00 to 22:00),",
+   "at": "site/lib/peakblock.ts:38",
+   "new": "6 am to 10 pm, Monday to Friday, except six national holidays",
+   "why": "'Hours ending 7 to 22' is a trader's count. In California: Monday to Saturday."
+  },
+  {
+   "where": "the hover of off-peak hours",
+   "kind": "hover",
+   "today": "Every other hour: the nights,",
+   "at": "site/lib/peakblock.ts:39",
+   "new": "Every other hour: nights, weekends and six national holidays",
+   "why": "In California: nights, Sundays and six national holidays."
+  },
+  {
+   "where": "the table, last row",
+   "kind": "row name",
+   "today": "Real time less day-ahead",
+   "at": "site/app/prices/[entity]/page.tsx:198",
+   "new": "Real-time price less day-ahead price, same hours",
+   "why": "'Same hours' says why it is not the difference of the two averages above."
+  },
+  {
+   "where": "the table, last row",
+   "kind": "note",
+   "today": "the hours both hold",
+   "at": "site/app/prices/[entity]/page.tsx:200",
+   "new": "the hours with both prices",
+   "why": "'Hold' is our word; the reader of 22 December read half a sentence."
+  },
+  {
+   "where": "under the table",
+   "kind": "menu",
+   "today": "less",
+   "at": "site/app/prices/[entity]/page.tsx:221",
+   "new": "Compare with",
+   "why": "It read 'ERCOT, Hub Average less', and stopped."
+  },
+  {
+   "where": "the first option of Compare with",
+   "kind": "menu option",
+   "today": "Choose a hub to compare",
+   "at": "site/app/prices/[entity]/page.tsx:221",
+   "new": "Choose a second place",
+   "why": "The list holds zones as well as hubs."
+  },
+  {
+   "where": "beside Compare with, needed only in a browser without scripts: the list acts by itself",
+   "kind": "button",
+   "today": "Compare",
+   "at": "site/app/prices/[entity]/page.tsx:222",
+   "new": "Compare",
+   "why": "Kept, and best hidden where scripts run."
+  },
+  {
+   "where": "the comparison table",
+   "kind": "column head",
+   "today": "A less B, USD/MWh",
+   "at": "site/app/prices/[entity]/page.tsx:229",
+   "new": "{place} less {second place}, USD per megawatt-hour",
+   "why": "Names instead of letters."
+  },
+  {
+   "where": "the comparison table",
+   "kind": "column head",
+   "today": "Hours",
+   "at": "site/app/prices/[entity]/page.tsx:230",
+   "new": "Hours compared",
+   "why": "Says what the hours are."
+  },
+  {
+   "where": "the comparison table",
+   "kind": "column head",
+   "today": "Median",
+   "at": "site/app/prices/[entity]/page.tsx:233",
+   "new": "Middle",
+   "why": "Beside Lowest, Average and Highest. The term stays in the hover."
+  },
+  {
+   "where": "the comparison table",
+   "kind": "column head",
+   "today": "Hours below zero",
+   "at": "site/app/prices/[entity]/page.tsx:235",
+   "new": "Hours {place} was cheaper",
+   "why": "Read as hours of negative prices, which it means on the compare page. Here it is hours when the first place cost less."
+  }
+ ],
+ "terms": [
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "peak hours",
+   "means": "6 a.m. to 10 p.m. on working days; in California, Saturdays too"
+  },
+  {
+   "term": "off-peak hours",
+   "means": "nights, Sundays, holidays and, outside California, Saturdays"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the newest price",
+   "today": "The chart and table below are filled once a day, to the end of the last full day.",
+   "at": "site/app/prices/[entity]/page.tsx:114",
+   "new": "This price is read every 15 minutes. The chart and the table are filled once a day, so they end a little earlier.",
+   "why": "Gives the reason the three end at different times, which the reader of 22 December could not see."
+  },
+  {
+   "when": "a grid whose real-time prices are not drawn",
+   "today": "this page draws no",
+   "at": "site/app/prices/[entity]/page.tsx:124",
+   "new": "We have no real-time history for {grid}. The price above is the newest one published.",
+   "why": "It named two files of the site."
+  },
+  {
+   "when": "the real-time prices did not load",
+   "today": "real time",
+   "at": "site/app/prices/[entity]/page.tsx:125",
+   "new": "The real-time prices did not load. Reload the page in a minute.",
+   "why": "Says what happened and what to do. The same words serve the day-ahead prices."
+  },
+  {
+   "when": "a place whose prices may not be shown (New York, New England)",
+   "today": "are held, not shown",
+   "at": "site/app/prices/[entity]/page.tsx:167",
+   "new": "license needed",
+   "why": "The settled words alone. Hover: We have these prices and may not show them until {grid} gives its permission in writing."
+  },
+  {
+   "when": "a place in the Midwest (MISO)",
+   "today": "are held, not shown",
+   "at": "site/app/prices/[entity]/page.tsx:167",
+   "new": "paused while terms are reviewed",
+   "why": "Samuel's words for MISO, as on the price board."
+  },
+  {
+   "when": "no price in the last 30 days",
+   "today": "for this entity in the last 30 days",
+   "at": "site/app/prices/[entity]/page.tsx:171",
+   "new": "We have no {real-time} price for this place from the last 30 days.",
+   "why": "No table's name, no 'entity'."
+  },
+  {
+   "when": "always, under the table",
+   "today": "Min, mean and max of every interval held from 30 days before the page was drawn, USD/MWh, computed on this page from the rows charted above.",
+   "at": "site/app/prices/[entity]/page.tsx:213",
+   "new": "USD per megawatt-hour, over the last 30 days. Tomorrow's day-ahead prices are published today, so that row can end a day later than the real-time one.",
+   "why": "Three sentences made into two, with the reason."
+  },
+  {
+   "when": "two places with no full hour in common",
+   "today": "no hour held whole by both",
+   "at": "site/app/prices/[entity]/page.tsx:251",
+   "new": "We do not have a full hour of prices for both places, so there is nothing to compare. Choose another place.",
+   "why": "Says what to do."
+  }
+ ],
+ "uses": [
+  {
+   "word": "market",
+   "means_here": "the real-time or the day-ahead auction",
+   "at": "site/app/prices/[entity]/page.tsx:133",
+   "quote": "Market"
+  },
+  {
+   "word": "hub",
+   "means_here": "any place in the list, load zones included",
+   "at": "site/app/prices/[entity]/page.tsx:221",
+   "quote": "Choose a hub to compare"
+  },
+  {
+   "word": "Hub Average",
+   "means_here": "the simple average of the four Texas hubs; 'Bus Average hub' is a second average of the same four",
+   "at": "site/lib/pricecompare.ts:111",
+   "quote": "\"ercot:HB_HUBAVG\": \"Hub Average\""
+  },
+  {
+   "word": "Hours below zero",
+   "means_here": "hours in which the first place was cheaper than the second; on /prices/compare the same words mean hours with a price below zero",
+   "at": "site/app/prices/[entity]/page.tsx:235",
+   "quote": "Hours below zero"
+  },
+  {
+   "word": "less",
+   "means_here": "minus, not fewer",
+   "at": "site/app/prices/[entity]/page.tsx:221",
+   "quote": "less"
+  },
+  {
+   "word": "interval",
+   "means_here": "a quarter-hour of real time, or an hour of the day-ahead price, counted in one column",
+   "at": "site/app/prices/[entity]/page.tsx:135",
+   "quote": "Intervals"
+  },
+  {
+   "word": "on-peak",
+   "means_here": "6 am to 10 pm on working days; on the Texas tab of /prices 'peak' is 4 to 9 pm on every day",
+   "at": "site/lib/peakblock.ts:38",
+   "quote": "Hours ending 7 to 22 local (06:00 to 22:00)"
+  },
+  {
+   "word": "held",
+   "means_here": "'we have it' (the hours both hold) and 'we are keeping it back' (held, not shown), on one page",
+   "at": "site/app/prices/[entity]/page.tsx:167",
+   "quote": "are held, not shown"
+  },
+  {
+   "word": "entity",
+   "means_here": "a place's full code in our tables",
+   "at": "site/app/prices/[entity]/page.tsx:104",
+   "quote": "entity"
+  },
+  {
+   "word": "Min, Mean, Max",
+   "means_here": "the lowest, the average and the highest; the price board says Low, Mean, High, and avg",
+   "at": "site/app/prices/[entity]/page.tsx:137",
+   "quote": "Mean"
+  },
+  {
+   "word": "real time less day-ahead",
+   "means_here": "real-time minus day-ahead; one table of the price board prints the opposite",
+   "at": "site/app/prices/[entity]/page.tsx:198",
+   "quote": "Real time less day-ahead"
+  },
+  {
+   "word": "settlement point price",
+   "means_here": "the price ERCOT pays and charges at a place; California's is called 'locational price' on its own pages",
+   "at": "site/lib/pricehub.ts:57",
+   "quote": "15-minute settlement point price"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "'ERCOT, Hub Average', a code and 'entity' greet a visitor who clicked to see what power costs in Texas. A name, a figure with its day and one thing to try answer in the first screen."
+ },
+ "doubts": [
+  "One page serves every place, so the title is a pattern: '{place} power price, hour by hour'. For the other places the names are those of /prices (Houston, West Texas, Southern California, Central plains, north).",
+  "The Texas average is ERCOT's average of its four trading hubs. That is most of Texas, not all of it: El Paso and parts of the Panhandle and the east are on other grids.",
+  "'A third of what it was the day before' is true of 25 December. The page must work the change out itself each day ('a third more than', 'much the same as'); if it cannot, stop the sentence at the date.",
+  "'Tomorrow's day-ahead prices are published today' uses two words the brief bars for a figure. Here they describe how the market works, not a figure."
+ ]
+}

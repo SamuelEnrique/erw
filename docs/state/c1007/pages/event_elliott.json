@@ -1,0 +1,214 @@
+{
+ "page": "/events/elliott-2022",
+ "name": "Event: Winter Storm Elliott, 2022",
+ "code": [
+  "site/app/events/elliott-2022/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/methods/events.md",
+  "site/data/regions/events/elliott_2022.json"
+ ],
+ "question": "What happened to the power in the Christmas storm of 2022, Winter Storm Elliott?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Winter Storm Elliott: six grids, December 2022",
+  "at": "site/app/events/elliott-2022/page.tsx:24",
+  "new": "What happened to power during Winter Storm Elliott"
+ },
+ "line": {
+  "today": "This page sets the demand served by six grids, their peak hour each day and the carbon intensity of their generation over 2022-12-19 to 2022-12-29 against the same weekdays 364 and 728 days earlier, with ERCOT's hub prices. PJM's prices are not public in the warehouse.",
+  "at": "site/app/events/elliott-2022/page.tsx:47",
+  "new": "On 23 December 2022 demand for power in Texas peaked 65 percent above the same weekday of the two years before. The blackouts ordered in the storm were in the Southeast, not in Texas.",
+  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before. The blackouts ordered in the storm were in the Southeast, not in Texas.",
+  "figures": [
+   {
+    "text": "65",
+    "file": "docs/methods/events.md",
+    "expr": "float(re.search('in ERCOT \\\\(\\\\+([0-9.]+) percent\\\\), PJM', d).group(1))",
+    "raw": 65.01,
+    "date": "23 December 2022",
+    "date_expr": "re.search('peak hour against the baseline was highest on ([0-9-]{10}) in ERCOT', d).group(1)",
+    "how": "Texas's highest hour of that day, against the average of the highest hours of the same weekday 364 and 728 days earlier (EIA's hourly demand). The first chart draws it."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Find Texas, well above the rest, in the first chart. Then go down to Tennessee and the Carolinas, where the blackouts were."
+ },
+ "controls": [
+  {
+   "where": "the lines of the charts, the small headings and the tables: four of the six places",
+   "kind": "legend",
+   "today": "PJM; MISO; SPP; ERCOT",
+   "at": "site/app/events/elliott-2022/page.tsx:30",
+   "new": "Mid-Atlantic (PJM); Midwest (MISO); Central plains (SPP); Texas (ERCOT)",
+   "why": "The settled names: the place, then the initials."
+  },
+  {
+   "where": "the lines of the charts, the small headings and the tables: the other two places",
+   "kind": "legend",
+   "today": "NYISO; ISO-NE",
+   "at": "site/app/events/elliott-2022/page.tsx:33",
+   "new": "New York (NYISO); New England (ISO-NE)",
+   "why": "The settled names."
+  }
+ ],
+ "terms": [
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "capacity",
+   "means": "the most power a plant or battery can deliver at once"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "FERC and NERC write that the storm reached the central U.S. by December 21, 2022, \"eventually blanketing most of the eastern United States on December 23 and 24, and did not subside until December 26\". At its worst \"there were 90,500 MW of coincident unplanned generating unit outages, derates and failures to start\"",
+   "at": "site/app/events/elliott-2022/page.tsx:40",
+   "new": "The storm reached the middle of the country by {21 December} and lay over most of the East on {23} and {24 December}. At the worst moment {90,500} MW of power plants had failed, run short or not started, the federal inquiry found.",
+   "why": "The same facts, from the same report, which stays linked."
+  },
+  {
+   "when": "always, after that",
+   "today": "PJM writes that \"at one point, almost a quarter of the generation capacity\", 47,000 MW, was on forced outages, and that its load on Dec. 23 \"came in at about 136,000 MW\" against a forecast of about 127,000 MW",
+   "at": "site/app/events/elliott-2022/page.tsx:42",
+   "new": "In the Mid-Atlantic almost a quarter of all power plant capacity was out at one point, its grid operator (PJM) writes, and demand on {23 December} came in at about {136,000} MW, where about {127,000} had been forecast.",
+   "why": "Says who writes it, and that the forecast was far too low."
+  },
+  {
+   "when": "always, last under the opening line",
+   "today": "Demand here is demand served. PJM writes that on Dec. 23 and Dec. 24 it \"remained reliable, was able to serve its customers\"; the balancing authorities that shed firm load were in the southeast U.S. (FERC and NERC), among them TVA and Duke, which PJM writes \"were both in an EEA-3 and shedding load\". The baseline weeks hold Christmas too (the same weekdays of 2021 and 2020).",
+   "at": "site/app/events/elliott-2022/page.tsx:54",
+   "new": "The blackouts were ordered in the Southeast, among others by the Tennessee Valley Authority and Duke Energy. Neither is one of the six places charted first; both are in the regions further down. The earlier years include Christmas too.",
+   "why": "The question every visitor has is where the lights went out. Today the answer is in the grey words under the second paragraph."
+  },
+  {
+   "when": "always, beside the price chart",
+   "today": "with ERCOT's hub prices. PJM's prices are not public in the warehouse.",
+   "at": "site/app/events/elliott-2022/page.tsx:48",
+   "new": "The only prices here are those of Texas. Mid-Atlantic (PJM): license needed.",
+   "why": "The settled words for a price we may not show."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "PJM's highest hour in EIA's data, {n} MW on {day}, agrees with the report's \"about 136,000 MW\" on Dec. 23. The forced outages of Dec. 24 do not show in demand served: PJM served its load. ISO-NE barely moved: its peak hour was at most {n}% above the baseline ({day}).",
+   "at": "site/app/events/elliott-2022/page.tsx:66",
+   "new": "New England barely moved: at most {n} percent above earlier years, on {day}. The Mid-Atlantic's highest hour, {n} MW on {day}, agrees with its grid operator's own figure. The plants that failed on {24 December} do not show here, because customers were still served.",
+   "why": "The same three facts in plain words."
+  },
+  {
+   "when": "always, after that",
+   "today": "A date that does not match. PJM's report says SPP \"set a new winter peak\" on Dec. 23. In EIA's hourly data SPP's highest hour of the window is on {day}, {n} MW, the hour from 18:00 Central time, which is 00:00 UTC on Dec. 23; on 2022-12-23 itself (Central time) its highest hour was {n} MW. The warehouse holds no SPP peak record to say which count the report used.",
+   "at": "site/app/events/elliott-2022/page.tsx:71",
+   "new": "One date does not match. EIA's hours put the central plains' highest demand, {n} MW, at {six} in the evening of {22 December}, Central time; PJM's report says {23 December}, the date in UTC. We cannot tell which clock it used.",
+   "why": "Says what differs and the likely reason, in the order a reader needs."
+  },
+  {
+   "when": "a reader points at why Tennessee and the Carolinas come first",
+   "today": "Tennessee and the Carolinas are drawn first: the page above quotes FERC and NERC that the balancing authorities that shed firm load were in the southeast, among them TVA and Duke.",
+   "at": "site/app/events/elliott-2022/page.tsx:84",
+   "new": "Tennessee and the Carolinas come first, because blackouts were ordered there.",
+   "why": "The reason in one line."
+  }
+ ],
+ "uses": [
+  {
+   "word": "six grids",
+   "means_here": "the areas of six grid operators, from Texas to New England; the Southeast is not among them",
+   "at": "site/app/events/elliott-2022/page.tsx:24",
+   "quote": "Winter Storm Elliott: six grids, December 2022"
+  },
+  {
+   "word": "shed firm load",
+   "means_here": "cut off customers by order, to keep the grid standing",
+   "at": "site/app/events/elliott-2022/page.tsx:55",
+   "quote": "that shed firm load were in the southeast U.S."
+  },
+  {
+   "word": "load",
+   "means_here": "demand",
+   "at": "site/app/events/elliott-2022/page.tsx:43",
+   "quote": "its load on Dec. 23"
+  },
+  {
+   "word": "baseline",
+   "means_here": "the average of the same weekday 364 and 728 days earlier",
+   "at": "site/app/events/elliott-2022/page.tsx:68",
+   "quote": "above the baseline"
+  },
+  {
+   "word": "winter peak",
+   "means_here": "the highest demand of any winter hour on record",
+   "at": "site/app/events/elliott-2022/page.tsx:71",
+   "quote": "set a new winter peak"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "A storm many readers lived through. Today the page opens on two reports' initials and says only in grey words where the blackouts were."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The blackouts were in the Southeast, and the first charts leave the Southeast out. The part on the regions, where Tennessee and the Carolinas stand, would serve better higher up.",
+  "The two reports by federal investigators and by PJM stay linked beside the words that rest on them."
+ ]
+}

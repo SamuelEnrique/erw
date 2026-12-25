@@ -1,0 +1,195 @@
+{
+ "page": "/research/2026-W45",
+ "name": "One week's chart",
+ "code": [
+  "site/app/research/[week]/page.tsx",
+  "site/app/research/view.tsx",
+  "site/lib/researchhide.ts"
+ ],
+ "data": [
+  "docs/analysis/2026-W49/chart_of_the_week.json",
+  "docs/analysis/2026-W45/chart_of_the_week.json"
+ ],
+ "question": "What changed most in US energy that week, and how unusual was it?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "ERW's Chart of the Week, 2026-W45",
+  "at": "site/app/research/[week]/page.tsx:39",
+  "new": "The week's most unusual change in US energy"
+ },
+ "line": {
+  "today": "",
+  "at": "",
+  "new": "Americans bought 9.0 percent more electricity in September 2026 than a year earlier, the most unusual change among the new figures of that week.",
+  "template": "{who_or_what} {changed_by} in {period} than {before}, the most unusual change among the new figures of that week.",
+  "figures": [
+   {
+    "text": "9.0",
+    "file": "docs/analysis/2026-W49/chart_of_the_week.json",
+    "expr": "100 * d['change']['delta'] / d['change']['previous_value']",
+    "raw": 9.008,
+    "date": "September 2026",
+    "date_expr": "d['headline']['period']",
+    "how": "From the chart of the week of 30 November 2026: 379,304,933 MWh sold to all US customers against 347,960,555 a year earlier (EIA). Its change ranks above all 36 before it. That week is used because the week of this address is not open to a visitor."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Follow the line to its last point, the change named above, then read under the chart why it was picked."
+ },
+ "controls": [
+  {
+   "where": "over the title",
+   "kind": "link",
+   "today": "Research",
+   "at": "site/app/research/[week]/page.tsx:36",
+   "new": "All findings and studies",
+   "why": "As on a study's page."
+  },
+  {
+   "where": "over the title",
+   "kind": "link",
+   "today": "ERW's Roundup, 2026-W45",
+   "at": "site/app/research/[week]/page.tsx:37",
+   "new": "The same week's Roundup",
+   "why": "Nobody counts weeks by number."
+  },
+  {
+   "where": "under the title (new: today the week stands in the title as a number)",
+   "kind": "label",
+   "today": "",
+   "at": "",
+   "new": "Week of {first day of the week}",
+   "why": "'2026-W45' means nothing to most people; '2 November 2026' does."
+  },
+  {
+   "where": "under the chart",
+   "kind": "label",
+   "today": "Picked by rule: {rule}. This week: {picked_by}.",
+   "at": "site/app/research/view.tsx:21",
+   "new": "How this chart was picked",
+   "why": "Today the whole rule, seventy words long, stands here in small print. It belongs in a part that opens."
+  },
+  {
+   "where": "under the chart",
+   "kind": "note",
+   "today": "Of the {n} earlier changes it was ranked among, {score} percent were smaller.",
+   "at": "site/app/research/view.tsx:22",
+   "new": "It was a bigger change than {score} percent of the {n} before it.",
+   "why": "The same fact in one breath."
+  },
+  {
+   "where": "under the chart, on the two oldest weeks",
+   "kind": "note",
+   "today": "robust z {z} against {n} earlier values ({p} percentile)",
+   "at": "site/app/research/view.tsx:27",
+   "new": "It was higher than {p} percent of the {n} values before it.",
+   "why": "'Robust z' is a statistician's measure; the percentage says the same to everyone."
+  },
+  {
+   "where": "under the chart",
+   "kind": "heading",
+   "today": "Also moved, next by the same rule",
+   "at": "site/app/research/view.tsx:34",
+   "new": "Other unusual changes that week",
+   "why": "Says what the list is."
+  },
+  {
+   "where": "under the chart",
+   "kind": "link",
+   "today": "Images: email, 1200 by 627, 1080 by 1080.",
+   "at": "site/app/research/view.tsx:43",
+   "new": "Download this chart as a picture: wide, square, for email",
+   "why": "People choose a shape, not a number of dots."
+  },
+  {
+   "where": "under the chart",
+   "kind": "fold",
+   "today": "Citations",
+   "at": "site/app/research/view.tsx:47",
+   "new": "Where the figures come from",
+   "why": "'Citations' is a scholar's word."
+  }
+ ],
+ "terms": [
+  {
+   "term": "electricity sold (retail sales)",
+   "means": "what homes, shops, offices and factories bought from their power companies"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "unusual change",
+   "means": "one bigger than nearly all of the same figure's earlier changes"
+  }
+ ],
+ "messages": [
+  {
+   "when": "you open How this chart was picked",
+   "today": "Picked by rule: the change that ranks highest among the measure's own earlier changes, among measurements of the energy system whose newest period is new this week",
+   "at": "docs/analysis/2026-W49/chart_of_the_week.json:1",
+   "new": "Each week we take every figure that is new, compare its change with the changes it made before, and draw the one that stands out most. A figure that swings every week has to swing further to be picked. No person chooses.",
+   "why": "The rule in words. When a person did choose, the last sentence must give way to who and why, as today's page does."
+  },
+  {
+   "when": "there is no chart to show for that week",
+   "today": "",
+   "at": "",
+   "new": "There is no chart for that week. The others are under Research.",
+   "why": "Today a visitor meets the general not-found page, with no word of the other weeks."
+  }
+ ],
+ "uses": [
+  {
+   "word": "rule",
+   "means_here": "the fixed way the week's chart is chosen, without a person",
+   "at": "site/app/research/view.tsx:21",
+   "quote": "Picked by rule"
+  },
+  {
+   "word": "Headline",
+   "means_here": "the one figure of a chart that the rule ranked, not the words over it",
+   "at": "site/app/research/view.tsx:27",
+   "quote": "Headline: {label}, {period}"
+  },
+  {
+   "word": "moved",
+   "means_here": "changed from the period before",
+   "at": "site/app/research/view.tsx:34",
+   "quote": "Also moved"
+  },
+  {
+   "word": "Images",
+   "means_here": "three pictures of the same chart, named by their size in dots",
+   "at": "site/app/research/view.tsx:43",
+   "quote": "Images: email, 1200 by 627, 1080 by 1080"
+  },
+  {
+   "word": "Citations",
+   "means_here": "the full names of the publishers' reports behind the chart",
+   "at": "site/app/research/view.tsx:47",
+   "quote": "Citations"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "The title is a week number and the text under the chart is the rule's own wording. One sentence with a figure to retell makes the page worth sending on. Few visitors will come here first."
+ },
+ "doubts": [
+  "This address answers 'not found' to a visitor: the week of 2 November is a battery week, and battery weeks are hidden. The words are for the weekly page as a kind, with the figure of the newest week a visitor can open, 2026-W49.",
+  "The heading over the chart, the sentence under it and the caption are left as they are. The new title stands where the week's number stands today.",
+  "The line's sentence differs each week. The chart's own file holds the change and the period; who or what it is about has to be written once for each of the figures the rule follows.",
+  "The Roundup is not in the list of pages opening on 4 January. If it stays shut, its link should go."
+ ]
+}

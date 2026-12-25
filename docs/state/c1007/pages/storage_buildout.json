@@ -88,7 +88,7 @@
    "kind": "note",
    "today": "Power is how fast the batteries can discharge. Energy is how much they hold. Energy over power is duration, in hours.",
    "at": "site/app/storage/buildout/view.tsx:39",
-   "new": "Energy divided by power is how many hours a full battery lasts.",
+   "new": "Energy over power is the hours a full battery lasts at full power.",
    "why": "The options now say the other two."
   },
   {
@@ -216,8 +216,8 @@
    "kind": "column head with a hover",
    "today": "Under construction and planned, MW, by the year expected online",
    "at": "site/app/storage/buildout/parts.tsx:212",
-   "new": "Under construction or planned, MW, by the year it is due",
-   "why": "'Online' has another meaning. The hover becomes: 'The first tab gives the two apart: Under construction, and Planned, not started.'"
+   "new": "Being built or planned, MW, by the year its developer gives",
+   "why": "'Online' has another meaning, and the dates are the developers' own. The hover becomes: 'The first tab gives the two apart.'"
   },
   {
    "where": "the table at the foot",
@@ -268,11 +268,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "a unit of power, how fast electricity is delivered: one million watts"
+   "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
-   "means": "one megawatt kept up for one hour"
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "battery hours",
@@ -283,7 +283,7 @@
    "means": "what every large solar farm would make at once under a perfect sun"
   },
   {
-   "term": "under construction or planned",
+   "term": "being built or planned",
    "means": "reported to the federal government by its developer; some are never built"
   },
   {
@@ -316,7 +316,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "PJM",
@@ -336,7 +336,7 @@
    "when": "the yearly figures could not be read",
    "today": "no data for the storage build-out: {reason}",
    "at": "site/app/storage/buildout/view.tsx:47",
-   "new": "The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place, which keeps its own copy of the newest list."
+   "new": "The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy of the newest list."
   },
   {
    "when": "the place chosen has no battery",
@@ -370,17 +370,17 @@
    "new": "Batteries of {mw} MW do not report how much they store, so these bars leave them out."
   },
   {
-   "when": "in the note over the table: the energy of batteries not yet built",
+   "when": "the energy of batteries not yet built, in the note over the table",
    "today": "planned energy (MWh) is not held, because EIA's monthly inventory gives none for planned units.",
    "at": "site/app/storage/buildout/view.tsx:93",
    "new": "MWh of batteries still to be built: not published. EIA gives it only once they are in service."
   },
   {
-   "when": "in the fold on the federal list: a statement the numbers review calls untrue (C1003-8)",
+   "when": "batteries shut down long ago, in the part on the federal list",
    "today": "A battery retired before 2025 is read from EIA's full list of retired generators and counts in every year it operated, its MWh not reported (that list has no energy column)",
    "at": "site/app/storage/buildout/view.tsx:125",
    "new": "Batteries shut down before last year come from EIA's list of retired plants. It gives the MWh of nearly all of them; this page does not count it yet.",
-   "why": "EIA's list has the column, filled for 46 of 50. Drop the last clause once the table is built again."
+   "why": "The numbers review calls today's sentence untrue (C1003-8): EIA's list of retired plants has the column, filled for 46 of 50. Drop the last clause once the table is built again."
   }
  ],
  "uses": [

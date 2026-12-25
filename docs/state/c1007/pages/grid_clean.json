@@ -1,0 +1,631 @@
+{
+ "page": "/grid?view=clean",
+ "name": "The grid: how clean",
+ "code": [
+  "site/app/grid/page.tsx",
+  "site/components/grid/Emissions.tsx",
+  "site/components/grid/YourGrid.tsx",
+  "site/components/grid/MixView.tsx",
+  "site/components/mix/views.tsx",
+  "site/components/grid/RegionViews.tsx",
+  "site/components/CaisoBreakNote.tsx",
+  "site/lib/clean.ts"
+ ],
+ "data": [
+  "site/data/clean/ercot.json",
+  "site/data/clean/caiso.json",
+  "site/data/clean/spp.json"
+ ],
+ "question": "How clean is my grid's electricity, and at what hour is it cleanest?",
+ "menu": {
+  "today": "The grid",
+  "new": "The grid"
+ },
+ "title": {
+  "today": "The Lower 48 states",
+  "at": "site/lib/gridtool.ts:24",
+  "new": "How clean US electricity is, grid by grid",
+  "template": "How clean {place} electricity is"
+ },
+ "line": {
+  "today": "How much CO2 the power carries, in the latest hour EIA has estimated and since 2018, and how clean each hour is.",
+  "at": "site/app/grid/page.tsx:85",
+  "new": "In the first eleven months of 2025 Texas made 45.8 percent of its electricity from nuclear, wind, sun and water, up from about a third six years before.",
+  "template": "In {period} {place} made {share} percent of its electricity from nuclear, wind, sun and water, {change_in_words} {first_year}.",
+  "figures": [
+   {
+    "text": "45.8",
+    "file": "site/data/clean/ercot.json",
+    "expr": "d['years']['2025']['carbon_free_share_pct']",
+    "raw": 45.8367,
+    "date": "2025",
+    "date_expr": "max(y for y, r in d['years'].items() if r['months_due'] == 12)",
+    "how": "The table 'Carbon-free share' prints it for 2025, eleven of twelve months: December 2025 is the one missing. 'About a third': the same file gives 32.1 percent for 2019, a whole year. Not used: 2026, which holds January to September only. California 54.7 percent for the same eleven months, the central plains 45.6 for the whole year."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick a grid to see which hours of the day bring it its cleanest power, month by month."
+ },
+ "controls": [
+  {
+   "where": "the tab, on hover",
+   "kind": "hover",
+   "today": "How much CO2 the power carries, in the latest hour EIA has estimated and since 2018, and how clean each hour is.",
+   "at": "site/app/grid/page.tsx:85",
+   "new": "How much CO2 each grid's power released, by hour and since 2018.",
+   "why": "Shorter. A region's tab: How much CO2 the power of {region} released, where we have it."
+  },
+  {
+   "where": "the first block",
+   "kind": "heading",
+   "today": "Carbon intensity, each ISO's latest hour, ranked",
+   "at": "site/components/grid/Emissions.tsx:144",
+   "new": "The grids ranked, cleanest first",
+   "why": "A stranger could not tell whether 316.80 was good or bad. A rank answers it."
+  },
+  {
+   "where": "the ranking",
+   "kind": "column head",
+   "today": "ISO, lowest first",
+   "at": "site/components/grid/Emissions.tsx:154",
+   "new": "Grid",
+   "why": "The heading has said the order. Place names: Texas (ERCOT)."
+  },
+  {
+   "where": "the ranking",
+   "kind": "column head",
+   "today": "Latest hour (start, UTC)",
+   "at": "site/components/grid/Emissions.tsx:155",
+   "new": "Hour, UTC",
+   "why": "The hours are days old; 'latest' says otherwise."
+  },
+  {
+   "where": "the ranking",
+   "kind": "column head",
+   "today": "Of generation, kg CO2/MWh",
+   "at": "site/components/grid/Emissions.tsx:156",
+   "new": "For power made there, kg CO2 per MWh",
+   "why": "'Of generation' is half a sentence."
+  },
+  {
+   "where": "the ranking",
+   "kind": "column head",
+   "today": "Of demand, kg CO2/MWh",
+   "at": "site/components/grid/Emissions.tsx:157",
+   "new": "For power used there, kg CO2 per MWh",
+   "why": "As above. Leave the column out while every cell is empty."
+  },
+  {
+   "where": "under the ranking",
+   "kind": "fold",
+   "today": "Of generation, of demand: how each is counted",
+   "at": "site/components/grid/Emissions.tsx:173",
+   "new": "Why made and used differ",
+   "why": "The question the two columns raise."
+  },
+  {
+   "where": "the second block",
+   "kind": "heading",
+   "today": "The last 24 hours",
+   "at": "site/components/grid/Emissions.tsx:184",
+   "new": "Hour by hour, the 24 hours to {hour} on {date}",
+   "why": "The numbers review: they are not the last 24 hours."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Latest hour, kg CO2/MWh",
+   "at": "site/components/grid/Emissions.tsx:195",
+   "new": "At the end, kg CO2 per MWh",
+   "why": "The end of the chart above."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Lowest of the 24 hours",
+   "at": "site/components/grid/Emissions.tsx:196",
+   "new": "Cleanest hour",
+   "why": "Shorter, and it says which end is good."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Highest of the 24 hours",
+   "at": "site/components/grid/Emissions.tsx:197",
+   "new": "Dirtiest hour",
+   "why": "As above."
+  },
+  {
+   "where": "under that table",
+   "kind": "fold",
+   "today": "About these figures",
+   "at": "site/components/grid/Emissions.tsx:211",
+   "new": "Which clock the hours are in",
+   "why": "What the fold says."
+  },
+  {
+   "where": "the third block",
+   "kind": "heading",
+   "today": "Monthly since 2018",
+   "at": "site/components/grid/Emissions.tsx:220",
+   "new": "Month by month since 2018",
+   "why": "Kept in substance. On one grid's page it stands twice: draw it once."
+  },
+  {
+   "where": "under that chart",
+   "kind": "fold",
+   "today": "About this chart",
+   "at": "site/components/grid/Emissions.tsx:86",
+   "new": "Why a line has gaps",
+   "why": "The question the chart raises."
+  },
+  {
+   "where": "one grid's page",
+   "kind": "label",
+   "today": "The latest hour EIA has estimated",
+   "at": "site/components/grid/YourGrid.tsx:261",
+   "new": "In the hour from {hour} on {date}",
+   "why": "The hour in words."
+  },
+  {
+   "where": "one grid's page, under the figure",
+   "kind": "label",
+   "today": "kg of CO2 per MWh generated here, an average over all the power made",
+   "at": "site/components/grid/YourGrid.tsx:263",
+   "new": "kilograms of CO2 for each megawatt-hour made: number {rank} of seven, cleanest first",
+   "why": "The rank says whether the figure is good. It is in the table on the same page."
+  },
+  {
+   "where": "one grid's page, under the figure",
+   "kind": "label",
+   "today": "kg CO2 per MWh used here (imports counted at EIA's estimate)",
+   "at": "site/components/grid/YourGrid.tsx:264",
+   "new": "for each megawatt-hour used, power from the neighbors counted",
+   "why": "The difference in one clause."
+  },
+  {
+   "where": "one grid's page",
+   "kind": "fold",
+   "today": "Months left out of this line",
+   "at": "site/components/grid/YourGrid.tsx:291",
+   "new": "Months left out of this chart",
+   "why": "Kept in substance."
+  },
+  {
+   "where": "lower down",
+   "kind": "heading",
+   "today": "How clean, and when",
+   "at": "site/components/grid/MixView.tsx:204",
+   "new": "How clean, hour by hour",
+   "why": "One name for this view, here and in the row of nine under Use and sources."
+  },
+  {
+   "where": "How clean, hour by hour",
+   "kind": "heading",
+   "today": "Carbon-free share of generation, by year",
+   "at": "site/components/mix/views.tsx:242",
+   "new": "Share of electricity from nuclear, wind, sun and water, by year",
+   "why": "Names what is counted: many readers do not count nuclear as clean. Mark a year still running: {year}, to {month}."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Carbon-free share",
+   "at": "site/components/mix/views.tsx:245",
+   "new": "Carbon-free, {year}",
+   "why": "Shorter; the term is defined on hover."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "For a flat load",
+   "at": "site/components/mix/views.tsx:245",
+   "new": "For a customer who uses the same all day",
+   "why": "'Flat load' was not understood on 22 December."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Hours at least 50% carbon-free",
+   "at": "site/components/mix/views.tsx:245",
+   "new": "Hours at least half carbon-free",
+   "why": "Then: Three quarters, Nine tenths."
+  },
+  {
+   "where": "the table under that chart",
+   "kind": "column head",
+   "today": "Months held",
+   "at": "site/components/mix/views.tsx:245",
+   "new": "Months counted",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "How clean, hour by hour",
+   "kind": "heading",
+   "today": "an annual clean purchase against the hours",
+   "at": "site/components/mix/views.tsx:257",
+   "new": "{place}: clean power bought by the year, and the hours it covers",
+   "why": "A company that says 'we buy as much clean power as we use' is the case."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Purchase, share of annual load",
+   "at": "site/components/mix/views.tsx:258",
+   "new": "Bought, percent of a year's use",
+   "why": "Plainer."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "energy met in its own hour",
+   "at": "site/components/mix/views.tsx:258",
+   "new": "{kind}: use covered in the same hour",
+   "why": "The three kinds become: All clean sources, Solar only, Wind only."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Hours met in full",
+   "at": "site/components/mix/views.tsx:258",
+   "new": "Hours covered in full",
+   "why": "One verb."
+  },
+  {
+   "where": "How clean, hour by hour",
+   "kind": "heading",
+   "today": "the cleanest hours of the average day",
+   "at": "site/components/mix/views.tsx:261",
+   "new": "{place}: the cleanest hours of the day, month by month, {year}",
+   "why": "The one table a household can act on; it should stand first in this section."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "The four cleanest hours",
+   "at": "site/components/mix/views.tsx:264",
+   "new": "The four cleanest hours",
+   "why": "Kept."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Share in the cleanest hour",
+   "at": "site/components/mix/views.tsx:264",
+   "new": "Carbon-free at best",
+   "why": "Share of what, a reader asks. The next column: At worst."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "The month's share",
+   "at": "site/components/mix/views.tsx:264",
+   "new": "Over the month",
+   "why": "As above."
+  },
+  {
+   "where": "How clean, hour by hour",
+   "kind": "heading",
+   "today": "moving a flat load into the cleanest hours",
+   "at": "site/components/mix/views.tsx:268",
+   "new": "{place}: moving use into the cleanest hours",
+   "why": "Kept in substance."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Flat load, kg CO2/MWh",
+   "at": "site/components/mix/views.tsx:269",
+   "new": "Same use all day, kg CO2 per MWh",
+   "why": "The starting point, in words."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "10% moved: carbon",
+   "at": "site/components/mix/views.tsx:269",
+   "new": "CO2, a tenth of use moved",
+   "why": "'10% moved' was not understood on 22 December. For 20: a fifth."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "Flat load, USD/MWh",
+   "at": "site/components/mix/views.tsx:269",
+   "new": "Same use all day, USD per MWh",
+   "why": "As above."
+  },
+  {
+   "where": "that table",
+   "kind": "column head",
+   "today": "10% moved: cost",
+   "at": "site/components/mix/views.tsx:269",
+   "new": "Cost, a tenth of use moved",
+   "why": "As above. Days priced becomes: Days with a price."
+  },
+  {
+   "where": "the last block",
+   "kind": "heading",
+   "today": "The grids open here",
+   "at": "site/components/mix/views.tsx:281",
+   "new": "The three grids side by side, {year}",
+   "why": "'Open here' is about our licenses."
+  },
+  {
+   "where": "the last block",
+   "kind": "column head",
+   "today": "100% purchase: energy met in its hour",
+   "at": "site/components/mix/views.tsx:282",
+   "new": "A year's use bought: share covered in the same hour",
+   "why": "Plainer."
+  },
+  {
+   "where": "one of the thirteen regions",
+   "kind": "heading",
+   "today": "carbon intensity of generation",
+   "at": "site/components/grid/RegionViews.tsx:336",
+   "new": "{region}: CO2 for each megawatt-hour made",
+   "why": "As on the first screen of the grid."
+  }
+ ],
+ "terms": [
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "carbon-free",
+   "means": "made by nuclear, wind, sun or water, which release no CO2 while running"
+  },
+  {
+   "term": "power made there",
+   "means": "what the grid's own plants gave, wherever it was used"
+  },
+  {
+   "term": "power used there",
+   "means": "what its customers used, whether made there or taken in from neighbors"
+  },
+  {
+   "term": "covered in the same hour",
+   "means": "clean power that arrived in the very hour the customer was using it"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "above the ranking",
+   "today": "How much CO2 each ISO's power carries, from EIA's hourly CO2 estimates for EIA-930.",
+   "at": "site/components/grid/Emissions.tsx:141",
+   "new": "In the hour from {hour} on {date}, {cleanest} had the cleanest power of the seven big grids and {dirtiest} the dirtiest. The federal energy statistics office (EIA) estimates the CO2.",
+   "why": "A plain sentence with a rank, as the reader of 22 December asked."
+  },
+  {
+   "when": "a cell EIA left empty",
+   "today": "not held",
+   "at": "site/components/grid/Emissions.tsx:56",
+   "new": "not published",
+   "why": "EIA gives no estimate for the power used in that hour."
+  },
+  {
+   "when": "the fold under the ranking",
+   "today": "Of generation: the CO2 EIA estimates for the power made in the ISO",
+   "at": "site/components/grid/Emissions.tsx:174",
+   "new": "A grid that takes in clean power looks cleaner by what it uses than by what it makes. Both are averages of the hour. They do not say how much CO2 one more customer adds: that depends on which plant runs for it.",
+   "why": "The two things a reader gets wrong. The rest is in the method."
+  },
+  {
+   "when": "no hour in the last week",
+   "today": "has no row in the last 7 days",
+   "at": "site/components/grid/Emissions.tsx:148",
+   "new": "EIA has published no CO2 figures for the last seven days. The months since 2018 are below.",
+   "why": "Today it names a table."
+  },
+  {
+   "when": "no months",
+   "today": "returned no rows",
+   "at": "site/components/grid/Emissions.tsx:224",
+   "new": "The months could not be loaded. Reload the page in a minute.",
+   "why": "As above."
+  },
+  {
+   "when": "the fold on the clock",
+   "today": "Hover a figure for its table, entity and hour.",
+   "at": "site/components/grid/Emissions.tsx:211",
+   "new": "Hours are in UTC and name the start of the hour. New York is five hours behind in winter, four in summer.",
+   "why": "Texas readers took them for their own time."
+  },
+  {
+   "when": "the fold on gaps",
+   "today": "for UTC months whose every day is complete; a month with a missing day is left out, so a line can have gaps.",
+   "at": "site/components/grid/Emissions.tsx:88",
+   "new": "A month with a missing day is left out, so a line can have gaps. The first and the last whole month are given in figures below the chart.",
+   "why": "Kept, without 'UTC months'."
+  },
+  {
+   "when": "months left out of the chart",
+   "today": "Left out of this chart: months the table still holds.",
+   "at": "site/components/grid/Emissions.tsx:93",
+   "new": "{n} months are left out: {months}. EIA's file is wrong for them, among others because California's hydropower is missing from October 2019 to July 2020. We leave a gap and correct nothing.",
+   "why": "One reason a visitor can follow, and what was done."
+  },
+  {
+   "when": "one grid, no estimate for the power used",
+   "today": "EIA has no estimate yet for the power used here in that hour, imports counted.",
+   "at": "site/components/grid/YourGrid.tsx:267",
+   "new": "EIA has not yet estimated the CO2 of the power used here in that hour.",
+   "why": "Kept, shorter."
+  },
+  {
+   "when": "one grid, no CO2 at all",
+   "today": "'s carbon intensity",
+   "at": "site/components/grid/YourGrid.tsx:251",
+   "new": "We have no CO2 figures for this grid. EIA publishes them in its hourly grid workbooks: {link}.",
+   "why": "The settled words, then where to find it."
+  },
+  {
+   "when": "above the table of clean power bought by the year",
+   "today": "",
+   "at": "",
+   "new": "A customer buys as much clean power in a year as it uses. The table shows how much of it arrived in the hours it was needed; the rest of its use was met by something else.",
+   "why": "Two strangers did not understand the table. Nothing explains it today."
+  },
+  {
+   "when": "above the table of moved use",
+   "today": "",
+   "at": "",
+   "new": "The CO2 is the grid's average in each hour. What a customer really saves by moving depends on the plant that would have run, and can be more or less.",
+   "why": "The method says so; the page must too."
+  },
+  {
+   "when": "California, a year against 2026",
+   "today": "",
+   "at": "",
+   "new": "California's figures from 2026 on are its own grid operator's count, earlier years are EIA's. Part of the jump between them is the change of source, not cleaner power.",
+   "why": "54.7 percent in 2025 against 71.6 in 2026 would otherwise be read as one year's progress. The method says it is partly the change of source."
+  },
+  {
+   "when": "a year with too many gaps",
+   "today": "is not written: a year needs at most one month missing, and a month 90 percent of its days.",
+   "at": "site/components/mix/views.tsx:233",
+   "new": "{year} is left out for {place}: more than one of its months is missing. Choose another year above.",
+   "why": "'Written' is ours."
+  },
+  {
+   "when": "no price for a grid in a year",
+   "today": "No hub price is held for this grid in this year.",
+   "at": "site/components/mix/views.tsx:270",
+   "new": "we have no figure for {place}'s prices that year",
+   "why": "The settled words."
+  },
+  {
+   "when": "a region: no CO2",
+   "today": "No table holds it for an EIA region.",
+   "at": "site/components/grid/RegionViews.tsx:338",
+   "new": "We have no CO2 figures for {region}: they are worked out for the seven big grids only. Pick one of them above.",
+   "why": "The settled words, then the way on."
+  },
+  {
+   "when": "a region: where else to look",
+   "today": "The region's generation by source, which a carbon intensity is computed from, is on the Mix tab.",
+   "at": "site/components/grid/RegionViews.tsx:341",
+   "new": "What makes {region}'s power is on the tab Use and sources.",
+   "why": "The tab by its new name."
+  }
+ ],
+ "uses": [
+  {
+   "word": "clean",
+   "means_here": "nuclear, wind, solar and hydro",
+   "at": "site/components/mix/views.tsx:257",
+   "quote": "an annual clean purchase against the hours"
+  },
+  {
+   "word": "clean",
+   "means_here": "little CO2 for each megawatt-hour, whatever made it",
+   "at": "site/components/grid/YourGrid.tsx:302",
+   "quote": "lower is cleaner"
+  },
+  {
+   "word": "carbon-free",
+   "means_here": "nuclear, wind, solar and hydro",
+   "at": "site/components/mix/views.tsx:242",
+   "quote": "Carbon-free share of generation, by year"
+  },
+  {
+   "word": "carbon intensity",
+   "means_here": "CO2 for each megawatt-hour, of the power made",
+   "at": "site/components/grid/Emissions.tsx:144",
+   "quote": "Carbon intensity, each ISO"
+  },
+  {
+   "word": "Of demand",
+   "means_here": "of the power used in the grid, imports counted",
+   "at": "site/components/grid/Emissions.tsx:157",
+   "quote": "Of demand, kg CO2/MWh"
+  },
+  {
+   "word": "flat load",
+   "means_here": "a customer who uses the same power every hour",
+   "at": "site/components/mix/views.tsx:245",
+   "quote": "For a flat load"
+  },
+  {
+   "word": "annual load",
+   "means_here": "a customer's use in a year",
+   "at": "site/components/mix/views.tsx:258",
+   "quote": "Purchase, share of annual load"
+  },
+  {
+   "word": "share",
+   "means_here": "the carbon-free share of an hour",
+   "at": "site/components/mix/views.tsx:264",
+   "quote": "Share in the cleanest hour"
+  },
+  {
+   "word": "ISO",
+   "means_here": "a grid; elsewhere on the same page 'grid'",
+   "at": "site/components/grid/Emissions.tsx:154",
+   "quote": "ISO, lowest first"
+  },
+  {
+   "word": "Latest hour",
+   "means_here": "an hour some days old",
+   "at": "site/components/grid/Emissions.tsx:195",
+   "quote": "Latest hour, kg CO2/MWh"
+  },
+  {
+   "word": "2026",
+   "means_here": "January to September 2026",
+   "at": "site/components/mix/views.tsx:243",
+   "quote": "name=\"erw-mix-carbon-free\""
+  },
+  {
+   "word": "Monthly since 2018",
+   "means_here": "the same chart twice on one grid's page",
+   "at": "site/components/grid/YourGrid.tsx:286",
+   "quote": "Monthly since 2018"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today the page opens on kilograms for each MWh with nothing to say whether that is good. A rank, a direction and the cleanest hours answer the visitor's question."
+ },
+ "doubts": [
+  "2025 is eleven months in the file (December is missing), so the line says so. When a whole year is there, the template should drop 'the first eleven months of'.",
+  "California 2026 against 2025 is partly a change of source (docs/methods/clean_energy.md). The chart draws the two as one row of bars.",
+  "The chart's 2026 bar is January to September beside whole years (numbers review, C1003-36). It needs a mark.",
+  "'Dirtiest hour' is blunt. If Samuel finds it too much: the hour with most CO2.",
+  "The line counts nuclear as clean, as the page does. The words name the four sources so that a reader who disagrees can see it."
+ ]
+}

@@ -30,6 +30,7 @@ HYPE = re.compile(r"(?i)\b(explore|discover|dive|deep[- ]dive|unlock\w*|unleash\
                   r"world[- ]class|powerful|insights?|landscape|journey|game[- ]chang\w*|revolution\w*|at a glance|whether you|look no further|delve\w*|harness\w*|elevat\w*|holistic\w*|"
                   r"ecosystem|one[- ]stop|simply|effortless\w*|easily|stunning|surg(?:e|es|ed|ing)|soar\w*|skyrocket\w*|massive\w*|not just|more than just|and beyond|let's|dramatic\w*|crucial\w*|vital)\b|!")
 SHOP = re.compile(r"(?i)\b(sessions?|chain|rulings?|the owner's|live set|warehouse table|backend|entity|in-review)\b|\b[a-z0-9]+_[a-z0-9_]+\b")
+BRITISH = re.compile(r"(?i)\b(dearer|dearest|whilst|amongst|sums? (?:gives?|in it))\b")     # readers: nobody in a US control room says dearest
 HELD = re.compile(r"(?i)\b(not )?held\b")
 OPENER = re.compile(r"(?i)^(this page|here you|here is|welcome|on this page|the erw)\b")
 PARTS = ["page", "name", "code", "data", "question", "menu", "title", "line", "first", "controls", "terms", "messages", "uses", "gain", "doubts"]
@@ -171,6 +172,8 @@ def check(name, listed):
             bad(f"{where}: hype or filler, '{HYPE.search(s).group(0)}': {s}")
         if SHOP.search(s):
             look(f"{where}: a workshop word, '{SHOP.search(s).group(0)}': {s}")
+        if BRITISH.search(s):
+            look(f"{where}: '{BRITISH.search(s).group(0)}' reads as foreign here (more expensive, highest; our calculation): {s}")
         if HELD.search(s):
             look(f"{where}: 'held' is not a visitor's word: {s}")
         m = old_words().search(re.sub(r"ISO New England|(?:not|to|could|did|cannot) load(?:ed)?", " ", s))
@@ -265,7 +268,7 @@ def check(name, listed):
         n = len(words(t["means"]))
         if n > 14:
             bad(f"term '{t['term']}': {n} words, under fifteen asked: {t['means']}")
-        if re.search(r"\d", OK_NUMBER.sub("", t["means"])):
+        if re.search(r"\d", OK_NUMBER.sub("", t["means"])) and settled()[0].get(norm(t["term"])) != t["means"]:      # a settled number has its source in terms.csv
             bad(f"term '{t['term']}': a number in the definition: {t['means']}")
         if t["term"].lower() in seen:
             bad(f"term '{t['term']}' is there twice")

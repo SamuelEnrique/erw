@@ -1313,11 +1313,11 @@
   },
   {
    "term": "peak hours",
-   "means": "the busy daytime hours, which traders price apart from the rest"
+   "means": "6 a.m. to 10 p.m. on working days; in California, Saturdays too"
   },
   {
    "term": "off-peak hours",
-   "means": "nights and other quiet hours, which traders price apart from the rest"
+   "means": "nights, Sundays, holidays and, outside California, Saturdays"
   },
   {
    "term": "spark spread",
@@ -1425,7 +1425,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "MISO",

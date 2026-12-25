@@ -1,0 +1,1801 @@
+{
+ "page": "/supply",
+ "name": "Supply and trade",
+ "code": [
+  "site/app/supply/page.tsx",
+  "site/lib/supply.ts",
+  "site/components/supply/SupplyCharts.tsx",
+  "site/components/supply/Country.tsx",
+  "site/lib/countryfiles.ts",
+  "site/data/supply.json",
+  "site/data/regions/trade_matrix.json"
+ ],
+ "data": [
+  "site/data/supply.json"
+ ],
+ "question": "Is there more or less gas and oil in store than usual at this time of year?",
+ "menu": {
+  "today": "Supply and trade",
+  "new": "Supply and trade"
+ },
+ "title": {
+  "today": "Supply and trade",
+  "at": "site/app/supply/page.tsx:219",
+  "new": "US gas and oil supply against a normal year"
+ },
+ "line": {
+  "today": "Tighter or looser than last week, last year and normal for the season",
+  "at": "site/app/supply/page.tsx:224",
+  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before; natural gas in storage stood above its five-year average.",
+  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before; natural gas in storage stood {above_or_below} its five-year average.",
+  "figures": [
+   {
+    "text": "36.2",
+    "file": "site/data/supply.json",
+    "expr": "-next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['year']['pct']",
+    "raw": 36.1653,
+    "date": "11 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['last']['t']",
+    "how": "The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. The same week's natural gas row (eia-nw2-epg0-swo-r48-bcf) is 7.6 percent above its five-year average, so 'above' is the sign of avg5.ch. Both the reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press the first card, Natural gas in storage: this year's line is drawn against the range of the five years before."
+ },
+ "controls": [
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "Method, sources and gaps",
+   "at": "site/app/supply/page.tsx:220",
+   "new": "Sources, method and what is missing",
+   "why": "The words settled on the price board: 'gaps' is a builder's word."
+  },
+  {
+   "where": "beside the title",
+   "kind": "date line",
+   "today": "built 22 Dec 2026",
+   "at": "site/app/supply/page.tsx:220",
+   "new": "Updated {date}; weekly figures to {the newest week's date}",
+   "why": "The stranger found two dates on the page and could not tell how old the figures were. The second half answers it; it can be read from the newest weekly row."
+  },
+  {
+   "where": "beside the title, the hover of the date",
+   "kind": "hover",
+   "today": "The page's file was built at {time}.",
+   "at": "site/app/supply/page.tsx:220",
+   "new": "These figures were last gathered at {time} UTC on {date}",
+   "why": "'File' and 'built' are the workshop's."
+  },
+  {
+   "where": "the five cards: their heading",
+   "kind": "heading",
+   "today": "Tighter or looser than last week, last year and normal for the season",
+   "at": "site/app/supply/page.tsx:224",
+   "new": "What is in store, against a week before, a year before and usual",
+   "why": "'Tighter' and 'looser' are traders' words, and the stranger was never told what they say."
+  },
+  {
+   "where": "the five cards, the first name",
+   "kind": "card",
+   "today": "Working gas in storage, Lower 48",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas in storage, Lower 48",
+   "why": "'Working gas' means gas that can be drawn out; the plain name says enough. The names stand in the data file, so the page changes them as it already does the states' names (withPlaceWords)."
+  },
+  {
+   "where": "the five cards, the second name",
+   "kind": "card",
+   "today": "Commercial crude oil stocks, United States",
+   "at": "site/data/supply.json:1",
+   "new": "Crude oil in companies' tanks, United States",
+   "why": "'Stocks' are shares to most people. 'Companies'' sets it apart from the government's reserve."
+  },
+  {
+   "where": "the five cards, the third name",
+   "kind": "card",
+   "today": "Crude oil stocks, Cushing, Oklahoma",
+   "at": "site/data/supply.json:1",
+   "new": "Crude oil in the tanks at Cushing, Oklahoma",
+   "why": "Says that Cushing is a place with tanks; the definition says why it matters."
+  },
+  {
+   "where": "the five cards, the fourth name",
+   "kind": "card",
+   "today": "Gasoline stocks, United States",
+   "at": "site/data/supply.json:1",
+   "new": "Gasoline in tanks, United States",
+   "why": "'Stocks' again."
+  },
+  {
+   "where": "the five cards, the fifth name",
+   "kind": "card",
+   "today": "Distillate stocks, United States",
+   "at": "site/data/supply.json:1",
+   "new": "Diesel and heating oil in tanks, United States",
+   "why": "Nobody buys a gallon of distillate."
+  },
+  {
+   "where": "the five cards, on hover",
+   "kind": "hover",
+   "today": "{label}, {at}. Open its seasonal chart.",
+   "at": "site/app/supply/page.tsx:227",
+   "new": "Press to see this year's line against the five years before",
+   "why": "Says what appears."
+  },
+  {
+   "where": "the five cards, the first comparison",
+   "kind": "label",
+   "today": "Week",
+   "at": "site/app/supply/page.tsx:230",
+   "new": "Week change",
+   "why": "The words settled on the price board."
+  },
+  {
+   "where": "the five cards, the second comparison",
+   "kind": "label",
+   "today": "Year",
+   "at": "site/app/supply/page.tsx:230",
+   "new": "Year change",
+   "why": "As above."
+  },
+  {
+   "where": "the five cards, the third comparison (the label needs a wider column)",
+   "kind": "label",
+   "today": "Normal",
+   "at": "site/app/supply/page.tsx:230",
+   "new": "Against the 5-year average",
+   "why": "'Normal' is a judgment; the figure is an average of five years, and this says so."
+  },
+  {
+   "where": "the cards and the tables, the mark after a comparison",
+   "kind": "tag",
+   "today": "tighter",
+   "at": "site/app/supply/page.tsx:49",
+   "new": "scarcer",
+   "why": "The plain word. Its hover is the definition: less stored, made or brought in, or more sold abroad or burned."
+  },
+  {
+   "where": "the cards and the tables, the mark after a comparison",
+   "kind": "tag",
+   "today": "looser",
+   "at": "site/app/supply/page.tsx:49",
+   "new": "more plentiful",
+   "why": "The plain word, with its definition on hover."
+  },
+  {
+   "where": "the list beside the cards: its heading",
+   "kind": "heading",
+   "today": "Changes outside the five years' range, in the newest reports",
+   "at": "site/app/supply/page.tsx:243",
+   "new": "Unusual changes in the newest reports, each less the usual change",
+   "why": "The stranger saw one figure on a card and another in this list for the same thing. The list prints the change less its five-year average, and nothing said so."
+  },
+  {
+   "where": "the list of unusual changes, on hover over a figure",
+   "kind": "hover",
+   "today": "changed {x} {unit}; the five-year average change is {y}",
+   "at": "site/app/supply/page.tsx:249",
+   "new": "It changed by {x}; in the five years before, by {y} on average",
+   "why": "Kept in substance, said in one sentence. Better still on the page itself than on a hover."
+  },
+  {
+   "where": "the list of reports: its heading",
+   "kind": "heading",
+   "today": "Next releases",
+   "at": "site/app/supply/page.tsx:258",
+   "new": "Next reports due",
+   "why": "'Release' is a statistician's word."
+  },
+  {
+   "where": "the list of reports, the first",
+   "kind": "row",
+   "today": "EIA Weekly Petroleum Status Report",
+   "at": "site/data/supply.json:1",
+   "new": "Oil and fuels in tanks, from EIA",
+   "why": "Says what the report will tell. Its own name stays on hover."
+  },
+  {
+   "where": "the list of reports, the second",
+   "kind": "row",
+   "today": "EIA Weekly Natural Gas Storage Report",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas in storage, from EIA",
+   "why": "As above."
+  },
+  {
+   "where": "the list of reports, the third",
+   "kind": "row",
+   "today": "CFTC Commitments of Traders",
+   "at": "site/data/supply.json:1",
+   "new": "What traders have bet on prices, from the CFTC",
+   "why": "As above. The definition says who the CFTC is."
+  },
+  {
+   "where": "the list of reports, on hover",
+   "kind": "hover",
+   "today": "{publisher}, {name}: {rule}; {covers}. Read from {read}.",
+   "at": "site/app/supply/page.tsx:262",
+   "new": "{publisher}, {name}: out on {Wednesdays at 10:30}, New York time; it covers {period}",
+   "why": "The place it was read from is for the method note."
+  },
+  {
+   "where": "the list of reports, the time",
+   "kind": "date",
+   "today": "Wed 23 Dec, 10:30 Eastern",
+   "at": "site/lib/supply.ts:218",
+   "new": "{Wed 23 Dec, 10:30}, New York time",
+   "why": "'Eastern' is clear to an American and to nobody else."
+  },
+  {
+   "where": "the list of reports, after a date the publisher has moved",
+   "kind": "mark",
+   "today": "moved",
+   "at": "site/app/supply/page.tsx:264",
+   "new": "moved for the holiday",
+   "why": "Moved by whom, and why. The hover names the holiday."
+  },
+  {
+   "where": "the list of reports, after a date that falls on a holiday",
+   "kind": "mark",
+   "today": "a holiday, may move",
+   "at": "site/app/supply/page.tsx:264",
+   "new": "a holiday: it may come later",
+   "why": "A whole sentence costs one more word."
+  },
+  {
+   "where": "the row of buttons above the charts",
+   "kind": "label",
+   "today": "Select",
+   "at": "site/app/supply/page.tsx:272",
+   "new": "Show",
+   "why": "The buttons show or hide the tables below."
+  },
+  {
+   "where": "the row of buttons above the charts",
+   "kind": "button",
+   "today": "Everything",
+   "at": "site/app/supply/page.tsx:273",
+   "new": "Everything",
+   "why": "Kept."
+  },
+  {
+   "where": "the buttons and the tables' headings, the first group",
+   "kind": "button",
+   "today": "Natural gas in storage, weekly",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas in storage, weekly",
+   "why": "Kept."
+  },
+  {
+   "where": "the buttons and the tables' headings, the second group",
+   "kind": "button",
+   "today": "Crude and product stocks, weekly",
+   "at": "site/data/supply.json:1",
+   "new": "Oil, gasoline and diesel in tanks, weekly",
+   "why": "'Product' means fuel made from oil only inside the trade."
+  },
+  {
+   "where": "the buttons and the tables' headings, the third group",
+   "kind": "button",
+   "today": "Production",
+   "at": "site/data/supply.json:1",
+   "new": "Oil and natural gas produced",
+   "why": "Says of what."
+  },
+  {
+   "where": "the buttons and the tables' headings, the fourth group",
+   "kind": "button",
+   "today": "Refining, weekly",
+   "at": "site/data/supply.json:1",
+   "new": "How busy the refineries are, weekly",
+   "why": "Both of its measures answer this."
+  },
+  {
+   "where": "the buttons and the tables' headings, the fifth group",
+   "kind": "button",
+   "today": "Crude and product trade, weekly",
+   "at": "site/data/supply.json:1",
+   "new": "Oil and fuels bought from abroad and sold abroad, weekly",
+   "why": "'Trade' could be what traders do; here it is imports and exports."
+  },
+  {
+   "where": "the buttons and the tables' headings, the sixth group",
+   "kind": "button",
+   "today": "Natural gas trade, monthly",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas sold abroad and bought from abroad, monthly",
+   "why": "As above."
+  },
+  {
+   "where": "the buttons and the tables' headings, the seventh group",
+   "kind": "button",
+   "today": "Fuel burned for power in the seven grids, weekly, derived",
+   "at": "site/data/supply.json:1",
+   "new": "Fuel burned to make electricity in seven grids, weekly (worked out by ERW)",
+   "why": "'Derived' told the stranger nothing. 'Worked out by ERW' is the site's shared word for it."
+  },
+  {
+   "where": "the buttons and the tables' headings, the eighth group",
+   "kind": "button",
+   "today": "Day-ahead energy cleared, by grid",
+   "at": "site/data/supply.json:1",
+   "new": "Electricity sold a day ahead, by grid",
+   "why": "'Cleared' is the auctioneer's word for sold."
+  },
+  {
+   "where": "the buttons and the tables' headings, the ninth group",
+   "kind": "button",
+   "today": "Managed money positioning, weekly",
+   "at": "site/data/supply.json:1",
+   "new": "What funds have bet on oil and gas prices, weekly",
+   "why": "'Managed money' is the regulator's name for investment funds."
+  },
+  {
+   "where": "the first table's heading, on hover",
+   "kind": "hover",
+   "today": "East, Midwest, Mountain, Pacific and South Central are the five storage regions of EIA's Weekly Natural Gas Storage Report, each a group of states.",
+   "at": "site/app/supply/page.tsx:38",
+   "new": "EIA's five gas storage regions. The electricity regions further down have other borders",
+   "why": "The one thing a reader needs: the two Midwests are not the same."
+  },
+  {
+   "where": "above the charts",
+   "kind": "heading",
+   "today": "Storage and stocks through the year, against the five years before",
+   "at": "site/app/supply/page.tsx:290",
+   "new": "What is in store through the year, against the five years before",
+   "why": "'Storage' and 'stocks' are one idea; 'in store' covers both."
+  },
+  {
+   "where": "the chart a card or a name opens: its heading",
+   "kind": "heading",
+   "today": "{label}, {at}: this year against the five years before",
+   "at": "site/app/supply/page.tsx:281",
+   "new": "{What is measured}, {place}: this year against the five years before",
+   "why": "Kept, with the new names."
+  },
+  {
+   "where": "the chart a card or a name opens",
+   "kind": "button",
+   "today": "Close",
+   "at": "site/app/supply/page.tsx:282",
+   "new": "Close this chart",
+   "why": "Says what closes."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "Five-year range",
+   "at": "site/components/supply/SupplyCharts.tsx:20",
+   "new": "Lowest to highest of the five years before",
+   "why": "Says what the band is."
+  },
+  {
+   "where": "the charts, the key",
+   "kind": "key",
+   "today": "Five-year average",
+   "at": "site/components/supply/SupplyCharts.tsx:20",
+   "new": "Average of the five years before",
+   "why": "So that this year is plainly not in it."
+  },
+  {
+   "where": "the tables, the first head",
+   "kind": "table head",
+   "today": "Series",
+   "at": "site/app/supply/page.tsx:100",
+   "new": "What is measured",
+   "why": "'Series' is a statistician's word."
+  },
+  {
+   "where": "the tables, the second head",
+   "kind": "table head",
+   "today": "Latest",
+   "at": "site/app/supply/page.tsx:101",
+   "new": "Amount",
+   "why": "The date stands in the next column and does the work of 'latest'."
+  },
+  {
+   "where": "the tables, the third head",
+   "kind": "table head",
+   "today": "Its date",
+   "at": "site/app/supply/page.tsx:102",
+   "new": "Week or month",
+   "why": "The date is the end of a week or a whole month, not a day."
+  },
+  {
+   "where": "the tables, on hover over a weekly date",
+   "kind": "hover",
+   "today": "a weekly series: the date its week ends",
+   "at": "site/app/supply/page.tsx:130",
+   "new": "The week that ended on this day",
+   "why": "One idea, said once."
+  },
+  {
+   "where": "the tables, on hover over a monthly date",
+   "kind": "hover",
+   "today": "a monthly series",
+   "at": "site/app/supply/page.tsx:130",
+   "new": "The whole month",
+   "why": "As above."
+  },
+  {
+   "where": "the tables, the fourth head",
+   "kind": "table head",
+   "today": "On the period before",
+   "at": "site/app/supply/page.tsx:103",
+   "new": "Change on the week or month before",
+   "why": "'Period' made the reader look up which."
+  },
+  {
+   "where": "the tables, the fifth head",
+   "kind": "table head",
+   "today": "On last year",
+   "at": "site/app/supply/page.tsx:104",
+   "new": "Change on the year before",
+   "why": "In step with the head beside it."
+  },
+  {
+   "where": "the tables, on hover over the fifth head",
+   "kind": "hover",
+   "today": "The value 52 weeks before for a weekly series (364 days, the same weekday, or the nearest within 3 days), as EIA's storage report sets a week beside the same week a year before; the same month a year before for a monthly series.",
+   "at": "site/app/supply/page.tsx:34",
+   "new": "Against the same week, or the same month, a year before",
+   "why": "The rule of days belongs to the method note."
+  },
+  {
+   "where": "the tables, the sixth head",
+   "kind": "table head",
+   "today": "Five-year average",
+   "at": "site/app/supply/page.tsx:105",
+   "new": "Average of the five years before",
+   "why": "The same words as the charts' key."
+  },
+  {
+   "where": "the tables, the seventh head",
+   "kind": "table head",
+   "today": "Against the average",
+   "at": "site/app/supply/page.tsx:106",
+   "new": "Against that average",
+   "why": "'That' ties it to the column on its left."
+  },
+  {
+   "where": "the tables, the eighth head",
+   "kind": "table head",
+   "today": "Change against the five-year average change",
+   "at": "site/app/supply/page.tsx:107",
+   "new": "The change, less the usual change",
+   "why": "The old head took three readings. The hover gives both figures."
+  },
+  {
+   "where": "the tables, on hover over the eighth head",
+   "kind": "hover",
+   "today": "The period's change less the five-year average change of the same period",
+   "at": "site/app/supply/page.tsx:107",
+   "new": "The usual change is the five years' average for the same week or month",
+   "why": "Defines 'usual' where it is used."
+  },
+  {
+   "where": "the tables, the eighth column, after a figure",
+   "kind": "tag",
+   "today": "outside range",
+   "at": "site/app/supply/page.tsx:74",
+   "new": "unlike any of the five years",
+   "why": "Which range? Now it says."
+  },
+  {
+   "where": "the tables, the eighth column, on hover",
+   "kind": "hover",
+   "today": "this week's change {x}; the five-year average change of the same week {y}; the five years' changes ran from {lo} to {hi}",
+   "at": "site/app/supply/page.tsx:71",
+   "new": "Changed by {x}; usually {y}; in those five years from {lo} to {hi}",
+   "why": "The same four figures in a third of the words."
+  },
+  {
+   "where": "the tables, the ninth head",
+   "kind": "table head",
+   "today": "Last 52",
+   "at": "site/app/supply/page.tsx:108",
+   "new": "The last 52 weeks or months",
+   "why": "Fifty-two of what."
+  },
+  {
+   "where": "the last table (funds), the tenth head",
+   "kind": "table head",
+   "today": "Long",
+   "at": "site/app/supply/page.tsx:109",
+   "new": "Bets on a rise",
+   "why": "'Long' is a trader's word."
+  },
+  {
+   "where": "the last table (funds), the eleventh head",
+   "kind": "table head",
+   "today": "Short",
+   "at": "site/app/supply/page.tsx:109",
+   "new": "Bets on a fall",
+   "why": "As above."
+  },
+  {
+   "where": "the last table (funds), the twelfth head",
+   "kind": "table head",
+   "today": "In its three-year range",
+   "at": "site/app/supply/page.tsx:109",
+   "new": "Where it stands between its three-year low and high",
+   "why": "Says between what."
+  },
+  {
+   "where": "the last table (funds), the twelfth column",
+   "kind": "cell",
+   "today": "{n}% of the way up",
+   "at": "site/app/supply/page.tsx:141",
+   "new": "{n} percent of the way from low to high",
+   "why": "The price board's words. At nothing: at its three-year low."
+  },
+  {
+   "where": "the last table (funds), the twelfth column, on hover",
+   "kind": "hover",
+   "today": "between {lo} and {hi} contracts over the last {n} weeks; open interest {x}, net position {y}% of it",
+   "at": "site/app/supply/page.tsx:141",
+   "new": "From {lo} to {hi} contracts in {n} weeks; {y} percent of all open contracts",
+   "why": "'Open interest' is all the contracts open at the time, so say that."
+  },
+  {
+   "where": "the tables, on hover over a name",
+   "kind": "hover",
+   "today": "Source: {source}. Open its seasonal chart.",
+   "at": "site/app/supply/page.tsx:117",
+   "new": "Source: {source}. Press the name for this year's chart",
+   "why": "Says what to press."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "kb/d",
+   "at": "site/lib/supply.ts:157",
+   "new": "thousand barrels a day",
+   "why": "The stranger could not read it. If the cell is too narrow, the unit goes under the row's name, once."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "Bcf",
+   "at": "site/lib/supply.ts:157",
+   "new": "billion cubic feet",
+   "why": "As above."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "Bcf/d",
+   "at": "site/lib/supply.ts:157",
+   "new": "billion cubic feet a day",
+   "why": "As above."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "million bbl",
+   "at": "site/lib/supply.ts:69",
+   "new": "million barrels",
+   "why": "As above."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "k short tons/d",
+   "at": "site/lib/supply.ts:157",
+   "new": "thousand US tons a day",
+   "why": "A short ton is the ton an American knows."
+  },
+  {
+   "where": "the tables, the unit after a figure",
+   "kind": "unit",
+   "today": "MWh/d",
+   "at": "site/lib/supply.ts:70",
+   "new": "MWh a day",
+   "why": "No slash to decode."
+  },
+  {
+   "where": "the first table, two of its places",
+   "kind": "row",
+   "today": "South Central, salt",
+   "at": "site/data/supply.json:1",
+   "new": "South Central, in salt caverns",
+   "why": "Salt what?"
+  },
+  {
+   "where": "the first table, two of its places",
+   "kind": "row",
+   "today": "South Central, nonsalt",
+   "at": "site/data/supply.json:1",
+   "new": "South Central, in old gas fields and aquifers",
+   "why": "Says what it is, not what it is not."
+  },
+  {
+   "where": "the second table, its last row",
+   "kind": "row",
+   "today": "Strategic Petroleum Reserve",
+   "at": "site/data/supply.json:1",
+   "new": "The government's emergency oil reserve",
+   "why": "The words of the line under the title, so that a reader finds the figure. The official name stays on hover."
+  },
+  {
+   "where": "the table of production",
+   "kind": "row",
+   "today": "Natural gas marketed production",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas produced for sale",
+   "why": "'Marketed' sounds like advertising; it means what was left to sell."
+  },
+  {
+   "where": "the table of refineries",
+   "kind": "row",
+   "today": "Refinery utilization",
+   "at": "site/data/supply.json:1",
+   "new": "Share of refinery capacity in use",
+   "why": "A percent of what."
+  },
+  {
+   "where": "the table of refineries",
+   "kind": "row",
+   "today": "Crude runs",
+   "at": "site/data/supply.json:1",
+   "new": "Crude oil put through refineries",
+   "why": "'Runs' is refinery talk."
+  },
+  {
+   "where": "the table of refineries, the places",
+   "kind": "row",
+   "today": "Gulf Coast (PADD 3)",
+   "at": "site/data/supply.json:1",
+   "new": "Gulf Coast",
+   "why": "The number adds nothing for a visitor. The same for East Coast, Midwest, Rocky Mountain and West Coast."
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "today": "Product imports",
+   "at": "site/data/supply.json:1",
+   "new": "Gasoline, diesel and other fuels bought from abroad",
+   "why": "'Product' alone is a trade word."
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "today": "Product exports",
+   "at": "site/data/supply.json:1",
+   "new": "Gasoline, diesel and other fuels sold abroad",
+   "why": "As above."
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "today": "Crude and product net imports",
+   "at": "site/data/supply.json:1",
+   "new": "Oil and fuels bought abroad, less those sold abroad",
+   "why": "'Net' said in words. The same pattern for the two rows Crude oil net imports and Product net imports."
+  },
+  {
+   "where": "the table of oil and fuels abroad, on hover over a figure below zero",
+   "kind": "hover",
+   "today": "Below zero: the United States exported {x} more than it imported (net exports)",
+   "at": "site/lib/supply.ts:95",
+   "new": "Below zero: the country sold {x} more abroad than it bought",
+   "why": "Kept in substance, in plainer verbs."
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "today": "Distillate exports",
+   "at": "site/data/supply.json:1",
+   "new": "Diesel and heating oil sold abroad",
+   "why": "The same for Distillate imports: bought from abroad."
+  },
+  {
+   "where": "the table of natural gas abroad",
+   "kind": "row",
+   "today": "LNG exports, every other point of exit together, monthly",
+   "at": "site/data/supply.json:1",
+   "new": "LNG exports, all other places together",
+   "why": "The old label was cut off in the middle of a word."
+  },
+  {
+   "where": "the table of natural gas abroad, on hover over a figure",
+   "kind": "hover",
+   "today": "{x} Bcf a day over the {n} days of {month}: {y} Bcf in the month, about {z} MMcf (million cubic feet), the unit the price board writes the month's volume in",
+   "at": "site/lib/supply.ts:92",
+   "new": "{y} billion cubic feet in the whole month, or {x} a day",
+   "why": "One conversion is enough."
+  },
+  {
+   "where": "the table of fuel burned",
+   "kind": "row",
+   "today": "Natural gas burned for power, the seven grids together",
+   "at": "site/data/supply.json:1",
+   "new": "Natural gas burned to make electricity, seven grids together",
+   "why": "'Power' here is electricity. The same for coal and oil. Grids by place: Texas (ERCOT), California (CAISO) and so on."
+  },
+  {
+   "where": "the table of electricity sold a day ahead",
+   "kind": "row",
+   "today": "Day-ahead energy cleared",
+   "at": "site/data/supply.json:1",
+   "new": "Electricity sold a day ahead",
+   "why": "The heading's words. The row SPP West becomes Western plains (SPP West)."
+  },
+  {
+   "where": "the table of funds",
+   "kind": "row",
+   "today": "Managed money net position",
+   "at": "site/data/supply.json:1",
+   "new": "Funds' bets on a rise, less their bets on a fall",
+   "why": "Says what a figure below zero means: most of them bet on a fall."
+  },
+  {
+   "where": "the table of funds, the first market",
+   "kind": "row",
+   "today": "WTI crude oil, NYMEX futures",
+   "at": "site/data/supply.json:1",
+   "new": "US crude oil (WTI), New York futures",
+   "why": "The price board's names. The gasoline and gas rows follow: Gasoline, New York futures; US natural gas (Henry Hub), New York futures."
+  },
+  {
+   "where": "the table of funds, the second market",
+   "kind": "row",
+   "today": "Brent Last Day, NYMEX futures",
+   "at": "site/data/supply.json:1",
+   "new": "World crude oil (Brent), New York futures",
+   "why": "'Last Day' is the contract's name, and belongs on hover."
+  },
+  {
+   "where": "the table of funds, the last market",
+   "kind": "row",
+   "today": "Brent, ICE Futures Europe",
+   "at": "site/data/supply.json:1",
+   "new": "World crude oil (Brent), London futures",
+   "why": "Where it trades, not who owns the exchange."
+  },
+  {
+   "where": "above the table of fuel burned",
+   "kind": "sentence with links",
+   "today": "Each grid's generation by every source, and what it takes from and sends to each neighbour, on the Grid page:",
+   "at": "site/app/supply/page.tsx:88",
+   "new": "What each grid runs on, and whom it trades electricity with:",
+   "why": "One breath instead of three."
+  },
+  {
+   "where": "above the table of fuel burned, one of two links after each grid's name",
+   "kind": "link",
+   "today": "mix",
+   "at": "site/app/supply/page.tsx:92",
+   "new": "what it runs on",
+   "why": "'Mix' says nothing by itself."
+  },
+  {
+   "where": "above the table of fuel burned, one of two links after each grid's name",
+   "kind": "link",
+   "today": "neighbours",
+   "at": "site/app/supply/page.tsx:92",
+   "new": "its neighbors",
+   "why": "US spelling."
+  },
+  {
+   "where": "the box under the table of fuel burned, on hover",
+   "kind": "hover",
+   "today": "Two grids' fuel burned for power set side by side over the weeks both hold.",
+   "at": "site/app/supply/page.tsx:152",
+   "new": "Compares two grids over the same weeks; in the table above, dates can differ",
+   "why": "The reason the box exists, in one sentence."
+  },
+  {
+   "where": "the box under the table of fuel burned, the first menu",
+   "kind": "menu",
+   "today": "Grid A",
+   "at": "site/app/supply/page.tsx:157",
+   "new": "First grid",
+   "why": "In step with First place and Second place on the comparison of prices."
+  },
+  {
+   "where": "the box under the table of fuel burned, the second menu",
+   "kind": "menu",
+   "today": "Grid B",
+   "at": "site/app/supply/page.tsx:157",
+   "new": "Second grid",
+   "why": "As above."
+  },
+  {
+   "where": "the box under the table of fuel burned, both menus before a choice",
+   "kind": "option",
+   "today": "Choose",
+   "at": "site/app/supply/page.tsx:159",
+   "new": "Choose a grid",
+   "why": "Choose what."
+  },
+  {
+   "where": "the box under the table of fuel burned; it must be pressed",
+   "kind": "button",
+   "today": "Side by side",
+   "at": "site/app/supply/page.tsx:164",
+   "new": "Compare them",
+   "why": "A button says what it does."
+  },
+  {
+   "where": "the comparison of two grids, the first head",
+   "kind": "table head",
+   "today": "Fuel",
+   "at": "site/app/supply/page.tsx:173",
+   "new": "Fuel",
+   "why": "Kept."
+  },
+  {
+   "where": "the comparison of two grids, the second head",
+   "kind": "table head",
+   "today": "Common week",
+   "at": "site/app/supply/page.tsx:174",
+   "new": "Newest week both have",
+   "why": "'Common' can mean ordinary."
+  },
+  {
+   "where": "the comparison of two grids, the fifth head",
+   "kind": "table head",
+   "today": "A less B",
+   "at": "site/app/supply/page.tsx:176",
+   "new": "First less second",
+   "why": "No letters to look up. The comparison of prices subtracts the other way round, second less first."
+  },
+  {
+   "where": "the comparison of two grids, the last head",
+   "kind": "table head",
+   "today": "Means over the common weeks",
+   "at": "site/app/supply/page.tsx:177",
+   "new": "Average over all the weeks both have",
+   "why": "'Mean' and 'common' in plain words."
+  },
+  {
+   "where": "the second half of the page: its heading",
+   "kind": "heading",
+   "today": "The whole country",
+   "at": "site/components/supply/Country.tsx:384",
+   "new": "Electricity: who sends it to whom, region by region",
+   "why": "The stranger thought another page had begun. The heading must say that the subject turns from gas and oil to electricity."
+  },
+  {
+   "where": "the second half, under its heading",
+   "kind": "hover",
+   "today": "net imports",
+   "at": "site/components/supply/Country.tsx:433",
+   "new": "electricity brought in, less electricity sent out",
+   "why": "The definition can stand in the sentence itself."
+  },
+  {
+   "where": "the second half, under its heading",
+   "kind": "hover",
+   "today": "each side's report",
+   "at": "site/components/supply/Country.tsx:435",
+   "new": "both sides' own counts",
+   "why": "Two neighbors count the same line, and their counts can differ. That is the whole idea."
+  },
+  {
+   "where": "the second half, under its heading",
+   "kind": "hover",
+   "today": "Six regions are new to the site",
+   "at": "site/components/supply/Country.tsx:437",
+   "new": "Six regions have no grid operator of the seven above",
+   "why": "New to the site since when is our own history. Better taken out altogether."
+  },
+  {
+   "where": "the second half, under its heading",
+   "kind": "hover",
+   "today": "How a figure here is formed",
+   "at": "site/components/supply/Country.tsx:438",
+   "new": "How these figures are worked out",
+   "why": "The words settled on the price pages."
+  },
+  {
+   "where": "the second half, the first menu",
+   "kind": "menu",
+   "today": "Region A",
+   "at": "site/components/supply/Country.tsx:443",
+   "new": "First region",
+   "why": "In step with First grid and First place."
+  },
+  {
+   "where": "the second half, the second menu",
+   "kind": "menu",
+   "today": "Region B",
+   "at": "site/components/supply/Country.tsx:444",
+   "new": "Second region",
+   "why": "As above."
+  },
+  {
+   "where": "the second half, the second menu, its first choice",
+   "kind": "option",
+   "today": "None",
+   "at": "site/components/supply/Country.tsx:444",
+   "new": "No second region",
+   "why": "None of what."
+  },
+  {
+   "where": "both menus, the choice Central",
+   "kind": "option",
+   "today": "Central",
+   "at": "site/lib/countryfiles.ts:16",
+   "new": "Central plains",
+   "why": "The place's name settled for the grid operator of the same ground. The other twelve names are kept."
+  },
+  {
+   "where": "the second half, the third menu",
+   "kind": "menu",
+   "today": "Year",
+   "at": "site/components/supply/Country.tsx:445",
+   "new": "Year",
+   "why": "Kept."
+  },
+  {
+   "where": "the second half, beside the menus; needed only in a browser without scripts: the menus act by themselves",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/components/supply/Country.tsx:446",
+   "new": "Show",
+   "why": "Kept. It can be hidden wherever scripts run."
+  },
+  {
+   "where": "the second half, beside the menus",
+   "kind": "hover",
+   "today": "The regions and the year drawn first",
+   "at": "site/components/supply/Country.tsx:447",
+   "new": "Why these two regions and this year come first",
+   "why": "Says what the hover explains: the first two names in the alphabet and the last full year."
+  },
+  {
+   "where": "the second half, its first part",
+   "kind": "heading",
+   "today": "Net imports by month and by neighbour",
+   "at": "site/components/supply/Country.tsx:450",
+   "new": "What each region brings in from its neighbors",
+   "why": "A question a visitor can hold in mind."
+  },
+  {
+   "where": "the chart of a region, the key",
+   "kind": "key",
+   "today": "All neighbours",
+   "at": "site/components/supply/Country.tsx:120",
+   "new": "All neighbors together",
+   "why": "US spelling; a sum, not a list."
+  },
+  {
+   "where": "under the chart of a region",
+   "kind": "heading",
+   "today": "Each neighbour in {year}, GWh",
+   "at": "site/components/supply/Country.tsx:185",
+   "new": "Each neighbor in {year}, in GWh",
+   "why": "US spelling."
+  },
+  {
+   "where": "a region's table by neighbor, the first head",
+   "kind": "table head",
+   "today": "Neighbour",
+   "at": "site/components/supply/Country.tsx:190",
+   "new": "Neighbor",
+   "why": "US spelling."
+  },
+  {
+   "where": "a region's table by neighbor, the second head",
+   "kind": "table head",
+   "today": "Own report",
+   "at": "site/components/supply/Country.tsx:191",
+   "new": "Its own count",
+   "why": "In step with 'both sides' own counts'."
+  },
+  {
+   "where": "a region's table by neighbor, the third head",
+   "kind": "table head",
+   "today": "Neighbour's report",
+   "at": "site/components/supply/Country.tsx:192",
+   "new": "The neighbor's count",
+   "why": "As above."
+  },
+  {
+   "where": "a region's table by neighbor and the table of pairs",
+   "kind": "table head",
+   "today": "Gap",
+   "at": "site/components/supply/Country.tsx:193",
+   "new": "Difference, over the hours both counted",
+   "why": "The cell that cost the page the stranger's trust: two counts far apart beside a tiny gap. Each count runs over its own hours; the head must say so."
+  },
+  {
+   "where": "a region's table by neighbor and the table of pairs",
+   "kind": "table head",
+   "today": "Gap, percent",
+   "at": "site/components/supply/Country.tsx:194",
+   "new": "Difference, percent",
+   "why": "The same word as the column beside it."
+  },
+  {
+   "where": "a region's table by neighbor and the table of pairs",
+   "kind": "table head",
+   "today": "Months held",
+   "at": "site/components/supply/Country.tsx:195",
+   "new": "Months counted",
+   "why": "The site's shared words."
+  },
+  {
+   "where": "under a region's table by neighbor",
+   "kind": "heading",
+   "today": "{year} month by month, own report, GWh",
+   "at": "site/components/supply/Country.tsx:198",
+   "new": "{year} month by month, by its own count, in GWh",
+   "why": "In step with the heads."
+  },
+  {
+   "where": "a region's table by month, on hover over a figure with a dotted line",
+   "kind": "hover",
+   "today": "That is large by this page's rule: {n} percent or more.",
+   "at": "site/components/supply/Country.tsx:173",
+   "new": "The two counts differ by {n} percent or more, which we call large",
+   "why": "Says whose rule it is."
+  },
+  {
+   "where": "the second half, its second part",
+   "kind": "heading",
+   "today": "Who trades with whom, {year}",
+   "at": "site/components/supply/Country.tsx:456",
+   "new": "Who sends electricity to whom, {year}",
+   "why": "'Trades' is right for the money and says less than the thing that crosses the line."
+  },
+  {
+   "where": "the table of pairs, the first head",
+   "kind": "table head",
+   "today": "Sent",
+   "at": "site/components/supply/Country.tsx:242",
+   "new": "Sent by",
+   "why": "The cell holds a name, not an amount."
+  },
+  {
+   "where": "the table of pairs, the second head",
+   "kind": "table head",
+   "today": "Received",
+   "at": "site/components/supply/Country.tsx:243",
+   "new": "Received by",
+   "why": "As above."
+  },
+  {
+   "where": "the table of pairs, the second column, for a pair that came out even",
+   "kind": "cell",
+   "today": "no net flow",
+   "at": "site/components/supply/Country.tsx:228",
+   "new": "as much each way",
+   "why": "'Net flow' in plain words."
+  },
+  {
+   "where": "the table of pairs, the third head",
+   "kind": "table head",
+   "today": "Sender's report, GWh",
+   "at": "site/components/supply/Country.tsx:244",
+   "new": "Sender's count, GWh",
+   "why": "In step with the tables above."
+  },
+  {
+   "where": "the table of pairs, the fourth head",
+   "kind": "table head",
+   "today": "Receiver's report, GWh",
+   "at": "site/components/supply/Country.tsx:245",
+   "new": "Receiver's count, GWh",
+   "why": "As above."
+  },
+  {
+   "where": "the table of pairs, the fifth head",
+   "kind": "table head",
+   "today": "Mean, GWh",
+   "at": "site/components/supply/Country.tsx:246",
+   "new": "Average, over the hours both counted, GWh",
+   "why": "The average can fall below both counts, which looked like an error. This says why it does."
+  },
+  {
+   "where": "the table of pairs, on hover over the average",
+   "kind": "hover",
+   "today": "Each report beside it runs over that side's own hours, so the mean need not lie between them.",
+   "at": "site/components/supply/Country.tsx:79",
+   "new": "Each side counted some hours the other did not, so this can fall outside",
+   "why": "Answers the question the cell raises."
+  },
+  {
+   "where": "under the table of pairs, the first fold",
+   "kind": "fold",
+   "today": "Balancing authorities, pair by pair, {year}: {n} pairs",
+   "at": "site/components/supply/Country.tsx:278",
+   "new": "The same between smaller areas, pair by pair, {year}: {n} pairs",
+   "why": "'Balancing authority' is the law's name for an area that keeps its own supply and demand level; the term is defined below."
+  },
+  {
+   "where": "under the table of pairs, the second fold",
+   "kind": "fold",
+   "today": "Each balancing authority's partners, {year}: {n} authorities",
+   "at": "site/components/supply/Country.tsx:285",
+   "new": "Whom each smaller area trades with, {year}: {n} areas",
+   "why": "As above."
+  },
+  {
+   "where": "the second fold, the first head",
+   "kind": "table head",
+   "today": "Authority",
+   "at": "site/components/supply/Country.tsx:289",
+   "new": "Area",
+   "why": "The hover gives its full name; the cell holds a code of EIA's."
+  },
+  {
+   "where": "the second fold, the second head",
+   "kind": "table head",
+   "today": "Partners by gross exchange",
+   "at": "site/components/supply/Country.tsx:290",
+   "new": "By electricity sent and received, added together",
+   "why": "'Gross' said in words."
+  },
+  {
+   "where": "the second fold, the third head",
+   "kind": "table head",
+   "today": "Partners by net exchange",
+   "at": "site/components/supply/Country.tsx:291",
+   "new": "By electricity sent less received",
+   "why": "'Net' said in words."
+  },
+  {
+   "where": "the second fold, an area with no partner",
+   "kind": "cell",
+   "today": "none",
+   "at": "site/components/supply/Country.tsx:270",
+   "new": "nobody",
+   "why": "The head asks with whom."
+  },
+  {
+   "where": "the second half, its third part",
+   "kind": "heading",
+   "today": "Generation mix by month",
+   "at": "site/components/supply/Country.tsx:460",
+   "new": "What each region makes its electricity from",
+   "why": "The plain question."
+  },
+  {
+   "where": "beside that heading",
+   "kind": "hover",
+   "today": "shares of net generation",
+   "at": "site/components/supply/Country.tsx:461",
+   "new": "in percent of the electricity it made",
+   "why": "'Net generation' said in words."
+  },
+  {
+   "where": "under the chart of a region's sources",
+   "kind": "heading",
+   "today": "{year}, share of net generation, percent",
+   "at": "site/components/supply/Country.tsx:363",
+   "new": "{year}, percent of the electricity made",
+   "why": "As above."
+  },
+  {
+   "where": "the table of sources, the eight heads",
+   "kind": "table head",
+   "today": "Storage",
+   "at": "site/lib/countryfiles.ts:38",
+   "new": "Batteries",
+   "why": "On a page about gas in storage, 'Storage' here means batteries. Natural gas, Coal, Nuclear, Wind, Solar, Hydro and Other are kept."
+  },
+  {
+   "where": "the table of sources, on hover over Batteries",
+   "kind": "hover",
+   "today": "Storage is below zero in a month it charged more than it discharged.",
+   "at": "site/components/supply/Country.tsx:368",
+   "new": "Below zero: batteries took in more than they gave back that month",
+   "why": "Kept in substance."
+  },
+  {
+   "where": "the table of sources, on hover over Hydro",
+   "kind": "hover",
+   "today": "Hydro includes pumped storage.",
+   "at": "site/components/supply/Country.tsx:368",
+   "new": "Dams, and water pumped uphill to be used later",
+   "why": "What pumped storage is."
+  },
+  {
+   "where": "the table of sources, on hover over Other",
+   "kind": "hover",
+   "today": "Other is petroleum, geothermal, other and unknown sources.",
+   "at": "site/components/supply/Country.tsx:368",
+   "new": "Oil, heat from the ground, and sources not named",
+   "why": "'Other' should not be defined by 'other'."
+  },
+  {
+   "where": "the table of sources, the ninth head",
+   "kind": "table head",
+   "today": "Net generation, GWh",
+   "at": "site/components/supply/Country.tsx:369",
+   "new": "Electricity made, GWh",
+   "why": "In step with the heading."
+  },
+  {
+   "where": "the table of sources, the last head",
+   "kind": "table head",
+   "today": "Days held",
+   "at": "site/components/supply/Country.tsx:370",
+   "new": "Days counted",
+   "why": "In step with Months counted."
+  },
+  {
+   "where": "the foot of the second half",
+   "kind": "source line",
+   "today": "Source: EIA Form EIA-930 (public domain), by region and by balancing authority",
+   "at": "site/components/supply/Country.tsx:469",
+   "new": "Source: EIA, hourly electricity reports of every grid in the Lower 48",
+   "why": "The form's number and our tables' names go to the method note. 'files built' becomes: updated {date}."
+  }
+ ],
+ "terms": [
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "CFTC",
+   "means": "Commodity Futures Trading Commission, the federal regulator of futures markets"
+  },
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "emergency oil reserve",
+   "means": "crude oil the federal government keeps in salt caverns for emergencies"
+  },
+  {
+   "term": "crude oil",
+   "means": "oil as it comes out of the ground, before a refinery"
+  },
+  {
+   "term": "refinery",
+   "means": "a factory that turns crude oil into gasoline, diesel and other fuels"
+  },
+  {
+   "term": "Cushing",
+   "means": "an Oklahoma town full of oil tanks, where the US crude price is set"
+  },
+  {
+   "term": "diesel and heating oil",
+   "means": "two nearly identical fuels, one for trucks and one for furnaces, counted together"
+  },
+  {
+   "term": "natural gas in storage",
+   "means": "gas kept underground that can be drawn out when it is needed"
+  },
+  {
+   "term": "salt caverns",
+   "means": "hollows washed out of underground salt, which take in and release gas quickly"
+  },
+  {
+   "term": "scarcer",
+   "means": "less stored, made or brought in, or more sold abroad or burned"
+  },
+  {
+   "term": "more plentiful",
+   "means": "more stored, made or brought in, or less sold abroad or burned"
+  },
+  {
+   "term": "average of the five years before",
+   "means": "the average of the same week, or month, in each of those years"
+  },
+  {
+   "term": "barrel",
+   "means": "forty-two US gallons, the unit oil is counted in"
+  },
+  {
+   "term": "billion cubic feet",
+   "means": "a measure of gas: burned for electricity, a year for about thirteen thousand homes",
+   "how": "site/data/supply.json: heat_content.natural_gas is 1,037,000 MMBtu a billion cubic feet and heat_rate.natural_gas 7.6 MMBtu a megawatt-hour, so 136,447 MWh; docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year, so 12,877 homes"
+  },
+  {
+   "term": "US ton",
+   "means": "two thousand pounds, a little less than a metric ton"
+  },
+  {
+   "term": "Permian",
+   "means": "the largest US oil field, under West Texas and New Mexico"
+  },
+  {
+   "term": "Bakken",
+   "means": "an oil field under North Dakota and Montana"
+  },
+  {
+   "term": "Eagle Ford",
+   "means": "an oil and gas field under South Texas"
+  },
+  {
+   "term": "Haynesville",
+   "means": "a gas field under the border of Louisiana and Texas"
+  },
+  {
+   "term": "Appalachia",
+   "means": "the gas fields of Pennsylvania, West Virginia and Ohio"
+  },
+  {
+   "term": "LNG",
+   "means": "liquefied natural gas, chilled so that a ship can carry it"
+  },
+  {
+   "term": "futures",
+   "means": "prices agreed today for delivery in a later month"
+  },
+  {
+   "term": "contract",
+   "means": "a futures deal of fixed size; for crude oil, a thousand barrels"
+  },
+  {
+   "term": "funds",
+   "means": "firms that trade futures with other people's money, as the regulator counts them"
+  },
+  {
+   "term": "WTI",
+   "means": "West Texas Intermediate, the main US crude oil price"
+  },
+  {
+   "term": "Brent",
+   "means": "the North Sea crude oil that most world prices follow"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "sold a day ahead",
+   "means": "bought and sold at auction the day before, hour by hour"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "balancing authority",
+   "means": "whoever keeps supply equal to demand in one area; the largest are grid operators"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "gigawatt-hour (GWh)",
+   "means": "a thousand megawatt-hours, a year's electricity for about ninety-four US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1,000,000 kWh is a year of 94.4 homes"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "license needed",
+   "means": "the publisher's permission is needed before this figure can be shown here"
+  },
+  {
+   "term": "not in ERW",
+   "means": "we do not have this figure"
+  },
+  {
+   "term": "paused while terms are reviewed",
+   "means": "we stopped collecting until the publisher's terms of use have been read"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a report on the list has come out and its figures are not in yet (the page says nothing of it now)",
+   "today": "",
+   "at": "",
+   "new": "The newest weekly figures here are for the week that ended on {date}. A report for the week after came out on {date} and is not in yet.",
+   "why": "The one thing the stranger asked for: how old the figures are, in one plain sentence at the top."
+  },
+  {
+   "when": "no change of the newest reports was unusual",
+   "today": "none this week; No series' newest change stands outside its five years' changes.",
+   "at": "site/app/supply/page.tsx:255",
+   "new": "None. Every change in the newest reports was within what the five years before had seen.",
+   "why": "One sentence on the page instead of two words and a hover."
+  },
+  {
+   "when": "a comparison has nothing to compare with",
+   "today": "not held yet; The value this is measured against is not held ({what}).",
+   "at": "site/app/supply/page.tsx:54",
+   "new": "not in ERW. We do not have the figure for {the year before}, so there is nothing to compare with.",
+   "why": "The settled words, then the reason."
+  },
+  {
+   "when": "the five years before are not complete",
+   "today": "One of the five years before does not hold this point of the year.",
+   "at": "site/app/supply/page.tsx:133",
+   "new": "not in ERW. One of the five years before has no figure for this week or month, so we give no average.",
+   "why": "Says what is missing and what follows."
+  },
+  {
+   "when": "the usual change cannot be worked out",
+   "today": "The same change is not held for each of the five years before.",
+   "at": "site/app/supply/page.tsx:69",
+   "new": "not in ERW. The change of one of the five years before is missing, so we cannot say what is usual.",
+   "why": "As above."
+  },
+  {
+   "when": "there is one figure only, and so no change",
+   "today": "The value one step before the latest is not held.",
+   "at": "site/app/supply/page.tsx:68",
+   "new": "not in ERW. The week or month before this one is missing, so there is no change to show.",
+   "why": "'One step before' is a programmer's phrase."
+  },
+  {
+   "when": "a small line has fewer than two figures",
+   "today": "not held yet; A trend line needs two points held.",
+   "at": "site/components/supply/SupplyCharts.tsx:29",
+   "new": "Too few figures to draw a line.",
+   "why": "The reason is the whole message."
+  },
+  {
+   "when": "a row waits for its publisher's permission, or for a license ERW does not have",
+   "today": "licensed source needed",
+   "at": "site/lib/supply.ts:37",
+   "new": "license needed",
+   "why": "One phrase for both cases, as settled. The hover says which it is."
+  },
+  {
+   "when": "a row waits for its publisher's permission (Samuel's words)",
+   "today": "license needed",
+   "at": "site/lib/supply.ts:38",
+   "new": "license needed",
+   "why": "Kept."
+  },
+  {
+   "when": "a row of the Midwest's grid operator",
+   "today": "paused while terms are reviewed",
+   "at": "site/lib/supply.ts:37",
+   "new": "paused while terms are reviewed",
+   "why": "Kept: Samuel's words."
+  },
+  {
+   "when": "a row ERW has no figure for",
+   "today": "not held yet",
+   "at": "site/lib/supply.ts:37",
+   "new": "not in ERW",
+   "why": "The settled words."
+  },
+  {
+   "when": "a row that is being built",
+   "today": "working on it",
+   "at": "site/lib/supply.ts:37",
+   "new": "being added",
+   "why": "The words settled on the price board."
+  },
+  {
+   "when": "the hover of license needed on electricity sold a day ahead, New York and New England",
+   "today": "NYISO's own terms ask for written permission to republish its data (docs/licenses.md), and none is recorded yet (warehouse/metadata/license_status.csv). Held, not shown, until a permission is recorded.",
+   "at": "site/data/supply.json:1",
+   "new": "We have these figures and may not show them yet. {New York}'s grid operator asks for written permission, and we do not have it.",
+   "why": "No file names, and it says what would change it. The words stand in the data file."
+  },
+  {
+   "when": "the hover of license needed on electricity sold a day ahead, the Mid-Atlantic",
+   "today": "PJM publishes its data under a license and an account the ERW does not hold.",
+   "at": "site/data/supply.json:1",
+   "new": "The Mid-Atlantic's grid operator (PJM) gives these figures only under a license, and we do not have one.",
+   "why": "Who asks, and what is missing."
+  },
+  {
+   "when": "the hover of paused on electricity sold a day ahead, the Midwest",
+   "today": "MISO's terms forbid automated access to its site; its pulls are paused.",
+   "at": "site/data/supply.json:1",
+   "new": "The Midwest's grid operator (MISO) does not allow its site to be read by a program. We stopped, and are reviewing its terms.",
+   "why": "'Pulls' is ours. The reason does us credit, so it may be said plainly."
+  },
+  {
+   "when": "the hover of license needed on weekly gas production",
+   "today": "EIA publishes no weekly gas production of its own: the weekly supply figures in its Natural Gas Weekly Update are S&P Global's. Source that would supply it: S&P Global Commodity Insights. Monthly production by region is below.",
+   "at": "site/data/supply.json:1",
+   "new": "The government publishes no weekly gas production. The weekly figures are S&P Global's, and need its license. The monthly figures are below.",
+   "why": "Three facts in three sentences."
+  },
+  {
+   "when": "the hover of license needed on the funds' bets in London",
+   "today": "ICE publishes its own report for ICE Brent, and its terms of use forbid copying or republishing its site's content without written permission. Source that would supply it: ICE, under license. The Brent row above is the far smaller NYMEX contract the CFTC reports.",
+   "at": "site/data/supply.json:1",
+   "new": "The London exchange (ICE) lets its report be reprinted only with written permission. The Brent row above is New York's contract, a far smaller one.",
+   "why": "Kept in substance."
+  },
+  {
+   "when": "the hover of a fuel with hours missing (oil in California, coal in New England)",
+   "today": "The hourly file leaves this fuel blank for this grid in hours of the latest weeks: the last whole week held ended {date}. A blank hour is not read as zero.",
+   "at": "site/data/supply.json:1",
+   "new": "Some hours of this fuel were not reported in recent weeks, and we do not take a missing hour for zero. The last full week ended on {date}.",
+   "why": "The rule is a good one; say it as a person would."
+  },
+  {
+   "when": "the hover of a date, where a grid's newest full week is older than another's",
+   "today": "This grid's newest whole week. The week ending {date} is held for {grids}; this grid's hours of that week are not all held yet in the hourly generation by fuel the rows are built from",
+   "at": "site/lib/supply.ts:118",
+   "new": "This grid's newest full week. {Texas and California} already have the week to {date}; some of this grid's hours are still missing.",
+   "why": "Shorter, and it names the places."
+  },
+  {
+   "when": "the hover of a date, on the seven grids together",
+   "today": "The newest week all seven grids hold whole. The week ending {date} is held for {grids}; not yet for {grids}, whose hours of that week are not all held yet in the hourly generation by fuel the rows are built from",
+   "at": "site/lib/supply.ts:116",
+   "new": "The newest week that is complete for all seven grids. The week to {date} is still incomplete for {New England}.",
+   "why": "The grids that are complete need no list."
+  },
+  {
+   "when": "the hover of a comparison that crosses California's change of source",
+   "today": "California is EIA-930's hours before {date} and CAISO's own supply by fuel from that day, so this comparison crosses a change of source. EIA's California natural gas ran about 30 percent above CAISO's own in 2024 and about 47 percent above it in 2025 (the weeks both hold), so the change against those years is lower than the gas burned alone would make it.",
+   "at": "site/lib/supply.ts:135",
+   "new": "Until {date} California's gas is the federal count; from that day it is the state grid operator's own, which runs lower. Part of the fall is only that change of source.",
+   "why": "The effect first. The two percents belong to the method note."
+  },
+  {
+   "when": "the hover of the average, for production and for funds' bets",
+   "today": "For production, which has grown, and for positioning, it measures the five years' trend, not the season; and where a series changed its level within the five years (New York's and SPP's oil burned for power fell to near zero from 2023), it stands for a level the series no longer has. Read the year before beside it",
+   "at": "site/app/supply/page.tsx:37",
+   "new": "Usual, for gas and oil in store. For production, which has grown for years, this average is only a lower past level: read the change on the year before instead.",
+   "why": "Tells the reader which column to trust for which row."
+  },
+  {
+   "when": "two grids were compared and share no week",
+   "today": "The two grids hold no common week of any fuel.",
+   "at": "site/app/supply/page.tsx:193",
+   "new": "These two grids have no week in common for any fuel. Choose another pair.",
+   "why": "What next."
+  },
+  {
+   "when": "always, under the heading of the second half",
+   "today": "EIA's thirteen regions of the lower 48, with Canada and Mexico as neighbours, since July 2018: net imports by month and by neighbour, each side's report of every flow, and the generation mix by month.",
+   "at": "site/components/supply/Country.tsx:432",
+   "new": "Thirteen regions of the United States, with Canada and Mexico, month by month since July 2018: what each brought in from its neighbors, by both sides' own counts, and what it made its electricity from.",
+   "why": "The same content as one sentence a visitor can follow."
+  },
+  {
+   "when": "the hover of How these figures are worked out",
+   "today": "Each figure is the file's own or a sum of the file's months, MWh shown as GWh (1,000 MWh). A month the file does not hold is left out of a sum and counted beside it, never filled or scaled.",
+   "at": "site/components/supply/Country.tsx:438",
+   "new": "Each figure is as reported to EIA, or a sum of its months. A missing month is left out and the count of months says so; nothing is guessed to fill it.",
+   "why": "The promise in plain words."
+  },
+  {
+   "when": "the hover of Why these two regions and this year come first",
+   "today": "Region A is California and Region B is Carolinas: the first two of EIA's thirteen regions in EIA's own order of codes. Defaults: this page's own choices; no publisher's rule stands behind them.",
+   "at": "site/components/supply/Country.tsx:447",
+   "new": "California and the Carolinas come first in the alphabet, and {year} is the last full year. The charts run over every year; the year you choose sets the tables.",
+   "why": "The last sentence is the useful one."
+  },
+  {
+   "when": "the second half's figures are not on the site",
+   "today": "not built yet; Its file is written by the data machine from EIA's Form EIA-930 and is not on the site yet; until it is, no figure is drawn here.",
+   "at": "site/components/supply/Country.tsx:57",
+   "new": "This part is not ready yet. Its figures, from EIA's hourly electricity reports, will stand here once they are gathered.",
+   "why": "No file and no machine."
+  },
+  {
+   "when": "one side of a pair reported nothing in the year",
+   "today": "not held yet; The file holds no report by {name} of this flow in {year}.",
+   "at": "site/components/supply/Country.tsx:229",
+   "new": "not in ERW. {Name} reported nothing for this pair in {year}.",
+   "why": "It is the reporter that is silent, not a file."
+  },
+  {
+   "when": "a flow to or from Canada or Mexico",
+   "today": "No balancing authority of Canada files Form EIA-930: a flow across the border stands by the report of the balancing authorities of the United States alone.",
+   "at": "site/components/supply/Country.tsx:91",
+   "new": "{Canada} does not report to EIA, so for this border there is only the US side's count.",
+   "why": "One sentence, one reason."
+  },
+  {
+   "when": "a pair has no second count, so no difference",
+   "today": "The file holds no gap for this pair in {year}: one side's report is not held.",
+   "at": "site/components/supply/Country.tsx:232",
+   "new": "not in ERW. Only one side reported in {year}, so there is nothing to compare.",
+   "why": "As above."
+  },
+  {
+   "when": "a region has no month in the chosen year",
+   "today": "The file holds no month of {year} for {name}: its months run from {month} to {month}.",
+   "at": "site/components/supply/Country.tsx:211",
+   "new": "{Name} has no month in {year}. Its figures run from {month} to {month}: choose a year between them.",
+   "why": "What next."
+  },
+  {
+   "when": "no pair for the chosen year",
+   "today": "The file holds no pair of regions for {year}.",
+   "at": "site/components/supply/Country.tsx:276",
+   "new": "We have no figures between regions for {year}. Choose another year.",
+   "why": "What next."
+  },
+  {
+   "when": "a month without enough complete days",
+   "today": "The file holds no generation by source for {name} in {month}: the builder writes a month only when at least 90 percent of its days are complete, every local hour of the day held in Form EIA-930's generation by source (storage aside), and fewer of this month's days are. Nothing is filled.",
+   "at": "site/components/supply/Country.tsx:322",
+   "new": "not in ERW. Too many of this month's days had hours missing. We show a month when at least nine days in ten are complete, and never fill a missing hour.",
+   "why": "The rule and the promise, without the builder."
+  },
+  {
+   "when": "the hover of Batteries, on when their figures begin",
+   "today": "Form EIA-930 carries storage from 1 July 2024 (UTC): a month before reads not held yet, and June 2024, a local month, holds only its last hours. A region can read exactly zero for months after that: zero is what its balancing authorities filed, not a count of the batteries on its ground.",
+   "at": "site/components/supply/Country.tsx:85",
+   "new": "EIA has counted batteries since July 2024. A zero is what the region reported, not proof that it has no batteries.",
+   "why": "The warning a careful reader needs, in two sentences."
+  }
+ ],
+ "uses": [
+  {
+   "word": "stocks",
+   "means_here": "oil and fuel in tanks; elsewhere on the site the word can mean shares of a company",
+   "at": "site/data/supply.json:1",
+   "quote": "Crude and product stocks, weekly"
+  },
+  {
+   "word": "storage",
+   "means_here": "natural gas kept underground in the first half of the page, batteries in the table of sources of the second half",
+   "at": "site/lib/countryfiles.ts:38",
+   "quote": "{ key: \"storage\", label: \"Storage\""
+  },
+  {
+   "word": "trade",
+   "means_here": "imports and exports of oil and gas, and electricity crossing between regions; never what a trader does",
+   "at": "site/app/supply/page.tsx:219",
+   "quote": "Supply and trade"
+  },
+  {
+   "word": "region",
+   "means_here": "four sets on one page: EIA's five gas storage regions, its five oil areas (PADD), its six producing basins, and its thirteen electricity regions",
+   "at": "site/app/supply/page.tsx:38",
+   "quote": "the five storage regions of EIA's Weekly Natural Gas Storage Report"
+  },
+  {
+   "word": "Midwest",
+   "means_here": "three areas with three borders: the gas storage region, the oil area PADD 2, and the electricity region",
+   "at": "site/app/supply/page.tsx:38",
+   "quote": "the Midwest there has other borders"
+  },
+  {
+   "word": "normal",
+   "means_here": "the average of the same week in the five years before",
+   "at": "site/app/supply/page.tsx:230",
+   "quote": "[\"Normal\", r.avg5?.ch, r.avg5?.pct]"
+  },
+  {
+   "word": "tighter, looser",
+   "means_here": "less, or more, gas or oil to go round than at the time compared with",
+   "at": "site/lib/supply.ts:162",
+   "quote": "return diff * sense > 0 ? \"looser\" : \"tighter\""
+  },
+  {
+   "word": "range",
+   "means_here": "the lowest to the highest of the five years before; on the price board, of the last twelve months; for funds, of three years",
+   "at": "site/app/supply/page.tsx:74",
+   "quote": "outside range"
+  },
+  {
+   "word": "Year (change)",
+   "means_here": "against the value 52 weeks before; the price board takes the newest value at least 365 days before, so the same price can show two changes",
+   "at": "site/app/supply/page.tsx:34",
+   "quote": "The price board's Year takes the newest value at least 365 days before"
+  },
+  {
+   "word": "gap",
+   "means_here": "the difference between two reports of one flow; beside the title it means missing figures",
+   "at": "site/components/supply/Country.tsx:193",
+   "quote": "The own report less the neighbour's, over the hours both reported."
+  },
+  {
+   "word": "held",
+   "means_here": "in our files; on the same page 'Held, not shown' means kept back for a license",
+   "at": "site/components/supply/Country.tsx:195",
+   "quote": "Months held"
+  },
+  {
+   "word": "cleared",
+   "means_here": "sold in the day-ahead auction",
+   "at": "site/data/supply.json:1",
+   "quote": "Day-ahead energy cleared, by grid"
+  },
+  {
+   "word": "energy",
+   "means_here": "electricity, in megawatt-hours",
+   "at": "site/data/supply.json:1",
+   "quote": "Day-ahead energy cleared"
+  },
+  {
+   "word": "power",
+   "means_here": "electricity made over a week, not a rate at one moment",
+   "at": "site/data/supply.json:1",
+   "quote": "Fuel burned for power in the seven grids, weekly, derived"
+  },
+  {
+   "word": "product",
+   "means_here": "a fuel made from crude oil: gasoline, diesel, jet fuel and others",
+   "at": "site/data/supply.json:1",
+   "quote": "Product imports"
+  },
+  {
+   "word": "position, positioning",
+   "means_here": "how many futures contracts funds own, less those they have sold",
+   "at": "site/data/supply.json:1",
+   "quote": "Managed money net position"
+  },
+  {
+   "word": "net imports",
+   "means_here": "bought abroad less sold abroad for oil; brought in less sent out, between regions, for electricity",
+   "at": "site/components/supply/Country.tsx:433",
+   "quote": "A region's net imports are EIA's interchange with each neighbour with its sign turned"
+  },
+  {
+   "word": "mix",
+   "means_here": "the shares of the sources a grid makes its electricity from",
+   "at": "site/app/supply/page.tsx:92",
+   "quote": "mix"
+  },
+  {
+   "word": "Central",
+   "means_here": "EIA's electricity region from North Dakota to Oklahoma; in the gas table South Central is another area",
+   "at": "site/lib/countryfiles.ts:16",
+   "quote": "CENT: \"Central\""
+  },
+  {
+   "word": "release",
+   "means_here": "the day a government report comes out",
+   "at": "site/app/supply/page.tsx:258",
+   "quote": "Next releases"
+  },
+  {
+   "word": "A less B, against second less first",
+   "means_here": "this page subtracts the second choice from the first; the comparison of prices subtracts the first from the second",
+   "at": "site/app/supply/page.tsx:176",
+   "quote": "A less B"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "The five cards at the top already held the stranger. Everything around them, tighter, positioning, kb/d, PADD 3, gap, lost one, and the second half cost the page its trust. The new heads say what is counted and over which hours."
+ },
+ "doubts": [
+  "The figure in the line is the row that moved most and stands only in the second table. A sixth card for the emergency reserve would put it on the first screen (the list HEADLINE in site/lib/supply.ts).",
+  "'Scarcer' and 'more plentiful' replace 'tighter' and 'looser', which a trader looks for. Samuel may want the trade's words; then the two definitions must stand under the heading.",
+  "Most names and units of the tables stand in site/data/supply.json, written by a job that runs again: the new words belong in a list of names on the page's side, as withPlaceWords already does for the states, and not in the file.",
+  "The page's figures were gathered on 22 December. The two EIA reports it lists for 23 December and the CFTC's for the 25th were not in, and nothing on the page says so: hence the first message.",
+  "One row, LNG exports from all other places, is so small that it prints 0.00 beside +12.7%. It would be better left out.",
+  "In the second half the average of two counts can fall below both, and the difference can be tiny beside counts that are far apart. The new heads explain it; counting all three over the same hours would end it.",
+  "The two halves are two subjects: gas and oil, then electricity between regions. The second would find more readers on a page of its own.",
+  "The six fields and basins of the production table (Permian, Bakken and so on) are defined from general knowledge, not from a file of ours.",
+  "'Supply and trade' is kept in the menu. It does not say of what; 'Gas and oil supply' would."
+ ]
+}
