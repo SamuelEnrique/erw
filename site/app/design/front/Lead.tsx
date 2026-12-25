@@ -45,6 +45,8 @@ function headOf(a: Arc, v: number) {
 }
 const dots = (color: string) => <svg viewBox="0 0 22 6" width="22" height="6" aria-hidden="true"><path d="M3 3h.01M11 3h.01M19 3h.01" stroke={color} strokeWidth="4.500" strokeLinecap="round" /></svg>;
 const KEY_MW = [1000, 3000, 6000];
+/** A net flow's circle, by area; one smallest size, so that a region in balance can still be seen and pointed at. */
+const disc = (mw: number) => Math.max(3, Math.sqrt(Math.abs(mw) / 1000) * 5.8);
 
 /** Where the eastern lines' figures stand, clear of the names and of each other, on the map's own scale. */
 /** A figure that stands clear of its line has a short rule to it: from x, y to x, y. */
@@ -148,7 +150,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   // ---- what the pointer, the finger or the keyboard is on
   const name = (id: string) => regions.find((r) => r.id === id)?.name ?? (id === "CAN" ? "Canada" : "Mexico");
   /** Who a region trades with, largest first: what it sends and what it takes, each at least 100 megawatts. */
-  const trade = (id: string) => { const all = links.flatMap((l, i) => { if (!touches(l, id)) return []; const v = flow(i) * (l.a === id ? 1 : -1); return Math.abs(v) < 50 ? [] : [{ who: name(l.a === id ? l.b : l.a), v }]; }).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)), list = (s: typeof all) => s.slice(0, 3).map((q) => `${q.who.replace(/ /g, "\u00a0")}\u00a0${gw(q.v)}`).join(", "); const out = all.filter((q) => q.v > 0), into = all.filter((q) => q.v < 0); return [out.length ? `To ${list(out)}` : "", into.length ? `From ${list(into)}` : ""].filter(Boolean); };
+  const trade = (id: string) => { const all = links.flatMap((l, i) => { if (!touches(l, id)) return []; const v = flow(i) * (l.a === id ? 1 : -1); return Math.abs(v) < 50 ? [] : [{ who: name(l.a === id ? l.b : l.a), v }]; }).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)), list = (s: typeof all) => s.slice(0, 3).map((q) => `${q.who.replace(/ /g, "\u00a0")}\u00a0${gw(q.v)}`).join(", "); const out = all.filter((q) => q.v > 0), into = all.filter((q) => q.v < 0), r1 = (v: number) => Math.round(v / 100) / 10, off = out.length < 4 && into.length < 4 && Math.abs(all.reduce((a, q) => a + r1(q.v), 0) - r1(net(regions.find((q) => q.id === id)!))) > 0.05; return [out.length ? `To ${list(out)}` : "", into.length ? `From ${list(into)}` : ""].filter(Boolean).map((t, i, a) => (off && i === a.length - 1 ? `${t}, rounded` : t)); };
   const tell = (on: On) => {
     if (!on) return null;
     if ("r" in on) {
@@ -207,12 +209,12 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="23">{v / 1000}</text></g>)}
             <text y="78">Net, in or out</text>
-            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="102" r={rad} />; })}
+            {KEY_MW.map((v, i) => { const rad = disc(v); return <circle key={v} cx={20 + i * 58} cy="102" r={rad} />; })}
             {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="136" className="k-n">{v / 1000}</text>)}
           </g>
-          {regions.map((r) => { const v = net(r), rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
+          {regions.map((r) => { const v = net(r), rad = disc(v); return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
-        {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(net(r)) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (!finger.current && o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
+        {regions.map((r) => { const rad = disc(net(r)); return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (!finger.current && o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em><a className="t-tap" href={regions.find((r) => r.id === (first.includes(home) ? home : first[0]))!.href}>Open its page</a></p>}
         {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }}><b aria-hidden="true">{note.head}</b>{note.lines.filter((t) => !/^Average use leaves out/.test(t)).map((t) => <span key={t} aria-hidden="true">{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more" aria-hidden="true">{t}</span>)}{note.lines.filter((t) => /^Average use leaves out/.test(t)).map((t) => <span key={t} aria-hidden="true">{t}</span>)}{on && "r" in on && <em><span className="t-click" aria-hidden="true">Click for its page</span><a className="t-tap" tabIndex={-1} aria-label={`Open the page of ${note.head}`} href={regions.find((r) => r.id === on.r)!.href}>Open its page</a></em>}</p>}
       </div>

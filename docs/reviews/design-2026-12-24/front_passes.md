@@ -902,3 +902,25 @@ Not changed, for Samuel: the names under the masthead, "live", the lead's stake,
 the dark map than on the page. Taste: "Canada" once instead of at each of five lines.
 
 Before: `stills/p33_1440.jpg`, `stills/p33_390.jpg`. After: `stills/p34_1440.jpg`, `stills/p34_390.jpg`.
+
+## Pass 35 (sessions 43000)
+
+Three fresh readers on pass 34. Verdicts. Graphics editor: **yes**, "Nothing stops the page. Four refinements". Venture partner: yes, "unusually honest about its sources; look at the negative-price heatmaps".
+Designer: six faults and a matter of taste.
+
+What a reader sees:
+
+1. Gas and the sun stand on one ruled axis, 0 to 212 gigawatts. Pass 34 had drawn them to one scale and shown no axis, and two readers took the gas line for adrift.
+2. The map's circles are drawn by area. They had a fixed four pixels added, so that six gigawatts looked three or four times one, not six. That stood since the first pass, and one editor's eye found it. Regions close to balance
+   keep one smallest size, and note 2 says so.
+3. California's note reads "From Southwest 4.8, Northwest 1.2, rounded", since it takes in 5.9.
+4. A price under the mouse keeps its week's change. The sixty days' high and low take the place of the three months', with "in 60 days" between them.
+5. "EIA posts the oil, gas and fuel prices once a week, some days behind" is above the prices, where the dates are first met, and no longer below them.
+6. The board runs power, gas, oil, fuels, money. The Treasury rate had stood between two kinds of energy because it was newer.
+7. The day's table is no longer stretched: the chart came down to it, and its total still stands by the chart's zero.
+8. "Of the latest year's, 87% fell" for "1,259. 87% of those hours", which set two figures against one full stop. "Local time" for "clock time".
+9. The sentence that explained the grey dates is gone.
+
+Not changed. The designer would delete the grey dates; earlier designers would delete them from the sentences; the spec wants each figure dated. For Samuel, as before: the lead's stake, "live", the names, the character.
+
+Before: `stills/p34_1440.jpg`, `stills/p34_390.jpg`. After: `stills/p35_1440.jpg`, `stills/p35_390.jpg`.
