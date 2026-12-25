@@ -13,9 +13,9 @@ const plain = (s: string) => s.replace(/ \([a-z0-9_, ]+\)$/, "");
 const spot = (r: Open) => r.a.replace(/,? ?(monthly|weekly|quarterly)$/, "");
 
 export function Desk({ children }: { children: ReactNode }) {
-  const [id, setId] = useState<string | null>(null), [all, setAll] = useState<File | null>(null), [hist, setHist] = useState<{ id: string; pts: [number, number][] } | null>(null), [bad, setBad] = useState(false), [range, setRange] = useState<number | null>(null);
+  const [id, setId] = useState<string | null>(null), [all, setAll] = useState<File | null>(null), [hist, setHist] = useState<{ id: string; pts: [number, number][] } | null>(null), [bad, setBad] = useState(false), [range, setRange] = useState<number | null>(null), [on, setOn] = useState<string | undefined>();
   const from = useRef<HTMLElement | null>(null), panel = useRef<HTMLElement>(null);
-  const open = useCallback((x: string | null) => { setId(x); setRange(null); setBad(false); const u = new URL(window.location.href); if (x) u.searchParams.set("price", x); else u.searchParams.delete("price"); window.history.replaceState(window.history.state, "", u); }, []);
+  const open = useCallback((x: string | null, day?: string) => { setId(x); setOn(day); setRange(null); setBad(false); const u = new URL(window.location.href); if (x) u.searchParams.set("price", x); else u.searchParams.delete("price"); window.history.replaceState(window.history.state, "", u); }, []);
   const shut = useCallback(() => { open(null); from.current?.focus({ preventScroll: true }); }, [open]);
   useEffect(() => { const q = new URLSearchParams(window.location.search).get("price"); if (q) { const t = setTimeout(() => setId(q), 0); return () => clearTimeout(t); } }, []);
   useEffect(() => { if (!id) return; const esc = (e: KeyboardEvent) => { if (e.key === "Escape") shut(); }; window.addEventListener("keydown", esc); return () => window.removeEventListener("keydown", esc); }, [id, shut]);
@@ -29,10 +29,10 @@ export function Desk({ children }: { children: ReactNode }) {
   }, [id]);
   const r = id && all ? all.rows[id] : null, u = r ? unitOf(r) : "", ready = r && hist && hist.id === id ? hist.pts : null;
   const span = ready ? ready[ready.length - 1][0] - ready[0][0] : 0, ranges = r ? RANGE.filter(([, d, f], i) => f.includes(r.f) && (i === RANGE.length - 1 || span > d * 1.1)) : [], days = range ?? (r && ready ? ({ D: 366, W: 1828, M: 1828, Q: 1e6 } as Record<string, number>)[r.f] : 0);
-  const lines = useMemo<Line[] | null>(() => { if (!ready || !r) return null; const end = ready[ready.length - 1][0], q = ready.filter(([d]) => d >= end - days); return [{ name: r.l, fill: "#8C1515", u, pts: q.length > 1 ? q : ready }]; }, [ready, r, u, days]);
+  const lines = useMemo<Line[] | null>(() => { if (!ready || !r) return null; const end = ready[ready.length - 1][0], q = ready.filter(([d]) => d >= end - days); return [{ name: r.l, fill: "#2E2D29", u, pts: q.length > 1 ? q : ready }]; }, [ready, r, u, days]);
   const save = () => { if (!ready || !r) return; const rows = ready.map(([d, v]) => `${new Date(d * 86_400_000).toISOString().slice(0, 10)},${v}`), b = new Blob([`# ${r.l}, ${r.a}. ${r.u}. ${all!.sources[r.s]}\ndate,value\n${rows.join("\n")}\n`], { type: "text/csv" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `${id}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
   return (
-    <div className="q-desk" onClick={(e) => { const b = (e.target as HTMLElement).closest<HTMLElement>("[data-price]"); if (b) { if (!b.closest(".q-found")) from.current = b; open(b.dataset.price!); } }}>
+    <div className="q-desk" onClick={(e) => { const b = (e.target as HTMLElement).closest<HTMLElement>("[data-price]"); if (b) { if (!b.closest(".q-found")) from.current = b; open(b.dataset.price!, b.dataset.on); } }}>
       {id && <style>{`[data-price="${id.replace(/[^\w-]/g, "")}"]{background:var(--cardinal)!important;color:#fff!important}`}</style>}
       {children}
       {id && <aside className="q-panel" ref={panel} aria-label="A price and its history" aria-live="polite">
@@ -46,7 +46,7 @@ export function Desk({ children }: { children: ReactNode }) {
             </div>
             <div className="q-hist">
               <div className="q-tools">{ranges.length > 1 && <ul>{ranges.map(([w, d]) => <li key={w}><button type="button" aria-pressed={d === days || (d === 1e6 && !ranges.some((x) => x[1] === days))} onClick={() => setRange(d)}>{w}</button></li>)}</ul>}<button type="button" onClick={save}>Save as CSV</button></div>
-              <Plot key={`${id}${days}`} lines={lines} f={r.f} label={`${r.l}, ${spot(r)}: use the arrow keys to read a day`} />
+              <Plot key={`${id}${days}`} lines={lines} f={r.f} rest={on && on !== r.t ? dayOf(on) : undefined} label={`${r.l}, ${spot(r)}: use the arrow keys to read a day`} />
             </div>
             <p className="q-src"><b>Source</b> {plain(all!.sources[r.s])}.{r.fx && <> <b>How it is made</b> {r.fx.replace(/\.$/, "")}.</>} {all!.bases[r.b]}{scale(u) !== 1 && u === "cents" ? " Written here in cents a kilowatt-hour." : ""}</p>
           </>}
@@ -65,7 +65,7 @@ export function Find({ count }: { count: number }) {
   const step = (e: React.KeyboardEvent, by: number) => { const b = [...(box.current?.querySelectorAll<HTMLElement>("input, .q-found button") ?? [])], i = b.indexOf(document.activeElement as HTMLElement); e.preventDefault(); b[Math.max(0, Math.min(b.length - 1, i + by))]?.focus(); };
   return (
     <div className="q-find" ref={box} role="search" onKeyDown={(e) => { if (e.key === "ArrowDown") step(e, 1); else if (e.key === "ArrowUp") step(e, -1); else if (e.key === "Escape") setOn(false); }}>
-      <input type="search" value={q} aria-label={`Find one of ${count.toLocaleString("en-US")} prices`} placeholder={`Find one of ${count.toLocaleString("en-US")} prices`} onFocus={() => { setOn(true); void file().then(setAll); }} onChange={(e) => { setQ(e.target.value); setOn(true); }} />
+      <input type="text" enterKeyHint="search" value={q} aria-label={`Find one of ${count.toLocaleString("en-US")} prices`} placeholder={`Find one of ${count.toLocaleString("en-US")} prices`} onFocus={() => { setOn(true); void file().then(setAll); }} onChange={(e) => { setQ(e.target.value); setOn(true); }} />{q && <button type="button" className="q-wipe" aria-label="Clear" onClick={() => { setQ(""); box.current?.querySelector("input")?.focus(); }}><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" /></svg></button>}
       {on && want.length > 0 && all && <div className="q-found"><p>{found.length === 0 ? "No price by that name" : found.length === 1 ? "One price" : `${found.length.toLocaleString("en-US")} prices${found.length > 40 ? ", the first 40" : ""}`}</p>
         <ul>{found.slice(0, 40).map(({ id, r }) => <li key={id}><button type="button" data-price={id} onClick={() => setOn(false)}><span>{r.l}<small>{spot(r)}</small></span><b>{say(r.v, unitOf(r))}</b><small>{when(r.t, r.f, all.built, true)}</small></button></li>)}</ul></div>}
     </div>

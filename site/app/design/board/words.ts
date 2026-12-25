@@ -1,7 +1,7 @@
 // Chain 1001 (session 43700): how the price board writes a price, a change and a day. Nothing here holds a figure.
 export type Move = [pct: number | null, change: number, from: string];
-export type Row = { id: string; g: string; l: string; a: string; u: string; f: "D" | "W" | "M" | "Q"; s: number; t: string; v: number; b: number; w?: Move; m?: Move; y?: Move; lo?: number; hi?: number; av?: number; fx?: string; tg?: Record<string, string>; sp?: [string, number[], number[]] };
-export type Open = Omit<Row, "id" | "sp" | "tg" | "lo" | "hi" | "av"> & { nw?: [string, number][] };
+export type Row = { id: string; g: string; l: string; a: string; u: string; f: "D" | "W" | "M" | "Q"; s: number; t: string; v: number; b: number; w?: Move; m?: Move; y?: Move; lo?: number; hi?: number; av?: number; fx?: string; tg?: Record<string, string>; sp?: [string, number[], number[]]; on?: [day: string, v: number, week: number | null, year: number | null] };
+export type Open = Omit<Row, "id" | "sp" | "tg" | "on" | "lo" | "hi" | "av"> & { nw?: [string, number][] };
 export const DAY = 86_400_000;
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 export const dayOf = (t: string) => Date.parse(`${t.slice(0, 10)}T00:00:00Z`) / DAY;

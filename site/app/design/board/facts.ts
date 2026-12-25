@@ -27,13 +27,22 @@ export const lead = (() => {
   const from = dayOf(oil.r.t) - 91, line = (q: (typeof rows)[number], fill: string) => ({ name: q.name === "World crude oil" ? "Crude oil" : q.name, fill, u: q.r.u, pts: q.year.filter(([t]) => dayOf(t) >= from).map(([t, v]) => [dayOf(t), v] as [number, number]) });
   const o = pct(oil), g = pct(gas), up = (v: number) => (v >= 0 ? "rose" : "fell"), size = (v: number) => `${n0(Math.abs(v))}%`;
   const head = o * g < 0 ? `Oil ${up(o)} ${size(o)} in a week while natural gas ${up(g)} ${size(g)}` : `Oil ${up(o)} ${size(o)} in a week and natural gas ${size(g)}`;
-  return { ranked, pct, far: Math.max(...ranked.map((q) => Math.abs(pct(q)))), oil, gas, oilHigh: high(oil), gasHigh: high(gas), head, lines: [line(oil, "#8C1515"), line(gas, "#2E2D29")], band: [dayOf(oil.r.w![2]), dayOf(oil.r.t)] as [number, number] };
+  return { ranked, pct, far: Math.max(...ranked.map((q) => Math.abs(pct(q)))), oil, gas, oilHigh: high(oil), gasHigh: high(gas), head, lines: [line(oil, "#2E2D29"), line(gas, "#2C7A93")], band: [dayOf(oil.r.w![2]), dayOf(oil.r.t)] as [number, number] };
 })();
 
+/** A price's value on one of the last days its line holds. */
+const onDay = (r: Row | undefined, t: string) => { if (!r?.sp) return undefined; const i = r.sp[1].indexOf(dayOf(t) - dayOf(r.sp[0])); return i < 0 ? undefined : r.sp[2][i]; };
+export type Cell = { r: Row; v: number; t: string };
+const cell = (r: Row | undefined, t: string): Cell | undefined => { const v = t ? onDay(r, t) : undefined; return r && v !== undefined ? { r, v, t } : undefined; };
 /** Power: the hubs of the three grids whose prices may be shown, and everything the board holds of each. */
 const GRID = /^(ERCOT|CAISO|SPP) /;
-type Hub = { key: string; name: string; da?: Row; rt?: Row; gap?: Row; bda?: Row; brt?: Row; spark?: Row };
-const hub = (key: string): Hub => { const da = id(`${key}-da`), rt = id(`${key}-rt`); return { key, name: (da ?? rt)!.l.replace(GRID, "").replace(/ load zone$/, ""), da, rt, gap: id(`${key}-da-minus-rt`), bda: id(`${key}-da-battery`), brt: id(`${key}-rt-battery`), spark: id(`${key}-spark`) }; };
+// day: the last day every hub holds a day-ahead price. real: the last day this hub holds a real-time price, with the day-ahead price of that same day, so that each half of a row is of one day and subtracts.
+const hub = (key: string) => {
+  const da = id(`${key}-da`)!, rt = id(`${key}-rt`), day = da.on![0], real = rt?.t ?? "";
+  const h = { key, name: da.l.replace(GRID, "").replace(/ load zone$/, ""), da, day, real, newer: da.t > day ? da : undefined, ahead: { v: da.on![1], w: da.on![2], y: da.on![3], battery: cell(id(`${key}-da-battery`), day), gas: cell(id(`${key}-spark`), day) }, then: { da: cell(da, real), rt: cell(rt, real), gap: cell(id(`${key}-da-minus-rt`), real), battery: cell(id(`${key}-rt-battery`), real) } };
+  if (h.then.da && h.then.rt && h.then.gap && Math.abs(h.then.da.v - h.then.rt.v - h.then.gap.v) > 0.02) throw new Error(`${key}: day-ahead less real time does not subtract on ${real}`);
+  return h;
+};
 export const power = (() => {
   const hubs = [
     { grid: "ERCOT", where: "Texas", hubs: ["ercot-hb-hubavg", "ercot-hb-north", "ercot-hb-houston", "ercot-hb-south", "ercot-hb-west", "ercot-hb-busavg"].map(hub) },
@@ -42,17 +51,21 @@ export const power = (() => {
   ];
   const zones = [...new Set(R.filter((r) => /^ercot-lz-\w+-(da|rt)$/.test(r.id)).map((r) => r.id.replace(/-(da|rt)$/, "")))].map(hub);
   const near = [["ercot-hb-hubavg", "Texas", "ERCOT hub average"], ["caiso-th-sp15-gen-apnd", "Southern California", "CAISO SP15"], ["spp-sppnorth-hub", "The northern Plains", "SPP North hub"]] as const;
-  const LINES: [string, string][] = [["-da-peak", "Day-ahead, on-peak hours"], ["-da-offpeak", "Day-ahead, off-peak hours"], ["-da-peak-less-off", "On-peak less off-peak"], ["-rt-peak", "Real time, on-peak hours"], ["-rt-offpeak", "Real time, off-peak hours"], ["-rt-peak-less-off", "On-peak less off-peak"], ["-heat", "Implied heat rate"], ["-dark", "Coal plant margin, by the month"]];
-  const close = LINES.map(([k, name]) => ({ name, cells: near.map(([h]) => id(h + k)) }));
-  const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da, rt }; });
-  const SYS: [string, (r: Row) => boolean][] = [["ERCOT", (r) => r.id.startsWith("ercot")], ["CAISO", (r) => r.a === "CAISO system"], ["CAISO, wider West", (r) => r.a === "CAISO expanded system"], ["SPP", (r) => r.a === "SPP system"], ["SPP West", (r) => r.a === "SPP West"]];
+  const day = hubs[0].hubs[0].day, real = near.map(([h]) => id(`${h}-rt-peak`)!.t), coal = near.map(([h]) => id(`${h}-dark`)!), some = (k: string, at: (i: number) => string) => near.map(([h], i) => cell(id(h + k), at(i)));
+  const close = [
+    { title: `Day-ahead, ${when(day, "D", built)}`, rows: [["On-peak hours", "-da-peak"], ["Off-peak hours", "-da-offpeak"], ["On-peak less off-peak", "-da-peak-less-off"], ["Implied heat rate, million Btu", "-heat"]].map(([name, k]) => ({ name, cells: some(k, () => day) })) },
+    { title: "Real time", days: real, rows: [["On-peak hours", "-rt-peak"], ["Off-peak hours", "-rt-offpeak"], ["On-peak less off-peak", "-rt-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, (i) => real[i]) })) },
+    { title: "Coal plant margin", days: coal.map((r) => r.t), monthly: true, rows: [{ name: "A month\u2019s average", cells: coal.map((r) => ({ r, v: r.v, t: r.t }) as Cell | undefined) }] },
+  ];
+  const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da: cell(da, day), rt: rt && cell(rt, rt.t) }; });
+  const SYS: [string, (r: Row) => boolean][] = [["With its interties", (r) => r.a === "CAISO expanded system"], ["Inside, on top", (r) => r.a === "CAISO system"], ["ERCOT", (r) => r.id.startsWith("ercot")], ["SPP", (r) => r.a === "SPP system"], ["SPP West", (r) => r.a === "SPP West"]];
   const kinds = [...new Set(of("as").map((r) => r.l.replace(GRID, "")))], order = ["Regulation up", "Regulation down", "Responsive reserve", "Spinning reserve", "Non-spinning reserve", "Supplemental reserve"], rank = (k: string) => (order.indexOf(k) + 1 || 99);
-  const reserves = { systems: SYS.map(([name, ok]) => ({ name, t: R.find((r) => r.g === "as" && ok(r))! })), rows: kinds.sort((a, b) => rank(a) - rank(b) || (a < b ? -1 : 1)).map((k) => ({ name: k, cells: SYS.map(([, ok]) => R.find((r) => r.g === "as" && ok(r) && r.l.replace(GRID, "") === k)) })) };
+  const pack = (from: number, to: number) => { const s = SYS.slice(from, to); return { systems: s.map(([name, ok]) => ({ name, t: R.find((r) => r.g === "as" && ok(r))! })), rows: kinds.sort((a, b) => rank(a) - rank(b) || (a < b ? -1 : 1)).map((k) => ({ name: k, cells: s.map(([, ok]) => R.find((r) => r.g === "as" && ok(r) && r.l.replace(GRID, "") === k)) })).filter((x) => x.cells.some(Boolean)) }; }, reserves = [pack(0, 2), pack(2, 5)];
   const more = [...R.filter((r) => /^ercot-(nodes|system-rtrdpa)/.test(r.id)), ...R.filter((r) => r.g === "costs")].map((r) => put(r));
   // the finding: the dearest and the cheapest of the five places on the newest day all five hold
   const FIVE: [string, string][] = [["ercot-hb-hubavg-da", "Texas"], ["caiso-th-np15-gen-apnd-da", "Northern California"], ["caiso-th-sp15-gen-apnd-da", "Southern California"], ["spp-sppnorth-hub-da", "the northern Plains"], ["spp-sppsouth-hub-da", "the southern Plains"]];
-  const t = FIVE.map(([k]) => by[k].t).sort()[0], on = FIVE.map(([k, name]) => { const s = by[k].sp!, i = s[1].indexOf(dayOf(t) - dayOf(s[0])); return { name, v: s[2][i] }; }).filter((x) => x.v !== undefined).sort((a, b) => b.v - a.v);
-  return { hubs, zones, near, close, apart, reserves, more, t, dear: on[0], cheap: on[on.length - 1], ratio: times(on[0].v / on[on.length - 1].v) };
+  const on = FIVE.map(([k, name]) => ({ name, v: by[k].on![1] })).sort((a, b) => b.v - a.v);
+  return { hubs, zones, near, close, apart, reserves, more, t: day, dear: on[0], cheap: on[on.length - 1], ratio: times(on[0].v / on[on.length - 1].v) };
 })();
 
 /** Oil. */
@@ -69,7 +82,7 @@ export const gas = (() => {
   const store = of("gasflows", (r) => r.tg?.kind === "storage"), price = of("gasflows", (r) => r.tg?.kind === "lng_price"), sent = of("gasflows", (r) => r.tg?.kind === "lng_volume"), at = (r: Row) => r.a.split(",")[0];
   const ports = [...new Set([...sent, ...price].filter((r) => /^LNG export(s| price)$/.test(r.l)).map(at))].map((p) => ({ name: p, state: [...sent, ...price].find((r) => at(r) === p)!.a.split(", ")[1], sent: sent.find((r) => at(r) === p), price: price.find((r) => at(r) === p) })).sort((a, b) => (b.sent?.v ?? 0) - (a.sent?.v ?? 0));
   const flows = sent.filter((r) => !/^LNG exports$/.test(r.l)), us = store.find((r) => r.a.startsWith("Lower 48"))!, y = us.y![0]!, hh = of("gas"), g = lead.gas.r, dear = [...ports].filter((p) => p.price).sort((a, b) => b.price!.v - a.price!.v);
-  return { hub: hh, store, ports, flows, spreads: of("gasspreads"), us, dear: dear[0], cheap: dear[dear.length - 1], ratio: times(dear[0].price!.v / dear[dear.length - 1].price!.v), head: `There is ${n0(Math.abs(y))}% ${y > 0 ? "more" : "less"} gas in storage than a year ago, and it costs ${n0(Math.abs(g.y![0]!))}% ${g.y![0]! > 0 ? "more" : "less"}` };
+  return { five: data.five as [number, number], hub: hh, store, ports, flows, spreads: of("gasspreads"), us, dear: dear[0], cheap: dear[dear.length - 1], ratio: times(dear[0].price!.v / dear[dear.length - 1].price!.v), head: `There is ${n0(Math.abs(y))}% ${y > 0 ? "more" : "less"} gas in storage than a year ago, and it costs ${n0(Math.abs(g.y![0]!))}% ${g.y![0]! > 0 ? "more" : "less"}` };
 })();
 
 /** At the pump: every place with a weekly price, gasoline and diesel side by side. */
@@ -84,13 +97,17 @@ export const pump = (() => {
 /** What each state pays: one price at a time over the fifty states and Washington. */
 const ST: Record<string, [string, number, number]> = { AL: ["Alabama", 6, 6], AK: ["Alaska", 0, 0], AZ: ["Arizona", 1, 5], AR: ["Arkansas", 4, 5], CA: ["California", 0, 4], CO: ["Colorado", 2, 4], CT: ["Connecticut", 9, 3], DE: ["Delaware", 9, 4], DC: ["District of Columbia", 8, 5], FL: ["Florida", 8, 7], GA: ["Georgia", 7, 6], HI: ["Hawaii", 0, 7], ID: ["Idaho", 1, 2], IL: ["Illinois", 5, 2], IN: ["Indiana", 5, 3], IA: ["Iowa", 4, 3], KS: ["Kansas", 3, 5], KY: ["Kentucky", 5, 4], LA: ["Louisiana", 4, 6], ME: ["Maine", 10, 0], MD: ["Maryland", 8, 4], MA: ["Massachusetts", 10, 2], MI: ["Michigan", 7, 2], MN: ["Minnesota", 4, 2], MS: ["Mississippi", 5, 6], MO: ["Missouri", 4, 4], MT: ["Montana", 2, 2], NE: ["Nebraska", 3, 4], NV: ["Nevada", 1, 3], NH: ["New Hampshire", 10, 1], NJ: ["New Jersey", 8, 3], NM: ["New Mexico", 2, 5], NY: ["New York", 8, 2], NC: ["North Carolina", 6, 5], ND: ["North Dakota", 3, 2], OH: ["Ohio", 6, 3], OK: ["Oklahoma", 3, 6], OR: ["Oregon", 0, 3], PA: ["Pennsylvania", 7, 3], RI: ["Rhode Island", 9, 2], SC: ["South Carolina", 7, 5], SD: ["South Dakota", 3, 3], TN: ["Tennessee", 5, 5], TX: ["Texas", 3, 7], UT: ["Utah", 1, 4], VT: ["Vermont", 9, 1], VA: ["Virginia", 7, 4], WA: ["Washington", 0, 2], WV: ["West Virginia", 6, 4], WI: ["Wisconsin", 6, 2], WY: ["Wyoming", 2, 3] };
 const CODE: Record<string, string> = { ...Object.fromEntries(Object.entries(ST).map(([k, v]) => [v[0], k])), ...Object.fromEntries(Object.keys(ST).map((k) => [k, k])) }, WIDER: Record<string, string> = { PACC: "Pacific Coast", PACN: "Alaska and Hawaii", "Pacific Contiguous": "Pacific Coast", "Pacific Noncontiguous": "Alaska and Hawaii" };
-export type Tile = { id: string; st: string; v: number; t?: string }; export type Measure = { key: string; group: string; name: string; long: string; u: string; t: string; us: Tile | null; tiles: Tile[]; wider: Tile[] };
+export type Tile = { id: string; st: string; v: number; t?: string }; export type Measure = { key: string; group: string; name: string; long: string; u: string; t: string; us: Tile | null; tiles: Tile[]; wider: Tile[]; head: string };
 export const states = (() => {
+  // each price's own finding: who pays most, who least, and how many times over
+  const FOR: Record<string, string> = { Electricity: "a kilowatt-hour", "Natural gas": "natural gas" }, SAY: Record<string, string> = { "gas-gate": "Gas at the city gate costs", "gas-power": "Gas for power plants costs", "plant-gas": "Gas delivered to power plants costs", "plant-coal": "Coal\u2019s heat costs power plants", "plant-coal-ton": "A ton of coal costs power plants", "propane-homes": "Propane at home costs", "propane-wholesale": "Propane at wholesale costs", "oil-homes": "Heating oil at home costs", "oil-wholesale": "Heating oil at wholesale costs" };
+  const told = (key: string, group: string, name: string, q: Tile[]) => { const [a, b] = [q[0], q[q.length - 1]], x = times(a.v / b.v), the = (s: string) => (s === "DC" ? "the District of Columbia" : ST[s][0]); return SAY[key] ? `${SAY[key]} ${x} as much in ${the(a.st)} as in ${the(b.st)}` : `${name === "All customers" ? "Customers" : name} in ${the(a.st)} pay ${x} what ${name === "All customers" ? "those" : name.toLowerCase()} in ${the(b.st)} pay for ${FOR[group]}`; };
   const make = (key: string, group: string, name: string, long: string, g: string, ok: (r: Row) => boolean): Measure => {
     const rows = of(g, ok), st = rows.filter((r) => r.tg!.area === "state"), t = usual(st), tile = (r: Row, name: string): Tile => ({ id: r.id, st: name, v: r.v, ...(r.t === t ? {} : { t: `${day(r, true)}${isOld(r) ? "*" : ""}` }) }), who = (r: Row) => place(r).split(",")[0];
     for (const r of st) if (!CODE[who(r)]) throw new Error(`${r.id}: no such state as ${who(r)}`);
     const nat = rows.find((r) => r.tg!.area === "us");
-    return { key, group, name, long, u: unitOf(rows[0]), t: when(t, rows[0].f, built), us: nat ? tile(nat, "United States") : null, tiles: st.map((r) => tile(r, CODE[who(r)])).sort((a, b) => b.v - a.v), wider: rows.filter((r) => !["us", "state"].includes(r.tg!.area)).map((r) => tile(r, WIDER[who(r)] ?? who(r))).sort((a, b) => b.v - a.v) };
+    const tiles = st.map((r) => tile(r, CODE[who(r)])).sort((a, b) => b.v - a.v);
+    return { head: told(key, group, name, tiles.filter((q) => !q.t).length > 1 ? tiles.filter((q) => !q.t) : tiles), key, group, name, long, u: unitOf(rows[0]), t: when(t, rows[0].f, built), us: nat ? tile(nat, "United States") : null, tiles, wider: rows.filter((r) => !["us", "state"].includes(r.tg!.area)).map((r) => tile(r, WIDER[who(r)] ?? who(r))).sort((a, b) => b.v - a.v) };
   };
   const el = (k: string) => (r: Row) => r.tg!.sector === k, gs = el, pf = (k: string) => (r: Row) => r.tg!.fuel === k, ht = (p: string, q: string) => (r: Row) => r.tg!.product === p && r.tg!.process === q;
   const list = [
@@ -99,8 +116,7 @@ export const states = (() => {
     make("plant-gas", "Fuel at power plants", "Gas", "gas delivered to power plants", "plantfuel", pf("gas")), make("plant-coal", "Fuel at power plants", "Coal, by its heat", "coal delivered to power plants, by its heat", "plantfuel", pf("coal")), make("plant-coal-ton", "Fuel at power plants", "Coal, by the ton", "coal delivered to power plants, by the ton", "plantfuel", pf("coal_ton")),
     make("propane-homes", "Heating", "Propane, homes", "propane delivered to homes", "heating", ht("propane", "residential")), make("propane-wholesale", "Heating", "Propane, wholesale", "propane at wholesale", "heating", ht("propane", "wholesale")), make("oil-homes", "Heating", "Heating oil, homes", "heating oil delivered to homes", "heating", ht("heating_oil", "residential")), make("oil-wholesale", "Heating", "Heating oil, wholesale", "heating oil at wholesale", "heating", ht("heating_oil", "wholesale")),
   ];
-  const q = list[0].tiles, hi = q[0], lo = q[q.length - 1];
-  return { list, names: ST, head: `Homes in ${ST[hi.st][0]} pay ${times(hi.v / lo.v)} what homes in ${ST[lo.st][0]} pay for a kilowatt-hour` };
+  return { list, names: ST };
 })();
 
 /** Abroad, metals, money and carbon. */

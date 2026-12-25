@@ -20,11 +20,11 @@ function near(d: number, q: [number, number][]) {
   return Math.abs(q[j][0] - d) < Math.abs(q[i][0] - d) ? j : i;
 }
 
-/** pct: each line as its change from its own first day, so that prices in different units stand on one scale. */
-export function Plot({ lines, f = "D", pct = false, band, label }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string }) {
+/** pct: each line as its change from one day, `zero` (its own first day where none is given), so that prices in different units stand on one scale. */
+export function Plot({ lines, f = "D", pct = false, band, label, zero, rest }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number }) {
   const [on, setOn] = useState<number | null>(null);
   const p = useMemo(() => {
-    const val = lines.map((l) => l.pts.map(([d, v]) => [d, pct ? 100 * (v / l.pts[0][1] - 1) : v] as [number, number])), all = val.flat();
+    const val = lines.map((l) => l.pts.map(([d, v]) => [d, pct ? 100 * (v / l.pts[zero === undefined ? 0 : near(zero, l.pts)][1] - 1) : v] as [number, number])), all = val.flat();
     let lo = Infinity, hi = -Infinity, x0 = Infinity, x1 = -Infinity;
     for (const [d, v] of all) { lo = Math.min(lo, v); hi = Math.max(hi, v); x0 = Math.min(x0, d); x1 = Math.max(x1, d); }
     if (hi === lo) { hi += 1; lo -= 1; }
@@ -35,11 +35,11 @@ export function Plot({ lines, f = "D", pct = false, band, label }: { lines: Line
     if (span > 1100) { const k = [1, 2, 5, 10].find((s) => (y1 - y0) / s <= 9)!; for (let y = Math.ceil((y0 + 0.01) / k) * k; y <= y1; y += k) ticks.push([Date.UTC(y, 0, 1) / DAY, String(y)]); }
     else { const k = span > 700 ? 4 : span > 250 ? 2 : 1; for (let m = at(x0).getUTCMonth() + 1; Date.UTC(y0, m, 1) / DAY <= x1; m += 1) { const d = Date.UTC(y0, m, 1) / DAY, mo = at(d).getUTCMonth(); if (mo % k === 0) ticks.push([d, mo === 0 ? String(at(d).getUTCFullYear()) : MON[mo]]); } }
     return { val, X, Y, x0, x1, path, ticks: ticks.filter(([d]) => X(d) > 18 && X(d) < W - 18), grid: steps(lo, hi).filter((v) => Y(v) > 6), zero: lo < 0 && hi > 0 };
-  }, [lines, pct, f]);
+  }, [lines, pct, f, zero]);
   const base = lines[0].pts;
   const go = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); setOn(near(p.x0 + ((e.clientX - b.left) / b.width) * (p.x1 - p.x0), base)); };
   const keys = (e: KeyboardEvent) => { const s = ({ ArrowRight: 1, ArrowLeft: -1, PageUp: 20, PageDown: -20 } as Record<string, number>)[e.key]; if (s) { e.preventDefault(); setOn(Math.max(0, Math.min(base.length - 1, (on ?? base.length) + s))); } };
-  const i = Math.min(on ?? base.length - 1, base.length - 1), d = base[i][0];
+  const i = Math.min(on ?? (rest === undefined ? base.length - 1 : near(rest, base)), base.length - 1), d = base[i][0];
   const tag = lines.map((l, k) => { const j = k ? near(d, l.pts) : i; return { l, v: l.pts[j][1], c: p.val[k][j][1], y: p.Y(p.val[k][j][1]) }; });
   const pc = (v: number) => `${v <= -0.5 ? "\u2212" : v >= 0.5 ? "+" : ""}${Math.abs(Math.round(v))}%`;
   return (
