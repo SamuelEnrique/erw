@@ -9,6 +9,8 @@ export function readAip(md: string, cited: Cited[], opening: string): ReportText
   let n = 0;
   const body = text.slice(at + 1).replace(/^## (?!References)(.*)$/gm, (_, h: string) => { n += 1; return `## Page ${n}. ${h.replace(/^\d+\. /, "")}`; });
   const r = readThesis(`${title}\n${meta}\n\n## Page 0. ${opening}\n${first.join("\n")}\n${body}`), kept = new Map<string, SourceLine>(r.sources.flatMap((g) => g.lines).map((l) => [l.id, l]));
+  // a line only the full text cites is kept as that text writes it, so that every mark of the page opens one
+  for (const [, id, s] of text.matchAll(/^- ([ST]\d+)\. (.*)$/gm)) if (new RegExp(`\\[[^\\]]*\\b${id}\\b`).test(text)) kept.set(id, { id, x: inline(s), plain: s.replace(/`/g, "").replace(/\s*https?:\/\/\S+$/, "").replace(/[.\s]+$/, "") });
   for (const q of cited) {
     const head = q.publisher && !q.title.toLowerCase().startsWith(q.publisher.toLowerCase()) ? `${q.publisher}: ${q.title}` : q.title, line = head.replace(/[.\s]+$/, "");
     kept.set(q.id, { id: q.id, x: inline(`${line}. ${q.url}`), plain: line });

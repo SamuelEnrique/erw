@@ -74,11 +74,11 @@ await withBrowser(async (h) => {
   await press(".goback"); const back = await h.evaluate(`(() => { const e = document.querySelector('#panel-trends a[data-src]'), b = e.getBoundingClientRect(); return { page: document.querySelector('[data-report-tab]').dataset.reportTab, y: b.top }; })()`);
   say(back.page === "trends" && back.y > 0 && back.y < 900, `Back returns to the sentence: ${JSON.stringify(back)}`);
   // a run of marks opens a card whose lines are links
-  await h.evaluate("location.hash = 'capital'; 1"); await sleep(300);
-  await press("#panel-capital button[data-src]"); const card = await h.evaluate("(() => { const c = document.querySelector('.card-src'); if (!c) return null; const b = c.getBoundingClientRect(); return { n: c.querySelectorAll('a').length, inside: b.left >= 0 && b.right <= innerWidth && b.top >= 0 && b.bottom <= innerHeight, at: [Math.round(b.top), Math.round(b.bottom), innerHeight] }; })()");
+  await h.evaluate(`location.hash = '${aip ? "wait" : "capital"}'; 1`); await sleep(300);
+  await press(`#panel-${aip ? "wait" : "capital"} button[data-src]`); const card = await h.evaluate("(() => { const c = document.querySelector('.card-src'); if (!c) return null; const b = c.getBoundingClientRect(); return { n: c.querySelectorAll('a').length, inside: b.left >= 0 && b.right <= innerWidth && b.top >= 0 && b.bottom <= innerHeight, at: [Math.round(b.top), Math.round(b.bottom), innerHeight] }; })()");
   say(card && card.n > 2 && card.inside, `a run of marks opens a card: ${JSON.stringify(card)}`);
   await key("Escape", 27); say(!(await h.evaluate("Boolean(document.querySelector('.card-src'))")), "Escape closes it");
-  await press("#panel-capital button[data-src]"); await press(".card-src a"); say((await h.evaluate("document.querySelector('[data-report-tab]').dataset.reportTab")) === "sources", "a line of the card opens it in Sources");
+  await press(`#panel-${aip ? "wait" : "capital"} button[data-src]`); await press(".card-src a"); say((await h.evaluate("document.querySelector('[data-report-tab]').dataset.reportTab")) === "sources", "a line of the card opens it in Sources");
   // a page turned from its foot
   await h.evaluate("location.hash = 'niche'; 1"); await sleep(300);
   await press("#panel-niche .turn .next"); const turned = await h.evaluate("({ page: document.querySelector('[data-report-tab]').dataset.reportTab, focus: document.activeElement?.tagName, top: scrollY })");

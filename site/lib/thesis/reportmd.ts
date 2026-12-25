@@ -26,7 +26,7 @@ export function inline(s: string): Inline[] {
   s.split(TOKEN).forEach((p, i) => {
     if (!p) return;
     if (i % 2 === 0) out.push({ t: "text", s: p });
-    else if (p.startsWith("**")) out.push({ t: "bold", s: p.slice(2, -2) });
+    else if (p.startsWith("**")) out.push(...(/\[(?:a|[STR]\d)/.test(p) ? inline(p.slice(2, -2)).map((q): Inline => (q.t === "text" ? { t: "bold", s: q.s } : q)) : [{ t: "bold" as const, s: p.slice(2, -2) }]));      // a mark inside bold words is a mark
     else if (p.startsWith("`")) out.push({ t: "code", s: p.slice(1, -1) });
     else if (p.startsWith("[")) {
       // the space before a mark is the text's, not the page's: a raised mark stands against its figure
@@ -65,7 +65,7 @@ function blocks(lines: string[]): Block[] {
       continue;
     }
     const lead = /^(\*\*[^*]+\*\*)(?: (.*))?$/.exec(l);      // a paragraph that opens in bold: its heading, then its text
-    if (lead && !/^\*\*[^*]+[^.)*]\*\* /.test(l)) { out.push({ t: "h", x: [{ t: "text", s: lead[1].slice(2, -2) }] }); if (lead[2]) out.push({ t: "p", x: inline(lead[2]) }); continue; }
+    if (lead && !/^\*\*[^*]+[^.)*]\*\* /.test(l)) { out.push({ t: "h", x: /\[(?:a|[STR]\d)/.test(lead[1]) ? inline(lead[1].slice(2, -2)) : [{ t: "text", s: lead[1].slice(2, -2) }] }); if (lead[2]) out.push({ t: "p", x: inline(lead[2]) }); continue; }
     out.push({ t: "p", x: inline(l) });
   }
   return out;
