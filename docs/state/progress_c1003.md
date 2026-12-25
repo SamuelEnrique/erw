@@ -19,3 +19,4 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:47 `/cost-of-power/seller`: **do not open** as it stands, five rows (C1003-19 to 23). The two helpers differed on Texas solar, so a third count was made here (`code/seller_third.py`): 2,114 MWh per MW in 2025 by EIA's survey, 2,597 on the page.
 - 21:48 `/cost-of-power/battery`: right with a named mend, seven rows (C1003-24 to 30). Every month solved again and equal; the storm case is not possible under today's cap.
 - 21:48 `/grid` for the Lower 48: first read done, with its second helper.
+- 21:55 `/grid?grid=ercot`: right with a named mend, seven rows (C1003-31 to 37): five false records, nuclear projects shown as hybrid.

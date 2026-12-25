@@ -6,7 +6,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 another set's size: a Texas solar plant is shown producing and earning about a fifth too much, a California one about an eighth too little. Three separate counts agree. Texas wind, the battery
 and the gas peaker are sound. The mend is row C1003-19.
 
-**So far: 5 read. Right: 0. Right with a named mend: 4. Do not open: 1.**
+**So far: 6 read. Right: 0. Right with a named mend: 5. Do not open: 1.**
 
 ## One line a page
 
@@ -17,6 +17,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
 | `/cost-of-power/battery` | **Right with a named mend** | The Texas storm case pays reserve prices that today's cap forbids (C1003-24); USD 1.64 billion supposes the 2021 storm every year for twenty years (C1003-25); California's "Price years" disagree with the page's own figures (C1003-26) |
+| `/grid?grid=ercot` | **Right with a named mend** | Records set on days when the data was misfiled (C1003-31); What is being built: nuclear shown as hybrid, hydrogen as hydro (C1003-32); California's row shows the EIA series the site says it withholds (C1003-33) |
 
 ## The faults, worst first
 
@@ -43,7 +44,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (13)
+### A statement is untrue (16)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -52,12 +53,26 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `site/app/cost-of-power/battery/page.tsx:248`, `finance.ts:96`, `Scenarios.tsx:365`.
 - Mend: Say the prices went far above the cap; show the capped figure, or say beside it that today's rules forbid it.
 
+**C1003-31. Records set on days when the data was misfiled** (`/grid?grid=ercot`)
+
+- It says: ERCOT, lowest share of natural gas in an hour: 1.0 percent, 22 January 2020; cleanest hours of 2019 and 2020
+- Right: 7.1 percent, 18 March 2025. On five days (18 December 2019; 8, 15, 22 January and 18 March 2020) EIA files ERCOT's gas under "Other". SPP's highest day of solar is false in five years too: EIA repeats one value all night, 34,656 MWh on 4 June 2026 against a true 26,785 on 17 October 2026. Four more records, of grids whose own data is held, have the same fault.
+- Cause: `warehouse/derived/mix_views.py:221-233` and `mix_profile.py` `flags()` drop only zeros; `site/data/mixplus` was last built on 6 October. The five days are also in ERCOT's monthly mix and carbon rate (January 2020: 334.9, about 352 without them).
+- Mend: Rank no hour that repeats all night, no day with sun at night, no ERCOT hour with "Other" over 10 percent; build the files again; add the days to the known faults.
+
 **C1003-12. The data machine still holds the closed-day gas prices, and could bring them back** (`/board`)
 
 - It says: Henry Hub, 12-month mean 3.38
 - Right: 3.39 on 249 trading days; the board's series holds 7 closed days, 3 July and 7 September 2026 among them. The live set is mended.
 - Cause: `scripts/sync.py:159` calls the longer, unmended local `eia_fuel_spot_prices` "ahead" and never replaces it; its log advises uploading it, which would undo the mend. Inferred, not seen: after EIA's next release the table reads as "diverged" and Henry Hub and the spark rows could stand at 22 December across the opening.
 - Mend: **Before the next nightly run: do not upload it; build `eia_fuel_spot_prices` from the archive on the data machine.** Then let the later retrieval win in `classify`.
+
+**C1003-32. What is being built: nuclear shown as hybrid, hydrogen as hydro** (`/grid?grid=ercot`)
+
+- It says: hybrid 2 projects, 2,657 MW; hydro 2 projects, 1,312 MW
+- Right: Nuclear 2 projects, 2,656.5 MW (a turbine upgrade at South Texas and Blue Energy Center); hydro 1, 1,232 MW; other 5, 279.6 MW; no hybrid.
+- Cause: `warehouse/derived/energy_projects.py`, `QUEUE_TECH`: "other than Combined-Cycle" matches gas and "hydro" matches "hydrogen". `/map` and every reader of `technology_group` takes it.
+- Mend: Read ERCOT's fuel before " - "; match `hydro(?!gen)`.
 
 **C1003-7. The owners tab is two inventories old, under the words "Operating MW today"** (`/storage`)
 
@@ -79,6 +94,13 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: 81.18, 77.69 and 101.64; the page prints the first two itself. `/cost-of-power` has the same (34.07 beside 33.93).
 - Cause: `price_years_by_window` is built by hand, last on 27 November.
 - Mend: `scripts/price_years_rebuild.py --apply` before 4 January, then a daily step.
+
+**C1003-33. California's row shows the EIA series the site says it withholds** (`/grid?grid=ercot`)
+
+- It says: California: natural gas 43.5 percent, solar 22.2 percent (24 December)
+- Right: EIA's figures for California broke on 16 December 2025 (554 to 454 GWh a day). By CAISO's own supply gas was 40.6 percent on 23 December where EIA gives 43.9. The California page withholds the series for this reason.
+- Cause: `MixTable`, `site/components/grid/Conditions.tsx:288`, lacks the test that line 229 has. It stands on every grid's mix view, the Lower 48's and California's own.
+- Mend: Withhold the row, or draw `caiso_fuel_supply`.
 
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
@@ -136,7 +158,28 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (6)
+### A date, a label or a small sum is wrong (9)
+
+**C1003-34. "Today so far" is yesterday, and "the last 24 hours EIA has published" are not the last** (`/grid?grid=ercot`)
+
+- It says: Today so far: demand; The last 24 hours EIA has published
+- Right: Served at 3:17 PM Central on 25 December, "today" was 24 December; the page's own mix block ran five hours later than the "last 24 hours".
+- Cause: `site/components/grid/YourGrid.tsx:86`, `:163`, `:491`; the title came with row LA32. California's and SPP's pages have it too, and `site/lib/tour.ts:44-45`.
+- Mend: Name the day in both titles.
+
+**C1003-35. Hourly charts are in UTC under a page that says Central** (`/grid?grid=ercot`)
+
+- It says: Times are Central time unless marked UTC
+- Right: No hourly axis is marked: the peak is 7:00 AM in words and stands at 13:00 on the chart.
+- Cause: `site/components/TimeChart.tsx`, `TICK.minute`; every page with that chart.
+- Mend: Print "UTC" on the axis.
+
+**C1003-36. Clean view: the 2026 bar is January to September and does not say so** (`/grid?grid=ercot`)
+
+- It says: 2026: 47.96 percent carbon-free
+- Right: 47.26 to November, held in the table. All seven grids' files stop at September: California 71.58 against 68.14, SPP has no 2026 bar.
+- Cause: `CleanView` in `site/components/mix/views.tsx`; nothing schedules `mix_clean.py --snapshot`. `/cost-of-power` reads these files.
+- Mend: Write the months on the bar, and schedule the step.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
@@ -180,7 +223,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (8)
+### True, and unclear (9)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -237,3 +280,10 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: Any split from 10.65 to 22.84 million gives the same total; the totals are right.
 - Cause: Equal prices in `battery_stack.py`.
 - Mend: One sentence in the table's tip (`Income.tsx`).
+
+**C1003-37. Gravity's "last twelve months" end in September** (`/grid?grid=ercot`)
+
+- It says: Over the last twelve months: 0.08 percent
+- Right: Right for October 2025 to September 2026, said only in a closed fold; 0.10 to November 2026.
+- Cause: `ba_supply_monthly` was last built on 2 October.
+- Mend: The months in the title (`ExchangeView.tsx:124`), and a monthly build.

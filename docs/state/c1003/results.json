@@ -35,6 +35,13 @@
    "verdict": "right with a named mend",
    "counts": "147 of 147 months solved again from the raw prices with another program, equal to USD 0.0001 per MW; 69 of 69 energy, reserve and total cells; headline, debt coverage, lifetime value. No stream is added twice. Not worked: the 2 and 8 hour cases, the internal rows",
    "publisher": "CAISO's reserve prices of 20 November 2026 and day-ahead prices of 7 July 2025 (equal), its real-time prices (94 of 96 quarter hours), its market monitor's 2025 figures (equal), Lazard's defaults (equal). ERCOT's site could not be read"
+  },
+  {
+   "slug": "grid_ercot",
+   "page": "/grid?grid=ercot",
+   "verdict": "right with a named mend",
+   "counts": "Mix 51 of 53, clean view 184 of 184, 752 monthly shares, 89 monthly carbon values, 21 chart lines, the sign of net imports; 99 records agree with their inputs, and five of them are false because the inputs are. Not worked: the Availability, Stress and Forecasts views",
+   "publisher": "EIA's API on 25 December: newest demand 50,279 MW, peak 63,819, gas, coal, nuclear and batteries at 23:00 UTC on the 24th, net imports 253 MW, US gas output for October (all equal). ERCOT's site could not be read"
   }
  ],
  "faults": [
@@ -380,6 +387,89 @@
    "cause": "Equal prices in `battery_stack.py`",
    "mend": "One sentence in the table's tip (`Income.tsx`)",
    "test": "The sentence is there"
+  },
+  {
+   "id": 31,
+   "slug": "grid_ercot",
+   "rank": 2,
+   "order": 4,
+   "title": "Records set on days when the data was misfiled",
+   "says": "ERCOT, lowest share of natural gas in an hour: 1.0 percent, 22 January 2020; cleanest hours of 2019 and 2020",
+   "right": "7.1 percent, 18 March 2025. On five days (18 December 2019; 8, 15, 22 January and 18 March 2020) EIA files ERCOT's gas under \"Other\". SPP's highest day of solar is false in five years too: EIA repeats one value all night, 34,656 MWh on 4 June 2026 against a true 26,785 on 17 October 2026. Four more records, of grids whose own data is held, have the same fault",
+   "cause": "`warehouse/derived/mix_views.py:221-233` and `mix_profile.py` `flags()` drop only zeros; `site/data/mixplus` was last built on 6 October. The five days are also in ERCOT's monthly mix and carbon rate (January 2020: 334.9, about 352 without them)",
+   "mend": "Rank no hour that repeats all night, no day with sun at night, no ERCOT hour with \"Other\" over 10 percent; build the files again; add the days to the known faults",
+   "test": "No record falls on those days"
+  },
+  {
+   "id": 32,
+   "slug": "grid_ercot",
+   "rank": 2,
+   "order": 6,
+   "title": "What is being built: nuclear shown as hybrid, hydrogen as hydro",
+   "says": "hybrid 2 projects, 2,657 MW; hydro 2 projects, 1,312 MW",
+   "right": "Nuclear 2 projects, 2,656.5 MW (a turbine upgrade at South Texas and Blue Energy Center); hydro 1, 1,232 MW; other 5, 279.6 MW; no hybrid",
+   "cause": "`warehouse/derived/energy_projects.py`, `QUEUE_TECH`: \"other than Combined-Cycle\" matches gas and \"hydro\" matches \"hydrogen\". `/map` and every reader of `technology_group` takes it",
+   "mend": "Read ERCOT's fuel before \" - \"; match `hydro(?!gen)`",
+   "test": "`queue_group` on those three strings"
+  },
+  {
+   "id": 33,
+   "slug": "grid_ercot",
+   "rank": 2,
+   "order": 15,
+   "title": "California's row shows the EIA series the site says it withholds",
+   "says": "California: natural gas 43.5 percent, solar 22.2 percent (24 December)",
+   "right": "EIA's figures for California broke on 16 December 2025 (554 to 454 GWh a day). By CAISO's own supply gas was 40.6 percent on 23 December where EIA gives 43.9. The California page withholds the series for this reason",
+   "cause": "`MixTable`, `site/components/grid/Conditions.tsx:288`, lacks the test that line 229 has. It stands on every grid's mix view, the Lower 48's and California's own",
+   "mend": "Withhold the row, or draw `caiso_fuel_supply`",
+   "test": "No EIA percentage stands in California's row"
+  },
+  {
+   "id": 34,
+   "slug": "grid_ercot",
+   "rank": 3,
+   "order": 20,
+   "title": "\"Today so far\" is yesterday, and \"the last 24 hours EIA has published\" are not the last",
+   "says": "Today so far: demand; The last 24 hours EIA has published",
+   "right": "Served at 3:17 PM Central on 25 December, \"today\" was 24 December; the page's own mix block ran five hours later than the \"last 24 hours\"",
+   "cause": "`site/components/grid/YourGrid.tsx:86`, `:163`, `:491`; the title came with row LA32. California's and SPP's pages have it too, and `site/lib/tour.ts:44-45`",
+   "mend": "Name the day in both titles",
+   "test": "\"Today\" only when the row's day is the clock's"
+  },
+  {
+   "id": 35,
+   "slug": "grid_ercot",
+   "rank": 3,
+   "order": 21,
+   "title": "Hourly charts are in UTC under a page that says Central",
+   "says": "Times are Central time unless marked UTC",
+   "right": "No hourly axis is marked: the peak is 7:00 AM in words and stands at 13:00 on the chart",
+   "cause": "`site/components/TimeChart.tsx`, `TICK.minute`; every page with that chart",
+   "mend": "Print \"UTC\" on the axis",
+   "test": "A minute chart's axis holds \"UTC\""
+  },
+  {
+   "id": 36,
+   "slug": "grid_ercot",
+   "rank": 3,
+   "order": 22,
+   "title": "Clean view: the 2026 bar is January to September and does not say so",
+   "says": "2026: 47.96 percent carbon-free",
+   "right": "47.26 to November, held in the table. All seven grids' files stop at September: California 71.58 against 68.14, SPP has no 2026 bar",
+   "cause": "`CleanView` in `site/components/mix/views.tsx`; nothing schedules `mix_clean.py --snapshot`. `/cost-of-power` reads these files",
+   "mend": "Write the months on the bar, and schedule the step",
+   "test": "A year of fewer than 12 months never has a bare year for a label"
+  },
+  {
+   "id": 37,
+   "slug": "grid_ercot",
+   "rank": 4,
+   "title": "Gravity's \"last twelve months\" end in September",
+   "says": "Over the last twelve months: 0.08 percent",
+   "right": "Right for October 2025 to September 2026, said only in a closed fold; 0.10 to November 2026",
+   "cause": "`ba_supply_monthly` was last built on 2 October",
+   "mend": "The months in the title (`ExchangeView.tsx:124`), and a monthly build",
+   "test": "The months stand outside the fold"
   }
  ]
 }
