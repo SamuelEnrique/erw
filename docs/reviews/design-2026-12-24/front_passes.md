@@ -817,3 +817,24 @@ What a reader sees:
 Not changed. A sentence in the lead on the cause: editors ask for it back, partners and designers asked for it to go; note 1 has it. The Southwest's lighter red on ink. The confession's size.
 
 Before: `stills/p29_1440.jpg`, `stills/p29_390.jpg`. After: `stills/p30_1440.jpg`, `stills/p30_390.jpg`.
+
+## Pass 31 (sessions 43000)
+
+Three fresh readers on pass 30, and a fact checker. Verdicts. Graphics editor: **yes**, "Nothing stops the page", with four refinements. Venture partner: yes; the names, the lead's meaning, datacenters, the robot. Designer: six faults and a
+matter of taste. Fact checker: no wrong number, three wrong wordings and a loose one.
+
+What a reader sees:
+
+1. The day's story says which storage it counts. EIA's storage series leaves out California's batteries, which its grid reports under "other", and New York's and the Mid-Atlantic's, which report none. The page had said "Storage took
+   in 16 gigawatts" as if that were all of it. It now says so in the sentence and in note 5. A sentence on storage has stood here since pass 7, and six fact checks let it by.
+2. The gas and sun charts are lower again. Pass 30 made them 222px tall to fill the column, and the designer called them slabs. They are 152px; the stacked chart took the height.
+3. The datacenter chart is called what it is, "North Texas power price by hour", and its red bar says "7 pm: 65".
+4. Under the bars: "The reports do not say why flows change." Two editors running asked for it. Pass 29 took it out of the opening paragraph, where partners and designers had called it flat; here it is a caption's.
+5. Oil in store gives its year-ago comparison. The forecast says it is of next-day demand. Storage no longer promises "each one": its page lists the 25 largest owners, not each battery.
+6. Notes 1 and 2 in plain words: "each day midnight to midnight, Eastern time" for "in Eastern days".
+7. The first strip's heading stands clear of its hours, and the day lines no longer run through "high 561" on a phone.
+
+Not changed. The arrow before the mean in the power cells: the last editor stopped the page for the reverse. Kickers over the three stories are in the spec. "Louisiana and New Mexico have other ideas" stays: a dry line is in the ERW's voice, and one reader calls it coy.
+Datacenters, the names, the robot and Brent as the lead are Samuel's.
+
+Before: `stills/p30_1440.jpg`, `stills/p30_390.jpg`. After: `stills/p31_1440.jpg`, `stills/p31_390.jpg`.

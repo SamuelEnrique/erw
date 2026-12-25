@@ -138,5 +138,5 @@ export const pictures = {
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
-export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string; question?: string; range?: { id: string; by: string }[] }>;
+export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string; question?: string; than?: string; range?: { id: string; by: string }[] }>;
 export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string; hours: number } | null };
