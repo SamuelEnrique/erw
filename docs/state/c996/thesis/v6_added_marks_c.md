@@ -20,3 +20,16 @@ Every page was opened with `warehouse/thesis/read_page.py` (kept copies of 24 De
 | B37 | wrong | "raised nearly $18 million in venture capital funding in July to build more tools to rent to geothermal developers." ... "Hephae plans to triple the number of tools in its arsenal, from six to 18 by the second quarter of next year. That total could reach 40 tools by the end of 2027" | The counts, "planned", "possibly", the paper's voice and the absence of a rent are right. The fault is one clause: the paper gives renting as the purpose of the tools the money is to build; of the six it says only that they are in the firm's "arsenal". "Its tools are to be rented, six now" stretches that to all of them, and is not the checked wording of XW4. Right wording: "the tools it raised money to build are to be rented; it has six tools now, plans 18 by the second quarter of 2027, and the total could reach 40 by the end of 2027, by the paper, with no rent or day rate (reported [R32])". |
 
 Counts: 14 rows; right 8 (B7, B10, B12, B17, B18, B21, B31, B35); wrong 6 (B22, B26, B29, B34, B36, B37); not found 0; closed 0.
+
+## What was done with the six rows not marked right (the orchestrating session, after r38)
+
+No fourth reading was made. Each of the six sentences was changed in the thesis to r38's wording, by hand (`runs/c996/hand_mend6.py` lists each old and new text), and the editor then brought `sums.py`, the data files and the rows of `v6_added.md` in line with the thesis.
+
+- B22: "for the other eight no page dates a round to a month (TLS Geothermics' last is dated only to the year 2022, GA Drilling's is undated on its page)".
+- B26: "Behind 1 June 2028 by the filing: Phase II, 384 MW contracted; 559 MW or more ... only if every megawatt of the earlier book outside Phase I is due no sooner (our assumption ...)".
+- B29: no page read states a contract for Zanskar's 100 MW. The megawatts under contract to named buyers are 1,054 on pages 1 and 4 and in the files; the 100 MW are what Amazon says it is working with NV Energy to add, planned [S238]; 1,154 stays only as the wider sum; S42 is cited only where it is used.
+- B34: "proposed sales", "about" each date, 27,767 in each of two notices (55,534 in all, our sum), all four with a date under Rule 10b5-1.
+- B36: the baseline's sentence names no year; the ranges the report weighs are in 2017 dollars.
+- B37: "the tools it raised money to build are to be rented; it has six tools now, plans 18 by the second quarter of 2027, and the total could reach 40 by the end of 2027, by the paper, with no rent or day rate".
+
+One sentence beyond r38's rows, found by the pages writer and settled with the editor: page 10's "approximately USD 4.7 billion of what the release calls contracted revenue, by our subtraction of its two figures" (the prospectus's word for its own figure is "potential revenue backlog"; the release's is "contracted revenue").
