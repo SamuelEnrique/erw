@@ -694,7 +694,7 @@
    [
     "SB Energy, Milam County, Texas; an OpenAI affiliate",
     "landlord",
-    "The date does not move, by the prospectus",
+    "The prospectus says the date does not move",
     "May buy the building at market value after 365 days [S134, S560]"
    ],
    [
@@ -788,7 +788,7 @@
   "ended": "Microsoft ended an order worth USD 3.22 billion with Nscale at Loughton, in the United Kingdom, after the local power provider withdrew its date [S410]."
  },
  "map": {
-  "head": "Ten sites are shown running in whole or in part, and the one national count, about 2 GW, comes from a firm that sells it",
+  "head": "Ten sites are shown running in whole or in part, and the one national count, about 2 GW, comes from a firm that sells the tracker",
   "deck": "Cleanview, which sells a tracker of such plants, counted four projects in the middle of 2026, with most of the power at xAI's two COLOSSUS sites [S722]. For the ten sites we mostly have the word of an owner or a maker.",
   "title": "The plants, by how far each has got",
   "unit": "MW, on one scale. A selection. Some of these plants run and some are only planned, so adding them up would mislead.",
@@ -1025,7 +1025,7 @@
   "head": "Of eleven dated promises two were kept or beaten, five are late, and four are not yet due",
   "deck": "Each is judged by the first date its own firm gave. Only plants with a first and a later word on an open page are here, so this is no fair sample. One of the four, Socrates North, will probably miss its date this month.",
   "title": "The first date given, and the latest",
-  "unit": "The pale bar is the first promise, the dark one the latest. Each covers the time its words allow.",
+  "unit": "The pale bar is the first promise, the dark one the latest. Each covers the time its words allow. The black line is 24 December 2026.",
   "legend": [
    [
     "pale",
@@ -1053,7 +1053,7 @@
      "2026-07"
     ],
     "so": "kept",
-    "say": "In service in late July 2026, by its owner [S433, S65]"
+    "say": "In service in late July 2026, its owner says [S433, S65]"
    },
    {
     "who": "Apollo in Ohio, Aquila in Utah",
@@ -1165,7 +1165,7 @@
      "2027-06"
     ],
     "so": "due",
-    "say": "On track, by its maker [S190, S46]"
+    "say": "On track, its maker says [S190, S46]"
    },
    {
     "who": "Cheyenne, Wyoming",
@@ -1279,7 +1279,7 @@
      [
       1.51,
       "McCloud, for Meta",
-      "366 MW, by the city that opposed it [S187, a]",
+      "366 MW, says the city that opposed it [S187, a]",
       "ink"
      ],
      [
@@ -2786,7 +2786,7 @@
       "Software that lowers computing when the grid is full",
       "NVIDIA, a partner",
       "Series A, USD 150 million",
-      "In use at the scale of a whole datacenter, by its founder's word",
+      "In use at the scale of a whole datacenter, its founder says",
       "What is a site paid for drawing less?",
       "[S643, S644]"
      ],
@@ -2882,7 +2882,7 @@
       "Finds unused capacity in the grid",
       "Portland General Electric, a partner",
       "Series A, USD 64 million",
-      "Over 80 MW found in Oregon, by the utility",
+      "The utility says it found over 80 MW in Oregon",
       "Does a datacenter draw it yet?",
       "[S201, S563]"
      ],
@@ -2891,7 +2891,7 @@
       "Linear generators",
       "Prologis; a Utah power agency, for 48 MW from 2027",
       "Series F, USD 258 million, April 2025; a later round, the press reports",
-      "Units power a truck charging site in California, by its investor",
+      "Units power a truck charging site in California, its investor says",
       "What does an installed megawatt cost?",
       "[S623, S622, S625]"
      ],
@@ -2945,7 +2945,7 @@
       "Datacenter units on the spare grid of existing buildings",
       "Hydra Host",
       "USD 500 million of \"growth capital\"",
-      "Storage works at business sites in Utah, by its state filing",
+      "Storage works at business sites in Utah, a state filing says",
       "How much of the 500 is debt?",
       "[S659, S634]"
      ],
@@ -3062,7 +3062,7 @@
       "Software for the grid study every project waits for",
       "",
       "Series A, USD 28 million",
-      "A six-month study in under a day, by its founder's word",
+      "A six-month study in under a day, its founder says",
       "Will a utility sign a study it did not redo?",
       "[S748, S646]"
      ]
@@ -3152,7 +3152,7 @@
      "pre-seed, August 2026",
      6,
      "BEVC; Energy Capital Ventures",
-     "Prototypes, by its investor",
+     "Prototypes, its investor says",
      "A first paid pilot [S128]"
     ],
     [
@@ -3224,7 +3224,7 @@
      "Series A, by April 2026",
      28,
      "Energy Impact Partners",
-     "A six-month study in under a day, by its founder's word",
+     "A six-month study in under a day, its founder says",
      "A utility that signs its study [S748, S646]"
     ],
     [
@@ -3644,7 +3644,7 @@
     "from": "2027-01-01",
     "to": "2027-03-31",
     "when": "First quarter of 2027",
-    "text": "First power at GW Ranch, by its developer's plan [S250]",
+    "text": "First power at GW Ranch, as its developer plans [S250]",
     "kind": "plant"
    },
    {
@@ -3672,7 +3672,7 @@
     "from": "2027-07-31",
     "to": "2027-07-31",
     "when": "By July 2027",
-    "text": "All temporary turbines gone from Southaven, by the company [S403]",
+    "text": "All temporary turbines gone from Southaven, the company says [S403]",
     "kind": "plant"
    },
    {

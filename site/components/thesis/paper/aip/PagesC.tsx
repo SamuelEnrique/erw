@@ -29,7 +29,7 @@ function Deals({ c }: { c: P["w"]["compare"] }) {
           {of.map(([name, mw, years, option, buyer, leaves]) => (
             <tr key={name}>
               <th scope="row">{name}</th>
-              <td data-num="1" data-h={c.cols[1]}>{n(mw)}</td>
+              <td data-num="1" data-h={c.cols[1]} className="c-mw">{n(mw)}</td>
               <td className="c-yrs"><span className="c-lines" aria-hidden="true">{[0, 10, 20, 30].map((v) => <u key={v} style={{ left: `${(100 * v) / YEARS}%` }} />)}</span>
                 {years === null ? <span className="c-track note">length not disclosed</span> : <span className="c-track"><i className="rng-part" data-c={c.legend[g][0]} data-bar={years} style={{ width: `${(100 * years) / YEARS}%` }} />{option ? <i className="rng-part" data-c="line" data-bar={option} style={{ width: `${(100 * option) / YEARS}%` }} /> : null}<span className="fig">{n(years)}{option ? ` + ${n(option)}` : ""}</span></span>}</td>
               <td data-say="1" data-h={c.cols[4]}><T s={buyer} /></td>
@@ -159,7 +159,7 @@ export function Capital({ w }: P) {
       <Plate id="money" head title={c.title} unit={c.unit} colors={c} source={<Src s={c.source} />}>
         {/* the headline as one bar: the five in red, and what the other sixteen make together */}
         <div className="c-count" data-scale="count"><p className="plate-title">{k21.title}</p>
-          <div className="c-count-bar">{[...inIt.map((q) => [q[0], q[1], "red"] as const), [k21.rest, rest, "grey"] as const].map(([name, v, c]) => <i key={name} className="rng-part" data-c={c} data-bar={v} style={{ width: `${(100 * v) / k21.all}%` }}>{v > 500 ? <span className="rng-inside">{name.split(" ")[0] === "The" ? k21.rest : name.split(" ")[0]} {n(v)}</span> : null}</i>)}</div>
+          <div className="c-count-bar">{[...inIt.map((q) => [q[0], q[1], "red"] as const), [k21.rest, rest, "grey"] as const].map(([name, v, c]) => <i key={name} className="rng-part" data-c={c} data-bar={v} style={{ width: `${(100 * v) / k21.all}%` }}>{v > 500 ? <span className="rng-inside">{name.split(" ")[0] === "The" ? k21.rest : name.split(/[ ,]/)[0]} {n(v)}</span> : null}</i>)}</div>
           <div className="c-count-say"><p style={{ width: `${(100 * sum) / k21.all}%` }}><b>Five rounds, {Math.round((100 * sum) / k21.all)} percent</b></p><p><b>Sixteen, {Math.round((100 * rest) / k21.all)} percent</b></p></div></div>
         <div className="c-kinds">
           <section><h3 className="smallhead">{young[0]}</h3>

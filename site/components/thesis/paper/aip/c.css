@@ -64,6 +64,7 @@
 
 /* the first read's mends (session 44105): the twenty-one rounds as one bar */
 .np .c-count { margin-bottom: 34px; } .np .c-count [data-c] { box-sizing: border-box; forced-color-adjust: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; } .np .c-count [data-c="red"] { background: var(--cardinal); } .np .c-count [data-c="grey"] { background: var(--quiet); }
-.np .c-count-bar { display: flex; height: 58px; margin-top: 10px; } .np .c-count-bar > i { height: 100%; } .np .c-count .rng-inside { font-size: 15px; } .np .c-count-say { display: flex; font-size: 15px; margin-top: 7px; } .np .c-count-say p { flex: none; }
+.np .c-count-bar { display: flex; height: 58px; margin-top: 10px; } .np .c-count-bar > i { height: 100%; } .np .c-count .rng-inside { font-size: 15px; } .np .c-count-say { display: flex; font-size: 15px; margin-top: 7px; } .np .c-count-say p { flex: none; } .np .c-count-say p + p { flex: 1; min-width: 0; }
 .np .c-kinds .rng-group b { font-family: var(--font-sans); font-size: 14px; font-weight: 600; }
 @media (max-width: 899px) { .np .c-lines { display: none; } .np .c-count .rng-inside { font-size: 12.5px; white-space: normal; line-height: 1.15; left: 5px; right: 2px; } .np .c-count-say { font-size: 13px; } }
+@media (max-width: 899px) { .np .ledger.c-deals td.c-mw[data-num]::before, .np .c-deals .ledger td.c-mw::before, .np .c-deals td.c-mw::before { content: none; } .np td.c-mw::after { content: " MW"; } }

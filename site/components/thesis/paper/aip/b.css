@@ -71,3 +71,4 @@
   .np .b-count { --mini: 210px; } .np .b-words { grid-column: 1; } .np .b-steps { display: flex; flex-direction: column; } .np .b-aside { order: 9; padding: 22px 0 0; }
   .np .b-slip.b-again { display: block; position: relative; border-top: 0; padding: 0; } .np .b-years:not(.b-again) .fig { visibility: hidden; } .np .b-years .b-cal > .b-today-say { top: 2px; }
 }
+@media (max-width: 899px) { .np .b-years .b-cal > .b-today-say { display: none; } .np .b-years:not(.b-again) { display: none; } }

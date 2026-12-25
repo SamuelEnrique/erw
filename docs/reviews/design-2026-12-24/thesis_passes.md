@@ -463,3 +463,24 @@ The director and the machine-made reader disagree on one thing: the strips of sq
 Left, with the reason: the thesis takes no view, and the first page now says so (Samuel's to change); sources are numbered to 352 for 153 (the thesis's editor's to renumber); Nevada's monthly record of the pilot well, which would settle the main question, has to be opened by a person, because its site refuses software;
 most pages open in one form, and breaking it on three would take a redesign; raised numbers stay at a size a finger can hit.
 
+
+## The AI power thesis, pass 1 (session 44105, 25 December, 21:50 to 22:45 UTC)
+
+Twenty pages at `/thesis/on-site-power-for-ai-datacenters`, filmed at 1440 and 390 and read by three new readers, each alone (`readers/a1_*.md`): venture partner **7**, design director **7.5** at the desk and **6.5** on a phone, machine-made reader **6**. Their pictures left out Full text and all but the top of Sources.
+
+The three worst, and what was done:
+
+1. **Headlines that said something kinder than their drawings.** The first page said a plant pays when the grid is "two to six years away"; the figure is a minimum, so it now says "more than two years away". Return's headline gave 15 to 18 percent, which is the case with nothing spent on running; it now gives 8 to 15, for a tenth to a quarter. The wait's took one count for one party and another for the other; both now count lost months.
+2. **Drawings that did not prove their page, or broke.** Capital says five of 21 rounds took 77 percent, and nothing drew it: one bar now does (2,625 of USD 3,421 million). What runs put its lead count below the fold. The dates on a phone's Not known were printed over one another. Bloom's 55 days against 90 were drawn on a scale of years, and are now words.
+3. **A voice nobody has.** "Told", "by its page", "stands", "not to be added", on page after page: about a hundred lines are rewritten, and the warning about adding is given once.
+
+Also: one key for all plants (solid runs, striped runs in part, grey is being built, outline is contracted, dashed is planned); a line for the day of the thesis on Promises; Oncor's wait as two points, since a median and an average are no range; three ways into the report for three kinds of reader; Cheyenne's disagreeing sources said on each page that names it; the ten undisclosed deals in red; the calculator says "Paid back 5.4 years after it opens", and no longer rounds up to a year.
+
+The scripts that made the changes are in `docs/state/c1002/tools/window1/`.
+
+For chain 998's editor and not redrawn here, because they are the thesis's own figures:
+
+- The last wait on the first page, 55 to 74 months: the partner's own sum from the printed rule gives 76 at the top.
+- Where some young firms are placed on the ladder (Boom, Form, Equiptra, Rune, Giga, Mavria) does not always follow from the line beside them.
+- Socrates North is filed as not yet due, though the evidence beside it points to a missed date this month. The page now says so.
+- New engine cores are left out of the return. The page says so; the size of it is not worked out.

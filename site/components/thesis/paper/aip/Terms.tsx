@@ -20,14 +20,14 @@ function Curve({ q, words, years }: { q: Deal; words: TermsData["words"]; years:
   const f = monthly(q), s = running(f), paid = backAt(f), last = s.length - 1, end = s[last], low = Math.min(...s), lowAt = s.indexOf(low);
   const step = [250, 500, 1000, 2000].find((v) => (Math.max(...s) - low) / v <= 6) ?? 2000, hi = Math.max(step, Math.ceil(Math.max(...s) / step) * step), lo = Math.floor(low / step) * step;
   const span = Math.max(15, Math.ceil(last / 60) * 5), X = (m: number) => L + ((W - L - R) * m) / (12 * span), Y = (v: number) => TOP + ((H - TOP - B) * (hi - v)) / (hi - lo);
-  const right = X(last) + 80 > W, back = paid === null ? null : words.back.replace("{n}", Math.max(0, (paid - q.build) / 12).toFixed(1)), wide = back !== null && X(paid!) - 10 - 7.2 * back.length > L;
+  const right = X(last) + 80 > W, back = paid === null ? null : words.back.replace("{n}", Math.max(0, (paid - q.build - (s[paid] / f[paid] || 0)) / 12).toFixed(1)), wide = back !== null && X(paid!) - 10 - 7.2 * back.length > L, cut = back !== null && !wide && X(paid!) + 8 + 7.2 * back.length > W ? back.lastIndexOf(" ", 15) : 0;
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label={`${words.axis}. ${whole(low)}. ${back ?? words.never}. ${whole(end)}.`}>
       {Array.from({ length: Math.round((hi - lo) / step) + 1 }, (_, i) => lo + i * step).map((v) => <g key={v}><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke={v ? HAIR : INK} /><text x={L - 8} y={Y(v) + 4} textAnchor="end" className="n g" style={{ fontSize: 12 }}>{whole(v)}</text></g>)}
       {Array.from({ length: span / 5 + 1 }, (_, i) => i * 5).map((t) => <text key={t} x={t === span ? W - R : X(12 * t)} y={H - 6} textAnchor={t === span ? "end" : "middle"} className="n g" style={{ fontSize: 12 }}>{t}{t === span ? ` ${years}` : ""}</text>)}
       <path d={s.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("")} fill="none" stroke={RED} strokeWidth="3" strokeLinejoin="round" />
       <circle cx={X(lowAt)} cy={Y(low)} r="5" fill={RED} /><text x={X(lowAt) + 12} y={Y(low) + (paid !== null && X(paid) - X(lowAt) < 60 ? 26 : 14)} className="n" style={{ ...HALO, fill: RED }}>{whole(low)}</text>
-      {back === null ? null : <><circle cx={X(paid!)} cy={Y(0)} r="6" fill="#fff" stroke={INK} strokeWidth="1.8" /><text x={wide ? X(paid!) - 10 : X(paid!) + 8} y={wide ? Y(0) - 12 : Y(0) + 21} textAnchor={wide ? "end" : "start"} className="b" style={HALO}>{back}</text></>}
+      {back === null ? null : <><circle cx={X(paid!)} cy={Y(0)} r="6" fill="#fff" stroke={INK} strokeWidth="1.8" /><text x={wide ? X(paid!) - 10 : X(paid!) + 8} y={wide ? Y(0) - 12 : Y(0) + 21} textAnchor={wide ? "end" : "start"} className="b" style={HALO}>{cut ? <>{back.slice(0, cut)}<tspan x={X(paid!) + 8} dy="17">{back.slice(cut + 1)}</tspan></> : back}</text></>}
       <circle cx={X(last)} cy={Y(end)} r="5" fill={RED} /><text x={X(last) + (right ? -10 : 12)} y={Y(end) + (right ? -8 : 5)} textAnchor={right ? "end" : "start"} className="n" style={{ ...HALO, fill: RED, fontSize: 17 }}>{end > 0 ? "+" : ""}{whole(end)}</text>
     </svg></div>
   );
