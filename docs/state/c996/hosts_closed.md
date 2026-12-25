@@ -63,6 +63,7 @@ gatherers' notes (`store/g1_note.md` to `g4_note.md`, `a_notes.md`).
 | idahopower.com | its terms bar scraping, robots and data mining | g18 |
 | tikr.com | its terms page could not be read, so nothing was opened | g18 |
 | nasdaq.com | its robots file timed out, so nothing was asked | g18 |
+| congress.gov | its robots file shuts ClaudeBot out by name; nothing was taken (25 December) | g21 |
 
 Terms that allow reading and bar reproducing: goodwinlaw.com (g12), dcvc.com and justclimate.com (g15). Their
 pages were read; the fact stands in our words, the page's own words are copied into no file of this chain, and
