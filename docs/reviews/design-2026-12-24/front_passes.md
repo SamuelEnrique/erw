@@ -880,3 +880,25 @@ What a reader sees:
 Not changed. The price under the mouse gives the sixty-day range, as the spec asks, and the day's price when the pointer is on the line. Nuclear's plum is the thesis's.
 
 Before: `stills/p32_1440.jpg`, `stills/p32_390.jpg`. After: `stills/p33_1440.jpg`, `stills/p33_390.jpg`.
+
+## Pass 34 (sessions 43000)
+
+Three fresh readers on pass 33, and a fact checker. Verdicts. Graphics editor: **yes**, "Nothing stops the page". Venture partner: yes, "Best single front page on the US power system I've seen"; nothing to change on the
+phone. Designer: six faults and two matters of taste. Fact checker: no wrong number, one wrong wording and two loose ones.
+
+What a reader sees:
+
+1. "Panels on rooftops are not counted" stands beside "the sun 6%". The editor asked, and `docs/methods/generation_mix_hourly.md` says so: rooftop solar lowers demand in these reports.
+2. Gas and the sun share one chart, each named on its own shape, gas a line over the sun's hill. The two panels had floated their labels a hundred pixels above the shape.
+3. Seven index dates that only say how recent a figure is have left the sentences for a small grey stamp. Readers had wanted the dates gone and the spec wants them kept. This is both.
+4. The index's four columns hold six entries each and end level. "Grid conditions" moved to "To read, ask and replay".
+5. How to read the price strips is a line of its own over the color key, not the middle of the story.
+6. The storage picture says "US batteries still running", not "Today's batteries". Research's lead has its red figure.
+7. The map's note says "Average use leaves out 2 of 168 hours": the flows above it use every hour.
+8. A fault in our sources is set in the confession's face and size. "60-day range" for "60 days".
+9. Industry no longer promises a figure a year for each industry: the survey behind it is of 2022.
+
+Not changed, for Samuel: the names under the masthead, "live", the lead's stake, the character, the headline's half ("from 5.7 gigawatts to 1.2" is the editor's news), and the Southwest's red, lighter on
+the dark map than on the page. Taste: "Canada" once instead of at each of five lines.
+
+Before: `stills/p33_1440.jpg`, `stills/p33_390.jpg`. After: `stills/p34_1440.jpg`, `stills/p34_390.jpg`.

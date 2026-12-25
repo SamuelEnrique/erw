@@ -108,14 +108,18 @@ export function OneDay({ mix }: { mix: Mix }) {
         <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td>100%</td></tr></tfoot>
       </table>
     </div>
-    <div className="f-pair">{two.map((s) => { const m = Math.max(...s.mw), least = Math.min(...s.mw); return (
-      <figure key={s.id}>
-        <figcaption><b>{s.name}</b> <span>{at === null ? (s.id === "solar" ? `0 to ${Math.round(m / 1000)} GW` : `${Math.round(least / 1000)} to ${Math.round(m / 1000)} GW`) : `${Math.round(s.mw[at] / 1000)} GW`}</span></figcaption>
+    <figure className="f-pair">
+      <figcaption>Natural gas and the sun over the same day, gigawatts</figcaption>
+      <div>
         <svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
-          <path d={`M0,100L${s.mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * v) / high).toFixed(1)}`).join("L")}L400,100Z`} fill={FILL[s.id]} />
+          <path d={`M0,100L${two[1].mw.map((v, h) => `${X(h).toFixed(1)},${(100 - (100 * Math.max(0, v)) / high).toFixed(1)}`).join("L")}L400,100Z`} fill={FILL.solar} />
+          <path d={`M${two[0].mw.map((v, h) => `${X(h).toFixed(1)},${(101 - (100 * v) / high).toFixed(1)}`).join("L")}`} className="s-gas" />
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="100" className="s-two" />}
         </svg>
-        <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
-      </figure>); })}</div>
+        <b style={{ left: 0, top: `${(100 - (100 * Math.min(...two[0].mw)) / high + 3).toFixed(1)}%` }}>Natural gas <i>{at === null ? `${Math.round(Math.min(...two[0].mw) / 1000)} to ${Math.round(high / 1000)}` : Math.round(two[0].mw[at] / 1000)}</i></b>
+        <b style={{ left: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%`, bottom: "8%", transform: "translateX(-50%)" }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
+      </div>
+      <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
+    </figure>
   </>);
 }

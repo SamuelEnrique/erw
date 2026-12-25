@@ -27,31 +27,31 @@ const commonest = (shares: number[]) => shares.indexOf(Math.max(...shares));
 const TOOLS: { group: string; items: [string, string, string][] }[] = [
   { group: "What energy costs", items: [
     ["/cost-of-power", "A datacenter\u2019s power", "Bought around the clock in north Texas, power averaged {f} a MWh wholesale in the year to {e}, before delivery and taxes."],
-    ["/board", "The price board", "The fourteen above are the short list. The long one has {f} prices, rates and volumes, to {t}."],
+    ["/board", "The price board", "The fourteen above are the short list. The long one has {f} prices, rates and volumes.{s}"],
     ["/prices", "Power prices", `The dearest hour in north Texas in the year to ${month(years[0].to)} cost {f} a MWh. It came on {t}.`],
     ["/cost-of-power/seller", "What a generator earns", "Texas solar earned {f} a MWh on the market in {t}. Set that against a new plant\u2019s debt."],
-    ["/learn/bill", "What is on a bill", "{n} sample bills from California and Texas, taken apart line by line, at rates we read by {t}."],
+    ["/learn/bill", "What is on a bill", "{n} sample bills from California and Texas, taken apart line by line.{s}"],
     ["/severance", "Severance tax", "Texas has kept {f} of a barrel\u2019s value since {t}. Louisiana and New Mexico have other ideas."]] },
   { group: "Supply and demand", items: [
     ["/grid", "The grid", "The Lower 48 used {f} in the week\u2019s highest hour, on {d}. See who makes it, who moves it and who uses it."],
-    ["/conditions", "Grid conditions", "Replay {n} hard spells hour by hour, COVID‑19 the earliest, or the days just past, to {t}."],
-    ["/congestion", "Congestion", "Where the grid runs out of room: {f} limits reached in SPP\u2019s day-ahead market in {y}, to {t}."],
+    ["/congestion", "Congestion", "Where the grid runs out of room: {f} limits reached in SPP\u2019s day-ahead market in {y}.{s}"],
     ["/demand", "Demand growth", "Texas\u2019s main grid used {f} more power in {t} than in {y}. A second view takes out the weather."],
-    ["/forecast", "The ERW forecast", "Our average miss on the next day\u2019s demand, two years to {t}, by EIA region: {q}."],
+    ["/forecast", "The ERW forecast", "Our average miss on the next day\u2019s demand, by EIA region: {q}, over two years.{s}"],
     ["/curtailment", "Curtailment", "Sun and wind switched off on California\u2019s main grid: at least {f} from {t}."],
     ["/supply", "Tighter or looser", "Commercial crude stood at {f} barrels on {t}, {y} than a year before."]] },
   { group: "Plants, owners, places", items: [
     ["/storage", "Storage", "Batteries had reached {f} by {d}. See how fast they were built, where they are and who owns the most."],
-    ["/map", "The project map", "All {f} generators and batteries on EIA\u2019s {t} list, each where it stands, and those being built."],
+    ["/map", "The project map", "Every one of the {f} generators and batteries running on EIA\u2019s {t} list, where it stands, and those planned or being built."],
     ["/queues/places", "Queues", "By the end of {t}, {f} was waiting to connect in the West and the Southeast, outside the seven big grids."],
-    ["/companies", "Companies", "Pick one of {f} companies and read the public records that name it, as of {t}."],
+    ["/companies", "Companies", "Pick one of {f} companies and read the public records that name it.{s}"],
     ["/states", "Every state", "Gas made {f} of the country\u2019s power in the year to {t}. Look up what makes your state\u2019s."],
-    ["/industry", "Industry", "What industry uses: {f} of energy in {t}. Each industry and each state has its yearly figures."]] },
-  { group: "To read and ask", items: [
-    ["/research", "Research", `In ${pictures.peakHour.from} Texas power was most often at its dearest at ${hourWord(commonest(pictures.peakHour.then))}; in ${pictures.peakHour.to}, ${hourWord(commonest(pictures.peakHour.now))}. One of {n} studies, each with its data.`],
+    ["/industry", "Industry", "Mills, mines, farms and builders used {f} of energy in {t}. See which states and factories used most."]] },
+  { group: "To read, ask and replay", items: [
+    ["/research", "Research", `In ${pictures.peakHour.from} Texas power was most often at its dearest at ${hourWord(commonest(pictures.peakHour.then))}; in ${pictures.peakHour.to}, at {h}. One of {n} studies, each with its data.`],
     ["/ask", "Ask", "\u201c{q}\u201d {f}, answered on {t} with its source. Ask your own."],
-    ["/policy", "Policy", "What regulators have proposed, decided and scheduled: {f} records by {t}, nearly all federal."],
+    ["/policy", "Policy", "What regulators have proposed, decided and scheduled: {f} records, nearly all federal.{s}"],
     ["/ai-energy", "What AI uses", "{f} published figures, from one query to a company\u2019s whole use, AI or not. The latest is from {t}."],
+    ["/conditions", "Grid conditions", "Replay {n} hard spells hour by hour, COVID‑19 the earliest, or the days just past.{s}"],
     ["/play/battery", "The battery game", "Buy low and sell high on {n} real days of Texas and California prices. The first is Winter Storm Uri, {t}."]] },
 ];
 /** A lead entry's picture, each from its own tool's file. */
@@ -61,7 +61,7 @@ function Picture({ href }: { href: string }) {
     return <figure><figcaption>North Texas power price by hour, average $ a MWh</figcaption><p className="p-top" aria-hidden="true"><span style={{ left: `${(100 * (hi + 0.5)) / 24}%` }}>{hourWord(hi)}: {n0(top)}</span></p><svg viewBox="0 0 239 60" preserveAspectRatio="none" aria-hidden="true">{h.map((v, i) => <rect key={i} x={i * 10} width="9" y={60 - (60 * v) / top} height={(60 * v) / top} className={i === hi ? "p-hot" : undefined} />)}</svg><p className="p-axis" aria-hidden="true"><span>midnight</span><span>noon, clock time</span><span>11 pm</span></p></figure>; }
   if (href === "/grid") return peak.length === 0 ? null : <figure><figcaption>Gigawatts used in the Lower 48&rsquo;s peak hour, top five</figcaption><ol className="p-bars">{peak.slice(0, 5).map((r, i) => <li key={r.name}><span>{r.name}</span><i><i className={i ? undefined : "p-hot"} style={{ width: `${(100 * r.gw) / peak[0].gw}%` }} /></i><b>{n0(r.gw)}</b></li>)}</ol></figure>;
   if (href === "/storage") { const top = b[b.length - 1][1];
-    return <figure><figcaption>Today&rsquo;s batteries, GW in place at each year&rsquo;s end</figcaption><svg viewBox={`0 0 ${b.length * 10 - 1} 60`} preserveAspectRatio="none" aria-hidden="true">{b.map(([y, v], i) => <rect key={y} x={i * 10} width="9" y={60 - (60 * v) / top} height={(60 * v) / top} className={i === b.length - 1 ? "p-hot" : undefined} />)}</svg><p className="p-axis" aria-hidden="true"><span>{b[0][0]}: {n1(b[0][1] / 1000)}</span><span>{b[b.length - 1][0]}, to {index["/storage"].when.split(" ")[0]}: {n1(top / 1000)}</span></p></figure>; }
+    return <figure><figcaption>US batteries still running, GW at each year&rsquo;s end</figcaption><svg viewBox={`0 0 ${b.length * 10 - 1} 60`} preserveAspectRatio="none" aria-hidden="true">{b.map(([y, v], i) => <rect key={y} x={i * 10} width="9" y={60 - (60 * v) / top} height={(60 * v) / top} className={i === b.length - 1 ? "p-hot" : undefined} />)}</svg><p className="p-axis" aria-hidden="true"><span>{b[0][0]}: {n1(b[0][1] / 1000)}</span><span>{b[b.length - 1][0]}, to {index["/storage"].when.split(" ")[0]}: {n1(top / 1000)}</span></p></figure>; }
   const top = Math.max(...q.then, ...q.now);
   return <figure><figcaption>When Texas&rsquo;s daily price peaked, share of days</figcaption><p className="p-key"><span><i className="p-line" />{q.from}: {n0(Math.max(...q.then))}% at {hourWord(q.then.indexOf(Math.max(...q.then)))}</span><span><i className="p-pale" />{q.to}: {n0(Math.max(...q.now))}% at {hourWord(q.now.indexOf(Math.max(...q.now)))}</span></p><svg viewBox="0 0 239 60" preserveAspectRatio="none" aria-hidden="true">{q.now.map((v, i) => <rect key={i} x={i * 10} width="9" y={60 - (58 * v) / top} height={(58 * v) / top} className="p-now" />)}<path className="p-then" d={`M0,60${q.then.map((v, i) => `V${(60 - (58 * v) / top).toFixed(1)}H${Math.min(239, i * 10 + 9.5)}`).join("")}V60`} /></svg><p className="p-axis" aria-hidden="true"><span>midnight</span><span>noon, clock time</span><span>11 pm</span></p></figure>;
 }
@@ -73,7 +73,7 @@ function when(t: string, year: string) {
 const SMALL = ["None", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
 function say(href: string, words: string, year: string) {
   const x = index[href], less = /^[-\u2212]/.test(x.figure) && words.includes("{f} more"), f = x.figure.replace(/ /, "\u00a0").replace(less ? /^./ : "", ""); if (less) words = words.replace("{f} more", "{f} less");
-  return words.split(/(\{[fdyentoq]\})/).map((w, i) => (w === "{f}" ? <b key={i}>{f.replace(/^\+/, "")}</b> : w === "{n}" ? <b key={i} className="say-n">{words.startsWith(w) ? SMALL[Number(f)] ?? f : (SMALL[Number(f)] ?? f).toLowerCase()}</b> : w === "{t}" ? <time key={i}>{when(x.when.replace(/^(asked|newest|rules of|rates read by|from|since|through|to|two years to) /, ""), year)}</time> : w === "{q}" ? x.question ?? (x.range && <span key={i}>{x.range[0].by} ({nameOf(x.range[0].id)}) to {x.range[1].by} ({nameOf(x.range[1].id)})</span>) : w === "{o}" ? <b key={i}>{x.operator}</b> : w === "{y}" ? x.than ?? x.what.match(/\b\d{4}\b/)![0] : w === "{d}" || w === "{e}" ? <time key={i}>{when(w === "{e}" ? x.when.split(" to ").pop()! : x.when, year)}</time> : w));
+  return words.split(/(\{[fdyentoqhs]\})/).map((w, i) => (w === "{h}" ? <b key={i}>{hourWord(commonest(pictures.peakHour.now)).replace(" ", "\u00a0")}</b> : w === "{s}" ? <time key={i} className="say-d">{when(x.when.replace(/^(asked|newest|rules of|rates read by|from|since|through|to|two years to) /, "").split(" to ").pop()!, year).replace(/([A-Z][a-z]{2})[a-z]+/, "$1")}</time> : w === "{f}" ? <b key={i}>{f.replace(/^\+/, "")}</b> : w === "{n}" ? <b key={i} className="say-n">{words.startsWith(w) ? SMALL[Number(f)] ?? f : (SMALL[Number(f)] ?? f).toLowerCase()}</b> : w === "{t}" ? <time key={i}>{when(x.when.replace(/^(asked|newest|rules of|rates read by|from|since|through|to|two years to) /, ""), year)}</time> : w === "{q}" ? x.question ?? (x.range && <span key={i}>{x.range[0].by} ({nameOf(x.range[0].id)}) to {x.range[1].by} ({nameOf(x.range[1].id)})</span>) : w === "{o}" ? <b key={i}>{x.operator}</b> : w === "{y}" ? x.than ?? x.what.match(/\b\d{4}\b/)![0] : w === "{d}" || w === "{e}" ? <time key={i}>{when(w === "{e}" ? x.when.split(" to ").pop()! : x.when, year)}</time> : w));
 }
 
 /** Whose: "the Carolinas'", "California's". */
@@ -143,21 +143,22 @@ export default function Front() {
         <section aria-labelledby="year">
           <p className="f-kicker">A year of prices</p>
           <h2 id="year" className="f-head2">Wholesale power {at(cheap)} fell below zero for {n0(cheap.below)} hours of the year</h2>
-          <p className="f-text">That is {n0((100 * cheap.below) / cheap.held)}% of its hours from {month(years[0].from)} to {month(years[0].to)}{ago.length > 0 && <>, {ago[0].below < cheap.below ? "up from" : ago[0].below > cheap.below ? "down from" : "the same as"} {n0(ago[0].below)} the year before{ago.length > 1 && <>; the year before that had {n0(ago[1].below)}</>}</>}. Each column is a day, each row an hour of real-time prices, midnight at the top. Green is an hour below zero, when a generator selling at that price paid to have its power taken. {n0(cheap.noon * 100)}% of those hours {at(cheap)} fell between 8&nbsp;am and 5&nbsp;pm; {at(other)}, {n0(100 - other.noon * 100)}% fell outside them.<Note n={4} /></p>
+          <p className="f-text">That is {n0((100 * cheap.below) / cheap.held)}% of its hours from {month(years[0].from)} to {month(years[0].to)}{ago.length > 0 && <>, {ago[0].below < cheap.below ? "up from" : ago[0].below > cheap.below ? "down from" : "the same as"} {n0(ago[0].below)} the year before{ago.length > 1 && <>; the year before that had {n0(ago[1].below)}</>}</>}. {n0(cheap.noon * 100)}% of those hours {at(cheap)} fell between 8&nbsp;am and 5&nbsp;pm; {at(other)}, {n0(100 - other.noon * 100)}% fell outside them.<Note n={4} /></p>
+          <p className="f-how">Each column is a day, each row an hour, midnight at the top. Green is an hour below zero, when a generator selling at that price paid to have its power taken.</p>
           <YearStrips years={cheapFirst} cold={cold} />
           <p className="f-src">Real-time prices, {month(years[0].from)} to {month(years[0].to)}, at one trading hub or zone for each place. Hours are each grid&rsquo;s standard time. {cold.on.length > 0 && <> The ERW dates the cold spell from the demand of six grids{years.some((y) => !(cold.on as string[]).includes(y.id)) && <>, {years.filter((y) => !(cold.on as string[]).includes(y.id)).map((y) => y.place).join(" and ")}&rsquo;s not among them</>}.</>}{unseen && <> {unseen.names} {unseen.many ? "are" : "is"} left out, as on the price board.</>}</p>
         </section>
         <section aria-labelledby="mix">
           <p className="f-kicker">One day of generation</p>
           <h2 id="mix" className="f-head2">{src[0].name} made {n0(src[0].share * 100)}% of {daysFrom(mix.date, today) <= 6 ? weekday(mix.date) : day(mix.date)}&rsquo;s power, the sun {n0(sun.share * 100)}%</h2>
-          <p className="f-text">The Lower 48 on {day(mix.date)}. Storage that EIA reports separately took in {n0(-Math.min(...storage) / 1000)} gigawatts at {hourWord(storage.indexOf(Math.min(...storage)))} and gave back {n0(Math.max(...storage) / 1000)} at {hourWord(storage.indexOf(Math.max(...storage)))}.<Note n={5} /></p>
+          <p className="f-text">The Lower 48 on {day(mix.date)}. Storage that EIA reports separately took in {n0(-Math.min(...storage) / 1000)} gigawatts at {hourWord(storage.indexOf(Math.min(...storage)))} and gave back {n0(Math.max(...storage) / 1000)} at {hourWord(storage.indexOf(Math.max(...storage)))}. Panels on rooftops are not counted.<Note n={5} /></p>
           <OneDay mix={mix} />
-          <p className="f-src">Hours are Eastern standard time. The two small charts start at zero, on one scale. Shares are rounded. EIA, Form EIA&#8209;930.</p>
+          <p className="f-src">Hours are Eastern standard time. Shares are rounded. EIA, Form EIA&#8209;930.</p>
         </section>
       </div>
 
       <section className="f-wrap f-index" aria-labelledby="inside">
-        <header className="f-sec f-sec-in"><h2 id="inside">Inside the warehouse</h2><p>{n0(TOOLS.reduce((a, g) => a + g.items.length, 0))} tools over one set of tables, with a figure for each.<Note n={6} /></p></header>
+        <header className="f-sec f-sec-in"><h2 id="inside">Inside the warehouse</h2><p>{n0(TOOLS.reduce((a, g) => a + g.items.length, 0))} tools over one set of tables, with a figure for each. A date in grey is how recent the figure is.<Note n={6} /></p></header>
         <div style={{ ["--rows" as string]: Math.max(...TOOLS.map((g) => g.items.length)) + 1 }}>{TOOLS.map((g) => (
           <section key={g.group}><h3>{g.group}</h3><ul>{g.items.map(([href, name, line], i) => (i === 0
             ? <li key={href}><a href={href}>{name}</a><Picture href={href} /><p>{say(href, line, today.slice(0, 4))}</p></li>
