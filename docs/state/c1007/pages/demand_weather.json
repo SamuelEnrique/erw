@@ -24,8 +24,8 @@
  "line": {
   "today": "For the seven grid operators and each year since 2021: how much demand rose against the average of 2019 to 2021, how much of that the year's weather explains, and how much it does not.",
   "at": "site/app/demand/page.tsx:226",
-  "new": "Texas used 26.5 percent more electricity in 2025 than in an average year from 2019 to 2021, and the weather explains less than a tenth of that.",
-  "template": "{place} used {percent} percent more electricity in {year} than in an average year from {first year} to {last year}, and the weather explains {share} of that.",
+  "new": "The main Texas grid supplied 26.5 percent more electricity in 2025 than in an average year from 2019 to 2021, and the weather explains less than a tenth of that.",
+  "template": "{grid} supplied {percent} percent more electricity in {year} than in an average year from {first year} to {last year}, and the weather explains {share} of that.",
   "figures": [
    {
     "text": "26.5 percent",
@@ -240,7 +240,7 @@
  "terms": [
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "busiest hour",
@@ -264,7 +264,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -277,8 +277,15 @@
    "when": "the sentence over the chart",
    "today": "grew by more than the temperature explains in of the grids that hold the figure",
    "at": "site/components/demand/Weather.tsx:103",
-   "new": "In {year}, {n} of the seven big grids used more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is too small to tell.",
+   "new": "In {year}, {n} of the seven grids used more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is too small to tell.",
    "why": "The give or take of each stands in the table. Name three; the chart has the rest."
+  },
+  {
+   "when": "California chosen or named",
+   "today": "",
+   "at": "",
+   "new": "Batteries charging are counted as demand in California. Without them its growth does not clear the give or take in any year.",
+   "why": "Numbers review, C1003-87. The page says nothing of it today."
   },
   {
    "when": "the same sentence, a grid that grew by less",
@@ -312,7 +319,7 @@
    "when": "how to read the bars",
    "today": "How to read the bars",
    "at": "site/components/demand/Weather.tsx:128",
-   "new": "Grey: the growth the weather explains. Red: the rest. The black line is the give or take: a red bar that does not clear it tells nothing.",
+   "new": "Gray: the growth the weather explains. Red: the rest. The black line is the give or take: a red bar that does not clear it tells nothing.",
    "why": "Shorter; no 'half its black line'."
   },
   {
@@ -416,6 +423,7 @@
   "Not in the menu by itself, so 'menu' is empty: it is a view of Demand growth.",
   "The growth here (26.5 percent) and the growth in Growth by grid (27.2 percent) are both of Texas in 2025: one against three years, one against 2019. The line and the chart title say which; comparing both with the same year would be better still.",
   "'Summer's busiest hour ... heat explains all of the growth' is true of the Mid-Atlantic in 2025 (weather 8.6 percent, growth 7.7), the year the page opens on. If the year it opens on changes, the sentence must be checked.",
-  "The names of the grids in the chart are initials (ERCOT, PJM): use the place names."
+  "The names of the grids in the chart are initials (ERCOT, PJM): use the place names.",
+  "In 2025 four of the seven grids grew by more than the weather explains, not five: California's part is batteries charging (numbers review, C1003-87). Take the charging off before the sums."
  ]
 }

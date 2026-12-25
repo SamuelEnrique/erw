@@ -44,6 +44,7 @@ battery_customer,/battery/customer,D,What a battery saves a customer
 seller,/cost-of-power/seller,D,What a generator earns
 cost_of_power,/cost-of-power,D,What a datacenter pays
 cost_of_power_grids,/cost-of-power?view=grids,D,What a datacenter pays: grid by grid
+cost_of_power_allgrids,/cost-of-power?view=allgrids,D,What a datacenter pays: every grid on one page
 severance,/severance,D,Severance tax
 severance_lease,/severance?tab=lease,D,Severance tax for a lease
 impact,/impact,D,Local impact

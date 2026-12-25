@@ -28,8 +28,8 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. Every figure here can be traced to public data.",
-  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}, not adjusted for inflation. Every figure here can be traced to public data.",
+  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. This site is a Stanford student research project, built on public data.",
+  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}, not adjusted for inflation. This site is a Stanford student research project, built on public data.",
   "figures": [
    {
     "text": "32.6",
@@ -48,6 +48,13 @@
   "new": "Pick your own state, and see what homes there pay for electricity and what its power plants run on."
  },
  "controls": [
+  {
+   "where": "a small line of its own, under the sentence",
+   "today": "",
+   "at": "",
+   "new": "A Stanford student research project, built on public data",
+   "why": "Two of three readers asked who is behind the numbers; the title had just promised that they can be checked. The words are those of /terms."
+  },
   {
    "where": "above the title",
    "kind": "text",
@@ -109,8 +116,8 @@
    "kind": "hover",
    "today": "",
    "at": "",
-   "new": "The trade's name: {ERCOT four-hub average, CAISO SP15 or SPP North hub}",
-   "why": "New, for the reader from the trade, who cannot check a price without the name of its pricing point."
+   "new": "Market name: {ERCOT four-hub average, CAISO SP15 or SPP North hub}",
+   "why": "To two of three readers a trade is a deal."
   },
   {
    "where": "the strip: gas",
@@ -157,8 +164,8 @@
    "kind": "link",
    "today": "Each figure opens the price board, which holds every price with its moves.",
    "at": "site/app/page.tsx:74",
-   "new": "Press a price to see on the price board how it has moved.",
-   "why": "Says what to do and what comes of it."
+   "new": "Press a price to see how it has moved, or open the price board.",
+   "why": "The old order of the words read like a manual."
   },
   {
    "where": "under the strip",
@@ -269,24 +276,24 @@
    "kind": "text",
    "today": "What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices",
    "at": "site/app/page.tsx:122",
-   "new": "What a Texas battery could have earned per kilowatt of size, {month} to {month}",
-   "why": "A stranger asked: which model? A student asked whether the kilowatt is the battery's size or what it sold. Never 'at most': the method note (docs/methods/battery_earns_algorithm.md, 4.11) says a finer model earns about 9 percent more."
+   "new": "What a four-hour Texas battery could have taken in per kilowatt, before yearly costs",
+   "why": "'Earned' is profit to an investor, and what a kilowatt of battery takes in depends on its hours. 'Before yearly costs' is the battery page's own label for the same income. Not 'the most': the method note calls the figure optimistic but no upper bound (docs/methods/battery_earns_algorithm.md:527)."
   },
   {
    "where": "Economics: the same sentence goes on",
    "kind": "text",
    "today": "with perfect foresight of prices",
    "at": "site/app/page.tsx:122",
-   "new": "had every price been known in advance; our calculation from ERCOT's prices",
-   "why": "What 'perfect foresight' means, in the settled words, and whose figure it is: nobody published it."
+   "new": "{month} to {month}, had every price been known in advance; our calculation",
+   "why": "The months move here from the sentence before; the label under the figure had no room for them."
   },
   {
    "where": "Economics: on that figure",
    "kind": "hover",
    "today": "4-hour battery",
    "at": "site/app/page.tsx:122",
-   "new": "A four-hour battery, buying and selling power and standing by for the grid",
-   "why": "What the income is made of: an engineer asked whether reserves are in it. They are."
+   "new": "Runs four hours on one charge; paid for power sold and reserve kept ready",
+   "why": "'Four hours of what', and 'who pays for standing by', asked two of three."
   },
   {
    "where": "Grid: how its line begins",
@@ -333,8 +340,8 @@
    "kind": "text",
    "today": "ERCOT's demand at {time} UTC on {date}, the newest hour held.",
    "at": "site/app/page.tsx:128",
-   "new": "What most of Texas was using at {time} Texas time, {date} (EIA)",
-   "why": "ERCOT's grid is most of Texas, not all of it. 'Held' is ours. The hour is the newest EIA has, which can be two days old: its date is enough."
+   "new": "Power use on Texas's main grid, {time} Texas time, {date} (EIA)",
+   "why": "'Most of Texas' sounded like most Texans, and the word power was missing."
   },
   {
    "where": "Infrastructure: how its line begins",
@@ -389,8 +396,8 @@
    "kind": "text",
    "today": "Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory.",
    "at": "site/app/page.tsx:136",
-   "new": "What US batteries could deliver at once, by EIA's list of {month}",
-   "why": "One plain sentence for four qualifications. A few on the list stand idle, so 'could'."
+   "new": "What the large US batteries could deliver together, by EIA's list of {month}",
+   "why": "'At once' was read as 'right away'. EIA's monthly list has no home batteries in it."
   },
   {
    "where": "Analysis: how its line begins",
@@ -493,8 +500,8 @@
    "kind": "text",
    "today": "Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own.",
    "at": "site/app/page.tsx:139",
-   "new": "What large batteries on Texas's main grid could deliver at once (EIA)",
-   "why": "The figure stands beside the battery game. Three readers stopped at the joke that tied the two; the plain fact, with its source, does not need it."
+   "new": "What the large batteries on Texas's main grid could deliver together (EIA)",
+   "why": "As the US figure above it."
   },
   {
    "where": "at the foot; Data and methods is the link",
@@ -524,7 +531,7 @@
   },
   {
    "term": "spot price",
-   "means": "the price for delivery now"
+   "means": "the price for delivery within days, not at a later date"
   },
   {
    "term": "Henry Hub",
@@ -600,7 +607,7 @@
    "when": "always, one line in place of the empty prices of the strip",
    "today": "license needed",
    "at": "site/components/NoData.tsx:10",
-   "new": "New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and West have no such market.",
+   "new": "New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. We hold no prices for the Southeast and most of the West.",
    "why": "Half the strip read 'license needed' and looked broken. One line says it once, and it is complete: all three readers of the shorter one saw that the Mid-Atlantic was missing from it."
   },
   {
@@ -628,8 +635,8 @@
    "when": "a group's figure cannot be read",
    "today": "the table was read and holds no row for this figure",
    "at": "site/app/page.tsx:182",
-   "new": "No figure to show just now. The pages of this group are open all the same.",
-   "why": "Says what still works."
+   "new": "This figure is missing right now. The pages still work.",
+   "why": "'Open all the same' sounded like a notice on a shop door."
   },
   {
    "when": "the Digest's page is open while the Digest is paused (it stays shut, so this is not drawn)",
@@ -715,6 +722,8 @@
   "The title. Samuel chose today's line on 18 October 2026. It is kept, lightly mended, as the site's one-line description (shared.json), so the page may take the new title without losing it. Only 'citable' says something the new title leaves out.",
   "Hours: the page prints UTC today. The new words give the place's own time, so code must turn the hour and the date (six in the evening in Texas in winter is already tomorrow in UTC). Until it does, the words must say UTC.",
   "Games: an investor and a student would skip a group of that name and so miss the tour, the electric bill and the problem sets, which are not games. 'Learn' would fit all five. The name is Samuel's; ours to offer only.",
+  "The figure beside Games is the power of Texas's batteries: three of five figures on the page are about batteries and three about Texas, and two readers took the site for one about Texas batteries. A figure of the whole country would suit the group for newcomers better, such as natural gas's share of US electricity (41 percent, site/data/states/us.json). That is a choice of code.",
+  "All three wanted the price beside the percentage: '18.64 cents a kilowatt-hour in October 2026, 14.06 five years before' (the two figures of the line's own evidence). Two wanted the rise of all consumer prices beside it; we hold no such figure in a file of the site.",
   "The first instruction needs the States page open and the words 'Pick your own state' made a link. If States stays shut on the day: 'Press a price you know, such as natural gas, and see how it has moved.'",
   "In the new design (docs/design/front_spec.md on wip/c1001-front): the title goes in the left ear of the masthead, in place of today's line there. The sentence under the title is not needed at the top, where that design prints a finding of the week; it can open the index 'Inside the warehouse'. The first instruction goes under the Ask box or at the head of that index. The strip's names are for its price board, the group lines for the four heads of its index, the source line for its last section. The chart of the day has no place there.",
   "Each group's line names tools and links none of them: only the group's name is a link, and it opens the first page of its group. Every part should be a link. That would do more than any word here.",
@@ -722,7 +731,7 @@
   "The sentence on the Thesis Builder (site/app/page.tsx:164) should not be drawn to a visitor until that tool opens.",
   "'The deals behind them' (Infrastructure) is written for the day the Deals pages open. They stay shut on 4 January, so that part is not drawn until then.",
   "An investor wants two more links beside 'Pick your own state': 'What a datacenter pays for power' and 'What a large battery could earn'. On a phone they stand below six prices and a chart.",
-  "No reader could tell who is behind the site. The words of /terms beside the name would do it: 'Energy Research Warehouse, a Stanford student research project'. Samuel's to say.",
+  "Who is behind the site: the second sentence says it now, in the words of /terms ('a Stanford student research project'), since every reader of two rounds asked. If the line is cut to one sentence, the same words should stand beside the name at the top.",
   "A student asked how far back the figures go. The States page's prices begin in January 2001: 'monthly since 2001' could stand beside the link."
  ]
 }

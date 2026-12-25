@@ -551,7 +551,7 @@
    "kind": "column head",
    "today": "Net imports, MWh",
    "at": "site/app/network/Network.tsx:809",
-   "new": "Taken in, less what it sent back, MWh",
+   "new": "Taken in minus sent out, MWh",
    "why": "The figure is what came in less what went out: readers of the next tab took 'taken in' for all that came in. Below zero, it sent that neighbor more than it took."
   },
   {
@@ -575,7 +575,7 @@
    "kind": "column head",
    "today": "Net export, MW",
    "at": "site/components/grid/NetworkFigures.tsx:40",
-   "new": "Sent out less taken in, MW",
+   "new": "Sent out minus taken in, MW",
    "why": "The next tab counts the same thing the other way round, taken in less sent out. One of the two should turn (code)."
   },
   {
@@ -873,7 +873,7 @@
    "when": "the fold on suppliers' suppliers",
    "today": "These are physical flows over the ties, as each balancing authority reported them: not contracts, and not where the power was generated. A supplier's own suppliers are its net inflows over the same period; nothing says their power is the power passed on.",
    "at": "site/app/network/Network.tsx:776",
-   "new": "These are flows on the lines, not contracts. The second step shows where each supplier's own power came from in the same days. Nobody can say it was the same power that was passed on.",
+   "new": "These are flows on the lines, not contracts. The second step shows where each supplier's own power came from in the same days. EIA's figures do not say whether it was the same power that was passed on.",
    "why": "Kept in substance."
   },
   {

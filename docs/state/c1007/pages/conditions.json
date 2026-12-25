@@ -24,38 +24,42 @@
  "title": {
   "today": "Grid conditions",
   "at": "site/app/conditions/page.tsx:280",
-  "new": "What strained each US grid, day by day"
+  "new": "What strained US power grids, day by day"
  },
  "line": {
   "today": "Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis.",
   "at": "site/app/conditions/page.tsx:281",
-  "new": "On 6 September 2022 California used 51,104 MW, its most in eight years of records, with 13,216 MW of its power plants out of service or cut back.",
-  "template": "On {date} {place} used {peak} MW, its most in {years} years of records, with {missing} MW of its power plants out of service or cut back.",
+  "new": "On 6 September 2022 the grid that serves most of California averaged 51,104 MW over its busiest hour, the most of any hour since July 2018.",
+  "template": "On {date} the grid that serves {place} averaged {peak} MW over its busiest hour, the most of any hour since {first month}.",
   "figures": [
    {
     "text": "51,104",
     "file": "site/data/conditions/caiso.json",
-    "expr": "max(r[1] for r in d['daily'] if r[1] is not None)",
+    "expr": "max((r[1], r[0]) for r in d['daily'] if r[1] is not None)[0]",
     "raw": 51104.0,
     "date": "6 September 2022",
-    "date_expr": "[r[0] for r in d['daily'] if r[1] == max(q[1] for q in d['daily'] if q[1] is not None)][0]",
-    "how": "The highest of the daily peaks in the file, which runs from 1 July 2018 to 23 December 2026, eight years and a half. EIA's hourly count."
+    "date_expr": "max((r[1], r[0]) for r in d['daily'] if r[1] is not None)[1]",
+    "how": "EIA's demand, the average of an hour. The operator's own record of that day is 52,061 MW at one moment, 4:57 in the afternoon (CAISO, 2022 Statistics; docs/methods/events.md:449). On the middle day of all since July 2018 the busiest hour averaged 28,347 MW. The evening is before most of California's batteries, whose charging this count takes for demand."
    },
    {
-    "text": "13,216",
+    "text": "2018",
     "file": "site/data/conditions/caiso.json",
-    "expr": "[r[5] for r in d['daily'] if r[0] == '2022-09-06'][0]",
-    "raw": 13216.2,
+    "expr": "d['first_day'][:4]",
+    "raw": "2018",
     "date": "6 September 2022",
-    "date_expr": "[r[0] for r in d['daily'] if r[1] == max(q[1] for q in d['daily'] if q[1] is not None)][0]",
-    "how": "The most megawatts out in any hour of that day, column out_max. California's report counts plants out of service and plants running below their full power."
+    "date_expr": "max((r[1], r[0]) for r in d['daily'] if r[1] is not None)[1]",
+    "how": "The first day in the file is 1 July 2018."
    }
-  ]
+  ],
+  "names": {
+   "caiso": "most of California",
+   "ercot": "most of Texas"
+  }
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see that day hour by hour."
+  "new": "Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see each of its days hour by hour."
  },
  "controls": [
   {
@@ -63,7 +67,7 @@
    "kind": "browser title",
    "today": "Grid conditions",
    "at": "site/app/conditions/page.tsx:22",
-   "new": "Grid conditions: what strained each US grid",
+   "new": "Grid conditions: what strained US power grids",
    "why": "The menu name, then what it is."
   },
   {
@@ -183,32 +187,32 @@
    "kind": "row label",
    "today": "Highest peak demand",
    "at": "site/app/conditions/page.tsx:94",
-   "new": "Most power used in an hour",
-   "why": "'Highest peak' says it twice."
+   "new": "Highest demand in any hour",
+   "why": "'Highest peak' says it twice; 'most power used in an hour' was read as a day's total. The settled word is demand."
   },
   {
    "where": "the figures over the charts",
    "kind": "row label",
    "today": "Most megawatts out of service in an hour",
    "at": "site/app/conditions/page.tsx:95",
-   "new": "Most power plants out of service in an hour",
-   "why": "Megawatts of what. The unit follows the figure."
+   "new": "Highest amount out of service in any hour",
+   "why": "'Most power plants out of service' was read as a majority of them. In California: Highest amount out of service or cut back in any hour."
   },
   {
    "where": "the figures over the charts",
    "kind": "row label",
    "today": "Most constraint-hours in a day",
    "at": "site/app/conditions/page.tsx:96",
-   "new": "Most hours of full lines in a day, all lines added up",
-   "why": "'Constraint-hours' is trade."
+   "new": "Highest day of hours at the limit, all lines added up",
+   "why": "'Constraint-hours' is trade, and a day with hundreds of hours stopped two readers: the term is defined on hover."
   },
   {
    "where": "the figures over the charts, Texas",
    "kind": "row label",
    "today": "Most hours with the adder above zero, however small, in a day",
    "at": "site/app/conditions/page.tsx:97",
-   "new": "Most hours in a day with an extra price for scarcity",
-   "why": "'The adder' to what."
+   "new": "Most hours in a day with any extra price for scarcity, however small",
+   "why": "More than half of those hours came to less than 5 cents, so 'however small' belongs in the label, not in a note."
   },
   {
    "where": "the first chart",
@@ -224,7 +228,7 @@
    "today": "Out of service, MW",
    "at": "site/app/conditions/page.tsx:202",
    "new": "Power plants out of service, MW",
-   "why": "California's add: or cut back."
+   "why": "What is out of service. For California the title is: Power plants out of service or cut back, MW."
   },
   {
    "where": "the second chart",
@@ -239,16 +243,16 @@
    "kind": "chart title",
    "today": "Constraints binding (count) and the largest shadow price (USD/MWh)",
    "at": "site/app/conditions/page.tsx:207",
-   "new": "Lines at their limit, and what the tightest one cost",
-   "why": "Two trade words fewer. Lines: How many; The tightest, USD per megawatt-hour."
+   "new": "Lines at their limit; highest worth of one more megawatt, USD per megawatt-hour",
+   "why": "A shadow price is not what a line cost, nor a fall in the price of power. The same words as on Congestion, with the unit."
   },
   {
    "where": "the fourth chart, Texas",
    "kind": "chart title",
    "today": "Online reserve price adder, USD/MWh (hourly mean)",
    "at": "site/app/conditions/page.tsx:212",
-   "new": "The extra price Texas paid when power was scarce, USD per megawatt-hour",
-   "why": "What an adder is. It ended on 4 December 2025, so 'paid'."
+   "new": "The extra price Texas added when standby power ran low, USD per megawatt-hour",
+   "why": "What an adder is, and when it was added. It ended on 4 December 2025."
   },
   {
    "where": "the charts by day",
@@ -263,15 +267,15 @@
    "kind": "chart title",
    "today": "Out of service: the day's mean and highest hour, MW",
    "at": "site/app/conditions/page.tsx:224",
-   "new": "Power plants out of service, each day's average and worst hour, MW",
-   "why": "What is out of service."
+   "new": "Power plants out of service, each day's average and highest hour, MW",
+   "why": "What is out of service. For California: or cut back."
   },
   {
    "where": "the charts by day",
    "kind": "chart title",
    "today": "Constraint-hours a day",
    "at": "site/app/conditions/page.tsx:229",
-   "new": "Hours of full lines each day, all lines added up",
+   "new": "Each day's hours at the limit, all lines added up",
    "why": "Same words as above."
   },
   {
@@ -279,7 +283,7 @@
    "kind": "chart title",
    "today": "Hours the adder was above zero, however small, a day",
    "at": "site/app/conditions/page.tsx:234",
-   "new": "Hours each day with an extra price for scarcity",
+   "new": "Hours each day with any extra price for scarcity, however small",
    "why": "Same words as above."
   },
   {
@@ -318,7 +322,7 @@
  "terms": [
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "grid",
@@ -326,32 +330,32 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
    "term": "out of service",
-   "means": "power plants that cannot run, for repairs or after a breakdown"
+   "means": "power plant capacity that cannot be used; in California, plants cut back as well"
   },
   {
    "term": "line at its limit",
    "means": "a line or transformer carrying all the power it safely can"
   },
   {
-   "term": "what the tightest one cost",
-   "means": "how much cheaper the region's power would be with one more megawatt of room"
+   "term": "worth of one more megawatt",
+   "means": "the grid's saving that hour if the line carried one megawatt more (shadow price)"
   },
   {
    "term": "extra price for scarcity",
-   "means": "what Texas added to its price when standby power ran low"
+   "means": "what Texas added to its price as standby power ran low; often only cents"
   },
   {
    "term": "reserves",
-   "means": "standby power a grid operator pays for to keep the grid steady"
+   "means": "standby power, and fine adjustments, that a grid operator pays for"
   },
   {
    "term": "Flex Alert",
@@ -359,19 +363,47 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "hours at the limit",
+   "means": "added up over all lines: ten lines full for three hours make thirty"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
   }
  ],
  "messages": [
@@ -379,8 +411,22 @@
    "when": "under the title",
    "today": "The page shows what the operators and EIA published. It makes no estimate of its own and gives no advice.",
    "at": "site/app/conditions/page.tsx:282",
-   "new": "It shows what the grid operators and the federal energy statistics office published. It does not say how much spare power was left: no operator whose terms we can meet publishes that over time.",
-   "why": "The one thing a reader looks for and cannot find."
+   "new": "It shows what the grid operators and the federal energy statistics office published. It does not say how much spare power a grid had left, the best sign of how close it came to running short: we have found no history that we may show.",
+   "why": "The one thing a reader looks for and cannot find. All three stopped at 'no operator whose terms we can meet publishes that over time'."
+  },
+  {
+   "when": "under the line, always there",
+   "today": "",
+   "at": "",
+   "new": "For scale: on the middle day since {first month} the busiest hour averaged {median} MW, and at the highest hour {median out} MW of power plants were out of service or cut back.",
+   "why": "All three asked whether 51,104 and 13,216 MW were much. For California 28,347 and 15,975 (site/data/conditions/caiso.json), so on 6 September 2022 no more was out of service than on an ordinary day: it was demand that strained the grid. Needs code for the two medians."
+  },
+  {
+   "when": "the September 2022 heat wave, California",
+   "today": "",
+   "at": "",
+   "new": "The grid operator's own record for 6 September 2022 is 52,061 MW, at 4:57 in the afternoon. It is the highest single moment; ours is the average of an hour, so it is lower.",
+   "why": "Whoever knows the record thinks ours is wrong. docs/methods/events.md:449, from CAISO's 2022 Statistics."
   },
   {
    "when": "over the charts, which days are shown",
@@ -397,25 +443,32 @@
    "why": "Shorter."
   },
   {
+   "when": "California's demand, on hover",
+   "today": "",
+   "at": "",
+   "new": "Batteries charging are counted as demand here, so around noon California's stands above what its customers use.",
+   "why": "Numbers review, C1003-140 and C1003-51."
+  },
+  {
    "when": "the days chosen have no figure, though others do",
    "today": "no figure held from",
    "at": "site/app/conditions/page.tsx:86",
-   "new": "We have no figure from {date} to {date}. The last one is of {date}: pick that day, or an event from the menu.",
+   "new": "We have no figure from {date} to {date}. The latest is from {date}: pick that day, or an event from the menu.",
    "why": "What to do next."
   },
   {
    "when": "Texas's extra price for scarcity, after it ended",
    "today": "The adder ended because ERCOT changed how it prices scarcity, not because scarcity ended",
    "at": "site/app/conditions/page.tsx:80",
-   "new": "Texas stopped adding this price on 4 December 2025, when it changed how scarcity enters the price of power. Scarcity itself did not end. Pick a day before then to see it.",
-   "why": "Kept, without the market's own words."
+   "new": "Texas stopped adding this price on 4 December 2025. Since then scarcity raises the price of power itself, so there is no separate figure to draw. Pick a day before then to see it.",
+   "why": "What replaced it, in place of 'scarcity itself did not end', which two readers called a sermon."
   },
   {
    "when": "on the lines at their limit",
    "today": "The count is of (constraint, contingency) pairs as the operator lists them",
    "at": "site/app/conditions/page.tsx:45",
-   "new": "A line can be listed more than once in an hour, once for each breakdown the operator plans for. So the count can be higher than the number of lines.",
-   "why": "'Contingency' explained."
+   "new": "A line can be listed more than once in an hour, once for each possible failure the operator guards against, such as the loss of a line nearby. So the count can be higher than the number of lines.",
+   "why": "'Breakdown the operator plans for' was read as a planned outage. Engineers say contingency."
   },
   {
    "when": "on California's plants out of service",
@@ -429,14 +482,14 @@
    "today": "An hour counts when the adder's hourly mean is above zero, however small",
    "at": "site/app/conditions/page.tsx:102",
    "new": "An hour counts whatever the size of the extra price. More than half of those hours came to less than 5 cents a megawatt-hour, and show as zero on the chart.",
-   "why": "Kept, shorter."
+   "why": "Kept, shorter. The page also gives the median as 1.6 cents; from July 2018 it is 2.3 (numbers review, C1003-143)."
   },
   {
    "when": "above the table of warnings",
    "today": "Each row is one notice, region and day it covers, as the operator lists it",
    "at": "site/app/conditions/page.tsx:37",
-   "new": "A warning that covers three days stands on three rows, and one issued again is listed again. Texas's rows include the notices that end a warning.",
-   "why": "Kept in substance."
+   "new": "A warning that covers three days has three lines, one for each day. Texas's list also has the notices that end a warning.",
+   "why": "One line for each warning would need no note (code)."
   },
   {
    "when": "no warning in the days chosen",
@@ -449,29 +502,29 @@
    "when": "a chart we cannot draw, no open source",
    "today": "Out of service: source needed",
    "at": "site/app/conditions/page.tsx:50",
-   "new": "We have no figure for Texas's {what}: its operator publishes it only where automated reading is not allowed.",
-   "why": "The reason in the line, since a phone has no hover."
+   "new": "Texas's grid operator publishes its {what} where automated reading is not allowed, or through an account we do not have. So we do not show it.",
+   "why": "It is not a missing figure: it is published. The file gives both reasons (site/data/conditions/ercot.json)."
   },
   {
    "when": "a chart we cannot draw, the operator's permission is needed",
    "today": "is drawn blank with the reason on hover",
    "at": "site/app/conditions/page.tsx:282",
-   "new": "We need a license: this operator's written permission is needed before its {what} can be shown.",
+   "new": "This operator's written permission is needed before its {what} can be shown, and we do not have it yet.",
    "why": "One line for the grids of New York, New England and the Mid-Atlantic, not four."
   },
   {
    "when": "a chart we cannot draw, the Midwest",
    "today": "is drawn blank with the reason on hover",
    "at": "site/app/conditions/page.tsx:282",
-   "new": "Not shown while we review MISO's terms.",
-   "why": "The settled words."
+   "new": "Not shown while we review MISO's terms; MISO runs this grid.",
+   "why": "The settled words, and who MISO is."
   },
   {
    "when": "a chart that does not exist for a grid",
    "today": "Scarcity adder",
    "at": "site/app/conditions/page.tsx:50",
-   "new": "{place} publishes no extra price for scarcity.",
-   "why": "California and the central plains."
+   "new": "{place} has no separate price for scarcity: what scarcity adds is already in its price of power.",
+   "why": "California and the central plains. The older words let a reader conclude that only Texas prices scarcity."
   },
   {
    "when": "at the foot, on downloads",
@@ -549,8 +602,11 @@
  },
  "doubts": [
   "The title says 'what strained', not 'how close to running short': the page has no figure for the spare power left, the one thing that would answer the visitor's question outright.",
-  "On another grid than California the line loses its second half: On {date} {place} used {peak} MW, its most in {years} years of records, against {forecast} MW forecast the day before. California's own count of that day is somewhat higher than EIA's.",
+  "Do not open on California as it stands (numbers review, C1003-140): its demand counts batteries charging, and the first figure a visitor meets, a peak of 31,755 MW, should be 28,798. Open on Texas, or take California's own demand.",
   "The names of the events and the reasons for a blank chart are written by the data machine into site/data/conditions: the words above have to go in there, or be swapped in the page.",
+  "The older line set 13,216 MW out of service beside the peak. That is an ordinary September figure, so it is gone. Whether the lights stayed on that day our files do not say; a reader wants to know, and a person can add it with its source.",
+  "No figure of the central plains' demand may be quoted: EIA repeats one value for days (C1003-141). Some of California's limits had no price: 215 constraint-hours, not 236 (C1003-142). On 32 days the highest hour is drawn with hours missing (C1003-144).",
+  "An engineer says Texas's operator offers its outages and full lines through a public interface: the key for it has not been made (a ruling of 6 November). His to decide.",
   "The table 'What we can show for each grid' is mostly empty for five of the seven. It should close behind a fold at the foot."
  ]
 }

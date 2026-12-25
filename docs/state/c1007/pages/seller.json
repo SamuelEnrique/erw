@@ -545,7 +545,7 @@
    "kind": "note",
    "today": "Computed on this device. Nothing you paste or upload is sent or stored.",
    "at": "site/app/cost-of-power/seller/SellerProfile.tsx:103",
-   "new": "Worked out on your own device. Nothing you put here is sent or kept.",
+   "new": "Worked out on your own device. Nothing you put here is sent or stored.",
    "why": "'Computed on this device' could mean ours."
   },
   {

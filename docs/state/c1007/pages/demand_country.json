@@ -298,7 +298,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "gigawatt-hour (GWh)",
@@ -306,7 +306,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -329,6 +329,13 @@
    "at": "site/components/demand/Country.tsx:143",
    "new": "{place} used {percent} percent more electricity in {year} than in 2019. Its busiest hour grew {percent} percent, to {mw} MW. A hot or a cold year moves both.",
    "why": "Same words as in Growth by grid."
+  },
+  {
+   "when": "California chosen, the region or its main grid",
+   "today": "",
+   "at": "",
+   "new": "Batteries charging are counted as demand in California, and they are what makes its use seem to grow since 2019.",
+   "why": "Numbers review, C1003-87: without the charging the state's main grid shows no growth in any year."
   },
   {
    "when": "a place whose record does not reach back to the whole of 2019, such as Florida",
@@ -481,6 +488,9 @@
   "The page opens on Tennessee and the Carolinas; opened on the Southwest and New York it would show the line's own two figures without a click.",
   "'From Arizona to El Paso' is my gloss on EIA's region Southwest, taken from the utilities in it (Arizona Public Service, Salt River Project, Tucson, New Mexico, El Paso).",
   "Local grids hold bigger swings (Arizona Public Service 31.0 percent more, Los Angeles 7.9 percent less), but a change in what a utility reports can make them, so the line stays with regions.",
-  "'Has customers' for 'Files demand' is true of every local grid but the plants-only ones; an agency that sells wholesale only would be the exception."
+  "'Has customers' for 'Files demand' is true of every local grid but the plants-only ones; an agency that sells wholesale only would be the exception.",
+  "California's growth is batteries charging (numbers review, C1003-87).",
+  "The sentence that Tennessee's operator missed the peak of the lockdown by 50.26 percent rests on one bad hour; 1.77 is right (C1003-92). No word here repeats it.",
+  "The three coldest days listed leave out the coldest, 23 December 2022 in Tennessee (C1003-93): name the days left out."
  ]
 }

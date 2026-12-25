@@ -20,15 +20,15 @@
  "line": {
   "today": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
   "at": "site/app/privacy/page.tsx:27",
-  "new": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
-  "template": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
+  "new": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. We count ourselves how its pages are used, in a way that cannot follow a person.",
+  "template": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. We count ourselves how its pages are used, in a way that cannot follow a person.",
   "figures": [],
-  "no_file": "A promise, kept word for word: tests hold the code to it."
+  "no_file": "A promise. The first sentence is kept word for word, for tests hold the code to it; the second is the page's own next sentence ('It counts how its tools are used, in a way that cannot follow a person') in plain words."
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Read Usage counts: it lists the five things recorded when you open a page, and there are no others."
+  "new": "Read the five things we write down: the page, its name, one of four actions, the day, and a one-day code for your browser."
  },
  "controls": [
   {
@@ -44,48 +44,48 @@
    "kind": "heading",
    "today": "Usage counts",
    "at": "site/app/privacy/page.tsx:32",
-   "new": "Usage counts",
-   "why": "Kept: other sentences of the page point to it by name."
+   "new": "The five things we write down when you use a page",
+   "why": "'Usage' is the power through a meter to an engineer. All three went looking for the five things, and found 'no others' denied by the headings below."
   },
   {
    "where": "the second section",
    "kind": "heading",
    "today": "Cookies and browser storage",
    "at": "site/app/privacy/page.tsx:66",
-   "new": "Cookies and browser storage",
-   "why": "Kept, for the same reason."
+   "new": "Cookies, and what the battery game keeps in your browser",
+   "why": "'Browser storage' was not known; only the battery game uses it (site/app/privacy/page.tsx, 'Cookies and browser storage')."
   },
   {
    "where": "the third section",
    "kind": "heading",
    "today": "Limits on requests",
    "at": "site/app/privacy/page.tsx:86",
-   "new": "Limits on requests",
-   "why": "Kept."
+   "new": "How many questions and downloads one visitor may make",
+   "why": "On a privacy page a request is a person asking to see what is kept on him."
   },
   {
    "where": "the fourth section",
    "kind": "heading",
    "today": "What else the site stores",
    "at": "site/app/privacy/page.tsx:95",
-   "new": "What else the site stores",
-   "why": "Kept."
+   "new": "What else we keep, if you write, sign up or play",
+   "why": "Says when it applies to the reader."
   },
   {
    "where": "the last section",
    "kind": "heading",
    "today": "Other parties",
    "at": "site/app/privacy/page.tsx:105",
-   "new": "The companies we rely on",
-   "why": "As on Terms."
+   "new": "The companies that help run this site",
+   "why": "'Rely on' could be suppliers of figures, or of money."
   },
   {
    "where": "under the first section",
    "kind": "link",
    "today": "the usage counts method note",
    "at": "site/app/privacy/page.tsx:63",
-   "new": "how the daily code is made, step by step",
-   "why": "Says what is behind the link."
+   "new": "how your browser's one-day code is made, step by step",
+   "why": "'Daily code' was taken for a password by all three."
   }
  ],
  "terms": [

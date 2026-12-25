@@ -269,15 +269,15 @@
    "kind": "headline",
    "today": "Net import",
    "at": "site/components/grid/NowView.tsx:120",
-   "new": "Taken in from its neighbors, less what it sent out",
-   "why": "Net import is a trade word; 'less what it sent out' says the same. The figure stays positive, because the label turns with it."
+   "new": "Taken in from its neighbors, minus what it sent out",
+   "why": "Net import is a trade word; 'minus what it sent out' says the same. The figure stays positive, because the label turns with it."
   },
   {
    "where": "beside the first figure, for a grid",
    "kind": "headline",
    "today": "Net export",
    "at": "site/components/grid/NowView.tsx:120",
-   "new": "Sent out to its neighbors, less what it took in",
+   "new": "Sent out to its neighbors, minus what it took in",
    "why": "As above."
   },
   {
@@ -464,7 +464,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",

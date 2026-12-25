@@ -23,8 +23,8 @@
  "line": {
   "today": "Electricity sold to homes, businesses, industry and transport in every state, monthly, from EIA's monthly survey of utilities and retail sellers (Form EIA-861M).",
   "at": "site/app/consumption/view.tsx:96",
-  "new": "Businesses in Nebraska bought 20.0 percent more electricity in the twelve months to October 2026 than in the twelve before, against 4.2 percent across the country.",
-  "template": "Businesses in {state} bought {percent} percent more electricity in the twelve months to {month year} than in the twelve before, against {nation} percent across the country.",
+  "new": "Businesses in Nebraska bought 20.0 percent more electricity in the twelve months to October 2026 than in the twelve before, against 4.2 percent for all US businesses.",
+  "template": "Businesses in {state} bought {percent} percent more electricity in the twelve months to {month year} than in the twelve before, against {nation} percent for all US businesses.",
   "figures": [
    {
     "text": "20.0 percent",
@@ -192,15 +192,15 @@
  "terms": [
   {
    "term": "homes",
-   "means": "customers billed as households; the trade says residential"
+   "means": "customers billed as households; utilities say residential"
   },
   {
    "term": "businesses",
-   "means": "shops, offices, schools, hospitals and the like; the trade says commercial"
+   "means": "shops, offices, schools, hospitals and the like; utilities say commercial"
   },
   {
    "term": "industry",
-   "means": "factories, mines, farms and building sites; the trade says industrial"
+   "means": "factories, mines, farms and building sites; utilities say industrial"
   },
   {
    "term": "trains",
@@ -221,7 +221,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "we have no figure",
@@ -254,8 +254,8 @@
    "when": "under the two tables of ten",
    "today": "States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months, so a small base does not lead.",
    "at": "site/app/consumption/view.tsx:155",
-   "new": "Only states that sold a million MWh or more to that kind of customer are ranked. Utilities decide who counts as a business and who as industry, and move some between them: read both tables.",
-   "why": "The two cautions that change how a figure is read."
+   "new": "Only states that sold a million MWh or more to that kind of customer are ranked. Utilities decide who counts as a business and who as industry, and move some between them: a jump in one table can be a move out of the other.",
+   "why": "The two cautions that change how a figure is read. Oregon's industry, first of its list today, is such a move (numbers review, C1003-91)."
   },
   {
    "when": "under the two tables of ten, on the newest months",
@@ -265,7 +265,7 @@
    "why": "Kept, shorter."
   },
   {
-   "when": "a state without twelve whole months",
+   "when": "a state, or one kind of customer in it, without twelve whole months",
    "today": "no data",
    "at": "site/app/consumption/view.tsx:177",
    "new": "EIA left out {month year}",
@@ -289,8 +289,8 @@
    "when": "under the table of all energy",
    "today": "A sector's total energy consumed holds its share of the electrical system's losses in making and delivering the power it buys",
    "at": "site/app/consumption/view.tsx:250",
-   "new": "All energy includes what power plants and power lines lose in making and delivering the electricity these customers buy. These figures come out some months after the sales above.",
-   "why": "Kept, plainer."
+   "new": "All energy includes what power plants and power lines lose in making and delivering the electricity these customers buy. These figures end in {month year}, the sales above in {month year}.",
+   "why": "Kept, plainer. How far the one lags the other changes, so both months are printed (numbers review, C1003-94)."
   },
   {
    "when": "the sales did not load",
@@ -358,6 +358,7 @@
   "Not in the menu by itself, so 'menu' is empty.",
   "The page has nothing to press: 'first' says what to look at. A menu of states would serve it better than a table of fifty rows.",
   "Why Nebraska's businesses buy so much more is not in the source, so the page must not say datacenters.",
-  "Industry in EIA's sense includes farms and building sites; 'Factories' would be shorter and wrong."
+  "Industry in EIA's sense includes farms and building sites; 'Factories' would be shorter and wrong.",
+  "Oregon's 17.3 percent, first of the industrial list, is a change of billing class and not growth; so are Texas's and South Dakota's businesses (numbers review, C1003-91). Rank both classes together; no word here points to them."
  ]
 }

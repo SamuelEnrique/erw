@@ -201,7 +201,7 @@
  "terms": [
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
@@ -229,7 +229,7 @@
   },
   {
    "term": "zone",
-   "means": "an area whose utilities pay one average price; hubs are for trading"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "grid operator",

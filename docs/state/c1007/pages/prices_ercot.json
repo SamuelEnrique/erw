@@ -90,8 +90,8 @@
    "kind": "link",
    "today": "Ask ERCOT about this view",
    "at": "site/components/AskErcotLink.tsx:17",
-   "new": "Ask a question about these prices",
-   "why": "'Ask ERCOT' reads as writing to the grid operator. It also lay on top of the line below it on 22 December."
+   "new": "Ask about these Texas prices",
+   "why": "'Ask ERCOT' is the grid operator's name, and the box is ours."
   },
   {
    "where": "under the title",
@@ -293,7 +293,7 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
@@ -338,6 +338,13 @@
    "at": "site/app/explorer/ercot-peak-premium/view.tsx:28",
    "new": "Prices counted up to {time} on {date}, US Central time.",
    "why": "It printed the line of a file: 2026-12-20T05:45:00Z."
+  },
+  {
+   "when": "the hover of Ask about these Texas prices",
+   "today": "",
+   "at": "",
+   "new": "An AI model answers from our data and shows where each figure comes from.",
+   "why": "Whoever answers a question box is named."
   },
   {
    "when": "one figure is missing for the place and year chosen",
@@ -485,6 +492,8 @@
   "This tab and /explore/ercot-peak-premium draw the same two tables for the same six places. One of them would do; the other page compares two years and is the better one.",
   "The yearly chart does not draw the evening against the early afternoon, which the title promises. That figure is in the same table, for every year.",
   "C1003-97: for the West Texas hub the page's December stops three days early (28.475 and 14.05, where 28.74 and 14.40 are right). The year 2025 is not touched; the mend is code.",
-  "'Evening' starts at 4 pm. In a Texas summer that is afternoon; the hours stand in the line and beside the word everywhere."
+  "'Evening' starts at 4 pm. In a Texas summer that is afternoon; the hours stand in the line and beside the word everywhere.",
+  "Once 2026 is over the line must be filled from its template with the newest full year.",
+  "Two rules changed inside the years shown: the highest price allowed fell from USD 9,000 to 5,000 per megawatt-hour in 2022, and a new real-time market began on 5 December 2025 (C1003-136). One sentence with both dates belongs under the chart by year, once ERCOT's notices are read."
  ]
 }

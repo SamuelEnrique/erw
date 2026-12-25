@@ -665,6 +665,13 @@
    "today": "The method document docs/methods/resources.md was not in the repository when this page was built.",
    "at": "site/app/resources/view.tsx:122",
    "new": "The longer note is missing here. It stands in the list of methods, under Resources."
+  },
+  {
+   "when": "the box for datacenters, whose list may not be shown",
+   "today": "not read",
+   "at": "site/app/resources/ResourceMap.tsx:801",
+   "new": "not shown without their publishers' permission",
+   "why": "Row C1003-151: 'not read' says that something broke. The other layers keep 'did not arrive'."
   }
  ],
  "uses": [

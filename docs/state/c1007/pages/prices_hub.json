@@ -260,7 +260,7 @@
   },
   {
    "term": "zone",
-   "means": "an area whose utilities pay one average price; hubs are for trading"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "ERCOT",
@@ -284,7 +284,7 @@
   },
   {
    "term": "peak hours",
-   "means": "6 a.m. to 10 p.m. on working days; in California, Saturdays too"
+   "means": "6 a.m. to 10 p.m. on working days; California's market adds Saturdays"
   },
   {
    "term": "off-peak hours",
@@ -361,8 +361,8 @@
    "when": "always, under the table",
    "today": "Min, mean and max of every interval held from 30 days before the page was drawn, USD/MWh, computed on this page from the rows charted above.",
    "at": "site/app/prices/[entity]/page.tsx:213",
-   "new": "USD per megawatt-hour, over the last 30 days. The day-ahead price is set a day early, so its row can end a day later than the real-time one.",
-   "why": "Three sentences made into two, with the reason."
+   "new": "USD per megawatt-hour, over the last 30 days. The day-ahead price is set a day early, so its row can end a day or two later than the real-time one.",
+   "why": "The review: 24 hours as a rule, 48 at most (C1003-136)."
   },
   {
    "when": "two places with no full hour in common",

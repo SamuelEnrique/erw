@@ -28,8 +28,8 @@
  "line": {
   "today": "When there is more wind and sun than the grid can take, the operator turns plants down: curtailment. Wind and solar output that could have been produced and was not, by day, month and hour, at CAISO and SPP since 2014 and at ERCOT for the days held; where power is priced near nothing, by hub and zone; and what the curtailed energy was worth.",
   "at": "site/app/curtailment/page.tsx:253",
-  "new": "California left unused 6.52 percent of the electricity its wind and solar plants could have made from January to October 2026, a year's supply for about half a million homes.",
-  "template": "California left unused {share} percent of the electricity its wind and solar plants could have made from {first_month} to {last_month}, a year's supply for about {homes} homes.",
+  "new": "California left unused 6.52 percent of the electricity its wind and solar plants could have made from January to October 2026, a year's supply for about half a million US homes.",
+  "template": "California left unused {share} percent of the electricity its wind and solar plants could have made from {first_month} to {last_month}, a year's supply for about {homes} US homes.",
   "figures": [
    {
     "text": "6.52",
@@ -45,7 +45,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Press See that month, under Highest month on record: the charts show which hours went unused and why."
+  "new": "Press See the record month: the charts show at what hours electricity went unused, and why."
  },
  "controls": [
   {
@@ -157,8 +157,8 @@
    "kind": "label",
    "today": "Battery",
    "at": "site/app/curtailment/page.tsx:278",
-   "new": "A battery that lasts",
-   "why": "With its options, 2 hours, 4 hours and 8 hours, it reads as one phrase."
+   "new": "Hours the battery lasts",
+   "why": "Alone, the old words were a slogan for flashlight batteries."
   },
   {
    "where": "the cards, California",
@@ -197,8 +197,8 @@
    "kind": "note",
    "today": "System-wide oversupply: {x} MWh.",
    "at": "site/app/curtailment/page.tsx:315",
-   "new": "Because there was too much for the whole state: {x} MWh",
-   "why": "As above."
+   "new": "Because the whole grid had too much: {x} MWh",
+   "why": "The operator runs most of California's grid and not the whole state."
   },
   {
    "where": "the cards, the share",
@@ -213,8 +213,8 @@
    "kind": "note",
    "today": "Curtailed over curtailed plus CAISO's own wind and solar output, the 10 months of 2026 with a share.",
    "at": "site/app/curtailment/page.tsx:319",
-   "new": "Out of all that was made and all that could have been",
-   "why": "A percent of what, in eleven words."
+   "new": "Out of what was made plus what was left unused",
+   "why": "What could have been made already holds what was made: the old words counted it twice."
   },
   {
    "where": "the cards",
@@ -229,24 +229,24 @@
    "kind": "link",
    "today": "Open that month",
    "at": "site/app/curtailment/page.tsx:320",
-   "new": "See that month",
-   "why": "A visitor sees a month; a program opens it."
+   "new": "See the record month",
+   "why": "The first thing to press must be found by its name alone."
   },
   {
    "where": "the cards",
    "kind": "label",
    "today": "Hours under USD 5, SP15",
    "at": "site/app/curtailment/page.tsx:321",
-   "new": "Hours when power cost under USD 5, {Southern California}",
-   "why": "Under USD 5 of what, and where. SP15 is a code."
+   "new": "Hours when wholesale power cost under USD 5 a megawatt-hour, {Southern California}",
+   "why": "Five dollars for how much, asked all three readers."
   },
   {
    "where": "the cards, under Hours when power cost under USD 5",
    "kind": "link",
    "today": "Where free energy is",
    "at": "site/app/curtailment/page.tsx:322",
-   "new": "Where power costs next to nothing",
-   "why": "'Free energy' has another meaning, and this power is cheap, not free."
+   "new": "Where the wholesale price falls close to zero",
+   "why": "A home's bill in California is far from nothing: it is the wholesale price."
   },
   {
    "where": "the cards, the central plains",
@@ -389,8 +389,8 @@
    "kind": "key",
    "today": "System-wide oversupply",
    "at": "site/lib/curtailmentv2.ts:16",
-   "new": "Too much for the whole state",
-   "why": "Its hover becomes: more electricity than the state could use or send to its neighbors."
+   "new": "Too much for the whole grid",
+   "why": "The operator runs most of California's grid and not the whole state."
   },
   {
    "where": "the fourth section, the key and the table",
@@ -405,8 +405,8 @@
    "kind": "table head",
    "today": "From 2026, CAISO also says how",
    "at": "site/app/curtailment/page.tsx:196",
-   "new": "How plants were stopped, told since 2026",
-   "why": "How what?"
+   "new": "How plants were turned down, as the grid operator reports since 2026",
+   "why": "'Told' by whom, to whom? And most plants were turned down, not stopped."
   },
   {
    "where": "the fourth section, the second table, first row",
@@ -421,16 +421,16 @@
    "kind": "row",
    "today": "Self-schedule cuts",
    "at": "site/lib/curtailmentv2.ts:21",
-   "new": "The plant meant to run at any price, and was cut back",
-   "why": "What a self-schedule is."
+   "new": "The plant offered to run at any price, and the market cut it back",
+   "why": "Cut back by whom, asked a reader."
   },
   {
    "where": "the fourth section, the second table, third row",
    "kind": "row",
    "today": "Operator instructions",
    "at": "site/lib/curtailmentv2.ts:22",
-   "new": "The grid operator told the plant to stop",
-   "why": "Today the row says its name twice and explains nothing."
+   "new": "The grid operator told the plant to make less, by direct order",
+   "why": "So that it differs from the row above, which the market does by itself."
   },
   {
    "where": "the fifth section, California",
@@ -461,8 +461,8 @@
    "kind": "label",
    "today": "Curtailed while they charged",
    "at": "site/app/curtailment/page.tsx:209",
-   "new": "Share left unused while batteries were charging",
-   "why": "It is a percent, and the label did not say so."
+   "new": "Of the unused electricity, the part that fell while batteries were charging",
+   "why": "At the top the share is of all that could have been made; here it is of the unused part only."
   },
   {
    "where": "the fifth section, the chart's key",
@@ -477,8 +477,8 @@
    "kind": "heading",
    "today": "Below the system: local and system curtailment",
    "at": "site/app/curtailment/BelowSystem.tsx:28",
-   "new": "Full lines, or too much for the state: month and hour",
-   "why": "'Below the system' is the builder's phrase. The table heads Local and System take the key's words."
+   "new": "Full lines, or too much for the grid: month and hour",
+   "why": "The operator runs most of California's grid and not the whole state."
   },
   {
    "where": "the sixth section, the first table's last head",
@@ -517,8 +517,8 @@
    "kind": "chart title",
    "today": "Below and above the limit, by hour of the day, MWh over the whole days held",
    "at": "site/app/curtailment/Sections.tsx:361",
-   "new": "Made less or more than they said they could, by hour, MWh",
-   "why": "As above."
+   "new": "Below and above what plants said they could keep up, by hour, MWh",
+   "why": "A plant reports what it can keep up, not the most it can ever make."
   },
   {
    "where": "the Texas section, the table by day",
@@ -533,16 +533,16 @@
    "kind": "heading",
    "today": "Where free energy is",
    "at": "site/app/curtailment/Sections.tsx:65",
-   "new": "Where power costs next to nothing",
-   "why": "In step with the link that leads here."
+   "new": "Where the wholesale price falls close to zero",
+   "why": "As on the card that leads here."
   },
   {
    "where": "the section on cheap power, the first card",
    "kind": "label",
    "today": "Most hours under USD 5, last twelve months",
    "at": "site/app/curtailment/Sections.tsx:79",
-   "new": "Place with the most hours under USD 5, twelve months",
-   "why": "Most of what. The second card says the month by name."
+   "new": "Place with the most hours under USD 5 a megawatt-hour, twelve months",
+   "why": "Five dollars for how much, asked all three readers."
   },
   {
    "where": "the section on cheap power, the last two cards",
@@ -557,8 +557,8 @@
    "kind": "heading",
    "today": "CAISO: its hubs and zones, shaded by their hours under USD 5",
    "at": "site/app/curtailment/Sections.tsx:89",
-   "new": "{California}: the darker the tile, the more hours under USD 5",
-   "why": "Says how to read the color."
+   "new": "{California}: the darker the tile, the more hours under USD 5 a megawatt-hour",
+   "why": "Five dollars for how much, asked all three readers."
   },
   {
    "where": "above the tiles",
@@ -589,8 +589,8 @@
    "kind": "chart title",
    "today": "SP15: hours under USD 5, by hour of the day and month",
    "at": "site/app/curtailment/Sections.tsx:118",
-   "new": "{Southern California}: when power cost under USD 5, by hour and month",
-   "why": "The name, and 'when'."
+   "new": "{Southern California}: when power cost under USD 5 a megawatt-hour, by hour and month",
+   "why": "Five dollars for how much, asked all three readers."
   },
   {
    "where": "the table of places, the first head",
@@ -637,16 +637,16 @@
    "kind": "label",
    "today": "Curtailed in hours priced below zero",
    "at": "site/app/curtailment/Sections.tsx:253",
-   "new": "Share left unused in hours priced below zero",
-   "why": "It is a percent."
+   "new": "Of the unused electricity, the part that fell in hours priced below zero",
+   "why": "At the top the share is of all that could have been made; here it is of the unused part only."
   },
   {
    "where": "the section on worth, the third card",
    "kind": "label",
    "today": "A flat load in those hours paid",
    "at": "site/app/curtailment/Sections.tsx:255",
-   "new": "What a steady buyer would have paid in those hours",
-   "why": "'Flat load' is a customer who uses the same amount every hour."
+   "new": "Average price in the hours with electricity left unused",
+   "why": "It is a plain average of those hours' prices: no reader could say why a steady buyer stood on the card."
   },
   {
    "where": "the section on worth, the chart's title",
@@ -657,6 +657,14 @@
    "why": "In step with the heading."
   },
   {
+   "where": "the section on worth, the table by place, two heads",
+   "kind": "table head",
+   "today": "A flat load in those hours, USD per MWh",
+   "at": "site/app/curtailment/Sections.tsx:205",
+   "new": "Average price in the hours with unused electricity, USD per MWh",
+   "why": "As on the card above; the head beside it, In all hours, becomes Average price in all hours."
+  },
+  {
    "where": "the section on worth, the battery part",
    "kind": "heading",
    "today": "A battery of 4 hours, against what the fleet charged",
@@ -665,12 +673,52 @@
    "why": "'The fleet' is all of California's batteries together."
   },
   {
+   "where": "the battery part, the first card",
+   "kind": "label",
+   "today": "A 4-hour battery could have taken in, 2026",
+   "at": "site/app/curtailment/Sections.tsx:270",
+   "new": "What a {4}-hour battery could have taken in, {2026}",
+   "why": "Goes with the two cards beside it."
+  },
+  {
+   "where": "the battery part, the second card",
+   "kind": "label",
+   "today": "The fleet charged in the curtailed hours",
+   "at": "site/app/curtailment/Sections.tsx:272",
+   "new": "What California's batteries did take in, in hours with unused electricity",
+   "why": "'Fleet' and 'charged' are the trade's words; the third card leans on this one."
+  },
+  {
    "where": "the battery part, the third card",
    "kind": "label",
    "today": "What a 4-hour fleet could have absorbed, as a share of that",
    "at": "site/app/curtailment/Sections.tsx:274",
-   "new": "The unused electricity {4}-hour batteries could have caught, as a share of that",
-   "why": "The stranger compared the two amounts and thought one was wrong. Batteries charge from the grid too, not only from what goes unused."
+   "new": "What {4}-hour batteries could have caught, in percent of what batteries took in",
+   "why": "'As a share of that' pointed at the card beside it: it is the share of what the batteries took in during those hours."
+  },
+  {
+   "where": "the battery part, the chart's title",
+   "kind": "chart title",
+   "today": "By month: curtailed, what a 4-hour fleet could have absorbed, and what the fleet charged",
+   "at": "site/app/curtailment/Sections.tsx:277",
+   "new": "Left unused, what {4}-hour batteries could have caught, and what batteries took in",
+   "why": "The words of the three cards above it."
+  },
+  {
+   "where": "the battery part, the table's third head",
+   "kind": "table head",
+   "today": "A fleet that size, MWh",
+   "at": "site/app/curtailment/Sections.tsx:287",
+   "new": "As many as California has, MWh",
+   "why": "'That size' pointed at nothing."
+  },
+  {
+   "where": "the battery part, the table's last head",
+   "kind": "table head",
+   "today": "As a share, percent",
+   "at": "site/app/curtailment/Sections.tsx:287",
+   "new": "Could have caught, in percent of what they did take in",
+   "why": "A share of what?"
   },
   {
    "where": "the battery part, above the last table",
@@ -732,7 +780,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "grid",
@@ -792,7 +840,7 @@
   },
   {
    "term": "price below zero",
-   "means": "a time when sellers pay to have their electricity taken"
+   "means": "sellers pay to have power taken, often when wind and sun make too much"
   },
   {
    "term": "hub",
@@ -800,11 +848,7 @@
   },
   {
    "term": "zone",
-   "means": "an area whose utilities pay one average price; hubs are for trading"
-  },
-  {
-   "term": "steady buyer",
-   "means": "a customer who uses the same amount of power in every hour"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "charging",
@@ -816,7 +860,7 @@
   },
   {
    "term": "what plants said they could make",
-   "means": "the most each plant reports to the Texas grid operator, hour by hour"
+   "means": "the most each plant reports it can keep up, hour by hour"
   },
   {
    "term": "terawatt-hour (TWh)",
@@ -835,15 +879,15 @@
    "when": "always, the large sentence, California",
    "today": "In 2026, January to November, California curtailed {x} MWh of solar and {y} MWh of wind, 6.52 percent of its available wind and solar output, more in the hour from 14:00 than in any other.",
    "at": "site/app/curtailment/page.tsx:291",
-   "new": "From {January to November 2026} California left unused {x} MWh of solar electricity and {y} MWh of wind. Full lines near the plants were the reason for {a} MWh of it; for the rest, {b} MWh, the whole state had too much.",
-   "why": "Amount and reason, in two sentences. The share stands in the line above with its own months, which are fewer (C1003-1)."
+   "new": "From {January to November 2026} California left unused {x} MWh of solar electricity and {y} MWh of wind. Full lines near the plants were the reason for {a} MWh of it; for the rest, {b} MWh, the whole grid had too much.",
+   "why": "The operator runs most of California's grid and not the whole state."
   },
   {
    "when": "always, the end of the large sentence, California",
    "today": "percent of that month's curtailment fell in hours in which the batteries took in more than they gave back; both are totals for the whole system, not a count of what the batteries could have taken.",
    "at": "site/app/curtailment/page.tsx:293",
-   "new": "In {November 2026}, {n} percent of it went unused while the state's batteries were charging. That does not mean they had room for more, or were in the right place.",
-   "why": "The sentence that lost the stranger. It could move down to the section on batteries."
+   "new": "Of what went unused in {November 2026}, {n} percent fell in hours when the state's batteries were charging. That does not mean they had room for more, or were in the right place.",
+   "why": "Hours are not wasted, electricity is; and the percent is of the unused part."
   },
   {
    "when": "always, the large sentence, the central plains",
@@ -856,15 +900,15 @@
    "when": "always, the large sentence, Texas",
    "today": "Over the 88 days held, {date} to {date}, Texas wind and solar output stood {x} MWh below the limit the plants reported, {y} percent of it",
    "at": "site/app/curtailment/page.tsx:298",
-   "new": "Texas publishes no figure, so this is our estimate. On {88} of the {97} days to {24 December 2026}, wind and solar plants made {y} percent less than they had reported they could.",
-   "why": "Says first whose figure it is, then the figure, then how many days it rests on (C1003-3)."
+   "new": "For Texas this is our own estimate. On {88} of the {97} days to {24 December 2026}, wind and solar plants made {y} percent less than they had reported they could keep up.",
+   "why": "A reader knows of a yearly figure from the market's own watchdog: 'publishes no figure' went too far."
   },
   {
    "when": "always, whose figure it is, California",
    "today": "CAISO's own figure: the wind and solar energy its market or its operators turned down.",
    "at": "site/lib/freeenergy.ts:35",
-   "new": "The amount is the grid operator's own. The share is ours, out of metered output. The operator's daily report divides by a smaller output, so its share for the same month is higher.",
-   "why": "A reader who looks up April 2026 finds 18.44 percent in that report and 15.81 here (C1003-6)."
+   "new": "The amount is the grid operator's own; the share is our calculation. The operator publishes two figures for output in 2026. We use the larger; by the smaller, from its daily report, the share would be higher. Which is final is open.",
+   "why": "All three asked smaller how, and which share to cite. docs/methods/curtailment.md:116 says what is known: the two sources differ, and which is settled is open."
   },
   {
    "when": "always, whose figure it is, the central plains",
@@ -877,8 +921,8 @@
    "when": "always, whose figure it is, Texas",
    "today": "The ERW's estimate: output below the limit the plants reported they could sustain. ERCOT publishes no curtailment figure.",
    "at": "site/lib/freeenergy.ts:37",
-   "new": "Our estimate: what the plants made, against the most they reported they could make. The Texas grid operator publishes no figure of its own.",
-   "why": "Kept in substance."
+   "new": "Our estimate: what the plants made, against the most they reported they could keep up. We have found no such figure from the Texas grid operator itself.",
+   "why": "Says what we know, not what exists."
   },
   {
    "when": "always, whose figure it is, New England",
@@ -940,8 +984,15 @@
    "when": "a month has too many hours missing for a share",
    "today": "curtailment and output are both held for 28 of 30 days (672 of 721 hours), under 95% of the month",
    "at": "site/data/curtailment/shares.json:1",
-   "new": "We have no share for this month: only {28} of its {30} days have both figures, and we ask for nineteen hours in twenty.",
-   "why": "The rule in a form a person can hold."
+   "new": "We have no share for this month: only {28} of its {30} days have both figures, and we need 95 percent of its hours.",
+   "why": "'Nineteen hours in twenty' was read as a riddle by all three."
+  },
+  {
+   "when": "always, beside the share, where its months stop before the amount's",
+   "today": "",
+   "at": "",
+   "new": "The percent stops at {October}, because too many hours of {November} are missing to work one out. The amounts run to {November}.",
+   "why": "The line stops at October and the large sentence at November, and all three readers took one of them for a mistake (C1003-1)."
   },
   {
    "when": "the hover of an amount in the fold with every month, where days are missing",
@@ -954,8 +1005,8 @@
    "when": "a year before the operator gave reasons",
    "today": "CAISO published no reason for it then.",
    "at": "site/app/curtailment/page.tsx:292",
-   "new": "The grid operator gave no reasons before 2022.",
-   "why": "From when it does."
+   "new": "The file we use gives no reasons before 2022.",
+   "why": "Two readers recall reasons in the operator's daily reports from about 2016: the gap is our file's."
   },
   {
    "when": "a period before the battery figures begin",
@@ -989,15 +1040,22 @@
    "when": "the hover of a missing Texas month, and of the years before",
    "today": "ERCOT's public list keeps about nine days of these reports, so a month fills only while the ERW reads the list at least once a week; the history before the first reading is not openly published",
    "at": "site/data/curtailment/ercot.json:1",
-   "new": "The Texas grid operator keeps these reports public for about nine days. We began collecting them on {28 September 2026}; earlier ones are not open to anyone.",
-   "why": "The reason, with no word about our schedule."
+   "new": "The Texas grid operator keeps these reports on its public page for about nine days. We began collecting them on {28 September 2026} and have nothing from before.",
+   "why": "'Not open to anyone' was doubted by all three, and we cannot show it to be so."
+  },
+  {
+   "when": "always, under the Texas chart by hour of the day",
+   "today": "",
+   "at": "",
+   "new": "Between {7} and {10} in the morning solar output often stands above what plants said they could keep up, as if the two counts were not of the same minutes. Part of the solar figure may be timing, not unused power.",
+   "why": "A reader asked how a plant makes more than its most. docs/methods/curtailment.md:140 gives this answer, and site/data/curtailment/ercot.json shows it on the days held."
   },
   {
    "when": "always, under the tiles",
    "today": "A schematic, not a map: the tiles are in order of their count, not placed by geography. Choose a tile for its hours below. A true map of {grid}: no boundary published.",
    "at": "site/app/curtailment/Sections.tsx:115",
-   "new": "The tiles stand in order of their hours, not as on a map: the grid operator publishes no borders for them. Press a tile to see its hours below.",
-   "why": "One explanation, then the thing to press."
+   "new": "The tiles are sorted by their number of cheap hours, not by location: the grid operator publishes no borders for these places. Press a tile to see its hours below.",
+   "why": "Read as translated."
   },
   {
    "when": "always, under the cards on worth",
@@ -1142,9 +1200,13 @@
   "Texas for November 2026 prints 7.53 percent and is 7.49 (C1003-4). It is used nowhere here, and must be mended before the page opens.",
   "Texas days are missing from the chart without a gap (C1003-3): the new title counts them, and the axis should show them.",
   "The table of places mixes day-ahead and real-time prices (C1003-5). The new head Which price needs its column.",
-  "The central plains left unused about twice as much as California (10.6 million MWh from January to November 2026). If the page opened there, the line would be stronger still.",
+  "The central plains left unused about twice as much as California (10.6 million MWh from January to November 2026, without its new western area). If the page opened there, the line would be stronger still.",
   "New England and New York can be chosen and lead to a page without a figure. Better shown as closed, like the last two names.",
   "Two sections, Texas by zone and the central plains by area, are drawn only in the site's internal view, so no words are given for them.",
-  "The menu keeps Curtailment, the trade's word; the first sentence under the line explains it."
+  "The menu keeps Curtailment, the trade's word; the first sentence under the line explains it.",
+  "All three readers want last year beside the share. By the same file and the page's own sum it was 4.96 percent from January to October 2025, 4.80 in 2024 and 0.66 in 2015; no earlier year comes near 2026.",
+  "The operator runs the grid of most of California, not of all: 'California left unused' stands for its area. The term CAISO says so; the line does not.",
+  "Two readers say the Texas history can be had, plant by plant, in the operator's 60-day disclosure; docs/methods/curtailment.md:132 says it is not open. The words now claim neither. A person should look.",
+  "The ranking 'Where the wholesale price falls close to zero' mixes day-ahead and real-time prices for Texas (C1003-128): two lists, or the head Which price, need code."
  ]
 }

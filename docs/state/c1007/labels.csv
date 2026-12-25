@@ -29,3 +29,5 @@ Peak demand,(?:Highest demand of the day|The busiest hour),The busiest hour,cont
 ,"\bcould put out at once, not its average\b","could put out, not its average",all,,'at once' was read as 'immediately'
 ,\b((?:deliver|give|put out)(?: more power)?) at once\b,\1 at any one moment,all,,the same
 ,\bhow much at once\b,how much at any one moment,all,,the same
+,\bless (what|the rows|the Texas average|its four|any shut down|a barrel|a gas plant|the average price|charging|fixed yearly|royalties|trucking|yearly costs|sales|taken in)\b,minus \1,all,,a sum is said with 'minus'; 'less' is kept for a smaller amount
+,\bsent or kept\b,sent or stored,all,,site/lib/usage.ts:45 looks for these words and then counts nothing on the page

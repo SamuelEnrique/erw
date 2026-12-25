@@ -24,8 +24,8 @@
  "line": {
   "today": "Demand growth is how much more power a grid used than in 2019: the change in its average hour (or its highest hour) of metered demand, in percent, over the whole year, the year so far, one month or one hour of the day.",
   "at": "site/app/explore/demand-growth/page.tsx:87",
-  "new": "At two in the morning Texas used 31.8 percent more power in 2025 than in 2019, the fastest growth of any hour of the day.",
-  "template": "At {hour} {place} used {percent} percent more power in {year} than in {first year}, the fastest growth of any hour of the day.",
+  "new": "At two in the morning the main Texas grid supplied 31.8 percent more power in 2025 than in 2019, the fastest growth of any hour of the day.",
+  "template": "At {hour} {grid} supplied {percent} percent more power in {year} than in {first year}, the fastest growth of any hour of the day.",
   "figures": [
    {
     "text": "31.8 percent",
@@ -232,7 +232,7 @@
  "terms": [
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "busiest hour",
@@ -248,7 +248,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -285,6 +285,13 @@
    "at": "site/app/explore/demand-growth/page.tsx:67",
    "new": "The weather is in these figures: a hot or a cold year grows more. Demand growth has a view without it.",
    "why": "Where to go for the other."
+  },
+  {
+   "when": "California's demand, on hover",
+   "today": "",
+   "at": "",
+   "new": "Batteries charging are counted as demand.",
+   "why": "Numbers review, C1003-87. The table of California's batteries lower down shows its growth without them."
   },
   {
    "when": "the newest year, not yet whole",
@@ -409,6 +416,7 @@
   "Not in the menu, so 'menu' is empty. The address has the word 'explore'; the page does not.",
   "The page opens on the whole year; opened on the night hour it would show the line's own figure at once.",
   "Why the nights grew most is not in the source, so the page must not say datacenters.",
-  "It repeats much of Demand growth. If only one of the two opens on 4 January, let it be that one, with the hours of the day under it."
+  "It repeats much of Demand growth. If only one of the two opens on 4 January, let it be that one, with the hours of the day under it.",
+  "California's growth here is batteries charging (numbers review, C1003-87). Their charging is known by the hour from June 2018, not from June 2025 (C1003-90). The Lower 48's 2020 and 2021 are off by about 0.7 of a point (C1003-89)."
  ]
 }

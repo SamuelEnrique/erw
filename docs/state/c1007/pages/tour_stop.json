@@ -23,7 +23,7 @@
  "line": {
   "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
   "at": "site/lib/tour.ts:24",
-  "new": "A large battery buys power cheap, sells it when prices are high and is paid to stand by: what a year of that could have earned in Texas or California, against what the battery costs.",
+  "new": "A battery buys cheap power, sells it later and is paid to stand in reserve: what a year could have earned, had every price been known in advance, and whether twenty like it repay the cost.",
   "template": "{the line of the stop, from the list below}",
   "figures": [],
   "no_file": "The words above are the first stop's. A stop carries no figure of its own (site/lib/tour.ts): the page it opens gives one, with its date, and a second copy here would fall behind it. See the first of the doubts."
@@ -47,8 +47,8 @@
    "kind": "link",
    "today": "The tour",
    "at": "site/app/tour/[stop]/page.tsx:28",
-   "new": "All the stops",
-   "why": "Says where the link goes."
+   "new": "All the stops of the tour",
+   "why": "Whoever comes by a link sees no other word that this is a tour."
   },
   {
    "where": "the row of bars, one for each stop",
@@ -63,8 +63,8 @@
    "kind": "label",
    "today": "Stop {at} of {n}",
    "at": "site/app/tour/TourBar.tsx:23",
-   "new": "Stop {n} of {total}",
-   "why": "Kept."
+   "new": "Tour stop {n} of {total}",
+   "why": "The word tour stood only in the browser's tab, which a phone does not show."
   },
   {
    "where": "under the row of bars",
@@ -87,8 +87,8 @@
    "kind": "link",
    "today": "The tour's first page",
    "at": "site/app/tour/TourBar.tsx:27",
-   "new": "All the stops",
-   "why": "The same link as above the bars, so the same words."
+   "new": "All the stops of the tour",
+   "why": "Whoever comes by a link sees no other word that this is a tour."
   },
   {
    "where": "over the instruction",
@@ -162,8 +162,8 @@
    "when": "the page of this stop is still shut",
    "today": "in review",
    "at": "site/components/SiteLink.tsx:58",
-   "new": "This page is not open yet. Press Next for the following stop.",
-   "why": "Today the button is a grey word and the visitor is stuck."
+   "new": "We have not published this stop's page yet. Press Next for the following stop.",
+   "why": "'Not open yet' was read as 'you have not opened it', as on the tour's first page."
   },
   {
    "when": "an address names a stop that does not exist (/tour/40)",
@@ -232,7 +232,7 @@
    "line": {
     "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
     "at": "site/lib/tour.ts:24",
-    "new": "A large battery buys power cheap, sells it when prices are high and is paid to stand by: what a year of that could have earned in Texas or California, against what the battery costs."
+    "new": "A battery buys cheap power, sells it later and is paid to stand in reserve: what a year could have earned, had every price been known in advance, and whether twenty like it repay the cost."
    },
    "look": {
     "today": "Read \"What did it earn?\", then \"Is it worth building?\". Change the battery's hours under \"Assumptions\" and watch both move.",
@@ -268,7 +268,7 @@
    "line": {
     "today": "A large load of your size on a grid: what its power will cost, whether the power will be there, how clean it is and how soon it can connect.",
     "at": "site/lib/tour.ts:36",
-    "new": "What a datacenter running around the clock would pay at wholesale prices, delivery left out; how often power ran short, how clean it was, and how long a new one waits to connect."
+    "new": "What a datacenter running around the clock would pay at wholesale prices, delivery left out; how often power ran short, how clean it was, and what is published on the wait to connect."
    },
    "look": {
     "today": "Read \"What will it pay?\", then \"How soon?\".",
@@ -335,12 +335,12 @@
    "title": {
     "today": "The Energy Digest",
     "at": "site/lib/tour.ts:60",
-    "new": "The day's energy news in brief"
+    "new": "Past issues of a daily energy briefing"
    },
    "line": {
     "today": "The weekday brief: the day's energy news, scored and ranked, with the day's numbers from the warehouse and a chart.",
     "at": "site/lib/tour.ts:61",
-    "new": "The news of US energy, the weightiest stories first. It is paused at the moment; every past issue can still be read."
+    "new": "The news of US energy, the biggest stories first. It is paused at the moment; every past issue can still be read."
    },
    "look": {
     "today": "Read today's issue; when there is none yet, open the newest the page names, or the newest under \"Archive\", and read its opening number, then its numbers.",
@@ -381,7 +381,7 @@
    "look": {
     "today": "Read \"The whole country\", then \"Power between regions, pair by pair\".",
     "at": "site/lib/tour.ts:84",
-    "new": "Find Texas, well above the rest, in the first chart. Then go down to Tennessee and the Carolinas, where the blackouts were."
+    "new": "Go down to Tennessee and the Carolinas, hour by hour: utilities there cut customers off in turns, and none did in Texas."
    }
   },
   {
@@ -502,7 +502,7 @@
    "line": {
     "today": "Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events.",
     "at": "site/lib/tour.ts:128",
-    "new": "A hard day on a grid, hour by hour: how much power was needed, how much was out of service, and which warnings went out."
+    "new": "A hard day on a grid, hour by hour: how much power was needed, how many power plants were out of service, and which warnings went out."
    },
    "look": {
     "today": "Read \"The strips\" for California, then choose ERCOT and Winter Storm Uri under Event; then read \"What is held for each grid\".",
@@ -512,7 +512,7 @@
   }
  ],
  "doubts": [
-  "All three readers wanted a figure on the stop itself. Every page has one in the sentence under its title: code could draw that same sentence here, and no second copy would fall behind.",
+  "All six readers of two rounds wanted a figure, with its year, on the stop itself, and two would rather have the chart. Every page has a figure in the sentence under its title: code could draw that same sentence here, and no second copy would fall behind.",
   "Each instruction is the first step of the page it opens, in that page's own new words (files of 25 December 2026, 15:20). A name to press stands in quotation marks, as in the code today: check-tour.mjs looks the quoted names up and must be given the new ones.",
   "Stop 7, the Digest, sends a visitor to a page that stays shut. It must leave the tour on the day; its new words are here only in case Samuel opens it.",
   "Stop 2 must not lead to the solar view until row C1003-19 is mended: Texas and California solar are drawn wrong there. The new words ask for the gas plant, which is sound.",

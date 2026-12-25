@@ -790,7 +790,7 @@
   },
   {
    "term": "the rest of the country",
-   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "means": "everywhere outside the seven grids that run a market, such as Florida or Arizona",
    "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
   },
   {
@@ -909,6 +909,13 @@
    "at": "site/app/map/ProjectMap.tsx:416",
    "new": "The map shows {count} generators and batteries, {mw} MW, and {count} projects that asked to connect in Texas, California and the central plains, {mw} MW.",
    "why": "It says in the sentence itself what the second number covers, not in a message further down."
+  },
+  {
+   "when": "under the map: marks left off because the source puts them in the wrong place",
+   "today": "",
+   "at": "",
+   "new": "{count} plants are left off the map: the place on EIA's list is not in the state it names.",
+   "why": "Row C1003-148: 14 marks stand in another state or in the sea, such as an Arkansas solar farm in California. The mend leaves them off and says how many."
   }
  ],
  "uses": [
@@ -1010,6 +1017,7 @@
   "The names of the lists (kinds, stages, fuels, grid operators) are written into the data file by warehouse/derived/project_map.py, not by the page.",
   "'Operating' is now 'already built': EIA's list of what operates includes plants on standby and out of service. The card can still print EIA's own word in brackets.",
   "On a phone eight sets of filters stand above the map, and the first step is to pick a state on it. The map should come first (code).",
-  "An engineer says, from memory, that the Southwest Power Pool took in utilities of Colorado, Wyoming and Utah in April 2026. If so, 'from North Dakota to the Texas Panhandle' is out of date on every page. I could not check it here."
+  "An engineer says, from memory, that the Southwest Power Pool took in utilities of Colorado, Wyoming and Utah in April 2026. If so, 'from North Dakota to the Texas Panhandle' is out of date on every page. I could not check it here.",
+  "From the numbers review, none of it in a sentence here: 14 marks stand in the wrong place (C1003-148); Texas's requests for reactors are drawn as hybrids (C1003-149); three of the page's totals are one too high (C1003-152). The first line's 295,000 MW is rounded and stands."
  ]
 }

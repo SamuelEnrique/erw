@@ -42,7 +42,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state under State, and a second under Side by side with, to see who pays more."
+  "new": "Pick your own state under State, and a second under Compare with, to see who pays more."
  },
  "controls": [
   {
@@ -58,8 +58,8 @@
    "kind": "menu",
    "today": "Side by side with",
    "at": "site/app/states/page.tsx:356",
-   "new": "Side by side with",
-   "why": "Kept: it says what it does."
+   "new": "Compare with",
+   "why": "The settled name of the second of two menus on every page."
   },
   {
    "where": "in that menu",
@@ -68,6 +68,14 @@
    "at": "site/app/states/page.tsx:356",
    "new": "No second state",
    "why": "The list is of states."
+  },
+  {
+   "today": "A: {a.name}; B: {b.name}",
+   "at": "site/app/states/page.tsx:299",
+   "why": "The letters A and B point at menus that no longer carry them: the name alone.",
+   "where": "the tables of two states",
+   "kind": "column heads",
+   "new": "{first state}; {second state}"
   },
   {
    "where": "beside each menu, for a browser without scripts",
@@ -386,8 +394,8 @@
    "kind": "column heads",
    "today": "Balancing authority; One of the seven grids; Counties; Share of the people",
    "at": "site/app/states/page.tsx:208",
-   "new": "Balancing authority; Big grid operator, if any; Counties; Percent of its people",
-   "why": "Nobody has met the seven."
+   "new": "Balancing authority; Regional grid operator, if any; Counties; Percent of its people",
+   "why": "Nobody has met the seven; and the Tennessee Valley Authority is big too."
   },
   {
    "where": "the fifth section",
@@ -509,7 +517,7 @@
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a plant can deliver at once"
+   "means": "the most its maker says a plant can deliver at any one moment"
   },
   {
    "term": "full power in summer heat",
@@ -712,6 +720,7 @@
   "The paragraph on Texas's S.B. 6 that the reader of 22 December called the worst thing on the page has been cut since to one sentence in the data file. The new words are plainer still, and need the data machine to write them.",
   "The headline price covers all buyers, homes and factories together, and the line covers homes. The label says 'all buyers'; a headline for homes would serve a visitor better.",
   "'not itemized by EIA' is what remains when EIA withholds a source to protect one plant's owner; it is not a kind of plant.",
-  "On a phone most tables are cut at the right edge."
+  "On a phone most tables are cut at the right edge.",
+  "Under Who runs the grid its people live on, the percents are wrong today: whole counties are given to one utility, so California's operator gets 99.93 percent (row C1003-145). The table must be mended or left out before the page opens; if it is worked from customers, its last head becomes 'Percent of its power customers'. No sentence here uses it."
  ]
 }

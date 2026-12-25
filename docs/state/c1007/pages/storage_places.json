@@ -22,8 +22,8 @@
  "line": {
   "today": "Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as the storage page counts them. What one earns is on the battery tab.",
   "at": "site/app/storage/places/page.tsx:72",
-  "new": "Texas's large batteries could give more power at once than any other state's in November 2026, 19,855 MW, but a full battery in California runs about twice as many hours.",
-  "template": "{first_state}'s large batteries could give more power at once than any other state's in {inventory_month}, {operating_mw} MW, but a full battery in {second_state} runs {times_in_words} as many hours.",
+  "new": "Texas's large batteries could give more power at any one moment than any other state's in November 2026, 19,855 MW, but a full battery in California runs about twice as many hours.",
+  "template": "{first_state}'s large batteries could give more power at any one moment than any other state's in {inventory_month}, {operating_mw} MW, but a full battery in {second_state} runs {times_in_words} as many hours.",
   "figures": [
    {
     "text": "19,855",
@@ -39,7 +39,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state under Place A and another under Place B to set their large batteries side by side."
+  "new": "Pick your own state under First place and another under Compare with to see their large batteries side by side."
  },
  "controls": [
   {
@@ -87,16 +87,16 @@
    "kind": "menu",
    "today": "Place A",
    "at": "site/app/storage/places/page.tsx:77",
-   "new": "Place A",
-   "why": "Kept: the table's columns carry the same letters."
+   "new": "First place",
+   "why": "The settled name of the first of two menus on every page."
   },
   {
    "where": "above the first table",
    "kind": "menu",
    "today": "Place B",
    "at": "site/app/storage/places/page.tsx:78",
-   "new": "Place B",
-   "why": "Kept. It opens on California's grid operator."
+   "new": "Compare with",
+   "why": "The settled name of the second. It opens on California's grid operator."
   },
   {
    "where": "both menus",
@@ -131,12 +131,20 @@
    "why": "Says what is side by side."
   },
   {
+   "today": "A: {name}; B: {name}",
+   "at": "site/app/storage/places/page.tsx:83",
+   "why": "The letters A and B point at menus that no longer carry them: the name alone.",
+   "where": "the first table, and the table by year",
+   "kind": "column heads",
+   "new": "{first place}; {second place}"
+  },
+  {
    "where": "the first table",
    "kind": "row label",
    "today": "Operating, MW",
    "at": "site/app/storage/places/page.tsx:85",
-   "new": "Most they can give at once, MW",
-   "why": "'Battery power' was read as the charge left, and as what they give right now."
+   "new": "Most they can give at any one moment, MW",
+   "why": "'At once' was read as 'immediately'."
   },
   {
    "where": "the first table",
@@ -159,8 +167,8 @@
    "kind": "row label",
    "today": "MW of the units that give MWh",
    "at": "site/app/storage/places/page.tsx:87",
-   "new": "Hours a full battery runs, on average (MWh over MW)",
-   "why": "'Lasts' was read as years of life. The bracket says how the average is made."
+   "new": "Hours a full battery lasts, on average (MWh divided by MW)",
+   "why": "The same words as on the owners tab; 'over' was read as 'instead of'."
   },
   {
    "where": "the first table",
@@ -247,7 +255,7 @@
    "kind": "link that acts",
    "today": "{rank}. {name} ({code})",
    "at": "site/app/storage/places/page.tsx:102",
-   "new": "The name; pressing it puts the place in Place A",
+   "new": "The name; pressing it puts the place under First place",
    "why": "The name stays. Today nothing says that pressing it changes the table above."
   },
   {
@@ -263,8 +271,8 @@
    "kind": "hover",
    "today": "edition 2026-11, as the ERW's tables eia860m_operating_generators and eia860m_planned_generators hold it.",
    "at": "site/app/storage/places/page.tsx:31",
-   "new": "From EIA's monthly list of generators (Form EIA-860M), {month}",
-   "why": "The form's number is what an engineer looks for first."
+   "new": "From EIA's monthly list of power plants, batteries included (Form EIA-860M), {month}",
+   "why": "Readers do not think of a battery as a generator."
   }
  ],
  "terms": [
@@ -403,6 +411,7 @@
   "'Hours a full battery runs' replaces a row the page prints today; the figure is not on the page yet, but both its parts are in the file.",
   "Two of three readers want what is being built apart from what is only planned. The data file has it for every year (under_construction_mw), and today it shows only on hover: two rows in place of one (code).",
   "An investor looks first for growth. The file has it: Texas put in 5,816 MW in 2025 and 5,746 MW so far in 2026.",
-  "All three found 'one battery on EIA's list' circular. A truer definition of a battery unit: one entry on EIA's list, from a single container to a whole site."
+  "All three found 'one battery on EIA's list' circular. A truer definition of a battery unit: one entry on EIA's list, from a single container to a whole site.",
+  "EIA gives four batteries in Texas and Arizona the code of a utility in Washington state, so the page shows them under its name and leaves 200 MW out of Texas's grid (row C1003-147). The line's 19,855 MW is of the state of Texas and stands. No sentence names that utility."
  ]
 }

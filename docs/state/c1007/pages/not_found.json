@@ -20,15 +20,15 @@
  "line": {
   "today": "The address may be mistyped, or the page may have moved.",
   "at": "site/app/not-found.tsx:16",
-  "new": "The address may be mistyped, or the page may have moved. Every page of the site is in the menu above.",
-  "template": "The address may be mistyped, or the page may have moved. Every page of the site is in the menu above.",
+  "new": "The address may be mistyped, or the page may have moved. This site holds figures on US energy, each with its source; its pages are in the menu above.",
+  "template": "The address may be mistyped, or the page may have moved. This site holds figures on US energy, each with its source; its pages are in the menu above.",
   "figures": [],
   "no_file": "The page stands for any wrong address; no figure belongs to it."
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Go to the home page, or ask for the figure you came for in your own words."
+  "new": "Go to the home page, or ask a question about US electricity in your own words."
  },
  "controls": [
   {
@@ -60,8 +60,8 @@
    "kind": "link",
    "today": "",
    "at": "",
-   "new": "Ask for a figure on US electricity",
-   "why": "Whoever followed a dead link wanted one figure; Ask is the shortest way to it. The words are that page's own title."
+   "new": "Ask a question: an AI model answers from our data",
+   "why": "Two of three could not tell whether a search box, a machine or a person would answer; and a figure is also a drawing."
   },
   {
    "where": "the last link",
@@ -87,6 +87,7 @@
   "why": "Rarely seen. It already said the right thing; now it also offers a way to what the visitor came for."
  },
  "doubts": [
-  "The link to Ask is new and needs one line of code; without it the first instruction must end at 'Go to the home page.'"
+  "The link to Ask is new and needs one line of code; without it the first instruction must end at 'Go to the home page.'",
+  "An engineer's wish: show the address that was asked for, and link the nearest page that exists. Code."
  ]
 }

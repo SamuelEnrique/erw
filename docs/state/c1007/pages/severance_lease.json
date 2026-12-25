@@ -380,7 +380,7 @@
    "when": "under the title, first of all",
    "today": "Your file stays on your computer. It is read and computed in this browser tab. Nothing in it is sent to this site's server or anywhere else, and nothing is stored: close the tab and it is gone.",
    "at": "site/app/severance/lease/view.tsx:50",
-   "new": "Your file stays on your computer. It is worked out in your own browser; nothing is sent or stored. Close the page and it is gone.",
+   "new": "Your file stays on your computer. It is worked out in your own browser: nothing is sent, nothing is stored. Close the page and it is gone.",
    "why": "An owner's first worry. It stands third today, under two paragraphs."
   },
   {

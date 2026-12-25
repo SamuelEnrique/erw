@@ -11,8 +11,7 @@
   "site/lib/network.ts"
  ],
  "data": [
-  "site/data/regions/trade/cal.json",
-  "site/data/regions/demand/cal.json"
+  "site/data/regions/trade/ne.json"
  ],
  "question": "Which parts of the US lean on their neighbors for power, and by how much?",
  "menu": {
@@ -22,30 +21,39 @@
  "title": {
   "today": "The Lower 48 states",
   "at": "site/lib/gridtool.ts:24",
-  "new": "What each US grid takes in and sends out",
-  "template": "What {place} takes in and sends out"
+  "new": "How much electricity US grids take from their neighbors",
+  "template": "How much electricity {place} takes from its neighbors"
  },
  "line": {
   "today": "The seven grids around the Lower 48, each sized by its generation and pulled by its imports; and the power this grid sends to and takes from its neighbours.",
   "at": "site/app/grid/page.tsx:86",
-  "new": "California took in 3.2 million MWh more electricity than it sent out in November 2026, about a seventh of what it used.",
-  "template": "{place} {took_in_or_sent_out} {million_mwh} million MWh more electricity than it {sent_out_or_took_in} in {month}, {share_in_words} of what it used.",
+  "new": "New England took in 8.1 million MWh more electricity than it sent out in 2025, down from 22.7 million in 2019.",
+  "template": "{place} {took in or sent out} {amount} million MWh more electricity than it {sent out or took in} in {year}, {up or down} from {earlier amount} million in {first year}.",
   "figures": [
    {
-    "text": "3.2",
-    "file": "site/data/regions/trade/cal.json",
-    "expr": "d['net_imports_mwh'][d['months'].index('2026-11')] / 1e6",
-    "raw": 3.214944,
-    "date": "November 2026",
-    "date_expr": "d['months'][-2]",
-    "how": "Printed on this tab for the region California: the row for all neighbors, by California's own count. The Southwest sent 2.8 million MWh of it. 'About a seventh': California's demand in the same month is 21.2 million MWh in site/data/regions/demand/cal.json, so 15.1 percent. December is still filling, so the month before it is used."
+    "text": "8.1",
+    "file": "site/data/regions/trade/ne.json",
+    "expr": "sum(v for k, v in zip(d['months'], d['net_imports_mwh']) if k[:4] == '2025') / 1e6",
+    "raw": 8.126164,
+    "date": "2025",
+    "date_expr": "str(int(d['months'][-1][:4]) - 1)",
+    "how": "Twelve months of EIA's hourly flows between New England and its two neighbors, Canada and New York, in less out. Every hour of both years is there, and New York's own count of its side agrees to 0.2 percent. It is 7.0 percent of what New England used in 2025, against 19.2 percent in 2019."
+   },
+   {
+    "text": "22.7",
+    "file": "site/data/regions/trade/ne.json",
+    "expr": "sum(v for k, v in zip(d['months'], d['net_imports_mwh']) if k[:4] == '2019') / 1e6",
+    "raw": 22.743,
+    "date": "2019",
+    "date_expr": "min(k[:4] for k in d['months'] if k[5:] == '01')",
+    "how": "The same sum for the first whole year in the file. What came from Canada fell from 17.0 to 3.8 million MWh."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press California (CAISO) in the table of the seven grids to see which neighbors its power came from."
+  "new": "Under Or pick another part of the country, pick New England to see what Canada and New York sent it, month by month."
  },
  "controls": [
   {
@@ -61,8 +69,8 @@
    "kind": "legend",
    "today": "Circle: the grid's net generation; nearer the center, a net importer.",
    "at": "site/app/network/Network.tsx:792",
-   "new": "A larger circle makes more power. Nearer the center, it leans more on neighbors.",
-   "why": "Nobody could say what this picture shows. Two short sentences do."
+   "new": "Larger circle: more power made. Nearer the center: more taken in from neighbors.",
+   "why": "Nobody could say what this picture shows. A circle makes no power, all three readers said, so the legend names what its size stands for."
   },
   {
    "where": "under the picture",
@@ -70,7 +78,7 @@
    "today": "Hover a circle for its name, click it for its panel.",
    "at": "site/app/network/Network.tsx:788",
    "new": "Press a circle to see who supplies that grid.",
-   "why": "The same gesture and words as on the Flow map."
+   "why": "The same gesture and words as on the map of power flows."
   },
   {
    "where": "under the picture",
@@ -101,16 +109,16 @@
    "kind": "column head",
    "today": "Net import, MW",
    "at": "site/components/grid/NetworkFigures.tsx:80",
-   "new": "Taken in less sent out, MW",
-   "why": "The sum itself. Below zero, more went out."
+   "new": "Taken in minus sent out, MW",
+   "why": "The sum itself, and the same words in every table of this tab; the trade's 'net imports' is on hover. Below zero, more went out."
   },
   {
    "where": "that table",
    "kind": "column head",
    "today": "Import, percent of generation",
    "at": "site/components/grid/NetworkFigures.tsx:80",
-   "new": "Taken in, percent of power made",
-   "why": "As above."
+   "new": "Taken in minus sent out, percent of the power it made",
+   "why": "All other tables here measure against what was used. This one should too (code); the label then ends: percent of what it used."
   },
   {
    "where": "under that table",
@@ -125,24 +133,24 @@
    "kind": "heading",
    "today": "The seven grids, that hour",
    "at": "site/components/grid/ExchangeView.tsx:58",
-   "new": "The seven big grids, {hour} on {date}",
-   "why": "'That hour' leans on a sentence above."
+   "new": "The seven grids whose operator runs a market, {hour} on {date}",
+   "why": "They are not the seven biggest: two utilities of the Southeast are larger than New England."
   },
   {
    "where": "the table of seven grids",
    "kind": "column head",
    "today": "Net import, MW",
    "at": "site/components/grid/ExchangeView.tsx:59",
-   "new": "Taken in less sent out, MW",
-   "why": "On the Flow map the same figure stands with its sign turned. Turn that one."
+   "new": "Taken in minus sent out, MW",
+   "why": "On the map of power flows the same figure stands with its sign turned. Turn that one."
   },
   {
    "where": "the table of seven grids",
    "kind": "column head",
    "today": "Ties reporting",
    "at": "site/components/grid/ExchangeView.tsx:59",
-   "new": "Neighbors that reported",
-   "why": "As on the Flow map."
+   "new": "Neighbors with figures for this hour",
+   "why": "Reported what, to whom, all three asked. Leave the column out where every neighbor has a figure."
   },
   {
    "where": "under the tables",
@@ -157,7 +165,7 @@
    "kind": "link",
    "today": "See every tie on the network",
    "at": "site/components/grid/ExchangeView.tsx:67",
-   "new": "See every flow on the Flow map",
+   "new": "See every flow on the Map of power flows",
    "why": "The tab by its new name."
   },
   {
@@ -165,24 +173,24 @@
    "kind": "headline",
    "today": "Net import",
    "at": "site/components/grid/ExchangeView.tsx:100",
-   "new": "Taken in from its neighbors",
-   "why": "As on the first screen of the grid; Sent out to its neighbors when more went out."
+   "new": "Taken in from its neighbors, minus what it sent out",
+   "why": "As on the first screen of the grid; Sent out to its neighbors, minus what it took in, when more went out."
   },
   {
    "where": "one grid's page",
    "kind": "headline",
    "today": "Ties reporting",
    "at": "site/components/grid/ExchangeView.tsx:101",
-   "new": "Neighbors that reported",
-   "why": "As above. Its note: with a flow in that hour."
+   "new": "Neighbors with figures for this hour",
+   "why": "A check on missing data, not a headline: move it under the table (code)."
   },
   {
    "where": "one grid's page",
    "kind": "headline",
    "today": "Largest flow",
    "at": "site/components/grid/ExchangeView.tsx:102",
-   "new": "Largest single flow",
-   "why": "Kept in substance."
+   "new": "Largest flow to or from one neighbor",
+   "why": "A single flow is one line to an engineer; this is all the lines to one neighbor."
   },
   {
    "where": "one grid's page",
@@ -214,7 +222,7 @@
    "today": "Net export, hour by hour over the week",
    "at": "site/components/grid/ExchangeView.tsx:119",
    "new": "Sent out or taken in, hour by hour, {date} to {date}",
-   "why": "Its hover stays: Above zero the grid sent power out; below, it took power in."
+   "why": "Its hover stays: Above zero the grid sent power out; below, it took power in. It is the only chart here with the sign that way round: turn it (code)."
   },
   {
    "where": "one grid's page",
@@ -229,8 +237,8 @@
    "kind": "column head",
    "today": "Net import, MWh",
    "at": "site/components/grid/ExchangeView.tsx:136",
-   "new": "Taken in, MWh",
-   "why": "A line under it: Below zero, it sent that neighbor more than it took."
+   "new": "Taken in minus sent out, MWh",
+   "why": "Two readers would have quoted it as everything that came in. A line under it: Below zero, it sent that neighbor more than it took."
   },
   {
    "where": "the table of twelve months",
@@ -253,7 +261,7 @@
    "kind": "link",
    "today": "See these ties on the network, and trace the power two steps back",
    "at": "site/components/grid/ExchangeView.tsx:146",
-   "new": "See these flows on the Flow map",
+   "new": "See these flows on the Map of power flows",
    "why": "The second step is a button there."
   },
   {
@@ -261,15 +269,15 @@
    "kind": "heading",
    "today": "power exchanged with each neighbour",
    "at": "site/components/grid/RegionViews.tsx:276",
-   "new": "{region}: electricity traded with each neighbor, {month}",
-   "why": "Over a month it is electricity."
+   "new": "{region}: electricity sent to and taken from each neighbor, {month}",
+   "why": "They are flows measured on the lines, not trades: power also passes through on its way to a third area. The table lists the largest flow first."
   },
   {
    "where": "one of the thirteen regions",
    "kind": "column head",
    "today": "Net imports, own report, MWh",
    "at": "site/components/grid/RegionViews.tsx:284",
-   "new": "Taken in, by {region}'s count, MWh",
+   "new": "Taken in minus sent out, by {region}'s count, MWh",
    "why": "Says whose report."
   },
   {
@@ -277,7 +285,7 @@
    "kind": "column head",
    "today": "The neighbour's report, MWh",
    "at": "site/components/grid/RegionViews.tsx:285",
-   "new": "By the neighbor's count, MWh",
+   "new": "The same, by the neighbor's count, MWh",
    "why": "As above."
   },
   {
@@ -293,8 +301,8 @@
    "kind": "column head",
    "today": "Hours: own, theirs, both",
    "at": "site/components/grid/RegionViews.tsx:287",
-   "new": "Hours counted: its own, theirs, both",
-   "why": "One word tells what the three numbers are."
+   "new": "Hours with figures: its own, the neighbor's, both",
+   "why": "Three figures in one column. The hours belong on hover (code): no reader knew what to do with them."
   },
   {
    "where": "one of the thirteen regions",
@@ -309,7 +317,7 @@
    "kind": "heading",
    "today": "Net imports from each neighbour by month",
    "at": "site/components/grid/RegionViews.tsx:294",
-   "new": "Taken in from each neighbor, month by month",
+   "new": "Taken in from each neighbor, minus what was sent back, month by month",
    "why": "The dates stand under the chart."
   }
  ],
@@ -319,12 +327,12 @@
    "means": "power crossing between one grid and its neighbors; the trade says interchange"
   },
   {
-   "term": "taken in less sent out",
-   "means": "power received from all neighbors, minus power sent to them, in the same hour"
+   "term": "taken in minus sent out",
+   "means": "power from all neighbors, minus power sent to them; engineers say net imports"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "Lower 48",
@@ -336,11 +344,11 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -354,11 +362,19 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "balancing authority",
+   "means": "whoever keeps supply equal to demand in one area; the largest are grid operators"
   }
  ],
  "messages": [
@@ -366,15 +382,22 @@
    "when": "the Lower 48, the sentence above the table",
    "today": "The Lower 48 holds these seven grids and the other balancing authorities of the lower 48 states; what they trade with one another cancels inside it, so its own exchange is with Canada and Mexico alone.",
    "at": "site/components/grid/ExchangeView.tsx:55",
-   "new": "The country as a whole trades power only with Canada and Mexico. Inside it, some grids lean on their neighbors every evening and others sell to them.",
-   "why": "The same point, begun with what a reader knows. The sentence naming the largest exporter goes: the numbers review found the sums untrue."
+   "new": "The country as a whole takes power from, and sends it to, Canada and Mexico only. Inside it, some grids lean on their neighbors every evening and others supply them.",
+   "why": "The same point, begun with what a reader knows, and without 'trade' and 'sell': these are flows. The sentence naming the largest exporter goes: the numbers review found the sums untrue (C1003-41)."
+  },
+  {
+   "when": "under the table of the seven, always there",
+   "today": "",
+   "at": "",
+   "new": "The seven are the grids whose operator runs a market. Most of the Southeast and West are in none of them. For those, pick another part of the country above: EIA's thirteen regions cover all of the Lower 48.",
+   "why": "All three readers asked how seven grids and thirteen regions fit together. The three great grids, East, West and Texas, are explained on the Map of power flows."
   },
   {
    "when": "one grid, the sentence at the top",
    "today": "took in more power than it sent out over its reporting ties: a net import of MW.",
    "at": "site/components/grid/ExchangeView.tsx:94",
-   "new": "{place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand, most of it from {neighbor}.",
-   "why": "The reader of 22 December asked for this sentence, under the title. Texas agrees with EIA's own total; for the others take EIA's total."
+   "new": "{place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand. The largest flow in came from {neighbor}.",
+   "why": "The reader of 22 December asked for this sentence, under the title. 'Most of it from' means little when some neighbors send and others take. Texas agrees with EIA's own total; for the others take EIA's total."
   },
   {
    "when": "one grid, no neighbor reported",
@@ -387,22 +410,29 @@
    "when": "the fold on figures below zero",
    "today": "signed toward it (as the gravity table above signs it)",
    "at": "site/components/grid/ExchangeView.tsx:65",
-   "new": "Below zero, the grid sent out more than it took in. The figures are added up line by line, each counted by one of its two ends, so EIA's own total for a grid can differ, for some by hundreds of megawatts.",
-   "why": "The numbers review found the difference; the page must own it until it is mended."
+   "new": "Below zero, the grid sent out more than it took in; in EIA's own files the signs are the other way around. The figures are added up neighbor by neighbor, so EIA's total for a grid can differ, for some by hundreds of megawatts.",
+   "why": "The numbers review found the difference; the page must own it until it is mended. EIA gives one figure for each pair of neighbors, not for each line. Its sign: docs/methods/eia930_all_interchange.md:29."
   },
   {
    "when": "the picture, while an old day or a story plays",
    "today": "The gravity shape is drawn for the latest week held only",
    "at": "site/app/network/NetworkGravity.tsx:38",
-   "new": "This picture exists for the last week only. Press The week to {date}, or draw it as Map or as Balls and lines.",
+   "new": "This picture exists for the last week only. Press The week to {date}, or choose Map or Circles and lines.",
    "why": "The buttons by their new names."
   },
   {
    "when": "the fold on reading the picture",
    "today": "CAISO's reads smaller and more pulled in since December 2025, when its EIA-930 generation by fuel broke",
    "at": "site/app/network/NetworkGravity.tsx:88",
-   "new": "A grid that takes in a quarter or more of what it makes sits by the center; on the dashed ring, none on balance. California is drawn too small and too close: EIA has counted too little of its power since December 2025.",
-   "why": "The rule first, then the one circle that misleads."
+   "new": "On the dashed ring a grid takes in as much as it sends out. Outside the ring it sends out more; inside it takes in more, and at the center a quarter or more of what it makes.",
+   "why": "The rule, whole: readers asked where a grid that sends out more would stand. The word on California moves beside the picture."
+  },
+  {
+   "when": "beside the picture, not in a fold, while the fault lasts",
+   "today": "",
+   "at": "",
+   "new": "California is drawn too small and too near the center: since 16 December 2025 EIA's figures leave out part of its solar and wind power.",
+   "why": "The warning stood in a fold, and all three readers lost trust when they found it. What California takes in and what it uses are not touched (docs/methods/eia930_caiso_break.md:32)."
   },
   {
    "when": "the picture in figures, no hour of generation",
@@ -415,35 +445,35 @@
    "when": "twelve months, the figures did not load or are missing",
    "today": "holds no whole month for",
    "at": "site/components/grid/ExchangeView.tsx:127",
-   "new": "We have no whole month for {place}.",
+   "new": "We have no complete month for {place} yet.",
    "why": "The settled words, without a table's name."
   },
   {
    "when": "twelve months, a grid without demand",
    "today": "a share needs the grid's demand, which the warehouse holds for the seven grids only",
    "at": "site/components/grid/ExchangeView.tsx:125",
-   "new": "Shown for the seven big grids only.",
+   "new": "Worked out only for the seven grids whose operator runs a market.",
    "why": "Shorter."
   },
   {
    "when": "twelve months, the sentence",
    "today": "Net imports were percent of 's demand",
    "at": "site/components/grid/ExchangeView.tsx:131",
-   "new": "Neighbors supplied {share} percent of what {place} used, {mwh} MWh, over the {n} days EIA published whole.",
-   "why": "Kept in substance. Below zero: {place} sent out {share} percent as much as it used."
+   "new": "On balance, neighbors supplied {share} percent of what {place} used, {mwh} MWh, over the {n} days with complete figures.",
+   "why": "Kept in substance. Below zero: On balance {place} sent out {share} percent as much as it used."
   },
   {
    "when": "the fold on days",
    "today": "days held, left out. Here a positive number is a net import: the neighbour supplied the grid.",
    "at": "site/components/grid/ExchangeView.tsx:144",
-   "new": "{month} to {month}: {n} days counted, {m} left out because EIA's figures for them are not whole. Above zero, the neighbor supplied {place}.",
+   "new": "{month} to {month}: {n} days counted, {m} left out because EIA's figures for them are incomplete. Above zero, the neighbor sent {place} more than it took.",
    "why": "Why days are left out."
   },
   {
    "when": "a region without its file",
    "today": "not built yet",
    "at": "site/components/grid/RegionViews.tsx:258",
-   "new": "We have no figures yet on what {region} trades with its neighbors. Its hourly flows are on the Flow map.",
+   "new": "We have no figures yet on what {region} sends to and takes from its neighbors. Its hourly flows are on the Map of power flows.",
    "why": "The settled words, then the way on."
   },
   {
@@ -465,7 +495,7 @@
    "today": "is a part of a month here: the region's own reports hold at most of its hours.",
    "at": "site/components/grid/RegionViews.tsx:292",
    "new": "{month} is not complete: {n} of its {m} hours are in. Months begin at midnight in New York.",
-   "why": "Two lines made one."
+   "why": "Two lines made one. On the region's own page an unfinished month opens first: open the last whole one (code)."
   },
   {
    "when": "a region, under the chart",
@@ -520,7 +550,7 @@
   },
   {
    "word": "California",
-   "means_here": "the state's grid operator, some four fifths of the state",
+   "means_here": "the state's grid operator, most of the state",
    "at": "site/components/grid/ExchangeView.tsx:59",
    "quote": "Grid"
   },
@@ -554,11 +584,11 @@
   "why": "On 22 December a stranger could not say what Gravity was, and the answer, 155 MW into Texas, was buried under controls and caveats."
  },
  "doubts": [
-  "The line is about California as one of EIA's regions, whose month stands on this same tab when the region is picked. On the Lower 48's tab only the hour is printed. If the line must match the Lower 48's own page, take the Flow map's figure (grid_network.json).",
-  "The table of seven grids adds up single lines, and the numbers review found the sums wrong against EIA for California and the Mid-Atlantic. The words above say so; better to print EIA's own totals.",
-  "'Some four fifths of the state' for California's grid operator is my description in 'uses' only, not a word for the page: check it before using it.",
-  "The first instruction names a link that is drawn only for the three open grids. California is one of them.",
+  "The line is about New England as one of EIA's regions. The region's tab prints its months, not the year: print the year's total above them, and open the last whole month (code).",
+  "The table of seven grids adds up single flows, and the numbers review found the sums wrong against EIA for California and the Mid-Atlantic (C1003-41). The words above say so; better to print EIA's own totals.",
+  "One base for every percent (code): the picture and its table divide by the power made, all the rest by the power used. A seventh of use is a sixth of what is made, so one month gets two answers.",
+  "The first instruction opens a region's own table, which exists for all thirteen. In the table of the seven grids only Texas, California and the central plains can be pressed.",
   "The picture leaves a large blank beside its panel on a wide screen; no words can mend that.",
-  "The address says exchange, the tab says Gravity, my tab says Imports and exports. The address can stay."
+  "The address says exchange, the tab says Gravity, mine says Imports and exports by grid. The address can stay."
  ]
 }

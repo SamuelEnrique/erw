@@ -159,10 +159,10 @@
   {
    "today": "",
    "at": "",
-   "why": "Readers multiplied the MW by eight hundred homes. A solar farm gives far less than its MW on average, and a battery only stores power.",
+   "why": "Said once, so that nobody multiplies the MW by eight hundred homes. 'At once' was read as 'immediately'.",
    "where": "under that number",
    "kind": "headline note, new",
-   "new": "MW here: the most each plant could put out at once, not its average."
+   "new": "MW here is a plant's full power, not its average over the year."
   },
   {
    "where": "under that number, for the whole country",
@@ -441,11 +441,11 @@
   },
   {
    "term": "dropped out (withdrawn)",
-   "means": "taken off the list by its developer, or struck off by whoever keeps it"
+   "means": "given up by its developer, or canceled by whoever keeps the list"
   },
   {
    "term": "on hold (suspended)",
-   "means": "paused by its developer, and still on the list"
+   "means": "paused by its developer; counted apart from those waiting"
   },
   {
    "term": "megawatt (MW)",
@@ -659,7 +659,7 @@
   "why": "The first sentence of today is good; the four after it send a stranger to three other pages and warn him that they disagree. The new line answers the title with two facts most people have never heard: seven in ten requests drop out, and fewer than one in five gets built."
  },
  "doubts": [
-  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, outside the seven regional grid operators. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, with a table that sets the operators side by side. The last two draw one table and could be one page.",
   "This page stands in no menu; it is reached from links. If the four stay, this is the one to show.",
   "'Dropped out' is for the record's 'withdrawn': taken off the list by the developer, or struck off by the grid operator. 'Running' is for 'operational'.",
   "What is counted is requests, never projects: one plant may have several, and readers took seven in ten requests for seven in ten projects. No number on the page is called a number of projects.",

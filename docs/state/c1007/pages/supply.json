@@ -13,7 +13,7 @@
  "data": [
   "site/data/supply.json"
  ],
- "question": "Is there more or less gas and oil in store than usual at this time of year?",
+ "question": "Does the US have more natural gas and oil stored than usual, and who sends electricity to whom?",
  "menu": {
   "today": "Supply and trade",
   "new": "Supply and trade"
@@ -21,7 +21,7 @@
  "title": {
   "today": "Supply and trade",
   "at": "site/app/supply/page.tsx:219",
-  "new": "US gas and oil supply against a normal year"
+  "new": "US natural gas, oil and electricity supply against recent years"
  },
  "line": {
   "today": "Tighter or looser than last week, last year and normal for the season",
@@ -43,7 +43,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Press the second card, Crude oil in companies' tanks: a chart sets this year against the five years before."
+  "new": "Press Emergency oil reserve, last row of the second table: a chart sets this year against the five years before."
  },
  "controls": [
   {
@@ -75,8 +75,8 @@
    "kind": "heading",
    "today": "Tighter or looser than last week, last year and normal for the season",
    "at": "site/app/supply/page.tsx:224",
-   "new": "What is in store, against a week before, a year before and usual",
-   "why": "'Tighter' and 'looser' are traders' words, and the stranger was never told what they say."
+   "new": "How much is stored, against the week, the year and the five years before",
+   "why": "'In store' was read as the future, and 'against usual' is not English: all three readers."
   },
   {
    "where": "the five cards, the first name",
@@ -155,24 +155,24 @@
    "kind": "tag",
    "today": "tighter",
    "at": "site/app/supply/page.tsx:49",
-   "new": "scarcer",
-   "why": "The plain word. Its hover is the definition: less stored, made or brought in, or more sold abroad or burned."
+   "new": "less than usual",
+   "why": "Only after the comparison with the five years: gas falls every week of a winter, and a word on the week's change calls that scarce. By the sign, not by the trade's reading: on a row of exports 'tighter' means more was sold."
   },
   {
    "where": "the cards and the tables, the mark after a comparison",
    "kind": "tag",
    "today": "looser",
    "at": "site/app/supply/page.tsx:49",
-   "new": "more plentiful",
-   "why": "The plain word, with its definition on hover."
+   "new": "more than usual",
+   "why": "As above: after the comparison with the five years only, and by the sign."
   },
   {
    "where": "the list beside the cards: its heading",
    "kind": "heading",
    "today": "Changes outside the five years' range, in the newest reports",
    "at": "site/app/supply/page.tsx:243",
-   "new": "The {8} most unusual changes of {21}, each minus the usual change",
-   "why": "The list draws the eight that stand farthest out and is headed as if it were all of them (C1003-103). The number printed is the difference from the usual change, and not the change itself, which the hover gives."
+   "new": "The {8} most unusual changes of {21}, and how far each is from usual",
+   "why": "'Each less the usual change' was read as 'each smaller than usual' by all three readers."
   },
   {
    "where": "the list of unusual changes, on hover over a figure",
@@ -211,8 +211,8 @@
    "kind": "row",
    "today": "CFTC Commitments of Traders",
    "at": "site/data/supply.json:1",
-   "new": "What traders have bet on prices, from the CFTC",
-   "why": "As above. The definition says who the CFTC is."
+   "new": "Traders' contracts in oil and gas futures, from the CFTC",
+   "why": "Many who hold them are producers and buyers of fuel who are not betting. The report's own name stands in the hover."
   },
   {
    "where": "the list of reports, on hover",
@@ -275,8 +275,8 @@
    "kind": "button",
    "today": "Crude and product stocks, weekly",
    "at": "site/data/supply.json:1",
-   "new": "Oil, gasoline and diesel in tanks, weekly",
-   "why": "'Product' means fuel made from oil only inside the trade."
+   "new": "Oil, gasoline and diesel stored, weekly",
+   "why": "The emergency reserve in this table lies in salt caverns, not in tanks."
   },
   {
    "where": "the buttons and the tables' headings, the third group",
@@ -299,15 +299,15 @@
    "kind": "button",
    "today": "Crude and product trade, weekly",
    "at": "site/data/supply.json:1",
-   "new": "Oil and fuels bought from abroad and sold abroad, weekly",
-   "why": "'Trade' could be what traders do; here it is imports and exports."
+   "new": "Oil and fuel imports and exports, weekly",
+   "why": "Imports and exports are everyday words."
   },
   {
    "where": "the buttons and the tables' headings, the sixth group",
    "kind": "button",
    "today": "Natural gas trade, monthly",
    "at": "site/data/supply.json:1",
-   "new": "Natural gas sold abroad and bought from abroad, monthly",
+   "new": "Natural gas imports and exports, monthly",
    "why": "As above."
   },
   {
@@ -315,7 +315,7 @@
    "kind": "button",
    "today": "Fuel burned for power in the seven grids, weekly, derived",
    "at": "site/data/supply.json:1",
-   "new": "Fuel burned to make electricity in seven grids, weekly (worked out by ERW)",
+   "new": "Fuel burned to make electricity in seven grids, weekly (our calculation)",
    "why": "'Derived' told the stranger nothing. 'Worked out by ERW' is the site's shared word for it."
   },
   {
@@ -347,8 +347,8 @@
    "kind": "heading",
    "today": "Storage and stocks through the year, against the five years before",
    "at": "site/app/supply/page.tsx:290",
-   "new": "What is in store through the year, against the five years before",
-   "why": "'Storage' and 'stocks' are one idea; 'in store' covers both."
+   "new": "How much is stored, week by week, against the five years before",
+   "why": "'What is in store' reads as a forecast."
   },
   {
    "where": "the chart a card or a name opens: its heading",
@@ -507,16 +507,16 @@
    "kind": "table head",
    "today": "Long",
    "at": "site/app/supply/page.tsx:109",
-   "new": "Bets on a rise",
-   "why": "'Long' is a trader's word."
+   "new": "Bets on a rise (long)",
+   "why": "The plain words, with the trade's beside them."
   },
   {
    "where": "the last table (funds), the eleventh head",
    "kind": "table head",
    "today": "Short",
    "at": "site/app/supply/page.tsx:109",
-   "new": "Bets on a fall",
-   "why": "As above."
+   "new": "Bets on a fall (short)",
+   "why": "The plain words, with the trade's beside them."
   },
   {
    "where": "the last table (funds), the twelfth head",
@@ -619,8 +619,8 @@
    "kind": "row",
    "today": "Strategic Petroleum Reserve",
    "at": "site/data/supply.json:1",
-   "new": "The government's emergency oil reserve",
-   "why": "The words of the line under the title, so that a reader finds the figure. The official name stays on hover."
+   "new": "Emergency oil reserve (Strategic Petroleum Reserve)",
+   "why": "Its own name, so that a reader can look it up and cite it."
   },
   {
    "where": "the table of production",
@@ -667,15 +667,15 @@
    "kind": "row",
    "today": "Product imports",
    "at": "site/data/supply.json:1",
-   "new": "Gasoline, diesel and other fuels bought from abroad",
-   "why": "'Product' alone is a trade word."
+   "new": "Gasoline, diesel and other fuel imports",
+   "why": "Imports and exports are everyday words."
   },
   {
    "where": "the table of oil and fuels abroad",
    "kind": "row",
    "today": "Product exports",
    "at": "site/data/supply.json:1",
-   "new": "Gasoline, diesel and other fuels sold abroad",
+   "new": "Gasoline, diesel and other fuel exports",
    "why": "As above."
   },
   {
@@ -683,15 +683,15 @@
    "kind": "row",
    "today": "Crude and product net imports",
    "at": "site/data/supply.json:1",
-   "new": "Oil and fuels bought abroad, minus those sold abroad",
-   "why": "'Net' said in words. The same pattern for the two rows Crude oil net imports and Product net imports."
+   "new": "Oil and fuels together: imports minus exports",
+   "why": "The sum is said, for 'net' is a trade's word."
   },
   {
    "where": "the table of oil and fuels abroad, on hover over a figure below zero",
    "kind": "hover",
    "today": "Below zero: the United States exported {x} more than it imported (net exports)",
    "at": "site/lib/supply.ts:95",
-   "new": "Below zero: the country sold {x} more abroad than it bought",
+   "new": "Below zero: exports were {x} larger than imports",
    "why": "Kept in substance, in plainer verbs."
   },
   {
@@ -699,8 +699,32 @@
    "kind": "row",
    "today": "Distillate exports",
    "at": "site/data/supply.json:1",
-   "new": "Diesel and heating oil sold abroad",
-   "why": "The same for Distillate imports: bought from abroad."
+   "new": "Diesel and heating oil exports",
+   "why": "As above."
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "at": "site/data/supply.json:1",
+   "why": "Imports and exports are everyday words; the sum is said.",
+   "today": "Distillate imports",
+   "new": "Diesel and heating oil imports"
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "at": "site/data/supply.json:1",
+   "why": "Imports and exports are everyday words; the sum is said.",
+   "today": "Product net imports",
+   "new": "Gasoline, diesel and other fuels: imports minus exports"
+  },
+  {
+   "where": "the table of oil and fuels abroad",
+   "kind": "row",
+   "at": "site/data/supply.json:1",
+   "why": "Imports and exports are everyday words; the sum is said.",
+   "today": "Crude oil net imports",
+   "new": "Crude oil: imports minus exports"
   },
   {
    "where": "the table of natural gas abroad",
@@ -739,8 +763,8 @@
    "kind": "row",
    "today": "Managed money net position",
    "at": "site/data/supply.json:1",
-   "new": "Funds' bets on a rise, minus their bets on a fall",
-   "why": "Says what a figure below zero means: most of them bet on a fall."
+   "new": "Funds' bets on a rise, minus bets on a fall (net long)",
+   "why": "The trade's word stands beside the plain ones."
   },
   {
    "where": "the table of funds, the first market",
@@ -771,8 +795,8 @@
    "kind": "sentence with links",
    "today": "Each grid's generation by every source, and what it takes from and sends to each neighbour, on the Grid page:",
    "at": "site/app/supply/page.tsx:88",
-   "new": "What each grid runs on, and whom it trades electricity with:",
-   "why": "One breath instead of three."
+   "new": "What each grid runs on, and what flows between it and its neighbors:",
+   "why": "A flow across a border is not a trade: electricity may only be passing through."
   },
   {
    "where": "above the table of fuel burned, one of two links after each grid's name",
@@ -891,8 +915,8 @@
    "kind": "hover",
    "today": "Six regions are new to the site",
    "at": "site/components/supply/Country.tsx:437",
-   "new": "Six regions have no grid operator of the seven above",
-   "why": "New to the site since when is our own history. Better taken out altogether."
+   "new": "In six regions, utilities and federal agencies run the grid, each its own part",
+   "why": "'No grid operator' left all three asking who does. The names are in EIA's list: Duke Energy, the Tennessee Valley Authority, Bonneville."
   },
   {
    "where": "the second half, under its heading",
@@ -1099,16 +1123,16 @@
    "kind": "table head",
    "today": "Mean, GWh",
    "at": "site/components/supply/Country.tsx:246",
-   "new": "Average, over the hours both counted, GWh",
-   "why": "The average can fall below both counts, which looked like an error. This says why it does."
+   "new": "Average of the two counts, same hours, GWh",
+   "why": "It is the mean of the two reports, not an average over hours."
   },
   {
    "where": "the table of pairs, on hover over the average",
    "kind": "hover",
    "today": "Each report beside it runs over that side's own hours, so the mean need not lie between them.",
    "at": "site/components/supply/Country.tsx:79",
-   "new": "Each side counted some hours the other did not, so this can fall outside",
-   "why": "Answers the question the cell raises."
+   "new": "The two sides miss different hours, so this need not lie between their counts",
+   "why": "'Can fall outside' left all three asking: outside what?"
   },
   {
    "where": "under the table of pairs, the first fold",
@@ -1123,8 +1147,8 @@
    "kind": "fold",
    "today": "Each balancing authority's partners, {year}: {n} authorities",
    "at": "site/components/supply/Country.tsx:285",
-   "new": "Whom each smaller area trades with, {year}: {n} areas",
-   "why": "As above."
+   "new": "What flows between each smaller area and its neighbors, {year}: {n} areas",
+   "why": "Flow, not trade."
   },
   {
    "where": "the second fold, the first head",
@@ -1139,23 +1163,23 @@
    "kind": "table head",
    "today": "Partners by gross exchange",
    "at": "site/components/supply/Country.tsx:290",
-   "new": "By electricity sent and received, added together",
-   "why": "'Gross' said in words."
+   "new": "Neighbors, largest first, by electricity sent and received together",
+   "why": "The head must say what stands in the column: a list of names."
   },
   {
    "where": "the second fold, the third head",
    "kind": "table head",
    "today": "Partners by net exchange",
    "at": "site/components/supply/Country.tsx:291",
-   "new": "By electricity sent less received",
-   "why": "'Net' said in words."
+   "new": "Neighbors, largest first, by the difference between sent and received",
+   "why": "As above."
   },
   {
    "where": "the second fold, an area with no partner",
    "kind": "cell",
    "today": "none",
    "at": "site/components/supply/Country.tsx:270",
-   "new": "nobody",
+   "new": "none",
    "why": "The head asks with whom."
   },
   {
@@ -1211,8 +1235,8 @@
    "kind": "hover",
    "today": "Other is petroleum, geothermal, other and unknown sources.",
    "at": "site/components/supply/Country.tsx:368",
-   "new": "Oil, heat from the ground, and sources not named",
-   "why": "'Other' should not be defined by 'other'."
+   "new": "Oil, geothermal, and sources not named",
+   "why": "Geothermal keeps its name and is defined."
   },
   {
    "where": "the table of sources, the ninth head",
@@ -1235,8 +1259,8 @@
    "kind": "source line",
    "today": "Source: EIA Form EIA-930 (public domain), by region and by balancing authority",
    "at": "site/components/supply/Country.tsx:469",
-   "new": "Source: EIA, hourly electricity reports of every grid in the Lower 48",
-   "why": "The form's number and our tables' names go to the method note. 'files built' becomes: updated {date}."
+   "new": "Source: EIA, hourly electricity reports of every balancing authority in the Lower 48",
+   "why": "Some sixty bodies report; the page counts only seven grid operators."
   }
  ],
  "terms": [
@@ -1254,7 +1278,7 @@
   },
   {
    "term": "emergency oil reserve",
-   "means": "crude oil the federal government keeps in salt caverns for emergencies"
+   "means": "the Strategic Petroleum Reserve, crude oil the government keeps in salt caverns for emergencies"
   },
   {
    "term": "crude oil",
@@ -1266,7 +1290,7 @@
   },
   {
    "term": "Cushing",
-   "means": "an Oklahoma town full of oil tanks, where the US crude price is set"
+   "means": "the Oklahoma town where the oil behind the US crude price is delivered"
   },
   {
    "term": "diesel and heating oil",
@@ -1281,16 +1305,12 @@
    "means": "hollows washed out of underground salt, which take in and release gas quickly"
   },
   {
-   "term": "scarcer",
-   "means": "less stored, made or brought in, or more sold abroad or burned"
-  },
-  {
-   "term": "more plentiful",
-   "means": "more stored, made or brought in, or less sold abroad or burned"
-  },
-  {
    "term": "average of the five years before",
    "means": "the average of the same week, or month, in each of those years"
+  },
+  {
+   "term": "usual",
+   "means": "the average of the same week, or month, in the five years before"
   },
   {
    "term": "barrel",
@@ -1298,7 +1318,7 @@
   },
   {
    "term": "billion cubic feet",
-   "means": "a measure of gas: burned for electricity, a year for about thirteen thousand homes",
+   "means": "a measure of gas; one makes a year's electricity for about thirteen thousand homes",
    "how": "site/data/supply.json: heat_content.natural_gas is 1,037,000 MMBtu a billion cubic feet and heat_rate.natural_gas 7.6 MMBtu a megawatt-hour, so 136,447 MWh; docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year, so 12,877 homes"
   },
   {
@@ -1331,11 +1351,15 @@
   },
   {
    "term": "futures",
-   "means": "prices agreed today for delivery in a later month"
+   "means": "contracts to buy or sell in a later month at a price agreed today"
   },
   {
    "term": "contract",
    "means": "a futures deal of fixed size; for crude oil, a thousand barrels"
+  },
+  {
+   "term": "open contracts",
+   "means": "contracts agreed and not yet closed or delivered"
   },
   {
    "term": "funds",
@@ -1417,6 +1441,10 @@
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "geothermal",
+   "means": "heat from deep underground, used to make electricity"
   }
  ],
  "messages": [
@@ -1575,11 +1603,11 @@
    "why": "The effect first. The two percents belong to the method note."
   },
   {
-   "when": "the hover of the average, for production and for funds' bets",
+   "when": "always, above the table of production (it stands only in a hover, on the average's head)",
    "today": "For production, which has grown, and for positioning, it measures the five years' trend, not the season; and where a series changed its level within the five years (New York's and SPP's oil burned for power fell to near zero from 2023), it stands for a level the series no longer has. Read the year before beside it",
    "at": "site/app/supply/page.tsx:37",
-   "new": "Usual, for gas and oil in store. For production, which has grown for years, this average is only a lower past level: read the change on the year before instead.",
-   "why": "Tells the reader which column to trust for which row."
+   "new": "US oil and gas production has grown for years, so the average of the five years before is only a lower past level there. Read the change on the year before instead.",
+   "why": "A reader learned this only by pointing at the right word: it belongs in plain sight."
   },
   {
    "when": "two grids were compared and share no week",
@@ -1603,11 +1631,18 @@
    "why": "The promise in plain words."
   },
   {
+   "when": "the hover of both sides' own counts",
+   "at": "site/components/supply/Country.tsx:435",
+   "today": "Both ends of a line between two regions file the same flow with EIA, each from its own meters and schedules, and the two filings need not agree.",
+   "new": "Both ends of a line report the same flow to EIA, each from its own meters and schedules, so the two can differ. We show both and do not choose between them.",
+   "why": "A reader asked why the counts differ and which to believe."
+  },
+  {
    "when": "the hover of Why these two regions and this year come first",
    "today": "Region A is California and Region B is Carolinas: the first two of EIA's thirteen regions in EIA's own order of codes. Defaults: this page's own choices; no publisher's rule stands behind them.",
    "at": "site/components/supply/Country.tsx:447",
-   "new": "California and the Carolinas come first in the alphabet, and {year} is the last full year. The charts run over every year; the year you choose sets the tables.",
-   "why": "The last sentence is the useful one."
+   "new": "California and the Carolinas are only a starting point, and {year} is the last full year. The charts run over every year; the year you choose sets the tables.",
+   "why": "The alphabet is a machine's reason."
   },
   {
    "when": "the second half's figures are not on the site",
@@ -1799,16 +1834,19 @@
   "why": "The five cards at the top already held the stranger. Everything around them, tighter, positioning, kb/d, PADD 3, gap, lost one, and the second half cost the page its trust. The new heads say what is counted and over which hours."
  },
  "doubts": [
-  "The figure in the line stands only in the second table. A sixth card for the emergency reserve would put it on the first screen (the list HEADLINE in site/lib/supply.ts).",
+  "The emergency reserve is the figure of the line and the first thing to press, and it stands last in the second table. It should be the first card (the list HEADLINE in site/lib/supply.ts).",
   "C1003-100: gas in storage 'against normal' is worked out by steps of 364 days, and not as EIA does. By EIA's method it is 6.3 percent above its five-year average, not 7.6. Until the code is mended, no words here lean on it.",
   "C1003-101 and 102: the page read its reports on 22 December and shows last week's as the newest; the production rows are from November's outlook. The first message says so to the visitor; a fresh reading before the opening would end it.",
   "C1003-103 and 104: the list draws 8 of 21, and a percent is printed for figures that cross zero. The heading and the message above need a line of code each.",
-  "'Scarcer' and 'more plentiful' replace 'tighter' and 'looser', which a trader looks for. Samuel may want the trade's words; then the two definitions must stand under the heading.",
+  "The marks 'tighter' and 'looser' become 'less than usual' and 'more than usual', by the sign, after the comparison with the five years only: two lines of code. A trader will miss the old words; on exports and fuel burned they said the opposite of what a stranger reads.",
   "Most names and units of the tables stand in site/data/supply.json, written by a job that runs again: the new words belong in a list of names on the page's side, as withPlaceWords already does for the states, and not in the file.",
   "One row, LNG exports from all other places, is so small that it prints 0.00 beside +12.7%. It would be better left out.",
   "In the second half the average of two counts can fall below both, and the difference can be tiny beside counts that are far apart. The new heads explain it; counting all three over the same hours would end it.",
   "The two halves are two subjects: gas and oil, then electricity between regions. The second would find more readers on a page of its own.",
   "The six fields and basins of the production table (Permian, Bakken and so on) are defined from general knowledge, not from a file of ours.",
-  "'Supply and trade' is kept in the menu. It does not say of what; 'Gas and oil supply' would."
+  "'Supply and trade' is kept in the menu. It does not say of what; 'Gas and oil supply' would.",
+  "Two readers ask why the reserve lost a third in a year. Our files hold headlines only (docs/digest/2026-09-28.md, docs/roundup/2026-W41.md) and no source that gives the cause, so the page does not say it.",
+  "The second half opens on California and the Carolinas, which send each other nothing. California and the Southwest do: one line of code (FIRST_B in site/components/supply/Country.tsx).",
+  "The title says recent years, not five: the first half is set against the five years before, the electricity between regions runs month by month since 2018."
  ]
 }

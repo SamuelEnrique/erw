@@ -27,8 +27,8 @@ node,one point on the grid with its own price,settlement point; resource node,
 congestion,full lines that keep cheap power from reaching some places,,
 line at its limit,a line or transformer carrying all the power it safely can,constraint; binding constraint,
 daily price spread,the gap between a day's lowest and highest hourly prices,price spread; TB2; TB4; top-bottom spread,
-spark spread,the price of power less the cost of the gas to make it,,
-heat rate,the fuel a plant burns to make one megawatt-hour,,
+spark spread,the price of power minus the cost of the gas to make it,,
+heat rate,"the fuel, in million British thermal units, that one megawatt-hour takes to make",,
 peak hours,6 a.m. to 10 p.m. on working days; California's market adds Saturdays,on-peak; 5x16; 6x16,"docs/methods/price_board.md:230: hours ending 7 to 22 local, Monday to Friday (CAISO Monday to Saturday), NERC holidays off-peak"
 off-peak hours,"nights, Sundays, holidays and, outside California, Saturdays",,docs/methods/price_board.md:230
 peak demand,"the highest demand of a day, a season or a year",peak load,
@@ -38,7 +38,7 @@ round-trip efficiency,the share of the electricity used to charge a battery that
 perfect foresight,as if every price had been known in advance,,
 reserves,"standby power, and fine adjustments, that a grid operator pays for",ancillary services; AS,"Regulation moves energy the whole hour, so 'standby' alone was wrong"
 award,the amount a grid operator agreed to buy from a battery or plant,,
-net present value,"what the owners' future cash is worth today, less what they put in",NPV,
+net present value,"what the owners' future cash is worth today, minus what they put in",NPV,
 curtailment,wind or solar power that was available and not taken,,
 interconnection queue,"projects that asked to connect and still wait, neither running nor dropped out",,Six readers: the older words took in whoever dropped out
 imports and exports,power crossing between one grid and its neighbors; the trade says interchange,power exchange; interchange; net interchange,"All three readers of round 2 took a power exchange for a marketplace, which is what the trade means by it"
@@ -59,7 +59,7 @@ overdue,a newer figure should have come by now and has not,stale,
 charging,"taking in energy to store it, from the grid or a plant beside it",,
 discharging,giving stored energy back to the grid,,
 UTC,"the world's standard clock, in winter six hours ahead of Texas, eight of California",,
-futures,prices agreed today for delivery in a later month,,
+futures,contracts to buy or sell in a later month at a price agreed today,,
 LNG,"liquefied natural gas, chilled so that a ship can carry it",,
 PADD,"one of five federal oil regions, such as the Gulf Coast or East Coast",,
 median,"the middle value, with half of the others above it and half below",,
@@ -75,10 +75,11 @@ p-value (p),how often chance alone would give a result this large; small is stro
 nominal dollars,"dollars as they were spent that year, not adjusted for inflation",,
 capacity market,"auctions that pay power plants, batteries and others to be ready when needed",,
 natural gas,"a gas, mostly methane, from underground wells; burned for heat and electricity",,
-net electricity,"electricity bought or made without fuel, less sales; power from fuel counts as fuel",,docs/methods/industry_page.md
+net electricity,"electricity bought or made without fuel, minus sales; power from fuel counts as fuel",,docs/methods/industry_page.md
 industrial sector,"factories, farms, mines, oil and gas fields and building sites; not datacenters",,docs/methods/crosschecks/datacenter_tracker.md: EIA sees datacenters inside commercial sales
 Texas average (ERCOT),the plain average of prices at Texas's four main trading hubs,hub average,"site/lib/pricecompare.ts:111: the simple average of the four hubs, HB_HUBAVG"
 utility,a company or agency that sells power or runs the wires in one area,,Three readers: Bonneville and TVA deliver to no homes
 FERC,"Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power",,Wholesale sales inside one state are FERC's too
 CPUC,"California Public Utilities Commission, which sets what the state's private utilities may charge",,Los Angeles and Sacramento set their own
 rest of the country,"everywhere outside the seven grids that run a market, such as Florida or Arizona",,TVA and Southern Company run big grids too: 'no large grid operator' was wrong
+fixed yearly costs (fixed O&M),"what operating, maintaining and insuring it costs each year, used or not",running costs; fixed O&M,Loan payments cost each year too and are counted apart: an engineer's remark

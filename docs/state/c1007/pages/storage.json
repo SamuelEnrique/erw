@@ -23,8 +23,8 @@
  "line": {
   "today": "The US battery fleet from EIA's monthly generator inventory, and how the batteries charge and discharge each hour from EIA-930. Method. What a battery earns doing it is on What a battery earns. How much has been built, and of what duration, is on the build-out; who reports each plant is on the owners.",
   "at": "site/app/storage/page.tsx:355",
-  "new": "On a full charge, the large batteries on the US grid could deliver 58,038 MW for almost three hours in November 2026, over a hundred times the power of ten years before.",
-  "template": "On a full charge, the large batteries on the US grid could deliver {operating_mw} MW for {average_hours_in_words} in {inventory_month}, {times_in_words} the power of ten years before.",
+  "new": "In November 2026 the large batteries on the US grid could deliver 58,038 MW together, over a hundred times as much as ten years before. A full one lasted almost three hours on average.",
+  "template": "In {month} the large batteries on the US grid could deliver {operating_mw} MW together, {times_in_words} as much as ten years before. A full one lasted {hours_in_words} on average.",
   "figures": [
    {
     "text": "58,038",
@@ -40,7 +40,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Watch Texas, which has the most battery power, in the first chart: below zero the batteries are filling up, above zero they are emptying."
+  "new": "Watch Texas in the first chart: below zero its batteries fill up, usually on cheap power; above zero they sell it back."
  },
  "controls": [
   {
@@ -76,12 +76,20 @@
    "why": "Kept, on a line of its own after the sentence. The links to the other two tabs can go: the tabs stand above."
   },
   {
+   "today": "",
+   "at": "",
+   "why": "What they are for: the first thing a stranger asks, and two of three readers did.",
+   "where": "under the title",
+   "kind": "note, new",
+   "new": "They store power when it is plentiful and sell it when it is scarce."
+  },
+  {
    "where": "the large number",
    "kind": "headline",
    "today": "Batteries operating in the US",
    "at": "site/app/storage/page.tsx:359",
-   "new": "Battery power operating in the US",
-   "why": "The number is megawatts, not a count of batteries: two readers of three asked which."
+   "new": "Battery power in service in the US",
+   "why": "'Operating' read as what the batteries give right now; the page's own messages already say 'in service'."
   },
   {
    "where": "under the large number, after the count",
@@ -104,8 +112,40 @@
    "kind": "chart title",
    "today": "The last 24 hours, by grid, MW",
    "at": "site/app/storage/page.tsx:364",
-   "new": "Batteries filling and emptying, by grid operator: the 24 hours to {hour} UTC, {date}",
-   "why": "Which day, and whose clock. The hours are the newest EIA has published, which can be days old. The axis carries the unit, MW."
+   "new": "Batteries charging and discharging, by grid operator: the 24 hours to {hour} UTC, {date}",
+   "why": "The trade's two words here, where the tables use them; the note below says them plainly."
+  },
+  {
+   "today": "above zero the batteries are discharging, below zero charging.",
+   "at": "site/app/storage/page.tsx:365",
+   "why": "The rule of zero, in plain words.",
+   "where": "under both hourly charts",
+   "kind": "note",
+   "new": "Above zero the batteries give power back; below zero they fill up."
+  },
+  {
+   "today": "ISO-NE's and SPP's lines never go below zero: they report no charging to EIA-930, so a zero hour there is not an idle battery.",
+   "at": "site/app/storage/page.tsx:58",
+   "why": "Without it a stranger thinks those batteries never charge. 'Never go below' and not 'stay above': an hour can stand at zero.",
+   "where": "under both hourly charts, after that",
+   "kind": "note",
+   "new": "New England's and the central plains' lines never go below zero: filling goes unreported."
+  },
+  {
+   "today": "NYISO and PJM report no battery series.",
+   "at": "site/app/storage/page.tsx:365",
+   "why": "'Battery hours' read as a unit.",
+   "where": "under both hourly charts, after that",
+   "kind": "note",
+   "new": "New York and PJM have no line: they send EIA no hourly battery figures."
+  },
+  {
+   "today": "These are EIA's newest hours, which it may still revise; the daily cycle below waits 48 hours for them.",
+   "at": "site/app/storage/page.tsx:54",
+   "why": "The rest is for the method note.",
+   "where": "under the first chart, last",
+   "kind": "note",
+   "new": "EIA may still revise these newest hours."
   },
   {
    "where": "both hourly charts, and the rows of the tables",
@@ -160,8 +200,16 @@
    "kind": "box label",
    "today": "Operating",
    "at": "site/app/storage/page.tsx:94",
-   "new": "Operating",
-   "why": "Kept. It includes a few that stand by or are out of service, so not 'running'."
+   "new": "In service",
+   "why": "'Operating' read as what the batteries give right now; the page's own messages already say 'in service'."
+  },
+  {
+   "today": "Operating is EIA's operating inventory, which also counts units on standby and units out of service",
+   "at": "site/app/storage/page.tsx:63",
+   "why": "Said, because the box says 'in service'.",
+   "where": "the first block of figures, on that box",
+   "kind": "hover",
+   "new": "Also counts batteries on standby or out of service, as EIA's list does."
   },
   {
    "where": "the first block of figures",
@@ -192,8 +240,8 @@
    "kind": "hover",
    "today": "Retired holds only the units retired in the inventory's year and the year before, not every battery ever retired.",
    "at": "site/app/storage/page.tsx:63",
-   "new": "Only those shut down in the list's own year or the year before.",
-   "why": "It stands today in the small print under the boxes."
+   "new": "Only those shut down in {the year before} or {the list's year}.",
+   "why": "The two years printed, as in 2025 or 2026: a reader had to work out which list and which year."
   },
   {
    "where": "the two tables of places",
@@ -232,8 +280,8 @@
    "kind": "heading",
    "today": "Planned additions by year",
    "at": "site/app/storage/page.tsx:385",
-   "new": "When developers say the next batteries will open",
-   "why": "The dates are the developers' own and slip; 'planned' alone sounds settled. It holds those being built as well."
+   "new": "When developers say the next batteries will start",
+   "why": "Shops open; batteries start."
   },
   {
    "where": "the table of one day",
@@ -264,8 +312,8 @@
    "kind": "hover",
    "today": "The day's battery output above zero, added hour by hour: each grid's battery net generation as reported to EIA-930 (CAISO: its own Today's Outlook).",
    "at": "site/lib/storagefleet.ts:34",
-   "new": "The batteries' output above zero, added hour by hour, as each grid reports it.",
-   "why": "Cut from 130 words. The rest belongs under Method."
+   "new": "Added up over the hours when more was given back than taken in.",
+   "why": "The line is what was given back less what was taken in, so an hour counts only when more was given back."
   },
   {
    "where": "the table of one day",
@@ -280,23 +328,23 @@
    "kind": "hover",
    "today": "Out over in is the day's energy discharged over energy charged as reported, not a measured efficiency: charge carried across midnight moves it.",
    "at": "site/app/storage/page.tsx:285",
-   "new": "Not efficiency: a battery rarely ends a day as full as it began.",
-   "why": "It stands today in small print under the table, three notes down."
+   "new": "Part is lost in the battery; the day may also end fuller or emptier.",
+   "why": "Says what the number holds; the old words said only what it was not, and that the day usually ends emptier."
   },
   {
    "where": "the table of one day",
    "kind": "column head",
    "today": "Peak discharge hour",
    "at": "site/app/storage/page.tsx:250",
-   "new": "Hour of most discharging, local time",
-   "why": "'Peak' is this site's word for the hours of highest demand, and only a note under the table says whose clock."
+   "new": "Hour of most discharging, by its start, local time",
+   "why": "The page names an hour by its start; the trade often names it by its end."
   },
   {
    "where": "the table of one day",
    "kind": "column head",
    "today": "Peak charge hour",
    "at": "site/app/storage/page.tsx:251",
-   "new": "Hour of most charging, local time",
+   "new": "Hour of most charging, by its start, local time",
    "why": "As above."
   },
   {
@@ -304,16 +352,16 @@
    "kind": "row label",
    "today": "US Lower 48",
    "at": "site/app/storage/page.tsx:35",
-   "new": "Every area that reports its batteries hourly to EIA",
-   "why": "It is not a national total: three of the largest grids are not in it."
+   "new": "Total of those that report to EIA (not California, New York or PJM)",
+   "why": "It is a total, and California has its own row that is not in it."
   },
   {
    "where": "the table of one day, on that row",
    "kind": "hover",
    "today": "The Lower 48 row is EIA-930's national total, which leaves out CAISO, NYISO and PJM: their batteries report no series to EIA-930",
    "at": "site/app/storage/page.tsx:47",
-   "new": "California, New York and the Mid-Atlantic report no battery hours to EIA.",
-   "why": "The reason, where the question arises. California's own row comes from its grid operator; the other rows are inside this one."
+   "new": "California, New York and PJM send EIA no hourly figures for their batteries.",
+   "why": "'Battery hours' read as a unit."
   },
   {
    "where": "the table of one day",
@@ -336,8 +384,8 @@
    "kind": "hover",
    "today": "Computed by the ERW from other tables; method in the methods pages",
    "at": "site/lib/tiers.ts:11",
-   "new": "ERW added this up from the publisher's own figures; Method says how.",
-   "why": "Plainer."
+   "new": "ERW added this up from the sources named below; the method page says how.",
+   "why": "Nobody knew who the publisher was, or what Method was."
   },
   {
    "where": "the last charts",
@@ -352,8 +400,8 @@
    "kind": "legend",
    "today": "US Lower 48 (EIA-930, without CAISO, NYISO and PJM)",
    "at": "site/app/storage/page.tsx:48",
-   "new": "Every area that reports its batteries hourly to EIA",
-   "why": "The same name as the table's row."
+   "new": "Total of those that report to EIA (not California, New York or PJM)",
+   "why": "As the row of the table."
   }
  ],
  "terms": [
@@ -444,8 +492,12 @@
   },
   {
    "term": "the rest of the country",
-   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "means": "everywhere outside the seven grids that run a market, such as Florida or Arizona",
    "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
+  },
+  {
+   "term": "full power (nameplate)",
+   "means": "the most its maker says a battery can deliver at any one moment"
   }
  ],
  "messages": [
@@ -453,13 +505,14 @@
    "when": "the hourly figures could not be read, or none came back",
    "today": "no data for the last 24 hours: no rows",
    "at": "site/app/storage/page.tsx:347",
-   "new": "The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the figures below do not depend on them."
+   "new": "The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the counts of batteries below do not depend on them.",
+   "why": "The table of one day and the last charts do depend on them."
   },
   {
    "when": "the count of batteries could not be read",
    "today": "no data for the fleet: {reason}",
    "at": "site/app/storage/page.tsx:370",
-   "new": "The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy."
+   "new": "The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu."
   },
   {
    "when": "the same, in the table of grid operators, the table of states and the bars by year",
@@ -614,6 +667,9 @@
   "The first chart can end earlier for California than for the others (row C1003-9: 8 hours of 24 on 24 December). Its note should name California's last hour when it differs.",
   "The figure is read from /storage/places' file because this page reads the database. When the two are of different months the page's own must win.",
   "After 'no data for the fleet:' the page prints the database's own error text to a visitor (NoData, a shared piece). The new messages leave it out.",
-  "Two of the first three readers asked how much has been added in a year. No committed file has that figure; the Growth by year tab prints it from the database ('Added over the last twelve months'), and this tab could repeat it."
+  "Two of the first three readers asked how much has been added in a year. No committed file has that figure; the Growth by year tab prints it from the database ('Added over the last twelve months'), and this tab could repeat it.",
+  "'In service' follows EIA's list, which also counts batteries on standby or out of service: 22 of them, 508 MW, in September (the note above FLEET_STATUS_WORDS in site/app/storage/page.tsx). The hover on the box says so.",
+  "EIA's list gives two sizes for each battery; the page adds the nameplate one, now in the terms as 'full power (nameplate)'.",
+  "A reader asked whether 58,038 MW is a lot. Setting it beside the country's busiest hour needs a figure this page does not read: code."
  ]
 }

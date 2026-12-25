@@ -15,7 +15,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from sync import NAMES, WORDS  # noqa: E402  the settled wordings, put in here as sync.py puts them into the files
-PAGES = os.path.join(HERE, "pages")
+PAGES = os.environ.get("C1007_PAGES") or os.path.join(HERE, "pages")
 KINDS = {"menu": "a list to choose from", "button": "a button", "box": "a box to type in", "input": "a box to type in", "tab": "a tab", "fold": "a part that opens",
          "hint": "words to point at", "hover": "words to point at", "link": "a link", "checkbox": "a box to tick", "slider": "a slider", "select": "a list to choose from"}
 

@@ -24,7 +24,7 @@
  "line": {
   "today": "A business that pays a demand charge can lower its bill with a battery in two ways: by discharging through its peak, so the highest demand on the meter is lower, and by charging when energy is cheap and discharging when it is dear.",
   "at": "site/app/battery/customer/page.tsx:23",
-  "new": "A hundred-kilowatt, 4-hour battery could take USD 11,830 a year off the power bill of a mid-sized business in Seattle, at the rates of 16 November 2026 and before the battery is paid for.",
+  "new": "A hundred-kilowatt, 4-hour battery could take USD 11,830 a year off the power bill of a mid-sized business in Seattle, at the city's rates of 2026 and before the battery is paid for.",
   "template": "A {size}, {hours}-hour battery could take USD {saving} a year off the power bill of {this business}, at {these rates} and before the battery is paid for.",
   "figures": [
    {
@@ -32,9 +32,9 @@
     "file": "docs/methods/battery_customer.md",
     "expr": "float(re.search(r'medium case in the City saves USD ([\\d,]+\\.\\d+) a year', d).group(1).replace(',', ''))",
     "raw": 11830.26,
-    "date": "16 November 2026",
-    "date_expr": "re.search(r'As read on (\\d+ \\w+ \\d{4}); the page prints no date', d).group(1)",
-    "how": "The page has no data file: it opens on an example whose numbers stand in site/lib/customerbattery.ts (EXAMPLE), and prints this result. The rates are Seattle City Light's for a business of 50 to 999 kilowatts, as its page printed them on 16 November 2026: USD 5.36 a month for each kilowatt of peak, 12.18 cents a kilowatt-hour in peak hours, 6.09 outside them. The business (a peak of 400 kilowatts) and the battery (100 kilowatts, 400 kilowatt-hours) are made up. Worked out again by hand: 85 kilowatts off the peak is USD 455.60 a month, moving 400 kilowatt-hours on 26 days is USD 530.25, together USD 985.85 a month."
+    "date": "2026",
+    "date_expr": "re.search(r'As read on \\d+ \\w+ (\\d{4}); the page prints no date', d).group(1)",
+    "how": "The page has no data file: it opens on an example whose numbers stand in site/lib/customerbattery.ts (EXAMPLE), and prints this result; the numbers review finds it right. The rates are Seattle City Light's for a business of 50 to 999 kilowatts, as its page printed them on 16 November 2026: USD 5.36 a month for each kilowatt of peak, 12.18 cents a kilowatt-hour in peak hours, 6.09 outside them. They hold to 31 December 2026; the city council has adopted higher ones for 2027 (numbers review, C1003-120), so the line says 'rates of 2026'. The business (a peak of 400 kilowatts) and the battery (100 kilowatts, 400 kilowatt-hours) are made up. Worked out again by hand: 85 kilowatts off the peak is USD 455.60 a month, moving 400 kilowatt-hours on 26 days is USD 530.25, together USD 985.85 a month."
    }
   ]
  },
@@ -201,8 +201,8 @@
    "kind": "hint",
    "today": "The days with peak-rate hours: about 21 if weekends are off-peak.",
    "at": "site/lib/customerbattery.ts:35",
-   "new": "About 21 if weekends have no peak hours",
-   "why": ""
+   "new": "Days with peak hours: about 26 with Saturdays, 21 without",
+   "why": "The example keeps 26 when a visitor types a bill, and a Monday to Friday business then reads too much (numbers review, C1003-117)."
   },
   {
    "where": "the ninth box. It starts at 86 percent",
@@ -353,15 +353,15 @@
    "when": "in the left column, while the example is untouched",
    "today": "An example, not your bill: a 400 kW customer and a 4 hour battery, at",
    "at": "site/app/battery/customer/Calc.tsx:39",
-   "new": "This is an example: a business with a peak of {peak} kilowatts, at the rates Seattle's city utility printed on {date}. The rates are real, the business is made up.",
-   "why": ""
+   "new": "This is an example: a business with a peak of {peak} kilowatts, at what Seattle's city utility charged in 2026. New rates replaced them in January 2027. The rates are real, the business is made up.",
+   "why": "The rates end on 31 December, four days before the site opens (C1003-120). When the new ones are typed in, the year and the second sentence change."
   },
   {
    "when": "in the left column, while part of the example is left",
    "today": "Part of this is still the example:",
    "at": "site/app/battery/customer/Calc.tsx:40",
-   "new": "{n} of the {all} numbers of your bill and battery are still the example's.",
-   "why": ""
+   "new": "{n} of the {all} numbers of your bill and battery are still the example's. Check the days as well: 26 counts Saturdays, 21 leaves them out.",
+   "why": "The days are not among the numbers counted here, and stay the example's (C1003-117)."
   },
   {
    "when": "a box is empty, in place of the result",
@@ -424,7 +424,7 @@
    "today": "The whole of the battery's power is counted, the most it could take off.",
    "at": "site/lib/customerbattery.ts:98",
    "new": "We count all of the battery's power, which is generous: the National Renewable Energy Laboratory found less for a battery that lasts under 4 hours.",
-   "why": ""
+   "why": "Show it under the figure, not in a hover: today a battery just under 4 hours saves more than one of 4 (C1003-121)."
   },
   {
    "when": "under the third figure",
@@ -453,6 +453,13 @@
    "at": "site/app/battery/customer/Calc.tsx:122",
    "new": "This battery stores more than the business uses in its peak hours, so only {n} kilowatt-hours are counted.",
    "why": ""
+  },
+  {
+   "when": "the battery stores more than it can give in the peak hours",
+   "today": "",
+   "at": "",
+   "new": "At {power} kilowatts this battery can give only {n} kilowatt-hours in {hours} hours, so only those are counted.",
+   "why": "New, for the mend of C1003-116. Today a hundred kilowatts with 800 kilowatt-hours reads USD 18,193 a year; the truth is 11,830."
   },
   {
    "when": "the two prices are too close together",
@@ -493,8 +500,8 @@
    "when": "the source line at the foot",
    "today": "Source: none. No ERW table is read on this page and no number on it comes from the warehouse.",
    "at": "site/app/battery/customer/page.tsx:55",
-   "new": "The example's rates are Seattle City Light's own, for a mid-sized business in the city, as printed on 16 November 2026. The business and its battery are made up.",
-   "why": "The site's footer says every number comes from a table of ours. 'Source: none' contradicts it; naming the utility does not."
+   "new": "The example's rates are Seattle City Light's for a mid-sized business in the city, as printed on 16 November 2026 and replaced in January 2027. The business and its battery are made up.",
+   "why": "The site's footer says every number is read from our tables. Here none is (C1003-118); shared.json mends the footer."
   }
  ],
  "uses": [
@@ -532,6 +539,8 @@
   "The line follows the boxes. Once a visitor types, it must read 'your business' and 'your rates', and drop Seattle and the date.",
   "Whether the saving pays for the battery is the next question of every visitor, and the page has no price for one. A box 'What the battery costs' and a line 'It pays for itself in {n} years' would answer it: code and a ruling.",
   "The line says 'mid-sized' for what the utility calls medium general service, 50 to 999 kilowatts.",
-  "The fold 'Decisions on this page' is written in shared.json."
+  "The fold 'Decisions on this page' is written in shared.json.",
+  "Until rows C1003-116 and C1003-121 of the numbers review are mended, nothing on the page may ask a visitor to type another battery size: the result can be too high. The first step changes the length of the peak only. At 8 hours neither fault arises: the saving falls from USD 11,830 to 9,579 a year, worked by hand.",
+  "Seattle's rates of 2027 should be typed into the example before the site opens. Then the line's figure and its year change, and the sentence 'New rates replaced them' goes."
  ]
 }

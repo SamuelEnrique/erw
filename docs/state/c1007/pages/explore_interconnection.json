@@ -10,7 +10,7 @@
   "docs/methods/interconnection_explorer.md",
   "replication/interconnection/page_figures.csv"
  ],
- "question": "How do the grid operators' waiting lists compare, in requests or in megawatts, year by year?",
+ "question": "How many requests to join the grid get built in California, Texas and the central plains?",
  "menu": {
   "today": "",
   "new": ""
@@ -18,38 +18,40 @@
  "title": {
   "today": "Interconnection queues",
   "at": "site/app/explore/interconnection/page.tsx:99",
-  "new": "Requests to join the grid, operators side by side"
+  "new": "Joining the grid in California, Texas and the central plains"
  },
  "line": {
   "today": "An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words.",
   "at": "site/app/explore/interconnection/page.tsx:100",
-  "new": "In 2021 developers asked to connect about 106,000 MW to California's grid, more than everything already built there. By October 2026 almost none of it was running.",
-  "template": "In {year_of_the_most_mw} developers asked to connect about {mw_asked_for} MW to {the grid chosen}, {compared_with_what_is_built_there}. By {month} {running_share_in_words} was running.",
+  "new": "In 2021 developers asked to connect about 106,000 MW of new power plants and batteries to California's grid. By November 2026 two thirds had dropped out, a third still waited, and almost none was running.",
+  "template": "In {year} developers asked to connect about {mw_asked_for} MW of new power plants and batteries to {the grid chosen}. By {month} {dropped_out_in_words} had dropped out, {still_waiting_in_words} still waited, and {running_in_words} was running.",
   "figures": [
    {
     "text": "106,000",
-    "file": "docs/methods/interconnection_explorer.md",
-    "expr": "round(float(re.search(r'CAISO [|] entered 2021, MW [|] ([0-9,]+)', d).group(1).replace(',', '')), -3)",
+    "file": "replication/interconnection/page_figures.csv",
+    "expr": "round([float(r['replication']) for r in d if r['queue'] == 'caiso' and r['entry_year'] == '2021' and r['variable'] == 'mw_entered'][0], -3)",
     "raw": 106000.0,
-    "date": "October 2026",
-    "date_expr": "re.search(r'as pulled on [0-9]+ ([A-Z][a-z]+ [0-9]{4})', d).group(1)",
-    "how": "105,537 MW, to the nearest thousand: the requests of 2021 on California's own public list, 361 of them, by far its largest year. The same number stands in the page's table when it counts MW (replication/interconnection/page_figures.csv, caiso, 2021, mw_entered). Two were running, of 22.8 MW in all, both in October and on 23 November. What is built there: 102,010 MW in November 2026 (site/data/map.json, power plants and batteries under CAISO)."
+    "date": "November 2026",
+    "date_expr": "d[0].get('date', 'no date in this file')",
+    "date_how": "its companion page_figures.json has it: California's list was read on 2026-11-23, the table built on 30 November",
+    "how": "105,537 MW, to the nearest thousand: the 361 requests of 2021 on California's own public list, as the page's table has them (caiso, 2021, mw_entered). Of those MW, 70,872 had dropped out (67.2 percent), 34,642 still waited (32.8) and 23 were running, two small projects. The largest year on that list, not the largest there was: see the doubts."
    },
    {
     "text": "2021",
-    "file": "docs/methods/interconnection_explorer.md",
-    "expr": "re.search(r'CAISO [|] entered ([0-9]{4}), MW [|] 105,537', d).group(1)",
+    "file": "replication/interconnection/page_figures.csv",
+    "expr": "max([r for r in d if r['queue'] == 'caiso' and r['variable'] == 'mw_entered'], key=lambda r: float(r['replication']))['entry_year']",
     "raw": "2021",
-    "date": "October 2026",
-    "date_expr": "re.search(r'as pulled on [0-9]+ ([A-Z][a-z]+ [0-9]{4})', d).group(1)",
-    "how": "The year of those requests. Readers of the sister page asked which years were meant, so the line prints it."
+    "date": "November 2026",
+    "date_expr": "d[0].get('date', 'no date in this file')",
+    "date_how": "its companion page_figures.json has it: California's list was read on 2026-11-23, the table built on 30 November",
+    "how": "The year the page opens on for California. Readers asked which year was meant, so the line prints it."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick MW asked for under Count them by: the tallest bar in California's chart is that year."
+  "new": "Under Count by, pick Megawatts asked for: the last bar is that year, split by what became of it."
  },
  "controls": [
   {
@@ -73,24 +75,24 @@
    "kind": "menu",
    "today": "Count",
    "at": "site/app/explore/interconnection/page.tsx:134",
-   "new": "Count them by",
-   "why": "'Count' alone reads as a number."
+   "new": "Count by",
+   "why": "'Count' alone reads as a number, and 'Pick MW asked for under Count them by' was stopped on by all three readers."
   },
   {
    "where": "in that menu",
    "kind": "options",
    "today": "Positions; MW",
    "at": "site/lib/explore/interconnection.ts:83",
-   "new": "Requests; MW asked for",
-   "why": "The count is of requests: one plant may have several."
+   "new": "Requests; Megawatts asked for",
+   "why": "The count is of requests: one plant may have several. The unit is written out here, where it is chosen."
   },
   {
    "today": "",
    "at": "",
-   "why": "As on the page of the whole country: said once, so that nobody multiplies the MW by eight hundred homes.",
+   "why": "Said once, so that nobody multiplies the MW by eight hundred homes. 'At once' was read as 'immediately'.",
    "where": "under the charts, counted in MW",
    "kind": "note, new",
-   "new": "MW here: the most each plant could put out at once, not its average."
+   "new": "MW here is a plant's full power, not its average over the year."
   },
   {
    "where": "above the charts",
@@ -121,8 +123,8 @@
    "kind": "note",
    "today": "{CAISO}'s queue, in positions, every entry year it holds to the newest complete one with 50 positions or more",
    "at": "site/app/explore/interconnection/page.tsx:140",
-   "new": "California's requests, every year up to the last one with enough to judge",
-   "why": "Plainer."
+   "new": "California's requests, each year up to the last with at least fifty",
+   "why": "Enough of what, all three asked. Fifty is the page's own rule (ENOUGH)."
   },
   {
    "where": "the line on how fresh the figures are",
@@ -131,6 +133,38 @@
    "at": "site/app/explore/interconnection/page.tsx:80",
    "new": "{Place}'s list as it stood on {day}",
    "why": "The one date a reader needs."
+  },
+  {
+   "today": "CAISO's public queue report lists only a few of the requests that entered in 2023 and none that entered later",
+   "at": "site/lib/explore/interconnection.ts:19",
+   "why": "Without it the empty years read as nobody asking, and 2021 as California's record. Berkeley Lab counts 594 requests in 2023; this list shows 4.",
+   "where": "above the numbers, for California",
+   "kind": "note",
+   "new": "California's public list leaves out nearly all the requests made there in 2023."
+  },
+  {
+   "today": "ERCOT's report lists active and completed positions only, so no withdrawn count and no withdrawal rate are held",
+   "at": "site/lib/explore/interconnection.ts:25",
+   "why": "Beside California, Texas looked better than it is.",
+   "where": "above the numbers, for Texas",
+   "kind": "note",
+   "new": "We have no dropped-out requests for Texas, so its totals are too low."
+  },
+  {
+   "today": "For ERCOT the count other queues call \"Reached operation\" is the positions the report gives a day of approval to synchronize, so it is headed \"Approved to synchronize\" here",
+   "at": "site/lib/explore/interconnection.ts:25",
+   "why": "The rest of today's 130 words is for the method note.",
+   "where": "above the numbers, for Texas",
+   "kind": "note",
+   "new": "Texas's list never says a plant is running; we count those cleared to connect."
+  },
+  {
+   "today": "SPP's wait reads its Commercial Operation Date, which its queue fills for active and withdrawn positions too",
+   "at": "site/lib/explore/interconnection.ts:28",
+   "why": "As on the map.",
+   "where": "above the numbers, for the central plains",
+   "kind": "note",
+   "new": "The wait may end on the planned start date, not the real one."
   },
   {
    "where": "the three large numbers",
@@ -213,6 +247,14 @@
    "why": "Plainer; the same four words in the tables."
   },
   {
+   "today": "Approved to synchronize; Approved",
+   "at": "site/lib/explore/interconnection.ts:49",
+   "why": "In place of Running, everywhere Texas stands alone.",
+   "where": "the first chart and the table of years, for Texas",
+   "kind": "legend and column head",
+   "new": "Cleared to connect"
+  },
+  {
    "where": "the first chart",
    "kind": "legend",
    "today": "Entry year not over",
@@ -233,8 +275,8 @@
    "kind": "note",
    "today": "A position with no MW is in the positions and not in the MW.",
    "at": "site/app/explore/interconnection/page.tsx:215",
-   "new": "A request that gives no MW is counted, but adds none.",
-   "why": "Plainer."
+   "new": "Requests that give no MW are left out of these bars.",
+   "why": "Says what it means for the bars above it."
   },
   {
    "where": "the second chart",
@@ -245,12 +287,28 @@
    "why": "Percent of what, said."
   },
   {
+   "today": "",
+   "at": "",
+   "why": "The fall at the right-hand end was read as progress.",
+   "where": "under the second chart",
+   "kind": "note, new",
+   "new": "Recent years can only rise: many of those requests are still waiting."
+  },
+  {
    "where": "the third chart",
    "kind": "chart title",
    "today": "{name}: the median wait from entry to operation",
    "at": "site/app/explore/interconnection/page.tsx:225",
    "new": "{Place}: median years from request to running",
    "why": "As on the map."
+  },
+  {
+   "today": "{name}: the median wait from entry to operation",
+   "at": "site/app/explore/interconnection/page.tsx:225",
+   "why": "Its clock stops a step earlier than California's.",
+   "where": "the third chart, for Texas",
+   "kind": "chart title",
+   "new": "Texas: median years from request to being cleared to connect"
   },
   {
    "where": "under the third chart",
@@ -273,8 +331,8 @@
    "kind": "note",
    "today": "The table's header counts {number} of {name}'s positions with no queue date, in no year.",
    "at": "site/app/explore/interconnection/page.tsx:233",
-   "new": "{number} requests have no date on the list and are in no year.",
-   "why": "Plainer."
+   "new": "{number} requests have no date on the list and are left out.",
+   "why": "'In no year' read as a riddle."
   },
   {
    "where": "both tables",
@@ -289,8 +347,8 @@
    "kind": "column heads",
    "today": "Entry year; Withdrawn, share of entered; Median wait, years; Waits counted",
    "at": "site/app/explore/interconnection/page.tsx:237",
-   "new": "Year of request; Dropped out, percent; Median years to running; Requests that median counts",
-   "why": "As the charts."
+   "new": "Year of request; Dropped out, percent; Median years to running; Requests in the median",
+   "why": "'Requests that median counts' did not parse."
   },
   {
    "where": "the second table",
@@ -318,11 +376,11 @@
   },
   {
    "where": "the second table, beside Texas",
-   "kind": "hover",
+   "kind": "cell",
    "today": "In {ERCOT}'s row, \"Reached operation\" is \"Approved to synchronize\".",
    "at": "site/app/explore/interconnection/page.tsx:193",
-   "new": "In Texas's row, running means cleared to connect, not always selling power yet.",
-   "why": "Plainer."
+   "new": "{number} cleared to connect",
+   "why": "In the cell itself, under Running, in place of a hover on the name: a reader compares down the column and never sees the hover."
   },
   {
    "where": "at the foot",
@@ -369,11 +427,11 @@
   },
   {
    "term": "dropped out (withdrawn)",
-   "means": "taken off the list by its developer, or struck off by the grid operator"
+   "means": "given up by its developer, or canceled by the grid operator"
   },
   {
    "term": "running (operating)",
-   "means": "built and at work, by the grid operator's own list"
+   "means": "built and at work, by the grid operator's own list; not used for Texas"
   },
   {
    "term": "still waiting",
@@ -426,6 +484,22 @@
   {
    "term": "we need a license",
    "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "cleared to connect (approved to synchronize)",
+   "means": "ERCOT has let it start feeding the grid; full operation comes later"
+  },
+  {
+   "term": "not known",
+   "means": "the grid operator's list does not say what became of the request"
+  },
+  {
+   "term": "MW asked for",
+   "means": "the size the list gives each request, those that dropped out included"
+  },
+  {
+   "term": "Berkeley Lab",
+   "means": "Lawrence Berkeley National Laboratory, a federal research laboratory in California"
   }
  ],
  "messages": [
@@ -433,32 +507,34 @@
    "when": "the grid operator's list may not be shown",
    "today": "{name}'s queue is held: {LICENSE_NEEDED}. Its figures are not shown; the queues of {the others} are.",
    "at": "site/app/explore/interconnection/page.tsx:154",
-   "new": "{Place}'s own list is not shown without its publisher's permission. California, Texas and the central plains are open, and Berkeley Lab's yearly count for {place} is on the page of the whole country."
+   "new": "{Place}'s own list is not shown without its publisher's permission. California, Texas and the central plains are open, and Berkeley Lab's yearly count for {place} is on our page for the whole country."
   },
   {
    "when": "the link asked for a choice that does not exist",
    "today": "The address asked for a {asked} the table does not hold; the page shows the default in its place.",
    "at": "site/app/explore/interconnection/page.tsx:142",
-   "new": "There is no such choice here, so you are seeing the usual one."
+   "new": "You asked for a choice this page does not have. It shows California instead, counted in requests, for every year up to {year}.",
+   "why": "'The usual one' means nothing on a first visit."
   },
   {
    "when": "the link asked for the Mid-Atlantic",
    "today": "The ERW holds no table of PJM's own list; Berkeley Lab's Queued Up counts PJM on the interconnection queue page.",
    "at": "site/app/explore/interconnection/page.tsx:145",
-   "new": "We have no copy of PJM's own list, which covers New Jersey to Illinois. Berkeley Lab's yearly count for it is on the page of the whole country."
+   "new": "We have no copy of PJM's own list, which covers New Jersey to Illinois. Berkeley Lab's yearly count for it is on our page for the whole country."
   },
   {
    "when": "the page stops at an earlier year because the later ones are nearly empty",
    "today": "Opened to {opensOn}. {name}'s queue lists fewer than {ENOUGH} positions for {the later years}, too few for a share to mean much",
    "at": "site/app/explore/interconnection/page.tsx:201",
-   "new": "{Place}'s public list shows only a handful of requests after {year}, so the charts stop there. Pick a later year under Last year of requests to see them."
+   "new": "{Place}'s public list has fewer than fifty requests for each later year, so the charts stop at {year}. To see the later years, pick one under Last year of requests.",
+   "why": "A handful of what, and why: the note above it says what California's list leaves out."
   },
   {
    "when": "a cell the grid operator's list cannot fill",
    "today": "not held",
    "at": "site/app/explore/interconnection/page.tsx:175",
-   "new": "not published",
-   "why": "True for Texas's dropped-out requests. In the wait column of a year with nothing running, 'none yet' is the true word."
+   "new": "we have no figure",
+   "why": "Three things stand behind this one blank, and code must tell them apart: a kind of request the list does not have (Texas's dropped-out ones: 'we have no figure'), a year with no request of that kind (a true 'none'), and a wait in a year with nothing running yet ('none yet'). See docs/methods/interconnection_explorer.md, 'When a cell reads not held'."
   },
   {
    "when": "the other grid operators' figures could not be read",
@@ -476,7 +552,8 @@
    "when": "the counts are from the first, faulty version",
    "today": "These counts are the table's first build. Its read cut a row of the queue tables at a \"#\" inside a cell and lost those rows' queue dates, most of them ERCOT's",
    "at": "site/app/explore/interconnection/page.tsx:89",
-   "new": "These counts are from an early version that lost some dates, most of them in Texas. They stay until the table is built again."
+   "new": "Some requests are missing from these counts because their dates were lost, most of them in Texas. Do not rely on its yearly figures here.",
+   "why": "Says which figures not to trust."
   }
  ],
  "uses": [
@@ -555,16 +632,18 @@
  ],
  "gain": {
   "score": 3,
-  "why": "Today's sentence is a fair definition, but it has forty-five words, no figure, and four of the trade's words. The new one gives the size of the list and how little of it was built."
+  "why": "Today's sentence is a fair definition, but it has forty-five words, no figure, and four of the trade's words. The new one follows one year of California's requests to its end, and the title names the three grids that are open."
  },
  "doubts": [
-  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
-  "The figure stands in the method note and in the replication's file, not in a data file under site/data; the page reads it from the database.",
-  "California's list shows almost nothing after 2021 because it leaves the later requests out, not because nobody asked. The sentence that says so must stay near the charts.",
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, outside the seven regional grid operators. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, with a table that sets the operators side by side. The last two draw one table and could be one page.",
+  "The figures stand in the replication's file (what the page's own code draws from the table built on 30 November), not in a data file under site/data; the page reads them from the database.",
+  "California's public list leaves out nearly all of the round of 2023. An engineer among the readers recalled about 541 requests for 350,000 MW, and the files bear him out: Berkeley Lab's record has 594 requests made to California in 2023, for 252,323 MW (it adds each part of a solar plant with a battery), 486 of them dropped out by the end of 2025 (site/data/queues.json, caiso, all, 2023); the operator's list shows 4 (docs/methods/interconnection_explorer.md, the cross-check). In 2022 both have 2. So 2021 is the largest year on the list, not the largest there was: no sentence here calls it a record, and the note for California says what its list leaves out.",
   "The shares are printed as 0.71. The new words say percent, so the code must multiply them by a hundred.",
-  "The operators do not word their lists alike: Texas has no word for running, and lists nobody who dropped out. Side by side, its row looks better than it is; the note on its name says why.",
+  "Texas: we read its report through a library that takes the active and the completed requests only. An engineer recalls that the report also has sheets for inactive and cancelled projects, which nobody here has checked. So the words say that we have no dropped-out requests for Texas, not that Texas does not publish them.",
   "This page is in no menu.",
   "What is counted is requests, never projects: one plant may have several, and readers took seven in ten requests for seven in ten projects. No number on the page is called a number of projects.",
-  "The line has two figures, the MW and their year."
+  "The line has two figures, the MW and their year.",
+  "The three grids that are open are in the title. The menu could list them first and the three that cannot be shown last: code.",
+  "The page opens counted in requests, and its first sentence is in MW. It could open on megawatts, as one reader asked: code."
  ]
 }

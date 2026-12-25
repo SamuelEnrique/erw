@@ -37,7 +37,7 @@
     "raw": 717000,
     "date": "July 2026",
     "date_expr": "re.search(r'six months held whole \\(February to (\\w+ \\d{4})\\)', d).group(1)",
-    "how": "The page has no file of its own: it reads the database. Its method note records the same sentence the page prints in its last part: over February to July 2026, for each kilowatt of all Texas's batteries, USD 4.17 sold a day ahead and USD 3.00 more in real time, USD 7.17 together. That is USD 717,000 for a hundred megawatts. A 2-hour battery that sold with every day-ahead price known would have made USD 18.81 in the same months, so the real batteries took in 38 percent of it. The real-time part is counted at the Texas average price, because the price at each battery's own spot is not public for those days: hence 'about'. Contracts are in no public file: hence 'from the market'."
+    "how": "The page has no file of its own: it reads the database. Its method note records the same sentence the page prints in its last part: over February to July 2026, for each kilowatt of all Texas's batteries, USD 4.17 sold a day ahead and USD 3.00 more in real time, USD 7.17 together. That is USD 717,000 for a hundred megawatts. All charging is paid for in it: the real-time part counts what each battery gave back less what it took in, so charging that was not bought a day ahead is taken off at the real-time price (method note, 'The month'). Row C1003-112 of the numbers review is about the day-ahead figure alone, which holds only part of the charging: it touches neither this figure nor the share. A 2-hour battery that sold with every day-ahead price known would have made USD 18.81 in the same months, its charging paid too, so the real batteries took in 38 percent of it. The real-time part is counted at the Texas average price, because the price at each battery's own point on the grid is not public for those days: hence 'about'. Contracts are in no public file: hence 'from the market'."
    }
   ]
  },
@@ -76,8 +76,8 @@
    "kind": "legend",
    "today": "Energy, net of charging",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:200",
-   "new": "Electricity, less the cost of charging; Reserves; Some days missing",
-   "why": "The words of the battery page."
+   "new": "Electricity, less charging bought a day ahead; Reserves; Some days missing",
+   "why": "'Less the cost of charging' would say all of it. Part of the charging is bought in real time and is not in this chart (C1003-112)."
   },
   {
    "where": "the hover on a bar",
@@ -96,12 +96,20 @@
    "why": "The table's point is the comparison in its last two columns."
   },
   {
-   "where": "both tables, a column",
+   "where": "the first table, a column",
    "kind": "column",
    "today": "Days held",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
    "new": "Days we have",
-   "why": ""
+   "why": "A cell reads '{n} of {days in the month}'."
+  },
+  {
+   "where": "the second table, the same column",
+   "kind": "column",
+   "today": "Days held",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:234",
+   "new": "Days we have, of the whole year",
+   "why": "For 2026 it says '243 of 243', which reads as a finished year. Count against the year's own days: 243 of 365 (numbers review, C1003-115)."
   },
   {
    "where": "the first table, a column",
@@ -237,7 +245,7 @@
    "today": "Price",
    "at": "site/app/cost-of-power/battery/awards/Offers.tsx:65",
    "new": "Sold at a better or a worse price",
-   "why": "The part can be below zero, when the real batteries sold at better prices."
+   "why": "The part is below zero when the real batteries sold at better prices. Today it says they did, because it leaves out part of what they paid to charge: mend that first (C1003-112)."
   },
   {
    "where": "the table of the three parts, the last row",
@@ -357,7 +365,7 @@
    "today": "Day-ahead awards",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:86",
    "new": "Sold a day ahead, USD per kW",
-   "why": ""
+   "why": "'The floor' under it goes: real time can take away as well as add (C1003-113)."
   },
   {
    "where": "the table of real-time sales, a column",
@@ -388,16 +396,24 @@
    "kind": "title",
    "today": "How much of what the fleet did was sold day-ahead",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:118",
-   "new": "How much of their electricity was sold a day ahead",
-   "why": ""
+   "new": "Electricity sold a day ahead, beside what the batteries gave back",
+   "why": "'How much of it was sold' promises a share of the same megawatt-hours. The sales only equal a third of them; matched battery by battery and hour by hour it is less (C1003-115)."
   },
   {
    "where": "the table of electricity, its columns",
    "kind": "column",
    "today": "Discharged in real time, MWh",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:127",
-   "new": "Given back to the grid, MWh; Sold a day ahead, MWh; Share",
+   "new": "Given back to the grid, MWh; Sold a day ahead, MWh",
    "why": "'Discharged' is explained once in the terms."
+  },
+  {
+   "where": "the table of electricity, the third column of figures",
+   "kind": "column",
+   "today": "Sold day-ahead as a share of discharged",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:127",
+   "new": "Sales, as a percent of what they gave back",
+   "why": ""
   },
   {
    "where": "the table of electricity, the other columns",
@@ -566,22 +582,22 @@
    "when": "the answer in one sentence, first on the page. Today it stands in the last part",
    "today": "the months held whole, the fleet's day-ahead awards come to USD",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:75",
-   "new": "From {first} to {last}, Texas's batteries took in USD {total} per kilowatt: USD {a} sold a day ahead and USD {b} more in real time, at the Texas average price. Perfect timing would have brought USD {c}.",
+   "new": "From {first} to {last}, after paying to charge, Texas's batteries took in USD {total} per kilowatt: USD {a} sold a day ahead and USD {b} more in real time, at the Texas average price. Perfect timing would have brought USD {c}.",
    "why": "When real time took money away: 'less USD {b} in real time'."
   },
   {
    "when": "the sentence over the chart",
    "today": "their day-ahead awards came to USD",
    "at": "site/lib/storageawards.ts:173",
-   "new": "In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, after paying to charge, and USD {b} of reserves.",
+   "new": "In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, less the charging they bought that day, and USD {b} of reserves.",
    "why": "Real-time sales are not in it, so it may not stand alone at the top."
   },
   {
    "when": "under the chart",
    "today": "Day-ahead awards only, per kW of the fleet's MW: a floor on market revenue, with no real-time settlement, no deployment energy and no contracts in it.",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:201",
-   "new": "Only what was sold the day before. Sales in real time stand further down. Contracts are private, so no figure here has them. A striped bar lacks some days of its month.",
-   "why": ""
+   "new": "One part of what batteries earn: only what was sold the day before. Real time can add to it or take away, as the last part shows. Contracts are private, so no figure here has them. A striped bar lacks some days of its month.",
+   "why": "'A floor' is not one: on two days in five of a battery, real time took money away (C1003-113)."
   },
   {
    "when": "in the box of explanations, on the batteries counted",
@@ -608,8 +624,8 @@
    "when": "in the box of explanations, on electricity",
    "today": "Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off.",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:180",
-   "new": "Electricity: what each battery sold a day ahead, at the price of its own point on the grid, less what it paid to charge.",
-   "why": ""
+   "new": "Electricity: what each battery sold a day ahead, at the price of its own point on the grid, less what it bought a day ahead to charge. The rest of the charging is bought in real time, and is not here.",
+   "why": "Without the last sentence the figure reads as profit (C1003-112)."
   },
   {
    "when": "in the box of explanations, on reserves",
@@ -668,6 +684,13 @@
    "why": ""
   },
   {
+   "when": "on the part that is price",
+   "today": "On each MWh it sold day-ahead the fleet netted USD",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:72",
+   "new": "For each megawatt-hour sold, after paying for all the charging, the real batteries kept USD {a} and perfect timing USD {b}. Reserves have no such part: every seller is paid the same price.",
+   "why": "Only once the real figure pays for all its charging. Today it pays for part of it, and the page says the real batteries sold better (C1003-112)."
+  },
+  {
    "when": "on electricity offered at very high prices",
    "today": "So the energy that was offered and not awarded was offered at a price the day-ahead market did not reach.",
    "at": "site/app/cost-of-power/battery/awards/Offers.tsx:85",
@@ -699,8 +722,15 @@
    "when": "which days the real-time part covers",
    "today": "The disclosure from 6 December on is larger than this pull's download ceiling, so the most recent months that fit were taken and the earlier weeks were not",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:72",
-   "new": "{days} days, from {first} to {last}. The grid operator publishes each day sixty days later. The weeks before {first} are missing: we have not collected those files.",
-   "why": ""
+   "new": "Real-time figures run from {first} to {last}, day-ahead figures to {last day ahead}. ERCOT publishes each day sixty days later. Our download reached its size limit, so newer days, and the weeks before {first}, are not here yet.",
+   "why": "Today it says the newest months were taken. They were not: the download met its limit on 21 November (C1003-114)."
+  },
+  {
+   "when": "over the table of electricity",
+   "today": "the fleet discharged",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:120",
+   "new": "Over {days} days the batteries gave back {out} megawatt-hours and had sold {sold} a day ahead, equal to {share} percent of that. They took in {in} to charge, and had bought {bought} a day ahead.",
+   "why": "'33 percent of what it put out had been sold' is not so: the two are only equal in size (C1003-115)."
   },
   {
    "when": "how prices at the batteries' own spots differ",
@@ -774,6 +804,8 @@
   "'Perfect timing' here knows the day-ahead prices only, on a 2-hour battery. The battery page's starting case knows every real-time price, on a 4-hour one. The term says which; the two figures may not be set side by side.",
   "The figures for reserves compare the same months on both sides (January to August 2026: USD 0.37 against 2.10 per kilowatt a month, site/data/battery_awards_beside.json).",
   "On a phone the chart ends at April 2026 and the tables lose their money columns, a reader of 22 December wrote: code, not words.",
-  "The fold 'Decisions on this page' is written in shared.json. Its fifteen lines name resources, limits and settlement points."
+  "The fold 'Decisions on this page' is written in shared.json. Its fifteen lines name resources, limits and settlement points.",
+  "Rows C1003-112 to 115 of the numbers review. 112 does not touch the line: the line adds real time, where the rest of the charging is paid. It does touch the split of the gap, whose rows 'Sold at a better or a worse price' and 'Offered, but not bought' are wrong until all charging is counted. 113 to 115 are in the words above.",
+  "The notes in 'Decisions on this page' carry figures of July (32.2 percent, 252 batteries) while the page shows August (31.8 and 263): fill them from the rows (C1003-115)."
  ]
 }

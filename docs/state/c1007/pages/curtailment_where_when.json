@@ -23,8 +23,8 @@
  "line": {
   "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side.",
   "at": "site/app/curtailment/where-when/page.tsx:148",
-  "new": "On the southern central plains, around Oklahoma, sellers of wholesale power paid to have it taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
-  "template": "{In or on the place}, sellers of wholesale power paid to have it taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
+  "new": "On the southern central plains, around Oklahoma, sellers in the real-time wholesale market paid to have their power taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
+  "template": "{In or on the place}, sellers in the {real-time} wholesale market paid to have their power taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
   "figures": [
    {
     "text": "17.1",
@@ -34,14 +34,14 @@
     "date": "January to mid-December 2026",
     "date_expr": "d['ranked_negative'][0]['year']",
     "date_how": "The file gives the year, 2026. Its count of hours for this place is full from January to October, one day short in November, and has seventeen days of December for each hour of the day.",
-    "how": "The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer. 'Around Oklahoma' is the site's own word for SPP's South hub (docs/methods/siting.md, row 13)."
+    "how": "The first row of the page's own ranking, SPPSOUTH_HUB: 1,435 of the 8,400 hours it has for 2026 had a real-time price below zero, printed there as 17.1%. One in six is 16.7 percent. A price below zero means the seller pays the buyer. 'Around Oklahoma' is the site's own word for SPP's South hub (docs/methods/siting.md, row 13). The figure rests on real-time prices alone and stands in the numbers review; the place's rank and its earlier years do not (C1003-127, 128), so the line names neither."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press Central plains, south, first in the ranking: a chart shows at which hours of which months its price fell below zero."
+  "new": "Press Central plains, south, to see at which hours of which months its price fell below zero."
  },
  "controls": [
   {
@@ -217,8 +217,8 @@
    "kind": "table caption",
    "today": "SPP, the whole system: curtailed by month, 2025 (MWh)",
    "at": "site/app/curtailment/where-when/page.tsx:92",
-   "new": "{Central plains}: electricity left unused each month, MWh",
-   "why": "As above. Its heads Month, Wind and Solar are kept."
+   "new": "{Central plains}: electricity left unused each month, MWh, {the last 24 months}",
+   "why": "With all years chosen, today's caption says every month held and the table shows 24 of 154 (C1003-130)."
   },
   {
    "where": "the second section",
@@ -285,6 +285,14 @@
    "why": "Kept. In the second column the grid's own short name is right: ERCOT, CAISO, SPP."
   },
   {
+   "where": "the ranking, a head to add",
+   "kind": "table head",
+   "today": "",
+   "at": "",
+   "new": "Which price",
+   "why": "Four of Texas's places are counted on day-ahead prices and thirteen places on real-time ones, unmarked (C1003-128)."
+  },
+  {
    "where": "the ranking, the fourth head",
    "kind": "table head",
    "today": "Hours below zero",
@@ -336,7 +344,7 @@
  "terms": [
   {
    "term": "price below zero",
-   "means": "a time when sellers pay to have their electricity taken"
+   "means": "sellers pay to have power taken, often when wind and sun make too much"
   },
   {
    "term": "curtailment",
@@ -348,7 +356,7 @@
   },
   {
    "term": "zone",
-   "means": "an area whose utilities pay one average price; hubs are for trading"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "grid",
@@ -462,8 +470,8 @@
    "when": "the central plains are chosen",
    "today": "SPP publishes its curtailment by day, not by hour, so it has no hour of the day. Its months instead:",
    "at": "site/app/curtailment/where-when/page.tsx:91",
-   "new": "The central plains' grid operator publishes this by the day, not by the hour, so here it is month by month.",
-   "why": "One sentence, and whose choice it was."
+   "new": "We have this by the day for the central plains, not by the hour, so here it is month by month.",
+   "why": "The operator does publish it every five minutes; it is our file that has days (C1003-130)."
   },
   {
    "when": "a number is missing in a table or a square",
@@ -487,11 +495,25 @@
    "why": "Says when they do begin."
   },
   {
+   "when": "always, under the chart of each year's hours below zero, until every year of a place rests on one kind of price",
+   "today": "",
+   "at": "",
+   "new": "Some years here are day-ahead prices and some real-time. For the central plains, south, most of the jump between {2023} and {2024} is that change of price, not a change on the grid.",
+   "why": "The review: 4.42 percent day-ahead beside 13.18 real-time; in real time alone the two years are 11.56 and 13.18 (C1003-127)."
+  },
+  {
+   "when": "the hover of the central plains' 2026, in the table and the chart of electricity left unused, in place of a total",
+   "today": "",
+   "at": "",
+   "new": "We give no total for {2026}: from April it takes in a new western area that earlier years do not have.",
+   "why": "The total adds two areas (C1003-126)."
+  },
+  {
    "when": "always, above the ranking",
    "today": "",
    "at": "",
-   "new": "The choices at the top do not change this list. The two Texas averages are left out, for they are no place of their own.",
-   "why": "The stranger asked whether Year and the other lists move the ranking."
+   "new": "The choices at the top do not change this list. {Four} Texas places are counted on day-ahead prices, the rest on real-time ones: compare only places of one kind. The two Texas averages are left out.",
+   "why": "The list sets two kinds of price in one order (C1003-128)."
   },
   {
    "when": "under What is missing, New York's and New England's prices",
@@ -518,8 +540,8 @@
    "when": "under What is missing, wind and solar left unused in Texas",
    "today": "ERCOT publishes no curtailment figure; the curtailment page's ERCOT figure is the ERW's arithmetic (output against the limits ERCOT publishes) and is not drawn here",
    "at": "site/data/curtailment/where_when.json:1",
-   "new": "The Texas grid operator publishes no figure for this. Our own estimate for Texas is on the page Curtailment.",
-   "why": "Where to find it instead."
+   "new": "We have found no such figure from the Texas grid operator. Our own estimate for Texas is on the page Curtailment.",
+   "why": "Says what we know, not what exists."
   },
   {
    "when": "under What is missing, wind and solar left unused elsewhere",
@@ -608,11 +630,12 @@
   "why": "Today's title nearly works, and then the page speaks in codes: its best table begins with SPPSOUTH_HUB. One hour in six, in a place with a name, is something a stranger repeats."
  },
  "doubts": [
-  "The ranking is the best part and stands third. It belongs at the top, and the line and the first thing to press both point to it.",
+  "The ranking is the best part and stands third. It belongs at the top, once it is two lists: day-ahead and real-time prices are mixed in it, and on one kind of price the order changes (C1003-128).",
   "The page opens on California's unused solar for 2025, not on the place of the line. Opening on Central plains, south, would make the two agree.",
   "The file has a better story than the page tells: in Southern California prices fell below zero almost only in daylight, on the central plains half the time between 10 pm and 6 am (2026). It needs a line of code, or a second place chosen from the start.",
   "2026 stands as a whole year while it is not over; the words say January to mid-December, and the code must write the last day.",
   "On a phone the chart shows the hours to 9 am only, so California's midday is off the screen.",
-  "The file does not say where the southern hub lies. 'Around Oklahoma' is from the site's own list of sites, where SPP's South hub stands for that state."
+  "The file does not say where the southern hub lies. 'Around Oklahoma' is from the site's own list of sites, where SPP's South hub stands for that state.",
+  "The page should not open until C1003-126 to 128 are mended in warehouse/derived/where_when.py: the central plains' 2026 total takes in a new area, their southern hub's years change from one price to the other, and the ranking mixes the two. The words say so; they do not mend it."
  ]
 }

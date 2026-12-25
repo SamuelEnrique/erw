@@ -17,13 +17,13 @@
  "title": {
   "today": "Who owns the batteries",
   "at": "site/app/storage/owners/view.tsx:60",
-  "new": "Whose names the large US batteries are listed under"
+  "new": "Which companies the large US batteries are listed under"
  },
  "line": {
   "today": "Operating and planned battery storage by the company that reports each plant, on each US grid, from the monthly generator inventory of the US Energy Information Administration. How much has been built is on the build-out; what a battery earns is on What a battery earns. Method.",
   "at": "site/app/storage/owners/view.tsx:61",
-  "new": "In September 2026 the large batteries on the US grid were listed under 662 company names, and the biggest single name, Engie North America, had less than four percent of their megawatts.",
-  "template": "In {inventory_month} the large batteries {in_the_place_chosen} were listed under {owners_operating} company names, and the biggest single name, {largest_company}, had {share_in_words} of their megawatts.",
+  "new": "In September 2026 EIA's list had the large US batteries under 662 company names, none with even four percent of the megawatts. But names are not owners: one owner can stand behind many.",
+  "template": "In {month} EIA's list had the large batteries of {the place chosen} under {owners_operating} company names, {biggest_share_in_words} of the megawatts. But names are not owners: one owner can stand behind many.",
   "figures": [
    {
     "text": "662",
@@ -95,16 +95,16 @@
    "kind": "headline",
    "today": "Operating",
    "at": "site/app/storage/owners/view.tsx:94",
-   "new": "Battery power operating",
-   "why": "Says what is operating, and that it is megawatts, not a count."
+   "new": "Battery power in service",
+   "why": "'Operating' read as what the batteries give right now; the page's own messages already say 'in service'."
   },
   {
    "where": "the three large numbers",
    "kind": "headline",
    "today": "Held by the five largest",
    "at": "site/app/storage/owners/view.tsx:98",
-   "new": "Share of all megawatts under the five biggest names",
-   "why": "'Held' is this site's word for a figure we may not show; the readers asked 'share of what?'."
+   "new": "Share of the megawatts in service under the five biggest names (not owners)",
+   "why": "The usual measure of a concentrated market, and here it is only a floor: two companies with one parent count as two."
   },
   {
    "where": "the three large numbers",
@@ -119,8 +119,8 @@
    "kind": "chart title",
    "today": "The largest owners, operating MW",
    "at": "site/app/storage/owners/view.tsx:106",
-   "new": "The fifteen company names with the most megawatts operating",
-   "why": "Says how many are drawn and what ranks them."
+   "new": "The fifteen company names with the most megawatts in service",
+   "why": "One word for it on the whole page."
   },
   {
    "where": "under the chart",
@@ -135,8 +135,8 @@
    "kind": "heading",
    "today": "Operating: the largest owners",
    "at": "site/app/storage/owners/view.tsx:110",
-   "new": "Batteries operating: the names with the most megawatts",
-   "why": "As the chart."
+   "new": "Batteries in service: the names with the most megawatts",
+   "why": "As above."
   },
   {
    "where": "both tables",
@@ -151,8 +151,8 @@
    "kind": "column head",
    "today": "Hours",
    "at": "site/app/storage/owners/view.tsx:112",
-   "new": "Average hours at full power",
-   "why": "Hours of what, otherwise; and a company's many batteries have one average."
+   "new": "Hours a full battery lasts, on average",
+   "why": "Read as how long they were run."
   },
   {
    "where": "the first table",
@@ -175,16 +175,16 @@
    "kind": "column head",
    "today": "Operating MW today",
    "at": "site/app/storage/owners/view.tsx:131",
-   "new": "MW already operating",
-   "why": "The list is of a past month, two behind the other tabs on 25 December, so 'today' is untrue (row C1003-7)."
+   "new": "MW already in service",
+   "why": "As above."
   },
   {
    "where": "every number",
    "kind": "hover",
    "today": "series|storage_owners_monthly|{company}|{grid}_{figure}|{month}",
    "at": "site/app/storage/owners/view.tsx:25",
-   "new": "From EIA's list of generators, {month}",
-   "why": "A visitor who points at a number reads a database key. 'Hover a number for the row it is', in the source line, goes with it."
+   "new": "From EIA's monthly list of power plants, batteries included, {month}",
+   "why": "Readers do not think of a battery as a generator."
   },
   {
    "where": "the folds at the foot",
@@ -206,7 +206,7 @@
  "terms": [
   {
    "term": "company name",
-   "means": "the company that reports a site to EIA, its owner or its operator"
+   "means": "whoever reports a site to EIA: owner or operator, the list does not say"
   },
   {
    "term": "large battery",
@@ -279,8 +279,12 @@
   },
   {
    "term": "the rest of the country",
-   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "means": "everywhere outside the seven grids that run a market, such as Florida or Arizona",
    "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
+  },
+  {
+   "term": "full power (nameplate)",
+   "means": "the most its maker says a battery can deliver at any one moment"
   }
  ],
  "messages": [
@@ -369,13 +373,13 @@
  ],
  "gain": {
   "score": 3,
-  "why": "Today's title promises owners and the page has names: all three readers objected. The new title and line say names, give the answer (no single name has even four percent), and warn at once that one owner can stand behind many of them."
+  "why": "Today's title promises owners and the page has names: every reader objected. The new title says 'listed under', and the line gives the answer and its limit in one breath: no name has even four percent, and names are not owners."
  },
  "doubts": [
   "The file is of September 2026, two lists behind the other two tabs (row C1003-7). If it is not built again before 4 January, the sentence still tells the truth, for it names its month.",
   "The shares on the page are rounded twice (row C1003-10): 18.1 percent for the ten largest is 18.0. The sentence gives no decimal for that reason.",
   "The tab is called 'Who owns them' in the shared menu of tabs. 'Whose names' would be truer there too.",
-  "All three readers would add the one-site companies up under their parents. EIA's list does not name a parent; the yearly form's owners' schedule does in part. That is data work, not words.",
+  "All six readers of two rounds want the parent company beside each name, or the names added up by parent. We do not have it: EIA's monthly list names no parent, and the owners' schedule of its yearly form does so in part. That is data work, not words. Until then the five biggest names' share is a floor on how concentrated the owners are (docs/methods/storage_owners.md), and the label says 'not owners'.",
   "Two readers want 'being built' and 'planned, not started' as two numbers. EIA gives each unit's stage, so the page could."
  ]
 }

@@ -23,8 +23,8 @@
  "line": {
   "today": "16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page.",
   "at": "site/app/tour/page.tsx:22",
-  "new": "US power plants made 41 percent of their electricity from natural gas in the year to October 2026. The stops show what power costs, who uses it and where new plants are going up.",
-  "template": "US power plants made {share} percent of their electricity from {largest_source} in the year to {month}. The stops show what power costs, who uses it and where new plants are going up.",
+  "new": "Natural gas gave US power plants 41 percent of their electricity in the twelve months to October 2026, the most of any source. The stops lead on to prices, demand and what is being built.",
+  "template": "{Largest_source} gave US power plants {share} percent of their electricity in the twelve months to {month}, the most of any source. The stops lead on to prices, demand and what is being built.",
   "figures": [
    {
     "text": "41",
@@ -33,14 +33,14 @@
     "raw": 41.04,
     "date": "October 2026",
     "date_expr": "d['generation']['last12']['to']",
-    "how": "Stands in the file as it is (41.04): natural gas's share of what the country's power plants made over twelve months, the same figure the States page draws (EIA, Electric Power Monthly, net generation; panels on roofs are not in it). The tour has no data of its own; this is the figure a newcomer needs first."
+    "how": "Stands in the file as it is (41.04): natural gas's share of what the country's power plants made over twelve months, the same figure the States page draws (EIA, Electric Power Monthly, net generation; panels on roofs are not in it). The tour has no data of its own; this is the figure a newcomer needs first. The most of any source: nuclear power is next with 17.49 in the same file."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press Start the tour. Each stop names one thing to look for; open its page, look, then come back and press Next."
+  "new": "Press Start the tour. Each stop names one thing to look for on another page: open it, look, then come back for the next."
  },
  "controls": [
   {
@@ -88,8 +88,8 @@
    "kind": "label",
    "today": "about {n} seconds",
    "at": "site/app/tour/page.tsx:31",
-   "new": "allow about {n} seconds",
-   "why": "Two readers thought the tour might run on a clock. 'Allow' says it is the time to set aside."
+   "new": "about {n} seconds",
+   "why": "'Allow about' sounded like the back of a frozen dinner."
   },
   {
    "where": "under the list",
@@ -111,8 +111,8 @@
    "when": "the page of a stop is still shut",
    "today": "in review",
    "at": "site/components/SiteLink.tsx:58",
-   "new": "its page is not open yet",
-   "why": "'Not open yet' beside a stop read as 'do the earlier stops first'. Better still: leave a stop out of the list until its page opens."
+   "new": "we have not published its page yet",
+   "why": "All three read 'not open yet' as 'you have not opened it'."
   }
  ],
  "uses": [
@@ -140,6 +140,7 @@
   "why": "A stranger read a paragraph listing sixteen things and sixteen blank bars before finding the button. The new top is a title that says how long, one fact to carry away, and the button."
  },
  "doubts": [
+  "Four of six readers would leave a tour that sends them away and back at every stop. They want the stop's own chart drawn inside the tour, or a Next button on the page it opens. Code, and worth more than any word here.",
   "The title said 'US energy'; all three readers found only electricity in the sentence under it. Of the 16 stops, three show gas and oil too (the price board, the map of natural resources, industry), so 'electricity' is the true word.",
   "The Digest is a stop today (number 7) and stays shut. It must leave the list on the day; the count and the minutes then change by themselves (15 stops, still about ten minutes: 565 seconds).",
   "'Ten-minute' in the title is worked out from the stops' seconds (MINUTES in site/lib/tour.ts) and must follow them.",

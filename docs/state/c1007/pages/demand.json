@@ -26,8 +26,8 @@
  "line": {
   "today": "How much more power each grid uses than it did in 2019: the average over the year, the highest hour of the year, and in which months and hours of the day the growth sits.",
   "at": "site/app/demand/page.tsx:227",
-  "new": "Texas used 27.2 percent more electricity in 2025 than in 2019, nearly four times the growth of the Lower 48 states together.",
-  "template": "{place} used {percent} percent more electricity in {year} than in {first year}, {how many times} the growth of the Lower 48 states together.",
+  "new": "The main Texas grid supplied 27.2 percent more electricity in 2025 than in 2019, nearly four times the growth of the Lower 48 states together.",
+  "template": "{grid} supplied {percent} percent more electricity in {year} than in {first year}, {how many times} the growth of the Lower 48 states together.",
   "figures": [
    {
     "text": "27.2 percent",
@@ -268,8 +268,8 @@
    "kind": "heading",
    "today": "The ranking: growth in average demand",
    "at": "site/app/demand/page.tsx:154",
-   "new": "The seven big grids, fastest growth first",
-   "why": "It answers the title: it should stand higher, under the three figures."
+   "new": "The seven grids whose operator runs a market, fastest growth first",
+   "why": "They are not the seven biggest. It answers the title: it should stand higher, under the three figures."
   },
   {
    "where": "California only",
@@ -307,7 +307,7 @@
  "terms": [
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "average hour",
@@ -327,7 +327,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json"
   },
   {
@@ -369,8 +369,15 @@
    "when": "California chosen",
    "today": "California's base year is low in its early months.",
    "at": "site/app/demand/page.tsx:91",
-   "new": "California's growth is somewhat overstated: the federal count for early 2019 stands well below the grid operator's own.",
-   "why": "What it does to the figure in front of the reader."
+   "new": "In California, batteries charging are counted as demand, and that is the whole rise since 2019: without them the grid's use shows no growth in any year. The federal count for early 2019 also stands below the grid operator's own.",
+   "why": "Numbers review, C1003-87: 2.1 percent less in 2025 than in 2019 once the charging is taken off."
+  },
+  {
+   "when": "California's demand, on hover, wherever it stands",
+   "today": "",
+   "at": "",
+   "new": "Batteries charging are counted as demand.",
+   "why": "The one sentence the reader needs beside the figure itself."
   },
   {
    "when": "no busiest hour for the Lower 48",
@@ -499,6 +506,8 @@
  "doubts": [
   "The line has the weather in it. The view without the weather puts Texas's growth against the average of 2019 to 2021, so the two figures cannot be set side by side.",
   "The ranking answers the title and stands third; better directly under the three figures.",
-  "New England grew less than nothing over the year and more in its busiest hour; the line for a grid that uses less must say 'less electricity', not 'minus more'."
+  "New England grew less than nothing over the year and more in its busiest hour; the line for a grid that uses less must say 'less electricity', not 'minus more'.",
+  "California ranks as growing and has not grown (numbers review, C1003-87): print its figure without batteries charging beside the other, and in the ranking. The line's sentence must not be used for California.",
+  "California's busiest hours of 2022 and 2023 are given an hour late: 16:00 and 17:00 are right (C1003-88). The Lower 48 fell about 2.6 percent in 2020 and rose about 2.5 in 2021, not 3.30 and 3.26 (C1003-89); 2025 stands."
  ]
 }
