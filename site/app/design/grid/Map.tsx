@@ -189,7 +189,7 @@ export function Chart({ join, onHour, onPick, picked, outline, states, regions, 
   return (
     <figure className="f-lead-fig" aria-labelledby="lead-title" onKeyDown={keys} onPointerDownCapture={(e) => { finger.current = e.pointerType === "touch"; }}>
       <figcaption className="f-lead-top">
-        <h2 id="lead-title">{title}<sup><a href="#note-2" aria-label="Note 2">2</a></sup></h2>
+        <h2 id="lead-title">{title}<sup><a href="#note-3" aria-label="Note 3">3</a></sup></h2>
         <div><p className="f-now" aria-live="off">{avg ? "The week\u2019s average" : <><span>{c.day},</span> <span>{c.hour} Eastern</span></>}</p>
         {!avg && <button type="button" className="f-avg" onClick={(e) => { (e.currentTarget.nextElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); back(); }}><span>Average</span></button>}
         <button type="button" className="f-play" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
@@ -232,8 +232,8 @@ export function Chart({ join, onHour, onPick, picked, outline, states, regions, 
         <li className="k-line">{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         {other && <li className="k-line">{dots("#EC6A5A")}{name(other)} and {name(home)}</li>}
         <li className={other ? "k-line k-land" : "k-line"}>{dots("#6FB1C9")}Canada and Mexico</li>
-        {avg && <li className="k-few"><span>Smaller flows unnumbered{doubt.length > 0 && <>; &dagger; reports disagree<sup><a href="#note-7" aria-label="Note 7">7</a></sup></>}</span></li>}
-        {avg && <li className="k-list"><b>The largest flows, GW</b>{[...links].map((l, i) => ({ l, v: flow(i) })).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)).slice(0, 5).map(({ l, v }) => <span key={`${l.a}${l.b}`}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}<i>{gw(v)}{doubt.includes(`${l.a}-${l.b}`) && <>&dagger;</>}</i></span>)}</li>}
+        {avg && <li className="k-few"><span>Smaller flows unnumbered{doubt.length > 0 && <>; &dagger; reports disagree<sup><a href="#note-2" aria-label="Note 2">2</a></sup></>}</span></li>}
+        {avg && <li className="k-list"><b>The largest flows, GW{doubt.length > 0 && <small>&dagger; its two sides disagree</small>}</b>{[...links].map((l, i) => ({ l, v: flow(i) })).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)).slice(0, 5).map(({ l, v }) => <span key={`${l.a}${l.b}`}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}<i>{gw(v)}{doubt.includes(`${l.a}-${l.b}`) && <>&dagger;</>}</i></span>)}</li>}
         <li className="k-tap">Tap any region</li>
         {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); rouse.current(); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Thicker lines carry more, up to {gw(Math.max(...links.map((_, i) => Math.abs(flow(i)))))} GW. Bigger circles send or take more, net.{story && ` The lighter area is EIA\u2019s ${name(story)}.`}</li>

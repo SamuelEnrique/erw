@@ -102,3 +102,25 @@ Mended:
 5. The note of 170 words is three. Phone: the map's five largest flows are listed under it with the dagger the note explains.
 
 Not changed: California's 1.9 gigawatts of gap is stated in the table and in note 1 as unexplained by the reports, because it is. The Canada to New England figure for 2026 (0.03 GW, over 8,544 hours) is as reported.
+
+## Pass 5
+
+Before: `stills/grid_p4_1440.jpg`, `stills/grid_p4_390.jpg`. After: `stills/grid_p5_1440.jpg`, `stills/grid_p5_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "4.8, up from 3.9" sets one side's report against the mean of two; the bars set a December week against whole years | No |
+| Trader | The same: "compare the same side and name it"; the same week in each year | Yes, would send it to a colleague |
+| Designer | The orange bar draws the eye against its own title; the region's introduction reads like filled slots | (not asked) |
+
+Mended:
+
+1. **One count throughout.** The headline and its chart are the same seven days of every year from 2019, all as California's own operators reported them (`yardstick.json`, made for the home page from `eia930_daily_interchange`):
+   4.8 GW, up from 4.1 in 2025. The yearly fall, 4.8 to 2.8, is said under the chart's title.
+2. **A region's introduction explains its headline**: the source that did it, with its share then and now. Its table gains the week's highest and lowest hour and the steepest three-hour climb of what wind and sun leave.
+3. **Doubt is carried where it bites.** Note 5 says what the Southwest's nuclear share would be with Palo Verde held to its rating. The Carolinas' row is grey while hours are missing. Every region compared over fewer than eleven
+   months says so in its row. The phone explains its dagger beside it.
+4. Notes run in the order they are met. The line of use less wind and sun is named on the phone too. A border's peak is not printed when it reads as the figure beside it.
+5. Northwest's row says how far that region reaches: 17 operators, to Nevada and Colorado.
+
+Not changed: the discharge of California's batteries cannot be parted from "other" in EIA's hourly table; the key, the table and note 4 say so.

@@ -1,6 +1,7 @@
 // Chain 1001 (session 43500): every figure and finding of the grid page, worked out from its data files. No number of the page is typed:
 // grid.json (docs/state/c1001/tools/grid_data.py) holds each region's hours, years, records and trade; the map, the week's flows and the words' small tools are the front page's.
 import data from "@/data/design1001/grid.json";
+import yard from "@/data/design1001/yardstick.json";
 import { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand, week } from "../front/facts";
 import { SOURCES, sum, unpack, type Over, type Packed, type Region, type Src } from "./shape";
 
@@ -21,7 +22,8 @@ const share = (g: Partial<Record<Src, number>>, of: Src[]) => (100 * of.reduce((
 const MAIN: Record<string, string> = { CAL: "CAISO", CENT: "SPP", MIDA: "PJM", MIDW: "MISO", NE: "ISO New England", NY: "NYISO", TEX: "ERCOT" };
 const ONE: Record<string, string> = { SE: "Southern Company", TEN: "Tennessee Valley Authority" };
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
-const who = (id: string, n: number) => (MAIN[id] ? `${MAIN[id]}${n > 1 ? ` and ${WORDS[n - 1] ?? n - 1} more` : ""}` : ONE[id] && n === 1 ? ONE[id] : `${WORDS[n] ?? n} operators`);
+const who = (id: string, n: number, bas: string[]) => (id === "NW" && ["NEVP", "PSCO"].every((c) => bas.includes(c)) ? `${n} operators, to Nevada and Colorado` : whom(id, n));
+const whom = (id: string, n: number) => (MAIN[id] ? `${MAIN[id]}${n > 1 ? ` and ${WORDS[n - 1] ?? n - 1} more` : ""}` : ONE[id] && n === 1 ? ONE[id] : `${WORDS[n] ?? n} operators`);
 /** The page's lead is the region that sent away the largest part of what it made, among those whose every hour was reported. */
 const LEAD = regions.map((r) => { const q = RAW[r.id].week as Record<string, string>, use = unpack(q.use), all = SOURCES.map((s) => (q[s.id] ? unpack(q[s.id]) : use.map(() => 0))); return { id: r.id, part: use.some((v) => v === null) || all.some((a) => a.some((v) => v === null)) ? -1 : sum(r.net) / sum(use.map((_, h) => sum(all.map((a) => a[h]!)))) }; }).reduce((a, b) => (b.part > a.part ? b : a)).id;
 export const list: Region[] = regions.map((r) => {
@@ -43,13 +45,15 @@ export const list: Region[] = regions.map((r) => {
     [q.same.months.length >= 6 ? Math.abs(now - then) / 22 : 0, `${now > then ? "More" : "Less"} of ${whose(r.id)} power is made without burning fuel: ${n0(now)}%, from ${n0(then)}% in ${q.same.base}`],
   ];
   const pick = (r.id === LEAD ? heads.slice(2) : heads).reduce((a, b) => (b[0] > a[0] ? b : a));   // the lead has already told what its region sent
+  const slice = (g: Partial<Record<Src, number>>, s: Src) => (100 * (g[s] ?? 0)) / NAMED.reduce((a, k) => a + (g[k] ?? 0), 0), gain = [...(now > then ? CLEAN : NAMED.filter((s) => !CLEAN.includes(s)))].sort((a, b) => slice(q.same.now, b) - slice(q.same.then, b) - (slice(q.same.now, a) - slice(q.same.then, a)))[0], gained = SOURCES.find((s) => s.id === gain)!.name;
   const deck = [
+    heads.indexOf(pick) === 5 ? `${gained} did it: ${n0(slice(q.same.then, gain))}% of the power then, ${n0(slice(q.same.now, gain))}% now.` : "",
     r.id === LEAD ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
-    heads.indexOf(pick) === 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
+    heads.indexOf(pick) >= 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
     heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
     heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}.`,
   ].filter(Boolean).join(" ");
-  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
+  return { id: r.id, name: r.name, tz: q.tz, week: q.week, blank: q.blank, use, made, net, missing, head: pick[1], deck, years: q.years, day: q.day, peaks: ys.map((y) => [y, q.peaks[y][0] / 1000, q.peaks[y][2]] as [string, number, string]), top: [top[0] / 1000, top[2]] as [number, string], record, then, now, sameMonths: q.same.months.length, base: q.same.base, useBy: Object.entries(q.use).filter(([y]) => y >= "2019").map(([y, v]) => [y, v / 1000] as [string, number]), over: q.over ?? null, who: who(r.id, q.bas.length, q.bas.map((b) => b[0])), growth: q.growth.pct, bas: q.bas.map(([c, b]) => [c, b.replace(" - ", ", ")] as [string, string]),
     near: links.filter((l) => l.a === r.id || l.b === r.id).map((l) => { const s = l.a === r.id ? 1 : -1, v = held(l.mw).map((x) => (s * x) / 1000), k = data.pairs[`${l.a}-${l.b}` as keyof typeof data.pairs] as unknown as Record<string, [number, number, number]> | undefined; const id = l.a === r.id ? l.b : l.a; return { id, name: nameOf(id), gw: mean(v), year: k ? Object.fromEntries(Object.entries(k).map(([y, x]) => [y, (s * x[0]) / 1000])) : {} }; }).sort((a, b) => Math.abs(b.gw) - Math.abs(a.gw)) };
 });
 export const byId = Object.fromEntries(list.map((r) => [r.id, r]));
@@ -59,9 +63,12 @@ export { day, dayYear, hours, links, map, n0, n1, nameOf, regions, the, usDemand
 export const lead = (() => {
   const from = byId[LEAD], over = from.over, to = [...from.near].sort((a, b) => b.gw - a.gw)[0], back = [...from.near].sort((a, b) => a.gw - b.gw)[0];
   const takers = list.filter((r) => r.net < -0.05), givers = list.filter((r) => r.net > 0.05), most = [...list].sort((a, b) => b.made - a.made)[0];
-  const k = [LEAD, to.id].sort().join("-"), ago = ((data.ago as unknown as Record<string, [number, number]>)[k] ?? []).map((v) => Math.abs(v) / 1000), usual = ago.length ? mean(ago) : null;   // the same week a year before, as each side reported it, and the mean
-  const by = Object.entries(to.year).map(([y, v]) => [y, Math.abs(v)] as [string, number]).sort(), years = { v: by, now: by[by.length - 1][1], least: Math.min(...by.map((x) => x[1])), top: Math.max(to.gw, ...by.map((x) => x[1])) };
-  return { from, over, usual, ago, years, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
+  // the same seven days of every year, all as the taking region's own operators reported them (yardstick.json, from eia930_daily_interchange); only where that file is of this region and this week
+  const own = yard.region === to.id && yard.this_week.to === week.to ? [...Object.entries(yard.same_week), [week.to.slice(0, 4), yard.this_week]].map(([y, q]) => [y, (q as { by: Record<string, number> }).by[LEAD]] as [string, number]) : [];
+  const year = Object.entries(to.year).map(([y, v]) => [y, Math.abs(v)] as [string, number]).sort(), usual = own.length > 1 ? own[own.length - 2][1] : null, k = [LEAD, to.id].sort().join("-"), ago = ((data.ago as unknown as Record<string, [number, number]>)[k] ?? []).map((v) => Math.abs(v) / 1000);
+  // the plant over its rating: what the week's nuclear share would be if no hour were above it
+  const mix = NAMED.map((s) => mean(held(unpack(from.week[s] ?? "")))), nuc = held(unpack(from.week.nuclear ?? "")), capped = over ? mean(nuc.map((v) => Math.min(v, over.mw))) : 0, all6 = sum(mix), shareNow = (100 * mix[0]) / all6, shareCap = (100 * capped) / (all6 - mix[0] + capped);
+  return { from, over, usual, ago, own, year, shareNow, shareCap, to, back: back.gw < -0.3 ? back : null, takers, givers, most, all: sum(list.map((r) => r.made)) };
 })();
 
 /** What is made, less what is used and sent, for each region: the largest gaps, which the reports do not explain. */
