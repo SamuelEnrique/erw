@@ -100,4 +100,4 @@
 /* pass 5 */
 .g-table tr[data-part] td { color: var(--quiet); } .l-years small { margin-top: 2px; max-width: 62ch; } .l-years ol { grid-template-columns: repeat(auto-fit, minmax(38px, 1fr)); } .b-first > * { padding-top: 10px !important; } .k-list b small { display: inline; font-weight: 400; font-size: 13px; color: #C9C3B5; margin-left: 10px; } .g-cln li:has(.c-few) { min-height: 36px; }
 @media (max-width: 640px) { .r-low { display: block; font-size: 11px; } .g-weeks li:last-child { grid-column: auto; } .g-weeks .g-clock[style] { display: none; } .front .g-weeks .f-sec { margin-bottom: 8px; } }
-@media (min-width: 1181px) { .g-one .r-week { --tall: 440px; } }
+@media (min-width: 1181px) { .r-week .r-pic { --tall: 442px; } }

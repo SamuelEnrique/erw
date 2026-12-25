@@ -8,7 +8,7 @@ Writes site/data/design1001/board_all.json:
           b its basis (an index into bases), fx its formula, tg its tags, sp the last points [first day, days on, values] (not for the states' groups), nw points newer than the
           history file the reader opens (site/public/board/s/<id>.json, which the branch holds as of an earlier day)
           on: of a hub's day-ahead price, the last day that every hub shown holds [day, price, week's change in percent, year's], counted as the board counts its own newest day
-    five  gas in storage against the mean of the same week in the five years before [mean, percent]
+    five  gas in storage against the mean of the same week in the five years before [mean, percent]; store  the same for each of the last 53 weeks [day, stored, mean]
 A row that is not "ok" is left out, and so is every row of a grid whose prices are held, a spread against one included. Nothing is filled, scaled or estimated.
 """
 import json
@@ -77,12 +77,14 @@ def main():
             hubs[r["id"]] = {(date.fromisoformat(h["t0"]) + timedelta(days=d)).isoformat(): v for d, v in zip(h["d"], h["v"])} | dict(new)
         if (r["label"], r.get("at")) == STORE:
             pts = {(date.fromisoformat(h["t0"]) + timedelta(days=d)).isoformat(): v for d, v in zip(h["d"], h["v"])} | dict(new)
-            t = date.fromisoformat(r["last"]["t"])
-            same = [min(pts, key=lambda d, k=k: abs((date.fromisoformat(d) - t).days + round(365.25 * k))) for k in range(1, 6)]
-            if any(abs((date.fromisoformat(d) - t).days + 365.25 * k) > 5 for k, d in enumerate(same, 1)):
-                raise SystemExit(f"storage: not five years of the same week: {same}")
-            mean = sum(pts[d] for d in same) / 5
-            five = [round(mean), round(100 * (r["last"]["v"] / mean - 1), 1)]
+            def usual(t):
+                t = date.fromisoformat(t)
+                same = [min(pts, key=lambda d, k=k: abs((date.fromisoformat(d) - t).days + round(365.25 * k))) for k in range(1, 6)]
+                if any(abs((date.fromisoformat(d) - t).days + 365.25 * k) > 5 for k, d in enumerate(same, 1)):
+                    raise SystemExit(f"storage: not five years of the week of {t}: {same}")
+                return sum(pts[d] for d in same) / 5
+            line = [[t, pts[t], round(usual(t))] for t in sorted(pts)[-53:]]
+            five = [line[-1][2], round(100 * (line[-1][1] / usual(line[-1][0]) - 1), 1)]
         if r["id"] in WATCH:   # a year of days, for the opening's chart: the history file, then the days it does not hold yet
             pts = {(date.fromisoformat(h["t0"]) + timedelta(days=d)).isoformat(): v for d, v in zip(h["d"], h["v"])} | dict(new)
             first = (date.fromisoformat(r["last"]["t"]) - timedelta(days=365)).isoformat()
@@ -102,7 +104,7 @@ def main():
     if any(re.search(r"nyiso|iso-ne|isone|pjm|miso(?!n)", json.dumps(x), re.I) for x in out):
         raise SystemExit("a held grid's name is still in a row")
     doc = {"_about": f"Written by docs/state/c1001/tools/board_all.py from site/data/board.json of main at {(ROOT / 'runs/c1001/main/commit').read_text().strip()}.", "built": b["built"], "sources": [b["sources"][i] for i in used],
-           "grids": gone, "groups": [[g, titles.get(g, g), sum(x["g"] == g for x in out)] for g in dict.fromkeys(x["g"] for x in out)], "watch": WATCH, "five": five, "years": years, "rows": [{k: v for k, v in x.items() if k != "nw"} for x in out]}
+           "grids": gone, "groups": [[g, titles.get(g, g), sum(x["g"] == g for x in out)] for g in dict.fromkeys(x["g"] for x in out)], "watch": WATCH, "five": five, "store": line, "years": years, "rows": [{k: v for k, v in x.items() if k != "nw"} for x in out]}
     if missing := set(WATCH) - set(years):
         raise SystemExit(f"not on the board: {missing}")
     # what the reader's browser asks for when a price is opened or looked for: every row without its small line, with the points the history file does not hold yet

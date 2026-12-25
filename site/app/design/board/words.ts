@@ -34,3 +34,6 @@ export function move(m: Move | undefined, u: string) {
   const p = Math.abs(m[0]), s = p >= 9.95 ? Math.round(p).toLocaleString("en-US") : p.toFixed(1);
   return `${p < 0.05 ? "" : m[0] < 0 ? "\u2212" : "+"}${s}%`;
 }
+/** A price that is itself a difference (a spread, a margin, a gap): percent of a figure near zero says nothing, so its change is told in dollars. */
+export const isGap = (r: { l: string }) => /\b(less|minus|crack|against)\b/i.test(r.l);
+export const step = (m: Move | undefined, u: string) => (m ? `${m[1] < 0 ? "\u2212" : "+"}${say(Math.abs(m[1]), u)}` : "");

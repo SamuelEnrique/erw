@@ -47,7 +47,7 @@ export const list: Region[] = regions.map((r) => {
   const pick = (r.id === LEAD ? heads.slice(2) : heads).reduce((a, b) => (b[0] > a[0] ? b : a));   // the lead has already told what its region sent
   const slice = (g: Partial<Record<Src, number>>, s: Src) => (100 * (g[s] ?? 0)) / NAMED.reduce((a, k) => a + (g[k] ?? 0), 0), gain = [...(now > then ? CLEAN : NAMED.filter((s) => !CLEAN.includes(s)))].sort((a, b) => slice(q.same.now, b) - slice(q.same.then, b) - (slice(q.same.now, a) - slice(q.same.then, a)))[0], gained = SOURCES.find((s) => s.id === gain)!.name;
   const deck = [
-    heads.indexOf(pick) === 5 ? `${gained} did it: ${n0(slice(q.same.then, gain))}% of the power then, ${n0(slice(q.same.now, gain))}% now.` : "",
+    heads.indexOf(pick) === 5 ? `${gained === "Sun" ? "The sun" : gained} accounts for the most of it: ${n0(slice(q.same.then, gain))}% of the power then, ${n0(slice(q.same.now, gain))}% now.` : "",
     r.id === LEAD ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
     heads.indexOf(pick) >= 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
     heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,

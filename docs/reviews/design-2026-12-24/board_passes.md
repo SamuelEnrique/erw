@@ -27,3 +27,24 @@ Mended:
 6. Storage has its change in the week and its distance from the five-year average (worked out from the same series). Notes: gas is priced at Henry Hub everywhere, Japan's price is a contract average, there are no futures.
 
 Not changed: local gas prices (SoCal, PG&E, Waha), TTF and JKM are not in the warehouse with a right to show them; Southern California's coal margin stays, because the page holds every price, with a note that it is only a sum.
+
+## Pass 2
+
+Before: `stills/board_p1_1440.jpg`, `stills/board_p1_390.jpg`. After: `stills/board_p2_1440.jpg`, `stills/board_p2_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it open |
+|---|---|---|
+| Graphics editor | The phone set a day-ahead price beside a real-time price of another day, undated; "oil rose" over a picture of oil's long fall | No |
+| Trader | Henry Hub's gas behind every hub's margin, with no carbon in California's; no local gas and no word that there is none | No |
+| Designer | Percentages of gaps near zero (+636%); section headlines beside blank halves | (not asked) |
+
+Mended:
+
+1. **Every section opens with its evidence**: a chart beside each headline (the dearest and the cheapest hub; Brent and WTI for the year; gas in storage against the five-year mean of each week, computed from EIA's weekly record; diesel and regular; gas in
+   Europe, Japan and the United States). The lead's chart now draws six weeks, not thirteen, so that the week is seen, and its text says how far Brent stands from a month before.
+2. **Differences change in dollars, not percent**: spreads, margins and gaps. A line breaks where months are not held. The Texas scarcity figures stand apart from the plants' prices, each with its own date.
+3. **What a day is, on every figure**: the phone dates the day-ahead and the real-time price; the hub table says "newest day that every hub holds" and "ahead less real"; on-peak hours are defined (note 4).
+4. The power headline says "of three grids", and the four not shown are named under it. Gas says that the board holds no other American hub. The margin says that it leaves out California's charge for carbon.
+5. States: even, round steps with one colour for all beyond them. Pump: city against city. Refined fuels: by fuel, then place. Reserves not updated since October are folded away. A labelled switch on the phone.
+
+Not changed: carbon is not subtracted in California's margin, because the live board's figure does not subtract it either; the note says so. No local gas price is held in the warehouse's public set.

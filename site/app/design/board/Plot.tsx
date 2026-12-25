@@ -21,7 +21,7 @@ function near(d: number, q: [number, number][]) {
 }
 
 /** pct: each line as its change from one day, `zero` (its own first day where none is given), so that prices in different units stand on one scale. */
-export function Plot({ lines, f = "D", pct = false, band, label, zero, rest }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number }) {
+export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, ends = false }: { lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number; ends?: boolean }) {
   const [on, setOn] = useState<number | null>(null);
   const p = useMemo(() => {
     const val = lines.map((l) => l.pts.map(([d, v]) => [d, pct ? 100 * (v / l.pts[zero === undefined ? 0 : near(zero, l.pts)][1] - 1) : v] as [number, number])), all = val.flat();
@@ -41,9 +41,11 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest }: {
   const keys = (e: KeyboardEvent) => { const s = ({ ArrowRight: 1, ArrowLeft: -1, PageUp: 20, PageDown: -20 } as Record<string, number>)[e.key]; if (s) { e.preventDefault(); setOn(Math.max(0, Math.min(base.length - 1, (on ?? base.length) + s))); } };
   const i = Math.min(on ?? (rest === undefined ? base.length - 1 : near(rest, base)), base.length - 1), d = base[i][0];
   const tag = lines.map((l, k) => { const j = k ? near(d, l.pts) : i; return { l, v: l.pts[j][1], c: p.val[k][j][1], y: p.Y(p.val[k][j][1]) }; });
+  // names at the lines' ends are pushed apart until each has room
+  const room = [...tag].sort((a, b) => a.y - b.y).map((q) => ({ q, y: q.y })); for (let k = 1; k < room.length; k += 1) if (room[k].y - room[k - 1].y < 76) { const m = (room[k].y + room[k - 1].y) / 2; room[k - 1].y = Math.max(18, m - 38); room[k].y = room[k - 1].y + 76; }
   const pc = (v: number) => `${v <= -0.5 ? "\u2212" : v >= 0.5 ? "+" : ""}${Math.abs(Math.round(v))}%`;
   return (
-    <div className="q-plot" data-pct={pct || undefined}>
+    <div className="q-plot" data-pct={pct || ends || undefined}>
       <div className="q-pic" role="slider" tabIndex={0} aria-label={label} aria-valuemin={0} aria-valuemax={base.length - 1} aria-valuenow={i} aria-valuetext={`${words(d, f)}: ${tag.map((q) => `${q.l.name} ${say(q.v, q.l.u)}`).join(", ")}`}
         onKeyDown={keys} onPointerMove={go} onPointerDown={go} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onBlur={() => setOn(null)}>
         <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
@@ -54,9 +56,10 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest }: {
         </svg>
         {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : say(v, lines[0].u).replace(/\.00$/, "")}</i>)}
         {p.ticks.map(([x, w]) => <span key={x} style={{ left: `${p.X(x) / 10}%` }}>{w}</span>)}
+        {on !== null && (pct || ends) && <em style={{ left: `${Math.max(8, Math.min(92, p.X(d) / 10))}%` }}>{words(d, f)}</em>}
         {tag.map((q) => <u key={q.l.name} style={{ left: `${p.X(d) / 10}%`, top: `${q.y / 3}%`, background: q.l.fill }} />)}
       </div>
-      {pct && <ul className="q-ends" aria-hidden="true">{tag.map((q) => <li key={q.l.name} style={{ top: `${q.y / 3}%`, color: q.l.fill }}><b>{q.l.name}</b><span>{say(q.v, q.l.u)}</span><small>{pc(q.c)}</small></li>)}</ul>}
+      {(pct || ends) && <ul className="q-ends" aria-hidden="true">{room.map(({ q, y }) => <li key={q.l.name} style={{ top: `${y / 3}%`, color: q.l.fill }}><b>{q.l.name}</b><span>{say(q.v, q.l.u)}</span>{pct && <small>{pc(q.c)}</small>}</li>)}</ul>}
       <p className="q-say" aria-hidden="true"><b>{words(d, f)}</b>{!pct && <span>{say(tag[0].v, lines[0].u)}</span>}</p>
     </div>
   );
