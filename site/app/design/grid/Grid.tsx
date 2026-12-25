@@ -113,7 +113,7 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
     </div>
 
     <section className="f-wrap g-weeks" aria-labelledby="g-w">
-      <header className="f-sec"><h2 id="g-w">The week in every region</h2><p>What each made, hour by hour, by source; the line is what it used. Gigawatts, each on its own scale, Eastern time.<sup><a href="#note-2" aria-label="Note 2">2</a></sup></p>{h !== null && <p className="g-clock"><b>{when}</b><button type="button" onClick={() => bus.current?.rest()}>Average</button></p>}</header>
+      <header className="f-sec"><h2 id="g-w">The week in every region</h2><p>What each made, by source; the line is what it used. Gigawatts, each on its own scale, Eastern time.<sup><a href="#note-2" aria-label="Note 2">2</a></sup></p><p className="g-clock" style={h === null ? { visibility: "hidden" } : undefined}><b>{when}</b><button type="button" onClick={() => bus.current?.rest()}>Average</button></p></header>
       {Key}
       <ol>{[whole, ...all].map((x) => <Small key={x.id} r={x} at={h} on={x.id === pick} seek={seek} pick={() => (x.id === "US" ? undefined : choose(x.id))} />)}</ol>
     </section>
@@ -153,8 +153,8 @@ export function Grid({ regions, places, us, hours, demand, links, map, story, la
             <p className="f-src">The upright mark is the average of {newest} so far.</p></figure>
           <Days r={r} />
           <figure className="r-high"><figcaption>Its use each year, gigawatts: the average (dark) and the highest hour (light)</figcaption>
-            <ol>{r.peaks.map(([y]) => { const v = peakBy[y][1], d = peakBy[y][2], a = useBy[y]; return <li key={y} title={`${Number(d.slice(8))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${y}`} className={v === high ? "h-top" : undefined}><b>{v.toFixed(v < 100 ? 1 : 0)}</b><i style={{ height: `${(116 * v) / high}px` }}>{a !== undefined && <i style={{ height: `${(116 * a) / high}px` }}>{a.toFixed(a < 100 ? 1 : 0)}</i>}{a === undefined && <em>no average</em>}</i><span>{y.slice(2) === "19" ? "2019" : `\u2019${y.slice(2)}`}</span></li>; })}</ol>
-            <p className="f-src">Averages are January to November{r.peaks.some(([y]) => useBy[y] === undefined) && "; a year short of a month is not given"}.</p></figure>
+            <ol>{r.peaks.map(([y]) => { const v = peakBy[y][1], d = peakBy[y][2], a = useBy[y]; return <li key={y} title={`${Number(d.slice(8))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${y}`} className={v === high ? "h-top" : undefined}><b>{v.toFixed(v < 100 ? 1 : 0)}</b><i style={{ height: `${(116 * v) / high}px` }}>{a !== undefined && <i style={{ height: `${(116 * a) / high}px` }}>{a.toFixed(a < 100 ? 1 : 0)}</i>}{a === undefined && <em>*</em>}</i><span>{y.slice(2) === "19" ? "2019" : `\u2019${y.slice(2)}`}</span></li>; })}</ol>
+            <p className="f-src">Averages are January to November{r.peaks.some(([y]) => useBy[y] === undefined) && "; * a month of that year is missing, so no average"}.</p></figure>
         </div>
         <p className="r-who"><b>Who reports it.</b> {r.bas.map((b) => b[1]).join("; ")}.</p>
       </div>

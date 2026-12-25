@@ -81,3 +81,24 @@ Mended:
 6. The records' key says "earlier years, from 2018" (New York's stands from then). Phone: 1.4 GW sits by its own line; the Palo Verde warning is back; the table's title says which years it shows.
 
 Not changed: California's batteries are not split out by hour from CAISO's own table: the page is one source, EIA-930, and mixing two counts of the same hour would put a false step in the stack.
+
+## Pass 4
+
+Before: `stills/grid_p3_1440.jpg`, `stills/grid_p3_390.jpg`. After: `stills/grid_p4_1440.jpg`, `stills/grid_p4_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "Up from 3.9" is drawn nowhere, and the page's own yearly chart shows that flow falling from 4.8 to 2.8 | No, not yet |
+| Trader | California's battery discharge is hidden in "Everything else"; the headline reads as growth against a falling trend | Yes, would keep it open |
+| Designer | The paragraph under the headline is four unrelated facts; a lowercase specification line over the Southwest's chart; "not held" and "held for only a few months" are a database's words | (not asked) |
+
+Mended:
+
+1. **The headline's flow is drawn beside it, year by year,** and the chart says what the headline does not: over the whole year the flow is at its lowest since 2019. The paragraph keeps only the Southwest's own balance.
+2. **Lines and hours say what they are.** On a region's chart the two lines are named where they run; its days and hours are the region's own, not Eastern. Over the small weeks the key says that the line above the
+   stack is power taken in and below it power sent out, and that California's batteries give back in "everything else".
+3. **A database's words are gone**: "Net sent", "Only a few months of both years to compare", a star where a month is missing. "Eight of thirteen regions had their highest hour since 2018 this year" puts the count's start in the headline.
+4. Red marks one thing: this year, or the region chosen. Power taken in is a light grey, not red. The six small charts say that they share a scale, and print a peak that is neither first nor last.
+5. The note of 170 words is three. Phone: the map's five largest flows are listed under it with the dagger the note explains.
+
+Not changed: California's 1.9 gigawatts of gap is stated in the table and in note 1 as unexplained by the reports, because it is. The Canada to New England figure for 2026 (0.03 GW, over 8,544 hours) is as reported.
