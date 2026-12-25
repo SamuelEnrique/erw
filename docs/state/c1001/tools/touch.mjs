@@ -32,7 +32,7 @@ await withBrowser(async (h) => {
   { const [x, y] = await mid('[data-pair]'); await mouse(x, y); const t = await text(".f-tip"); say("hover a ranked exchange", /MW on average/.test(t), t); await mouse(5, 5); }
   { const held = await h.evaluate("[...document.querySelectorAll('.front a[href]')].map((e) => e.getAttribute('href')).filter((u) => /miso|pjm|nyiso|isone/i.test(u)).join(' ')"); say("no link to a held grid", held === "", held || "none"); }
   { const [x, y] = await mid(".f-board li:nth-child(3) .b-value"); await mouse(x, y); const t = await text(".f-board li:nth-child(3)"); say("hover a price", /last 60 days/.test(t), t); await shot("hover_price.png");
-    const [p, q] = await mid(".f-board li:nth-child(3) .f-spark"); await mouse(p, q); const u = await text(".f-board li:nth-child(3)"); say("hover its line", /7-day (mean )?[\d.,]+, \d+/.test(u) && !/last 60 days/.test(u), u); await shot("hover_day.png"); }
+    const [p, q] = await mid(".f-board li:nth-child(3) .f-spark"); await mouse(p, q); const u = await text(".f-board li:nth-child(3)"); say("hover its line", /Mean to \d+/.test(u) && !/last 60 days/.test(u), u); await shot("hover_day.png"); }
   { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await mouse(x + 40, y); const b = await text(".f-read"); say("hover the year", a !== b, b); await shot("hover_year.png"); }
   { const [x, y] = await mid(".f-stack"); await mouse(x, y); const t = await text(".f-day table caption"); say("hover the day", /to/.test(t), t); }
 

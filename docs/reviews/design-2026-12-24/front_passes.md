@@ -1171,3 +1171,24 @@ What a reader sees:
 Not changed. The Southwest is a lighter red on the ink map than on white paper, because cardinal on ink cannot be read; the editor would rather have one red. The figures in the index are the brief's.
 
 Before: `stills/p45_1440.jpg`, `stills/p45_390.jpg`. After: `stills/p46_1440.jpg`, `stills/p46_390.jpg`.
+
+## Pass 47 (sessions 43000)
+
+Three fresh readers on pass 46, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page", five refinements. Venture partner: yes; all four points are Samuel's.
+Designer: six faults and two matters of taste. Fact checker: no wrong number, two wrong wordings and two loose ones.
+
+What a reader sees:
+
+1. The flows say what the map cannot. Editor and designer both said that on a desktop the list repeats the map's eight numbers. The brief asks for the list, so each bar now has a thin line to the week's highest hour and the figure beside it: the Northwest sent California 1.2 gigawatts on average and 4.2 at the most; the Southwest 4.8 and 6.3.
+   The heading and its rule run the full width: pass 46 had left the heading beside an empty third.
+2. The calendars say before the first map that their hours are standard time and that summer clocks ran an hour ahead. It had stood under the third map, and a reader who quoted "9 pm" for a day in August would have been an hour out.
+3. The three calendars' counts end on one line and their highest prices start on another.
+4. **Why the map has 5.9 gigawatts and the bars 6.0 was explained wrongly in pass 46.** The cause is not hourly against daily. The map takes each line between regions from one operator's report, and that is not always California's; the bars take California's side. Note 1 says that, and the card under the phone's map points to it.
+5. "Brent" stands above its line, clear of it. On the phone map "Southeast" no longer covers the way to Florida.
+6. The three power prices' last line stays inside the cell's rule on the phone, and every triangle on the board is one size. `cells.mjs` now measures to the rule and not to the cell's edge.
+7. The map's key says that smaller flows are not numbered. The caption under the bars says who adds up the days: EIA, from the operators' reports.
+8. Two entries of the index in plainer words: "Stocks against past years", "with the weather's effect and without".
+
+Not changed. The board's story is still oil's, nine days old and dated: the editor would lead with the northern Plains' power, whose mean moves this much in many weeks. It is on Samuel's list, with the lead's subject, the names and the word "live".
+
+Before: `stills/p46_1440.jpg`, `stills/p46_390.jpg`. After: `stills/p47_1440.jpg`, `stills/p47_390.jpg`.

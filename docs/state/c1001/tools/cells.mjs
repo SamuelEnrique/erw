@@ -11,7 +11,7 @@ await withBrowser(async (h) => {
   await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*"] });
   for (const [name, value] of [["erw_internal", createHash("sha256").update(`erw-internal-view:${env("INTERNAL_COSTS_TOKEN")}`).digest("hex")], ["erw_view", "internal"]]) await h.send("Network.setCookie", { name, value, url: "http://localhost:3985" });
   await h.go("http://localhost:3985/design/front"); await h.wait("!!document.querySelector('.front')", 20000, "the page"); await sleep(2000);
-  const over = `(() => { const out = []; for (const c of document.querySelectorAll('.f-board li, .f-index li')) { const right = c.getBoundingClientRect().right, t = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
+  const over = `(() => { const out = []; for (const c of document.querySelectorAll('.f-board li, .f-index li')) { const right = c.getBoundingClientRect().right - (c.closest('.f-board') ? parseFloat(getComputedStyle(c).paddingRight) - 3 : 0), t = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
     while (t.nextNode()) { const s = t.currentNode, r = document.createRange(); r.selectNodeContents(s); for (const b of r.getClientRects()) if (b.width > 1 && b.right > right + 0.5) { out.push(s.data.trim().slice(0, 30) + ' +' + Math.round(b.right - right)); break; } } } return out; })()`;
   for (const w of [1440, 1400, 1399, 1280, 1240, 1200, 1181, 1100, 1024, 900, 820, 761, 760, 700, 641, 640, 430, 390, 360]) {
     await h.send("Emulation.setDeviceMetricsOverride", { width: w, height: 900, deviceScaleFactor: 1, mobile: false }); await sleep(350);

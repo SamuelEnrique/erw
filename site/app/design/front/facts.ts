@@ -43,11 +43,11 @@ export const map = home.map, links = LINKS, hours = wk.hours, usDemand = wk.us_d
 /** The week's first and last day: Eastern days, as the earlier years are counted. */
 export const week = wk.days;
 
-export type Exchange = { id: string; from: string; to: string; gw: number };
-/** The week's exchanges between US regions, largest first, by the average power that crossed in the direction it mostly went. */
+export type Exchange = { id: string; from: string; to: string; gw: number; high: number };
+/** The week's exchanges between US regions, largest first, by the average power that crossed in the direction it mostly went, with the highest hour in that direction. */
 export const exchanges: Exchange[] = LINKS.filter((l) => !l.abroad).map((l) => {
   const v = l.mw.filter((x): x is number => x !== null), m = mean(v), out = m >= 0;
-  return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000 };
+  return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000, high: Math.max(...v.map((x) => (out ? x : -x))) / 1000 };
 }).sort((p, q) => q.gw - p.gw);
 
 export const hourWord = (h: number) => (h === 0 ? "midnight" : h === 12 ? "noon" : `${h % 12}\u00a0${h < 12 ? "am" : "pm"}`);
