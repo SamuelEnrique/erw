@@ -1,6 +1,6 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 and 25 December 2026 (last written 05:59 UTC on 25 December; **the chain is still running**, and this
+Chain 996, second window, 24 and 25 December 2026 (last written 06:00 UTC on 25 December; **the chain is still running**, and this
 page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
 `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
 
@@ -27,9 +27,11 @@ them right, and still scored under version 4's, on faults version 4 also had.
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
 when all three give 8 or more on two versions running, or after version 8.
 
-**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v6.md` (22 pages in five parts, 21,659 words before
-the references, 20 figures under `thesis/figures/`). The same version in chain 1002's pages format:
-`docs/state/c996/pages/geothermal_thesis_v6.pages.json`. Versions 4 and 5 and their pages files stay beside them.
+**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v7.md` (24 pages in five parts, 23,958 words before
+the references, 23 figures under `thesis/figures/`). The same version in chain 1002's pages format:
+`docs/state/c996/pages/geothermal_thesis_v7.pages.json` (24 keys, two of them new pages; its note says what
+chain 1002's drawings must change). Versions 4 to 6 and their pages files stay beside them; version 6's figures
+are in `thesis/figures_v6/`.
 
 ## Not meant, and reported first
 
