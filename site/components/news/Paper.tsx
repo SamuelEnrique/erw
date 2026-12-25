@@ -46,3 +46,4 @@ export function Colophon({ children }: { children?: ReactNode }) {
     </footer>
   );
 }
+

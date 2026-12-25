@@ -19,6 +19,12 @@ body:has(.np > .paper-mast) > main, body:has(.np > .paper-mast) { padding-bottom
 .np .paper-mast .pm-line ul, .np .paper-mast .pm-under ul { display: flex; justify-content: center; flex-wrap: wrap; column-gap: clamp(20px, 2.3vw, 34px); border-bottom: 1px solid var(--hair); }
 .np .paper-mast .pm-line a { display: block; font-size: 15px; font-weight: 500; padding: 9px 0; } .np .paper-mast .pm-under a { display: block; font-size: 14px; padding: 7px 0; }
 .np .paper-mast [aria-current] { color: var(--cardinal); font-weight: 600; }
+.np .pm-ear :is(.tb, .of-this) { font-family: var(--font-sans); font-style: normal; } .np .pm-ear .tb { display: block; font-family: var(--font-serif); font-size: 21px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 4px; }
+.np .pm-ear .of-this { font-size: 13px; line-height: 1.5; } .np .of-this > * { display: block; } .np .of-this a { text-decoration: underline; text-decoration-color: var(--quiet); text-decoration-thickness: 1px; text-underline-offset: 3px; } .np .of-this .is-draft { margin-right: 9px; }
+/* the pages of a thesis stand where the sections do, under the same two rules */
+.np .paper-mast + * > .pages { box-shadow: inset 0 4px 0 -3px var(--ink); padding-top: 0; }
+/* ---- the display type, as the front sets it */
+.np:has(> .paper-mast):not(.look) :is(.banner, .head, .subhead, .smallhead) { font-weight: 650; letter-spacing: -0.02em; } .np .paper-mast + .rule-thick { border-top: 0; }
 /* ---- the foot: fog, then the cardinal card, both from edge to edge of the window (a spread that adds no width to the page) */
 .np .colophon { margin-top: 56px; } .np .pm-fog { background: var(--fog); box-shadow: 0 0 0 100vmax var(--fog); clip-path: inset(0 -100vmax); padding: 24px 0 28px; font-size: 14px; line-height: 1.5; } .np .pm-fog p { max-width: 84ch; } .np .pm-fog p + p { margin-top: 8px; }
 .np .pm-fog .pm-fog-head { font-family: var(--font-serif); font-size: 20px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.08; margin-bottom: 10px; }
@@ -28,10 +34,9 @@ body:has(.np > .paper-mast) > main, body:has(.np > .paper-mast) { padding-bottom
 @media (max-width: 1080px) { .np .pm-names { grid-template-columns: 1fr 1fr; row-gap: 14px; } .np .paper-name { grid-column: 1 / -1; order: -1; } }
 @media (max-width: 760px) {
   .np:has(> .paper-mast) { padding: 0 20px; } .np .pm-edition { grid-template-columns: 1fr auto; font-size: 12px; } .np .paper-mast .pm-far { display: none; }
-  .np .pm-names { grid-template-columns: minmax(0, 1fr); padding: 12px 0; row-gap: 10px; } .np .paper-name { font-size: 43px; white-space: normal; text-wrap: balance; }
+  .np .pm-names { grid-template-columns: minmax(0, 1fr); padding: 12px 0; row-gap: 10px; } .np .paper-name { font-size: min(30px, 7.7vw); }
   .np .pm-ear, .np .pm-ear.pm-end { max-width: none; justify-self: stretch; text-align: center; } .np .pm-ear.pm-end:has(form) { max-width: none; } .np .pm-ear input { height: 44px; font-size: 16px; }
   .np .paper-mast .pm-line ul { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; column-gap: 12px; padding: 4px 0; } .np .paper-mast .pm-line a { padding: 11px 0; white-space: nowrap; }
   .np .paper-mast .pm-under ul { justify-content: flex-start; column-gap: 22px; } .np .paper-mast .pm-under a { padding: 10px 0; }
   .np .pm-card { flex-direction: column; align-items: flex-start; } .np .pm-card nav a { padding: 10px 0; margin: -10px 0; }
 }
-

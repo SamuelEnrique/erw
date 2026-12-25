@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { News } from "@/components/news/News";
 import { BlockView } from "@/components/thesis/reportview/Blocks";
+import { ReportFoot, ReportHead } from "@/components/thesis/paper/Head";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Believe, Capital, Companies, Niche, Sources, Trends, Unit, Unknown } from "@/components/thesis/paper/Pages";
 import { curlyAll } from "@/components/thesis/paper/Rows";
@@ -62,11 +62,9 @@ export default async function ReportPage() {
   const lines = Object.fromEntries(r.sources.flatMap((g) => g.lines.map((l) => [l.id, l.plain])));
   return (
     <News name="thesis-report">
-      <header className="mast">
-        <div><Link href="/thesis" className="name">Thesis Builder</Link><p className="says">Investment theses on one energy niche at a time, with a source under every figure. From the Energy Research Warehouse.</p></div>
-        <p className="folio"><span style={{ fontWeight: 600 }}>{plain(r.title)}</span><span>{r.geography}</span><span>{r.written}</span><span><a href="#sources">{r.count} sources</a></span></p>
-      </header>
+      <ReportHead title={plain(r.title)} place={r.geography} day={r.written} sources={r.count} />
       <PaperShell pages={pages} lines={lines} dagger={words.niche.marks} />
+      <ReportFoot />
     </News>
   );
 }

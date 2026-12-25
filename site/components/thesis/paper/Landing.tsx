@@ -7,6 +7,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Key, News, Plate } from "@/components/news/News";
+import { Colophon, Masthead } from "@/components/news/Paper";
 import { type Leg, Gap, Years } from "./Drawings";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
@@ -68,10 +69,7 @@ export function Landing({ children }: { children: ReactNode }) {
   const facts = `${p.gov} of the first thesis's ${p.all} sources are company filings with the SEC or federal agencies' own pages. The other ${p.rest} are companies' pages, international bodies and the trade press. ${words.not.numbers}`.replace(/'/g, String.fromCharCode(0x2019));
   return (
     <News name="thesis-front">
-      <header className="mast">
-        <div><p className="name">Thesis Builder</p></div>
-        <p className="folio"><Link href="/" className="wide-only">Energy Research Warehouse</Link><a href="#traced">How a figure is traced</a><a href="#niches">The niches</a></p>
-      </header>
+      <Masthead left={<p><b className="tb">Thesis Builder</b></p>} right={<p className="of-this"><a href="#traced">How a figure is traced</a> <a href="#niches">The niches</a></p>} />
       <div className="rule-thick">
         <header className="splash-head"><h1 className="splash" style={{ maxWidth: "none" }}>{w.head.split(/(?<=,) /).map((q) => <span key={q} className="turn-here">{q} </span>)}</h1></header>
         <div className="cols c-48 front">
@@ -124,6 +122,7 @@ export function Landing({ children }: { children: ReactNode }) {
         <dl className="cols c-57 rely">{w.not.of.map((side, i) => <div key={i}>{side.map(([h, t]) => <div key={h}><dt className="subhead">{h}</dt><dd className={i ? "body" : "deck"}>{t ?? facts}</dd></div>)}</div>)}</dl>
       </section>
       <section className="rule-thick desk" id="ask" aria-label={w.desk.kicker}><p className="kicker">{w.desk.kicker}</p>{children}</section>
+      <Colophon />
     </News>
   );
 }
