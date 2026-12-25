@@ -25,3 +25,8 @@
   .np .link5 { grid-template-columns: minmax(0, 1fr); gap: 10px; } .np .link5.heads { display: none; } .np .link5 .only { display: block; font-size: 13px; color: var(--grey); }
   .np .shut > summary { padding: 14px 0; }
 }
+
+/* session 44103: the tests of the first look */
+.np .rng[data-scale="heat"] .rng-axis .rng-in { height: 66px; } .np .rng[data-scale="heat"] .rng-tick { line-height: 1.25; text-align: center; } .np .rng[data-scale="heat"] .rng-mark-say { bottom: 44px; }
+@media (min-width: 900px) { .np .sides.across { display: grid; grid-template-columns: 2fr 2fr 4fr; gap: 0 32px; margin-top: 34px; } .np .sides.across > div { border-top: 1px solid var(--hair); } .np .cols.ruled.c-444 > :nth-child(3n + 1)::before { display: none; } }
+@media (max-width: 899px) { .np .rng[data-scale="deadlines"] .rng-in, .np .rng[data-scale="quakes"] .rng-in { margin-right: 132px; } .np .fulltext div:has(> table) { overflow-x: auto; } .np .hero.first-drawn > div > [data-plate="one"] { margin-top: 28px; } }
