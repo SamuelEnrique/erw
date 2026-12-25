@@ -5,6 +5,7 @@
 cd "$(dirname "$0")/../../../.." || exit 2
 n=$1; r=runs/c1001; main=$(cygpath -m "$(git rev-parse --path-format=absolute --git-common-dir)/..")
 [ "$(git branch --show-current)" = wip/c1001-front ] || { echo "not on the branch"; exit 2; }
+for k in see touch overlap notes errors eslint tsc; do c=$(cat "$r/p$n/$k.code" 2>/dev/null); [ "$c" = 0 ] || { echo "$k=${c:-not run}: not shipped"; exit 1; }; done   # since pass 32 went out with a note check that had failed
 "$main/.venv/Scripts/python.exe" warehouse/held_public.py --tables "$main/warehouse/output" --only docs/,design1001 > "$r/held.out" 2>&1 & held=$!
 bash docs/state/c1001/tools/film.sh "p$n" 1440 > "$r/film.out" 2>&1; echo "film=$?"
 wait $held; h=$?; echo "held=$h"; tail -1 "$r/held.out"
