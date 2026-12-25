@@ -1,10 +1,12 @@
 // Energy Research Warehouse (ERW) site, chain 1002 (session 44101): two pages of the AI power thesis, what a backer has to believe and what
 // nobody has told yet. The words and the figures are data/thesis/on-site-power-for-ai-datacenters.pages.json.
+import type { CSSProperties } from "react";
 import type A from "@/data/thesis/on-site-power-for-ai-datacenters.pages.json";
 import { Plate } from "@/components/news/News";
 import { Band, Opening, Wide } from "../Pages";
 import { T } from "../Rows";
-import { month, Ranges, Src, Stacks } from "./Parts";
+import { Src, Stacks } from "./Parts";
+import "./e.css";
 
 type P = { w: typeof A };
 export function Believe({ w }: P) {
@@ -27,18 +29,18 @@ export function Believe({ w }: P) {
   );
 }
 
-const YEARS = [["2027-01", "January 2027", "2027"], ["2027-04", "April", ""], ["2027-07", "July", "July"], ["2027-10", "October", ""], ["2028-01", "January 2028", "2028"], ["2028-04", "April", ""]];
 export function Unknown({ w }: P) {
   const u = w.unknown, g = u.gave;
+  let from = 0;
+  const parts = (u.parts as [string, number][]).map(([say, k]) => { const of = u.of.slice(from, from + k); from += k; return [say, of] as const; });
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
       <Plate id="calendar" head title={u.title} unit={u.unit}>
-        <Ranges id="due" names={470} room={20} axis={{ lo: month("2026-12-24"), hi: month("2028-05"), ticks: YEARS.map(([v, say, sm]) => ({ v: month(v), say, sm })) }}
-          rows={u.of.map((q, i) => ({ lead: i === LEAD(u.of), name: q.when, note: <T s={q.text} />, lanes: [{ lo: month(q.from), hi: q.from === q.to ? month(q.from) : month(q.to, true), c: q.from === q.to ? (i === LEAD(u.of) ? "red-ring" : "ring") : "line" }] }))} />
+        <div className="e-when">{parts.map(([say, of]) => <section key={say} style={{ "--n": of.length } as CSSProperties}><h3 className="smallhead"><b className="fig">{of.length}</b>{say}</h3><ul>{of.map((q) => <li key={q.text} data-lead={q === u.of[LEAD(u.of)] ? 1 : undefined}><b>{q.when}</b><span><T s={q.text} /></span></li>)}</ul></section>)}</div>
       </Plate>
       <Band><div className="cols c-57"><div><h2 className="head">{g.head}</h2><ul className="plain" style={{ marginTop: 14 }}>{g.none.map((q) => <li key={q}><T s={q} /></li>)}</ul></div>
-        <Plate id="gave" title={g.title} source={<Src s={g.source} />}><Stacks id="gave" top={15} names={262} room={78} rows={g.rows.map(([name, v]) => ({ name, say: `${v} of 15`, parts: [{ v: Number(v), c: "ink" }, { v: 15 - Number(v), c: "line" }] }))} /></Plate></div></Band>
+        <Plate id="gave" title={g.title} source={<Src s={g.source} />}><Stacks id="gave" top={15} names={262} room={78} rows={g.rows.map(([name, v]) => ({ name, say: `${v} of 15`, parts: [{ v: Number(v), c: name === g.rows[0][0] ? "red" : "grey" }, { v: 15 - Number(v), c: "line" }] }))} /></Plate></div></Band>
       <Band><Wide head={u.shut.head} text={u.shut.text} /></Band>
     </>
   );

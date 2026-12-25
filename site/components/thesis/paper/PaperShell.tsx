@@ -5,7 +5,7 @@
 // mark under the pointer or the keyboard shows the line it stands for. No download, no copy, no print control.
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type KeyboardEvent, type MouseEvent, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 
-export type PaperPage = { key: string; label: string; body: ReactNode };
+export type PaperPage = { key: string; label: string; body: ReactNode; /** the claim of the page, printed beside the link that leads to it */ head?: string };
 const listen = (f: () => void) => { addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); };
 const hashNow = () => decodeURIComponent(location.hash.slice(1));
 const SOURCE = /^[STR]\d+$/;
@@ -95,7 +95,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
           {p.body}
           <div className="turn">
             <p className="note">{i ? "" : dagger}</p>
-            {pages[i + 1] ? <a className="next" href={`#${pages[i + 1].key}`}>Next: {pages[i + 1].label}</a> : <a className="next" href={`#${pages[0].key}`}>Back to {pages[0].label.toLowerCase()}</a>}
+            {pages[i + 1] ? <a className="next" href={`#${pages[i + 1].key}`}>Next: {pages[i + 1].label}{pages[i + 1].head ? <span className="next-says">{pages[i + 1].head}</span> : null}</a> : <a className="next" href={`#${pages[0].key}`}>Back to {pages[0].label.toLowerCase()}</a>}
           </div>
         </div>
       ))}

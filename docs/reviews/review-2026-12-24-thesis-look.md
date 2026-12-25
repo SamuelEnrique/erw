@@ -65,7 +65,7 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 - **AI power's words were edited, not only drawn.** About a hundred lines that sounded like a program ("told", "by its page", "not to be added") were rewritten, companies are "it" and not "he", and four headlines that said something kinder than their drawings were corrected. No figure was changed. The scripts that did it are in `docs/state/c1002/tools/window1/`, so chain 998's editor can take the same words.
 - Its Sources page lists 266: the pages' own 248, and the lines that only the full text cites, so that every mark opens one.
 - Geothermal's figure files are named by their captions in Full text, because the pages draw them.
-- Geothermal's headline says the federal loan's payment is covered 1.10 times in its weakest first year. On the operating cost of today's plants the same sum gives 0.72. The page draws both; the headline is the thesis's.
+- Geothermal's headline says the federal loan's payment is covered 1.10 times in its weakest first year. On the operating cost of today's plants the same sum gives 0.72. That figure is only in the table that opens under the drawing; the headline is the thesis's own.
 - The tool pages keep the front page's sections, with a line of that section's tools under them.
 
 ## What is weak, said plainly

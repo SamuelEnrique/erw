@@ -57,3 +57,8 @@
 /* the first read's mends (session 44105) */
 .np .plate-src:empty { display: none; } .np .rng-tick .near { display: none; }
 @media (max-width: 899px) { .np .rng-tick .far { display: none; } .np .rng-tick .near { display: inline; } }
+
+/* the second read's mends (session 44108): words for a phone only, and marks a finger can tell apart */
+.np .near { display: none; } .np .turn a.next:has(.next-says) { text-align: right; max-width: 640px; margin-left: auto; text-decoration: none; } .np .next-says { display: block; font-size: 16px; font-weight: 400; line-height: 1.35; margin-top: 3px; }
+@media (max-width: 899px) { .np .near { display: inline; } .np .far { display: none; } .np .turn a.next { margin-left: auto; text-align: right; } .np .mark a, .np .mark > [data-src="a"] { display: inline-block; min-width: 24px; text-align: center; padding: 6px 0; margin-block: -10px; } .np .mark > * + * { margin-left: 2px; } .np .more { text-decoration: underline; text-underline-offset: 4px; } }
+.np .pm-fog p { max-width: 120ch; }

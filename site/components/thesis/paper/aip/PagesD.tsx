@@ -31,7 +31,7 @@ export function Investors({ w }: P) {
       <Plate id="investors" head title={v.title} unit={v.unit} colors={v} source={<Src s={v.source} />}>
         <table className="d-grid">
           <caption className="sr">{v.title}</caption>
-          <thead><tr><th scope="col" className="d-who">{v.cols[0]}</th><th scope="col" className="d-n">{v.cols[1]}</th>{cols.map((c) => <th key={c} scope="col" className="d-co-head"><span>{named(c)}</span></th>)}</tr></thead>
+          <thead><tr><th scope="col" className="d-who">{v.cols[0]}</th><th scope="col" className="d-n">{v.cols[1]}</th>{cols.map((c) => <th key={c} scope="col" className="d-co-head" data-most={c === cols[0] ? 1 : undefined}><span>{named(c)}</span></th>)}</tr></thead>
           <tbody>{rows.map((r, i) => (
             <tr key={r.who} data-lead={i === 0 ? 1 : undefined}>
               <th scope="row" className="d-who">{r.who} <T s={r.src} /></th><td className="d-n fig">{r.count}</td>
@@ -57,7 +57,7 @@ export function First({ w }: P) {
           <section key={q.problem} className="d-prob" aria-label={q.problem}>
             <div><h3 className="subhead">{q.problem}</h3><p className="d-by-whom"><T s={q.who} /></p></div>
             <div><p className="d-only">{f.cols[1]}</p><p><T s={q.evidence} /></p></div>
-            <div><p className="d-only">{f.cols[2]}</p>{q.firms.length ? <ul className="d-firms">{(q.firms as string[]).map((c) => <li key={c}><i aria-hidden="true" />{named(c)}</li>)}</ul> : null}<p className={q.firms.length ? "note" : undefined}><T s={q.firmsNote} /></p></div>
+            <div><p className="d-only">{f.cols[2]}</p>{q.firms.length ? <ul className="d-firms">{(q.firms as string[]).map((c) => <li key={c}>{named(c)}</li>)}</ul> : null}<p className={q.firms.length ? "note" : undefined}><T s={q.firmsNote} /></p></div>
             <div><p className="d-only">{f.cols[3]}</p><p className="d-missing"><T s={q.missing} /></p></div>
             <div><p className="d-only">{f.cols[4]}</p><p><T s={q.none} /></p></div>
           </section>))}
@@ -76,7 +76,7 @@ export function Startups({ w }: P) {
   return (
     <>
       <Opening head={s.head} deck={s.deck} />
-      <Plate id="rungs" head title={s.title} unit={s.unit} colors={s}>
+      <Plate id="rungs" head title={s.title} unit={`${s.unit} ${s.none}`} colors={s}>
         <div className="d-line">{all.map(([name, count], i) => (
           <div key={name} style={{ "--k": count } as CSSProperties}>
             <p className="d-squares" aria-hidden="true">{Array.from({ length: count }, (_, k) => <i key={k} data-c={MARK(i)} />)}</p>
@@ -84,8 +84,8 @@ export function Startups({ w }: P) {
           </div>))}</div>
       </Plate>
       <div className="d-tables">
-        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : k === 1 ? <span key={k} className="note">none named</span> : ""))])} />; return (
-          <section key={name}><h2 className="smallhead"><i className="d-sq" data-c={MARK(i)} aria-hidden="true" />{name}</h2>
+        {all.map(([name, count, rows], i) => { const table = <Ledger cap={name} cols={s.cols} ids={rows.map((q) => slug(q[0]))} say={[2, 3, 5]} rows={rows.map((q) => [<WithMarks key="n" name={q[0]} src={q[6]} />, ...q.slice(1, 6).map((c, k) => (c ? <T key={k} s={c} /> : ""))])} />; return (
+          <section key={name} data-again={i ? 1 : undefined}><h2 className="smallhead"><i className="d-sq" data-c={MARK(i)} aria-hidden="true" />{name}</h2>
             {count > 7 ? <Fold n={count} what="companies" className="d-fold">{table}</Fold> : table}</section>); })}
         <p className="plate-src"><T keep s={s.source} /></p>
         <p className="body d-floor"><T s={s.note} /></p>
@@ -116,7 +116,7 @@ export function Buyers({ w }: P) {
         <div className="d-buy" data-scale="buyers">
           <div className="d-buyer d-axis" aria-hidden="true"><span /><div className="d-plant"><span /><div className="d-track"><div className="d-in">{ticks.map((t) => <span key={t.v} style={{ left: x(t.v) }} data-first={t.v === 0 ? 1 : undefined}>{t.say}</span>)}</div></div><span /></div></div>
           {rows.map(([who, plants]) => (
-            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead" data-lead={who === "Meta" ? 1 : undefined}>{who}{plants.length > 1 ? <span className="note">{plants.length === 2 ? "two" : plants.length === 3 ? "three" : "four"} here</span> : null}</h3>
+            <section key={who} className="d-buyer" aria-label={who}><h3 className="smallhead" data-lead={who === "Meta" ? 1 : undefined}>{who}</h3>
               <div>{plants.map(([name, v, c, say, printed]) => (
                 <div key={name} className="d-plant"><p className="d-name">{name}</p>
                   <div className="d-track"><div className="d-in">{ticks.map((t) => <u key={t.v} style={{ left: x(t.v) }} />)}<i data-c={c} data-bar={v} style={{ width: x(v) }} /><span className="fig" style={{ left: `calc(${x(v)} + 8px)` }}>{printed ?? n(v)}</span></div></div>

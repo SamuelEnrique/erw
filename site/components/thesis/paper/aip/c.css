@@ -68,3 +68,14 @@
 .np .c-kinds .rng-group b { font-family: var(--font-sans); font-size: 14px; font-weight: 600; }
 @media (max-width: 899px) { .np .c-lines { display: none; } .np .c-count .rng-inside { font-size: 12.5px; white-space: normal; line-height: 1.15; left: 5px; right: 2px; } .np .c-count-say { font-size: 13px; } }
 @media (max-width: 899px) { .np .ledger.c-deals td.c-mw[data-num]::before, .np .c-deals .ledger td.c-mw::before, .np .c-deals td.c-mw::before { content: none; } .np td.c-mw::after { content: " MW"; } }
+
+/* the second read's mends (session 44108) */
+.np .c-permit-in > u { position: absolute; top: 0; bottom: -14px; border-left: 1px solid #E9E5DC; } .np .c-permit-axis { padding: 0 0 5px; } .np .c-permit-axis .c-permit-in { height: 18px; } .np .c-permit-axis span { position: absolute; bottom: 0; font-size: 13px; color: var(--grey); white-space: nowrap; } .np .c-permit-axis + .c-permit { border-top-color: var(--ink); } .np .c-ends { background: #FFFFFF; padding: 0 3px 0 0; }
+.np .c-none { background: #FFFFFF; width: max-content; padding-right: 10px; } .np .c-count { margin-bottom: 0; } .np .c-count [data-c="grey"] .rng-inside { color: var(--ink); }
+.np .c-five { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0 22px; font-size: 14px; line-height: 1.38; } .np .c-five li { border-top: 2px solid var(--cardinal); padding-top: 9px; } .np .c-five li[data-rest] { border-top-color: var(--quiet); } .np .c-five li > * { display: block; } .np .c-five b { font-weight: 600; } .np .c-five .fig { font-size: 21px; margin: 3px 0 2px; }
+@media (max-width: 899px) {
+  .np .c-five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; } .np .c-permit-axis > p { display: none; }
+  .np .c-leaves.c-shut { display: inline; } .np .c-leaves.c-shut .mark { margin-left: 0; }
+  .np .c-dues { margin-top: 16px !important; } .np .c-time .c-dues li { border: 0; border-left: 1.5px dashed var(--quiet); margin-left: 6px; padding: 0 0 18px 20px; position: relative; } .np .c-dues li:last-child { padding-bottom: 0; } .np .c-dues .c-lead { position: static; height: 0; } .np .c-dues .c-lead::before { display: none; } .np .c-dues .c-lead .rng-pt { left: -0.75px; top: 5px; } .np .c-dues .c-due { padding-top: 0; }
+}
+@media (max-width: 899px) { .np .c-deals .c-track { margin-right: 112px; } .np .c-deals .c-track.c-none { margin-right: 0; } }

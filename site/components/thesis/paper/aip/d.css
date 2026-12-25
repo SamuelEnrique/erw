@@ -58,3 +58,7 @@
 
 /* the first read's mends (session 44105) */
 .np .d-buyer .smallhead[data-lead] { color: var(--cardinal); } .np .d-buyer .smallhead .note { display: block; font-family: var(--font-sans); font-weight: 400; margin-top: 2px; }
+.np .d-in i[data-c="ink-line"] { background: repeating-linear-gradient(135deg, var(--ink) 0 3px, #FFFFFF 3px 6px); border: 1.5px solid var(--ink); }
+
+/* the second read's mends (session 44108): one line of column names for all six tables, and the company where most investors meet */
+.np .d-co-head[data-most] span { font-weight: 650; color: var(--ink); } @media (min-width: 900px) { .np .d-tables section[data-again] .ledger thead { visibility: collapse; } }

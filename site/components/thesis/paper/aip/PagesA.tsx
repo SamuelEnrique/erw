@@ -18,7 +18,7 @@ const headOf = (w: typeof A, k: string) => (w as unknown as Record<string, { hea
 /* ---- the niche */
 /** the first page's drawing, for that page and for the front page of Thesis Builder */
 export function Waits({ w, base }: P & { base?: string }) {
-  return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: [0, 1, 2, 3, 4, 5, 6, 7].map((y) => ({ v: 12 * y, say: y === 7 ? "7 years" : y })) }}
+  return <Ranges id="one" names={268} room={92} h={base ? 20 : 30} axis={{ lo: 0, hi: 84, ticks: [0, 1, 2, 3, 4, 5, 6, 7].map((y) => ({ v: 12 * y, say: y })) }}
   rows={(w.niche.one.rows as [string, number, number, string, string][]).map(([name, lo, hi, c, note]) => ({ name, note: <T s={note} base={base} />, lead: c === "red", lanes: c === "ink" ? [{ lo, hi: lo, c: "dot", say: `${lo}, the median` }, { lo: hi, hi, c: "dot", say: `${hi}, the average` }] : [{ lo, hi, c, say: `${span(lo, hi)} months` }] }))} />;
 }
 export function Niche({ w }: P) {
@@ -27,7 +27,7 @@ export function Niche({ w }: P) {
     <>
       <header className="splash-head"><h1 className="splash" tabIndex={-1}>{q.head}</h1></header>
       <div className="cols c-48 hero first-drawn">
-        <div>{q.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<p className="body drafted">{q.draft}</p></div>
+        <div>{q.deck.map((d) => <p key={d} className="deck"><T s={d} /></p>)}<p className="body drafted a-draft"><b>{q.draft[0]}</b> {q.draft[1]}</p></div>
         <Plate id="one" head title={q.one.title} unit={q.one.unit} colors={q.one} source={<Src s={q.one.source} />}>
           <Waits w={w} />
         </Plate>
@@ -59,7 +59,7 @@ export function Wait({ w }: P) {
       </Plate>
       <Band><div className="cols c-66 ruled">{q.text.map(([head, text]) => <Story key={head} small head={head} text={text} />)}</div></Band>
       <Band><Wide head={q.grid.head} text={q.grid.text} />
-        <Plate id="study" title={q.grid.title} unit={q.grid.unit} colors={{ legend: q.grid.legend.map(([c, say]) => [c === "ink" ? "dot" : c, say]) }} source={<Src s={q.grid.source} />}><Study of={q.grid.rows as [string, number, string, string][]} /></Plate></Band>
+        <Plate id="study" title={q.grid.title} unit={q.grid.unit} colors={q.grid} source={<Src s={q.grid.source} />}><Study of={q.grid.rows as [string, number, string, string][]} /></Plate></Band>
     </>
   );
 }
@@ -127,19 +127,17 @@ function Slots({ of }: { of: [string, number, number | null, string, string][] }
     </div>
   );
 }
-/** Months from the deal: filled to the first month it may be done, outlined to the last. */
+/** Months from the deal, all of them plans: a ring for one month, an outlined bar from the first month to the last. */
+const MONTHS = [0, 12, 24, 36, 48], TOP = 54;
 function Deals({ cols, of }: { cols: string[]; of: [string, number, number, number, string][] }) {
-  const top = Math.max(...of.map((r) => r[3]));
   return (
     <div className="a-deals rng" data-scale="deals">
-      <div className="a-deal a-deal-heads" aria-hidden="true"><span>{cols[0]}</span><span>{cols[1]}</span><span>{cols[2]}</span><span>{cols[3]}</span><span /><span>{cols[4]}</span></div>
+      <div className="a-deal a-deal-heads" aria-hidden="true"><span>{cols[0]}</span><span>{cols[1]}</span><span className="a-deal-ticks">{MONTHS.map((v) => <span key={v} className="fig" style={{ left: pc((100 * v) / TOP) }}>{v}</span>)}</span><span>{cols[4]}</span></div>
       {of.map(([name, mw, lo, hi, t]) => (
         <div key={name} className="a-deal">
           <b className="a-deal-name">{name}</b>
           <p className="a-deal-mw"><span className="fig">{n(mw)}</span><span className="a-only"> {cols[1]}</span></p>
-          <p className="a-deal-lo"><span className="a-only">{cols[2]} </span><span className="fig">{lo}</span></p>
-          <p className="a-deal-hi"><span className="a-only">{cols[3]} </span><span className="fig">{hi}</span></p>
-          <div className="a-deal-bar"><i className="rng-part" data-c="ink" data-bar={lo} style={{ width: pc((100 * lo) / top) }} />{hi > lo ? <i className="rng-part" data-c="line" data-bar={hi - lo} style={{ width: pc((100 * (hi - lo)) / top) }} /> : null}</div>
+          <div className="a-deal-bar">{MONTHS.map((v) => <u key={v} style={{ left: pc((100 * v) / TOP) }} />)}{hi > lo ? <i className="rng-bar" data-c="line" data-bar={hi - lo} style={{ left: pc((100 * lo) / TOP), width: pc((100 * (hi - lo)) / TOP) }} /> : <i className="rng-pt" data-c="ring" style={{ left: pc((100 * lo) / TOP) }} />}<span className="fig" style={{ left: `calc(${pc((100 * hi) / TOP)} + 11px)` }}>{span(lo, hi)}<span className="near"> months</span></span></div>
           <p className="a-deal-what"><T s={t} /></p>
         </div>))}
     </div>
@@ -167,8 +165,7 @@ export function Late({ w }: P) {
       <Band><div className="cols c-66 ruled">{q.text.map(([head, text]) => <Story key={head} head={head} text={text} />)}</div></Band>
       <Band><div className="cols c-75 a-loss">
         <Plate id="loss" title={z.title} unit={z.unit} source={<Src s={z.source} />}>
-          <Ranges id="loss" names={190} room={76} h={64} axis={{ lo: 0, hi: 90, ticks: at([0, 30, 60, 90]) }}
-            rows={owed.map(([name, lo, hi, c]) => ({ name, note: (z.legend.find((l) => l[0] === c)?.[1] ?? "").replace(name, "").replace(/^, /, "") || undefined, lead: c === "red", lanes: [{ lo: 0, hi, c, say: span(lo, hi), tick: lo === hi ? undefined : lo }] }))} />
+          <Stacks id="loss" top={90} names={190} room={76} h={56} rows={owed.map(([name, lo, hi, c]) => ({ name, note: (z.legend.find((l) => l[0] === c)?.[1] ?? "").replace(name, "").replace(/^, /, "") || undefined, say: span(lo, hi), parts: hi > lo ? [{ v: lo, c }, { v: hi - lo, c: "line" }] : [{ v: hi, c }] }))} />
         </Plate>
         <Story head={z.head} text={z.text} /></div></Band>
     </>

@@ -68,3 +68,11 @@
 .np .a-dates li[data-done="0"] { grid-column: span 4; } .np .a-ended { max-width: 34em; }
 .np .a-lanes td .sw, .np .a-lanes [data-pair] td .sw { width: 30px; height: 30px; }
 @media (max-width: 899px) { .np .a-loss { display: flex; flex-direction: column-reverse; gap: 24px; } .np .a-line::after { content: "In order, not to scale."; font-size: 13px; color: var(--grey); position: static; } }
+
+/* the second read's mends (session 44108) */
+.np .a-draft { color: var(--ink); } .np .a-draft b { color: var(--cardinal); font-weight: 600; } .np .a-dates li[data-done="0"]::before { border-color: var(--ink); }
+.np .a-deal { grid-template-columns: 250px 56px minmax(0, 1fr) 270px; } .np .a-deal-bar { position: relative; height: 20px; align-self: stretch; } .np .a-deal-bar > u { position: absolute; top: -9px; bottom: -9px; border-left: 1px solid #E9E5DC; } .np .a-deal-bar > .rng-bar { top: 3px; height: 14px; background: #FFFFFF; } .np .a-deal-bar > .rng-pt { top: 4px; } .np .a-deal-bar > .fig { position: absolute; top: 0; white-space: nowrap; background: #FFFFFF; padding-right: 3px; }
+.np .a-deal-ticks { position: relative; height: 18px; text-align: left !important; } .np .a-deal-ticks > .fig { position: absolute; bottom: 0; transform: translateX(-50%); }
+@media (min-width: 900px) and (max-width: 1199px) { .np .a-deal { grid-template-columns: 190px 50px minmax(0, 1fr) 200px; gap: 0 14px; } }
+@media (max-width: 899px) { .np .a-deal { grid-template-columns: minmax(0, 1fr); gap: 3px; } .np .a-deal > * { grid-column: 1 !important; grid-row: auto !important; text-align: left; } .np .a-deal-mw { text-align: left !important; } .np .a-deal-bar { height: 22px; margin-right: 84px; } .np .a-deal-bar > u { top: 0; bottom: 0; } }
+.np .a-deal-bar > .rng-pt { height: 11px; width: 11px; } .np .a-deal-heads > :last-child { text-align: left !important; }

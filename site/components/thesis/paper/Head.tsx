@@ -11,5 +11,5 @@ export function ReportHead({ title, draft, place, day, sources }: { title: strin
   );
 }
 export const ReportFoot = () => (
-  <Colophon><p className="pm-fog-head">Sources and methods</p><p>Each small number is a source; <a href="#sources">Sources</a> lists them all, with their addresses. <a href="#full">Full text</a> is the thesis as it was written, whole.</p></Colophon>
+  <Colophon><p>Small numbers lead to their sources, and † marks our own sums. <a href="#sources">All the sources</a>, with their addresses. <a href="#full">The full text</a>, as it was first written.</p></Colophon>
 );

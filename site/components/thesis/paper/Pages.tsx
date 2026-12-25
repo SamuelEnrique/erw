@@ -200,7 +200,7 @@ export function Sources({ r, w }: { r: ReportText; w: { sources: { head: string;
           <h2 className="head" style={{ marginBottom: 10 }}>{g.title}</h2>
           <ol className="src">{g.lines.map((l) => {
             const urls = l.x.filter((p) => p.t === "url").map((p) => ("s" in p ? p.s : ""));
-            return <li key={l.id} id={l.id} tabIndex={-1}><span className="fig">{l.id.replace(/^S/, "")}</span><span>{l.plain}{urls.map((q) => <a key={q} href={q} target="_blank" rel="noopener noreferrer">{host(q)}</a>)}</span></li>;
+            return <li key={l.id} id={l.id} tabIndex={-1}><span className="fig">{l.id.replace(/^S/, "")}</span><span>{curly(l.plain)}{urls.map((q) => <a key={q} href={q} target="_blank" rel="noopener noreferrer">{host(q)}</a>)}</span></li>;
           })}</ol>
         </section>
       ))}
