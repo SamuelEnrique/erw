@@ -7,7 +7,7 @@ import type { Row } from "./facts";
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const short = (t: string) => `${Number(t.slice(8, 10))} ${MON[Number(t.slice(5, 7)) - 1].slice(0, 3)}`;
 const UNIT: Record<string, string> = { "USD/MWh": "$ a MWh", "USD/MMBtu": "$ a million Btu", Bcf: "billion cubic feet", "USD/bbl": "$ a barrel", "USD/gal": "$ a gallon", "USD/t CO2e": "$ a metric ton", percent: "percent" };
-const fig = (v: number, whole: boolean) => (whole || Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : v.toFixed(2));
+const fig = (v: number, whole: boolean) => (whole || Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : (Math.round(v * 100 + 1e-6) / 100).toFixed(2));   // half a cent rounds up, whatever the machine makes of 5.265
 
 function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolean) => void }) {
   const { v, days } = r, whole = r.unit === "Bcf", lo = Math.min(...v), hi = Math.max(...v);
@@ -36,8 +36,8 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
       </svg>
         <p className="b-ends"><span><i>high</i>{fig(open ? v[kh] : hi, whole)}</span>{open && <span><i>in 60 days</i></span>}<span><i>low</i>{fig(open ? v[kl] : lo, whole)}</span></p>
       </div>
-        <p className={mean ? "b-range b-two" : "b-range"}>
-          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <>{mean && <>7-day mean {fig(r.week.v + r.week.ch, whole)} </>}<i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{mean ? "" : " in a week"}</i></>}</span>
+        <p className="b-range">
+          <span className="b-move">{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{mean ? " in 7-day mean" : " in a week"}</i></>}</span>
         </p>
     </li>
   );

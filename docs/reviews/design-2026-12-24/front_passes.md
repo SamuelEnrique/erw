@@ -924,3 +924,29 @@ What a reader sees:
 Not changed. The designer would delete the grey dates; earlier designers would delete them from the sentences; the spec wants each figure dated. For Samuel, as before: the lead's stake, "live", the names, the character.
 
 Before: `stills/p34_1440.jpg`, `stills/p34_390.jpg`. After: `stills/p35_1440.jpg`, `stills/p35_390.jpg`.
+
+## Pass 36 (sessions 43000)
+
+Five readers on pass 35. Graphics editor: **yes**, "Nothing stops the page". Venture partner: yes; every point is one for Samuel. Designer: six faults and a matter of taste. Fact checker: no wrong figure in a
+headline, two prices rounded the wrong way, and three wrong wordings. Impeccable: 29 of 40 (31 at pass 29), "the page as a whole does not" read as made by a machine; the index does in places.
+
+What a reader sees:
+
+1. Brent's fall is the board's headline, in serif: "Brent fell $18.03 in the week to 15 December, to $83.33 a barrel".
+2. Each story ends with "Continued in ..." and the tool that carries it on. The Impeccable reviewer: "The stories lead nowhere".
+3. Red means one thing in the index's four leads: the red mark in the picture is the red figure in the sentence. A datacenter's power gives its dearest hour, $65; The grid gives the Mid-Atlantic's 109 gigawatts.
+4. The map's borders are fainter and thinner, so that the power stands before them. Its key draws the flows as the map does, dots on a band. "Canada" is written once and the key carries the blue.
+5. The circles are true to area as drawn. Pass 35 had mended the radius, but a dark edge shrank the senders and a light one grew the takers.
+6. The Southwest's line is a red, `#EC6A5A`, where it was a pink. Cardinal itself cannot be read on the dark panel.
+7. A power price's change reads as the other eleven do, "6.6% in 7-day mean". The notes under the board are one sentence and one size.
+8. The northern Plains stood at 5.27, not 5.26, and propane's high is 1.29, not 1.28: half a cent now rounds up.
+9. "We date the cold spell from demand on six grids; none covers Southern California."
+10. The map entry says "list of operating units", since EIA keeps some on standby there. Policy says what companies have filed, the largest group of its records.
+
+Not changed.
+- A handle on the week's line: the readers of pass 22 took it for the hour shown.
+- The scrubber's distance from the map, and three rows of sections on a phone. Both are layout, and nothing breaks.
+- The grey dates, for the reason given in pass 35. Note 6 now says what they mean.
+- A correction to the ERW's own figures and an address for errors: the ERW holds no such list and the site prints no address. For Samuel.
+
+Before: `stills/p35_1440.jpg`, `stills/p35_390.jpg`. After: `stills/p36_1440.jpg`, `stills/p36_390.jpg`.
