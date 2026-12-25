@@ -1,0 +1,55 @@
+/*
+ * Energy Research Warehouse (ERW) site, chain 1002 (session 44101): the chart parts of the AI power thesis (Parts.tsx), inside .np like all
+ * of the look. One set of fills for bars, points, squares and keys, so that a mark is the same thing wherever it stands.
+ */
+.np .rng [data-c], .np .sqs i, .np .sw, .np .mini i, .np .marks i { box-sizing: border-box; forced-color-adjust: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="ink"] { background: var(--ink); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="red"] { background: var(--cardinal); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i, .marks i)[data-c="grey"], .np .marks [data-mark="grey"] { background: var(--quiet); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="pale"] { background: var(--pale); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="line"] { background: #FFFFFF; border: 1.5px solid var(--ink); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="red-line"] { background: #FFFFFF; border: 1.5px solid var(--cardinal); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="dash"] { background: #FFFFFF; border: 1.5px dashed var(--ink); }
+.np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i)[data-c="ink-line"], .np .marks [data-mark="ink-line"] { background: repeating-linear-gradient(135deg, var(--ink) 0 3px, #FFFFFF 3px 6px); border: 1.5px solid var(--ink); }
+.np :is(.rng-bar, .rng-part)[data-open] { border-right: 0; }
+.np .rng-part + .rng-part { border-left: 2px solid #FFFFFF; } .np .rng-part + .rng-part:is([data-c="line"], [data-c="red-line"], [data-c="dash"]) { border-left: 0; }
+
+.np .rng { font-size: 14px; line-height: 1.38; }
+.np .rng-row { display: grid; grid-template-columns: var(--names) minmax(0, 1fr); gap: 0 24px; border-top: 1px solid var(--hair); padding: 9px 0 10px; align-items: start; }
+.np .rng[data-side] .rng-row { grid-template-columns: var(--names) minmax(0, 1fr) var(--side); }
+.np .rng-axis { border-top: 0; padding: 0; } .np .rng-axis + .rng-of > .rng-row, .np .rng-axis + .rng-row { border-top-color: var(--ink); }
+.np .rng-name b { font-weight: 600; display: block; } .np .rng-name .note { display: block; margin-top: 1px; } .np .rng-row[data-lead] .rng-name > b { color: var(--cardinal); }
+.np .rng-side { font-size: 13px; line-height: 1.45; }
+.np .rng-track { align-self: stretch; min-width: 0; } .np .rng-in { position: relative; height: 100%; margin-right: var(--room); }
+.np .rng-in > u { position: absolute; top: -9px; bottom: -10px; border-left: 1px solid #E9E5DC; text-decoration: none; } .np .rng-in > u[data-zero] { border-left-color: var(--ink); }
+.np .rng-in > u.rng-mark { border-left: 1.5px solid var(--ink); } .np .rng-in > u.rng-mark[data-red] { border-left-color: var(--cardinal); }
+.np .rng-axis .rng-in { height: 26px; } .np .rng-tick { position: absolute; bottom: 5px; transform: translateX(-50%); font-size: 13px; color: var(--grey); white-space: nowrap; font-family: var(--font-mono); letter-spacing: -0.02em; } .np .rng-tick[data-first] { transform: none; }
+.np .rng-mark-say { position: absolute; bottom: 5px; font-size: 13px; font-weight: 600; white-space: nowrap; padding-left: 7px; background: #FFFFFF; } .np .rng-mark-say[data-left] { padding: 0 7px 0 0; } .np .rng-mark-say[data-red] { color: var(--cardinal); }
+.np .rng-lane { position: relative; display: flex; align-items: center; } .np .rng-bar { position: absolute; min-width: 2px; } .np .rng-part { display: block; flex: none; position: relative; min-width: 1px; }
+.np .rng-pt { position: absolute; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; border: 2px solid var(--ink); background: var(--ink); } .np .rng .rng-pt { border-radius: 50%; }
+.np .rng-pt:is([data-c="ring"], [data-c="line"], [data-c="dash"]) { background: #FFFFFF; } .np .rng-pt[data-c="red"] { background: var(--cardinal); border-color: var(--cardinal); } .np .rng-pt:is([data-c="red-ring"], [data-c="red-line"]) { background: #FFFFFF; border-color: var(--cardinal); } .np .rng-pt[data-c="grey"] { background: var(--quiet); border-color: var(--quiet); }
+.np .rng-in-tick { position: absolute; width: 3px; margin-left: -1.5px; background: #FFFFFF; outline: 1.5px solid var(--ink); }
+.np .rng-say { position: absolute; white-space: nowrap; font-size: 14px; background: #FFFFFF; padding: 0 3px 0 0; } .np .rng-lane-name { font-size: 13px; color: var(--grey); margin-right: 7px; } .np .rng-row[data-lead] .rng-say .fig { color: var(--cardinal); }
+.np .rng-inside { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); color: #FFFFFF; font-style: normal; font-size: 13px; white-space: nowrap; } .np :is([data-c="line"], [data-c="red-line"], [data-c="dash"], [data-c="pale"]) > .rng-inside { color: var(--ink); }
+.np .rng-group { display: flex; justify-content: space-between; align-items: baseline; gap: 0 20px; border-bottom: 1px solid var(--ink); padding: 22px 0 6px; position: relative; background: #FFFFFF; } .np .rng-group b { font-family: var(--font-serif); font-size: 19px; font-weight: 650; line-height: 1.24; } .np .rng-group span { font-size: 13px; color: var(--grey); } .np .rng-group + .rng-row { border-top: 0; }
+.np .rng-of:nth-child(2) > .rng-group { padding-top: 10px; }
+
+.np .sqs { display: flex; flex-wrap: wrap; gap: 5px; } .np .sqs i { width: var(--sq); height: var(--sq); display: block; }
+.np .sw { display: inline-block; width: 13px; height: 13px; margin-right: 8px; vertical-align: -1px; } .np .sw[data-c="ring"] { border: 1.5px solid var(--ink); border-radius: 50%; }
+.np .mini { display: inline-flex; align-items: center; gap: 9px; } .np .mini i { height: 11px; display: block; }
+
+@media (max-width: 899px) {
+  .np .rng-row, .np .rng[data-side] .rng-row { grid-template-columns: minmax(0, 1fr); gap: 5px; } .np .rng-axis > span { display: none; } .np .rng-row:not(.rng-axis) .rng-in > u { top: -2px; bottom: -4px; }
+  .np .rng-in { margin-right: min(var(--room), 84px); } .np .rng-tick, .np .rng-say, .np .rng-lane-name { font-size: 12.5px; } .np .rng-mark-say { white-space: normal; max-width: 46vw; font-size: 12.5px; line-height: 1.2; } .np .rng-axis:has(.rng-mark-say) .rng-in { height: 40px; }
+}
+
+/* the pages' line, for a thesis of more than twelve: two ruled rows of equal columns */
+@media (min-width: 1100px) {
+  .np .pages[data-many] .pages-in { display: grid; grid-template-columns: repeat(var(--half), minmax(0, 1fr)); gap: 0; } .np .pages[data-many] .pages-in a { min-height: 34px; font-size: 13.5px; border: 0; white-space: nowrap; }
+  .np .pages[data-many] .pages-in a:nth-child(n + 1) { border-bottom: 1px solid var(--hair); } .np .pages[data-many] .pages-in a[data-low] { border-bottom: 0; } .np .pages[data-many] .pages-in a[aria-selected="true"]::after { right: 22px; }
+  html:has(.np .pages[data-many]) { scroll-padding-top: 88px; }
+}
+/* the beliefs in five columns, and the four questions */
+.np .belief.five { grid-template-columns: 3fr 3.1fr 3.4fr 2.6fr 1.6fr; gap: 0 32px; } .np .belief.five > * { grid-column: auto; } .np .belief.five:not(.heads) { padding: 16px 0 22px; } .np .belief.five .cell { font-size: 14px; line-height: 1.52; }
+.np .asks { margin: 0; padding: 0; list-style: none; counter-reset: q; } .np .asks li { counter-increment: q; display: grid; grid-template-columns: 34px minmax(0, 1fr); border-top: 1px solid var(--hair); padding: 12px 0 14px; font-family: var(--font-serif); font-size: 20px; line-height: 1.32; } .np .asks li::before { content: counter(q); color: var(--cardinal); }
+@media (max-width: 899px) { .np .belief.five { grid-template-columns: minmax(0, 1fr); gap: 14px; } .np .belief.five:not(.heads) { padding: 20px 0 16px; } }

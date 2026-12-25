@@ -9,6 +9,7 @@ import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { Bar, Calendar, curly, Measure, Split, T } from "../Rows";
 import { Fold } from "../Fold";
+import { Ledger } from "../Ledger";
 import { TermsOf, type TermsWords } from "./Terms";
 import { Beside, Contracts, Cover, Dates, Days, Flows, Grid, Heats, Kilowatt, Lengths, Money, OneKw, OneOf, Prices, Queue, Rounds, Shares, Spans, Stack, Tally, Values, Wells, type Well } from "./Drawings";
 
@@ -174,11 +175,6 @@ export function Exit({ w }: P) {
     </>
   );
 }
-/** a table of short words: on a phone each row is a small block with its heads in front of the cells */
-function Ledger({ cap: name, cols, rows, num = [], say = [], group, ids }: { ids?: string[]; cap: string; cols: string[]; rows: ReactNode[][]; num?: number[]; say?: number[]; group?: { col: number; of: string[]; part?: { at: number; say: string } } }) {
-  return <table className="ledger"><caption className="sr">{name}</caption><thead><tr>{cols.map((c, i) => <th key={c} scope="col" data-in={group?.col === i ? 1 : undefined} data-num={num.includes(i) ? 1 : undefined}>{c}</th>)}</tr></thead><tbody>{rows.map((r, k) => <Fragment key={k}>{group?.part?.at === k ? <tr className="grp part" aria-hidden="true"><th colSpan={cols.length}>{group.part.say}</th></tr> : null}{group && (group.of[k] !== group.of[k - 1] || group.part?.at === k) ? <tr className="grp" aria-hidden="true"><th colSpan={cols.length}>{group.of[k]}</th></tr> : null}<tr id={ids?.[k]} tabIndex={ids ? -1 : undefined}>{r.map((q, i) => (i ? <td key={i} data-in={group?.col === i ? 1 : undefined} data-h={cols[i]} data-num={num.includes(i) ? 1 : undefined} data-say={say.includes(i) ? 1 : undefined} data-none={q === "" ? 1 : undefined}>{q}</td> : <th key={i} scope="row">{q}</th>))}</tr></Fragment>)}</tbody></table>;
-}
-
 /** the twelve months' money in four parts: Fervo's listing, its project loan, Zanskar's, the private rounds */
 export function yearsMoney() {
   const of = (k: string, w: (q: (typeof data.capital_category)[number]) => boolean = () => true) => sum(data.capital_category.filter((q) => q.in_niche_total === "yes" && q.category === k && w(q)).map((q) => q.usd_million)), fervo = (q: { who: string }) => q.who.startsWith("Fervo");

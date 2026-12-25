@@ -3,7 +3,7 @@
 // 985's shell (../reportview/Shell.tsx): everything is an address in the page (#trends a page, #S18 a line in Sources,
 // #section-5 a section of the full text), so the browser's Back returns a reader from a source to the sentence they left; a
 // mark under the pointer or the keyboard shows the line it stands for. No download, no copy, no print control.
-import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type KeyboardEvent, type MouseEvent, type PointerEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type KeyboardEvent, type MouseEvent, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 
 export type PaperPage = { key: string; label: string; body: ReactNode };
 const listen = (f: () => void) => { addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); };
@@ -79,13 +79,15 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
     addEventListener("focusin", seen); addEventListener("scroll", off, { passive: true }); addEventListener("keydown", esc); addEventListener("pointerdown", out);
     return () => { removeEventListener("focusin", seen); removeEventListener("scroll", off); removeEventListener("keydown", esc); removeEventListener("pointerdown", out); };
   }, []);
+  // more than twelve pages do not fit one line: two ruled rows of equal columns (aip.css)
+  const many = pages.length > 12, half = Math.ceil(pages.length / 2);
   return (
     <div ref={root} onClick={click} onPointerOver={(e: PointerEvent) => { if (e.pointerType !== "touch") near(e.target); }} onPointerLeave={() => { if (!card?.pin) setCard(null); }}
       onFocus={(e: FocusEvent) => { if ((e.target as Element).matches(":focus-visible")) near(e.target); }} onBlur={(e) => { if (!(e.relatedTarget as Element | null)?.closest?.(".card-src")) setCard(null); }} data-report-tab={page}>
-      <div className="pages" data-open={menu ? 1 : undefined}>
+      <div className="pages" data-open={menu ? 1 : undefined} data-many={many ? 1 : undefined} style={many ? ({ "--half": half } as CSSProperties) : undefined}>
         <button type="button" className="pages-open" aria-expanded={menu} onClick={() => setMenu(!menu)}><span>{pages.find((p) => p.key === page)!.label}</span><span>{menu ? "Close" : `All ${pages.length} pages`}</span></button>
         <div ref={bar} role="tablist" aria-label="The pages of the report" onKeyDown={keys} className="pages-in">
-          {pages.map((p) => <a key={p.key} href={`#${p.key}`} id={`tab-${p.key}`} role="tab" aria-selected={p.key === page} aria-controls={`panel-${p.key}`} tabIndex={menu || p.key === page ? 0 : -1} data-label={p.label}>{p.label}</a>)}
+          {pages.map((p, i) => <a key={p.key} href={`#${p.key}`} id={`tab-${p.key}`} role="tab" data-low={many && i >= half ? 1 : undefined} aria-selected={p.key === page} aria-controls={`panel-${p.key}`} tabIndex={menu || p.key === page ? 0 : -1} data-label={p.label}>{p.label}</a>)}
         </div>
       </div>
       {pages.map((p, i) => (
