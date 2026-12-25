@@ -26,7 +26,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Where and when curtailment happens (`/curtailment/where-when`) should not open as it stands.** Its SPP total takes in a new area, SPP South's rise is a change of market, and its ranking mixes two markets (C1003-126 to 128). `/curtailment` itself is right with a named mend.
 
-**So far: 26 read. Right: 0. Right with a named mend: 20. Do not open: 6.**
+**Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
+
+**So far: 27 read. Right: 0. Right with a named mend: 20. Do not open: 7.**
 
 ## One line a page
 
@@ -38,6 +40,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/supply` | **Do not open** | Its first figure, gas in storage against normal, is not worked the way EIA does, and the page says it is (C1003-100); half its rows are a report behind |
 | `/forecast` | **Do not open** | It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer |
 | `/curtailment/where-when` | **Do not open** | SPP's 2026 adds a new area, its rise is a change of market, and its ranking mixes two markets (C1003-126 to 128) |
+| `/conditions` | **Do not open** | It opens on California's demand with batteries charging in it (C1003-140). With that mended, or opened on Texas with California's demand blank, it can open |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -73,7 +76,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (32)
+### A main figure or sentence is wrong (34)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -158,6 +161,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 146.4 and 127.9; 60.0 and 65.3 percent; 12 to 15. The live monthly table is right, so the view disagrees with itself (May 2025: 79.6 and 139.7).
 - Cause: `mix_clean.py:141` reads an old local carbon table, `mix_profile.py:267` keeps EIA's generation to December 2025, and no job runs the snapshot. Also `/cost-of-power`, "How clean?" and its row of seven grids.
 - Mend: Refresh the table, take CAISO's supply from 12 December 2023, build and load. **A trap: `mix_clean.py:150` would shift the refreshed hours a second time; take it out.** Until then hide 2024 and 2025.
+
+**C1003-140. The first figure a visitor meets is demand with batteries charging** (`/conditions`)
+
+- It says: California, highest peak demand 31,755 MW, on 3 December; demand far above forecast at midday (10.0 percent on average)
+- Right: 28,798 MW on 22 December, the hour from 18:00; 2.1 percent on California's own demand. The page never names charging.
+- Cause: `conditions_page.py:123` and `:182`, `page.tsx:262` and `:94`, as C1003-51. `caiso_area_load_hourly` counts charging too and is no mend.
+- Mend: California's own demand, or EIA's less the charging in `caiso_fuel_supply`; or open on Texas with California's demand blank.
 
 **C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
 
@@ -284,6 +294,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: -480 (-1,186 to 213); -525; -117; -4.36 million.
 - Cause: `flex_alert_scorecard.py:205-221` never sets the hours right, as C1003-53.
 - Mend: Move demand an hour earlier from 2022-06-14 07:00 to 2025-12-02 23:00 UTC, but for 15 June 2022; build both tables, and change the typed figures. **Do not call today's `true_hours`: it starts in 2023 and gives a worse -671**.
+
+**C1003-141. SPP's demand stands still for days** (`/conditions`)
+
+- It says: 24 August 2021: peak 29,892 MW; 6 to 16 March 2026: 32,864 every day
+- Right: 50,534 by SPP's own record; 31,312 to 40,582. 2,809 hours in 73 runs, 93 whole days.
+- Cause: EIA repeats a value, and `impossible_hours.py` cannot see a run of equal hours. Also SPP's page file of `/demand`, `event_window_daily` (`/events`) and `eia930_daily_demand`.
+- Mend: Leave out runs of six equal hours or more, there, for all who read it.
 
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
@@ -658,7 +675,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (30)
+### A date, a label or a small sum is wrong (32)
 
 **C1003-120. The example's rates end in January** (`/battery/customer`)
 
@@ -779,6 +796,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `RegionViews.tsx:67` counts every code listed, though `index.json` holds which are active; also `RegionViews.tsx:81` and `:319`, `RegionTool.tsx:38`, `AuthorityFacts.tsx:156`.
 - Mend: Count the active ones, name the retired with their dates.
 
+**C1003-142. A few of California's limits had no price** (`/conditions`)
+
+- It says: Most constraint-hours in a day: 236
+- Right: 215. 3,703 rows of 2026, nearly all since May, have a price of zero. SPP's zeros are marked binding by SPP and stand.
+- Cause: `conditions_page.py:137`; also `congestion_page.py:100` and `constraints_binding_monthly`.
+- Mend: Count priced rows only for California.
+
 **C1003-43. Two retired authorities are counted among those that file** (`/grid?view=network`)
 
 - It says: 70 balancing authorities, 158 reporting pairs
@@ -828,6 +852,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `Decisions.tsx:25`, `:32`, `:57`, `page.tsx:243` and `:324`.
 - Mend: The words. Say also that two of the five models' intervals leave out zero.
 
+**C1003-143. The median of ERCOT's price adder is another span's** (`/conditions`)
+
+- It says: 1.6 cents, from July 2018
+- Right: 2.3 cents; 1.6 is from June 2014.
+- Cause: Typed at `page.tsx:102`, in `grid_conditions.md:12`, and held by `test_audit_conditions_6.py:28`.
+- Mend: 2.3.
+
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
 - It says: the last 88 days
@@ -870,7 +901,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (26)
+### True, and unclear (27)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -1053,3 +1084,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: From 2 January the page opens on 2015 against 2026, about 3.2 times; day-ahead runs 24 hours ahead as a rule and 48 at most; the cap fell from 9,000 to 5,000 USD in 2022, which cuts 2021's mean from 148 to 104, and a new real-time market began on 5 December 2025: neither is told.
 - Cause: `Decisions.tsx:32` and its "no-cap" entry; `site/app/prices/[entity]/page.tsx:213`.
 - Mend: Name both years beside the ratio; the hours; one sentence with both dates, after ERCOT's notice is read.
+
+**C1003-144. 32 days draw a peak with hours missing, unsaid** (`/conditions`)
+
+- It says: A day's peak
+- Right: California 14, PJM 11, New York 5, SPP 2; at most 2 percent out where it can be told.
+- Cause: `conditions_page.py:155`.
+- Mend: Leave the peak out when its hour or more than three hours are missing, and say so.

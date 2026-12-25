@@ -198,5 +198,99 @@ def geo():
     c = Counter((r["county"], r["state"]) for r in q if r["geo_precision"] == "county"); print("several counties in the words", [k for k in c if re.search(r"[/,&;]| and ", k[0])][:30])
     print("state odd for the grid", Counter((r["source_table"].split("_")[0], r["state"]) for r in q))
 
+def tab():
+    """The Queues tab: iso_queue_statistics as the live set holds it (saved by live.py) against the queue tables."""
+    import datetime as dt, statistics
+    d = lambda x: dt.date.fromisoformat(x[:10]) if x else None
+    for iso in ("caiso", "ercot", "spp"):
+        live = {(r["entity"], r["variable"]): float(r["value"]) for r in csv.DictReader(open(f"runs/c1003/tmp/places/{iso}_stats.csv", encoding="utf-8"))}
+        years = defaultdict(list)
+        for r in table(iso + "_interconnection_queue"): years[r["queue_date"][:4]].append(r)
+        n = good = 0; early = 0; tot = Counter()
+        for y, rows in sorted(years.items()):
+            if not y: print(iso, "no queue date", len(rows)); continue
+            c = Counter(r["status"] for r in rows); w = []
+            for r in rows:
+                if r["status"] == "completed" and r["actual_in_service_date"]:
+                    a, b = d(r["queue_date"]), d(r["actual_in_service_date"])
+                    if b >= a: w.append((b - a).days / 365.25)
+                    else: early += 1
+            mine = {"positions_entered": len(rows), "positions_operating": c["completed"], "positions_waiting": c["active"] + c["suspended"], "positions_status_not_stated": c[""], "mw_entered": sum(num(r["capacity_mw"]) or 0 for r in rows), "wait_positions": len(w)}
+            if iso != "ercot": mine["positions_withdrawn"] = c["withdrawn"]; mine["withdrawal_rate"] = c["withdrawn"] / len(rows)
+            if w: mine["wait_years_median"] = statistics.median(w)
+            for k, v in mine.items():
+                n += 1; good += cmp(f"{iso} {y} {k}", v, live.get((f"{iso}:queue_{y}", k)), 0.006)
+                tot[k] += v
+        print(iso, "figures", n, "agree", good, "live years", len({k[0] for k in live if re.search(r":queue_[0-9]{4}$", k[0])}), "date before the queue date", early, {k: round(v, 1) for k, v in tot.items() if k.startswith("positions") or k == "mw_entered"})
+
+def workbook():
+    """Every unit of our two tables against EIA's own November workbook, and the batteries summed from the workbook alone."""
+    import openpyxl
+    wb = openpyxl.load_workbook("runs/c1003/tmp/places/nov.xlsx", read_only=True); X = {}; H = None
+    for sh in ("Operating", "Operating_PR", "Planned", "Planned_PR"):
+        head = None
+        for row in wb[sh].iter_rows(values_only=True):
+            if head is None:
+                if row and "Plant ID" in [str(c).strip() for c in row if c]: head = [str(c).replace("\n", " ").strip() if c else "" for c in row]
+                continue
+            d = dict(zip(head, row))
+            if d.get("Generator ID") is None or d.get("Plant State") is None: continue
+            X[(sh[:2], str(d["Plant ID"]).strip(), str(d["Generator ID"]).strip())] = d
+    print("workbook units", Counter(k[0] for k in X), "columns", [h for h in head][:40])
+    n = Counter(); bad = Counter(); ex = {}
+    for sh, name in (("Op", "eia860m_operating_generators"), ("Pl", "eia860m_planned_generators")):
+        for r in table(name):
+            d = X.get((sh, r["plant_id"], r["generator_id"])); n["units"] += 1
+            if d is None: bad["missing"] += 1; ex.setdefault("missing", r["entity_id"]); continue
+            ba = str(d.get("Balancing Authority Code") or "").strip(); ba = "" if ba == "NA" else ba
+            t = {"mw": abs((num(d["Nameplate Capacity (MW)"]) or 0) - num(r["nameplate_mw"])) < 0.051, "ba": ba == r["balancing_authority"], "state": str(d["Plant State"]).strip() == r["state"], "county": str(d.get("County") or "").strip() == r["county"],
+                 "lat": abs((num(d["Latitude"]) or 0) - (num(r["lat"]) or 0)) < 1e-3, "lon": abs((num(d["Longitude"]) or 0) - (num(r["lon"]) or 0)) < 1e-3}
+            for k, v in t.items():
+                n[k] += v
+                if not v: bad[k] += 1; ex.setdefault(k, (r["entity_id"], ba, r["balancing_authority"]))
+    print("agree", dict(n), "not", dict(bad), ex)
+    for pid in ("69290", "68906", "71020", "70218", "64670", "70597", "67982", "68296", "68833"):
+        for k, d in X.items():
+            if k[1] == pid: print(k, d.get("Plant Name"), d.get("Plant State"), d.get("County"), d.get("Balancing Authority Code"), d.get("Latitude"), d.get("Longitude"), d.get("Nameplate Capacity (MW)"), d.get("Prime Mover Code"), d.get("Status"))
+
+def outside():
+    """Units EIA's own coordinates place outside the state EIA gives them, by the Census outlines the map draws (states-10m)."""
+    T = json.load(open("C:/Users/Shared/Documents/erw/site/node_modules/us-atlas/states-10m.json", encoding="utf-8")); (sx, sy), (tx, ty) = T["transform"]["scale"], T["transform"]["translate"]
+    arcs = []
+    for a in T["arcs"]:
+        x = y = 0; o = []
+        for dx, dy in a: x += dx; y += dy; o.append((x * sx + tx, y * sy + ty))
+        arcs.append(o)
+    names = {v: k for k, v in json.loads(open(SITE + "states/index.json", encoding="utf-8").read()) and {s["state"]: s["name"] for s in json.load(open(SITE + "states/index.json", encoding="utf-8"))["states"]}.items()}
+    G = {}
+    for g in T["objects"]["states"]["geometries"]:
+        polys = g["arcs"] if g["type"] == "MultiPolygon" else [g["arcs"]]; rings = []
+        for p in polys:
+            for ring in p:
+                pts = []
+                for i in ring: pts += (arcs[i] if i >= 0 else arcs[~i][::-1])
+                rings.append(pts)
+        G[names.get(g["properties"]["name"], g["properties"]["name"])] = rings
+    def inside(x, y, rings):
+        c = False
+        for p in rings:
+            for (x1, y1), (x2, y2) in zip(p, p[1:]):
+                if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1: c = not c
+        return c
+    seen = {}; n = 0
+    for name in ("eia860m_operating_generators", "eia860m_planned_generators"):
+        for r in table(name):
+            if r["state"] not in G: continue
+            la, lo = num(r["lat"]), num(r["lon"]); k = (r["plant_id"], r["name"], r["state"], r["county"], la, lo); n += 1
+            if k not in seen: seen[k] = [inside(lo, la, G[r["state"]]), 0, 0.0]
+            seen[k][1] += 1; seen[k][2] += num(r["nameplate_mw"])
+    out = []
+    for k, v in seen.items():
+        if v[0]: continue
+        dist = min(miles(k[4], k[5], y, x) for p in G[k[2]] for x, y in p); where = [s for s, g in G.items() if inside(k[5], k[4], g)]
+        out.append((round(dist, 1), k, where, v[1], round(v[2], 1)))
+    out.sort(key=lambda t: -t[0]); print("units tested", n, "plants", len(seen), "outside their state", len(out), "over 5 miles", sum(1 for o in out if o[0] > 5), "units", sum(o[3] for o in out if o[0] > 5), "MW", round(sum(o[4] for o in out if o[0] > 5), 1))
+    [print("  ", o) for o in out if o[0] > 5]
+
 if __name__ == "__main__":
     globals()[sys.argv[1]]()

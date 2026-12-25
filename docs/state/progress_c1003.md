@@ -59,3 +59,6 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:08 `/congestion`: right with a named mend, four rows (C1003-122 to 125). `/curtailment/where-when`: **do not open** as it stands, five rows (C1003-126 to 130).
 - 23:08 ERCOT's prices by hour: right with a named mend, six rows (C1003-131 to 136). **C1003-131 to 133 are wanted before 1 January.**
 - 23:11 `/grid/caiso/alerts`: right with a named mend, three rows (C1003-137 to 139).
+- 23:12 Five idle `python -` processes of this chain's helpers were ended after window 1 pointed to them (a sixth had ended); the briefs now forbid the form.
+- 23:14 `/conditions`: **do not open** as it stands, five rows (C1003-140 to 144).
+- 23:15 `/states`: first read done, with its second helper.

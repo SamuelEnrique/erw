@@ -197,6 +197,14 @@
    "why": "Its main sentence, that it cannot say whether Flex Alerts lowered demand, holds with the hours set right",
    "counts": "1,748 of 1,749 figures by a second program, the interval too; the score is on days the model did not see. Alert levels are named rightly on all 38 days",
    "publisher": "California's own report of emergencies (days by kind and year equal), its list of peaks, EIA's demand for eight hours, prices of 24 July 2024, Sacramento's temperature: equal, but for the hour of the 2022 peak"
+  },
+  {
+   "slug": "conditions",
+   "page": "/conditions",
+   "verdict": "do not open",
+   "why": "It opens on California's demand with batteries charging in it (C1003-140). With that mended, or opened on Texas with California's demand blank, it can open",
+   "counts": "99,246 of 99,261 daily and 127,927 of 128,102 hourly figures agree with their tables; the rest is a day EIA filled later. Planned and forced outages add to the total in every hour. One view was read as drawn, the others from their files",
+   "publisher": "California's outages of 9 December, limits of 25 November and newest notice (equal); its own demand (apart, C1003-140); SPP's outages and limits of 20 November (equal); EIA's Texas peak (equal). ERCOT's notices could not be read"
   }
  ],
  "faults": [
@@ -1832,6 +1840,65 @@
    "cause": "`Decisions.tsx:25`, `:32`, `:57`, `page.tsx:243` and `:324`",
    "mend": "The words. Say also that two of the five models' intervals leave out zero",
    "test": "They match the last day held and the log's count"
+  },
+  {
+   "id": 140,
+   "slug": "conditions",
+   "rank": 1,
+   "order": 4.5,
+   "title": "The first figure a visitor meets is demand with batteries charging",
+   "says": "California, highest peak demand 31,755 MW, on 3 December; demand far above forecast at midday (10.0 percent on average)",
+   "right": "28,798 MW on 22 December, the hour from 18:00; 2.1 percent on California's own demand. The page never names charging",
+   "cause": "`conditions_page.py:123` and `:182`, `page.tsx:262` and `:94`, as C1003-51. `caiso_area_load_hourly` counts charging too and is no mend",
+   "mend": "California's own demand, or EIA's less the charging in `caiso_fuel_supply`; or open on Texas with California's demand blank",
+   "test": "California's peak is within 3 percent of EIA's demand less charging"
+  },
+  {
+   "id": 141,
+   "slug": "conditions",
+   "rank": 1,
+   "order": 18,
+   "title": "SPP's demand stands still for days",
+   "says": "24 August 2021: peak 29,892 MW; 6 to 16 March 2026: 32,864 every day",
+   "right": "50,534 by SPP's own record; 31,312 to 40,582. 2,809 hours in 73 runs, 93 whole days",
+   "cause": "EIA repeats a value, and `impossible_hours.py` cannot see a run of equal hours. Also SPP's page file of `/demand`, `event_window_daily` (`/events`) and `eia930_daily_demand`",
+   "mend": "Leave out runs of six equal hours or more, there, for all who read it",
+   "test": "No page file holds six equal hours in a row"
+  },
+  {
+   "id": 142,
+   "slug": "conditions",
+   "rank": 3,
+   "order": 40,
+   "title": "A few of California's limits had no price",
+   "says": "Most constraint-hours in a day: 236",
+   "right": "215. 3,703 rows of 2026, nearly all since May, have a price of zero. SPP's zeros are marked binding by SPP and stand",
+   "cause": "`conditions_page.py:137`; also `congestion_page.py:100` and `constraints_binding_monthly`",
+   "mend": "Count priced rows only for California",
+   "test": "20 November reads 215"
+  },
+  {
+   "id": 143,
+   "slug": "conditions",
+   "rank": 3,
+   "order": 48,
+   "title": "The median of ERCOT's price adder is another span's",
+   "says": "1.6 cents, from July 2018",
+   "right": "2.3 cents; 1.6 is from June 2014",
+   "cause": "Typed at `page.tsx:102`, in `grid_conditions.md:12`, and held by `test_audit_conditions_6.py:28`",
+   "mend": "2.3",
+   "test": "Worked from the table"
+  },
+  {
+   "id": 144,
+   "slug": "conditions",
+   "rank": 4,
+   "title": "32 days draw a peak with hours missing, unsaid",
+   "says": "A day's peak",
+   "right": "California 14, PJM 11, New York 5, SPP 2; at most 2 percent out where it can be told",
+   "cause": "`conditions_page.py:155`",
+   "mend": "Leave the peak out when its hour or more than three hours are missing, and say so",
+   "test": "New York's 9 February 2026 is empty"
   }
  ]
 }
