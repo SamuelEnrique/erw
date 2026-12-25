@@ -63,3 +63,21 @@ Tables are the ERW's, newest date in brackets. All are public.
 - Number: USD 65 to 71 a MWh, 0.79 to 0.86 of the same states' average factory. The range is the one assumption the method needs, the price the old customers would pay today.
 - Tables: `eia861_utility_sales` and `eia861_operational_data` (2025), `eia_retail_sales_monthly` and `eia_retail_electricity_prices` (October 2026), `eia_fuel_spot_prices`.
 - Why nobody has shown it: studies ask what datacenters do to homes' bills. Not found: the price paid by the added load itself, read out of public revenue, at every utility that doubled.
+
+## 8. One day off a year became three (helper 5)
+
+**The flexible load that Duke University sized for US grids to lose one day of power a year (76 GW, from the hours of 2016 to 2024) would have lost about three days a year in 2025 and 2026, after taking off the growth in demand that has already come.**
+
+- Number: 3.2 days of full stop a year (0.87 percent of the year's energy), 2.3 in 2025 and 4.0 in 2026 to 25 December, against the 0.9 it was sized for. Range over 26 definitions 1.1 to 5.9. The low end is the test after taking off the wind, solar and batteries built since: 1.1 to 1.3 days.
+- Tables: `eia930_ba_demand_hourly` (25 December 2026), `eia930_all_history` (2015 to 2018), `eia930_ba_wind_solar_hourly` (25 December 2026), `eia930_all_storage`, `caiso_fuel_supply` and its history, `noaa_grid_weather_hourly` (7 December 2026), `eia860m_operating_generators` and `eia860m_retired_generators` (November 2026 edition).
+- Why nobody has shown it: the study is quoted as it stood in February 2025. Not found: its own sum run on either of the two years since.
+
+## 9. Three tenths of the fleet (helper 5)
+
+**Put the same AI hall in each of ten US grids and let its work move between them within the hour: with three tenths of the computing able to wait, the other seven tenths would have run in every hour the ten grids reported from January 2019 to December 2026 without lifting any grid past its old peak.** The same fleet in one grid would have been short 165 hours a year in the middle grid.
+
+- Number: 30.0 percent, ten equal halls, up to 5 GW that never stops, 69,340 hours. A quarter to a third by other fair rules by the hour; 40 to 80 percent, for 3 to 148 hours of the 69,340, by harsher ones.
+- Tables: `eia930_ba_demand_hourly` and `eia930_ba_wind_solar_hourly` (25 December 2026), `ercot_grid_notices` (15 October 2026), `caiso_grid_emergencies` (8 October 2026), `doe_oe417_events` (30 December 2025).
+- Why nobody has shown it: published work takes pairs of regions, or prices in one home zone, or assumes the share. Not found: the share itself, from every hour of eight years and all ten grids at once.
+
+Ten candidates were handed in. Number 2 is two of them, the same fact found twice, so nine findings go to the hostile helper, and the rider to number 1.

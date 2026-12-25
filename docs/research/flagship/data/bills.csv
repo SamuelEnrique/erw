@@ -1,0 +1,21 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# Electricity sold in the lower 48 as the average of each year's hours, GW, by class of customer
+# Source: EIA, Electric Power Monthly, retail sales by state and sector (Form EIA-861M), ERW table eia_retail_sales_monthly (retrieved 20261223T151141Z)
+# Years run from 1 November to 31 October and are named by the year they end in; the United States less Alaska and Hawaii. Weather is not taken out; the wires' losses are not in it
+# Written 2026-12-25T22:40Z
+year_to_october,homes_gw,commercial_gw,industrial_gw,transport_gw,all_gw
+2012,155.7,150.3,112.1,0.8,419.0
+2013,156.9,151.2,111.9,0.9,420.8
+2014,160.9,153.6,112.9,0.9,428.3
+2015,161.6,154.8,112.5,0.9,429.8
+2016,159.1,154.5,110.6,0.9,424.9
+2017,156.2,153.9,111.5,0.9,422.4
+2018,166.4,157.2,113.5,0.9,438.0
+2019,164.3,154.9,114.1,0.9,434.2
+2020,165.5,146.8,108.8,0.8,421.9
+2021,168.6,150.3,113.0,0.7,432.5
+2022,169.9,156.9,116.1,0.7,443.7
+2023,166.6,160.1,114.6,0.8,442.1
+2024,167.9,163.7,116.6,0.8,448.9
+2025,172.0,169.8,119.2,0.8,461.9
+2026,176.1,177.0,119.6,0.8,473.6
