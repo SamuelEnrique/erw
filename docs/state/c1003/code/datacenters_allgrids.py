@@ -114,5 +114,147 @@ def missing():
             print(ent, mk, "last", g["d"].max(), "short or missing days", len(miss), miss[:14], "repeated days", rep)
 
 
+def queue():
+    """Queues, durations, planned generation, capacity over peak, eGRID, utilities, 4CP: the inputs of the hub rows' other columns."""
+    q = scan("lbnl_interconnection_queue").select("region", "lbnl_entity", "state", "q_status", "q_year", "capacity_mw", "mw_1", "mw_2", "mw_3", "ia_phase", "ia_date", "type_clean", "q_id").collect()
+    f = lambda c: pl.col(c).cast(pl.Float64, strict=False)
+    q = q.with_columns(mw=f("capacity_mw"), y=f("q_year"), parts=pl.sum_horizontal(f("mw_1").fill_null(0), f("mw_2").fill_null(0), f("mw_3").fill_null(0)))
+    for g in ("ERCOT", "CAISO", "SPP", "MISO", "PJM", "NYISO", "ISO-NE"):
+        r = q.filter(pl.col("region") == g)
+        s = r.group_by("q_status").agg(pl.col("mw").sum().round(0), pl.len(), pl.col("mw").null_count().alias("no_mw")).sort("q_status").rows()
+        a = r.filter(pl.col("q_status") == "active")
+        dup = a.filter(pl.col("q_id").is_duplicated()).height
+        e = r.filter((pl.col("y") >= 2000) & (pl.col("y") <= 2020) & pl.col("q_status").is_in(["withdrawn", "operational"]))
+        print(g, s, "ids twice", dup, "withdrawn share", round(e.filter(pl.col("q_status") == "withdrawn")["mw"].sum() / e["mw"].sum() * 100, 1))
+        print("   signed phases", a.group_by("ia_phase").agg(pl.col("mw").sum().round(0), pl.len()).sort("mw", descending=True).head(6).rows())
+    d = scan("interconnection_durations").select("grid", "months_to_operation", "operation_year").collect().with_columns(m=f("months_to_operation"), y=f("operation_year"))
+    for g in ("ERCOT", "CAISO", "SPP", "MISO", "PJM", "NYISO"):
+        r = d.filter(pl.col("grid") == g); a = r.filter(pl.col("y").is_between(2023, 2025))["m"]; b = r.filter(pl.col("y").is_between(2021, 2025))["m"]
+        print(g, "wait 2023-25 n", a.len(), "median", a.median(), "quartiles", a.quantile(.25, "linear"), a.quantile(.75, "linear"), "| 2021-25 n", b.len(), "years", round((b.median() or 0) / 12, 2))
+    for g in ("ercot", "caiso", "spp"):
+        t = scan(g + "_interconnection_queue").select("queue_id", "status", "capacity_mw", "retrieved_at", "fuel_technology").collect().with_columns(mw=f("capacity_mw"))
+        a = t.filter(pl.col("status") == "active"); s = scan("iso_queue_snapshot_summary").filter((pl.col("x_grid") == g) & pl.col("variable").is_in(["active_mw", "active_count"])).select("entity", "variable", "ts_utc", "value").collect()
+        print(g, "newest snapshot", t["retrieved_at"].max(), "active", round(a["mw"].sum()), a.height, "ids twice", a.filter(pl.col("queue_id").is_duplicated()).height, "| page's snapshot",
+              round(s.filter(pl.col("variable") == "active_mw")["value"].cast(pl.Float64).sum()), s.filter(pl.col("variable") == "active_count")["value"].cast(pl.Float64).sum(), s["entity"].unique().sort().to_list()[:14])
+    p = scan("eia860m_planned_generators").select("balancing_authority", "eia_status", "planned_operation_date", "net_summer_mw", "nameplate_mw", "vintage").collect().with_columns(mw=f("nameplate_mw"), ns=f("net_summer_mw"))
+    print("planned vintage", p["vintage"].unique().to_list())
+    for lo, hi in (("2026-09", "2027-08"), ("2026-12", "2027-11")):
+        for ba in ("ERCO", "CISO", "SWPP"):
+            r = p.filter((pl.col("balancing_authority") == ba) & pl.col("eia_status").is_in(["U", "V", "TS"]) & (pl.col("planned_operation_date").str.slice(0, 7) >= lo) & (pl.col("planned_operation_date").str.slice(0, 7) <= hi))
+            print(ba, lo, hi, "nameplate", round(r["mw"].sum()), "net summer", round(r["ns"].sum()), "generators", r.height)
+    e = scan("egrid_power_plants").select("egrid_subregion", "net_generation_mwh", "co2_tons").collect().with_columns(g=f("net_generation_mwh"), c=f("co2_tons"))
+    for s in ("CAMX", "ERCT", "SPNO", "SPSO"):
+        r = e.filter(pl.col("egrid_subregion") == s); lb = r["c"].sum() * 2000 / r["g"].sum(); print("eGRID", s, r.height, "lb", round(lb, 2), "kg", round(lb * 0.45359237, 2))
+    x = scan("eia861_utility_sales").filter(pl.col("entity").str.contains("eia861") if False else pl.lit(True)).limit(2).collect(); print(x.columns)
+    for t, flt in (("ercot_4cp_intervals", None), ("grid_peak_vs_capacity", None), ("ercot_large_load_status", "approved")):
+        z = scan(t).collect()
+        z = z.filter(pl.col("variable").str.contains(flt)) if flt else z
+        print(t, z.select([c for c in ("entity", "variable", "ts_utc", "value", "x_at") if c in z.columns]).tail(10 if t != "grid_peak_vs_capacity" else 0).rows())
+
+
+A, B, P0 = "2025-12-01", "2026-12-01", "2024-12-01"
+def cache930():
+    keep = lambda t, v: (scan(t).filter((pl.col("ts_utc") >= P0) & (pl.col("ts_utc") < B) & pl.col("variable").is_in(v)).select("ba", "variable", "ts_utc", pl.col("value").cast(pl.Float64)).collect(engine="streaming"))
+    keep("eia930_ba_demand_hourly", ["demand_mw"]).write_parquet(T + "d.parquet")
+    keep("eia930_ba_supply_hourly", ["total_interchange_mw", "net_generation_mw"]).write_parquet(T + "s.parquet")
+    keep("eia930_region_hourly", ["demand_mw", "total_interchange_mw", "net_generation_mw"]).write_parquet(T + "r.parquet")
+    keep("eia930_more_emissions", ["co2_emissions_consumed", "co2_emissions_generated"]).write_parquet(T + "e.parquet")
+    keep("carbon_intensity_hourly", ["intensity_demand", "intensity_generation"]).write_parquet(T + "c.parquet")
+
+def regions():
+    """Where the next gigawatts can go: peak, growth, net imports, carbon, price, congestion, curtailment, each from the tables."""
+    idx = json.load(open(R + "site/data/siting/regions/index.json", encoding="utf8"))["places"]
+    tab = json.load(open(R + "site/data/siting/regions/table.json", encoding="utf8")); keys = [c["key"] for c in tab["columns"]]
+    page = {r["id"]: dict(zip(keys, r["v"])) for r in tab["rows"]}
+    d = pl.read_parquet(T + "d.parquet"); s = pl.read_parquet(T + "s.parquet"); r = pl.read_parquet(T + "r.parquet"); e = pl.read_parquet(T + "e.parquet"); c = pl.read_parquet(T + "c.parquet")
+    D = d.pivot(on="ba", index="ts_utc", values="value").sort("ts_utc"); X = s.filter(pl.col("variable") == "total_interchange_mw").pivot(on="ba", index="ts_utc", values="value").sort("ts_utc")
+    now = pl.col("ts_utc") >= A
+    for p in idx:
+        m = [x.lower() for x in p["members"]]; v = page[p["id"]]; out = []
+        dm = [x for x in m if x in D.columns and D[x].is_not_null().mean() > 0.9]; xm = [x for x in m if x in X.columns and X[x].is_not_null().mean() > 0.9]
+        ds = D.select("ts_utc", *dm).drop_nulls().select("ts_utc", d=pl.sum_horizontal(dm)); xs = X.select("ts_utc", *xm).drop_nulls().select("ts_utc", x=pl.sum_horizontal(xm))
+        top = ds.filter(now).sort("d", descending=True).head(3); pr = ds.filter(~now)["d"].max(); pk = top["d"][0]
+        j = ds.filter(now).join(xs, on="ts_utc"); ni = -j["x"].sum() / j["d"].sum() * 100; h = j.sort("d", descending=True).head(100); nh = -h["x"].sum() / h["d"].sum() * 100
+        out += [f"peak {v['tightness.peak_mw']} mine {[round(x) for x in top['d']]}", f"growth {v['tightness.peak_growth_pct']} mine {round((pk / pr - 1) * 100, 1)}", f"net imports {v['imports.net_import_share_pct']} mine {round(ni, 1)}", f"top100 {v['imports.net_import_share_peak_pct']} mine {round(nh, 1)}"]
+        if p["kind"] == "region":
+            q = r.filter(pl.col("ba") == p["code"].lower()).filter(now).pivot(on="variable", index="ts_utc", values="value").drop_nulls(["demand_mw", "total_interchange_mw"])
+            if q.height: out.append(f"EIA's own region series: hours {q.height} peak {q['demand_mw'].max():.0f} net imports {round(-q['total_interchange_mw'].sum() / q['demand_mw'].sum() * 100, 1)}")
+            out.append(f"members without demand but with interchange {sorted(set(xm) - set(dm))}, left out of both {sorted(set(m) - set(dm) - set(xm))}")
+        # carbon on demand: mean of hours, and the demand-weighted one
+        k = ("r_" + p["code"].lower()) if p["kind"] == "region" else m[0]
+        cc = c.filter(now & (pl.col("ba") == m[0]) & (pl.col("variable") == "intensity_demand")); ee = e.filter(now & (pl.col("ba") == k) & (pl.col("variable") == "co2_emissions_consumed"))
+        den = (r.filter((pl.col("ba") == p["code"].lower()) & (pl.col("variable") == "demand_mw")) if p["kind"] == "region" else d.filter(pl.col("ba") == m[0])).select("ts_utc", dd="value")
+        z = ee.join(den, on="ts_utc").filter(pl.col("dd") > 0)
+        out.append(f"carbon {v['mix_carbon.intensity']} mine: intensity table {round(cc['value'].mean(), 1) if cc.height else None} ({cc.height} h); CO2 consumed over demand, mean of hours {round((z['value'] * 1000 / z['dd']).mean(), 1) if z.height else None}, sum over sum {round(z['value'].sum() * 1000 / z['dd'].sum(), 1) if z.height else None} ({z.height} h)")
+        print(p["id"], "\n   ", "\n    ".join(out))
+
+
+def nwcarbon():
+    """Region CO2 over which demand: EIA's region total, or the sum of the members the page counts (Northwest: 15 of 24)."""
+    r = pl.read_parquet(T + "r.parquet"); e = pl.read_parquet(T + "e.parquet"); d = pl.read_parquet(T + "d.parquet")
+    D = d.pivot(on="ba", index="ts_utc", values="value"); idx = json.load(open(R + "site/data/siting/regions/index.json", encoding="utf8"))["places"]
+    for p in idx:
+        if p["kind"] != "region": continue
+        m = [x.lower() for x in p["members"]]; dm = [x for x in m if x in D.columns and D[x].is_not_null().mean() > 0.9]
+        q = (e.filter((pl.col("ba") == "r_" + p["code"].lower()) & (pl.col("variable") == "co2_emissions_consumed") & (pl.col("ts_utc") >= A)).select("ts_utc", c="value")
+             .join(D.select("ts_utc", *dm).drop_nulls().select("ts_utc", part=pl.sum_horizontal(dm)), on="ts_utc", how="left")
+             .join(r.filter((pl.col("ba") == p["code"].lower()) & (pl.col("variable") == "demand_mw")).select("ts_utc", eia="value"), on="ts_utc", how="left")
+             .with_columns(a=pl.col("c") * 1000 / pl.col("part"), b=pl.col("c") * 1000 / pl.col("eia")).with_columns(a=pl.when(pl.col("a").is_between(0, 2000)).then("a"), b=pl.when(pl.col("b").is_between(0, 2000)).then("b")))
+        both = q.drop_nulls(["a", "b"])
+        print(p["code"], "CO2 of the region over the counted members' demand", round(q["a"].mean(), 1), q["a"].count(), "h | over EIA's region demand", round(q["b"].mean(), 1), q["b"].count(), "h | same hours", round(both["a"].mean(), 1), round(both["b"].mean(), 1), both.height, "| counted demand of EIA's", round(both["part"].sum() / both["eia"].sum(), 4))
+
+
+def counts():
+    """Regions table: prices, congestion, curtailment, notices, reserve margins, waits, rules; and the rules section's counts."""
+    tab = json.load(open(R + "site/data/siting/regions/table.json", encoding="utf8")); keys = [c["key"] for c in tab["columns"]]
+    page = {r["id"]: dict(zip(keys, r["v"])) for r in tab["rows"]}
+    h = pl.read_parquet(T + "hourly.parquet").filter((pl.col("h") >= dt.datetime(2025, 12, 1)) & (pl.col("h") < dt.datetime(2026, 12, 1)))
+    for op, ent in (("op-ercot", "ercot:HB_HUBAVG"), ("op-caiso", "caiso:TH_SP15_GEN-APND"), ("op-spp", "spp:SPPNORTH_HUB")):
+        a = h.filter((pl.col("entity") == ent) & pl.col("market").str.ends_with("dam"))["p"]; b = h.filter((pl.col("entity") == ent) & pl.col("market").str.ends_with("rtm"))["p"]
+        print(op, {k: v for k, v in page[op].items() if k.startswith("price")}, "mine", round(a.mean(), 2), round(a.quantile(.95, "linear"), 2), (a > 100).sum(), (a < 0).sum(), round(b.mean(), 2), "hours", a.len(), b.len())
+    c = scan("price_congestion_monthly").filter((pl.col("ts_utc") >= A) & (pl.col("ts_utc") < B)).select("entity", "variable", "ts_utc", "value").collect()
+    print(c["variable"].unique().to_list()); print(c.group_by("entity").len().rows())
+    for ent, op in (("caiso:TH_SP15_GEN-APND", "op-caiso"), ("spp:SPPNORTH_HUB", "op-spp")):
+        print(op, page[op]["congestion.share_pct"], c.filter(pl.col("entity") == ent).pivot(on="variable", index="ts_utc", values="value").sort("ts_utc").head(12))
+    k = scan("iso_curtailment_monthly").filter((pl.col("ts_utc") >= A) & (pl.col("ts_utc") < B) & pl.col("entity").is_in(["caiso:ISO", "spp:SPP"])).select("entity", "variable", "value").collect().with_columns(pl.col("value").cast(pl.Float64)).group_by("entity", "variable").agg(pl.col("value").sum(), pl.len()).sort("entity", "variable")
+    print("curtailment page", {o: (page[o]["spare.curtailed_wind_mwh"], page[o]["spare.curtailed_solar_mwh"]) for o in ("op-caiso", "op-spp")}); print(k.filter(pl.col("variable").str.contains("mwh")).rows())
+    r = scan("utility_large_load_rules").collect(); print("rules", r.height, r.group_by("status").len().rows(), [x for x in r.columns if "licen" in x or "held" in x or "public" in x or x.startswith("x_")])
+    g = scan("utility_large_load_rule_changes").collect(); print("changes", g.height, g.columns); dd = g["event_date"]
+    print("changes by date", dd.min(), dd.max(), "90 days to 25 December (since 2026-09-26):", (dd >= "2026-09-26").sum(), "since 2026-08-15:", (dd >= "2026-08-15").sum())
+
+
+def forecast():
+    """The operators' forecast error over the 730 days to 23 December 2026, and the same with the forecast moved by a few hours."""
+    tab = json.load(open(R + "site/data/siting/regions/table.json", encoding="utf8")); keys = [c["key"] for c in tab["columns"]]; page = {r["id"]: dict(zip(keys, r["v"])) for r in tab["rows"]}
+    w = (scan("eia930_ba_demand_hourly").filter((pl.col("ts_utc") >= "2024-12-24") & (pl.col("ts_utc") < "2026-12-24") & pl.col("variable").is_in(["demand_mw", "demand_forecast_mw"]))
+         .select("ba", "variable", "ts_utc", pl.col("value").cast(pl.Float64)).collect(engine="streaming").pivot(on="variable", index=["ba", "ts_utc"], values="value").sort("ba", "ts_utc"))
+    for i, ba in (("op-ercot", "erco"), ("op-caiso", "ciso"), ("op-spp", "swpp"), ("op-miso", "miso"), ("op-pjm", "pjm"), ("op-nyiso", "nyis"), ("op-isone", "isne"), ("ba-fpc", "fpc"), ("ba-fpl", "fpl"), ("ba-psco", "psco"), ("ba-azps", "azps"), ("ba-srp", "srp"), ("ba-ldwp", "ldwp"), ("ba-soco", "soco"), ("ba-tva", "tva"), ("ba-bpat", "bpat"), ("ba-nevp", "nevp"), ("ba-lgee", "lgee")):
+        z = w.filter((pl.col("ba") == ba) & (pl.col("demand_mw") > 0)); med = z["demand_mw"].median(); z = z.filter(pl.col("demand_mw").is_between(med / 3, med * 3))
+        f = lambda s: round((z.with_columns(g=pl.col("demand_forecast_mw").shift(s)).drop_nulls().select(((pl.col("g") - pl.col("demand_mw")).abs() / pl.col("demand_mw") * 100).mean())).item(), 2)
+        y = z.drop_nulls()
+        print(i, "page", page[i]["forecast.operator_mape_pct"], "mine", f(0), "moved -3..3 h", {s: f(s) for s in (-3, -2, -1, 1, 2, 3)}, "bias", round(((y["demand_forecast_mw"] - y["demand_mw"]) / y["demand_mw"]).mean() * 100, 1), "h", y.height)
+
+
+def misc():
+    """Demand growth, the 4CP charge, utilities, capacity over peak, reserve margins, forecast revisions; PJM's forecast hour by month."""
+    d = scan("eia930_ba_demand_hourly").filter((pl.col("ts_utc") >= "2024-11-30") & (pl.col("ts_utc") < "2026-12-25") & pl.col("ba").is_in(["erco", "ciso", "swpp", "pjm"])).select("ba", "variable", "ts_utc", pl.col("value").cast(pl.Float64)).collect(engine="streaming")
+    x = d.filter(pl.col("variable") == "demand_mw").with_columns(m=pl.col("ts_utc").str.slice(0, 7))
+    for ba in ("erco", "ciso", "swpp"):
+        n = x.filter((pl.col("ba") == ba) & pl.col("m").is_between(pl.lit("2025-12"), pl.lit("2026-11"))); o = x.filter((pl.col("ba") == ba) & pl.col("m").is_between(pl.lit("2024-12"), pl.lit("2025-11")))
+        print("growth", ba, round(n["value"].mean()), n.height, round(o["value"].mean()), o.height, round((n["value"].mean() / o["value"].mean() - 1) * 100, 2))
+    z = d.filter(pl.col("ba") == "pjm").pivot(on="variable", index="ts_utc", values="value").sort("ts_utc").with_columns(m=pl.col("ts_utc").str.slice(0, 7), a=pl.col("demand_forecast_mw").shift(1), b=pl.col("demand_forecast_mw").shift(-1))
+    e = lambda c: ((pl.col(c) - pl.col("demand_mw")).abs() / pl.col("demand_mw") * 100).mean().round(2)
+    print("PJM forecast error by month: as filed, moved one hour later, one earlier", z.group_by("m").agg(e("demand_forecast_mw").alias("filed"), e("a").alias("later"), e("b").alias("earlier")).sort("m").rows())
+    print("4CP", 75.527270 * 1000 / 8760)
+    u = scan("eia861_utility_sales").filter(pl.col("x_utility_number").is_in(["19327", "14328", "17609", "14063", "10005", "8901", "9191"]) | pl.col("x_utility_number").is_null()).filter(pl.col("ts_utc") >= "2024").collect()
+    print(u.select("x_utility_number", "variable", "ts_utc", "value", "x_state", "x_part", "x_service_type", "x_ba_code").filter(pl.col("variable").str.contains("industr")).sort("x_utility_number", "variable").rows()[:60])
+    v = scan("eia861_utility_sales").filter((pl.col("ts_utc") >= "2025") & pl.col("variable").str.contains("industr") & pl.col("variable").str.contains("sales|mwh") & pl.col("x_state").is_in(["TX", "CA", "OK", "KS"])).collect().with_columns(q=pl.col("value").cast(pl.Float64, strict=False))
+    print(v.sort("q", descending=True).select("entity", "variable", "q", "x_state", "x_part", "x_service_type", "x_ba_code").head(14).rows())
+    print(scan("grid_peak_vs_capacity").filter(pl.col("entity").is_in(["grid_peak_vs_capacity:ercot", "grid_peak_vs_capacity:caiso", "grid_peak_vs_capacity:spp"])).select("entity", "variable", "value", "x_at").collect().rows())
+    print(scan("ercot_cdr_reserve_margins").filter((pl.col("variable") == "reserve_margin")).select("node", "ts_utc", "value", "vintage").collect().sort("ts_utc").head(24).rows())
+    for ba in ("erco", "ciso", "swpp"):
+        y = d.filter((pl.col("ba") == ba) & (pl.col("variable") == "demand_mw") & (pl.col("ts_utc") >= "2025") & (pl.col("ts_utc") < "2026")).sort("value", descending=True).head(3); print("2025 peak", ba, y.select("ts_utc", "value").rows())
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

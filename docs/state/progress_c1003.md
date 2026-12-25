@@ -23,3 +23,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:57 `/grid?view=network`: first read done, with its second helper (the lead sentence's net flows).
 - 21:58 `/grid` for the Lower 48: right with a named mend, three rows (C1003-38 to 40).
 - 21:58 `/grid?grid=caiso`: first read done, with its second helper (demand that counts batteries charging; the clean view's 2024 and 2025).
+- 22:01 `/grid?grid=spp`: first read done, with its second helper.
+- 22:04 `/grid?view=network`: **do not open** with its first sentence, five rows (C1003-41 to 45). The public film on `/demos/network` takes the same sums.

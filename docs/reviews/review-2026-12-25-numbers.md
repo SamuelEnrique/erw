@@ -6,13 +6,17 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 another set's size: a Texas solar plant is shown producing and earning about a fifth too much, a California one about an eighth too little. Three separate counts agree. Texas wind, the battery
 and the gas peaker are sound. The mend is row C1003-19.
 
-**So far: 7 read. Right: 0. Right with a named mend: 6. Do not open: 1.**
+**The network page (`/grid?view=network`) should not open with its first sentence.** It says PJM sent out 3,577 MW; EIA's own total for that hour is 1,124. The same way of adding is behind the
+film on `/demos/network`, which visitors can watch today (C1003-41).
+
+**So far: 8 read. Right: 0. Right with a named mend: 6. Do not open: 2.**
 
 ## One line a page
 
 | Page | Verdict | Why |
 |---|---|---|
 | `/cost-of-power/seller` | **Do not open** | Texas solar, the page's first view, is shown producing and earning about a fifth too much; California solar about an eighth too little; California wind and SPP solar are wrong too (C1003-19). Texas wind, the battery and the gas peaker are sound |
+| `/grid?view=network` | **Do not open** | Its first sentence says how much each grid sent out and took in, and is far from EIA's own totals for California and PJM (C1003-41). With the sentence taken out it is right with named mends |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -22,7 +26,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (3)
+### A main figure or sentence is wrong (4)
 
 **C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
 
@@ -30,6 +34,13 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: Texas 2,067 to 2,238 MWh, USD 47.73 to 51.65, coverage 0.50 to 0.55. California 2,306 to 2,329, USD 34.44 to 35.14, 0.31 to 0.32. For 2025, page against EIA's plant survey: Texas solar 2,597 and 2,114; California solar 2,080 and 2,362; SPP solar 2,334 and 2,003; California wind 3,128 and 2,361. Texas wind is right (2,902 and 2,951). The page has Texas sun ahead of California's; the survey has it behind.
 - Cause: `warehouse/derived/merchant_revenue.py:112-116` and `:219-224` divide the hourly output of one set of plants by the nameplate of another. In Texas EIA lists 7,269 MW as not yet in commercial operation, much of it already generating: its output is counted and its size is not (this explains 2025 and 2026, less of 2023 and 2024). In California EIA-930 holds 12 percent less solar than CAISO's own supply and the survey. `page.tsx:441` says CAISO's own supply is used; it feeds only the price received.
 - Mend: California solar: CAISO's own hours. Texas: count those plants from the month they generate, or scale each year to the survey. California wind: show none until plants and output match. Correct the source line. **If not done by 4 January, open the page without solar and without California wind, or keep it shut**.
+
+**C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
+
+- It says: CAISO took in the most, 4,892 MW; PJM sent out the most, 3,577 MW
+- Right: EIA's totals for that hour: 5,693 and 1,124. Over twelve months the grid named as the largest sender is EIA's in 64.5 percent of hours. PJM's own filings do not agree with each other, so 1,124 is what PJM files and not proof of the flow.
+- Cause: Each tie is read from the authority first in the alphabet (`warehouse/derived/grid_network.py:161-164`, `pair_flows` in `network_hourly.py`), and the two ends can differ even in direction. It is said only in a closed fold. The ruling of 29 November (`rulings-decided-2026-11-29.md`) asked for the grid's own total beside the sum; it is not built. Also the network and exchange views of every grid, `/learn/problems` set E question 2, the replication file, and **the film on `/demos/network`, which is public now** (by its written list of figures; the film was not watched).
+- Mend: Read EIA's total interchange (type TI) for the sentence and the table's first column. With no time, take the sentence out.
 
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
@@ -45,7 +56,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (18)
+### A statement is untrue (19)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -74,6 +85,13 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: Nuclear 2 projects, 2,656.5 MW (a turbine upgrade at South Texas and Blue Energy Center); hydro 1, 1,232 MW; other 5, 279.6 MW; no hybrid.
 - Cause: `warehouse/derived/energy_projects.py`, `QUEUE_TECH`: "other than Combined-Cycle" matches gas and "hydro" matches "hydrogen". `/map` and every reader of `technology_group` takes it.
 - Mend: Read ERCOT's fuel before " - "; match `hydro(?!gen)`.
+
+**C1003-42. The balls keep one hour's carbon color for a whole week** (`/grid?view=network`)
+
+- It says: 117 to 341 kg CO2 per MWh; Texas the reddest at 341
+- Right: The hour is 23:00 UTC of 23 December, sunset in Texas (22 December for California, unsaid). Over the day Texas averages 212 and over the week 281, fourth of seven; MISO is the highest on both. The week runs from 83 to 571.
+- Cause: `Network.tsx:167`, `latest()` in `grid_network.py:182-198`; also the map, the gravity view, the hover and the panel.
+- Mend: Color by `carbon_intensity_daily` of the day shown, as the stories do.
 
 **C1003-7. The owners tab is two inventories old, under the words "Operating MW today"** (`/storage`)
 
@@ -173,7 +191,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (10)
+### A date, a label or a small sum is wrong (11)
 
 **C1003-34. "Today so far" is yesterday, and "the last 24 hours EIA has published" are not the last** (`/grid?grid=ercot`)
 
@@ -202,6 +220,13 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: 20, 7, 9, 4, 2 and 1: EIA marks 60 active, the page counts 72. No energy sum is touched.
 - Cause: `RegionViews.tsx:67` counts every code listed, though `index.json` holds which are active; also `RegionViews.tsx:81` and `:319`, `RegionTool.tsx:38`, `AuthorityFacts.tsx:156`.
 - Mend: Count the active ones, name the retired with their dates.
+
+**C1003-43. Two retired authorities are counted among those that file** (`/grid?view=network`)
+
+- It says: 70 balancing authorities, 158 reporting pairs
+- Right: 68 and 156: WWA retired on 1 October 2025 and WAUW on 1 April 2026.
+- Cause: `grid_network.py:167-169`; a neighbor still files zeros for them.
+- Mend: Leave out codes EIA lists as retired.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
@@ -245,7 +270,7 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (9)
+### True, and unclear (11)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -309,3 +334,17 @@ and the gas peaker are sound. The mend is row C1003-19.
 - Right: Right for October 2025 to September 2026, said only in a closed fold; 0.10 to November 2026.
 - Cause: `ba_supply_monthly` was last built on 2 October.
 - Mend: The months in the title (`ExchangeView.tsx:124`), and a monthly build.
+
+**C1003-44. Two scales of ball size in one picture** (`/grid?view=network`)
+
+- It says: Larger where more power is used or traded
+- Right: The seven grids are sized by demand and the rest by trade: Southern Company (22,382 MW) is drawn smaller than New England (12,217).
+- Cause: `Network.tsx:228`.
+- Mend: Say that the two are not to be compared.
+
+**C1003-45. "The last twelve months" lack SPP's winter** (`/grid?view=network`)
+
+- It says: Last twelve months
+- Right: October 2025 to September 2026; SPP holds 204 of 365 days, none from December to February.
+- Cause: The table was last built on 2 October, and no schedule builds it.
+- Mend: Schedule it, print the months, and name a month with no days.

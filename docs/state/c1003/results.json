@@ -49,6 +49,14 @@
    "verdict": "right with a named mend",
    "counts": "4,657 values, every point of the hourly and monthly charts among them: 0 differ from the tables. EIA's national total equals the sum of its 13 regions and of its authorities; nothing is counted twice",
    "publisher": "EIA's API: demand 508,740 MW and peak 521,616 (equal), eight fuel groups for October 2026 (equal), the Electric Power Monthly's gas and coal shares (equal); two hours EIA has since revised by 0.1 to 0.3 percent"
+  },
+  {
+   "slug": "grid_network",
+   "page": "/grid?view=network",
+   "verdict": "do not open",
+   "why": "Its first sentence says how much each grid sent out and took in, and is far from EIA's own totals for California and PJM (C1003-41). With the sentence taken out it is right with named mends",
+   "counts": "About 690,000 values: every tie, hour, story, price and ball agrees with its table. Each tie is counted once; signs, hour and zone are right. The fault is in which end of a tie is read",
+   "publisher": "EIA's API for 24 December, 04:00 UTC: 157 of 158 ties equal, Texas and New England's nets equal, MISO and New York within 17 MW, SPP 509 against 618, California -4,892 against -5,693, PJM 3,577 against 1,124"
   }
  ],
  "faults": [
@@ -513,6 +521,64 @@
    "cause": "`RegionViews.tsx:67` counts every code listed, though `index.json` holds which are active; also `RegionViews.tsx:81` and `:319`, `RegionTool.tsx:38`, `AuthorityFacts.tsx:156`",
    "mend": "Count the active ones, name the retired with their dates",
    "test": "The thirteen counts add to the index's active authorities"
+  },
+  {
+   "id": 41,
+   "slug": "grid_network",
+   "rank": 1,
+   "order": 5,
+   "title": "Who sent out the most power: the figures are far from EIA's own totals",
+   "says": "CAISO took in the most, 4,892 MW; PJM sent out the most, 3,577 MW",
+   "right": "EIA's totals for that hour: 5,693 and 1,124. Over twelve months the grid named as the largest sender is EIA's in 64.5 percent of hours. PJM's own filings do not agree with each other, so 1,124 is what PJM files and not proof of the flow",
+   "cause": "Each tie is read from the authority first in the alphabet (`warehouse/derived/grid_network.py:161-164`, `pair_flows` in `network_hourly.py`), and the two ends can differ even in direction. It is said only in a closed fold. The ruling of 29 November (`rulings-decided-2026-11-29.md`) asked for the grid's own total beside the sum; it is not built. Also the network and exchange views of every grid, `/learn/problems` set E question 2, the replication file, and **the film on `/demos/network`, which is public now** (by its written list of figures; the film was not watched)",
+   "mend": "Read EIA's total interchange (type TI) for the sentence and the table's first column. With no time, take the sentence out",
+   "test": "Each of the seven equals EIA's total to 1 MW (five fail for this hour)"
+  },
+  {
+   "id": 42,
+   "slug": "grid_network",
+   "rank": 2,
+   "order": 8,
+   "title": "The balls keep one hour's carbon color for a whole week",
+   "says": "117 to 341 kg CO2 per MWh; Texas the reddest at 341",
+   "right": "The hour is 23:00 UTC of 23 December, sunset in Texas (22 December for California, unsaid). Over the day Texas averages 212 and over the week 281, fourth of seven; MISO is the highest on both. The week runs from 83 to 571",
+   "cause": "`Network.tsx:167`, `latest()` in `grid_network.py:182-198`; also the map, the gravity view, the hover and the panel",
+   "mend": "Color by `carbon_intensity_daily` of the day shown, as the stories do",
+   "test": "Two days with different values give two colors"
+  },
+  {
+   "id": 43,
+   "slug": "grid_network",
+   "rank": 3,
+   "order": 41,
+   "title": "Two retired authorities are counted among those that file",
+   "says": "70 balancing authorities, 158 reporting pairs",
+   "right": "68 and 156: WWA retired on 1 October 2025 and WAUW on 1 April 2026",
+   "cause": "`grid_network.py:167-169`; a neighbor still files zeros for them",
+   "mend": "Leave out codes EIA lists as retired",
+   "test": "No ball retired before the window"
+  },
+  {
+   "id": 44,
+   "slug": "grid_network",
+   "rank": 4,
+   "title": "Two scales of ball size in one picture",
+   "says": "Larger where more power is used or traded",
+   "right": "The seven grids are sized by demand and the rest by trade: Southern Company (22,382 MW) is drawn smaller than New England (12,217)",
+   "cause": "`Network.tsx:228`",
+   "mend": "Say that the two are not to be compared",
+   "test": "The key says so"
+  },
+  {
+   "id": 45,
+   "slug": "grid_network",
+   "rank": 4,
+   "title": "\"The last twelve months\" lack SPP's winter",
+   "says": "Last twelve months",
+   "right": "October 2025 to September 2026; SPP holds 204 of 365 days, none from December to February",
+   "cause": "The table was last built on 2 October, and no schedule builds it",
+   "mend": "Schedule it, print the months, and name a month with no days",
+   "test": "A window with an empty month says so"
   }
  ]
 }
