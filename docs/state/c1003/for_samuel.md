@@ -11,3 +11,5 @@
 8. **The price explorer's first sentence** (C1003-135): it says evening prices run "wider" than midday's, and midday's were the wider in 7 of 12 years. The new words are in the row.
 9. **A publisher's own error** (C1003-147): EIA gives four Texas and Arizona batteries the code of a Washington utility. Correct it in the ERW, or print a note beside it?
 10. **Counts of held rows** (C1003-150): `/data` and `/deals` tell a visitor how many rows a held table has. Is that meant?
+11. **Held figures in words** (C1003-65 and 181): the places are in `runs/c1003/held_page_files.md` on lab-desktop. Taking them out of the files does not take them out of git's history. Is that enough?
+12. **Hours that EIA filled later.** Its six-month files now hold four hours that the events leave blank. With them California's effect of 2020 goes from 11.47 to 9.92 percent and New England's of 2025 from 6.75 to 9.69. The pages say that nothing is filled: keep that, or take them?

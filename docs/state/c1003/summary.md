@@ -25,3 +25,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
 
 **The policy monitor (`/policy`) should not open as it stands.** Its first line of the month ahead says that a reactor rule takes effect on 28 December; it was withdrawn on 4 December. Five of its ten lines to 31 January are false (C1003-159).
+
+**The page of California's heat of 2020 (`/events/caiso-heat-2020`) should not open as it stands.** It prints the carbon figure it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173).
+
+**The method notes (`/data/methods`) should not open** until some held figures are out of them (C1003-181).

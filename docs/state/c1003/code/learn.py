@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Chain 1003: a second count of the problem sets and the two games (/learn/problems, /play/battery, /play/ev).
-  learn.py a|b|c|d|e|event|game|ev|country     each prints its own figures from the warehouse tables; nothing is written.
+  learn.py a|a2|b|b_raw|d|event|event_raw|price_raw|country|industry|authority|hub|e|e_battery|ties|game|game_ca|ev     each prints its own figures from the warehouse tables; nothing is written.
 The site's code is not imported. No figure of a held grid is typed here."""
 import sys, json, math
 from datetime import datetime, timedelta, timezone
@@ -268,7 +268,7 @@ def e_battery():
 
 def ties():
     """The hour of the network questions: each authority's own filed ties added up, and EIA's own total beside it where held."""
-    H = "2026-12-24T04:00:00Z"
+    H = "2026-11-19T04:00:00Z"  # the edition of 21 November; the live hour (24 December 04:00) is newer than the table
     q = pl.scan_csv(OUT + "eia930_all_interchange.csv", comment_prefix="#", infer_schema_length=0).filter(c("ts_utc") == H).select("entity", "ba", "x_to_ba", c("value").cast(pl.Float64), "variable").collect(engine="streaming")
     print(len(q), q.head(2).rows()); own = {}
     for n, ba, to, v, _ in q.iter_rows():
@@ -284,5 +284,67 @@ def ties():
     print("each tie from the first in the alphabet", sorted(((v, a) for a, v in alp.items()), reverse=True)[:5])
     print("ERCO", own.get("ERCO"), "SRP own", own.get("SRP"))
     print("others' reports of SRP", {a: z["SRP"] for a, z in own.items() if "SRP" in z})
+
+def perfect(p, kwh=13.5, kw=5.0, rte=.9, call=True, start=.5):
+    """The best a battery could do with every price known: a value for each charge held, step by step (own code). Full power, sell or wait."""
+    e = math.sqrt(rte); g = kw / 4; hrs = [sum(p[i:i + 4]) / 4 for i in range(0, len(p) - 3, 4)]
+    top = max(range(len(hrs)), key=lambda i: hrs[i]); bonus = max(0, hrs[top]) if call else 0
+    V = {round(kwh * start, 9): 5.0}
+    for i, x in enumerate(p):
+        N = {}
+        for s, m in V.items():
+            put = min(g * e, kwh - s); take = min(g / e, s); b = bonus if i // 4 == top else 0
+            for s2, m2 in ((s, m), (s + put, m - put / e * x / 1000), (s - take, m + take * e * (x + b) / 1000)):
+                s2 = round(s2, 9)
+                if m2 >= 0 and m2 > N.get(s2, -1): N[s2] = m2
+        V = N
+    return max(V.values()) - 5
+def game():
+    L = json.load(open(SITE + "battery_levels.json", encoding="utf8"))["levels"]
+    H = pl.scan_csv(OUT + "ercot_all_hub_prices_history.csv", comment_prefix="#", infer_schema_length=0).filter((c("entity") == "ercot:HB_HUBAVG") & (c("variable") == "spp_rtm")).select("ts_utc", "value").collect(engine="streaming")
+    d = {}
+    for t, v in H.iter_rows(): d.setdefault(str(T(t).astimezone(CT).date()), {})[t] = float(v)
+    rt = {}
+    for _, _, t, v in rows("iso_rtm_hub_prices", c("entity") == "ercot:HB_HUBAVG", c("variable") == "spp_rtm").iter_rows(): rt.setdefault(str(T(t).astimezone(CT).date()), {})[t] = v
+    for l in L:
+        if "SP15" in l["title"]: continue
+        x = d.get(l["date"]) or rt.get(l["date"], {}); same = sum(abs(x.get(t, 1e9) - v) < 1e-6 for t, v in zip(l["ts_utc"], l["price"])); p = l["price"]
+        print(l["slug"], l["date"], "intervals the same as the table", same, "of", len(p), "| perfect", round(perfect(p), 4), "| same with an empty start", round(perfect(p, start=0), 4), "| start charge sold at the best moments", round(perfect(p) - perfect(p, start=0), 4))
+    full = {k: list(v.values()) for k, v in {**rt, **d}.items() if len(v) in (92, 96, 100)}
+    print("days whole", len(full), min(full), max(full))
+    print("lowest mean", sorted((sum(v) / len(v), k) for k, v in full.items())[:3]); print("narrowest, March to May 2026", sorted((max(v) - min(v), k) for k, v in full.items() if "2026-03" <= k < "2026-06")[:3], "days", sum("2026-03" <= k < "2026-06" for k in full))
+    print("narrowest of all 2026", sorted((round(max(v) - min(v), 2), k) for k, v in full.items() if k >= "2026")[:3])
+    t = sorted(rt["2026-12-24"].items()); print("24 December", len(t), "low", min(v for _, v in t), "high", max(v for _, v in t), "zeros", [(T(a).astimezone(CT).strftime("%H:%M"), v) for a, v in t if abs(v) < 1], "perfect", round(perfect([v for _, v in t]), 4)); print([v for _, v in t])
+    G = pl.scan_csv(OUT + "eia930_region_fuel_hourly.csv", comment_prefix="#", infer_schema_length=0).filter((c("entity") == "eia930:TEX") & (c("ts_utc") >= "2024-06") & c("variable").str.starts_with("net_generation_")).select("variable", "ts_utc", c("value").cast(pl.Float64)).collect(engine="streaming")
+    a = {}
+    for v, t, x in G.iter_rows():
+        k = str(T(t).astimezone(CT).date()); z = a.setdefault(k, [0, 0, 0]); z[0] += (x or 0) if "solar" in v else 0; z[1] += (x or 0); z[2] += "solar" in v
+    r = sorted(((round(100 * z[0] / z[1], 2), k) for k, z in a.items() if z[2] >= 23), reverse=True); print("solar's share by day, highest", r[:6], "days", len(r), "29 August 2026 is number", 1 + [k for _, k in r].index("2026-08-29"), [q for q in r if q[1] == "2026-08-29"], "highest since 26 August", [q for q in r if q[1] >= "2026-08-26"][:3])
+def game_ca():
+    H = pl.scan_csv(OUT + "iso_hub_prices_history.csv", comment_prefix="#", infer_schema_length=0).filter((c("entity") == "caiso:TH_SP15_GEN-APND") & (c("variable") == "lmp_rtm_15m_mean")).select("ts_utc", "value").collect(engine="streaming")
+    d = {}
+    for t, v in list(H.iter_rows()) + [(t, v) for _, _, t, v in rows("iso_rtm_hub_prices", c("entity") == "caiso:TH_SP15_GEN-APND", c("variable") == "lmp_rtm_15m_mean").iter_rows()]:
+        l = T(t).astimezone(PT); d.setdefault(str(l.date()), {})[l.replace(tzinfo=None), t] = float(v)
+    f = {k: v for k, v in d.items() if len(v) in (92, 96, 100)}; m = lambda v, a, b: (lambda z: sum(z) / len(z))([x for (l, _), x in v.items() if a <= l.hour < b])
+    print("days whole", len(f), min(f), max(f)); print("midday", sorted((round(m(v, 10, 15), 2), k) for k, v in f.items())[:4]); print("ramp", sorted(((round(m(v, 18, 21) - m(v, 12, 15), 2), k) for k, v in f.items()), reverse=True)[:4])
+    for l in json.load(open(SITE + "battery_levels.json", encoding="utf8"))["levels"]:
+        if "SP15" in l["title"]: x = {t: v for (_, t), v in d[l["date"]].items()}; print(l["slug"], sum(abs(x.get(t, 1e9) - v) < 1e-3 for t, v in zip(l["ts_utc"], l["price"])), "of", len(l["price"]), "perfect", round(perfect(l["price"]), 4))
+
+def ev():
+    """The EV game at its own defaults, with the prices in its file and with the newest the warehouse holds."""
+    F = json.load(open(SITE + "ev_prices.json", encoding="utf8"))
+    P = rows("eia_retail_electricity_prices", c("entity").str.contains("^eia:retail_price:[A-Z]{2}:RES$"), c("ts_utc") >= "2026-06").sort("ts_utc")
+    G = rows("eia_regional_retail_fuel_prices", c("entity").str.contains("EPMR_PTE"), c("ts_utc") >= "2026-10").sort("ts_utc")
+    pw = {(e.split(":")[2], t[:7]): v for e, _, t, v in P.iter_rows()}; gs = {(e, t[:10]): v for e, _, t, v in G.iter_rows()}
+    mp, mg = max(t for _, t in pw), max(t for _, t in gs); print("newest held: power", mp, "gasoline", mg, "| the game's", F["us"]["power"], F["us"]["gas"])
+    def v(kwh, gal):
+        fuel, el = 15000 / 27 * gal, 15000 * .31 * kwh / 1000; sv = fuel - el
+        return fuel, el, sv, (5000 / sv if sv > 0 else None), sv * (1 - 1.05 ** -8) / .05 - 5000
+    f = 0; bad = 0
+    for x in [{"code": "US", "power": F["us"]["power"], "gas": F["us"]["gas"]}] + F["states"]:
+        o = v(x["power"]["value"], x["gas"]["value"]); n = v(pw[x["code"], mp], gs[x["gas"]["entity"], mg]); f += (o[4] > 0) != (n[4] > 0)
+        bad += abs(pw[x["code"], x["power"]["ts"][:7]] - x["power"]["value"]) > .05 or gs[x["gas"]["entity"], x["gas"]["ts"]] != x["gas"]["value"]
+        if x["code"] in ("US", "CA", "TX", "HI", "WA", "MA", "FL", "NY") or (o[4] > 0) != (n[4] > 0): print(x["code"], "file", x["power"]["value"], x["gas"]["value"], [None if q is None else round(q, 1) for q in o], "| newest", pw[x["code"], mp], gs[x["gas"]["entity"], mg], [None if q is None else round(q, 1) for q in n], "TURNS" if (o[4] > 0) != (n[4] > 0) else "")
+    print("answers that turn", f, "file prices that differ from the table at their own date", bad)
 
 if __name__ == "__main__": globals()[sys.argv[1]]()

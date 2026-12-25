@@ -279,6 +279,43 @@
    "verdict": "right with a named mend",
    "counts": "All 23 figures equal the table and the saved publications",
    "publisher": "Meta, Microsoft, OpenAI and the training paper of 2021 (equal)"
+  },
+  {
+   "slug": "caiso_heat_2020",
+   "page": "/events/caiso-heat-2020",
+   "verdict": "do not open",
+   "why": "It prints the carbon figure and line it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173)",
+   "counts": "On the four heat pages 43 marked figures, 1,102 daily rows and 85 estimates agree with their tables; 682 of 714 cells by region, and all but two of the rest within 9 GWh. Points of the charts were not worked one by one",
+   "publisher": "EIA's peak of 18 August 2020, 46,643 MW (equal); the root cause report's quotations (exact)"
+  },
+  {
+   "slug": "caiso_heat_2022",
+   "page": "/events/caiso-heat-2022",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/caiso-heat-2020`",
+   "publisher": "EIA's 51,104 MW (equal); the operator's own instant peak is 52,061 MW at 16:57"
+  },
+  {
+   "slug": "ercot_heat_2023",
+   "page": "/events/ercot-heat-2023",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/caiso-heat-2020`",
+   "publisher": "EIA's 85,432 MW (equal); the market monitor's report (apart, below). ERCOT's site was not asked"
+  },
+  {
+   "slug": "east_heat_2025",
+   "page": "/events/east-heat-2025",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/caiso-heat-2020`",
+   "publisher": "EIA's PJM peak of 23 June 2025, 160,560 MW (equal)"
+  },
+  {
+   "slug": "methods_notes",
+   "page": "/data/methods",
+   "verdict": "do not open",
+   "why": "One or more notes hold what no visitor may see (C1003-181)",
+   "counts": "Searched for that only; the notes' own figures were not worked",
+   "publisher": "none asked"
   }
  ],
  "faults": [
@@ -2296,6 +2333,126 @@
    "cause": "`page.tsx:78` puts the year in a hover",
    "mend": "Draw the year; add Meta's 2025",
    "test": "Each figure has its year on the face"
+  },
+  {
+   "id": 172,
+   "slug": "caiso_heat_2020",
+   "rank": 1,
+   "order": 4.9,
+   "title": "The page prints the carbon intensity it says it does not have",
+   "says": "No carbon intensity is drawn; then 305.93 kg a MWh, and a line of 14 days",
+   "right": "Neither the figure nor the line. `/events/covid-2020` too",
+   "cause": "`event_window_daily` was built on 19 October; the ruling of 30 November is in the code and the table was never built again",
+   "mend": "Run `event_window.py` and `event_study.py`, then load; compare before and after",
+   "test": "No row of California's intensity inside the hole"
+  },
+  {
+   "id": 173,
+   "slug": "caiso_heat_2020",
+   "rank": 1,
+   "order": 4.95,
+   "title": "California's hydro did not fall so",
+   "says": "Hydro 1,158.1 GWh below the baseline, net generation 813.2 above",
+   "right": "About 235 below and 1,736 above, with the operator's own hydro. EIA has it in 13 of the window's 363 hours",
+   "cause": "`region_files.py` (`screened_region`, `event_doc`) does not know EIA's hole; `/events/covid-2020` too",
+   "mend": "Leave both cells out and say why",
+   "test": "No hydro or net generation of California inside the hole"
+  },
+  {
+   "id": 174,
+   "slug": "caiso_heat_2020",
+   "rank": 3,
+   "order": 45,
+   "title": "An untrue sentence on what the warehouse holds",
+   "says": "The warehouse holds no weather or supply data",
+   "right": "It holds both, and the page uses the weather. The hours compared (4:56 and 5:37 in the afternoon) came before the shedding (after 6:38 and 6:28); demand less wind and sun was highest on 14 August, 41,499 MW",
+   "cause": "Typed words",
+   "mend": "Drop the sentence and add the net figure",
+   "test": "The sentence is gone"
+  },
+  {
+   "id": 175,
+   "slug": "caiso_heat_2022",
+   "rank": 2,
+   "order": 36,
+   "title": "California's highest hour is one hour late, in three event pages",
+   "says": "2022: 63,622 MW, 00:00 UTC; 2023: 54,130, 01:00; 2025: 43,273, 02:00 (California's region)",
+   "right": "63,874 at 23:00 on 6 September; 54,582 at 00:00 on 17 August; 43,460 at 01:00 on 28 June. 2020 is right (58,099)",
+   "cause": "EIA's hour for California from 14 June 2022 to 2 December 2025, as C1003-51",
+   "mend": "Move California's hour in `region_demand` before the regions are added",
+   "test": "2022's peak is 63,874 at 23:00 UTC"
+  },
+  {
+   "id": 176,
+   "slug": "ercot_heat_2023",
+   "rank": 2,
+   "order": 16.9,
+   "title": "\"The price tells the emergency\" is untrue",
+   "says": "The price tells the emergency",
+   "right": "17 August reached 5,054.88 dollars and 30 August 5,009.63 without one, the cap being 5,000. The market monitor names ERCOT's own cut of 1,500 MW for a limit on its lines on 6 September, and that summer's new reserve",
+   "cause": "`ercot-heat-2023/page.tsx:61-64`, `docs/methods/events.md:105`",
+   "mend": "Those days, the cap and the monitor's cause in place of the sentence",
+   "test": "The words are gone and the cap is named"
+  },
+  {
+   "id": 177,
+   "slug": "ercot_heat_2023",
+   "rank": 2,
+   "order": 37,
+   "title": "The central region's rise rests on repeated hours",
+   "says": "7.2 percent, on 41,684 MW",
+   "right": "6.4 percent, on 46,024; 127 of 987 hours of the baseline repeat",
+   "cause": "C1003-141",
+   "mend": "Leave out runs of six equal hours by authority before the regions are added",
+   "test": "None enters a region's file"
+  },
+  {
+   "id": 178,
+   "slug": "ercot_heat_2023",
+   "rank": 3,
+   "order": 46,
+   "title": "The record of 2023 has fallen",
+   "says": "All-time peak demand record of 85,464 MW",
+   "right": "True on that day. 91,134 MW on 22 July 2026; September's record fell too (86,647)",
+   "cause": "A dated quotation with nothing after it",
+   "mend": "One sentence, read from `ercot_zone_load_hourly`",
+   "test": "It equals the table's highest hour"
+  },
+  {
+   "id": 179,
+   "slug": "east_heat_2025",
+   "rank": 2,
+   "order": 16.95,
+   "title": "California's demand and gas are not compared like with like",
+   "says": "Demand 2.0 percent below, gas 468.6 GWh below",
+   "right": "About 5.8 percent and 1,020 GWh below. Charging is in EIA's demand of 2024 and 2025 and not of 2023 (part of 2024's is an estimate)",
+   "cause": "As C1003-51; the day EIA began to count it is not known (between September 2023 and June 2024)",
+   "mend": "The operator's own supply, or both cells left out",
+   "test": "Gas is within 5 percent of the operator's own"
+  },
+  {
+   "id": 180,
+   "slug": "east_heat_2025",
+   "rank": 3,
+   "order": 47,
+   "title": "Words on prices that the page does not show",
+   "says": "Where its prices come from, and that the hubs have no baseline days",
+   "right": "No price is shown: all three hubs are held for a license. `/events/cold-2025` and `/events/cold-2026` name four hubs and draw one",
+   "cause": "Typed in each page",
+   "mend": "Say that they are held",
+   "test": "No word on prices when every hub is held"
+  },
+  {
+   "id": 181,
+   "slug": "methods_notes",
+   "rank": 1,
+   "order": 1.1,
+   "title": "Some method notes hold figures that are held for a license",
+   "says": "The lines are in `runs/c1003/held_page_files.md` on lab-desktop, not here, because this repository is public",
+   "right": "None of them in a public file or page",
+   "cause": "`held_public.py` reads tables and not sentences, and the site draws every method note as a page",
+   "mend": "Take the held figures out, and look for such sentences in every note before `/data/methods` opens. **For Samuel:** see question 11",
+   "test": "No sentence of a method note gives a held grid's price"
   }
  ]
 }

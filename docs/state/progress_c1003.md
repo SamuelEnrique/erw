@@ -71,3 +71,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:31 `/policy`: **do not open** as it stands; `/companies` and `/industry`: right with a named mend. Seven rows (C1003-159 to 165).
 - 23:33 `/events`, the storm and cold events: first read done, with their second helper.
 - 23:33 `/severance`, `/impact`, `/ai-energy`: each right with a named mend, six rows (C1003-166 to 171).
+- 23:36 `/explore/demand-growth`, `/explore/interconnection`, `/learn/bill`: first read done, with their second helper.
+- 23:42 Heat events: 2020 **do not open** as it stands; 2022, 2023 and 2025 right with a named mend; the method notes **do not open** (C1003-172 to 182).

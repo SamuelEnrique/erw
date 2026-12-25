@@ -30,7 +30,11 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The policy monitor (`/policy`) should not open as it stands.** Its first line of the month ahead says that a reactor rule takes effect on 28 December; it was withdrawn on 4 December. Five of its ten lines to 31 January are false (C1003-159).
 
-**So far: 37 read. Right: 0. Right with a named mend: 29. Do not open: 8.**
+**The page of California's heat of 2020 (`/events/caiso-heat-2020`) should not open as it stands.** It prints the carbon figure it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173).
+
+**The method notes (`/data/methods`) should not open** until some held figures are out of them (C1003-181).
+
+**So far: 42 read. Right: 0. Right with a named mend: 32. Do not open: 10.**
 
 ## One line a page
 
@@ -44,6 +48,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/curtailment/where-when` | **Do not open** | SPP's 2026 adds a new area, its rise is a change of market, and its ranking mixes two markets (C1003-126 to 128) |
 | `/conditions` | **Do not open** | It opens on California's demand with batteries charging in it (C1003-140). With that mended, or opened on Texas with California's demand blank, it can open |
 | `/policy` | **Do not open** | Three kinds of line in its first view are untrue (C1003-159 to 161). With those and the count of open comments mended it can open |
+| `/events/caiso-heat-2020` | **Do not open** | It prints the carbon figure and line it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173) |
+| `/data/methods` | **Do not open** | One or more notes hold what no visitor may see (C1003-181) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -73,6 +79,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/severance` | **Right with a named mend** | The "latest" certified price for Texas wells is three months old (C1003-166); New Mexico's rates are last year's (C1003-167) |
 | `/impact` | **Right with a named mend** | Three states are said to have no property tax rule held, and have one (C1003-168); "First full calendar year from today" is typed as 2027 (C1003-169) |
 | `/ai-energy` | **Right with a named mend** | Two of Google's figures carry one description and measure two things (C1003-170); Three figures of whole fleets show no year (C1003-171) |
+| `/events/caiso-heat-2022` | **Right with a named mend** | California's highest hour is one hour late, in three event pages (C1003-175) |
+| `/events/ercot-heat-2023` | **Right with a named mend** | "The price tells the emergency" is untrue (C1003-176); The central region's rise rests on repeated hours (C1003-177); The record of 2023 has fallen (C1003-178) |
+| `/events/east-heat-2025` | **Right with a named mend** | California's demand and gas are not compared like with like (C1003-179); Words on prices that the page does not show (C1003-180) |
 
 ## For Samuel to rule
 
@@ -87,10 +96,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 8. **The price explorer's first sentence** (C1003-135): it says evening prices run "wider" than midday's, and midday's were the wider in 7 of 12 years. The new words are in the row.
 9. **A publisher's own error** (C1003-147): EIA gives four Texas and Arizona batteries the code of a Washington utility. Correct it in the ERW, or print a note beside it?
 10. **Counts of held rows** (C1003-150): `/data` and `/deals` tell a visitor how many rows a held table has. Is that meant?
+11. **Held figures in words** (C1003-65 and 181): the places are in `runs/c1003/held_page_files.md` on lab-desktop. Taking them out of the files does not take them out of git's history. Is that enough?
+12. **Hours that EIA filled later.** Its six-month files now hold four hours that the events leave blank. With them California's effect of 2020 goes from 11.47 to 9.92 percent and New England's of 2025 from 6.75 to 9.69. The pages say that nothing is filled: keep that, or take them?
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (42)
+### A main figure or sentence is wrong (45)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -148,6 +159,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/proxy.ts` lets a live page through before it reads the address's choices, and one drawing function has no license test.
 - Mend: The license test in that function, and the held values out of the page files and their builder.
 
+**C1003-181. Some method notes hold figures that are held for a license** (`/data/methods`)
+
+- It says: The lines are in `runs/c1003/held_page_files.md` on lab-desktop, not here, because this repository is public
+- Right: None of them in a public file or page.
+- Cause: `held_public.py` reads tables and not sentences, and the site draws every method note as a page.
+- Mend: Take the held figures out, and look for such sentences in every note before `/data/methods` opens. **For Samuel:** see question 11.
+
 **C1003-105. The ERW is said to beat operators whose forecast is scored against another demand** (`/forecast`)
 
 - It says: The ERW's was closer, in 19 of 64 places: California 3.30 percent against 10.02, SPP 3.75 against 9.09
@@ -203,6 +221,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 3,354 is thermal, and the largest electric figure is 308 MW. 3,000,000 is a misprint of the notice ("300,0000"; 300,000 is likely, not proven). The last two are 194,400 and 311,970. Nine of 14 monthly MW maxima are wrong.
 - Cause: `warehouse/policy/fields.py:372`, `:402`, `:414` and `:462`.
 - Mend: A unit for thermal MW, no number with misplaced commas, and the new figure where a notice says from one to another.
+
+**C1003-172. The page prints the carbon intensity it says it does not have** (`/events/caiso-heat-2020`)
+
+- It says: No carbon intensity is drawn; then 305.93 kg a MWh, and a line of 14 days
+- Right: Neither the figure nor the line. `/events/covid-2020` too.
+- Cause: `event_window_daily` was built on 19 October; the ruling of 30 November is in the code and the table was never built again.
+- Mend: Run `event_window.py` and `event_study.py`, then load; compare before and after.
+
+**C1003-173. California's hydro did not fall so** (`/events/caiso-heat-2020`)
+
+- It says: Hydro 1,158.1 GWh below the baseline, net generation 813.2 above
+- Right: About 235 below and 1,736 above, with the operator's own hydro. EIA has it in 13 of the window's 363 hours.
+- Cause: `region_files.py` (`screened_region`, `event_doc`) does not know EIA's hole; `/events/covid-2020` too.
+- Mend: Leave both cells out and say why.
 
 **C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
 
@@ -386,7 +418,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (62)
+### A statement is untrue (66)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -541,6 +573,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: A table for September 2026 to August 2027 is out; 7,691.33. 11 of 35 district rates moved; the state's own did not, so the page's opening figure of 6,381.73 stands.
 - Cause: The same file; words at `page.tsx:87`, `lease/view.tsx:46` and `Decisions.tsx:53`.
 - Mend: The new rates and dates.
+
+**C1003-176. "The price tells the emergency" is untrue** (`/events/ercot-heat-2023`)
+
+- It says: The price tells the emergency
+- Right: 17 August reached 5,054.88 dollars and 30 August 5,009.63 without one, the cap being 5,000. The market monitor names ERCOT's own cut of 1,500 MW for a limit on its lines on 6 September, and that summer's new reserve.
+- Cause: `ercot-heat-2023/page.tsx:61-64`, `docs/methods/events.md:105`.
+- Mend: Those days, the cap and the monitor's cause in place of the sentence.
+
+**C1003-179. California's demand and gas are not compared like with like** (`/events/east-heat-2025`)
+
+- It says: Demand 2.0 percent below, gas 468.6 GWh below
+- Right: About 5.8 percent and 1,020 GWh below. Charging is in EIA's demand of 2024 and 2025 and not of 2023 (part of 2024's is an estimate).
+- Cause: As C1003-51; the day EIA began to count it is not known (between September 2023 and June 2024).
+- Mend: The operator's own supply, or both cells left out.
 
 **C1003-68. SPP's highest hour of wind is not the highest** (`/grid?grid=spp`)
 
@@ -745,12 +791,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `Decisions.tsx:23`, `congestion_page.py:292`, the method note.
 - Mend: "Most".
 
+**C1003-175. California's highest hour is one hour late, in three event pages** (`/events/caiso-heat-2022`)
+
+- It says: 2022: 63,622 MW, 00:00 UTC; 2023: 54,130, 01:00; 2025: 43,273, 02:00 (California's region)
+- Right: 63,874 at 23:00 on 6 September; 54,582 at 00:00 on 17 August; 43,460 at 01:00 on 28 June. 2020 is right (58,099).
+- Cause: EIA's hour for California from 14 June 2022 to 2 December 2025, as C1003-51.
+- Mend: Move California's hour in `region_demand` before the regions are added.
+
 **C1003-134. "Last computed today" stands beside figures two days older** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
 
 - It says: Last computed on 25 December 2026 (today); spread at the peak in 2026, 24.955
 - Right: The figures are of 23 December's build; today's is 24.81, and December's midday median 12.83, not 13.33.
 - Cause: `Freshness` in `site/components/explore/Explore.tsx:58` takes the day from the catalogue and the figures from the page's older read. `/explore/interconnection` can do the same.
 - Mend: The day from the rows drawn.
+
+**C1003-177. The central region's rise rests on repeated hours** (`/events/ercot-heat-2023`)
+
+- It says: 7.2 percent, on 41,684 MW
+- Right: 6.4 percent, on 46,024; 127 of 987 hours of the baseline repeat.
+- Cause: C1003-141.
+- Mend: Leave out runs of six equal hours by authority before the regions are added.
 
 **C1003-135. "How much wider than at midday" is not what is measured** (`/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG`)
 
@@ -822,7 +882,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (39)
+### A date, a label or a small sum is wrong (42)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1020,6 +1080,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:212`.
 - Mend: "The 8 farthest of 21".
 
+**C1003-174. An untrue sentence on what the warehouse holds** (`/events/caiso-heat-2020`)
+
+- It says: The warehouse holds no weather or supply data
+- Right: It holds both, and the page uses the weather. The hours compared (4:56 and 5:37 in the afternoon) came before the shedding (after 6:38 and 6:28); demand less wind and sun was highest on 14 August, 41,499 MW.
+- Cause: Typed words.
+- Mend: Drop the sentence and add the net figure.
+
 **C1003-130. Three sentences on what is held** (`/curtailment/where-when`)
 
 - It says: SPP publishes by day; California's 2026, fewer than 90 percent of days; every month held
@@ -1027,12 +1094,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `where_when.py:94` and `:77`, `Decisions.tsx:15`, `page.tsx:93`; `curtailment_worth.py:442` repeats the first.
 - Mend: The three wordings.
 
+**C1003-178. The record of 2023 has fallen** (`/events/ercot-heat-2023`)
+
+- It says: All-time peak demand record of 85,464 MW
+- Right: True on that day. 91,134 MW on 22 July 2026; September's record fell too (86,647).
+- Cause: A dated quotation with nothing after it.
+- Mend: One sentence, read from `ercot_zone_load_hourly`.
+
 **C1003-139. The notes do not match the builder** (`/grid/caiso/alerts`)
 
 - It says: Training to 31 October 2025; 27 hours screened out; 12 July 2021 lacks its own weather
 - Right: To 26 August 2025, where the airports' weather stops; 37 hours; it lacks the day before's, at Fresno. No figure moves.
 - Cause: `Decisions.tsx:25`, `:32`, `:57`, `page.tsx:243` and `:324`.
 - Mend: The words. Say also that two of the five models' intervals leave out zero.
+
+**C1003-180. Words on prices that the page does not show** (`/events/east-heat-2025`)
+
+- It says: Where its prices come from, and that the hubs have no baseline days
+- Right: No price is shown: all three hubs are held for a license. `/events/cold-2025` and `/events/cold-2026` name four hubs and draw one.
+- Cause: Typed in each page.
+- Mend: Say that they are held.
 
 **C1003-143. The median of ERCOT's price adder is another span's** (`/conditions`)
 
