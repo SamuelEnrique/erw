@@ -1,5 +1,5 @@
 run,connector,args,minutes,host,tables,keep,note
-abs_suriname_electricity,abs_suriname_electricity,,10,statistics-suriname.org,abs_suriname_electricity_annual,,
+abs_suriname_electricity,abs_suriname_electricity,,10,statistics-suriname.org,abs_suriname_electricity_annual,40,"an edition gives five years; 2019, 2020 and the capacity stay as read in October"
 aedg_alaska_generation,aedg_alaska_generation,,10,akenergygateway.alaska.edu,aedg_alaska_generation_monthly,,
 aeso_load,aeso_load,,10,ets.aeso.ca,aeso_alberta_load_hourly,,
 afdc_ev_charging,afdc_ev_charging,,10,afdc.energy.gov,afdc_ev_charging_state_annual,,
@@ -150,7 +150,7 @@ eia_nuclear_outages_facility,eia_nuclear_outages_facility,--from {day:120},10,ap
 eia_oxygenate_production,eia_oxygenate_production,,10,api.eia.gov,eia_oxygenate_production_monthly,,
 eia_padd_movements,eia_padd_movements,,10,api.eia.gov,eia_padd_rail_barge_movements_monthly,50000 before,"asked from 2010, as its connector does: 1986 to 2009 stay as read in October"
 eia_petroleum_exports,eia_petroleum_exports,,10,api.eia.gov,eia_petroleum_exports_by_destination,,
-eia_petroleum_snd,eia_petroleum_snd,--from {month:1100},10,api.eia.gov,eia_petroleum_snd_monthly,111000 before,only the last three years are asked: the whole history is more pages than a run's ceiling
+eia_petroleum_snd,eia_petroleum_snd,--from {month:330},10,api.eia.gov,eia_petroleum_snd_monthly,27000 before,only the last months are asked: three years are more pages than a run's ceiling. A revision of an earlier year needs a run by hand
 eia_petroleum_stocks,eia_petroleum_stocks,,10,api.eia.gov,eia_petroleum_stocks_monthly,,
 eia_petroleum_stocks_state,eia_petroleum_stocks_state,--from {month:1100},10,api.eia.gov,eia_petroleum_stocks_state_monthly,15000 before,only the last three years are asked: the whole history is more pages than a run's ceiling
 eia_power_co2_state,eia_power_co2_state,,10,api.eia.gov,eia_power_co2_state_annual,,
@@ -192,7 +192,6 @@ epra_kenya_electricity,epra_kenya_electricity,,10,www.epra.go.ke,epra_kenya_elec
 ercot_cdr,ercot_cdr,,10,www.ercot.com,ercot_cdr_reserve_margins,,
 ercot_cdr_units,ercot_cdr_units,,10,www.ercot.com,ercot_cdr_units,,
 ercot_grid_notices,ercot_grid_notices,--pull,15,www.ercot.com,ercot_grid_notices,,
-ercot_node_peak_premium,ercot_node_peak_premium,,10,github.com,ercot_peak_premium_node_monthly,,
 ercot_node_places,ercot_node_places,,10,none: from the warehouse's own tables,ercot_node_places,,
 ercot_node_planned_generation,ercot_node_planned_generation,,10,none: from the warehouse's own tables,ercot_node_planned_generation,,
 ercot_node_transmission,ercot_node_transmission,,10,none: from the warehouse's own tables,ercot_node_transmission,,
@@ -257,7 +256,7 @@ lbnl_tracking_the_sun,lbnl_tracking_the_sun,,10,oedi-data-lake.s3.amazonaws.com,
 lbnl_wind_capacity_factors,lbnl_wind_capacity_factors,,10,eta-publications.lbl.gov,lbnl_wind_capacity_factors,,
 lbnl_wind_costs,lbnl_wind_costs,,10,eta-publications.lbl.gov,lbnl_wind_costs,,
 lng_capacity,lng_capacity,,10,www.eia.gov,us_lng_capacity_annual,,
-mix_stress,mix_stress,,10,www.eia.gov,grid_stress_yearly,,
+mix_stress,mix_stress,,20,www.eia.gov,grid_stress_yearly,,
 msha_mines,msha_mines,,10,arlweb.msha.gov,msha_coal_mines;msha_coal_production_quarterly,,
 ncsi_oman_electricity,ncsi_oman_electricity,,10,api.ncsi.gov.om,ncsi_oman_electricity_annual,,
 nhc_hurdat2,nhc_hurdat2,,10,www.nhc.noaa.gov,nhc_hurdat2_track_points,,

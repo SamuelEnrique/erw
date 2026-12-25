@@ -581,6 +581,18 @@ def pull_all(r, names, conf, basis, registry, minutes, workers=3, on_done=None):
     return verdicts, waiting
 
 
+def inputs_first(names, conf, notes):
+    """The derived tables' runs in an order where one that is built from another's table comes after it: rhythms.csv's note
+    of a derived table names what it is built from."""
+    words = {n: set(re.findall(r"\w+", " ".join(notes.get(t, "") for t in conf[n]["tables"]))) for n in names}
+    out, left = [], list(names)
+    while left:
+        ready = next((n for n in left if not any(words[n] & set(conf[m]["tables"]) for m in left if m != n)), left[0])
+        out.append(ready)
+        left.remove(ready)
+    return out
+
+
 def staged(r, conf, only=None):
     out = []
     for name in sorted(conf):
@@ -631,13 +643,14 @@ def main(argv=None):
         for v in verdicts:
             taken += r.take(v, basis, registry)
         r.record(verdicts)
-    if not a.take_staged and derived:   # after the sources: a derived table is built from what is held now
-        more, late = pull_all(r, derived, conf, basis, registry, max(0, (end - time.time()) / 60), 1)
-        verdicts, left = verdicts + more, left + late
-        if not a.pull_only:
-            for v in more:
-                taken += r.take(v, basis, registry)
-            r.record(more)
+    if not a.take_staged:   # after the sources: a derived table is built from what is held now, and put in place before the next
+        for name in inputs_first(derived, conf, {x["table"]: x["note"] for x in rhythms}):
+            more, late = pull_all(r, [name], conf, basis, registry, max(0, (end - time.time()) / 60), 1)
+            verdicts, left = verdicts + more, left + late
+            if not a.pull_only:
+                for v in more:
+                    taken += r.take(v, basis, registry)
+                r.record(more)
     if a.pull_only:
         print(f"staged: {len(verdicts)} connectors asked, {len(left)} left; no table written")
         return 1 if r.short or r.hurt else 0

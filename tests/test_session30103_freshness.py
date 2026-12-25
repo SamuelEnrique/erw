@@ -703,6 +703,70 @@ class WhatIsDue(unittest.TestCase):
             self.assertFalse(rd.takes_out_dir(p, "import iso_prices as ip\n"), "every connector imports that one: it says nothing of this one")
 
 
+class OneFieldTwoHeadings(unittest.TestCase):
+    """EIA's workbook of 2025 heads a plant's authority "Balancing Authority Code", the one of 2026 BA_CODE: one column."""
+
+    def test_the_authority_of_both_years_stands_in_one_column(self):
+        import eia923_receipts as R
+        import pandas as pd
+        row = {"YEAR": "2026", "MONTH": "10", "Plant Id": "7", "FUEL_GROUP": "Coal", "SUPPLIER": "A MINE", "QUANTITY": "5", "FUEL_COST": "200"}
+        got = {}
+        for heading in ("Balancing Authority Code", "BA_CODE"):
+            r = {**row, heading: "MISO"}
+            got[heading] = R.sheet_rows(pd.DataFrame([["a title"] + [None] * (len(r) - 1), list(r), list(r.values())]), 2026, "u", "t", {})
+            self.assertEqual(list(got[heading]["x_balancing_authority_code"]), ["MISO"])
+            self.assertNotIn("x_ba_code", got[heading])
+        self.assertEqual(*(list(g["event_id"]) for g in got.values()))
+
+
+class InputsFirst(unittest.TestCase):
+    def test_a_derived_table_is_built_after_the_one_it_reads(self):
+        conf = {n: {"tables": [t]} for n, t in (("a", "ta"), ("b", "tb"), ("c", "tc"))}
+        notes = {"ta": "derived from tb; tz", "tb": "derived from tc", "tc": "derived from tq"}
+        self.assertEqual(rd.inputs_first(["a", "b", "c"], conf, notes), ["c", "b", "a"])
+        self.assertEqual(rd.inputs_first(["b", "a"], conf, notes), ["b", "a"])
+        self.assertEqual(rd.inputs_first(["a", "b"], conf, {"ta": "tb", "tb": "ta"}), ["a", "b"], "a circle ends")
+
+    def test_ercot_s_nodes_are_placed_before_what_stands_on_them(self):
+        conf, notes = rd.config(), {r["table"]: r["note"] for r in fr.rows_of(fr.RHYTHMS)}
+        names = [n for n in ("ercot_node_planned_generation", "ercot_node_transmission", "ercot_node_wires_utilities", "ercot_node_places") if n in conf]
+        self.assertEqual(rd.inputs_first(names, conf, notes)[0], "ercot_node_places")
+
+    def test_each_derived_table_is_put_in_place_before_the_next_is_built(self):
+        did = []
+
+        class Fake:
+            short = hurt = False
+            root = meta = ""
+            status_path = "x"
+
+            def __init__(self, *a, **k):
+                pass
+
+            def waiting(self):
+                return []
+
+            def take(self, v, basis, registry):
+                did.append("take " + v["connector"])
+                return []
+
+            def record(self, verdicts):
+                pass
+
+            def stores(self, taken, load=True):
+                return True
+
+        def pull_all(r, names, *a, **k):
+            did.extend("pull " + n for n in names)
+            return [{"connector": n, "tables": {}} for n in names], []
+        names = ["ercot_node_planned_generation", "ercot_node_places", "eia_coal_prices"]
+        with mock.patch.object(rd, "Refresh", Fake), mock.patch.object(rd, "pull_all", pull_all), mock.patch.object(rd, "plan", return_value=[(1, n) for n in names]), \
+             redirect_stdout(io.StringIO()):
+            self.assertEqual(rd.main([]), 0)
+        self.assertEqual(did, ["pull eia_coal_prices", "take eia_coal_prices", "pull ercot_node_places", "take ercot_node_places",
+                               "pull ercot_node_planned_generation", "take ercot_node_planned_generation"])
+
+
 class TheYearOfSubRegions(unittest.TestCase):
     """eia930_subba.py --year 2026 --since <day>: the newest months alone, for a whole year asked again passes its ceiling."""
 

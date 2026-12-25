@@ -12,6 +12,12 @@ The Algemeen Bureau voor de Statistiek in Suriname (ABS), its eleventh Milieusta
 
 Written by run `20261025T003517Z` (the write under the lock, offline), which read the publication saved at 2026-10-25T00:27:21Z. `vintage` is its last-modified time, 2024-12-31T08:40:24Z. The publication appears every two years, each at its own address.
 
+### The twelfth edition (since 25 December 2026)
+
+The connector takes the newest numbered edition on ABS's own list, `https://statistics-suriname.org/milieustatistieken-4/` (two GETs, 30 seconds apart), and finds each table by its words, for an edition numbers its tables anew. The twelfth edition (17 December 2026, 559 pages, 20.6 MB) gives 2021 to 2025, in tables 7.3 (demand), 7.10 (EBS) and 7.11 (Staatsolie), and has no table of installed and available capacity. The rows of 2019, 2020 and the capacity stay as the eleventh edition gave them; each row's `source_url` and `x_table` say which edition it is from. The source id keeps the name of the edition first read.
+
+Where both editions give a year (2021 to 2023), the demand and EBS's generation and consumption are equal. ABS revised Staatsolie's generation, and marks it so ("#"): Afobaka from 850, 960 and 937 GWh to 847, 939 and 924; Tout Lui Faut from 259, 199 and 327 GWh to 260, 200 and 328; Saramacca from 237, 237 and 218 MWh to 237, 850 and 1,134. The sales by district, still not taken, add to the demand's total in this edition. What follows describes the eleventh.
+
 ## Shape and variables
 
 Series, 56 rows, 9 entities. `ts_utc` the year's first day; `freq` P1Y; `geo` SR; `node` ABS's label (English part); `x_table` the table.
