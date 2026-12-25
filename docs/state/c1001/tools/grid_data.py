@@ -1,0 +1,124 @@
+"""Energy Research Warehouse (ERW), chain 1001 (session 43500): the grid page's figures, from main's page files.
+
+    bash docs/state/c1001/tools/from_main.sh          (copies main's files to runs/c1001/main/)
+    <repo python> docs/state/c1001/tools/grid_data.py
+
+Reads runs/c1001/main/ (mix, demand and trade of EIA's thirteen regions, the trade matrix, the index), the front page's week
+(site/data/design1001/week.json, so that the two pages speak of the same seven days) and, for the Lower 48 by source, the live set
+(eia930_all_generation, read with the public key). Writes site/data/design1001/grid.json. Reads only; nothing is filled: an hour a file does not
+hold is null, and a figure that needs it is left out by the page.
+
+    week     each region's 168 Eastern hours: use, and power made by source, in units of 10 MW, 16 bits, base64 (null is -32768)
+    years    each region's energy by source for each year, GWh, with the months held; and for the months held in both 2019 and the newest year
+    day      the average day of the newest month that 2019 holds too, by local hour, for both years, MW
+    peaks    each year's highest hour of use, MW, with its hour (UTC)
+    pairs    each pair's average flow for each year, MW from a to b, the mean of the two sides' reports over the hours both hold
+"""
+import base64
+import json
+import pathlib
+import struct
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta
+
+ROOT = pathlib.Path(__file__).resolve().parents[4]
+M = ROOT / "runs/c1001/main"
+D = ROOT / "site/data/design1001"
+CODES = "CAL CAR CENT FLA MIDA MIDW NE NW NY SE SW TEN TEX".split()
+SRC = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar", "storage", "other"]
+
+
+def read(p):
+    return json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
+
+
+def pack(v):
+    q = [-32768 if x is None else round(x / 10) for x in v]
+    if any(x is not None and abs(round(x / 10)) > 32767 for x in v):   # the Lower 48's use is past 327.67 GW: it was once cut there without a word
+        raise SystemExit(f"a value of {max(abs(x) for x in v if x is not None):,.0f} MW does not fit sixteen bits: keep that series out of the packing")
+    return base64.b64encode(struct.pack(f"<{len(q)}h", *q)).decode()
+
+
+def lower48(first, last):
+    """The Lower 48's power made by source, hour by hour, from the live set (public rows, public key)."""
+    env = dict(line.split("=", 1) for line in (ROOT / "site/.env.local").read_text(encoding="utf-8").splitlines() if "=" in line and not line.startswith("#"))
+    base, key = env["SUPABASE_URL"].strip().strip('"').rstrip("/").removesuffix("/rest/v1"), env["SUPABASE_ANON_KEY"].strip().strip('"')
+    out, at = [], 0
+    while True:
+        q = urllib.parse.urlencode([("select", "variable,ts_utc,value"), ("table_name", "eq.eia930_all_generation"), ("entity", "eq.eia930:US48"), ("ts_utc", f"gte.{first}"), ("ts_utc", f"lte.{last}"), ("order", "ts_utc,variable"), ("limit", "1000"), ("offset", str(at))])
+        r = urllib.request.Request(f"{base}/rest/v1/series?{q}", headers={"apikey": key, "Authorization": f"Bearer {key}"})
+        with urllib.request.urlopen(r, timeout=30) as f:
+            page = json.load(f)
+        out += page
+        at += 1000
+        if len(page) < 1000:
+            return out
+
+
+def main():
+    week, index = read(D / "week.json"), read(M / "index.json")
+    H = week["hours"]
+    old = read(ROOT / "site/data/design985/home.json")
+    names = {r["id"]: r["name"] for r in old["regions"]}
+    out = {"_about": f"Written by docs/state/c1001/tools/grid_data.py from site/data/regions/ of main at {(M / 'commit').read_text().strip()} and eia930_all_generation in the live set.",
+           "days": week["days"], "sources": SRC, "regions": {}}
+    for c in CODES:
+        mix, dem = read(M / f"mix/{c.lower()}.json"), read(M / f"demand/{c.lower()}.json")
+        h = mix["hourly"]
+        t0 = datetime.fromisoformat(h["hours"]["start"].replace("Z", "+00:00"))
+        at = {(t0 + timedelta(hours=i)).strftime("%Y-%m-%dT%H:00:00Z"): i for i in range(h["hours"]["n"])}
+        I = [at.get(t) for t in H]
+        blank = set(mix["sources_not_printed"])
+        r = {"name": names[c], "tz": mix["tz"], "blank": sorted(blank), "week": {"use": pack([None if i is None else h["demand"][i] for i in I]),
+             **{s: pack([None if i is None else h[s][i] for i in I]) for s in SRC if s not in blank}}}
+        # each year's energy by source; the newest year against 2019 over the months both hold
+        def total(months):
+            e = {s: round(sum(mix["months"][k].get(f"{s}_mwh") or 0 for k in months) / 1000) for s in SRC if s not in blank}
+            return {"months": len(months), "gwh": e}
+        ys = sorted({k[:4] for k in mix["months"]})
+        r["years"] = {y: total([k for k in mix["months"] if k[:4] == y]) for y in ys if y >= "2019"}
+        new = ys[-1]
+        both = sorted(k[5:] for k in mix["months"] if k[:4] == new and f"2019-{k[5:]}" in mix["months"])
+        r["same"] = {"months": both, "then": total([f"2019-{m}" for m in both])["gwh"], "now": total([f"{new}-{m}" for m in both])["gwh"], "year": new}
+        last = both[-1]
+        r["day"] = {"month": f"{new}-{last}", **{k: {s: [None if v is None else round(v) for v in mix["months"][f"{y}-{last}"]["avg"][s]] for s in SRC + ["demand"] if s not in blank and mix["months"][f"{y}-{last}"]["avg"].get(s)} for k, y in (("then", "2019"), ("now", new))}}
+        peaks = {}
+        for d, p, t in zip(dem["daily"]["days"], dem["daily"]["peak_mw"], dem["daily"]["peak_at"]):
+            if p is not None and p > peaks.get(d[:4], [0])[0]:
+                peaks[d[:4]] = [round(p), t, d]
+        r["peaks"], r["held_to"] = peaks, max(d for d, p in zip(dem["daily"]["days"], dem["daily"]["peak_mw"]) if p is not None)
+        g = dem["growth"]
+        r["growth"] = {"since": g["base"], "through": g["ytd_through"], "pct": g["years"].get(new, {}).get(f"ytd_avg_demand_growth_since_{g['base']}_pct"), "gw": g["years"].get(new, {}).get("ytd_avg_demand_mw")}
+        r["bas"] = [[b["code"], b["name"]] for b in index["bas"] if b["region"] == c and b.get("active") and not b.get("generation_only")]
+        out["regions"][c] = r
+    # the Lower 48, by the front page's own groups of EIA's sources
+    group = {"nuclear": ["nuclear"], "wind": ["wind", "wind_with_battery"], "hydro": ["hydro"], "coal": ["coal"], "natural_gas": ["natural_gas"], "solar": ["solar", "solar_with_battery"], "storage": ["battery", "pumped_storage", "other_storage", "unknown_storage"]}
+    raw = lower48(H[0], H[-1])
+    hour = {}
+    for x in raw:
+        name = x["variable"].removeprefix("net_generation_").removesuffix("_mw")     # the total is net_generation_mw, so "mw"
+        hour.setdefault(x["ts_utc"][:13].replace(" ", "T") + ":00:00Z", {})["total" if name == "mw" else name] = x["value"]
+    keys, tot = {k for v in hour.values() for k in v}, "total"
+    short = [k for ks in group.values() for k in ks if k not in keys]
+    if tot not in keys or short or len(hour) != len(H):
+        raise SystemExit(f"the Lower 48 is not whole: sources missing {short}, hours {len(hour)} of {len(H)}")
+    us = {s: [sum(hour[t].get(k) or 0 for k in ks) if t in hour else None for t in H] for s, ks in group.items()}
+    us["other"] = [None if t not in hour or hour[t].get(tot) is None else hour[t][tot] - sum(us[s][i] for s in group) for i, t in enumerate(H)]
+    out["us"] = {s: pack(us[s]) for s in SRC}   # its use is the map's own line, in week.json
+    tm = read(M / "trade_matrix.json")
+    pairs = {}
+    for x in tm["region_pairs"]:
+        if x["year"] < 2019 or x["mean_mwh"] is None:
+            continue
+        a, b = (x["a_report_mwh"], x["hours_a"]), (x["b_report_mwh"], x["hours_b"])
+        side = [v / n for v, n in (a, b) if v is not None and n]     # each side's own average over the hours it holds
+        pairs.setdefault(f"{x['a']}-{x['b']}", {})[str(x["year"])] = [round(sum(side) / len(side)), x["months_held"], max(x["hours_a"] or 0, x["hours_b"] or 0)]
+    out["pairs"], out["pairs_to"] = pairs, tm["upto"]
+    p = D / "grid.json"
+    p.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    print("Lower 48 mean GW:", {s: round(sum(v or 0 for v in us[s]) / len(H) / 1000, 1) for s in SRC})
+    print("wrote", p.stat().st_size, "bytes;", len(pairs), "pairs")
+
+
+main()

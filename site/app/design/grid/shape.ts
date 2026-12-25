@@ -1,0 +1,39 @@
+// Chain 1001 (session 43500): the grid page's shapes, shared by the server's facts and the browser's charts. No data and no server module in it.
+export type Src = "nuclear" | "wind" | "hydro" | "coal" | "natural_gas" | "solar" | "storage" | "other";
+/** The sources in the order they are stacked, with the front page's own names and colors. */
+export const SOURCES: { id: Src; name: string; fill: string }[] = [
+  { id: "nuclear", name: "Nuclear", fill: "#620059" }, { id: "wind", name: "Wind", fill: "#6FB1C9" }, { id: "hydro", name: "Water", fill: "#3F7C93" }, { id: "coal", name: "Coal", fill: "#4A463E" },
+  { id: "natural_gas", name: "Natural gas", fill: "#9C9484" }, { id: "solar", name: "Sun", fill: "#F4C542" }, { id: "storage", name: "Storage", fill: "#175E54" }, { id: "other", name: "Everything else", fill: "#D3CCBC" },
+];
+export type Packed = Partial<Record<Src | "use", string>>;
+export type Near = { id: string; name: string; gw: number; year: Record<string, number> };
+export type Region = {
+  id: string; name: string; tz: string; week: Packed; blank: string[]; use: number; made: number; net: number; missing: number; head: string; deck: string;
+  years: Record<string, { months: number; gwh: Partial<Record<Src, number>> }>; day: { month: string; then: Record<string, number[]>; now: Record<string, number[]> };
+  peaks: [string, number, string][]; top: [number, string]; record: boolean; then: number; now: number; sameMonths: number; growth: number | null; bas: [string, string][]; near: Near[];
+};
+export const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
+/** Sixteen bits an hour, in units of 10 MW; the lowest number is an hour the file does not hold. */
+export function unpack(b64: string): (number | null)[] {
+  const raw = atob(b64), out: (number | null)[] = [];
+  for (let i = 0; i < raw.length; i += 2) { let v = raw.charCodeAt(i) | (raw.charCodeAt(i + 1) << 8); if (v > 32767) v -= 65536; out.push(v === -32768 ? null : v * 10); }
+  return out;
+}
+export type Series = { use: (number | null)[]; by: { id: Src; name: string; fill: string; mw: (number | null)[] }[] };
+export const series = (w: Packed, use?: number[]): Series => ({ use: use ?? unpack(w.use!), by: SOURCES.flatMap((s) => (w[s.id] ? [{ ...s, mw: unpack(w[s.id]!) }] : [])) });
+
+/** The stacked picture of a series: each source's band up from zero, what fills or draws down from zero, and the scale both stand on. */
+export function stack(s: Series, W: number, H: number, head = 1.06) {
+  const n = s.use.length, ok = s.use.map((_, h) => s.by.some((b) => b.mw[h] !== null));
+  const up = s.use.map((_, h) => sum(s.by.map((b) => Math.max(0, b.mw[h] ?? 0)))), down = s.use.map((_, h) => sum(s.by.map((b) => Math.min(0, b.mw[h] ?? 0))));
+  const top = Math.max(...up, ...s.use.map((v) => v ?? 0)) * head, least = Math.min(...down), low = least < -0.012 * top ? least * 1.1 : 0;
+  const X = (h: number) => (h / (n - 1)) * W, Y = (v: number) => (H * (top - v)) / (top - low);
+  const runs: [number, number][] = []; for (let h = 0; h < n; h += 1) if (ok[h]) { if (h && ok[h - 1]) runs[runs.length - 1][1] = h; else runs.push([h, h]); }
+  const area = (line: number[]) => runs.map(([a, b]) => `M${X(a).toFixed(1)},${Y(0).toFixed(1)}L${line.slice(a, b + 1).map((v, i) => `${X(a + i).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${X(b).toFixed(1)},${Y(0).toFixed(1)}Z`).join("");
+  // painted from the top band down, so each needs only its own upper edge
+  const base = new Array<number>(n).fill(0), bands = s.by.map((b) => { b.mw.forEach((v, h) => { base[h] += Math.max(0, v ?? 0); }); return { id: b.id, name: b.name, fill: b.fill, d: area([...base]) }; }).reverse();
+  const under = new Array<number>(n).fill(0), below = low < 0 ? s.by.filter((b) => b.mw.some((v) => v !== null && v < 0)).map((b) => { b.mw.forEach((v, h) => { under[h] += Math.min(0, v ?? 0); }); return { id: b.id, name: b.name, fill: b.fill, d: area([...under]) }; }).reverse() : [];
+  let use = "", pen = false; s.use.forEach((v, h) => { if (v === null) { pen = false; return; } use += `${pen ? "L" : "M"}${X(h).toFixed(1)},${Y(v).toFixed(1)}`; pen = true; });
+  const gaps: [number, number][] = []; ok.forEach((v, h) => { if (v) return; if (gaps.length && gaps[gaps.length - 1][1] === h - 1) gaps[gaps.length - 1][1] = h; else gaps.push([h, h]); });
+  return { bands, below, use, X, Y, top, low, gaps, up };
+}

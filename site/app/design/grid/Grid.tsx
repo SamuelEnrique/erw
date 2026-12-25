@@ -1,0 +1,139 @@
+"use client";
+// Chain 1001 (session 43500): the grid page's one instrument. The map, the table of regions, the thirteen small weeks and the chosen region's own week share one hour
+// and one region: move any of them and the rest follow. With no hour chosen, everything shows the week's average.
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { useAlong } from "../front/Features";
+import type { Link, Region as Place } from "../front/facts";
+import { Chart, clock, type Bus } from "./Map";
+import { SOURCES, series, stack, sum, type Packed, type Region, type Series, type Src } from "./shape";
+
+const g1 = (v: number) => (Math.round(v / 100) / 10 || 0).toFixed(1), signed = (v: number) => (Math.abs(v) < 50 ? "0.0" : `${v > 0 ? "+" : "\u2212"}${g1(Math.abs(v))}`);
+const NAMED: Src[] = ["nuclear", "wind", "hydro", "coal", "natural_gas", "solar"];
+const held = (a: (number | null)[]) => a.filter((v): v is number => v !== null), mean = (a: number[]) => sum(a) / (a.length || 1);
+const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+type Full = Region & { s: Series; place: Place | null };
+/** What a region does in an hour, or over the week: power made and used, by source, and what crossed its borders. Null is an hour its operators did not report. */
+function now(r: Full, h: number | null) {
+  const of = (a: (number | null)[]) => (h === null ? (held(a).length ? mean(held(a)) : null) : a[h]);
+  const by = r.s.by.map((b) => ({ id: b.id, name: b.name, fill: b.fill, mw: of(b.mw) })), known = by.some((b) => b.mw !== null);
+  return { by, made: known ? sum(by.map((b) => b.mw ?? 0)) : null, use: of(r.s.use), net: r.place ? (h === null ? mean(r.place.net) : r.place.net[h]) : null };
+}
+/** One hundred percent of what a region made, by the six named sources. */
+function Bar({ by }: { by: { id: Src; name: string; fill: string; mw: number | null }[] }) {
+  const q = NAMED.map((id) => by.find((b) => b.id === id)).filter((b) => b && (b.mw ?? 0) > 0) as { id: Src; name: string; fill: string; mw: number }[], all = sum(q.map((b) => b.mw));
+  return <span className="g-bar" aria-hidden="true">{q.map((b) => <i key={b.id} style={{ width: `${(100 * b.mw) / all}%`, background: b.fill }} />)}</span>;
+}
+const words = (by: { id: Src; name: string; mw: number | null }[]) => { const q = by.filter((b) => NAMED.includes(b.id) && (b.mw ?? 0) > 0), all = sum(q.map((b) => b.mw!)); return q.sort((a, b) => b.mw! - a.mw!).map((b) => `${b.name} ${Math.round((100 * b.mw!) / all)}%`).join(", "); };
+
+/** A week drawn small: what was made, stacked by source, under the line of what was used. */
+function Small({ r, at, on, seek, pick }: { r: Full; at: number | null; on: boolean; seek: (h: number) => void; pick: () => void }) {
+  const p = useMemo(() => stack(r.s, 336, 100), [r.s]), n = r.s.use.length, finger = useAlong(), q = now(r, at);
+  const go = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); seek(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
+  const tick = [100, 50, 20, 10, 5].map((k) => k * 1000).find((k) => k < p.top * 0.9)!;
+  return (
+    <li className={on ? "w-on" : undefined}>
+      <h3><button type="button" onClick={pick} aria-pressed={on}>{r.name}</button><span>{q.made === null ? "not reported" : <>{g1(q.made)}<small> GW</small></>}</span></h3>
+      <div className="w-pic" onPointerMove={(e) => { if (finger.along(e)) go(e); }} onPointerDown={(e) => finger.down(e)} onPointerUp={go}>
+        <svg viewBox="0 0 336 100" preserveAspectRatio="none" aria-hidden="true">
+          {p.bands.map((b) => <path key={b.id} d={b.d} fill={b.fill} />)}{p.below.map((b) => <path key={`u${b.id}`} d={b.d} fill={b.fill} />)}
+          {p.gaps.map(([a, b]) => <rect key={a} x={p.X(a)} width={Math.max(1, p.X(b) - p.X(a))} y="0" height="100" className="w-gap" />)}
+          <line x1="0" x2="336" y1={p.Y(tick)} y2={p.Y(tick)} className="w-tick" /><path d={p.use} className="w-use" /><line x1="0" x2="336" y1={p.Y(0)} y2={p.Y(0)} className="w-zero" />
+          {at !== null && <line x1={p.X(at)} x2={p.X(at)} y1="0" y2="100" className="w-at" />}
+        </svg>
+        <i style={{ top: `${p.Y(tick)}%` }}>{tick / 1000}</i>{p.gaps.filter(([a, b]) => b - a > 20).map(([a, b]) => <em key={a} style={{ left: `${(100 * p.X((a + b) / 2)) / 336}%` }}>not reported</em>)}
+      </div>
+    </li>
+  );
+}
+
+/** The average day of one month, in 2019 and now, on one scale. */
+function Days({ r }: { r: Full }) {
+  const mk = (d: Record<string, number[]>): Series => ({ use: d.demand ?? [], by: SOURCES.flatMap((s) => (d[s.id] ? [{ ...s, mw: d[s.id] }] : [])) }), a = mk(r.day.then), b = mk(r.day.now), pa = stack(a, 240, 100), pb = stack(b, 240, 100);
+  const top = Math.max(pa.top, pb.top), low = Math.min(pa.low, pb.low), y = r.day.month.slice(0, 4), m = MONTH[Number(r.day.month.slice(5)) - 1];
+  const step = [50, 20, 10, 5, 2].map((k) => k * 1000).find((k) => top / k >= 1.9) ?? 2000, ticks = Array.from({ length: 12 }, (_, i) => i * step).filter((v) => v < top * 0.99);
+  const one = (s: Series, year: string) => { const n = 24, X = (h: number) => (h / (n - 1)) * 240, Y = (v: number) => (100 * (top - v)) / (top - low), base = new Array<number>(n).fill(0), under = new Array<number>(n).fill(0);
+    const path = (l: number[]) => `M0,${Y(0).toFixed(1)}L${l.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L240,${Y(0).toFixed(1)}Z`;
+    const bands = s.by.map((q) => { q.mw.forEach((v, h) => { base[h] += Math.max(0, v ?? 0); }); return { id: q.id, fill: q.fill, d: path([...base]) }; }).reverse(), below = s.by.filter((q) => low < 0 && q.mw.some((v) => (v ?? 0) < 0)).map((q) => { q.mw.forEach((v, h) => { under[h] += Math.min(0, v ?? 0); }); return { id: q.id, fill: q.fill, d: path([...under]) }; }).reverse();
+    return <div key={year}><h4>{year}</h4><div className="d-pic"><svg viewBox="0 0 240 100" preserveAspectRatio="none" aria-hidden="true">{bands.map((q) => <path key={q.id} d={q.d} fill={q.fill} />)}{below.map((q) => <path key={`u${q.id}`} d={q.d} fill={q.fill} />)}{ticks.map((v) => <line key={v} x1="0" x2="240" y1={Y(v)} y2={Y(v)} className={v ? "w-tick" : "w-zero"} />)}<path d={`M${s.use.map((v, i) => `${X(i).toFixed(1)},${Y(v ?? 0).toFixed(1)}`).join("L")}`} className="w-use" /></svg>{ticks.map((v) => <i key={v} style={{ top: `${Y(v)}%` }}>{v / 1000}</i>)}</div><p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p></div>; };
+  return <figure className="r-days"><figcaption>The average {m} day, gigawatts, local time</figcaption><div>{one(a, "2019")}{one(b, y)}</div></figure>;
+}
+
+export type Props = { regions: Region[]; places: Place[]; us: Packed; hours: string[]; demand: number[]; links: Link[]; map: { outline: string; states: string }; story: string; largest: [string, string]; start: number; title: string; listed: string[]; span: string; newest: string };
+export function Grid({ regions, places, us, hours, demand, links, map, story, largest, start, title, listed, span, newest }: Props) {
+  const all = useMemo<Full[]>(() => regions.map((r) => ({ ...r, s: series(r.week), place: places.find((p) => p.id === r.id)! })), [regions, places]);
+  const whole = useMemo<Full>(() => ({ id: "US", name: "The Lower 48", s: series(us, demand), place: null } as unknown as Full), [us, demand]);
+  const [h, setH] = useState<number | null>(null), [playing, setPlaying] = useState(false), [pick, setPick] = useState(story), bus = useRef<Bus | null>(null), sect = useRef<HTMLElement>(null);
+  const onHour = useCallback((x: number | null, p: boolean) => { setH(x); setPlaying(p); }, []), seek = useCallback((x: number) => bus.current?.set(x), []), join = useCallback((b: Bus) => { bus.current = b; }, []);
+  const choose = useCallback((id: string, go = true) => { setPick(id); const u = new URL(window.location.href); u.searchParams.set("region", id.toLowerCase()); window.history.replaceState(window.history.state, "", u); if (go) sect.current?.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); }, []);
+  // the address may name a region
+  useEffect(() => { const q = new URLSearchParams(window.location.search).get("region")?.toUpperCase(); if (q && regions.some((r) => r.id === q)) { const t = setTimeout(() => setPick(q), 0); return () => clearTimeout(t); } }, [regions]);
+  const c = h === null ? null : clock(hours[h]), when = c ? `${c.day}, ${c.hour} Eastern` : "The week\u2019s average";
+  const rows = [whole, ...[...all].sort((a, b) => b.made - a.made)], r = all.find((x) => x.id === pick)!, q = now(r, h);
+  const big = stack(r.s, 1000, 300, 1.04), days = hours.map((t, i) => ({ i, c: clock(t) })).filter((x) => x.c.h === 0);
+  const step = [50, 20, 10, 5, 2].map((k) => k * 1000).find((k) => big.top / k >= 2.6) ?? 2000, ticks = Array.from({ length: 14 }, (_, i) => i * step).filter((v) => v < big.top * 0.97);
+  const finger = useAlong(), n = hours.length;
+  const drag = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); seek(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
+  const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === "Escape") { bus.current?.rest(); return; } const s: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 }; if (e.key in s) { e.preventDefault(); seek(Math.max(0, Math.min(n - 1, (h ?? (s[e.key] > 0 ? -1 : n)) + s[e.key]))); } };
+  const Clock = <p className="g-clock"><b>{when}</b>{h !== null && <button type="button" onClick={() => bus.current?.rest()}>Average</button>}<button type="button" onClick={() => bus.current?.play()}>{playing ? "Pause" : "Play the week"}</button></p>;
+  const Key = <ul className="g-key" aria-hidden="true">{SOURCES.map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}</li>)}<li><i className="k-use" />Use</li></ul>;
+  const near = [...r.near], far = Math.max(...near.flatMap((x) => [Math.abs(x.gw), Math.abs(x.year[newest] ?? 0)]), 0.1), shown = near.map((x) => { const l = links.find((k) => (k.a === r.id && k.b === x.id) || (k.b === r.id && k.a === x.id))!; return { ...x, gw: h === null ? x.gw : ((l.a === r.id ? 1 : -1) * (l.mw[h] ?? 0)) / 1000 }; }), wide = Math.max(far, ...shown.map((x) => Math.abs(x.gw)));
+  const ys = Object.keys(r.years), high = Math.max(...r.peaks.map((p) => p[1]));
+  return (<>
+    <div className="f-wrap g-top">
+      <Chart join={join} onHour={onHour} onPick={choose} picked={pick} outline={map.outline} states={map.states} regions={places} links={links} hours={hours} demand={demand} start={start} first={largest} home={story} story={null} other={null} listed={listed} apart={null} title={title} />
+      <section className="g-table" aria-labelledby="g-t">
+        <h2 id="g-t">Who makes it, who uses it</h2>
+        <p className="g-when">{when}, gigawatts</p>
+        <ul className="g-key" aria-hidden="true">{SOURCES.filter((s) => NAMED.includes(s.id)).map((s) => <li key={s.id}><i style={{ background: s.fill }} />{s.name}</li>)}</ul>
+        <table>
+          <thead><tr><th scope="col">Region</th><th scope="col">Made from</th><th scope="col">Makes</th><th scope="col">Uses</th><th scope="col">Sends<span className="sr-only"> (plus) or takes (minus)</span></th></tr></thead>
+          <tbody>{rows.map((x) => { const v = now(x, h); return <tr key={x.id} className={x.id === "US" ? "t-all" : x.id === pick ? "t-on" : undefined}>
+            <th scope="row">{x.id === "US" ? x.name : <button type="button" onClick={() => choose(x.id)}>{x.name}</button>}</th>
+            <td>{v.made === null ? <span className="t-none">not reported</span> : <><Bar by={v.by} /><span className="sr-only">{words(v.by)}</span></>}</td><td>{v.made === null ? "" : g1(v.made)}</td><td>{v.use === null ? "" : g1(v.use)}</td><td>{v.net === null ? "" : signed(v.net)}</td></tr>; })}</tbody>
+        </table>
+        <p className="f-src">Sends less takes, across the region&rsquo;s borders.<sup><a href="#note-1" aria-label="Note 1">1</a></sup> Choose a region for its own week.</p>
+      </section>
+    </div>
+
+    <section className="f-wrap g-weeks" aria-labelledby="g-w">
+      <header className="f-sec"><h2 id="g-w">The week in every region</h2><p>What each made, hour by hour, by source; the line is what it used. Gigawatts, each on its own scale.<sup><a href="#note-2" aria-label="Note 2">2</a></sup></p>{Clock}</header>
+      {Key}
+      <ol>{[whole, ...all].map((x) => <Small key={x.id} r={x} at={h} on={x.id === pick} seek={seek} pick={() => (x.id === "US" ? undefined : choose(x.id))} />)}</ol>
+    </section>
+
+    <section className="f-fog g-one" id="region" ref={sect} aria-labelledby="g-r">
+      <div className="f-wrap">
+        <nav aria-label="One region at a time"><ul>{all.map((x) => <li key={x.id}><button type="button" aria-pressed={x.id === pick} onClick={() => choose(x.id, false)}>{x.name}</button></li>)}</ul></nav>
+        <header><h2 id="g-r" className="f-head2">{r.head}</h2><p className="f-text">{r.deck}</p></header>
+        <div className="r-week">
+          <figure><figcaption><b>{r.name}, {span}</b><span>gigawatts made, by source; the line is use</span>{Clock}</figcaption>
+            <div className="r-pic" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h ?? 0} aria-valuetext={`${when}: ${q.made === null ? "not reported" : `${g1(q.made)} gigawatts made, ${words(q.by)}`}`} onKeyDown={keys} onPointerMove={(e) => { if (finger.along(e)) drag(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") drag(e); }} onPointerUp={drag}>
+              <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+                {big.bands.map((b) => <path key={b.id} d={b.d} fill={b.fill} />)}{big.below.map((b) => <path key={`u${b.id}`} d={b.d} fill={b.fill} />)}{big.gaps.map(([a, b]) => <rect key={a} x={big.X(a)} width={Math.max(2, big.X(b) - big.X(a))} y="0" height="300" className="w-gap" />)}
+                {ticks.map((v) => <line key={v} x1="0" x2="1000" y1={big.Y(v)} y2={big.Y(v)} className={v ? "w-tick" : "w-zero"} />)}{days.map((d) => <line key={d.i} x1={big.X(d.i)} x2={big.X(d.i)} y1="0" y2="300" className="r-mid" />)}
+                <path d={big.use} className="w-use" />{h !== null && <line x1={big.X(h)} x2={big.X(h)} y1="0" y2="300" className="w-at" />}
+              </svg>
+              {ticks.map((v) => <i key={v} style={{ top: `calc(${(big.Y(v) / 300).toFixed(4)} * var(--tall))` }}>{v / 1000}</i>)}{big.gaps.filter(([a, b]) => b - a > 12).map(([a, b]) => <em key={a} style={{ left: `${big.X((a + b) / 2) / 10}%` }}>not reported</em>)}
+              {days.slice(0, 7).map((d) => <span key={d.i} style={{ left: `${big.X(d.i) / 10}%` }}>{d.c.day.slice(0, 3)}<u> {d.c.day.slice(4)}</u></span>)}
+            </div>
+          </figure>
+          <table className="r-by"><caption>{when}</caption><thead><tr><th scope="col">Source</th><th scope="col">GW</th><th scope="col">Share</th></tr></thead>
+            <tbody>{[...q.by].reverse().map((b) => { const t = sum(q.by.filter((x) => NAMED.includes(x.id)).map((x) => Math.max(0, x.mw ?? 0))); return <tr key={b.id}><th scope="row"><i style={{ background: b.fill }} />{b.name}</th><td>{b.mw === null ? "" : g1(b.mw).replace("-", "\u2212")}</td><td>{b.mw === null || !NAMED.includes(b.id) ? "" : `${Math.round((100 * Math.max(0, b.mw)) / t)}%`}</td></tr>; })}</tbody>
+            <tfoot><tr><th scope="row">Made</th><td>{q.made === null ? "" : g1(q.made)}</td><td /></tr><tr><th scope="row">Used</th><td>{q.use === null ? "" : g1(q.use)}</td><td /></tr></tfoot></table>
+        </div>
+        <div className="r-more">
+          <figure className="r-near"><figcaption>Its borders, gigawatts sent (right) or taken (left)</figcaption>
+            <ol>{shown.map((x) => <li key={x.id}><span>{x.name}</span><i><i className={x.gw < 0 ? "n-in" : undefined} style={{ width: `${(50 * Math.abs(x.gw)) / wide}%` }} />{x.year[newest] !== undefined && <u style={{ left: `${50 + (50 * x.year[newest]) / wide}%` }} />}</i><b>{signed(1000 * x.gw)}</b></li>)}</ol>
+            <p className="f-src">The upright mark is the average of {newest} so far.</p></figure>
+          <Days r={r} />
+          <figure className="r-high"><figcaption>Its highest hour of each year, gigawatts</figcaption>
+            <ol>{r.peaks.map(([y, v, d]) => <li key={y} title={`${Number(d.slice(8))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${y}`} className={v === high ? "h-top" : undefined}><b>{v.toFixed(v < 100 ? 1 : 0)}</b><i style={{ height: `${(100 * v) / high}px` }} /><span>{y.slice(2) === "19" ? "2019" : `\u2019${y.slice(2)}`}</span></li>)}</ol></figure>
+          <figure className="r-years"><figcaption>What made its power each year, share</figcaption>
+            <ol>{ys.map((y) => { const g = r.years[y].gwh, t = sum(NAMED.map((s) => Math.max(0, g[s] ?? 0))); return <li key={y}><i>{[...NAMED].reverse().map((s) => <i key={s} style={{ height: `${(100 * Math.max(0, g[s] ?? 0)) / t}%`, background: SOURCES.find((x) => x.id === s)!.fill }} />)}</i><span>{y === "2019" ? y : `\u2019${y.slice(2)}`}{r.years[y].months < 12 && "*"}</span></li>; })}</ol>
+            {ys.some((y) => r.years[y].months < 12) && <p className="f-src">* {ys.filter((y) => r.years[y].months < 12).map((y) => `${y}: ${r.years[y].months} months`).join("; ")}</p>}</figure>
+        </div>
+        <p className="r-who"><b>Who reports it.</b> {r.bas.map((b) => b[1]).join("; ")}.</p>
+      </div>
+    </section>
+  </>);
+}
