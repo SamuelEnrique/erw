@@ -105,14 +105,6 @@
    "why": "As above."
   },
   {
-   "where": "one line in place of the three empty prices",
-   "kind": "text",
-   "today": "license needed",
-   "at": "site/components/NoData.tsx:10",
-   "new": "New York, New England: we need a license. Midwest: paused while terms are reviewed.",
-   "why": "Half the strip read 'license needed' and looked broken. One line says it once, in the settled words, and gives the room back to the prices."
-  },
-  {
    "where": "the strip: gas",
    "kind": "label",
    "today": "Henry Hub natural gas",
@@ -584,6 +576,13 @@
   }
  ],
  "messages": [
+  {
+   "when": "always, in place of three empty prices of the strip",
+   "today": "license needed",
+   "at": "site/components/NoData.tsx:10",
+   "new": "New York and New England: we need a license to show these prices. Midwest to Louisiana (MISO): not shown while we review MISO's terms.",
+   "why": "Half the strip read 'license needed' and looked broken. One line says it once, in the settled words, and gives the room back to the prices."
+  },
   {
    "when": "the newest price of a grid has not arrived",
    "today": "latest_prices has no row for ercot:HB_HUBAVG",

@@ -9,7 +9,7 @@
  "data": [
   "site/data/storage_owners.json"
  ],
- "question": "Which companies have the large batteries on the US grid, and does anyone dominate?",
+ "question": "Which company names are the large US batteries listed under, and does any one dominate?",
  "menu": {
   "today": "Storage",
   "new": "Storage"
@@ -17,13 +17,13 @@
  "title": {
   "today": "Who owns the batteries",
   "at": "site/app/storage/owners/view.tsx:60",
-  "new": "Who owns the large batteries on the US grid"
+  "new": "Whose names the large US batteries are listed under"
  },
  "line": {
   "today": "Operating and planned battery storage by the company that reports each plant, on each US grid, from the monthly generator inventory of the US Energy Information Administration. How much has been built is on the build-out; what a battery earns is on What a battery earns. Method.",
   "at": "site/app/storage/owners/view.tsx:61",
-  "new": "In September 2026 the large batteries on the US grid stood under 662 company names, and the biggest, Engie North America, had less than four percent of their power.",
-  "template": "In {inventory_month} the large batteries {in_the_place_chosen} stood under {owners_operating} company names, and the biggest, {largest_company}, had {share_in_words} of their power.",
+  "new": "In September 2026 the large batteries on the US grid were listed under 662 company names, and the biggest single name, Engie North America, had less than four percent of their megawatts.",
+  "template": "In {inventory_month} the large batteries {in_the_place_chosen} were listed under {owners_operating} company names, and the biggest single name, {largest_company}, had {share_in_words} of their megawatts.",
   "figures": [
    {
     "text": "662",
@@ -39,7 +39,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Texas under Part of the country and see which companies have the most battery power there."
+  "new": "Pick Texas (ERCOT) under Part of the country and see which company names have the most megawatts of batteries there."
  },
  "controls": [
   {
@@ -63,7 +63,7 @@
    "kind": "options",
    "today": "CAISO, ERCOT, PJM, MISO, SPP, NYISO, ISO-NE",
    "at": "site/lib/storageowners.ts:25",
-   "new": "California (CAISO), Texas (ERCOT), Mid-Atlantic (PJM), Midwest (MISO), and so on",
+   "new": "California (CAISO), Texas (ERCOT), Mid-Atlantic to Illinois (PJM), and so on",
    "why": "The settled names, in the same order on both tabs."
   },
   {
@@ -79,8 +79,8 @@
    "kind": "note",
    "today": "EIA's inventory of September 2026. An owner here is the company that reports the plant to EIA, often a project company; parents are not named.",
    "at": "site/app/storage/owners/view.tsx:67",
-   "new": "The name on the federal list, often a company formed for one site.",
-   "why": "The one caution a reader must have, in words a person would use."
+   "new": "One owner can stand behind many names: EIA lists whoever reports the site.",
+   "why": "The one caution every reader asked for. It should stand right under the title, not in the panel."
   },
   {
    "where": "under the panel, after the Reset link",
@@ -103,8 +103,8 @@
    "kind": "headline",
    "today": "Held by the five largest",
    "at": "site/app/storage/owners/view.tsx:98",
-   "new": "Share of the five biggest names",
-   "why": "'Held' is this site's word for a figure we may not show, and the sentence above speaks of names."
+   "new": "Share of all megawatts under the five biggest names",
+   "why": "'Held' is this site's word for a figure we may not show; the readers asked 'share of what?'."
   },
   {
    "where": "the three large numbers",
@@ -119,23 +119,23 @@
    "kind": "chart title",
    "today": "The largest owners, operating MW",
    "at": "site/app/storage/owners/view.tsx:106",
-   "new": "The fifteen biggest names, by MW operating",
-   "why": "Says how many are drawn."
+   "new": "The fifteen company names with the most megawatts operating",
+   "why": "Says how many are drawn and what ranks them."
   },
   {
    "where": "under the chart",
    "kind": "note",
    "today": "The fifteen largest of the United States by nameplate MW, as EIA names the reporting company. Two project companies of one developer are two bars.",
    "at": "site/app/storage/owners/view.tsx:106",
-   "new": "Two companies of the same developer are two bars.",
-   "why": "The rest is in the title."
+   "new": "Two companies with the same parent are two bars.",
+   "why": "The rest is in the title. A developer often sells; the parent is what ties two names together."
   },
   {
    "where": "the first table",
    "kind": "heading",
    "today": "Operating: the largest owners",
    "at": "site/app/storage/owners/view.tsx:110",
-   "new": "Batteries operating: the biggest names",
+   "new": "Batteries operating: the names with the most megawatts",
    "why": "As the chart."
   },
   {
@@ -151,8 +151,8 @@
    "kind": "column head",
    "today": "Hours",
    "at": "site/app/storage/owners/view.tsx:112",
-   "new": "Hours at full power",
-   "why": "Hours of what, otherwise."
+   "new": "Average hours at full power",
+   "why": "Hours of what, otherwise; and a company's many batteries have one average."
   },
   {
    "where": "the first table",
@@ -167,7 +167,7 @@
    "kind": "heading",
    "today": "Planned: the largest owners",
    "at": "site/app/storage/owners/view.tsx:128",
-   "new": "Being built or planned: the biggest names",
+   "new": "Being built or planned: the names with the most megawatts",
    "why": "As above."
   },
   {
@@ -183,7 +183,7 @@
    "kind": "hover",
    "today": "series|storage_owners_monthly|{company}|{grid}_{figure}|{month}",
    "at": "site/app/storage/owners/view.tsx:25",
-   "new": "From the federal list of {month}",
+   "new": "From EIA's list of generators, {month}",
    "why": "A visitor who points at a number reads a database key. 'Hover a number for the row it is', in the source line, goes with it."
   },
   {
@@ -205,12 +205,8 @@
  ],
  "terms": [
   {
-   "term": "company name (owner)",
-   "means": "the company that reports a site to the federal government, often formed for it"
-  },
-  {
-   "term": "developer",
-   "means": "a company that finds sites, builds on them, and often sells them on"
+   "term": "company name",
+   "means": "the company that reports a site to EIA, its owner or its operator"
   },
   {
    "term": "large battery",
@@ -235,7 +231,7 @@
   },
   {
    "term": "being built or planned",
-   "means": "reported to the federal government by its developer; some are never built"
+   "means": "on EIA's list and not yet in service; some are never built"
   },
   {
    "term": "EIA",
@@ -272,6 +268,19 @@
   {
    "term": "ISO-NE",
    "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "parent company",
+   "means": "a company that owns other companies; one parent may have many names here"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "the rest of the country",
+   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
   }
  ],
  "messages": [
@@ -279,7 +288,7 @@
    "when": "the place chosen has no battery",
    "today": "no data: {grid.name} has no operating battery storage in EIA's inventory of {month}.",
    "at": "site/app/storage/owners/view.tsx:82",
-   "new": "{Place} had no large battery in service on the federal list of {month}. Pick another part of the country."
+   "new": "{Place} had no large battery in service on EIA's list of {month}. Pick another part of the country."
   },
   {
    "when": "a cell the federal list leaves blank",
@@ -305,13 +314,13 @@
    "when": "nothing planned in the place chosen",
    "today": "No planned battery storage in {grid.name} in EIA's inventory of {month}.",
    "at": "site/app/storage/owners/view.tsx:141",
-   "new": "No large battery was being built or planned here on the federal list of {month}."
+   "new": "No large battery was being built or planned here on EIA's list of {month}."
   },
   {
    "when": "under the third large number: the energy of batteries not yet built",
    "today": "EIA's planned inventory gives no MWh.",
    "at": "site/app/storage/owners/view.tsx:103",
-   "new": "How much they will store is not published until they are built."
+   "new": "EIA's list does not give the MWh of a battery until it is in service."
   }
  ],
  "uses": [
@@ -360,12 +369,13 @@
  ],
  "gain": {
   "score": 3,
-  "why": "Today's title is already good. The lead has no figure and does not warn that one developer can stand under many names, which the reader of 22 December found out alone; the new sentence says 'names' and gives the answer: no one dominates."
+  "why": "Today's title promises owners and the page has names: all three readers objected. The new title and line say names, give the answer (no single name has even four percent), and warn at once that one owner can stand behind many of them."
  },
  "doubts": [
   "The file is of September 2026, two lists behind the other two tabs (row C1003-7). If it is not built again before 4 January, the sentence still tells the truth, for it names its month.",
   "The shares on the page are rounded twice (row C1003-10): 18.1 percent for the ten largest is 18.0. The sentence gives no decimal for that reason.",
-  "'The biggest' is the biggest name, not the biggest owner: a developer with ten companies counts as ten. That is why the line says 'stood under 662 company names' and not '662 owners'.",
-  "'Does anyone dominate' in the question can be answered only for names. The real owners are not on the federal list."
+  "The tab is called 'Who owns them' in the shared menu of tabs. 'Whose names' would be truer there too.",
+  "All three readers would add the one-site companies up under their parents. EIA's list does not name a parent; the yearly form's owners' schedule does in part. That is data work, not words.",
+  "Two readers want 'being built' and 'planned, not started' as two numbers. EIA gives each unit's stage, so the page could."
  ]
 }

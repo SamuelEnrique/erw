@@ -1,0 +1,556 @@
+{
+ "page": "/conditions",
+ "name": "Grid conditions",
+ "code": [
+  "site/app/conditions/page.tsx",
+  "site/app/conditions/Decisions.tsx",
+  "site/lib/conditions.ts"
+ ],
+ "data": [
+  "site/data/conditions/index.json",
+  "site/data/conditions/caiso.json",
+  "site/data/conditions/ercot.json",
+  "site/data/conditions/spp.json",
+  "site/data/conditions/miso.json",
+  "site/data/conditions/pjm.json",
+  "site/data/conditions/nyiso.json",
+  "site/data/conditions/isone.json"
+ ],
+ "question": "How close did my grid come to running short of power?",
+ "menu": {
+  "today": "Grid conditions",
+  "new": "Grid conditions"
+ },
+ "title": {
+  "today": "Grid conditions",
+  "at": "site/app/conditions/page.tsx:280",
+  "new": "What strained each US grid, day by day"
+ },
+ "line": {
+  "today": "Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis.",
+  "at": "site/app/conditions/page.tsx:281",
+  "new": "On 6 September 2022 California used 51,104 MW, its most in eight years of records, with 13,216 MW of its power plants out of service or cut back.",
+  "template": "On {date} {place} used {peak} MW, its most in {years} years of records, with {missing} MW of its power plants out of service or cut back.",
+  "figures": [
+   {
+    "text": "51,104",
+    "file": "site/data/conditions/caiso.json",
+    "expr": "max(r[1] for r in d['daily'] if r[1] is not None)",
+    "raw": 51104.0,
+    "date": "6 September 2022",
+    "date_expr": "[r[0] for r in d['daily'] if r[1] == max(q[1] for q in d['daily'] if q[1] is not None)][0]",
+    "how": "The highest of the daily peaks in the file, which runs from 1 July 2018 to 23 December 2026, eight years and a half. EIA's hourly count."
+   },
+   {
+    "text": "13,216",
+    "file": "site/data/conditions/caiso.json",
+    "expr": "[r[5] for r in d['daily'] if r[0] == '2022-09-06'][0]",
+    "raw": 13216.2,
+    "date": "6 September 2022",
+    "date_expr": "[r[0] for r in d['daily'] if r[1] == max(q[1] for q in d['daily'] if q[1] is not None)][0]",
+    "how": "The most megawatts out in any hour of that day, column out_max. California's report counts plants out of service and plants running below their full power."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see that day hour by hour."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser title",
+   "today": "Grid conditions",
+   "at": "site/app/conditions/page.tsx:22",
+   "new": "Grid conditions: what strained each US grid",
+   "why": "The menu name, then what it is."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Operator",
+   "at": "site/app/conditions/page.tsx:291",
+   "new": "Grid",
+   "why": "The site's word for it. Its options are Texas (ERCOT), California (CAISO), Central plains (SPP), Midwest to Louisiana (MISO), Mid-Atlantic to Illinois (PJM), New York (NYISO), New England (ISO-NE)."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Side by side with",
+   "at": "site/app/conditions/page.tsx:292",
+   "new": "Compare with",
+   "why": "Shorter, and the same on every page."
+  },
+  {
+   "where": "the menu Compare with",
+   "kind": "menu option",
+   "today": "No second operator",
+   "at": "site/app/conditions/page.tsx:292",
+   "new": "No other grid",
+   "why": "Plainer."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Event",
+   "at": "site/app/conditions/page.tsx:293",
+   "new": "Heat wave, freeze or other event",
+   "why": "Says what is in the list."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "No event",
+   "at": "site/app/conditions/page.tsx:293",
+   "new": "None: the last five weeks",
+   "why": "Says what is drawn instead."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "California's heat wave of September 2022",
+   "why": "The file says 'the September 2022 heat wave, CAISO'. Drop the date in brackets behind each name."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "California's heat wave of August 2020",
+   "why": "Same."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "The Texas freeze of February 2021",
+   "why": "The name it has on the flow map. The file says 'Winter Storm Uri'."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "The Christmas freeze of December 2022",
+   "why": "The file says 'Winter Storm Elliott, six grids'."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "The Texas summer of 2023",
+   "why": "The file says 'the summer 2023 heat, ERCOT'."
+  },
+  {
+   "where": "the menu Heat wave, freeze or other event",
+   "kind": "menu option",
+   "today": "",
+   "at": "",
+   "new": "The cold of January 2025",
+   "why": "Drop 'six grids'. The next two: The eastern heat wave of June 2025; The cold of late January 2026."
+  },
+  {
+   "where": "above the charts",
+   "kind": "box label",
+   "today": "Day",
+   "at": "site/app/conditions/page.tsx:294",
+   "new": "Or any day since July 2018",
+   "why": "How far back it goes."
+  },
+  {
+   "where": "beside the day",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/conditions/page.tsx:295",
+   "new": "Show that day",
+   "why": "Needed for the day only; the menus act by themselves."
+  },
+  {
+   "where": "over the charts",
+   "kind": "heading",
+   "today": "The strips",
+   "at": "site/app/conditions/page.tsx:298",
+   "new": "Hour by hour, then day by day",
+   "why": "'Strips' of what, the reader asked."
+  },
+  {
+   "where": "the figures over the charts",
+   "kind": "row label",
+   "today": "Highest peak demand",
+   "at": "site/app/conditions/page.tsx:94",
+   "new": "Most power used in an hour",
+   "why": "'Highest peak' says it twice."
+  },
+  {
+   "where": "the figures over the charts",
+   "kind": "row label",
+   "today": "Most megawatts out of service in an hour",
+   "at": "site/app/conditions/page.tsx:95",
+   "new": "Most power plants out of service in an hour",
+   "why": "Megawatts of what. The unit follows the figure."
+  },
+  {
+   "where": "the figures over the charts",
+   "kind": "row label",
+   "today": "Most constraint-hours in a day",
+   "at": "site/app/conditions/page.tsx:96",
+   "new": "Most hours of full lines in a day, all lines added up",
+   "why": "'Constraint-hours' is trade."
+  },
+  {
+   "where": "the figures over the charts, Texas",
+   "kind": "row label",
+   "today": "Most hours with the adder above zero, however small, in a day",
+   "at": "site/app/conditions/page.tsx:97",
+   "new": "Most hours in a day with an extra price for scarcity",
+   "why": "'The adder' to what."
+  },
+  {
+   "where": "the first chart",
+   "kind": "chart title",
+   "today": "Demand and the day-ahead forecast, MW",
+   "at": "site/app/conditions/page.tsx:197",
+   "new": "Power used against the forecast of the day before, MW",
+   "why": "Says whose forecast and when. Lines: Power used; Forecast the day before."
+  },
+  {
+   "where": "the second chart",
+   "kind": "chart title",
+   "today": "Out of service, MW",
+   "at": "site/app/conditions/page.tsx:202",
+   "new": "Power plants out of service, MW",
+   "why": "California's add: or cut back."
+  },
+  {
+   "where": "the second chart",
+   "kind": "legend",
+   "today": "Forced",
+   "at": "site/app/conditions/page.tsx:176",
+   "new": "Not planned",
+   "why": "'Forced' is trade. The others: All; Planned."
+  },
+  {
+   "where": "the third chart",
+   "kind": "chart title",
+   "today": "Constraints binding (count) and the largest shadow price (USD/MWh)",
+   "at": "site/app/conditions/page.tsx:207",
+   "new": "Lines at their limit, and what the tightest one cost",
+   "why": "Two trade words fewer. Lines: How many; The tightest, USD per megawatt-hour."
+  },
+  {
+   "where": "the fourth chart, Texas",
+   "kind": "chart title",
+   "today": "Online reserve price adder, USD/MWh (hourly mean)",
+   "at": "site/app/conditions/page.tsx:212",
+   "new": "The extra price Texas paid when power was scarce, USD per megawatt-hour",
+   "why": "What an adder is. It ended on 4 December 2025, so 'paid'."
+  },
+  {
+   "where": "the charts by day",
+   "kind": "chart title",
+   "today": "Peak demand and the forecast's peak, MW a day",
+   "at": "site/app/conditions/page.tsx:219",
+   "new": "Each day's busiest hour against its forecast, MW",
+   "why": "Plainer."
+  },
+  {
+   "where": "the charts by day",
+   "kind": "chart title",
+   "today": "Out of service: the day's mean and highest hour, MW",
+   "at": "site/app/conditions/page.tsx:224",
+   "new": "Power plants out of service, each day's average and worst hour, MW",
+   "why": "What is out of service."
+  },
+  {
+   "where": "the charts by day",
+   "kind": "chart title",
+   "today": "Constraint-hours a day",
+   "at": "site/app/conditions/page.tsx:229",
+   "new": "Hours of full lines each day, all lines added up",
+   "why": "Same words as above."
+  },
+  {
+   "where": "the charts by day, Texas",
+   "kind": "chart title",
+   "today": "Hours the adder was above zero, however small, a day",
+   "at": "site/app/conditions/page.tsx:234",
+   "new": "Hours each day with an extra price for scarcity",
+   "why": "Same words as above."
+  },
+  {
+   "where": "under the charts",
+   "kind": "heading",
+   "today": "Rows of alerts and notices listed",
+   "at": "site/app/conditions/page.tsx:244",
+   "new": "What the operator told the public, {date} to {date}",
+   "why": "The count goes in the line under it."
+  },
+  {
+   "where": "the table of warnings",
+   "kind": "column head",
+   "today": "Kind, as the operator words it",
+   "at": "site/app/conditions/page.tsx:247",
+   "new": "In the operator's words",
+   "why": "Shorter. The others: Day; From; To."
+  },
+  {
+   "where": "under the charts",
+   "kind": "heading",
+   "today": "What is held for each grid",
+   "at": "site/app/conditions/page.tsx:304",
+   "new": "What we can show for each grid",
+   "why": "Its columns: Power used and forecast; Plants out of service; Lines at their limit; Extra price for scarcity; Public warnings."
+  },
+  {
+   "where": "under the title",
+   "kind": "hint",
+   "today": "What it does not say",
+   "at": "site/app/conditions/page.tsx:282",
+   "new": "What it cannot tell you",
+   "why": "Plainer."
+  }
+ ],
+ "terms": [
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/homes.py over site/data/states/us.json"
+  },
+  {
+   "term": "out of service",
+   "means": "power plants that cannot run, for repairs or after a breakdown"
+  },
+  {
+   "term": "line at its limit",
+   "means": "a line or transformer carrying all the power it safely can"
+  },
+  {
+   "term": "what the tightest one cost",
+   "means": "how much cheaper the region's power would be with one more megawatt of room"
+  },
+  {
+   "term": "extra price for scarcity",
+   "means": "what Texas added to its price when standby power ran low"
+  },
+  {
+   "term": "reserves",
+   "means": "standby power a grid operator pays for to keep the grid steady"
+  },
+  {
+   "term": "Flex Alert",
+   "means": "a call from California's grid operator to use less power for some hours"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "under the title",
+   "today": "The page shows what the operators and EIA published. It makes no estimate of its own and gives no advice.",
+   "at": "site/app/conditions/page.tsx:282",
+   "new": "It shows what the grid operators and the federal energy statistics office published. It does not say how much spare power was left: no operator whose terms we can meet publishes that over time.",
+   "why": "The one thing a reader looks for and cannot find."
+  },
+  {
+   "when": "over the charts, which days are shown",
+   "today": "Day by day (no hourly figures are kept for this window: they are kept for the newest days and the nine events).",
+   "at": "site/app/conditions/page.tsx:192",
+   "new": "{date} to {date}, by the clock of {place}. Hours are shown for the last five weeks and for the events in the menu; other days have one figure each.",
+   "why": "One line in place of three clocks."
+  },
+  {
+   "when": "the last days have a forecast and no demand yet",
+   "today": "EIA's demand is held to; the days after it carry the forecast only.",
+   "at": "site/app/conditions/page.tsx:158",
+   "new": "Power used runs to {date}. The days after it have only a forecast so far.",
+   "why": "Shorter."
+  },
+  {
+   "when": "the days chosen have no figure, though others do",
+   "today": "no figure held from",
+   "at": "site/app/conditions/page.tsx:86",
+   "new": "We have no figure from {date} to {date}. The last one is of {date}: pick that day, or an event from the menu.",
+   "why": "What to do next."
+  },
+  {
+   "when": "Texas's extra price for scarcity, after it ended",
+   "today": "The adder ended because ERCOT changed how it prices scarcity, not because scarcity ended",
+   "at": "site/app/conditions/page.tsx:80",
+   "new": "Texas stopped adding this price on 4 December 2025, when it changed how scarcity enters the price of power. Scarcity itself did not end. Pick a day before then to see it.",
+   "why": "Kept, without the market's own words."
+  },
+  {
+   "when": "on the lines at their limit",
+   "today": "The count is of (constraint, contingency) pairs as the operator lists them",
+   "at": "site/app/conditions/page.tsx:45",
+   "new": "A line can be listed more than once in an hour, once for each breakdown the operator plans for. So the count can be higher than the number of lines.",
+   "why": "'Contingency' explained."
+  },
+  {
+   "when": "on California's plants out of service",
+   "today": "CAISO's figure is every curtailment its report lists, planned and forced",
+   "at": "site/app/conditions/page.tsx:49",
+   "new": "California counts plants out of service and plants running below full power, because of heat, fuel or a full line. The central plains count only plants out of service. The two do not compare.",
+   "why": "Says at once what a comparison would get wrong."
+  },
+  {
+   "when": "on Texas's extra price",
+   "today": "An hour counts when the adder's hourly mean is above zero, however small",
+   "at": "site/app/conditions/page.tsx:102",
+   "new": "An hour counts whatever the size of the extra price. More than half of those hours came to less than 5 cents a megawatt-hour, and show as zero on the chart.",
+   "why": "Kept, shorter."
+  },
+  {
+   "when": "above the table of warnings",
+   "today": "Each row is one notice, region and day it covers, as the operator lists it",
+   "at": "site/app/conditions/page.tsx:37",
+   "new": "A warning that covers three days stands on three rows, and one issued again is listed again. Texas's rows include the notices that end a warning.",
+   "why": "Kept in substance."
+  },
+  {
+   "when": "no warning in the days chosen",
+   "today": "None held in this window",
+   "at": "site/app/conditions/page.tsx:250",
+   "new": "No warning listed from {date} to {date}. The operator's list, as we last read it, ends on {date}.",
+   "why": "A later warning may exist; the date says so."
+  },
+  {
+   "when": "a chart we cannot draw, no open source",
+   "today": "Out of service: source needed",
+   "at": "site/app/conditions/page.tsx:50",
+   "new": "We have no figure for Texas's {what}: its operator publishes it only where automated reading is not allowed.",
+   "why": "The reason in the line, since a phone has no hover."
+  },
+  {
+   "when": "a chart we cannot draw, the operator's permission is needed",
+   "today": "is drawn blank with the reason on hover",
+   "at": "site/app/conditions/page.tsx:282",
+   "new": "We need a license: this operator's written permission is needed before its {what} can be shown.",
+   "why": "One line for the grids of New York, New England and the Mid-Atlantic, not four."
+  },
+  {
+   "when": "a chart we cannot draw, the Midwest",
+   "today": "is drawn blank with the reason on hover",
+   "at": "site/app/conditions/page.tsx:282",
+   "new": "Not shown while we review MISO's terms.",
+   "why": "The settled words."
+  },
+  {
+   "when": "a chart that does not exist for a grid",
+   "today": "Scarcity adder",
+   "at": "site/app/conditions/page.tsx:50",
+   "new": "{place} publishes no extra price for scarcity.",
+   "why": "California and the central plains."
+  },
+  {
+   "when": "at the foot, on downloads",
+   "today": "this page's five tables are not offered one by one yet.",
+   "at": "site/app/conditions/page.tsx:34",
+   "new": "The figures behind each chart are in one file per grid, by day since July 2018. The hourly tables they come from cannot be downloaded yet.",
+   "why": "What can be had, then what cannot."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Operator",
+   "means_here": "a grid",
+   "at": "site/app/conditions/page.tsx:291",
+   "quote": "Operator"
+  },
+  {
+   "word": "Grid",
+   "means_here": "a grid operator's area",
+   "at": "site/app/conditions/page.tsx:305",
+   "quote": "Grid"
+  },
+  {
+   "word": "demand",
+   "means_here": "power used, the average of an hour",
+   "at": "site/app/conditions/page.tsx:174",
+   "quote": "Demand"
+  },
+  {
+   "word": "peak demand",
+   "means_here": "the highest hour of each day, not of a season or a year",
+   "at": "site/app/conditions/page.tsx:178",
+   "quote": "Peak demand"
+  },
+  {
+   "word": "Out of service",
+   "means_here": "in California, also plants running below full power",
+   "at": "site/app/conditions/page.tsx:50",
+   "quote": "Out of service"
+  },
+  {
+   "word": "alerts",
+   "means_here": "any notice to the public, those that end a warning too",
+   "at": "site/app/conditions/page.tsx:50",
+   "quote": "Alerts"
+  },
+  {
+   "word": "constraint",
+   "means_here": "a line at its limit, once for each breakdown planned for",
+   "at": "site/app/conditions/page.tsx:50",
+   "quote": "Constraints binding"
+  },
+  {
+   "word": "adder",
+   "means_here": "Texas's extra price for scarcity",
+   "at": "site/app/conditions/page.tsx:97",
+   "quote": "Most hours with the adder above zero"
+  },
+  {
+   "word": "strip",
+   "means_here": "a chart",
+   "at": "site/app/conditions/page.tsx:298",
+   "quote": "The strips"
+  },
+  {
+   "word": "tight",
+   "means_here": "little power to spare; the page has no figure for it",
+   "at": "site/app/conditions/page.tsx:281",
+   "quote": "Is the grid tight"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Today it asks whether the grid is tight in six trade words and answers with a table of what is missing. The heat wave of 2022 is the picture everybody understands."
+ },
+ "doubts": [
+  "The title says 'what strained', not 'how close to running short': the page has no figure for the spare power left, the one thing that would answer the visitor's question outright.",
+  "On another grid than California the line loses its second half: On {date} {place} used {peak} MW, its most in {years} years of records, against {forecast} MW forecast the day before. California's own count of that day is somewhat higher than EIA's.",
+  "The names of the events and the reasons for a blank chart are written by the data machine into site/data/conditions: the words above have to go in there, or be swapped in the page.",
+  "The table 'What we can show for each grid' is mostly empty for five of the seven. It should close behind a fold at the foot."
+ ]
+}

@@ -241,12 +241,12 @@
    "means": "one price for Texas: the average of its main trading areas"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   }
  ],
  "messages": [
@@ -289,21 +289,21 @@
    "when": "you have asked all of a day's questions",
    "today": "You have reached today's limit of {n} questions. It starts again at midnight UTC. Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:65",
-   "new": "That was your last question for today: one visitor can ask {limit} a day. The count starts again at midnight UTC, which is afternoon or evening in the United States.",
+   "new": "That was your last question for today: one visitor can ask {limit} a day. You can ask again in {hours} hours.",
    "why": "One message for both boxes; written in ask.json."
   },
   {
    "when": "all visitors together have used up the day's questions",
    "today": "This tool has reached its spending limit for today, so it is not answering questions until tomorrow (UTC). Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:63",
-   "new": "Ask has answered all the questions it can afford today. Each one costs us money. It opens again at midnight UTC, this afternoon or evening in the United States. Until then, the findings under Research are already worked out.",
+   "new": "The question box has reached its limit for today, for all visitors together. It opens again in {hours} hours. Until then you can read our findings under Research.",
    "why": "One message for both boxes; written in ask.json."
   },
   {
    "when": "we do not have the figure you asked for",
    "today": "Not in the warehouse",
    "at": "site/components/ask/AskPanel.tsx:52",
-   "new": "Not in ERW",
+   "new": "We have no figure for this",
    "why": "The settled words."
   },
   {
@@ -359,7 +359,7 @@
    "when": "one line of an answer's table is empty",
    "today": "not held",
    "at": "site/components/ask/AskPanel.tsx:100",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The settled words. If the publisher left it blank, 'not published'."
   }
  ],

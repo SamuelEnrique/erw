@@ -1,0 +1,157 @@
+{
+ "page": "/demos/network",
+ "name": "Film: the grid network",
+ "code": [
+  "site/app/demos/[id]/page.tsx",
+  "site/app/demos/DemoVideo.tsx",
+  "site/app/demos/Film.tsx",
+  "site/lib/demos.ts"
+ ],
+ "data": [
+  "docs/reviews/demos-2026-11-29.md",
+  "site/data/demos/recorded.json",
+  "site/data/demos/network.mp4"
+ ],
+ "question": "Where does electricity travel, and what happens in a storm?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "The power grid as a network",
+  "at": "site/lib/demos.ts:11",
+  "new": "Who sends electricity to whom, in ten seconds"
+ },
+ "line": {
+  "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
+  "at": "site/lib/demos.ts:11",
+  "new": "California as evening comes, then Texas in the great winter storm: on the morning of 15 February 2021 wholesale power there cost USD 8,910 per megawatt-hour, and almost none came from its neighbors.",
+  "template": "California as evening comes, then Texas in the great winter storm: on the morning of {date} wholesale power there cost USD {price} per megawatt-hour, and almost none came from its neighbors.",
+  "figures": [
+   {
+    "text": "8,910",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "float(re.search(r'USD ([\\d,.]+) at 08:00, real time', d).group(1).replace(',', ''))",
+    "raw": 8910.05,
+    "date": "15 February 2021",
+    "date_expr": "re.search(r'at 08:00, real time \\| (15 February 2021)', d).group(1)",
+    "how": "The price the film shows for the hour from 08:00 in Texas (the average of the main trading areas, real time, ERCOT). 'Almost none': the film's panel shows 814 MW coming in, 1.63 percent of demand, all from the Southwest Power Pool. Row C1003-72 of the numbers review of 25 December 2026 finds every figure of the film right but California's imports, so no figure of those is used."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Watch California as evening comes: beside the map, the list shows which neighbors send it electricity."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "The power grid as a network",
+   "at": "site/lib/demos.ts:11",
+   "new": "Who sends electricity to whom, in ten seconds",
+   "why": "The film has the page's own title, so the tab should too."
+  },
+  {
+   "where": "under the film",
+   "kind": "caption",
+   "today": "Recorded from the page on {date}; its figures are that day's.",
+   "at": "site/app/demos/DemoVideo.tsx:17",
+   "new": "A film of the page on {30 November 2026}, with that day's figures",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+  },
+  {
+   "where": "read aloud in place of the film",
+   "kind": "label",
+   "today": "{title}: a ten-second recording of the page, no sound",
+   "at": "site/app/demos/Film.tsx:14",
+   "new": "{title}: a ten-second film, without sound",
+   "why": "Kept, a word shorter."
+  },
+  {
+   "where": "under the film, once the tool is open to visitors",
+   "kind": "button",
+   "today": "Open the tool",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "Watch any hour for yourself",
+   "why": "Says what one can do there. Today a visitor is given no way on."
+  },
+  {
+   "where": "under the film",
+   "kind": "link",
+   "today": "All three demos",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "The other two films",
+   "why": "'Demos' of what, a stranger asked."
+  }
+ ],
+ "terms": [
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, right under the film",
+   "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
+   "at": "site/lib/demos.ts:11",
+   "new": "California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more: 6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand.",
+   "why": "The numbers review of 25 December 2026 (row C1003-72) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+  },
+  {
+   "when": "the film does not start by itself, as on a phone that saves data",
+   "today": "",
+   "at": "",
+   "new": "Tap the picture to start the film.",
+   "why": "Today the browser's own buttons appear and nothing is said."
+  },
+  {
+   "when": "the film has not been made",
+   "today": "Not recorded yet.",
+   "at": "site/app/demos/DemoVideo.tsx:9",
+   "new": "This film is not ready yet.",
+   "why": "Kept, in a sentence."
+  }
+ ],
+ "uses": [
+  {
+   "word": "network",
+   "means_here": "the grids of the country drawn as points, with a line where power crosses",
+   "at": "site/lib/demos.ts:11",
+   "quote": "The power grid as a network"
+  },
+  {
+   "word": "Uri",
+   "means_here": "the winter storm of February 2021 in Texas",
+   "at": "site/lib/demos.ts:11",
+   "quote": "Texas during Uri in three dimensions"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Open to everyone today. A stranger wrote 'I learn nothing I could repeat to a colleague'; the price of that morning can be repeated, and the line under the film puts California's figures right."
+ },
+ "doubts": [
+  "Row C1003-72 of the numbers review (25 December 2026): the film shows California taking in 6,337 MW and 6,740 MW (28.52 percent of demand); by its own grid operator's report it was 6,931 and 7,434 (31.46 percent). The line under the film is needed until it is recorded again.",
+  "The film has no key to its colors or its lines. One short sentence could say it if a person who has seen it confirms: 'The brighter a line, the more power crosses it.' I did not write it as fact.",
+  "The tool this film shows moved to a tab of the grid page (/grid?view=network); the link's address in site/lib/demos.ts is still /network."
+ ]
+}

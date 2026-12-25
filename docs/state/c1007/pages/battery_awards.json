@@ -1,0 +1,779 @@
+{
+ "page": "/cost-of-power/battery/awards",
+ "name": "What Texas's batteries were awarded",
+ "code": [
+  "site/app/cost-of-power/battery/awards/page.tsx",
+  "site/app/cost-of-power/battery/awards/Offers.tsx",
+  "site/app/cost-of-power/battery/awards/RealTime.tsx",
+  "site/app/cost-of-power/battery/awards/Decisions.tsx",
+  "site/lib/storageawards.ts",
+  "site/lib/storagerealtime.ts"
+ ],
+ "data": [
+  "docs/methods/ercot_storage_realtime.md",
+  "docs/methods/battery_awards.md",
+  "site/data/battery_awards_beside.json"
+ ],
+ "question": "How much do real batteries in Texas take in, beside what they could have?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "What Texas's batteries were awarded day-ahead",
+  "at": "site/app/cost-of-power/battery/awards/page.tsx:156",
+  "new": "What real batteries in Texas took in"
+ },
+ "line": {
+  "today": "What this is not. These are day-ahead awards only: no real-time settlement, no deployment energy, no contracts. So this is a floor on market revenue and not what any battery earned. It is what ERCOT's storage resources were awarded in the day-ahead market, each award at the price ERCOT printed beside it, 60 days after the day.",
+  "at": "site/app/cost-of-power/battery/awards/page.tsx:158",
+  "new": "Every hundred megawatts of batteries in Texas took in about USD 717,000 from the market in the six months to July 2026, little more than a third of what perfect timing would have brought.",
+  "template": "Every hundred megawatts of batteries in Texas took in about USD {taken_in} from the market in the {months} months to {month}, {share} of what perfect timing would have brought.",
+  "figures": [
+   {
+    "text": "717,000",
+    "file": "docs/methods/ercot_storage_realtime.md",
+    "expr": "float(re.search(r'the two together USD (\\d+\\.\\d+)', d).group(1)) * 1000 * 100",
+    "raw": 717000,
+    "date": "July 2026",
+    "date_expr": "re.search(r'six months held whole \\(February to (\\w+ \\d{4})\\)', d).group(1)",
+    "how": "The page has no file of its own: it reads the database. Its method note records the same sentence the page prints in its last part: over February to July 2026, for each kilowatt of all Texas's batteries, USD 4.17 sold a day ahead and USD 3.00 more in real time, USD 7.17 together. That is USD 717,000 for a hundred megawatts. A 2-hour battery that sold with every day-ahead price known would have made USD 18.81 in the same months, so the real batteries took in 38 percent of it. The real-time part is counted at the Texas average price, because the price at each battery's own spot is not public for those days: hence 'about'. Contracts are in no public file: hence 'from the market'."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Point at a month in the chart to see how much came from electricity and how much from standing by."
+ },
+ "controls": [
+  {
+   "where": "left column, the box of explanations",
+   "kind": "title",
+   "today": "What is counted",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:163",
+   "new": "What these figures count",
+   "why": "On a phone this box pushes the answer off the first screen: it should close, or stand at the foot."
+  },
+  {
+   "where": "under that title, the way to the battery page",
+   "kind": "link",
+   "today": "The model of what one battery could make from these markets is on",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:163",
+   "new": "See what a battery could have earned with every price known",
+   "why": "'This page changes nothing there' answers a question nobody asked."
+  },
+  {
+   "where": "the chart's title",
+   "kind": "title",
+   "today": "Day-ahead awards by month, USD per kW",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:199",
+   "new": "Sold a day ahead, month by month, USD per kilowatt",
+   "why": "An award is megawatts; dollars are paid for them."
+  },
+  {
+   "where": "the chart's three colors",
+   "kind": "legend",
+   "today": "Energy, net of charging",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:200",
+   "new": "Electricity, less the cost of charging; Reserves; Some days missing",
+   "why": "The words of the battery page."
+  },
+  {
+   "where": "the hover on a bar",
+   "kind": "hint",
+   "today": "USD per kW awarded day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:115",
+   "new": "{month}: electricity {a}, reserves {b}, USD per kilowatt",
+   "why": "With days missing: '({n} of {m} days)'."
+  },
+  {
+   "where": "the first table's title",
+   "kind": "title",
+   "today": "By month",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:205",
+   "new": "Each month, beside perfect timing",
+   "why": "The table's point is the comparison in its last two columns."
+  },
+  {
+   "where": "both tables, a column",
+   "kind": "column",
+   "today": "Days held",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
+   "new": "Days we have",
+   "why": ""
+  },
+  {
+   "where": "the first table, a column",
+   "kind": "column",
+   "today": "Resources",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
+   "new": "Batteries",
+   "why": "'Resource' is the grid operator's word."
+  },
+  {
+   "where": "both tables, a column",
+   "kind": "column",
+   "today": "Energy, USD per kW",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
+   "new": "Electricity, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "both tables, a column",
+   "kind": "column",
+   "today": "Ancillary services, USD per kW",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
+   "new": "Reserves, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "both tables, a column",
+   "kind": "column",
+   "today": "Total awarded, USD per kW",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
+   "new": "Total sold a day ahead, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "both tables, the column of our calculation for a 2-hour battery",
+   "kind": "column",
+   "today": "2-hour battery, day-ahead schedule, USD per kW",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:209",
+   "new": "Perfect timing, 2-hour battery, USD per kW",
+   "why": "'The model's' leaves a noun hanging. The term is explained."
+  },
+  {
+   "where": "both tables, the column of our calculation for a 4-hour battery",
+   "kind": "column",
+   "today": "The model's, 4-hour",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:210",
+   "new": "Perfect timing, 4-hour battery, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the hover on that column",
+   "kind": "hint",
+   "today": "A 4-hour battery holds about twice the energy per MW of ERCOT's fleet: 1.83 hours at the end of 2025",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:211",
+   "new": "Texas's batteries last under two hours on average, so compare them with the 2-hour one",
+   "why": "The figure and its source (1.83 hours, the state's market monitor, June 2026) stay in the method note."
+  },
+  {
+   "where": "the second table's title",
+   "kind": "title",
+   "today": "By year",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:231",
+   "new": "Each year, beside perfect timing",
+   "why": ""
+  },
+  {
+   "where": "the second table, a column",
+   "kind": "column",
+   "today": "Months held whole",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:234",
+   "new": "Months with no day missing",
+   "why": ""
+  },
+  {
+   "where": "the second table, a column",
+   "kind": "column",
+   "today": "Awarded over them",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:235",
+   "new": "Sold a day ahead in those months, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the second table, a column",
+   "kind": "column",
+   "today": "Awards as a share of the model's",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:237",
+   "new": "Share of what perfect timing would have brought",
+   "why": ""
+  },
+  {
+   "where": "the third part's title",
+   "kind": "title",
+   "today": "Why the two differ",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:254",
+   "new": "Why real batteries take in less than perfect timing would",
+   "why": "Which two?"
+  },
+  {
+   "where": "the fourth part's title",
+   "kind": "title",
+   "today": "Where the gap comes from: what was offered day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:15",
+   "new": "What was never offered, and what nobody bought",
+   "why": ""
+  },
+  {
+   "where": "the table of the three parts, its columns",
+   "kind": "column",
+   "today": "Share of the gap",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:61",
+   "new": "Part of the gap; USD per kW; Share of the gap",
+   "why": ""
+  },
+  {
+   "where": "the table of the three parts, row 1",
+   "kind": "row",
+   "today": "Capacity never offered day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:63",
+   "new": "Never offered for sale the day before",
+   "why": ""
+  },
+  {
+   "where": "the table of the three parts, row 2",
+   "kind": "row",
+   "today": "Offered day-ahead and not awarded",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:64",
+   "new": "Offered, but not bought",
+   "why": ""
+  },
+  {
+   "where": "the table of the three parts, row 3",
+   "kind": "row",
+   "today": "Price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:65",
+   "new": "Sold at a better or a worse price",
+   "why": "The part can be below zero, when the real batteries sold at better prices."
+  },
+  {
+   "where": "the table of the three parts, the last row",
+   "kind": "row",
+   "today": "The gap: the model's figure less the awards",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:66",
+   "new": "The whole gap",
+   "why": ""
+  },
+  {
+   "where": "a title inside the fourth part",
+   "kind": "title",
+   "today": "Energy: what the curves offered to sell, and at what price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:79",
+   "new": "Electricity: how much was offered, and at what price",
+   "why": ""
+  },
+  {
+   "where": "the table of electricity offered, its columns",
+   "kind": "column",
+   "today": "Offered to sell",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:88",
+   "new": "Offered; Megawatt-hours a day for each megawatt; Share of all offered",
+   "why": ""
+  },
+  {
+   "where": "the table of electricity offered, a row for each price",
+   "kind": "row",
+   "today": "at any price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:90",
+   "new": "at any price; at USD {price} per megawatt-hour or less; at the price of that hour",
+   "why": ""
+  },
+  {
+   "where": "the table of electricity offered, the last two rows",
+   "kind": "row",
+   "today": "Awarded: sold day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:92",
+   "new": "Sold; Perfect timing would have sold",
+   "why": ""
+  },
+  {
+   "where": "a title inside the fourth part",
+   "kind": "title",
+   "today": "Ancillary services: offered, awarded, and the unawarded at the clearing price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:98",
+   "new": "Reserves: how much was offered, and how much was bought",
+   "why": ""
+  },
+  {
+   "where": "the table of reserves, columns 1 to 4",
+   "kind": "column",
+   "today": "Offered at or below the clearing price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:102",
+   "new": "Reserve; Offered; Offered at the price paid or less; Bought",
+   "why": "Each a share of what the batteries could deliver, which the small line says today as 'share of limit-hours'."
+  },
+  {
+   "where": "the small line under those columns",
+   "kind": "hint",
+   "today": "share of limit-hours",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:101",
+   "new": "percent of all the batteries could deliver",
+   "why": ""
+  },
+  {
+   "where": "the table of reserves, column 5",
+   "kind": "column",
+   "today": "Awarded, share of offered",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:104",
+   "new": "Bought, as a share of what was offered",
+   "why": ""
+  },
+  {
+   "where": "the table of reserves, columns 6 to 8",
+   "kind": "column",
+   "today": "Awards",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:105",
+   "new": "Paid, USD per kW; Perfect timing, USD per kW; Gap, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the table of reserves, column 9",
+   "kind": "column",
+   "today": "Offered and unawarded, at the clearing price",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:108",
+   "new": "Offered and not bought, at the price paid, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the table of reserves, the last row",
+   "kind": "row",
+   "today": "The five together",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:115",
+   "new": "All five reserves",
+   "why": ""
+  },
+  {
+   "where": "a title at the foot of the fourth part",
+   "kind": "title",
+   "today": "What the offers still cannot show",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:143",
+   "new": "What the offers do not tell",
+   "why": ""
+  },
+  {
+   "where": "the last part's title",
+   "kind": "title",
+   "today": "The real-time side: what the fleet did after the day-ahead market closed",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:17",
+   "new": "With real-time sales added",
+   "why": "The page's answer stands here, at the very end. It should open the page."
+  },
+  {
+   "where": "the table of real-time sales, a column",
+   "kind": "column",
+   "today": "Day-ahead awards",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:86",
+   "new": "Sold a day ahead, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the table of real-time sales, a column",
+   "kind": "column",
+   "today": "Real-time deviations",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:87",
+   "new": "More or less in real time, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the table of real-time sales, a column",
+   "kind": "column",
+   "today": "The two together",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:88",
+   "new": "Both together, USD per kW",
+   "why": ""
+  },
+  {
+   "where": "the table of real-time sales, the last column",
+   "kind": "column",
+   "today": "The two together as a share of the model's",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:90",
+   "new": "Share of what perfect timing would have brought",
+   "why": ""
+  },
+  {
+   "where": "a title inside the last part",
+   "kind": "title",
+   "today": "How much of what the fleet did was sold day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:118",
+   "new": "How much of their electricity was sold a day ahead",
+   "why": ""
+  },
+  {
+   "where": "the table of electricity, its columns",
+   "kind": "column",
+   "today": "Discharged in real time, MWh",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:127",
+   "new": "Given back to the grid, MWh; Sold a day ahead, MWh; Share",
+   "why": "'Discharged' is explained once in the terms."
+  },
+  {
+   "where": "the table of electricity, the other columns",
+   "kind": "column",
+   "today": "Charged in real time, MWh",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:127",
+   "new": "Used to charge, MWh; Bought a day ahead, MWh",
+   "why": ""
+  },
+  {
+   "where": "the table of electricity, the last column",
+   "kind": "column",
+   "today": "Node less hub, day-ahead",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:128",
+   "new": "Price at the batteries' own spots less the Texas average, USD per MWh",
+   "why": "Two figures in one cell, sold and bought: two columns would be clearer."
+  },
+  {
+   "where": "a title inside the last part",
+   "kind": "title",
+   "today": "Real-time ancillary awards: held, and not valued",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:152",
+   "new": "Reserves bought in real time, in megawatts only",
+   "why": ""
+  },
+  {
+   "where": "the table of real-time reserves, its columns",
+   "kind": "column",
+   "today": "Awarded in real time",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:154",
+   "new": "Reserve; Bought in real time; Bought a day ahead; Difference",
+   "why": ""
+  },
+  {
+   "where": "a title inside the last part",
+   "kind": "title",
+   "today": "What the hub price misses:",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:164",
+   "new": "How prices at the batteries' own spots differ",
+   "why": ""
+  },
+  {
+   "where": "the box at the foot, its title",
+   "kind": "title",
+   "today": "Two points side by side",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:193",
+   "new": "Compare two places where batteries stand",
+   "why": ""
+  },
+  {
+   "where": "the hover on that title",
+   "kind": "hint",
+   "today": "its four dearest hours a day of real-time prices less its four cheapest, averaged",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:194",
+   "new": "Each day's four most expensive hours less its four cheapest, averaged over {days} days",
+   "why": ""
+  },
+  {
+   "where": "the box at the foot, two menus",
+   "kind": "menu",
+   "today": "Point",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:200",
+   "new": "Place A; Place B",
+   "why": ""
+  },
+  {
+   "where": "the first line of both menus",
+   "kind": "option",
+   "today": "Choose a point",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:202",
+   "new": "Choose a place, by the grid operator's code",
+   "why": "The list holds codes such as ABINDUST_RN; we have no plain names for them."
+  },
+  {
+   "where": "the box at the foot, the button. It must be pressed",
+   "kind": "button",
+   "today": "Compare",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:207",
+   "new": "Compare A and B",
+   "why": ""
+  },
+  {
+   "where": "the box at the foot, before a place is chosen",
+   "kind": "empty",
+   "today": "No point chosen",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:216",
+   "new": "Choose a place above",
+   "why": ""
+  },
+  {
+   "where": "the box at the foot, under each figure",
+   "kind": "result",
+   "today": "widest first",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:215",
+   "new": "{place} of {all}, widest gap first; Texas average: USD {average}",
+   "why": ""
+  }
+ ],
+ "terms": [
+  {
+   "term": "perfect timing",
+   "means": "one battery that knew every day-ahead price and sold in each hour that paid"
+  },
+  {
+   "term": "sold a day ahead",
+   "means": "promised to the grid operator the day before, at that day's set price"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "reserves",
+   "means": "standby power a grid operator pays for to keep the grid steady"
+  },
+  {
+   "term": "award",
+   "means": "the amount a grid operator agreed to buy from a battery or plant"
+  },
+  {
+   "term": "battery hours",
+   "means": "how many hours a full battery lasts at full power"
+  },
+  {
+   "term": "charging",
+   "means": "taking in energy to store it, from the grid or a plant beside it"
+  },
+  {
+   "term": "discharging",
+   "means": "giving stored energy back to the grid"
+  },
+  {
+   "term": "kilowatt (kW)",
+   "means": "one thousand watts of power; a US home uses 1.2 on average",
+   "how": "docs/state/c1007/terms.csv"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "how": "docs/state/c1007/terms.csv"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks",
+   "how": "docs/state/c1007/terms.csv"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the answer in one sentence, first on the page. Today it stands in the last part",
+   "today": "the months held whole, the fleet's day-ahead awards come to USD",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:75",
+   "new": "From {first} to {last}, Texas's batteries took in USD {total} per kilowatt: USD {a} sold a day ahead and USD {b} more in real time, at the Texas average price. Perfect timing would have brought USD {c}.",
+   "why": "When real time took money away: 'less USD {b} in real time'."
+  },
+  {
+   "when": "the sentence over the chart",
+   "today": "their day-ahead awards came to USD",
+   "at": "site/lib/storageawards.ts:173",
+   "new": "In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, after paying to charge, and USD {b} of reserves.",
+   "why": "Real-time sales are not in it, so it may not stand alone at the top."
+  },
+  {
+   "when": "under the chart",
+   "today": "Day-ahead awards only, per kW of the fleet's MW: a floor on market revenue, with no real-time settlement, no deployment energy and no contracts in it.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:201",
+   "new": "Only what was sold the day before. Sales in real time stand further down. Contracts are private, so no figure here has them. A striped bar lacks some days of its month.",
+   "why": ""
+  },
+  {
+   "when": "in the box of explanations, on the batteries counted",
+   "today": "Every Energy Storage Resource in ERCOT's file for the month, one that was out or testing included.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:165",
+   "new": "Batteries: every one on the list that ERCOT, the Texas grid operator, published for the month, also those out of service or being tested.",
+   "why": ""
+  },
+  {
+   "when": "in the box of explanations, on size",
+   "today": "The sum of each resource's highest limit (its High Sustained Limit) in the month.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:166",
+   "new": "Megawatts: the most each battery could deliver in the month, added up.",
+   "why": ""
+  },
+  {
+   "when": "the hover on size: the storage page has another count",
+   "today": "The storage page (its build-out tab) counts this fleet another way: the EIA's monthly inventory (Form EIA-860M) of batteries",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:169",
+   "new": "The storage page shows {eia} megawatts for {month}, this page {ercot}. That one is EIA's list of batteries their owners say are running; this one is the grid operator's, with batteries still being tested.",
+   "why": "EIA is explained in the terms of the storage page."
+  },
+  {
+   "when": "in the box of explanations, on electricity",
+   "today": "Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:180",
+   "new": "Electricity: what each battery sold a day ahead, at the price of its own spot on the grid, less what it paid to charge.",
+   "why": ""
+  },
+  {
+   "when": "in the box of explanations, on reserves",
+   "today": "Each award times that service's clearing price for capacity.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:181",
+   "new": "Reserves: the megawatts the grid operator bought to stand by, at the price of that hour.",
+   "why": ""
+  },
+  {
+   "when": "in the box of explanations, on the figure per kilowatt",
+   "today": "The month's sum over the fleet's MW. A resource with no award adds nothing to the sum and is still counted in the MW.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:182",
+   "new": "Per kilowatt: the month's total divided by the size of all the batteries, those that sold nothing included.",
+   "why": ""
+  },
+  {
+   "when": "in the box of explanations, on missing days",
+   "today": "Nothing is filled for a day that is not held. A month whose days are not all held is marked partial and is the held days' sum only.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:183",
+   "new": "Missing days: none is filled in. A month that lacks some shows only the days we have, and says so.",
+   "why": ""
+  },
+  {
+   "when": "why real batteries take in less, the first sentence",
+   "today": "The model's figure is one 2-hour battery scheduled without error against the day-ahead prices of the hub average, every hour of every day, with every offer cleared.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:256",
+   "new": "Perfect timing is one 2-hour battery at the Texas average price that never picks a wrong hour and finds a buyer every time. The real figure is all batteries together, some of them out of service.",
+   "why": ""
+  },
+  {
+   "when": "why real batteries take in less, the second sentence",
+   "today": "a storage resource held a day-ahead energy award in",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:259",
+   "new": "A battery had electricity sold a day ahead in only {share} percent of its hours. In {month}, {n} of {all} batteries sold anything at all the day before.",
+   "why": ""
+  },
+  {
+   "when": "why real batteries take in less, the last sentence",
+   "today": "So the distance between the two columns is not a measure of the model's error. The real-time side would have to be added before the two could be compared.",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:265",
+   "new": "So a fair comparison must add what batteries sold in real time. The last part of the page does.",
+   "why": ""
+  },
+  {
+   "when": "the gap and its three parts",
+   "today": "a gap of USD",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:58",
+   "new": "From {first} to {last} perfect timing would have brought USD {a} per kilowatt, and the batteries sold USD {b} a day ahead. The gap of USD {c} has three parts.",
+   "why": ""
+  },
+  {
+   "when": "on the part never offered",
+   "today": "This part is an allocation, not a measurement: it assumes the hours and resources that offered nothing would have made the model's average.",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:71",
+   "new": "In {share} percent of the hours a battery could have sold, nothing was offered; {out} points of that is batteries out of service. The dollars are an estimate: they take each of those hours to be worth the average.",
+   "why": ""
+  },
+  {
+   "when": "on electricity offered at very high prices",
+   "today": "So the energy that was offered and not awarded was offered at a price the day-ahead market did not reach.",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:85",
+   "new": "{share} percent of the electricity offered was priced above USD {price} per megawatt-hour. Most of what found no buyer asked for more than the market paid.",
+   "why": "The most telling fact of this part."
+  },
+  {
+   "when": "under the table of reserves",
+   "today": "Per kW a month that is",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:120",
+   "new": "All five reserves together paid USD {a} per kilowatt a month. Perfect timing would have brought USD {b}, {times} times as much.",
+   "why": ""
+  },
+  {
+   "when": "two cautions on the last column of reserves",
+   "today": "Do not add the last column up. A block can be priced for several services and awarded to one",
+   "at": "site/app/cost-of-power/battery/awards/Offers.tsx:137",
+   "new": "The last column cannot be added up: one megawatt may be offered for several reserves and is counted under each. Nor would all of it have been paid, since more sales would have lowered the price.",
+   "why": ""
+  },
+  {
+   "when": "what real-time figures leave out",
+   "today": "It is still not what any battery earned. Not in these files, and so not in any figure below:",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:38",
+   "new": "Not counted, because no public file has it: private contracts, the price at each battery's own spot in real time, what reserves were paid in real time, and the grid operator's charges.",
+   "why": "The five long paragraphs belong in the method note."
+  },
+  {
+   "when": "which days the real-time part covers",
+   "today": "The disclosure from 6 December on is larger than this pull's download ceiling, so the most recent months that fit were taken and the earlier weeks were not",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:72",
+   "new": "{days} days, from {first} to {last}. The grid operator publishes each day sixty days later. The weeks before {first} are missing: we have not collected those files.",
+   "why": ""
+  },
+  {
+   "when": "how prices at the batteries' own spots differ",
+   "today": "At the storage settlement points the median was USD",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:176",
+   "new": "Over {days} days, the gap between a day's four cheapest and four most expensive hours averaged USD {a} at the Texas average and USD {b} at the median battery: a battery's own spot is worth more to it.",
+   "why": "Turn the last clause round when the median is lower."
+  },
+  {
+   "when": "the database did not answer, in any part",
+   "today": "The table could not be read, so no number is shown:",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:190",
+   "new": "Our database did not answer, so there is nothing to show. Please open the page again in a minute.",
+   "why": "One sentence for the eight that name a table."
+  },
+  {
+   "when": "a figure is missing in a table",
+   "today": "not held",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:123",
+   "new": "we have no figure",
+   "why": "The settled cell."
+  },
+  {
+   "when": "an address asks for a place that is not on the list",
+   "today": "is not one of the",
+   "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:216",
+   "new": "We have no place called \"{asked}\". Choose one from the list above.",
+   "why": ""
+  },
+  {
+   "when": "the source line at the foot",
+   "today": "which ERCOT posts 60 days after each operating day",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:280",
+   "new": "From the reports ERCOT publishes sixty days after each day, battery by battery; the size of the fleet, for comparison, from EIA, the federal energy statistics office.",
+   "why": "Six table names and four report numbers stand here today. The method note has them."
+  }
+ ],
+ "uses": [
+  {
+   "word": "award",
+   "means_here": "megawatts the grid operator bought; the page also calls the dollars 'awards'",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:199",
+   "quote": "Day-ahead awards by month, USD per kW"
+  },
+  {
+   "word": "resource",
+   "means_here": "one battery",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:165",
+   "quote": "Every Energy Storage Resource"
+  },
+  {
+   "word": "the model",
+   "means_here": "our calculation of one battery that knows every day-ahead price",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:205",
+   "quote": "The last two columns are the model's, not ERCOT's"
+  },
+  {
+   "word": "fleet",
+   "means_here": "all batteries on ERCOT's list",
+   "at": "site/app/cost-of-power/battery/awards/page.tsx:165",
+   "quote": "The fleet."
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "It is the only page that says what real batteries take in, and it opens with four things it is not. The new line gives the answer that today stands in the last part, and says at once how far it lies below the figures of the battery page."
+ },
+ "doubts": [
+  "The name in the list, 'What Texas's batteries were awarded', is a specialist's: a stranger reads a prize. It stays, being Samuel's. 'What real batteries took in' would be plainer.",
+  "The line needs one change in code: the page computes this sentence in its last part (RealTime.tsx:75) and must print it at the top. If the real-time table does not answer, the line should fall back to the sale of the newest whole month.",
+  "'Perfect timing' here knows the day-ahead prices only, on a 2-hour battery. The battery page's starting case knows every real-time price, on a 4-hour one. The term says which; the two figures may not be set side by side.",
+  "The figures for reserves compare the same months on both sides (January to August 2026: USD 0.37 against 2.10 per kilowatt a month, site/data/battery_awards_beside.json).",
+  "On a phone the chart ends at April 2026 and the tables lose their money columns, a reader of 22 December wrote: code, not words.",
+  "The fold 'Decisions on this page' is written in shared.json. Its fifteen lines name resources, limits and settlement points."
+ ]
+}

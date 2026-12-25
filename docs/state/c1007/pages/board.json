@@ -25,9 +25,27 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "A barrel of US crude oil cost 48.9 percent more on 22 December 2026 than a year before; natural gas cost less.",
-  "template": "A barrel of US crude oil cost {oil_change} percent {oil_more_or_less} on {oil_date} than a year before; natural gas cost {gas_more_or_less}.",
+  "new": "Wholesale power cost USD 26.61 per megawatt-hour in Southern California on 25 December 2026; a barrel of US crude oil cost USD 86.64 on 22 December 2026, 48.9 percent more than a year before.",
+  "template": "Wholesale power cost USD {power_price} per megawatt-hour in Southern California on {power_date}; a barrel of US crude oil cost USD {oil_price} on {oil_date}, {oil_change} percent {more_or_less} than a year before.",
   "figures": [
+   {
+    "text": "26.61",
+    "file": "site/data/board.json",
+    "expr": "next(r for r in d['rows'] if r['id'] == 'caiso-th-sp15-gen-apnd-da')['last']['v']",
+    "raw": 26.6104,
+    "date": "25 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'caiso-th-sp15-gen-apnd-da')['last']['t']",
+    "how": "The second of the twelve prices at the top: Southern California's day-ahead price, the average of the day's hours, printed there as 26.61. The Texas tile beside it is a day behind (C1003-11), so it does not lead."
+   },
+   {
+    "text": "86.64",
+    "file": "site/data/board.json",
+    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['v']",
+    "raw": 86.64,
+    "date": "22 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['t']",
+    "how": "The page's own WTI crude oil tile: EIA's daily spot price at Cushing, Oklahoma."
+   },
    {
     "text": "48.9",
     "file": "site/data/board.json",
@@ -35,14 +53,14 @@
     "raw": 48.92,
     "date": "22 December 2026",
     "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['t']",
-    "how": "The Year column of the page's own WTI crude oil row, printed there as +48.9%: USD 86.64 a barrel on 22 December 2026 against 58.18 on 22 December 2025, EIA's daily spot price at Cushing, Oklahoma. Natural gas is the Henry Hub row beside it: USD 2.70 against 3.67 on the same two days, so 'less' is the sign of moves.y.ch. The numbers review names neither value (C1003-12 is the gas row's 12-month average, C1003-13 the World Bank's monthly oil)."
+    "how": "The same tile's change over a year, printed as +48.9%: USD 86.64 against 58.18 on 22 December 2025."
    }
   ]
  },
  "first": {
   "today": "Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way.",
   "at": "site/components/board/BoardView.tsx:599",
-  "new": "Pick a price you know, such as gasoline, and press its name: a chart shows how it has moved."
+  "new": "Press US crude oil (WTI): a chart shows how its price has moved, over a week or over every year we have."
  },
  "controls": [
   {
@@ -114,32 +132,32 @@
    "kind": "price name",
    "today": "ERCOT Hub average",
    "at": "site/data/board.json:1",
-   "new": "Texas average (ERCOT)",
-   "why": "The place first, the grid operator second, the code (HB_HUBAVG) in the hover only."
+   "new": "Texas power, average of four hubs (ERCOT)",
+   "why": "Says what is priced and what is averaged; the code (HB_HUBAVG) stays in the hover."
   },
   {
    "where": "the first block, and the power table",
    "kind": "price name",
    "today": "CAISO Southern California (SP15)",
    "at": "site/data/board.json:1",
-   "new": "Southern California (CAISO)",
-   "why": "SP15 is a code. Northern California (NP15) and Central California (ZP26) the same way."
+   "new": "Southern California power (CAISO)",
+   "why": "SP15 is a code. Northern California power and Central California power the same way."
   },
   {
    "where": "the first block, and the power table",
    "kind": "price name",
    "today": "SPP North hub",
    "at": "site/data/board.json:1",
-   "new": "Central plains, north (SPP)",
-   "why": "The settled place name. SPP South hub becomes: Central plains, south (SPP)."
+   "new": "Central plains power, north (SPP)",
+   "why": "The settled place name. SPP South hub becomes: Central plains power, south (SPP)."
   },
   {
    "where": "the first block, sixth tile",
    "kind": "price name",
    "today": "spark spread, indicative",
    "at": "site/data/board.json:1",
-   "new": "Price of Texas power, less the gas to make it",
-   "why": "Says the sum first and the trade name after it."
+   "new": "Price of Texas power, less its fuel at Henry Hub's gas price",
+   "why": "Says which gas: Louisiana's price, not what a Texas plant pays. The trade name, spark spread, comes after it."
   },
   {
    "where": "the first block, ninth tile",
@@ -170,8 +188,8 @@
    "kind": "price name",
    "today": "US Treasury yield, 10-year",
    "at": "site/data/board.json:1",
-   "new": "US government 10-year borrowing rate",
-   "why": "'Yield' needs a word of help here; the term is defined below. 'Constant maturity' moves to the hover."
+   "new": "10-year US Treasury yield",
+   "why": "Kept in substance: it is the name people look for. 'Constant maturity' moves to the hover."
   },
   {
    "where": "the strip under the twelve numbers",
@@ -330,24 +348,32 @@
    "kind": "fold",
    "today": "Day-ahead minus real time, by hub",
    "at": "site/data/board.json:1",
-   "new": "Day-ahead price less real-time price",
-   "why": "Names the two prices."
+   "new": "Day-ahead less real-time: above zero, day-ahead cost more",
+   "why": "Names the two prices and what a plus sign means. The week's table subtracts the other way."
   },
   {
    "where": "a table's title, and its link in Jump to",
    "kind": "fold",
    "today": "Battery spread, by hub",
    "at": "site/data/board.json:1",
-   "new": "Gap between the day's cheapest and dearest hours",
-   "why": "What a battery trades on, before losses; not what it earns. 'Price spread' stays as the term."
+   "new": "Gap between the day's cheapest and most expensive hours",
+   "why": "What a battery trades on, before losses; not what it earns."
   },
   {
    "where": "a table's title, and its link in Jump to",
    "kind": "fold",
    "today": "Ancillary services, day-ahead",
    "at": "site/data/board.json:1",
-   "new": "Reserves: what power plants and batteries are paid to stand by",
-   "why": "The settled word, and its meaning in the same breath."
+   "new": "Reserves: what plants and batteries are paid by the hour to stand by",
+   "why": "By the hour, against the yearly payments of the table Capacity."
+  },
+  {
+   "where": "the reserves table, the unit",
+   "kind": "unit",
+   "today": "USD/MW-hour",
+   "at": "site/data/board.json:1",
+   "new": "USD per MW, per hour",
+   "why": "Written with a hyphen it reads as the price of power, USD per megawatt-hour, which is another thing."
   },
   {
    "where": "a table's title, and its link in Jump to",
@@ -410,8 +436,8 @@
    "kind": "fold",
    "today": "Gas spreads, monthly",
    "at": "site/data/board.json:1",
-   "new": "Gas abroad less gas at home, monthly",
-   "why": "What the rows are."
+   "new": "How much more gas costs abroad than at home, monthly",
+   "why": "'Gas abroad less gas at home' read as though gas at home were short."
   },
   {
    "where": "a table's title, and its link in Jump to",
@@ -466,8 +492,8 @@
    "kind": "fold",
    "today": "US Treasury yields",
    "at": "site/data/board.json:1",
-   "new": "What the US government pays to borrow",
-   "why": "Every project's loan is priced from it; the term stays in the rows."
+   "new": "US Treasury yields: what the government pays to borrow",
+   "why": "The name people look for, then its meaning."
   },
   {
    "where": "a table's title, and its link in Jump to",
@@ -475,23 +501,47 @@
    "today": "Carbon and credits",
    "at": "site/data/board.json:1",
    "new": "Carbon permits and clean fuel credits",
-   "why": "'Credits' alone could be anything."
+   "why": "'Credits' alone could be anything. The rows below name the place and the ton."
+  },
+  {
+   "where": "the table Carbon permits and clean fuel credits",
+   "kind": "price name",
+   "today": "California low-carbon fuel credit",
+   "at": "site/data/board.json:1",
+   "new": "California clean fuel credit, per metric ton of CO2",
+   "why": "Names the ton: CARB's credit is one metric ton of CO2 equivalent (docs/methods/carb_lcfs_credit_prices.md)."
+  },
+  {
+   "where": "the table Carbon permits and clean fuel credits",
+   "kind": "price name",
+   "today": "California carbon allowance",
+   "at": "site/data/board.json:1",
+   "new": "California carbon permit, per metric ton of CO2",
+   "why": "One metric ton of CO2 equivalent (docs/methods/carb_auction_allowance_prices.md)."
+  },
+  {
+   "where": "the table Carbon permits and clean fuel credits",
+   "kind": "price name",
+   "today": "RGGI carbon allowance, quarterly auction",
+   "at": "site/data/board.json:1",
+   "new": "Northeast carbon permit (RGGI), per short ton of CO2",
+   "why": "One short ton, about nine percent less than a metric ton (docs/methods/rggi_auction_allowance_prices.md), so the two prices are not for the same thing. No figure is shown."
   },
   {
    "where": "a table's title, and its link in Jump to",
    "kind": "fold",
    "today": "Delivery charges and transmission peaks",
    "at": "site/data/board.json:1",
-   "new": "The Texas summer peaks that set delivery charges",
-   "why": "The two rows with figures are ERCOT's four summer peaks; the delivery charges themselves are not shown."
+   "new": "Texas: the peak quarter-hours that set what large users pay for the wires",
+   "why": "Says whose charge and what it is for. The two rows with figures are the demand and the price in those quarter-hours."
   },
   {
    "where": "a table's title, and its link in Jump to",
    "kind": "fold",
    "today": "Capacity and equities",
    "at": "site/data/board.json:1",
-   "new": "Payments to power plants for being ready, and energy shares",
-   "why": "The table holds five names and no figure; see the doubts."
+   "new": "Capacity: yearly payments to power plants for being there when needed",
+   "why": "Two readers could not tell it from Reserves. Its one row of energy shares belongs in the table Energy company shares."
   },
   {
    "where": "a table's title, and its link in Jump to",
@@ -578,7 +628,7 @@
    "kind": "column head",
    "today": "YTD",
    "at": "site/lib/board.ts:80",
-   "new": "Since New Year",
+   "new": "Since 1 January",
    "why": "YTD is a banker's short form. It is measured from the last value of the year before."
   },
   {
@@ -646,12 +696,20 @@
    "why": "Each is printed with the local hour it began."
   },
   {
-   "where": "the power table, under the dearest and cheapest hour",
+   "where": "the power table, under the most and least expensive hour, first line",
    "kind": "note",
    "today": "30d",
    "at": "site/components/board/BoardView.tsx:146",
-   "new": "30 days: highest {price}; hours above 100, 250, 1,000: {n}, {n}, {n}",
-   "why": "It reads '30d 123.45, h>7/4/0'. The line for 7 days takes the same form."
+   "new": "30 days: highest {price}",
+   "why": "One idea a line. The lines for 7 days take the same two forms."
+  },
+  {
+   "where": "the power table, under the most and least expensive hour, second line",
+   "kind": "note",
+   "today": "30d",
+   "at": "site/components/board/BoardView.tsx:146",
+   "new": "Hours above USD 100 per MWh: {n}; above 250: {n}; above 1,000: {n}",
+   "why": "It reads '30d 123.45, h>7/4/0'. The unit was missing, and the comma in 1,000 looked like one more item."
   },
   {
    "where": "every table, weekly, monthly and quarterly rows",
@@ -890,8 +948,8 @@
    "kind": "column head",
    "today": "RT minus DA, week",
    "at": "site/components/board/BoardView.tsx:315",
-   "new": "Real-time less day-ahead",
-   "why": "No RT and DA. Another table on the page takes the other order; see the doubts."
+   "new": "Real-time less day-ahead: above zero, real-time cost more",
+   "why": "No RT and DA, and it says what a plus sign means. Another table on the page takes the other order; see the doubts."
   },
   {
    "where": "the week's table",
@@ -922,8 +980,16 @@
    "kind": "column head",
    "today": "30-day volatility",
    "at": "site/components/board/BoardView.tsx:368",
-   "new": "Usual move from day to day",
-   "why": "What the number is, in USD. The hover keeps the statistic: the standard deviation of 30 daily changes."
+   "new": "Typical daily change, in USD per megawatt-hour",
+   "why": "What the number is, with its unit."
+  },
+  {
+   "where": "the week's table, on hover over Typical daily change",
+   "kind": "hover",
+   "today": "The sample standard deviation of the 30 day-over-day changes in the day-ahead daily mean",
+   "at": "site/components/board/BoardView.tsx:368",
+   "new": "The standard deviation of the last 30 daily changes of the day-ahead price",
+   "why": "The exact measure, for those who ask."
   },
   {
    "where": "under the week's table",
@@ -1018,7 +1084,7 @@
    "kind": "button",
    "today": "Distribution",
    "at": "site/components/board/Workbench.tsx:218",
-   "new": "How often each price",
+   "new": "How often each price came up",
    "why": "What the bars count."
   },
   {
@@ -1166,7 +1232,7 @@
    "why": "And Hours counted for Hours."
   },
   {
-   "where": "Price history, under How often each price",
+   "where": "Price history, under How often each price came up",
    "kind": "box",
    "today": "Threshold",
    "at": "site/components/board/Workbench.tsx:285",
@@ -1182,7 +1248,7 @@
    "why": "For another price it starts halfway from the average to the highest."
   },
   {
-   "where": "Price history, under How often each price",
+   "where": "Price history, under How often each price came up",
    "kind": "label",
    "today": "Median",
    "at": "site/components/board/Workbench.tsx:295",
@@ -1202,7 +1268,7 @@
    "kind": "heading",
    "today": "The week's highest real-time intervals at this hub",
    "at": "site/components/board/Workbench.tsx:327",
-   "new": "This place's hours among its grid's ten highest this week",
+   "new": "Hours this week when this place had one of its grid's ten highest prices",
    "why": "Only the grid's ten are listed, so a place's own fourth or fifth can be missing (C1003-15)."
   },
   {
@@ -1234,7 +1300,7 @@
    "kind": "text inside the box",
    "today": "For example: which hub is highest today?",
    "at": "site/app/board/page.tsx:58",
-   "new": "For example: where was power most expensive on the newest day?",
+   "new": "For example: where was power most expensive on the latest day?",
    "why": "No 'hub', no 'today'."
   },
   {
@@ -1242,7 +1308,7 @@
    "kind": "button",
    "today": "On the price board's newest day for each hub, which hub had the highest day-ahead daily mean, and what was it in USD per MWh?",
    "at": "site/data/board_questions.json:7",
-   "new": "Where was day-ahead power most expensive on the newest day?",
+   "new": "Where was day-ahead power most expensive on the latest day?",
    "why": "A question a person would type."
   },
   {
@@ -1266,7 +1332,7 @@
    "kind": "button",
    "today": "Which hub on the price board had the lowest real-time daily mean on its newest day, and what was it in USD per MWh?",
    "at": "site/data/board_questions.json:19",
-   "new": "Where was real-time power cheapest on the newest day?",
+   "new": "Where was real-time power cheapest on the latest day?",
    "why": "As above."
   },
   {
@@ -1344,7 +1410,7 @@
    "means": "standby power a grid operator pays for to keep the grid steady"
   },
   {
-   "term": "USD/MW-hour",
+   "term": "USD per MW, per hour",
    "means": "what one megawatt is paid for standing by for one hour"
   },
   {
@@ -1400,8 +1466,9 @@
    "means": "one of the five areas the government uses for oil figures"
   },
   {
-   "term": "carbon allowance",
-   "means": "a permit to release one ton of CO2, sold at auction"
+   "term": "carbon permit",
+   "means": "permit to release a ton of CO2: metric in California, short in the Northeast",
+   "how": "docs/methods/carb_auction_allowance_prices.md: one allowance is one metric ton of CO2 equivalent; docs/methods/rggi_auction_allowance_prices.md: one short ton of CO2"
   },
   {
    "term": "Treasury yield",
@@ -1409,7 +1476,7 @@
   },
   {
    "term": "coincident peak",
-   "means": "the quarter-hour of a summer month when Texas uses the most power"
+   "means": "a summer month's quarter-hour of highest Texas demand, which sets large users' wire charges"
   },
   {
    "term": "median",
@@ -1458,9 +1525,29 @@
   {
    "term": "not in ERW",
    "means": "we do not have this figure"
+  },
+  {
+   "term": "clean fuel credit",
+   "means": "a California certificate for one metric ton of CO2 a cleaner fuel avoids",
+   "how": "docs/methods/carb_lcfs_credit_prices.md: one credit is one metric ton of CO2 equivalent"
+  },
+  {
+   "term": "capacity payment",
+   "means": "what a plant is paid for being there, whether or not it runs"
+  },
+  {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
   }
  ],
  "messages": [
+  {
+   "when": "always, under the title",
+   "today": "",
+   "at": "",
+   "new": "Power prices here are for Texas, California and the central plains. New York, New England, the Mid-Atlantic and the Midwest are not shown: their grid operators have not allowed it, or not yet.",
+   "why": "The title says US, and four of the seven grids have no price. Two readers asked for this in the first screen."
+  },
   {
    "when": "nothing has been pressed yet: the empty panel beside the tables",
    "today": "Click any row to open the markets workbench here.",
@@ -1507,7 +1594,7 @@
    "when": "the hover of a PJM price",
    "today": "PJM publishes its prices under a license the ERW does not hold.",
    "at": "site/components/board/BoardView.tsx:387",
-   "new": "PJM gives its prices only to those who hold its license, and we do not hold one yet.",
+   "new": "Anyone can read PJM's prices on its own site. Showing them here takes a license from PJM, and we do not have one yet.",
    "why": "The second case. For a gas hub or a futures price: Only a paid service publishes this price ({names}), and we have no license from it yet."
   },
   {
@@ -1577,8 +1664,8 @@
    "when": "always, under the week's table",
    "today": "Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's.",
    "at": "site/components/board/BoardView.tsx:392",
-   "new": "Break-even heat rate: the day-ahead price of power divided by the price of gas at Henry Hub on that day, or the last trading day before it. It describes no single plant, and gas in Louisiana is not gas everywhere.",
-   "why": "Shorter, with the two limits kept."
+   "new": "Break-even heat rate: the day-ahead price of power divided by the price of gas at Henry Hub. A modern gas plant burns about 7, so a higher figure pays for its fuel. Gas elsewhere can cost far more or less.",
+   "why": "Says what a high or a low figure means. The 7 is the board's own rate for a combined-cycle plant (docs/methods/price_board.md:59)."
   },
   {
    "when": "a price's history is being fetched",
@@ -1628,6 +1715,13 @@
    "at": "site/app/board/page.tsx:58",
    "new": "Ask in your own words. Every number in the answer comes from these prices, with its date.",
    "why": "Says what the visitor does and why to trust it."
+  },
+  {
+   "when": "the hover of peak hours, in the week's table and in the table of peak prices",
+   "today": "The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off)",
+   "at": "site/components/board/BoardView.tsx:321",
+   "new": "Peak hours run from 6 am to 10 pm, local time, Monday to Friday, without public holidays. In the table of peak prices, California's count Saturday as well.",
+   "why": "Three readers asked for the clock hours: evening is in, Sunday afternoon is out."
   }
  ],
  "uses": [
@@ -1781,12 +1875,14 @@
   "why": "The page opens on a license list and a wall of codes, says nowhere what it is about, and calls its best tool a workbench. The words can say what each number is; it stays the densest page on the site."
  },
  "doubts": [
-  "The Texas rows of the board were a day behind on 25 December (C1003-11), so no Texas power price is used here.",
+  "The Texas rows of the board were a day behind on 25 December (C1003-11), so Southern California leads the line and not Texas.",
   "'license needed' now stands for both cases, so the hover must say which. Six rows whose mark today says a source is needed are in fact in ERW and not shown (isone-as, rggi-auction, texas-delivery, capacity, capacity-nyiso, capacity-isone): their hover takes the first sentence, not the second.",
   "The futures column, the table 'Capacity and equities' (five names) and 'Energy equities' (thirty) hold no figure at all. Taking them off the page would help a stranger more than any new word.",
   "One table prints day-ahead less real-time and the week's table prints real-time less day-ahead. The new heads say so; one order on the whole page would be better.",
   "The five example questions are also the test questions of the chat's own check. New words for the buttons need the old sentences kept on the test's side.",
   "Two names are everyday words and not exact ones, World crude oil (Brent) and US crude oil (WTI): the trade name stays in brackets.",
-  "The head 'Futures 1 to 4' stands over an empty column on every row it has; the new head is there only in case the column stays."
+  "The head 'Futures 1 to 4' stands over an empty column on every row it has; the new head is there only in case the column stays.",
+  "The settled definition of peak hours says daytime; the block traders use runs to 10 pm. The hover gives the hours.",
+  "Readers know the price at the pump, not New York Harbor's wholesale gasoline. The pump price, from the table lower down, would serve better among the first twelve."
  ]
 }

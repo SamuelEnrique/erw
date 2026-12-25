@@ -200,15 +200,15 @@
    "kind": "heading",
    "today": "",
    "at": "",
-   "new": "What it knows of prices",
+   "new": "Prices known in advance",
    "why": "The two choices stand with no name over them. The same name as on the battery page."
   },
   {
-   "where": "the two choices of What it knows of prices",
+   "where": "the two choices of Prices known in advance",
    "kind": "options",
    "today": "Perfect foresight; Day-ahead schedule",
    "at": "site/app/cost-of-power/seller/SellerForm.tsx:23",
-   "new": "Perfect foresight: every price known in advance; Day-ahead only",
+   "new": "Every real-time price (perfect foresight); Only the day-ahead prices",
    "why": "As on the battery page."
   },
   {
@@ -304,8 +304,8 @@
    "kind": "result",
    "today": "Revenue, last twelve months",
    "at": "site/app/cost-of-power/seller/page.tsx:262",
-   "new": "Income over the last twelve months",
-   "why": "As on the battery page. For a gas peaker: 'Income after fuel, last twelve months'."
+   "new": "Income over the last twelve months, before running costs",
+   "why": "To a banker 'income' alone is profit."
   },
   {
    "where": "the second large figure",
@@ -696,7 +696,7 @@
    "kind": "result",
    "today": "Revenue, last twelve months",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:230",
-   "new": "Income over the last twelve months",
+   "new": "Income over the last twelve months, before running costs",
    "why": "As the first large figure."
   },
   {
@@ -744,7 +744,7 @@
    "kind": "result",
    "today": "Contract price at which coverage reaches 1.25 times",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:256",
-   "new": "Contract price that would satisfy a lender",
+   "new": "Contract price a bank would lend against",
    "why": "The hover says it covers the debt 1.25 times."
   },
   {
@@ -910,12 +910,12 @@
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   }
  ],
  "messages": [
@@ -923,7 +923,7 @@
    "when": "the answer in one sentence, above the large figures",
    "today": "Over the last twelve months, Nov 2025 to Oct 2026, a merchant solar plant in ERCOT priced at the hub average earned USD 58.54 per kW. The long-run average of 2023 to 2025 was USD",
    "at": "site/lib/seller2.ts:124",
-   "new": "A {solar} plant in {Texas}, selling every hour at the market price, could have earned USD {amount} per kilowatt in the twelve months to {month}. That covers its debt payments {times} times. Under one, it cannot pay its lenders from the market alone.",
+   "new": "A {solar} plant in {Texas}, selling every hour at the market price, would have taken in USD {total} in the twelve months to {month}, USD {amount} for each kilowatt. That covers its debt payments {times} times; under one, the market alone cannot pay its lenders.",
    "why": "One year, one verdict. The earlier years stand in the table below. For a battery or a gas peaker the first sentence ends: 'had every price been known in advance'."
   },
   {
@@ -937,7 +937,7 @@
    "when": "the same note, for a gas peaker",
    "today": "The peaker runs in every hour the hub's price is above its fuel and variable cost, and is paid the hub's price, not its own node's; no start cost, no minimum run, no capacity or ancillary payment is counted.",
    "at": "site/app/cost-of-power/seller/page.tsx:325",
-   "new": "This plant runs in every hour when the price is above the cost of its gas, as if each price had been known in advance. What it costs to start up is left out, so read the result as generous.",
+   "new": "This plant runs in every hour when the price is above the cost of its gas, as if each price had been known in advance. What it costs to start up is left out, so the figure is generous.",
    "why": "The foresight is nowhere said today."
   },
   {
@@ -1056,14 +1056,14 @@
    "when": "a figure is missing in a tile or a table",
    "today": "not held",
    "at": "site/app/cost-of-power/seller/nums.tsx:21",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The site's one phrase for it, in place of 'not held', 'not held yet' and 'none'."
   },
   {
    "when": "PJM in the list of grids",
    "today": "licensed source needed",
    "at": "site/data/seller/capture.json:1",
-   "new": "license needed",
+   "new": "we need a license",
    "why": "The settled words, as beside New York and New England."
   },
   {

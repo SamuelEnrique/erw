@@ -1,0 +1,196 @@
+{
+ "page": "/events/cold-2025",
+ "name": "Event: cold, 2025",
+ "code": [
+  "site/app/events/cold-2025/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/methods/events.md",
+  "site/data/regions/events/cold_2025.json"
+ ],
+ "question": "What happened to demand for power in the cold spell of January 2025?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "The January 2025 cold: six grids",
+  "at": "site/app/events/cold-2025/page.tsx:24",
+  "new": "What happened to power in the January 2025 cold"
+ },
+ "line": {
+  "today": "In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data.",
+  "at": "site/app/events/cold-2025/page.tsx:46",
+  "new": "Demand for power in Texas peaked 48 percent above earlier years on 22 January 2025. From the Midwest to New England, the winter's highest demand came that day or the day before.",
+  "template": "Demand for power in Texas peaked {percent} percent above earlier years on {day}. From the Midwest to New England, the winter's highest demand came that day or the day before.",
+  "figures": [
+   {
+    "text": "48",
+    "file": "docs/methods/events.md",
+    "expr": "float(re.search(\"ERCOT's ([0-9.]+) percent the same day\", d).group(1))",
+    "raw": 47.97,
+    "date": "22 January 2025",
+    "date_expr": "re.search('above the baseline on ([0-9-]{10}), ERCOT', d).group(1)",
+    "how": "Texas's highest hour of that day, against the average of the highest hours of the same weekday 364 and 728 days earlier (EIA's hourly demand). The first chart draws it."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Follow Texas in the first chart, then read what its wholesale power cost on the same days."
+ },
+ "controls": [
+  {
+   "where": "the lines of the charts, the small headings and the tables: two of the six places",
+   "kind": "legend",
+   "today": "PJM; MISO",
+   "at": "site/app/events/cold-2025/page.tsx:36",
+   "new": "Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO)",
+   "why": "The settled names: the place, then the initials."
+  },
+  {
+   "where": "the lines of the charts, the small headings and the tables: two more",
+   "kind": "legend",
+   "today": "SPP; ERCOT",
+   "at": "site/app/events/cold-2025/page.tsx:38",
+   "new": "Central plains (SPP); Texas (ERCOT)",
+   "why": "The settled names."
+  },
+  {
+   "where": "the lines of the charts, the small headings and the tables: the last two",
+   "kind": "legend",
+   "today": "NYISO; ISO-NE",
+   "at": "site/app/events/cold-2025/page.tsx:39",
+   "new": "New York (NYISO); New England (ISO-NE)",
+   "why": "The settled names."
+  }
+ ],
+ "terms": [
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "This page was chosen from that data, not from a news account: it sets the demand served by the six grids of the Winter Storm Elliott page, their peak hour each day and the carbon intensity of their generation over 2025-01-17 to 2025-01-26 against the same weekdays 364 and 728 days earlier.",
+   "at": "site/app/events/cold-2025/page.tsx:47",
+   "new": "The charts run from {17} to {26 January 2025}. We chose these days from EIA's hourly figures, not from the news: from the Midwest to New England, no other hour of the winter was higher.",
+   "why": "Says how the days were chosen without sending the reader to another page."
+  },
+  {
+   "when": "always, beside the price charts",
+   "today": "It is the first event in the warehouse with prices beyond ERCOT's: the MISO, NYISO, ISO-NE and SPP hubs, from the second year of the hub price history. PJM's prices are not public in the warehouse.",
+   "at": "site/app/events/cold-2025/page.tsx:52",
+   "new": "The prices here are those of Texas and the central plains. For PJM, New York and New England we need a license; MISO's are not shown while we review its terms.",
+   "why": "Which prices stand here, and why the others do not."
+  },
+  {
+   "when": "always, last under the opening line",
+   "today": "Demand here is demand served. The baseline weeks (the same weekdays of January 2024 and January 2023) hold cold days of their own, so a small difference against the baseline is not a mild week. No weather is held for this event, so no estimate controls for temperature. The hubs have no baseline days.",
+   "at": "site/app/events/cold-2025/page.tsx:59",
+   "new": "The same weeks of {2024} and {2023} had cold days of their own, so a small difference does not mean a mild week. We have no temperatures for these days.",
+   "why": "The one thing a reader can get wrong."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "PJM's highest hour of the window was {n} MW on {day}, and MISO's {n} MW on {day}. PJM's peak hour stood furthest above the baseline on {day}, {n}% above the mean of the same weekdays 364 and 728 days earlier.",
+   "at": "site/app/events/cold-2025/page.tsx:69",
+   "new": "From the Mid-Atlantic to Illinois demand reached {n} MW on {day}, {n} percent above earlier years; from the Midwest to Louisiana, {n} MW on {day}.",
+   "why": "The places in place of the initials."
+  },
+  {
+   "when": "a reader points at why the Mid-Atlantic comes first",
+   "today": "PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first.",
+   "at": "site/app/events/cold-2025/page.tsx:80",
+   "new": "The Mid-Atlantic comes first, as in the charts above.",
+   "why": "The reason in one line."
+  }
+ ],
+ "uses": [
+  {
+   "word": "the second year of hub prices",
+   "means_here": "September 2024 to August 2025, the year our prices outside Texas begin",
+   "at": "site/app/events/cold-2025/page.tsx:46",
+   "quote": "the warehouse's second year of hub prices"
+  },
+  {
+   "word": "winter hour",
+   "means_here": "an hour from November to March",
+   "at": "site/app/events/cold-2025/page.tsx:47",
+   "quote": "winter hour of demand"
+  },
+  {
+   "word": "six grids",
+   "means_here": "the areas of six grid operators, from Texas to New England",
+   "at": "site/app/events/cold-2025/page.tsx:24",
+   "quote": "The January 2025 cold: six grids"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Today the page opens on which year of our price tables the event falls in. The reader wants to know what the cold did."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The year is in the title because two January cold spells stand side by side; it cannot go out of date.",
+  "Demand moved most in Texas, and the regions further down begin with the Mid-Atlantic. Beginning with Texas would follow the opening line."
+ ]
+}

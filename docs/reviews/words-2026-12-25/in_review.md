@@ -1,0 +1,74 @@
+# 84. The in-review page (`any page that is still shut`): labels, buttons and messages
+
+Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
+
+A visitor asks: Why can I not see this page, and what can I see instead?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 84.1 | **Title** | In review | Not open yet | |
+| 84.2 | **Under the title** | This tool is in review and will open when it is approved. | We are still checking this page, and it will open when that is done. The ones below are open to everyone. | |
+| 84.3 | **Try first** | (nothing) | Start with States: pick your own, and see what its electricity costs and what it is made from. | |
+| 84.4 | `/board`, line | Every price held on one dense screen: power by hub and zone, gas, crude, products, retail fuel and electricity, coal, metals, rates and credits, each | What power, natural gas, oil and gasoline cost, with the date of each price. | |
+| 84.5 | `/prices`, title | Prices | Power prices | |
+| 84.6 | `/prices`, line | Every public ISO hub and zone, the newest real-time interval and the day-ahead hour, and each hub's last 30 days; and, on the ERCOT tab, how ERCOT | Wholesale power prices in Texas, California and on the central plains, hour by hour. | |
+| 84.7 | `/supply`, line | Is the market tighter or looser than last week, last year and normal for the season: gas storage, crude and product stocks, production, refining, | Gas, oil and power: how much is made, stored, bought and sold, against other years. | |
+| 84.8 | `/severance`, line | State production taxes on a month of oil, gas or condensate in Texas, Louisiana and New Mexico: the base rate, the reduced rates and exemptions, and | What three states take from a month of oil and gas, and what their exemptions save. | |
+| 84.9 | `/impact`, line | Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter, | The jobs and taxes a new power plant or datacenter could bring where it is built. | |
+| 84.10 | `/cost-of-power/battery`, title | What a battery earns | Batteries | |
+| 84.11 | `/cost-of-power/battery`, line | What a grid battery of your size and duration earned in ERCOT and CAISO from energy and ancillary services together, by year and by stream, and | What a grid battery could have earned, and whether that would repay its cost. | |
+| 84.12 | `/cost-of-power/seller`, title | What a generator earns | Power plants | |
+| 84.13 | `/cost-of-power/seller`, line | What a merchant solar, wind, battery or gas peaker asset earns month by month at an ISO's main hub, its bad months and stress days, and whether it | What a wind farm or a gas plant could have earned at market prices. | |
+| 84.14 | `/cost-of-power`, title | Cost of power | Datacenters | |
+| 84.15 | `/cost-of-power`, line | What a MWh costs to buy at each ISO's main hub, weighted by when the grid uses it; when power is cheap by hour of day; cost against carbon; and what | What a large datacenter would have paid for its electricity, grid by grid. | |
+| 84.16 | `/battery/customer`, line | Type your peak demand, your demand charge, your energy rates and a battery's size: the bill saved by shaving the peak and shifting energy. Your own | How much a battery could take off a company's power bill, from your own figures. | |
+| 84.17 | `/grid`, line | One grid at a time (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP or the Lower 48): what it is doing now, the network of balancing authorities and the | How much power the country is using, hour by hour, and what makes it. | |
+| 84.18 | `/conditions`, line | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity | How close a grid came to running short, hour by hour, on any day. | |
+| 84.19 | `/congestion`, line | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, | Where full lines kept cheap power from reaching people, and what that did to prices. | |
+| 84.20 | `/demand`, line | How much more power each grid uses than in 2019, by year, month and hour of the day, and the same growth with the weather taken out; and, on the | Where Americans use more electricity than a few years ago, and at which hours. | |
+| 84.21 | `/forecast`, title | ERW forecast | Forecast | |
+| 84.22 | `/forecast`, line | The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has | Our forecast of the next day's demand, beside the grid operator's and what happened. | |
+| 84.23 | `/industry`, title | Energy use by industry | Industry | |
+| 84.24 | `/industry`, line | How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects. | How much energy each kind of US factory uses, and from which fuels. | |
+| 84.25 | `/curtailment`, line | Wind and solar output curtailed, by grid, by day, month and hour, as a share of available output; where power is priced under USD 5 per MWh, by hub | Wind and solar power that was available and not taken, month by month. | |
+| 84.26 | `/curtailment/where-when`, title | Where and when power is spare | Spare power | |
+| 84.27 | `/curtailment/where-when`, line | Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each | The places and hours in which wind and solar power went unused, or sold below zero. | |
+| 84.28 | `/map`, line | Every EIA generator and ISO queue position on one US map, with filters; and, on the Resources tab, the natural resource itself: wind, sun, geothermal | Every US power plant and large battery, running or planned, on one map. | |
+| 84.29 | `/datacenters`, line | Datacenter facilities from the news, nine operators' site lists and the ISO queues: operator, place, MW, status. | The datacenters built and planned, added up grid by grid. | |
+| 84.30 | `/storage`, line | The US battery fleet by ISO, state and planned year, and how the batteries charge and discharge each hour and day; on the build-out tab, how much | The large batteries on the US grid: how many, where, and how they are used. | |
+| 84.31 | `/companies`, line | Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's queue and the NRC's licensees (the policy agencies | The companies that own and run US power plants, each with its plants. | |
+| 84.32 | `/states`, title | Every state | States | |
+| 84.33 | `/states`, line | What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who | Your own state's electricity: what it is made from and what it costs. | |
+| 84.34 | `/queues/places`, title | Queues outside the seven grids | Waiting to connect, by utility | |
+| 84.35 | `/queues/places`, line | The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and | How much new power is waiting to connect in the West and the Southeast. | |
+| 84.36 | `/storage/places`, title | Batteries in every authority and state | Batteries by place | |
+| 84.37 | `/storage/places`, line | Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when | Which states have the most battery power, and where more is planned. | |
+| 84.38 | `/research`, line | Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data and, where the | Questions about energy already answered from the data, each with its chart. | |
+| 84.39 | `/ask`, line | Ask the warehouse a question; every number in the answer comes from a table it read. | Type a question in your own words, and get a figure with its source. | |
+| 84.40 | `/events`, title | Events | Storms and heat waves | |
+| 84.41 | `/events`, line | What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, | Winter storms, heat waves and other hard days on the grid, hour by hour. | |
+| 84.42 | `/policy`, line | Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones. | What federal agencies have proposed and decided about energy, with the documents. | |
+| 84.43 | `/ai-energy`, title | Energy per AI query, as published | AI energy use | |
+| 84.44 | `/ai-energy`, line | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own | What has been published on how much energy AI uses, and who measured it. | |
+| 84.45 | `/play/battery`, line | Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have | Run a home battery through a real Texas day, then see what the best plan would have made. | |
+| 84.46 | `/tour`, line | A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the | Ten minutes through the main pages, with one thing to look at on each. | |
+| 84.47 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Real electricity bills from California and Texas, explained line by line. | |
+| 84.48 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Sets of questions for a class, each worked from this site's data. | |
+| 84.49 | `/play/ev`, title | Should your family get an EV? | The EV game | |
+| 84.50 | `/play/ev`, line | For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every | What driving costs in your state on gasoline and on electricity, for a family to work out. | |
+| 84.51 | `/data`, line | Every public table with its dates, rows, source and license; the data standard and the methods. | Where every figure comes from, with its download and the line to cite. | |
+| 84.52 | `/about`, line | What the ERW is, how the digest is made, the glossary, and where the code and session logs are. | Who builds this site, and how a figure gets into it. | |
+| 84.53 | `/terms`, line | Data licensing per source, what the site stores about subscribers and questions, and what it is not. | What we promise, what we keep about you, and whose figures these are. | |
+| 84.54 | the browser's tab | In review | Not open yet | |
+| 84.55 | over the list of open pages | Open now | Open to everyone | |
+| 84.56 | the first link of the list | Home | The home page | |
+| 84.57 | Message, when only a few pages are open to visitors, as before 4 January | Open now | These pages are open so far. More open on 4 January 2027. | |
+
+**Kept as they are:** Economics, Grid, Infrastructure, Analysis, Games, About.
+
+**To know:**
+
+- A stranger wanted to know which page was shut, what it would show and when. Samuel's word of 4 December 2026 keeps the heading one generic line for every address, and I kept to it.
+- The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.
+- The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.
+- The date in the message is the day named for the opening. If it moves, the message must move with it.

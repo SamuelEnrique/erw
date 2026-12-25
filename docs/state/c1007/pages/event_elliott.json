@@ -45,15 +45,23 @@
  },
  "controls": [
   {
-   "where": "the lines of the charts, the small headings and the tables: four of the six places",
+   "where": "the lines of the charts, the small headings and the tables: two of the six places",
    "kind": "legend",
-   "today": "PJM; MISO; SPP; ERCOT",
+   "today": "PJM; MISO",
    "at": "site/app/events/elliott-2022/page.tsx:30",
-   "new": "Mid-Atlantic (PJM); Midwest (MISO); Central plains (SPP); Texas (ERCOT)",
+   "new": "Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO)",
    "why": "The settled names: the place, then the initials."
   },
   {
-   "where": "the lines of the charts, the small headings and the tables: the other two places",
+   "where": "the lines of the charts, the small headings and the tables: two more",
+   "kind": "legend",
+   "today": "SPP; ERCOT",
+   "at": "site/app/events/elliott-2022/page.tsx:32",
+   "new": "Central plains (SPP); Texas (ERCOT)",
+   "why": "The settled names."
+  },
+  {
+   "where": "the lines of the charts, the small headings and the tables: the last two",
    "kind": "legend",
    "today": "NYISO; ISO-NE",
    "at": "site/app/events/elliott-2022/page.tsx:33",
@@ -145,7 +153,7 @@
    "when": "always, beside the price chart",
    "today": "with ERCOT's hub prices. PJM's prices are not public in the warehouse.",
    "at": "site/app/events/elliott-2022/page.tsx:48",
-   "new": "The only prices here are those of Texas. Mid-Atlantic (PJM): license needed.",
+   "new": "The only prices here are those of Texas. Mid-Atlantic to Illinois (PJM): we need a license.",
    "why": "The settled words for a price we may not show."
   },
   {

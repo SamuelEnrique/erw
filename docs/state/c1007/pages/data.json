@@ -28,8 +28,8 @@
  "line": {
   "today": "Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows.",
   "at": "site/app/data/page.tsx:173",
-  "new": "Find the public report behind a figure, download its table, and copy the line that cites it. US crude oil imports, for one, are here month by month since 1920.",
-  "template": "Find the public report behind a figure, download its table, and copy the line that cites it. {US crude oil imports}, for one, are here month by month since {year}.",
+  "new": "Every table names the public report behind it and opens in any spreadsheet. Some go back a century: US crude oil imports are here month by month since 1920.",
+  "template": "Every table names the public report behind it and opens in any spreadsheet. Some go back a century: {US crude oil imports} are here month by month since {year}.",
   "figures": [
    {
     "text": "1920",

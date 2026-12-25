@@ -1,0 +1,586 @@
+{
+ "page": "any page that is still shut",
+ "name": "The in-review page",
+ "code": [
+  "site/app/in-review/page.tsx",
+  "site/lib/pages.ts",
+  "site/lib/release.ts"
+ ],
+ "data": [
+  "none"
+ ],
+ "question": "Why can I not see this page, and what can I see instead?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "In review",
+  "at": "site/app/in-review/page.tsx:35",
+  "new": "Not open yet"
+ },
+ "line": {
+  "today": "This tool is in review and will open when it is approved.",
+  "at": "site/app/in-review/page.tsx:36",
+  "new": "We are still checking this page, and it will open when that is done. The ones below are open to everyone.",
+  "template": "We are still checking this page, and it will open when that is done. The ones below are open to everyone.",
+  "figures": [],
+  "no_file": "The page stands for any address that is shut; no figure belongs to it."
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Start with States: pick your own, and see what its electricity costs and what it is made from."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "In review",
+   "at": "site/app/in-review/page.tsx:20",
+   "new": "Not open yet",
+   "why": "'In review' is what we do; the visitor wants to know what he can do."
+  },
+  {
+   "where": "over the list of open pages",
+   "kind": "heading",
+   "today": "Open now",
+   "at": "site/app/in-review/page.tsx:40",
+   "new": "Open to everyone",
+   "why": "The same words as on the counts of our data."
+  },
+  {
+   "where": "the first link of the list",
+   "kind": "link",
+   "today": "Home",
+   "at": "site/app/in-review/page.tsx:42",
+   "new": "The home page",
+   "why": "Says where it goes when read alone."
+  },
+  {
+   "where": "over each part of the list",
+   "kind": "heading",
+   "today": "Economics, Grid, Infrastructure, Analysis, Games, About",
+   "at": "site/lib/pages.ts:43",
+   "new": "Economics, Grid, Infrastructure, Analysis, Games, About",
+   "why": "The menu's groups, Samuel's names, kept."
+  }
+ ],
+ "terms": [],
+ "messages": [
+  {
+   "when": "only a few pages are open to visitors, as before 4 January",
+   "today": "Open now",
+   "at": "site/app/in-review/page.tsx:40",
+   "new": "These pages are open so far. More open on 4 January 2027.",
+   "why": "Until the opening the list is four films long; a date turns a shut door into an appointment. To be taken down on the day."
+  }
+ ],
+ "uses": [
+  {
+   "word": "in review",
+   "means_here": "shut to visitors until Samuel opens it; to a reader, a book review",
+   "at": "site/app/in-review/page.tsx:36",
+   "quote": "This tool is in review"
+  },
+  {
+   "word": "tool",
+   "means_here": "any page of the site",
+   "at": "site/app/in-review/page.tsx:36",
+   "quote": "This tool is in review and will open when it is approved."
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Whoever follows an old link lands here first. A stranger saw a grey wall of some thirty-five paragraphs; now it is a reason, one place to start, and one short line for each open page."
+ },
+ "each": [
+  {
+   "address": "/board",
+   "title": {
+    "today": "Price board",
+    "at": "site/lib/pages.ts:46",
+    "new": "Price board"
+   },
+   "line": {
+    "today": "Every price held on one dense screen: power by hub and zone, gas, crude, products, retail fuel and electricity, coal, metals, rates and credits, each",
+    "at": "site/lib/pages.ts:46",
+    "new": "What power, natural gas, oil and gasoline cost, with the date of each price."
+   }
+  },
+  {
+   "address": "/prices",
+   "title": {
+    "today": "Prices",
+    "at": "site/lib/pages.ts:48",
+    "new": "Power prices"
+   },
+   "line": {
+    "today": "Every public ISO hub and zone, the newest real-time interval and the day-ahead hour, and each hub's last 30 days; and, on the ERCOT tab, how ERCOT",
+    "at": "site/lib/pages.ts:48",
+    "new": "Wholesale power prices in Texas, California and on the central plains, hour by hour."
+   }
+  },
+  {
+   "address": "/supply",
+   "title": {
+    "today": "Supply and trade",
+    "at": "site/lib/pages.ts:51",
+    "new": "Supply and trade"
+   },
+   "line": {
+    "today": "Is the market tighter or looser than last week, last year and normal for the season: gas storage, crude and product stocks, production, refining,",
+    "at": "site/lib/pages.ts:51",
+    "new": "Gas, oil and power: how much is made, stored, bought and sold, against other years."
+   }
+  },
+  {
+   "address": "/severance",
+   "title": {
+    "today": "Severance tax",
+    "at": "site/lib/pages.ts:55",
+    "new": "Severance tax"
+   },
+   "line": {
+    "today": "State production taxes on a month of oil, gas or condensate in Texas, Louisiana and New Mexico: the base rate, the reduced rates and exemptions, and",
+    "at": "site/lib/pages.ts:55",
+    "new": "What three states take from a month of oil and gas, and what their exemptions save."
+   }
+  },
+  {
+   "address": "/impact",
+   "title": {
+    "today": "Local impact",
+    "at": "site/lib/pages.ts:58",
+    "new": "Local impact"
+   },
+   "line": {
+    "today": "Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter,",
+    "at": "site/lib/pages.ts:58",
+    "new": "The jobs and taxes a new power plant or datacenter could bring where it is built."
+   }
+  },
+  {
+   "address": "/cost-of-power/battery",
+   "title": {
+    "today": "What a battery earns",
+    "at": "site/lib/pages.ts:68",
+    "new": "Batteries"
+   },
+   "line": {
+    "today": "What a grid battery of your size and duration earned in ERCOT and CAISO from energy and ancillary services together, by year and by stream, and",
+    "at": "site/lib/pages.ts:68",
+    "new": "What a grid battery could have earned, and whether that would repay its cost."
+   }
+  },
+  {
+   "address": "/cost-of-power/seller",
+   "title": {
+    "today": "What a generator earns",
+    "at": "site/lib/pages.ts:70",
+    "new": "Power plants"
+   },
+   "line": {
+    "today": "What a merchant solar, wind, battery or gas peaker asset earns month by month at an ISO's main hub, its bad months and stress days, and whether it",
+    "at": "site/lib/pages.ts:70",
+    "new": "What a wind farm or a gas plant could have earned at market prices."
+   }
+  },
+  {
+   "address": "/cost-of-power",
+   "title": {
+    "today": "Cost of power",
+    "at": "site/lib/pages.ts:71",
+    "new": "Datacenters"
+   },
+   "line": {
+    "today": "What a MWh costs to buy at each ISO's main hub, weighted by when the grid uses it; when power is cheap by hour of day; cost against carbon; and what",
+    "at": "site/lib/pages.ts:71",
+    "new": "What a large datacenter would have paid for its electricity, grid by grid."
+   }
+  },
+  {
+   "address": "/battery/customer",
+   "title": {
+    "today": "What a battery saves a customer",
+    "at": "site/lib/pages.ts:74",
+    "new": "What a battery saves a customer"
+   },
+   "line": {
+    "today": "Type your peak demand, your demand charge, your energy rates and a battery's size: the bill saved by shaving the peak and shifting energy. Your own",
+    "at": "site/lib/pages.ts:74",
+    "new": "How much a battery could take off a company's power bill, from your own figures."
+   }
+  },
+  {
+   "address": "/grid",
+   "title": {
+    "today": "The grid",
+    "at": "site/lib/pages.ts:89",
+    "new": "The grid"
+   },
+   "line": {
+    "today": "One grid at a time (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP or the Lower 48): what it is doing now, the network of balancing authorities and the",
+    "at": "site/lib/pages.ts:89",
+    "new": "How much power the country is using, hour by hour, and what makes it."
+   }
+  },
+  {
+   "address": "/conditions",
+   "title": {
+    "today": "Grid conditions",
+    "at": "site/lib/pages.ts:91",
+    "new": "Grid conditions"
+   },
+   "line": {
+    "today": "Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity",
+    "at": "site/lib/pages.ts:91",
+    "new": "How close a grid came to running short, hour by hour, on any day."
+   }
+  },
+  {
+   "address": "/congestion",
+   "title": {
+    "today": "Congestion",
+    "at": "site/lib/pages.ts:92",
+    "new": "Congestion"
+   },
+   "line": {
+    "today": "Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published,",
+    "at": "site/lib/pages.ts:92",
+    "new": "Where full lines kept cheap power from reaching people, and what that did to prices."
+   }
+  },
+  {
+   "address": "/demand",
+   "title": {
+    "today": "Demand growth",
+    "at": "site/lib/pages.ts:95",
+    "new": "Demand growth"
+   },
+   "line": {
+    "today": "How much more power each grid uses than in 2019, by year, month and hour of the day, and the same growth with the weather taken out; and, on the",
+    "at": "site/lib/pages.ts:95",
+    "new": "Where Americans use more electricity than a few years ago, and at which hours."
+   }
+  },
+  {
+   "address": "/forecast",
+   "title": {
+    "today": "ERW forecast",
+    "at": "site/lib/pages.ts:97",
+    "new": "Forecast"
+   },
+   "line": {
+    "today": "The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has",
+    "at": "site/lib/pages.ts:97",
+    "new": "Our forecast of the next day's demand, beside the grid operator's and what happened."
+   }
+  },
+  {
+   "address": "/industry",
+   "title": {
+    "today": "Energy use by industry",
+    "at": "site/lib/pages.ts:98",
+    "new": "Industry"
+   },
+   "line": {
+    "today": "How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects.",
+    "at": "site/lib/pages.ts:98",
+    "new": "How much energy each kind of US factory uses, and from which fuels."
+   }
+  },
+  {
+   "address": "/curtailment",
+   "title": {
+    "today": "Curtailment",
+    "at": "site/lib/pages.ts:99",
+    "new": "Curtailment"
+   },
+   "line": {
+    "today": "Wind and solar output curtailed, by grid, by day, month and hour, as a share of available output; where power is priced under USD 5 per MWh, by hub",
+    "at": "site/lib/pages.ts:99",
+    "new": "Wind and solar power that was available and not taken, month by month."
+   }
+  },
+  {
+   "address": "/curtailment/where-when",
+   "title": {
+    "today": "Where and when power is spare",
+    "at": "site/lib/pages.ts:101",
+    "new": "Spare power"
+   },
+   "line": {
+    "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each",
+    "at": "site/lib/pages.ts:101",
+    "new": "The places and hours in which wind and solar power went unused, or sold below zero."
+   }
+  },
+  {
+   "address": "/map",
+   "title": {
+    "today": "Project map",
+    "at": "site/lib/pages.ts:112",
+    "new": "Project map"
+   },
+   "line": {
+    "today": "Every EIA generator and ISO queue position on one US map, with filters; and, on the Resources tab, the natural resource itself: wind, sun, geothermal",
+    "at": "site/lib/pages.ts:112",
+    "new": "Every US power plant and large battery, running or planned, on one map."
+   }
+  },
+  {
+   "address": "/datacenters",
+   "title": {
+    "today": "Datacenter tracker",
+    "at": "site/lib/pages.ts:113",
+    "new": "Datacenter tracker"
+   },
+   "line": {
+    "today": "Datacenter facilities from the news, nine operators' site lists and the ISO queues: operator, place, MW, status.",
+    "at": "site/lib/pages.ts:113",
+    "new": "The datacenters built and planned, added up grid by grid."
+   }
+  },
+  {
+   "address": "/storage",
+   "title": {
+    "today": "Storage",
+    "at": "site/lib/pages.ts:116",
+    "new": "Storage"
+   },
+   "line": {
+    "today": "The US battery fleet by ISO, state and planned year, and how the batteries charge and discharge each hour and day; on the build-out tab, how much",
+    "at": "site/lib/pages.ts:116",
+    "new": "The large batteries on the US grid: how many, where, and how they are used."
+   }
+  },
+  {
+   "address": "/companies",
+   "title": {
+    "today": "Companies",
+    "at": "site/lib/pages.ts:120",
+    "new": "Companies"
+   },
+   "line": {
+    "today": "Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's queue and the NRC's licensees (the policy agencies",
+    "at": "site/lib/pages.ts:120",
+    "new": "The companies that own and run US power plants, each with its plants."
+   }
+  },
+  {
+   "address": "/states",
+   "title": {
+    "today": "Every state",
+    "at": "site/lib/pages.ts:129",
+    "new": "States"
+   },
+   "line": {
+    "today": "What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who",
+    "at": "site/lib/pages.ts:129",
+    "new": "Your own state's electricity: what it is made from and what it costs."
+   }
+  },
+  {
+   "address": "/queues/places",
+   "title": {
+    "today": "Queues outside the seven grids",
+    "at": "site/lib/pages.ts:130",
+    "new": "Waiting to connect, by utility"
+   },
+   "line": {
+    "today": "The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and",
+    "at": "site/lib/pages.ts:130",
+    "new": "How much new power is waiting to connect in the West and the Southeast."
+   }
+  },
+  {
+   "address": "/storage/places",
+   "title": {
+    "today": "Batteries in every authority and state",
+    "at": "site/lib/pages.ts:131",
+    "new": "Batteries by place"
+   },
+   "line": {
+    "today": "Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when",
+    "at": "site/lib/pages.ts:131",
+    "new": "Which states have the most battery power, and where more is planned."
+   }
+  },
+  {
+   "address": "/research",
+   "title": {
+    "today": "Research",
+    "at": "site/lib/pages.ts:140",
+    "new": "Research"
+   },
+   "line": {
+    "today": "Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data and, where the",
+    "at": "site/lib/pages.ts:140",
+    "new": "Questions about energy already answered from the data, each with its chart."
+   }
+  },
+  {
+   "address": "/ask",
+   "title": {
+    "today": "Ask",
+    "at": "site/lib/pages.ts:141",
+    "new": "Ask"
+   },
+   "line": {
+    "today": "Ask the warehouse a question; every number in the answer comes from a table it read.",
+    "at": "site/lib/pages.ts:141",
+    "new": "Type a question in your own words, and get a figure with its source."
+   }
+  },
+  {
+   "address": "/events",
+   "title": {
+    "today": "Events",
+    "at": "site/lib/pages.ts:142",
+    "new": "Storms and heat waves"
+   },
+   "line": {
+    "today": "What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids,",
+    "at": "site/lib/pages.ts:142",
+    "new": "Winter storms, heat waves and other hard days on the grid, hour by hour."
+   }
+  },
+  {
+   "address": "/policy",
+   "title": {
+    "today": "Policy",
+    "at": "site/lib/pages.ts:143",
+    "new": "Policy"
+   },
+   "line": {
+    "today": "Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones.",
+    "at": "site/lib/pages.ts:143",
+    "new": "What federal agencies have proposed and decided about energy, with the documents."
+   }
+  },
+  {
+   "address": "/ai-energy",
+   "title": {
+    "today": "Energy per AI query, as published",
+    "at": "site/lib/pages.ts:147",
+    "new": "AI energy use"
+   },
+   "line": {
+    "today": "Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own",
+    "at": "site/lib/pages.ts:147",
+    "new": "What has been published on how much energy AI uses, and who measured it."
+   }
+  },
+  {
+   "address": "/play/battery",
+   "title": {
+    "today": "Home battery game",
+    "at": "site/lib/pages.ts:158",
+    "new": "Home battery game"
+   },
+   "line": {
+    "today": "Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have",
+    "at": "site/lib/pages.ts:158",
+    "new": "Run a home battery through a real Texas day, then see what the best plan would have made."
+   }
+  },
+  {
+   "address": "/tour",
+   "title": {
+    "today": "The tour",
+    "at": "site/lib/pages.ts:161",
+    "new": "The tour"
+   },
+   "line": {
+    "today": "A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the",
+    "at": "site/lib/pages.ts:161",
+    "new": "Ten minutes through the main pages, with one thing to look at on each."
+   }
+  },
+  {
+   "address": "/learn/bill",
+   "title": {
+    "today": "What is on a bill",
+    "at": "site/lib/pages.ts:163",
+    "new": "What is on a bill"
+   },
+   "line": {
+    "today": "Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of",
+    "at": "site/lib/pages.ts:163",
+    "new": "Real electricity bills from California and Texas, explained line by line."
+   }
+  },
+  {
+   "address": "/learn/problems",
+   "title": {
+    "today": "Problem sets",
+    "at": "site/lib/pages.ts:165",
+    "new": "Problem sets"
+   },
+   "line": {
+    "today": "Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the",
+    "at": "site/lib/pages.ts:165",
+    "new": "Sets of questions for a class, each worked from this site's data."
+   }
+  },
+  {
+   "address": "/play/ev",
+   "title": {
+    "today": "Should your family get an EV?",
+    "at": "site/lib/pages.ts:167",
+    "new": "The EV game"
+   },
+   "line": {
+    "today": "For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every",
+    "at": "site/lib/pages.ts:167",
+    "new": "What driving costs in your state on gasoline and on electricity, for a family to work out."
+   }
+  },
+  {
+   "address": "/data",
+   "title": {
+    "today": "Data and methods",
+    "at": "site/lib/pages.ts:174",
+    "new": "Data and methods"
+   },
+   "line": {
+    "today": "Every public table with its dates, rows, source and license; the data standard and the methods.",
+    "at": "site/lib/pages.ts:174",
+    "new": "Where every figure comes from, with its download and the line to cite."
+   }
+  },
+  {
+   "address": "/about",
+   "title": {
+    "today": "About",
+    "at": "site/lib/pages.ts:175",
+    "new": "About"
+   },
+   "line": {
+    "today": "What the ERW is, how the digest is made, the glossary, and where the code and session logs are.",
+    "at": "site/lib/pages.ts:175",
+    "new": "Who builds this site, and how a figure gets into it."
+   }
+  },
+  {
+   "address": "/terms",
+   "title": {
+    "today": "Terms",
+    "at": "site/lib/pages.ts:176",
+    "new": "Terms"
+   },
+   "line": {
+    "today": "Data licensing per source, what the site stores about subscribers and questions, and what it is not.",
+    "at": "site/lib/pages.ts:176",
+    "new": "What we promise, what we keep about you, and whose figures these are."
+   }
+  }
+ ],
+ "doubts": [
+  "A stranger wanted to know which page was shut, what it would show and when. Samuel's word of 4 December 2026 keeps the heading one generic line for every address, and I kept to it.",
+  "The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.",
+  "The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.",
+  "The date in the message is the day named for the opening. If it moves, the message must move with it."
+ ]
+}

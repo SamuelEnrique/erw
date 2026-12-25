@@ -1,0 +1,193 @@
+{
+ "page": "/events/caiso-heat-2022",
+ "name": "Event: California heat, 2022",
+ "code": [
+  "site/app/events/caiso-heat-2022/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/methods/california_reliability.md",
+  "site/data/regions/events/caiso_heat_2022.json"
+ ],
+ "question": "What happened to the power in California in the heat wave of September 2022?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "The September 2022 heat wave: CAISO",
+  "at": "site/app/events/caiso-heat-2022/page.tsx:38",
+  "new": "What happened to power in California's September 2022 heat wave"
+ },
+ "line": {
+  "today": "Ten days of heat across the West, 2022-08-31 to 2022-09-09. CAISO called Flex Alerts, asking Californians to conserve, and on one evening declared its highest emergency, an Energy Emergency Alert 3.",
+  "at": "site/app/events/caiso-heat-2022/page.tsx:45",
+  "new": "On 6 September 2022 demand for power in California reached 51,104 MW, the highest hour in the eight years we have, and the grid operator declared its highest emergency.",
+  "template": "On {day} demand for power in California reached {mw} MW, the highest hour in the eight years we have, and the grid operator declared its highest emergency.",
+  "figures": [
+   {
+    "text": "51,104",
+    "file": "docs/methods/california_reliability.md",
+    "expr": "float(re.search('highest peak held is \\\\*\\\\*([0-9,]+) MW on ([0-9-]{10})', d).group(1).replace(',', ''))",
+    "raw": 51104.0,
+    "date": "6 September 2022",
+    "date_expr": "re.search('highest peak held is \\\\*\\\\*([0-9,]+) MW on ([0-9-]{10})', d).group(2)",
+    "how": "The highest hour of demand in the grid operator's area from July 2018 to October 2026, from EIA's hourly figures. The grid operator's own record that day, for a single moment, is 52,061 MW."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Go down to the list of what the grid operator asked, day by day: it called for saving power on all ten days."
+ },
+ "controls": [
+  {
+   "where": "the lines of the charts, the small headings and the tables",
+   "kind": "legend",
+   "today": "CAISO",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:42",
+   "new": "California (CAISO)",
+   "why": "The settled name: the place, then the initials."
+  },
+  {
+   "where": "over the list of the grid operator's notices",
+   "kind": "heading",
+   "today": "CAISO's notices, day by day",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:72",
+   "new": "What the grid operator asked and declared, day by day",
+   "why": "'Notices' says nothing of what they were."
+  },
+  {
+   "where": "in that list: calls to the public and emergencies",
+   "kind": "label",
+   "today": "Flex Alert; EEA Watch; Energy Emergency Alert 1; Energy Emergency Alert 2; Energy Emergency Alert 3",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:24",
+   "new": "Flex Alert; Emergency watch; Emergency, level {1}, {2} or {3} (the highest)",
+   "why": "'EEA' is not known. The levels are numbered, so the highest says that it is."
+  },
+  {
+   "where": "in that list: the other two notices",
+   "kind": "label",
+   "today": "Restricted Maintenance Operations; Transmission Emergency",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:24",
+   "new": "Repairs to be put off; Emergency on the high-voltage lines",
+   "why": "Plain words."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Flex Alert",
+   "means": "a call from California's grid operator to use less power for some hours"
+  },
+  {
+   "term": "highest emergency",
+   "means": "the third of the three levels a grid operator can declare"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "Ten days of heat across the West, 2022-08-31 to 2022-09-09. CAISO called Flex Alerts, asking Californians to conserve, and on one evening declared its highest emergency, an Energy Emergency Alert 3",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:45",
+   "new": "The heat lay over the West for ten days, from {31 August} to {9 September 2022}. On each of them California's grid operator asked people to use less power, and on one evening it declared its highest emergency.",
+   "why": "Plain words and dates. The page's promise of the temperature in two cities goes: no such chart is drawn."
+  },
+  {
+   "when": "always, after that",
+   "today": "Demand here is demand served (EIA-930, CAISO's balancing authority). CAISO's prices for 2022 are not in the warehouse, so this page has no price chart. Days are Pacific time.",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:53",
+   "new": "We have no California prices for {2022}, so there is no price chart. Days run midnight to midnight, Pacific time.",
+   "why": "Shorter."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "The peak. CAISO's highest hour of demand served in the window was {n} MW on {day}; against the baseline, the peak hour rose most on {day}, {n}% above it, and on 2022-09-06 it was {n}% above.",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:64",
+   "new": "The highest hour was {n} MW, on {6 September}. That was {n} percent above earlier years; the furthest above them was {day}, by {n} percent.",
+   "why": "The record first, then how unusual it was."
+  },
+  {
+   "when": "the notices did not load",
+   "today": "The notices of these days could not be read",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:79",
+   "new": "The grid operator's notices of these days did not load. Please open the page again in a few minutes.",
+   "why": "Says what to do."
+  },
+  {
+   "when": "always, under the notices",
+   "today": "From the warehouse's caiso_grid_emergencies, read from the California ISO, Grid Emergencies History Report. Every notice since 1998: CAISO's grid page, Reliability.",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:81",
+   "new": "Taken from the grid operator's own history of emergencies. Every notice since {1998} is on our page about California's grid.",
+   "why": "Without the name of our table."
+  },
+  {
+   "when": "a reader points at why California comes first",
+   "today": "California is drawn first: the page above is about CAISO, which is among California's balancing authorities.",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:89",
+   "new": "California comes first, because the charts above are about California.",
+   "why": "The reason in one line."
+  }
+ ],
+ "uses": [
+  {
+   "word": "notices",
+   "means_here": "calls to save power and emergencies the grid operator declared",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:72",
+   "quote": "CAISO's notices, day by day"
+  },
+  {
+   "word": "conserve",
+   "means_here": "use less electricity for some hours",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:45",
+   "quote": "asking Californians to conserve"
+  },
+  {
+   "word": "peak hour",
+   "means_here": "the highest hour of demand of a day",
+   "at": "site/app/events/caiso-heat-2022/page.tsx:47",
+   "quote": "its peak hour each day"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "The day of California's highest demand and its highest emergency is a story; the page opens with initials and a form's name."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The page promises the temperature at Sacramento and Los Angeles and draws no chart of it. The new words leave the promise out.",
+  "The page does not say whether anyone was cut off that evening. Readers will ask, and our files do not answer.",
+  "'The eight years we have' runs from July 2018 to October 2026, when the note was written.",
+  "The year is in the title because the August 2020 heat has a page of its own; it cannot go out of date."
+ ]
+}

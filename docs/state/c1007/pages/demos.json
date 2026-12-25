@@ -1,0 +1,207 @@
+{
+ "page": "/demos",
+ "name": "Demos",
+ "code": [
+  "site/app/demos/page.tsx",
+  "site/app/demos/DemoVideo.tsx",
+  "site/app/demos/Film.tsx",
+  "site/lib/demos.ts"
+ ],
+ "data": [
+  "docs/reviews/demos-2026-11-29.md",
+  "site/data/demos/recorded.json"
+ ],
+ "question": "What can this site tell me, before I use it?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Demos",
+  "at": "site/app/demos/page.tsx:20",
+  "new": "Three energy questions, ten seconds each"
+ },
+ "line": {
+  "today": "Three tools, ten seconds each, recorded from the real pages.",
+  "at": "site/app/demos/page.tsx:21",
+  "new": "What a battery could earn, who sends electricity to whom, and what power costs a hundred-megawatt datacenter: in North Texas, USD 29.85 million in the twelve months to October 2026.",
+  "template": "What a battery could earn, who sends electricity to whom, and what power costs a {size} datacenter: in North Texas, USD {cost} in the twelve months to {month}.",
+  "figures": [
+   {
+    "text": "29.85",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "float(re.search(r'USD ([\\d.]+) million for 876,000', d).group(1).replace(',', ''))",
+    "raw": 29.85,
+    "date": "October 2026",
+    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
+    "how": "The first result of the datacenter film, from its own record: 100 MW in every hour of the year, 876,000 MWh, at the real-time wholesale price of North Texas (USD 34.07 on average), delivery left out. The tool itself has since moved on by a month and shows 29.72 to November 2026."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Nothing to press: the films play by themselves. Watch the battery first, and see its chart shrink when its hours are halved."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "Demos",
+   "at": "site/app/demos/page.tsx:13",
+   "new": "Three energy questions, ten seconds each",
+   "why": "'Demos' could be anybody's."
+  },
+  {
+   "where": "under each film",
+   "kind": "caption",
+   "today": "Recorded from the page on {date}; its figures are that day's.",
+   "at": "site/app/demos/DemoVideo.tsx:17",
+   "new": "A film of the page on {30 November 2026}, with that day's figures",
+   "why": "Once, above the three, would be enough: it stands under each today."
+  },
+  {
+   "where": "read aloud in place of a film",
+   "kind": "label",
+   "today": "{title}: a ten-second recording of the page, no sound",
+   "at": "site/app/demos/Film.tsx:14",
+   "new": "{title}: a ten-second film, without sound",
+   "why": "Kept, a word shorter."
+  },
+  {
+   "where": "under each film",
+   "kind": "link",
+   "today": "This demo alone",
+   "at": "site/app/demos/page.tsx:28",
+   "new": "Watch it larger",
+   "why": "Says what the visitor gains."
+  },
+  {
+   "where": "under each film, once the tools are open to visitors",
+   "kind": "button",
+   "today": "Open the tool",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "Try it with your own numbers",
+   "why": "The way on that strangers looked for."
+  }
+ ],
+ "terms": [
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a film does not start by itself, as on a phone that saves data",
+   "today": "",
+   "at": "",
+   "new": "Tap the picture to start the film.",
+   "why": "Today the browser's own buttons appear and nothing is said."
+  },
+  {
+   "when": "a film has not been made",
+   "today": "Not recorded yet.",
+   "at": "site/app/demos/DemoVideo.tsx:9",
+   "new": "This film is not ready yet.",
+   "why": "Kept, in a sentence."
+  }
+ ],
+ "uses": [
+  {
+   "word": "demo",
+   "means_here": "a ten-second film of one page being used",
+   "at": "site/app/demos/page.tsx:28",
+   "quote": "This demo alone"
+  },
+  {
+   "word": "tools",
+   "means_here": "the pages of the site one can work with",
+   "at": "site/app/demos/page.tsx:21",
+   "quote": "Three tools, ten seconds each"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Four pages are open to the public today, and this is the door to the other three. 'Demos' and one line about recordings became three questions, one answer, and under each film the sentence that makes it true."
+ },
+ "each": [
+  {
+   "address": "/demos/battery",
+   "title": {
+    "today": "What a battery earns",
+    "at": "site/lib/demos.ts:10",
+    "new": "What a battery could earn"
+   },
+   "line": {
+    "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
+    "at": "site/lib/demos.ts:10",
+    "new": "A model, not a real battery: the first two results know every price in advance. A fifth of the cost is borrowed. Over 20 years at these revenues, all three cases lose money.",
+    "figures": [
+     {
+      "text": "every figure of the line",
+      "file": "docs/reviews/review-2026-12-25-numbers.md",
+      "how": "Row C1003-73, on the branch origin/wip/c1003-numbers; the review worked each one out again from the publisher's file."
+     }
+    ]
+   }
+  },
+  {
+   "address": "/demos/network",
+   "title": {
+    "today": "The power grid as a network",
+    "at": "site/lib/demos.ts:11",
+    "new": "Who sends electricity to whom"
+   },
+   "line": {
+    "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
+    "at": "site/lib/demos.ts:11",
+    "new": "California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more: 6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand.",
+    "figures": [
+     {
+      "text": "every figure of the line",
+      "file": "docs/reviews/review-2026-12-25-numbers.md",
+      "how": "Row C1003-72, on the branch origin/wip/c1003-numbers; the review worked each one out again from the publisher's file."
+     }
+    ]
+   }
+  },
+  {
+   "address": "/demos/datacenter",
+   "title": {
+    "today": "What a datacenter pays",
+    "at": "site/lib/demos.ts:12",
+    "new": "What a datacenter pays for power"
+   },
+   "line": {
+    "today": "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
+    "at": "site/lib/demos.ts:12",
+    "new": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours. Avoiding all 100 would give USD 30.10 per megawatt-hour. The \"foreseen\" figure switches off for 125 hours.",
+    "figures": [
+     {
+      "text": "every figure of the line",
+      "file": "docs/reviews/review-2026-12-25-numbers.md",
+      "how": "Row C1003-71, on the branch origin/wip/c1003-numbers; the review worked each one out again from the publisher's file."
+     }
+    ]
+   }
+  }
+ ],
+ "doubts": [
+  "The three lines under the films are the numbers review's (rows C1003-71 to 73, 25 December 2026), in plainer words. They should go up before anything else on this list: the films are public now and each says something that is not so.",
+  "The page's figure is a cost at the wholesale price, without delivery. 'What power costs' is explained by the hover on 'wholesale price', and the film's page says 'wholesale' in its line.",
+  "Once the site is open these films matter less than the tools. The page could then be reached from the home page or left to the QR codes that lead here."
+ ]
+}

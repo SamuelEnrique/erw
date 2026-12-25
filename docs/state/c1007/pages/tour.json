@@ -23,8 +23,8 @@
  "line": {
   "today": "16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page.",
   "at": "site/app/tour/page.tsx:22",
-  "new": "Natural gas made 41.0 percent of US electricity in the twelve months to October 2026; see in ten minutes what that costs, who uses it and what is being built.",
-  "template": "{largest_source} made {share} percent of US electricity in the twelve months to {month}; see in ten minutes what that costs, who uses it and what is being built.",
+  "new": "Natural gas made 41.0 percent of US electricity in the twelve months to October 2026; the stops show what electricity costs, who uses it, where it runs short and what is being built.",
+  "template": "{largest_source} made {share} percent of US electricity in the twelve months to {month}; the stops show what electricity costs, who uses it, where it runs short and what is being built.",
   "figures": [
    {
     "text": "41.0",

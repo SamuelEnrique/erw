@@ -23,7 +23,7 @@
  "line": {
   "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
   "at": "site/lib/tour.ts:24",
-  "new": "A large battery buys power when it is cheap and sells it when it is dear: what that could have earned in Texas or California, and whether it would pay for the battery.",
+  "new": "A large battery buys power when it is cheap and sells it when it is expensive: what that could have earned in Texas or California, and whether it would pay for the battery.",
   "template": "{the line of the stop, from the list below}",
   "figures": [],
   "no_file": "The words above are the first stop's. A stop carries no figure, by design (site/lib/tour.ts): the page it opens gives its own, with its date, and a second copy here would fall behind it."
@@ -31,7 +31,7 @@
  "first": {
   "today": "Read \"What did it earn?\", then \"Is it worth building?\". Change the battery's hours under \"Assumptions\" and watch both move.",
   "at": "site/lib/tour.ts:25",
-  "new": "Open the page, pick a longer-lasting battery under Battery hours, and see how much more it could have earned."
+  "new": "Open the page. Under Battery hours, press 8 instead of 4, and see whether the extra income keeps up with the extra cost."
  },
  "controls": [
   {
@@ -228,12 +228,12 @@
    "line": {
     "today": "A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it.",
     "at": "site/lib/tour.ts:24",
-    "new": "A large battery buys power when it is cheap and sells it when it is dear: what that could have earned in Texas or California, and whether it would pay for the battery."
+    "new": "A large battery buys power when it is cheap and sells it when it is expensive: what that could have earned in Texas or California, and whether it would pay for the battery."
    },
    "look": {
     "today": "Read \"What did it earn?\", then \"Is it worth building?\". Change the battery's hours under \"Assumptions\" and watch both move.",
     "at": "site/lib/tour.ts:25",
-    "new": "Pick a longer-lasting battery under Battery hours, and see how much more it could have earned."
+    "new": "Under Battery hours, press 8 instead of 4, and see whether the extra income keeps up with the extra cost."
    }
   },
   {
@@ -259,7 +259,7 @@
    "title": {
     "today": "What a datacenter pays",
     "at": "site/lib/tour.ts:35",
-    "new": "What a datacenter pays for power"
+    "new": "What a datacenter would pay for electricity"
    },
    "line": {
     "today": "A large load of your size on a grid: what its power will cost, whether the power will be there, how clean it is and how soon it can connect.",
@@ -269,7 +269,7 @@
    "look": {
     "today": "Read \"What will it pay?\", then \"How soon?\".",
     "at": "site/lib/tour.ts:37",
-    "new": "Change the size of the datacenter, and see what a year of its power would have cost."
+    "new": "Pick California (CAISO) under Grid, and see what the same datacenter would have paid there."
    }
   },
   {
@@ -305,7 +305,7 @@
    "look": {
     "today": "Read \"Today's chart\", then open the \"Findings library\".",
     "at": "site/lib/tour.ts:50",
-    "new": "Pick a topic you care about, such as fuel prices, press Show studies, and see what the data says about it."
+    "new": "Under Topic choose Waiting to connect to the grid, press Show studies, and see how many projects give up."
    }
   },
   {
@@ -323,7 +323,7 @@
    "look": {
     "today": "Read \"Power, by hub and zone\", then \"Natural gas\".",
     "at": "site/lib/tour.ts:56",
-    "new": "Pick a price you know, such as gasoline, and press its name: a chart shows how it has moved."
+    "new": "Press US crude oil (WTI): a chart shows how its price has moved, over a week or over every year we have."
    }
   },
   {
@@ -377,7 +377,7 @@
    "look": {
     "today": "Read \"The whole country\", then \"Power between regions, pair by pair\".",
     "at": "site/lib/tour.ts:84",
-    "new": "Find your own region, and compare the storm's days with the same days of other years."
+    "new": "Find Texas, well above the rest, in the first chart. Then go down to Tennessee and the Carolinas, where the blackouts were."
    }
   },
   {
@@ -385,7 +385,7 @@
    "title": {
     "today": "Demand in every region",
     "at": "site/lib/tour.ts:88",
-    "new": "Where electricity use is growing"
+    "new": "Where US electricity use is growing fastest"
    },
    "line": {
     "today": "How much power each place uses, year by year since 2019, for the grids and the regions and balancing authorities of the whole country, two places side by side.",
@@ -395,7 +395,7 @@
    "look": {
     "today": "Read \"Year by year\", then \"Where the growth is\".",
     "at": "site/lib/tour.ts:90",
-    "new": "Put Texas beside your own part of the country, and see which has grown faster."
+    "new": "Under Pick a grid, press New York (NYISO) to see one that uses less electricity than it did, and in which hours."
    }
   },
   {
@@ -403,7 +403,7 @@
    "title": {
     "today": "Who trades with whom",
     "at": "site/lib/tour.ts:94",
-    "new": "Which regions send power to which"
+    "new": "Who sends electricity to whom"
    },
    "line": {
     "today": "Supply and trade for the whole country: each region's net imports by month and by neighbour, and the pairs that trade, with the gap where the two sides' reports differ.",
@@ -413,7 +413,7 @@
    "look": {
     "today": "Read \"The whole country\", then \"Who trades with whom\".",
     "at": "site/lib/tour.ts:96",
-    "new": "Find your region, and see which neighbor it takes the most from. Where two neighbors report different amounts, the gap is shown."
+    "new": "Go down to Who sends electricity to whom, pick your own part of the country under First region, and see which neighbor it takes the most from."
    }
   },
   {
@@ -431,7 +431,7 @@
    "look": {
     "today": "Read \"What is built or planned\", then open \"Method note\" under the map and read \"How the map is drawn\".",
     "at": "site/lib/tour.ts:104",
-    "new": "Look at the wind first, then put the power plants on top, and see how closely the wind farms follow it."
+    "new": "Point at your own town on the map to read how hard the wind blows there, then tick Sunlight on flat ground."
    }
   },
   {
@@ -503,14 +503,14 @@
    "look": {
     "today": "Read \"The strips\" for California, then choose ERCOT and Winter Storm Uri under Event; then read \"What is held for each grid\".",
     "at": "site/lib/tour.ts:129",
-    "new": "Choose Texas and Winter Storm Uri, and follow the charts from top to bottom through the coldest night."
+    "new": "Under Heat wave, freeze or other event, pick The Texas freeze of February 2021, and follow the hours of the coldest night."
    }
   }
  ],
  "doubts": [
   "Stop 7, the Digest, sends a visitor to a page that stays shut. It must leave the tour on the day; its new words are here only in case Samuel opens it.",
   "Stop 2 must not lead to the solar view until row C1003-19 is mended: Texas and California solar are drawn wrong there. The new words ask for the gas plant, which is sound.",
-  "The instructions name buttons and lists by the new labels of the other pages (Battery hours, Kind of plant, How clean, Show studies, Industry A). They must be matched again once Samuel has said yes or no to those, and check-tour.mjs, which looks for the old headings, must be given the new ones.",
+  "Each instruction is the first step of the page it opens, in that page's own new words (read from the files of 25 December 2026). The pages on AI energy use and the states had no file yet: stops 14 and 15 must be matched when they do. check-tour.mjs looks for the old headings and must be given the new ones.",
   "Stop 8 no longer says 'then the network, then the map'. The map's sums are doubted this week (row C1003-41), and three steps were two too many.",
   "Two more stops wait in the code: the forecast (site/lib/tour.ts:141) and energy shares (:149). If the forecast joins the tour: 'How well tomorrow's demand can be foretold', and 'Our own forecast of the next day's demand, the grid operator's beside it, and how far each one missed.'",
   "A stranger's one wish for these pages was a picture of the page to come. A small still of each, with its date, would do more than the words."

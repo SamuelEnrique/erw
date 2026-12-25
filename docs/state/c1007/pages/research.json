@@ -30,8 +30,8 @@
  "line": {
   "today": "One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note.",
   "at": "site/app/research/page.tsx:170",
-  "new": "The typical power plant that started up in 2025 had asked to connect to the grid 5.4 years earlier: one of the findings worked out here, each with its chart, source and data.",
-  "template": "The typical power plant that started up in {year} had asked to connect to the grid {years} years earlier: one of the findings worked out here, each with its chart, source and data.",
+  "new": "Half of the US power plants that started up in 2025 had asked to connect to the grid more than 5.4 years earlier, the time to build them included.",
+  "template": "Half of the US power plants that started up in {year} had asked to connect to the grid more than {years} years earlier, the time to build them included.",
   "figures": [
    {
     "text": "5.4",
@@ -40,14 +40,14 @@
     "raw": 5.44,
     "date": "2025",
     "date_expr": "[f for f in d if f['id'] == 'queue_wait_to_operation'][0]['csv']['rows'][-1][0]",
-    "how": "The finding of 13 December 2026 (Berkeley Lab's count, the median of 163 dated plants), as its own sentence prints it. 'Typical' stands for the median."
+    "how": "The finding of 13 December 2026 (Berkeley Lab's count): the median of 163 plants with both dates, 5.44 years from the request to the first day of operation. Half took longer. For the plants of 2020 the median was 3.74 years."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick a topic you care about, such as fuel prices, press Show studies, and see what the data says about it."
+  "new": "Under Topic choose Waiting to connect to the grid, then press Show studies to see how many projects give up."
  },
  "controls": [
   {
@@ -87,8 +87,8 @@
    "kind": "menu",
    "today": "All topics",
    "at": "site/components/research/Views.tsx:98",
-   "new": "Any topic",
-   "why": "One study covers one or two topics, not all of them."
+   "new": "All topics",
+   "why": "Kept. It pairs with 'All places'."
   },
   {
    "where": "under Find a study",
@@ -103,8 +103,8 @@
    "kind": "menu",
    "today": "All grids",
    "at": "site/components/research/Views.tsx:104",
-   "new": "Anywhere",
-   "why": "Goes with 'Part of the country'."
+   "new": "All places",
+   "why": "Readers could not tell 'Anywhere' from 'Across the country'."
   },
   {
    "where": "in the list of parts of the country",
@@ -135,16 +135,40 @@
    "kind": "menu",
    "today": "No single grid",
    "at": "site/lib/researchrules.ts:46",
-   "new": "Across the country",
-   "why": "The studies filed here cover every region, such as the wait to connect. 'No single grid' says what they are not."
+   "new": "The country as a whole",
+   "why": "These studies are about no single grid. The first choice of the list, 'All places', takes in every study."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Interconnection queue",
+   "at": "site/lib/researchrules.ts:54",
+   "new": "Waiting to connect to the grid",
+   "why": "'Interconnection queue' is a word of the trade. The first thing to try names this choice."
+  },
+  {
+   "where": "in the list of topics",
+   "kind": "menu",
+   "today": "Generation by fuel",
+   "at": "site/lib/researchrules.ts:52",
+   "new": "Electricity by source",
+   "why": "The words the other pages use."
+  },
+  {
+   "where": "in the list of topics, five choices that stay as they are",
+   "kind": "menu",
+   "today": "Fuel prices; Curtailment; Batteries; Demand; Power prices",
+   "at": "site/lib/researchrules.ts:49",
+   "new": "Fuel prices; Curtailment; Batteries; Demand; Power prices",
+   "why": "Kept. They are listed so that the whole menu can be read."
   },
   {
    "where": "in the list of topics",
    "kind": "menu",
    "today": "Interchange",
    "at": "site/lib/researchrules.ts:56",
-   "new": "Power exchange",
-   "why": "The settled word."
+   "new": "Imports and exports",
+   "why": "To the trade a power exchange is a marketplace."
   },
   {
    "where": "in the list of topics",
@@ -215,7 +239,7 @@
    "kind": "heading",
    "today": "The finding of {day}",
    "at": "site/components/research/Daily.tsx:123",
-   "new": "The newest finding, of {day}",
+   "new": "Newest finding, {17 December 2026}",
    "why": "A visitor should learn at once that nothing newer waits elsewhere."
   },
   {
@@ -391,7 +415,7 @@
    "kind": "button",
    "today": "Small multiples",
    "at": "site/lib/chartforms.ts:25",
-   "new": "One small chart each",
+   "new": "One small chart for each line",
    "why": "'Small multiples' is a designer's term."
   },
   {
@@ -445,8 +469,8 @@
    "means": "wind or solar power that was available and not taken"
   },
   {
-   "term": "power exchange",
-   "means": "power crossing between one grid and its neighbors"
+   "term": "imports and exports",
+   "means": "power crossing between one grid and its neighbors; the trade says interchange"
   },
   {
    "term": "transmission charges",
@@ -463,6 +487,14 @@
   {
    "term": "SPP",
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
   },
   {
    "term": "short ton",
@@ -482,11 +514,11 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; the file repeats our sums in it"
+   "means": "a programming language; the file repeats our calculation"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; the file repeats our sums in it"
+   "means": "a statistics program many economists use; the file repeats our calculation"
   },
   {
    "term": "standard error (SE)",
@@ -530,14 +562,14 @@
    "when": "a study leaves out the Mid-Atlantic",
    "today": "PJM: licensed source needed",
    "at": "site/data/findings/gas_sets_price.json:282",
-   "new": "Mid-Atlantic (PJM): license needed",
+   "new": "Mid-Atlantic to Illinois (PJM): we need a license",
    "why": "The settled words, with the place first."
   },
   {
    "when": "a study leaves out the Midwest",
    "today": "MISO: paused while terms are reviewed",
    "at": "site/data/findings/gas_sets_price.json:277",
-   "new": "Midwest (MISO): paused while terms are reviewed",
+   "new": "Midwest to Louisiana (MISO): not shown while we review MISO's terms",
    "why": "Samuel's words kept, with the place first."
   }
  ],
@@ -732,8 +764,9 @@
   "The question form on this page is for the internal view only; its words wait under 'later'.",
   "The newest approved finding is of 17 December 2026. If none is approved before 4 January, the page opens on it: the new heading gives its date and does not say 'today'.",
   "'Finding' (daily) and 'study' (library) are proposals. If Samuel wants one word, the two tabs need two others.",
-  "The place names beside the operators' initials (Texas, California, Central plains) must be the same on every page that lists grids.",
   "Under each finding stands the code name of our table. The label 'Taken from' needs the table's plain title beside it.",
-  "The headlines and captions of the findings and studies are Samuel's and are left as they are. The request flow, the week's chart and the chart archive are for the internal view and are not written here."
+  "The headlines and captions of the findings and studies are Samuel's and are left as they are. The request flow, the week's chart and the chart archive are for the internal view and are not written here.",
+  "Two readers asked who 'we' are before they would quote a figure. One line at the foot of every page, saying who runs ERW, would answer it.",
+  "All three readers wanted to press the 5.4 years and land on its chart. Today it is one card among the earlier findings; a link on the figure would do it."
  ]
 }

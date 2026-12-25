@@ -169,7 +169,7 @@
    "kind": "label",
    "today": "PJM's highest hour of demand served",
    "at": "site/app/events/page.tsx:39",
-   "new": "Highest demand in any hour, Mid-Atlantic (PJM)",
+   "new": "Highest demand in any hour, Mid-Atlantic to Illinois (PJM)",
    "why": "The card names six places and prints one figure: it has to say whose it is."
   },
   {
@@ -289,7 +289,7 @@
    "when": "a card's figure is missing",
    "today": "not held",
    "at": "site/app/events/page.tsx:82",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The settled words."
   },
   {

@@ -26,8 +26,8 @@
  "line": {
   "today": "Tighter or looser than last week, last year and normal for the season",
   "at": "site/app/supply/page.tsx:224",
-  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before; natural gas in storage stood above its five-year average.",
-  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before; natural gas in storage stood {above_or_below} its five-year average.",
+  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before; natural gas in storage stood 7.6 percent above its five-year average.",
+  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before; natural gas in storage stood {gas_change} percent {above_or_below} its five-year average.",
   "figures": [
    {
     "text": "36.2",
@@ -36,7 +36,16 @@
     "raw": 36.1653,
     "date": "11 December 2026",
     "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['last']['t']",
-    "how": "The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. The same week's natural gas row (eia-nw2-epg0-swo-r48-bcf) is 7.6 percent above its five-year average, so 'above' is the sign of avg5.ch. Both the reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice."
+    "how": "The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. The reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice."
+   },
+   {
+    "text": "7.6",
+    "file": "site/data/supply.json",
+    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-nw2-epg0-swo-r48-bcf')['avg5']['pct']",
+    "raw": 7.5909,
+    "date": "11 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-nw2-epg0-swo-r48-bcf')['last']['t']",
+    "how": "The page's first card, line Normal, printed there as +7.6%: 3,756 billion cubic feet against 3,491, the average of the same week in the five years before (EIA, Weekly Natural Gas Storage Report)."
    }
   ]
  },
@@ -1403,16 +1412,12 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "license needed",
+   "term": "we need a license",
    "means": "the publisher's permission is needed before this figure can be shown here"
   },
   {
-   "term": "not in ERW",
+   "term": "we have no figure",
    "means": "we do not have this figure"
-  },
-  {
-   "term": "paused while terms are reviewed",
-   "means": "we stopped collecting until the publisher's terms of use have been read"
   }
  ],
  "messages": [
@@ -1434,28 +1439,28 @@
    "when": "a comparison has nothing to compare with",
    "today": "not held yet; The value this is measured against is not held ({what}).",
    "at": "site/app/supply/page.tsx:54",
-   "new": "not in ERW. We do not have the figure for {the year before}, so there is nothing to compare with.",
+   "new": "We have no figure for {the year before}, so there is nothing to compare with.",
    "why": "The settled words, then the reason."
   },
   {
    "when": "the five years before are not complete",
    "today": "One of the five years before does not hold this point of the year.",
    "at": "site/app/supply/page.tsx:133",
-   "new": "not in ERW. One of the five years before has no figure for this week or month, so we give no average.",
+   "new": "We have no figure for this week or month in one of the five years before, so we give no average.",
    "why": "Says what is missing and what follows."
   },
   {
    "when": "the usual change cannot be worked out",
    "today": "The same change is not held for each of the five years before.",
    "at": "site/app/supply/page.tsx:69",
-   "new": "not in ERW. The change of one of the five years before is missing, so we cannot say what is usual.",
+   "new": "We have no figure for one of the five years before, so we cannot say what change is usual.",
    "why": "As above."
   },
   {
    "when": "there is one figure only, and so no change",
    "today": "The value one step before the latest is not held.",
    "at": "site/app/supply/page.tsx:68",
-   "new": "not in ERW. The week or month before this one is missing, so there is no change to show.",
+   "new": "We have no figure for the week or month before this one, so there is no change to show.",
    "why": "'One step before' is a programmer's phrase."
   },
   {
@@ -1469,28 +1474,28 @@
    "when": "a row waits for its publisher's permission, or for a license ERW does not have",
    "today": "licensed source needed",
    "at": "site/lib/supply.ts:37",
-   "new": "license needed",
+   "new": "we need a license",
    "why": "One phrase for both cases, as settled. The hover says which it is."
   },
   {
    "when": "a row waits for its publisher's permission (Samuel's words)",
    "today": "license needed",
    "at": "site/lib/supply.ts:38",
-   "new": "license needed",
-   "why": "Kept."
+   "new": "we need a license",
+   "why": "The words settled after the first readers, who asked whose license and whose terms."
   },
   {
    "when": "a row of the Midwest's grid operator",
    "today": "paused while terms are reviewed",
    "at": "site/lib/supply.ts:37",
-   "new": "paused while terms are reviewed",
-   "why": "Kept: Samuel's words."
+   "new": "not shown while we review MISO's terms",
+   "why": "The words settled after the first readers, who asked whose license and whose terms."
   },
   {
    "when": "a row ERW has no figure for",
    "today": "not held yet",
    "at": "site/lib/supply.ts:37",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The settled words."
   },
   {
@@ -1501,14 +1506,14 @@
    "why": "The words settled on the price board."
   },
   {
-   "when": "the hover of license needed on electricity sold a day ahead, New York and New England",
+   "when": "the hover of we need a license on electricity sold a day ahead, New York and New England",
    "today": "NYISO's own terms ask for written permission to republish its data (docs/licenses.md), and none is recorded yet (warehouse/metadata/license_status.csv). Held, not shown, until a permission is recorded.",
    "at": "site/data/supply.json:1",
    "new": "We have these figures and may not show them yet. {New York}'s grid operator asks for written permission, and we do not have it.",
    "why": "No file names, and it says what would change it. The words stand in the data file."
   },
   {
-   "when": "the hover of license needed on electricity sold a day ahead, the Mid-Atlantic",
+   "when": "the hover of we need a license on electricity sold a day ahead, the Mid-Atlantic",
    "today": "PJM publishes its data under a license and an account the ERW does not hold.",
    "at": "site/data/supply.json:1",
    "new": "The Mid-Atlantic's grid operator (PJM) gives these figures only under a license, and we do not have one.",
@@ -1522,14 +1527,14 @@
    "why": "'Pulls' is ours. The reason does us credit, so it may be said plainly."
   },
   {
-   "when": "the hover of license needed on weekly gas production",
+   "when": "the hover of we need a license on weekly gas production",
    "today": "EIA publishes no weekly gas production of its own: the weekly supply figures in its Natural Gas Weekly Update are S&P Global's. Source that would supply it: S&P Global Commodity Insights. Monthly production by region is below.",
    "at": "site/data/supply.json:1",
    "new": "The government publishes no weekly gas production. The weekly figures are S&P Global's, and need its license. The monthly figures are below.",
    "why": "Three facts in three sentences."
   },
   {
-   "when": "the hover of license needed on the funds' bets in London",
+   "when": "the hover of we need a license on the funds' bets in London",
    "today": "ICE publishes its own report for ICE Brent, and its terms of use forbid copying or republishing its site's content without written permission. Source that would supply it: ICE, under license. The Brent row above is the far smaller NYMEX contract the CFTC reports.",
    "at": "site/data/supply.json:1",
    "new": "The London exchange (ICE) lets its report be reprinted only with written permission. The Brent row above is New York's contract, a far smaller one.",
@@ -1609,7 +1614,7 @@
    "when": "one side of a pair reported nothing in the year",
    "today": "not held yet; The file holds no report by {name} of this flow in {year}.",
    "at": "site/components/supply/Country.tsx:229",
-   "new": "not in ERW. {Name} reported nothing for this pair in {year}.",
+   "new": "We have no figure: {Name} reported nothing for this pair in {year}.",
    "why": "It is the reporter that is silent, not a file."
   },
   {
@@ -1623,7 +1628,7 @@
    "when": "a pair has no second count, so no difference",
    "today": "The file holds no gap for this pair in {year}: one side's report is not held.",
    "at": "site/components/supply/Country.tsx:232",
-   "new": "not in ERW. Only one side reported in {year}, so there is nothing to compare.",
+   "new": "We have no figure: only one side reported in {year}, so there is nothing to compare.",
    "why": "As above."
   },
   {
@@ -1644,7 +1649,7 @@
    "when": "a month without enough complete days",
    "today": "The file holds no generation by source for {name} in {month}: the builder writes a month only when at least 90 percent of its days are complete, every local hour of the day held in Form EIA-930's generation by source (storage aside), and fewer of this month's days are. Nothing is filled.",
    "at": "site/components/supply/Country.tsx:322",
-   "new": "not in ERW. Too many of this month's days had hours missing. We show a month when at least nine days in ten are complete, and never fill a missing hour.",
+   "new": "We have no figure: too many of this month's days had hours missing. We show a month when at least nine days in ten are complete, and never fill a missing hour.",
    "why": "The rule and the promise, without the builder."
   },
   {

@@ -1,0 +1,581 @@
+{
+ "page": "/congestion",
+ "name": "Congestion",
+ "code": [
+  "site/app/congestion/page.tsx",
+  "site/app/congestion/Decisions.tsx",
+  "site/lib/congestion.ts",
+  "site/lib/constraintwords.ts"
+ ],
+ "data": [
+  "site/data/conditions/congestion.json"
+ ],
+ "question": "What does it cost when power lines are full?",
+ "menu": {
+  "today": "Congestion",
+  "new": "Congestion"
+ },
+ "title": {
+  "today": "Congestion",
+  "at": "site/app/congestion/page.tsx:200",
+  "new": "Where full power lines raise the price of electricity"
+ },
+ "line": {
+  "today": "Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion.",
+  "at": "site/app/congestion/page.tsx:201",
+  "new": "In 2026, to 24 December, full lines added USD 2.03 to the average megawatt-hour in the north of the central plains, and took USD 3.31 off it in the south.",
+  "template": "In {year}, to {date}, full lines added USD {most} to the average megawatt-hour in {place}, and took USD {least} off it in {other place}.",
+  "figures": [
+   {
+    "text": "USD 2.03",
+    "file": "site/data/conditions/congestion.json",
+    "expr": "[p['by_year'][max(p['by_year'])]['congestion_mean'] for p in d['places']['spp'] if p['id'] == 'spp:SPPNORTH_HUB'][0]",
+    "raw": 2.03,
+    "date": "2026",
+    "date_expr": "[max(p['by_year']) for p in d['places']['spp'] if p['id'] == 'spp:SPPNORTH_HUB'][0]",
+    "how": "The part of the day-ahead price that the grid operator itself puts down to full lines, averaged over 8,592 hours; the average price there was USD 33.74."
+   },
+   {
+    "text": "USD 3.31",
+    "file": "site/data/conditions/congestion.json",
+    "expr": "abs([p['by_year'][max(p['by_year'])]['congestion_mean'] for p in d['places']['spp'] if p['id'] == 'spp:SPPSOUTH_HUB'][0])",
+    "raw": 3.31,
+    "date": "2026",
+    "date_expr": "[max(p['by_year']) for p in d['places']['spp'] if p['id'] == 'spp:SPPSOUTH_HUB'][0]",
+    "how": "The file has it as minus 3.31; 'took off' says the minus. The average price there was USD 27.68."
+   },
+   {
+    "text": "24 December",
+    "file": "site/data/conditions/congestion.json",
+    "expr": "d['constraints']['spp']['last']",
+    "raw": "2026-12-25T05:00:00Z",
+    "date": "2026",
+    "date_expr": "d['constraints']['spp']['last'][:4]",
+    "how": "The last hour in the file is 11 p.m. on 24 December 2026 by the central plains' clock."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press South hub in the table of places to see the hours and months when full lines cut its price most."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser title",
+   "today": "Congestion",
+   "at": "site/app/congestion/page.tsx:24",
+   "new": "Congestion: where full power lines raise the price",
+   "why": "To most people congestion is traffic."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Operator",
+   "at": "site/app/congestion/page.tsx:207",
+   "new": "Grid",
+   "why": "Its options: Central plains (SPP), California (CAISO)."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Year",
+   "at": "site/app/congestion/page.tsx:208",
+   "new": "Year of the lines",
+   "why": "There are two menus of years."
+  },
+  {
+   "where": "the menu Year of the lines",
+   "kind": "menu option",
+   "today": "Every year held",
+   "at": "site/app/congestion/page.tsx:208",
+   "new": "All years",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Constraint",
+   "at": "site/app/congestion/page.tsx:209",
+   "new": "Line or equipment",
+   "why": "What a constraint is. Its options begin with the words, the code after."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Place",
+   "at": "site/app/congestion/page.tsx:210",
+   "new": "Place",
+   "why": "Kept."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Side by side with",
+   "at": "site/app/congestion/page.tsx:211",
+   "new": "Compare with",
+   "why": "The same on every page."
+  },
+  {
+   "where": "the menu Compare with",
+   "kind": "menu option",
+   "today": "No second place",
+   "at": "site/app/congestion/page.tsx:211",
+   "new": "No other place",
+   "why": "Plainer."
+  },
+  {
+   "where": "above the tables",
+   "kind": "menu",
+   "today": "Year of the places",
+   "at": "site/app/congestion/page.tsx:212",
+   "new": "Year of the prices",
+   "why": "Places have no year."
+  },
+  {
+   "where": "beside the menus, for a browser without scripts; the menus act by themselves",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/congestion/page.tsx:213",
+   "new": "Show",
+   "why": "Kept; best hidden where scripts run."
+  },
+  {
+   "where": "the first block",
+   "kind": "heading",
+   "today": "Where congestion adds to the price and where it takes off",
+   "at": "site/app/congestion/page.tsx:248",
+   "new": "Where full lines raise the price, and where they cut it",
+   "why": "It answers the title: put this block first, before the lines."
+  },
+  {
+   "where": "above each table of places",
+   "kind": "heading",
+   "today": "'s hubs and zones",
+   "at": "site/app/congestion/page.tsx:251",
+   "new": "{grid}, place by place",
+   "why": "Hubs and zones are explained on hover."
+  },
+  {
+   "where": "the table of places, the central plains",
+   "kind": "row label",
+   "today": "",
+   "at": "",
+   "new": "South hub; North hub",
+   "why": "The file says 'SPP South hub'; the grid's name stands above the table."
+  },
+  {
+   "where": "the table of places, California",
+   "kind": "row label",
+   "today": "",
+   "at": "",
+   "new": "North (hub NP15); Central (hub ZP26); South (hub SP15)",
+   "why": "The names of these hubs on our price pages."
+  },
+  {
+   "where": "the table of places, California",
+   "kind": "row label",
+   "today": "",
+   "at": "",
+   "new": "Customers of PG&E; of SCE; of SDG&E (San Diego); of Valley Electric",
+   "why": "'Default load area' is the average price a utility's customers are bought power at."
+  },
+  {
+   "where": "the table of places",
+   "kind": "column head",
+   "today": "Mean LMP",
+   "at": "site/app/congestion/page.tsx:252",
+   "new": "Average price, USD per MWh",
+   "why": "'LMP' means nothing to a visitor."
+  },
+  {
+   "where": "the table of places",
+   "kind": "column head",
+   "today": "Mean congestion part",
+   "at": "site/app/congestion/page.tsx:252",
+   "new": "Of which full lines, USD",
+   "why": "Reads on from the column before."
+  },
+  {
+   "where": "the table of places",
+   "kind": "column head",
+   "today": "Share of the price",
+   "at": "site/app/congestion/page.tsx:252",
+   "new": "Full lines, as a share of the price",
+   "why": "Share of what."
+  },
+  {
+   "where": "the table of places",
+   "kind": "column head",
+   "today": "Hours it added",
+   "at": "site/app/congestion/page.tsx:252",
+   "new": "Hours they raised it",
+   "why": "The next: Hours they cut it."
+  },
+  {
+   "where": "the second block",
+   "kind": "heading",
+   "today": "The constraints that bound most and cost most",
+   "at": "site/app/congestion/page.tsx:216",
+   "new": "The lines most often full, and the most expensive",
+   "why": "'Bound' is a trade word."
+  },
+  {
+   "where": "the first list of lines",
+   "kind": "heading",
+   "today": "Bound most: ranked by hours bound",
+   "at": "site/app/congestion/page.tsx:224",
+   "new": "Most hours at the limit",
+   "why": "Says what it is ranked by."
+  },
+  {
+   "where": "the second list of lines",
+   "kind": "heading",
+   "today": "Cost most: ranked by shadow price summed over the hours bound",
+   "at": "site/app/congestion/page.tsx:226",
+   "new": "Most expensive, hours and price together",
+   "why": "Ranked by hours times price."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "column head",
+   "today": "Constraint, and the operator's code for it",
+   "at": "site/app/congestion/page.tsx:152",
+   "new": "Line or equipment, and the operator's code",
+   "why": "Same words as the menu."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "column head",
+   "today": "Hours bound",
+   "at": "site/app/congestion/page.tsx:152",
+   "new": "Hours at the limit",
+   "why": "Plainer."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "column head",
+   "today": "Mean shadow price",
+   "at": "site/app/congestion/page.tsx:152",
+   "new": "Worth of one more megawatt, USD an hour",
+   "why": "What a shadow price says. The average over the hours at the limit."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "column head",
+   "today": "Highest",
+   "at": "site/app/congestion/page.tsx:152",
+   "new": "In the worst hour, USD",
+   "why": "Highest what."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "column head",
+   "today": "Summed (USD/MWh x hours)",
+   "at": "site/app/congestion/page.tsx:152",
+   "new": "All hours added, for the ranking",
+   "why": "It is no bill in dollars, and the reader could not tell what it was."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "row label",
+   "today": "Phase shifter at",
+   "at": "site/lib/constraintwords.ts:17",
+   "new": "Flow control at {name}",
+   "why": "What a phase shifter does. 'Line from', 'Transformer at' stay."
+  },
+  {
+   "where": "the lists of lines",
+   "kind": "row label",
+   "today": "Nomogram: one limit on several elements together",
+   "at": "site/lib/constraintwords.ts:28",
+   "new": "One limit on several lines together",
+   "why": "The same for 'Several elements together'."
+  },
+  {
+   "where": "the third block",
+   "kind": "heading",
+   "today": "When a constraint binds",
+   "at": "site/app/congestion/page.tsx:235",
+   "new": "When this line is full, by hour and month",
+   "why": "It is about the line chosen, named under it."
+  },
+  {
+   "where": "the third block",
+   "kind": "chart title",
+   "today": "Hours bound, by month",
+   "at": "site/app/congestion/page.tsx:241",
+   "new": "Hours at the limit, month by month",
+   "why": "Same words as the table."
+  },
+  {
+   "where": "the last block",
+   "kind": "heading",
+   "today": "Two places side by side",
+   "at": "site/app/congestion/page.tsx:271",
+   "new": "{place}, month by month",
+   "why": "It opens with one place. With two: {place} and {other place}, month by month."
+  },
+  {
+   "where": "the last block",
+   "kind": "chart title",
+   "today": "Mean congestion part of the day-ahead price, by month (USD/MWh)",
+   "at": "site/app/congestion/page.tsx:272",
+   "new": "What full lines did to the price, USD per megawatt-hour",
+   "why": "Above zero they raised it, below zero they cut it."
+  },
+  {
+   "where": "the last block",
+   "kind": "chart title",
+   "today": "Share of the price that was congestion, by month",
+   "at": "site/app/congestion/page.tsx:276",
+   "new": "The same, as a share of the price",
+   "why": "Shorter."
+  },
+  {
+   "where": "under the title",
+   "kind": "hint",
+   "today": "What it does not say",
+   "at": "site/app/congestion/page.tsx:202",
+   "new": "What it cannot tell you",
+   "why": "Same words as on Grid conditions."
+  }
+ ],
+ "terms": [
+  {
+   "term": "congestion",
+   "means": "full lines that keep cheap power from reaching some places"
+  },
+  {
+   "term": "line at its limit",
+   "means": "a line or transformer carrying all the power it safely can"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+  },
+  {
+   "term": "hub",
+   "means": "a group of points whose average price stands for an area"
+  },
+  {
+   "term": "zone",
+   "means": "an area whose buyers pay one average price for power"
+  },
+  {
+   "term": "worth of one more megawatt",
+   "means": "what an hour's power would cost less if the line could carry more"
+  },
+  {
+   "term": "transformer",
+   "means": "equipment that joins lines of different voltage"
+  },
+  {
+   "term": "flow control",
+   "means": "equipment that steers how much power a line carries; engineers say phase shifter"
+  },
+  {
+   "term": "backup case",
+   "means": "a breakdown the operator plans for, such as the loss of another line"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the sentence over the lists of lines",
+   "today": "day-ahead market, the costliest limit was: its shadow price summed to USD per MWh over the hours it bound. The limit that bound most was",
+   "at": "site/app/congestion/page.tsx:164",
+   "new": "The most expensive limit was the {line}: full for {hours} hours of {year}, to {date}. Room for one more megawatt would have saved USD {price} in an average one of them. The {other line} was full longest, {n} hours.",
+   "why": "The average worth of a megawatt says more than a sum with no unit."
+  },
+  {
+   "when": "under that sentence",
+   "today": "constraints bound in constraint-hours over days held in",
+   "at": "site/app/congestion/page.tsx:220",
+   "new": "{n} lines and other equipment reached their limit in {year}, to {date}. The year is not whole.",
+   "why": "'Constraint-hours' go."
+  },
+  {
+   "when": "what is counted as one line",
+   "today": "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it",
+   "at": "site/app/congestion/page.tsx:110",
+   "new": "A line has a limit in ordinary times and another for each breakdown the operator plans for. Each limit has its own row, so one line can stand on two.",
+   "why": "The rest belongs in the method."
+  },
+  {
+   "when": "what the price part is measured against",
+   "today": "Each operator splits its price against its own reference",
+   "at": "site/app/congestion/page.tsx:49",
+   "new": "Each grid operator splits its own price into energy, full lines and losses. The part for full lines is above or below that grid's reference price, so compare places of one grid, never of two.",
+   "why": "One sentence for four."
+  },
+  {
+   "when": "above the central plains' lists",
+   "today": "SPP's market took in its western area on 1 April 2026",
+   "at": "site/app/congestion/page.tsx:95",
+   "new": "The central plains' market took in a western area on 1 April 2026. Figures from then on may be those of a larger market than before.",
+   "why": "Kept in substance."
+  },
+  {
+   "when": "grids with no figures here",
+   "today": "Not drawn:",
+   "at": "site/app/congestion/page.tsx:232",
+   "new": "Only the central plains and California publish this openly. For New York, New England and the Mid-Atlantic we need a license; for Texas we have no figure; the Midwest is not shown while we review MISO's terms.",
+   "why": "One sentence, reasons included: a phone has no hover."
+  },
+  {
+   "when": "under the table of hours and months, a line",
+   "today": "The darkest cell is the grid's largest figure",
+   "at": "site/app/congestion/page.tsx:83",
+   "new": "The darker, the more hours at the limit. The darkest square is {hours} hours, all years together. Grey: no figure.",
+   "why": "'The grid's largest figure' was read as the power grid's."
+  },
+  {
+   "when": "under the table of hours and months, a place",
+   "today": "Positive (adds to the price) in the accent color, negative (takes off) in the second color.",
+   "at": "site/app/congestion/page.tsx:281",
+   "new": "Green: full lines raised the price. Blue: they cut it. The darkest square is USD {price} per megawatt-hour.",
+   "why": "Colors by their names, whatever they are when drawn."
+  },
+  {
+   "when": "how the hours are numbered",
+   "today": "Hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1; hour 17 is hour ending 18.",
+   "at": "site/app/congestion/page.tsx:94",
+   "new": "Hours are named by their start, on the grid's own clock: 17 is the hour from 5 to 6 p.m.",
+   "why": "One line. The clock change goes to the method."
+  },
+  {
+   "when": "a table of places with no figure that year",
+   "today": "places is held in: they are held from",
+   "at": "site/app/congestion/page.tsx:264",
+   "new": "We have no prices for {grid} in {year}. They begin on {date}: pick a later year.",
+   "why": "What to do."
+  },
+  {
+   "when": "a line without any hour, or none chosen",
+   "today": "No constraint chosen.",
+   "at": "site/app/congestion/page.tsx:245",
+   "new": "Pick a line under Line or equipment, or press one in the lists.",
+   "why": "What to do."
+  },
+  {
+   "when": "a missing figure in a table",
+   "today": "Not held in the file.",
+   "at": "site/app/congestion/page.tsx:54",
+   "new": "we have no figure",
+   "why": "The settled words."
+  },
+  {
+   "when": "under the charts by month",
+   "today": "Each point is the mean of the hours held in its month, so the first and the newest month can hold part of a month",
+   "at": "site/app/congestion/page.tsx:275",
+   "new": "Each point is one month's average. The figures run from {date} to {date}, so the first and last months may not be whole.",
+   "why": "Shorter."
+  },
+  {
+   "when": "what the page leaves out",
+   "today": "A constraint is named as the operator names it, with no guess at where it is on a map. It gives no advice and makes no estimate of its own.",
+   "at": "site/app/congestion/page.tsx:202",
+   "new": "Lines carry the names their operator gives them; no map of them is published here. No operator says how much power each full line kept out, so nobody can add up a bill in dollars.",
+   "why": "The two things a reader looks for and cannot find."
+  },
+  {
+   "when": "at the foot, on downloads",
+   "today": "this page's four tables are not offered one by one yet.",
+   "at": "site/app/congestion/page.tsx:109",
+   "new": "The figures behind the page are in one file, by month and year. The hourly tables they come from cannot be downloaded yet.",
+   "why": "What can be had, then what cannot."
+  }
+ ],
+ "uses": [
+  {
+   "word": "bound",
+   "means_here": "was at its limit",
+   "at": "site/app/congestion/page.tsx:216",
+   "quote": "The constraints that bound most and cost most"
+  },
+  {
+   "word": "constraint",
+   "means_here": "one line or other equipment, in one backup case",
+   "at": "site/app/congestion/page.tsx:209",
+   "quote": "Constraint"
+  },
+  {
+   "word": "cost",
+   "means_here": "hours times shadow price, no sum of dollars",
+   "at": "site/app/congestion/page.tsx:226",
+   "quote": "Cost most: ranked by shadow price summed over the hours bound"
+  },
+  {
+   "word": "Operator",
+   "means_here": "a grid",
+   "at": "site/app/congestion/page.tsx:207",
+   "quote": "Operator"
+  },
+  {
+   "word": "grid",
+   "means_here": "the squares of a table of hours and months",
+   "at": "site/app/congestion/page.tsx:83",
+   "quote": "The darkest cell is the grid's largest figure"
+  },
+  {
+   "word": "LMP",
+   "means_here": "the day-ahead wholesale price at a place",
+   "at": "site/app/congestion/page.tsx:252",
+   "quote": "Mean LMP"
+  },
+  {
+   "word": "load",
+   "means_here": "the customers of one utility ('default load area', in the file)",
+   "at": "site/app/congestion/page.tsx:252",
+   "quote": "Place"
+  },
+  {
+   "word": "price spread",
+   "means_here": "the gap between the prices of two places in one hour",
+   "at": "site/app/congestion/page.tsx:49",
+   "quote": "is their day-ahead price spread"
+  },
+  {
+   "word": "held",
+   "means_here": "in our file",
+   "at": "site/app/congestion/page.tsx:208",
+   "quote": "Every year held"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "The title is one word that means traffic to most people, and the first table is of codes. The new title and line say what it is and what it costs."
+ },
+ "doubts": [
+  "The block of prices by place answers the title and should stand first; today it is the third.",
+  "A price spread here is between two places; everywhere else on the site the daily price spread is between two hours of one day. Say 'price gap between two places' here.",
+  "'Green' and 'blue' in the note on the squares must be checked against the colors as drawn.",
+  "In California the line would read: added USD 1.94 for customers in San Diego, and took USD 3.44 off at the southern hub. The two are close to each other on a map, which a stranger would find odd; hence the central plains.",
+  "'Backup case' is our own plain word for a contingency; the trade will look for the trade word, which stays on the hover."
+ ]
+}

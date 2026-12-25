@@ -268,7 +268,7 @@
    "when": "always, under the title: the grid with no table",
    "today": "prices are licensed for internal use and are not shown.",
    "at": "site/app/prices/page.tsx:102",
-   "new": "Prices for the Mid-Atlantic (PJM) are missing because PJM gives them only to those who hold its license, and we do not hold one yet.",
+   "new": "Prices for the Mid-Atlantic (PJM) are missing. Anyone can read them on PJM's own site; showing them here takes a license, and we do not have one yet.",
    "why": "Says where the gap is and why, before a visitor from Philadelphia looks for it."
   },
   {

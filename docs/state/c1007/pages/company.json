@@ -1,0 +1,511 @@
+{
+ "page": "/companies/eia-6452",
+ "name": "One company",
+ "code": [
+  "site/app/companies/[id]/page.tsx",
+  "site/lib/companydb.ts"
+ ],
+ "data": [
+  "site/data/companies/c/4e.json",
+  "site/data/companies/index.json"
+ ],
+ "question": "What does this company run, what does it plan, and how big is it among the others?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "{c.name}",
+  "at": "site/app/companies/[id]/page.tsx:146",
+  "new": "Florida Power & Light Co, what it runs and plans",
+  "template": "{company as EIA writes it}, what it runs and plans"
+ },
+ "line": {
+  "today": "A utility that operates 40,818 MW of power plants, most of it gas, and plans 969 MW more (EIA, October 2026). Its rows name Florida, Texas, California, Georgia. 475 public rows of 7 tables name it.",
+  "at": "site/app/companies/[id]/page.tsx:148",
+  "new": "Florida Power & Light ran 40,818 MW of power plants in October 2026, more than any other company on EIA's list, and two thirds of it burns gas.",
+  "template": "{Company} ran {plants_mw} MW of power plants in {month}, {its_rank_on_the_list}, and {share_in_words} of it {burns_gas_or_is_solar}.",
+  "figures": [
+   {
+    "text": "40,818",
+    "file": "site/data/companies/index.json",
+    "expr": "[x for x in d['rows'] if x[0] == 'eia-6452'][0][d['columns'].index('plants_mw')]",
+    "raw": 40818.1,
+    "date": "October 2026",
+    "date_expr": "re.search(r'as of ([A-Z][a-z]+ [0-9]{4})', d['sources']['eia860m_operating_generators']).group(1)",
+    "how": "The page's own first large number, added up from 241 generators at 140 plants on EIA's list. The rank: the list sorted by the same column. Two thirds: 26,891 of 40,818 MW is gas, 65.9 percent (site/data/companies/c/4e.json)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "See what its power is made from in the first table, then how old its plants are in the chart below."
+ },
+ "controls": [
+  {
+   "where": "above the name",
+   "kind": "links",
+   "today": "Companies / {utility}",
+   "at": "site/app/companies/[id]/page.tsx:147",
+   "new": "All companies / {utility}",
+   "why": "Says where it leads."
+  },
+  {
+   "where": "the first sentences",
+   "kind": "note",
+   "today": "Its rows name {states}.",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "new": "Named in {Florida, Texas, California, Georgia}",
+   "why": "A company has no rows to a stranger."
+  },
+  {
+   "where": "the first sentences",
+   "kind": "note",
+   "today": "{475} public rows of {7} tables name it; {2} held rows do too.",
+   "at": "site/lib/companydb.ts:231",
+   "new": "{475} public records name it.",
+   "why": "The count of tables helps nobody."
+  },
+  {
+   "where": "the panel at the left (first on a phone)",
+   "kind": "panel title",
+   "today": "This company",
+   "at": "site/app/companies/[id]/page.tsx:152",
+   "new": "This company",
+   "why": "Kept."
+  },
+  {
+   "where": "the panel",
+   "kind": "labels",
+   "today": "Kind; Segment; Parent",
+   "at": "site/app/companies/[id]/page.tsx:154",
+   "new": "What it is; Main fuel or business; Parent company",
+   "why": "As on the list."
+  },
+  {
+   "where": "the panel",
+   "kind": "label",
+   "today": "EIA utility id",
+   "at": "site/app/companies/[id]/page.tsx:157",
+   "new": "EIA's number for it",
+   "why": "Plainer."
+  },
+  {
+   "where": "the panel, beside that label",
+   "kind": "hover",
+   "today": "Another id is another company, even of the same group",
+   "at": "site/app/companies/[id]/page.tsx:157",
+   "new": "Another number is another company, even with the same parent.",
+   "why": "The one part of 60 words that matters."
+  },
+  {
+   "where": "the panel",
+   "kind": "label",
+   "today": "Owner's address state",
+   "at": "site/app/companies/[id]/page.tsx:158",
+   "new": "State of its mailing address",
+   "why": "Plainer."
+  },
+  {
+   "where": "the panel",
+   "kind": "label",
+   "today": "Grids",
+   "at": "site/app/companies/[id]/page.tsx:159",
+   "new": "Grid operators where it is active",
+   "why": "As on the list."
+  },
+  {
+   "where": "the panel",
+   "kind": "label",
+   "today": "Seen",
+   "at": "site/app/companies/[id]/page.tsx:160",
+   "new": "First and last date on any list",
+   "why": "'Seen 1958-11-01 to 2027-10-01 (planned)' stopped the reader of 22 December."
+  },
+  {
+   "where": "the panel",
+   "kind": "label",
+   "today": "Match",
+   "at": "site/app/companies/[id]/page.tsx:161",
+   "new": "How sure we are it is one company",
+   "why": "'Match 0.90' reads as a database's inside. Better in words: 'by its federal number', 'by its name'."
+  },
+  {
+   "where": "the panel, beside that label",
+   "kind": "hover",
+   "today": "The lowest confidence of the rules that matched its rows: 1.0 an EIA id, 0.95 a reviewed alias, 0.9 an anchored name",
+   "at": "site/app/companies/[id]/page.tsx:161",
+   "new": "Its weakest link: a federal number is certain, a matching name less so.",
+   "why": "Plainer."
+  },
+  {
+   "where": "the panel",
+   "kind": "heading over a list of links",
+   "today": "Its rows",
+   "at": "site/app/companies/[id]/page.tsx:164",
+   "new": "Where it is named",
+   "why": "As above."
+  },
+  {
+   "where": "in that list, and over each table at the foot",
+   "kind": "labels",
+   "today": "EIA-860M operating generators; EIA-860M planned generators; EIA-860 plants; EIA-860 generator owners",
+   "at": "site/lib/companydb.ts:56",
+   "new": "Generators running; generators planned; plants, yearly; shares of plants (all from EIA)",
+   "why": "The forms' numbers are codes."
+  },
+  {
+   "where": "in that list, and over each table at the foot",
+   "kind": "labels",
+   "today": "EIA-861 utility data; EIA-861 service territories; ERCOT interconnection queue; NRC power reactors",
+   "at": "site/lib/companydb.ts:57",
+   "new": "Sales and customers; counties it serves; waiting in Texas; nuclear reactors",
+   "why": "As above."
+  },
+  {
+   "where": "the large numbers",
+   "kind": "headlines",
+   "today": "Operating; Planned",
+   "at": "site/app/companies/[id]/page.tsx:135",
+   "new": "Running; Planned",
+   "why": "As on the list."
+  },
+  {
+   "where": "beside the first",
+   "kind": "hover",
+   "today": "Nameplate MW of the {241 operating generators} at {140 plants} it operates (EIA-860M).",
+   "at": "site/app/companies/[id]/page.tsx:135",
+   "new": "{241} generators at {140} plants, from EIA's list",
+   "why": "Plainer."
+  },
+  {
+   "where": "the large numbers",
+   "kind": "headline",
+   "today": "Owned share",
+   "at": "site/app/companies/[id]/page.tsx:137",
+   "new": "Its share of plants it owns with others",
+   "why": "Of 40,818? of what? asked the reader of 22 December."
+  },
+  {
+   "where": "beside that number",
+   "kind": "hover",
+   "today": "Nameplate MW times the percent owned, of {5 jointly owned generators} (EIA-860 schedule 4 lists only those).",
+   "at": "site/app/companies/[id]/page.tsx:137",
+   "new": "Partly the same plants as under Running, so do not add the two.",
+   "why": "What a reader would otherwise do."
+  },
+  {
+   "where": "the large numbers",
+   "kind": "headline",
+   "today": "ERCOT queue",
+   "at": "site/app/companies/[id]/page.tsx:138",
+   "new": "Waiting to connect in Texas",
+   "why": "As on the list."
+  },
+  {
+   "where": "the large numbers",
+   "kind": "headline",
+   "today": "Reactors",
+   "at": "site/app/companies/[id]/page.tsx:139",
+   "new": "Nuclear reactors it runs",
+   "why": "Plainer."
+  },
+  {
+   "where": "the large numbers",
+   "kind": "headline",
+   "today": "Policy actions",
+   "at": "site/app/companies/[id]/page.tsx:140",
+   "new": "Federal notices that name it",
+   "why": "Plainer."
+  },
+  {
+   "where": "the first table",
+   "kind": "heading",
+   "today": "Operating MW by fuel",
+   "at": "site/app/companies/[id]/page.tsx:184",
+   "new": "What its plants run on",
+   "why": "Plainer."
+  },
+  {
+   "where": "the first table",
+   "kind": "column heads",
+   "today": "Fuel; MW; Share",
+   "at": "site/app/companies/[id]/page.tsx:188",
+   "new": "Fuel; MW; Percent of all it runs",
+   "why": "Percent of what, said."
+  },
+  {
+   "where": "the first table",
+   "kind": "row labels",
+   "today": "gas; storage; oil",
+   "at": "site/app/companies/[id]/page.tsx:20",
+   "new": "Natural gas; batteries; oil",
+   "why": "The settled words, with a capital."
+  },
+  {
+   "where": "the chart",
+   "kind": "chart title",
+   "today": "MW by year",
+   "at": "site/app/companies/[id]/page.tsx:203",
+   "new": "When its plants started, and when planned ones are due",
+   "why": "Says what the bars show."
+  },
+  {
+   "where": "the chart",
+   "kind": "legend",
+   "today": "Operating, by first month; Planned, by planned month; ERCOT queue, by queue date",
+   "at": "site/app/companies/[id]/page.tsx:122",
+   "new": "Running; Planned; Waiting to connect in Texas",
+   "why": "The title says the rest."
+  },
+  {
+   "where": "the chart, when its years are many",
+   "kind": "hover",
+   "today": "Its years are many, so each group is five years.",
+   "at": "site/app/companies/[id]/page.tsx:204",
+   "new": "Each bar covers five years.",
+   "why": "Shorter."
+  },
+  {
+   "where": "the second chart",
+   "kind": "chart title",
+   "today": "Deals by quarter",
+   "at": "site/app/companies/[id]/page.tsx:209",
+   "new": "Deals by quarter",
+   "why": "Kept."
+  },
+  {
+   "where": "the foot",
+   "kind": "heading",
+   "today": "Its rows",
+   "at": "site/app/companies/[id]/page.tsx:219",
+   "new": "Every public record that names it",
+   "why": "As above."
+  },
+  {
+   "where": "under that heading",
+   "kind": "parts that open",
+   "today": "Show its {13} rows",
+   "at": "site/app/companies/[id]/page.tsx:52",
+   "new": "Show its {13} entries",
+   "why": "As above."
+  },
+  {
+   "where": "the tables that open",
+   "kind": "column heads",
+   "today": "Row; Role; Name as written; Date; Detail; Match",
+   "at": "site/app/companies/[id]/page.tsx:58",
+   "new": "Entry; Its part; Name as written; Date; Details; How sure",
+   "why": "Plainer."
+  },
+  {
+   "where": "under a long table",
+   "kind": "note",
+   "today": "The newest {50} of {241} by date; every row is in the download.",
+   "at": "site/app/companies/[id]/page.tsx:84",
+   "new": "The newest {50} of {241}; all of them are in the download.",
+   "why": "Shorter."
+  },
+  {
+   "where": "the foot",
+   "kind": "heading",
+   "today": "Its names",
+   "at": "site/app/companies/[id]/page.tsx:223",
+   "new": "How each list spells its name",
+   "why": "Today it reads as a dump of the same name."
+  },
+  {
+   "where": "the source line at the foot",
+   "kind": "note",
+   "today": "Built {day}; the method is docs/methods/companies.md.",
+   "at": "site/app/companies/[id]/page.tsx:229",
+   "new": "Put together on {day}",
+   "why": "The file's name goes; Method already stands beside it."
+  }
+ ],
+ "terms": [
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "utility",
+   "means": "the company or agency that delivers power to an area's homes and businesses"
+  },
+  {
+   "term": "independent power producer",
+   "means": "a company that makes power to sell and has no homes to serve"
+  },
+  {
+   "term": "power marketer",
+   "means": "a company that buys and resells power, often with no plants of its own"
+  },
+  {
+   "term": "developer",
+   "means": "a company that finds sites, builds on them, and often sells them on"
+  },
+  {
+   "term": "operator",
+   "means": "the company that runs a plant, whether it owns it or not"
+  },
+  {
+   "term": "parent company",
+   "means": "a company that owns other companies; one parent may have many names here"
+  },
+  {
+   "term": "planned",
+   "means": "on EIA's list and not yet in service; some are never built"
+  },
+  {
+   "term": "waiting to connect in Texas",
+   "means": "asking the Texas grid operator for permission, and not yet cleared"
+  },
+  {
+   "term": "share of a plant",
+   "means": "the megawatts of a plant times the percent this company owns"
+  },
+  {
+   "term": "generator",
+   "means": "one machine that makes power; a plant may have several"
+  },
+  {
+   "term": "nuclear regulator (NRC)",
+   "means": "U.S. Nuclear Regulatory Commission, the federal agency that licenses reactors"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the company's file could not be read",
+   "today": "The company database's file could not be read; the tables are on Data and methods.",
+   "at": "site/app/companies/[id]/page.tsx:106",
+   "new": "This company's page did not arrive. Reload it in a few minutes, or go back to all companies."
+  },
+  {
+   "when": "the first sentence, for a company that runs no plant and plans one",
+   "today": "{A developer}. Its rows name {Texas}.",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "new": "{Company} ran no power plant in {month}. It had {planned} MW planned, {most of it} {solar}."
+  },
+  {
+   "when": "the first sentence, for a company that only waits in Texas",
+   "today": "{A developer}. Its rows name {Texas}.",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "new": "{Company} runs no power plant. It had {waiting} MW waiting for permission to connect in Texas in {month}."
+  },
+  {
+   "when": "the first sentence, for a company that only owns part of a plant",
+   "today": "{A company}. Its rows name {New Jersey}.",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "new": "{Company} runs no power plant itself. It owned part of {count} generators in {year}, {megawatts} MW by its share."
+  },
+  {
+   "when": "the first sentence, for a company with no megawatts at all",
+   "today": "{A utility}. Its rows name {Texas}.",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "new": "{Company} has no power plant on EIA's list. EIA names it as a {utility} in {Texas}."
+  },
+  {
+   "when": "records we may not show",
+   "today": "License needed: the publishers ask for permission, not yet recorded (warehouse/metadata/license_status.csv). The rows are counted, never shown.",
+   "at": "site/app/companies/[id]/page.tsx:166",
+   "new": "{count} more records name it in tables we need a license to show."
+  },
+  {
+   "when": "deals name the company and we may not show them",
+   "today": "{count} rows of energy_deals name this company; the table is held for a license, so no deal is drawn.",
+   "at": "site/app/companies/[id]/page.tsx:212",
+   "new": "{count} news stories of deals name this company. We need a license to show them."
+  }
+ ],
+ "uses": [
+  {
+   "word": "operates",
+   "means_here": "runs the plant; it may not own it",
+   "at": "site/app/companies/[id]/page.tsx:148",
+   "quote": "that operates"
+  },
+  {
+   "word": "owned share",
+   "means_here": "the megawatts of its part of plants with several owners",
+   "at": "site/app/companies/[id]/page.tsx:137",
+   "quote": "Owned share"
+  },
+  {
+   "word": "share",
+   "means_here": "in the first table, the percent of all it runs",
+   "at": "site/app/companies/[id]/page.tsx:188",
+   "quote": "Share"
+  },
+  {
+   "word": "planned",
+   "means_here": "every generator reported and not yet in service, those being built included",
+   "at": "site/app/companies/[id]/page.tsx:136",
+   "quote": "Planned"
+  },
+  {
+   "word": "queue",
+   "means_here": "Texas's list of projects waiting to connect, and no other",
+   "at": "site/app/companies/[id]/page.tsx:138",
+   "quote": "ERCOT queue"
+  },
+  {
+   "word": "row",
+   "means_here": "one line of a table that names the company",
+   "at": "site/app/companies/[id]/page.tsx:219",
+   "quote": "Its rows"
+  },
+  {
+   "word": "held",
+   "means_here": "a license is needed",
+   "at": "site/app/companies/[id]/page.tsx:166",
+   "quote": "held"
+  },
+  {
+   "word": "match",
+   "means_here": "how sure the names are of one company",
+   "at": "site/app/companies/[id]/page.tsx:161",
+   "quote": "Match"
+  },
+  {
+   "word": "parent",
+   "means_here": "a company that owns this one, where a federal list says so",
+   "at": "site/app/companies/[id]/page.tsx:156",
+   "quote": "Parent"
+  },
+  {
+   "word": "seen",
+   "means_here": "the first and last date in any of its records, a planned one included",
+   "at": "site/app/companies/[id]/page.tsx:160",
+   "quote": "Seen"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "Today's sentence, written in December, already says what the company runs. What is new is its size among the others, and the end of 'its rows' and 'public rows of 7 tables name it'."
+ },
+ "doubts": [
+  "The pattern of the title: '{company as EIA writes it}, what it runs and plans'. For one that runs and plans nothing: '{company}, and where it is named'. EIA's spelling is kept in the title; the sentence may drop 'Co'.",
+  "How the line reads when a company has no figure of that kind stands under the messages: of 12,708 companies 6,087 run a plant, 778 only plan one, 756 only wait in Texas, 1,558 only own part of one, and 3,529 have no megawatts at all.",
+  "The rank is new and must be worked out from the list: 'more than any other company', 'the third most', and past the hundredth nothing at all.",
+  "The license record marks the company tables 'license needed' as a whole, though this file has public rows only. The figure of the line is EIA's own.",
+  "'Its rows name Florida, Texas, California, Georgia' says where a list names the company, not where it has customers. The new label says 'Named in'.",
+  "The list is October's; the storage pages and the map have November's."
+ ]
+}

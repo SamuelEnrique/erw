@@ -143,7 +143,7 @@
    "kind": "link",
    "today": "Spread, dearest four hours less cheapest four",
    "at": "site/lib/pricecompare.ts:32",
-   "new": "Gap between the day's four dearest hours and its four cheapest",
+   "new": "Gap between the day's four most expensive hours and its four cheapest",
    "why": "The table's head, which reads 'Spread, 4 hours', becomes: Gap within a day, USD per megawatt-hour."
   },
   {
@@ -431,7 +431,7 @@
    "when": "always, under the table",
    "today": "It is not the mean of each day's own spread, which is larger, since the dearest and the cheapest hours move from day to day.",
    "at": "site/app/prices/compare/page.tsx:253",
-   "new": "The gap is read off the average day of the period. On any single day it is usually wider, because the dearest hours move.",
+   "new": "The gap is read off the average day of the period. On any single day it is usually wider, because the most expensive hours move.",
    "why": "Plainer, with the caution kept."
   }
  ],

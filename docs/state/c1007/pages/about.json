@@ -1,0 +1,378 @@
+{
+ "page": "/about",
+ "name": "About",
+ "code": [
+  "site/app/about/page.tsx",
+  "site/components/about/LineageMap.tsx",
+  "site/components/about/BeforeAfter.tsx",
+  "site/lib/glossary.ts"
+ ],
+ "data": [
+  "the site's database, for the counts and the map of tools and tables"
+ ],
+ "question": "Who makes these figures, and why should I trust them?",
+ "menu": {
+  "today": "About",
+  "new": "About"
+ },
+ "title": {
+  "today": "About the ERW",
+  "at": "site/app/about/page.tsx:51",
+  "new": "About the Energy Research Warehouse"
+ },
+ "line": {
+  "today": "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.",
+  "at": "site/app/about/page.tsx:59",
+  "new": "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.",
+  "template": "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.",
+  "figures": [],
+  "no_file": "Samuel's own sentence of 16 November 2026, kept word for word. See doubts."
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under One form for every source, see a price as three grid operators publish it, then as it stands here."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "About the Energy Research Warehouse",
+   "at": "site/app/about/page.tsx:19",
+   "new": "About the Energy Research Warehouse",
+   "why": "Kept."
+  },
+  {
+   "where": "beside the title",
+   "kind": "link",
+   "today": "About, Data and methods, Terms",
+   "at": "site/app/about/page.tsx:53",
+   "new": "About, Data and methods, Terms",
+   "why": "Kept."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "The data architecture",
+   "at": "site/app/about/page.tsx:65",
+   "new": "How the data is put together",
+   "why": "Architecture is a word for builders."
+  },
+  {
+   "where": "the three counts",
+   "kind": "label",
+   "today": "Rows in the warehouse",
+   "at": "site/components/look/WarehouseCounts.tsx:32",
+   "new": "Rows of data",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "the three counts",
+   "kind": "label",
+   "today": "Tables",
+   "at": "site/components/look/WarehouseCounts.tsx:36",
+   "new": "Tables",
+   "why": "Kept."
+  },
+  {
+   "where": "the three counts",
+   "kind": "label",
+   "today": "Public",
+   "at": "site/components/look/WarehouseCounts.tsx:40",
+   "new": "Open to everyone",
+   "why": "As in shared.json."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "One shape",
+   "at": "site/app/about/page.tsx:86",
+   "new": "One form for every source",
+   "why": "A shape is what we call a set of columns; a visitor pictures a circle."
+  },
+  {
+   "where": "under that heading, the first table",
+   "kind": "heading",
+   "today": "Before",
+   "at": "site/components/about/BeforeAfter.tsx:56",
+   "new": "As they publish it",
+   "why": "Before what, a reader asks."
+  },
+  {
+   "where": "the first table",
+   "kind": "caption",
+   "today": "The same price as each grid publishes it",
+   "at": "site/components/about/BeforeAfter.tsx:59",
+   "new": "One kind of price, in the words and columns of each grid operator",
+   "why": "They are three prices, of three places and three days; 'the same price' is not so."
+  },
+  {
+   "where": "the first table",
+   "kind": "column heads",
+   "today": "As the grid publishes it, Its time and place, Its price",
+   "at": "site/components/about/BeforeAfter.tsx:60",
+   "new": "Grid operator, Time and place, as written, Price, as written",
+   "why": "Plain heads."
+  },
+  {
+   "where": "the second table",
+   "kind": "heading",
+   "today": "After",
+   "at": "site/components/about/BeforeAfter.tsx:91",
+   "new": "As it stands here",
+   "why": "Answers the first heading."
+  },
+  {
+   "where": "the second table",
+   "kind": "caption",
+   "today": "The same prices in the ERW's table",
+   "at": "site/components/about/BeforeAfter.tsx:96",
+   "new": "The same prices, in one table of ours",
+   "why": "Kept, without the initials."
+  },
+  {
+   "where": "the second table",
+   "kind": "column heads",
+   "today": "entity, ts_utc, value, unit",
+   "at": "site/components/about/BeforeAfter.tsx:97",
+   "new": "Place, Time (UTC), Price, Unit",
+   "why": "Four names from inside a database file stood on the page."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "One context layer",
+   "at": "site/app/about/page.tsx:92",
+   "new": "The same tables for every tool",
+   "why": "Nobody outside knows what a context layer is."
+  },
+  {
+   "where": "the map of tools and tables",
+   "kind": "text",
+   "today": "Choose a tool to see the tables it reads, or a table to see every tool that reads it.",
+   "at": "site/app/about/page.tsx:94",
+   "new": "Pick a tool to see its tables, or a table to see its tools.",
+   "why": "Kept, shorter."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "How data gets in",
+   "at": "site/app/about/page.tsx:105",
+   "new": "How a figure gets in",
+   "why": "One figure is easier to follow than data."
+  },
+  {
+   "where": "its five steps",
+   "kind": "text",
+   "today": "Read: The ERW reads the publisher's own file and keeps a copy exactly as received.",
+   "at": "site/app/about/page.tsx:29",
+   "new": "We read the publisher's own file and keep a copy exactly as it came.",
+   "why": "ERW speaks as 'we' of its own work."
+  },
+  {
+   "where": "its five steps",
+   "kind": "text",
+   "today": "Reshape: Its rows become one of three shapes, in UTC and standard units.",
+   "at": "site/app/about/page.tsx:30",
+   "new": "Its rows are set out in one form, one clock and the same units.",
+   "why": "Says what for."
+  },
+  {
+   "where": "its five steps",
+   "kind": "text",
+   "today": "Check: Every table is checked by code. One that fails is not published.",
+   "at": "site/app/about/page.tsx:31",
+   "new": "A program checks every table. One that fails is not published.",
+   "why": "Kept."
+  },
+  {
+   "where": "its five steps",
+   "kind": "text",
+   "today": "Record: Each table names its source report, the time it was read and its license.",
+   "at": "site/app/about/page.tsx:32",
+   "new": "Each table names its report, the day it was read and its license.",
+   "why": "Kept."
+  },
+  {
+   "where": "its five steps",
+   "kind": "text",
+   "today": "Serve: The table is loaded for the tools and kept for a numbered release.",
+   "at": "site/app/about/page.tsx:33",
+   "new": "This site's pages read it, and it is kept for the public release.",
+   "why": "'Loaded for the tools' is a builder's picture."
+  },
+  {
+   "where": "under the steps",
+   "kind": "link",
+   "today": "Every table and source",
+   "at": "site/app/about/page.tsx:126",
+   "new": "Every table and source",
+   "why": "Kept."
+  },
+  {
+   "where": "the third section",
+   "kind": "heading",
+   "today": "Who builds it",
+   "at": "site/app/about/page.tsx:134",
+   "new": "Who builds it",
+   "why": "Kept."
+  },
+  {
+   "where": "at the foot",
+   "kind": "fold",
+   "today": "Words this site uses",
+   "at": "site/app/about/page.tsx:152",
+   "new": "Words this site uses",
+   "why": "Kept. The list inside must become the settled definitions (terms.csv)."
+  },
+  {
+   "where": "at the foot",
+   "kind": "link",
+   "today": "How the Digest and the Roundup are made: their method.",
+   "at": "site/app/about/page.tsx:164",
+   "new": "How the Digest and the Roundup are made",
+   "why": "To be left out while the two stay shut."
+  }
+ ],
+ "terms": [
+  {
+   "term": "GSE",
+   "means": "Stanford's Graduate School of Education"
+  },
+  {
+   "term": "Doerr",
+   "means": "the Stanford Doerr School of Sustainability"
+  },
+  {
+   "term": "harmonized",
+   "means": "put into the same units, clock and names, so that figures can be compared"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under How the data is put together",
+   "today": "Two things. Every source is standardized and consolidated into one shape. And one context layer: the tools below read the same tables, never a copy of their own.",
+   "at": "site/app/about/page.tsx:67",
+   "new": "Every source is put into one form, so that a price from Texas can stand beside one from California. And every tool on this site reads the same tables, never a copy of its own.",
+   "why": "Says why the two things matter."
+  },
+  {
+   "when": "the count of our data did not load",
+   "today": "no data for the live catalogue: {reason}",
+   "at": "site/app/about/page.tsx:77",
+   "new": "The count of our data did not load: our database did not answer. Please open the page again in a few minutes.",
+   "why": "As in shared.json."
+  },
+  {
+   "when": "always, under the counts",
+   "today": "Counted from the site's catalogue; last updated {date}.",
+   "at": "site/app/about/page.tsx:81",
+   "new": "Counted on {date}.",
+   "why": "As in shared.json. The catalogue is ours."
+  },
+  {
+   "when": "the reader points at the i beside the counts",
+   "today": "A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included.",
+   "at": "site/app/about/page.tsx:82",
+   "new": "We count a table when at least some of it may be shown. All its rows are counted, older ones too. Publishers and reports are those outside ERW; grids whose figures we may not show, and news outlets, are left out.",
+   "why": "The same rule in plain words."
+  },
+  {
+   "when": "always, over the two tables of prices",
+   "today": "The real-time price at a trading hub, as three grids publish it and as one table holds it.",
+   "at": "site/app/about/page.tsx:88",
+   "new": "Three grid operators publish the price of power minute by minute, each with its own column names, clock and codes. Below are a few of their rows, then the same rows in our one table.",
+   "why": "The stranger of 22 December found the two tables the most convincing part of the page; the sentence should lead him in."
+  },
+  {
+   "when": "always, over the map of tools and tables",
+   "today": "Two tools name the tables they read, shown here. Ask queries the public tables a question needs, each Research finding names its own table, and Thesis Builder charts EIA series from the warehouse.",
+   "at": "site/app/about/page.tsx:98",
+   "new": "Two tools are drawn here. Ask reads whichever tables a question needs, and every finding under Research names its own.",
+   "why": "Thesis Builder stays shut and is left out."
+  },
+  {
+   "when": "the map of tools and tables did not load",
+   "today": "no data for the lineage map: {reason}",
+   "at": "site/app/about/page.tsx:101",
+   "new": "The map of tools and tables did not load: our database did not answer. Please open the page again in a few minutes.",
+   "why": "As in shared.json."
+  },
+  {
+   "when": "always, under the five steps",
+   "today": "Of the {n} tables, {n} are computed by the ERW from other tables and {n} hold fields a model read from filings or news. Each table says which.",
+   "at": "site/app/about/page.tsx:119",
+   "new": "Of the {tables} tables, we worked out {derived} from other tables, and in {read} an AI model read something from filings or news. Each table says which.",
+   "why": "'Hold fields a model read' took two readings."
+  },
+  {
+   "when": "always, under the five steps",
+   "today": "A row is shown only when its publisher allows republication.",
+   "at": "site/app/about/page.tsx:124",
+   "new": "A figure is shown only when its publisher allows it.",
+   "why": "Shorter, and the same promise."
+  },
+  {
+   "when": "the reader points at the i beside that sentence",
+   "today": "A table computed from other tables takes the most restrictive license among them. The license of every table and every source is listed on the data page and in the terms.",
+   "at": "site/app/about/page.tsx:125",
+   "new": "A table worked out from others follows the strictest license among them. Data and methods lists the license of every table, and Terms that of every source.",
+   "why": "Kept, in plainer words."
+  }
+ ],
+ "uses": [
+  {
+   "word": "shape",
+   "means_here": "the set of columns a table has",
+   "at": "site/app/about/page.tsx:86",
+   "quote": "One shape"
+  },
+  {
+   "word": "context layer",
+   "means_here": "the one set of tables every tool reads",
+   "at": "site/app/about/page.tsx:92",
+   "quote": "One context layer"
+  },
+  {
+   "word": "held",
+   "means_here": "kept from visitors for a license; on the same page, simply contained",
+   "at": "site/app/about/page.tsx:119",
+   "quote": "hold fields a model read"
+  },
+  {
+   "word": "catalogue",
+   "means_here": "our own list of tables",
+   "at": "site/app/about/page.tsx:81",
+   "quote": "Counted from the site's catalogue"
+  },
+  {
+   "word": "lineage map",
+   "means_here": "the drawing of which tool reads which table",
+   "at": "site/app/about/page.tsx:101",
+   "quote": "the lineage map"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "Few people come here in their first ten seconds, but those who decide whether to trust the site do. The page explained how it was built; it now says so in words they have."
+ },
+ "doubts": [
+  "The line under the title is Samuel's and stays. A stranger stopped at 'harmonized reservoir' and at 'GSE' and 'Doerr', which is why all three are defined. If he would change it: 'Public figures on US energy, collected from their publishers and put into one form, built at Stanford's schools of education, sustainability and engineering.'",
+  "A stranger's one wish: near the top, what the data covers and two or three questions it answers, each with its link. Three that the other pages already answer: what homes in your state pay, what a grid battery could have earned, where electricity use is growing.",
+  "The glossary (site/lib/glossary.ts) has its own older definitions. It must take those of terms.csv, or two pages will explain one word in two ways.",
+  "The page prints four counts of our own data one under another. One line of them is enough."
+ ]
+}

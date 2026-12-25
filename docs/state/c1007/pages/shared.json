@@ -339,8 +339,8 @@
    "kind": "link",
    "today": "Queues by place",
    "at": "site/lib/pages.ts:130",
-   "new": "Queues by place",
-   "why": "Kept."
+   "new": "Waiting to connect, by utility",
+   "why": "As in queues_places.json, which says why."
   },
   {
    "where": "the menu, Infrastructure, under By state and place",
@@ -371,8 +371,8 @@
    "kind": "link",
    "today": "Events",
    "at": "site/lib/pages.ts:142",
-   "new": "Events",
-   "why": "Kept."
+   "new": "Storms and heat waves",
+   "why": "As in events.json, which says why."
   },
   {
    "where": "the menu, Analysis",
@@ -659,8 +659,8 @@
    "kind": "switch",
    "today": "Linear; Log; Adjusted",
    "at": "site/components/tool/SeriesChart.tsx:36",
-   "new": "Even scale; Log scale; Tallest bar cut short",
-   "why": "An investor and an engineer asked for the word they know, log; the other two are said in plain words, and each has its hover."
+   "new": "Even scale; Logarithmic scale; Tallest bar cut short",
+   "why": "The readers knew the word logarithmic and not 'scale by ratio'. The same words as on the battery page."
   },
   {
    "where": "on Even scale",
@@ -671,7 +671,7 @@
    "why": "What the reader's eye assumes, said."
   },
   {
-   "where": "on Log scale",
+   "where": "on Logarithmic scale",
    "kind": "hover",
    "today": "base 10: equal steps are equal ratios; drawn only when every value is above zero",
    "at": "site/components/tool/SeriesChart.tsx:37",
@@ -1069,7 +1069,7 @@
    "means": "a newer figure should have come by now and has not"
   },
   {
-   "term": "log scale",
+   "term": "logarithmic scale",
    "means": "a scale on which each step up is ten times the one below"
   }
  ],
@@ -1152,10 +1152,10 @@
    "why": "In step with the label on a shut link. Once the page is open only the second sentence is drawn: 'It reads our own copy of {data}.' Leave that out too."
   },
   {
-   "when": "the log scale is chosen for figures at or below zero",
+   "when": "the logarithmic scale is chosen for figures at or below zero",
    "today": "The log scale is not drawn: a value here is at or below zero, so the chart is linear.",
    "at": "site/components/tool/SeriesChart.tsx:297",
-   "new": "One of these values is zero or less, which a log scale cannot draw, so the chart keeps the even scale.",
+   "new": "One of these values is zero or less, which a logarithmic scale cannot draw, so the chart keeps the even scale.",
    "why": "The new names of the two scales."
   },
   {
@@ -1315,6 +1315,6 @@
   "The site has no page of its own for a failure (no error.tsx in site/app). The words for one are under messages.",
   "A few pages end with 'reads the site's own copy of ...'. It says nothing a visitor can use.",
   "Two sub-groups of the menu get new names (Project costs and earnings; By state and place). Samuel's word settles them; the six groups keep theirs.",
-  "Six of the first readers' remarks were on 'license needed': they took it for a paywall and asked whose license, theirs or ours. The words are Samuel's and are kept; the hover must therefore always be there. If he would change them: 'we may not show this yet'."
+  "'License needed' was Samuel's word. Six readers asked whose license, so the settled words are now 'we need a license'; they stand on almost every page and want his yes."
  ]
 }

@@ -1,0 +1,170 @@
+{
+ "page": "/events/east-heat-2025",
+ "name": "Event: heat, 2025",
+ "code": [
+  "site/app/events/east-heat-2025/page.tsx",
+  "site/app/events/EventWindow.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/methods/events.md",
+  "site/data/regions/events/east_heat_2025.json"
+ ],
+ "question": "What happened to demand for power in the eastern heat wave of June 2025?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "The June 2025 heat: four eastern grids",
+  "at": "site/app/events/east-heat-2025/page.tsx:24",
+  "new": "What happened to power in the East's June 2025 heat"
+ },
+ "line": {
+  "today": "PJM, NYISO and ISO-NE each served their highest hour of demand of September 2024 to August 2025 on June 23 or 24, 2025, in EIA's hourly data.",
+  "at": "site/app/events/east-heat-2025/page.tsx:42",
+  "new": "New England used 39.9 percent more electricity on 24 June 2025 than on the same weekday of the two years before. Two days later it was back to usual.",
+  "template": "New England used {percent} percent more electricity on {day} than on the same weekday of the two years before. Two days later it was back to usual.",
+  "figures": [
+   {
+    "text": "39.9",
+    "file": "docs/methods/events.md",
+    "expr": "float(re.search(\"on ([0-9-]{10}) ISO-NE's daily demand stood ([0-9.]+) percent above\", d).group(2))",
+    "raw": 39.93,
+    "date": "24 June 2025",
+    "date_expr": "re.search(\"on ([0-9-]{10}) ISO-NE's daily demand stood ([0-9.]+) percent above\", d).group(1)",
+    "how": "New England's electricity over that day, against the average of the same weekday 364 and 728 days earlier (EIA's hourly demand). Two days later it stood 0.3 percent above them (site/data/regions/events/east_heat_2025.json)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "In the first chart, follow New England and New York: they stand highest for two days, then fall back at once."
+ },
+ "controls": [
+  {
+   "where": "the lines of the charts, the small headings and the tables: two of the four places",
+   "kind": "legend",
+   "today": "PJM; MISO",
+   "at": "site/app/events/east-heat-2025/page.tsx:34",
+   "new": "Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO)",
+   "why": "The settled names: the place, then the initials."
+  },
+  {
+   "where": "the lines of the charts, the small headings and the tables: the other two",
+   "kind": "legend",
+   "today": "NYISO; ISO-NE",
+   "at": "site/app/events/east-heat-2025/page.tsx:35",
+   "new": "New York (NYISO); New England (ISO-NE)",
+   "why": "The settled names."
+  }
+ ],
+ "terms": [
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "demand",
+   "means": "the power customers are using at one moment"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "This page was chosen from that data, not from a news account: it sets the demand served by four eastern grids, their peak hour each day and the carbon intensity of their generation over 2025-06-20 to 2025-06-28 against the same weekdays 364 and 728 days earlier.",
+   "at": "site/app/events/east-heat-2025/page.tsx:43",
+   "new": "The charts run from {20} to {28 June 2025}. We chose these days from EIA's hourly figures, not from the news: from the Mid-Atlantic to New England, demand reached its highest hour in a year on {23} or {24 June}.",
+   "why": "Says how the days were chosen, and what makes them stand out."
+  },
+  {
+   "when": "always, where a price chart would stand",
+   "today": "its prices come from the second year of the hub price history. PJM's prices are not public in the warehouse.",
+   "at": "site/app/events/east-heat-2025/page.tsx:47",
+   "new": "There are no prices here. For PJM, New York and New England we need a license; MISO's are not shown while we review its terms.",
+   "why": "The page has no price chart today and speaks of its prices."
+  },
+  {
+   "when": "always, last under the opening line",
+   "today": "Demand here is demand served. The baseline days (the same weekdays of June 2024 and June 2023) are summer days with heat of their own. No weather is held for this event, so no estimate controls for temperature. The hubs have no baseline days.",
+   "at": "site/app/events/east-heat-2025/page.tsx:54",
+   "new": "The same weeks of {2024} and {2023} had hot days of their own, so a small difference does not mean a cool week. We have no temperatures for these days.",
+   "why": "The one thing a reader can get wrong."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "PJM's highest hour of the window was {n} MW on {day}. Against the baseline, NYISO's peak hour stood highest on {day}, {n}% above it, and ISO-NE's on {day}, {n}%.",
+   "at": "site/app/events/east-heat-2025/page.tsx:64",
+   "new": "Peak demand stood furthest above earlier years in New England, by {n} percent on {day}, and in New York, by {n} percent on {day}. From the Mid-Atlantic to Illinois it reached {n} MW, on {day}.",
+   "why": "The places in place of the initials, the most moved first."
+  },
+  {
+   "when": "a reader points at why the Mid-Atlantic comes first",
+   "today": "PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first.",
+   "at": "site/app/events/east-heat-2025/page.tsx:74",
+   "new": "The Mid-Atlantic comes first, as in the charts above.",
+   "why": "The reason in one line."
+  }
+ ],
+ "uses": [
+  {
+   "word": "four eastern grids",
+   "means_here": "the areas of four grid operators, one of which reaches from Minnesota to Louisiana",
+   "at": "site/app/events/east-heat-2025/page.tsx:24",
+   "quote": "The June 2025 heat: four eastern grids"
+  },
+  {
+   "word": "the baseline days",
+   "means_here": "the same weekdays of June 2024 and June 2023",
+   "at": "site/app/events/east-heat-2025/page.tsx:54",
+   "quote": "The baseline days"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Two fifths more electricity in a day is easy to grasp and to retell; the page opens on initials and on how it was chosen."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The page still speaks of its prices, and no price of these four grids may be drawn. The new words say so.",
+  "New England moved most, and the regions further down begin with the Mid-Atlantic. Beginning with New England would follow the opening line."
+ ]
+}

@@ -1,0 +1,20 @@
+# 85. The not-found page (`any address the site does not hold`): labels, buttons and messages
+
+Part of [the new words for every page](../review-2026-12-25-words.md), chain 1007, 25 December 2026. Internal.
+
+A visitor asks: Where did the page go, and where do I go now?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 85.1 | **Title** | No page at this address | There is no page at this address | |
+| 85.2 | **Under the title** | The address may be mistyped, or the page may have moved. | The address may be mistyped, or the page may have moved. Every page of the site is in the menu above. | |
+| 85.3 | **Try first** | (nothing) | Go to the home page, or ask for the figure you came for in your own words. | |
+| 85.4 | the browser's tab | Not found | No page at this address | |
+| 85.5 | over the links | From here | Where to go from here | |
+| 85.6 | the first link | Home | The home page | |
+| 85.7 | the second link, to be added | (nothing) | Ask for a figure on US electricity | |
+| 85.8 | the last link | Data and methods | Data and methods: every source and table | |
+
+**To know:**
+
+- The link to Ask is new and needs one line of code; without it the first instruction must end at 'Go to the home page.'

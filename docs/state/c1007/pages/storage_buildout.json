@@ -40,7 +40,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Texas under Part of the country, then California: the darker the bars, the longer the batteries last."
+  "new": "Pick Texas (ERCOT), then California (CAISO), under Part of the country. California's bars are darker: a full battery there runs for more hours."
  },
  "controls": [
   {
@@ -64,7 +64,7 @@
    "kind": "options",
    "today": "CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP",
    "at": "site/lib/buildout.ts:20",
-   "new": "California (CAISO), Texas (ERCOT), New England (ISO-NE), Midwest (MISO), and so on",
+   "new": "California (CAISO), Texas (ERCOT), Midwest to Louisiana (MISO), and so on",
    "why": "The place first; the settled names. 'United States' is kept. The title and the sentences follow the choice: 'Growth of large batteries in Texas'."
   },
   {
@@ -88,7 +88,7 @@
    "kind": "note",
    "today": "Power is how fast the batteries can discharge. Energy is how much they hold. Energy over power is duration, in hours.",
    "at": "site/app/storage/buildout/view.tsx:39",
-   "new": "Energy over power is the hours a full battery lasts at full power.",
+   "new": "Energy over power is the hours a full battery runs at full power.",
    "why": "The options now say the other two."
   },
   {
@@ -120,23 +120,23 @@
    "kind": "headline",
    "today": "Added over the last twelve months, net of retirements",
    "at": "site/app/storage/buildout/view.tsx:68",
-   "new": "Added in the twelve months before, less any shut down",
-   "why": "Net of retirements is an accountant's phrase."
+   "new": "Added in the year to {month}, less any shut down",
+   "why": "Net of retirements is an accountant's phrase; 'the twelve months before' left readers asking before what."
   },
   {
    "where": "the first chart",
    "kind": "heading",
    "today": "Operating storage by year, by duration",
    "at": "site/app/storage/buildout/view.tsx:71",
-   "new": "Batteries at each year's end, by how long they last",
-   "why": "'Duration' is a trade word."
+   "new": "Batteries at each year's end, by hours on a full charge",
+   "why": "'Duration' is a trade word, and 'how long they last' reads as years of life."
   },
   {
    "where": "above the first chart",
    "kind": "note",
    "today": "Each bar is the fleet at a year's end, in MW, split by how long each battery can discharge at full power. Darker is longer. If duration were growing, the dark share of the bars would grow.",
    "at": "site/app/storage/buildout/view.tsx:73",
-   "new": "Each bar is a year's end; the darker, the longer its batteries last.",
+   "new": "Batteries in service at each year's end: the darker the bar, the more hours.",
    "why": "The last sentence of today's sets a test and gives no answer. The answer can follow from the table: 'An average of {hours_then} hours in {year}, {hours_now} in {month}.'"
   },
   {
@@ -168,8 +168,8 @@
    "kind": "heading",
    "today": "Storage against solar",
    "at": "site/app/storage/buildout/view.tsx:84",
-   "new": "Batteries beside solar farms",
-   "why": "'Against' reads as a contest."
+   "new": "Batteries compared with solar farms",
+   "why": "'Against' reads as a contest; 'beside' reads as batteries built at a solar farm."
   },
   {
    "where": "the second chart",
@@ -184,7 +184,7 @@
    "kind": "note",
    "today": "The ratio is the batteries' energy counted in hours of the solar fleet's nameplate output: at 1.0, they hold as much energy as the solar fleet makes in one hour at nameplate.",
    "at": "site/app/storage/buildout/view.tsx:86",
-   "new": "At 1, full batteries equal one hour of all solar farms at full output.",
+   "new": "At 1, the batteries could store one hour of every solar farm's full output.",
    "why": "One sentence. The caution that they could not take it in that fast moves to the hover: 'Energy only: the batteries could not fill or empty that fast.'"
   },
   {
@@ -200,8 +200,8 @@
    "kind": "column head",
    "today": "MWh per MW of solar",
    "at": "site/app/storage/buildout/parts.tsx:179",
-   "new": "Hours of full solar output stored",
-   "why": "As the chart's title."
+   "new": "Hours of full solar output they could store",
+   "why": "As the chart's title, 'could' included."
   },
   {
    "where": "the table at the foot",
@@ -224,8 +224,8 @@
    "kind": "column head",
    "today": "Added in 12 months, MW",
    "at": "site/app/storage/buildout/parts.tsx:218",
-   "new": "Added in 12 months, MW",
-   "why": "Kept."
+   "new": "Added in 12 months, less any shut down, MW",
+   "why": "As the large number: both are net."
   },
   {
    "where": "the table at the foot",
@@ -240,7 +240,7 @@
    "kind": "fold",
    "today": "How generators are assigned to a grid, and how many were not",
    "at": "site/app/storage/buildout/view.tsx:99",
-   "new": "How a battery is counted in one part of the country",
+   "new": "How we decide which part of the country a battery is in",
    "why": "The visitor came for batteries, not generators."
   },
   {
@@ -248,16 +248,16 @@
    "kind": "fold",
    "today": "What EIA-860M covers and misses",
    "at": "site/app/storage/buildout/view.tsx:113",
-   "new": "What the federal list leaves out",
-   "why": "A form's number is a code."
+   "new": "What EIA's list of generators leaves out",
+   "why": "A form's number is a code, and 'the federal list' names no list a reader can look up."
   },
   {
    "where": "the folds at the foot",
    "kind": "fold",
    "today": "The newest month held",
    "at": "site/app/storage/buildout/view.tsx:129",
-   "new": "Why the newest months still grow",
-   "why": "Says what is inside: late batteries are added to later lists."
+   "new": "Why the latest figures get revised",
+   "why": "Says what is inside: batteries reported late are added to later lists."
   }
  ],
  "terms": [
@@ -284,7 +284,7 @@
   },
   {
    "term": "being built or planned",
-   "means": "reported to the federal government by its developer; some are never built"
+   "means": "on EIA's list and not yet in service; some are never built"
   },
   {
    "term": "battery unit",
@@ -329,6 +329,11 @@
   {
    "term": "ISO-NE",
    "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "the rest of the country",
+   "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
+   "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
   }
  ],
  "messages": [
@@ -342,7 +347,7 @@
    "when": "the place chosen has no battery",
    "today": "{grid.name} has no operating battery storage in EIA's inventory of {month}.",
    "at": "site/app/storage/buildout/view.tsx:58",
-   "new": "{Place} had no large battery in service on the federal list of {month}."
+   "new": "{Place} had no large battery in service on EIA's list of {month}."
   },
   {
    "when": "one figure of the summary is missing",
@@ -355,7 +360,7 @@
    "today": "not held",
    "at": "site/app/storage/buildout/parts.tsx:23",
    "new": "none yet",
-   "why": "The table leaves a ratio out where there was nothing to divide by. Where a later year is empty for another reason, 'not in ERW'."
+   "why": "The table leaves a ratio out where there was nothing to divide by. Where a later year is empty for another reason, 'we have no figure'."
   },
   {
    "when": "too few years for the second chart",
@@ -367,20 +372,20 @@
    "when": "counted by energy, some batteries give no MWh",
    "today": "Units with no energy value ({mw} MW) cannot be drawn in MWh.",
    "at": "site/app/storage/buildout/view.tsx:79",
-   "new": "Batteries of {mw} MW do not report how much they store, so these bars leave them out."
+   "new": "Batteries adding up to {mw} MW do not report how much they store, so these bars leave them out."
   },
   {
    "when": "the energy of batteries not yet built, in the note over the table",
    "today": "planned energy (MWh) is not held, because EIA's monthly inventory gives none for planned units.",
    "at": "site/app/storage/buildout/view.tsx:93",
-   "new": "MWh of batteries still to be built: not published. EIA gives it only once they are in service."
+   "new": "EIA's list does not give the MWh of a battery until it is in service."
   },
   {
    "when": "batteries shut down long ago, in the part on the federal list",
    "today": "A battery retired before 2025 is read from EIA's full list of retired generators and counts in every year it operated, its MWh not reported (that list has no energy column)",
    "at": "site/app/storage/buildout/view.tsx:125",
-   "new": "Batteries shut down before last year come from EIA's list of retired plants. It gives the MWh of nearly all of them; this page does not count it yet.",
-   "why": "The numbers review calls today's sentence untrue (C1003-8): EIA's list of retired plants has the column, filled for 46 of 50. Drop the last clause once the table is built again."
+   "new": "Batteries shut down before last year come from EIA's list of retired plants. The charts count their power but not yet their MWh, so the MWh of past years is too low.",
+   "why": "The numbers review calls today's sentence untrue (C1003-8): EIA's list of retired plants has the column, filled for 46 of 50. Drop the second sentence once the table is built again."
   }
  ],
  "uses": [
@@ -457,7 +462,8 @@
  },
  "doubts": [
   "The first half of the line is the same figure as on the first tab, so that the two agree; the second half is this tab's own answer.",
-  "The average hours of the early years are too low until row C1003-8 is mended (0.61 shown for 2015, 0.74 right), so no sentence here says how much the hours have grown.",
-  "The settled definitions of SPP and PJM give states; the settled labels say 'Central plains' and 'Mid-Atlantic'. Both stand here."
+  "The average hours of the early years are too low until row C1003-8 is mended (0.61 shown for 2015, 0.74 right), so no sentence here says how much the hours have grown. Until then the sentence on batteries shut down belongs under the chart, not in the part that opens.",
+  "All three readers ask whether 1 in the second chart is a lot or a little. No file of ours says how many hours of sun a grid must store, so the words cannot tell them.",
+  "The investor among the readers would put what is being built, year by year, among the large numbers at the top. That needs code."
  ]
 }

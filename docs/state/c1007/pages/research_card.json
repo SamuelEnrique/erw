@@ -158,8 +158,8 @@
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
   },
   {
    "term": "CSV",
@@ -167,11 +167,11 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; the file repeats our sums in it"
+   "means": "a programming language; the file repeats our calculation"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; the file repeats our sums in it"
+   "means": "a statistics program many economists use; the file repeats our calculation"
   }
  ],
  "messages": [
@@ -179,14 +179,14 @@
    "when": "the study leaves out the Mid-Atlantic",
    "today": "PJM: licensed source needed",
    "at": "site/data/findings/gas_sets_price.json:282",
-   "new": "Mid-Atlantic (PJM): license needed",
+   "new": "Mid-Atlantic to Illinois (PJM): we need a license",
    "why": "The settled words, with the place first."
   },
   {
    "when": "the study leaves out the Midwest",
    "today": "MISO: paused while terms are reviewed",
    "at": "site/data/findings/gas_sets_price.json:277",
-   "new": "Midwest (MISO): paused while terms are reviewed",
+   "new": "Midwest to Louisiana (MISO): not shown while we review MISO's terms",
    "why": "Samuel's words kept, with the place first."
   },
   {

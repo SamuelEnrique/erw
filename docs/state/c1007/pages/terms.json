@@ -1,0 +1,165 @@
+{
+ "page": "/terms",
+ "name": "Terms",
+ "code": [
+  "site/app/terms/page.tsx"
+ ],
+ "data": [
+  "warehouse/metadata/sources.csv",
+  "warehouse/metadata/license_verdicts.csv"
+ ],
+ "question": "What do you promise, and what may I do with this?",
+ "menu": {
+  "today": "Terms",
+  "new": "Terms"
+ },
+ "title": {
+  "today": "Terms",
+  "at": "site/app/terms/page.tsx:45",
+  "new": "Terms of use"
+ },
+ "line": {
+  "today": "The ERW is a Stanford student research project. Nothing on this site is investment advice. All of it may contain errors or gaps, and comes with no warranty.",
+  "at": "site/app/terms/page.tsx:66",
+  "new": "ERW is a Stanford student research project: nothing here is investment advice, figures may contain errors, and every source keeps its own license.",
+  "template": "ERW is a Stanford student research project: nothing here is investment advice, figures may contain errors, and every source keeps its own license.",
+  "figures": [],
+  "no_file": "Legal words: a restatement of the paragraph under the title, nothing added."
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Read the five lines under In summary; the sections after them say the same in full."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "Terms",
+   "at": "site/app/terms/page.tsx:21",
+   "new": "Terms of use",
+   "why": "The usual name of such a page."
+  },
+  {
+   "where": "the box at the top",
+   "kind": "heading",
+   "today": "In summary",
+   "at": "site/app/terms/page.tsx:49",
+   "new": "In summary",
+   "why": "Kept."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "Data licensing, per source",
+   "at": "site/app/terms/page.tsx:72",
+   "new": "Whose figures these are, source by source",
+   "why": "The heading a reader looks for."
+  },
+  {
+   "where": "the first section",
+   "kind": "fold",
+   "today": "Every source: its publisher, its report and its license ({n})",
+   "at": "site/app/terms/page.tsx:85",
+   "new": "Every source: its publisher, its report and its license ({n})",
+   "why": "Kept."
+  },
+  {
+   "where": "the list of sources",
+   "kind": "column heads",
+   "today": "Publisher, Report, License",
+   "at": "site/app/terms/page.tsx:90",
+   "new": "Publisher, Report, License",
+   "why": "Kept."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "Subscribers",
+   "at": "site/app/terms/page.tsx:113",
+   "new": "If you sign up for our email",
+   "why": "Speaks to the person it concerns."
+  },
+  {
+   "where": "the third section",
+   "kind": "heading",
+   "today": "Questions asked on Ask",
+   "at": "site/app/terms/page.tsx:124",
+   "new": "If you ask a question on Ask",
+   "why": "The same."
+  },
+  {
+   "where": "the fourth section",
+   "kind": "heading",
+   "today": "Questions sent from Research",
+   "at": "site/app/terms/page.tsx:135",
+   "new": "If you send us a question from Research",
+   "why": "The same."
+  },
+  {
+   "where": "the fifth section",
+   "kind": "heading",
+   "today": "Other parties",
+   "at": "site/app/terms/page.tsx:147",
+   "new": "The companies we rely on",
+   "why": "'Parties' is the lawyer's word."
+  },
+  {
+   "where": "the last section",
+   "kind": "heading",
+   "today": "Usage counts and cookies",
+   "at": "site/app/terms/page.tsx:155",
+   "new": "What we count, and cookies",
+   "why": "A question a visitor has."
+  }
+ ],
+ "terms": [
+  {
+   "term": "license",
+   "means": "what a publisher allows others to do with its figures"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  },
+  {
+   "term": "IP address",
+   "means": "the number by which your connection is known on the internet"
+  },
+  {
+   "term": "cookie",
+   "means": "a small note a website leaves in your browser"
+  }
+ ],
+ "messages": [],
+ "uses": [
+  {
+   "word": "held",
+   "means_here": "kept from visitors; in the next section, kept in the server's memory",
+   "at": "site/app/terms/page.tsx:124",
+   "quote": "is held in the server's memory only"
+  },
+  {
+   "word": "public",
+   "means_here": "a license that lets anyone republish",
+   "at": "site/app/terms/page.tsx:72",
+   "quote": "public when all of its sources allow republication"
+  },
+  {
+   "word": "warehouse",
+   "means_here": "the whole collection, more than the site shows",
+   "at": "site/app/terms/page.tsx:52",
+   "quote": "the others stay in the warehouse"
+  }
+ ],
+ "gain": {
+  "score": 2,
+  "why": "Read by few, and those few already have a good five-line summary. The headings now speak to the person they concern."
+ },
+ "doubts": [
+  "The page never says what a visitor may do with a figure or a chart, which is the first thing a reporter or a teacher comes for. Samuel's own words exist (22 December 2026: 'You may quote this and reprint the chart. Credit: Energy Research Warehouse, from ...'); one more line of the summary could say it, if he and the licenses allow. I did not write it as a promise.",
+  "The legal text itself is not touched. A stranger would trip on: 'a keyed code of the address', 'signed one-click unsubscribe link', 'suppression list', 'the warehouse's own service key', and on two file names (license_verdicts.csv, sources.csv) in the first section.",
+  "The first section explains the mark 'license needed'. If the site's words become 'we need a license', that sentence must change with them.",
+  "The text speaks of the daily digest, the Roundup and Thesis Builder, all of which stay shut on 4 January. It is true either way; a reader will look for them."
+ ]
+}

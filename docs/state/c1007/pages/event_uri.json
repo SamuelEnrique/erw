@@ -164,7 +164,7 @@
    "kind": "legend",
    "today": "Real-time, daily mean; Real-time, highest 15 minutes",
    "at": "site/app/events/EventWindow.tsx:132",
-   "new": "Real-time price, the day's average; Real-time price, the dearest quarter of an hour",
+   "new": "Real-time price, the day's average; Real-time price, the highest quarter of an hour",
    "why": "Settled names, in words."
   },
   {
@@ -590,7 +590,7 @@
    "when": "always, on the pages that show Texas prices, under the chart",
    "today": "The highest 15-minute real-time price: {n} USD/MWh on {day}; the highest daily mean {n} on {day}; the highest day-ahead hour {n} on {day}.",
    "at": "site/app/events/EventWindow.tsx:143",
-   "new": "The dearest quarter of an hour cost USD {n} per megawatt-hour, on {day}. The dearest day averaged USD {n}, on {day}. The dearest hour of the day-ahead price was USD {n}, on {day}.",
+   "new": "The highest price of any quarter of an hour was USD {n} per megawatt-hour, on {day}. The most expensive day averaged USD {n}, on {day}. The highest day-ahead price of any hour was USD {n}, on {day}.",
    "why": "Three figures, each with what it is."
   },
   {
@@ -786,7 +786,7 @@
    "when": "a figure is missing",
    "today": "not held",
    "at": "site/app/events/EventWindow.tsx:32",
-   "new": "not in ERW",
+   "new": "we have no figure",
    "why": "The settled words."
   }
  ],

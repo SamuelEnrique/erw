@@ -1,0 +1,628 @@
+{
+ "page": "/policy",
+ "name": "Policy",
+ "code": [
+  "site/app/policy/page.tsx",
+  "site/app/policy/MonitorView.tsx",
+  "site/app/policy/MonitorCalendar.tsx",
+  "site/app/policy/MonitorCharts.tsx",
+  "site/app/policy/StateLaws.tsx",
+  "site/app/policy/WeekView.tsx",
+  "site/app/policy/Paused.tsx",
+  "site/app/policy/PolicyTable.tsx",
+  "site/lib/policyweek.ts",
+  "site/lib/policymonitor.ts"
+ ],
+ "data": [
+  "site/data/policy/monitor.json",
+  "site/data/siting/large_load_rules.json",
+  "site/data/policy/paused.json"
+ ],
+ "question": "Which energy rules and laws are coming, and can I still have a say?",
+ "menu": {
+  "today": "Policy",
+  "new": "Policy"
+ },
+ "title": {
+  "today": "Policy",
+  "at": "site/app/policy/page.tsx:92",
+  "new": "US energy rules in the making, and when to comment"
+ },
+ "line": {
+  "today": "The regulatory actions of the last seven and thirty days, by agency and topic: federal regulators, state commissions and grid operators.",
+  "at": "site/app/policy/page.tsx:66",
+  "new": "On 25 December 2026 anyone could still comment on 81 federal energy and environment matters, from gas pipelines to nuclear plants.",
+  "template": "On {day} anyone could still comment on {count} federal energy and environment matters, from gas pipelines to nuclear plants.",
+  "figures": [
+   {
+    "text": "81",
+    "file": "site/data/policy/monitor.json",
+    "expr": "len([r for r in d['rows'] if [s for s in (r.get('steps') or []) if s['kind'] == 'comments_due' and s['date'] >= d['built']]])",
+    "raw": 81,
+    "date": "25 December 2026",
+    "date_expr": "d['built']",
+    "how": "The rules and cases whose own documents give a last day for comments that had not passed on the day the file was built: 55 at FERC, 9 at the NRC, 9 at the EPA, 8 elsewhere. The page can count it again each day from the same file."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under The month ahead, find the next last day for comments. To see one state only, tick it under State."
+ },
+ "controls": [
+  {
+   "where": "under the title: the view a visitor lands on",
+   "kind": "tab",
+   "today": "The monitor",
+   "at": "site/lib/policyweek.ts:29",
+   "new": "Rules, and what comes next",
+   "why": "'The monitor' says what we built, not what is in it."
+  },
+  {
+   "where": "under the title: the second view",
+   "kind": "tab",
+   "today": "What changed this week",
+   "at": "site/lib/policyweek.ts:29",
+   "new": "New this week",
+   "why": "Shorter. The same words stand over the view."
+  },
+  {
+   "where": "under the title: the third view, which a visitor finds closed",
+   "kind": "tab",
+   "today": "Every action, scored",
+   "at": "site/lib/policyweek.ts:29",
+   "new": "Every federal document, rated",
+   "why": "'Action' and 'scored' are ours."
+  },
+  {
+   "where": "beside the views",
+   "kind": "link",
+   "today": "Method, sources and gaps",
+   "at": "site/app/policy/page.tsx:53",
+   "new": "How this was worked out, and what is missing",
+   "why": "The words every page now uses."
+  },
+  {
+   "where": "Rules, and what comes next: on a phone, over the list",
+   "kind": "button",
+   "today": "Filters; Hide the filters",
+   "at": "site/app/policy/MonitorView.tsx:82",
+   "new": "Choose what to see; Hide the choices",
+   "why": "Says what pressing it does."
+  },
+  {
+   "where": "Rules, and what comes next: the names of the lists to tick",
+   "kind": "checkbox",
+   "today": "Body; Instrument; Status; Sector; Grid; State",
+   "at": "site/app/policy/MonitorView.tsx:85",
+   "new": "Agency; Kind of document; Status; Subject; Grid operator; State",
+   "why": "'Body', 'Instrument' and 'Sector' are office words."
+  },
+  {
+   "where": "Rules, and what comes next: the choices under Status",
+   "kind": "checkbox",
+   "today": "Proposed; Final; In effect; Stayed; Vacated; Withdrawn; Filed; Open for comment; Scheduled; Issued; Announced",
+   "at": "site/lib/policymonitor.ts:28",
+   "new": "Proposed; Final; In effect; Withdrawn; Filed; Open for comment; Scheduled; Issued; Announced",
+   "why": "Kept. 'Stayed' and 'Vacated' (paused, and struck down, by a court) are defined where one stands."
+  },
+  {
+   "where": "Rules, and what comes next: the menu under the lists",
+   "kind": "menu",
+   "today": "Significance: All; 3 or more; 5 or more; 7 or more",
+   "at": "site/app/policy/MonitorView.tsx:97",
+   "new": "Importance, out of ten: All; 3 or more; 5 or more; 7 or more",
+   "why": "Says what the number is out of. Who gives it is in the hint."
+  },
+  {
+   "where": "Rules, and what comes next: under the lists",
+   "kind": "button",
+   "today": "Reset the filters",
+   "at": "site/app/policy/MonitorView.tsx:104",
+   "new": "Clear the choices",
+   "why": "Plainer."
+  },
+  {
+   "where": "Rules, and what comes next: over the first list",
+   "kind": "heading",
+   "today": "The past week; The last week held",
+   "at": "site/app/policy/MonitorCalendar.tsx:23",
+   "new": "The past week; The last week we have",
+   "why": "'Held' is ours."
+  },
+  {
+   "where": "Rules, and what comes next: over the second list",
+   "kind": "heading",
+   "today": "The month ahead",
+   "at": "site/app/policy/MonitorCalendar.tsx:39",
+   "new": "The month ahead",
+   "why": "Kept. The first thing to try names it."
+  },
+  {
+   "where": "Rules, and what comes next: under The month ahead",
+   "kind": "link",
+   "today": "{n} more below significance {n}",
+   "at": "site/app/policy/MonitorCalendar.tsx:53",
+   "new": "Show {n} more that were rated lower, or not yet rated",
+   "why": "Says what pressing it does, and that some have no rating."
+  },
+  {
+   "where": "Rules, and what comes next: over the table",
+   "kind": "note",
+   "today": "{n} shown of {n} records held",
+   "at": "site/app/policy/MonitorView.tsx:113",
+   "new": "{n} of {n} rules and cases",
+   "why": "'Records held' is ours."
+  },
+  {
+   "where": "over each table of this page",
+   "kind": "link",
+   "today": "CSV of these; Python; Stata",
+   "at": "site/app/policy/MonitorView.tsx:115",
+   "new": "Download this list (CSV); Python; Stata",
+   "why": "Says what is downloaded."
+  },
+  {
+   "where": "Rules, and what comes next: the table, its first five columns",
+   "kind": "column heads",
+   "today": "Date; Body; Instrument; Action; Status",
+   "at": "site/app/policy/MonitorView.tsx:22",
+   "new": "Newest document; Agency; Kind of document; Title; Status",
+   "why": "The words of the lists beside it."
+  },
+  {
+   "where": "Rules, and what comes next: the table, its other columns",
+   "kind": "column heads",
+   "today": "Sector; Sig.; Next step; Figure; Docs",
+   "at": "site/app/policy/MonitorView.tsx:27",
+   "new": "Subject; Importance; Next step; Amount named; Documents",
+   "why": "'Sig.' and 'Docs' are cut words nobody can guess."
+  },
+  {
+   "where": "Rules, and what comes next: the number of documents, at the end of each line",
+   "kind": "button",
+   "today": "Open the record's history, proceeding and sources.",
+   "at": "site/app/policy/MonitorView.tsx:143",
+   "new": "Show its history and its documents",
+   "why": "Plainer."
+  },
+  {
+   "where": "Rules, and what comes next: inside an opened line",
+   "kind": "label",
+   "today": "Proceeding; bears on; Sources; news",
+   "at": "site/app/policy/MonitorView.tsx:150",
+   "new": "Case; Our data on this; Documents; In the news",
+   "why": "'Proceeding' and 'bears on' are office words."
+  },
+  {
+   "where": "Rules, and what comes next: under the table",
+   "kind": "button",
+   "today": "Next {n} ({n} of {n} drawn)",
+   "at": "site/app/policy/MonitorView.tsx:172",
+   "new": "Show {n} more ({n} of {n} shown)",
+   "why": "Says what pressing it does."
+  },
+  {
+   "where": "Rules, and what comes next: over the first chart",
+   "kind": "heading",
+   "today": "Records by the month of their newest document, by body (every record of the monitor's file)",
+   "at": "site/app/policy/MonitorCharts.tsx:33",
+   "new": "Rules and cases by month and by agency",
+   "why": "Shorter."
+  },
+  {
+   "where": "Rules, and what comes next: over the second chart",
+   "kind": "heading",
+   "today": "Records by the scorer's sector, by band of significance (the news rubric, a model's score)",
+   "at": "site/app/policy/MonitorCharts.tsx:39",
+   "new": "Rules and cases by subject, and the importance an AI model gave them",
+   "why": "Says who rated them."
+  },
+  {
+   "where": "Rules, and what comes next: over the table of amounts",
+   "kind": "heading",
+   "today": "The figures stated, by month: the largest of each unit",
+   "at": "site/app/policy/MonitorCharts.tsx:44",
+   "new": "The largest amount named each month, in dollars, megawatts and other units",
+   "why": "Says what the figures are."
+  },
+  {
+   "where": "Rules, and what comes next: that table",
+   "kind": "column heads",
+   "today": "Month; Unit; Records; Largest; Its record",
+   "at": "site/app/policy/MonitorCharts.tsx:48",
+   "new": "Month; Unit; How many name one; Largest; Where it stands",
+   "why": "Plainer."
+  },
+  {
+   "where": "Rules, and what comes next: over each chart, once a state is ticked",
+   "kind": "note",
+   "today": "Every state, not {name} alone",
+   "at": "site/app/policy/MonitorCharts.tsx:21",
+   "new": "All states, not only {Texas}: your choice does not change this chart",
+   "why": "A reader who has ticked a state expects the chart to follow."
+  },
+  {
+   "where": "Rules, and what comes next: over the part on the states",
+   "kind": "heading",
+   "today": "State laws on large loads",
+   "at": "site/app/policy/StateLaws.tsx:42",
+   "new": "State laws on datacenters and other large users",
+   "why": "'Large loads' is the trade's word for them."
+  },
+  {
+   "where": "State laws: the table",
+   "kind": "column heads",
+   "today": "State; Bill; Status; Effective; Smallest load; Requires",
+   "at": "site/app/policy/StateLaws.tsx:75",
+   "new": "State; Law or bill; Status; In effect from; Smallest user covered; What it requires",
+   "why": "'Effective' and 'Smallest load' are office words."
+  },
+  {
+   "where": "State laws: over the table, once a state is ticked",
+   "kind": "button",
+   "today": "every state",
+   "at": "site/app/policy/StateLaws.tsx:50",
+   "new": "show every state",
+   "why": "Says what pressing it does."
+  },
+  {
+   "where": "State laws: over the table",
+   "kind": "link",
+   "today": "The utilities' own large-load rules",
+   "at": "site/app/policy/StateLaws.tsx:68",
+   "new": "What utilities ask of large users, by state",
+   "why": "The page it leads to answers that."
+  },
+  {
+   "where": "New this week: over the view",
+   "kind": "heading",
+   "today": "What changed this week",
+   "at": "site/app/policy/page.tsx:70",
+   "new": "New this week",
+   "why": "The words of its tab."
+  },
+  {
+   "where": "New this week: two buttons",
+   "kind": "button",
+   "today": "Last {n} days",
+   "at": "site/app/policy/WeekView.tsx:114",
+   "new": "Last {7} days; Last {30} days",
+   "why": "Kept."
+  },
+  {
+   "where": "New this week: beside them, once something is chosen",
+   "kind": "button",
+   "today": "clear the filters",
+   "at": "site/app/policy/WeekView.tsx:120",
+   "new": "clear the choices",
+   "why": "As in the first view."
+  },
+  {
+   "where": "New this week: the four rows of buttons",
+   "kind": "label",
+   "today": "Agency; Topic; Grid; Loads",
+   "at": "site/app/policy/WeekView.tsx:124",
+   "new": "Agency; Topic; Grid operator; Large users",
+   "why": "'Loads' is the trade's word."
+  },
+  {
+   "where": "New this week: the button of the last row",
+   "kind": "button",
+   "today": "Large loads only",
+   "at": "site/app/policy/WeekView.tsx:150",
+   "new": "Only what touches datacenters and other large users",
+   "why": "Says what stays."
+  },
+  {
+   "where": "New this week: over the table of counts",
+   "kind": "heading",
+   "today": "Actions by agency and topic, last {n} days",
+   "at": "site/app/policy/WeekView.tsx:160",
+   "new": "How many, by agency and by topic, in the last {n} days",
+   "why": "'Actions' is ours."
+  },
+  {
+   "where": "New this week: beside that heading",
+   "kind": "hint",
+   "today": "how to read",
+   "at": "site/app/policy/WeekView.tsx:161",
+   "new": "how to read this table",
+   "why": "A finished thought."
+  },
+  {
+   "where": "New this week: the last two columns of the counts",
+   "kind": "column heads",
+   "today": "No topic; All",
+   "at": "site/app/policy/WeekView.tsx:177",
+   "new": "None of these; All",
+   "why": "They have a subject, only not one of the eight."
+  },
+  {
+   "where": "New this week: the lists",
+   "kind": "column heads",
+   "today": "Date; Status; Agency and document; Topics; What it would change",
+   "at": "site/app/policy/WeekView.tsx:74",
+   "new": "Date; Status; Agency and document; Topics; What it would change",
+   "why": "Kept."
+  },
+  {
+   "where": "New this week: after a sentence on what a document would change",
+   "kind": "hint",
+   "today": "model's read",
+   "at": "site/app/policy/WeekView.tsx:61",
+   "new": "written by an AI model",
+   "why": "A reader takes 'model's read' for nothing at all."
+  },
+  {
+   "where": "New this week: under a long list",
+   "kind": "fold",
+   "today": "{n} earlier",
+   "at": "site/app/policy/WeekView.tsx:219",
+   "new": "{n} earlier ones",
+   "why": "A finished thought."
+  }
+ ],
+ "terms": [
+  {
+   "term": "comment",
+   "means": "a letter anyone may send an agency before it decides"
+  },
+  {
+   "term": "proposed rule",
+   "means": "a rule an agency has drafted and must ask the public about"
+  },
+  {
+   "term": "case",
+   "means": "one matter before an agency, under one file number, with all its documents"
+  },
+  {
+   "term": "FERC",
+   "means": "Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states"
+  },
+  {
+   "term": "NRC",
+   "means": "Nuclear Regulatory Commission, which licenses the nation's nuclear plants"
+  },
+  {
+   "term": "EPA",
+   "means": "Environmental Protection Agency, which sets the limits on pollution"
+  },
+  {
+   "term": "DOE",
+   "means": "Department of Energy, which sets energy policy and licenses exports of power and gas"
+  },
+  {
+   "term": "BLM",
+   "means": "Bureau of Land Management, which leases federal land for oil, gas and solar"
+  },
+  {
+   "term": "CPUC",
+   "means": "California Public Utilities Commission, which sets what the state's utilities may charge"
+  },
+  {
+   "term": "large users",
+   "means": "datacenters, factories and others whose demand is as big as a town's"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "importance",
+   "means": "an AI model's rating from zero to ten, by rules we wrote"
+  },
+  {
+   "term": "AI model",
+   "means": "a computer program trained to read and write text"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the third view is opened",
+   "today": "The list of every action is not drawn here: license needed. These two views are drawn from what may be shown: What changed this week and The monitor.",
+   "at": "site/app/policy/page.tsx:133",
+   "new": "We cannot show the full list of rated documents: we need a license. Rules, and what comes next, and New this week are open to everyone.",
+   "why": "The refusal, whose it is, and the two ways on."
+  },
+  {
+   "when": "always, over the view New this week",
+   "today": "The regulatory actions of the last seven and thirty days, by agency and topic: federal regulators, state commissions and grid operators.",
+   "at": "site/app/policy/page.tsx:66",
+   "new": "What federal agencies, state commissions and grid operators have proposed and decided in the last seven or thirty days.",
+   "why": "'Regulatory actions' becomes proposed and decided."
+  },
+  {
+   "when": "always, under the views, while we collect nothing from two publishers",
+   "today": "{n} sources paused: {name}, paused since {day}; {name}, paused since {day}.",
+   "at": "site/app/policy/Paused.tsx:16",
+   "new": "Nothing new from the grid operator of the Midwest and Louisiana (MISO) since {4 October 2026}, nor from Virginia's utility commission since {10 October 2026}: their sites do not allow automatic reading. What we had before stays.",
+   "why": "'Paused' does not say who stopped, or why."
+  },
+  {
+   "when": "a reader points at an importance rating",
+   "today": "The highest significance of the record's documents, 0 to 10, scored with the news rubric (a model's).",
+   "at": "site/app/policy/MonitorView.tsx:28",
+   "new": "An AI model rates each document from {0} to {10}, by rules we wrote. The rating of a case is that of its highest document. The newest documents have none yet.",
+   "why": "Who rates, on what scale, and why some are blank."
+  },
+  {
+   "when": "a reader points at the sentence under a title",
+   "today": "Its words in the document: \"{quote}\" (the clause is {model}'s, kept only because these words stand in the text; it bears on {table}, by a written rule)",
+   "at": "site/app/policy/MonitorView.tsx:132",
+   "new": "An AI model wrote this sentence from the document. It is kept because the document itself says: \"{quote}\".",
+   "why": "Says who wrote it and what it rests on."
+  },
+  {
+   "when": "nothing is new in the past week",
+   "today": "No action in these eight days.",
+   "at": "site/app/policy/MonitorCalendar.tsx:26",
+   "new": "Nothing new from {first day} to {last day}.",
+   "why": "The dates in place of 'eight days'."
+  },
+  {
+   "when": "no date falls in the month ahead",
+   "today": "No dated step in these thirty days.",
+   "at": "site/app/policy/MonitorCalendar.tsx:42",
+   "new": "No hearing, deadline or decision has a date in the next thirty days.",
+   "why": "Says what a dated step is."
+  },
+  {
+   "when": "the only dates ahead belong to rules rated lower",
+   "today": "None at significance {n} or more; {n} below it.",
+   "at": "site/app/policy/MonitorCalendar.tsx:41",
+   "new": "None for a rule rated {5} or more. {n} for others: press to see them.",
+   "why": "Says what to do."
+  },
+  {
+   "when": "always, over the states' laws",
+   "today": "{n} laws and bills, {n} of them held: {n} in effect, {n} passed, {n} introduced. {n} of {n} shown.",
+   "at": "site/app/policy/StateLaws.tsx:46",
+   "new": "{28} laws and bills of {2025} and {2026} set terms for datacenters and other large users: {14} are in effect, {5} more have passed, and the rest are before a legislature, vetoed or dead. We need a license to show {one} of them.",
+   "why": "One count, and what it means. Today it says that one is held and adds up to a different number."
+  },
+  {
+   "when": "a state is ticked and we found no such law there",
+   "today": "none found where searched. It is not proof that none exists: each state's hover says what was searched.",
+   "at": "site/app/policy/StateLaws.tsx:122",
+   "new": "We looked and found no law on large users in {Georgia}. That is not proof that there is none.",
+   "why": "The state by name, and the honest limit."
+  },
+  {
+   "when": "a state's bill has been read but may not be shown",
+   "today": "read and not shown",
+   "at": "site/app/policy/StateLaws.tsx:49",
+   "new": "We have read {Texas's Senate Bill 6} but may not show its words here.",
+   "why": "A sentence with a subject."
+  },
+  {
+   "when": "always, under the states' laws",
+   "today": "No row for {n} states the ERW searched: {names}. A state named with nothing after it: none found where searched.",
+   "at": "site/app/policy/StateLaws.tsx:120",
+   "new": "We searched {n} more states and found no such law: {names}.",
+   "why": "One plain sentence."
+  },
+  {
+   "when": "a choice in New this week leaves nothing",
+   "today": "none in this window",
+   "at": "site/lib/policyweek.ts:40",
+   "new": "Nothing in the last {7} days for this choice. Try the last {30}.",
+   "why": "Says what to do next."
+  },
+  {
+   "when": "a new document has not been summed up",
+   "today": "no read yet",
+   "at": "site/lib/policyweek.ts:41",
+   "new": "not summed up yet",
+   "why": "'Read' as a noun is ours."
+  },
+  {
+   "when": "a reader points at the counts by agency and topic",
+   "today": "A count is the actions of that agency on that topic, for the window, the grid and the large-load choice above. An action with two topics counts under each. Darker is more. A click on a count lists those actions.",
+   "at": "site/app/policy/WeekView.tsx:161",
+   "new": "Each number is how many documents that agency put out on that topic. A document on two topics counts in both. Darker means more. Press a number to list its documents.",
+   "why": "The same, in plain words."
+  },
+  {
+   "when": "always, at the foot of New this week",
+   "today": "{n} actions and {n} dockets held for thirty days; dockets held {day}; tag rule version {n}; {n} held, not shown",
+   "at": "site/app/policy/WeekView.tsx:234",
+   "new": "{n} federal documents and {n} state cases in the last thirty days. The state cases were collected on {day}. We need a license to show {n} more.",
+   "why": "The version of our rule is of no use to a visitor."
+  }
+ ],
+ "later": {
+  "controls": [
+   {
+    "where": "Every federal document, rated (drawn in the internal view only): the menus",
+    "kind": "menu",
+    "today": "Agency; Type; Sector; State; Significance; Tag; From",
+    "at": "site/app/policy/PolicyTable.tsx:67",
+    "new": "Agency; Kind of document; Subject; State; Importance; Topic; From",
+    "why": "The words of the other two views."
+   },
+   {
+    "where": "Every federal document, rated: over the first cards",
+    "kind": "heading",
+    "today": "This week in policy",
+    "at": "site/app/policy/page.tsx:168",
+    "new": "The most important of the last seven days",
+    "why": "Says how they were chosen."
+   }
+  ],
+  "messages": []
+ },
+ "uses": [
+  {
+   "word": "The monitor",
+   "means_here": "the view of rules and cases, one line for each, with status and next step",
+   "at": "site/app/policy/page.tsx:95",
+   "quote": "The monitor"
+  },
+  {
+   "word": "action",
+   "means_here": "any document an agency publishes: a rule, a notice, an order, a news release",
+   "at": "site/lib/policyweek.ts:29",
+   "quote": "Every action, scored"
+  },
+  {
+   "word": "record",
+   "means_here": "one rule or case with all its documents",
+   "at": "site/app/policy/MonitorView.tsx:114",
+   "quote": "records held"
+  },
+  {
+   "word": "Body",
+   "means_here": "a federal agency or commission",
+   "at": "site/app/policy/MonitorView.tsx:85",
+   "quote": "Body"
+  },
+  {
+   "word": "Grid",
+   "means_here": "a grid operator that a document names",
+   "at": "site/app/policy/MonitorView.tsx:89",
+   "quote": "Grid"
+  },
+  {
+   "word": "large loads",
+   "means_here": "datacenters, factories and other customers with a demand of many megawatts",
+   "at": "site/app/policy/StateLaws.tsx:42",
+   "quote": "State laws on large loads"
+  },
+  {
+   "word": "held",
+   "means_here": "two things: in our data; and kept back for a license",
+   "at": "site/app/policy/StateLaws.tsx:46",
+   "quote": "of them"
+  },
+  {
+   "word": "paused",
+   "means_here": "we no longer collect from this publisher; what we had stays",
+   "at": "site/app/policy/Paused.tsx:9",
+   "quote": "A paused publisher is one the ERW never requests"
+  },
+  {
+   "word": "read",
+   "means_here": "a sentence a model wrote on what a document would change",
+   "at": "site/app/policy/WeekView.tsx:61",
+   "quote": "model's read"
+  },
+  {
+   "word": "Significance",
+   "means_here": "a model's rating of a document, from zero to ten",
+   "at": "site/app/policy/MonitorView.tsx:97",
+   "quote": "Significance"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Eighty-one matters anyone can still write in on are hidden behind the word 'Policy' and a table headed 'Sig.' and 'Docs'."
+ },
+ "doubts": [
+  "The menu's Policy opens on the rules and cases, not on the list of every document, which waits for a license. The words are written in that order.",
+  "The page opens on what an AI model rated five or more. Most matters still open for comment are too new to have a rating, so The month ahead hides most of the 81 until the reader presses for more. Opening on All would show them.",
+  "Once a state is ticked the three charts stay national. The words now say so; letting them follow would be better.",
+  "Whose data may not be shown here, and why, was not in a file I could read: the words say only that we need a license."
+ ]
+}

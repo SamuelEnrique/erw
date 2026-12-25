@@ -1,0 +1,542 @@
+{
+ "page": "/explore/interconnection",
+ "name": "The interconnection queue explorer",
+ "code": [
+  "site/app/explore/interconnection/page.tsx",
+  "site/lib/explore/interconnection.ts"
+ ],
+ "data": [
+  "iso_queue_statistics (database)",
+  "docs/methods/interconnection_explorer.md",
+  "replication/interconnection/page_figures.csv"
+ ],
+ "question": "How do the grid operators' waiting lists compare, in projects or in megawatts, year by year?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "Interconnection queues",
+  "at": "site/app/explore/interconnection/page.tsx:99",
+  "new": "Power projects waiting to connect, grid operators side by side"
+ },
+ "line": {
+  "today": "An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words.",
+  "at": "site/app/explore/interconnection/page.tsx:100",
+  "new": "In one year developers asked to connect 105,537 MW to California's grid, more than everything already running there. Five years on, in October 2026, two small projects of it were running.",
+  "template": "In {year_in_words} developers asked to connect {mw_asked_for} MW to {the grid chosen}, {compared_with_what_runs_there}. {years_since} years on, in {month}, {running_in_words} of those projects were running.",
+  "figures": [
+   {
+    "text": "105,537",
+    "file": "docs/methods/interconnection_explorer.md",
+    "expr": "float(re.search(r'CAISO [|] entered 2021, MW [|] ([0-9,]+)', d).group(1).replace(',', ''))",
+    "raw": 105537.0,
+    "date": "October 2026",
+    "date_expr": "re.search(r'as pulled on [0-9]+ ([A-Z][a-z]+ [0-9]{4})', d).group(1)",
+    "how": "The requests of 2021 on California's own public list, 361 projects, by far its largest year. The same number stands in the page's table when it counts MW (replication/interconnection/page_figures.csv, caiso, 2021, mw_entered). Two were running, of 22.8 MW in all, both in October and on 23 November. What already runs there: 102,010 MW in November 2026 (site/data/map.json, power plants and batteries under CAISO)."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick MW asked for under Count them by: the tallest bar in California's chart is that one year."
+ },
+ "controls": [
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Queue",
+   "at": "site/app/explore/interconnection/page.tsx:133",
+   "new": "Grid operator",
+   "why": "As on the map."
+  },
+  {
+   "where": "in that menu",
+   "kind": "options",
+   "today": "CAISO, ERCOT, NYISO, MISO, SPP, ISO-NE",
+   "at": "site/lib/explore/interconnection.ts:13",
+   "new": "California (CAISO), Texas (ERCOT), New York (NYISO): we need a license, and so on",
+   "why": "The settled names. The three that cannot be shown could stand last."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Count",
+   "at": "site/app/explore/interconnection/page.tsx:134",
+   "new": "Count them by",
+   "why": "'Count' alone reads as a number."
+  },
+  {
+   "where": "in that menu",
+   "kind": "options",
+   "today": "Positions; MW",
+   "at": "site/lib/explore/interconnection.ts:83",
+   "new": "Projects; MW asked for",
+   "why": "A position is a project's place on the list."
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "First entry year",
+   "at": "site/app/explore/interconnection/page.tsx:136",
+   "new": "First year asked",
+   "why": "'Entry' into what?"
+  },
+  {
+   "where": "above the charts",
+   "kind": "menu",
+   "today": "Last entry year",
+   "at": "site/app/explore/interconnection/page.tsx:137",
+   "new": "Last year asked",
+   "why": "As above."
+  },
+  {
+   "where": "in both year menus",
+   "kind": "option",
+   "today": "{year} (partial)",
+   "at": "site/app/explore/interconnection/page.tsx:127",
+   "new": "{year} (not over)",
+   "why": "Plainer."
+  },
+  {
+   "where": "beside Reset",
+   "kind": "note",
+   "today": "{CAISO}'s queue, in positions, every entry year it holds to the newest complete one with 50 positions or more",
+   "at": "site/app/explore/interconnection/page.tsx:140",
+   "new": "California's projects, every year up to the last one with enough to judge",
+   "why": "Plainer."
+  },
+  {
+   "where": "the line on how fresh the figures are",
+   "kind": "note",
+   "today": "The table's header says it was built at {time}, from {name}'s queue as the ERW retrieved it on {day}.",
+   "at": "site/app/explore/interconnection/page.tsx:80",
+   "new": "{Place}'s list as it stood on {day}",
+   "why": "The one date a reader needs."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "headline",
+   "today": "Entered, positions, {name}, entered {year}",
+   "at": "site/app/explore/interconnection/page.tsx:205",
+   "new": "{Place}: asked to connect in {year}",
+   "why": "Says who asked for what."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "headline",
+   "today": "Reached operation, positions, {name}, entered {year}",
+   "at": "site/app/explore/interconnection/page.tsx:205",
+   "new": "Of those, running",
+   "why": "Follows from the first number."
+  },
+  {
+   "where": "the three large numbers, for Texas",
+   "kind": "headline",
+   "today": "Approved to synchronize",
+   "at": "site/lib/explore/interconnection.ts:49",
+   "new": "Of those, cleared to connect",
+   "why": "Texas has no word for a plant at work."
+  },
+  {
+   "where": "the three large numbers",
+   "kind": "headline",
+   "today": "Withdrawn, share of positions entered",
+   "at": "site/app/explore/interconnection/page.tsx:183",
+   "new": "Of those, dropped out, percent",
+   "why": "As above."
+  },
+  {
+   "where": "the three large numbers, for Texas",
+   "kind": "headline",
+   "today": "Still waiting",
+   "at": "site/lib/explore/interconnection.ts:37",
+   "new": "Of those, still waiting",
+   "why": "As above."
+  },
+  {
+   "where": "under those numbers",
+   "kind": "headline note",
+   "today": "Entered {first year}: {number}",
+   "at": "site/app/explore/interconnection/page.tsx:207",
+   "new": "In {first year}: {number}",
+   "why": "Shorter."
+  },
+  {
+   "where": "beside those numbers",
+   "kind": "hover",
+   "today": "where {label} comes from",
+   "at": "site/app/explore/interconnection/page.tsx:178",
+   "new": "Counted by ERW from the grid operator's own list of {day}",
+   "why": "Today it names a row of a table."
+  },
+  {
+   "where": "the first chart",
+   "kind": "chart title",
+   "today": "{name}'s queue by entry year and status, {first year} to {last year}, {unit}",
+   "at": "site/app/explore/interconnection/page.tsx:212",
+   "new": "{Place}: what became of each year's requests",
+   "why": "Says what the bars show."
+  },
+  {
+   "where": "the first chart",
+   "kind": "legend",
+   "today": "Operating; Withdrawn; Waiting; No status",
+   "at": "site/lib/explore/interconnection.ts:35",
+   "new": "Running; Dropped out; Still waiting; Not known",
+   "why": "Plainer; the same four words in the tables."
+  },
+  {
+   "where": "the first chart",
+   "kind": "legend",
+   "today": "Entry year not over",
+   "at": "site/app/explore/interconnection/page.tsx:213",
+   "new": "Year not over",
+   "why": "Shorter."
+  },
+  {
+   "where": "under the first chart",
+   "kind": "note",
+   "today": "A recent year's positions have had less time to reach operation or to be withdrawn: its parts are not final.",
+   "at": "site/app/explore/interconnection/page.tsx:215",
+   "new": "Recent years are not final: many of those projects are still waiting.",
+   "why": "As on the map."
+  },
+  {
+   "where": "under the first chart, counted in MW",
+   "kind": "note",
+   "today": "A position with no MW is in the positions and not in the MW.",
+   "at": "site/app/explore/interconnection/page.tsx:215",
+   "new": "A project that gives no MW is counted, but adds none.",
+   "why": "Plainer."
+  },
+  {
+   "where": "the second chart",
+   "kind": "chart title",
+   "today": "{name}: the share of each entry year's positions withdrawn",
+   "at": "site/app/explore/interconnection/page.tsx:219",
+   "new": "{Place}: percent of each year's projects that dropped out",
+   "why": "Percent of what, said."
+  },
+  {
+   "where": "the third chart",
+   "kind": "chart title",
+   "today": "{name}: the median wait from entry to operation",
+   "at": "site/app/explore/interconnection/page.tsx:225",
+   "new": "{Place}: median years from asking to running",
+   "why": "As on the map."
+  },
+  {
+   "where": "under the third chart",
+   "kind": "note",
+   "today": "Years from the queue date to the in-service date, for the positions of each entry year that reached operation with both dates.",
+   "at": "site/app/explore/interconnection/page.tsx:225",
+   "new": "Only projects already running count, so recent years show only the fastest.",
+   "why": "As on the map. It replaces a hover of 150 words."
+  },
+  {
+   "where": "the first table",
+   "kind": "heading",
+   "today": "Every entry year, {first year} to {last year}, {unit}",
+   "at": "site/app/explore/interconnection/page.tsx:232",
+   "new": "Every year as a table",
+   "why": "As on the map."
+  },
+  {
+   "where": "under that heading",
+   "kind": "note",
+   "today": "The table's header counts {number} of {name}'s positions with no queue date, in no year.",
+   "at": "site/app/explore/interconnection/page.tsx:233",
+   "new": "{number} projects have no date on the list and are in no year.",
+   "why": "Plainer."
+  },
+  {
+   "where": "both tables",
+   "kind": "column heads",
+   "today": "Entered; Reached operation; Withdrawn; Still waiting; Status not stated",
+   "at": "site/lib/explore/interconnection.ts:35",
+   "new": "Asked; Running; Dropped out; Still waiting; Not known",
+   "why": "As the charts."
+  },
+  {
+   "where": "the first table",
+   "kind": "column heads",
+   "today": "Entry year; Withdrawn, share of entered; Median wait, years; Waits counted",
+   "at": "site/app/explore/interconnection/page.tsx:237",
+   "new": "Year asked; Dropped out, percent; Median years to running; Projects that median counts",
+   "why": "As the charts."
+  },
+  {
+   "where": "the second table",
+   "kind": "heading",
+   "today": "The six queues, entered {year}, {unit}",
+   "at": "site/app/explore/interconnection/page.tsx:245",
+   "new": "The grid operators side by side, for requests made in {year}",
+   "why": "This table is what the page has and the map has not."
+  },
+  {
+   "where": "under that heading",
+   "kind": "note",
+   "today": "Each queue's positions of the one entry year, in its own status words. A queue whose publisher asks for permission is held.",
+   "at": "site/app/explore/interconnection/page.tsx:246",
+   "new": "Each grid operator has its own words for what became of a project.",
+   "why": "Plainer."
+  },
+  {
+   "where": "the second table",
+   "kind": "column head",
+   "today": "Queue",
+   "at": "site/app/explore/interconnection/page.tsx:248",
+   "new": "Grid operator",
+   "why": "As the menu."
+  },
+  {
+   "where": "the second table, beside Texas",
+   "kind": "hover",
+   "today": "In {ERCOT}'s row, \"Reached operation\" is \"Approved to synchronize\".",
+   "at": "site/app/explore/interconnection/page.tsx:193",
+   "new": "In Texas's row, running means cleared to connect, not always selling power yet.",
+   "why": "Plainer."
+  },
+  {
+   "where": "at the foot",
+   "kind": "link",
+   "today": "the interconnection queue page",
+   "at": "site/app/explore/interconnection/page.tsx:258",
+   "new": "The whole country, from Berkeley Lab's yearly record",
+   "why": "Says how the other page differs."
+  },
+  {
+   "where": "at the foot",
+   "kind": "link",
+   "today": "map's Queues tab",
+   "at": "site/app/explore/interconnection/page.tsx:257",
+   "new": "One grid operator at a time, on the map",
+   "why": "As above."
+  },
+  {
+   "where": "at the foot",
+   "kind": "note",
+   "today": "Every position here is a plant or a battery asking to connect to the grid. A customer's request for power, a datacenter's among them, is in no figure of this page",
+   "at": "site/app/explore/interconnection/page.tsx:263",
+   "new": "Only power plants and batteries are counted here, not datacenters asking for power.",
+   "why": "Shorter."
+  },
+  {
+   "where": "the source line at the foot",
+   "kind": "note",
+   "today": "Derived by the ERW from the six ISOs' queue tables",
+   "at": "site/app/explore/interconnection/page.tsx:105",
+   "new": "Counted by ERW from each grid operator's own list",
+   "why": "As on the map."
+  }
+ ],
+ "terms": [
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "power project",
+   "means": "a power plant or battery that a company wants to build"
+  },
+  {
+   "term": "dropped out (withdrawn)",
+   "means": "taken off the list by its developer, or struck off by the grid operator"
+  },
+  {
+   "term": "running (operating)",
+   "means": "built and at work, by the grid operator's own list"
+  },
+  {
+   "term": "still waiting",
+   "means": "on the list, neither running nor dropped out; some are on hold"
+  },
+  {
+   "term": "developer",
+   "means": "a company that finds sites, builds on them, and often sells them on"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
+  }
+ ],
+ "messages": [
+  {
+   "when": "the grid operator's list may not be shown",
+   "today": "{name}'s queue is held: {LICENSE_NEEDED}. Its figures are not shown; the queues of {the others} are.",
+   "at": "site/app/explore/interconnection/page.tsx:154",
+   "new": "We need a license to show {place}'s own list. California, Texas and the central plains are open, and Berkeley Lab's yearly count for {place} is on the page of the whole country."
+  },
+  {
+   "when": "the link asked for a choice that does not exist",
+   "today": "The address asked for a {asked} the table does not hold; the page shows the default in its place.",
+   "at": "site/app/explore/interconnection/page.tsx:142",
+   "new": "There is no such choice here, so you are seeing the usual one."
+  },
+  {
+   "when": "the link asked for the Mid-Atlantic",
+   "today": "The ERW holds no table of PJM's own list; Berkeley Lab's Queued Up counts PJM on the interconnection queue page.",
+   "at": "site/app/explore/interconnection/page.tsx:145",
+   "new": "We have no copy of PJM's own list, which covers New Jersey to Illinois. Berkeley Lab's yearly count for it is on the page of the whole country."
+  },
+  {
+   "when": "the page stops at an earlier year because the later ones are nearly empty",
+   "today": "Opened to {opensOn}. {name}'s queue lists fewer than {ENOUGH} positions for {the later years}, too few for a share to mean much",
+   "at": "site/app/explore/interconnection/page.tsx:201",
+   "new": "{Place}'s public list shows only a handful of requests after {year}, so the charts stop there. Pick a later year under Last year asked to see them."
+  },
+  {
+   "when": "a cell the grid operator's list cannot fill",
+   "today": "not held",
+   "at": "site/app/explore/interconnection/page.tsx:175",
+   "new": "not published",
+   "why": "True for Texas's dropped-out projects. In the wait column of a year with nothing running, 'none yet' is the true word."
+  },
+  {
+   "when": "the other grid operators' figures could not be read",
+   "today": "The other queues could not be read.",
+   "at": "site/app/explore/interconnection/page.tsx:246",
+   "new": "The other grid operators' figures did not arrive. Reload the page in a few minutes."
+  },
+  {
+   "when": "the page cannot tell how old the counts are",
+   "today": "The table's header could not be read, so whether these counts are still its first build's is not known.",
+   "at": "site/app/explore/interconnection/page.tsx:85",
+   "new": "We cannot tell how old these counts are. Reload the page in a few minutes."
+  },
+  {
+   "when": "the counts are from the first, faulty version",
+   "today": "These counts are the table's first build. Its read cut a row of the queue tables at a \"#\" inside a cell and lost those rows' queue dates, most of them ERCOT's",
+   "at": "site/app/explore/interconnection/page.tsx:89",
+   "new": "These counts are from an early version that lost some dates, most of them in Texas. They stay until the table is built again."
+  }
+ ],
+ "uses": [
+  {
+   "word": "queue",
+   "means_here": "one grid operator's own list of projects waiting to connect",
+   "at": "site/app/explore/interconnection/page.tsx:99",
+   "quote": "Interconnection queues"
+  },
+  {
+   "word": "position",
+   "means_here": "one project's place on that list; the national page says 'request'",
+   "at": "site/lib/explore/interconnection.ts:83",
+   "quote": "Positions"
+  },
+  {
+   "word": "entry year",
+   "means_here": "the year a project asked to connect",
+   "at": "site/app/explore/interconnection/page.tsx:136",
+   "quote": "First entry year"
+  },
+  {
+   "word": "entered",
+   "means_here": "asked to connect",
+   "at": "site/app/explore/interconnection/page.tsx:205",
+   "quote": "Entered"
+  },
+  {
+   "word": "operation",
+   "means_here": "running; for Texas, cleared to connect",
+   "at": "site/lib/explore/interconnection.ts:35",
+   "quote": "Reached operation"
+  },
+  {
+   "word": "withdrawn",
+   "means_here": "taken off the list, by the developer or the operator",
+   "at": "site/app/explore/interconnection/page.tsx:183",
+   "quote": "Withdrawn, share of positions entered"
+  },
+  {
+   "word": "share",
+   "means_here": "a part of one, printed 0.71, not a percent",
+   "at": "site/app/explore/interconnection/page.tsx:219",
+   "quote": "the share of each entry year's positions withdrawn"
+  },
+  {
+   "word": "wait",
+   "means_here": "years from asking to running, only for those running",
+   "at": "site/app/explore/interconnection/page.tsx:225",
+   "quote": "the median wait from entry to operation"
+  },
+  {
+   "word": "held",
+   "means_here": "a license is needed",
+   "at": "site/app/explore/interconnection/page.tsx:154",
+   "quote": "queue is held"
+  },
+  {
+   "word": "not held",
+   "means_here": "the operator's list does not give it, or there is nothing to count",
+   "at": "site/app/explore/interconnection/page.tsx:175",
+   "quote": "not held"
+  },
+  {
+   "word": "table",
+   "means_here": "the ERW's own table, not the one on the page",
+   "at": "site/app/explore/interconnection/page.tsx:142",
+   "quote": "the table does not hold"
+  },
+  {
+   "word": "ISO",
+   "means_here": "grid operator",
+   "at": "site/app/explore/interconnection/page.tsx:100",
+   "quote": "for each of six ISOs"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "Today's sentence is a fair definition, but it has forty-five words, no figure, and four of the trade's words. The new one gives the size of the list and how little of it was built."
+ },
+ "doubts": [
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, how many get built and how long it takes. /queues/places: the same record for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in projects or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
+  "The figure stands in the method note and in the replication's file, not in a data file under site/data; the page reads it from the database.",
+  "California's list shows almost nothing after 2021 because it leaves the later requests out, not because nobody asked. The sentence that says so must stay near the charts.",
+  "The shares are printed as 0.71. The new words say percent, so the code must multiply them by a hundred.",
+  "The operators do not word their lists alike: Texas has no word for running, and lists nobody who dropped out. Side by side, its row looks better than it is; the note on its name says why.",
+  "This page is in no menu."
+ ]
+}

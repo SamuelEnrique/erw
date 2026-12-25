@@ -23,13 +23,13 @@
  "title": {
   "today": "Ask the warehouse",
   "at": "site/app/ask/page.tsx:39",
-  "new": "Ask a question about US energy"
+  "new": "Ask for a figure on US electricity"
  },
  "line": {
   "today": "A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it.",
   "at": "site/app/ask/page.tsx:57",
-  "new": "Ask in your own words, such as how much solar electricity California left unused in 2024, and get the figure, 3.2 million megawatt-hours, with its source.",
-  "template": "Ask in your own words, such as how much solar electricity California left unused in {year}, and get the figure, {million_mwh} million megawatt-hours, with its source.",
+  "new": "Ask in your own words, such as how much solar power California's grid turned away in 2024. You get the figure, 3.2 million megawatt-hours, and who published it.",
+  "template": "Ask in your own words, such as how much solar power California's grid turned away in {year}. You get the figure, {million_mwh} million megawatt-hours, and who published it.",
   "figures": [
    {
     "text": "3.2",
@@ -46,7 +46,7 @@
  "first": {
   "today": "Type a question, or pick one below.",
   "at": "site/app/ask/AskWarehouse.tsx:155",
-  "new": "Pick one of the questions under the box, press Ask, and read the answer with its source. It can take two minutes."
+  "new": "Pick one of the questions under the box and press Ask. The answer, with its source, can take two minutes."
  },
  "controls": [
   {
@@ -64,6 +64,22 @@
    "at": "site/app/ask/AskWarehouse.tsx:155",
    "new": "Type a question, or pick one below.",
    "why": "Kept."
+  },
+  {
+   "where": "under the box, first line (new: today it stands in a fold under the answers)",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "It knows US electricity: demand, sources, and what crude oil and natural gas cost.",
+   "why": "All three readers wanted to know what the box knows before waiting two minutes."
+  },
+  {
+   "where": "under the box, second line (new)",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "Power prices only for Texas (ERCOT), California (CAISO) and the central plains (SPP).",
+   "why": "The same. The names are the ones the trade knows."
   },
   {
    "where": "inside the box, after a first answer",
@@ -118,24 +134,24 @@
    "kind": "button",
    "today": "How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report?",
    "at": "site/lib/chat/starters.ts:27",
-   "new": "How much power had Texas approved for datacenters and large users by June 2026?",
-   "why": "'Large loads' and 'energize' are the trade's words."
+   "new": "How many megawatts of large users had ERCOT approved to start by June 2026?",
+   "why": "The grid operator approves them, not the state; 'start' is what 'energize' means."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take from its interconnection request to operation?",
    "at": "site/lib/chat/starters.ts:28",
-   "new": "How long did Texas power projects of 2025 take, from request to switching on?",
-   "why": "Twenty-five words for a short question."
+   "new": "How long did Texas power plants opened in 2025 take, from request to opening?",
+   "why": "Readers asked whether 2025 was the year they asked or the year they opened."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "What was the average real-time price at ERCOT's Houston hub over the last 7 days?",
    "at": "site/lib/chat/starters.ts:29",
-   "new": "What did wholesale power cost in Houston over the last seven days?",
-   "why": "As a person would ask it."
+   "new": "What was Houston's average real-time power price over the last seven days?",
+   "why": "Names the price: Houston has several."
   },
   {
    "where": "a ready-made question",
@@ -150,8 +166,8 @@
    "kind": "button",
    "today": "How much solar and wind power did CAISO curtail in November 2026?",
    "at": "site/lib/chat/starters.ts:31",
-   "new": "How much solar and wind did California leave unused in November 2026?",
-   "why": "'Curtail' is defined on this page but no stranger would ask with it."
+   "new": "How much solar and wind power did California turn away in November 2026?",
+   "why": "'Left unused' read as power that was made and then lost."
   },
   {
    "where": "a ready-made question",
@@ -166,16 +182,16 @@
    "kind": "button",
    "today": "What was the average real-time energy price at ERCOT's hub average in October 2026, for a datacenter drawing power around the clock?",
    "at": "site/lib/chat/starters.ts:33",
-   "new": "What did wholesale power cost a Texas datacenter running nonstop in October 2026?",
-   "why": "'Hub average' is a trader's word."
+   "new": "What did round-the-clock wholesale power cost a Texas datacenter in October 2026, before delivery?",
+   "why": "Readers would have taken it for the datacenter's bill: delivery comes on top."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "Which had the higher average real-time price over the last 7 days, ERCOT's Houston hub or CAISO's SP15?",
    "at": "site/lib/chat/starters.ts:34",
-   "new": "Was power dearer in Houston or Southern California over the last seven days?",
-   "why": "SP15 is a code."
+   "new": "Which cost more over the last seven days, Houston's or Southern California's wholesale power?",
+   "why": "'Dearer' reads as foreign, and it is the wholesale price."
   },
   {
    "where": "under the first four ready-made questions",
@@ -238,16 +254,16 @@
    "kind": "fold",
    "today": "What Ask can answer, and what it cannot",
    "at": "site/app/ask/page.tsx:64",
-   "new": "What Ask can answer, and what it cannot",
-   "why": "Kept."
+   "new": "What you can ask, and what you cannot",
+   "why": "'Ask' as the name of a thing confused the readers."
   },
   {
    "where": "over the sample answer",
    "kind": "label",
    "today": "An answer this box gave on {day}, stored as given",
    "at": "site/app/ask/StoredAnswer.tsx:26",
-   "new": "An answer Ask gave on {day}",
-   "why": "'Stored as given' means nothing to a visitor."
+   "new": "A sample answer, written on {day}",
+   "why": "The same."
   },
   {
    "where": "under the sample answer",
@@ -270,8 +286,8 @@
    "kind": "label",
    "today": "Answered from the warehouse",
    "at": "site/app/ask/AskWarehouse.tsx:28",
-   "new": "Answered from ERW's data",
-   "why": "Without 'the warehouse', which a stranger takes for a building."
+   "new": "Answered by an AI model from published data",
+   "why": "Readers want to know that a model wrote it, before they quote it."
   },
   {
    "where": "beside each answer",
@@ -333,19 +349,39 @@
   },
   {
    "term": "AI model",
-   "means": "a computer program that reads your question and writes the answer"
+   "means": "a computer program trained to read and write text"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "we need a license",
+   "means": "the publisher's permission is needed before we can show this figure"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   },
   {
    "term": "UTC",
    "means": "the world's standard clock, five hours ahead of New York in winter"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "large users",
+   "means": "datacenters, factories and others whose demand is as big as a town's"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   }
  ],
  "messages": [
@@ -388,35 +424,35 @@
    "when": "you have asked all of a day's questions",
    "today": "You have reached today's limit of 15 questions. It starts again at midnight UTC. Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:65",
-   "new": "That was your last question for today: one visitor can ask {limit} a day. The count starts again at midnight UTC, which is afternoon or evening in the United States.",
-   "why": "Nobody knows when midnight UTC is."
+   "new": "That was your last question for today: one visitor can ask {limit} a day. You can ask again in {hours} hours.",
+   "why": "'This afternoon or evening' was false for anyone who read it at night."
   },
   {
    "when": "all visitors together have used up the day's questions",
    "today": "This tool has reached its spending limit for today, so it is not answering questions until tomorrow (UTC). Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:63",
-   "new": "Ask has answered all the questions it can afford today. Each one costs us money. It opens again at midnight UTC, this afternoon or evening in the United States. Until then, the findings under Research are already worked out.",
-   "why": "The honest reason, the hour, and somewhere to go. Many visitors will meet this one."
+   "new": "The question box has reached its limit for today, for all visitors together. It opens again in {hours} hours. Until then you can read our findings under Research.",
+   "why": "Says when, true at any hour, and says nothing of our money."
   },
   {
    "when": "all visitors together have used up the month's questions",
    "today": "This tool has reached its spending limit for the month, so it is not answering questions until next month. Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:64",
-   "new": "Ask has answered all the questions it can afford this month. It opens again on the first of next month. Until then, the findings under Research are already worked out.",
+   "new": "The question box has reached its limit for this month, for all visitors together. It opens again on {1 February}. Until then you can read our findings under Research.",
    "why": "As the day's."
   },
   {
    "when": "Ask is closed for another reason",
    "today": "This tool is not answering questions right now. Your question was not sent to the model.",
    "at": "site/lib/chat/limits.ts:66",
-   "new": "Ask is not answering at the moment, and we are sorry. Please try again in an hour. Every other page still works.",
+   "new": "The question box is closed at the moment. Please try again in an hour. Every other page still works.",
    "why": "When to come back, and that the rest is open."
   },
   {
    "when": "we do not have the figure you asked for",
    "today": "Not in the warehouse",
    "at": "site/app/ask/AskWarehouse.tsx:29",
-   "new": "Not in ERW",
+   "new": "We have no figure for this",
    "why": "The settled words."
   },
   {
@@ -444,14 +480,14 @@
    "when": "a figure in the answer could not be checked (the reason)",
    "today": "The warehouse does not hold that figure: the numbers in my draft could not all be traced to a warehouse query. Try asking for one value, one table and one period at a time.",
    "at": "site/lib/chat/spec.json:498",
-   "new": "We wrote an answer, but one of its figures could not be traced back to the data, and we do not show a figure we cannot trace. Please ask for one figure, one place and one period at a time.",
+   "new": "The AI model wrote an answer, but one of its figures could not be traced back to the data, and we do not show a figure we cannot trace. A narrower question may work: one figure, one place, one period.",
    "why": "What happened, why, and what to do. A visitor has no 'table' to name."
   },
   {
    "when": "the question needed too many steps",
    "today": "No answer was written: the model reached its output limit twice before writing one, so nothing is stated here. Try asking for one value, one table and one period at a time.",
    "at": "site/lib/chat/spec.json:500",
-   "new": "This question took more steps than Ask is allowed. Please split it up: one figure, one place and one period at a time.",
+   "new": "This question was too big to answer in one go. Please split it up, for example one place and one period at a time.",
    "why": "Shorter, and it says how."
   },
   {
@@ -465,22 +501,22 @@
    "when": "you come from the page of a grid whose prices we may not show",
    "today": "{grid}'s prices are held while their terms are reviewed, so this box asks about the whole warehouse. Its demand and generation, from the EIA, can still be asked.",
    "at": "site/app/ask/page.tsx:47",
-   "new": "Prices for {place} are not shown yet: license needed. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
+   "new": "We cannot show prices for {place}: we need a license from their publisher. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
    "why": "The settled words. For the Midwest: 'paused while terms are reviewed'."
   },
   {
    "when": "you have asked more than one question",
    "today": "Each question follows on from the last {n} answers.",
    "at": "site/app/ask/AskWarehouse.tsx:190",
-   "new": "Ask remembers your last {n} questions, so you can go on with \"and in Texas?\"",
+   "new": "Your last {n} questions are remembered, so you can go on with \"and in Texas?\"",
    "why": "Shows what it is good for."
   },
   {
-   "when": "you open What Ask can answer, and what it cannot",
+   "when": "you open What you can ask, and what you cannot",
    "today": "Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said to be missing. Hour-by-hour prices and demand cover about the last month; the daily, monthly and yearly tables go further back.",
    "at": "site/app/ask/page.tsx:66",
-   "new": "Ask knows power prices in Texas, California and the central plains, and demand, generation and fuel prices for the country. It gives no forecasts and no advice. Hourly figures go back about a month; daily, monthly and yearly ones go further.",
-   "why": "Says what is in and what is out. Today's words say neither."
+   "new": "Demand and electricity by source for the whole country; crude oil and natural gas prices; power prices for Texas, California and the central plains. No forecasts, no advice. Hourly figures go back about a month, daily demand to {2019}, daily Texas prices to {2015}.",
+   "why": "Names the places, and the first years, which a historian asked for."
   },
   {
    "when": "you point at How this answer was made",
@@ -564,11 +600,13 @@
   "why": "'Ask the warehouse' tells a stranger nothing, the sample answer is a line of database codes, and the ready-made questions name hubs and queues. In plain questions the page is the easiest one on the site to try."
  },
  "doubts": [
-  "How it differs from /research: there the answers are already worked out by ERW, here the visitor asks. The two titles now say it: 'Energy findings, each with its chart and data', and 'Ask a question about US energy'.",
+  "How it differs from /research: there the findings are already worked out, here the visitor asks. The two titles say it: 'Energy findings, each with its chart and data', and 'Ask for a figure on US electricity'.",
   "The day's ceiling for all visitors together is USD 3 (site/lib/chat/limits.json). A question to Ask ERCOT cost about USD 0.02 in October (docs/methods/ask_ercot.md); this box was not measured there. On the opening day the ceiling may be reached early, and its message is what later visitors will read.",
   "Each ready-made question was tested in its exact words, several times. The new wordings must be asked again before they go up: 'power' for Texas and 'Southern California' for SP15 must bring back the same figures.",
   "The sample answer on the page is stored word for word and reads as a database log ('HB_HUBAVG', 'cost_of_power_monthly'). Words around it do not mend it: ask one plain question again and store that answer.",
   "The names of the data in the list of sources are codes. They need the plain titles the data page has.",
-  "Messages only a program meets ('send JSON', 'unknown grid') are left out, and so is the reviewer link's own limit."
+  "Messages only a program meets ('send JSON', 'unknown grid') are left out, and so is the reviewer link's own limit.",
+  "The first years (2015 for Texas prices by the day, 2019 for demand by the day) are from docs/coverage.md. The page should read them from the list of tables Ask itself uses.",
+  "One reader would lose patience at two minutes: the eight ready-made questions could show stored answers at once."
  ]
 }

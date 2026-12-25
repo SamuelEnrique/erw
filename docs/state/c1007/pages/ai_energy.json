@@ -1,0 +1,279 @@
+{
+ "page": "/ai-energy",
+ "name": "Energy per AI query",
+ "code": [
+  "site/app/ai-energy/page.tsx",
+  "site/app/ai-energy/Decisions.tsx",
+  "site/lib/aienergy.ts"
+ ],
+ "data": [
+  "site/data/ai_energy.json"
+ ],
+ "question": "How much energy does one question to an AI use, and who says so?",
+ "menu": {
+  "today": "AI energy use",
+  "new": "Energy one AI question takes"
+ },
+ "title": {
+  "today": "Energy per AI query, as published",
+  "at": "site/app/ai-energy/page.tsx:48",
+  "new": "The energy AI uses, as makers and researchers report it"
+ },
+ "line": {
+  "today": "Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet (a model maker's, a cloud operator's or a peer-reviewed paper's), not every figure ever printed, in the publication's own words, with its date and what it measures.",
+  "at": "site/app/ai-energy/page.tsx:49",
+  "new": "A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement. Each publisher counts in its own way, so set no two side by side.",
+  "template": "A typical text question to {product} took {figure} watt-hours of electricity in {month}, by {publisher}'s own measurement. Each publisher counts in its own way, so set no two side by side.",
+  "figures": [
+   {
+    "text": "0.24",
+    "file": "site/data/ai_energy.json",
+    "expr": "[r for r in d['rows'] if r['event_id'] == 'ai_energy:google_2025_1'][0]['x_value']",
+    "raw": 0.24,
+    "date": "May 2025",
+    "date_expr": "re.search('[A-Z][a-z]+ [0-9]{4}', [r for r in d['rows'] if r['event_id'] == 'ai_energy:google_2025_1'][0]['x_period']).group(0)",
+    "how": "Google, Measuring the environmental impact of delivering AI at Google Scale, 21 August 2025, a paper by the company itself: the median text prompt to its Gemini apps, with the chips, the computers around them, idle machines and the datacenter's own use counted."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Under What was measured choose A question to Gemini: Google itself gives three figures for it, depending on what is counted."
+ },
+ "controls": [
+  {
+   "where": "over the table",
+   "kind": "menu",
+   "today": "What is measured",
+   "at": "site/app/ai-energy/page.tsx:65",
+   "new": "What was measured",
+   "why": "The words of the first thing to try."
+  },
+  {
+   "where": "What was measured: the first choice, and the two for one question",
+   "kind": "menu",
+   "today": "Every measure; energy per prompt; energy per query",
+   "at": "site/app/ai-energy/page.tsx:65",
+   "new": "Everything; A question to Gemini; A question to ChatGPT",
+   "why": "Prompt and query are the same thing in two trades. Each stands for one company's assistant, so the choice says whose."
+  },
+  {
+   "where": "What was measured: the choices for models in a study",
+   "kind": "menu",
+   "today": "{energy per inference}; {energy per 1,000 inferences}",
+   "at": "site/lib/aienergy.ts:44",
+   "new": "One answer, in a laboratory study; A thousand answers, in a laboratory study",
+   "why": "An inference is one answer of a model."
+  },
+  {
+   "where": "What was measured: the choices for making and running a model",
+   "kind": "menu",
+   "today": "{energy of a training run}; {energy of a deployment}; {energy of all the experiments of a project}",
+   "at": "site/lib/aienergy.ts:44",
+   "new": "Training one model; Running one model online; All the experiments of a project",
+   "why": "Plain words for training run and deployment."
+  },
+  {
+   "where": "What was measured: the last choice",
+   "kind": "menu",
+   "today": "energy of a fleet in a year",
+   "at": "site/lib/aienergy.ts:41",
+   "new": "A whole company in one year",
+   "why": "A fleet is read as cars."
+  },
+  {
+   "where": "over the table, the second list",
+   "kind": "menu",
+   "today": "Order: Publisher, A to Z; What is measured, A to Z; Date, newest first; Date, oldest first",
+   "at": "site/lib/aienergy.ts:21",
+   "new": "Order: Publisher, A to Z; What was measured; Newest first; Oldest first",
+   "why": "Shorter."
+  },
+  {
+   "where": "beside the two lists, only in a browser without scripts",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/ai-energy/page.tsx:66",
+   "new": "Show",
+   "why": "Kept. The lists act by themselves in every other browser."
+  },
+  {
+   "where": "beside the two lists",
+   "kind": "hint",
+   "today": "The order shown first",
+   "at": "site/app/ai-energy/page.tsx:67",
+   "new": "why there is no order by size",
+   "why": "Says what the hint answers."
+  },
+  {
+   "where": "the three figures under the title",
+   "kind": "label",
+   "today": "Figures; Publications; Newest",
+   "at": "site/app/ai-energy/page.tsx:56",
+   "new": "Figures; Publications they come from; Newest publication",
+   "why": "'Newest' did not say newest what."
+  },
+  {
+   "where": "over the table",
+   "kind": "heading",
+   "today": "Every figure, as printed",
+   "at": "site/app/ai-energy/page.tsx:61",
+   "new": "Every figure, in its publisher's own words",
+   "why": "Says what 'as printed' means."
+  },
+  {
+   "where": "the table",
+   "kind": "column heads",
+   "today": "Publisher; Figure; Publication; What it measures; Of what; The publication's words",
+   "at": "site/app/ai-energy/page.tsx:73",
+   "new": "Publisher; Figure; Publication; What was measured; Of what; Its own words",
+   "why": "The same words as the list above the table."
+  },
+  {
+   "where": "over the list at the foot",
+   "kind": "heading",
+   "today": "The publishers",
+   "at": "site/app/ai-energy/page.tsx:85",
+   "new": "Who published these figures",
+   "why": "A finished thought."
+  }
+ ],
+ "terms": [
+  {
+   "term": "watt-hour (Wh)",
+   "means": "what an average US home uses in three seconds",
+   "how": "A US home uses 1.2 kilowatts on average (terms.csv, from site/data/states/us.json); one watt-hour is 3,600 watt-seconds, and 3,600 over 1,200 is 3."
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "terawatt-hour (TWh)",
+   "means": "one million megawatt-hours"
+  },
+  {
+   "term": "typical question",
+   "means": "the median: half of all questions took more electricity, half took less"
+  },
+  {
+   "term": "AI model",
+   "means": "a computer program trained to read and write text"
+  },
+  {
+   "term": "training",
+   "means": "the work of making a model, before anyone can ask it anything"
+  },
+  {
+   "term": "chips",
+   "means": "the processors that do a model's work; the trade says GPU or accelerator"
+  },
+  {
+   "term": "PUE",
+   "means": "a datacenter's whole use of power, divided by what its computers use"
+  },
+  {
+   "term": "peer-reviewed",
+   "means": "checked by other researchers before a journal or conference printed it"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a reader points at 'counts in its own way'",
+   "today": "Each publication measures something of its own: one prompt, a thousand inferences, a training run, a deployment, a year of a fleet. Most figures are not comparable with one another, and the page sets none against another.",
+   "at": "site/app/ai-energy/page.tsx:50",
+   "new": "One publisher counts a single question, another a thousand answers, the training of a model or a company's whole year. Some count only the chips, others the building around them. Most of these figures cannot be compared.",
+   "why": "Names the two ways in which they differ."
+  },
+  {
+   "when": "a reader points at the note that no figure is ours",
+   "today": "No figure is averaged, summed, converted to another unit or ranked. Each is the number the publication printed, read by a session from the publication's saved copy.",
+   "at": "site/app/ai-energy/page.tsx:51",
+   "new": "We have not averaged, added up, converted or ranked anything. Each figure is the one its publisher printed, in the publisher's own unit.",
+   "why": "The same promise, with a subject."
+  },
+  {
+   "when": "always, over the table",
+   "today": "A fleet's figure is a company's whole consumption in a year, as the company reports it (its data centers, or its data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone. No figure here gives AI's share of a fleet.",
+   "at": "site/app/ai-energy/page.tsx:62",
+   "new": "The figures for a whole company cover everything it runs, all over the world: search, email, offices and AI together. No publisher here says how much of that is AI.",
+   "why": "The one thing a reader would get wrong."
+  },
+  {
+   "when": "always, under the number of publications",
+   "today": "{n} of them peer-reviewed papers, counted only where the page the ERW read names the venue",
+   "at": "site/app/ai-energy/page.tsx:57",
+   "new": "{n} of them peer-reviewed; the others are the companies' own papers, reports and posts",
+   "why": "Says what the rest are."
+  },
+  {
+   "when": "always, under the newest publication",
+   "today": "{company}: {title}. A date is the one the publication prints, or, for a company report that prints none, the date of the post that launched it",
+   "at": "site/app/ai-energy/page.tsx:58",
+   "new": "{company}: {title}. Where a report prints no date, we give the day the company announced it.",
+   "why": "Shorter."
+  },
+  {
+   "when": "a reader points at 'why there is no order by size'",
+   "today": "By publisher, A to Z, then by date: the page's own choice. No order by the figure's size is offered, so no company is ranked.",
+   "at": "site/app/ai-energy/page.tsx:67",
+   "new": "The figures measure different things. An order by size would look like a ranking of companies, and it would be wrong.",
+   "why": "The reason, not the rule."
+  },
+  {
+   "when": "a reader points at a figure",
+   "today": "Basis: {basis}. Source: {title} ({address}), page {n}, as saved on {day} (sha256 {code}).",
+   "at": "site/app/ai-energy/page.tsx:76",
+   "new": "What was counted: {basis}. From {title}, page {n}, as we read it on {day}.",
+   "why": "The code of the saved file is of no use to a visitor."
+  },
+  {
+   "when": "always, under the opening line",
+   "today": "License: {license}. File built {day}.",
+   "at": "site/app/ai-energy/page.tsx:52",
+   "new": "Short quotations with their sources. Each publication belongs to its publisher. Collected {19 November 2026}.",
+   "why": "Without the words of a data file."
+  }
+ ],
+ "uses": [
+  {
+   "word": "query",
+   "means_here": "one question typed to an AI assistant",
+   "at": "site/app/ai-energy/page.tsx:48",
+   "quote": "Energy per AI query, as published"
+  },
+  {
+   "word": "fleet",
+   "means_here": "all the datacenters a company runs, or all of them and its offices",
+   "at": "site/app/ai-energy/page.tsx:62",
+   "quote": "A fleet's figure is a company's whole consumption in a year"
+  },
+  {
+   "word": "deployment",
+   "means_here": "one model kept running online for people to use",
+   "at": "site/app/ai-energy/page.tsx:49",
+   "quote": "a training run, a deployment or a fleet"
+  },
+  {
+   "word": "energy",
+   "means_here": "electricity, in every figure of the page",
+   "at": "site/app/ai-energy/page.tsx:49",
+   "quote": "print for the energy of an AI query"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Millions have wondered what one question costs in power, and the page has it from the companies themselves, under a title that reads as a filing label."
+ },
+ "doubts": [
+  "OpenAI's figure, 0.34 watt-hours a query, stands in a blog post by its chief executive that does not say what was counted. The line uses Google's, which does.",
+  "Google's paper is its own and was not peer-reviewed when we read it; the line says it is Google's own measurement.",
+  "The first choices of the list need new names in the code: the page builds them from the data file's words.",
+  "The picture of a US home in the meaning of a watt-hour is ours, worked out from EIA's figure for homes. No figure in the table is converted."
+ ]
+}

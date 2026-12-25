@@ -1,0 +1,1616 @@
+# New words for every page a visitor will see
+
+For Samuel. Chain 1007, 25 December 2026. Internal. Only words are offered here: no file of the site was changed and nothing was landed.
+
+**In short.** 85 pages have a new title, one sentence with one real figure, one thing to try first, plain labels and plain error messages. 30 fresh readers, each alone and shown only the new words, were asked
+what a page is for and whether they would click. On the last reading of each page, 24 of 24 would. Today's words stand beside the new ones: put yes or no in the last column.
+
+**How to mark it.** "Yes to all but 3.2, 7 and W4" is enough. A bare number is the whole page. Each page has at most five rows here; its labels, buttons and messages (3,169 in all) are behind the link in its last row, numbered the
+same way. Unmarked means no: nothing goes up without your word.
+
+**If you have ten minutes,** read the seven questions and the five pages under them. **The films' words need not wait for 4 January:** those four pages are public today.
+
+## What needs your word
+
+Each is a word you chose yourself, or a rule of yours the new words bend. My default stands beside it.
+
+| No. | The question | Why it is asked | Default |
+|---|---|---|---|
+| Q1 | "license needed" becomes "we need a license"? | Your standard's words, on almost every page. Six of six readers asked whose license, theirs or ours; one took it for a paywall. | Yes |
+| Q2 | MISO's "paused while terms are reviewed" becomes "not shown while we review MISO's terms"? | Your words in `docs/voice.md`. Three readers asked what is paused, and whose terms. | Yes |
+| Q3 | Home's title: "US energy in numbers you can check"? | You chose "The live, citable record of the US energy system" on 18 October. It stays, whole, as the site's one-line description. | Yes |
+| Q4 | Two names in the menu: "Power prices" for Prices, "Power plants" for Generators? | "Prices" stands beside "Price board" and reads as the same page. To most people a generator is a machine for a power cut. | Yes to both |
+| Q5 | Dates as "22 December 2026" in a sentence, not 2026-12-22? | `docs/voice.md` asks for the short form. In a sentence a reader stops at it; in tables it stays. | Yes |
+| Q6 | "Ask ERCOT" becomes "Ask about Texas"? | ERCOT is a company that is not ours, and the button promises that it will answer. | Yes |
+| Q7 | The box "Assumptions" becomes "Your battery", "Your datacenter"? | Your ruling of 15 October named the box. The fold inside it took the same name, so two things are called one. | Yes, for the fold only |
+
+## What words cannot mend
+
+The new labels say what is so today. These want code, and each is written under its page as well.
+
+- **A plus sign that means two things.** The price board takes real-time from day-ahead in one table and the reverse in the next; every hub's page does the reverse. One order, everywhere.
+- **Peak days in California** are six a week in one table of the price board and five in another.
+- **One price, two changes in a year:** 52 weeks back on Supply, 365 days or more on the price board.
+- **Times in UTC** on pages that a Texan reads. The place's own time would do more than any word here.
+- **The button "Show"** stands beside lists that act by themselves. Readers waited for it. Hide it when scripts run.
+- **Names of our own tables** still come out of the code in some answers of Ask and under the studies.
+
+## The five pages that gain most
+
+### 1. Home (`/`)
+
+**Why it gains:** Everybody lands here. Four strangers read it on 10 December and all four lost the thread within fifteen seconds: the title is followed by nine prices under codes, three of them blank. The new top says what the site is, gives a figure that touches every household, and sends the reader to a state of their own.
+
+A visitor asks: What is happening to US energy, and where can I find numbers I can trust?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 1.1 | **Title** | The live, citable record of the US energy system. | US energy in numbers you can check | |
+| 1.2 | **Under the title** | (nothing) | The price of electricity for US homes rose 32.6 percent in the five years to October 2026; every figure here, from oil to batteries, names its public source. | |
+| 1.3 | **Try first** | (nothing) | Pick your own state, and see what homes there pay for electricity and what it is made from. | |
+
+<details><summary>Its 59 labels and messages, 1.4 to 1.62</summary>
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 1.4 | on the figure in the sentence under the title | (nothing) | The federal energy statistics office's (EIA's) average, not adjusted for inflation | |
+| 1.5 | the first words of what to try first | (nothing) | Pick your own state | |
+| 1.6 | over the strip of prices | Right now | Power, gas and oil prices | |
+| 1.7 | the strip: Texas | ERCOT, Hub Average | Texas average (ERCOT) | |
+| 1.8 | the strip: California | CAISO, SP15 hub (south) | Southern California (CAISO) | |
+| 1.9 | the strip: the plains | SPP, North hub | Central plains, north (SPP) | |
+| 1.10 | the strip: gas | Henry Hub natural gas | Natural gas at Henry Hub | |
+| 1.11 | the strip: US oil | WTI crude, Cushing | US crude oil (WTI) | |
+| 1.12 | the strip: world oil | Brent crude | World crude oil (Brent) | |
+| 1.13 | under each power price | real time, the interval from {time} | Real-time price, {time} UTC, {date} | |
+| 1.14 | under each fuel price | daily spot, {date} | Spot price, {date} | |
+| 1.15 | under the strip; the words price board are the link | Each figure opens the price board, which holds every price with its moves. | Press a price to see on the price board how it has moved. | |
+| 1.16 | under the strip | Prices as each ISO and EIA publish them. | Published by the grid operators and EIA. Power is wholesale, before delivery. | |
+| 1.17 | over the daily chart | Today's chart | Chart of the day | |
+| 1.18 | under the daily chart | Drawn by code from the scanner's strongest flag of the day | Chosen and drawn by our software: a record, or a large recent change. | |
+| 1.19 | under the daily chart | Source: EIA, ERW table eia_retail_fuel_prices | Source: {publisher}, {name of its report} | |
+| 1.20 | under the daily chart | today's and every day's chart | More findings, each with its chart and data | |
+| 1.21 | over the five groups of tools | The five groups | What you can find here | |
+| 1.22 | Economics: how its line begins | What energy costs and earns | What energy costs, and who earns from it | |
+| 1.23 | Economics, in its line | every price on one board | power, gas and oil prices | |
+| 1.24 | Economics, in its line | the cost of power | what a datacenter pays for power | |
+| 1.25 | Economics, in its line | what a battery earns | what a large battery could earn | |
+| 1.26 | Economics, in its line | what a generator earns | what a new power plant could earn | |
+| 1.27 | Economics, in its line | the tax on a barrel | how states tax oil and gas | |
+| 1.28 | Economics: the words beside its figure | What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices | What a Texas battery could have earned per kilowatt, {month} to {month} | |
+| 1.29 | Economics: the same sentence goes on | with perfect foresight of prices | had every price been known in advance | |
+| 1.30 | Economics: on that figure | 4-hour battery | A large battery that lasts four hours at full power | |
+| 1.31 | Grid: how its line begins | The grid as it runs | How electricity is made, moved and used | |
+| 1.32 | Grid, in its line | one grid at a time | the whole country, or one grid at a time | |
+| 1.33 | Grid, in its line | the network of balancing authorities and the power they trade | the power that crosses from one region to the next | |
+| 1.34 | Grid, in its line | demand growth | where demand is growing | |
+| 1.35 | Grid, in its line | curtailment | wind and solar power turned away | |
+| 1.36 | Grid: the words beside its figure | ERCOT's demand at {time} UTC on {date}, the newest hour held. | What Texas was using at {time} UTC on {date} | |
+| 1.37 | Infrastructure: how its line begins | What is built, where and by whom | What is being built, where and by whom | |
+| 1.38 | Infrastructure, in its line | the project map | power plants and batteries on a map | |
+| 1.39 | Infrastructure, in its line | the datacenter tracker | datacenters and other very large customers | |
+| 1.40 | Infrastructure, in its line | the battery fleet | the country's large batteries | |
+| 1.41 | Infrastructure, in its line | the deals | the deals behind them | |
+| 1.42 | Infrastructure, in its line, a new last part | (nothing) | your own state | |
+| 1.43 | Infrastructure: the words beside its figure | Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory. | What US batteries could deliver at once, by EIA's list of {month} | |
+| 1.44 | Analysis: how its line begins | Every answer from the tables | Answers you can check | |
+| 1.45 | Analysis, in its line | research on demand | findings with their data | |
+| 1.46 | Analysis, in its line | a warehouse you can ask | a box for your own question | |
+| 1.47 | Analysis, in its line | events | storms and heat waves hour by hour | |
+| 1.48 | Analysis, in its line | policy | what regulators propose and decide | |
+| 1.49 | Analysis: the words beside its figure | Analyses you can run in the research library, each with the inputs you choose: seven findings, three of them in two versions, and the impact study. | longer studies, which you can run again with your own choices | |
+| 1.50 | Games, in its line | the battery game | run a battery for a day | |
+| 1.51 | Games, in its line | the EV game | see whether an electric car would pay for itself | |
+| 1.52 | Games, in its line | the tour | take the tour | |
+| 1.53 | Games, in its line | a bill built line by line | read an electric bill line by line | |
+| 1.54 | Games, in its line | eleven problem sets for a class | use the problem sets in class | |
+| 1.55 | Games: the words beside its figure | Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own. | What Texas's batteries could deliver at once. The game gives you one. | |
+| 1.56 | at the foot; Data and methods is the link | Every figure of the strip and the groups is read from the ERW's tables and checked against them, and today's chart from its table | Where each figure comes from, and how it is worked out: Data and methods | |
+| 1.57 | Message, always, in place of three empty prices of the strip | license needed | New York and New England: we need a license to show these prices. Midwest to Louisiana (MISO): not shown while we review MISO's terms. | |
+| 1.58 | Message, when the newest price of a grid has not arrived | latest_prices has no row for ercot:HB_HUBAVG | The newest price here has not reached us yet. Press to see the earlier ones. | |
+| 1.59 | Message, when the newest price of a fuel has not arrived | eia_fuel_spot_prices has no row for eia:henry_hub | EIA's newest price has not reached us yet. Press to see the earlier ones. | |
+| 1.60 | Message, when no daily chart has been drawn | No daily chart is held yet (docs/digest/charts/ is empty). | No chart to show just now. One is drawn on most weekdays; the prices above do not wait for it. | |
+| 1.61 | Message, when a group's figure cannot be read | the table was read and holds no row for this figure | No figure to show just now. The pages of this group are open all the same. | |
+| 1.62 | Message, when the Digest's page is open while the Digest is paused (it stays shut, so this is not drawn) | Paused: no Digest is written for now. The newest is of {date}: read it and the archive. Every past Roundup stays too. | Our brief of energy news, the Digest, is paused. The last one is of {date}, and every past issue can still be read. | |
+
+</details>
+
+Figure, date and file: 32.6, October 2026, `site/data/states/us.json`.
+
+### 2. Demos (`/demos`)
+
+**Why it gains:** It is open to everyone today, with its three films, and each film says something that is not so (rows C1003-71 to 73 of the numbers review). "Demos" and a line about recordings become three questions, one answer, and under each film the sentence that makes it true. These words need not wait for 4 January.
+
+A visitor asks: What can this site tell me, before I use it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 2.1 | **Title** | Demos | Three energy questions, ten seconds each | |
+| 2.2 | **Under the title** | Three tools, ten seconds each, recorded from the real pages. | What a battery could earn, who sends electricity to whom, and what power costs a hundred-megawatt datacenter: in North Texas, USD 29.85 million in the twelve months to October 2026. | |
+| 2.3 | **Try first** | (nothing) | Nothing to press: the films play by themselves. Watch the battery first, and see its chart shrink when its hours are halved. | |
+
+<details><summary>Its 13 labels and messages, 2.4 to 2.16</summary>
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 2.4 | `/demos/battery`, title | What a battery earns | What a battery could earn | |
+| 2.5 | `/demos/battery`, line | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | A model, not a real battery: the first two results know every price in advance. A fifth of the cost is borrowed. Over 20 years at these revenues, all three cases lose money. | |
+| 2.6 | `/demos/network`, title | The power grid as a network | Who sends electricity to whom | |
+| 2.7 | `/demos/network`, line | Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions. | California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more: 6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand. | |
+| 2.8 | `/demos/datacenter`, title | What a datacenter pays | What a datacenter pays for power | |
+| 2.9 | `/demos/datacenter`, line | Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side. | The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours. Avoiding all 100 would give USD 30.10 per megawatt-hour. The "foreseen" figure switches off for 125 hours. | |
+| 2.10 | the browser's tab | Demos | Three energy questions, ten seconds each | |
+| 2.11 | under each film | Recorded from the page on {date}; its figures are that day's. | A film of the page on {30 November 2026}, with that day's figures | |
+| 2.12 | read aloud in place of a film | {title}: a ten-second recording of the page, no sound | {title}: a ten-second film, without sound | |
+| 2.13 | under each film | This demo alone | Watch it larger | |
+| 2.14 | under each film, once the tools are open to visitors | Open the tool | Try it with your own numbers | |
+| 2.15 | Message, when a film does not start by itself, as on a phone that saves data | (nothing) | Tap the picture to start the film. | |
+| 2.16 | Message, when a film has not been made | Not recorded yet. | This film is not ready yet. | |
+
+</details>
+
+Figure, date and file: 29.85, October 2026, `docs/reviews/demos-2026-11-29.md`.
+
+### 3. What a battery earns (`/cost-of-power/battery`)
+
+**Why it gains:** It is sure to open. Today its first screen says that a battery "earned" money nobody was paid and "covered its debt 2.58 times"; that it does not repay its owners stands far below, in initials. The new line says both at once.
+
+A visitor asks: How much could a grid battery earn, and does that pay for building it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 3.1 | **Title** | What a battery earns | What a grid battery could earn | |
+| 3.2 | **Under the title** | What a grid battery earned from energy and from ancillary services together, by year and by stream, whether that covers its debt, and whether it is worth building. The battery is split hour by hour between the two, so nothing is counted twice. | Even with every price known in advance, a hundred-megawatt, 4-hour battery in Texas would have taken in USD 8.04 million in the twelve months to October 2026, too little to repay its owners within twenty years. | |
+| 3.3 | **Try first** | (nothing) | Press 8 hours instead of 4 and see whether the extra income keeps up with the extra cost. | |
+
+<details><summary>Its 129 labels and messages, 3.4 to 3.132</summary>
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 3.4 | above the title, the first of three tabs | What a datacenter pays | What a datacenter would pay | |
+| 3.5 | above the title, the second tab | What a generator earns | What a power plant could earn | |
+| 3.6 | above the title, the third tab | What a battery earns | What a battery could earn | |
+| 3.7 | the first fold of the box | Assumptions | Your battery | |
+| 3.8 | the box, under Grid, the two that open | ERCOT, CAISO | Texas (ERCOT); California (CAISO) | |
+| 3.9 | the box, under Grid, the five that are closed | PJM, NYISO, ISO-NE, MISO, SPP | Mid-Atlantic (PJM); New York (NYISO); New England (ISO-NE); Midwest (MISO); Central plains (SPP) | |
+| 3.10 | the box, the small words after Texas | HB_HUBAVG, from 2018 | at the average price of the Texas hubs, from 2018 | |
+| 3.11 | the box, under Grid, the first of three links after 'Where in a grid' | hubs and zones by hours priced below zero | where prices fall below zero most often | |
+| 3.12 | the box, under Grid, the second link | the lines that bind | which power lines are full | |
+| 3.13 | the box, three buttons: 2 hours, 4 hours, 8 hours; each acts at once | Duration | Battery hours | |
+| 3.14 | the box, the hover after Battery hours | The energy the battery stores, in hours of its rated power: a 4-hour battery stores 4 MWh for each MW | How long a full battery can run flat out before it is empty. | |
+| 3.15 | the box, a choice of two | Strategy | Prices known in advance | |
+| 3.16 | the first choice under Prices known in advance | Perfect foresight | Every real-time price (perfect foresight) | |
+| 3.17 | the second choice under Prices known in advance | Day-ahead schedule | Only the day-ahead prices | |
+| 3.18 | hover on Perfect foresight | Perfect foresight: energy at the hourly real-time price and ancillary services at day-ahead prices, all known in advance; optimistic, not a forecast, and not an upper bound | No operator knows every price in advance, so this is a generous figure. | |
+| 3.19 | hover on Only the day-ahead prices | Day-ahead schedule: the battery is scheduled against day-ahead energy and ancillary prices and paid those prices, with no real-time trading; its offers are assumed to clear. | It sells at the prices set the day before, and every offer is taken. | |
+| 3.20 | under Size, only for Texas above 500 MW | MW sells more regulation than ERCOT buys | At {size} MW it would sell more regulation than Texas buys in many hours | |
+| 3.21 | under Size. Grid, Prices known in advance and Size wait for it; the hours do not | Show | Show the result | |
+| 3.22 | the box, a switch of two | Units | Figures are for | |
+| 3.23 | the two sides of Figures are for | Per kW; This battery (100 MW) | One kilowatt; The whole battery (100 MW) | |
+| 3.24 | the hover after Figures are for | Per kW of rated power, or this battery: the figures for 100 MW of power. The headline's first figure is always per kW. | One kilowatt lets you compare sizes. The whole battery gives the total. | |
+| 3.25 | the box, a menu | Price years | Prices of | |
+| 3.26 | the choices of Prices of | Every month held; Every month held, less Winter Storm Uri (February 2021) | An average year; An average year without {event} | |
+| 3.27 | the choices of Prices of, a year not yet full | 2026, 10 months held, January to October (their sum, not a full year) | 2026, January to October only (part of a year) | |
+| 3.28 | under Prices of | Default: the last twelve months, the page's own figure. Each window is the page's figure under those years (price_years_by_window, built from the same tables). | Pick another year to see the same battery at that year's prices. | |
+| 3.29 | at the foot of the first fold | Defaults for 4 hours: capital 1,110 USD/kW and fixed O&M 22 USD/kW a year. The costs, the debt and a contract are set under Financing, below | Costs start at Lazard's published figures. Change them under Costs and debt. | |
+| 3.30 | the second fold of the box | Headline figures | Results to show | |
+| 3.31 | inside Results to show | Up to 6 of 8, in this order. Each is scenario A's. | Choose up to six. | |
+| 3.32 | result tile 1, and its tick box | Last twelve months, all streams | Income over the last twelve months, before running costs | |
+| 3.33 | result tile 2, and its tick box | A bad month: the 10th percentile, last 36 months | A bad month: about one in ten paid this or less | |
+| 3.34 | result tile 3, and its tick box | Debt coverage, last twelve months | Debt payments covered | |
+| 3.35 | under result tile 3 | revenue less fixed O&M, over debt payments of USD 2,261,119 a year: scenario A's debt, 20 percent of the cost at 8 percent over 20 years | Only {share} percent of the cost is borrowed here. The owners pay the rest. | |
+| 3.36 | result tile 4, and its tick box | NPV at the hurdle rate | Net present value | |
+| 3.37 | result tile 5, and its tick box | IRR | Yearly return to the owners | |
+| 3.38 | result tile 6, and its tick box | Toll for 1.25 times coverage | Monthly hiring fee a bank would lend against | |
+| 3.39 | result tile 7, and its tick box | Payback year | Year the owners get their money back | |
+| 3.40 | result tile 8, and its tick box | NPV per dollar of equity | Net present value per dollar the owners put in | |
+| 3.41 | the third fold of the box | Charts | Charts to show | |
+| 3.42 | inside Charts to show | Up to 3 of 4, side by side on a wide screen. Each has a Chart / Table toggle. | Choose up to three. | |
+| 3.43 | the four tick boxes of Charts to show | Revenue by stream; Cash after costs; Cash after debt and tax; Debt | Income by year; Cash after running costs; Cash left for the owners; Debt | |
+| 3.44 | inside Charts to show, a switch of three | Linear; Log; Adjusted | Even scale; Logarithmic scale; Tallest bar cut short | |
+| 3.45 | the fourth fold of the box | Financing | Costs and debt | |
+| 3.46 | Costs and debt | Reset all of A | Reset scenario A | |
+| 3.47 | Costs and debt, a box | Capital cost, USD per kW | Cost to build, USD per kW | |
+| 3.48 | Costs and debt, a box | Debt share, percent of capital cost | Borrowed, percent of the cost to build | |
+| 3.49 | Costs and debt, a box | Term of the debt, years | Time to repay the debt, years | |
+| 3.50 | Costs and debt, a box | Fixed O&M, USD per kW a year | Running costs, USD per kW a year | |
+| 3.51 | Costs and debt, a menu | Cycles a day, at most, full cycles | Full charges a day, up to | |
+| 3.52 | Costs and debt, a box | Degradation, percent a year | Income lost to wear, percent a year | |
+| 3.53 | Costs and debt, a box | Project life, years | Time in service, years | |
+| 3.54 | Costs and debt, a box | Hurdle rate, percent a year | Return the owners ask for, percent a year | |
+| 3.55 | Costs and debt, a box | Investment tax credit, percent of capital cost | Federal tax credit for building, percent of the cost | |
+| 3.56 | Costs and debt, the heading of four boxes | Degradation and augmentation | Another way to count wear | |
+| 3.57 | under Another way to count wear, a menu | Degradation method, revenue cut, or capacity fade | How wear is counted | |
+| 3.58 | the choices of How wear is counted | revenue cut; capacity fade with augmentation | less income each year; less storage each year, with new cells | |
+| 3.59 | under Another way to count wear, a box | Capacity fade, percent a year | Storage lost to wear, percent a year | |
+| 3.60 | under Another way to count wear, a menu: none, every 3, 5, 7 or 10 years | Augmentation, none, or every N years | New cells added | |
+| 3.61 | under Another way to count wear, a box | Augmentation cost, USD per kWh added | Cost of new cells, USD per kWh | |
+| 3.62 | Costs and debt, the heading of two boxes | The contract | A contract, if it has one | |
+| 3.63 | under A contract, a box | Contract share, percent of the battery's power | Under contract, percent of the battery | |
+| 3.64 | under A contract, a box | Contract price, USD per kW-month | The contract pays, USD per kW a month | |
+| 3.65 | under every box of Costs and debt | Default 1,110. Lazard, Levelized Cost of Energy+, June 2025 (LCOS v10.0) | Starts at {value}: {source} | |
+| 3.66 | the fifth fold of the box | Sensitivity | The chart 'What matters most' | |
+| 3.67 | inside that fold, a switch of two | Mode | Move each setting | |
+| 3.68 | the two sides of Move each setting | Sourced range; Percent step | to its published low and high; up and down by a percent | |
+| 3.69 | inside that fold, a box that shows with the second choice | Percent | By how many percent | |
+| 3.70 | inside that fold, a switch of two | Measured in; NPV; IRR | And show the change in: net present value; yearly return to the owners | |
+| 3.71 | the first of the page's three questions | What did it earn? | What could it have earned? | |
+| 3.72 | the chart's title, and its two colors | Revenue by year, USD per kW; Energy; Ancillary services | Income by year, USD per kilowatt; Buying and selling electricity; Standing by (reserves) | |
+| 3.73 | the chart, the hatched bar | Incomplete year | Part of a year | |
+| 3.74 | the hover after the chart's title | This is optimistic, not an upper bound: before 2024 it is mostly payment for holding reserves, to a battery longer than any Texas then had | Generous: real batteries earn less. Before 2024 most of it is for standing by. | |
+| 3.75 | the title of the income table | Income by stream | Where the income comes from | |
+| 3.76 | the hover after that title | one column for each span: the last twelve months, each calendar year held, and your own window | Two reserves that pay the same can trade places; the total does not change. | |
+| 3.77 | above the income table, two menus of years | From; to | Average the years from; to | |
+| 3.78 | above the income table, a tick box for each hard spell | Leave out | and leave out | |
+| 3.79 | the tick boxes of and leave out | Uri; Elliott; the 2023 heat | Winter Storm Uri, 2021; Winter Storm Elliott, 2022; the heat of 2023 | |
+| 3.80 | the head of the table's last column | Your window, a year | Your years, averaged | |
+| 3.81 | the head of the table's first column | Stream | Paid for | |
+| 3.82 | the first row | Energy (charge low, sell high) | Electricity, bought when cheap and sold when expensive | |
+| 3.83 | the hover on the first row, when a figure is below zero | A figure below zero: over that span the battery paid more for the energy it charged than it was paid for the energy it sold. | Below zero: charging cost more than the electricity it sold brought in. | |
+| 3.84 | the second row | Ancillary services | Reserves, all kinds | |
+| 3.85 | a row under Reserves, Texas only | ECRS (from June 2023) | Contingency Reserve (ECRS), from June 2023 | |
+| 3.86 | a row, and what it says for Texas | Capacity: None: an energy-only market | Capacity payments: none. Texas pays only for electricity and reserves | |
+| 3.87 | the last row | Total, split hour by hour with no double counting | Total: no megawatt is sold twice in the same hour | |
+| 3.88 | after the note under the income table | What else the model cannot see | What else this leaves out | |
+| 3.89 | the same note, Texas only | the ERCOT node list | prices at each point of the Texas grid | |
+| 3.90 | a fold under that note, Texas only | Each month: days held; the storage nodes' four-hour spread at the 10th percentile, median and 90th; the hub's; the share wider | Month by month, at the places where Texas batteries stand | |
+| 3.91 | under the income table | Every month, CSV | Download every month (CSV) | |
+| 3.92 | after the list of hard spells | the table, CSV | Download those days (CSV) | |
+| 3.93 | under the second question | The assumptions of each scenario are set in the box on the left, under Financing; scenario A gives the headline. | Set both under Costs and debt. The results above follow scenario A. | |
+| 3.94 | under the second question, a number with its own Reset | Stress test: scenario A repeats Winter Storm Uri, February 2021, 0 times over its life | What if it lived through {event} again? Times over its life | |
+| 3.95 | the table of A and B, first row | Revenue, last twelve months | Income over the last twelve months, before running costs | |
+| 3.96 | the table of A and B, second row | The 10th-percentile month | A bad month: about one in ten paid this or less | |
+| 3.97 | the table of A and B, the last result | Merchant tail after the debt and the contract | What the years after the debt are worth | |
+| 3.98 | the table of A and B, the line under the results | What differs | Where A and B differ | |
+| 3.99 | the title of its chart | How far each assumption moves NPV, scenario A | How far each setting moves the net present value, scenario A | |
+| 3.100 | the chart's two colors | Low case; High case | At its published low; At its published high | |
+| 3.101 | under the chart | The chart as a table | The same numbers as a table | |
+| 3.102 | Message, when the answer in one sentence, above the tiles | Over the last twelve months a 100 MW, 4-hour battery in ERCOT would have earned USD 80.40 per kW with perfect foresight of prices, 33 percent of it from ancillary services, and would have covered its debt 2.58 times. | A {size} battery in {grid} would have taken in USD {total} in the twelve months to {month}, USD {amount} for each kilowatt, had every price been known in advance. That covers its debt payments {times} times, but does not repay its owners within {life} years. | |
+| 3.103 | Message, when the sentence under the table of A and B | Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -58.39 million. | Scenario A has a net present value of USD {amount}, after tax. Below zero means it earns its owners less than the {rate} percent a year they ask for. | |
+| 3.104 | Message, when beside what Texas's batteries were paid for reserves | Day-ahead ancillary services, January 2026 to August 2026: this model takes USD 2.14 per kW a month; ERCOT's storage resources were awarded USD 0.37 per kW of their power a month; the model is 5.71 times the awards. | Real batteries were paid far less for reserves. From {first} to {last} our calculation gives USD {model} per kilowatt a month; what Texas's batteries sold comes to USD {real} at the prices of the day. | |
+| 3.105 | Message, when the same for California | CAISO's market monitor reports that real batteries in its area with a full year of operation earned about USD 35 per kW from energy and USD 9 from regulation | In {year} real California batteries took in about USD {a} per kilowatt from electricity and USD {b} from Regulation Up and Down, says the grid operator's own market monitor. Our calculation gives USD {c} and USD {d}. | |
+| 3.106 | Message, when the note under the income table | Energy is priced at ERCOT's HB_HUBAVG hub, not the battery's own node; reserves are paid for being held and are assumed never called. | Electricity is priced at the Texas average, not at the battery's own spot. Reserves are paid for standing by. What happens when they are called on, the electricity moved and the wear, is left out. | |
+| 3.107 | Message, when one month outweighs the rest (Texas, February 2021) | February 2021 (Winter Storm Uri) alone is 57 percent of everything this battery earned in the 106 months held; leave it out of your window to see the average without it. | {month} alone is {share} percent of everything in these {n} months. Tick the storm under 'and leave out' to see an average year without it. | |
+| 3.108 | Message, when a year is cut off at the top of the chart | 2021 is off the scale at 3,212.46 USD per kW: Winter Storm Uri, when reserve prices stood near the cap for days. | {year} runs off the chart at USD {amount} per kilowatt. In Winter Storm Uri reserve prices went far above the price cap. Today's rules would not allow them. | |
+| 3.109 | Message, when beside the box that repeats a storm | Default 0. USD 3,105.51 per kW a repeat | Each repeat adds USD {amount} per kilowatt, at the prices of that week. Reserve prices then went far above what the price cap has allowed since, so a repeat under today's rules would bring less. | |
+| 3.110 | Message, when the best and the worst year, under the table of A and B | The same 100 MW, 4-hour battery, at the model's efficiency and one cycle a day, earned USD 3,212.46 per kW in 2021 (scenario A's NPV USD 1.64 billion) in its highest whole year held and USD 87.40 per kW in 2025 in its lowest. | If every year of its life were like {best}, the best on record, its net present value would be USD {high}. If every year were like {worst}, the worst, USD {low}. | |
+| 3.111 | Message, when why Texas stops at October 2026; shown today to signed-in staff only | ERCOT's last twelve months end with October 2026 and stay there for now. The model needs ERCOT's day-ahead ancillary prices, which the warehouse holds to 30 October 2026: ERCOT publishes them on paths its robots file disallows | Texas stops at {month}. The sum needs the grid operator's reserve prices, and it asks automated readers to stay off the pages that carry the newer ones. We do. | |
+| 3.112 | Message, when a contract is set | Scenario A's contract pays USD 60.00 per kW of the battery a year, and the market on the rest USD 40.20: USD 100.20 in all, beside USD 80.40 for the same battery with no contract | Scenario {A}: the contract pays USD {x} per kilowatt a year and the market USD {y} on the rest, USD {z} in all. With no contract it would have been USD {w}. | |
+| 3.113 | Message, when how to read the chart What matters most | Each row moves one assumption of scenario A to its published low case and its published high case, holds the others, and draws where NPV lands from the scenario's own NPV (the line); the longest bars are the assumptions that matter most. | Each row changes one setting of scenario {A} and leaves the rest alone. The longer the bar, the more that setting matters. The line down the middle is the scenario as you set it. | |
+| 3.114 | Message, when nothing on the chart is pointed at yet | Point at a row, or tab to it, for the two values. | Point at a row, or tap it, to read its two results. | |
+| 3.115 | Message, when settings with no bar on that chart | No published range, so no row: interest rate | Not drawn, because we found no published low and high for them: {list}. | |
+| 3.116 | Message, when A and B are the same, as they are at first | A and B hold the same assumptions. | A and B are the same so far. Change a setting of B to compare them. | |
+| 3.117 | Message, when a grid whose prices need a license (PJM, New York, New England) | held, not shown: license needed | we need a license | |
+| 3.118 | Message, when MISO in the list of grids | held, not shown: license needed | not shown while we review MISO's terms | |
+| 3.119 | Message, when SPP in the list of grids | coming | not open yet | |
+| 3.120 | Message, under the list of grids | The other five grids, in words only: PJM's prices are licensed and not held; SPP is built and in review; NYISO's, ISO-NE's and MISO's prices are held, not shown (license needed). SPP's energy prices are on the seller tab. | Five grids are closed for now, each for the reason beside it. A battery in the central plains can be seen on What a power plant could earn, without reserves. | |
+| 3.121 | Message, when the database did not answer | The table could not be read, so no number is shown | Our database did not answer, so there is nothing to show. Please open the page again in a minute. | |
+| 3.122 | Message, when no month for the battery asked for | No month is held for this battery in ERCOT. | We have no prices for this battery in {grid} yet. Try another number of battery hours or another grid. | |
+| 3.123 | Message, when fewer than twelve months in a row | no twelve consecutive months are held, so there is no last-twelve-months figure. | We do not have twelve months in a row for this battery, so there is no yearly figure. The chart below shows the months we have. | |
+| 3.124 | Message, when a figure is missing in a tile or a table | not held | we have no figure | |
+| 3.125 | Message, when a reserve's own row once a hard spell is left out | the products are not held by the day, so their cells are not held once an event is left out | we have no figure without the storm | |
+| 3.126 | Message, when no yearly return can be worked out | no single rate from -99 to 1,000 percent sets NPV to zero | No yearly return: at these prices the owners do not get their money back. | |
+| 3.127 | Message, when the chart What matters most has nothing to move | Scenario A has no single rate of return (from -99 to 1,000 percent), so there is no IRR to move. | This scenario has no yearly return to move. Switch the chart to net present value. | |
+| 3.128 | Message, when a number typed outside its limits | was typed: the field runs from 0 to 10,000, so 10,000 is used. | You typed {typed}. This box takes {low} to {high}, so {used} is used. | |
+| 3.129 | Message, when an address asks for a size, a grid or hours the page does not have | is outside the size field's bounds, 1 to 5,000 MW | The link asked for {asked}, which this page does not have. It shows {shown} instead. | |
+| 3.130 | Message, when an address names a place the page does not price | This tool prices energy at one place in ERCOT, its HB_HUBAVG hub: the hub, zone or node the address names is not held here, so the HB_HUBAVG hub is shown. | This page has one price for each grid, so it shows {place}. For other points of the Texas grid, see {link}. | |
+| 3.131 | Message, when the other efficiencies and charges a day cannot be offered | Round-trip efficiency and cycles a day: only the model's own step is held for ERCOT. | Only one efficiency and one number of charges a day are ready for this battery. | |
+| 3.132 | Message, when the menu Prices of could not be filled | The price years could not be read when the page was drawn: the last twelve months are shown. | The other years did not load. The last twelve months are shown; open the page again for the rest. | |
+
+</details>
+
+Figure, date and file: 8.04, October 2026, `site/data/battery_scenario_steps.json`.
+
+### 4. The grid: the network (`/grid?view=network`)
+
+**Why it gains:** The film on `/demos/network` leads here. The title names the Lower 48 and never says electricity or flows, and the first sentence is untrue (row C1003-41 of the numbers review). A stranger could not say what the page was for.
+
+A visitor asks: Which parts of the country send power to which, hour by hour?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 4.1 | **Title** | The Lower 48 states | How power moves between US grids | |
+| 4.2 | **Under the title** | The 70 balancing authorities of EIA-930's network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange. | New York counted 2,224 MW coming in from the Mid-Atlantic at six in the evening on 23 December 2026, more than a tenth of its demand. | |
+| 4.3 | **Try first** | (nothing) | Press The Texas freeze of February 2021 to watch who sent power to whom, hour by hour. | |
+
+<details><summary>Its 99 labels and messages, 4.4 to 4.102</summary>
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 4.4 | the tab, on hover | The balancing authorities in EIA-930, with their neighbours in Canada and Mexico, and the power they exchange, with this grid in view. | Who sends power to whom, hour by hour, with Canada and Mexico. | |
+| 4.5 | above the picture | Show as | Draw it as | |
+| 4.6 | above the picture | Network | Balls and lines | |
+| 4.7 | above the picture | Gravity | Importers at the center | |
+| 4.8 | above the picture | Watch: | Watch | |
+| 4.9 | above the picture | Latest week held | The week to {date} | |
+| 4.10 | above the picture | Texas during Uri | The Texas freeze of February 2021 | |
+| 4.11 | above the picture | The June 2025 heat | The eastern heat wave of June 2025 | |
+| 4.12 | above the picture | A day since | Any day since 2019 | |
+| 4.13 | above the picture | Play the year | Play that year day by day | |
+| 4.14 | under them, the slider | Hour shown | Hour | |
+| 4.15 | beside the slider | Eastern | {hour} on {date}, New York time | |
+| 4.16 | beside the slider | Prices: off | Show wholesale prices | |
+| 4.17 | above the picture | Showing: | Now playing: {name}, {date} to {date} | |
+| 4.18 | above the picture | the hour shown | What is missing from these hours | |
+| 4.19 | above the picture, when it is the map | Color the areas by: | Color the map by | |
+| 4.20 | above the picture, when it is the map | Carbon | CO2 | |
+| 4.21 | above the picture, when it is the map | Price | Wholesale price | |
+| 4.22 | the map's price menu | The price measure | Which price | |
+| 4.23 | the map's price menu | Day-ahead, the newest day | Day-ahead price, {date} | |
+| 4.24 | the map's price menu | On-peak hours of that day | Peak hours of that day | |
+| 4.25 | the map's price menu | That day's four dearest less four cheapest hours | Daily price spread, four hours | |
+| 4.26 | the map's price menu | Hours below zero, 30 days | Share of hours below zero, 30 days | |
+| 4.27 | on the map | Reset | Whole map | |
+| 4.28 | under the map | Not on the map: no boundary in the file | {n} areas with no published border, by name | |
+| 4.29 | under the map | Line width, megawatts: | Thickness of a line, in MW | |
+| 4.30 | under the map | The dash runs from the exporter to the importer. | Dashes run from the area sending power to the one taking it. | |
+| 4.31 | under the map | Boundaries: | Borders: {source}, {date} | |
+| 4.32 | under the picture | Drag to rotate, scroll or pinch to zoom, click or tap a grid; it turns slowly until touched. | Drag to turn it. Press a ball to see who supplies that area. | |
+| 4.33 | under the map | Hover a region for its name and figures, click it for its panel; hover a tie for its megawatts. | Press an area to see who supplies it. | |
+| 4.34 | under the picture | Carbon intensity of generation: | Color: CO2 for each megawatt-hour made, {hour} on {date} | |
+| 4.35 | under the picture | Sphere: demand (the seven ISOs) or interchange volume (the others) | Size: demand for the seven big grids, power traded for the rest | |
+| 4.36 | under the picture, with prices shown | Outer ring: the hub price, heavier as it is higher | Outer ring: the wholesale price, thicker as it is higher | |
+| 4.37 | under the picture | Show a balancing authority: | Or pick an area by name | |
+| 4.38 | that menu | none | Pick an area | |
+| 4.39 | the panel of an area | CAISO's grid page | See {place} by itself | |
+| 4.40 | the panel of an area | EIA region: | Part of {region} | |
+| 4.41 | the panel of an area | Net imports this hour | Taken in from its neighbors | |
+| 4.42 | the panel of an area | Who is supplying it, largest first | Its neighbors this hour, largest supplier first | |
+| 4.43 | the panel of an area | Hub price this hour | Wholesale price this hour | |
+| 4.44 | the panel of an area | Carbon intensity of generation | CO2 for each megawatt-hour made | |
+| 4.45 | the panel of an area | Over the last twelve months | Over the twelve months to {month} | |
+| 4.46 | the panel of an area | Trace the power | See who supplied its suppliers | |
+| 4.47 | the panel of an area, while a year plays | this day | That day | |
+| 4.48 | the panel of an area | What a trace is | What these flows cannot tell you | |
+| 4.49 | the panel of an area | Its own facts | About this area | |
+| 4.50 | the panel of an area | What it owns | Its power plants | |
+| 4.51 | the panel of an area | largest plants | The {n} largest power plants | |
+| 4.52 | the panel of an area | Coming and going | Planned to open and to close, {year} to {year} | |
+| 4.53 | the panel of an area | What it generates | What makes its electricity | |
+| 4.54 | the panel of an area | Whom it trades with | Who it traded with in {year} | |
+| 4.55 | the panel of an area | Its size | Its demand | |
+| 4.56 | the panel of an area | What is said of large loads there | Datacenters and other big customers there | |
+| 4.57 | the panel of an area | public rows, newest first | {n} public documents, newest first | |
+| 4.58 | the panel of an area | Its region, Texas, summed over | The same for the whole of {region} | |
+| 4.59 | under the picture | A grid's neighbours, last twelve months | What it traded with each neighbor, {month} to {month} | |
+| 4.60 | that table | Net imports, MWh | Taken in, MWh | |
+| 4.61 | that table | Share of demand | Percent of its demand | |
+| 4.62 | under the picture | The seven grids, the hour shown | The seven big grids, {hour} on {date} | |
+| 4.63 | that table | Net export, MW | Sent out less taken in, MW | |
+| 4.64 | that table | Ties reporting | Neighbors that reported | |
+| 4.65 | under that table | How these figures are signed | What a figure below zero means | |
+| 4.66 | the table of one grid | Direction | In or out | |
+| 4.67 | under the picture | How fresh this week is | What is missing from this week | |
+| 4.68 | under the picture | why the network runs behind | Why it ends two days ago | |
+| 4.69 | above the picture, for one of the thirteen regions | Choose one to open its panel: | {region} is {n} areas. Press one to see who supplies it | |
+| 4.70 | Message, when the sentence above the picture, the Lower 48 | Of the seven big grids, CAISO took in the most: MW more than it sent out | In that hour the largest flow between two of the seven big grids was {mw} MW, from {giver} to {taker}, as {taker} counted it. | |
+| 4.71 | Message, when the sentence above the picture, one grid | MW more than it sent out in the hour starting, the newest that every reporting pair holds. | {place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand, most of it from {neighbor}. | |
+| 4.72 | Message, under that sentence | The balancing authorities of EIA-930's network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange. | The US grid is kept in balance area by area: seven big grid operators and some sixty smaller ones, most of them utilities. They trade power every hour, with Canada and Mexico too. | |
+| 4.73 | Message, when the hover beside it | Watch a story, replay any day since | The address of the page changes with what you look at. Copy it to send someone this very hour. | |
+| 4.74 | Message, when the key above the picture | Each ball is one balancing authority: larger where more power is used or traded, green where its power carries less CO2 and red where it carries more. A line is a trade between two, and the dots on it run from the one sending power to the one taking it. | Each ball is one area: green where its power released less CO2, red where more, gray where not published. Dots run from the area sending power to the one taking it. The seven big balls show demand, the others trade: never compare the two. | |
+| 4.75 | Message, when how far behind the figures are | The newest hour shown, began hours before this page was drawn | The flows end at {hour} on {date}. EIA publishes a day's flows two mornings later. | |
+| 4.76 | Message, when the hourly figures did not load | The hourly copy could not be read, so this is the daily copy | The hourly figures could not be loaded. These are from an older copy and end at {hour} on {date}. Reload the page in a minute. | |
+| 4.77 | Message, when EIA is late | EIA has published nothing newer | EIA has published no flows after {hour} on {date}. New ones appear here within the hour. | |
+| 4.78 | Message, when the fold on missing hours | The latest week held: refreshed | The week opens on the last hour that every pair of neighbors reported: {hour} on {date}. Later hours are on the slider, with some pairs missing. Silent for two days or more: {pairs}. | |
+| 4.79 | Message, when the yearly figures did not load | The last twelve months could not be read, so the panel shows none: | The yearly figures could not be loaded; the hour's are right. Reload the page in a minute. | |
+| 4.80 | Message, when a story or a year did not load | could not be loaded | {name} could not be loaded. Press it again. | |
+| 4.81 | Message, when a shared address names an hour that has passed out of the week | is no longer in this view; the newest is shown. | The hour in this link has left the week shown. Pick its day under Any day since 2019. | |
+| 4.82 | Message, when EIA has nothing for the day chosen | EIA's file holds no flow for this day: nothing is drawn between the grids, and nothing stands in for it. | not published: EIA has no flows for this day. Try the day before or after. | |
+| 4.83 | Message, when EIA has only part of the day chosen | EIA's file holds of the usual pairs for this day: what is not drawn was not reported. | Only {n} of the usual {m} pairs of neighbors reported this day. A missing line is a missing report, not a line at rest. | |
+| 4.84 | Message, when the browser cannot draw the picture | This browser cannot draw 3D (WebGL is not available), so the network is not shown. | Your browser cannot draw this picture. Choose Map above: it shows the same flows. | |
+| 4.85 | Message, when the panel, an area's demand is missing | its demand for this hour is not held | we have no figure for its demand in that hour | |
+| 4.86 | Message, when the panel, no neighbor reported | no tie reported this hour | no flow published for this hour | |
+| 4.87 | Message, when the panel, a price that needs a license | Not shown: PJM's prices are licensed | we need a license | |
+| 4.88 | Message, when the panel, an area with no market price | No public hub price in the warehouse | we have no figure: this area has no public market price | |
+| 4.89 | Message, when the panel, a share is not shown | Not held: a share needs the grid's demand, which this view gives for ERCOT, CAISO and SPP only | Shown for Texas, California and the central plains only. | |
+| 4.90 | Message, when the panel, three counts differ | The three measures disagree | EIA's figures can be added up in three ways, and they give {low} to {high} percent. The method says why. | |
+| 4.91 | Message, when the panel, how many days stand behind the year | days held, left out | {n} of {m} days counted. The others were not published whole. | |
+| 4.92 | Message, when the panel, no supplier found | No neighbour supplied it on net over this period. | Over these days it sent every neighbor at least as much as it took. | |
+| 4.93 | Message, when the fold on suppliers' suppliers | These are physical flows over the ties, as each balancing authority reported them: not contracts, and not where the power was generated. A supplier's own suppliers are its net inflows over the same period; nothing says their power is the power passed on. | These are flows on the lines, not contracts. The second step shows where each supplier's own power came from in the same days. Nobody can say it was the same power that was passed on. | |
+| 4.94 | Message, when the table of neighbors, nothing picked | Click a grid, or choose one above. | Press a ball in the picture, or pick an area by name above. | |
+| 4.95 | Message, when the table of neighbors, an area without a year | the neighbours' twelve months need a grid's demand, which the table behind them | Shown for Texas, California and the central plains only. Pick one of them above. | |
+| 4.96 | Message, when the map, prices on their way | Reading the prices... | Loading the prices | |
+| 4.97 | Message, when the map, prices did not load | The price file is not on the site yet. | The prices could not be loaded. Reload the page in a minute, or color the map by CO2. | |
+| 4.98 | Message, when the map, areas without a color | Blank: (license needed or paused), and areas with no public price | Blank: {places}, where a license is needed or the terms are under review, and areas with no public price. | |
+| 4.99 | Message, when the panel's facts have not arrived or do not exist | Not held: the server has no facts file for | We have no figures yet on this area's plants or demand. | |
+| 4.100 | Message, when the panel's facts, an area that sends out more than it takes | It sent out, net, power equal to percent of its demand. | On balance it sent out electricity equal to {share} percent of what it used. | |
+| 4.101 | Message, when the panel's facts, an area that takes in more than it sends | Net imports met percent of its demand. | Its neighbors supplied {share} percent of what it used. | |
+| 4.102 | Message, when the figures of one grid are missing for the hour | the snapshot holds no flow for | EIA has no flows for {place} at {hour} on {date}. Move the slider back a few hours. | |
+
+</details>
+
+Figure, date and file: 2,224, 23 December 2026, `site/data/grid_network.json`.
+
+### 5. Prices (`/prices`)
+
+**Why it gains:** The plainest question on the site, what does power cost near me, is answered in codes such as TH_ZP26_GEN-APND, and an empty cell names our own tables. With names, one figure and one thing to do, a visitor can find the nearest city.
+
+A visitor asks: What does wholesale power cost at this hour in each part of the country?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 5.1 | **Title** | Power prices | US wholesale power prices, hour by hour | |
+| 5.2 | **Under the title** | The newest real-time and day-ahead power prices at every public hub and zone of six ISOs, refreshed every 15 minutes, from each ISO's market data. | Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026; each grid sets its own price, every few minutes. | |
+| 5.3 | **Try first** | Select a hub or zone for its last 30 days. | Press the name of the place nearest you to see its last month of prices, hour by hour. | |
+| 5.4 | **In the menu** | Prices | Power prices | |
+
+<details><summary>Its 26 labels and messages, 5.5 to 5.30</summary>
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 5.5 | above the title | Every hub and zone | Newest prices, every place | |
+| 5.6 | above the title | ERCOT | Texas (ERCOT), evening against midday | |
+| 5.7 | under the title | Tables and licenses | Sources and licenses | |
+| 5.8 | under the title | where power is cheap | Compare every place over the last month or the last year | |
+| 5.9 | under the title | Method | How these prices are gathered | |
+| 5.10 | above each grid's table | ERCOT | Texas (ERCOT) | |
+| 5.11 | every table | Hub or zone | Place | |
+| 5.12 | every table, first column | HB_HUBAVG | Texas average | |
+| 5.13 | California's table, first column | TH_SP15_GEN-APND | Southern California | |
+| 5.14 | the central plains' table, first column | SPPNORTH_HUB | Central plains, north | |
+| 5.15 | Texas's table, first column | Houston load zone | Houston, price buyers pay | |
+| 5.16 | every table, beside one place | main | the price quoted for this grid | |
+| 5.17 | every table | Real time, USD/MWh | Real-time price, USD per megawatt-hour | |
+| 5.18 | every table | Interval start (UTC) | From this time (UTC) | |
+| 5.19 | every table, after the time | 15-minute settlement point price | for 15 minutes | |
+| 5.20 | every table | Day-ahead, this hour or the newest held, USD/MWh | Day-ahead price for this hour, USD per megawatt-hour | |
+| 5.21 | every table | Hour start (UTC) | Hour starting (UTC) | |
+| 5.22 | every table, beside the hour | (newest held) | (an earlier hour, the newest we have) | |
+| 5.23 | Message, always, under the title: the grid with no table | prices are licensed for internal use and are not shown. | Prices for the Mid-Atlantic (PJM) are missing. Anyone can read them on PJM's own site; showing them here takes a license, and we do not have one yet. | |
+| 5.24 | Message, when the Midwest (MISO): both price cells | license needed | paused while terms are reviewed | |
+| 5.25 | Message, when the read of the newest prices failed | real-time prices | The real-time prices did not load. Reload the page in a minute; the day-ahead prices below are not affected. | |
+| 5.26 | Message, when the read of one grid's day-ahead prices failed | day-ahead | The day-ahead prices for {grid} did not load. Reload the page in a minute. | |
+| 5.27 | Message, when a grid with no price at all in the last day | rows in latest_prices or | We have no price for {grid} from the last day. The operator may be late, or our reading of it may have failed; each place's page still has its last month. | |
+| 5.28 | Message, when a place with no real-time price | no data: not in latest_prices | no real-time price yet | |
+| 5.29 | Message, when a place with no day-ahead price in the last day | row since | no day-ahead price since {time} UTC | |
+| 5.30 | Message, when the hover of an earlier hour's day-ahead price | no data: this hour is not in | The day-ahead price for this hour has not reached us yet. The newest we have is for the hour starting {time} UTC. | |
+
+</details>
+
+Figure, date and file: 4.8, 25 December 2026, `site/data/board.json`.
+
+## Every other page, in the order of the menu
+
+### Home, and what every page carries
+
+Above: Home is number 1.
+
+#### 6. The header, the menu, the footer and the pieces every page shares (`every page`)
+
+A visitor asks: What is this site, and where do I find what I came for?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 6.1 | **Title** | ERW | Energy Research Warehouse | |
+| 6.2 | **Under the title** | The live, citable record of the US energy system: prices, flows, projects, deals and policy across power, gas, oil, nuclear, renewables, storage and transmission. | The live, citable record of the US energy system: what power, gas and oil cost, how electricity is made and used, and what is being built. | |
+| 6.3 | **Try first** | (nothing) | Point at a word with a dotted line under it, and its meaning appears. | |
+| 6.4 on | The rest | [89 labels and messages](words-2026-12-25/shared.md) | side by side | |
+
+### The tour and the films
+
+Above: Demos is number 2.
+
+#### 7. The tour (`/tour`)
+
+A visitor asks: I know little about US energy: where do I start, and how long will it take?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 7.1 | **Title** | The tour | A ten-minute tour of US energy | |
+| 7.2 | **Under the title** | 16 stops through the Energy Research Warehouse for a first visit, about 10 minutes in all: the three tools, the grid, research, the price board and the daily digest, then the whole country: every region of the grid, a storm across the country, demand in every region. Each stop says what to look at and opens the page. | Natural gas made 41.0 percent of US electricity in the twelve months to October 2026; the stops show what electricity costs, who uses it, where it runs short and what is being built. | |
+| 7.3 | **Try first** | (nothing) | Press Start the tour: each stop names one thing to look for, then opens the page where it is. | |
+| 7.4 on | The rest | [5 labels and messages](words-2026-12-25/tour.md) | side by side | |
+
+Figure, date and file: 41.0, October 2026, `site/data/states/us.json`.
+
+#### 8. One stop of the tour (`/tour/1 and on`)
+
+A visitor asks: What should I look at here, and where do I go next?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 8.1 | **Title** | What a battery earns | What a grid battery could earn | |
+| 8.2 | **Under the title** | A grid battery of your size in ERCOT or CAISO: what it earned from selling power and from the grid's reserves, year by year, and whether that pays for building it. | A large battery buys power when it is cheap and sells it when it is expensive: what that could have earned in Texas or California, and whether it would pay for the battery. | |
+| 8.3 | **Try first** | Read "What did it earn?", then "Is it worth building?". Change the battery's hours under "Assumptions" and watch both move. | Open the page. Under Battery hours, press 8 instead of 4, and see whether the extra income keeps up with the extra cost. | |
+| 8.4 on | The rest | [60 labels and messages](words-2026-12-25/tour_stop.md) | side by side | |
+
+No figure: The words above are the first stop's. A stop carries no figure, by design (site/lib/tour.ts): the page it opens gives its own, with its date, and a second copy here would fall behind it.
+
+#### 9. Film: a battery (`/demos/battery`)
+
+A visitor asks: What could a grid battery earn, and is it worth building?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 9.1 | **Title** | What a battery earns | What a battery could earn, in ten seconds | |
+| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | Knowing every price in advance, a four-hour Texas battery would have earned 38.9 percent more than a two-hour one in the twelve months to October 2026; at that rate both lose money over twenty years. | |
+| 9.3 | **Try first** | (nothing) | Watch the bars when the battery's hours go from four to two: every year earns less. | |
+| 9.4 on | The rest | [8 labels and messages](words-2026-12-25/demo_battery.md) | side by side | |
+
+Figure, date and file: 38.9, October 2026, `docs/reviews/demos-2026-11-29.md`.
+
+#### 10. Film: the grid network (`/demos/network`)
+
+A visitor asks: Where does electricity travel, and what happens in a storm?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 10.1 | **Title** | The power grid as a network | Who sends electricity to whom, in ten seconds | |
+| 10.2 | **Under the title** | Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions. | California as evening comes, then Texas in the great winter storm: on the morning of 15 February 2021 wholesale power there cost USD 8,910 per megawatt-hour, and almost none came from its neighbors. | |
+| 10.3 | **Try first** | (nothing) | Watch California as evening comes: beside the map, the list shows which neighbors send it electricity. | |
+| 10.4 on | The rest | [8 labels and messages](words-2026-12-25/demo_network.md) | side by side | |
+
+Figure, date and file: 8,910, 15 February 2021, `docs/reviews/demos-2026-11-29.md`.
+
+#### 11. Film: a datacenter (`/demos/datacenter`)
+
+A visitor asks: What would a large datacenter pay for its power?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 11.1 | **Title** | What a datacenter pays | What a datacenter pays for power, in ten seconds | |
+| 11.2 | **Under the title** | Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side. | A Texas datacenter that goes by the day-ahead price and switches off for a hundred hours would have paid 7.7 percent less for power than one that never stops, in the twelve months to October 2026. | |
+| 11.3 | **Try first** | (nothing) | Watch the cost on the right fall when the datacenter switches off for its hundred hours. | |
+| 11.4 on | The rest | [8 labels and messages](words-2026-12-25/demo_datacenter.md) | side by side | |
+
+Figure, date and file: 7.7, October 2026, `docs/reviews/demos-2026-11-29.md`.
+
+### Economics
+
+Above: Prices is number 5.
+
+#### 12. Price board (`/board`)
+
+A visitor asks: What do power, gas and oil cost in the United States, and which way are they moving?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 12.1 | **Title** | Price board | US power, gas and oil prices | |
+| 12.2 | **Under the title** | (nothing) | Wholesale power cost USD 26.61 per megawatt-hour in Southern California on 25 December 2026; a barrel of US crude oil cost USD 86.64 on 22 December 2026, 48.9 percent more than a year before. | |
+| 12.3 | **Try first** | Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way. | Press US crude oil (WTI): a chart shows how its price has moved, over a week or over every year we have. | |
+| 12.4 on | The rest | [171 labels and messages](words-2026-12-25/board.md) | side by side | |
+
+Figure, date and file: 26.61, 25 December 2026, `site/data/board.json`; 86.64, 22 December 2026, `site/data/board.json`; 48.9, 22 December 2026, `site/data/board.json`.
+
+#### 13. Prices: ERCOT (`/prices?tab=ercot`)
+
+A visitor asks: How much more does power cost in Texas in the evening than at midday?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 13.1 | **Title** | ERCOT peak premium | Texas power prices, evening against midday | |
+| 13.2 | **Under the title** | real-time prices spread across the day, for each hub and each year since 2015, from ERCOT's settlement point prices. | Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025, comparing the middle price of each. | |
+| 13.3 | **Try first** | (nothing) | Under Place, pick Houston or West Texas: the boxes show how far its evening price ran above midday's. | |
+| 13.4 | **In the menu** | ERCOT | Texas (ERCOT), evening against midday | |
+| 13.5 on | The rest | [38 labels and messages](words-2026-12-25/prices_ercot.md) | side by side | |
+
+Figure, date and file: 14.52, 2025, `docs/reviews/explore-model-audit-2026-11-26/ercot_tab_first_state.html`.
+
+#### 14. One hub's prices (`/prices/ercot%3AHB_HUBAVG`)
+
+A visitor asks: What has power cost in Texas over the last month, hour by hour?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 14.1 | **Title** | ERCOT, Hub Average | Texas average power price, hour by hour | |
+| 14.2 | **Under the title** | (nothing) | The day-ahead price of power in Texas averaged USD 9.37 per megawatt-hour on 25 December 2026, a third of what it was the day before. | |
+| 14.3 | **Try first** | (nothing) | Pick a second place under Compare with: a table shows how far apart the two prices ran over the month. | |
+| 14.4 on | The rest | [32 labels and messages](words-2026-12-25/prices_hub.md) | side by side | |
+
+Figure, date and file: 9.37, 25 December 2026, `site/data/board.json`.
+
+#### 15. Where power is cheap (`/prices/compare`)
+
+A visitor asks: Where in the country is wholesale power cheapest?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 15.1 | **Title** | Where power is cheap | Where wholesale power is cheapest | |
+| 15.2 | **Under the title** | side by side: the average price, how often it falls below zero or climbs above USD 200, how far the dearest hours of the day stand above the cheapest, and how clean the grid behind it is. | Of the places shown, wholesale power was cheapest on the southern central plains, at USD 28.95 per megawatt-hour over the twelve months to October 2026, a quarter less than in Austin. | |
+| 15.3 | **Try first** | (nothing) | Press the heading Hours below zero, to see where sellers most often paid to have their power taken. | |
+| 15.4 on | The rest | [34 labels and messages](words-2026-12-25/prices_compare.md) | side by side | |
+
+Figure, date and file: 28.95, October 2026, `site/data/price_compare.json`.
+
+#### 16. Explorer: ERCOT peak premium (`/explore/ercot-peak-premium`)
+
+A visitor asks: How has the price of evening power in Texas changed against midday since 2015?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 16.1 | **Title** | ERCOT peak premium | Evening power prices in Texas, year against year | |
+| 16.2 | **Under the title** | The peak premium is how much higher and how much wider ERCOT's real-time price runs from 16:00 to 21:00 than at midday: the peak median minus the midday median, and the peak block's interquartile range (Q3 minus Q1), for each hub and each year or month since 2015. | Evening power in Texas cost USD 14.52 more per megawatt-hour than midday power in 2025; ten years earlier it cost no more at all. | |
+| 16.3 | **Try first** | (nothing) | Pick August under Time of year, and see how far evening prices ran above midday in each of the two years. | |
+| 16.4 on | The rest | [52 labels and messages](words-2026-12-25/explore_peak_premium.md) | side by side | |
+
+Figure, date and file: 14.52, 2025, `docs/reviews/explore-model-audit-2026-11-26/peak_default_view.html`.
+
+#### 17. Supply and trade (`/supply`)
+
+A visitor asks: Is there more or less gas and oil in store than usual at this time of year?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 17.1 | **Title** | Supply and trade | US gas and oil supply against a normal year | |
+| 17.2 | **Under the title** | Tighter or looser than last week, last year and normal for the season | The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before; natural gas in storage stood 7.6 percent above its five-year average. | |
+| 17.3 | **Try first** | (nothing) | Press the first card, Natural gas in storage: this year's line is drawn against the range of the five years before. | |
+| 17.4 on | The rest | [177 labels and messages](words-2026-12-25/supply.md) | side by side | |
+
+Figure, date and file: 36.2, 11 December 2026, `site/data/supply.json`; 7.6, 11 December 2026, `site/data/supply.json`.
+
+#### 18. Severance tax (`/severance`)
+
+Not written yet.
+
+#### 19. Severance tax for a lease (`/severance?tab=lease`)
+
+Not written yet.
+
+#### 20. Local impact (`/impact`)
+
+Not written yet.
+
+### Batteries, power plants and datacenters
+
+Above: What a battery earns is number 3.
+
+#### 21. What Texas's batteries were awarded (`/cost-of-power/battery/awards`)
+
+Not written yet.
+
+#### 22. What a battery saves a customer (`/battery/customer`)
+
+Not written yet.
+
+#### 23. What a generator earns (`/cost-of-power/seller`)
+
+A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling its electricity?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 23.1 | **Title** | What a generator earns | What a power plant could earn | |
+| 23.2 | **Under the title** | What a solar plant, a wind plant, a battery or a gas peaker earned selling at the hub price: by year, the price it received against the flat average, whether that covers its debt, and whether it is worth building, with or without a contract. | Texas solar plants selling at market prices were once paid more than the average price; in the twelve months to October 2026 they were paid 28.5 percent less. | |
+| 23.3 | **Try first** | (nothing) | Pick Gas peaker under Kind of plant and see what running only when prices are high could earn. | |
+| 23.4 | **In the menu** | Generators | Power plants | |
+| 23.5 on | The rest | [106 labels and messages](words-2026-12-25/seller.md) | side by side | |
+
+Figure, date and file: 28.5, October 2026, `site/data/seller/capture.json`.
+
+#### 24. What a datacenter pays (`/cost-of-power`)
+
+A visitor asks: What would a datacenter pay for its electricity, and where would it pay less?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 24.1 | **Title** | Datacenters | What a datacenter would pay for electricity | |
+| 24.2 | **Under the title** | What a large load pays for power, grid by grid | A hundred-megawatt datacenter in North Texas would have paid USD 29.72 million for wholesale electricity in the twelve months to November 2026, delivery left out: about seven cents an hour for each AI chip. | |
+| 24.3 | **Try first** | (nothing) | Pick California (CAISO) under Grid and see what the same datacenter would have paid there. | |
+| 24.4 on | The rest | [170 labels and messages](words-2026-12-25/cost_of_power.md) | side by side | |
+
+Figure, date and file: 29.72, November 2026, `site/data/curtailment/free_energy.json`.
+
+#### 25. What a datacenter pays: grid by grid (`/cost-of-power?view=grids`)
+
+A visitor asks: On which grid, and at which hour, is wholesale electricity cheap?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 25.1 | **Title** | Datacenters | Where and when wholesale electricity is cheap | |
+| 25.2 | **Under the title** | What a large load pays for power, grid by grid | In Texas in November 2026, wholesale electricity cost on average 2.7 times as much at five in the afternoon as at nine in the morning: when a datacenter runs can matter more than where. | |
+| 25.3 | **Try first** | (nothing) | In the Texas chart of hours, point at any square of November 2026 to read the price at that hour. | |
+| 25.4 on | The rest | [53 labels and messages](words-2026-12-25/cost_of_power_grids.md) | side by side | |
+
+Figure, date and file: 2.7, November 2026, `site/data/datacenter/ercot_2026.json`.
+
+### The grid
+
+Above: The grid: the network is number 4.
+
+#### 26. The grid: the Lower 48 (`/grid`)
+
+A visitor asks: How much electricity is the United States using, and what is making it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 26.1 | **Title** | The Lower 48 states | US electricity, hour by hour | |
+| 26.2 | **Under the title** | What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works. | The Lower 48 states used 488,034 MW of power at their busiest hour on 11 November 2026, the one that began at six in the evening in New York. | |
+| 26.3 | **Try first** | (nothing) | Under Pick a grid, press Texas to see how much power one state is using and what makes it. | |
+| 26.4 on | The rest | [79 labels and messages](words-2026-12-25/grid_us48.md) | side by side | |
+
+Figure, date and file: 488,034, 11 November 2026, `docs/digest/2026-11-12.md`.
+
+#### 27. The grid: one grid (Texas) (`/grid?grid=ercot`)
+
+A visitor asks: How much electricity is Texas using, what makes it, and what does it cost?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 27.1 | **Title** | ERCOT: Electric Reliability Council of Texas | Texas electricity, hour by hour | |
+| 27.2 | **Under the title** | What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works. | At the busiest hour of 23 December 2026, Texas used 60,255 MW of power, two thirds of the peak of the summer before. | |
+| 27.3 | **Try first** | (nothing) | Press How clean, beside the title, to see which hours of the day bring Texas its cleanest power. | |
+| 27.4 on | The rest | [79 labels and messages](words-2026-12-25/grid_one.md) | side by side | |
+
+Figure, date and file: 60,255, 23 December 2026, `site/data/regions/demand/tex.json`.
+
+#### 28. The grid: the mix (`/grid?view=mix`)
+
+A visitor asks: What is US electricity made from, and how has that changed?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 28.1 | **Title** | Energy mix | What makes US electricity | |
+| 28.2 | **Under the title** | (nothing) | Natural gas made 40.8 percent of US electricity in 2025, more than twice its share at the start of the century. | |
+| 28.3 | **Try first** | (nothing) | Press State by state, then your state, to see what has made its electricity each year since 2001. | |
+| 28.4 on | The rest | [86 labels and messages](words-2026-12-25/grid_mix.md) | side by side | |
+
+Figure, date and file: 40.8, 2025, `site/data/mix_history.json`.
+
+#### 29. The grid: how clean (`/grid?view=clean`)
+
+A visitor asks: How clean is my grid's electricity, and at what hour is it cleanest?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 29.1 | **Title** | The Lower 48 states | How clean US electricity is, grid by grid | |
+| 29.2 | **Under the title** | How much CO2 the power carries, in the latest hour EIA has estimated and since 2018, and how clean each hour is. | In the first eleven months of 2025 Texas made 45.8 percent of its electricity from nuclear, wind, sun and water, up from about a third six years before. | |
+| 29.3 | **Try first** | (nothing) | Pick a grid to see which hours of the day bring it its cleanest power, month by month. | |
+| 29.4 on | The rest | [56 labels and messages](words-2026-12-25/grid_clean.md) | side by side | |
+
+Figure, date and file: 45.8, 2025, `site/data/clean/ercot.json`.
+
+#### 30. The grid: exchange (`/grid?view=exchange`)
+
+A visitor asks: Which parts of the US lean on their neighbors for power, and by how much?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 30.1 | **Title** | The Lower 48 states | What each US grid takes in and sends out | |
+| 30.2 | **Under the title** | The seven grids around the Lower 48, each sized by its generation and pulled by its imports; and the power this grid sends to and takes from its neighbours. | California took in 3.2 million MWh more electricity than it sent out in November 2026, about a seventh of what it used. | |
+| 30.3 | **Try first** | (nothing) | Press California (CAISO) in the table of the seven grids to see which neighbors its power came from. | |
+| 30.4 on | The rest | [49 labels and messages](words-2026-12-25/grid_exchange.md) | side by side | |
+
+Figure, date and file: 3.2, November 2026, `site/data/regions/trade/cal.json`.
+
+#### 31. Grid conditions (`/conditions`)
+
+A visitor asks: How close did my grid come to running short of power?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 31.1 | **Title** | Grid conditions | What strained each US grid, day by day | |
+| 31.2 | **Under the title** | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis. | On 6 September 2022 California used 51,104 MW, its most in eight years of records, with 13,216 MW of its power plants out of service or cut back. | |
+| 31.3 | **Try first** | (nothing) | Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see that day hour by hour. | |
+| 31.4 on | The rest | [47 labels and messages](words-2026-12-25/conditions.md) | side by side | |
+
+Figure, date and file: 51,104, 6 September 2022, `site/data/conditions/caiso.json`; 13,216, 6 September 2022, `site/data/conditions/caiso.json`.
+
+#### 32. Congestion (`/congestion`)
+
+A visitor asks: What does it cost when power lines are full?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 32.1 | **Title** | Congestion | Where full power lines raise the price of electricity | |
+| 32.2 | **Under the title** | Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price that the operator puts down to congestion. | In 2026, to 24 December, full lines added USD 2.03 to the average megawatt-hour in the north of the central plains, and took USD 3.31 off it in the south. | |
+| 32.3 | **Try first** | (nothing) | Press South hub in the table of places to see the hours and months when full lines cut its price most. | |
+| 32.4 on | The rest | [48 labels and messages](words-2026-12-25/congestion.md) | side by side | |
+
+Figure, date and file: USD 2.03, 2026, `site/data/conditions/congestion.json`; USD 3.31, 2026, `site/data/conditions/congestion.json`; 24 December, 2026, `site/data/conditions/congestion.json`.
+
+#### 33. California's Flex Alerts (`/grid/caiso/alerts`)
+
+A visitor asks: When California asks people to use less power, do they?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 33.1 | **Title** | The Flex Alert scorecard: CAISO, 2018 to 2024 | When California asks people to use less power | |
+| 33.2 | **Under the title** | When California's grid runs short, CAISO asks people to use less power: a Flex Alert, and in worse hours an Energy Emergency Alert or stage emergency. | Over 38 days of Flex Alerts to 24 July 2024, we cannot show that Californians used less power than the weather alone would explain. | |
+| 33.3 | **Try first** | (nothing) | Press a day in the table to see its evening: the power used against what the weather predicted. | |
+| 33.4 on | The rest | [44 labels and messages](words-2026-12-25/caiso_alerts.md) | side by side | |
+
+Figure, date and file: 38, 24 July 2024, `docs/methods/flex_alert_scorecard.md`.
+
+#### 34. Demand growth (`/demand`)
+
+A visitor asks: Where is electricity use growing fastest in the United States?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 34.1 | **Title** | Demand growth | Where US electricity use is growing fastest | |
+| 34.2 | **Under the title** | How much more power each grid uses than it did in 2019: the average over the year, the highest hour of the year, and in which months and hours of the day the growth sits. | Texas used 27.2 percent more electricity in 2025 than in 2019, nearly four times the growth of the Lower 48 states together. | |
+| 34.3 | **Try first** | (nothing) | Under Pick a grid, press New York (NYISO) to see one that uses less electricity than it did, and in which hours. | |
+| 34.4 on | The rest | [43 labels and messages](words-2026-12-25/demand.md) | side by side | |
+
+Figure, date and file: 27.2 percent, 2025, `site/data/demand_growth.json`; 2019, 2019, `site/data/demand_growth.json`.
+
+#### 35. Demand growth: weather taken out (`/demand?view=weather`)
+
+A visitor asks: Is electricity use really growing, or was it just a hot year?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 35.1 | **Title** | Demand growth | How much of the growth in electricity use is weather | |
+| 35.2 | **Under the title** | For the seven grid operators and each year since 2021: how much demand rose against the average of 2019 to 2021, how much of that the year's weather explains, and how much it does not. | Texas used 26.5 percent more electricity in 2025 than in an average year from 2019 to 2021, and the weather explains less than a tenth of that. | |
+| 35.3 | **Try first** | (nothing) | Under What to compare, press Summer's busiest hour to see a grid where heat explains all of the growth. | |
+| 35.4 on | The rest | [33 labels and messages](words-2026-12-25/demand_weather.md) | side by side | |
+
+Figure, date and file: 26.5 percent, 2025, `site/data/demand_weather.json`; 2019, 2019, `site/data/demand_weather.json`; 2021, 2021, `site/data/demand_weather.json`.
+
+#### 36. Demand growth: consumption (`/demand?view=consumption`)
+
+Not written yet.
+
+#### 37. Demand growth: the whole country (`/demand?view=country`)
+
+Not written yet.
+
+#### 38. Explorer: demand growth (`/explore/demand-growth`)
+
+Not written yet.
+
+#### 39. ERW forecast (`/forecast`)
+
+Not written yet.
+
+#### 40. Energy use by industry (`/industry`)
+
+A visitor asks: Which US factories use the most energy, and what do they run on?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 40.1 | **Title** | Energy use by industry | What US industry runs on, by fuel, industry and state | |
+| 40.2 | **Under the title** | How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different ... (56 words in all) | Natural gas supplied 42.2 percent of all the energy US industry used in 2025, more than oil, electricity or coal. | |
+| 40.3 | **Try first** | (nothing) | Pick an industry you know, such as food or paper, under Industry A, and see what it runs on. | |
+| 40.4 on | The rest | [11 labels and messages](words-2026-12-25/industry.md) | side by side | |
+
+Figure, date and file: 42.2, 2025, `site/data/industry.json`.
+
+#### 41. Curtailment (`/curtailment`)
+
+A visitor asks: How much wind and solar electricity goes unused, when, and why?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 41.1 | **Title** | Curtailment | Wind and solar electricity left unused | |
+| 41.2 | **Under the title** | When there is more wind and sun than the grid can take, the operator turns plants down: curtailment. Wind and solar output that could have been produced and was not, by day, month and hour, at CAISO and SPP since 2014 and at ERCOT for the days held; where power is priced near nothing, by hub and zone; and what the curtailed ... (65 words in all) | California left unused 6.52 percent of the electricity its wind and solar plants could have made from January to October 2026, a year's supply for about half a million homes. | |
+| 41.3 | **Try first** | (nothing) | Press See that month, under Highest month on record: the charts show which hours went unused and why. | |
+| 41.4 on | The rest | [110 labels and messages](words-2026-12-25/curtailment.md) | side by side | |
+
+Figure, date and file: 6.52, January to October 2026, `site/data/curtailment/shares.json`.
+
+#### 42. Where and when power is spare (`/curtailment/where-when`)
+
+Not written yet.
+
+### Infrastructure
+
+#### 43. The project map (`/map`)
+
+A visitor asks: What power plants stand near me, and what is planned or being built?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 43.1 | **Title** | The project map | US power plants, built and planned, on one map | |
+| 43.2 | **Under the title** | Every generating unit in EIA's monthly inventory, operating and planned, the interconnection queue positions that are not withdrawn, and the datacenters the ERW holds, on one map. Choose any grids, technologies, statuses, states, kinds and sizes; click a unit for its card. | The US had 295,001 MW of power plants and batteries planned or being built in November 2026, a fifth as much as already stands, and nearly a third of it in Texas. | |
+| 43.3 | **Try first** | (nothing) | Pick your own state on the map, then any dot in it: a card says what it is, how big, and who runs it. | |
+| 43.4 on | The rest | [88 labels and messages](words-2026-12-25/map.md) | side by side | |
+
+Figure, date and file: 295,001, November 2026, `site/data/map.json`.
+
+#### 44. The project map: resources (`/map?tab=resources`)
+
+A visitor asks: Where in the US are the best wind and sun, and the oil, gas, coal and heat underground?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 44.1 | **Title** | Where the resources are | Where the US has wind, sun, water, heat and fuel | |
+| 44.2 | **Under the title** | The project map shows what is built; this shows the natural resource itself: switch a layer on and point at the map for the value there. | Hot water in the ground around California's Salton Sea could supply an estimated 2,210 MW of power, about as much as two nuclear reactors, a federal survey found in 2008. | |
+| 44.3 | **Try first** | (nothing) | Point at your own town on the map to read how hard the wind blows there, then tick Sunlight on flat ground. | |
+| 44.4 on | The rest | [62 labels and messages](words-2026-12-25/map_resources.md) | side by side | |
+
+Figure, date and file: 2,210, 2008, `site/data/resources/manifest.json`.
+
+#### 45. The project map: queues (`/map?tab=queues`)
+
+A visitor asks: What became of the power projects that asked to join one grid, year by year?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 45.1 | **Title** | The interconnection queues | Power projects waiting to connect, one grid at a time | |
+| 45.2 | **Under the title** | Each ISO's queue by the year a position entered it: how many entered, how many reached operation, how many were withdrawn or still wait, and how long the ones that reached operation took. Each ISO's own status words, as the method states them. Method. | Of the power projects that asked to join California's grid five years earlier, more than two in three had dropped out by December 2026, 101 were still waiting, and two were running. | |
+| 45.3 | **Try first** | (nothing) | In the first chart, the gap between the two lines is every project that asked to connect and is not running. | |
+| 45.4 on | The rest | [27 labels and messages](words-2026-12-25/map_queues.md) | side by side | |
+
+Figure, date and file: 101, December 2026, `site/data/map.json`.
+
+#### 46. Datacenter tracker: by grid (`/datacenters`)
+
+Not written yet.
+
+#### 47. Storage: the fleet (`/storage`)
+
+A visitor asks: How many large batteries are on the US grid, where are they, and when do they run?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 47.1 | **Title** | Battery storage | Large batteries on the US power grid | |
+| 47.2 | **Under the title** | The US battery fleet from EIA's monthly generator inventory, and how the batteries charge and discharge each hour from EIA-930. Method. What a battery earns doing it is on What a battery earns. How much has been built, and of what duration, is on the build-out; who reports each plant is on the owners. | On a full charge, the large batteries on the US grid could deliver 58,038 MW for almost three hours in November 2026, over a hundred times the power of ten years before. | |
+| 47.3 | **Try first** | (nothing) | Watch Texas, which has the most battery power, in the first chart: below zero the batteries are filling up, above zero they are emptying. | |
+| 47.4 on | The rest | [44 labels and messages](words-2026-12-25/storage.md) | side by side | |
+
+Figure, date and file: 58,038, November 2026, `site/data/storage/places.json`.
+
+#### 48. Storage: the build-out (`/storage?tab=buildout`)
+
+A visitor asks: How fast is the US adding large batteries to the grid, and how long do they last?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 48.1 | **Title** | How much storage has been built | Growth of large batteries on the US grid | |
+| 48.2 | **Under the title** | Battery storage operating on each US grid, how long it can run, and how it compares with solar, from the monthly generator inventory of the US Energy Information Administration. What the batteries do hour by hour is on the fleet; who owns them is on the owners. | Of the 58,038 MW of large batteries on the US grid in November 2026, more than half had started up in the two years before. | |
+| 48.3 | **Try first** | (nothing) | Pick Texas (ERCOT), then California (CAISO), under Part of the country. California's bars are darker: a full battery there runs for more hours. | |
+| 48.4 on | The rest | [35 labels and messages](words-2026-12-25/storage_buildout.md) | side by side | |
+
+Figure, date and file: 58,038, November 2026, `site/data/storage/places.json`.
+
+#### 49. Storage: the owners (`/storage?tab=owners`)
+
+A visitor asks: Which company names are the large US batteries listed under, and does any one dominate?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 49.1 | **Title** | Who owns the batteries | Whose names the large US batteries are listed under | |
+| 49.2 | **Under the title** | Operating and planned battery storage by the company that reports each plant, on each US grid, from the monthly generator inventory of the US Energy Information Administration. How much has been built is on the build-out; what a battery earns is on What a battery earns. Method. | In September 2026 the large batteries on the US grid were listed under 662 company names, and the biggest single name, Engie North America, had less than four percent of their megawatts. | |
+| 49.3 | **Try first** | (nothing) | Pick Texas (ERCOT) under Part of the country and see which company names have the most megawatts of batteries there. | |
+| 49.4 on | The rest | [24 labels and messages](words-2026-12-25/storage_owners.md) | side by side | |
+
+Figure, date and file: 662, September 2026, `site/data/storage_owners.json`.
+
+#### 50. Batteries in every authority and state (`/storage/places`)
+
+A visitor asks: How much battery power does my state have, and what is being built there?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 50.1 | **Title** | Batteries in every authority and state | Large batteries, state by state | |
+| 50.2 | **Under the title** | Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as the storage page counts them. What one earns is on the battery tab. | Texas had more large-battery power than any other state in November 2026, 19,855 MW, but California's batteries last about twice as long. | |
+| 50.3 | **Try first** | (nothing) | Pick your own state under Place A and see how its large batteries compare with California's. | |
+| 50.4 on | The rest | [25 labels and messages](words-2026-12-25/storage_places.md) | side by side | |
+
+Figure, date and file: 19,855, November 2026, `site/data/storage/places.json`.
+
+#### 51. Companies (`/companies`)
+
+A visitor asks: Which companies run US power plants, how big is each, and where is mine?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 51.1 | **Title** | Companies | US power companies, and what each one runs | |
+| 51.2 | **Under the title** | Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's interconnection queue and the NRC's licensees. The policy actions' agencies are not listed while policy_actions is held for a license. | The largest of more than twelve thousand company names in US power is Florida Power & Light, whose plants came to 40,818 MW in October 2026, more than all of Ohio's. | |
+| 51.3 | **Try first** | (nothing) | Type the company on your power bill under Name, or pick your state, then press Show to see who runs what. | |
+| 51.4 on | The rest | [32 labels and messages](words-2026-12-25/companies.md) | side by side | |
+
+Figure, date and file: 40,818, October 2026, `site/data/companies/index.json`.
+
+#### 52. One company (`/companies/eia-6452`)
+
+A visitor asks: What does this company run, what does it plan, and how big is it among the others?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 52.1 | **Title** | {c.name} | Florida Power & Light Co, what it runs and plans | |
+| 52.2 | **Under the title** | A utility that operates 40,818 MW of power plants, most of it gas, and plans 969 MW more (EIA, October 2026). Its rows name Florida, Texas, California, Georgia. 475 public rows of 7 tables name it. | Florida Power & Light ran 40,818 MW of power plants in October 2026, more than any other company on EIA's list, and two thirds of it burns gas. | |
+| 52.3 | **Try first** | (nothing) | See what its power is made from in the first table, then how old its plants are in the chart below. | |
+| 52.4 on | The rest | [40 labels and messages](words-2026-12-25/company.md) | side by side | |
+
+Figure, date and file: 40,818, October 2026, `site/data/companies/index.json`.
+
+#### 53. Every state (`/states`)
+
+Not written yet.
+
+#### 54. The interconnection queue (`/queues`)
+
+A visitor asks: Of all the power projects that ask to join the US grid, how many get built?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 54.1 | **Title** | The interconnection queue | Power projects waiting to connect to the US grid | |
+| 54.2 | **Under the title** | Before a power plant or a battery can connect to the grid it waits in a queue for a study and an agreement. Choose a grid and a technology: how much capacity is waiting and since when, what became of the requests of earlier years, and how long the ones that were built took. From Berkeley Lab and GridTracker's record of every ... (68 words in all) | The waiting list to join the US grid came to 1,864,963 MW at the end of 2025, more than everything already running on it, yet fewer than one in five older requests got built. | |
+| 54.3 | **Try first** | (nothing) | Pick Texas (ERCOT) under Part of the country and see how much waits there, and what share of older requests got built. | |
+| 54.4 on | The rest | [50 labels and messages](words-2026-12-25/queues.md) | side by side | |
+
+Figure, date and file: 1,864,963, 2025, `site/data/queues.json`.
+
+#### 55. Queues outside the seven grids (`/queues/places`)
+
+A visitor asks: Where no big grid operator runs the system, which utilities have the longest lists of projects waiting?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 55.1 | **Title** | Queues outside the seven grids | Power projects waiting to connect, utility by utility | |
+| 55.2 | **Under the title** | The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, each under the name Lawrence Berkeley National Laboratory gives its owner; and every state with people outside the seven grids, with what its queues hold. Two owners side by side. | The largest waiting list outside the big grid operators belonged to Bonneville Power, a federal agency in the Northwest, with 129,878 MW at the end of 2025: more than everything running in California. | |
+| 55.3 | **Try first** | (nothing) | Pick Florida Power & Light under Second utility and see its waiting list beside Bonneville's, year by year. | |
+| 55.4 | **In the menu** | Queues outside the seven grids | Waiting to connect, by utility | |
+| 55.5 on | The rest | [26 labels and messages](words-2026-12-25/queues_places.md) | side by side | |
+
+Figure, date and file: 129,878, 2025, `site/data/queue_places.json`.
+
+#### 56. Explorer: the interconnection queue (`/explore/interconnection`)
+
+A visitor asks: How do the grid operators' waiting lists compare, in projects or in megawatts, year by year?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 56.1 | **Title** | Interconnection queues | Power projects waiting to connect, grid operators side by side | |
+| 56.2 | **Under the title** | An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words. | In one year developers asked to connect 105,537 MW to California's grid, more than everything already running there. Five years on, in October 2026, two small projects of it were running. | |
+| 56.3 | **Try first** | (nothing) | Pick MW asked for under Count them by: the tallest bar in California's chart is that one year. | |
+| 56.4 on | The rest | [44 labels and messages](words-2026-12-25/explore_interconnection.md) | side by side | |
+
+Figure, date and file: 105,537, October 2026, `docs/methods/interconnection_explorer.md`.
+
+### Analysis
+
+#### 57. Research (`/research`)
+
+A visitor asks: What has ERW already worked out from the energy data, and can I check it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 57.1 | **Title** | Research | Energy findings, each with its chart and data | |
+| 57.2 | **Under the title** | One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note. | Half of the US power plants that started up in 2025 had asked to connect to the grid more than 5.4 years earlier, the time to build them included. | |
+| 57.3 | **Try first** | (nothing) | Under Topic choose Waiting to connect to the grid, then press Show studies to see how many projects give up. | |
+| 57.4 on | The rest | [48 labels and messages](words-2026-12-25/research.md) | side by side | |
+
+Figure, date and file: 5.4, 2025, `site/data/findings/daily/findings.json`.
+
+#### 58. One research card (`/research/card/gas_sets_price`)
+
+A visitor asks: How often does wholesale power in Texas cost less than the gas to make it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 58.1 | **Title** | (nothing) | One study, with its chart and its data | |
+| 58.2 | **Under the title** | (nothing) | In 40.9 percent of the hours of 2025, wholesale power in Texas sold for less than the gas a power plant would burn to make it, by our estimate. | |
+| 58.3 | **Try first** | (nothing) | Follow the Texas bars from year to year, then press Table to read the exact numbers behind them. | |
+| 58.4 on | The rest | [12 labels and messages](words-2026-12-25/research_card.md) | side by side | |
+
+Figure, date and file: 40.9, 2025, `site/data/findings/gas_sets_price.json`.
+
+#### 59. One week's chart (`/research/2026-W45`)
+
+A visitor asks: What changed most in US energy that week, and how unusual was it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 59.1 | **Title** | ERW's Chart of the Week, 2026-W45 | The week's most unusual change in US energy | |
+| 59.2 | **Under the title** | (nothing) | Americans bought 9.0 percent more electricity in September 2026 than a year earlier, the most unusual change among the new figures of that week. | |
+| 59.3 | **Try first** | (nothing) | Follow the line to its last point, the change named above, then read under the chart why it was picked. | |
+| 59.4 on | The rest | [11 labels and messages](words-2026-12-25/research_week.md) | side by side | |
+
+Figure, date and file: 9.0, September 2026, `docs/analysis/2026-W49/chart_of_the_week.json`.
+
+#### 60. Ask (`/ask`)
+
+A visitor asks: Can I just ask my own question about US energy and get a sourced answer?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 60.1 | **Title** | Ask the warehouse | Ask for a figure on US electricity | |
+| 60.2 | **Under the title** | A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it. | Ask in your own words, such as how much solar power California's grid turned away in 2024. You get the figure, 3.2 million megawatt-hours, and who published it. | |
+| 60.3 | **Try first** | Type a question, or pick one below. | Pick one of the questions under the box and press Ask. The answer, with its source, can take two minutes. | |
+| 60.4 on | The rest | [47 labels and messages](words-2026-12-25/ask.md) | side by side | |
+
+Figure, date and file: 3.2, 2024, `site/data/grid_ask_examples.json`.
+
+#### 61. Ask ERCOT (`/ask/ercot`)
+
+A visitor asks: Can I ask about power in Texas and get the figure, its source and a chart?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 61.1 | **Title** | Ask ERCOT | Ask a question about the Texas grid | |
+| 61.2 | **Under the title** | A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse. | Wholesale power in Texas cost 3.4 cents a kilowatt-hour in July 2025. Ask for a figure like that in your own words, and get it with its source and often a chart. | |
+| 61.3 | **Try first** | (nothing) | Type "How are power prices set in Texas?" and press Ask. The answer comes in a few seconds, right under the box. | |
+| 61.4 | **In the menu** | Ask ERCOT | Ask about Texas | |
+| 61.5 on | The rest | [35 labels and messages](words-2026-12-25/ask_ercot.md) | side by side | |
+
+Figure, date and file: 3.4, July 2025, `site/data/grid_ask_examples.json`.
+
+#### 62. Events (`/events`)
+
+A visitor asks: What did the big storms and heat waves do to power prices and demand?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 62.1 | **Title** | Events | How the power grid coped with storms and heat waves | |
+| 62.2 | **Under the title** | What happened to a grid during a major event, day by day, set against the same days of earlier years. Every figure is read from the warehouse's table event_window_daily. Method. | In Winter Storm Uri, wholesale power in Texas reached USD 9.05 a kilowatt-hour on 17 February 2021. See each storm and heat wave beside the same days of earlier years. | |
+| 62.3 | **Try first** | (nothing) | Open Winter Storm Uri: the grid operator ordered blackouts, and for days the price stood near the highest the rules allowed. | |
+| 62.4 | **In the menu** | Events | Storms and heat waves | |
+| 62.5 on | The rest | [27 labels and messages](words-2026-12-25/events.md) | side by side | |
+
+Figure, date and file: 9.05, 17 February 2021, `docs/methods/events.md`.
+
+#### 63. Event: Winter Storm Uri, 2021 (`/events/uri-2021`)
+
+A visitor asks: What happened to the power in Texas in the winter storm of February 2021?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 63.1 | **Title** | Winter Storm Uri: ERCOT, February 2021 | What happened to power in Texas during Winter Storm Uri | |
+| 63.2 | **Under the title** | In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the ... (64 words in all) | Rotating outages began in Texas on 15 February 2021, and over five days the wholesale price of power stood at or near its ceiling for about 86 hours. | |
+| 63.3 | **Try first** | (nothing) | Point at the first chart and follow the line of the storm: for three days the price lies almost flat at its ceiling. | |
+| 63.4 on | The rest | [88 labels and messages](words-2026-12-25/event_uri.md) | side by side | |
+
+Figure, date and file: 86, 15 February 2021, `site/lib/eventstudy.ts`.
+
+#### 64. Event: Winter Storm Elliott, 2022 (`/events/elliott-2022`)
+
+A visitor asks: What happened to the power in the Christmas storm of 2022, Winter Storm Elliott?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 64.1 | **Title** | Winter Storm Elliott: six grids, December 2022 | What happened to power during Winter Storm Elliott | |
+| 64.2 | **Under the title** | This page sets the demand served by six grids, their peak hour each day and the carbon intensity of their generation over 2022-12-19 to 2022-12-29 against the same weekdays 364 and 728 days earlier, with ERCOT's hub prices. PJM's prices are not public in the warehouse. | On 23 December 2022 demand for power in Texas peaked 65 percent above the same weekday of the two years before. The blackouts ordered in the storm were in the Southeast, not in Texas. | |
+| 64.3 | **Try first** | (nothing) | Find Texas, well above the rest, in the first chart. Then go down to Tennessee and the Carolinas, where the blackouts were. | |
+| 64.4 on | The rest | [10 labels and messages](words-2026-12-25/event_elliott.md) | side by side | |
+
+Figure, date and file: 65, 23 December 2022, `docs/methods/events.md`.
+
+#### 65. Event: California heat, 2020 (`/events/caiso-heat-2020`)
+
+A visitor asks: What happened to the power in California in the heat wave of August 2020?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 65.1 | **Title** | The August 2020 heat wave: CAISO | What happened to power in California's August 2020 heat wave | |
+| 65.2 | **Under the title** | CAISO, the CPUC and the California Energy Commission wrote a Final Root Cause Analysis of "the two rotating outages in the CAISO footprint on August 14 and 15, 2020". This page sets CAISO's demand served, its peak hour each day and the carbon intensity of its generation over 2020-08-10 to 2020-08-24 against the same weekdays ... (60 words in all) | California's grid operator ordered rotating outages on two evenings of this heat wave. Peak demand stood furthest above earlier years three days later: 23.5 percent, on 18 August 2020. | |
+| 65.3 | **Try first** | (nothing) | In the charts of California hour by hour, follow solar power as it fades each evening: the outages came at that time. | |
+| 65.4 on | The rest | [8 labels and messages](words-2026-12-25/event_caiso_2020.md) | side by side | |
+
+Figure, date and file: 23.5, 18 August 2020, `docs/methods/events.md`.
+
+#### 66. Event: California heat, 2022 (`/events/caiso-heat-2022`)
+
+A visitor asks: What happened to the power in California in the heat wave of September 2022?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 66.1 | **Title** | The September 2022 heat wave: CAISO | What happened to power in California's September 2022 heat wave | |
+| 66.2 | **Under the title** | Ten days of heat across the West, 2022-08-31 to 2022-09-09. CAISO called Flex Alerts, asking Californians to conserve, and on one evening declared its highest emergency, an Energy Emergency Alert 3. | On 6 September 2022 demand for power in California reached 51,104 MW, the highest hour in the eight years we have, and the grid operator declared its highest emergency. | |
+| 66.3 | **Try first** | (nothing) | Go down to the list of what the grid operator asked, day by day: it called for saving power on all ten days. | |
+| 66.4 on | The rest | [10 labels and messages](words-2026-12-25/event_caiso_2022.md) | side by side | |
+
+Figure, date and file: 51,104, 6 September 2022, `docs/methods/california_reliability.md`.
+
+#### 67. Event: Texas heat, 2023 (`/events/ercot-heat-2023`)
+
+A visitor asks: What happened to the power in Texas in the heat of August and September 2023?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 67.1 | **Title** | The summer 2023 heat: ERCOT | What happened to power in the Texas heat of 2023 | |
+| 67.2 | **Under the title** | This page sets ERCOT's demand served, its peak hour each day, the carbon intensity of its generation and its hub prices over 2023-08-01 to 2023-09-10 against the same weekdays 364 and 728 days earlier. | The wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, the day the grid operator declared an emergency. It ordered no blackouts. | |
+| 67.3 | **Try first** | (nothing) | Set the price chart beside the chart of demand: the emergency did not come on the day of the highest demand. | |
+| 67.4 on | The rest | [6 labels and messages](words-2026-12-25/event_ercot_2023.md) | side by side | |
+
+Figure, date and file: 5.08, 6 September 2023, `docs/methods/events.md`.
+
+#### 68. Event: COVID-19, 2020 (`/events/covid-2020`)
+
+A visitor asks: How much less electricity did the country use in the first spring of COVID-19?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 68.1 | **Title** | COVID-19: demand in the seven ISO grids, spring 2020 | US electricity use in the first spring of COVID-19 | |
+| 68.2 | **Under the title** | This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018. | In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather. | |
+| 68.3 | **Try first** | (nothing) | Find your part of the country in the first chart, then its own chart below it: some fell far more than others. | |
+| 68.4 on | The rest | [14 labels and messages](words-2026-12-25/event_covid.md) | side by side | |
+
+Figure, date and file: 10.6, 17 May 2020, `docs/reviews/events-faults-2026-11-16.md`.
+
+#### 69. Event: cold, 2025 (`/events/cold-2025`)
+
+A visitor asks: What happened to demand for power in the cold spell of January 2025?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 69.1 | **Title** | The January 2025 cold: six grids | What happened to power in the January 2025 cold | |
+| 69.2 | **Under the title** | In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data. | Demand for power in Texas peaked 48 percent above earlier years on 22 January 2025. From the Midwest to New England, the winter's highest demand came that day or the day before. | |
+| 69.3 | **Try first** | (nothing) | Follow Texas in the first chart, then read what its wholesale power cost on the same days. | |
+| 69.4 on | The rest | [8 labels and messages](words-2026-12-25/event_cold_2025.md) | side by side | |
+
+Figure, date and file: 48, 22 January 2025, `docs/methods/events.md`.
+
+#### 70. Event: heat, 2025 (`/events/east-heat-2025`)
+
+A visitor asks: What happened to demand for power in the eastern heat wave of June 2025?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 70.1 | **Title** | The June 2025 heat: four eastern grids | What happened to power in the East's June 2025 heat | |
+| 70.2 | **Under the title** | PJM, NYISO and ISO-NE each served their highest hour of demand of September 2024 to August 2025 on June 23 or 24, 2025, in EIA's hourly data. | New England used 39.9 percent more electricity on 24 June 2025 than on the same weekday of the two years before. Two days later it was back to usual. | |
+| 70.3 | **Try first** | (nothing) | In the first chart, follow New England and New York: they stand highest for two days, then fall back at once. | |
+| 70.4 on | The rest | [7 labels and messages](words-2026-12-25/event_heat_2025.md) | side by side | |
+
+Figure, date and file: 39.9, 24 June 2025, `docs/methods/events.md`.
+
+#### 71. Event: cold, 2026 (`/events/cold-2026`)
+
+A visitor asks: What happened to demand for power in the cold spell of January 2026?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 71.1 | **Title** | The late January 2026 cold: six grids | What happened to power in the January 2026 cold | |
+| 71.2 | **Under the title** | In the winter of 2025 to 2026 (November to March in EIA's hourly data), five of the six grids served their highest winter hour of demand inside this window: ERCOT and SPP on 26 January 2026, ISO-NE on 25 January, MISO on 27 January and PJM on 29 January; NYISO's came on 7 February, outside it. | Texas used 50 percent more electricity on 25 January 2026 than on the same weekday of the two years before. Its highest demand of the winter came the next morning. | |
+| 71.3 | **Try first** | (nothing) | In the chart of Texas prices, compare two lines: the day-ahead price peaked two days before the real-time price did. | |
+| 71.4 on | The rest | [8 labels and messages](words-2026-12-25/event_cold_2026.md) | side by side | |
+
+Figure, date and file: 50, 25 January 2026, `docs/methods/events.md`.
+
+#### 72. Policy (`/policy`)
+
+A visitor asks: Which energy rules and laws are coming, and can I still have a say?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 72.1 | **Title** | Policy | US energy rules in the making, and when to comment | |
+| 72.2 | **Under the title** | The regulatory actions of the last seven and thirty days, by agency and topic: federal regulators, state commissions and grid operators. | On 25 December 2026 anyone could still comment on 81 federal energy and environment matters, from gas pipelines to nuclear plants. | |
+| 72.3 | **Try first** | (nothing) | Under The month ahead, find the next last day for comments. To see one state only, tick it under State. | |
+| 72.4 on | The rest | [53 labels and messages](words-2026-12-25/policy.md) | side by side | |
+
+Figure, date and file: 81, 25 December 2026, `site/data/policy/monitor.json`.
+
+#### 73. Energy per AI query (`/ai-energy`)
+
+A visitor asks: How much energy does one question to an AI use, and who says so?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 73.1 | **Title** | Energy per AI query, as published | The energy AI uses, as makers and researchers report it | |
+| 73.2 | **Under the title** | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet (a model maker's, a cloud operator's or a peer-reviewed paper's), not every figure ever printed, in the publication's own words, with its date and what it measures. | A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement. Each publisher counts in its own way, so set no two side by side. | |
+| 73.3 | **Try first** | (nothing) | Under What was measured choose A question to Gemini: Google itself gives three figures for it, depending on what is counted. | |
+| 73.4 | **In the menu** | AI energy use | Energy one AI question takes | |
+| 73.5 on | The rest | [19 labels and messages](words-2026-12-25/ai_energy.md) | side by side | |
+
+Figure, date and file: 0.24, May 2025, `site/data/ai_energy.json`.
+
+### Games and lessons
+
+#### 74. What is on a bill (`/learn/bill`)
+
+Not written yet.
+
+#### 75. Problem sets (`/learn/problems`)
+
+Not written yet.
+
+#### 76. One problem set (`/learn/problems/know-your-grid`)
+
+Not written yet.
+
+#### 77. The home battery game (`/play/battery`)
+
+Not written yet.
+
+#### 78. The EV game (`/play/ev`)
+
+Not written yet.
+
+### About, and the pages for a wrong turn
+
+#### 79. Data and methods (`/data`)
+
+A visitor asks: Where does a figure come from, may I use it, and how do I cite it?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 79.1 | **Title** | Data and methods | Find, download and cite our energy data | |
+| 79.2 | **Under the title** | Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows. | Every table names the public report behind it and opens in any spreadsheet. Some go back a century: US crude oil imports are here month by month since 1920. | |
+| 79.3 | **Try first** | To cite a table today, copy the line that begins # Cite: at the top of its CSV. | Open Every table and press Download beside one: the line to cite stands at the top of the file. | |
+| 79.4 on | The rest | [51 labels and messages](words-2026-12-25/data.md) | side by side | |
+
+Figure, date and file: 1920, 1920, `warehouse/metadata/coverage.csv`.
+
+#### 80. Known data faults (`/data/faults`)
+
+A visitor asks: Can I trust the published figures, and what is wrong with them?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 80.1 | **Title** | Known data faults | Errors and gaps in US energy data | |
+| 80.2 | **Under the title** | What the ERW's sources publish is not always right. This page lists every fault an ERW session has found in a publisher's data: values that are wrong, missing, shifted in time or impossible. | For two years the federal record of California's electricity ran an hour late. Of the 30 faults we had found in published figures by 24 December 2026, 19 no longer affect any figure here. | |
+| 80.3 | **Try first** | (nothing) | Press an entry in the list to see the proof, the days it covers, and what we do about it. | |
+| 80.4 on | The rest | [90 labels and messages](words-2026-12-25/data_faults.md) | side by side | |
+
+Figure, date and file: 30, 24 December 2026, `site/data/data_faults.json`; 19, 24 December 2026, `site/data/data_faults.json`.
+
+#### 81. About (`/about`)
+
+A visitor asks: Who makes these figures, and why should I trust them?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 81.1 | **Title** | About the ERW | About the Energy Research Warehouse | |
+| 81.2 | **Under the title** | The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools. | (no change) | |
+| 81.3 | **Try first** | (nothing) | Under One form for every source, see a price as three grid operators publish it, then as it stands here. | |
+| 81.4 on | The rest | [29 labels and messages](words-2026-12-25/about.md) | side by side | |
+
+No figure: Samuel's own sentence of 16 November 2026, kept word for word. See doubts.
+
+#### 82. Terms (`/terms`)
+
+A visitor asks: What do you promise, and what may I do with this?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 82.1 | **Title** | Terms | Terms of use | |
+| 82.2 | **Under the title** | The ERW is a Stanford student research project. Nothing on this site is investment advice. All of it may contain errors or gaps, and comes with no warranty. | ERW is a Stanford student research project: nothing here is investment advice, figures may contain errors, and every source keeps its own license. | |
+| 82.3 | **Try first** | (nothing) | Read the five lines under In summary; the sections after them say the same in full. | |
+| 82.4 on | The rest | [7 labels and messages](words-2026-12-25/terms.md) | side by side | |
+
+No figure: Legal words: a restatement of the paragraph under the title, nothing added.
+
+#### 83. Privacy (`/privacy`)
+
+A visitor asks: What do you record about me?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 83.1 | **Title** | Privacy | Privacy, and what we record | |
+| 83.2 | **Under the title** | This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. | (no change) | |
+| 83.3 | **Try first** | (nothing) | Read Usage counts: it lists the five things recorded when you open a page, and there are no others. | |
+| 83.4 on | The rest | [3 labels and messages](words-2026-12-25/privacy.md) | side by side | |
+
+No figure: A promise, kept word for word: tests hold the code to it.
+
+#### 84. The in-review page (`any page that is still shut`)
+
+A visitor asks: Why can I not see this page, and what can I see instead?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 84.1 | **Title** | In review | Not open yet | |
+| 84.2 | **Under the title** | This tool is in review and will open when it is approved. | We are still checking this page, and it will open when that is done. The ones below are open to everyone. | |
+| 84.3 | **Try first** | (nothing) | Start with States: pick your own, and see what its electricity costs and what it is made from. | |
+| 84.4 on | The rest | [54 labels and messages](words-2026-12-25/in_review.md) | side by side | |
+
+No figure: The page stands for any address that is shut; no figure belongs to it.
+
+#### 85. The not-found page (`any address the site does not hold`)
+
+A visitor asks: Where did the page go, and where do I go now?
+
+| No. | Where | Words today | New words | Yes or no |
+|---|---|---|---|---|
+| 85.1 | **Title** | No page at this address | There is no page at this address | |
+| 85.2 | **Under the title** | The address may be mistyped, or the page may have moved. | The address may be mistyped, or the page may have moved. Every page of the site is in the menu above. | |
+| 85.3 | **Try first** | (nothing) | Go to the home page, or ask for the figure you came for in your own words. | |
+| 85.4 on | The rest | [5 labels and messages](words-2026-12-25/not_found.md) | side by side | |
+
+No figure: The page stands for any wrong address; no figure belongs to it.
+
+## One word, one meaning
+
+Each row is a word that means more than one thing on today's pages, with the lines of code where it does, and the one meaning it keeps.
+
+| No. | The word | What it means today, and where | Settled | Yes or no |
+|---|---|---|---|---|
+| W1 | held, not held | Opposite things, a line apart. The price board's "not held yet" means we lack a price, and its "This row is held, not shown" means we have it and may not show it (`lib/board.ts:130`). Reserves are "held" (standing by), and so is a month with nine days in ten (`lib/batterystack.ts:172`). "Not held" is also a cell EIA left blank (`industry/page.tsx:52`) and a figure left out on purpose (`events/caiso-heat-2020/page.tsx:27`). | The word leaves every sentence a visitor reads. We lack it: "we have no figure". We may not show it: "we need a license". The publisher left it blank: "not published". Reserves are "standing by". | |
+| W2 | license needed, licensed source needed, held: license needed | Three wordings of one state (`lib/board.ts:83`, `lib/license.ts:15`, `lib/batterystack.ts:40`). Six readers asked whose license, theirs or ours; one thought it a paywall. | "we need a license", everywhere. These were your own words: see "What needs your word". | |
+| W3 | paused while terms are reviewed | MISO only, and `/prices` prints "license needed" for the same prices. Readers asked what is paused, and whose terms. | "not shown while we review MISO's terms", on every page. Your own words too. | |
+| W4 | no data | On `/prices` the same two words mean that the read failed, that the operator has not published the hour, or that the place is not in our table (`prices/page.tsx:176`). | Failed: "did not load. Reload the page in a minute." Not out: "not published yet". Not ours: "we have no figure". | |
+| W5 | stale, late, old | "Stale" after 3 to 132 days on the price board, by the kind of price (`lib/board.ts:163`), and after 3 days on the peak-hours page (`explore/Explore.tsx:73`). | "overdue": a newer figure should have come by now and has not. The page prints the day of the newest one beside it. | |
+| W6 | load, demand, demand served, consumption | "Load" is demand (`events/elliott-2022/page.tsx:43`), a datacenter (`cost-of-power/page.tsx:143`), an area of buyers ("load zone") and a constant user ("flat load"). "Demand served" is demand on one page and demand less those cut off on another (`events/page.tsx:37`). | "demand" for the power in use at one moment; "electricity used" over a time; "a datacenter" or "a large user" for the customer; "zone" for the area. After a blackout: "the electricity customers got". | |
+| W7 | power, electricity, energy | "Power" is a rate (`storage/buildout/view.tsx:39`), a week's electricity (`/supply`) and a year's purchase (`cost-of-power/page.tsx:279`). "Energy" is income from selling electricity (`battery/Income.tsx:113`), electricity without delivery (`cost-of-power/page.tsx:322`) and what a battery stores (`SellerForm.tsx:85`). | "power" for a rate, in megawatts, and in "power price" and "power plant"; "electricity" for an amount, in megawatt-hours; "energy" only for all fuels together. | |
+| W8 | peak | Four to nine in the evening, every day of the year (`lib/explore/peakpremium.ts:16`); six in the morning to ten at night on working days (`lib/peakblock.ts:38`); the highest hour of demand of a day (`grid/Reliability.tsx:43`); the hour the batteries give most (`storage/page.tsx:250`). | "evening, 4 to 9 p.m."; "peak hours" only for 6 a.m. to 10 p.m. on working days; "highest demand"; "the hour they gave most". | |
+| W9 | peak days in California | Monday to Saturday in one table of the price board, Monday to Friday in the week's table on the same page (`BoardView.tsx:321`). | The words now say which days. The two tables should use one rule: that is code. | |
+| W10 | spread | On the price board alone: power less its fuel, one place less another, a day's highest hour less its lowest, and any two prices subtracted. On `/prices/compare`, four hours less four hours of an average day (`lib/pricecompare.ts:32`). | "daily price spread", with the number of hours; "power less the gas to make it (spark spread)"; "gap between two places"; "A less B". | |
+| W11 | which price is taken from which | Day-ahead less real-time in one table of the price board (`board.json`, "Day-ahead minus real time, by hub"), real-time less day-ahead in the week's table and on every hub's page (`prices/[entity]/page.tsx:198`). A plus sign means opposite things. | Always day-ahead less real-time, always A less B. The labels say it; the sums must follow. | |
+| W12 | hub, hub average, bus average | A hub is the average price of an area, one of ERCOT's four, two averages of the four, the price that stands for a whole grid, and a place where gas is traded (`BoardView.tsx:360`). "Hub Average" and "Bus Average hub" stand one under the other (`lib/pricecompare.ts:111`). | "the Texas average (ERCOT)" for the hub average. "Houston hub" keeps its name. The bus average is "Texas average over single points". Gas: "Henry Hub", by name only. | |
+| W13 | node | One of ERCOT's price points, the battery's own place, and the code after the colon of any place, hubs included (`lib/format.ts:33`). | "node": one point on the grid with its own price. A code is "the operator's code". | |
+| W14 | grid, ISO, market, region | A grid is one operator's area, any one of seventy areas down to a small utility (`network/Network.tsx:821`), a region outside the operators (`queues/page.tsx:204`) and a menu of the site. ISO is the same thing as the operator. A market is an auction and a place (`prices/compare/page.tsx:201`). A region is one of EIA's thirteen, one of four Census regions (`industry/page.tsx:177`), a price zone (`cost-of-power/LoadPanel.tsx:45`) or a grid (`grid/Conditions.tsx:299`). | "grid operator" for the body; "grid" for its area; "region" only for EIA's thirteen; "market" only for day-ahead or real-time; "part of the country" for a list that mixes them; "area" for the seventy. | |
+| W15 | names of places | Codes in some menus, full names in others; "Midwest" has three borders on one page (`supply/page.tsx:38`): the gas region, the oil area and the electricity region. | The place, then the code: Texas (ERCOT), California (CAISO), Central plains (SPP), Midwest to Louisiana (MISO), Mid-Atlantic to Illinois (PJM), New York (NYISO), New England (ISO-NE). On `/supply` each table names its own borders. | |
+| W16 | Lower 48 | "Lower 48", "US48", "US Lower 48", "the lower 48 states", "the whole country". On `/storage` it is a battery total that leaves out California, New York and PJM (`storage/page.tsx:47`). | "Lower 48", and nothing else; the battery total is named by what is in it. | |
+| W17 | source, fuel, mix | "Source" is what power is made from (`grid/NowView.tsx:198`), where a figure comes from, and a mark that a figure is as printed (`lib/tiers.ts:4`). "Fuel" counts sunshine and water (`mix/views.tsx:95`). | "Source": where a figure comes from. "Made from": what the power is made from. "Fuel": only what is burned, and uranium. The mark reads "as published". | |
+| W18 | generator, plant, unit, asset, resource | "Generator" is a company's plant (`app/page.tsx:153`) and any machine on EIA's list, a battery included (`storage/buildout/view.tsx:102`). "Asset" and "resource" also mean a power plant; "plant" two lines from crops (`lib/resources.ts:352`). | "power plant"; "battery"; "battery unit" for one line of EIA's list; "project" for what does not run yet. | |
+| W19 | planned, being built | "Planned" leaves out what is under construction on one table of `/storage` (`storage/page.tsx:96`) and counts it in another (`:385`) and on two other tabs. "Being built" on a grid's page means asking to connect (`grid/YourGrid.tsx:508`). | "being built"; "planned, not started"; the two together "being built or planned"; and "waiting to connect" for the queues. | |
+| W20 | active, completed, operating | "Active" means still waiting (`queues/page.tsx:231`). "Completed" means running in California and a signed agreement in Texas, built or not (`grid/YourGrid.tsx:378`). "Operating" counts batteries on standby and out of service (`storage/page.tsx:63`). | "waiting"; "running" or "agreement signed"; "on EIA's list as operating", with the standby units named once. | |
+| W21 | queue, request, position, entry | One thing, three names on three pages (`queues/page.tsx:202`, `project_map.py:107`, the places page). | "waiting list" in a sentence, "interconnection queue" once for the trade, "request" for one line of it. | |
+| W22 | capacity, coverage, contract | "Capacity" is the size of a plant, a payment for being available (`battery/Income.tsx:116`), a charge (`cost-of-power/page.tsx:346`) and what a battery loses with age (`lib/battery/finance.ts:90`). "Coverage" is income over debt payments (`lib/battery/view.ts:26`) and what data we have. | "capacity" only for the most power a plant or battery can deliver; "capacity payment"; "storage lost with age"; "debt payments covered"; "what we have, and since when". | |
+| W23 | duration | Three pages, "energy over power" on two (`storage/page.tsx:355`). | "battery hours", with "duration" once for the trade. Never "longer-lasting": five readers took it for years of service. | |
+| W24 | storage | Batteries only on `/storage`; pumped water too on the map and in the queues (`project_map.py:138`); gas underground on `/supply` (`lib/countryfiles.ts:38`). | "batteries" where it is batteries; "storage, pumped water included"; "gas in storage". | |
+| W25 | fleet | All batteries on EIA's list, those running or those of every stage (`storage/page.tsx:369`), and a company's machines that run AI (`lib/tour.ts:116`). | "the batteries", "all the machines". | |
+| W26 | earned, received, revenue | For a battery, what a model works out with every price known (`cost-of-power/battery/page.tsx:214`); for a fleet of plants, what its output was worth at market prices (`seller/page.tsx:214`). Nobody was paid either sum. | "could have earned, had every price been known in advance"; "was worth at market prices"; "were paid" only for money that changed hands. Never "at most". | |
+| W27 | today, now, latest, yesterday, the last 24 hours | "Today" is a list of September (`storage/owners/view.tsx:131`), the newest finding whatever its date, the newest local day and the day by UTC (`lib/chat/limits.ts:65`). "Latest" is about two days ago (`network/Network.tsx:614`). "Yesterday" is two or three days ago (`grid/Conditions.tsx:265`). | The date itself. "Today" only for the visitor's own day. | |
+| W28 | the last twelve months | They end in October 2026 on the battery and power plant pages (`lib/seller2.ts:44`) and in November 2026 on the datacenter page (`cost-of-power/page.tsx:276`). | "the twelve months to October 2026": always with its last month. | |
+| W29 | interchange, exchange, trade, net import, net export | Four words for electricity crossing a border, and a plus sign that means "sent" in one chart and "took" in another on the same page (`grid/ExchangeView.tsx:59`, `:119`). Three readers took "power exchange" for a marketplace, which it is to the trade. | "imports and exports"; "took in" and "sent out" beside every figure; "interchange" once for the trade. A tie is "a line". | |
+| W30 | finding, card, study, analysis | One chart a day and each longer card are both "findings" (`app/research/page.tsx:226`); the home page calls the longer ones "analyses". | "finding": one fact with its chart. "study": the longer piece. | |
+| W31 | table, row, series, snapshot, entity, tier, live set, read | Words of our own database, on ten pages: "The tables read", "no row for", "live set" (`data/page.tsx:294`), "entity" (`prices/[entity]/page.tsx:104`). | "data", "line", "place", "where it comes from". A code name stands only where a file is downloaded. | |
+| W32 | model | Our own calculation of a battery (`cost-of-power/battery/page.tsx:256`) and an AI model that read documents (`lib/tiers.ts:12`). | "our calculation"; "AI model", always with its first word. | |
+| W33 | baseline, normal | The average of the same weekday one and two years before (`events/elliott-2022/page.tsx:68`), except for the Texas freeze of 2021: the same dates of 2019 and 2020 (`events/WholeCountry.tsx:240`). "Normal" on `/supply` is the five years before. | "the same days of earlier years", and the page names the years. | |
+| W34 | flat | The same use in every hour (`lib/datacenter.ts:32`) and the plain average of all hours (`seller/page.tsx:234`). | "the same amount in every hour"; "plain average". | |
+| W35 | mean, avg, average; min, max | All three on one page (`board/Workbench.tsx:260`); "Min, mean, max" on a hub's page. | "average"; "lowest" and "highest". "Median" keeps its name and is defined. | |
+| W36 | year change | Against 52 weeks before on `/supply`, against the newest value at least 365 days before on the price board (`supply/page.tsx:34`): one price can show two changes. | The words say which. One rule for both would be better: that is code. | |
+| W37 | range | The five years before on `/supply`, the last twelve months on the price board, three years for funds (`supply/page.tsx:74`). | Always with its years: "lowest and highest of the last twelve months". | |
+| W38 | clean, carbon-free | Nuclear, wind, solar and hydro, and also any power with little CO2 (`grid/YourGrid.tsx:302`). | "carbon-free" for the four; "CO2 for each megawatt-hour" for the rate. | |
+| W39 | notice, alert day, signal, scarcity | An "alert day" counts emergencies (`grid/caiso/alerts/page.tsx:239`); a "signal" is a warning or a charge (`LoadAnswers.tsx:97`); "scarcity" is our own line of USD 1,000, not ERCOT's (`explorer/ercot-peak-premium/view.tsx:41`). | "warning", "Flex Alert" by its name only, "hours at USD 1,000 or more". | |
+| W40 | regulation | A kind of reserve (`battery/BatteryForm.tsx:103`); two readers took money "from regulation" for money from government rules. | "Regulation Up and Regulation Down", with "reserves" beside them. | |
+| W41 | fault | On `/data/faults` an error a publisher printed; to anyone on a grid, a short circuit (`data/faults/page.tsx:48`). | "errors in the published data". | |
+| W42 | Ask ERCOT | The name of our question box, and of a company that is not ours (`components/AskErcotLink.tsx:17`). | "Ask about Texas". | |
+| W43 | dates | "2026-12-22" in some sentences and "22 December 2026" in others; `docs/voice.md` asks for the first. | "22 December 2026" in a sentence, the short form in a table. Your word: see below. | |
+
+## The definitions, one for the whole site
+
+A visitor sees one by pointing at the word.
+
+| No. | Word | What it means | Yes or no |
+|---|---|---|---|
+| D1 | award | the amount a grid operator agreed to buy from a battery or plant | |
+| D2 | backtest | a forecast method tried on past days it had not seen | |
+| D3 | balancing authority | whoever keeps supply equal to demand in one area; the largest are grid operators | |
+| D4 | battery hours | how many hours a full battery lasts at full power | |
+| D5 | battery unit | one battery on EIA's list; a site may have several | |
+| D6 | break-even heat rate | the most gas a plant could burn per megawatt-hour and still cover its fuel | |
+| D7 | Brent | the North Sea crude oil that most world prices follow | |
+| D8 | CAISO | California Independent System Operator, the grid operator for most of California | |
+| D9 | capacity | the most power a plant or battery can deliver at once | |
+| D10 | carbon intensity | the CO2 released for each megawatt-hour made | |
+| D11 | charging | taking in energy to store it, from the grid or a plant beside it | |
+| D12 | congestion | full lines that keep cheap power from reaching some places | |
+| D13 | curtailment | wind or solar power that was available and not taken | |
+| D14 | daily price spread | the gap between a day's lowest and highest hourly prices | |
+| D15 | day-ahead price | the price set the day before for each hour's power | |
+| D16 | demand | the power customers are using at one moment | |
+| D17 | discharging | giving stored energy back to the grid | |
+| D18 | EIA | U.S. Energy Information Administration, the federal government's energy statistics office | |
+| D19 | ERCOT | Electric Reliability Council of Texas, the grid operator for most of Texas | |
+| D20 | Flex Alert | a call from California's grid operator to use less power for some hours | |
+| D21 | futures | prices agreed today for delivery in a later month | |
+| D22 | gigawatt (GW) | one thousand megawatts | |
+| D23 | grid | here, the area one grid operator runs, such as Texas or California | |
+| D24 | grid operator | the body that runs a region's power system and its market | |
+| D25 | heat rate | the fuel a plant burns to make one megawatt-hour | |
+| D26 | Henry Hub | the Louisiana pipeline junction whose gas price the country quotes | |
+| D27 | hub | a group of points whose average price stands for an area | |
+| D28 | imports and exports | power crossing between one grid and its neighbors; the trade says interchange | |
+| D29 | interconnection queue | projects waiting for permission to connect to the grid | |
+| D30 | ISO-NE | ISO New England, the grid operator for the six New England states | |
+| D31 | kilowatt (kW) | one thousand watts of power; a US home uses 1.2 on average | |
+| D32 | kilowatt-hour (kWh) | the unit on a home power bill; a thousand make one megawatt-hour | |
+| D33 | line at its limit | a line or transformer carrying all the power it safely can | |
+| D34 | LNG | liquefied natural gas, chilled so that a ship can carry it | |
+| D35 | local price | the price of power at one place on the grid | |
+| D36 | Lower 48 | the United States without Alaska and Hawaii | |
+| D37 | median | the middle value, with half of the others above it and half below | |
+| D38 | megawatt (MW) | one million watts of power, the average use of about eight hundred US homes | |
+| D39 | megawatt-hour (MWh) | one megawatt for one hour, about what a US home uses in five weeks | |
+| D40 | MISO | Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana | |
+| D41 | MMBtu | one million British thermal units, the unit gas is priced in | |
+| D42 | net demand | the demand left after wind and solar | |
+| D43 | net present value | what the owners' future cash is worth today, less what they put in | |
+| D44 | node | one point on the grid with its own price | |
+| D45 | nominal dollars | dollars as they were spent that year, not adjusted for inflation | |
+| D46 | not published | the publisher left this figure out of its own table | |
+| D47 | NYISO | New York Independent System Operator, the grid operator for New York State | |
+| D48 | off-peak hours | nights, Sundays, holidays and, outside California, Saturdays | |
+| D49 | overdue | a newer figure should have come by now and has not | |
+| D50 | p-value (p) | how often chance alone would give a result this large; small is strong evidence | |
+| D51 | PADD | one of the five areas the government uses for oil figures | |
+| D52 | peak demand | the highest demand of a day, a season or a year | |
+| D53 | peak hours | 6 a.m. to 10 p.m. on working days; in California, Saturdays too | |
+| D54 | peaker | a gas plant that runs only when prices are high | |
+| D55 | perfect foresight | as if every price had been known in advance | |
+| D56 | PJM | PJM Interconnection, the grid operator from New Jersey to Illinois | |
+| D57 | real-time price | the price set minutes before the power is used | |
+| D58 | region | one of the thirteen areas EIA splits the Lower 48 into | |
+| D59 | reserves | standby power a grid operator pays for to keep the grid steady | |
+| D60 | round-trip efficiency | the share of the electricity used to charge a battery that it gives back | |
+| D61 | severance tax | a state tax on oil and gas as it leaves the ground | |
+| D62 | spark spread | the price of power less the cost of the gas to make it | |
+| D63 | spot price | the price for delivery now | |
+| D64 | SPP | Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle | |
+| D65 | standard error (SE) | how far off an estimate typically is, by chance alone | |
+| D66 | terawatt-hour (TWh) | one million megawatt-hours | |
+| D67 | trillion Btu (TBtu) | a trillion British thermal units, about the energy in 28,000 homes' yearly electricity | |
+| D68 | USD per megawatt-hour | the wholesale price of power; ten of these is one cent a kilowatt-hour | |
+| D69 | UTC | the world's standard clock, five hours ahead of New York in winter | |
+| D70 | we have no figure | nobody has published one that we have found, or we have not collected it | |
+| D71 | we need a license | the publisher's permission is needed before we can show this figure | |
+| D72 | wholesale price | what power costs before a utility delivers it, not what a home pays | |
+| D73 | WTI | West Texas Intermediate, the main US crude oil price | |
+| D74 | zone | an area whose buyers pay one average price for power | |
+
+## Who read each page
+
+<details><summary>One line a page</summary>
+
+| Page | Readers | Would click, last reading | Who would not, and why |
+|---|---|---|---|
+| 1. Home | none | | |
+| 2. Demos | none | | |
+| 3. What a battery earns | 3, in 1 reading | 3 of 3 |  |
+| 4. The grid: the network | none | | |
+| 5. Prices | none | | |
+| 6. The header, the menu, the footer and the pieces every page shares | none | | |
+| 7. The tour | none | | |
+| 8. One stop of the tour | none | | |
+| 9. Film: a battery | none | | |
+| 10. Film: the grid network | none | | |
+| 11. Film: a datacenter | none | | |
+| 12. Price board | 3, in 1 reading | 3 of 3 |  |
+| 13. Prices: ERCOT | none | | |
+| 14. One hub's prices | none | | |
+| 15. Where power is cheap | none | | |
+| 16. Explorer: ERCOT peak premium | none | | |
+| 17. Supply and trade | none | | |
+| 18. Severance tax | none | | |
+| 19. Severance tax for a lease | none | | |
+| 20. Local impact | none | | |
+| 21. What Texas's batteries were awarded | none | | |
+| 22. What a battery saves a customer | none | | |
+| 23. What a generator earns | none | | |
+| 24. What a datacenter pays | none | | |
+| 25. What a datacenter pays: grid by grid | none | | |
+| 26. The grid: the Lower 48 | none | | |
+| 27. The grid: one grid (Texas) | none | | |
+| 28. The grid: the mix | none | | |
+| 29. The grid: how clean | none | | |
+| 30. The grid: exchange | none | | |
+| 31. Grid conditions | none | | |
+| 32. Congestion | none | | |
+| 33. California's Flex Alerts | none | | |
+| 34. Demand growth | none | | |
+| 35. Demand growth: weather taken out | none | | |
+| 36. Demand growth: consumption | none | | |
+| 37. Demand growth: the whole country | none | | |
+| 38. Explorer: demand growth | none | | |
+| 39. ERW forecast | none | | |
+| 40. Energy use by industry | 9, in 3 readings | 3 of 3 |  |
+| 41. Curtailment | none | | |
+| 42. Where and when power is spare | none | | |
+| 43. The project map | none | | |
+| 44. The project map: resources | none | | |
+| 45. The project map: queues | none | | |
+| 46. Datacenter tracker: by grid | none | | |
+| 47. Storage: the fleet | 3, in 1 reading | 3 of 3 |  |
+| 48. Storage: the build-out | 3, in 1 reading | 3 of 3 |  |
+| 49. Storage: the owners | 3, in 1 reading | 3 of 3 |  |
+| 50. Batteries in every authority and state | none | | |
+| 51. Companies | none | | |
+| 52. One company | none | | |
+| 53. Every state | none | | |
+| 54. The interconnection queue | none | | |
+| 55. Queues outside the seven grids | none | | |
+| 56. Explorer: the interconnection queue | none | | |
+| 57. Research | 3, in 1 reading | 3 of 3 |  |
+| 58. One research card | none | | |
+| 59. One week's chart | none | | |
+| 60. Ask | 3, in 1 reading | 3 of 3 |  |
+| 61. Ask ERCOT | none | | |
+| 62. Events | none | | |
+| 63. Event: Winter Storm Uri, 2021 | none | | |
+| 64. Event: Winter Storm Elliott, 2022 | none | | |
+| 65. Event: California heat, 2020 | none | | |
+| 66. Event: California heat, 2022 | none | | |
+| 67. Event: Texas heat, 2023 | none | | |
+| 68. Event: COVID-19, 2020 | none | | |
+| 69. Event: cold, 2025 | none | | |
+| 70. Event: heat, 2025 | none | | |
+| 71. Event: cold, 2026 | none | | |
+| 72. Policy | none | | |
+| 73. Energy per AI query | none | | |
+| 74. What is on a bill | none | | |
+| 75. Problem sets | none | | |
+| 76. One problem set | none | | |
+| 77. The home battery game | none | | |
+| 78. The EV game | none | | |
+| 79. Data and methods | none | | |
+| 80. Known data faults | none | | |
+| 81. About | none | | |
+| 82. Terms | none | | |
+| 83. Privacy | none | | |
+| 84. The in-review page | none | | |
+| 85. The not-found page | none | | |
+
+</details>

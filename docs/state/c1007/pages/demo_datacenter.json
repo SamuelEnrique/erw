@@ -1,0 +1,159 @@
+{
+ "page": "/demos/datacenter",
+ "name": "Film: a datacenter",
+ "code": [
+  "site/app/demos/[id]/page.tsx",
+  "site/app/demos/DemoVideo.tsx",
+  "site/app/demos/Film.tsx",
+  "site/lib/demos.ts"
+ ],
+ "data": [
+  "docs/reviews/demos-2026-11-29.md",
+  "site/data/demos/recorded.json",
+  "site/data/demos/datacenter.mp4"
+ ],
+ "question": "What would a large datacenter pay for its power?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "What a datacenter pays",
+  "at": "site/lib/demos.ts:12",
+  "new": "What a datacenter pays for power, in ten seconds"
+ },
+ "line": {
+  "today": "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
+  "at": "site/lib/demos.ts:12",
+  "new": "A Texas datacenter that goes by the day-ahead price and switches off for a hundred hours would have paid 7.7 percent less for power than one that never stops, in the twelve months to October 2026.",
+  "template": "A Texas datacenter that goes by the day-ahead price and switches off for {hours} hours would have paid {share} percent less for power than one that never stops, in the twelve months to {month}.",
+  "figures": [
+   {
+    "text": "7.7",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "100 - 100 * float(re.search(r'USD ([\\d.]+) million for 866,000', d).group(1).replace(',', '')) / float(re.search(r'USD ([\\d.]+) million for 876,000', d).group(1).replace(',', ''))",
+    "raw": 7.7387,
+    "date": "October 2026",
+    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
+    "how": "The first two results the film shows, from its own record: USD 29.85 million for a datacenter of 100 MW running every hour, 27.54 million for the same one off for 100 hours (866,000 MWh against 876,000), North Texas, real-time price. The film calls them 'the 100 most expensive hours'; they are not (row C1003-71): a rule on day-ahead prices picks them, and the sentence says so."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Watch the cost on the right fall when the datacenter switches off for its hundred hours."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "What a datacenter pays",
+   "at": "site/lib/demos.ts:12",
+   "new": "What a datacenter pays for power, in ten seconds",
+   "why": "The film has the page's own title, so the tab should too."
+  },
+  {
+   "where": "under the film",
+   "kind": "caption",
+   "today": "Recorded from the page on {date}; its figures are that day's.",
+   "at": "site/app/demos/DemoVideo.tsx:17",
+   "new": "A film of the page on {30 November 2026}, with that day's figures",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+  },
+  {
+   "where": "read aloud in place of the film",
+   "kind": "label",
+   "today": "{title}: a ten-second recording of the page, no sound",
+   "at": "site/app/demos/Film.tsx:14",
+   "new": "{title}: a ten-second film, without sound",
+   "why": "Kept, a word shorter."
+  },
+  {
+   "where": "under the film, once the tool is open to visitors",
+   "kind": "button",
+   "today": "Open the tool",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "Work it out for your own datacenter",
+   "why": "Says what one can do there. Today a visitor is given no way on."
+  },
+  {
+   "where": "under the film",
+   "kind": "link",
+   "today": "All three demos",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "The other two films",
+   "why": "'Demos' of what, a stranger asked."
+  }
+ ],
+ "terms": [
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, right under the film",
+   "today": "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
+   "at": "site/lib/demos.ts:12",
+   "new": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours. Avoiding all 100 would give USD 30.10 per megawatt-hour. The \"foreseen\" figure switches off for 125 hours.",
+   "why": "The numbers review of 25 December 2026 (row C1003-71) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+  },
+  {
+   "when": "the film does not start by itself, as on a phone that saves data",
+   "today": "",
+   "at": "",
+   "new": "Tap the picture to start the film.",
+   "why": "Today the browser's own buttons appear and nothing is said."
+  },
+  {
+   "when": "the film has not been made",
+   "today": "Not recorded yet.",
+   "at": "site/app/demos/DemoVideo.tsx:9",
+   "new": "This film is not ready yet.",
+   "why": "Kept, in a sentence."
+  }
+ ],
+ "uses": [
+  {
+   "word": "load",
+   "means_here": "the datacenter, as a user of power",
+   "at": "site/lib/demos.ts:12",
+   "quote": "Describe a load and what it pays changes"
+  },
+  {
+   "word": "turns off",
+   "means_here": "stops using the grid's power for some hours of the year",
+   "at": "site/lib/demos.ts:12",
+   "quote": "when it turns off, then its size"
+  },
+  {
+   "word": "hubs",
+   "means_here": "trading areas, each with its own price",
+   "at": "site/lib/demos.ts:12",
+   "quote": "then the hubs of two grids side by side"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Open to everyone today, and strangers found no price in it at all: 'I can't trust or doubt an answer I never see.' The answer now stands above the film, and it is one a person would repeat."
+ },
+ "doubts": [
+  "Row C1003-71 of the numbers review (25 December 2026): the film says 'Turns off in the 100 most expensive hours of each year'; the rule caught 38 of them. The line under the film is needed until it is recorded again, and the tool's own sentence (site/lib/datacenter.ts:280) says the same wrong thing.",
+  "Row C1003-74: the film's figures per GPU-hour rest on an older power per chip (1.3 kW; the tool uses 1.275 since 4 December). No word here uses them.",
+  "The film ends on a table of two grids that nothing explains; the next recording could end on the cost."
+ ]
+}

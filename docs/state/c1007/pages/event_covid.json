@@ -1,0 +1,246 @@
+{
+ "page": "/events/covid-2020",
+ "name": "Event: COVID-19, 2020",
+ "code": [
+  "site/app/events/covid-2020/page.tsx",
+  "site/components/EventStudy.tsx",
+  "site/app/events/WholeCountry.tsx"
+ ],
+ "data": [
+  "docs/reviews/events-faults-2026-11-16.md",
+  "site/data/regions/events/covid_2020.json"
+ ],
+ "question": "How much less electricity did the country use in the first spring of COVID-19?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "COVID-19: demand in the seven ISO grids, spring 2020",
+  "at": "site/app/events/covid-2020/page.tsx:86",
+  "new": "US electricity use in the first spring of COVID-19"
+ },
+ "line": {
+  "today": "This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018.",
+  "at": "site/app/events/covid-2020/page.tsx:91",
+  "new": "In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
+  "template": "In the week of {week} the Lower 48 used {percent} percent less electricity than a year earlier, the deepest weekly drop after California's stay-at-home order. Part of it may be the weather.",
+  "figures": [
+   {
+    "text": "10.6",
+    "file": "docs/reviews/events-faults-2026-11-16.md",
+    "expr": "abs(float(re.search('week of 2020-03-22: (-[0-9.]+) %, ([0-9-]{10})', d).group(1)))",
+    "raw": 10.62,
+    "date": "17 May 2020",
+    "date_expr": "re.search('week of 2020-03-22: (-[0-9.]+) %, ([0-9-]{10})', d).group(2)",
+    "how": "Electricity used in the week from Sunday 17 May 2020, against the same week of 2019 (EIA's hourly demand). The order was of 19 March 2020; weeks are counted from 22 March, the first whole one after it."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Find your part of the country in the first chart, then its own chart below it: some fell far more than others."
+ },
+ "controls": [
+  {
+   "where": "over the first chart",
+   "kind": "heading",
+   "today": "Weekly demand against the same weeks of earlier years, all grids",
+   "at": "site/app/events/covid-2020/page.tsx:107",
+   "new": "Electricity used each week, compared with earlier years",
+   "why": "Electricity used over a week, not a rate; and no 'grids'."
+  },
+  {
+   "where": "over the charts of each place",
+   "kind": "heading",
+   "today": "Each grid: daily demand served, 2020 and the same weekday of 2019 and 2018",
+   "at": "site/app/events/covid-2020/page.tsx:116",
+   "new": "Each place: electricity used each day, beside the same weekday of earlier years",
+   "why": "'Place' covers Texas, New England and the Lower 48."
+  },
+  {
+   "where": "the lines of the charts and the small headings: four of the eight places",
+   "kind": "legend",
+   "today": "CAISO; ERCOT; SPP; Lower 48",
+   "at": "site/app/events/covid-2020/page.tsx:32",
+   "new": "California (CAISO); Texas (ERCOT); Central plains (SPP); The Lower 48",
+   "why": "The settled names: the place, then the initials."
+  },
+  {
+   "where": "the lines of the charts and the small headings: two more",
+   "kind": "legend",
+   "today": "MISO; PJM",
+   "at": "site/app/events/covid-2020/page.tsx:35",
+   "new": "Midwest to Louisiana (MISO); Mid-Atlantic to Illinois (PJM)",
+   "why": "The settled names."
+  },
+  {
+   "where": "the lines of the charts and the small headings: the last two",
+   "kind": "legend",
+   "today": "NYISO; ISO-NE",
+   "at": "site/app/events/covid-2020/page.tsx:36",
+   "new": "New York (NYISO); New England (ISO-NE)",
+   "why": "The settled names."
+  },
+  {
+   "where": "the lines of each place's chart",
+   "kind": "legend",
+   "today": "2020; 2019, same weekday; 2018, same weekday",
+   "at": "site/app/events/covid-2020/page.tsx:134",
+   "new": "{2020}; {2019}, same weekday; {2018}, same weekday",
+   "why": "Kept."
+  },
+  {
+   "where": "over the last chart",
+   "kind": "heading",
+   "today": "Price context: ERCOT hub average",
+   "at": "site/app/events/covid-2020/page.tsx:158",
+   "new": "The wholesale price of power in Texas over the same weeks",
+   "why": "'Context' and 'hub average' say nothing."
+  },
+  {
+   "where": "the lines of the last chart",
+   "kind": "legend",
+   "today": "Real-time, 2020; Day-ahead, 2020; Real-time, 2019, same weekday",
+   "at": "site/app/events/covid-2020/page.tsx:161",
+   "new": "Real-time price, {2020}; Day-ahead price, {2020}; Real-time price, {2019}, same weekday",
+   "why": "The settled names of the two prices."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Lower 48",
+   "means": "the United States without Alaska and Hawaii"
+  },
+  {
+   "term": "earlier years",
+   "means": "the same days of the two years before, averaged"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "region",
+   "means": "one of the thirteen areas EIA splits the Lower 48 into"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "SPP",
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "NYISO",
+   "means": "New York Independent System Operator, the grid operator for New York State"
+  },
+  {
+   "term": "ISO-NE",
+   "means": "ISO New England, the grid operator for the six New England states"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, under the opening line",
+   "today": "On 2020-03-19 California's Governor \"issued a stay at home order to protect the health and well-being of all Californians\" (Office of the Governor of California; Executive Order N-33-20).",
+   "at": "site/app/events/covid-2020/page.tsx:89",
+   "new": "California's governor ordered people to stay at home on {19 March 2020}. The charts run from {1 March} to {31 May 2020}, so that the weeks before can be seen too.",
+   "why": "Says why the charts begin where they do."
+  },
+  {
+   "when": "always, after that",
+   "today": "The baseline of the seven ISO grids is the mean of the same weekday of 2019 and of 2018 (EIA's six-month file for January to June 2018); the Lower 48 is not in that file and is set against 2019 alone. Those years' weather is in every weekly comparison: the weekly figures do not control for temperature, and the estimates at the foot of the page do so only at one or two airports a grid. Easter falls on different weeks.",
+   "at": "site/app/events/covid-2020/page.tsx:97",
+   "new": "The Lower 48 is compared with {2019} alone, because EIA's figures for it do not reach further back; every other place with {2019} and {2018}. The weekly figures leave the weather in, and Easter fell in different weeks.",
+   "why": "The two things that could mislead, in two sentences."
+  },
+  {
+   "when": "always, under the first chart",
+   "today": "Each point is a week, Sunday to Saturday, dated by its Sunday: the week's demand served over the baseline demand of the same seven weekdays (each day the mean of 2019 and 2018; the Lower 48, 2019 alone), minus one, in percent. A week with a missing day, in any year, has no point.",
+   "at": "site/app/events/covid-2020/page.tsx:110",
+   "new": "Each point is one week, Sunday to Saturday: how much more or less electricity was used than in the same week of earlier years, in percent. A week with a day missing has no point.",
+   "why": "The same rule, without the sum."
+  },
+  {
+   "when": "always, over the charts of each place",
+   "today": "Under each grid, its deepest weekly drop against the baseline. Where that week comes before the week of 2020-03-22, the first whole week after California's order, the line also gives the deepest week from then on: a drop before any order is not the pandemic's, and the warehouse holds no weather to say what it was.",
+   "at": "site/app/events/covid-2020/page.tsx:118",
+   "new": "Under each chart stands its deepest weekly drop. Where that came before the week of {22 March}, the deepest after it stands beside it, because a drop before the first order cannot be put down to the pandemic.",
+   "why": "Shorter, with the reason kept."
+  },
+  {
+   "when": "always, under each place's chart",
+   "today": "Deepest weekly drop against the baseline: {n}% in the week of {day}; from the week of 2020-03-22 on, {n}% in the week of {day}.",
+   "at": "site/app/events/covid-2020/page.tsx:144",
+   "new": "Deepest weekly drop: {n} percent, in the week of {day}. From the week of {22 March} on: {n} percent, in the week of {day}.",
+   "why": "Two whole statements."
+  },
+  {
+   "when": "a reader points at why California comes first",
+   "today": "California is drawn first: the page above dates its weeks from California's stay-at-home order (Executive Order N-33-20).",
+   "at": "site/app/events/covid-2020/page.tsx:178",
+   "new": "California comes first, because the weeks are counted from its stay-at-home order.",
+   "why": "Shorter."
+  }
+ ],
+ "uses": [
+  {
+   "word": "the baseline",
+   "means_here": "the same weekday of 2019 and 2018, averaged; for the Lower 48, 2019 alone",
+   "at": "site/app/events/covid-2020/page.tsx:97",
+   "quote": "The baseline of the seven ISO grids is the mean of the same weekday"
+  },
+  {
+   "word": "Each grid",
+   "means_here": "the seven grid operators' areas and also the whole Lower 48",
+   "at": "site/app/events/covid-2020/page.tsx:116",
+   "quote": "Each grid: daily demand served"
+  },
+  {
+   "word": "Price context",
+   "means_here": "the Texas price over the same weeks, with no claim that the two are linked",
+   "at": "site/app/events/covid-2020/page.tsx:158",
+   "quote": "Price context: ERCOT hub average"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Everyone remembers that spring, and nobody knows by how much power use fell. Today no sentence on the page gives the figure."
+ },
+ "doubts": [
+  "The labels and messages this page shares with the other event pages are in event_uri.",
+  "The opening figure is not proof of what the pandemic did: the weather is still in it, and the line says so.",
+  "The first charts follow seven grid operators and the Lower 48, the tables further down EIA's thirteen regions. A reader has to change maps halfway."
+ ]
+}

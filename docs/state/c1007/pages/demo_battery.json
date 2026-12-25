@@ -1,0 +1,159 @@
+{
+ "page": "/demos/battery",
+ "name": "Film: a battery",
+ "code": [
+  "site/app/demos/[id]/page.tsx",
+  "site/app/demos/DemoVideo.tsx",
+  "site/app/demos/Film.tsx",
+  "site/lib/demos.ts"
+ ],
+ "data": [
+  "docs/reviews/demos-2026-11-29.md",
+  "site/data/demos/recorded.json",
+  "site/data/demos/battery.mp4"
+ ],
+ "question": "What could a grid battery earn, and is it worth building?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "What a battery earns",
+  "at": "site/lib/demos.ts:10",
+  "new": "What a battery could earn, in ten seconds"
+ },
+ "line": {
+  "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
+  "at": "site/lib/demos.ts:10",
+  "new": "Knowing every price in advance, a four-hour Texas battery would have earned 38.9 percent more than a two-hour one in the twelve months to October 2026; at that rate both lose money over twenty years.",
+  "template": "Knowing every price in advance, a four-hour Texas battery would have earned {share} percent more than a two-hour one in the twelve months to {month}; at that rate both lose money over twenty years.",
+  "figures": [
+   {
+    "text": "38.9",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "100 * float(re.search(r'4 hours, perfect foresight: USD ([\\d.]+)', d).group(1).replace(',', '')) / float(re.search(r'2 hours, perfect foresight: USD ([\\d.]+)', d).group(1).replace(',', '')) - 100",
+    "raw": 38.8601,
+    "date": "October 2026",
+    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
+    "how": "The first two results the film shows, from its own record: USD 80.40 a kilowatt for four hours and 57.90 for two, the same 100 MW, the twelve months to October 2026. That both lose money over twenty years, at the page's own costs, is row C1003-73 of the numbers review of 25 December 2026: USD 58.4 and 24.6 million after tax."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Watch the bars when the battery's hours go from four to two: every year earns less."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "What a battery earns",
+   "at": "site/lib/demos.ts:10",
+   "new": "What a battery could earn, in ten seconds",
+   "why": "The film has the page's own title, so the tab should too."
+  },
+  {
+   "where": "under the film",
+   "kind": "caption",
+   "today": "Recorded from the page on {date}; its figures are that day's.",
+   "at": "site/app/demos/DemoVideo.tsx:17",
+   "new": "A film of the page on {30 November 2026}, with that day's figures",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+  },
+  {
+   "where": "read aloud in place of the film",
+   "kind": "label",
+   "today": "{title}: a ten-second recording of the page, no sound",
+   "at": "site/app/demos/Film.tsx:14",
+   "new": "{title}: a ten-second film, without sound",
+   "why": "Kept, a word shorter."
+  },
+  {
+   "where": "under the film, once the tool is open to visitors",
+   "kind": "button",
+   "today": "Open the tool",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "Work it out for your own battery",
+   "why": "Says what one can do there. Today a visitor is given no way on."
+  },
+  {
+   "where": "under the film",
+   "kind": "link",
+   "today": "All three demos",
+   "at": "site/app/demos/[id]/page.tsx:27",
+   "new": "The other two films",
+   "why": "'Demos' of what, a stranger asked."
+  }
+ ],
+ "terms": [
+  {
+   "term": "battery hours",
+   "means": "how many hours a full battery lasts at full power"
+  },
+  {
+   "term": "perfect foresight",
+   "means": "as if every price had been known in advance"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price set the day before for each hour's power"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  }
+ ],
+ "messages": [
+  {
+   "when": "always, right under the film",
+   "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
+   "at": "site/lib/demos.ts:10",
+   "new": "A model, not a real battery: the first two results know every price in advance. A fifth of the cost is borrowed. Over 20 years at these revenues, all three cases lose money.",
+   "why": "The numbers review of 25 December 2026 (row C1003-73) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+  },
+  {
+   "when": "the film does not start by itself, as on a phone that saves data",
+   "today": "",
+   "at": "",
+   "new": "Tap the picture to start the film.",
+   "why": "Today the browser's own buttons appear and nothing is said."
+  },
+  {
+   "when": "the film has not been made",
+   "today": "Not recorded yet.",
+   "at": "site/app/demos/DemoVideo.tsx:9",
+   "new": "This film is not ready yet.",
+   "why": "Kept, in a sentence."
+  }
+ ],
+ "uses": [
+  {
+   "word": "earned",
+   "means_here": "what a model with every price known in advance would have made",
+   "at": "site/lib/demos.ts:10",
+   "quote": "What a battery earns"
+  },
+  {
+   "word": "scheduled",
+   "means_here": "when the battery is told to fill and when to empty",
+   "at": "site/lib/demos.ts:10",
+   "quote": "then how it is scheduled"
+  },
+  {
+   "word": "lasts",
+   "means_here": "hours on one full charge, not years of service",
+   "at": "site/lib/demos.ts:10",
+   "quote": "how long the battery lasts"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "Open to everyone today, and strangers left it with 'I see nothing to change'. The finding of the film now stands above it in one sentence, with the loss that the film does not show."
+ },
+ "doubts": [
+  "Row C1003-73 of the numbers review (25 December 2026): the film itself still says 'Earned USD 80.40 per kW' and 'covered its debt 2.58 times', older words than the tool's. The line under it is not to be left out until the film is recorded again.",
+  "The link to the tool must open for visitors on 4 January; today ToolLink shows a visitor nothing.",
+  "On a phone the film is a crop of the desk page, cut at both sides (a stranger's read of 22 December)."
+ ]
+}

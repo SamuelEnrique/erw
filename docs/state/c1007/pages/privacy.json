@@ -1,0 +1,134 @@
+{
+ "page": "/privacy",
+ "name": "Privacy",
+ "code": [
+  "site/app/privacy/page.tsx"
+ ],
+ "data": [
+  "none"
+ ],
+ "question": "What do you record about me?",
+ "menu": {
+  "today": "Privacy",
+  "new": "Privacy"
+ },
+ "title": {
+  "today": "Privacy",
+  "at": "site/app/privacy/page.tsx:25",
+  "new": "Privacy, and what we record"
+ },
+ "line": {
+  "today": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
+  "at": "site/app/privacy/page.tsx:27",
+  "new": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
+  "template": "This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone.",
+  "figures": [],
+  "no_file": "A promise, kept word for word: tests hold the code to it."
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Read Usage counts: it lists the five things recorded when you open a page, and there are no others."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "Privacy",
+   "at": "site/app/privacy/page.tsx:8",
+   "new": "Privacy, and what we record",
+   "why": "Says what the page answers."
+  },
+  {
+   "where": "the first section",
+   "kind": "heading",
+   "today": "Usage counts",
+   "at": "site/app/privacy/page.tsx:32",
+   "new": "Usage counts",
+   "why": "Kept: other sentences of the page point to it by name."
+  },
+  {
+   "where": "the second section",
+   "kind": "heading",
+   "today": "Cookies and browser storage",
+   "at": "site/app/privacy/page.tsx:66",
+   "new": "Cookies and browser storage",
+   "why": "Kept, for the same reason."
+  },
+  {
+   "where": "the third section",
+   "kind": "heading",
+   "today": "Limits on requests",
+   "at": "site/app/privacy/page.tsx:86",
+   "new": "Limits on requests",
+   "why": "Kept."
+  },
+  {
+   "where": "the fourth section",
+   "kind": "heading",
+   "today": "What else the site stores",
+   "at": "site/app/privacy/page.tsx:95",
+   "new": "What else the site stores",
+   "why": "Kept."
+  },
+  {
+   "where": "the last section",
+   "kind": "heading",
+   "today": "Other parties",
+   "at": "site/app/privacy/page.tsx:105",
+   "new": "The companies we rely on",
+   "why": "As on Terms."
+  },
+  {
+   "where": "under the first section",
+   "kind": "link",
+   "today": "the usage counts method note",
+   "at": "site/app/privacy/page.tsx:63",
+   "new": "how the daily code is made, step by step",
+   "why": "Says what is behind the link."
+  }
+ ],
+ "terms": [
+  {
+   "term": "cookie",
+   "means": "a small note a website leaves in your browser"
+  },
+  {
+   "term": "IP address",
+   "means": "the number by which your connection is known on the internet"
+  },
+  {
+   "term": "user agent",
+   "means": "the line in which a browser names itself and its version"
+  },
+  {
+   "term": "UTC",
+   "means": "the world's standard clock, five hours ahead of New York in winter"
+  }
+ ],
+ "messages": [],
+ "uses": [
+  {
+   "word": "code",
+   "means_here": "a scrambled value that stands for one browser for one day; elsewhere on the site, a program",
+   "at": "site/app/privacy/page.tsx:32",
+   "quote": "a code that stands for one browser for that one day"
+  },
+  {
+   "word": "reviewer link",
+   "means_here": "an address given to one person before the opening; all have ended",
+   "at": "site/app/privacy/page.tsx:66",
+   "quote": "a visit made with a reviewer link"
+  }
+ ],
+ "gain": {
+  "score": 2,
+  "why": "The promises were already plain and are not touched. The title now says what the page answers."
+ },
+ "doubts": [
+  "One sentence is broken (site/app/privacy/page.tsx:73): 'It holds a code that stands for the link, not the link itself, cannot be read by a script in the page.' It lacks an 'and' before 'cannot'.",
+  "The page says when it last changed (22 December 2026). Any change of its words, the title included, must move that date.",
+  "Two of its paragraphs are about reviewer links, which have all ended. They are true and must stay while such cookies can exist; folded away they would no longer be the first thing a visitor reads about cookies.",
+  "A stranger would trip on 'keyed code', 'scrambled twice', 'cdnjs' and 'the ECharts library'. I left the text alone."
+ ]
+}

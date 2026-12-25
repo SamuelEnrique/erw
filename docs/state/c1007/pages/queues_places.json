@@ -1,0 +1,393 @@
+{
+ "page": "/queues/places",
+ "name": "Queues outside the seven grids",
+ "code": [
+  "site/app/queues/places/page.tsx",
+  "site/app/queues/places/Decisions.tsx",
+  "site/lib/queueowners.ts"
+ ],
+ "data": [
+  "site/data/queue_places.json"
+ ],
+ "question": "Where no big grid operator runs the system, which utilities have the longest lists of projects waiting?",
+ "menu": {
+  "today": "Queues outside the seven grids",
+  "new": "Waiting to connect, by utility"
+ },
+ "title": {
+  "today": "Queues outside the seven grids",
+  "at": "site/app/queues/places/page.tsx:56",
+  "new": "Power projects waiting to connect, utility by utility"
+ },
+ "line": {
+  "today": "The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, each under the name Lawrence Berkeley National Laboratory gives its owner; and every state with people outside the seven grids, with what its queues hold. Two owners side by side.",
+  "at": "site/app/queues/places/page.tsx:58",
+  "new": "The largest waiting list outside the big grid operators belonged to Bonneville Power, a federal agency in the Northwest, with 129,878 MW at the end of 2025: more than everything running in California.",
+  "template": "The largest waiting list outside the big grid operators belonged to {owner}, {what_it_is}, with {active_mw} MW at the end of {last_year}: {compared_with_a_place_people_know}.",
+  "figures": [
+   {
+    "text": "129,878",
+    "file": "site/data/queue_places.json",
+    "expr": "max((o['by_status'].get('active') or {}).get('mw') or 0 for o in d['owners'])",
+    "raw": 129877.5,
+    "date": "2025",
+    "date_expr": "re.search(r'through ([0-9]{4})', d['vintage']).group(1)",
+    "how": "The first row of the page's own table of 49 utilities and agencies, over twice the next, PacifiCorp's 49,019 MW. From Berkeley Lab's record, free to reuse with credit (CC BY 4.0). What runs in California: 110,658 MW of power plants and batteries (site/data/states/index.json, CA, capacity_mw). Row C1003-83 of the numbers review moves some of this page's figures, not the MW waiting."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick Florida Power & Light under Second utility and see its waiting list beside Bonneville's, year by year."
+ },
+ "controls": [
+  {
+   "where": "above the title",
+   "kind": "link",
+   "today": "Interconnection queues",
+   "at": "site/app/queues/places/page.tsx:57",
+   "new": "Power projects waiting to connect, the whole country",
+   "why": "Says what it leads to."
+  },
+  {
+   "where": "after the first sentences",
+   "kind": "word with a hover",
+   "today": "What is counted",
+   "at": "site/app/queues/places/page.tsx:58",
+   "new": "What is counted",
+   "why": "Kept."
+  },
+  {
+   "where": "on that word",
+   "kind": "hover",
+   "today": "Each queue owner under LBNL's own name; MW is LBNL's capacity of the entry; nothing matched by name.",
+   "at": "site/app/queues/places/page.tsx:58",
+   "new": "Berkeley Lab's list of projects, added up by utility and by state.",
+   "why": "The words of today come from the data file."
+  },
+  {
+   "where": "under the first sentences",
+   "kind": "note",
+   "today": "License: public (LBNL). {vintage}; file built {day}.",
+   "at": "site/app/queues/places/page.tsx:59",
+   "new": "From Berkeley Lab's record through {year}, free to use with credit",
+   "why": "Plainer."
+  },
+  {
+   "where": "above the first table",
+   "kind": "menu",
+   "today": "Queue A",
+   "at": "site/app/queues/places/page.tsx:62",
+   "new": "First utility",
+   "why": "A and B are a form's words."
+  },
+  {
+   "where": "above the first table",
+   "kind": "menu",
+   "today": "Queue B",
+   "at": "site/app/queues/places/page.tsx:63",
+   "new": "Second utility",
+   "why": "As above."
+  },
+  {
+   "where": "in both menus",
+   "kind": "options",
+   "today": "{owner}, {region}",
+   "at": "site/app/queues/places/page.tsx:45",
+   "new": "{Utility}, {West or Southeast}",
+   "why": "Kept, as in 'Florida Power & Light, Southeast'."
+  },
+  {
+   "where": "beside the menus, for a browser without scripts",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/queues/places/page.tsx:64",
+   "new": "Show",
+   "why": "Kept."
+  },
+  {
+   "where": "the first table",
+   "kind": "heading",
+   "today": "Two queues side by side",
+   "at": "site/app/queues/places/page.tsx:67",
+   "new": "Two waiting lists side by side",
+   "why": "Plainer."
+  },
+  {
+   "where": "the first table",
+   "kind": "row label",
+   "today": "Entries, every status",
+   "at": "site/app/queues/places/page.tsx:70",
+   "new": "Projects that ever asked",
+   "why": "An 'entry' is a project's request."
+  },
+  {
+   "where": "the first table",
+   "kind": "row labels",
+   "today": "Active, MW; Suspended, MW; Operational, MW; Withdrawn, MW; Status unknown, MW",
+   "at": "site/app/queues/places/page.tsx:31",
+   "new": "Waiting; On hold; Running; Dropped out; Not known (each in MW)",
+   "why": "The same words as on the page of the whole country."
+  },
+  {
+   "where": "the first table",
+   "kind": "row labels",
+   "today": "Active {type}, MW",
+   "at": "site/app/queues/places/page.tsx:73",
+   "new": "Waiting, {fuel or technology}, MW",
+   "why": "'Solar+Battery' becomes 'solar with batteries'."
+  },
+  {
+   "where": "the first table",
+   "kind": "row label",
+   "today": "Years entered",
+   "at": "site/app/queues/places/page.tsx:74",
+   "new": "First and last year one asked",
+   "why": "'Entered' what?"
+  },
+  {
+   "where": "the first table",
+   "kind": "row label",
+   "today": "States named",
+   "at": "site/app/queues/places/page.tsx:75",
+   "new": "States the projects are in",
+   "why": "Plainer."
+  },
+  {
+   "where": "the chart",
+   "kind": "chart title",
+   "today": "Active MW by the year each entry entered the queue",
+   "at": "site/app/queues/places/page.tsx:77",
+   "new": "MW still waiting, by the year each project asked",
+   "why": "As on the page of the whole country."
+  },
+  {
+   "where": "the second table",
+   "kind": "heading",
+   "today": "Every queue owner",
+   "at": "site/app/queues/places/page.tsx:82",
+   "new": "Every utility with a waiting list",
+   "why": "Plainer."
+  },
+  {
+   "where": "the second table",
+   "kind": "column heads",
+   "today": "Owner; Region; Active MW",
+   "at": "site/app/queues/places/page.tsx:83",
+   "new": "Utility; Region; Waiting, MW",
+   "why": "As the first table."
+  },
+  {
+   "where": "the second table",
+   "kind": "column heads",
+   "today": "Operational MW; Withdrawn MW; Entries",
+   "at": "site/app/queues/places/page.tsx:83",
+   "new": "Running, MW; Dropped out, MW; Projects that ever asked",
+   "why": "As the first table."
+  },
+  {
+   "where": "on a name in that table",
+   "kind": "hover",
+   "today": "{code} in the laboratory's file",
+   "at": "site/app/queues/places/page.tsx:85",
+   "new": "{code} in Berkeley Lab's own record",
+   "why": "Names the laboratory."
+  },
+  {
+   "where": "the third table",
+   "kind": "heading",
+   "today": "States with people outside the seven grids",
+   "at": "site/app/queues/places/page.tsx:90",
+   "new": "States with people outside the big grid operators' areas",
+   "why": "Plainer."
+  },
+  {
+   "where": "the third table",
+   "kind": "column heads",
+   "today": "State; People outside the seven grids; Entries",
+   "at": "site/app/queues/places/page.tsx:91",
+   "new": "State; People outside those areas, percent; Projects that ever asked",
+   "why": "As above."
+  },
+  {
+   "where": "the third table",
+   "kind": "column heads",
+   "today": "Active MW; Queue owners",
+   "at": "site/app/queues/places/page.tsx:91",
+   "new": "Waiting, MW; Utilities with a list there",
+   "why": "As above."
+  },
+  {
+   "where": "under the third table",
+   "kind": "note",
+   "today": "A share is of the state's people by county (eia_county_region and the Census Bureau's county estimates).",
+   "at": "site/app/queues/places/page.tsx:94",
+   "new": "The percent counts people county by county, from Census Bureau estimates.",
+   "why": "Two table names go."
+  },
+  {
+   "where": "the source line at the foot",
+   "kind": "note",
+   "today": "LBNL's entries counted and summed by owner and state; nothing estimated.",
+   "at": "site/app/queues/places/page.tsx:99",
+   "new": "Berkeley Lab's projects, added up by utility and state; nothing estimated.",
+   "why": "Plainer."
+  }
+ ],
+ "terms": [
+  {
+   "term": "interconnection queue",
+   "means": "projects waiting for permission to connect to the grid"
+  },
+  {
+   "term": "utility",
+   "means": "the company or agency that delivers power to an area's homes and businesses"
+  },
+  {
+   "term": "the big grid operators",
+   "means": "those of California, Texas, the Plains, the Midwest, the Mid-Atlantic, New York, New England"
+  },
+  {
+   "term": "Bonneville Power Administration",
+   "means": "a federal agency that sells the power of dams in the Northwest"
+  },
+  {
+   "term": "West and Southeast",
+   "means": "here, the parts of both where no big grid operator runs the system"
+  },
+  {
+   "term": "power project",
+   "means": "a power plant or battery that a company wants to build"
+  },
+  {
+   "term": "dropped out (withdrawn)",
+   "means": "taken off the list by its developer, or struck off by the utility"
+  },
+  {
+   "term": "on hold (suspended)",
+   "means": "paused by its developer, and still on the list"
+  },
+  {
+   "term": "running (operational)",
+   "means": "built and at work, by the utility's own list"
+  },
+  {
+   "term": "developer",
+   "means": "a company that finds sites, builds on them, and often sells them on"
+  },
+  {
+   "term": "Berkeley Lab",
+   "means": "Lawrence Berkeley National Laboratory, a federal research laboratory in California"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts of power, the average use of about eight hundred US homes"
+  },
+  {
+   "term": "grid operator",
+   "means": "the body that runs a region's power system and its market"
+  }
+ ],
+ "messages": [
+  {
+   "when": "a utility has no project of that kind or standing",
+   "today": "not held",
+   "at": "site/app/queues/places/page.tsx:35",
+   "new": "none",
+   "why": "The utility's list is there and has no such project, so it is a true zero. Hover: 'No project of this kind on its list.'"
+  },
+  {
+   "when": "the hover on such a cell",
+   "today": "No active entry of this type.",
+   "at": "site/app/queues/places/page.tsx:73",
+   "new": "No project of this kind is waiting here."
+  },
+  {
+   "when": "a state that none of these utilities has a project in",
+   "today": "no public queue in the compilation",
+   "at": "site/app/queues/places/page.tsx:92",
+   "new": "no public list",
+   "why": "Hover: 'Berkeley Lab's record has no project here from these utilities.'"
+  },
+  {
+   "when": "the sentence under the third table, when every state has a project",
+   "today": "Every state with people outside the seven grids is named by at least one entry of LBNL's West or Southeast.",
+   "at": "site/app/queues/places/page.tsx:94",
+   "new": "Every state in this table has at least one project on some utility's list."
+  }
+ ],
+ "uses": [
+  {
+   "word": "queue",
+   "means_here": "one utility's list of projects waiting to connect",
+   "at": "site/app/queues/places/page.tsx:67",
+   "quote": "Two queues side by side"
+  },
+  {
+   "word": "owner",
+   "means_here": "the utility or agency that keeps the list, not the owner of a project",
+   "at": "site/app/queues/places/page.tsx:82",
+   "quote": "Every queue owner"
+  },
+  {
+   "word": "entry",
+   "means_here": "one project's request; the page of the whole country says 'request', the map 'position'",
+   "at": "site/app/queues/places/page.tsx:70",
+   "quote": "Entries, every status"
+  },
+  {
+   "word": "active",
+   "means_here": "still waiting, not at work",
+   "at": "site/app/queues/places/page.tsx:31",
+   "quote": "Active"
+  },
+  {
+   "word": "operational",
+   "means_here": "running",
+   "at": "site/app/queues/places/page.tsx:31",
+   "quote": "Operational"
+  },
+  {
+   "word": "grid",
+   "means_here": "the area of one of seven grid operators",
+   "at": "site/app/queues/places/page.tsx:56",
+   "quote": "the seven grids"
+  },
+  {
+   "word": "region",
+   "means_here": "West or Southeast, as Berkeley Lab splits the rest of the country",
+   "at": "site/app/queues/places/page.tsx:83",
+   "quote": "Region"
+  },
+  {
+   "word": "not held",
+   "means_here": "the utility has no such project",
+   "at": "site/app/queues/places/page.tsx:35",
+   "quote": "not held"
+  },
+  {
+   "word": "status",
+   "means_here": "what became of a project",
+   "at": "site/app/queues/places/page.tsx:70",
+   "quote": "every status"
+  },
+  {
+   "word": "share",
+   "means_here": "percent of a state's people",
+   "at": "site/app/queues/places/page.tsx:94",
+   "quote": "A share is of the state"
+  }
+ ],
+ "gain": {
+  "score": 4,
+  "why": "'Outside the seven grids' means nothing to anyone who has not learned there are seven. The new title says utility by utility, and the line has a size a person can picture."
+ },
+ "doubts": [
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, how many get built and how long it takes. /queues/places: the same record for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in projects or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
+  "What the Tennessee Valley Authority has running is wrong until the table is built again (row C1003-83: 31,683 MW, should be 18,850). No sentence here uses it.",
+  "Nine of the names in the menus still carry codes: the Western Area Power Administration's five parts (DSW, IS, MPP, RM, SN) and the Salt River Project's four. The laboratory's file does not spell them out.",
+  "Its record counts Bonneville's list by the year a project asked; the chart draws only what is still waiting, so old years look small because their projects were built or dropped, not because few asked.",
+  "The button Show serves only a browser without scripts: the menus act by themselves."
+ ]
+}

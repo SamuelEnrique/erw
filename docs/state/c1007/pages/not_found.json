@@ -1,0 +1,92 @@
+{
+ "page": "any address the site does not hold",
+ "name": "The not-found page",
+ "code": [
+  "site/app/not-found.tsx"
+ ],
+ "data": [
+  "none"
+ ],
+ "question": "Where did the page go, and where do I go now?",
+ "menu": {
+  "today": "",
+  "new": ""
+ },
+ "title": {
+  "today": "No page at this address",
+  "at": "site/app/not-found.tsx:15",
+  "new": "There is no page at this address"
+ },
+ "line": {
+  "today": "The address may be mistyped, or the page may have moved.",
+  "at": "site/app/not-found.tsx:16",
+  "new": "The address may be mistyped, or the page may have moved. Every page of the site is in the menu above.",
+  "template": "The address may be mistyped, or the page may have moved. Every page of the site is in the menu above.",
+  "figures": [],
+  "no_file": "The page stands for any wrong address; no figure belongs to it."
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Go to the home page, or ask for the figure you came for in your own words."
+ },
+ "controls": [
+  {
+   "where": "the browser's tab",
+   "kind": "browser tab",
+   "today": "Not found",
+   "at": "site/app/not-found.tsx:9",
+   "new": "No page at this address",
+   "why": "Says what was not found."
+  },
+  {
+   "where": "over the links",
+   "kind": "heading",
+   "today": "From here",
+   "at": "site/app/not-found.tsx:17",
+   "new": "Where to go from here",
+   "why": "Finishes the sentence."
+  },
+  {
+   "where": "the first link",
+   "kind": "link",
+   "today": "Home",
+   "at": "site/app/not-found.tsx:19",
+   "new": "The home page",
+   "why": "As on the page for a shut address."
+  },
+  {
+   "where": "the second link, to be added",
+   "kind": "link",
+   "today": "",
+   "at": "",
+   "new": "Ask for a figure on US electricity",
+   "why": "Whoever followed a dead link wanted one figure; Ask is the shortest way to it. The words are that page's own title."
+  },
+  {
+   "where": "the last link",
+   "kind": "link",
+   "today": "Data and methods",
+   "at": "site/app/not-found.tsx:20",
+   "new": "Data and methods: every source and table",
+   "why": "Says what is there."
+  }
+ ],
+ "terms": [],
+ "messages": [],
+ "uses": [
+  {
+   "word": "address",
+   "means_here": "the web address, not a postal one",
+   "at": "site/app/not-found.tsx:15",
+   "quote": "No page at this address"
+  }
+ ],
+ "gain": {
+  "score": 2,
+  "why": "Rarely seen. It already said the right thing; now it also offers a way to what the visitor came for."
+ },
+ "doubts": [
+  "The link to Ask is new and needs one line of code; without it the first instruction must end at 'Go to the home page.'"
+ ]
+}

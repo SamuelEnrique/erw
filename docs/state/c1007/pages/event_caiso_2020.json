@@ -111,7 +111,7 @@
    "when": "always, after that",
    "today": "Demand here is demand served: during the rotating outages, customers whose power was cut used nothing. CAISO's prices for 2020 are not in the warehouse, so this page has no price chart. Days are Pacific time.",
    "at": "site/app/events/caiso-heat-2020/page.tsx:49",
-   "new": "Homes and businesses without power used none, so people would have used more than these charts show. California's prices for {2020} are not in ERW, so there is no price chart. Days run midnight to midnight, Pacific time.",
+   "new": "Homes and businesses without power used none, so people would have used more than these charts show. We have no California prices for {2020}, so there is no price chart. Days run midnight to midnight, Pacific time.",
    "why": "The one thing a reader can get wrong here, and why there is no price."
   },
   {
