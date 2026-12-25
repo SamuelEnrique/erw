@@ -1,0 +1,86 @@
+file,address,helper,name
+home,/,A,Home
+shared,every page,A,"The header, the menu, the footer and the pieces every page shares"
+about,/about,A,About
+terms,/terms,A,Terms
+privacy,/privacy,A,Privacy
+data,/data,A,Data and methods
+data_faults,/data/faults,A,Known data faults
+tour,/tour,A,The tour
+tour_stop,/tour/1 and on,A,One stop of the tour
+in_review,any page that is still shut,A,The in-review page
+not_found,any address the site does not hold,A,The not-found page
+demos,/demos,A,Demos
+demo_battery,/demos/battery,A,Film: a battery
+demo_network,/demos/network,A,Film: the grid network
+demo_datacenter,/demos/datacenter,A,Film: a datacenter
+grid_us48,/grid,B,The grid: the Lower 48
+grid_one,/grid?grid=ercot,B,The grid: one grid (Texas)
+grid_network,/grid?view=network,B,The grid: the network
+grid_mix,/grid?view=mix,B,The grid: the mix
+grid_clean,/grid?view=clean,B,The grid: how clean
+grid_exchange,/grid?view=exchange,B,The grid: exchange
+caiso_alerts,/grid/caiso/alerts,B,California's Flex Alerts
+conditions,/conditions,B,Grid conditions
+congestion,/congestion,B,Congestion
+demand,/demand,B,Demand growth
+demand_weather,/demand?view=weather,B,Demand growth: weather taken out
+demand_consumption,/demand?view=consumption,B,Demand growth: consumption
+demand_country,/demand?view=country,B,Demand growth: the whole country
+explore_demand_growth,/explore/demand-growth,B,Explorer: demand growth
+board,/board,C,Price board
+prices,/prices,C,Prices
+prices_ercot,/prices?tab=ercot,C,Prices: ERCOT
+explore_peak_premium,/explore/ercot-peak-premium,C,Explorer: ERCOT peak premium
+prices_hub,/prices/ercot%3AHB_HUBAVG,C,One hub's prices
+prices_compare,/prices/compare,C,Where power is cheap
+supply,/supply,C,Supply and trade
+curtailment,/curtailment,C,Curtailment
+curtailment_where_when,/curtailment/where-when,C,Where and when power is spare
+forecast,/forecast,C,ERW forecast
+battery,/cost-of-power/battery,D,What a battery earns
+battery_awards,/cost-of-power/battery/awards,D,What Texas's batteries were awarded
+battery_customer,/battery/customer,D,What a battery saves a customer
+seller,/cost-of-power/seller,D,What a generator earns
+cost_of_power,/cost-of-power,D,What a datacenter pays
+cost_of_power_grids,/cost-of-power?view=grids,D,What a datacenter pays: grid by grid
+severance,/severance,D,Severance tax
+severance_lease,/severance?tab=lease,D,Severance tax for a lease
+impact,/impact,D,Local impact
+datacenters,/datacenters,D,Datacenter tracker: by grid
+storage,/storage,E,Storage: the fleet
+storage_buildout,/storage?tab=buildout,E,Storage: the build-out
+storage_owners,/storage?tab=owners,E,Storage: the owners
+storage_places,/storage/places,E,Batteries in every authority and state
+map,/map,E,The project map
+map_resources,/map?tab=resources,E,The project map: resources
+map_queues,/map?tab=queues,E,The project map: queues
+queues,/queues,E,The interconnection queue
+queues_places,/queues/places,E,Queues outside the seven grids
+explore_interconnection,/explore/interconnection,E,Explorer: the interconnection queue
+companies,/companies,E,Companies
+company,/companies/eia-6452,E,One company
+states,/states,E,Every state
+industry,/industry,main,Energy use by industry
+research,/research,F,Research
+research_card,/research/card/gas_sets_price,F,One research card
+research_week,/research/2026-W45,F,One week's chart
+ask,/ask,F,Ask
+ask_ercot,/ask/ercot,F,Ask ERCOT
+policy,/policy,F,Policy
+events,/events,F,Events
+event_uri,/events/uri-2021,F,"Event: Winter Storm Uri, 2021"
+event_elliott,/events/elliott-2022,F,"Event: Winter Storm Elliott, 2022"
+event_covid,/events/covid-2020,F,"Event: COVID-19, 2020"
+event_caiso_2020,/events/caiso-heat-2020,F,"Event: California heat, 2020"
+event_caiso_2022,/events/caiso-heat-2022,F,"Event: California heat, 2022"
+event_ercot_2023,/events/ercot-heat-2023,F,"Event: Texas heat, 2023"
+event_cold_2025,/events/cold-2025,F,"Event: cold, 2025"
+event_heat_2025,/events/east-heat-2025,F,"Event: heat, 2025"
+event_cold_2026,/events/cold-2026,F,"Event: cold, 2026"
+ai_energy,/ai-energy,F,Energy per AI query
+learn_bill,/learn/bill,F,What is on a bill
+learn_problems,/learn/problems,F,Problem sets
+learn_set,/learn/problems/know-your-grid,F,One problem set
+play_battery,/play/battery,F,The home battery game
+play_ev,/play/ev,F,The EV game

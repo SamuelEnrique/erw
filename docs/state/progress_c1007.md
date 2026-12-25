@@ -1,0 +1,24 @@
+# Chain 1007 progress (personal-laptop, third window, sessions 48000 to 48999): the words of every page
+
+Times UTC. Model spend USD 0 (no model API called; the helpers and the readers are this window's own). Branch `wip/c1007-words`, worktree `erw-c1007`, a sparse checkout of `docs/` and `site/` without `site/public`. Nothing under `site/` is changed and nothing lands from here. For Samuel: `docs/reviews/review-2026-12-25-words.md`.
+
+## If this window stops here (kept current)
+
+- Everything done is on GitHub on `wip/c1007-words`. The new words of each page are `docs/state/c1007/pages/<file>.json`; `check.py` there says which pages are missing or faulty (`docs/state/c1007/pages.csv` is the list), and `brief_helpers.md` says how a page is written.
+- The order: (A) every page of `pages.csv` written by six helpers; (C) three fresh readers a page, each alone, seeing only the new words, answers in `docs/state/c1007/readers/`, a page mended and read again until none gets it wrong; (D) one meaning a word, in `terms.csv`; (E) the review page, built from the files. Go on with the first of these that is not finished.
+- Each step is sent with `send.py "<subject>" "<log line>"`: it runs main's `held_public` over `docs/` (`held.py`), commits and pushes this branch only.
+
+## Chosen without a person
+
+- The worktree reads the site as `origin/main` had it at `324251bda6` (25 December 2026): "words today" are that commit's.
+- Data files under `site/public` are not checked out, as asked. They are the pages' own data files, so they are read one at a time from git (`git show origin/main:site/public/...`); no warehouse table is read.
+- Pages that stay shut by the lists of 21 and 22 December (Thesis Builder, Deals, Equities, Contracts, Shoulder, Digest, Roundup, Email, method notes, Licenses, Data standard) get no new words. The four that wait on Samuel (Research, Datacenters, Ask, About) do, so that they are ready.
+- Many pages read the live set and have no data file here. Where a committed file holds the same figure it is named; where none does, the sentence has no figure and says so in its row.
+- This laptop runs on its battery and sleeps after three minutes idle when unplugged. Its power settings are the owner's and were left alone; a notice was sent.
+- `held_public` here sees 7 of the 167 tables it compares with (the rest are not on this laptop), so it is a weaker test than on the data machine. No figure of a grid that waits on a license is used at all.
+
+## Steps
+
+- 21:51 UTC 25 December: start. No branch, worktree, file or note named c1007 before it; no commit, branch or queue file names a session from 48000 to 48999.
+- 22:00 UTC 25 December: `held.py` runs main's own `held_public` over this worktree's `docs/` in three parts side by side (20 seconds, 87 in one piece): exit 0, nothing new.
+- 22:13 UTC 25 December: the brief for the six helpers, 57 settled words (terms.csv), the page list (pages.csv), the checker, and /industry finished as the example.

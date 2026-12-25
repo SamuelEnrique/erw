@@ -1,0 +1,250 @@
+{
+ "page": "/industry",
+ "name": "Energy use by industry",
+ "code": [
+  "site/app/industry/page.tsx",
+  "site/lib/industry.ts",
+  "site/lib/pages.ts"
+ ],
+ "data": [
+  "site/data/industry.json"
+ ],
+ "question": "Which American industries use the most energy, and what do they run on?",
+ "menu": {
+  "today": "Industry",
+  "new": "Industry"
+ },
+ "title": {
+  "today": "Energy use by industry",
+  "at": "site/app/industry/page.tsx:137",
+  "new": "Energy use by US industry"
+ },
+ "line": {
+  "today": "How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects: the industrial sector month by month, the manufacturing industries of the 2022 survey, every state year by year, and EIA's outlook to 2050. Two of each side by side. The industrial sector and the survey count different things.",
+  "at": "site/app/industry/page.tsx:138",
+  "new": "Making chemicals took 25.3 percent of the energy US factories used as fuel in 2022, more than any other industry.",
+  "template": "Making {industry} took {share} percent of the energy US factories used as fuel in {survey_year}, more than any other industry.",
+  "figures": [
+   {
+    "text": "25.3",
+    "file": "site/data/industry.json",
+    "expr": "100 * d['industries']['industries']['325']['by_region']['us']['total'] / sum(d['industries']['industries'][n]['by_region']['us']['total'] for n in d['industries']['ranked_3_digit'])",
+    "raw": 25.26,
+    "date": "2022",
+    "date_expr": "d['industries']['survey_year']",
+    "how": "The Share column of the page's own table, worked out as the page works it out (shareOfSum in site/lib/industry.ts). 2022 is the newest survey."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Set Industry A to one you know and see which fuels it runs on."
+ },
+ "controls": [
+  {
+   "where": "above the monthly chart",
+   "kind": "menu",
+   "today": "Months drawn",
+   "at": "site/app/industry/page.tsx:153",
+   "new": "Start the chart in",
+   "why": "The choice is a first year, not a set of months. Its options read 1973, 1990 and so on, without 'From'."
+  },
+  {
+   "where": "every form",
+   "kind": "button",
+   "today": "Show",
+   "at": "site/app/industry/page.tsx:73",
+   "new": "Show",
+   "why": "Kept. The menus act by themselves; the button is for a browser with no script."
+  },
+  {
+   "where": "above the ranking",
+   "kind": "menu",
+   "today": "Census region",
+   "at": "site/app/industry/page.tsx:177",
+   "new": "Part of the country",
+   "why": "The options (Northeast, Midwest, South, West) say the rest."
+  },
+  {
+   "where": "the comparison of industries",
+   "kind": "menu",
+   "today": "Industry A",
+   "at": "site/app/industry/page.tsx:194",
+   "new": "Industry A",
+   "why": "Kept: the table's columns carry the same letters."
+  },
+  {
+   "where": "the comparison of industries",
+   "kind": "menu",
+   "today": "Industry B",
+   "at": "site/app/industry/page.tsx:195",
+   "new": "Industry B",
+   "why": "Kept."
+  },
+  {
+   "where": "above the states",
+   "kind": "menu",
+   "today": "Year",
+   "at": "site/app/industry/page.tsx:217",
+   "new": "Year",
+   "why": "Kept."
+  },
+  {
+   "where": "above the states",
+   "kind": "menu",
+   "today": "Source",
+   "at": "site/app/industry/page.tsx:218",
+   "new": "Fuel or power",
+   "why": "'Source' is also this site's word for where a figure comes from."
+  },
+  {
+   "where": "the comparison of states",
+   "kind": "menu",
+   "today": "State A",
+   "at": "site/app/industry/page.tsx:236",
+   "new": "State A",
+   "why": "Kept."
+  },
+  {
+   "where": "the comparison of states",
+   "kind": "menu",
+   "today": "State B",
+   "at": "site/app/industry/page.tsx:237",
+   "new": "State B",
+   "why": "Kept."
+  },
+  {
+   "where": "above EIA's outlook",
+   "kind": "menu",
+   "today": "Industry",
+   "at": "site/app/industry/page.tsx:261",
+   "new": "Industry",
+   "why": "Kept."
+  },
+  {
+   "where": "above EIA's outlook",
+   "kind": "menu",
+   "today": "Series",
+   "at": "site/app/industry/page.tsx:262",
+   "new": "What to project",
+   "why": "'Series' is a table's word."
+  },
+  {
+   "where": "above EIA's outlook",
+   "kind": "menu",
+   "today": "Case A",
+   "at": "site/app/industry/page.tsx:263",
+   "new": "Scenario A",
+   "why": "EIA says case; a reader says scenario. The options keep EIA's own names."
+  },
+  {
+   "where": "above EIA's outlook",
+   "kind": "menu",
+   "today": "Case B",
+   "at": "site/app/industry/page.tsx:264",
+   "new": "Scenario B",
+   "why": "As Scenario A."
+  },
+  {
+   "where": "under the title",
+   "kind": "hint",
+   "today": "The industrial sector and the survey count different things",
+   "at": "site/app/industry/page.tsx:141",
+   "new": "Why the two totals differ",
+   "why": "Says what the reader gets by pointing at it."
+  },
+  {
+   "where": "above the ranking",
+   "kind": "hint",
+   "today": "How the ranking is formed",
+   "at": "site/app/industry/page.tsx:178",
+   "new": "How these are ranked",
+   "why": "Plainer."
+  },
+  {
+   "where": "after each chart's title",
+   "kind": "hint",
+   "today": "(source)",
+   "at": "site/app/industry/page.tsx:155",
+   "new": "Source",
+   "why": "A label, not an aside."
+  }
+ ],
+ "terms": [
+  {
+   "term": "trillion Btu (TBtu)",
+   "means": "a very large unit of energy, used to add different fuels together"
+  },
+  {
+   "term": "industrial sector",
+   "means": "factories, farms, mines and building sites, counted together"
+  },
+  {
+   "term": "manufacturing",
+   "means": "factories alone"
+  },
+  {
+   "term": "net electricity",
+   "means": "the electricity a plant took in, less any it sold"
+  },
+  {
+   "term": "electrical system losses",
+   "means": "energy lost making electricity and carrying it to the customer"
+  },
+  {
+   "term": "HGL",
+   "means": "propane, ethane and similar liquids taken from gas and oil"
+  },
+  {
+   "term": "coke and breeze",
+   "means": "baked coal, burned mostly to make steel"
+  },
+  {
+   "term": "scenario",
+   "means": "one of the futures EIA works out, each with its own assumptions"
+  }
+ ],
+ "messages": [
+  {
+   "when": "EIA printed no figure for a cell of its survey",
+   "today": "not held",
+   "at": "site/app/industry/page.tsx:52",
+   "new": "not published",
+   "why": "We have the table; EIA left the cell blank. The hover keeps EIA's own reasons."
+  }
+ ],
+ "uses": [
+  {
+   "word": "Source",
+   "means_here": "the fuel or the electricity used (a menu), and, in the hover after each chart's title, where the figure comes from",
+   "at": "site/app/industry/page.tsx:218",
+   "quote": "label=\"Source\""
+  },
+  {
+   "word": "not held",
+   "means_here": "EIA printed no figure in its survey",
+   "at": "site/app/industry/page.tsx:52",
+   "quote": "not held"
+  },
+  {
+   "word": "region",
+   "means_here": "one of the four Census regions of the 2022 survey",
+   "at": "site/app/industry/page.tsx:177",
+   "quote": "label=\"Census region\""
+  },
+  {
+   "word": "industrial sector",
+   "means_here": "factories, farms, mines and construction together",
+   "at": "site/app/industry/page.tsx:141",
+   "quote": "The industrial sector and the survey count different things"
+  }
+ ],
+ "gain": {
+  "score": 3,
+  "why": "Today's title is plain, and the lead is four lines long with no figure: a stranger learns what the tables are and nothing about industry."
+ },
+ "doubts": [
+  "The headline numbers above the first chart give a month's total in TBtu, which no stranger can picture. The share in the new sentence does that work; the three stay as they are."
+ ]
+}
