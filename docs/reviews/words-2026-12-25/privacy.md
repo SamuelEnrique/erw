@@ -28,3 +28,9 @@ A visitor asks: What do you record about me?
 - The page says when it last changed (22 December 2026). Any change of its words, the title included, must move that date.
 - Two of its paragraphs are about reviewer links, which have all ended. They are true and must stay while such cookies can exist; folded away they would no longer be the first thing a visitor reads about cookies.
 - A stranger would trip on 'keyed code', 'scrambled twice', 'cdnjs' and 'the ECharts library'. I left the text alone.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is the site's privacy notice: it tells me what gets written down when I visit, which they say is very little, and who else has a hand in it.
+- The graduate student, who would not click: It tells visitors what the site writes down about them when they look at it, and promises that it does not follow them around.
+- The grid engineer, who would click: To let a visitor check what this energy data site logs about a visit, what it leaves in the browser, and which outside firms are involved.

@@ -74,27 +74,27 @@ A visitor asks: What is US electricity made from, and how has that changed?
 | 28.66 | one of the thirteen regions | Year after year: net load by hour in | Demand left after wind and solar, by hour in {month}, each year | |
 | 28.67 | one of the thirteen regions | Calendar month | Month | |
 | 28.68 | one of the thirteen regions | The rest of the Mix tab | What we have for grids but not for {region} | |
-| 28.69 | Message, when the Lower 48 is chosen above, and a view is drawn grid by grid | (the Lower 48 is not a grid of this view) | {place} is shown: this view exists for single grids only. Choose others below. | |
-| 28.70 | Message, when no hour of the day is published yet | EIA publishes fuel data a day or more after the hour, and no complete hour is held yet. | not published yet: EIA gives what made the power a day or more after the hour. | |
-| 28.71 | Message, when no whole day in the last nine | No complete day is held in the last 9 days. | not published: EIA has given no whole day for {place} in the last nine. | |
-| 28.72 | Message, when a state without months | No month is held. | We have no months for {state}. Choose another state above. | |
-| 28.73 | Message, when the figures did not load | The table could not be read just now: | This part could not be loaded. Reload the page in a minute. | |
-| 28.74 | Message, when California by the hour | EIA's hourly generation series for California changed on and is not drawn. California's mix from CAISO's own data is in the views beside this one. | Not shown: EIA's hourly count for California changed on 16 December 2025 and no longer agrees with the state's grid operator. The operator's own count is under The average day. | |
-| 28.75 | Message, when a figure is missing from a table | This figure is not in the table for this grid and period. | we have no figure | |
-| 28.76 | Message, when a year with too many gaps | is not written for: more than one of its months is missing. | {year} is left out for {place}: EIA published too little of it. | |
-| 28.77 | Message, when a month with too many gaps | is not held for the grids chosen. | {month} is left out for these grids: too few whole days. | |
-| 28.78 | Message, when the average day of a period with too many gaps | holds no: a month is written when at least 90 percent of its days are complete, a year when at most one month is missing. | {period} is left out for {place}. A month needs nine days in ten complete, a year eleven months. Choose another period above. | |
-| 28.79 | Message, when the views by grid stay closed under State by state | This view is by state: EIA's record since 2001 is not kept by grid. | EIA's record since 2001 is by state, not by grid. Choose states below. | |
-| 28.80 | Message, when a record that cannot be ranked | The grid's file reports nothing to rank for this record | no record: {place} does not report this source | |
-| 28.81 | Message, when a season with too few hours | a season needs at least 60 held hours in every hour of the day. | {season} {year} has too few published hours. Choose another season or year above. | |
-| 28.82 | Message, when grids with no forecast, New York and New England | No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026). | We have no forecasts for this grid: no public file was found when we looked on 6 October 2026. | |
-| 28.83 | Message, when a grid with no forecast, the central plains | SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look. | We have no forecasts for the central plains: they were not where we looked on 6 October 2026. | |
-| 28.84 | Message, when a grid with no forecast, the Mid-Atlantic | PJM publishes its data under a license and an account the ERW does not hold. | we need a license | |
-| 28.85 | Message, when a source a state does not have | EIA lists no generation of this fuel in this state that year. | none that year | |
-| 28.86 | Message, when the table of grids, a grid without the day | no data for this day | not published for this day | |
-| 28.87 | Message, when the fold under that table | Share of the day's net generation (MWh) by fuel. | Percent of the electricity made that day. A blank means the grid reports no such source. | |
-| 28.88 | Message, when a region without its file | not built yet | We have no figures yet on what made {region}'s power. Its demand is on this page, and single grids have both. | |
-| 28.89 | Message, when a region, months left out | of the months from are not held | {n} of {m} months are left out: fewer than nine days in ten were published whole. | |
+| 28.69 | Message: the Lower 48 is chosen above, and a view is drawn grid by grid | (the Lower 48 is not a grid of this view) | {place} is shown: this view exists for single grids only. Choose others below. | |
+| 28.70 | Message: no hour of the day is published yet | EIA publishes fuel data a day or more after the hour, and no complete hour is held yet. | not published yet: EIA gives what made the power a day or more after the hour. | |
+| 28.71 | Message: no whole day in the last nine | No complete day is held in the last 9 days. | not published: EIA has given no whole day for {place} in the last nine. | |
+| 28.72 | Message: a state without months | No month is held. | We have no months for {state}. Choose another state above. | |
+| 28.73 | Message: the figures did not load | The table could not be read just now: | This part could not be loaded. Reload the page in a minute. | |
+| 28.74 | Message: California by the hour | EIA's hourly generation series for California changed on and is not drawn. California's mix from CAISO's own data is in the views beside this one. | Not shown: EIA's hourly count for California changed on 16 December 2025 and no longer agrees with the state's grid operator. The operator's own count is under The average day. | |
+| 28.75 | Message: a figure is missing from a table | This figure is not in the table for this grid and period. | we have no figure | |
+| 28.76 | Message: a year with too many gaps | is not written for: more than one of its months is missing. | {year} is left out for {place}: EIA published too little of it. | |
+| 28.77 | Message: a month with too many gaps | is not held for the grids chosen. | {month} is left out for these grids: too few whole days. | |
+| 28.78 | Message: the average day of a period with too many gaps | holds no: a month is written when at least 90 percent of its days are complete, a year when at most one month is missing. | {period} is left out for {place}. A month needs nine days in ten complete, a year eleven months. Choose another period above. | |
+| 28.79 | Message: the views by grid stay closed under State by state | This view is by state: EIA's record since 2001 is not kept by grid. | EIA's record since 2001 is by state, not by grid. Choose states below. | |
+| 28.80 | Message: a record that cannot be ranked | The grid's file reports nothing to rank for this record | no record: {place} does not report this source | |
+| 28.81 | Message: a season with too few hours | a season needs at least 60 held hours in every hour of the day. | {season} {year} has too few published hours. Choose another season or year above. | |
+| 28.82 | Message: grids with no forecast, New York and New England | No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026). | We have no forecasts for this grid: no public file was found when we looked on 6 October 2026. | |
+| 28.83 | Message: a grid with no forecast, the central plains | SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look. | We have no forecasts for the central plains: they were not where we looked on 6 October 2026. | |
+| 28.84 | Message: a grid with no forecast, the Mid-Atlantic | PJM publishes its data under a license and an account the ERW does not hold. | we need a license | |
+| 28.85 | Message: a source a state does not have | EIA lists no generation of this fuel in this state that year. | none that year | |
+| 28.86 | Message: the table of grids, a grid without the day | no data for this day | not published for this day | |
+| 28.87 | Message: the fold under that table | Share of the day's net generation (MWh) by fuel. | Percent of the electricity made that day. A blank means the grid reports no such source. | |
+| 28.88 | Message: a region without its file | not built yet | We have no figures yet on what made {region}'s power. Its demand is on this page, and single grids have both. | |
+| 28.89 | Message: a region, months left out | of the months from are not held | {n} of {m} months are left out: fewer than nine days in ten were published whole. | |
 
 **Kept as they are:** The average day; Records; Whole year; Show; Geothermal and biomass.
 

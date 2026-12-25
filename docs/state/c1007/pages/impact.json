@@ -1,0 +1,1203 @@
+{
+ "page": "/impact",
+ "name": "Local impact",
+ "code": [
+  "site/app/impact/page.tsx",
+  "site/app/impact/Forecast.tsx",
+  "site/app/impact/Datacenter.tsx",
+  "site/app/impact/StateChart.tsx",
+  "site/lib/forecastui.ts",
+  "site/lib/dcui.ts",
+  "site/lib/pages.ts"
+ ],
+ "data": [
+  "site/data/forecast/property_rules.json",
+  "site/data/forecast/datacenter_announced.json"
+ ],
+ "question": "How many jobs and how much tax would a power plant or a datacenter bring to my state?",
+ "menu": {
+  "today": "Local impact",
+  "new": "Local impact"
+ },
+ "title": {
+  "today": "Local impact",
+  "at": "site/app/impact/page.tsx:43",
+  "new": "Jobs and taxes from a power plant or datacenter"
+ },
+ "line": {
+  "today": "Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter, year by year from its construction to the end of its operation, with their present value: two scenarios side by side.",
+  "at": "site/app/impact/page.tsx:45",
+  "new": "Building a two-hundred-megawatt wind farm in Texas in 2027 would give 515 people across the state a year's work; running it would keep 45 at work, by a federal laboratory's model.",
+  "template": "Building a {size} {plant} in {state} in {first_year} would give {jobs_building} people across the state a year's work; running it would keep {jobs_running} at work, by a federal laboratory's model.",
+  "figures": [
+   {
+    "text": "515",
+    "file": "docs/methods/forecast.md",
+    "expr": "int(re.search(r'As the page opens: (\\d+) construction job-years', d).group(1))",
+    "raw": 515,
+    "date": "2027",
+    "date_expr": "re.search(r'First construction year \\| (\\d{4})', d).group(1)",
+    "how": "The page reads its jobs from a database, so the figure is copied from the method note, which prints what the page shows as it opens: a wind farm of 200 megawatts in Texas, built in one year, 2027. It counts years of full-time work: 72 of the 515 at the site, the rest at suppliers in Texas and where the wages are spent."
+   },
+   {
+    "text": "45",
+    "file": "docs/methods/forecast.md",
+    "expr": "round(float(re.search(r'on site; ([\\d.]+) operating jobs a year', d).group(1)))",
+    "raw": 45,
+    "date": "2027",
+    "date_expr": "re.search(r'First construction year \\| (\\d{4})', d).group(1)",
+    "how": "The same sentence of the note: 44.7 jobs in each year the wind farm runs, 9.1 of them at the site."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Pick Datacenter under What is built, then compare the jobs while it is built with the jobs once it runs."
+ },
+ "controls": [
+  {
+   "where": "the box on the left, two buttons at its top",
+   "kind": "tab",
+   "today": "Scenario A; Scenario B",
+   "at": "site/app/impact/Forecast.tsx:122",
+   "new": "Scenario A; Scenario B",
+   "why": "Kept, as on the other calculators."
+  },
+  {
+   "where": "under the two buttons",
+   "kind": "button",
+   "today": "Copy A to B",
+   "at": "site/app/impact/Forecast.tsx:133",
+   "new": "Copy A to B",
+   "why": ""
+  },
+  {
+   "where": "under the two buttons",
+   "kind": "reset",
+   "today": "Reset all of A",
+   "at": "site/app/impact/Forecast.tsx:135",
+   "new": "Reset scenario A",
+   "why": "The words of the other calculators."
+  },
+  {
+   "where": "beside the name of a group, once a box in it was changed",
+   "kind": "status",
+   "today": "{n} changed",
+   "at": "site/app/impact/Forecast.tsx:146",
+   "new": "{n} changed by you",
+   "why": ""
+  },
+  {
+   "where": "the first group of boxes, open",
+   "kind": "fold",
+   "today": "Project",
+   "at": "site/lib/forecastui.ts:14",
+   "new": "The project",
+   "why": ""
+  },
+  {
+   "where": "The project, first menu",
+   "kind": "menu",
+   "today": "Technology",
+   "at": "site/lib/forecastui.ts:75",
+   "new": "What is built",
+   "why": "A datacenter is on the list and is no technology."
+  },
+  {
+   "where": "the choices of What is built",
+   "kind": "option",
+   "today": "Land-based wind; Utility-scale solar PV; Natural gas; Geothermal; Coal; Biopower; Concentrating solar (trough)",
+   "at": "site/lib/impact.ts:60",
+   "new": "Wind farm; Solar farm; Gas plant; Geothermal plant; Coal plant; Biomass plant; Solar-thermal plant",
+   "why": "Things a person can picture. The last choice, Datacenter, stays as it is."
+  },
+  {
+   "where": "The project",
+   "kind": "menu",
+   "today": "State",
+   "at": "site/lib/forecastui.ts:78",
+   "new": "State",
+   "why": ""
+  },
+  {
+   "where": "The project, a list that fills the boxes below it",
+   "kind": "menu",
+   "today": "Planned project",
+   "at": "site/app/impact/Forecast.tsx:153",
+   "new": "Or start from a planned project",
+   "why": ""
+  },
+  {
+   "where": "the first line of that list",
+   "kind": "option",
+   "today": "None: the inputs below",
+   "at": "site/app/impact/Forecast.tsx:156",
+   "new": "None, I will fill the boxes below",
+   "why": ""
+  },
+  {
+   "where": "the only line of that list, where the state has no planned project of this kind",
+   "kind": "option",
+   "today": "None planned in EIA-860M",
+   "at": "site/app/impact/Forecast.tsx:156",
+   "new": "No project of this kind on the federal list for this state",
+   "why": "EIA-860M is the name of a form."
+  },
+  {
+   "where": "under that list, once a project is picked",
+   "kind": "hint",
+   "today": "{county} County. Sets the size and the first construction year.",
+   "at": "site/app/impact/Forecast.tsx:159",
+   "new": "{county} County. This sets the size and the year building starts.",
+   "why": ""
+  },
+  {
+   "where": "under that list, before one is picked",
+   "kind": "hint",
+   "today": "{n} planned in this state",
+   "at": "site/app/impact/Forecast.tsx:159",
+   "new": "{n} planned in this state, from the federal energy statistics office's list",
+   "why": ""
+  },
+  {
+   "where": "The project",
+   "kind": "box",
+   "today": "Size, MW",
+   "at": "site/lib/forecastui.ts:81",
+   "new": "Size, megawatts",
+   "why": ""
+  },
+  {
+   "where": "The project",
+   "kind": "box",
+   "today": "Capital cost, USD/kW, 2025",
+   "at": "site/lib/forecastui.ts:83",
+   "new": "Cost to build, USD per kilowatt (2025 dollars)",
+   "why": "The words of the other calculators."
+  },
+  {
+   "where": "The project",
+   "kind": "box",
+   "today": "First construction year",
+   "at": "site/lib/forecastui.ts:92",
+   "new": "Year building starts",
+   "why": ""
+  },
+  {
+   "where": "The project",
+   "kind": "box",
+   "today": "Construction, years",
+   "at": "site/lib/forecastui.ts:94",
+   "new": "Years to build",
+   "why": ""
+  },
+  {
+   "where": "The project",
+   "kind": "box",
+   "today": "Operation, years",
+   "at": "site/lib/forecastui.ts:96",
+   "new": "Years in service",
+   "why": ""
+  },
+  {
+   "where": "under every box",
+   "kind": "hint",
+   "today": "Default {value}",
+   "at": "site/app/impact/Forecast.tsx:210",
+   "new": "Starts at {value}",
+   "why": "The source of each value stays behind the mark beside it."
+  },
+  {
+   "where": "in a box that starts empty, and under it",
+   "kind": "hint",
+   "today": "not given",
+   "at": "site/app/impact/Forecast.tsx:173",
+   "new": "Empty: type your own",
+   "why": "'Default not given' reads as a fault."
+  },
+  {
+   "where": "beside every box",
+   "kind": "reset",
+   "today": "Reset",
+   "at": "site/app/impact/Forecast.tsx:206",
+   "new": "Reset",
+   "why": ""
+  },
+  {
+   "where": "the second group of boxes, closed",
+   "kind": "fold",
+   "today": "Spending in the state",
+   "at": "site/lib/forecastui.ts:15",
+   "new": "How much is spent inside the state",
+   "why": ""
+  },
+  {
+   "where": "How much is spent inside the state",
+   "kind": "box",
+   "today": "Local content, % of JEDI's",
+   "at": "site/lib/forecastui.ts:98",
+   "new": "Building money spent in the state, percent of what the model assumes",
+   "why": "JEDI is the name of the model; nobody outside knows it."
+  },
+  {
+   "where": "How much is spent inside the state",
+   "kind": "box",
+   "today": "Operating spending, % of JEDI's",
+   "at": "site/lib/forecastui.ts:100",
+   "new": "Yearly cost of running it, percent of what the model assumes",
+   "why": ""
+  },
+  {
+   "where": "the third group of boxes, closed",
+   "kind": "fold",
+   "today": "Taxes",
+   "at": "site/lib/forecastui.ts:16",
+   "new": "Taxes",
+   "why": "Open it at the start: in many states the property tax is empty until the visitor types the local rate."
+  },
+  {
+   "where": "Taxes",
+   "kind": "box",
+   "today": "Sales tax rate, %",
+   "at": "site/lib/forecastui.ts:103",
+   "new": "Sales tax rate, state and local, percent",
+   "why": ""
+  },
+  {
+   "where": "Taxes",
+   "kind": "box",
+   "today": "Taxable share of spending, %",
+   "at": "site/lib/forecastui.ts:105",
+   "new": "Share of the building cost that pays sales tax, percent",
+   "why": ""
+  },
+  {
+   "where": "Taxes",
+   "kind": "box",
+   "today": "Sales tax exemption, % of the tax",
+   "at": "site/lib/forecastui.ts:107",
+   "new": "Share of that sales tax the state waives, percent",
+   "why": ""
+  },
+  {
+   "where": "Taxes, only where the state's law leaves the choice to the county",
+   "kind": "menu",
+   "today": "Local option by ordinance or agreement",
+   "at": "site/lib/forecastui.ts:109",
+   "new": "The county grants its special tax treatment",
+   "why": "Which treatment stays behind the mark beside it."
+  },
+  {
+   "where": "the choices of that menu",
+   "kind": "option",
+   "today": "No; Yes",
+   "at": "site/lib/forecastui.ts:110",
+   "new": "No; Yes",
+   "why": ""
+  },
+  {
+   "where": "Taxes, only in some states",
+   "kind": "box",
+   "today": "Fee in lieu, USD per MW a year",
+   "at": "site/lib/forecastui.ts:115",
+   "new": "Yearly fee paid instead of property tax, USD per megawatt",
+   "why": "'In lieu' leaves out what the fee replaces."
+  },
+  {
+   "where": "Taxes, only in some states",
+   "kind": "box",
+   "today": "Local levy, USD per 1,000",
+   "at": "site/lib/forecastui.ts:119",
+   "new": "Local property tax, USD per 1,000 of taxable value",
+   "why": "'Per 1,000' of what? In Texas this box is empty, and the property tax with it."
+  },
+  {
+   "where": "Taxes, where we have read no state rule",
+   "kind": "box",
+   "today": "Property tax, effective rate, % of cost",
+   "at": "site/lib/forecastui.ts:123",
+   "new": "Your own property tax rate, percent of the cost to build",
+   "why": ""
+  },
+  {
+   "where": "Taxes, where we have read no state rule",
+   "kind": "box",
+   "today": "Taxable value falls to 0 over, years",
+   "at": "site/lib/forecastui.ts:134",
+   "new": "Years until its taxable value reaches zero",
+   "why": ""
+  },
+  {
+   "where": "the fourth group of boxes, closed; a datacenter does not have it",
+   "kind": "fold",
+   "today": "Output and fuel",
+   "at": "site/lib/forecastui.ts:17",
+   "new": "Electricity made and fuel burned",
+   "why": "In the table below, 'output' means the value of goods and services."
+  },
+  {
+   "where": "Electricity made and fuel burned",
+   "kind": "box",
+   "today": "Capacity factor, ratio",
+   "at": "site/lib/forecastui.ts:136",
+   "new": "Capacity factor, from 0.01 to 1",
+   "why": ""
+  },
+  {
+   "where": "Electricity made and fuel burned, for a solar farm",
+   "kind": "box",
+   "today": "Loading ratio, DC over AC",
+   "at": "site/lib/forecastui.ts:151",
+   "new": "Megawatts of panels for each megawatt sent to the grid",
+   "why": ""
+  },
+  {
+   "where": "Electricity made and fuel burned, for a gas plant",
+   "kind": "box",
+   "today": "Heat rate, Btu/kWh",
+   "at": "site/lib/forecastui.ts:154",
+   "new": "Heat rate, Btu of gas per kilowatt-hour",
+   "why": ""
+  },
+  {
+   "where": "Electricity made and fuel burned, for a gas plant",
+   "kind": "box",
+   "today": "Fuel produced in the state, %",
+   "at": "site/lib/forecastui.ts:157",
+   "new": "Share of its gas that comes from the same state, percent",
+   "why": ""
+  },
+  {
+   "where": "Electricity made and fuel burned, for a gas plant",
+   "kind": "box",
+   "today": "Gas price, USD/MMBtu, 2025",
+   "at": "site/lib/forecastui.ts:160",
+   "new": "Gas price, USD per MMBtu (2025 dollars)",
+   "why": ""
+  },
+  {
+   "where": "the last group of boxes, open",
+   "kind": "fold",
+   "today": "Present value",
+   "at": "site/lib/forecastui.ts:18",
+   "new": "What later years are worth today",
+   "why": ""
+  },
+  {
+   "where": "What later years are worth today",
+   "kind": "box",
+   "today": "Discount rate, real, %",
+   "at": "site/lib/forecastui.ts:163",
+   "new": "Discount rate, percent a year above inflation",
+   "why": ""
+  },
+  {
+   "where": "The project, once Datacenter is picked: a list that fills the boxes below it",
+   "kind": "menu",
+   "today": "Announced project",
+   "at": "site/app/impact/Datacenter.tsx:70",
+   "new": "Or start from an announced datacenter",
+   "why": ""
+  },
+  {
+   "where": "the only line of that list, where the state has none",
+   "kind": "option",
+   "today": "None read in this state",
+   "at": "site/app/impact/Datacenter.tsx:70",
+   "new": "We have read of none in this state",
+   "why": ""
+  },
+  {
+   "where": "under that list",
+   "kind": "hint",
+   "today": "{n} announced in this state",
+   "at": "site/app/impact/Datacenter.tsx:80",
+   "new": "{n} in this state whose own papers say what they would bring",
+   "why": ""
+  },
+  {
+   "where": "under that list, once one is picked",
+   "kind": "hint",
+   "today": "As {publisher} stated it, {date}: the document.",
+   "at": "site/app/impact/Datacenter.tsx:80",
+   "new": "As {publisher} stated on {date}. Read the document.",
+   "why": ""
+  },
+  {
+   "where": "The project, for a datacenter",
+   "kind": "box",
+   "today": "Investment, USD million, 2025",
+   "at": "site/lib/dcui.ts:57",
+   "new": "Cost of building and equipment, USD million (2025 dollars)",
+   "why": ""
+  },
+  {
+   "where": "the second group of boxes, for a datacenter",
+   "kind": "fold",
+   "today": "Spending",
+   "at": "site/lib/dcui.ts:14",
+   "new": "What the money buys",
+   "why": ""
+  },
+  {
+   "where": "What the money buys",
+   "kind": "box",
+   "today": "Building and site, % of investment",
+   "at": "site/lib/dcui.ts:65",
+   "new": "Building and site, percent of the cost",
+   "why": ""
+  },
+  {
+   "where": "What the money buys",
+   "kind": "box",
+   "today": "Equipment, % of investment",
+   "at": "site/lib/dcui.ts:67",
+   "new": "Servers and other equipment, percent of the cost",
+   "why": ""
+  },
+  {
+   "where": "What the money buys",
+   "kind": "box",
+   "today": "Land, % of investment",
+   "at": "site/lib/dcui.ts:69",
+   "new": "Land, percent of the cost",
+   "why": ""
+  },
+  {
+   "where": "What the money buys",
+   "kind": "box",
+   "today": "Equipment bought again every, years",
+   "at": "site/lib/dcui.ts:71",
+   "new": "Years before the equipment is replaced",
+   "why": ""
+  },
+  {
+   "where": "the third group of boxes, for a datacenter",
+   "kind": "fold",
+   "today": "Jobs and wages",
+   "at": "site/lib/dcui.ts:15",
+   "new": "Jobs and pay",
+   "why": ""
+  },
+  {
+   "where": "Jobs and pay",
+   "kind": "box",
+   "today": "Permanent jobs on site, jobs",
+   "at": "site/lib/dcui.ts:73",
+   "new": "Permanent jobs at the site",
+   "why": ""
+  },
+  {
+   "where": "Jobs and pay",
+   "kind": "box",
+   "today": "Construction workers on site, each construction year",
+   "at": "site/lib/dcui.ts:75",
+   "new": "Workers at the site in each year of building",
+   "why": ""
+  },
+  {
+   "where": "Jobs and pay",
+   "kind": "box",
+   "today": "Earnings per permanent job, USD a year, 2025",
+   "at": "site/lib/dcui.ts:77",
+   "new": "Pay of a permanent job, USD a year (2025 dollars)",
+   "why": ""
+  },
+  {
+   "where": "Jobs and pay",
+   "kind": "box",
+   "today": "Earnings per construction job, USD a year, 2025",
+   "at": "site/lib/dcui.ts:79",
+   "new": "Pay of a building job, USD a year (2025 dollars)",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Building's taxable purchases, % of its cost",
+   "at": "site/lib/dcui.ts:83",
+   "new": "Share of the building's cost that pays sales tax, percent",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "menu",
+   "today": "The state's datacenter exemption",
+   "at": "site/lib/dcui.ts:85",
+   "new": "The state's tax break for datacenters",
+   "why": ""
+  },
+  {
+   "where": "the choices of that menu",
+   "kind": "option",
+   "today": "Applied where the project qualifies; Not applied",
+   "at": "site/lib/dcui.ts:86",
+   "new": "Counted if the project qualifies; Not counted",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Property tax on the building, % of assessed value",
+   "at": "site/lib/dcui.ts:88",
+   "new": "Property tax rate on the building, percent of its taxable value",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Property tax on the equipment, % of assessed value",
+   "at": "site/lib/dcui.ts:90",
+   "new": "Property tax rate on the equipment, percent of its taxable value",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Equipment's taxable value, first year, % of its cost",
+   "at": "site/lib/dcui.ts:92",
+   "new": "Taxable value of the equipment in its first year, percent of its cost",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter, under the box above",
+   "kind": "box",
+   "today": "Falls each year by, points",
+   "at": "site/lib/dcui.ts:94",
+   "new": "That value then falls each year by, percent of its cost",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter, under the box above",
+   "kind": "box",
+   "today": "No lower than, % of its cost",
+   "at": "site/lib/dcui.ts:96",
+   "new": "And never falls below, percent of its cost",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Building's value falls to 0 over, years",
+   "at": "site/lib/dcui.ts:98",
+   "new": "Years until the building's taxable value reaches zero",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Property tax abated, %",
+   "at": "site/lib/dcui.ts:100",
+   "new": "Share of the property tax the county waives, percent",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter, under the box above",
+   "kind": "box",
+   "today": "Abated for, operating years",
+   "at": "site/lib/dcui.ts:102",
+   "new": "Waived for how many years in service",
+   "why": ""
+  },
+  {
+   "where": "Taxes, for a datacenter",
+   "kind": "box",
+   "today": "Electricity bought, MWh a year",
+   "at": "site/lib/dcui.ts:104",
+   "new": "Electricity it buys, megawatt-hours a year",
+   "why": "Needed only for the three states that tax each kilowatt-hour."
+  },
+  {
+   "where": "over the table of results",
+   "kind": "title",
+   "today": "A and B",
+   "at": "site/app/impact/Forecast.tsx:365",
+   "new": "What it brings: scenarios A and B side by side",
+   "why": ""
+  },
+  {
+   "where": "the first column of that table",
+   "kind": "column",
+   "today": "Figure",
+   "at": "site/app/impact/Forecast.tsx:371",
+   "new": "In the whole state, in 2025 dollars",
+   "why": "No row says today that these are the state's jobs and not the county's."
+  },
+  {
+   "where": "at the head of columns A and B, the last line",
+   "kind": "column",
+   "today": "rate {rate}%, {start} to {end}",
+   "at": "site/app/impact/Forecast.tsx:378",
+   "new": "{start} to {end}, discount rate {rate} percent",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Construction jobs",
+   "at": "site/app/impact/Forecast.tsx:236",
+   "new": "Jobs while it is built, in years of work",
+   "why": "The hover says job-years and the row did not: two years of building count one worker twice."
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Operating jobs, each year",
+   "at": "site/app/impact/Forecast.tsx:237",
+   "new": "Jobs once it runs, each year",
+   "why": ""
+  },
+  {
+   "where": "the table, under the first row",
+   "kind": "row",
+   "today": "Construction jobs on site",
+   "at": "site/app/impact/Forecast.tsx:239",
+   "new": "Of those while it is built, at the site itself",
+   "why": ""
+  },
+  {
+   "where": "the table, under the second row",
+   "kind": "row",
+   "today": "Operating jobs on site, each year",
+   "at": "site/app/impact/Forecast.tsx:240",
+   "new": "Of those once it runs, at the site itself, each year",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Construction earnings",
+   "at": "site/app/impact/Forecast.tsx:241",
+   "new": "Pay of the jobs while it is built",
+   "why": "'Earnings' is what a company makes."
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Operating earnings, each year",
+   "at": "site/app/impact/Forecast.tsx:242",
+   "new": "Pay of the jobs once it runs, each year",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Construction output",
+   "at": "site/app/impact/Forecast.tsx:243",
+   "new": "Goods and services sold in the state because it is built",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Operating output, each year",
+   "at": "site/app/impact/Forecast.tsx:244",
+   "new": "Goods and services sold in the state because it runs, each year",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Property tax, first operating year",
+   "at": "site/app/impact/Forecast.tsx:245",
+   "new": "Property tax in its first year of service",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Property tax over the life",
+   "at": "site/app/impact/Forecast.tsx:252",
+   "new": "Property tax over its whole life",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Sales and use tax",
+   "at": "site/app/impact/Forecast.tsx:253",
+   "new": "Sales tax on what is bought to build it",
+   "why": "For a datacenter the same row also counts the equipment replaced later: there write 'Sales tax over its whole life'."
+  },
+  {
+   "where": "the table, under the row above",
+   "kind": "row",
+   "today": "Sales and use tax, the state's part",
+   "at": "site/app/impact/Forecast.tsx:256",
+   "new": "Of that sales tax, what the state gets",
+   "why": ""
+  },
+  {
+   "where": "the table, under the row above",
+   "kind": "row",
+   "today": "Sales and use tax, at the average local rate",
+   "at": "site/app/impact/Forecast.tsx:258",
+   "new": "Of that sales tax, what counties and cities get, at the state's average",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "State income tax over the life",
+   "at": "site/app/impact/Forecast.tsx:260",
+   "new": "State income tax on the pay, over its whole life",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Severance, each year",
+   "at": "site/app/impact/Forecast.tsx:261",
+   "new": "Severance tax on the gas it burns, each year",
+   "why": ""
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Taxes, present value",
+   "at": "site/app/impact/Forecast.tsx:263",
+   "new": "All taxes above over its life, worth today",
+   "why": "The state's part and the local part of the sales tax are not counted twice."
+  },
+  {
+   "where": "the table",
+   "kind": "row",
+   "today": "Earnings, present value",
+   "at": "site/app/impact/Forecast.tsx:265",
+   "new": "All pay above over its life, worth today",
+   "why": ""
+  },
+  {
+   "where": "the table, only when a datacenter is picked",
+   "kind": "row",
+   "today": "Sales and use tax before the exemption",
+   "at": "site/app/impact/Forecast.tsx:297",
+   "new": "Sales tax over its life, with no tax break",
+   "why": ""
+  },
+  {
+   "where": "the table, only when a datacenter is picked",
+   "kind": "row",
+   "today": "Sales and use tax forgone by the exemption",
+   "at": "site/app/impact/Forecast.tsx:298",
+   "new": "Sales tax the state gives up through its tax break",
+   "why": ""
+  },
+  {
+   "where": "the table, only when a datacenter is picked",
+   "kind": "row",
+   "today": "Property tax on the building, first operating year",
+   "at": "site/app/impact/Forecast.tsx:300",
+   "new": "Property tax on the building in its first year of service",
+   "why": ""
+  },
+  {
+   "where": "the table, only when a datacenter is picked",
+   "kind": "row",
+   "today": "Property tax on the equipment, first operating year",
+   "at": "site/app/impact/Forecast.tsx:301",
+   "new": "Property tax on the equipment in its first year of service",
+   "why": ""
+  },
+  {
+   "where": "the table, only when a datacenter is picked",
+   "kind": "row",
+   "today": "Tax on the electricity bought, each year",
+   "at": "site/app/impact/Forecast.tsx:302",
+   "new": "Tax on the electricity it buys, each year",
+   "why": ""
+  },
+  {
+   "where": "in a cell, where a figure is missing",
+   "kind": "result",
+   "today": "not held; no figure",
+   "at": "site/app/impact/Forecast.tsx:398",
+   "new": "we have no figure",
+   "why": "The reason opens on the words themselves."
+  },
+  {
+   "where": "in a cell, where the tax cannot apply (a wind farm burns no gas)",
+   "kind": "result",
+   "today": "none",
+   "at": "site/app/impact/Forecast.tsx:398",
+   "new": "does not apply",
+   "why": ""
+  },
+  {
+   "where": "under the total of the taxes",
+   "kind": "hint",
+   "today": "without property tax",
+   "at": "site/app/impact/Forecast.tsx:401",
+   "new": "leaves out property tax",
+   "why": "The total is read as complete. Write it as large as the total, not in small italics."
+  },
+  {
+   "where": "under a datacenter's jobs, pay and income tax, in most states",
+   "kind": "hint",
+   "today": "on site only",
+   "at": "site/app/impact/Forecast.tsx:359",
+   "new": "at the site only",
+   "why": ""
+  },
+  {
+   "where": "under a datacenter's sales tax, in some states",
+   "kind": "hint",
+   "today": "before any exemption",
+   "at": "site/app/impact/Forecast.tsx:360",
+   "new": "before any tax break",
+   "why": ""
+  },
+  {
+   "where": "over the two charts of the scenario in view",
+   "kind": "title",
+   "today": "Scenario A by year",
+   "at": "site/app/impact/Forecast.tsx:448",
+   "new": "Scenario A, year by year",
+   "why": ""
+  },
+  {
+   "where": "the first chart",
+   "kind": "title",
+   "today": "Taxes by year",
+   "at": "site/app/impact/Forecast.tsx:450",
+   "new": "Taxes in each year, 2025 dollars",
+   "why": ""
+  },
+  {
+   "where": "the legend of the first chart",
+   "kind": "legend",
+   "today": "Property; Sales and use; Income; Severance",
+   "at": "site/app/impact/Forecast.tsx:436",
+   "new": "Property tax; Sales tax; State income tax; Severance tax",
+   "why": "For a datacenter the last is 'Electricity tax'."
+  },
+  {
+   "where": "the second chart",
+   "kind": "title",
+   "today": "Jobs by year",
+   "at": "site/app/impact/Forecast.tsx:453",
+   "new": "Jobs in each year",
+   "why": ""
+  },
+  {
+   "where": "the legend of the second chart, and of the chart by state",
+   "kind": "legend",
+   "today": "On site; Supply chain; Induced",
+   "at": "site/app/impact/Forecast.tsx:458",
+   "new": "At the site; At suppliers; Where the wages are spent",
+   "why": "'Induced' means nothing outside the trade."
+  },
+  {
+   "where": "under the first years on both charts",
+   "kind": "label",
+   "today": "build",
+   "at": "site/app/impact/Forecast.tsx:426",
+   "new": "building",
+   "why": ""
+  },
+  {
+   "where": "a fold under the two charts",
+   "kind": "fold",
+   "today": "Every year",
+   "at": "site/app/impact/Forecast.tsx:463",
+   "new": "The same figures as a table, year by year",
+   "why": ""
+  },
+  {
+   "where": "the columns of that table",
+   "kind": "column",
+   "today": "Year; Phase; Jobs; Earnings; MWh; Taxable value; Property tax; Sales tax; Income tax; Severance",
+   "at": "site/app/impact/Forecast.tsx:468",
+   "new": "Year; Stage; Jobs; Pay; MWh; Taxable value; Property tax; Sales tax; Income tax; Severance",
+   "why": ""
+  },
+  {
+   "where": "the columns that table has only for a datacenter",
+   "kind": "column",
+   "today": "Equipment bought; Sales tax before exemption; Forgone by exemption; Sales tax paid; Electricity tax",
+   "at": "site/app/impact/Datacenter.tsx:158",
+   "new": "Equipment bought; Sales tax in full; Given up; Sales tax paid; Electricity tax",
+   "why": ""
+  },
+  {
+   "where": "over the charts by state",
+   "kind": "title",
+   "today": "Scenario A in other states",
+   "at": "site/app/impact/Forecast.tsx:507",
+   "new": "The same project in other states",
+   "why": ""
+  },
+  {
+   "where": "the first chart by state",
+   "kind": "title",
+   "today": "The same project in other states",
+   "at": "site/app/impact/StateChart.tsx:18",
+   "new": "Years of work while it is built, by state",
+   "why": "It says today what the title above it says. Ten highest, five lowest and yours: the note stays behind the mark."
+  },
+  {
+   "where": "under your own state on the charts by state",
+   "kind": "label",
+   "today": "yours",
+   "at": "site/app/impact/StateChart.tsx:22",
+   "new": "your pick",
+   "why": ""
+  },
+  {
+   "where": "the second chart by state",
+   "kind": "title",
+   "today": "Taxes, present value, in other states",
+   "at": "site/app/impact/Forecast.tsx:512",
+   "new": "All taxes we can count over its life, worth today, by state",
+   "why": "Some states show their property tax and some do not, so the bars do not compare like with like."
+  },
+  {
+   "where": "the chart by state, for a datacenter",
+   "kind": "title",
+   "today": "Sales, income and electricity taxes, present value, in other states",
+   "at": "site/app/impact/Datacenter.tsx:217",
+   "new": "Sales, income and electricity taxes over its life, worth today, by state",
+   "why": ""
+  },
+  {
+   "where": "over the three download buttons",
+   "kind": "title",
+   "today": "This run",
+   "at": "site/app/impact/Forecast.tsx:559",
+   "new": "Take these results with you",
+   "why": ""
+  },
+  {
+   "where": "the three download buttons",
+   "kind": "button",
+   "today": "CSV; Python; Stata",
+   "at": "site/app/impact/Forecast.tsx:561",
+   "new": "Spreadsheet (CSV); Python script; Stata script",
+   "why": ""
+  }
+ ],
+ "terms": [
+  {
+   "term": "years of work",
+   "means": "one person working full time for one year counts as one",
+   "how": "The trade says job-years. Two years of building with the same hundred people count as two hundred."
+  },
+  {
+   "term": "jobs at suppliers",
+   "means": "work in the same state at firms that sell to the project"
+  },
+  {
+   "term": "jobs where the wages are spent",
+   "means": "work in shops, clinics and the like that the workers' pay supports"
+  },
+  {
+   "term": "federal laboratory's model",
+   "means": "a public calculator from the National Laboratory of the Rockies, named JEDI"
+  },
+  {
+   "term": "discount rate",
+   "means": "how much less a dollar counts for each year you wait for it"
+  },
+  {
+   "term": "worth today",
+   "means": "later years' dollars, counted at less the longer the wait for them"
+  },
+  {
+   "term": "taxable value",
+   "means": "the part of a property's value that the tax rate is applied to"
+  },
+  {
+   "term": "2025 dollars",
+   "means": "every year's money at the prices of that one year, so inflation is out"
+  },
+  {
+   "term": "capacity factor",
+   "means": "the share of its full output a plant really makes over a year"
+  },
+  {
+   "term": "tax break for datacenters",
+   "means": "a state law that waives sales tax on a large datacenter's servers"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+  },
+  {
+   "term": "kilowatt (kW)",
+   "means": "one thousand watts of power; a US home uses 1.2 on average"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "heat rate",
+   "means": "the fuel a plant burns to make one megawatt-hour"
+  },
+  {
+   "term": "MMBtu",
+   "means": "one million British thermal units, the unit gas is priced in"
+  },
+  {
+   "term": "severance tax",
+   "means": "a state tax on oil and gas as it leaves the ground"
+  }
+ ],
+ "messages": [
+  {
+   "when": "our database does not answer",
+   "today": "The table could not be read, so no number is shown: {reason}",
+   "at": "site/app/impact/page.tsx:48",
+   "new": "Our database did not answer, so there is nothing to show. Please open the page again in a minute.",
+   "why": ""
+  },
+  {
+   "when": "a setting leaves a scenario without a result",
+   "today": "Scenario A has no figure: {why}.",
+   "at": "site/app/impact/Forecast.tsx:425",
+   "new": "We have no figure for scenario {A}: {why}. Change that box, or press Reset beside it.",
+   "why": ""
+  },
+  {
+   "when": "the state's property tax needs the local rate, as for a wind farm in Texas",
+   "today": "Property tax is not included: its rates are each locality's. Type the locality's own rate to add it.",
+   "at": "site/app/impact/Forecast.tsx:401",
+   "new": "This total leaves out property tax: in {state} the rate is set locally. Type yours under Taxes, in the box Local property tax, and the total will count it.",
+   "why": "Show it as a line of text, not only on hover."
+  },
+  {
+   "when": "we have read no property tax rule for this state and kind of plant",
+   "today": "No statute is held for this state and technology: a rate typed here is the reader's own, applied to the capital cost as it falls.",
+   "at": "site/lib/forecastui.ts:131",
+   "new": "We have read no property tax rule of {state} for this kind of project. Type a rate and we apply it to the cost to build, less the wear of each year.",
+   "why": ""
+  },
+  {
+   "when": "the state does not tax pay, as in Texas",
+   "today": "",
+   "at": "",
+   "new": "USD 0: {state} does not tax income from work.",
+   "why": "A bare zero is read as a fault or as missing."
+  },
+  {
+   "when": "every tax of the case is missing or truly zero",
+   "today": "not held: every tax of this case is either not held or a true zero, so no sum is given",
+   "at": "site/app/impact/Forecast.tsx:264",
+   "new": "We have no total for this case: each of its taxes is either zero or one we have no figure for.",
+   "why": ""
+  },
+  {
+   "when": "a datacenter in a state with no study of the jobs it creates elsewhere",
+   "today": "no public multiplier for datacenters is held for this state: the figures are the on-site effect alone",
+   "at": "site/lib/dcimpact.ts:321",
+   "new": "This counts the people at the site alone. Only Virginia, Georgia and Minnesota have published a study we could use of the jobs a datacenter creates elsewhere in the state.",
+   "why": ""
+  },
+  {
+   "when": "we have read no tax break for datacenters in this state",
+   "today": "no datacenter sales tax exemption of this state has been read",
+   "at": "site/lib/dcimpact.ts:182",
+   "new": "We have read no tax break for datacenters in {state}, so this is the sales tax in full. There may be one we have not read.",
+   "why": ""
+  },
+  {
+   "when": "a row does not concern a datacenter",
+   "today": "a datacenter burns no gas",
+   "at": "site/app/impact/Forecast.tsx:324",
+   "new": "Does not apply: here a datacenter buys all its electricity.",
+   "why": "Some build their own gas plants, so 'burns no gas' is not always true. See the doubts."
+  },
+  {
+   "when": "a row only concerns a datacenter, and the scenario is a power plant",
+   "today": "a datacenter's line: this scenario is a plant",
+   "at": "site/app/impact/Forecast.tsx:411",
+   "new": "This row is for datacenters.",
+   "why": ""
+  },
+  {
+   "when": "the starting values of a datacenter are explained",
+   "today": "The defaults below are medians over the announced projects the ERW has read ({n} in the list, as of {date})",
+   "at": "site/app/impact/Datacenter.tsx:83",
+   "new": "The boxes start at the medians of the announced datacenters whose papers we have read: {n} of them, as of {date}. A datacenter near you may differ widely.",
+   "why": ""
+  },
+  {
+   "when": "somebody asks for a battery, by an old link",
+   "today": "NLR publishes no JEDI model for battery storage",
+   "at": "site/lib/impact.ts:71",
+   "new": "We have no figure for a battery: the federal laboratory whose model we use has published none for batteries.",
+   "why": ""
+  },
+  {
+   "when": "under the downloads, for the table of tax rules",
+   "today": "is held for review and not offered for download: its publishers' terms are not read yet",
+   "at": "site/app/impact/page.tsx:54",
+   "new": "The table of state tax rules cannot be downloaded yet: we are still reading its publishers' terms.",
+   "why": "The visitor sees the name of a table and the word 'held'."
+  }
+ ],
+ "uses": [
+  {
+   "word": "output",
+   "means_here": "the value of goods and services sold in the state; on other pages, the electricity a plant makes",
+   "at": "site/app/impact/Forecast.tsx:243",
+   "quote": "Construction output"
+  },
+  {
+   "word": "jobs",
+   "means_here": "years of full-time work while building; people employed at once when running",
+   "at": "site/app/impact/Forecast.tsx:236",
+   "quote": "Construction jobs"
+  },
+  {
+   "word": "earnings",
+   "means_here": "workers' pay; on the company pages, a company's profit",
+   "at": "site/app/impact/Forecast.tsx:241",
+   "quote": "Construction earnings"
+  },
+  {
+   "word": "local",
+   "means_here": "the whole state, never the county or town",
+   "at": "site/app/impact/page.tsx:43",
+   "quote": "Local impact"
+  },
+  {
+   "word": "exemption",
+   "means_here": "sales tax a state waives; on the severance pages, a reduced tax on a well",
+   "at": "site/lib/forecastui.ts:107",
+   "quote": "Sales tax exemption"
+  },
+  {
+   "word": "project",
+   "means_here": "one power plant or datacenter, planned or made up by the visitor",
+   "at": "site/app/impact/Forecast.tsx:153",
+   "quote": "Planned project"
+  },
+  {
+   "word": "present value",
+   "means_here": "taxes or pay over the life, worth today; on the calculators, the owners' cash",
+   "at": "site/app/impact/Forecast.tsx:263",
+   "quote": "Taxes, present value"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "'Local impact' names no subject, and the first sentence lists technologies. The new words answer what a town asks when a wind farm or a datacenter is proposed: how many jobs while it is built, how many after, and how much tax."
+ },
+ "doubts": [
+  "The menu says 'Local impact' and nothing on the page is local: every job, wage and dollar is the state's. Samuel fixed the menu name on 12 October 2026, so it stays here; 'Jobs and taxes' would promise what the page gives.",
+  "The total of the taxes leaves out property tax wherever the local rate is not typed, which is so for the very plant the page opens on. The code already writes 'without property tax'; the words above make it a sentence. Better still: open on a state whose property tax is known.",
+  "Scenarios A and B open as the same wind farm, so the table shows every number twice. B could open as the datacenter in the same state. This needs code.",
+  "The line's figure is copied from the method note, which gives what the page shows as it opens; the page itself reads its jobs from the database. The template must fill it from there.",
+  "The laboratory allows free use only if its whole notice stands in every copy, so the quoted notice in the source line stays word for word.",
+  "The jobs come from models of 2009 to 2017 and the note says that solar plants run with fewer people now: the hover on 'Jobs once it runs' must keep that warning in plain words: 'for solar, read this as a high figure'.",
+  "A datacenter may build its own gas plant, and the page does not count that. The row 'Severance tax on the gas it burns' therefore says only that a datacenter buys its electricity.",
+  "No name of a single datacenter stands in these words. The list of announced datacenters shows names and figures, and rests on papers each project published.",
+  "One chart draws a tall first bar and twenty-five years of nothing for a plant in Texas. A sentence under it would help: 'After the building years, only property tax and income tax go on.' It needs code to know which of the two apply."
+ ]
+}

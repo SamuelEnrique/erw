@@ -314,7 +314,7 @@
    "kind": "heading",
    "today": "What is built and what is coming",
    "at": "site/app/states/page.tsx:407",
-   "new": "Its power plants, standing and planned",
+   "new": "Its power plants, built and planned",
    "why": "Says what is built."
   },
   {
@@ -322,8 +322,8 @@
    "kind": "table title",
    "today": "{Texas}: operating capacity by source, EIA-860M of {month}",
    "at": "site/app/states/page.tsx:164",
-   "new": "{Texas}: power plants running, by source, {month}",
-   "why": "A form's number is a code."
+   "new": "{Texas}: power plants already built, by source, {month}",
+   "why": "EIA's list also counts plants on standby and out of service. A form's number is a code."
   },
   {
    "where": "the fourth section",
@@ -354,7 +354,7 @@
    "kind": "heading over a table",
    "today": "What is coming: planned and under construction, by planned year (MW)",
    "at": "site/app/states/page.tsx:179",
-   "new": "Being built or planned, by the year its developer gives (MW)",
+   "new": "Being built or planned, by the year it is due to start (MW)",
    "why": "As on the storage pages. The page predicts nothing."
   },
   {
@@ -525,8 +525,8 @@
   },
   {
    "term": "very large power user",
-   "means": "one site that asks for as much power as a small city",
-   "how": "The laws on the page begin at 25 to 150 MW; at 827 homes to a megawatt (terms.csv, megawatt) 75 MW is the average use of some 62,000 homes."
+   "means": "one site that asks for as much power as a whole town",
+   "how": "The laws on the page begin at 10 MW (South Dakota) to 150 MW (Alabama). One megawatt is the average use of 827 US homes (docs/state/c1007/homes.py), so 10 MW is that of some 8,000."
   },
   {
    "term": "being built or planned",

@@ -48,19 +48,19 @@ A visitor asks: How has the price of evening power in Texas changed against midd
 | 16.40 | near the foot | ERCOT tab of Prices | one place and one year at a time | |
 | 16.41 | near the foot | every figure on this page step by step. | How these figures are worked out, step by step | |
 | 16.42 | near the foot | The rows drawn here, as CSV with the table's header: | Download the figures drawn here (CSV) | |
-| 16.43 | Message, when the figures are more than three days old | Stale since | Overdue: these prices were last brought up to date on {date}, {n} days ago. Full years are not affected. | |
-| 16.44 | Message, when the figures are up to date | was last computed on | Prices up to {time} on {date}, Texas time. | |
-| 16.45 | Message, always, under the date | The newest 15-minute interval the tables were computed from starts | The newest month and year are not over, and are marked 'so far'. | |
-| 16.46 | Message, when the age of the figures could not be read | How old these tables are could not be read: the catalogue did not answer. | We could not check how old these figures are. Reload the page in a minute; the figures themselves are shown as we last had them. | |
-| 16.47 | Message, when one table has no date | was last computed is not in the site's catalogue. | We have no date for some of these figures. | |
-| 16.48 | Message, when the link asked for a place or a year that is not there | The address asked for a | The link asked for a {place or year} we do not have, so the usual one is shown in its place. | |
-| 16.49 | Message, when one figure is missing | not held | not in ERW | |
-| 16.50 | Message, when no prices for the place and time chosen | no block summaries for | We have no prices for {place} in {period}. Choose another year or time of year. | |
-| 16.51 | Message, when the prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
-| 16.52 | Message, always, under the first chart | Each box runs from Q1 to Q3 with the median marked in the accent, its whiskers to the minimum and the maximum, one box a block and a year. | Half of all prices lie inside the box, and the line in it is the middle price. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. | |
-| 16.53 | Message, always, beside the second table's heading | Each figure is one row of the table, as the method note defines it; the page computes none of them. | The method below says how each figure is worked out. | |
-| 16.54 | Message, always, above the third table | The medians above beside averages of the same prices: plain means, a mean weighted by load, and the 06:00 to 22:00 weekday hours of the traded on-peak block. | A few very dear hours pull an average far above the middle price. Here are both, for the whole day, for the evening, and for the weekday hours that traders price together. | |
-| 16.55 | Message, always, above the table of two places | The page takes no difference between the two: | Each figure is the place's own. The gap between two middle prices is not the middle of the gap, so none is printed. | |
+| 16.43 | Message: the figures are more than three days old | Stale since | Overdue: these prices were last brought up to date on {date}, {n} days ago. Full years are not affected. | |
+| 16.44 | Message: the figures are up to date | was last computed on | Prices up to {time} on {date}, Texas time. | |
+| 16.45 | Message: always, under the date | The newest 15-minute interval the tables were computed from starts | The newest month and year are not over, and are marked 'so far'. | |
+| 16.46 | Message: the age of the figures could not be read | How old these tables are could not be read: the catalogue did not answer. | We could not check how old these figures are. Reload the page in a minute; the figures themselves are shown as we last had them. | |
+| 16.47 | Message: one table has no date | was last computed is not in the site's catalogue. | We have no date for some of these figures. | |
+| 16.48 | Message: the link asked for a place or a year that is not there | The address asked for a | The link asked for a {place or year} we do not have, so the usual one is shown in its place. | |
+| 16.49 | Message: one figure is missing | not held | not in ERW | |
+| 16.50 | Message: no prices for the place and time chosen | no block summaries for | We have no prices for {place} in {period}. Choose another year or time of year. | |
+| 16.51 | Message: the prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
+| 16.52 | Message: always, under the first chart | Each box runs from Q1 to Q3 with the median marked in the accent, its whiskers to the minimum and the maximum, one box a block and a year. | Half of all prices lie inside the box, and the line in it is the middle price. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. | |
+| 16.53 | Message: always, beside the second table's heading | Each figure is one row of the table, as the method note defines it; the page computes none of them. | The method below says how each figure is worked out. | |
+| 16.54 | Message: always, above the third table | The medians above beside averages of the same prices: plain means, a mean weighted by load, and the 06:00 to 22:00 weekday hours of the traded on-peak block. | A few very dear hours pull an average far above the middle price. Here are both, for the whole day, for the evening, and for the weekday hours that traders price together. | |
+| 16.55 | Message: always, above the table of two places | The page takes no difference between the two: | Each figure is the place's own. The gap between two middle prices is not the middle of the gap, so none is printed. | |
 
 **Kept as they are:** Whole year; First year; Second year; Show.
 

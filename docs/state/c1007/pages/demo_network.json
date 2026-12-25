@@ -20,7 +20,7 @@
  "title": {
   "today": "The power grid as a network",
   "at": "site/lib/demos.ts:11",
-  "new": "Who sends electricity to whom, in ten seconds"
+  "new": "A ten-second film of who sends electricity to whom"
  },
  "line": {
   "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
@@ -50,7 +50,7 @@
    "kind": "browser tab",
    "today": "The power grid as a network",
    "at": "site/lib/demos.ts:11",
-   "new": "Who sends electricity to whom, in ten seconds",
+   "new": "A ten-second film of who sends electricity to whom",
    "why": "The film has the page's own title, so the tab should too."
   },
   {
@@ -58,8 +58,8 @@
    "kind": "caption",
    "today": "Recorded from the page on {date}; its figures are that day's.",
    "at": "site/app/demos/DemoVideo.tsx:17",
-   "new": "A film of the page on {30 November 2026}, with that day's figures",
-   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+   "new": "Filmed from this site as it stood on {30 November 2026}",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture. 'That day's figures' read as the figures of one day."
   },
   {
    "where": "read aloud in place of the film",
@@ -82,14 +82,18 @@
    "kind": "link",
    "today": "All three demos",
    "at": "site/app/demos/[id]/page.tsx:27",
-   "new": "The other two films",
-   "why": "'Demos' of what, a stranger asked."
+   "new": "Two more films: what a battery could earn, what a datacenter pays",
+   "why": "'Demos' of what, a stranger asked; 'the other two films' about what, three more."
   }
  ],
  "terms": [
   {
+   "term": "grid",
+   "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "wholesale price",
@@ -101,11 +105,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   }
  ],
  "messages": [
@@ -113,8 +117,8 @@
    "when": "always, right under the film",
    "today": "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
    "at": "site/lib/demos.ts:11",
-   "new": "California's imports in the film use some neighbors' reports. On 26 November 2026 its grid operator reported more: 6,931 MW at five in the afternoon and 7,434 MW at six, 31.5 percent of demand.",
-   "why": "The numbers review of 25 December 2026 (row C1003-72) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+   "new": "At 6 p.m. on Thanksgiving, 26 November 2026, California's grid took in 7,434 MW by its own report, 31.5 percent of its demand, and 6,931 an hour before. The film uses some neighbors' reports and shows less: 6,740 and 6,337.",
+   "why": "The numbers review of 25 December 2026 (row C1003-72) wrote this line: without it the film says something that is not so. It now gives the film's own two figures beside the right ones, and names the holiday: three readers asked 'more than what?'"
   },
   {
    "when": "the film does not start by itself, as on a phone that saves data",

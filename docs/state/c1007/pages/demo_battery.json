@@ -20,29 +20,38 @@
  "title": {
   "today": "What a battery earns",
   "at": "site/lib/demos.ts:10",
-  "new": "What a battery could earn, in ten seconds"
+  "new": "A ten-second film of what a battery could earn"
  },
  "line": {
   "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
   "at": "site/lib/demos.ts:10",
-  "new": "Knowing every price in advance, a four-hour Texas battery would have earned 38.9 percent more than a two-hour one in the twelve months to October 2026; at that rate both lose money over twenty years.",
-  "template": "Knowing every price in advance, a four-hour Texas battery would have earned {share} percent more than a two-hour one in the twelve months to {month}; at that rate both lose money over twenty years.",
+  "new": "With every price known in advance, a hundred-megawatt four-hour battery could have earned USD 8.04 million in Texas in the year to October 2026, and a two-hour one USD 5.79 million. Neither repays its cost.",
+  "template": "With every price known in advance, a hundred-megawatt four-hour battery could have earned USD {four_hours} million in Texas in the year to {month}, and a two-hour one USD {two_hours} million. Neither repays its cost.",
   "figures": [
    {
-    "text": "38.9",
+    "text": "8.04",
     "file": "docs/reviews/demos-2026-11-29.md",
-    "expr": "100 * float(re.search(r'4 hours, perfect foresight: USD ([\\d.]+)', d).group(1).replace(',', '')) / float(re.search(r'2 hours, perfect foresight: USD ([\\d.]+)', d).group(1).replace(',', '')) - 100",
-    "raw": 38.8601,
+    "expr": "float(re.search(r'4 hours, perfect foresight: USD [\\d.]+ per kW \\(USD ([\\d.]+) million\\)', d).group(1))",
+    "raw": 8.04,
     "date": "October 2026",
     "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
-    "how": "The first two results the film shows, from its own record: USD 80.40 a kilowatt for four hours and 57.90 for two, the same 100 MW, the twelve months to October 2026. That both lose money over twenty years, at the page's own costs, is row C1003-73 of the numbers review of 25 December 2026: USD 58.4 and 24.6 million after tax."
+    "how": "The first result the film shows, from its own record: 100 MW for four hours, buying and selling power and standing by for the grid (a third of the income), the twelve months to October 2026."
+   },
+   {
+    "text": "5.79",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "float(re.search(r'2 hours, perfect foresight: USD [\\d.]+ per kW \\(USD ([\\d.]+) million\\)', d).group(1))",
+    "raw": 5.79,
+    "date": "October 2026",
+    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
+    "how": "The second result the film shows. That neither repays its cost in twenty years like this one, at the page's own costs, is row C1003-73 of the numbers review of 25 December 2026: a loss of USD 58.4 and 24.6 million after tax."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Watch the bars when the battery's hours go from four to two: every year earns less."
+  "new": "Watch the bars: when the battery lasts two hours instead of four, it earns less in every year shown."
  },
  "controls": [
   {
@@ -50,16 +59,24 @@
    "kind": "browser tab",
    "today": "What a battery earns",
    "at": "site/lib/demos.ts:10",
-   "new": "What a battery could earn, in ten seconds",
+   "new": "A ten-second film of what a battery could earn",
    "why": "The film has the page's own title, so the tab should too."
+  },
+  {
+   "where": "above the film",
+   "kind": "text",
+   "today": "",
+   "at": "",
+   "new": "A battery buys power cheap, sells it high and is paid to stand by",
+   "why": "New. A student: no sentence says how a battery earns anything. An engineer asked whether standing by is counted: it is, a third of the income here."
   },
   {
    "where": "under the film",
    "kind": "caption",
    "today": "Recorded from the page on {date}; its figures are that day's.",
    "at": "site/app/demos/DemoVideo.tsx:17",
-   "new": "A film of the page on {30 November 2026}, with that day's figures",
-   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+   "new": "Filmed from this site as it stood on {30 November 2026}",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture. 'That day's figures' read as the earnings of one day."
   },
   {
    "where": "read aloud in place of the film",
@@ -74,16 +91,16 @@
    "kind": "button",
    "today": "Open the tool",
    "at": "site/app/demos/[id]/page.tsx:27",
-   "new": "Work it out for your own battery",
-   "why": "Says what one can do there. Today a visitor is given no way on."
+   "new": "Try a different battery",
+   "why": "Says what one can do there. Few visitors own a battery."
   },
   {
    "where": "under the film",
    "kind": "link",
    "today": "All three demos",
    "at": "site/app/demos/[id]/page.tsx:27",
-   "new": "The other two films",
-   "why": "'Demos' of what, a stranger asked."
+   "new": "Two more films: who sends electricity to whom, what a datacenter pays",
+   "why": "'Demos' of what, a stranger asked; 'the other two films' about what, three more."
   }
  ],
  "terms": [
@@ -97,11 +114,11 @@
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
   }
  ],
  "messages": [
@@ -109,8 +126,8 @@
    "when": "always, right under the film",
    "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
    "at": "site/lib/demos.ts:10",
-   "new": "A model, not a real battery: the first two results know every price in advance. A fifth of the cost is borrowed. Over 20 years at these revenues, all three cases lose money.",
-   "why": "The numbers review of 25 December 2026 (row C1003-73) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+   "new": "Twenty years like this one would not repay the battery: not with every price known in advance (the first two results), nor by day-ahead prices (the third). A model, not a real battery; its debt is a fifth of the cost.",
+   "why": "The numbers review of 25 December 2026 (row C1003-73) wrote this line: without it the film says something that is not so. The answer comes first now, and the three results are named; every fact is the review's."
   },
   {
    "when": "the film does not start by itself, as on a phone that saves data",

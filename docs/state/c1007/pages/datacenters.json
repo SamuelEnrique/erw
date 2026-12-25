@@ -1,0 +1,908 @@
+{
+ "page": "/datacenters",
+ "name": "Datacenter tracker: by grid",
+ "code": [
+  "site/app/datacenters/page.tsx",
+  "site/app/datacenters/UtilityFilings.tsx",
+  "site/app/datacenters/GridsView.tsx",
+  "site/app/datacenters/FacilitiesVsGrid.tsx",
+  "site/app/datacenters/LargeLoad.tsx",
+  "site/app/datacenters/PowerSide.tsx",
+  "site/app/datacenters/Held.tsx",
+  "site/app/datacenters/Body.tsx",
+  "site/app/datacenters/DatacentersTable.tsx",
+  "site/app/datacenters/Rollups.tsx",
+  "site/app/datacenters/Timeline.tsx",
+  "site/app/datacenters/DcCharts.tsx",
+  "site/lib/datacenter/filings.ts",
+  "site/lib/largeload.ts",
+  "site/lib/tabs.ts",
+  "site/lib/pages.ts"
+ ],
+ "data": [
+  "site/data/large_load_status.json"
+ ],
+ "question": "How much power have datacenters asked for, who has signed, and how much is running?",
+ "menu": {
+  "today": "Datacenter tracker",
+  "new": "Datacenter tracker"
+ },
+ "title": {
+  "today": "Datacenter power tracker",
+  "at": "site/app/datacenters/page.tsx:50",
+  "new": "How much power datacenters ask for, and use"
+ },
+ "line": {
+  "today": "Datacenter facilities from three sources: the energy news since 2025-01-01 (the stories the ERW scores), the public site lists of nine operators, and interconnection queue positions that name a datacenter or a large load. Who runs or builds them, where, how many megawatts and how they will be powered.",
+  "at": "site/app/datacenters/page.tsx:52",
+  "new": "Of the 8,927 megawatts of datacenters and other large users that Texas's grid operator had approved by June 2026, it had seen 3,900 running, less than half.",
+  "template": "Of the {approved} megawatts of datacenters and other large users that Texas's grid operator had approved by {month}, it had seen {running} running, {how_much_of_it}.",
+  "figures": [
+   {
+    "text": "8,927",
+    "file": "site/data/large_load_status.json",
+    "expr": "d['reports'][-1]['approved']",
+    "raw": 8927,
+    "date": "June 2026",
+    "date_expr": "d['reports'][-1]['month_as_written']",
+    "how": "The newest report of the Texas grid operator (ERCOT) that states it, dated 19 June 2026: large users approved to take power. It counts every large user together, not datacenters alone, so the sentence says so."
+   },
+   {
+    "text": "3,900",
+    "file": "site/data/large_load_status.json",
+    "expr": "d['reports'][-1]['nonsimultaneous']",
+    "raw": 3900,
+    "date": "June 2026",
+    "date_expr": "d['reports'][-1]['month_as_written']",
+    "how": "The same report: what those users were seen taking, each at its own highest hour of the month, added up. It is 43.7 percent of what was approved, so 'less than half'."
+   }
+  ]
+ },
+ "first": {
+  "today": "",
+  "at": "",
+  "new": "Press Approved and running in Texas to see both figures, report by report."
+ },
+ "controls": [
+  {
+   "where": "the two tabs under the title",
+   "kind": "tab",
+   "today": "By grid; Facilities",
+   "at": "site/lib/tabs.ts:27",
+   "new": "What utilities report; Approved and running in Texas",
+   "why": "The second tab promises a list of sites that we may not show; what it does show is Texas."
+  },
+  {
+   "where": "the first part of the first tab",
+   "kind": "title",
+   "today": "Where can a gigawatt go?",
+   "at": "site/app/datacenters/UtilityFilings.tsx:75",
+   "new": "Where has a customer signed for a gigawatt?",
+   "why": "The list says who has signed, not where there is room."
+  },
+  {
+   "where": "the columns of that table",
+   "kind": "column",
+   "today": "Utility; MW signed; What the filing says; Its rule for large loads",
+   "at": "site/app/datacenters/UtilityFilings.tsx:79",
+   "new": "Utility; Megawatts signed; What its filing says; Its terms for large users",
+   "why": ""
+  },
+  {
+   "where": "in the last column, where we have not read the utility's terms",
+   "kind": "result",
+   "today": "rule not held",
+   "at": "site/app/datacenters/UtilityFilings.tsx:88",
+   "new": "we have not read them",
+   "why": ""
+  },
+  {
+   "where": "under that table, before a list of utilities",
+   "kind": "label",
+   "today": "Asked, not signed:",
+   "at": "site/app/datacenters/UtilityFilings.tsx:94",
+   "new": "Asked for a gigawatt, not signed yet:",
+   "why": ""
+  },
+  {
+   "where": "a fold under that table",
+   "kind": "fold",
+   "today": "Signed with several customers, 1,000 MW or more in all",
+   "at": "site/app/datacenters/UtilityFilings.tsx:99",
+   "new": "Utilities whose customers signed for a gigawatt or more together",
+   "why": ""
+  },
+  {
+   "where": "the second part of the first tab",
+   "kind": "title",
+   "today": "What the utilities' own filings say",
+   "at": "site/app/datacenters/UtilityFilings.tsx:104",
+   "new": "Asked for, signed and running, utility by utility",
+   "why": ""
+  },
+  {
+   "where": "the headings of the regions, the first four",
+   "kind": "title",
+   "today": "ERCOT; CAISO; SPP; MISO",
+   "at": "site/lib/datacenter/filings.ts:16",
+   "new": "Texas (ERCOT); California (CAISO); Central plains (SPP); Midwest to Louisiana (MISO)",
+   "why": "The names of every page."
+  },
+  {
+   "where": "the headings of the regions, the next three",
+   "kind": "title",
+   "today": "PJM; NYISO; ISO New England",
+   "at": "site/lib/datacenter/filings.ts:16",
+   "new": "Mid-Atlantic to Illinois (PJM); New York (NYISO); New England (ISO-NE)",
+   "why": ""
+  },
+  {
+   "where": "the headings of the regions, the last two",
+   "kind": "title",
+   "today": "Outside the seven grid markets; Across several grids",
+   "at": "site/lib/datacenter/filings.ts:17",
+   "new": "Outside these seven regions; Across several regions",
+   "why": ""
+  },
+  {
+   "where": "the columns of each region's table, all in megawatts",
+   "kind": "column",
+   "today": "Utility; Asked for; Being studied; Signed; On now",
+   "at": "site/lib/datacenter/filings.ts:14",
+   "new": "Utility; Asked for; Being studied; Signed; Running",
+   "why": "Each figure has the date of its filing under it, so 'now' is not true."
+  },
+  {
+   "where": "in those tables, where no figure is drawn",
+   "kind": "result",
+   "today": "none stated",
+   "at": "site/app/datacenters/UtilityFilings.tsx:56",
+   "new": "not in this table",
+   "why": "'None stated' is printed for every gap, also where the utility did state a figure and we drew another."
+  },
+  {
+   "where": "beside a figure we could not read with certainty",
+   "kind": "status",
+   "today": "(not sure)",
+   "at": "site/app/datacenters/UtilityFilings.tsx:26",
+   "new": "(unsure)",
+   "why": "Open the reason on the word itself; today it stands in a fold."
+  },
+  {
+   "where": "a fold under each region's table",
+   "kind": "fold",
+   "today": "{name}: what each figure counts",
+   "at": "site/app/datacenters/UtilityFilings.tsx:60",
+   "new": "What each figure counts, in the filings' own words",
+   "why": ""
+  },
+  {
+   "where": "the download under the tables",
+   "kind": "link",
+   "today": "Every figure in the filings (CSV): {n} rows, {m} of them marked not sure.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:116",
+   "new": "Download every figure we read (CSV): {n}, of which {m} marked unsure",
+   "why": ""
+  },
+  {
+   "where": "the third part of the first tab",
+   "kind": "title",
+   "today": "By grid and zone",
+   "at": "site/app/datacenters/GridsView.tsx:59",
+   "new": "Power projects whose request to connect names a datacenter",
+   "why": "The table counts power plants and batteries. 'Sites' made every reader think of datacenters."
+  },
+  {
+   "where": "the first four columns of that table",
+   "kind": "column",
+   "today": "Grid; Zone; Sites; Sites stating MW",
+   "at": "site/app/datacenters/GridsView.tsx:63",
+   "new": "Region; Area; Projects; Projects that give a size",
+   "why": ""
+  },
+  {
+   "where": "the last four columns of that table",
+   "kind": "column",
+   "today": "MW the sites ask to connect; Active positions in the queue; Active MW in the queue; Flat load, last twelve months, per MWh",
+   "at": "site/app/datacenters/GridsView.tsx:63",
+   "new": "Their megawatts; All requests waiting there; All megawatts waiting; Price for steady use",
+   "why": "The last is in USD per megawatt-hour: put the unit under it in small print."
+  },
+  {
+   "where": "in the column Area, where the request names none",
+   "kind": "result",
+   "today": "not stated by the queue (the whole grid's queue beside it)",
+   "at": "site/app/datacenters/GridsView.tsx:68",
+   "new": "area not given, so the whole region is counted",
+   "why": ""
+  },
+  {
+   "where": "in that table, where a figure is missing",
+   "kind": "result",
+   "today": "not read; not held",
+   "at": "site/app/datacenters/GridsView.tsx:72",
+   "new": "we have no figure",
+   "why": ""
+  },
+  {
+   "where": "the chart of prices",
+   "kind": "title",
+   "today": "{grid}: what a flat load paid, by year",
+   "at": "site/app/datacenters/GridsView.tsx:97",
+   "new": "What steady use paid for wholesale electricity in {place}, by year",
+   "why": ""
+  },
+  {
+   "where": "the legend of that chart",
+   "kind": "legend",
+   "today": "Cheapest load zone; {name} (the calculator's default); Dearest load zone",
+   "at": "site/app/datacenters/GridsView.tsx:101",
+   "new": "Cheapest area; {Texas average}; Most expensive area",
+   "why": "Here nobody has met the calculator."
+  },
+  {
+   "where": "the last bars of that chart",
+   "kind": "label",
+   "today": "Last 12 months",
+   "at": "site/app/datacenters/GridsView.tsx:104",
+   "new": "Twelve months to {month}",
+   "why": ""
+  },
+  {
+   "where": "a fold under that chart",
+   "kind": "fold",
+   "today": "The chart's figures",
+   "at": "site/app/datacenters/GridsView.tsx:106",
+   "new": "The same figures as a table",
+   "why": ""
+  },
+  {
+   "where": "the columns of the table in that fold",
+   "kind": "column",
+   "today": "Year; Cheapest load zone; {name}; Dearest load zone",
+   "at": "site/app/datacenters/GridsView.tsx:107",
+   "new": "Year; Cheapest area; {Texas average}; Most expensive area",
+   "why": ""
+  },
+  {
+   "where": "the last part of the first tab, while the sites are not shown",
+   "kind": "title",
+   "today": "Each grid's peak, capacity and reserve margin",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:32",
+   "new": "Highest demand and power plants, region by region",
+   "why": ""
+  },
+  {
+   "where": "the columns of that table",
+   "kind": "column",
+   "today": "Grid; Peak hour MW; Capacity MW; Reserve margin",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:35",
+   "new": "Region; Highest hour of {year}, MW; Power plants, MW; Forecast to spare, percent",
+   "why": ""
+  },
+  {
+   "where": "the same part, once the sites may be shown",
+   "kind": "title",
+   "today": "The facilities against each grid",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:47",
+   "new": "Datacenter sites beside each region's highest demand",
+   "why": ""
+  },
+  {
+   "where": "that table, the first five columns",
+   "kind": "column",
+   "today": "Grid; Facilities; Stating MW; Planned MW; Under construction MW",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:50",
+   "new": "Region; Sites; Sites that give a size; Planned, MW; Being built, MW",
+   "why": ""
+  },
+  {
+   "where": "that table, the last five columns",
+   "kind": "column",
+   "today": "Operating MW; Peak hour MW; Capacity MW; Planned and building, % of peak; Reserve margin",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:50",
+   "new": "Running; Highest hour; Power plants; Planned and being built, percent of highest; To spare",
+   "why": ""
+  },
+  {
+   "where": "the first part of the second tab",
+   "kind": "title",
+   "today": "ERCOT: large load approved and energized, over time",
+   "at": "site/app/datacenters/LargeLoad.tsx:54",
+   "new": "Large users in Texas, approved and running",
+   "why": ""
+  },
+  {
+   "where": "the first large figure",
+   "kind": "result",
+   "today": "Approved to energize",
+   "at": "site/app/datacenters/LargeLoad.tsx:64",
+   "new": "Approved to take power",
+   "why": ""
+  },
+  {
+   "where": "under the first large figure",
+   "kind": "hint",
+   "today": "ERCOT's report of {date}, the newest the ERW holds",
+   "at": "site/app/datacenters/LargeLoad.tsx:64",
+   "new": "the Texas grid operator's report of {date}, its newest with this figure",
+   "why": ""
+  },
+  {
+   "where": "the second large figure",
+   "kind": "result",
+   "today": "Observed running",
+   "at": "site/app/datacenters/LargeLoad.tsx:65",
+   "new": "Seen running",
+   "why": ""
+  },
+  {
+   "where": "under the second large figure",
+   "kind": "hint",
+   "today": "the sum of each approved load's own highest hour in the month",
+   "at": "site/app/datacenters/LargeLoad.tsx:65",
+   "new": "each site at its own highest hour of the month, added up",
+   "why": ""
+  },
+  {
+   "where": "the third large figure",
+   "kind": "result",
+   "today": "Served at one moment",
+   "at": "site/app/datacenters/LargeLoad.tsx:66",
+   "new": "Running at the same moment",
+   "why": ""
+  },
+  {
+   "where": "under the third large figure",
+   "kind": "hint",
+   "today": "the highest hour of those loads together",
+   "at": "site/app/datacenters/LargeLoad.tsx:66",
+   "new": "all of them together, in the month's highest hour",
+   "why": ""
+  },
+  {
+   "where": "the chart",
+   "kind": "title",
+   "today": "MW, by report",
+   "at": "site/app/datacenters/LargeLoad.tsx:75",
+   "new": "Megawatts approved and running, report by report",
+   "why": ""
+  },
+  {
+   "where": "the legend of the chart",
+   "kind": "legend",
+   "today": "Approved to energize; Observed running (each load's own peak, summed); Served at one moment",
+   "at": "site/app/datacenters/LargeLoad.tsx:75",
+   "new": "Approved to take power; Seen running; Running at the same moment",
+   "why": ""
+  },
+  {
+   "where": "the columns of the table under the chart",
+   "kind": "column",
+   "today": "Report; Approved to energize, MW; Observed running, MW; Served at one moment, MW; The month as ERCOT wrote it",
+   "at": "site/app/datacenters/LargeLoad.tsx:80",
+   "new": "Report of; Approved, MW; Seen running, MW; At one moment, MW; Month as printed",
+   "why": ""
+  },
+  {
+   "where": "in that table, where the report leaves a figure out",
+   "kind": "result",
+   "today": "not stated",
+   "at": "site/app/datacenters/LargeLoad.tsx:50",
+   "new": "not published",
+   "why": ""
+  },
+  {
+   "where": "the second part of the second tab",
+   "kind": "title",
+   "today": "Beside it: the facilities the ERW holds",
+   "at": "site/app/datacenters/LargeLoad.tsx:101",
+   "new": "Datacenter sites in Texas, one by one",
+   "why": "While they are not shown, leave the whole part out: it is an empty box."
+  },
+  {
+   "where": "the columns of that table, once it may be shown",
+   "kind": "column",
+   "today": "Site in Texas; Operator; Status; MW stated; From",
+   "at": "site/app/datacenters/LargeLoad.tsx:111",
+   "new": "Site; Who runs it; Stage; Megawatts given; Where we read it",
+   "why": ""
+  },
+  {
+   "where": "a fold under the Texas figures",
+   "kind": "fold",
+   "today": "What this does not tell you",
+   "at": "site/app/datacenters/LargeLoad.tsx:120",
+   "new": "What these figures do not say",
+   "why": ""
+  },
+  {
+   "where": "the third part of the second tab",
+   "kind": "title",
+   "today": "On the power side: the sites a public source names",
+   "at": "site/app/datacenters/PowerSide.tsx:49",
+   "new": "The power projects that name a datacenter, one by one",
+   "why": ""
+  },
+  {
+   "where": "the first four columns of that table",
+   "kind": "column",
+   "today": "Site; Grid; County, state; Queue position",
+   "at": "site/app/datacenters/PowerSide.tsx:64",
+   "new": "Project; Region; County, state; Its request to connect",
+   "why": ""
+  },
+  {
+   "where": "the last four columns of that table",
+   "kind": "column",
+   "today": "MW asked to connect; Point of interconnection; Load zone; Queue date, in service",
+   "at": "site/app/datacenters/PowerSide.tsx:64",
+   "new": "Megawatts; Where it joins the wires; Price area; Asked on, starts on",
+   "why": ""
+  },
+  {
+   "where": "the table of prices under it",
+   "kind": "title",
+   "today": "What a flat load paid in {grid}, by load zone",
+   "at": "site/app/datacenters/PowerSide.tsx:92",
+   "new": "What steady use paid for wholesale electricity in {place}, area by area",
+   "why": ""
+  },
+  {
+   "where": "the columns of that table",
+   "kind": "column",
+   "today": "Load zone; Bought in; Twelve months; USD per MWh",
+   "at": "site/app/datacenters/PowerSide.tsx:93",
+   "new": "Area; Prices of; Twelve months; USD per MWh",
+   "why": "'Prices of' says day-ahead or real-time, as on the calculators."
+  },
+  {
+   "where": "once the sites may be shown: the first large figure",
+   "kind": "result",
+   "today": "Facilities held",
+   "at": "site/app/datacenters/Body.tsx:88",
+   "new": "Datacenter sites on our list",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown: the second large figure",
+   "kind": "result",
+   "today": "Megawatts stated",
+   "at": "site/app/datacenters/Body.tsx:99",
+   "new": "Megawatts their sources give",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown: the third large figure",
+   "kind": "result",
+   "today": "First reported this week",
+   "at": "site/app/datacenters/Body.tsx:111",
+   "new": "First in the news this week",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown",
+   "kind": "title",
+   "today": "What changed this week",
+   "at": "site/app/datacenters/Body.tsx:119",
+   "new": "New on the list this week",
+   "why": "Only new names are known; a change of size or stage is not."
+  },
+  {
+   "where": "once the sites may be shown, two small bar charts",
+   "kind": "title",
+   "today": "Stated MW by state; Top operators by MW",
+   "at": "site/app/datacenters/Body.tsx:149",
+   "new": "Megawatts by state; Megawatts by company, the largest",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown, the filters over the list",
+   "kind": "menu",
+   "today": "Country; State; Status; Operator; Source; Grid; Power",
+   "at": "site/app/datacenters/DatacentersTable.tsx:154",
+   "new": "Country; State; Stage; Who runs it; Where we read it; Region; Power from",
+   "why": ""
+  },
+  {
+   "where": "the first choice of every filter",
+   "kind": "option",
+   "today": "All",
+   "at": "site/app/datacenters/DatacentersTable.tsx:106",
+   "new": "All",
+   "why": ""
+  },
+  {
+   "where": "two boxes beside the filters",
+   "kind": "box",
+   "today": "MW at least; MW at most",
+   "at": "site/app/datacenters/DatacentersTable.tsx:162",
+   "new": "From, megawatts; Up to, megawatts",
+   "why": ""
+  },
+  {
+   "where": "a button after the filters",
+   "kind": "reset",
+   "today": "Reset the filters",
+   "at": "site/app/datacenters/DatacentersTable.tsx:180",
+   "new": "Show every site again",
+   "why": ""
+  },
+  {
+   "where": "a button after the filters",
+   "kind": "button",
+   "today": "Open every operator; Close every operator",
+   "at": "site/app/datacenters/DatacentersTable.tsx:187",
+   "new": "Open every company; Close every company",
+   "why": ""
+  },
+  {
+   "where": "three download buttons",
+   "kind": "button",
+   "today": "The {n} shown as CSV; Python; Stata",
+   "at": "site/app/datacenters/DatacentersTable.tsx:182",
+   "new": "Download the {n} shown: spreadsheet (CSV); Python script; Stata script",
+   "why": ""
+  },
+  {
+   "where": "the columns of the list",
+   "kind": "column",
+   "today": "First reported; Operator, site; Place; MW; Status; Planned year; Power; Sources",
+   "at": "site/app/datacenters/DatacentersTable.tsx:195",
+   "new": "First in the news; Company, site; Place; MW; Stage; Planned year; Power from; Sources",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown",
+   "kind": "title",
+   "today": "By grid and by operator",
+   "at": "site/app/datacenters/Rollups.tsx:42",
+   "new": "The same sites counted by region and by company",
+   "why": ""
+  },
+  {
+   "where": "the columns of those two tables",
+   "kind": "column",
+   "today": "Facilities; MW stated; Stating MW; Stating none",
+   "at": "site/app/datacenters/Rollups.tsx:21",
+   "new": "Sites; Megawatts given; Sites that give a size; Sites that give none",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown",
+   "kind": "title",
+   "today": "From first reported to energized",
+   "at": "site/app/datacenters/Timeline.tsx:13",
+   "new": "Years from the first news story to running",
+   "why": ""
+  },
+  {
+   "where": "the columns of that table",
+   "kind": "column",
+   "today": "Year first reported; Facilities with both dates; Median wait, years",
+   "at": "site/app/datacenters/Timeline.tsx:21",
+   "new": "Year of the first story; Sites with both dates; Median wait, years",
+   "why": ""
+  },
+  {
+   "where": "once the sites may be shown",
+   "kind": "title",
+   "today": "The tracker in charts",
+   "at": "site/app/datacenters/DcCharts.tsx:47",
+   "new": "The same sites in three charts",
+   "why": ""
+  },
+  {
+   "where": "the first of the three charts",
+   "kind": "title",
+   "today": "Planned and building MW, by the quarter first reported and by grid",
+   "at": "site/app/datacenters/DcCharts.tsx:49",
+   "new": "Megawatts planned or being built, by quarter of the first story",
+   "why": ""
+  },
+  {
+   "where": "the second of the three charts",
+   "kind": "title",
+   "today": "The operators with the most MW stated",
+   "at": "site/app/datacenters/DcCharts.tsx:88",
+   "new": "Companies with the most megawatts",
+   "why": ""
+  },
+  {
+   "where": "the third of the three charts",
+   "kind": "title",
+   "today": "The kind of power the sources state",
+   "at": "site/app/datacenters/DcCharts.tsx:102",
+   "new": "Where the sites say their power will come from",
+   "why": ""
+  }
+ ],
+ "terms": [
+  {
+   "term": "large user",
+   "means": "in Texas, one site that takes seventy-five megawatts or more"
+  },
+  {
+   "term": "approved to take power",
+   "means": "cleared by the grid operator to switch on, which it may not have done"
+  },
+  {
+   "term": "seen running",
+   "means": "what the approved sites took, each at its own highest hour that month"
+  },
+  {
+   "term": "signed",
+   "means": "the customer has an agreement with the utility; nothing need be built yet"
+  },
+  {
+   "term": "utility",
+   "means": "the company that brings power to the homes and businesses of an area"
+  },
+  {
+   "term": "filing",
+   "means": "a report a company must give the federal Securities and Exchange Commission"
+  },
+  {
+   "term": "steady use",
+   "means": "the same amount of power every hour, day and night"
+  },
+  {
+   "term": "forecast to spare",
+   "means": "how far power plants are expected to exceed the highest demand, in percent"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
+  },
+  {
+   "term": "area",
+   "means": "part of a region whose utilities pay one average price; the trade says zone"
+  },
+  {
+   "term": "megawatt (MW)",
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+  },
+  {
+   "term": "gigawatt (GW)",
+   "means": "one thousand megawatts"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
+   "term": "day-ahead price",
+   "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set every few minutes as the power is used"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  }
+ ],
+ "messages": [
+  {
+   "when": "at the top of the first tab, over the utilities that signed a gigawatt",
+   "today": "These utilities say they have signed one customer of 1,000 MW or more. A signature is not a connection: few of these are on yet.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:77",
+   "new": "Each of these utilities says it has signed a single customer of 1,000 megawatts or more. Signing is not running: few of these customers take power yet. Do not add the figures up; some are part of another.",
+   "why": ""
+  },
+  {
+   "when": "a signed customer whose size no filing gives",
+   "today": "Missing: Google signed with Black Hills in Cheyenne, Wyoming, in September 2026. The filings give the power plants, not the size of the load.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:97",
+   "new": "Not in the table: customers whose size no filing gives, though a contract was signed.",
+   "why": "It names one customer and one town, and reads as if nothing else were missing."
+  },
+  {
+   "when": "over the tables of the utilities' filings",
+   "today": "Do not add these figures: one project can appear in two filings, two stages or two companies. Megawatts of data centers and other large loads, as each utility counts them.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:105",
+   "new": "Do not add these up: one project can stand in two filings, at two stages or under two companies. Each utility counts in its own way, and some count other large users with the datacenters.",
+   "why": ""
+  },
+  {
+   "when": "a region whose utilities give no datacenter figure",
+   "today": "No filing read gives a data-center figure for a utility in this grid.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:111",
+   "new": "We found no datacenter figure in the filings we read from this region's utilities.",
+   "why": ""
+  },
+  {
+   "when": "at the foot of the utilities' filings",
+   "today": "{n} utility parents whose filings were read state no figure.",
+   "at": "site/app/datacenters/UtilityFilings.tsx:117",
+   "new": "{n} more companies whose filings we read give no figure.",
+   "why": ""
+  },
+  {
+   "when": "over the power projects that name a datacenter",
+   "today": "None of these positions states the site's own load: their megawatts are the generation or storage each asks to connect.",
+   "at": "site/app/datacenters/GridsView.tsx:53",
+   "new": "These are power plants and batteries whose request to connect names a datacenter or another large user. Their megawatts are what they would send out, not what the datacenter would take.",
+   "why": ""
+  },
+  {
+   "when": "under that table, on its last column",
+   "today": "The price is the cheapest and the dearest load zone of the grid (or the zone the queue names) for a flat load, at the calculator's defaults, over its last twelve complete months. Energy only.",
+   "at": "site/app/datacenters/GridsView.tsx:80",
+   "new": "The price is what steady use paid for the electricity alone over twelve months, in the cheapest and the most expensive area. One may be a day-ahead price and the other a real-time price, so do not read their gap as a saving.",
+   "why": "The two ends are picked across two markets."
+  },
+  {
+   "when": "no power project names a datacenter",
+   "today": "No position in the queues read names a datacenter or a large load.",
+   "at": "site/app/datacenters/GridsView.tsx:57",
+   "new": "No request to connect that we have read names a datacenter.",
+   "why": ""
+  },
+  {
+   "when": "some grid operators do not let us show their lists",
+   "today": "Not read: the queues of {grids}, held while their operators' terms ask for a license.",
+   "at": "site/app/datacenters/GridsView.tsx:82",
+   "new": "Not counted: requests in {places}, not shown without their grid operators' permission.",
+   "why": ""
+  },
+  {
+   "when": "our database does not answer",
+   "today": "The queues could not be read, so no number is shown: {reason}",
+   "at": "site/app/datacenters/GridsView.tsx:33",
+   "new": "Our database did not answer, so there is nothing to show. Please open the page again in a minute.",
+   "why": ""
+  },
+  {
+   "when": "under Highest demand and power plants",
+   "today": "The megawatts the tracker's facilities state are held (license needed), so they are not set beside these. A reserve margin is held for ERCOT only.",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:34",
+   "new": "We have a forecast of what is to spare for Texas alone.",
+   "why": "The rest told the visitor about a column that is not there."
+  },
+  {
+   "when": "the list of sites may not be shown",
+   "today": "The hold covers every row of the table. All {n} rows of datacenter_facilities are held from {date}: the facilities rest on news stories and the operators' own pages, whose terms ask for permission, which is not yet recorded.",
+   "at": "site/app/datacenters/Held.tsx:18",
+   "new": "Our list of {n} datacenter sites is not shown without its publishers' permission: it rests on news stories and on companies' own pages. What Texas has approved, and the power projects that name a datacenter, are public and stand on this tab.",
+   "why": "Put it at the foot of the tab, not at its head."
+  },
+  {
+   "when": "over the Texas figures",
+   "today": "A request is not a built facility, and an approval is not one either: of the load ERCOT has approved to energize, less than half has been observed running",
+   "at": "site/app/datacenters/LargeLoad.tsx:57",
+   "new": "The Texas grid operator says how much power it has cleared large users to take, and how much it has seen them take. An approval does not mean a site is built.",
+   "why": ""
+  },
+  {
+   "when": "the sentence over the three large figures",
+   "today": "By ERCOT's report of {date}, {approved} MW of large load had its approval to energize, and ERCOT had observed {running} MW of it running ({share} percent). On {first_date} the two figures were {a} and {b} MW.",
+   "at": "site/lib/largeload.ts:51",
+   "new": "By {date}, {approved} megawatts had been approved and {running} seen running, {share} percent. On {earlier} the figures were {a} and {b}.",
+   "why": ""
+  },
+  {
+   "when": "under the three large figures",
+   "today": "These are the newest figures ERCOT has stated, of {date}: on 3 August 2026 ERCOT paused approvals to energize datacenters and virtual currency mining facilities of 75 MW or more, and its Batch Zero study, and no status update since states these figures",
+   "at": "site/app/datacenters/LargeLoad.tsx:71",
+   "new": "These are the newest figures there are. On 3 August 2026 Texas paused approvals for datacenters and cryptocurrency mines of 75 megawatts or more, and no report since has given the figures again.",
+   "why": "It explains why the date is old: keep it beside the figures."
+  },
+  {
+   "when": "under the table of reports, on what was asked for",
+   "today": "Load requested is not held. ERCOT's report shows the whole queue by status as a picture of a chart. The ERW does not read a number off a picture, so those figures are not here.",
+   "at": "site/app/datacenters/LargeLoad.tsx:90",
+   "new": "How much was asked for is not here: the reports show it only as a picture of a chart, and we do not guess a figure from a picture.",
+   "why": ""
+  },
+  {
+   "when": "one report's figures cannot both be right",
+   "today": "One report contradicts itself. On {date} ERCOT stated {a} MW served at one moment and {b} MW as the sum of each load's own peak; the first cannot be the larger. Both are shown as written.",
+   "at": "site/app/datacenters/LargeLoad.tsx:95",
+   "new": "The report of {date} cannot be right as printed: {a} megawatts running at one moment is more than the {b} of every site at its own highest hour. We show both as printed.",
+   "why": ""
+  },
+  {
+   "when": "What these figures do not say is opened",
+   "today": "How much of the load is datacenters. ERCOT's figures in words are for every large load together. Who and where. ERCOT's report names no customer and no site. What will be built. Any grid but Texas.",
+   "at": "site/app/datacenters/LargeLoad.tsx:122",
+   "new": "The figures are for all large users together. The grid operator does not say how many are datacenters, who they are or where. A request can be withdrawn and an approval can go unused. We have no such report for other regions.",
+   "why": ""
+  },
+  {
+   "when": "under the prices, area by area",
+   "today": "Energy only: no delivery charge, no capacity charge, no tax. The queue states a county, not a load zone",
+   "at": "site/app/datacenters/PowerSide.tsx:105",
+   "new": "The price of the electricity alone: no delivery, no fees, no tax. A project names its county and not its price area, so every area is listed.",
+   "why": ""
+  },
+  {
+   "when": "at the foot of the second tab",
+   "today": "How large the frontier AI facilities are being built, their power, compute and cost from satellite images and permits: Epoch AI's data on AI data centers (their figures, not the ERW's; the ERW does not compute them).",
+   "at": "site/app/datacenters/PowerSide.tsx:113",
+   "new": "For the largest AI sites one by one, from satellite images and permits, see Epoch AI's data on AI data centers. The figures are theirs.",
+   "why": ""
+  },
+  {
+   "when": "once the sites may be shown, over the list",
+   "today": "Scope: the news since 2025-01-01; the site lists of Amazon Web Services, Microsoft Azure, Google, Meta, Oracle, Digital Realty, Equinix, Vantage and Switch; and the six ISO queues. This is not a census of every facility.",
+   "at": "site/app/datacenters/page.tsx:97",
+   "new": "The list is not every datacenter. It holds those named in news stories since January 2025, on nine companies' own pages, or in requests to connect to the grid. A blank means no source gives the figure; we add no guess of our own.",
+   "why": ""
+  },
+  {
+   "when": "once the sites may be shown, no site was first reported this week",
+   "today": "No facility's first story is dated {start} to {end}.",
+   "at": "site/app/datacenters/Body.tsx:128",
+   "new": "No new site was in the news between {start} and {end}.",
+   "why": ""
+  }
+ ],
+ "uses": [
+  {
+   "word": "site",
+   "means_here": "on one tab a datacenter, on the other a power project that names one",
+   "at": "site/app/datacenters/GridsView.tsx:63",
+   "quote": "Sites stating MW"
+  },
+  {
+   "word": "load",
+   "means_here": "the power a customer takes; elsewhere on the site, the whole grid's demand",
+   "at": "site/app/datacenters/LargeLoad.tsx:54",
+   "quote": "large load approved and energized"
+  },
+  {
+   "word": "signed",
+   "means_here": "an agreement between a customer and its utility, at any stage of building",
+   "at": "site/lib/datacenter/filings.ts:14",
+   "quote": "Signed"
+  },
+  {
+   "word": "capacity",
+   "means_here": "what a region's power plants can deliver in summer",
+   "at": "site/app/datacenters/FacilitiesVsGrid.tsx:35",
+   "quote": "Capacity MW"
+  },
+  {
+   "word": "operator",
+   "means_here": "the company that runs a datacenter; elsewhere, whoever runs a grid",
+   "at": "site/app/datacenters/DatacentersTable.tsx:157",
+   "quote": "Operator"
+  },
+  {
+   "word": "queue",
+   "means_here": "power plants and batteries asking to connect, not datacenters",
+   "at": "site/app/datacenters/GridsView.tsx:63",
+   "quote": "Active positions in the queue"
+  },
+  {
+   "word": "zone",
+   "means_here": "a part of a region with one average price",
+   "at": "site/app/datacenters/GridsView.tsx:101",
+   "quote": "Cheapest load zone"
+  }
+ ],
+ "gain": {
+  "score": 5,
+  "why": "Two readers called it a tracker with its tracker missing: the first words promise a list of sites that we may not show. The new title and line put forward what the page does have, the gap between what was approved and what runs."
+ },
+ "doubts": [
+  "The page waits on Samuel's yes. These words hold no figure and no name of a single site. The page's own first table does list single customers of a gigawatt or more, from the utilities' public filings.",
+  "The figures of the line stand on the second tab. They should come first on both, before any table. This needs code.",
+  "The line's figures are of June 2026, and the page says why no newer ones exist. It counts all large users, so the title promises a little more than the line gives.",
+  "Two utilities, in Chicago and Houston, have signed customers and show an empty cell under 'Signed' (row C1003-46 of the numbers review). 'Not in this table' is true of every gap; better to draw the two lines.",
+  "Five companies with figures are left out and not named (C1003-47). Draw or name them before '{n} more companies give no figure' is printed, and check that count.",
+  "One Kentucky utility is given another company's terms (C1003-48). Mend it before the column 'Its terms for large users' is shown.",
+  "The cheapest and the most expensive area are picked across two markets (C1003-49). The words say so; the mend is to compare within one market.",
+  "Some rows are parts of others (C1003-50). 'Do not add the figures up' now stands over the first table too.",
+  "The table of prices and the chart by year belong to 'What a datacenter would pay for electricity'. A link would do, and this page would be shorter.",
+  "The menu has 'Datacenters' (what one pays) and 'Datacenter tracker' (this page). A stranger cannot tell them apart; Samuel fixed both names on 12 October 2026, so they stay.",
+  "The labels marked 'once the sites may be shown' belong to parts nobody sees today. They are written so that nothing is missing when permission comes.",
+  "Names in table cells that a filing gives in its own words, and the notes under 'What each figure counts', stay as the filings write them."
+ ]
+}

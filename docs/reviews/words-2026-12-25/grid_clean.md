@@ -48,23 +48,23 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 | 29.40 | the last block | The grids open here | The three grids side by side, {year} | |
 | 29.41 | the last block | 100% purchase: energy met in its hour | A year's use bought: share covered in the same hour | |
 | 29.42 | one of the thirteen regions | carbon intensity of generation | {region}: CO2 for each megawatt-hour made | |
-| 29.43 | Message, when above the ranking | How much CO2 each ISO's power carries, from EIA's hourly CO2 estimates for EIA-930. | In the hour from {hour} on {date}, {cleanest} had the cleanest power of the seven big grids and {dirtiest} the dirtiest. The federal energy statistics office (EIA) estimates the CO2. | |
-| 29.44 | Message, when a cell EIA left empty | not held | not published | |
-| 29.45 | Message, when the fold under the ranking | Of generation: the CO2 EIA estimates for the power made in the ISO | A grid that takes in clean power looks cleaner by what it uses than by what it makes. Both are averages of the hour. They do not say how much CO2 one more customer adds: that depends on which plant runs for it. | |
-| 29.46 | Message, when no hour in the last week | has no row in the last 7 days | EIA has published no CO2 figures for the last seven days. The months since 2018 are below. | |
-| 29.47 | Message, when no months | returned no rows | The months could not be loaded. Reload the page in a minute. | |
-| 29.48 | Message, when the fold on the clock | Hover a figure for its table, entity and hour. | Hours are in UTC and name the start of the hour. New York is five hours behind in winter, four in summer. | |
-| 29.49 | Message, when the fold on gaps | for UTC months whose every day is complete; a month with a missing day is left out, so a line can have gaps. | A month with a missing day is left out, so a line can have gaps. The first and the last whole month are given in figures below the chart. | |
-| 29.50 | Message, when months left out of the chart | Left out of this chart: months the table still holds. | {n} months are left out: {months}. EIA's file is wrong for them, among others because California's hydropower is missing from October 2019 to July 2020. We leave a gap and correct nothing. | |
-| 29.51 | Message, when one grid, no estimate for the power used | EIA has no estimate yet for the power used here in that hour, imports counted. | EIA has not yet estimated the CO2 of the power used here in that hour. | |
-| 29.52 | Message, when one grid, no CO2 at all | 's carbon intensity | We have no CO2 figures for this grid. EIA publishes them in its hourly grid workbooks: {link}. | |
-| 29.53 | Message, when above the table of clean power bought by the year | (nothing) | A customer buys as much clean power in a year as it uses. The table shows how much of it arrived in the hours it was needed; the rest of its use was met by something else. | |
-| 29.54 | Message, when above the table of moved use | (nothing) | The CO2 is the grid's average in each hour. What a customer really saves by moving depends on the plant that would have run, and can be more or less. | |
-| 29.55 | Message, when California, a year against 2026 | (nothing) | California's figures from 2026 on are its own grid operator's count, earlier years are EIA's. Part of the jump between them is the change of source, not cleaner power. | |
-| 29.56 | Message, when a year with too many gaps | is not written: a year needs at most one month missing, and a month 90 percent of its days. | {year} is left out for {place}: more than one of its months is missing. Choose another year above. | |
-| 29.57 | Message, when no price for a grid in a year | No hub price is held for this grid in this year. | we have no figure for {place}'s prices that year | |
-| 29.58 | Message, when a region: no CO2 | No table holds it for an EIA region. | We have no CO2 figures for {region}: they are worked out for the seven big grids only. Pick one of them above. | |
-| 29.59 | Message, when a region: where else to look | The region's generation by source, which a carbon intensity is computed from, is on the Mix tab. | What makes {region}'s power is on the tab Use and sources. | |
+| 29.43 | Message: above the ranking | How much CO2 each ISO's power carries, from EIA's hourly CO2 estimates for EIA-930. | In the hour from {hour} on {date}, {cleanest} had the cleanest power of the seven big grids and {dirtiest} the dirtiest. The federal energy statistics office (EIA) estimates the CO2. | |
+| 29.44 | Message: a cell EIA left empty | not held | not published | |
+| 29.45 | Message: the fold under the ranking | Of generation: the CO2 EIA estimates for the power made in the ISO | A grid that takes in clean power looks cleaner by what it uses than by what it makes. Both are averages of the hour. They do not say how much CO2 one more customer adds: that depends on which plant runs for it. | |
+| 29.46 | Message: no hour in the last week | has no row in the last 7 days | EIA has published no CO2 figures for the last seven days. The months since 2018 are below. | |
+| 29.47 | Message: no months | returned no rows | The months could not be loaded. Reload the page in a minute. | |
+| 29.48 | Message: the fold on the clock | Hover a figure for its table, entity and hour. | Hours are in UTC and name the start of the hour. New York is five hours behind in winter, four in summer. | |
+| 29.49 | Message: the fold on gaps | for UTC months whose every day is complete; a month with a missing day is left out, so a line can have gaps. | A month with a missing day is left out, so a line can have gaps. The first and the last whole month are given in figures below the chart. | |
+| 29.50 | Message: months left out of the chart | Left out of this chart: months the table still holds. | {n} months are left out: {months}. EIA's file is wrong for them, among others because California's hydropower is missing from October 2019 to July 2020. We leave a gap and correct nothing. | |
+| 29.51 | Message: one grid, no estimate for the power used | EIA has no estimate yet for the power used here in that hour, imports counted. | EIA has not yet estimated the CO2 of the power used here in that hour. | |
+| 29.52 | Message: one grid, no CO2 at all | 's carbon intensity | We have no CO2 figures for this grid. EIA publishes them in its hourly grid workbooks: {link}. | |
+| 29.53 | Message: above the table of clean power bought by the year | (nothing) | A customer buys as much clean power in a year as it uses. The table shows how much of it arrived in the hours it was needed; the rest of its use was met by something else. | |
+| 29.54 | Message: above the table of moved use | (nothing) | The CO2 is the grid's average in each hour. What a customer really saves by moving depends on the plant that would have run, and can be more or less. | |
+| 29.55 | Message: California, a year against 2026 | (nothing) | California's figures from 2026 on are its own grid operator's count, earlier years are EIA's. Part of the jump between them is the change of source, not cleaner power. | |
+| 29.56 | Message: a year with too many gaps | is not written: a year needs at most one month missing, and a month 90 percent of its days. | {year} is left out for {place}: more than one of its months is missing. Choose another year above. | |
+| 29.57 | Message: no price for a grid in a year | No hub price is held for this grid in this year. | we have no figure for {place}'s prices that year | |
+| 29.58 | Message: a region: no CO2 | No table holds it for an EIA region. | We have no CO2 figures for {region}: they are worked out for the seven big grids only. Pick one of them above. | |
+| 29.59 | Message: a region: where else to look | The region's generation by source, which a carbon intensity is computed from, is on the Mix tab. | What makes {region}'s power is on the tab Use and sources. | |
 
 **Kept as they are:** The four cleanest hours.
 

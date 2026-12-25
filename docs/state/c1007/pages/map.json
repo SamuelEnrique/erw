@@ -25,24 +25,24 @@
  "line": {
   "today": "Every generating unit in EIA's monthly inventory, operating and planned, the interconnection queue positions that are not withdrawn, and the datacenters the ERW holds, on one map. Choose any grids, technologies, statuses, states, kinds and sizes; click a unit for its card.",
   "at": "site/app/map/page.tsx:69",
-  "new": "The US had 295,001 MW of power plants and batteries planned or being built in November 2026, a fifth as much as already stands, and nearly a third of it in Texas.",
-  "template": "The US had {planned_mw} MW of power plants and batteries planned or being built in {inventory_month}, {share_in_words} as much as already stands, and {state_share_in_words} of it in {first_state}.",
+  "new": "About 295,000 MW of US power plants and batteries were planned or being built in November 2026, one new megawatt for every five already built. Nearly a third of the new ones are in Texas.",
+  "template": "About {planned_mw} MW of US power plants and batteries were planned or being built in {inventory_month}, one new megawatt for every {number_in_words} already built. {state_share_in_words} of the new ones are in {first_state}.",
   "figures": [
    {
-    "text": "295,001",
+    "text": "295,000",
     "file": "site/data/map.json",
-    "expr": "d['counts']['planned_mw']",
-    "raw": 295001.3,
+    "expr": "round(d['counts']['planned_mw'], -3)",
+    "raw": 295000.0,
     "date": "November 2026",
     "date_expr": "d['vintage']",
-    "how": "The page's own sum of EIA's planned list; choose 'Planned or being built' alone and its sentence prints it. A fifth: over the 1,432,716 MW operating in the same file (20.6 percent). Texas: 93,265 MW of it (31.6 percent); California is second with 21,294."
+    "how": "295,001.3 MW, the page's own sum of EIA's planned list, to the nearest thousand: a sum of developers' plans is not known to the last megawatt, and all three readers said so. One for every five: 1,432,716 MW already built in the same file, 4.9 for each new one. Texas: 93,265 MW of it (31.6 percent); California is second with 21,294."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state on the map, then any dot in it: a card says what it is, how big, and who runs it."
+  "new": "Pick your own state on the map, then any dot: a card says what it is, how big, who runs it and since when."
  },
  "controls": [
   {
@@ -58,16 +58,16 @@
    "kind": "tab",
    "today": "Resources",
    "at": "site/lib/tabs.ts:26",
-   "new": "Natural resources",
-   "why": "Alone, 'resources' could be help pages."
+   "new": "Wind, sun and other resources",
+   "why": "Two readers could not guess what the tab holds."
   },
   {
    "where": "the three tabs",
    "kind": "tab",
    "today": "Queues",
    "at": "site/lib/tabs.ts:26",
-   "new": "Waiting to connect",
-   "why": "A stranger does not know there is a queue."
+   "new": "Asked to connect, by year",
+   "why": "Some of these are connected already, so 'waiting' was wrong."
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -98,8 +98,8 @@
    "kind": "option",
    "today": "Operating units",
    "at": "warehouse/derived/project_map.py:107",
-   "new": "Operating plants and batteries",
-   "why": "'Unit' is a trade word. The names come with the data file."
+   "new": "Plants and batteries already built",
+   "why": "EIA's list of what operates also counts plants on standby and out of service; all of them are built."
   },
   {
    "where": "in that list",
@@ -114,8 +114,8 @@
    "kind": "option",
    "today": "Queue positions",
    "at": "warehouse/derived/project_map.py:107",
-   "new": "Projects waiting to connect to the grid",
-   "why": "Says what a queue position is."
+   "new": "Projects that asked to connect to the grid",
+   "why": "Some are connected already."
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -178,7 +178,7 @@
    "kind": "option",
    "today": "Storage (queue positions)",
    "at": "warehouse/derived/project_map.py:138",
-   "new": "Storage of any kind, waiting to connect",
+   "new": "Storage of any kind that asked to connect",
    "why": "Those lists do not say which kind."
   },
   {
@@ -194,8 +194,8 @@
    "kind": "option",
    "today": "Transmission",
    "at": "warehouse/derived/project_map.py:138",
-   "new": "Power lines waiting to connect",
-   "why": "Only the waiting lists hold any."
+   "new": "New power lines that asked to connect",
+   "why": "Two readers thought the lines were what everything else waits for."
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -218,8 +218,16 @@
    "kind": "group heading",
    "today": "Queue positions",
    "at": "site/app/map/ProjectMap.tsx:35",
-   "new": "Waiting to connect",
-   "why": "As above."
+   "new": "Projects that asked to connect",
+   "why": "A project that is connected is not waiting."
+  },
+  {
+   "where": "in that list",
+   "kind": "option",
+   "today": "Operating",
+   "at": "warehouse/derived/project_map.py:108",
+   "new": "Already built",
+   "why": "EIA's list of what operates also counts plants on standby and out of service."
   },
   {
    "where": "in that list",
@@ -266,11 +274,11 @@
    "kind": "option",
    "today": "Construction complete, not yet operating",
    "at": "warehouse/derived/project_map.py:111",
-   "new": "Built, not yet running",
-   "why": "As above."
+   "new": "Built, not yet in commercial operation",
+   "why": "Such a plant already runs in tests; EIA means that it is finished and not yet in regular service."
   },
   {
-   "where": "in that list, under Waiting to connect",
+   "where": "in that list, under Projects that asked to connect",
    "kind": "option",
    "today": "Active",
    "at": "warehouse/derived/project_map.py:114",
@@ -278,7 +286,7 @@
    "why": "'Active' sounds like a plant at work."
   },
   {
-   "where": "in that list, under Waiting to connect",
+   "where": "in that list, under Projects that asked to connect",
    "kind": "option",
    "today": "Suspended",
    "at": "warehouse/derived/project_map.py:114",
@@ -286,7 +294,7 @@
    "why": "Plainer."
   },
   {
-   "where": "in that list, under Waiting to connect",
+   "where": "in that list, under Projects that asked to connect",
    "kind": "option",
    "today": "Completed",
    "at": "warehouse/derived/project_map.py:114",
@@ -346,7 +354,7 @@
    "kind": "two boxes to type in",
    "today": "Near a point",
    "at": "site/app/map/ProjectMap.tsx:244",
-   "new": "Near a place",
+   "new": "Near a place, within so many miles",
    "why": "'Point' is a map maker's word."
   },
   {
@@ -354,24 +362,24 @@
    "kind": "hover",
    "today": "Type a point as latitude, longitude in decimal degrees (for example 32.4487, -99.7331, the form a web map copies), or press \"Measure from this row\" on a row's card; then a distance in miles.",
    "at": "site/app/map/ProjectMap.tsx:246",
-   "new": "Two numbers copied from a web map, or Measure from here on a card.",
-   "why": "Cut from 130 words; how a distance is measured belongs under Method."
+   "new": "Latitude and longitude, copied from a web map, or pick Measure from here.",
+   "why": "Readers did not know which two numbers. Measure from here is a button on every card."
   },
   {
    "where": "the first of the two",
    "kind": "box to type in",
    "today": "latitude, longitude",
    "at": "site/app/map/ProjectMap.tsx:250",
-   "new": "32.45, -99.73",
-   "why": "Today's words are cut off on a phone; an example shows the form."
+   "new": "latitude, longitude: 32.45, -99.73",
+   "why": "Both numbers go into this one box."
   },
   {
    "where": "the second of the two",
    "kind": "box to type in",
    "today": "miles",
    "at": "site/app/map/ProjectMap.tsx:253",
-   "new": "30",
-   "why": "The word stands beside the box already."
+   "new": "miles: 30",
+   "why": "All three asked: thirty what?"
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -386,8 +394,8 @@
    "kind": "hover",
    "today": "EIA's layers of natural gas, crude oil and petroleum product pipelines, LNG terminals, refineries and underground gas storage are served from a host whose robots file refuses this reader, so they are not drawn",
    "at": "site/app/map/ProjectMap.tsx:261",
-   "new": "Gas and oil pipelines are missing: their publisher does not allow automated reading.",
-   "why": "The one thing a visitor would ask. The rest belongs under Method."
+   "new": "Gas and oil pipelines are missing: EIA's site blocks automatic copying of them.",
+   "why": "Says who publishes them."
   },
   {
    "where": "in that list",
@@ -406,12 +414,12 @@
    "why": "'HGL' says nothing; the layer is of January 2020."
   },
   {
-   "where": "above the totals",
-   "kind": "sentence",
-   "today": "In {grids} and {states}, the map holds {count} generating units of EIA's inventory of {vintage}, {mw} MW; and {count} queue positions, {mw} MW requested.",
-   "at": "site/app/map/ProjectMap.tsx:416",
-   "new": "the map shows {count} generators and batteries, {mw} MW; {count} projects waiting, {mw} MW",
-   "why": "Begins 'Across the country,' while nothing is chosen, and ends 'on the federal list of {month}'."
+   "where": "the foot of the panel",
+   "kind": "button",
+   "today": "Reset",
+   "at": "site/app/map/ProjectMap.tsx:277",
+   "new": "Reset",
+   "why": "Kept. It undoes every choice; the message for an empty map names it."
   },
   {
    "where": "the totals",
@@ -426,23 +434,23 @@
    "kind": "hover",
    "today": "\"Operating\" is EIA's operating inventory: it also holds units on standby and units out of service, some not expected back within the next calendar year",
    "at": "site/app/map/ProjectMap.tsx:304",
-   "new": "Operating counts plants on standby or out of service too, as EIA does.",
-   "why": "Kept in short."
+   "new": "Already built counts plants on standby or out of service too, as EIA does.",
+   "why": "The one fact of the note a visitor can use."
   },
   {
    "where": "the totals",
    "kind": "heading",
    "today": "Queue positions, by status (MW requested)",
    "at": "site/app/map/ProjectMap.tsx:300",
-   "new": "Projects waiting to connect, by stage (MW asked for)",
-   "why": "As above."
+   "new": "Projects that asked to connect (Texas, California and the central plains), by stage",
+   "why": "On a page of the whole country this was read as the whole country's list."
   },
   {
    "where": "on that heading",
    "kind": "hover",
    "today": "The MW is what each position asks to connect, not a load.",
    "at": "site/app/map/ProjectMap.tsx:302",
-   "new": "The MW each project asks for. Some are also on EIA's list above.",
+   "new": "The MW each project asks for. Some are also counted as planned above.",
    "why": "The page never adds the two, and this says why a visitor should not."
   },
   {
@@ -490,7 +498,7 @@
    "kind": "legend",
    "today": "operating unit",
    "at": "site/app/map/ProjectMap.tsx:437",
-   "new": "operating",
+   "new": "already built",
    "why": "As above."
   },
   {
@@ -506,7 +514,7 @@
    "kind": "legend",
    "today": "planned, under construction or built and not yet operating",
    "at": "site/app/map/ProjectMap.tsx:439",
-   "new": "being built, or built and not yet running",
+   "new": "being built, or built and not yet in commercial operation",
    "why": "As above; as on the storage page."
   },
   {
@@ -514,8 +522,8 @@
    "kind": "legend",
    "today": "queue position, at its county's, city's or town's point",
    "at": "site/app/map/ProjectMap.tsx:440",
-   "new": "waiting to connect, drawn at its county or town, not its site",
-   "why": "Says what a reader would get wrong."
+   "new": "asked to connect, drawn at its county or town, not its site",
+   "why": "As above."
   },
   {
    "where": "under the map",
@@ -582,6 +590,14 @@
    "why": "Plainer."
   },
   {
+   "today": "Date",
+   "at": "site/lib/projectmap.ts:354",
+   "why": "The day it began, is due to start, or asked to connect. A reader wanted it named.",
+   "where": "the card",
+   "kind": "row label",
+   "new": "Since when, or due when"
+  },
+  {
    "where": "the card",
    "kind": "row label",
    "today": "Location",
@@ -594,15 +610,15 @@
    "kind": "row label",
    "today": "Generator tool",
    "at": "site/lib/projectmap.ts:358",
-   "new": "What one earns here",
-   "why": "The row leads to the estimate of a plant's yearly income."
+   "new": "What one like it could earn selling its power",
+   "why": "Readers asked: revenue or profit? The page it leads to shows sales, before costs."
   },
   {
    "where": "in that row",
    "kind": "link",
    "today": "What a solar earns in this grid",
    "at": "site/lib/projectmap.ts:317",
-   "new": "What a solar farm earns in {place}",
+   "new": "What a solar farm could earn selling power in {place}",
    "why": "'A solar' is not English."
   },
   {
@@ -610,8 +626,8 @@
    "kind": "row label",
    "today": "Source table",
    "at": "site/lib/projectmap.ts:359",
-   "new": "From the table",
-   "why": "The table's name is its link."
+   "new": "Source",
+   "why": "Three readers asked: which table?"
   },
   {
    "where": "the card",
@@ -634,8 +650,8 @@
    "kind": "note",
    "today": "Read from the ERW table {table}, vintage {vintage}, in the page's own copy built {day}.",
    "at": "site/app/map/ProjectMap.tsx:501",
-   "new": "From the list of {month or day}",
-   "why": "A code and a build date say nothing to a visitor."
+   "new": "From {publisher}'s list of {month or day}",
+   "why": "Says whose."
   },
   {
    "where": "the list of places nearby",
@@ -697,7 +713,8 @@
  "terms": [
   {
    "term": "generator or battery (unit)",
-   "means": "one machine that makes or stores power; a plant may have several"
+   "means": "one entry on EIA's list: a turbine, or a block of panels or batteries",
+   "how": "An engineer: a wind farm, a solar farm or a battery site is usually one entry, not one machine."
   },
   {
    "term": "megawatt (MW)",
@@ -775,6 +792,10 @@
    "term": "the rest of the country",
    "means": "everywhere no large grid operator runs the system, such as Florida or Arizona",
    "how": "site/data/states/index.json: 'grids' of FL and AZ is 'none of the seven'"
+  },
+  {
+   "term": "commercial operation",
+   "means": "running for good and selling its power, once its tests are over"
   }
  ],
  "messages": [
@@ -782,17 +803,18 @@
    "when": "nothing matches the choices",
    "today": "Nothing on this map matches these choices.",
    "at": "site/app/map/ProjectMap.tsx:399",
-   "new": "Nothing on the map matches these choices. Press Reset, or take one of them back."
+   "new": "Nothing on the map matches these choices. Press Reset, at the foot of the lists, or take one of them back.",
+   "why": "The button is there; the readers had not been shown it."
   },
   {
-   "when": "projects waiting to connect are chosen for places whose lists cannot be drawn",
+   "when": "projects that asked to connect are chosen for places whose lists cannot be drawn",
    "today": "Queue positions are those of {grids} alone: no queue position of {other grids} is on this map.",
    "at": "site/app/map/ProjectMap.tsx:286",
-   "new": "Waiting projects are drawn for Texas, California and the central plains only. We need a license for New York's and New England's lists, are still reviewing the Midwest's terms, and have no list for the Mid-Atlantic.",
+   "new": "Projects that asked to connect are drawn for Texas, California and the central plains only. New York's and New England's lists are not shown without their publishers' permission, the Midwest's not while we review MISO's terms, and we have no current list for the rest.",
    "why": "Each grid operator's reason, in a sentence a stranger can follow."
   },
   {
-   "when": "some waiting projects have no place",
+   "when": "some projects that asked to connect have no place",
    "today": "queue positions the ERW holds (withdrawn ones among them) are not on the map: their county words name no county, city or town the Census Bureau lists in their state, or they state no county or no state.",
    "at": "site/app/map/page.tsx:72",
    "new": "{count} projects that asked to connect are not on the map: the county or town on their papers is missing, or is not one the Census Bureau knows.",
@@ -805,10 +827,10 @@
    "new": "{count} of what you chose are in the totals and not on the map: they stand in Puerto Rico, or their place is not published."
   },
   {
-   "when": "under the map: a list that needs a license",
+   "when": "under the map: a list that cannot be shown",
    "today": "{name} queue positions: {words}",
    "at": "site/app/map/ProjectMap.tsx:329",
-   "new": "New England's waiting projects: we need a license",
+   "new": "New England's projects that asked to connect: not shown without its publisher's permission",
    "why": "One line a list, with the settled word for the reason."
   },
   {
@@ -870,16 +892,23 @@
    "new": "Nothing you chose lies within {miles} miles of that place. Try a longer distance, or fewer choices."
   },
   {
-   "when": "above the list of places nearby: waiting projects are measured from the middle of a county",
+   "when": "above the list of places nearby: these projects are measured from the middle of a county",
    "today": "of the {count} queue positions are measured from their county's, city's or town's point, not their site: a position is listed when that point is within the distance",
    "at": "site/app/map/ProjectMap.tsx:521",
-   "new": "{count} of the {total} waiting projects are measured from the middle of their county or town, not their site. One may be nearer than it reads, or farther."
+   "new": "{count} of the {total} projects that asked to connect are measured from the middle of their county or town, not their site. One may be nearer than it reads, or farther."
   },
   {
-   "when": "only waiting projects or datacenters are turned off, so the last table is empty",
+   "when": "no plant, battery or project is chosen, so the last table is empty",
    "today": "No generating unit or queue position is chosen.",
    "at": "site/app/map/ProjectMap.tsx:570",
    "new": "Nothing to count: tick a kind under What to draw."
+  },
+  {
+   "when": "the sentence above the totals",
+   "today": "In {grids} and {states}, the map holds {count} generating units of EIA's inventory of {vintage}",
+   "at": "site/app/map/ProjectMap.tsx:416",
+   "new": "The map shows {count} generators and batteries, {mw} MW, and {count} projects that asked to connect in Texas, California and the central plains, {mw} MW.",
+   "why": "It says in the sentence itself what the second number covers, not in a message further down."
   }
  ],
  "uses": [
@@ -973,11 +1002,14 @@
   "why": "Today a stranger meets 'generating unit', 'inventory', 'queue positions that are not withdrawn' and 'held (license needed)' before the map. The new words give the size of what is coming and a reason to press the map."
  },
  "doubts": [
-  "A dot is one generator or battery, not one plant: 28,927 operating, at about 15,000 plants. The title says 'power plants', which is what a stranger looks for; the definition says the rest.",
+  "A dot is one entry on EIA's list, not one plant: 28,927 already built, at about 15,000 plants. The title says 'power plants', which is what a stranger looks for; the definition says the rest.",
   "Row C1003-32 of the numbers review: the table behind the Texas requests calls some nuclear projects hybrids and hydrogen ones hydro. Their color here and their rows under 'By fuel or technology' are wrong until it is mended. The sentence uses none of it.",
   "Texas, California and the central plains are the only grid operators whose waiting projects are drawn. This map shows where they are; the third tab counts them; /queues has the nation's.",
   "Datacenters are neither drawn nor offered while their license is open. Their words are here for the day they return.",
   "'Project map' in the menu says little. 'Power plant map' would say it; Samuel chose the name, so it stays.",
-  "The names of the lists (kinds, stages, fuels, grid operators) are written into the data file by warehouse/derived/project_map.py, not by the page."
+  "The names of the lists (kinds, stages, fuels, grid operators) are written into the data file by warehouse/derived/project_map.py, not by the page.",
+  "'Operating' is now 'already built': EIA's list of what operates includes plants on standby and out of service. The card can still print EIA's own word in brackets.",
+  "On a phone eight sets of filters stand above the map, and the first step is to pick a state on it. The map should come first (code).",
+  "An engineer says, from memory, that the Southwest Power Pool took in utilities of Colorado, Wyoming and Utah in April 2026. If so, 'from North Dakota to the Texas Panhandle' is out of date on every page. I could not check it here."
  ]
 }

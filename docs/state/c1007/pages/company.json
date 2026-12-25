@@ -425,13 +425,13 @@
    "when": "records we may not show",
    "today": "License needed: the publishers ask for permission, not yet recorded (warehouse/metadata/license_status.csv). The rows are counted, never shown.",
    "at": "site/app/companies/[id]/page.tsx:166",
-   "new": "{count} more records name it in tables we need a license to show."
+   "new": "{count} more records name it, in tables not shown without their publishers' permission."
   },
   {
    "when": "deals name the company and we may not show them",
    "today": "{count} rows of energy_deals name this company; the table is held for a license, so no deal is drawn.",
    "at": "site/app/companies/[id]/page.tsx:212",
-   "new": "{count} news stories of deals name this company. We need a license to show them."
+   "new": "{count} news stories of deals name this company. They are not shown without their publishers' permission."
   }
  ],
  "uses": [

@@ -33,20 +33,20 @@ A visitor asks: Is my part of the country using more electricity than it did?
 | 37.25 | the last section | Every region and balancing authority | Every region and local grid | |
 | 37.26 | the table of regions | Balancing authorities | Local grids in it | |
 | 37.27 | the last section | The balancing authorities | All {n} local grids | |
-| 37.28 | Message, when the sentence under each place's name | average demand went from MW to MW | {place} used {percent} percent more electricity in {year} than in 2019. Its busiest hour grew {percent} percent, to {mw} MW. A hot or a cold year moves both. | |
-| 37.29 | Message, when a place whose record does not reach back to the whole of 2019, such as Florida | no growth since | We have no whole year 2019 for {place}: its record is first whole in {year}. The table gives each year against the one before. | |
-| 37.30 | Message, when a local grid with power plants and no customers | files no demand | {place} is a group of power plants with no customers of its own, so there is no use to show. Pick another place. | |
-| 37.31 | Message, when a place across the border | It files no Form EIA-930 with EIA, so there is no demand to draw for it | {place} lies in {country} and does not report to the federal energy statistics office. Pick a place in the Lower 48. | |
-| 37.32 | Message, when a place whose figures are not there yet | is written by the data machine from EIA's Form EIA-930 and is not on the site yet | We have no figures for {place} yet. Pick another place, or its region. | |
-| 37.33 | Message, when a place without a whole year | holds no whole year of demand | We have no whole year for {place}. | |
-| 37.34 | Message, when a local grid, the section Without the weather | The weather view is built for EIA's regions, not for a single balancing authority | We work this out for whole regions only. {place} lies in {region}: pick that region to see it. | |
-| 37.35 | Message, when a region's weather figure is missing for a year | A figure is written only when at least 95 percent of its hours hold both demand and weather | We have no figure: too many hours of {year} lack weather or demand. It takes 95 percent of them. | |
-| 37.36 | Message, when a day with hours missing | hours are used, so no demand of the whole day is given | {n} of the day's {of} hours were reported, so we give no total. | |
-| 37.37 | Message, when what a region is | A region's demand here is the sum of its balancing authorities that file demand | EIA puts every local grid of the Lower 48 in one of thirteen regions. A region's figure is their sum, given for an hour only when all of them reported it. | |
-| 37.38 | Message, when how the figures are made | Every figure is read from the place's file, which the data machine writes with the measures and the screen of hours of the as-metered view | Every figure comes from what each local grid reports to EIA, hour by hour. We leave out faulty hours, add up days and years, and fill in nothing. | |
-| 37.39 | Message, when two counts of nearly the same place | The two differ in | The two counts differ in {n} of {m} years. EIA publishes both, in two files that it corrects at different times, and some regions hold a small local grid more. We show both. | |
-| 37.40 | Message, when forecasts of wind and sun missing | Wind and solar forecasts not drawn: | We have wind and solar forecasts for Texas and California only. | |
-| 37.41 | Message, when a missing figure | not held | we have no figure | |
+| 37.28 | Message: the sentence under each place's name | average demand went from MW to MW | {place} used {percent} percent more electricity in {year} than in 2019. Its busiest hour grew {percent} percent, to {mw} MW. A hot or a cold year moves both. | |
+| 37.29 | Message: a place whose record does not reach back to the whole of 2019, such as Florida | no growth since | We have no whole year 2019 for {place}: its record is first whole in {year}. The table gives each year against the one before. | |
+| 37.30 | Message: a local grid with power plants and no customers | files no demand | {place} is a group of power plants with no customers of its own, so there is no use to show. Pick another place. | |
+| 37.31 | Message: a place across the border | It files no Form EIA-930 with EIA, so there is no demand to draw for it | {place} lies in {country} and does not report to the federal energy statistics office. Pick a place in the Lower 48. | |
+| 37.32 | Message: a place whose figures are not there yet | is written by the data machine from EIA's Form EIA-930 and is not on the site yet | We have no figures for {place} yet. Pick another place, or its region. | |
+| 37.33 | Message: a place without a whole year | holds no whole year of demand | We have no whole year for {place}. | |
+| 37.34 | Message: a local grid, the section Without the weather | The weather view is built for EIA's regions, not for a single balancing authority | We work this out for whole regions only. {place} lies in {region}: pick that region to see it. | |
+| 37.35 | Message: a region's weather figure is missing for a year | A figure is written only when at least 95 percent of its hours hold both demand and weather | We have no figure: too many hours of {year} lack weather or demand. It takes 95 percent of them. | |
+| 37.36 | Message: a day with hours missing | hours are used, so no demand of the whole day is given | {n} of the day's {of} hours were reported, so we give no total. | |
+| 37.37 | Message: what a region is | A region's demand here is the sum of its balancing authorities that file demand | EIA puts every local grid of the Lower 48 in one of thirteen regions. A region's figure is their sum, given for an hour only when all of them reported it. | |
+| 37.38 | Message: how the figures are made | Every figure is read from the place's file, which the data machine writes with the measures and the screen of hours of the as-metered view | Every figure comes from what each local grid reports to EIA, hour by hour. We leave out faulty hours, add up days and years, and fill in nothing. | |
+| 37.39 | Message: two counts of nearly the same place | The two differ in | The two counts differ in {n} of {m} years. EIA publishes both, in two files that it corrects at different times, and some regions hold a small local grid more. We show both. | |
+| 37.40 | Message: forecasts of wind and sun missing | Wind and solar forecasts not drawn: | We have wind and solar forecasts for Texas and California only. | |
+| 37.41 | Message: a missing figure | not held | we have no figure | |
 
 **Kept as they are:** Show; What a region is; Year by year.
 

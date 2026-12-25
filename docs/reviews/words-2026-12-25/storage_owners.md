@@ -28,11 +28,11 @@ A visitor asks: Which company names are the large US batteries listed under, and
 | 49.20 | the second table | Operating MW today | MW already operating | |
 | 49.21 | every number | series/storage_owners_monthly/{company}/{grid}_{figure}/{month} | From EIA's list of generators, {month} | |
 | 49.22 | the folds at the foot | What an owner is here | Whose name is on the list | |
-| 49.23 | Message, when the place chosen has no battery | no data: {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. Pick another part of the country. | |
-| 49.24 | Message, when a cell the federal list leaves blank | not held | not published | |
-| 49.25 | Message, when a company with plans and no battery yet | none | none yet | |
-| 49.26 | Message, when nothing planned in the place chosen | No planned battery storage in {grid.name} in EIA's inventory of {month}. | No large battery was being built or planned here on EIA's list of {month}. | |
-| 49.27 | Message, under the third large number: the energy of batteries not yet built | EIA's planned inventory gives no MWh. | EIA's list does not give the MWh of a battery until it is in service. | |
+| 49.23 | Message: the place chosen has no battery | no data: {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. Pick another part of the country. | |
+| 49.24 | Message: a cell the federal list leaves blank | not held | not published | |
+| 49.25 | Message: a company with plans and no battery yet | none | none yet | |
+| 49.26 | Message: nothing planned in the place chosen | No planned battery storage in {grid.name} in EIA's inventory of {month}. | No large battery was being built or planned here on EIA's list of {month}. | |
+| 49.27 | Message: under the third large number: the energy of batteries not yet built | EIA's planned inventory gives no MWh. | EIA's list does not give the MWh of a battery until it is in service. | |
 
 **Kept as they are:** What is counted; "none".
 

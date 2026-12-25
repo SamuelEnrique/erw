@@ -18,8 +18,8 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 | 40.10 | under the title | The industrial sector and the survey count different things | What counts as industry here | |
 | 40.11 | above the ranking | How the ranking is formed | How these are ranked | |
 | 40.12 | after each chart's title | (source) | Source | |
-| 40.13 | Message, when EIA printed no figure for a cell of its survey | not held | not published | |
-| 40.14 | Message, when someone points at such a cell | EIA prints no figure for this cell. It marks such a cell * (an estimate under 0.5 in the table's unit), D (withheld to avoid disclosure), NA (not available) or Q (withheld, its relative standard error above 50 percent); the file does not keep which, so the cell has no figure here. | EIA printed no figure here: it rounds to zero, is too uncertain, or would give away one company's. The file we use does not say which. | |
+| 40.13 | Message: EIA printed no figure for a cell of its survey | not held | not published | |
+| 40.14 | Message: someone points at such a cell | EIA prints no figure for this cell. It marks such a cell * (an estimate under 0.5 in the table's unit), D (withheld to avoid disclosure), NA (not available) or Q (withheld, its relative standard error above 50 percent); the file does not keep which, so the cell has no figure here. | EIA printed no figure here: it rounds to zero, is too uncertain, or would give away one company's. The file we use does not say which. | |
 
 **Kept as they are:** Show; Industry A; Industry B; Year; State A; State B; Industry.
 

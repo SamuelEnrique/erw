@@ -32,3 +32,9 @@ A visitor asks: What do you promise, and what may I do with this?
 - The legal text itself is not touched. A stranger would trip on: 'a keyed code of the address', 'signed one-click unsubscribe link', 'suppression list', 'the warehouse's own service key', and on two file names (license_verdicts.csv, sources.csv) in the first section.
 - The first section explains the mark 'license needed'. If the site's words become 'we need a license', that sentence must change with them.
 - The text speaks of the daily digest, the Roundup and Thesis Builder, all of which stay shut on 4 January. It is true either way; a reader will look for them.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It is the small print of a student-run data site: do not treat its numbers as advice, check who owns them before you reuse them, and here is what it does with your email, your questions and your visit.
+- The graduate student, who would click: It tells me how far I can trust and reuse this site's numbers, who published them first, and what the site keeps about me if I visit, sign up or write in.
+- The grid engineer, who would click: It says who runs the site, whose numbers it shows and on what terms, and what it keeps about me when I sign up, write to it or just visit.

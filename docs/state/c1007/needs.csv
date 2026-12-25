@@ -1,0 +1,29 @@
+file,needs
+home,"The hours are UTC today. ""Texas time"" is true only once code turns the hour and the date. The words on the Deals pages and the Thesis Builder wait until those open."
+shared,Every chart by the hour prints UTC. The place's own time needs code; until then the label must say UTC.
+tour,"The Digest is stop 7 and stays shut: it must leave the list, and the count of stops with it."
+tour_stop,check-tour.mjs looks for the names in quotation marks and must be given the new ones. Stop 2 must not lead to the solar view until row C1003-19 is mended.
+in_review,The short line of each page must be read again on the day against the pages that are open.
+demo_battery,The line under the film stays until the film is recorded again (row C1003-73).
+demo_network,The line under the film stays until the film is recorded again (row C1003-72).
+demo_datacenter,The line under the film stays until the film is recorded again (row C1003-71).
+ask,The ready questions are worded anew: each must be asked once in its new words before it goes up.
+ask_ercot,The ready questions are new: each must be asked once before it goes up.
+battery_awards,The sentence is worked out at the foot of the page today and must be printed at the top.
+company,"""More than any other company"" must be worked out from the list for each company, and left out past the hundredth."
+cost_of_power,2026 must not be a choice until row C1003-75 is mended: ten months are charged as a whole year.
+cost_of_power_grids,"A month that is not over needs ""so far"", or the page takes the newest whole month (row C1003-62)."
+curtailment,The share runs to October and the megawatt-hours to November (row C1003-1): code must fill the two apart.
+curtailment_where_when,2026 is not over: code must write the last day counted.
+explore_interconnection,"Shares are printed as 0.71; the words say percent, so code must multiply by a hundred."
+map_queues,"Shares are printed as 0.71; the words say percent, so code must multiply by a hundred."
+grid_clean,"The hours are UTC: ""cleanest hour"" in the grid's own time needs code."
+grid_us48,The four tabs share one title and have no line today: each needs a place for both.
+seller,The page should not open until row C1003-19 is mended: a Texas solar plant's income stands about a fifth too high.
+forecast,The page should not open until row C1003-105 is mended: it claims to beat operators it does not beat.
+supply,The page should not open until row C1003-100 is mended: gas in storage against normal is not worked EIA's way.
+grid_network,The view should not open until its first sentence is mended (row C1003-41).
+data_faults,The text of each entry names our sessions and approvals and is written in warehouse/faults/faults.yaml: it must be rewritten there.
+not_found,The link to Ask is new and needs one line of code.
+queues,The shares must be worked out again first (row C1003-83).
+prices_hub,Peak hours are Texas hours and the chart is in UTC: one clock needs code.

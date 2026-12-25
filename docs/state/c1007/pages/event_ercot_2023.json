@@ -24,8 +24,8 @@
  "line": {
   "today": "This page sets ERCOT's demand served, its peak hour each day, the carbon intensity of its generation and its hub prices over 2023-08-01 to 2023-09-10 against the same weekdays 364 and 728 days earlier.",
   "at": "site/app/events/ercot-heat-2023/page.tsx:48",
-  "new": "The wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, the day the grid operator declared an emergency. It ordered no blackouts.",
-  "template": "The wholesale price of power in Texas reached USD {price} a kilowatt-hour on {day}, the day the grid operator declared an emergency. It ordered no blackouts.",
+  "new": "The real-time wholesale price of power in Texas reached USD 5.08 a kilowatt-hour on 6 September 2023, the day the grid operator declared an emergency. It ordered no blackouts.",
+  "template": "The real-time wholesale price of power in Texas reached USD {price} a kilowatt-hour on {day}, the day the grid operator declared an emergency. It ordered no blackouts.",
   "figures": [
    {
     "text": "5.08",
@@ -77,7 +77,7 @@
   },
   {
    "term": "earlier years",
-   "means": "the same days of the two years before, averaged"
+   "means": "the same weekdays of the two years before, averaged"
   },
   {
    "term": "megawatt (MW)",
@@ -108,8 +108,8 @@
    "when": "always, after that",
    "today": "Eight days later ERCOT wrote that it \"set an all-time peak demand record of 85,464 MW on August 10, 2023\" and a September record of 84,182 MW on September 8; it adds that the records are unofficial until settlement",
    "at": "site/app/events/ercot-heat-2023/page.tsx:43",
-   "new": "By the grid operator's count, which was not yet final, Texas set its record for demand on {10 August 2023}, at {85,464} MW, and its record for any September on {8 September}, at {84,182} MW.",
-   "why": "Two records in one sentence, without the third."
+   "new": "By the grid operator's count, which was not yet final, Texas set a record for demand on {10 August 2023}, at {85,464} MW, and a record for any September on {8 September}, at {84,182} MW.",
+   "why": "The same facts. 'A record', because demand has been higher since."
   },
   {
    "when": "always, last under the opening line",
@@ -129,8 +129,8 @@
    "when": "a reader points at why Texas comes first",
    "today": "Texas is drawn first: the page above is about ERCOT, the one balancing authority of EIA's Texas region.",
    "at": "site/app/events/ercot-heat-2023/page.tsx:73",
-   "new": "Texas comes first, because the charts above are about Texas.",
-   "why": "The reason in one line."
+   "new": "Texas comes first: the emergency was there.",
+   "why": "Short, and a reason."
   }
  ],
  "uses": [

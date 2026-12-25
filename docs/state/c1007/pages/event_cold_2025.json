@@ -24,8 +24,8 @@
  "line": {
   "today": "In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data.",
   "at": "site/app/events/cold-2025/page.tsx:46",
-  "new": "Demand for power in Texas peaked 48 percent above earlier years on 22 January 2025. From the Midwest to New England, the winter's highest demand came that day or the day before.",
-  "template": "Demand for power in Texas peaked {percent} percent above earlier years on {day}. From the Midwest to New England, the winter's highest demand came that day or the day before.",
+  "new": "On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before. From the Midwest to New England the winter's peak came then or a day before.",
+  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before. From the Midwest to New England the winter's peak came then or a day before.",
   "figures": [
    {
     "text": "48",
@@ -72,7 +72,7 @@
  "terms": [
   {
    "term": "earlier years",
-   "means": "the same days of the two years before, averaged"
+   "means": "the same weekdays of the two years before, averaged"
   },
   {
    "term": "demand",
@@ -123,8 +123,8 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   }
  ],
  "messages": [
@@ -139,7 +139,7 @@
    "when": "always, beside the price charts",
    "today": "It is the first event in the warehouse with prices beyond ERCOT's: the MISO, NYISO, ISO-NE and SPP hubs, from the second year of the hub price history. PJM's prices are not public in the warehouse.",
    "at": "site/app/events/cold-2025/page.tsx:52",
-   "new": "The prices here are those of Texas and the central plains. For PJM, New York and New England we need a license; MISO's are not shown while we review its terms.",
+   "new": "The prices here are those of Texas and the central plains. Those of PJM, New York and New England are not shown without their publishers' permission; MISO's are not shown while we review its terms.",
    "why": "Which prices stand here, and why the others do not."
   },
   {
@@ -160,8 +160,8 @@
    "when": "a reader points at why the Mid-Atlantic comes first",
    "today": "PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first.",
    "at": "site/app/events/cold-2025/page.tsx:80",
-   "new": "The Mid-Atlantic comes first, as in the charts above.",
-   "why": "The reason in one line."
+   "new": "The Mid-Atlantic comes first, as in the charts above. You can choose any other region in the menu.",
+   "why": "Short, and says what to do."
   }
  ],
  "uses": [

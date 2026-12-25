@@ -423,7 +423,7 @@
    "when": "the third view is opened",
    "today": "The list of every action is not drawn here: license needed. These two views are drawn from what may be shown: What changed this week and The monitor.",
    "at": "site/app/policy/page.tsx:133",
-   "new": "We cannot show the full list of rated documents: we need a license. Rules, and what comes next, and New this week are open to everyone.",
+   "new": "The full list of rated documents is not shown: some need their publisher's permission first. Rules, and what comes next, and New this week are open to everyone.",
    "why": "The refusal, whose it is, and the two ways on."
   },
   {
@@ -479,7 +479,7 @@
    "when": "always, over the states' laws",
    "today": "{n} laws and bills, {n} of them held: {n} in effect, {n} passed, {n} introduced. {n} of {n} shown.",
    "at": "site/app/policy/StateLaws.tsx:46",
-   "new": "{28} laws and bills of {2025} and {2026} set terms for datacenters and other large users: {14} are in effect, {5} more have passed, and the rest are before a legislature, vetoed or dead. We need a license to show {one} of them.",
+   "new": "{28} laws and bills of {2025} and {2026} set terms for datacenters and other large users: {14} are in effect, {5} more have passed, and the rest are before a legislature, vetoed or dead. {One} is not shown without its publisher's permission.",
    "why": "One count, and what it means. Today it says that one is held and adds up to a different number."
   },
   {
@@ -528,7 +528,7 @@
    "when": "always, at the foot of New this week",
    "today": "{n} actions and {n} dockets held for thirty days; dockets held {day}; tag rule version {n}; {n} held, not shown",
    "at": "site/app/policy/WeekView.tsx:234",
-   "new": "{n} federal documents and {n} state cases in the last thirty days. The state cases were collected on {day}. We need a license to show {n} more.",
+   "new": "{n} federal documents and {n} state cases in the last thirty days. The state cases were collected on {day}. {n} more are not shown without their publisher's permission.",
    "why": "The version of our rule is of no use to a visitor."
   }
  ],
@@ -623,6 +623,6 @@
   "The menu's Policy opens on the rules and cases, not on the list of every document, which waits for a license. The words are written in that order.",
   "The page opens on what an AI model rated five or more. Most matters still open for comment are too new to have a rating, so The month ahead hides most of the 81 until the reader presses for more. Opening on All would show them.",
   "Once a state is ticked the three charts stay national. The words now say so; letting them follow would be better.",
-  "Whose data may not be shown here, and why, was not in a file I could read: the words say only that we need a license."
+  "Whose data may not be shown here, and why, was not in a file I could read: the words say only that the publisher's permission is needed."
  ]
 }

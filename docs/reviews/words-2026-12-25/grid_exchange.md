@@ -42,22 +42,22 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 | 30.34 | one of the thirteen regions | Hours: own, theirs, both | Hours counted: its own, theirs, both | |
 | 30.35 | one of the thirteen regions | All neighbours | All neighbors | |
 | 30.36 | one of the thirteen regions | Net imports from each neighbour by month | Taken in from each neighbor, month by month | |
-| 30.37 | Message, when the Lower 48, the sentence above the table | The Lower 48 holds these seven grids and the other balancing authorities of the lower 48 states; what they trade with one another cancels inside it, so its own exchange is with Canada and Mexico alone. | The country as a whole trades power only with Canada and Mexico. Inside it, some grids lean on their neighbors every evening and others sell to them. | |
-| 30.38 | Message, when one grid, the sentence at the top | took in more power than it sent out over its reporting ties: a net import of MW. | {place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand, most of it from {neighbor}. | |
-| 30.39 | Message, when one grid, no neighbor reported | No tie reported a flow in the hour starting | No neighbor of {place} reported a flow for {hour} on {date}. Move the slider back a few hours. | |
-| 30.40 | Message, when the fold on figures below zero | signed toward it (as the gravity table above signs it) | Below zero, the grid sent out more than it took in. The figures are added up line by line, each counted by one of its two ends, so EIA's own total for a grid can differ, for some by hundreds of megawatts. | |
-| 30.41 | Message, when the picture, while an old day or a story plays | The gravity shape is drawn for the latest week held only | This picture exists for the last week only. Press The week to {date}, or draw it as Map or as Balls and lines. | |
-| 30.42 | Message, when the fold on reading the picture | CAISO's reads smaller and more pulled in since December 2025, when its EIA-930 generation by fuel broke | A grid that takes in a quarter or more of what it makes sits by the center; on the dashed ring, none on balance. California is drawn too small and too close: EIA has counted too little of its power since December 2025. | |
-| 30.43 | Message, when the picture in figures, no hour of generation | not held | not published | |
-| 30.44 | Message, when twelve months, the figures did not load or are missing | holds no whole month for | We have no whole month for {place}. | |
-| 30.45 | Message, when twelve months, a grid without demand | a share needs the grid's demand, which the warehouse holds for the seven grids only | Shown for the seven big grids only. | |
-| 30.46 | Message, when twelve months, the sentence | Net imports were percent of 's demand | Neighbors supplied {share} percent of what {place} used, {mwh} MWh, over the {n} days EIA published whole. | |
-| 30.47 | Message, when the fold on days | days held, left out. Here a positive number is a net import: the neighbour supplied the grid. | {month} to {month}: {n} days counted, {m} left out because EIA's figures for them are not whole. Above zero, the neighbor supplied {place}. | |
-| 30.48 | Message, when a region without its file | not built yet | We have no figures yet on what {region} trades with its neighbors. Its hourly flows are on the Flow map. | |
-| 30.49 | Message, when a region, one side did not report | reported nothing about in this month. | not published by this side for the month | |
-| 30.50 | Message, when a region, no total for the month | A month's total is written only when every neighbour's own report holds at least half the month's hours. | not added up: at least one neighbor's hours are more than half missing | |
-| 30.51 | Message, when a region, the month is not over | is a part of a month here: the region's own reports hold at most of its hours. | {month} is not complete: {n} of its {m} hours are in. Months begin at midnight in New York. | |
-| 30.52 | Message, when a region, under the chart | The last point, is a part of a month: at most of its hours. | The last point is {month}, not yet complete: {n} of its {m} hours. | |
+| 30.37 | Message: the Lower 48, the sentence above the table | The Lower 48 holds these seven grids and the other balancing authorities of the lower 48 states; what they trade with one another cancels inside it, so its own exchange is with Canada and Mexico alone. | The country as a whole trades power only with Canada and Mexico. Inside it, some grids lean on their neighbors every evening and others sell to them. | |
+| 30.38 | Message: one grid, the sentence at the top | took in more power than it sent out over its reporting ties: a net import of MW. | {place} took in {mw} MW more than it sent out at {hour} on {date}, {share} percent of its demand, most of it from {neighbor}. | |
+| 30.39 | Message: one grid, no neighbor reported | No tie reported a flow in the hour starting | No neighbor of {place} reported a flow for {hour} on {date}. Move the slider back a few hours. | |
+| 30.40 | Message: the fold on figures below zero | signed toward it (as the gravity table above signs it) | Below zero, the grid sent out more than it took in. The figures are added up line by line, each counted by one of its two ends, so EIA's own total for a grid can differ, for some by hundreds of megawatts. | |
+| 30.41 | Message: the picture, while an old day or a story plays | The gravity shape is drawn for the latest week held only | This picture exists for the last week only. Press The week to {date}, or draw it as Map or as Balls and lines. | |
+| 30.42 | Message: the fold on reading the picture | CAISO's reads smaller and more pulled in since December 2025, when its EIA-930 generation by fuel broke | A grid that takes in a quarter or more of what it makes sits by the center; on the dashed ring, none on balance. California is drawn too small and too close: EIA has counted too little of its power since December 2025. | |
+| 30.43 | Message: the picture in figures, no hour of generation | not held | not published | |
+| 30.44 | Message: twelve months, the figures did not load or are missing | holds no whole month for | We have no whole month for {place}. | |
+| 30.45 | Message: twelve months, a grid without demand | a share needs the grid's demand, which the warehouse holds for the seven grids only | Shown for the seven big grids only. | |
+| 30.46 | Message: twelve months, the sentence | Net imports were percent of 's demand | Neighbors supplied {share} percent of what {place} used, {mwh} MWh, over the {n} days EIA published whole. | |
+| 30.47 | Message: the fold on days | days held, left out. Here a positive number is a net import: the neighbour supplied the grid. | {month} to {month}: {n} days counted, {m} left out because EIA's figures for them are not whole. Above zero, the neighbor supplied {place}. | |
+| 30.48 | Message: a region without its file | not built yet | We have no figures yet on what {region} trades with its neighbors. Its hourly flows are on the Flow map. | |
+| 30.49 | Message: a region, one side did not report | reported nothing about in this month. | not published by this side for the month | |
+| 30.50 | Message: a region, no total for the month | A month's total is written only when every neighbour's own report holds at least half the month's hours. | not added up: at least one neighbor's hours are more than half missing | |
+| 30.51 | Message: a region, the month is not over | is a part of a month here: the region's own reports hold at most of its hours. | {month} is not complete: {n} of its {m} hours are in. Months begin at midnight in New York. | |
+| 30.52 | Message: a region, under the chart | The last point, is a part of a month: at most of its hours. | The last point is {month}, not yet complete: {n} of its {m} hours. | |
 
 **Defined on this page, on pointing at the word:**
 
@@ -85,3 +85,9 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 - The first instruction names a link that is drawn only for the three open grids. California is one of them.
 - The picture leaves a large blank beside its panel on a wide screen; no words can mend that.
 - The address says exchange, the tab says Gravity, my tab says Imports and exports. The address can stay.
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: A trade balance for electricity: which parts of the US buy in more than they sell, which sell more than they buy, and who is on the other side.
+- The graduate student, who would click: It shows which parts of the country rely on electricity made next door, which ones have extra to pass along, and who sends to whom, by the hour and by the month.
+- The grid engineer, who would click: It shows net interchange for US balancing areas, by hour and by month, and which neighbors the imports come from, using EIA's hourly data and written for people who do not know the word interchange.

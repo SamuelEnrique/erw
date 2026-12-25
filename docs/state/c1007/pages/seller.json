@@ -30,25 +30,34 @@
  "line": {
   "today": "What a solar plant, a wind plant, a battery or a gas peaker earned selling at the hub price: by year, the price it received against the flat average, whether that covers its debt, and whether it is worth building, with or without a contract.",
   "at": "site/app/cost-of-power/seller/page.tsx:214",
-  "new": "Texas solar plants selling at market prices were once paid more than the average price; in the twelve months to October 2026 they were paid 28.5 percent less.",
-  "template": "{grid} {plants} selling at market prices were once paid {more} than the average price; in the twelve months to {month} they were paid {gap} percent {less}.",
+  "new": "At real-time wholesale prices, Texas solar power was worth 46 percent more than the average price in 2023, and 28.5 percent less than the average in the twelve months to October 2026.",
+  "template": "At real-time wholesale prices, {place} {solar} power was worth {gap_then} percent {more} than the average price in {year_then}, and {gap} percent {less} than the average in the twelve months to {month}.",
   "figures": [
+   {
+    "text": "46",
+    "file": "site/data/seller/capture.json",
+    "expr": "(lambda m: 100 * (sum(r[4] for r in m) / sum(r[3] for r in m)) / (sum(r[2] for r in m) / sum(r[0] for r in m)))([v for k, v in [h for h in d['grids']['ercot']['hubs'] if h['id'] == 'HB_HUBAVG'][0]['rt']['solar'].items() if k[:4] == '2023']) - 100",
+    "raw": 46.1,
+    "date": "2023",
+    "date_expr": "max(k[:4] for k in [h for h in d['grids']['ercot']['hubs'] if h['id'] == 'HB_HUBAVG'][0]['rt']['solar'] if k[:4] == '2023')",
+    "how": "The same file and the same method, for the twelve months of 2023: USD 70.66 a megawatt-hour for solar against 48.36 for the average hour. 2023 is the last full year in which solar stood above the average; the page's chart by year prints it. Print the first half of the sentence only where an earlier full year stood on the other side; else: 'At real-time wholesale prices, {place} {solar} power was worth {gap} percent {less} than the average price in the twelve months to {month}.'"
+   },
    {
     "text": "28.5",
     "file": "site/data/seller/capture.json",
-    "expr": "(lambda m: 100 - 100 * (sum(r[4] for r in m) / sum(r[3] for r in m)) / (sum(r[2] for r in m) / sum(r[0] for r in m)))([v for k, v in [h for h in d['grids']['ercot']['hubs'] if h['id'] == 'HB_HUBAVG'][0]['rt']['solar'].items() if '2025-11' <= k <= '2026-10'])",
+    "expr": "100 - (lambda m: 100 * (sum(r[4] for r in m) / sum(r[3] for r in m)) / (sum(r[2] for r in m) / sum(r[0] for r in m)))([v for k, v in [h for h in d['grids']['ercot']['hubs'] if h['id'] == 'HB_HUBAVG'][0]['rt']['solar'].items() if '2025-11' <= k <= '2026-10'])",
     "raw": 28.53,
     "date": "October 2026",
     "date_expr": "max(k for k, r in [h for h in d['grids']['ercot']['hubs'] if h['id'] == 'HB_HUBAVG'][0]['rt']['solar'].items() if r[0] >= d['near'] * r[1])",
     "date_how": "This file holds November 2026 too. The page stops at the last month of its other file, the plant's income (October 2026: site/app/cost-of-power/seller/model.ts:227), and prints this figure for November 2025 to October 2026.",
-    "how": "The page's second figure, 'Price received at the hub average': USD 23.22 a megawatt-hour against 32.49 for the average hour, 28.5 percent below (site/lib/capture.ts, figure). The numbers check of 25 December recomputed all 492 of these prices and agrees. 'Once paid more': the page's own chart by year gives 177, 130, 131 and 146 percent of the average for 2019, 2020, 2022 and 2023, then 85 for 2024 and 76 for 2025. Print the first half of the sentence only where an earlier full year stood on the other side of 100; else: '{grid} {plants} selling at market prices were paid {gap} percent {less} than the average price in the twelve months to {month}.'"
+    "how": "The page's second figure, 'Price received at the hub average': USD 23.22 a megawatt-hour against 32.49 for the average hour. It is what the whole output of Texas's solar plants was worth at the real-time price averaged over Texas, not what a plant was paid. The numbers check of 25 December recomputed all 492 of these prices and agrees."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Gas peaker under Kind of plant and see what running only when prices are high could earn."
+  "new": "Pick Gas peaker under Kind of plant and see what a plant that, unlike solar, waits for good prices could have earned."
  },
  "controls": [
   {
@@ -136,7 +145,7 @@
    "kind": "options",
    "today": "Solar; Wind; Battery; Gas peaker",
    "at": "site/app/cost-of-power/seller/SellerForm.tsx:22",
-   "new": "Solar; Wind; Battery; Gas peaker (runs only when prices are high)",
+   "new": "Solar; Wind; Battery; Gas peaker (runs when the price covers its fuel)",
    "why": "One of the four needs a word of explanation."
   },
   {
@@ -145,7 +154,7 @@
    "today": "Size, MW",
    "at": "site/app/cost-of-power/seller/SellerForm.tsx:81",
    "new": "Size, MW",
-   "why": "Kept."
+   "why": "Kept. For solar it is the size at the grid connection (AC), not of the panels: say so in the hover."
   },
   {
    "where": "the box, only for a battery",
@@ -264,8 +273,8 @@
    "kind": "note",
    "today": "A plant is paid at its own node",
    "at": "site/app/cost-of-power/seller/page.tsx:230",
-   "new": "This changes scenarios A and B only.",
-   "why": "The one fact needed here. The hover says why: 'A plant is paid the price at its own spot on the grid.'"
+   "new": "This changes only the two cases compared under Is it worth building?",
+   "why": "Up here nobody has met scenarios A and B yet. The hover says why: 'A plant is paid the price at its own spot on the grid.'"
   },
   {
    "where": "the box, a menu for solar and wind that acts at once",
@@ -304,8 +313,16 @@
    "kind": "result",
    "today": "Revenue, last twelve months",
    "at": "site/app/cost-of-power/seller/page.tsx:262",
-   "new": "Income over the last twelve months, before running costs",
-   "why": "To a banker 'income' alone is profit."
+   "new": "Income over the last twelve months, before yearly costs",
+   "why": "To a banker 'income' alone is profit. 'Running costs' would be read as fuel."
+  },
+  {
+   "where": "the first large figure, for a gas peaker",
+   "kind": "result",
+   "today": "Margin over fuel",
+   "at": "site/app/cost-of-power/seller/model.ts:175",
+   "new": "Income over the last twelve months, after paying for its gas",
+   "why": "For this plant the figure is what is left after the gas and the other cost of each MWh."
   },
   {
    "where": "the second large figure",
@@ -336,7 +353,7 @@
    "kind": "note",
    "today": "less fixed O&M, over debt payments of USD",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:134",
-   "new": "Under one means its income does not cover the year's debt payments.",
+   "new": "Under one: after yearly costs, its income does not cover the year's debt payments.",
    "why": "Nothing on the page says what 0.65 times means."
   },
   {
@@ -408,7 +425,7 @@
    "kind": "row",
    "today": "Hours priced below zero, a year",
    "at": "site/app/cost-of-power/seller/page.tsx:176",
-   "new": "Hours a year when power cost less than nothing",
+   "new": "Hours a year with a price below zero",
    "why": "Says what a price below zero is."
   },
   {
@@ -424,8 +441,8 @@
    "kind": "link",
    "today": "where free energy is, for the hub average",
    "at": "site/app/cost-of-power/seller/page.tsx:327",
-   "new": "when power was free here",
-   "why": "'Free energy' reads as a hoax."
+   "new": "the hours with a price at or below zero",
+   "why": "A wholesale price of zero is nobody's free power."
   },
   {
    "where": "the title of the part on price",
@@ -488,16 +505,16 @@
    "kind": "heading",
    "today": "Your plant's own year",
    "at": "site/app/cost-of-power/seller/page.tsx:384",
-   "new": "Have a plant? Price your own year",
-   "why": "Today's title does not say that the visitor can put numbers in."
+   "new": "See what your own plant's output would have sold for",
+   "why": "It says that the visitor can put numbers in."
   },
   {
    "where": "the large box",
    "kind": "box",
    "today": "hourly values, MW, one a line",
    "at": "site/app/cost-of-power/seller/SellerProfile.tsx:87",
-   "new": "What it made in each hour of the year, MW, one a line",
-   "why": "'Values' of what?"
+   "new": "Average output in each hour of the year, MW, one number a line",
+   "why": "'Values' of what? Under it: 'The first line is midnight to 1 a.m. on 1 January, in the place's own winter time.'"
   },
   {
    "where": "beside the large box, a menu",
@@ -616,8 +633,8 @@
    "kind": "box",
    "today": "Fixed O&M, USD per kW a year",
    "at": "site/lib/seller/finance.ts:100",
-   "new": "Running costs, USD per kW a year",
-   "why": "As on the battery page."
+   "new": "Fixed yearly costs, USD per kW",
+   "why": "'Running costs' means fuel to the trade. The same words on the battery page."
   },
   {
    "where": "Costs and debt, a box",
@@ -696,7 +713,7 @@
    "kind": "result",
    "today": "Revenue, last twelve months",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:230",
-   "new": "Income over the last twelve months, before running costs",
+   "new": "Income over the last twelve months, before yearly costs",
    "why": "As the first large figure."
   },
   {
@@ -744,16 +761,16 @@
    "kind": "result",
    "today": "Contract price at which coverage reaches 1.25 times",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:256",
-   "new": "Contract price a bank would lend against",
-   "why": "The hover says it covers the debt 1.25 times."
+   "new": "Contract price that covers the debt payments 1.25 times",
+   "why": "Says which test: a reader asked what would satisfy a lender."
   },
   {
    "where": "the table of A and B",
    "kind": "result",
    "today": "Breakeven PPA price",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:265",
-   "new": "Contract price at which building it breaks even",
-   "why": "For a battery or a gas peaker: 'Monthly rent at which building it breaks even'."
+   "new": "Contract price that just gives the owners the return they ask for",
+   "why": "'Breaks even' means getting one's money back and no more. For a battery or a gas peaker: 'Monthly fee that just gives the owners the return they ask for'."
   },
   {
    "where": "the table of A and B, solar and wind",
@@ -768,7 +785,7 @@
    "kind": "button",
    "today": "Make B a PPA",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:313",
-   "new": "Give B a contract that breaks even",
+   "new": "Give B a contract that just meets its owners' return",
    "why": "Says what pressing it does."
   },
   {
@@ -802,12 +819,20 @@
    "means": "the plain average of every hour's price, day and night"
   },
   {
+   "term": "income",
+   "means": "what its electricity sells for, less a gas plant's fuel; before yearly costs"
+  },
+  {
+   "term": "wholesale price",
+   "means": "what power costs before a utility delivers it, not what a home pays"
+  },
+  {
    "term": "price it was paid (capture price)",
    "means": "the average price of its electricity, hours of high output counting for more"
   },
   {
    "term": "gas peaker",
-   "means": "a gas plant that runs only when prices are high"
+   "means": "a gas plant; here it runs whenever the price covers its gas"
   },
   {
    "term": "merchant plant",
@@ -846,6 +871,10 @@
    "means": "one million watts of power, the average use of about eight hundred US homes"
   },
   {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
    "term": "kilowatt (kW)",
    "means": "one thousand watts of power; a US home uses 1.2 on average"
   },
@@ -866,6 +895,10 @@
    "means": "the price set minutes before the power is used"
   },
   {
+   "term": "reserves",
+   "means": "standby power a grid operator pays for to keep the grid steady"
+  },
+  {
    "term": "net present value",
    "means": "what the owners' future cash is worth today, less what they put in"
   },
@@ -879,15 +912,15 @@
   },
   {
    "term": "debt payments covered",
-   "means": "a year's income after running costs, divided by the year's debt payments"
+   "means": "a year's income less fixed yearly costs, divided by the year's debt payments"
   },
   {
-   "term": "running costs (fixed O&M)",
-   "means": "what a plant costs its owners each year, whether it runs or not"
+   "term": "fixed yearly costs (fixed O&M)",
+   "means": "staff and upkeep, paid whether it runs or not; not fuel, not debt"
   },
   {
    "term": "federal tax credit for producing",
-   "means": "money off the owners' taxes for each megawatt-hour made in the first years"
+   "means": "money off the owners' taxes for each megawatt-hour made in the first ten years"
   },
   {
    "term": "Lazard",
@@ -923,22 +956,22 @@
    "when": "the answer in one sentence, above the large figures",
    "today": "Over the last twelve months, Nov 2025 to Oct 2026, a merchant solar plant in ERCOT priced at the hub average earned USD 58.54 per kW. The long-run average of 2023 to 2025 was USD",
    "at": "site/lib/seller2.ts:124",
-   "new": "A {solar} plant in {Texas}, selling every hour at the market price, would have taken in USD {total} in the twelve months to {month}, USD {amount} for each kilowatt. That covers its debt payments {times} times; under one, the market alone cannot pay its lenders.",
-   "why": "One year, one verdict. The earlier years stand in the table below. For a battery or a gas peaker the first sentence ends: 'had every price been known in advance'."
+   "new": "At market prices, a {solar} plant of {size} in {Texas} would have taken in USD {total} in the twelve months to {month}, USD {amount} for each kilowatt of its size. After yearly costs that covers its debt payments {times} times; under one falls short.",
+   "why": "One year, one verdict. The earlier years stand in the table below. For a battery or a gas peaker the first sentence ends: 'had every price been known in advance'; for a gas peaker 'taken in' becomes 'cleared after paying for its gas'."
   },
   {
    "when": "the note under the first table, solar and wind",
    "today": "The plant is ERCOT's whole solar fleet by the hour, scaled to 100 MW, not one site, and is paid the hub's price, not its own node's; nothing is curtailed, and no capacity or ancillary payment is counted.",
    "at": "site/app/cost-of-power/seller/page.tsx:325",
-   "new": "This is every {solar} plant in {Texas}, hour by hour, scaled to {size}. It is paid the area's average price, sells everything it makes and has no other income.",
-   "why": "The same three facts in a stranger's words."
+   "new": "This is every {solar} plant in {Texas}, hour by hour, scaled to {size}. In each hour it is paid that hour's price, averaged over the area. It sells everything it makes and has no other income.",
+   "why": "Two averages shared one name: over the hours of a year, and over the places of an area."
   },
   {
    "when": "the same note, for a gas peaker",
    "today": "The peaker runs in every hour the hub's price is above its fuel and variable cost, and is paid the hub's price, not its own node's; no start cost, no minimum run, no capacity or ancillary payment is counted.",
    "at": "site/app/cost-of-power/seller/page.tsx:325",
-   "new": "This plant runs in every hour when the price is above the cost of its gas, as if each price had been known in advance. What it costs to start up is left out, so the figure is generous.",
-   "why": "The foresight is nowhere said today."
+   "new": "This plant runs in every hour when the price covers its gas and its other cost of each MWh, as if each price had been known in advance. What it costs to start up is left out, so the figure is generous.",
+   "why": "The foresight is nowhere said today. In California the cost of its carbon permits counts too."
   },
   {
    "when": "the same note, for a battery",
@@ -951,7 +984,7 @@
    "when": "two prices for one thing, under the first table",
    "today": "Two ways of weighing the hours. In this table the capture price weighs each hour by the fleet's output per MW of that month's nameplate, and the price of every hour is the mean of the months' flat prices",
    "at": "site/app/cost-of-power/seller/page.tsx:304",
-   "new": "This table counts every month alike; the figure at the top counts every hour alike. So the two prices differ by a few cents.",
+   "new": "This table and the figures at the top weigh the hours in slightly different ways, so the same price can differ by a few cents.",
    "why": "Better still, print one of the two: a reader took them for a mistake."
   },
   {
@@ -993,15 +1026,29 @@
    "when": "the best and the worst year",
    "today": "The same plant earned USD 249.10 per kW in 2021 in its highest whole year held at the hub average and USD 58.00 per kW in 2024 in its lowest",
    "at": "site/app/cost-of-power/seller/page.tsx:424",
-   "new": "The same plant could have earned USD {high} per kilowatt at the prices of {best}, its best full year, and USD {low} at those of {worst}, its worst.",
+   "new": "The same plant could have earned USD {high} per kilowatt at the prices of {best}, its best full year, and USD {low} at those of {worst}, its worst, not adjusted for inflation.",
    "why": "'Whole year held' goes."
   },
   {
    "when": "the sentence under the table of A and B",
    "today": "Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -53.41 million.",
    "at": "site/app/cost-of-power/seller/SellerScenarios.tsx:306",
-   "new": "Scenario A has a net present value of USD {amount}, after tax. Below zero means it earns its owners less than the {rate} percent a year they ask for.",
-   "why": "As on the battery page."
+   "new": "If every year paid what the last twelve months did, less wear, scenario A would have a net present value of USD {amount}, after tax. Below zero means it earns its owners less than the {rate} percent a year they ask for.",
+   "why": "One past year is repeated for the whole life of the plant (the method note calls it an assumption, not a forecast), and nothing on the page said so."
+  },
+  {
+   "when": "a federal tax credit is typed for a solar or a wind farm",
+   "today": "Wind and solar facilities: 45Y(d)(4)(A) and 48E(e)(4)(A), added by Pub. L. 119-21, end both credits for a wind or solar facility placed in service after 31 December 2027; the change applies to facilities whose construction begins after 4 July 2026",
+   "at": "site/app/cost-of-power/seller/GeneratorElection.tsx:97",
+   "new": "A new solar or wind farm can get this credit only if building began by 4 July 2026 or it runs by the end of 2027. We do not check whether yours qualifies.",
+   "why": "The page's own method note says it (section 14) and no visitor sees it. Show it beside the two credit boxes."
+  },
+  {
+   "when": "a contract for the same amount every hour is chosen",
+   "today": "",
+   "at": "",
+   "new": "The plant still sells what it makes at the market price. The buyer pays the contract price on an even amount every hour and takes the average market price on it, so nothing has to be delivered at night.",
+   "why": "Three readers asked how a solar farm delivers at midnight."
   },
   {
    "when": "beside the button that gives B a contract",
@@ -1193,8 +1240,8 @@
  },
  "doubts": [
   "The numbers check says not to open this page until row C1003-19 is mended: the income of a Texas solar plant is about a fifth too high, California's solar and wind and the central plains' solar are wrong too. The new sentence rests on the price paid alone, which the check found right everywhere. The large figure beside it, USD 58.54, is one of the wrong ones.",
-  "If the page opens without solar, it opens on wind. The sentence then reads: 'Texas wind plants selling at market prices were paid 14.4 percent less than the average price in the twelve months to October 2026.' (27.80 against 32.49, the same file.)",
-  "For a battery or a gas peaker the line says: 'A {grid} gas peaker could have sold at {times} times the average price in the twelve months to {month}, had every price been known in advance.'",
+  "If the page opens without solar, it opens on wind. The sentence then reads: 'At real-time wholesale prices, Texas wind power was worth 14.4 percent less than the average price in the twelve months to October 2026.' (27.80 against 32.49, the same file.)",
+  "For a battery or a gas peaker the line says: 'A {gas peaker} in {place} could have sold at {times} times the average price in the twelve months to {month}, had every price been known in advance.'",
   "The menu name 'Generators' is Samuel's of 12 October 2026. To most people a generator is a machine for a power cut, so 'Power plants' is proposed; if he keeps his, nothing else here changes.",
   "The menu of years offers part of a year as if it were whole, and stops at an older month than the page (row C1003-20). 'An average year' (battery.json) is true here too: on this page it is the average of the full years only (row C1003-21).",
   "The twelve months end in October though November is in the file of prices (row C1003-22). Until the income is worked out again, the page needs one sentence: 'November is not in yet.'",

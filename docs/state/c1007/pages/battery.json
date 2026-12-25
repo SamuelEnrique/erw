@@ -322,7 +322,7 @@
    "kind": "result",
    "today": "Last twelve months, all streams",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:191",
-   "new": "Income over the last twelve months, before running costs",
+   "new": "Income over the last twelve months, before yearly costs",
    "why": "To a banker 'income' alone is profit. This is what the battery is paid, less what it pays to charge."
   },
   {
@@ -410,7 +410,7 @@
    "kind": "options",
    "today": "Revenue by stream; Cash after costs; Cash after debt and tax; Debt",
    "at": "site/lib/battery/view.ts:34",
-   "new": "Income by year; Cash after running costs; Cash left for the owners; Debt",
+   "new": "Income by year; Cash after yearly costs; Cash left for the owners; Debt",
    "why": "Each says who or what the money is for."
   },
   {
@@ -490,8 +490,8 @@
    "kind": "box",
    "today": "Fixed O&M, USD per kW a year",
    "at": "site/lib/battery/finance.ts:68",
-   "new": "Running costs, USD per kW a year",
-   "why": "'O&M' is an initial. The hover says they are owed whether or not the battery works."
+   "new": "Fixed yearly costs, USD per kW",
+   "why": "'Running costs' means fuel to the trade, the opposite of this. The same words on the generator page."
   },
   {
    "where": "Costs and debt, a menu",
@@ -898,7 +898,7 @@
    "kind": "result",
    "today": "Revenue, last twelve months",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:394",
-   "new": "Income over the last twelve months, before running costs",
+   "new": "Income over the last twelve months, before yearly costs",
    "why": "As the tile. The rows Debt payments covered, Net present value, Yearly return and Monthly rent take the tiles' names too."
   },
   {
@@ -989,7 +989,7 @@
   },
   {
    "term": "income",
-   "means": "what the battery is paid, less what it pays to charge; before running costs"
+   "means": "what the battery is paid, less what it pays to charge; before yearly costs"
   },
   {
    "term": "monthly hiring fee (toll)",
@@ -1049,11 +1049,11 @@
   },
   {
    "term": "debt payments covered",
-   "means": "a year's income after running costs, divided by the year's debt payments"
+   "means": "a year's income less fixed yearly costs, divided by the year's debt payments"
   },
   {
-   "term": "running costs (fixed O&M)",
-   "means": "what a battery costs its owners each year, used or not"
+   "term": "fixed yearly costs (fixed O&M)",
+   "means": "staff and upkeep, paid whether it runs or not; not fuel, not debt"
   },
   {
    "term": "Lazard",
@@ -1112,8 +1112,8 @@
    "when": "the sentence under the table of A and B",
    "today": "Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -58.39 million.",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:440",
-   "new": "Scenario A has a net present value of USD {amount}, after tax. Below zero means it earns its owners less than the {rate} percent a year they ask for.",
-   "why": "Says what the sign means, which is the answer to the heading's question."
+   "new": "If every year paid what the last twelve months did, less wear, scenario A would have a net present value of USD {amount}, after tax. Below zero means it earns its owners less than the {rate} percent a year they ask for.",
+   "why": "One past year is repeated for the whole life of the battery, and nothing on the page said so."
   },
   {
    "when": "beside what Texas's batteries were paid for reserves",

@@ -10,7 +10,7 @@
   "site/data/queues.json",
   "site/data/siting/connect.json"
  ],
- "question": "Of all the power projects that ask to join the US grid, how many get built?",
+ "question": "What becomes of the requests to connect new power plants to the US grid?",
  "menu": {
   "today": "",
   "new": ""
@@ -18,29 +18,38 @@
  "title": {
   "today": "The interconnection queue",
   "at": "site/app/queues/page.tsx:195",
-  "new": "Power projects waiting to connect to the US grid"
+  "new": "What becomes of requests to join the US grid"
  },
  "line": {
   "today": "Before a power plant or a battery can connect to the grid it waits in a queue for a study and an agreement. Choose a grid and a technology: how much capacity is waiting and since when, what became of the requests of earlier years, and how long the ones that were built took. From Berkeley Lab and GridTracker's record of every request, through the end of 2025.",
   "at": "site/app/queues/page.tsx:196",
-  "new": "The waiting list to join the US grid came to 1,864,963 MW at the end of 2025, more than everything already running on it, yet fewer than one in five older requests got built.",
-  "template": "The waiting list to join {the grid of the place chosen} came to {total_active_mw} MW at the end of {last_year}, {compared_with_what_runs_there}, yet {operating_share_in_words} older requests got built.",
+  "new": "Of the requests to connect a power plant or battery to the US grid from 2000 to 2020, fewer than one in five were built. Seven in ten had dropped out by the end of 2025.",
+  "template": "Of the requests to connect a power plant or battery to {the grid of the place chosen} from {first_year} to {last_year_counted}, {operating_share_in_words} were built. {withdrawn_share_in_words} had dropped out by the end of {last_year}.",
   "figures": [
    {
-    "text": "1,864,963",
+    "text": "Seven in ten",
     "file": "site/data/queues.json",
-    "expr": "d['views']['us|all']['whole']['total_active_mw']",
-    "raw": 1864963.3,
+    "expr": "d['views']['us|all']['whole']['past_withdrawn_share_pct']",
+    "raw": 70.89,
     "date": "2025",
     "date_expr": "d['last_year']",
-    "how": "The page's first large number, from Berkeley Lab's record, free to reuse with credit (CC BY 4.0). What already runs: 1,432,716 MW of power plants and batteries in November 2026 (site/data/map.json, counts, operating_mw). Fewer than one in five: of the requests made from 2000 to 2020, 18.41 percent were running once each request is counted once (review row C1003-83), 18.78 as the file stands today."
+    "how": "70.89 percent of 22,344 requests, from Berkeley Lab's record, free to reuse with credit (CC BY 4.0). Row C1003-83 of the numbers review: 138 requests stand twice in the file; without them the share lies between 70.7 and 71.3, so the words hold. Built: 18.78 percent as the file stands, 18.41 once mended, fewer than one in five either way."
+   },
+   {
+    "text": "2000 to 2020",
+    "file": "site/data/queues.json",
+    "expr": "str(d['past'][0]) + ' to ' + str(d['past'][1])",
+    "raw": "2000 to 2020",
+    "date": "2025",
+    "date_expr": "d['last_year']",
+    "how": "The years whose requests the page counts in its shares. All three readers asked which years were meant."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Texas (ERCOT) under Part of the country and see how much waits there, and what share of older requests got built."
+  "new": "Pick Texas (ERCOT) under Part of the country to see how its requests fared, and how much power still waits there."
  },
  "controls": [
   {
@@ -56,8 +65,8 @@
    "kind": "note",
    "today": "Requests through the end of {file.last_year}. A request is counted once, under the operator whose queue holds it.",
    "at": "site/app/queues/page.tsx:202",
-   "new": "Requests made up to the end of {year}. Each is counted once.",
-   "why": "Shorter."
+   "new": "Requests made up to the end of {year}, those Berkeley Lab could collect.",
+   "why": "'Counted once' is not true until the table is built again (row C1003-83), and no record has every request."
   },
   {
    "where": "the panel at the left (first on a phone)",
@@ -144,24 +153,32 @@
    "kind": "headline note",
    "today": "Suspended, and not counted here: {count} requests, {mw} MW.",
    "at": "site/app/queues/page.tsx:232",
-   "new": "{count} projects. On hold, and not counted here: {count} projects, {mw} MW.",
-   "why": "Plainer."
+   "new": "{count} requests. On hold, and not counted here: {count} requests, {mw} MW.",
+   "why": "The count is of requests."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "Readers multiplied the MW by eight hundred homes. A solar farm gives far less than its MW on average, and a battery only stores power.",
+   "where": "under that number",
+   "kind": "headline note, new",
+   "new": "MW here: the most each plant could put out at once, not its average."
   },
   {
    "where": "under that number, for the whole country",
    "kind": "headline note, new",
    "today": "",
    "at": "",
-   "new": "Berkeley Lab's own total is 2,061 GW, with an estimate for unsized batteries.",
-   "why": "The two totals are 196 GW apart, and today the page says so far from the figure (row C1003-86)."
+   "new": "Berkeley Lab's total, about 2,061,000 MW, adds an estimate for unsized batteries.",
+   "why": "The two totals are 196,000 MW apart, and today the page says so far from the figure (row C1003-86). One unit on the whole page: MW."
   },
   {
    "where": "under that number",
    "kind": "headline note",
    "today": "More of it entered in {year} than in any other year (by the MW still active; the year in which the most MW or the most requests entered can be another).",
    "at": "site/app/queues/page.tsx:232",
-   "new": "More of it asked in {year} than in any other year.",
-   "why": "The bracket helps nobody."
+   "new": "The largest part of these MW is in requests made in {year}.",
+   "why": "All three readers asked: more of what?"
   },
   {
    "where": "the four large numbers",
@@ -172,6 +189,14 @@
    "why": "Says of what."
   },
   {
+   "today": "Of {count} requests. By capacity: {share} percent of {mw} MW.",
+   "at": "site/app/queues/page.tsx:234",
+   "why": "Says percent of what.",
+   "where": "under that number",
+   "kind": "headline note",
+   "new": "Of {count} requests; {share} percent of the {mw} MW asked for."
+  },
+  {
    "where": "the four large numbers",
    "kind": "headline",
    "today": "Withdrawn",
@@ -180,19 +205,27 @@
    "why": "Plainer."
   },
   {
-   "where": "under those numbers",
+   "where": "under the number of those that dropped out",
    "kind": "headline note",
    "today": "By capacity: {share} percent. Still active or suspended: {share} percent of the requests.",
    "at": "site/app/queues/page.tsx:236",
-   "new": "Counted in MW: {share} percent. Still waiting or on hold: {share} percent.",
-   "why": "Plainer."
+   "new": "{share} percent of the MW asked for; {share} percent of requests are still undecided.",
+   "why": "All three readers asked whether the second percent was of MW too. Built, dropped out and undecided add up to a hundred."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "The first thing a reader asks. The method note: the file holds no reason for a withdrawal.",
+   "where": "under the number of those that dropped out",
+   "kind": "headline note, new",
+   "new": "The record gives no reason why a request dropped out."
   },
   {
    "where": "the four large numbers",
    "kind": "headline",
    "today": "Request to operation, began operating in {year}",
    "at": "site/app/queues/page.tsx:237",
-   "new": "From asking to running, for those that started in {year}",
+   "new": "From request to running, for those that started in {year}",
    "why": "Plainer."
   },
   {
@@ -200,15 +233,15 @@
    "kind": "headline note",
    "today": "Over every year held: {years} years, median. Over {count} of the {count} requests that reached operation: the ones with both dates.",
    "at": "site/app/queues/page.tsx:238",
-   "new": "Over all years: {years} years. {count} of the {count} built have both dates.",
-   "why": "Plainer."
+   "new": "All years: {years} years, from {count} of {count} with a request and start date.",
+   "why": "Says which two dates."
   },
   {
    "where": "the first chart",
    "kind": "heading",
    "today": "Active capacity, by the year it entered",
    "at": "site/app/queues/page.tsx:244",
-   "new": "What is waiting, by the year it asked",
+   "new": "What is waiting, by year of request",
    "why": "Plainer."
   },
   {
@@ -232,7 +265,7 @@
    "kind": "axis title",
    "today": "MW, by year entered",
    "at": "site/app/queues/page.tsx:92",
-   "new": "MW, by the year each asked",
+   "new": "MW, by year of request",
    "why": "As above."
   },
   {
@@ -240,7 +273,7 @@
    "kind": "note",
    "today": "Each bar is the capacity of the requests that entered the queue that year and are still active.",
    "at": "site/app/queues/page.tsx:246",
-   "new": "Each bar is what was asked for that year and still waits.",
+   "new": "Each bar is the MW requested that year and still waiting.",
    "why": "The rest of the note belongs under Method."
   },
   {
@@ -296,7 +329,7 @@
    "kind": "column heads",
    "today": "Year entered; Requests entered; MW entered",
    "at": "site/app/queues/page.tsx:171",
-   "new": "Year asked; Requests; MW asked for",
+   "new": "Year of request; Requests; MW asked for",
    "why": "'Entered' what?"
   },
   {
@@ -320,7 +353,7 @@
    "kind": "chart title",
    "today": "{name}: median years from request to operation",
    "at": "site/app/queues/page.tsx:263",
-   "new": "{place}: median years from asking to running",
+   "new": "{place}: median years from request to running",
    "why": "Plainer."
   },
   {
@@ -336,7 +369,7 @@
    "kind": "note",
    "today": "Only requests that were built are here: it is not the wait of a request made today.",
    "at": "site/app/queues/page.tsx:262",
-   "new": "Only projects that got built are counted, not those still waiting.",
+   "new": "Counts only requests that led to a running plant or battery.",
    "why": "The one caution worth keeping."
   },
   {
@@ -348,11 +381,19 @@
    "why": "Says what the rows are."
   },
   {
+   "today": "CAISO's solar-with-storage MW count both parts where ERCOT's, PJM's and the rest count one figure",
+   "at": "site/app/queues/page.tsx:271",
+   "why": "An engineer asked what the MW of 'Solar with batteries' adds up. 'Most': Texas files the two apart (row C1003-84).",
+   "where": "under the first table's heading",
+   "kind": "note",
+   "new": "California's MW count the solar and the battery; most other lists give one figure."
+  },
+  {
    "where": "both tables",
    "kind": "column heads",
    "today": "Active, MW; Active requests; Reached operation, percent",
    "at": "site/app/queues/page.tsx:273",
-   "new": "Waiting, MW; Projects waiting; Built and running, percent",
+   "new": "Waiting, MW; Requests waiting; Built and running, percent",
    "why": "As above."
   },
   {
@@ -360,7 +401,7 @@
    "kind": "column heads",
    "today": "Withdrawn, percent; Median years to operation",
    "at": "site/app/queues/page.tsx:273",
-   "new": "Dropped out, percent; Median years from asking to running",
+   "new": "Dropped out, percent; Median years from request to running",
    "why": "As above."
   },
   {
@@ -395,11 +436,12 @@
   },
   {
    "term": "request",
-   "means": "one project's ask to connect to the grid; a developer may make several"
+   "means": "an application to connect a plant or battery; one plant may have several",
+   "how": "Row C1003-84 of the numbers review: Texas files the solar and the battery of one plant as two requests. No file here says how many plants have more than one."
   },
   {
    "term": "dropped out (withdrawn)",
-   "means": "taken off the list by its developer, or struck off by the grid operator"
+   "means": "taken off the list by its developer, or struck off by whoever keeps it"
   },
   {
    "term": "on hold (suspended)",
@@ -451,7 +493,8 @@
   },
   {
    "term": "Queued Up",
-   "means": "Berkeley Lab's yearly record of every request, made with the firm GridTracker"
+   "means": "Berkeley Lab's yearly record of the requests it could collect, made with GridTracker",
+   "how": "docs/methods/lbnl_interconnection_queue.md: 57 lists, those of the seven grid operators and of some fifty utilities. Not every request in the country."
   },
   {
    "term": "developer",
@@ -460,13 +503,14 @@
  ],
  "messages": [
   {
-   "when": "nobody has asked for this kind of project in this place",
+   "when": "the record has no request of this kind in this place",
    "today": "no data: the file holds no {tech.noun} in {grid.place}.",
    "at": "site/app/queues/page.tsx:216",
-   "new": "Nobody has asked to connect a project of this kind here. Pick another fuel, or another part of the country."
+   "new": "The record shows no request of this kind here. Pick another fuel, or another part of the country.",
+   "why": "The record is not every request, so it cannot say that nobody asked."
   },
   {
-   "when": "a share or a wait rests on too few projects",
+   "when": "a share or a wait rests on too few requests",
    "today": "not held",
    "at": "site/app/queues/page.tsx:41",
    "new": "too few to say",
@@ -476,51 +520,64 @@
    "when": "New England's wait",
    "today": "ISO-NE's requests that reached operation carry no operation date in the file, so ISO-NE has no wait to give, in any technology.",
    "at": "site/app/queues/page.tsx:42",
-   "new": "not published",
-   "why": "Hover: 'New England's list gives no starting dates, so no wait can be worked out.'"
+   "new": "no start dates",
+   "why": "Hover: 'Berkeley Lab's record gives no starting dates for New England, so no wait can be worked out.' 'Not published' would be a claim about the grid operator."
   },
   {
    "when": "too few old requests for a share, in the summary",
    "today": "Only {count} entered from {p0} to {p1}: too few for a share.",
    "at": "site/app/queues/page.tsx:223",
-   "new": "Only {count} asked between {first year} and {last year}, too few for a share."
+   "new": "Only {count} requests were made from {first year} to {last year}, too few for a share."
   },
   {
    "when": "too few dates for a wait, in the summary",
    "today": "The file dates too few of those that were built to give a median wait.",
    "at": "site/app/queues/page.tsx:228",
-   "new": "Too few of the ones that got built have both dates, so there is no wait to give."
+   "new": "Too few of those built have a known request date and start date, so no median is shown."
   },
   {
-   "when": "only one year has enough projects for the third chart",
+   "when": "only one year has enough requests for the third chart",
    "today": "Only one operation year holds {file.min_median} or more dated requests for {name}",
    "at": "site/app/queues/page.tsx:140",
-   "new": "Only {year} has enough projects to count: {count} started running that year, a median of {years} years after asking. One year draws no line."
+   "new": "Only {year} has enough to count: {count} started running that year, a median of {years} years after their requests. One year is not enough for a chart."
   },
   {
-   "when": "no year has enough projects for the third chart",
+   "when": "no year has enough requests for the third chart",
    "today": "No operation year holds {file.min_median} or more dated requests for {name}: no line is drawn.",
    "at": "site/app/queues/page.tsx:141",
-   "new": "No chart: in no year did five or more of these start running with both dates on record."
+   "new": "No chart: in no year did five or more of these start running with both a request date and a start date on record."
   },
   {
-   "when": "on a share of zero that is only how the record is labeled (Texas, solar with batteries)",
+   "when": "in place of a zero that is only how the record is labeled (Texas, solar with batteries)",
    "today": "So 0.00 percent is what the file's labels give, not a count of requests that stayed in the queue",
    "at": "site/app/queues/page.tsx:48",
-   "new": "Texas's list does not say which dropped-out projects were solar with batteries. The zero is how it is labeled, not a sign that they all stayed."
+   "new": "not known",
+   "why": "In place of 0.00, and of the share built beside it. Hover: 'Texas's list does not mark which of the requests that dropped out were solar with batteries, so neither share can be worked out.' Readers would copy the zero and lose the note."
   },
   {
    "when": "under the first table, for the whole country: two counts of storage that differ",
    "today": "Storage in the queue, every part: about {STORAGE_SUMMARY.gw} GW in Berkeley Lab's own summary",
    "at": "site/app/queues/page.tsx:284",
-   "new": "Berkeley Lab's own summary counts about 749 GW of storage waiting: it adds an estimate for batteries whose size is not given. Its data file, without them, comes to {gw} GW.",
+   "new": "Berkeley Lab's own summary counts about 749,000 MW of batteries and other storage waiting: it adds an estimate for those whose size is not given. Its data file, without them, comes to {mw} MW.",
    "why": "Today's paragraph says the summary does not say how; the numbers review found that the file's codebook does (C1003-84)."
+  },
+  {
+   "when": "the sentence above the large numbers",
+   "today": "At the end of {file.last_year}, {count} {tech.noun} were active in {queueOf(grid)}, for {mw} MW.",
+   "at": "site/app/queues/page.tsx:220",
+   "new": "At the end of {year}, {count} requests were waiting in {place}, for {mw} MW. Of the {count} made from {first year} to {last year}, {share} percent are built and running and {share} percent dropped out."
+  },
+  {
+   "when": "the end of that sentence",
+   "today": "Those that began operating in {nw.year} took a median of {years} years from request to operation, over {count} dated requests",
+   "at": "site/app/queues/page.tsx:226",
+   "new": "Those that started running in {year} did so a median of {years} years after their requests, by the {count} whose dates are known."
   }
  ],
  "uses": [
   {
    "word": "queue",
-   "means_here": "projects waiting for permission to connect to the grid",
+   "means_here": "requests to connect that are not running yet",
    "at": "site/app/queues/page.tsx:195",
    "quote": "The interconnection queue"
   },
@@ -556,7 +613,7 @@
   },
   {
    "word": "request",
-   "means_here": "one project's ask to connect; the map says 'position', the places page 'entry'",
+   "means_here": "one application to connect; the map says 'position', the places page 'entry'",
    "at": "site/app/queues/page.tsx:202",
    "quote": "A request is counted once"
   },
@@ -580,7 +637,7 @@
   },
   {
    "word": "storage",
-   "means_here": "batteries, for the most part",
+   "means_here": "batteries, with a little pumped water and the like",
    "at": "site/lib/queues.ts:43",
    "quote": "Storage (batteries alone)"
   },
@@ -599,16 +656,19 @@
  ],
  "gain": {
   "score": 4,
-  "why": "The first sentence of today is good; the four after it send a stranger to three other pages and warn him that they disagree. The new line gives the two facts most people have never heard: more is waiting than already runs, and fewer than one in five gets built."
+  "why": "The first sentence of today is good; the four after it send a stranger to three other pages and warn him that they disagree. The new line answers the title with two facts most people have never heard: seven in ten requests drop out, and fewer than one in five gets built."
  },
  "doubts": [
-  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, how many get built and how long it takes. /queues/places: the same record for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in projects or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
   "This page stands in no menu; it is reached from links. If the four stay, this is the one to show.",
   "'Dropped out' is for the record's 'withdrawn': taken off the list by the developer, or struck off by the grid operator. 'Running' is for 'operational'.",
-  "'This century's first two decades' stands for the requests of 2000 to 2020, twenty-one years; the page prints the years.",
-  "The shares must be worked out again before the page opens (row C1003-83: 138 requests stand twice in the file; 18.78 percent becomes 18.41, New York's 19.42 becomes 11.09). The line prints neither; the MW waiting and the median waits do not move.",
-  "The page's sentences on solar with batteries are untrue of Texas, which lists the two as two requests (row C1003-84). They must be mended in the code; none is repeated here.",
-  "'More than everything already running' needs a second figure for each part of the country; the map's file has the MW running under each grid operator.",
-  "The first menu's options are places, so it is called 'Part of the country' as on the storage pages, not 'Grid operator': two of them are what lies outside the seven."
+  "What is counted is requests, never projects: one plant may have several, and readers took seven in ten requests for seven in ten projects. No number on the page is called a number of projects.",
+  "The shares must be worked out again before the page opens (row C1003-83: 138 requests stand twice in the file). The line's two hold either way: 70.89 percent dropped out becomes 70.7 to 71.3, 18.78 built becomes 18.41. New York's do not: 19.42 built becomes 11.09.",
+  "The page's sentences on solar with batteries are untrue of Texas, which lists the two as two requests (row C1003-84). They must be mended in the code; none is repeated here. The table must print 'not known' for Texas's two shares there (code).",
+  "The first large number is as strong a fact as the line's: 1,864,963 MW were waiting at the end of 2025, more than the 1,432,716 MW already built in the country (site/data/map.json). One reader wanted it in the line; the years took its place.",
+  "The first menu's options are places, so it is called 'Part of the country' as on the storage pages, not 'Grid operator': two of them are what lies outside the seven.",
+  "The line has two figures from the file, the share and the pair of years, because all three readers asked which years were meant.",
+  "The sentence above the large numbers says what they say. One of the two can go.",
+  "Two wishes need code or data: the waiting MW split into requests still studied and those with a signed agreement (the record has the field, the page's file does not), and the states of each part of the country on hover (Indiana lies in two)."
  ]
 }

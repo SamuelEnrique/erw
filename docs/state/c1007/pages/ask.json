@@ -352,8 +352,8 @@
    "means": "a computer program trained to read and write text"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
@@ -501,7 +501,7 @@
    "when": "you come from the page of a grid whose prices we may not show",
    "today": "{grid}'s prices are held while their terms are reviewed, so this box asks about the whole warehouse. Its demand and generation, from the EIA, can still be asked.",
    "at": "site/app/ask/page.tsx:47",
-   "new": "We cannot show prices for {place}: we need a license from their publisher. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
+   "new": "The prices of {place} are not shown without their publisher's permission. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
    "why": "The settled words. For the Midwest: 'paused while terms are reviewed'."
   },
   {

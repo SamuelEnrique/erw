@@ -21,7 +21,7 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 | 47.13 | both hourly charts, and the rows of the tables | MISO | Midwest to Louisiana (MISO) | |
 | 47.14 | both hourly charts, and the rows of the tables | SPP | Central plains (SPP) | |
 | 47.15 | the first block of figures | The fleet | Batteries by stage | |
-| 47.16 | the first block of figures | Under construction | Being built, or built and not yet running | |
+| 47.16 | the first block of figures | Under construction | Being built, or built and not yet in commercial operation | |
 | 47.17 | the first block of figures | Planned | Planned, not started | |
 | 47.18 | the first block of figures | Retired | Recently shut down | |
 | 47.19 | the first block of figures, on that box | Retired holds only the units retired in the inventory's year and the year before, not every battery ever retired. | Only those shut down in the list's own year or the year before. | |
@@ -44,15 +44,15 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 | 47.36 | after three headings | derived | worked out by ERW | |
 | 47.37 | on that tag | Computed by the ERW from other tables; method in the methods pages | ERW added this up from the publisher's own figures; Method says how. | |
 | 47.38 | the last chart | US Lower 48 (EIA-930, without CAISO, NYISO and PJM) | Every area that reports its batteries hourly to EIA | |
-| 47.39 | Message, when the hourly figures could not be read, or none came back | no data for the last 24 hours: no rows | The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the figures below do not depend on them. | |
-| 47.40 | Message, when the count of batteries could not be read | no data for the fleet: {reason} | The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy. | |
-| 47.41 | Message, when the same, in the table of grid operators, the table of states and the bars by year | no data for the fleet by ISO; the fleet by state; planned additions | This part needs the list of batteries, which could not be read. Reload the page in a few minutes. | |
-| 47.42 | Message, when no grid has a whole day of battery use in the days read | no data for the daily cycle: storage_daily_cycle returned no rows | No grid has reported a complete day of battery use in the last six weeks. The hourly chart below draws whatever has come in. | |
-| 47.43 | Message, when no hourly figure in the last month | no data for the hourly series: eia930_all_storage returned no rows in the last 30 days | The federal statistics office has published no hourly battery figures for the last month. The figures above still stand. | |
-| 47.44 | Message, when energy of batteries not yet built | MWh: EIA-860M gives none | MWh not published: EIA gives it only once a battery is built. | |
-| 47.45 | Message, when a grid operator reports what its batteries give back and not what they take in (New England, the central plains) | - | charging not reported to EIA | |
-| 47.46 | Message, when a grid has no figure of this kind for the day | none | none reported | |
-| 47.47 | Message, when too few days for the small line | fewer than 2 days | Too few days to draw a line yet | |
+| 47.39 | Message: the hourly figures could not be read, or none came back | no data for the last 24 hours: no rows | The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the figures below do not depend on them. | |
+| 47.40 | Message: the count of batteries could not be read | no data for the fleet: {reason} | The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy. | |
+| 47.41 | Message: the same, in the table of grid operators, the table of states and the bars by year | no data for the fleet by ISO; the fleet by state; planned additions | This part needs the list of batteries, which could not be read. Reload the page in a few minutes. | |
+| 47.42 | Message: no grid has a whole day of battery use in the days read | no data for the daily cycle: storage_daily_cycle returned no rows | No grid has reported a complete day of battery use in the last six weeks. The hourly chart below draws whatever has come in. | |
+| 47.43 | Message: no hourly figure in the last month | no data for the hourly series: eia930_all_storage returned no rows in the last 30 days | The federal statistics office has published no hourly battery figures for the last month. The figures above still stand. | |
+| 47.44 | Message: energy of batteries not yet built | MWh: EIA-860M gives none | MWh not published: EIA gives it only once a battery is built. | |
+| 47.45 | Message: a grid operator reports what its batteries give back and not what they take in (New England, the central plains) | - | charging not reported to EIA | |
+| 47.46 | Message: a grid has no figure of this kind for the day | none | none reported | |
+| 47.47 | Message: too few days for the small line | fewer than 2 days | Too few days to draw a line yet | |
 
 **Kept as they are:** The owners; What a battery earns; Operating; Hour by hour, the last 30 days.
 
@@ -65,7 +65,7 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 - charging: taking in energy to store it, from the grid or a plant beside it
 - discharging: giving stored energy back to the grid
 - battery unit: one battery on EIA's list; a site may have several
-- under construction: being built, or built and not yet running
+- under construction: being built, or built and not yet in commercial operation
 - planned, not started: reported to the federal government by its developer, with no building begun
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - grid operator: the body that runs a region's power system and its market

@@ -64,12 +64,12 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.56 | Games, in its line | eleven problem sets for a class | use the problem sets in class | |
 | 1.57 | Games: the words beside its figure | Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own. | What large batteries on Texas's main grid could deliver at once (EIA) | |
 | 1.58 | at the foot; Data and methods is the link | Every figure of the strip and the groups is read from the ERW's tables and checked against them, and today's chart from its table | Where each figure comes from, and how it is worked out: Data and methods | |
-| 1.59 | Message, always, one line in place of the empty prices of the strip | license needed | New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and West have no such market. | |
-| 1.60 | Message, when the newest price of a grid has not arrived | latest_prices has no row for ercot:HB_HUBAVG | The newest price here has not reached us yet. Press to see the earlier ones. | |
-| 1.61 | Message, when the newest price of a fuel has not arrived | eia_fuel_spot_prices has no row for eia:henry_hub | EIA's newest price has not reached us yet. Press to see the earlier ones. | |
-| 1.62 | Message, when no daily chart has been drawn | No daily chart is held yet (docs/digest/charts/ is empty). | No chart to show just now; one is drawn on most weekdays. The prices above are not affected. | |
-| 1.63 | Message, when a group's figure cannot be read | the table was read and holds no row for this figure | No figure to show just now. The pages of this group are open all the same. | |
-| 1.64 | Message, when the Digest's page is open while the Digest is paused (it stays shut, so this is not drawn) | Paused: no Digest is written for now. The newest is of {date}: read it and the archive. Every past Roundup stays too. | Our brief of energy news, the Digest, is paused. The last one is of {date}, and every past issue can still be read. | |
+| 1.59 | Message: always, one line in place of the empty prices of the strip | license needed | New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and West have no such market. | |
+| 1.60 | Message: the newest price of a grid has not arrived | latest_prices has no row for ercot:HB_HUBAVG | The newest price here has not reached us yet. Press to see the earlier ones. | |
+| 1.61 | Message: the newest price of a fuel has not arrived | eia_fuel_spot_prices has no row for eia:henry_hub | EIA's newest price has not reached us yet. Press to see the earlier ones. | |
+| 1.62 | Message: no daily chart has been drawn | No daily chart is held yet (docs/digest/charts/ is empty). | No chart to show just now; one is drawn on most weekdays. The prices above are not affected. | |
+| 1.63 | Message: a group's figure cannot be read | the table was read and holds no row for this figure | No figure to show just now. The pages of this group are open all the same. | |
+| 1.64 | Message: the Digest's page is open while the Digest is paused (it stays shut, so this is not drawn) | Paused: no Digest is written for now. The newest is of {date}: read it and the archive. Every past Roundup stays too. | Our brief of energy news, the Digest, is paused. The last one is of {date}, and every past issue can still be read. | |
 
 **Kept as they are:** Energy Research Warehouse; Economics, Grid, Infrastructure, Analysis, Games.
 
@@ -119,6 +119,6 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is the front door to a reference site on the American energy business, where I can look up prices, projects and possible returns and trace each number back to a government or grid source.
-- The graduate student, who would click: It is the opening page of a reference site on American energy, where I can look up what electricity, gas and oil cost, which plants and batteries are going up, and who published each number, with a few teaching games besides.
-- The grid engineer, who would click: It is the front page of a US energy data site: a few current wholesale power, gas and oil prices, one daily chart, and the way in to tools where you look a number up and trace it to whoever published it.
+- The venture partner, who would click: It is a place to look up facts about American power, gas and oil, for people who want to quote a number and see where it came from.
+- The graduate student, who would click: It is the front page of a site that gathers government and grid numbers on American electricity, gas and oil, and sends you on to prices, maps of what is going up and some lessons, with sources so you can look things up yourself.
+- The grid engineer, who would click: It is the front page of a site that gathers published US power, gas and oil figures, mostly from EIA and the market operators, and leads you on to the charts, maps, calculators and lessons built from them.

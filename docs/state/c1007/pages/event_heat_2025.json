@@ -64,7 +64,7 @@
  "terms": [
   {
    "term": "earlier years",
-   "means": "the same days of the two years before, averaged"
+   "means": "the same weekdays of the two years before, averaged"
   },
   {
    "term": "demand",
@@ -103,8 +103,8 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   }
  ],
  "messages": [
@@ -119,7 +119,7 @@
    "when": "always, where a price chart would stand",
    "today": "its prices come from the second year of the hub price history. PJM's prices are not public in the warehouse.",
    "at": "site/app/events/east-heat-2025/page.tsx:47",
-   "new": "There are no prices here. For PJM, New York and New England we need a license; MISO's are not shown while we review its terms.",
+   "new": "There are no prices here. Those of PJM, New York and New England are not shown without their publishers' permission; MISO's are not shown while we review its terms.",
    "why": "The page has no price chart today and speaks of its prices."
   },
   {
@@ -140,8 +140,8 @@
    "when": "a reader points at why the Mid-Atlantic comes first",
    "today": "PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first.",
    "at": "site/app/events/east-heat-2025/page.tsx:74",
-   "new": "The Mid-Atlantic comes first, as in the charts above.",
-   "why": "The reason in one line."
+   "new": "The Mid-Atlantic comes first, as in the charts above. You can choose any other region in the menu.",
+   "why": "Short, and says what to do."
   }
  ],
  "uses": [

@@ -346,7 +346,7 @@
    "kind": "chart",
    "today": "Cost by year, USD per MWh",
    "at": "site/app/cost-of-power/page.tsx:302",
-   "new": "Average price by year, USD per megawatt-hour, {place}",
+   "new": "Average price by year in {place}, USD per megawatt-hour, not adjusted for inflation",
    "why": "It is a price, not a cost; and a place, not a code."
   },
   {
@@ -538,7 +538,7 @@
    "kind": "fold",
    "today": "Each month, USD per MWh: 10th percentile, median, 90th",
    "at": "site/app/cost-of-power/page.tsx:364",
-   "new": "Each month against the Texas average: a cheap point, the middle, an expensive one",
+   "new": "Each month against the Texas average: a cheap point, the median, an expensive one",
    "why": "The three figures are differences from the average, which today's words leave out."
   },
   {
@@ -1262,6 +1262,10 @@
   {
    "term": "capacity charge",
    "means": "what some grids charge buyers to keep enough power plants ready"
+  },
+  {
+   "term": "median",
+   "means": "the middle value, with half of the others above it and half below"
   },
   {
    "term": "power factor",

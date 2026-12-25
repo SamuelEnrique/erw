@@ -10,9 +10,10 @@
   "site/lib/eventstudy.ts"
  ],
  "data": [
-  "site/lib/eventstudy.ts",
   "docs/methods/events.md",
-  "site/data/regions/events/uri_2021.json"
+  "docs/reviews/events-model-audit-2026-11-26.md",
+  "site/data/regions/events/uri_2021.json",
+  "site/lib/eventstudy.ts"
  ],
  "question": "What happened to the power in Texas in the winter storm of February 2021?",
  "menu": {
@@ -27,8 +28,8 @@
  "line": {
   "today": "In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the operating days 2021-02-07 to 2021-02-24 against the same calendar days of 2019 and 2020.",
   "at": "site/app/events/uri-2021/page.tsx:91",
-  "new": "Rotating outages began in Texas on 15 February 2021, and over five days the wholesale price of power stood at or near its ceiling for about 86 hours.",
-  "template": "Rotating outages began in Texas on {day}, and over five days the wholesale price of power stood at or near its ceiling for about {hours} hours.",
+  "new": "From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour, against about two cents in earlier years.",
+  "template": "From {day} blackouts were ordered in Texas, and for about {hours} hours wholesale power stood near its ceiling of {ceiling} a kilowatt-hour, against {usual_price} in earlier years.",
   "figures": [
    {
     "text": "86",
@@ -38,13 +39,22 @@
     "date": "15 February 2021",
     "date_expr": "re.search('byDay: .{0,4}([0-9-]{10})', d).group(1)",
     "how": "The quarter hours of 15 to 19 February 2021 in which the Texas average price stood at USD 8,900 per megawatt-hour or more: 345 of them, 86.25 hours, counted in the grid operator's own prices. The ceiling was USD 9,000. EIA says about 77 hours at or near it."
+   },
+   {
+    "text": "about two cents",
+    "file": "docs/reviews/events-model-audit-2026-11-26.md",
+    "expr": "round(10 * float(re.search('([0-9,.]+) USD/MWh \\\\(686', d).group(1).replace(',', '')) / float(re.search('to 3,901.61\\\\), ([0-9,.]+) percent', d).group(1).replace(',', '')))",
+    "raw": 2,
+    "date": "15 February 2021",
+    "date_expr": "'2021-02-15'",
+    "how": "What the same days of 2019 and 2020 lead one to expect: near USD 23 a megawatt-hour, 2.3 cents a kilowatt-hour. The storm added USD 2,293.84, which is 9,850 percent of it."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Point at the first chart and follow the line of the storm: for three days the price lies almost flat at its ceiling."
+  "new": "Point at or touch the highest stretch of the first chart: for three days the price lies almost flat at its ceiling."
  },
  "controls": [
   {
@@ -60,8 +70,8 @@
    "kind": "heading",
    "today": "Price: ERCOT hub average, real-time",
    "at": "site/app/events/uri-2021/page.tsx:106",
-   "new": "The wholesale price of power in Texas, each day's average",
-   "why": "'Hub average' and 'real-time' say nothing to a stranger."
+   "new": "The real-time wholesale price of power in Texas, each day's average",
+   "why": "'Hub average' says nothing to a stranger. An engineer needs 'real-time' to check the hours at the ceiling."
   },
   {
    "where": "the lines of the first four charts",
@@ -188,15 +198,15 @@
    "kind": "heading",
    "today": "What the estimates say",
    "at": "site/components/EventStudy.tsx:106",
-   "new": "Our estimate: demand compared with what was expected",
-   "why": "Says whose estimate, and of what."
+   "new": "Our estimate: electricity used, compared with what was expected",
+   "why": "Says whose estimate, and of what: megawatt-hours, not demand at one moment."
   },
   {
    "where": "on every event page: beside the words on the weather",
    "kind": "hint",
    "today": "why no share is given",
    "at": "site/components/EventStudy.tsx:121",
-   "new": "why we do not say how much",
+   "new": "why we cannot tell",
    "why": "Reads on from the sentence before it."
   },
   {
@@ -284,8 +294,8 @@
    "kind": "hint",
    "today": "Six regions are new to the site",
    "at": "site/app/events/WholeCountry.tsx:241",
-   "new": "Six regions have none of the seven grid operators we follow",
-   "why": "What is new to the site matters to us, not to a visitor. Why they were missing above does."
+   "new": "Six regions most pages of this site leave out",
+   "why": "What is new to the site matters to us, not to a visitor."
   },
   {
    "where": "on every event page: after those words",
@@ -459,7 +469,7 @@
  "terms": [
   {
    "term": "rotating outages",
-   "means": "blackouts ordered in one area after another, to keep the whole grid from failing"
+   "means": "blackouts ordered to keep the whole grid from failing, meant to move between areas"
   },
   {
    "term": "ceiling",
@@ -478,8 +488,12 @@
    "means": "the price set the day before for each hour's power"
   },
   {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
    "term": "earlier years",
-   "means": "the same days of the two years before, averaged"
+   "means": "the same dates of the two years before, averaged"
   },
   {
    "term": "demand",
@@ -510,6 +524,10 @@
    "means": "one of the thirteen areas EIA splits the Lower 48 into"
   },
   {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+  },
+  {
    "term": "ERCOT",
    "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
   },
@@ -527,15 +545,15 @@
    "when": "always, under the opening line",
    "today": "Demand here is demand served. During the rotating outages, customers whose power was cut used nothing, so demand served is less than what Texans would have used. Days are ERCOT operating days (Central time).",
    "at": "site/app/events/uri-2021/page.tsx:97",
-   "new": "These charts show the electricity customers got. Homes and businesses without power used none, so Texans would have used more than the charts show. Days run midnight to midnight, Central time.",
-   "why": "The one thing a reader can get wrong on this page, in plain words."
+   "new": "The charts show the electricity customers got. Homes without power used none, so Texans wanted more than the charts show. Texas here means the ERCOT grid, which serves most of the state. Days run midnight to midnight, Central time.",
+   "why": "The two things a reader can get wrong on this page, in plain words."
   },
   {
    "when": "always, under the price chart",
    "today": "On 16 to 18 February the hub's daily mean real-time price stood within one percent of the day's highest 15-minute price: the price hardly moved for three days, held at the market's ceiling (the price cap of USD 9,000 per MWh, below). A price at a ceiling is set by the ceiling, not by what buyers would have paid, so the price figures here, and the price's estimate further down, measure the ceiling's reach as much as the scarcity.",
    "at": "site/app/events/uri-2021/page.tsx:35",
-   "new": "From {16} to {18 February} the price hardly moved, because it stood at its ceiling of USD {9,000} per megawatt-hour. A ceiling is set by rule, not by what buyers would pay, so these prices do not show how scarce power really was.",
-   "why": "Moved from above the first chart to under it, where the flat line raises the question."
+   "new": "From {16} to {18 February} the price stood at its ceiling of USD {9,000} per megawatt-hour, nine dollars a kilowatt-hour, and hardly moved. The ceiling was set by rule, not by buyers, so these prices do not show how scarce power was.",
+   "why": "Moved from above the first chart to under it, where the flat line raises the question. The ceiling in both units."
   },
   {
    "when": "always, under the price chart, before the count of hours",
@@ -548,8 +566,8 @@
    "when": "always, after that",
    "today": "The hub average stood at or above USD {n} per MWh in {n} fifteen-minute intervals, about {n} hours, from 15 to 19 February; EIA says prices were \"at or near the ${n}/MWh ERCOT price cap for approximately {n} hours\"",
    "at": "site/app/events/uri-2021/page.tsx:114",
-   "new": "The Texas average stood at USD {8,900} per megawatt-hour or more for about {86} hours, from {15} to {19 February}. EIA counts approximately {77} hours at or near the ceiling; it uses other prices and draws the line elsewhere.",
-   "why": "A stranger saw two numbers and no reason. The last sentence is the reason the page's own hint gives."
+   "new": "We count about {86} hours, from {15} to {19 February}, in which the average of Texas's trading hubs stood at USD {8,900} per megawatt-hour or more. EIA counts approximately {77} hours at or near the ceiling, by a rule of its own.",
+   "why": "Two counts, whose each one is, and what ours counts."
   },
   {
    "when": "always, under the chart of electricity delivered",
@@ -562,7 +580,7 @@
    "when": "always, under the chart of electricity made",
    "today": "Largest day-to-day fall: {n} on {day}. Largest shortfall against the 2019 and 2020 average for the same day: {n} on {day}, after the storm; during the outages net generation stayed above that average.",
    "at": "site/app/events/uri-2021/page.tsx:136",
-   "new": "The largest fall from one day to the next was {n} MWh, on {day}. During the outages Texas still made more electricity than on the same days of earlier years; it fell furthest below them on {day}, by {n} MWh, after the storm.",
+   "new": "During the outages Texas made more electricity than on the same days of earlier years, but less than people wanted. Its largest fall in a day was {n} MWh, on {day}. It stood furthest below earlier years after the storm, by {n} MWh, on {day}.",
    "why": "Puts first what surprises: more was made than in earlier years, and it was not enough."
   },
   {
@@ -639,29 +657,29 @@
    "when": "some days were colder or hotter than any day of the earlier years",
    "today": "No share of the estimate is put down to weather",
    "at": "site/components/EventStudy.tsx:121",
-   "new": "We do not say how much of the difference is the weather.",
-   "why": "Plain, and who does not say it."
+   "new": "We cannot tell how much of the difference is the weather.",
+   "why": "Plain, and true: the earlier days were never that cold or hot."
   },
   {
    "when": "a reader points at the reason",
    "today": "{n} of the window's {n} days were colder than any baseline day (heating degree days to {n}, against at most {n} on a baseline day). No baseline day says what the grid's demand is at such a temperature, so no share is given.",
    "at": "site/components/EventStudy.tsx:40",
-   "new": "{n} of the {n} days were {colder} than any of the earlier days we compare with. Those days cannot tell us how much power people use at such a temperature.",
+   "new": "{n} of the {n} days were {colder} than any of the earlier days we compare with, so the earlier days cannot tell us how much power people use at such a temperature.",
    "why": "The reason, without degree days."
   },
   {
    "when": "allowing for the weather does not make the difference smaller",
    "today": "With the weather terms the estimate is not smaller in size or keeps no sign in common with the one without them, so no share of it can be put down to weather.",
    "at": "site/components/EventStudy.tsx:125",
-   "new": "Allowing for the weather does not make the difference smaller, so none of it can be put down to the weather.",
-   "why": "One plain sentence."
+   "new": "Allowing for the weather does not make the difference smaller, so this estimate cannot say what part the weather played.",
+   "why": "Three readers called 'none of it can be put down to the weather' absurd, and it does not follow."
   },
   {
    "when": "always, after the words on the weather",
    "today": "The weather terms here are fitted on the event days and the baseline days together, while each event day's estimate below fits them on the baseline days alone, so the two can differ widely; and where an event day was colder or hotter than any baseline day, the curve is carried beyond the days it was fitted on, so no share is given there. A share, where one is given, is a property of this one fit, not a measured part of the effect that the weather caused.",
    "at": "site/components/EventStudy.tsx:33",
-   "new": "The figures for single days, below, allow for the weather in another way, so the two can differ widely. Neither measures how much the weather caused.",
-   "why": "Seventy words of statistics in two sentences; the rest is in the method note."
+   "new": "The estimate for each single day, below, learns the effect of weather from earlier years alone, so the two can differ widely. Use either for how large the difference was, not for what caused it.",
+   "why": "Seventy words of statistics in two sentences, and what a reader may do with the figures."
   },
   {
    "when": "we have no weather readings for the place",
@@ -674,8 +692,8 @@
    "when": "always, last in our estimate",
    "today": "A regression of each day's value on the event days, the day of the week and the year, fitted to the baseline days (the same days of earlier years); robust standard errors. The first estimate does not control for temperature; the second adds the day's heating and cooling degree days at the grid's weather stations (NOAA). Neither controls for anything else that happened in the same days.",
    "at": "site/components/EventStudy.tsx:133",
-   "new": "Expected means what the same days of earlier years would lead us to, allowing for the day of the week and the year. Nothing else that happened in those days is taken into account.",
-   "why": "Defines 'expected', and keeps the honest limit."
+   "new": "Expected means what the same days of the earlier years showed, allowing for the day of the week and the year. Growth since then counts as part of the difference.",
+   "why": "Defines 'expected', and keeps the limit a planner asks about."
   },
   {
    "when": "always, first in the part on the regions",
@@ -695,8 +713,8 @@
    "when": "a reader points at the six regions",
    "today": "{names}: none of the seven grids of the sections above is in them, so no page drew them before 19 November 2026.",
    "at": "site/app/events/WholeCountry.tsx:241",
-   "new": "The Southeast, Florida, the Carolinas, Tennessee, the Northwest and the Southwest: none of the seven grid operators on this site is in them, so the charts above leave them out.",
-   "why": "The date they joined the site is of no use to a visitor."
+   "new": "The Southeast, Florida, the Carolinas, Tennessee, the Northwest and the Southwest. Most pages here follow the seven regions whose grid operator also runs a market: Texas, California, the central plains, the Midwest, the Mid-Atlantic, New York and New England.",
+   "why": "Names all thirteen. The date the six joined the site is of no use to a visitor."
   },
   {
    "when": "a reader points at how the figures are added up",
@@ -723,8 +741,8 @@
    "when": "a reader points at the column of when",
    "today": "The start of that hour, in UTC as the file writes it. Hover a time for the same hour in the region's own time.",
    "at": "site/app/events/WholeCountry.tsx:252",
-   "new": "The hour's start, in UTC. Point at a time to read it in the region's own time.",
-   "why": "Shorter."
+   "new": "When that hour began, in the region's own time. Point at it for the same hour in UTC.",
+   "why": "The charts above run on the place's own time. A peak on the evening of the 14th must not read as the 15th."
   },
   {
    "when": "a reader points at storage, among the sources",
@@ -758,14 +776,14 @@
    "when": "a reader points at why Texas comes first",
    "today": "Texas is drawn first: the page above is about ERCOT, the one balancing authority of EIA's Texas region.",
    "at": "site/app/events/uri-2021/page.tsx:156",
-   "new": "Texas comes first, because the charts above are about Texas.",
-   "why": "Short. Each event page has its own."
+   "new": "Texas comes first: the outages of this storm were there.",
+   "why": "Short, and a reason. Each event page has its own."
   },
   {
    "when": "a reader points at the words under a region's charts",
    "today": "Each point is one hour of the file, in UTC. An hour the file does not hold has no point, and the line breaks there. A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice",
    "at": "site/app/events/WholeCountry.tsx:307",
-   "new": "Times are in UTC. The line breaks where we have no figure. More than {21} days are drawn day by day, so that the lines can be read.",
+   "new": "Times are the region's own. The line breaks where we have no figure. An event of more than {21} days has one point a day, so that the lines can be read.",
    "why": "What a reader of the chart needs."
   },
   {
@@ -871,7 +889,10 @@
  "doubts": [
   "The labels and messages every event page shares are written here once; the other eight files leave them out.",
   "The page gives two counts of the hours near the ceiling: about 86 (ours) and about 77 (EIA's). The words now say why, on the strength of our own note; EIA's rule is in no file I could read.",
-  "People died in this storm and the page does not say so. A sentence needs a source, and ERW's files have none.",
-  "'Our estimate' is for a specialist, and stands between the charts and the regions. Folded shut, it would let a stranger pass to the regions."
+  "People died in this storm, and the page does not say so. Nor does it say how many homes lost power, for how long, or how many megawatts were cut off, which every reader asked. Our files hold no source for any of it.",
+  "'Our estimate' is for a specialist, and stands between the charts and the regions. Folded shut, it would let a stranger pass to the regions.",
+  "All three readers remember that the state's utility commission ordered the price kept at its ceiling. No file of ours says so. With a source, the sentence under the price chart should.",
+  "The settled words 'not what a home pays' are not true of this storm: some Texas homes were on plans tied to the wholesale price. 'Not what most homes pay' would be.",
+  "The table and the charts of the regions print UTC, and the region's own time only under the pointer. The new words turn that round, which needs code."
  ]
 }

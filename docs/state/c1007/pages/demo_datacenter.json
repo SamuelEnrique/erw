@@ -20,29 +20,38 @@
  "title": {
   "today": "What a datacenter pays",
   "at": "site/lib/demos.ts:12",
-  "new": "What a datacenter pays for power, in ten seconds"
+  "new": "A ten-second film of what a datacenter pays for power"
  },
  "line": {
   "today": "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
   "at": "site/lib/demos.ts:12",
-  "new": "A Texas datacenter that goes by the day-ahead price and switches off for a hundred hours would have paid 7.7 percent less for power than one that never stops, in the twelve months to October 2026.",
-  "template": "A Texas datacenter that goes by the day-ahead price and switches off for {hours} hours would have paid {share} percent less for power than one that never stops, in the twelve months to {month}.",
+  "new": "A hundred-megawatt Texas datacenter would have paid USD 29.85 million for wholesale power in the year to October 2026, or USD 27.54 million by switching off for a hundred hours that looked expensive the day before.",
+  "template": "A {size} Texas datacenter would have paid USD {always_on} million for wholesale power in the year to {month}, or USD {with_hours_off} million by switching off for {hours} hours that looked expensive the day before.",
   "figures": [
    {
-    "text": "7.7",
+    "text": "29.85",
     "file": "docs/reviews/demos-2026-11-29.md",
-    "expr": "100 - 100 * float(re.search(r'USD ([\\d.]+) million for 866,000', d).group(1).replace(',', '')) / float(re.search(r'USD ([\\d.]+) million for 876,000', d).group(1).replace(',', ''))",
-    "raw": 7.7387,
+    "expr": "float(re.search(r'USD ([\\d.]+) million for 876,000', d).group(1).replace(',', ''))",
+    "raw": 29.85,
     "date": "October 2026",
     "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
-    "how": "The first two results the film shows, from its own record: USD 29.85 million for a datacenter of 100 MW running every hour, 27.54 million for the same one off for 100 hours (866,000 MWh against 876,000), North Texas, real-time price. The film calls them 'the 100 most expensive hours'; they are not (row C1003-71): a rule on day-ahead prices picks them, and the sentence says so."
+    "how": "The first result the film shows, from its own record: 100 MW in every hour of the year (876,000 MWh) at North Texas's real-time price, delivery left out."
+   },
+   {
+    "text": "27.54",
+    "file": "docs/reviews/demos-2026-11-29.md",
+    "expr": "float(re.search(r'USD ([\\d.]+) million for 866,000', d).group(1).replace(',', ''))",
+    "raw": 27.54,
+    "date": "October 2026",
+    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
+    "how": "The second result: the same datacenter off for 100 hours (866,000 MWh). The film calls them 'the 100 most expensive hours'; they are not (row C1003-71): a rule on day-ahead prices picks them, and the sentence says so."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Watch the cost on the right fall when the datacenter switches off for its hundred hours."
+  "new": "Watch the cost on the right fall when the datacenter switches off for a hundred hours, about four days of the year."
  },
  "controls": [
   {
@@ -50,7 +59,7 @@
    "kind": "browser tab",
    "today": "What a datacenter pays",
    "at": "site/lib/demos.ts:12",
-   "new": "What a datacenter pays for power, in ten seconds",
+   "new": "A ten-second film of what a datacenter pays for power",
    "why": "The film has the page's own title, so the tab should too."
   },
   {
@@ -58,8 +67,8 @@
    "kind": "caption",
    "today": "Recorded from the page on {date}; its figures are that day's.",
    "at": "site/app/demos/DemoVideo.tsx:17",
-   "new": "A film of the page on {30 November 2026}, with that day's figures",
-   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture."
+   "new": "Filmed from this site as it stood on {30 November 2026}",
+   "why": "It must stand above the film as well as under it: strangers tried to press the buttons in the picture. 'That day's figures' read as the prices of one day."
   },
   {
    "where": "read aloud in place of the film",
@@ -74,22 +83,26 @@
    "kind": "button",
    "today": "Open the tool",
    "at": "site/app/demos/[id]/page.tsx:27",
-   "new": "Work it out for your own datacenter",
-   "why": "Says what one can do there. Today a visitor is given no way on."
+   "new": "Try another size, or California",
+   "why": "Says what one can do there. Few visitors own a datacenter."
   },
   {
    "where": "under the film",
    "kind": "link",
    "today": "All three demos",
    "at": "site/app/demos/[id]/page.tsx:27",
-   "new": "The other two films",
-   "why": "'Demos' of what, a stranger asked."
+   "new": "Two more films: what a battery could earn, who sends electricity to whom",
+   "why": "'Demos' of what, a stranger asked; 'the other two films' about what, three more."
   }
  ],
  "terms": [
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "wholesale price",
@@ -101,7 +114,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; used around the clock, about what eight hundred US homes use"
   }
  ],
  "messages": [
@@ -109,8 +122,8 @@
    "when": "always, right under the film",
    "today": "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
    "at": "site/lib/demos.ts:12",
-   "new": "The datacenter goes by day-ahead prices, and was off in 38 of the 100 most expensive hours. Avoiding all 100 would give USD 30.10 per megawatt-hour. The \"foreseen\" figure switches off for 125 hours.",
-   "why": "The numbers review of 25 December 2026 (row C1003-71) wrote this line: without it the film says something that is not so. Only the words were made plainer; every figure is the review's."
+   "new": "A model, paying wholesale real-time prices. Always on: USD 34.07 a megawatt-hour. Off for a hundred hours picked the day before: 31.80, as only 38 were among the hundred most expensive. Off in the right hundred: 30.10. The \"foreseen\" saving is for 125 hours.",
+   "why": "The numbers review of 25 December 2026 (row C1003-71) wrote this line: without it the film says something that is not so. It is now one comparison in one unit, as an engineer asked, with the film's own 34.07 and 31.80 beside the review's 30.10."
   },
   {
    "when": "the film does not start by itself, as on a phone that saves data",

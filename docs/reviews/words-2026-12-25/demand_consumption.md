@@ -26,16 +26,16 @@ A visitor asks: Who is buying more electricity, homes or businesses?
 | 36.18 | the table of all energy | TBtu, 2025-09 to 2026-08 | Trillion Btu, {month year} to {month year} | |
 | 36.19 | the table of all energy | Industrial: total energy consumed | Industry: all energy | |
 | 36.20 | under the title | Method, sources and gaps | Sources, method and what is missing | |
-| 36.21 | Message, when above the title | Retail sales are not demand at the grid. Demand at the grid, as metered is the first view. | This is what customers were billed for, month by month. What the grid delivered, hour by hour, is under Growth by grid. | |
-| 36.22 | Message, when what is compared | The sector shares, the change over the latest 12 months against the 12 before | Every change is twelve months against the twelve before, so summer and winter count once in each. The newest month EIA has published is {month year}. | |
-| 36.23 | Message, when the sentence on the whole country | Retail sales, MWh, on. Residential; Commercial; Industrial; Transportation | US customers bought {n} million MWh from {month year} to {month year}, {percent} percent more than in the twelve months before. Homes bought {percent} percent more, businesses {percent}, industry {percent}. | |
-| 36.24 | Message, under the two tables of ten | States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months, so a small base does not lead. | Only states that sold a million MWh or more to that kind of customer are ranked. Utilities decide who counts as a business and who as industry, and move some between them: read both tables. | |
-| 36.25 | Message, under the two tables of ten, on the newest months | The months are EIA's estimates from its monthly sample of sellers, revised when the annual survey is in | EIA estimates each month from a sample of sellers, and corrects it once a year. | |
-| 36.26 | Message, when a state without twelve whole months | no data | EIA left out {month year} | |
-| 36.27 | Message, when a state without electric trains | Blank: EIA reports no such sector for the state. | none | |
-| 36.28 | Message, when a state whose trains use almost nothing | Transportation is electric rail and transit; EIA counts it only in some states. | too little to compare | |
-| 36.29 | Message, under the table of all energy | A sector's total energy consumed holds its share of the electrical system's losses in making and delivering the power it buys | All energy includes what power plants and power lines lose in making and delivering the electricity these customers buy. These figures come out some months after the sales above. | |
-| 36.30 | Message, when the sales did not load | the table returned no rows | The sales figures could not be loaded. Reload the page in a minute. | |
+| 36.21 | Message: above the title | Retail sales are not demand at the grid. Demand at the grid, as metered is the first view. | This is what customers were billed for, month by month. What the grid delivered, hour by hour, is under Growth by grid. | |
+| 36.22 | Message: what is compared | The sector shares, the change over the latest 12 months against the 12 before | Every change is twelve months against the twelve before, so summer and winter count once in each. The newest month EIA has published is {month year}. | |
+| 36.23 | Message: the sentence on the whole country | Retail sales, MWh, on. Residential; Commercial; Industrial; Transportation | US customers bought {n} million MWh from {month year} to {month year}, {percent} percent more than in the twelve months before. Homes bought {percent} percent more, businesses {percent}, industry {percent}. | |
+| 36.24 | Message: under the two tables of ten | States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months, so a small base does not lead. | Only states that sold a million MWh or more to that kind of customer are ranked. Utilities decide who counts as a business and who as industry, and move some between them: read both tables. | |
+| 36.25 | Message: under the two tables of ten, on the newest months | The months are EIA's estimates from its monthly sample of sellers, revised when the annual survey is in | EIA estimates each month from a sample of sellers, and corrects it once a year. | |
+| 36.26 | Message: a state without twelve whole months | no data | EIA left out {month year} | |
+| 36.27 | Message: a state without electric trains | Blank: EIA reports no such sector for the state. | none | |
+| 36.28 | Message: a state whose trains use almost nothing | Transportation is electric rail and transit; EIA counts it only in some states. | too little to compare | |
+| 36.29 | Message: under the table of all energy | A sector's total energy consumed holds its share of the electrical system's losses in making and delivering the power it buys | All energy includes what power plants and power lines lose in making and delivering the electricity these customers buy. These figures come out some months after the sales above. | |
+| 36.30 | Message: the sales did not load | the table returned no rows | The sales figures could not be loaded. Reload the page in a minute. | |
 
 **Defined on this page, on pointing at the word:**
 

@@ -42,13 +42,13 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 | 52.34 | under a long table | The newest {50} of {241} by date; every row is in the download. | The newest {50} of {241}; all of them are in the download. | |
 | 52.35 | the foot | Its names | How each list spells its name | |
 | 52.36 | the source line at the foot | Built {day}; the method is docs/methods/companies.md. | Put together on {day} | |
-| 52.37 | Message, when the company's file could not be read | The company database's file could not be read; the tables are on Data and methods. | This company's page did not arrive. Reload it in a few minutes, or go back to all companies. | |
-| 52.38 | Message, when the first sentence, for a company that runs no plant and plans one | {A developer}. Its rows name {Texas}. | {Company} ran no power plant in {month}. It had {planned} MW planned, {most of it} {solar}. | |
-| 52.39 | Message, when the first sentence, for a company that only waits in Texas | {A developer}. Its rows name {Texas}. | {Company} runs no power plant. It had {waiting} MW waiting for permission to connect in Texas in {month}. | |
-| 52.40 | Message, when the first sentence, for a company that only owns part of a plant | {A company}. Its rows name {New Jersey}. | {Company} runs no power plant itself. It owned part of {count} generators in {year}, {megawatts} MW by its share. | |
-| 52.41 | Message, when the first sentence, for a company with no megawatts at all | {A utility}. Its rows name {Texas}. | {Company} has no power plant on EIA's list. EIA names it as a {utility} in {Texas}. | |
-| 52.42 | Message, when records we may not show | License needed: the publishers ask for permission, not yet recorded (warehouse/metadata/license_status.csv). The rows are counted, never shown. | {count} more records name it in tables we need a license to show. | |
-| 52.43 | Message, when deals name the company and we may not show them | {count} rows of energy_deals name this company; the table is held for a license, so no deal is drawn. | {count} news stories of deals name this company. We need a license to show them. | |
+| 52.37 | Message: the company's file could not be read | The company database's file could not be read; the tables are on Data and methods. | This company's page did not arrive. Reload it in a few minutes, or go back to all companies. | |
+| 52.38 | Message: the first sentence, for a company that runs no plant and plans one | {A developer}. Its rows name {Texas}. | {Company} ran no power plant in {month}. It had {planned} MW planned, {most of it} {solar}. | |
+| 52.39 | Message: the first sentence, for a company that only waits in Texas | {A developer}. Its rows name {Texas}. | {Company} runs no power plant. It had {waiting} MW waiting for permission to connect in Texas in {month}. | |
+| 52.40 | Message: the first sentence, for a company that only owns part of a plant | {A company}. Its rows name {New Jersey}. | {Company} runs no power plant itself. It owned part of {count} generators in {year}, {megawatts} MW by its share. | |
+| 52.41 | Message: the first sentence, for a company with no megawatts at all | {A utility}. Its rows name {Texas}. | {Company} has no power plant on EIA's list. EIA names it as a {utility} in {Texas}. | |
+| 52.42 | Message: records we may not show | License needed: the publishers ask for permission, not yet recorded (warehouse/metadata/license_status.csv). The rows are counted, never shown. | {count} more records name it, in tables not shown without their publishers' permission. | |
+| 52.43 | Message: deals name the company and we may not show them | {count} rows of energy_deals name this company; the table is held for a license, so no deal is drawn. | {count} news stories of deals name this company. They are not shown without their publishers' permission. | |
 
 **Kept as they are:** This company; Deals by quarter.
 

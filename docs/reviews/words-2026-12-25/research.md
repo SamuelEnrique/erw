@@ -50,13 +50,13 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 | 57.42 | over a study's chart | Small multiples | One small chart for each line | |
 | 57.43 | over a study's chart | Points with a fitted line | Dots with a line through them | |
 | 57.44 | under a study | Downloads: data (CSV), Python, Stata do-file | Download: the numbers (CSV), the Python code, the Stata code | |
-| 57.45 | under a study, after its source | Computed {day}. | Worked out on {day}. | |
-| 57.46 | Message, when no study covers both the place and the topic you chose | No card matches both. Choose All in one row. | No study covers both that place and that topic yet. Press All in either row to see more. | |
-| 57.47 | Message, when no study has been published at all | No card yet: no finding has run (data/findings/ is empty). | No study is ready to read yet. The findings of the day are in the other tab. | |
-| 57.48 | Message, when a study has no file of one kind | Stata do-file: not held | Stata code: none for this study | |
-| 57.49 | Message, when a study has no files at all | Downloads: data (CSV), Python and Stata do-file: not held. | This study has no files to download. Its numbers are in the table under the chart. | |
-| 57.50 | Message, when a study leaves out the Mid-Atlantic | PJM: licensed source needed | Mid-Atlantic to Illinois (PJM): we need a license | |
-| 57.51 | Message, when a study leaves out the Midwest | MISO: paused while terms are reviewed | Midwest to Louisiana (MISO): not shown while we review MISO's terms | |
+| 57.45 | under a study, after its source | Computed {day}. | Calculated on {day}. | |
+| 57.46 | Message: no study covers both the place and the topic you chose | No card matches both. Choose All in one row. | No study covers both that place and that topic yet. Press All in either row to see more. | |
+| 57.47 | Message: no study has been published at all | No card yet: no finding has run (data/findings/ is empty). | No study is ready to read yet. The findings of the day are in the other tab. | |
+| 57.48 | Message: a study has no file of one kind | Stata do-file: not held | Stata code: none for this study | |
+| 57.49 | Message: a study has no files at all | Downloads: data (CSV), Python and Stata do-file: not held. | This study has no files to download. Its numbers are in the table under the chart. | |
+| 57.50 | Message: a study leaves out the Mid-Atlantic | PJM: licensed source needed | Mid-Atlantic to Illinois (PJM): not shown without its publisher's permission | |
+| 57.51 | Message: a study leaves out the Midwest | MISO: paused while terms are reviewed | Midwest to Louisiana (MISO): not shown while we review MISO's terms | |
 
 **Kept as they are:** Topic; All topics; Fuel prices; Curtailment; Batteries; Demand; Power prices; By topic; All; Lines; Stacked bars; Method and estimates.
 
@@ -98,6 +98,5 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It puts out short, checkable facts about the American power business, about one a day, plus a library of deeper pieces sorted by subject and region, with the numbers attached so my analyst can redo the math.
-- The graduate student, who would click: A place to look up one fact at a time about American electricity and fuel, see the graph behind it, and take away the numbers and their source so I can check or cite them.
-- The grid engineer, who would click: It puts out short calculated results on the U.S. power system and fuels, a new one most days, plus a shelf of longer analyses whose numbers and code you can take away and check.
+- The venture partner, who would click: A reference shelf on US electricity: quick facts and deeper write-ups, each showing where the number came from, with the spreadsheet there so I can check it.
+- The graduate student, who would click: It is a place to read short facts about American electricity and fuel, look at the graph behind each one, and go on to longer write-ups whose figures I could download and cite.

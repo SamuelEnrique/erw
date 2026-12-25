@@ -26,8 +26,8 @@
  "line": {
   "today": "Tighter or looser than last week, last year and normal for the season",
   "at": "site/app/supply/page.tsx:224",
-  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before; natural gas in storage stood 7.6 percent above its five-year average.",
-  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before; natural gas in storage stood {gas_change} percent {above_or_below} its five-year average.",
+  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before, and less than at that time of year in any of the five years before.",
+  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before, and {less_than_at_that_time_of_year_in_any_of_the_five_years_before}.",
   "figures": [
    {
     "text": "36.2",
@@ -36,23 +36,14 @@
     "raw": 36.1653,
     "date": "11 December 2026",
     "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['last']['t']",
-    "how": "The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. The reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice."
-   },
-   {
-    "text": "7.6",
-    "file": "site/data/supply.json",
-    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-nw2-epg0-swo-r48-bcf')['avg5']['pct']",
-    "raw": 7.5909,
-    "date": "11 December 2026",
-    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-nw2-epg0-swo-r48-bcf')['last']['t']",
-    "how": "The page's first card, line Normal, printed there as +7.6%: 3,756 billion cubic feet against 3,491, the average of the same week in the five years before (EIA, Weekly Natural Gas Storage Report)."
+    "how": "The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. 'Less than in any of the five years before' is the same row: its five-year low for that week is 352.54 million barrels. The reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice. The page's second figure, gas in storage, left the line: the numbers review finds its comparison wrong (C1003-100)."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press the first card, Natural gas in storage: this year's line is drawn against the range of the five years before."
+  "new": "Press the second card, Crude oil in companies' tanks: a chart sets this year against the five years before."
  },
  "controls": [
   {
@@ -157,7 +148,7 @@
    "today": "Normal",
    "at": "site/app/supply/page.tsx:230",
    "new": "Against the 5-year average",
-   "why": "'Normal' is a judgment; the figure is an average of five years, and this says so."
+   "why": "'Normal' says nothing of how it is reached, and the page's words that it is EIA's way are not true of gas in storage (C1003-100)."
   },
   {
    "where": "the cards and the tables, the mark after a comparison",
@@ -180,8 +171,8 @@
    "kind": "heading",
    "today": "Changes outside the five years' range, in the newest reports",
    "at": "site/app/supply/page.tsx:243",
-   "new": "Unusual changes in the newest reports, each less the usual change",
-   "why": "The stranger saw one figure on a card and another in this list for the same thing. The list prints the change less its five-year average, and nothing said so."
+   "new": "The {8} most unusual changes of {21}, each minus the usual change",
+   "why": "The list draws the eight that stand farthest out and is headed as if it were all of them (C1003-103). The number printed is the difference from the usual change, and not the change itself, which the hover gives."
   },
   {
    "where": "the list of unusual changes, on hover over a figure",
@@ -453,7 +444,7 @@
    "today": "The value 52 weeks before for a weekly series (364 days, the same weekday, or the nearest within 3 days), as EIA's storage report sets a week beside the same week a year before; the same month a year before for a monthly series.",
    "at": "site/app/supply/page.tsx:34",
    "new": "Against the same week, or the same month, a year before",
-   "why": "The rule of days belongs to the method note."
+   "why": "The rule of days belongs to the method note, and the old claim that it is EIA's rule is not true of gas in storage (C1003-100)."
   },
   {
    "where": "the tables, the sixth head",
@@ -476,7 +467,7 @@
    "kind": "table head",
    "today": "Change against the five-year average change",
    "at": "site/app/supply/page.tsx:107",
-   "new": "The change, less the usual change",
+   "new": "The change, minus the usual change",
    "why": "The old head took three readings. The hover gives both figures."
   },
   {
@@ -648,6 +639,14 @@
    "why": "A percent of what."
   },
   {
+   "where": "the table of production, beside its heading",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "From EIA's monthly outlook of {8 December 2026}",
+   "why": "EIA rewrites these rows every month, and the page still shows November's (C1003-102). The date tells a reader which issue he is looking at."
+  },
+  {
    "where": "the table of refineries",
    "kind": "row",
    "today": "Crude runs",
@@ -684,7 +683,7 @@
    "kind": "row",
    "today": "Crude and product net imports",
    "at": "site/data/supply.json:1",
-   "new": "Oil and fuels bought abroad, less those sold abroad",
+   "new": "Oil and fuels bought abroad, minus those sold abroad",
    "why": "'Net' said in words. The same pattern for the two rows Crude oil net imports and Product net imports."
   },
   {
@@ -740,7 +739,7 @@
    "kind": "row",
    "today": "Managed money net position",
    "at": "site/data/supply.json:1",
-   "new": "Funds' bets on a rise, less their bets on a fall",
+   "new": "Funds' bets on a rise, minus their bets on a fall",
    "why": "Says what a figure below zero means: most of them bet on a fall."
   },
   {
@@ -852,8 +851,8 @@
    "kind": "table head",
    "today": "A less B",
    "at": "site/app/supply/page.tsx:176",
-   "new": "First less second",
-   "why": "No letters to look up. The comparison of prices subtracts the other way round, second less first."
+   "new": "Difference, first minus second",
+   "why": "No letters to look up. On the comparison of prices the code subtracts the other way round; one order for the whole site is better."
   },
   {
    "where": "the comparison of two grids, the last head",
@@ -876,7 +875,7 @@
    "kind": "hover",
    "today": "net imports",
    "at": "site/components/supply/Country.tsx:433",
-   "new": "electricity brought in, less electricity sent out",
+   "new": "electricity brought in, minus electricity sent out",
    "why": "The definition can stand in the sentence itself."
   },
   {
@@ -1364,7 +1363,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "region",
@@ -1393,7 +1392,7 @@
   },
   {
    "term": "SPP",
-   "means": "Southwest Power Pool, the grid operator from North Dakota to Oklahoma"
+   "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
    "term": "MISO",
@@ -1412,12 +1411,12 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
-   "means": "we do not have this figure"
+   "means": "nobody has published one that we have found, or we have not collected it"
   }
  ],
  "messages": [
@@ -1441,6 +1440,13 @@
    "at": "site/app/supply/page.tsx:54",
    "new": "We have no figure for {the year before}, so there is nothing to compare with.",
    "why": "The settled words, then the reason."
+  },
+  {
+   "when": "a figure that can fall below zero, such as funds' bets or net imports, is compared",
+   "today": "",
+   "at": "",
+   "new": "No percent is given here. This figure can pass through zero, and a percent of almost nothing says nothing.",
+   "why": "The page prints -971.6 percent for the funds' bets on oil: the base was 74 contracts (C1003-104)."
   },
   {
    "when": "the five years before are not complete",
@@ -1474,14 +1480,14 @@
    "when": "a row waits for its publisher's permission, or for a license ERW does not have",
    "today": "licensed source needed",
    "at": "site/lib/supply.ts:37",
-   "new": "we need a license",
+   "new": "not shown without its publisher's permission",
    "why": "One phrase for both cases, as settled. The hover says which it is."
   },
   {
    "when": "a row waits for its publisher's permission (Samuel's words)",
    "today": "license needed",
    "at": "site/lib/supply.ts:38",
-   "new": "we need a license",
+   "new": "not shown without its publisher's permission",
    "why": "The words settled after the first readers, who asked whose license and whose terms."
   },
   {
@@ -1516,7 +1522,7 @@
    "when": "the hover of we need a license on electricity sold a day ahead, the Mid-Atlantic",
    "today": "PJM publishes its data under a license and an account the ERW does not hold.",
    "at": "site/data/supply.json:1",
-   "new": "The Mid-Atlantic's grid operator (PJM) gives these figures only under a license, and we do not have one.",
+   "new": "We do not have these figures: the grid operator from New Jersey to Illinois (PJM) gives them only to those who sign its license.",
    "why": "Who asks, and what is missing."
   },
   {
@@ -1793,10 +1799,12 @@
   "why": "The five cards at the top already held the stranger. Everything around them, tighter, positioning, kb/d, PADD 3, gap, lost one, and the second half cost the page its trust. The new heads say what is counted and over which hours."
  },
  "doubts": [
-  "The figure in the line is the row that moved most and stands only in the second table. A sixth card for the emergency reserve would put it on the first screen (the list HEADLINE in site/lib/supply.ts).",
+  "The figure in the line stands only in the second table. A sixth card for the emergency reserve would put it on the first screen (the list HEADLINE in site/lib/supply.ts).",
+  "C1003-100: gas in storage 'against normal' is worked out by steps of 364 days, and not as EIA does. By EIA's method it is 6.3 percent above its five-year average, not 7.6. Until the code is mended, no words here lean on it.",
+  "C1003-101 and 102: the page read its reports on 22 December and shows last week's as the newest; the production rows are from November's outlook. The first message says so to the visitor; a fresh reading before the opening would end it.",
+  "C1003-103 and 104: the list draws 8 of 21, and a percent is printed for figures that cross zero. The heading and the message above need a line of code each.",
   "'Scarcer' and 'more plentiful' replace 'tighter' and 'looser', which a trader looks for. Samuel may want the trade's words; then the two definitions must stand under the heading.",
   "Most names and units of the tables stand in site/data/supply.json, written by a job that runs again: the new words belong in a list of names on the page's side, as withPlaceWords already does for the states, and not in the file.",
-  "The page's figures were gathered on 22 December. The two EIA reports it lists for 23 December and the CFTC's for the 25th were not in, and nothing on the page says so: hence the first message.",
   "One row, LNG exports from all other places, is so small that it prints 0.00 beside +12.7%. It would be better left out.",
   "In the second half the average of two counts can fall below both, and the difference can be tiny beside counts that are far apart. The new heads explain it; counting all three over the same hours would end it.",
   "The two halves are two subjects: gas and oil, then electricity between regions. The second would find more readers on a page of its own.",

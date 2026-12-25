@@ -1701,6 +1701,73 @@
   "one_change": "When I point at my town, tell me in miles an hour and in plain words whether that is a lot of wind, for instance next to what a wind farm needs, because a bare number in meters a second tells me nothing."
  },
  {
+  "page": "map_resources",
+  "who": "engineer",
+  "purpose": "It is a US map you build up in layers, to see how good a place is for wind, solar, geothermal, hydro, shale or biomass, and which plants are running, planned or asking to connect there.",
+  "click": true,
+  "why": "The title is plain, and the one number at the top has the right unit, a date and a comparison that holds, which most energy sites do not manage. What would keep me is lower down: running plants, planned plants and the connection queue by county, laid over the wind and sun.",
+  "after_first": "A small card at the pointer with the average wind speed 100 meters above my town in meters a second, plus the size of the square, the publisher and the years, and then sunlight in kilowatt-hours per square meter per day, though I cannot tell whether the second layer will cover the first.",
+  "not_understood": [
+   {
+    "quote": "New England: we need a license; New York: we need a license; Midwest: not shown while we review MISO's terms",
+    "why": "PJM, the biggest grid operator in the country by demand, is not in this list and not in the definitions. Neither are the Southeast or the West outside California. I cannot tell whether their queues are drawn or missing, and a blank county will look like no projects."
+   },
+   {
+    "quote": "one datacenter",
+    "why": "There is no box to tick for datacenters, so I do not know which layer draws this mark. A datacenter is a load, not a plant or a resource. If loads are counted among the projects waiting to connect, the page has to say so."
+   },
+   {
+    "quote": "How ERW made it smaller",
+    "why": "Made what smaller: the file, the map or the area? My guess is that the data were averaged onto bigger squares. Then say that."
+   },
+   {
+    "quote": "Average for 2007 to 2013, about as high as a turbine's hub.",
+    "why": "As written, the average is as high as a hub. I take it to mean that 100 meters is about hub height, and that the speed is a 2007 to 2013 average. Two short sentences would fix it."
+   },
+   {
+    "quote": "Power plants and batteries, MW, {month}",
+    "why": "Which MW? Nameplate and net summer capacity can differ by a tenth or more for a gas plant. For a battery, MW without the hours is half the story."
+   },
+   {
+    "quote": "The U.S. Geological Survey maps these, and does not allow automated reading of its files.",
+    "why": "I do not see how this is a reason, and I doubt it as written. Survey data are public, a person can download them by hand, and the 2008 number at the top of this page is theirs. If one of its sites blocks robots, say that, and say you have not fetched the files by hand."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "interconnection queue: projects waiting for permission to connect to the grid",
+    "why": "The queue is a list of requests, not of plants, and only about one in five gets built. Some already have a signed agreement, so permission is not what they wait for. The page warns that a lease is not a wind farm, then files the queue under 'What is built or planned' with no warning. Say: 'requests to connect to the grid; most are never built'."
+   },
+   {
+    "quote": "How well deep hot rock suits drilling, from 1 (best) to 5 (worst).",
+    "why": "The scale does not rate drilling. It rates how favorable the heat miles down is for an engineered geothermal plant, where you crack the rock and pump water through it. The box says 'hot enough to use' but gives no depth and no temperature, and hardly anyone makes power this way yet. Say: 'How good the deep heat is for a man-made geothermal plant, from 1 (best) to 5 (worst)'."
+   },
+   {
+    "quote": "Midwest: not shown while we review MISO's terms",
+    "why": "Wrong region. The M in MISO has stood for Midcontinent since 2013, and it runs down through Arkansas, Mississippi and Louisiana. A reader in New Orleans gets blank counties and no reason. MISO is also the one operator named here without a definition. Say: 'the middle of the country, from Minnesota to Louisiana (MISO)'."
+   },
+   {
+    "quote": "kilowatt-hours a square meter, each day",
+    "why": "The unit is right, but it does not say of what, and the page defines a kilowatt-hour as 'the unit on a home power bill'. People will read it as electricity. It is sunlight landing on the ground, and a panel turns about a fifth of it into electricity. Say: 'kilowatt-hours of sunlight a square meter, each day'."
+   },
+   {
+    "quote": "generator: the machine in a power plant that makes the electricity",
+    "why": "A solar farm has no such machine, yet solar is surely in the count of 'generators and batteries operating'. That count is also of units, not plants, so it will not match a box named 'Power plants'. Say: 'one unit of a power plant that makes electricity; a plant can have several, and solar panels count too'."
+   },
+   {
+    "quote": "critical minerals: minerals the federal government lists as needed and hard to come by",
+    "why": "The test is not scarcity, it is whether the supply could be cut off. Aluminum is on the list and nobody finds it hard to come by. Say: 'minerals the federal government lists as essential, with a supply that could be cut off'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The longer note did not come with this copy of the page. Look for Resources under Methods.",
+    "why": "That is a machine talking about its own files. I am on a website, I do not have a copy of a page. And 'Resources' is not the name I clicked, which was 'Project map'."
+   }
+  ],
+  "one_change": "Say in the line under the title that the map also shows running plants, planned plants and the connection queue, and name the regions the queue leaves out, because the menu calls this 'Project map' and nothing at the top mentions a project."
+ },
+ {
   "page": "seller",
   "who": "partner",
   "purpose": "It is a calculator: choose a region of the US and a type of power plant, and it tells you roughly what that plant would have taken in at market prices over the past year, and whether that is enough to pay the bank and justify the investment.",
@@ -2231,6 +2298,69 @@
    }
   ],
   "one_change": "Say in one plain line near the top what these big batteries do and why anyone builds them, because the page gives me six rows of numbers about them and never says what they are for."
+ },
+ {
+  "page": "storage_places",
+  "who": "engineer",
+  "purpose": "It puts any two US states or balancing authority areas next to each other and shows how much grid-scale storage each has running, how much energy it can hold, and what is in the pipeline.",
+  "click": true,
+  "why": "It keeps MW and MWh apart, gives the month, and has balancing authorities as well as states, which most energy sites do not manage. \"Power\" and \"last\" in the first sentence made me wince, but I would still put in my own area to check its figure against what I know.",
+  "after_first": "My state in one column and California in the other, with operating MW, MWh when full, average hours and planned MW, and the chart below redrawn for the same two.",
+  "not_understood": [
+   {
+    "quote": "Being built or planned, MW, by the year its developer gives",
+    "why": "The year of what? I assume the year it is due to start operating, but it could be the year construction starts. Write 'by the year it is due to start operating'."
+   },
+   {
+    "quote": "19,855 MW",
+    "why": "Nameplate or net summer capacity? EIA gives both for each operating unit and the totals are not the same. The page never says which one it adds up."
+   },
+   {
+    "quote": "Hours a full battery lasts, on average",
+    "why": "Averaged how? Total MWh divided by total MW, or a plain average over the units? A few very large sites can pull the two well apart."
+   },
+   {
+    "quote": "From the federal list of {month}",
+    "why": "Which list? I would guess Form EIA-860M, the monthly generator inventory, but none of the words here name it, and the name is the first thing I look for."
+   },
+   {
+    "quote": "Balancing authority: none on the federal list",
+    "why": "I first read this as 'no balancing authority is on the list'. I think it means batteries whose entry leaves that field empty, which I would expect to be mostly Hawaii and Alaska. 'No balancing authority given' would do."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Texas had more large-battery power than any other state in November 2026, 19,855 MW",
+    "why": "That is capacity: the most the batteries can put out, not what they put out in November. Write 'battery capacity'. The table row 'Battery power operating, MW' is worse, because in a control room it reads as output right now. 'Operating battery capacity, MW' is right."
+   },
+   {
+    "quote": "California's batteries last about twice as long",
+    "why": "To me a battery that lasts longer is one that wears out later. You mean how long it runs: 'California's can run about twice as long at full power on one charge'. Better still, give both figures in hours."
+   },
+   {
+    "quote": "Balancing authority: Texas (ERCOT)",
+    "why": "ERCOT is not Texas. El Paso, the Panhandle and parts of the east are outside it, and your own definition says 'most of Texas'. The state of Texas is in the same menu, so a reader will meet two Texas figures and not know why they differ. Write 'ERCOT (most of Texas)'."
+   },
+   {
+    "quote": "One of the seven large grid operators",
+    "why": "Size is not what sets the seven apart. TVA and Southern Company carry more load than New England's operator, and they would get a 'no' here. The seven are the independent system operators and regional transmission organizations (ISOs and RTOs), which run a regional market. Head the column 'Runs a regional market (ISO or RTO)' and put those names in the definition of grid operator."
+   },
+   {
+    "quote": "Battery power at each year's end, MW, counting only batteries still operating",
+    "why": "The second half undoes the first. With retired batteries left out, this is not what was running at the end of each past year. It is today's batteries, added up by the year they started. Say that."
+   },
+   {
+    "quote": "battery unit: one battery on EIA's list; a site may have several",
+    "why": "It is one entry, not one battery. An entry can be hundreds of containers, and one owner reports a site as one entry where another reports four, so comparing two states by units mostly compares paperwork. Write 'one entry on EIA's list', or count sites instead."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Batteries of {mw} MW name no balancing authority on the federal list.",
+    "why": "Sounds like a machine. Batteries do not name anything, and 'batteries of 50 MW' means 50 MW each, when this is a total. A person would write 'Batteries adding up to {mw} MW have no balancing authority given.'"
+   }
+  ],
+  "one_change": "Split 'being built' from 'planned': as a planner I count a site under construction and leave out one that exists only on a form, and EIA's list gives the status of each."
  },
  {
   "page": "tour",

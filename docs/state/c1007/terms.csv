@@ -3,7 +3,7 @@ demand,"the power the grid has to supply, averaged over each hour",load; system 
 grid operator,"whoever runs a region's high-voltage grid; in seven regions, also its market",ISO; RTO; market operator,Three engineers: the Southeast and most of the West have no market operator
 ERCOT,"Electric Reliability Council of Texas, the grid operator for most of Texas",,
 CAISO,"California Independent System Operator, the grid operator for most of California",,
-SPP,"Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle",,
+SPP,"Southwest Power Pool, grid operator from North Dakota to the Texas Panhandle, partly in the Rockies",,docs/methods/ba_boundaries.md: its western expansion of April 2026
 MISO,"Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana",,
 PJM,"PJM Interconnection, the grid operator from New Jersey to Illinois",,
 NYISO,"New York Independent System Operator, the grid operator for New York State",,

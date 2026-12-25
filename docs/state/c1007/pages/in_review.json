@@ -30,7 +30,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Start with States: pick your own, and see what its electricity costs and what it is made from."
+  "new": "Start with States: pick your own, and see what electricity costs there and what its power plants run on."
  },
  "controls": [
   {
@@ -378,7 +378,7 @@
    "line": {
     "today": "What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who",
     "at": "site/lib/pages.ts:129",
-    "new": "Your own state's electricity: what it is made from and what it costs."
+    "new": "Your own state: what electricity costs there and what its power plants run on."
    }
   },
   {
@@ -430,7 +430,7 @@
    "line": {
     "today": "Ask the warehouse a question; every number in the answer comes from a table it read.",
     "at": "site/lib/pages.ts:141",
-    "new": "Type a question in your own words, and get a figure with its source."
+    "new": "An AI model answers your question from our data and shows its source."
    }
   },
   {
@@ -464,7 +464,7 @@
    "title": {
     "today": "Energy per AI query, as published",
     "at": "site/lib/pages.ts:147",
-    "new": "AI energy use"
+    "new": "Energy one AI question takes"
    },
    "line": {
     "today": "Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own",
@@ -503,7 +503,7 @@
    "title": {
     "today": "What is on a bill",
     "at": "site/lib/pages.ts:163",
-    "new": "What is on a bill"
+    "new": "What a power bill pays for"
    },
    "line": {
     "today": "Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of",
@@ -529,7 +529,7 @@
    "title": {
     "today": "Should your family get an EV?",
     "at": "site/lib/pages.ts:167",
-    "new": "The EV game"
+    "new": "Electric or gasoline car"
    },
    "line": {
     "today": "For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every",

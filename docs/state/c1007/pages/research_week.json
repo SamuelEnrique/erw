@@ -18,13 +18,13 @@
  "title": {
   "today": "ERW's Chart of the Week, 2026-W45",
   "at": "site/app/research/[week]/page.tsx:39",
-  "new": "The week's most unusual change in US energy"
+  "new": "The most unusual of the week's new US energy figures"
  },
  "line": {
   "today": "",
   "at": "",
-  "new": "Americans bought 9.0 percent more electricity in September 2026 than a year earlier, the most unusual change among the new figures of that week.",
-  "template": "{who_or_what} {changed_by} in {period} than {before}, the most unusual change among the new figures of that week.",
+  "new": "US homes and businesses bought 9.0 percent more electricity in September 2026 than a year earlier, a bigger change than in any month of the three years before.",
+  "template": "{who_or_what} {changed_by} in {period} than {before}, a bigger change than in {the_changes_it_was_ranked_among}.",
   "figures": [
    {
     "text": "9.0",
@@ -33,14 +33,14 @@
     "raw": 9.008,
     "date": "September 2026",
     "date_expr": "d['headline']['period']",
-    "how": "From the chart of the week of 30 November 2026: 379,304,933 MWh sold to all US customers against 347,960,555 a year earlier (EIA). Its change ranks above all 36 before it. That week is used because the week of this address is not open to a visitor."
+    "how": "From the chart of the week of 30 November 2026: 379,304,933 MWh sold to all US customers against 347,960,555 a year earlier (EIA). Its change is the largest of the last 37 months, in megawatt-hours and in percent. That week is used because the week of this address is not open to a visitor."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Follow the line to its last point, the change named above, then read under the chart why it was picked."
+  "new": "Compare the last two Septembers on the line of monthly sales, then open How this chart was picked."
  },
  "controls": [
   {
@@ -56,16 +56,16 @@
    "kind": "link",
    "today": "ERW's Roundup, 2026-W45",
    "at": "site/app/research/[week]/page.tsx:37",
-   "new": "The same week's Roundup",
-   "why": "Nobody counts weeks by number."
+   "new": "That week's energy news: our Roundup",
+   "why": "Says what a Roundup is. Nobody counts weeks by number."
   },
   {
    "where": "under the title (new: today the week stands in the title as a number)",
    "kind": "label",
    "today": "",
    "at": "",
-   "new": "Week of {first day of the week}",
-   "why": "'2026-W45' means nothing to most people; '2 November 2026' does."
+   "new": "Figures new in the week of {30 November 2026}",
+   "why": "'2026-W45' means nothing to most people. The change was a month's; only the figure was new that week."
   },
   {
    "where": "under the chart",
@@ -88,8 +88,8 @@
    "kind": "note",
    "today": "robust z {z} against {n} earlier values ({p} percentile)",
    "at": "site/app/research/view.tsx:27",
-   "new": "It was higher than {p} percent of the {n} values before it.",
-   "why": "'Robust z' is a statistician's measure; the percentage says the same to everyone."
+   "new": "That week the figure itself was ranked, not its change: higher than {p} percent",
+   "why": "On those two weeks the rule was another one, and the page has to say so. 'Robust z' is a statistician's measure."
   },
   {
    "where": "under the chart",
@@ -119,7 +119,7 @@
  "terms": [
   {
    "term": "electricity sold (retail sales)",
-   "means": "what homes, shops, offices and factories bought from their power companies"
+   "means": "what US homes, shops, offices and factories bought from their power companies"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -139,15 +139,22 @@
    "when": "you open How this chart was picked",
    "today": "Picked by rule: the change that ranks highest among the measure's own earlier changes, among measurements of the energy system whose newest period is new this week",
    "at": "docs/analysis/2026-W49/chart_of_the_week.json:1",
-   "new": "Each week we take every figure that is new, compare its change with the changes it made before, and draw the one that stands out most. A figure that swings every week has to swing further to be picked. No person chooses.",
+   "new": "Of the {36} energy figures we follow, we take those new that week. Each one's change, from the week or the year before, is set against its own earlier changes. The one that stands out most is picked, by the same rule every week.",
    "why": "The rule in words. When a person did choose, the last sentence must give way to who and why, as today's page does."
+  },
+  {
+   "when": "always, under the chart (new)",
+   "today": "",
+   "at": "",
+   "new": "Each point is one month's sales, in megawatt-hours. The figures say how much changed, not why.",
+   "why": "Every reader asked what drove the rise. The data do not say, and the page should."
   },
   {
    "when": "there is no chart to show for that week",
    "today": "",
    "at": "",
-   "new": "There is no chart for that week. The others are under Research.",
-   "why": "Today a visitor meets the general not-found page, with no word of the other weeks."
+   "new": "No chart was made for that week. All findings and studies has the other weeks.",
+   "why": "Today a visitor meets the general not-found page. The link over the title has the same name."
   }
  ],
  "uses": [
@@ -189,7 +196,8 @@
  "doubts": [
   "This address answers 'not found' to a visitor: the week of 2 November is a battery week, and battery weeks are hidden. The words are for the weekly page as a kind, with the figure of the newest week a visitor can open, 2026-W49.",
   "The heading over the chart, the sentence under it and the caption are left as they are. The new title stands where the week's number stands today.",
-  "The line's sentence differs each week. The chart's own file holds the change and the period; who or what it is about has to be written once for each of the figures the rule follows.",
-  "The Roundup is not in the list of pages opening on 4 January. If it stays shut, its link should go."
+  "The line's sentence differs each week. The chart's own file holds the change, the period and what it was ranked among; who or what it is about has to be written once for each of the 36 figures.",
+  "The Roundup is not in the list of pages opening on 4 January. If it stays shut, its link should go.",
+  "Readers asked whether datacenters are among the buyers. They are customers like others, but none of our files says under which heading EIA counts them."
  ]
 }

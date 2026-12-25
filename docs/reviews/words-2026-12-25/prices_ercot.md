@@ -38,16 +38,16 @@ A visitor asks: How much more does power cost in Texas in the evening than at mi
 | 13.30 | above the second chart | by year | {place}, year by year | |
 | 13.31 | above the third chart | by month: median price by block | {place}, month by month, by time of day | |
 | 13.32 | the third chart's lines | Peak median | Evening | |
-| 13.33 | Message, when the year chosen is not over | intervals: the year is not over, and the figures cover only the intervals so far. | The year is not over: these figures cover {n} of its {total} quarter-hours. | |
-| 13.34 | Message, always, under the title | Last input interval: | Prices counted up to {time} on {date}, Texas time. | |
-| 13.35 | Message, when one figure is missing for the place and year chosen | row for this hub and year | not in ERW | |
-| 13.36 | Message, when no figure at all for the place and year chosen | no block summaries for this hub and year | We have no prices for {place} in {year}. Choose another year. | |
-| 13.37 | Message, when a time of day lacks one of its five figures | statistics | A price is missing for this time of day, so its bar is not drawn. | |
-| 13.38 | Message, always, under the first chart | Box: Q1 to Q3, accent mark the median, whiskers to the min and max. The price axis is drawn around the boxes; a whisker that reaches past it stops at its edge. | Half of all prices lie inside the box, and the line in it is the middle price. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. The rows give every figure. | |
-| 13.39 | Message, always, under the second chart | Each point is one ERCOT operating year; the last year is partial. | One point a year; the last covers the year so far. | |
-| 13.40 | Message, always, in the note under a chart | Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00 | Hours by the clock in Texas, every day of the year, weekends and holidays included. | |
-| 13.41 | Message, when the yearly prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
-| 13.42 | Message, when the monthly prices did not load | ercot_peak_premium_monthly | The monthly prices did not load. Reload the page in a minute; the yearly figures above are not affected. | |
+| 13.33 | Message: the year chosen is not over | intervals: the year is not over, and the figures cover only the intervals so far. | The year is not over: these figures cover {n} of its {total} quarter-hours. | |
+| 13.34 | Message: always, under the title | Last input interval: | Prices counted up to {time} on {date}, Texas time. | |
+| 13.35 | Message: one figure is missing for the place and year chosen | row for this hub and year | not in ERW | |
+| 13.36 | Message: no figure at all for the place and year chosen | no block summaries for this hub and year | We have no prices for {place} in {year}. Choose another year. | |
+| 13.37 | Message: a time of day lacks one of its five figures | statistics | A price is missing for this time of day, so its bar is not drawn. | |
+| 13.38 | Message: always, under the first chart | Box: Q1 to Q3, accent mark the median, whiskers to the min and max. The price axis is drawn around the boxes; a whisker that reaches past it stops at its edge. | Half of all prices lie inside the box, and the line in it is the middle price. The thin lines run out to the lowest and the highest; one that would leave the chart stops at its edge. The rows give every figure. | |
+| 13.39 | Message: always, under the second chart | Each point is one ERCOT operating year; the last year is partial. | One point a year; the last covers the year so far. | |
+| 13.40 | Message: always, in the note under a chart | Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00 | Hours by the clock in Texas, every day of the year, weekends and holidays included. | |
+| 13.41 | Message: the yearly prices did not load | the table returned no rows | The Texas prices did not load. Reload the page in a minute. | |
+| 13.42 | Message: the monthly prices did not load | ercot_peak_premium_monthly | The monthly prices did not load. Reload the page in a minute; the yearly figures above are not affected. | |
 
 **Kept as they are:** Year.
 

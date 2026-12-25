@@ -156,30 +156,30 @@ A visitor asks: What do power, gas and oil cost in the United States, and which 
 | 12.148 | Ask about these prices, third example | Where is the spark spread widest on the price board (each hub's newest day, at the board's stated heat rate), and what is it in USD per MWh? | Where is the spark spread widest? | |
 | 12.149 | Ask about these prices, fourth example | Which hub on the price board had the lowest real-time daily mean on its newest day, and what was it in USD per MWh? | Where was real-time power cheapest on the latest day? | |
 | 12.150 | Ask about these prices, fifth example | On the price board, which hub's day-ahead price ran furthest from real time (day-ahead minus real time, either sign) on its newest day, and by how much in USD per MWh? | Where were day-ahead and real-time prices furthest apart? | |
-| 12.151 | Message, always, under the title | (nothing) | Power prices here are for Texas, California and the central plains. New York, New England, the Mid-Atlantic and the Midwest are not shown: their grid operators have not allowed it, or not yet. | |
-| 12.152 | Message, when nothing has been pressed yet: the empty panel beside the tables | Click any row to open the markets workbench here. | Press any name in the tables and its history is drawn here. | |
-| 12.153 | Message, when the hover of license needed | own terms ask for permission to republish its prices, and none is recorded yet (docs/licenses.md, site/data/license_status.json): license needed. This row is held, not shown, until a permission is recorded. | We have these prices and may not show them yet: {grid}'s terms ask for written permission, and we do not have it. | |
-| 12.154 | Message, when the hover of a MISO price | MISO's prices are paused while its terms are reviewed; no MISO value is shown. | MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026. No MISO price is shown until the terms are settled. | |
-| 12.155 | Message, when a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures) | licensed source needed | license needed | |
-| 12.156 | Message, when the hover of a PJM price | PJM publishes its prices under a license the ERW does not hold. | Anyone can read PJM's prices on its own site. Showing them here takes a license from PJM, and we do not have one yet. | |
-| 12.157 | Message, when a price ERW has not gathered | not held yet | not in ERW | |
-| 12.158 | Message, when a price older than it should be, and in place of its changes | stale | overdue | |
-| 12.159 | Message, when the hover of a date, for an overdue price | days before the board was built on | {n} days old when this page was updated on {date}. A {daily power} price is overdue after {limit} days. | |
-| 12.160 | Message, when the hover in place of a change, for an overdue price | Not shown: the series is stale | No change is shown, because the price itself is overdue. | |
-| 12.161 | Message, when there is no earlier value to measure a change from | The value this move is measured from is not held. | We have no value for the day this change would be measured from. | |
-| 12.162 | Message, when a monthly price in the column of a day's change | series has no move over a | This price comes once a month, so it has no change over a day. | |
-| 12.163 | Message, when a price with fewer than two values to draw | A trend line needs two points held. | We have only one value, and a line needs two. | |
-| 12.164 | Message, when too little of the year to place a price in it | The one-year range is drawn once enough of the last 365 days are held. | Drawn once we have about half a year of this price. | |
-| 12.165 | Message, when a week with a day missing | A week's mean needs the measure on all 7 days. | A week's average needs all seven days, and we do not have every one. | |
-| 12.166 | Message, always, under the week's table | Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's. | Break-even heat rate: the day-ahead price of power divided by the price of gas at Henry Hub. A modern gas plant burns about 7, so a higher figure pays for its fuel. Gas elsewhere can cost far more or less. | |
-| 12.167 | Message, when a price's history is being fetched | Reading the series. | Loading this price's history. | |
-| 12.168 | Message, when a price's history could not be fetched | The series could not be read: | This price's history did not load. Press its name again, or reload the page. | |
-| 12.169 | Message, when the dates chosen hold nothing | No value of this series is held in the window chosen. | We have no value between these dates. Choose a longer period. | |
-| 12.170 | Message, when the price does not come by the hour | Only power hubs and ancillary services are held by the hour. | Only power and reserve prices come by the hour. | |
-| 12.171 | Message, when the second price does not come by the hour | The second series is not held by the hour, so both are shown by the day. | The second price does not come by the hour, so both are drawn by the day. | |
-| 12.172 | Message, when the averages of peak and off-peak hours, on a daily chart | hourly step only | needs hourly prices | |
-| 12.173 | Message, always, above the question box | Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date. | Ask in your own words. Every number in the answer comes from these prices, with its date. | |
-| 12.174 | Message, when the hover of peak hours, in the week's table and in the table of peak prices | The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off) | Peak hours run from 6 am to 10 pm, local time, Monday to Friday, without public holidays. In the table of peak prices, California's count Saturday as well. | |
+| 12.151 | Message: always, under the title | (nothing) | Power prices here are for Texas, California and the central plains. New York, New England, the Mid-Atlantic and the Midwest are not shown: their grid operators have not allowed it, or not yet. | |
+| 12.152 | Message: nothing has been pressed yet: the empty panel beside the tables | Click any row to open the markets workbench here. | Press any name in the tables and its history is drawn here. | |
+| 12.153 | Message: the hover of license needed | own terms ask for permission to republish its prices, and none is recorded yet (docs/licenses.md, site/data/license_status.json): license needed. This row is held, not shown, until a permission is recorded. | We have these prices and may not show them yet: {grid}'s terms ask for written permission, and we do not have it. | |
+| 12.154 | Message: the hover of a MISO price | MISO's prices are paused while its terms are reviewed; no MISO value is shown. | MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026. No MISO price is shown until the terms are settled. | |
+| 12.155 | Message: a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures) | licensed source needed | license needed | |
+| 12.156 | Message: the hover of a PJM price | PJM publishes its prices under a license the ERW does not hold. | Anyone can read PJM's prices on its own site. Showing them here takes a license from PJM, and we do not have one yet. | |
+| 12.157 | Message: a price ERW has not gathered | not held yet | not in ERW | |
+| 12.158 | Message: a price older than it should be, and in place of its changes | stale | overdue | |
+| 12.159 | Message: the hover of a date, for an overdue price | days before the board was built on | {n} days old when this page was updated on {date}. A {daily power} price is overdue after {limit} days. | |
+| 12.160 | Message: the hover in place of a change, for an overdue price | Not shown: the series is stale | No change is shown, because the price itself is overdue. | |
+| 12.161 | Message: there is no earlier value to measure a change from | The value this move is measured from is not held. | We have no value for the day this change would be measured from. | |
+| 12.162 | Message: a monthly price in the column of a day's change | series has no move over a | This price comes once a month, so it has no change over a day. | |
+| 12.163 | Message: a price with fewer than two values to draw | A trend line needs two points held. | We have only one value, and a line needs two. | |
+| 12.164 | Message: too little of the year to place a price in it | The one-year range is drawn once enough of the last 365 days are held. | Drawn once we have about half a year of this price. | |
+| 12.165 | Message: a week with a day missing | A week's mean needs the measure on all 7 days. | A week's average needs all seven days, and we do not have every one. | |
+| 12.166 | Message: always, under the week's table | Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's. | Break-even heat rate: the day-ahead price of power divided by the price of gas at Henry Hub. A modern gas plant burns about 7, so a higher figure pays for its fuel. Gas elsewhere can cost far more or less. | |
+| 12.167 | Message: a price's history is being fetched | Reading the series. | Loading this price's history. | |
+| 12.168 | Message: a price's history could not be fetched | The series could not be read: | This price's history did not load. Press its name again, or reload the page. | |
+| 12.169 | Message: the dates chosen hold nothing | No value of this series is held in the window chosen. | We have no value between these dates. Choose a longer period. | |
+| 12.170 | Message: the price does not come by the hour | Only power hubs and ancillary services are held by the hour. | Only power and reserve prices come by the hour. | |
+| 12.171 | Message: the second price does not come by the hour | The second series is not held by the hour, so both are shown by the day. | The second price does not come by the hour, so both are drawn by the day. | |
+| 12.172 | Message: the averages of peak and off-peak hours, on a daily chart | hourly step only | needs hourly prices | |
+| 12.173 | Message: always, above the question box | Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date. | Ask in your own words. Every number in the answer comes from these prices, with its date. | |
+| 12.174 | Message: the hover of peak hours, in the week's table and in the table of peak prices | The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off) | Peak hours run from 6 am to 10 pm, local time, Monday to Friday, without public holidays. In the table of peak prices, California's count Saturday as well. | |
 
 **Kept as they are:** Day-ahead; Jump to; Heating oil and propane, weekly; Coal and gas delivered to power plants, monthly; Trend; monthly; Grid; Show; Every hub and zone; Area; Copy link; Close; Python; "license needed"; "paused while terms are reviewed".
 
@@ -254,6 +254,5 @@ A visitor asks: What do power, gas and oil cost in the United States, and which 
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A market screen for energy: check the latest quote for electricity, fuels and a few things tied to them, see which way each has gone, and pull up the chart behind any of them.
-- The graduate student, who would click: To let you look up what electricity, natural gas, oil and motor fuel have been selling for in the United States, mostly before they reach a household, and see how each has risen or fallen.
-- The grid engineer, who would click: To look up what electricity, gas, crude and motor fuels cost in the US, mostly at wholesale, see how each price has moved, and take the history away as a file.
+- The venture partner, who would not click: To look up what electricity, gas, oil and fuel cost in the US right now, see whether each is up or down, and pull the history or a spreadsheet if I need it.
+- The graduate student, who would click: To look up what electricity, natural gas, oil and motor fuel are selling for in the United States, mostly between companies and not to households, and to see how each of those prices has risen and fallen.

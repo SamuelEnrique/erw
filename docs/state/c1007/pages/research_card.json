@@ -18,29 +18,29 @@
  "title": {
   "today": "",
   "at": "",
-  "new": "One study, with its chart and its data"
+  "new": "Texas power for less than the gas to make it"
  },
  "line": {
   "today": "",
   "at": "",
-  "new": "In 40.9 percent of the hours of 2025, wholesale power in Texas sold for less than the gas a power plant would burn to make it, by our estimate.",
-  "template": "In {percent} percent of the hours of {year}, wholesale power in Texas sold for less than the gas a power plant would burn to make it, by our estimate.",
+  "new": "In about four hours in ten of 2025, by our estimate, the real-time price of wholesale power in Texas was less than the gas alone would have cost a gas-fired plant at Henry Hub's price.",
+  "template": "In about {hours} hours in ten of {year}, by our estimate, the real-time price of wholesale power in Texas was less than the gas alone would have cost a gas-fired plant at Henry Hub's price.",
   "figures": [
    {
-    "text": "40.9",
+    "text": "four hours in ten",
     "file": "site/data/findings/gas_sets_price.json",
-    "expr": "d['numbers']['ercot_last']",
-    "raw": 40.89041095890411,
+    "expr": "round(d['numbers']['ercot_last'] / 10)",
+    "raw": 4,
     "date": "2025",
     "date_expr": "d['numbers']['last_full_year']",
-    "how": "An estimate: it takes a plant that burns 7 MMBtu of gas for each megawatt-hour, and gas at the month's average Henry Hub price. A thriftier plant (6.5) gives 35.3 percent, a thirstier one (8.0) 52.8."
+    "how": "40.9 percent of the year's hours, in round words because it is an estimate: it takes a plant that burns 7 MMBtu of gas for each megawatt-hour, and gas at the month's average Henry Hub price. A thriftier plant (6.5) gives 35.3 percent, a thirstier one (8.0) 52.8."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Follow the Texas bars from year to year, then press Table to read the exact numbers behind them."
+  "new": "Follow the Texas bars from year to year, then press Table above the chart for the numbers behind them."
  },
  "controls": [
   {
@@ -88,16 +88,24 @@
    "kind": "button",
    "today": "Small multiples",
    "at": "site/lib/chartforms.ts:25",
-   "new": "One small chart each",
-   "why": "As on /research."
+   "new": "One small chart for each line",
+   "why": "As on /research. 'Each' alone left the reader asking each what."
   },
   {
-   "where": "under the chart",
-   "kind": "label",
-   "today": "Method",
-   "at": "site/components/analysis/FindingCard.tsx:106",
-   "new": "Method",
-   "why": "Kept, as on every page."
+   "where": "above the chart, at its right",
+   "kind": "button",
+   "today": "Chart; Table",
+   "at": "site/components/svgchart.tsx:77",
+   "new": "Chart; Table",
+   "why": "Kept. The first thing to try names it."
+  },
+  {
+   "where": "over the note under the study (new: today the note has no heading)",
+   "kind": "heading",
+   "today": "",
+   "at": "",
+   "new": "How this was worked out",
+   "why": "The words every page uses for its note on method."
   },
   {
    "where": "under the study",
@@ -112,14 +120,18 @@
    "kind": "note",
    "today": "Computed {day}.",
    "at": "site/components/analysis/FindingCard.tsx:200",
-   "new": "Worked out on {day}.",
-   "why": "As on /research."
+   "new": "Calculated on {day}.",
+   "why": "As on /research. Two readers said 'worked out' alone reads like a gym diary."
   }
  ],
  "terms": [
   {
    "term": "heat rate",
    "means": "the fuel a plant burns to make one megawatt-hour"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   },
   {
    "term": "Henry Hub",
@@ -154,12 +166,20 @@
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "CSV",
@@ -176,10 +196,24 @@
  ],
  "messages": [
   {
+   "when": "always, under the line (new: today the reason is given only at the end of a long paragraph)",
+   "today": "",
+   "at": "",
+   "new": "In such an hour something cheaper than gas set the price, or a gas plant sold below its cost. The study counts how often, not which.",
+   "why": "The first thing every reader asked: how can power cost less than its fuel?"
+  },
+  {
+   "when": "always, after that (new)",
+   "today": "",
+   "at": "",
+   "new": "The estimate takes a plant that burns {7} million British thermal units of gas for each megawatt-hour, and gas at the month's average Henry Hub price, in Louisiana, not Texas. A thriftier plant gives {35.3} percent of the hours, a thirstier one {52.8}.",
+   "why": "Says what is assumed: the plant and the gas price. The study gives the same range under its chart."
+  },
+  {
    "when": "the study leaves out the Mid-Atlantic",
    "today": "PJM: licensed source needed",
    "at": "site/data/findings/gas_sets_price.json:282",
-   "new": "Mid-Atlantic to Illinois (PJM): we need a license",
+   "new": "Mid-Atlantic to Illinois (PJM): not shown without its publisher's permission",
    "why": "The settled words, with the place first."
   },
   {
@@ -242,8 +276,8 @@
   "why": "The headline is in capitals and in the trade's words, and nothing over it says what the page is. One plain sentence with the finding in it carries a stranger to the chart. Most visitors reach this page from /research, not first."
  },
  "doubts": [
-  "The headline, the sentence under it and the caption are Samuel's and stay. The new title is a small line over the headline and the first words of the browser tab, not a new headline.",
-  "The line is this study's own. The page serves every study, so each needs one such sentence or the general one given under 'controls'.",
+  "The headline, the sentence under it and the caption are Samuel's and stay. The new title is a small line over the headline and the first words of the browser tab.",
+  "The title and the line are this study's own. The page serves every study, so each needs such a pair, or the general note given under 'controls'.",
   "Under the chart the study's own data note still says 'placeholders', 'held' and the codes of the hubs (HB_HUBAVG). It is written by the code that makes the study, and is Samuel's to change.",
   "The fresh reader doubted the study's 'barely moved': 2021 stands at 52 percent and 2024 at 33. The new line gives one year and claims no trend."
  ]

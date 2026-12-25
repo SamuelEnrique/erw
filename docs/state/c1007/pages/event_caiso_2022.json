@@ -96,7 +96,7 @@
   },
   {
    "term": "earlier years",
-   "means": "the same days of the two years before, averaged"
+   "means": "the same weekdays of the two years before, averaged"
   },
   {
    "term": "grid operator",
@@ -155,8 +155,8 @@
    "when": "a reader points at why California comes first",
    "today": "California is drawn first: the page above is about CAISO, which is among California's balancing authorities.",
    "at": "site/app/events/caiso-heat-2022/page.tsx:89",
-   "new": "California comes first, because the charts above are about California.",
-   "why": "The reason in one line."
+   "new": "California comes first: the emergency was there.",
+   "why": "Short, and a reason."
   }
  ],
  "uses": [

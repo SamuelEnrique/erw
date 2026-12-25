@@ -22,11 +22,11 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 | 51.14 | the panel, beside that menu | The grids its plants' balancing authorities, its queue positions and EIA-861's RTO flags name. | Where its plants are, or where it sells power. | |
 | 51.15 | the panel | Has | Only companies with | |
 | 51.16 | in that menu | Operating plants; ERCOT queue positions; Reactors; Policy actions; Deals; Datacenter facilities | Plants running; projects waiting in Texas; nuclear reactors; and so on | |
-| 51.17 | the panel, beside that menu | Deals and datacenter facilities are held for a license: which company has them is not shown until a permission is recorded. | We need a license to show deals, datacenters and policy news by company. | |
+| 51.17 | the panel, beside that menu | Deals and datacenter facilities are held for a license: which company has them is not shown until a permission is recorded. | Deals, datacenters and policy news by company are not shown without their publishers' permission. | |
 | 51.18 | the panel | Every kind; Every segment; Every state; Every grid; Anything | Any | |
 | 51.19 | under the panel's title | every listed company, the largest footprint first. | every company, the largest first | |
 | 51.20 | above the table | {number} of {number} companies match; page {page} of {pages}. | {number} of {number} companies, page {page} of {pages} | |
-| 51.21 | beside the count | Held for a license (the publishers ask for permission; warehouse/metadata/license_status.csv) | Companies named only in deals, datacenter lists or policy news: we need a license. | |
+| 51.21 | beside the count | Held for a license (the publishers ask for permission; warehouse/metadata/license_status.csv) | Companies named only in deals, datacenter lists or policy news are not shown. | |
 | 51.22 | beside the count | A parent's figures are not summed and a group's companies are rows of their own | A parent and its companies stand apart; their megawatts are not added together. | |
 | 51.23 | above the table | Footprint MW is the sum of what a company operates, owns, plans and has in the queue. A generator it both owns and operates counts once. | Total adds what it runs, part-owns, plans, and has waiting in Texas. | |
 | 51.24 | the table | Company; Kind; Segment; States | Company; What it is; Main fuel or business; States | |
@@ -37,10 +37,10 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 | 51.29 | under the table | Previous {50}; Next {50} | Previous 50; Next 50 | |
 | 51.30 | beside the first sentence | Built from the warehouse's own tables and nothing else: no figure is typed in and no model is asked. | One entry for each EIA number, or for each name without one. | |
 | 51.31 | the source line at the foot | Built {day} from the public rows of {8} of the {13} tables it reads ({5} held for a license add nothing) | From EIA's lists, Texas's list of waiting projects and the nuclear regulator's; dates differ | |
-| 51.32 | Message, when the list could not be read | The company database's file could not be read; the tables are on Data and methods. | The list of companies did not arrive. Reload the page in a few minutes. | |
-| 51.33 | Message, when no company fits what was typed or picked | No listed company matches. Every company. | No company fits. Try one word of its full name, as EIA writes it: Consolidated Edison, not Con Ed. Or go back to every company. | |
-| 51.34 | Message, when a choice we may not show | {Deals} (license needed) | {Deals}: we need a license | |
-| 51.35 | Message, when a company with nothing of that kind | 0 | none | |
+| 51.32 | Message: the list could not be read | The company database's file could not be read; the tables are on Data and methods. | The list of companies did not arrive. Reload the page in a few minutes. | |
+| 51.33 | Message: no company fits what was typed or picked | No listed company matches. Every company. | No company fits. Try one word of its full name, as EIA writes it: Consolidated Edison, not Con Ed. Or go back to every company. | |
+| 51.34 | Message: a choice we may not show | {Deals} (license needed) | {Deals}: not shown without the publishers' permission | |
+| 51.35 | Message: a company with nothing of that kind | 0 | none | |
 
 **Kept as they are:** State; Show.
 

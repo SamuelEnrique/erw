@@ -332,8 +332,8 @@
    "means": "the share of the electricity used to charge a battery that it gives back"
   },
   {
-   "term": "peak hours",
-   "means": "here, the hours when your utility charges its higher price",
+   "term": "peak hours on a bill",
+   "means": "the hours when your utility charges its higher price",
    "how": "The settled words, '6 a.m. to 10 p.m. on working days', are the wholesale market's. Each utility sets its own hours for a bill."
   },
   {

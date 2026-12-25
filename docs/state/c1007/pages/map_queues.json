@@ -11,7 +11,7 @@
   "site/data/map.json",
   "replication/interconnection/page_figures.csv"
  ],
- "question": "What became of the power projects that asked to join one grid, year by year?",
+ "question": "What became of the requests to join one grid, year by year?",
  "menu": {
   "today": "",
   "new": ""
@@ -19,13 +19,13 @@
  "title": {
   "today": "The interconnection queues",
   "at": "site/app/map/QueuesView.tsx:51",
-  "new": "Power projects waiting to connect, one grid at a time"
+  "new": "Requests to join one grid, year by year"
  },
  "line": {
   "today": "Each ISO's queue by the year a position entered it: how many entered, how many reached operation, how many were withdrawn or still wait, and how long the ones that reached operation took. Each ISO's own status words, as the method states them. Method.",
   "at": "site/app/map/QueuesView.tsx:52",
-  "new": "Of the power projects that asked to join California's grid five years earlier, more than two in three had dropped out by December 2026, 101 were still waiting, and two were running.",
-  "template": "Of the power projects that asked to join {the grid chosen} {years_in_words} earlier, {withdrawn_share_in_words} had dropped out by {month}, {still_waiting} were still waiting, and {running} were running.",
+  "new": "Of the requests made in 2021 to connect a power plant or battery to California's grid, more than two in three had dropped out by December 2026, 101 were still waiting, and two had been built.",
+  "template": "Of the requests made in {year} to connect a power plant or battery to {the grid chosen}, {withdrawn_share_in_words} had dropped out by {month}, {still_waiting} were still waiting, and {running} had been built.",
   "figures": [
    {
     "text": "101",
@@ -34,14 +34,23 @@
     "raw": 101,
     "date": "December 2026",
     "date_expr": "d['vintages']['queue'][:7]",
-    "how": "California's projects of 2021 still on its list of 21 December 2026, as the map draws them; two more are completed. In all 361 asked that year (docs/methods/interconnection_explorer.md, the cross-check: the same count as Berkeley Lab's); 256 had been withdrawn on 23 November (replication/interconnection/page_figures.csv), 71 percent."
+    "how": "California's requests of 2021 still on its list of 21 December 2026, as the map draws them; two more are completed. In all 361 were made that year (docs/methods/interconnection_explorer.md, the cross-check: the same count as Berkeley Lab's); 256 had been withdrawn on 23 November (replication/interconnection/page_figures.csv), 71 percent."
+   },
+   {
+    "text": "2021",
+    "file": "site/data/map.json",
+    "expr": "max(set([str(q)[:4] for k, g, q in zip(d['k'], d['g'], d['d']) if k == 2 and d['grids'][g]['slug'] == 'caiso']), key=[str(q)[:4] for k, g, q in zip(d['k'], d['g'], d['d']) if k == 2 and d['grids'][g]['slug'] == 'caiso'].count)",
+    "raw": "2021",
+    "date": "December 2026",
+    "date_expr": "d['vintages']['queue'][:7]",
+    "how": "The year from which most of the requests still on California's list come, 103 of them. Readers of the sister page asked which years were meant, so the line prints it."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "In the first chart, the gap between the two lines is every project that asked to connect and is not running."
+  "new": "Look at the first chart: the gap between its two lines is every request that has not led to a running plant."
  },
  "controls": [
   {
@@ -73,7 +82,7 @@
    "kind": "note",
    "today": "ERCOT's report lists active and completed positions only, so no withdrawn count and no withdrawal rate are held.",
    "at": "site/app/map/QueuesView.tsx:24",
-   "new": "Texas lists no project that dropped out, so that column is empty.",
+   "new": "Texas's list leaves out requests that dropped out, so that column is empty.",
    "why": "Plainer."
   },
   {
@@ -89,7 +98,7 @@
    "kind": "note",
    "today": "SPP's wait reads its Commercial Operation Date, which its queue fills for active and withdrawn positions too",
    "at": "site/app/map/QueuesView.tsx:27",
-   "new": "The wait may end on the date asked for, not the real one.",
+   "new": "The wait may end on the planned start date, not the real one.",
    "why": "The one thing that matters in 40 words."
   },
   {
@@ -105,7 +114,7 @@
    "kind": "chart title",
    "today": "Entered and reached operation",
    "at": "site/app/map/QueueCharts.tsx:23",
-   "new": "Asked to connect, and running, by the year they asked",
+   "new": "Requests made, and those now running, by year of request",
    "why": "'Entered' what?"
   },
   {
@@ -113,7 +122,7 @@
    "kind": "legend",
    "today": "Entered; Operating",
    "at": "site/app/map/QueueCharts.tsx:24",
-   "new": "Asked; Running",
+   "new": "Requests; Running",
    "why": "As above."
   },
   {
@@ -121,15 +130,15 @@
    "kind": "unit",
    "today": "positions",
    "at": "site/app/map/QueueCharts.tsx:23",
-   "new": "projects",
-   "why": "A position is a project's place on the list."
+   "new": "requests",
+   "why": "The count is of requests: one plant may have several."
   },
   {
    "where": "the first chart, on a point",
    "kind": "hover",
    "today": "{year}: {count} entered, {count} operating",
    "at": "site/app/map/QueueCharts.tsx:25",
-   "new": "{year}: {count} asked, {count} running",
+   "new": "{year}: {count} requests, {count} running",
    "why": "As above."
   },
   {
@@ -145,15 +154,23 @@
    "kind": "chart title",
    "today": "Withdrawn, share of entered",
    "at": "site/app/map/QueueCharts.tsx:30",
-   "new": "Dropped out, percent of those that asked that year",
+   "new": "Dropped out, percent of that year's requests",
    "why": "Percent of what, said."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "The first thing a reader asks; the method note says the table holds no reason.",
+   "where": "under the second chart",
+   "kind": "note, new",
+   "new": "We have no record of why a request dropped out."
   },
   {
    "where": "under the second chart",
    "kind": "note",
    "today": "withdrawal_rate by entry year, the positions withdrawn over the positions entered (a recent year's share is not final).",
    "at": "site/app/map/QueueCharts.tsx:33",
-   "new": "Recent years are not final: many of those projects are still waiting.",
+   "new": "Recent years are not final: many of those requests are still waiting.",
    "why": "As above."
   },
   {
@@ -161,7 +178,7 @@
    "kind": "chart title",
    "today": "Median wait, entry to operation",
    "at": "site/app/map/QueueCharts.tsx:38",
-   "new": "Median years from asking to running",
+   "new": "Median years from request to running",
    "why": "As on the national page."
   },
   {
@@ -169,7 +186,7 @@
    "kind": "note",
    "today": "wait_years_median by entry year, over the year's positions that reached operation (the column \"Waits counted\" below says how many).",
    "at": "site/app/map/QueueCharts.tsx:41",
-   "new": "Only projects already running count, so recent years show only the fastest.",
+   "new": "Only what already runs is counted, so recent years show only the fastest.",
    "why": "Without this, 1.2 years for 2021 reads as good news; it is one project."
   },
   {
@@ -193,7 +210,7 @@
    "kind": "column heads",
    "today": "Entry year; Entered; Operating; Withdrawn; Still waiting",
    "at": "site/app/map/QueuesView.tsx:70",
-   "new": "Year asked; Asked; Running; Dropped out; Still waiting",
+   "new": "Year of request; Requests; Running; Dropped out; Still waiting",
    "why": "As the charts."
   },
   {
@@ -201,7 +218,7 @@
    "kind": "column heads",
    "today": "Status not stated; Withdrawn, share of entered; Median wait, years",
    "at": "site/app/map/QueuesView.tsx:70",
-   "new": "Not known; Dropped out, percent; Median years from asking to running",
+   "new": "Not known; Dropped out, percent; Median years from request to running",
    "why": "As the charts."
   },
   {
@@ -209,15 +226,23 @@
    "kind": "column heads",
    "today": "Waits counted; MW entered",
    "at": "site/app/map/QueuesView.tsx:70",
-   "new": "Projects that median counts; MW asked for",
+   "new": "Requests that median counts; MW asked for",
    "why": "Says what is counted."
+  },
+  {
+   "today": "",
+   "at": "",
+   "why": "As on the page of the whole country.",
+   "where": "on the last of those",
+   "kind": "hover, new",
+   "new": "MW here: the most each plant could put out at once, not its average."
   },
   {
    "where": "under the table",
    "kind": "note",
    "today": "A position with no queue date is in no year (the table's header counts them). A recent year's positions have had less time to reach operation or to be withdrawn: its shares are not final.",
    "at": "site/app/map/QueuesView.tsx:77",
-   "new": "A project with no date on the list is in no year.",
+   "new": "A request with no date on the list is in no year.",
    "why": "The rest stands under the second chart."
   },
   {
@@ -235,8 +260,9 @@
    "means": "projects waiting for permission to connect to the grid"
   },
   {
-   "term": "power project",
-   "means": "a power plant or battery that a company wants to build"
+   "term": "request",
+   "means": "an application to connect a plant or battery; one plant may have several",
+   "how": "Row C1003-84 of the numbers review: Texas files the solar and the battery of one plant as two requests. No file here says how many plants have more than one."
   },
   {
    "term": "dropped out (withdrawn)",
@@ -300,7 +326,7 @@
    "when": "the grid operator's list may not be shown",
    "today": "{label}'s queue is held: {LICENSE_NEEDED}. Its figures are not shown.",
    "at": "site/app/map/QueuesView.tsx:56",
-   "new": "We need a license to show {place}'s own list. Berkeley Lab's yearly count for {place} is free to see, on the page of the whole country.",
+   "new": "{Place}'s own list is not shown without its publisher's permission. Berkeley Lab's yearly count for {place} is free to see, on the page of the whole country.",
    "why": "Today's line is a dead end. The explorer page already links there; this tab does not yet."
   },
   {
@@ -320,19 +346,19 @@
    "today": "not held",
    "at": "site/app/map/QueuesView.tsx:33",
    "new": "not published",
-   "why": "True for Texas's dropped-out projects. In the wait column of a year with nothing running, 'none yet' is the true word."
+   "why": "True for Texas's dropped-out requests. In the wait column of a year with nothing running, 'none yet' is the true word."
   }
  ],
  "uses": [
   {
    "word": "queue",
-   "means_here": "one grid operator's own list of projects waiting to connect",
+   "means_here": "one grid operator's own list of requests to connect",
    "at": "site/app/map/QueuesView.tsx:51",
    "quote": "The interconnection queues"
   },
   {
    "word": "position",
-   "means_here": "one project's place on that list; the national page says 'request'",
+   "means_here": "one request on that list; the national page says 'request'",
    "at": "site/app/map/QueueCharts.tsx:23",
    "quote": "unit=\"positions\""
   },
@@ -362,7 +388,7 @@
   },
   {
    "word": "wait",
-   "means_here": "years from asking to running, only for those running",
+   "means_here": "years from request to running, only for those running",
    "at": "site/app/map/QueueCharts.tsx:38",
    "quote": "Median wait, entry to operation"
   },
@@ -380,7 +406,7 @@
   },
   {
    "word": "status",
-   "means_here": "what the grid operator's list says became of a project",
+   "means_here": "what the grid operator's list says became of a request",
    "at": "site/app/map/QueuesView.tsx:70",
    "quote": "Status not stated"
   },
@@ -396,10 +422,12 @@
   "why": "'Each ISO's queue by the year a position entered it' stops a stranger at the third word. The new line says what the list is by saying what happened to one year of it."
  },
  "doubts": [
-  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, how many get built and how long it takes. /queues/places: the same record for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in projects or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
+  "Four places are about the same thing, and the titles now say how they differ. /queues: the whole country, from Berkeley Lab's yearly record, what became of the requests and how long the built ones took. /queues/places: the same record, for the utilities of the West and Southeast, where no large grid operator keeps the list. /map?tab=queues: one grid operator's own list, each year's requests and what became of them. /explore/interconnection: those same lists, counted in requests or MW, for the years you pick, and the operators side by side. The last two draw one table and could be one page.",
   "The page counts from a table built each week, so its own number may differ by one or two from the map's; the template fills from the table.",
   "The shares are printed as 0.71. The new words say percent, so the code must multiply them by a hundred.",
   "California's list shows almost nothing after 2021 because it leaves the later requests out, not because nobody asked. The note under the menu says so, and must stay.",
-  "Three of the six choices lead to 'We need a license'. They could stand last in the menu."
+  "Three of the six choices lead to a list that cannot be shown. They could stand last in the menu.",
+  "What is counted is requests, never projects: one plant may have several, and readers took seven in ten requests for seven in ten projects. No number on the page is called a number of projects.",
+  "The line has two figures, the count and the year of the requests."
  ]
 }

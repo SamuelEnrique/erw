@@ -9,7 +9,7 @@
  "data": [
   "site/data/price_compare.json"
  ],
- "question": "Where in the country is wholesale power cheapest?",
+ "question": "Where is wholesale power cheapest in Texas, California and the central plains?",
  "menu": {
   "today": "",
   "new": ""
@@ -17,29 +17,38 @@
  "title": {
   "today": "Where power is cheap",
   "at": "site/app/prices/compare/page.tsx:196",
-  "new": "Where wholesale power is cheapest"
+  "new": "Cheapest wholesale power in Texas, California and the central plains"
  },
  "line": {
   "today": "side by side: the average price, how often it falls below zero or climbs above USD 200, how far the dearest hours of the day stand above the cheapest, and how clean the grid behind it is.",
   "at": "site/app/prices/compare/page.tsx:197",
-  "new": "Of the places shown, wholesale power was cheapest on the southern central plains, at USD 28.95 per megawatt-hour over the twelve months to October 2026, a quarter less than in Austin.",
-  "template": "Of the places shown, wholesale power was cheapest {cheap_place}, at USD {price} per megawatt-hour over the twelve months to {month}, {difference} than {dear_place}.",
+  "new": "Over the twelve months to October 2026, day-ahead wholesale power averaged USD 29 per megawatt-hour on the southern central plains, around Oklahoma, the cheapest place shown, and USD 39 in Austin, the most expensive.",
+  "template": "Over the twelve months to {month}, day-ahead wholesale power averaged USD {price} per megawatt-hour {cheapest_place}, the cheapest place shown, and USD {highest_price} {most_expensive_place}, the most expensive.",
   "figures": [
    {
-    "text": "28.95",
+    "text": "29",
     "file": "site/data/price_compare.json",
-    "expr": "min(r['dam_avg_price'] for r in d['year'] if r['grid'] in ('ERCOT', 'CAISO', 'SPP'))",
+    "expr": "min([r['dam_avg_price'] for r in d['year'] if r['grid'] in ('ERCOT', 'CAISO', 'SPP')])",
     "raw": 28.95,
     "date": "October 2026",
     "date_expr": "d['end_month']",
-    "how": "The page's own first headline number, 'Lowest average price', as the page opens: the day-ahead price of the SPP South hub, averaged over every hour from 1 November 2025 to 31 October 2026. 'A quarter less than in Austin' compares it with the dearest place in the same table, 39.01 at the Austin Energy load zone. The numbers review does not name this page."
+    "how": "The page's own first headline number, 'Lowest average price', as the page opens: the day-ahead price of SPP's South hub, averaged over every hour from 1 November 2025 to 31 October 2026, 28.95. In whole dollars, because two days are missing from the file and with them it is 28.92 (numbers review C1003-99): both round to 29. 'Around Oklahoma' is the site's own word for the hub (docs/methods/siting.md, row 13: SPP's South hub, Oklahoma)."
+   },
+   {
+    "text": "39",
+    "file": "site/data/price_compare.json",
+    "expr": "max([r['dam_avg_price'] for r in d['year'] if r['grid'] in ('ERCOT', 'CAISO', 'SPP')])",
+    "raw": 39.01,
+    "date": "October 2026",
+    "date_expr": "d['end_month']",
+    "how": "The highest average in the same table, same months: 39.01 at ERCOT's Austin Energy zone."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press the heading Hours below zero, to see where sellers most often paid to have their power taken."
+  "new": "Under Sort by, press Hours below zero: the places where sellers most often paid to have their power taken come first."
  },
  "controls": [
   {
@@ -47,7 +56,7 @@
    "kind": "link",
    "today": "prices by hub",
    "at": "site/app/prices/compare/page.tsx:198",
-   "new": "the newest price at every place",
+   "new": "the newest price at every place we show",
    "why": "Says what is on the other side."
   },
   {
@@ -135,16 +144,16 @@
    "kind": "link",
    "today": "Hours above USD 200",
    "at": "site/lib/pricecompare.ts:31",
-   "new": "Hours above USD 200",
-   "why": "Kept. The table's head, which reads 'Hours above 200, %', becomes: Hours above USD 200, percent of hours."
+   "new": "Hours above USD 200 per MWh",
+   "why": "The unit was missing. The table's head, which reads 'Hours above 200, %', becomes: Hours above USD 200 per MWh, percent of hours."
   },
   {
    "where": "under Sort by, and the table's fifth column",
    "kind": "link",
    "today": "Spread, dearest four hours less cheapest four",
    "at": "site/lib/pricecompare.ts:32",
-   "new": "Gap between the day's four most expensive hours and its four cheapest",
-   "why": "The table's head, which reads 'Spread, 4 hours', becomes: Gap within a day, USD per megawatt-hour."
+   "new": "Gap: the average day's four most expensive hours minus its four cheapest",
+   "why": "It is read off the average day, and the old words let it pass for a real one. The table's head, which reads 'Spread, 4 hours', becomes: Gap on the average day, USD per megawatt-hour."
   },
   {
    "where": "under Sort by, and the table's sixth column",
@@ -183,8 +192,8 @@
    "kind": "figure label",
    "today": "Widest daily spread",
    "at": "site/app/prices/compare/page.tsx:239",
-   "new": "Widest gap within a day",
-   "why": "The same words as the column."
+   "new": "Widest gap on the average day",
+   "why": "The same words as the column. 'Within a day' was taken for the biggest swing of the year."
   },
   {
    "where": "under the large numbers",
@@ -223,8 +232,8 @@
    "kind": "column head",
    "today": "B less A",
    "at": "site/app/prices/compare/page.tsx:142",
-   "new": "Second less first",
-   "why": "The new names. The other two heads print the place alone, with no letter."
+   "new": "Difference, second minus first",
+   "why": "Three readers read 'second less first' three times. If the sum is turned round, as settled for the whole site: Difference, first minus second."
   },
   {
    "where": "Two places, side by side, the table",
@@ -255,16 +264,16 @@
    "kind": "row name",
    "today": "South hub",
    "at": "site/lib/pricecompare.ts:120",
-   "new": "Central plains, south",
-   "why": "The names of /prices on every row: Texas average, Houston, West Texas, Southern California, Austin (load zone). The grid's initials follow in brackets."
+   "new": "Central plains, south (SPP South hub)",
+   "why": "The names of /prices, with the operator's own in brackets so that an engineer can check them: Texas average; Houston hub and Houston zone; West Texas hub and West Texas zone; Southern California (SP15); Austin zone; San Antonio zone."
   },
   {
    "where": "the table, the hover of the Texas average",
    "kind": "hover",
    "today": "the simple average of the prices of its four trading hubs, North, South, Houston and West",
    "at": "site/lib/pricecompare.ts:86",
-   "new": "The average of ERCOT's four trading hubs: North, South, Houston and West",
-   "why": "No section number of a rule book."
+   "new": "The plain average of four of ERCOT's hubs: North, South, Houston and West",
+   "why": "ERCOT has more hubs than these four. No section number of a rule book."
   },
   {
    "where": "the table, a grid with carbon and no prices",
@@ -295,7 +304,7 @@
    "kind": "fold",
    "today": "What this does not tell you",
    "at": "site/app/prices/compare/page.tsx:290",
-   "new": "What this does not tell you",
+   "new": "What this cannot tell you",
    "why": "Kept."
   }
  ],
@@ -306,27 +315,31 @@
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "Texas average (ERCOT)",
+   "means": "the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area whose utilities pay one average price; hubs are for trading"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "price below zero",
-   "means": "an hour when sellers pay buyers to take power, as when wind outruns demand"
+   "means": "sellers pay to have power taken, often when wind and sun make too much"
   },
   {
    "term": "carbon intensity",
@@ -341,12 +354,12 @@
    "means": "here, the area one grid operator runs, such as Texas or California"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   }
  ],
  "messages": [
@@ -354,8 +367,8 @@
    "when": "always, under the line",
    "today": "are named in the table with no figure: license needed.",
    "at": "site/app/prices/compare/page.tsx:234",
-   "new": "Texas, California and the central plains are compared here. New York, New England, the Midwest and the Mid-Atlantic are missing: their prices need a license or are paused.",
-   "why": "'Cheapest' must say among whom before a visitor quotes it."
+   "new": "Most of Texas, most of California and the central plains are compared. New York, New England and the Mid-Atlantic are not shown without their publishers' permission, the Midwest while we review MISO's terms; most of the Southeast and West have no such market.",
+   "why": "All that is missing, in one place: three readers took the old list for complete."
   },
   {
    "when": "always, above the tool",
@@ -365,11 +378,11 @@
    "why": "The same warning in half the words."
   },
   {
-   "when": "always, in the panel on the left",
+   "when": "only when the month lists a place that the year does not; at present both list the same",
    "today": "Twelve months of history are held for",
    "at": "site/app/prices/compare/page.tsx:205",
    "new": "A place appears when we have nearly every hour of the period, so the month can list more places than the year.",
-   "why": "The rule, without the counts."
+   "why": "The page says some places 'have been there since late August 2026'; the two lists hold the same nineteen names (C1003-98)."
   },
   {
    "when": "no two places chosen yet",
@@ -389,14 +402,14 @@
    "when": "a grid whose prices may not be shown",
    "today": "license needed",
    "at": "site/app/prices/compare/page.tsx:33",
-   "new": "license needed",
+   "new": "not shown without its publisher's permission",
    "why": "Kept: Samuel's words. For the Midwest (MISO): paused while terms are reviewed."
   },
   {
    "when": "a place chosen that has no year of history",
    "today": "not in this period",
    "at": "site/app/prices/compare/page.tsx:101",
-   "new": "We do not have a full year of prices for this place. Choose {month} alone, and it appears.",
+   "new": "We do not have a full year of prices for this place. Pick {month} alone, and it appears.",
    "why": "The hover. The cell keeps: not in this period."
   },
   {
@@ -424,15 +437,15 @@
    "when": "the list of places that cannot be shown, one line each",
    "today": "Held, not shown: license needed.",
    "at": "site/app/prices/compare/page.tsx:281",
-   "new": "{grid}: license needed. Its publisher asks for written permission before its prices appear anywhere else, and we do not have it yet.",
+   "new": "{grid}: not shown without its publisher's permission, which we do not have yet.",
    "why": "One line a grid instead of one a hub. For the Mid-Atlantic (PJM): its prices go only to those who hold its license."
   },
   {
    "when": "always, under the table",
    "today": "It is not the mean of each day's own spread, which is larger, since the dearest and the cheapest hours move from day to day.",
    "at": "site/app/prices/compare/page.tsx:253",
-   "new": "The gap is read off the average day of the period. On any single day it is usually wider, because the most expensive hours move.",
-   "why": "Plainer, with the caution kept."
+   "new": "The gap is read off the average day of the period. Worked out day by day and then averaged, it would be wider, because the most expensive hours move.",
+   "why": "'Usually wider on a single day' does not follow: a few wild days can pull the average above most of them."
   }
  ],
  "uses": [
@@ -508,10 +521,11 @@
   "why": "The first screen was clear to the reader of 22 December. What misled was the missing half of the country, percents that read as hours, and thirty rows of refusals; the words mend all three."
  },
  "doubts": [
-  "'Cheapest' covers Texas, California and the central plains only. If the title must stand alone, as in a shared link, 'Where wholesale power is cheapest' claims more than the page can show.",
-  "The heading for the central plains is this chain's settled name; the SPP South hub stands for Oklahoma and parts of the states around it.",
-  "'Sellers paid to have their power taken' is what a price below zero means at the hub. Many wind plants still earn a tax credit on that hour; the page does not say so, and nor do these words.",
-  "'As when wind outruns demand' is one common cause, given as an example. The page itself names none.",
-  "The file ends with October 2026 and was made on 30 November. The line moves only when the file is made again."
+  "C1003-95: the file ends with October 2026 and was made on 30 November. The month stands in the line, the panel and the heads; the line moves only when the file is made again.",
+  "C1003-98 and 99: the sentence on places added in August fits none, and two days are missing for the central plains (28.95 would be 28.92; no order moves). The line gives whole dollars, true either way.",
+  "'Cheapest' is the lowest average of a day-ahead price for the same use in every hour. A home's bill, and a datacenter's, adds delivery and more.",
+  "The readers asked why power is cheap there. The page has no source for a reason, and gives none.",
+  "The sum is second minus first here and first minus second on /supply. One order for the site needs code; the label must change with it.",
+  "Many wind plants earn a tax credit on an hour below zero, which is one reason to pay to sell. The page does not say so, and nor do these words."
  ]
 }

@@ -19,29 +19,38 @@
  "title": {
   "today": "Datacenters",
   "at": "site/app/cost-of-power/page.tsx:139",
-  "new": "Where and when wholesale electricity is cheap"
+  "new": "Where and when wholesale electricity is cheap, on three grids"
  },
  "line": {
   "today": "What a large load pays for power, grid by grid",
   "at": "site/app/cost-of-power/page.tsx:143",
-  "new": "In Texas in November 2026, wholesale electricity cost on average 2.7 times as much at five in the afternoon as at nine in the morning: when a datacenter runs can matter more than where.",
-  "template": "In {place} in {month}, wholesale electricity cost on average {times} times as much at {most_expensive_hour} as at {cheapest_hour}: when a datacenter runs can matter more than where.",
+  "new": "In Texas in November 2026, the real-time wholesale price averaged USD 52.97 a megawatt-hour at five in the afternoon and 19.31 at nine in the morning: when a datacenter runs can matter more than where.",
+  "template": "In {place} in {month}, the real-time wholesale price averaged USD {high} a megawatt-hour at {most_expensive_hour} and {low} at {cheapest_hour}: when a datacenter runs can matter more than where.",
   "figures": [
    {
-    "text": "2.7",
+    "text": "52.97",
     "file": "site/data/datacenter/ercot_2026.json",
-    "expr": "(lambda v: (lambda m: max(m) / min(m))([sum(v[7296 + h + 24 * k] for k in range(30)) / 30 for h in range(24)]))(d['regions']['HB_HUBAVG']['rt']['v'])",
-    "raw": 2.742665,
+    "expr": "(lambda v: max(sum(v[7296 + h + 24 * k] for k in range(30)) / 30 for h in range(24)))(d['regions']['HB_HUBAVG']['rt']['v'])",
+    "raw": 52.97,
     "date": "November 2026",
     "date_expr": "str(d['year']) + '-11'",
-    "how": "The file has the real-time price of every hour of the year at the Texas average, in Texas's winter clock. Hours 7,296 to 8,015 are November, and all 720 have a price. The mean of the thirty prices from 9 to 10 a.m. is USD 19.31, the lowest of the day; from 5 to 6 p.m. it is USD 52.97, the highest. On each of the thirty days five in the afternoon cost more than nine in the morning. The last clause compares this with the grids: the month's average was USD 32.18 in Texas, 36.42 in Southern California and 26.43 in the north of the central plains, so the most expensive grid shown cost 1.4 times the cheapest, against 2.7 times between two hours of one day in Texas. The page works out the same averages from its own table (cost_of_power_hourly_profile) and prints both hours under each chart, today for a month that is not over (numbers check, C1003-62)."
+    "how": "The file has the real-time price of every hour of the year at the Texas average, in Texas's winter clock. Hours 7,296 to 8,015 are November, and all 720 have a price. This is the mean of the thirty prices from 5 to 6 p.m., the highest of the 24 hours of the day. On each of the thirty days five in the afternoon cost more than nine in the morning."
+   },
+   {
+    "text": "19.31",
+    "file": "site/data/datacenter/ercot_2026.json",
+    "expr": "(lambda v: min(sum(v[7296 + h + 24 * k] for k in range(30)) / 30 for h in range(24)))(d['regions']['HB_HUBAVG']['rt']['v'])",
+    "raw": 19.31,
+    "date": "November 2026",
+    "date_expr": "str(d['year']) + '-11'",
+    "how": "The mean of the thirty prices from 9 to 10 a.m., the lowest of the 24. The last clause compares hours with grids: the month's average was USD 32.18 in Texas, 36.42 in Southern California and 26.43 in the north of the central plains, so the most expensive grid shown cost 1.4 times the cheapest, against 2.7 times between two hours of one day in Texas. The page works out the same averages from its own table and prints both hours under each chart, today for a month that is not over (numbers check, C1003-62)."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "In the Texas chart of hours, point at any square of November 2026 to read the price at that hour."
+  "new": "In the Texas chart of hours, press or point at any square of November 2026 to read the price at that hour."
  },
  "controls": [
   {
@@ -410,7 +419,7 @@
    "when": "under the first chart, which grids are missing and why",
    "today": "",
    "at": "",
-   "new": "Three grids are shown. New York, New England and Mid-Atlantic to Illinois (PJM): we need a license. Midwest to Louisiana (MISO): not shown while we review MISO's terms.",
+   "new": "Three grids are shown. New York, New England and Mid-Atlantic to Illinois (PJM): not shown without their publishers' permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and the West have no such market.",
    "why": "A reader of 22 December saw three grids under 'grid by grid' and no word on the others."
   },
   {
@@ -438,21 +447,21 @@
    "when": "under the Texas chart since 2018",
    "today": "USD/MWh load-weighted, a shape premium of",
    "at": "site/app/cost-of-power/GridsView.tsx:180",
-   "new": "In {month} customers in Texas paid USD {price} per megawatt-hour on average, USD {gap} more than a steady user. The most expensive month since July 2018 was {month}, at USD {price}.",
+   "new": "In {month} customers in Texas paid USD {price} per megawatt-hour on average, USD {gap} more than a steady user. The most expensive month since July 2018, not adjusted for inflation, was {month}, at USD {price}.",
    "why": "The most expensive month is February 2021, the winter storm: a link to its story belongs here."
   },
   {
    "when": "under each chart of hours",
    "today": "cheapest hour",
    "at": "site/app/cost-of-power/GridsView.tsx:193",
-   "new": "In {month} electricity was cheapest from {hour}, at USD {low} per megawatt-hour on average, and most expensive from {hour}, at USD {high}. Local time.",
+   "new": "In {month} electricity was cheapest from {hour}, at USD {low} per megawatt-hour on average, and most expensive from {hour}, at USD {high}, {Texas} time.",
    "why": "For a whole month: today it reads the month that is still running (numbers check, C1003-62)."
   },
   {
    "when": "the hover on a square of a chart of hours",
    "today": "local: not held",
    "at": "site/app/cost-of-power/charts.tsx:23",
-   "new": "{month}, {hour} to {hour} local time: USD {price} per megawatt-hour on average",
+   "new": "{month}, {hour} to {hour}, {Texas} time: USD {price} per megawatt-hour on average",
    "why": "With no price: '{month}, {hour}: we have no figure'."
   },
   {
@@ -515,7 +524,7 @@
    "when": "the hover on the source of the charts of hours",
    "today": "The mean real-time price of each local hour of day, per month, the last 12 months each hub holds.",
    "at": "site/app/cost-of-power/GridsView.tsx:198",
-   "new": "Each square is the average real-time price of one hour of the day over one month, local time, for the last twelve months we have.",
+   "new": "Each square is the average real-time price of one hour of the day over one month, in the place's own time, for the last twelve months we have.",
    "why": ""
   }
  ],

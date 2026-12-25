@@ -216,8 +216,8 @@
    "kind": "column head with a hover",
    "today": "Under construction and planned, MW, by the year expected online",
    "at": "site/app/storage/buildout/parts.tsx:212",
-   "new": "Being built or planned, MW, by the year its developer gives",
-   "why": "'Online' has another meaning, and the dates are the developers' own. The hover becomes: 'The first tab gives the two apart.'"
+   "new": "Being built or planned, MW, by the year it is due to start",
+   "why": "Readers of the sister page asked: the year of what?"
   },
   {
    "where": "the table at the foot",

@@ -6,9 +6,9 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
-| 25.1 | **Title** | Datacenters | Where and when wholesale electricity is cheap | |
-| 25.2 | **Under the title** | What a large load pays for power, grid by grid | In Texas in November 2026, wholesale electricity cost on average 2.7 times as much at five in the afternoon as at nine in the morning: when a datacenter runs can matter more than where. | |
-| 25.3 | **Try first** | (nothing) | In the Texas chart of hours, point at any square of November 2026 to read the price at that hour. | |
+| 25.1 | **Title** | Datacenters | Where and when wholesale electricity is cheap, on three grids | |
+| 25.2 | **Under the title** | What a large load pays for power, grid by grid | In Texas in November 2026, the real-time wholesale price averaged USD 52.97 a megawatt-hour at five in the afternoon and 19.31 at nine in the morning: when a datacenter runs can matter more than where. | |
+| 25.3 | **Try first** | (nothing) | In the Texas chart of hours, press or point at any square of November 2026 to read the price at that hour. | |
 | 25.4 | the first chart's title | Load-weighted real-time price by ISO, | Average wholesale price on each grid, {month} | |
 | 25.5 | the first chart, the words a screen reader speaks | Load-weighted real-time price at each ISO's main hub in | Average real-time price on each grid in {month}, USD per megawatt-hour | |
 | 25.6 | the first chart and every table, the names of the grids | ERCOT | Texas (ERCOT); California (CAISO); Central plains (SPP) | |
@@ -46,22 +46,22 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 | 25.38 | the calculator's table, column 4 | Cheapest 80% of hours, USD | Off in the most expensive fifth of the day, USD | |
 | 25.39 | the calculator's table, columns 3 and 5 | USD/MWh | USD per MWh | |
 | 25.40 | the calculator's table, column 6 | Month | Prices of | |
-| 25.41 | Message, under the first chart, which grids are missing and why | (nothing) | Three grids are shown. New York, New England and Mid-Atlantic to Illinois (PJM): we need a license. Midwest to Louisiana (MISO): not shown while we review MISO's terms. | |
-| 25.42 | Message, under the first chart, every hour of the month has a price | is complete for every ISO. | {month}. No hour is missing on any of these grids. | |
-| 25.43 | Message, under the first chart, a few hours of the month are missing | grey bars are partial months | {month}. A paler bar lacks some hours of the month. | |
-| 25.44 | Message, when the hover on that sentence | No month is complete at every ISO's hub (each ISO's real-time files miss a few days or hours), so this is the latest month in which every hub holds at least | This is the newest month with at least {share} percent of its hours on every grid shown. The table gives the count for each. | |
-| 25.45 | Message, under the Texas chart since 2018 | USD/MWh load-weighted, a shape premium of | In {month} customers in Texas paid USD {price} per megawatt-hour on average, USD {gap} more than a steady user. The most expensive month since July 2018 was {month}, at USD {price}. | |
-| 25.46 | Message, under each chart of hours | cheapest hour | In {month} electricity was cheapest from {hour}, at USD {low} per megawatt-hour on average, and most expensive from {hour}, at USD {high}. Local time. | |
-| 25.47 | Message, when the hover on a square of a chart of hours | local: not held | {month}, {hour} to {hour} local time: USD {price} per megawatt-hour on average | |
-| 25.48 | Message, when beside the CO2 chart, a note on California. Today it opens the page, far from the chart | California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from | California's CO2 for each megawatt-hour is worked out in two ways: from {day} with the grid operator's own count of electricity made, before that with EIA's. A step at that date is the change of count. | |
-| 25.49 | Message, when over the calculator's table, before a visitor changes a number | A facility of | It starts with {size} megawatts, {share} percent used, for {days} days, at the prices of {month}: {a} megawatt-hours in every hour, {b} if it stops in the most expensive fifth of the day. Delivery is left out. | |
-| 25.50 | Message, when the hover on running in every hour | in every hour, in | It uses the same amount day and night and pays the average real-time price of {month}. | |
-| 25.51 | Message, when the hover on stopping in the most expensive fifth of the day | It draws the same only in the cheapest 80 percent of | The hours of the day are ranked by their average price in {month}. It runs in the cheaper four fifths and stops in the rest. | |
-| 25.52 | Message, under the calculator's table, once a visitor has changed a number | For these inputs: | With your numbers it uses {a} megawatt-hours running in every hour, {b} if it stops in the most expensive fifth of the day. | |
-| 25.53 | Message, when a figure is missing in a table | not held | we have no figure | |
-| 25.54 | Message, when the hover on the source of the first table | Hub prices from the ISO price tables; hourly demand from EIA-930 (the per-BA workbooks). | Prices from each grid operator. Hourly demand from EIA, the federal energy statistics office. | |
-| 25.55 | Message, when the hover on the source of the Texas chart | ERCOT HB_HUBAVG from ercot_all_hub_prices_history and iso_rtm_hub_prices; ERCO demand from EIA-930. | The average price of the Texas hubs, from ERCOT, the state's grid operator. Hourly demand from EIA, the federal energy statistics office. | |
-| 25.56 | Message, when the hover on the source of the charts of hours | The mean real-time price of each local hour of day, per month, the last 12 months each hub holds. | Each square is the average real-time price of one hour of the day over one month, local time, for the last twelve months we have. | |
+| 25.41 | Message: under the first chart, which grids are missing and why | (nothing) | Three grids are shown. New York, New England and Mid-Atlantic to Illinois (PJM): not shown without their publishers' permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. Most of the Southeast and the West have no such market. | |
+| 25.42 | Message: under the first chart, every hour of the month has a price | is complete for every ISO. | {month}. No hour is missing on any of these grids. | |
+| 25.43 | Message: under the first chart, a few hours of the month are missing | grey bars are partial months | {month}. A paler bar lacks some hours of the month. | |
+| 25.44 | Message: the hover on that sentence | No month is complete at every ISO's hub (each ISO's real-time files miss a few days or hours), so this is the latest month in which every hub holds at least | This is the newest month with at least {share} percent of its hours on every grid shown. The table gives the count for each. | |
+| 25.45 | Message: under the Texas chart since 2018 | USD/MWh load-weighted, a shape premium of | In {month} customers in Texas paid USD {price} per megawatt-hour on average, USD {gap} more than a steady user. The most expensive month since July 2018, not adjusted for inflation, was {month}, at USD {price}. | |
+| 25.46 | Message: under each chart of hours | cheapest hour | In {month} electricity was cheapest from {hour}, at USD {low} per megawatt-hour on average, and most expensive from {hour}, at USD {high}, {Texas} time. | |
+| 25.47 | Message: the hover on a square of a chart of hours | local: not held | {month}, {hour} to {hour}, {Texas} time: USD {price} per megawatt-hour on average | |
+| 25.48 | Message: beside the CO2 chart, a note on California. Today it opens the page, far from the chart | California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from | California's CO2 for each megawatt-hour is worked out in two ways: from {day} with the grid operator's own count of electricity made, before that with EIA's. A step at that date is the change of count. | |
+| 25.49 | Message: over the calculator's table, before a visitor changes a number | A facility of | It starts with {size} megawatts, {share} percent used, for {days} days, at the prices of {month}: {a} megawatt-hours in every hour, {b} if it stops in the most expensive fifth of the day. Delivery is left out. | |
+| 25.50 | Message: the hover on running in every hour | in every hour, in | It uses the same amount day and night and pays the average real-time price of {month}. | |
+| 25.51 | Message: the hover on stopping in the most expensive fifth of the day | It draws the same only in the cheapest 80 percent of | The hours of the day are ranked by their average price in {month}. It runs in the cheaper four fifths and stops in the rest. | |
+| 25.52 | Message: under the calculator's table, once a visitor has changed a number | For these inputs: | With your numbers it uses {a} megawatt-hours running in every hour, {b} if it stops in the most expensive fifth of the day. | |
+| 25.53 | Message: a figure is missing in a table | not held | we have no figure | |
+| 25.54 | Message: the hover on the source of the first table | Hub prices from the ISO price tables; hourly demand from EIA-930 (the per-BA workbooks). | Prices from each grid operator. Hourly demand from EIA, the federal energy statistics office. | |
+| 25.55 | Message: the hover on the source of the Texas chart | ERCOT HB_HUBAVG from ercot_all_hub_prices_history and iso_rtm_hub_prices; ERCO demand from EIA-930. | The average price of the Texas hubs, from ERCOT, the state's grid operator. Hourly demand from EIA, the federal energy statistics office. | |
+| 25.56 | Message: the hover on the source of the charts of hours | The mean real-time price of each local hour of day, per month, the last 12 months each hub holds. | Each square is the average real-time price of one hour of the day over one month, in the place's own time, for the last twelve months we have. | |
 
 **Defined on this page, on pointing at the word:**
 
@@ -83,7 +83,8 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 
 **Where the figure comes from:**
 
-- 2.7, November 2026, from `site/data/datacenter/ercot_2026.json`. The file has the real-time price of every hour of the year at the Texas average, in Texas's winter clock. Hours 7,296 to 8,015 are November, and all 720 have a price. The mean of the thirty prices from 9 to 10 a.m. is USD 19.31, the lowest of the day; from 5 to 6 p.m. it is USD 52.97, the highest. On each of the thirty days five in the afternoon cost more than nine in the morning. The last clause compares this with the grids: the month's average was USD 32.18 in Texas, 36.42 in Southern California and 26.43 in the north of the central plains, so the most expensive grid shown cost 1.4 times the cheapest, against 2.7 times between two hours of one day in Texas. The page works out the same averages from its own table (cost_of_power_hourly_profile) and prints both hours under each chart, today for a month that is not over (numbers check, C1003-62).
+- 52.97, November 2026, from `site/data/datacenter/ercot_2026.json`. The file has the real-time price of every hour of the year at the Texas average, in Texas's winter clock. Hours 7,296 to 8,015 are November, and all 720 have a price. This is the mean of the thirty prices from 5 to 6 p.m., the highest of the 24 hours of the day. On each of the thirty days five in the afternoon cost more than nine in the morning.
+- 19.31, November 2026, from `site/data/datacenter/ercot_2026.json`. The mean of the thirty prices from 9 to 10 a.m., the lowest of the 24. The last clause compares hours with grids: the month's average was USD 32.18 in Texas, 36.42 in Southern California and 26.43 in the north of the central plains, so the most expensive grid shown cost 1.4 times the cheapest, against 2.7 times between two hours of one day in Texas. The page works out the same averages from its own table and prints both hours under each chart, today for a month that is not over (numbers check, C1003-62).
 
 **To know:**
 

@@ -8,7 +8,7 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 |---|---|---|---|---|
 | 84.1 | **Title** | In review | Not open yet | |
 | 84.2 | **Under the title** | This tool is in review and will open when it is approved. | We are still checking this page, and it will open when that is done. The ones below are open to everyone. | |
-| 84.3 | **Try first** | (nothing) | Start with States: pick your own, and see what its electricity costs and what it is made from. | |
+| 84.3 | **Try first** | (nothing) | Start with States: pick your own, and see what electricity costs there and what its power plants run on. | |
 | 84.4 | `/board`, line | Every price held on one dense screen: power by hub and zone, gas, crude, products, retail fuel and electricity, coal, metals, rates and credits, each | What power, natural gas, oil and gasoline cost, with the date of each price. | |
 | 84.5 | `/prices`, title | Prices | Power prices | |
 | 84.6 | `/prices`, line | Every public ISO hub and zone, the newest real-time interval and the day-ahead hour, and each hub's last 30 days; and, on the ERCOT tab, how ERCOT | Wholesale power prices in Texas, California and on the central plains, hour by hour. | |
@@ -38,31 +38,32 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 | 84.30 | `/storage`, line | The US battery fleet by ISO, state and planned year, and how the batteries charge and discharge each hour and day; on the build-out tab, how much | The large batteries on the US grid: how many, where, and how they are used. | |
 | 84.31 | `/companies`, line | Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's queue and the NRC's licensees (the policy agencies | The companies that own and run US power plants, each with its plants. | |
 | 84.32 | `/states`, title | Every state | States | |
-| 84.33 | `/states`, line | What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who | Your own state's electricity: what it is made from and what it costs. | |
+| 84.33 | `/states`, line | What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who | Your own state: what electricity costs there and what its power plants run on. | |
 | 84.34 | `/queues/places`, title | Queues outside the seven grids | Waiting to connect, by utility | |
 | 84.35 | `/queues/places`, line | The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and | How much new power is waiting to connect in the West and the Southeast. | |
 | 84.36 | `/storage/places`, title | Batteries in every authority and state | Batteries by place | |
 | 84.37 | `/storage/places`, line | Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when | Which states have the most battery power, and where more is planned. | |
 | 84.38 | `/research`, line | Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data and, where the | Questions about energy already answered from the data, each with its chart. | |
-| 84.39 | `/ask`, line | Ask the warehouse a question; every number in the answer comes from a table it read. | Type a question in your own words, and get a figure with its source. | |
+| 84.39 | `/ask`, line | Ask the warehouse a question; every number in the answer comes from a table it read. | An AI model answers your question from our data and shows its source. | |
 | 84.40 | `/events`, title | Events | Storms and heat waves | |
 | 84.41 | `/events`, line | What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, | Winter storms, heat waves and other hard days on the grid, hour by hour. | |
 | 84.42 | `/policy`, line | Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones. | What federal agencies have proposed and decided about energy, with the documents. | |
-| 84.43 | `/ai-energy`, title | Energy per AI query, as published | AI energy use | |
+| 84.43 | `/ai-energy`, title | Energy per AI query, as published | Energy one AI question takes | |
 | 84.44 | `/ai-energy`, line | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own | What has been published on how much energy AI uses, and who measured it. | |
 | 84.45 | `/play/battery`, line | Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have | Run a home battery through a real Texas day, then see what the best plan would have made. | |
 | 84.46 | `/tour`, line | A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the | Ten minutes through the main pages, with one thing to look at on each. | |
-| 84.47 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Real electricity bills from California and Texas, explained line by line. | |
-| 84.48 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Sets of questions for a class, each worked from this site's data. | |
-| 84.49 | `/play/ev`, title | Should your family get an EV? | The EV game | |
-| 84.50 | `/play/ev`, line | For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every | What driving costs in your state on gasoline and on electricity, for a family to work out. | |
-| 84.51 | `/data`, line | Every public table with its dates, rows, source and license; the data standard and the methods. | Where every figure comes from, with its download and the line to cite. | |
-| 84.52 | `/about`, line | What the ERW is, how the digest is made, the glossary, and where the code and session logs are. | Who builds this site, and how a figure gets into it. | |
-| 84.53 | `/terms`, line | Data licensing per source, what the site stores about subscribers and questions, and what it is not. | What we promise, what we keep about you, and whose figures these are. | |
-| 84.54 | the browser's tab | In review | Not open yet | |
-| 84.55 | over the list of open pages | Open now | Open to everyone | |
-| 84.56 | the first link of the list | Home | The home page | |
-| 84.57 | Message, when only a few pages are open to visitors, as before 4 January | Open now | These pages are open so far. More open on 4 January 2027. | |
+| 84.47 | `/learn/bill`, title | What is on a bill | What a power bill pays for | |
+| 84.48 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Real electricity bills from California and Texas, explained line by line. | |
+| 84.49 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Sets of questions for a class, each worked from this site's data. | |
+| 84.50 | `/play/ev`, title | Should your family get an EV? | Electric or gasoline car | |
+| 84.51 | `/play/ev`, line | For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every | What driving costs in your state on gasoline and on electricity, for a family to work out. | |
+| 84.52 | `/data`, line | Every public table with its dates, rows, source and license; the data standard and the methods. | Where every figure comes from, with its download and the line to cite. | |
+| 84.53 | `/about`, line | What the ERW is, how the digest is made, the glossary, and where the code and session logs are. | Who builds this site, and how a figure gets into it. | |
+| 84.54 | `/terms`, line | Data licensing per source, what the site stores about subscribers and questions, and what it is not. | What we promise, what we keep about you, and whose figures these are. | |
+| 84.55 | the browser's tab | In review | Not open yet | |
+| 84.56 | over the list of open pages | Open now | Open to everyone | |
+| 84.57 | the first link of the list | Home | The home page | |
+| 84.58 | Message: only a few pages are open to visitors, as before 4 January | Open now | These pages are open so far. More open on 4 January 2027. | |
 
 **Kept as they are:** Economics, Grid, Infrastructure, Analysis, Games, About.
 
@@ -72,3 +73,9 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 - The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.
 - The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.
 - The date in the message is the day named for the opening. If it moves, the message must move with it.
+
+**What its last readers took it for:**
+
+- The venture partner, who would not click: It is the sign on a locked door: the page I was sent is not ready for the public, so it points me to the rest of a site of figures about US electricity, oil and gas.
+- The graduate student, who would click: It is a stand-in for a page that has not been released: it tells me the link I was sent leads nowhere for now, and points me to the parts of an energy statistics site that do work.
+- The grid engineer, who would click: It is a holding page: the link I followed goes to something they have not finished checking, so they hand me an index of the pages that are finished.

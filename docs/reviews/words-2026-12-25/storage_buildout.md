@@ -30,20 +30,20 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 | 48.22 | under the second chart | The numbers behind both charts, year by year | Both charts as a table | |
 | 48.23 | the folded table | MWh per MW of solar | Hours of full solar output they could store | |
 | 48.24 | the table at the foot | By grid | Every part of the country, side by side | |
-| 48.25 | the table at the foot | Under construction and planned, MW, by the year expected online | Being built or planned, MW, by the year its developer gives | |
+| 48.25 | the table at the foot | Under construction and planned, MW, by the year expected online | Being built or planned, MW, by the year it is due to start | |
 | 48.26 | the table at the foot | Added in 12 months, MW | Added in 12 months, less any shut down, MW | |
 | 48.27 | the table at the foot | Outside the ISOs | The rest of the country | |
 | 48.28 | the folds at the foot | How generators are assigned to a grid, and how many were not | How we decide which part of the country a battery is in | |
 | 48.29 | the folds at the foot | What EIA-860M covers and misses | What EIA's list of generators leaves out | |
 | 48.30 | the folds at the foot | The newest month held | Why the latest figures get revised | |
-| 48.31 | Message, when the yearly figures could not be read | no data for the storage build-out: {reason} | The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy of the newest list. | |
-| 48.32 | Message, when the place chosen has no battery | {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. | |
-| 48.33 | Message, when one figure of the summary is missing | The summary is not held for {grid.name}: the table lacks a value it needs for {month}. | One of the figures for {place} in {month} is missing, so there is no summary. The charts below draw the ones we have. | |
-| 48.34 | Message, when a cell has no figure (mostly a year before the place had any battery, when hours cannot be worked out) | not held | none yet | |
-| 48.35 | Message, when too few years for the second chart | not held: fewer than two years have both batteries and solar here. | No chart yet: fewer than two years here had both large batteries and solar farms. | |
-| 48.36 | Message, when counted by energy, some batteries give no MWh | Units with no energy value ({mw} MW) cannot be drawn in MWh. | Batteries adding up to {mw} MW do not report how much they store, so these bars leave them out. | |
-| 48.37 | Message, when the energy of batteries not yet built, in the note over the table | planned energy (MWh) is not held, because EIA's monthly inventory gives none for planned units. | EIA's list does not give the MWh of a battery until it is in service. | |
-| 48.38 | Message, when batteries shut down long ago, in the part on the federal list | A battery retired before 2025 is read from EIA's full list of retired generators and counts in every year it operated, its MWh not reported (that list has no energy column) | Batteries shut down before last year come from EIA's list of retired plants. The charts count their power but not yet their MWh, so the MWh of past years is too low. | |
+| 48.31 | Message: the yearly figures could not be read | no data for the storage build-out: {reason} | The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place in the menu, which keeps its own copy of the newest list. | |
+| 48.32 | Message: the place chosen has no battery | {grid.name} has no operating battery storage in EIA's inventory of {month}. | {Place} had no large battery in service on EIA's list of {month}. | |
+| 48.33 | Message: one figure of the summary is missing | The summary is not held for {grid.name}: the table lacks a value it needs for {month}. | One of the figures for {place} in {month} is missing, so there is no summary. The charts below draw the ones we have. | |
+| 48.34 | Message: a cell has no figure (mostly a year before the place had any battery, when hours cannot be worked out) | not held | none yet | |
+| 48.35 | Message: too few years for the second chart | not held: fewer than two years have both batteries and solar here. | No chart yet: fewer than two years here had both large batteries and solar farms. | |
+| 48.36 | Message: counted by energy, some batteries give no MWh | Units with no energy value ({mw} MW) cannot be drawn in MWh. | Batteries adding up to {mw} MW do not report how much they store, so these bars leave them out. | |
+| 48.37 | Message: the energy of batteries not yet built, in the note over the table | planned energy (MWh) is not held, because EIA's monthly inventory gives none for planned units. | EIA's list does not give the MWh of a battery until it is in service. | |
+| 48.38 | Message: batteries shut down long ago, in the part on the federal list | A battery retired before 2025 is read from EIA's full list of retired generators and counts in every year it operated, its MWh not reported (that list has no energy column) | Batteries shut down before last year come from EIA's list of retired plants. The charts count their power but not yet their MWh, so the MWh of past years is too low. | |
 
 **Defined on this page, on pointing at the word:**
 

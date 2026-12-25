@@ -38,11 +38,11 @@ A visitor asks: What does each state make its electricity from, and what do its 
 | 53.30 | the third section | Price of | Chart the price for | |
 | 53.31 | the third section | Average retail price, {homes}, cents a kWh | What {homes} pay, cents a kilowatt-hour | |
 | 53.32 | the third section | {Texas}: electricity sold by sector, GWh a month | {Texas}: electricity sold, by kind of buyer, GWh a month | |
-| 53.33 | the fourth section | What is built and what is coming | Its power plants, standing and planned | |
-| 53.34 | the fourth section | {Texas}: operating capacity by source, EIA-860M of {month} | {Texas}: power plants running, by source, {month} | |
+| 53.33 | the fourth section | What is built and what is coming | Its power plants, built and planned | |
+| 53.34 | the fourth section | {Texas}: operating capacity by source, EIA-860M of {month} | {Texas}: power plants already built, by source, {month} | |
 | 53.35 | the fourth section | Source; Nameplate (MW); Net summer (MW); Generators | Source; Full power, MW; Full power in summer heat, MW; Generators | |
 | 53.36 | that table | Plant; Mostly; Nameplate (MW); County; Operator; Balancing authority | Plant; Mostly runs on; Full power, MW; County; Run by; Balancing authority | |
-| 53.37 | the fourth section | What is coming: planned and under construction, by planned year (MW) | Being built or planned, by the year its developer gives (MW) | |
+| 53.37 | the fourth section | What is coming: planned and under construction, by planned year (MW) | Being built or planned, by the year it is due to start (MW) | |
 | 53.38 | the fourth section | What is going: planned retirements by year (MW) | Due to shut down, by year (MW) | |
 | 53.39 | under that table | Retired already, in EIA-860M's retired sheet: {years and MW} | Already shut down: {years and MW} | |
 | 53.40 | the fifth section | Who operates its grid | Who runs the grid its people live on | |
@@ -59,16 +59,16 @@ A visitor asks: What does each state make its electricity from, and what do its 
 | 53.51 | the eighth section | Law; Status; Date; Threshold | Law; Where it stands; Date; Whom it covers | |
 | 53.52 | the eighth section | the severance tool holds {Texas}'s rules | What {Texas} takes from oil and gas as they leave the ground | |
 | 53.53 | on every number | {publisher}, as the ERW's table {table} holds it (newest: {month}). | From {publisher}, {month} | |
-| 53.54 | Message, when the pages' files have not arrived | The page's files are not on this server yet. | The states' figures did not arrive. Reload the page in a few minutes. | |
-| 53.55 | Message, when one state's file has not arrived | This place's file is not on this server. | The figures for this state did not arrive. Reload the page, or pick another state. | |
-| 53.56 | Message, when a whole section has no figure for the place chosen | Not held for this place: {reason}. | We have no figure for {place} here: {reason}. | |
-| 53.57 | Message, when a figure EIA left out | not held | not published | |
-| 53.58 | Message, when Texas's law on very large power users | Texas's S.B. 6 is not listed, because an official copy that may be read automatically has not been found | Texas has a law on very large power users, S.B. 6. It is not on our list yet: we have not found an official copy we may read. | |
-| 53.59 | Message, when no plant is being built or planned there | EIA-860M lists no planned generator here | EIA's list has no plant being built or planned here. | |
-| 53.60 | Message, when no plant is due to shut down there | EIA-860M lists no planned retirement here | EIA's list has no plant due to shut down here. | |
-| 53.61 | Message, when a kind of buyer that bought nothing | No sales in these months, so no price. | Nothing was sold in these months, so there is no price. | |
-| 53.62 | Message, when a county whose authority is not known | No authority named | none named | |
-| 53.63 | Message, when a law that gives no size | not stated | not stated in the law | |
+| 53.54 | Message: the pages' files have not arrived | The page's files are not on this server yet. | The states' figures did not arrive. Reload the page in a few minutes. | |
+| 53.55 | Message: one state's file has not arrived | This place's file is not on this server. | The figures for this state did not arrive. Reload the page, or pick another state. | |
+| 53.56 | Message: a whole section has no figure for the place chosen | Not held for this place: {reason}. | We have no figure for {place} here: {reason}. | |
+| 53.57 | Message: a figure EIA left out | not held | not published | |
+| 53.58 | Message: Texas's law on very large power users | Texas's S.B. 6 is not listed, because an official copy that may be read automatically has not been found | Texas has a law on very large power users, S.B. 6. It is not on our list yet: we have not found an official copy we may read. | |
+| 53.59 | Message: no plant is being built or planned there | EIA-860M lists no planned generator here | EIA's list has no plant being built or planned here. | |
+| 53.60 | Message: no plant is due to shut down there | EIA-860M lists no planned retirement here | EIA's list has no plant due to shut down here. | |
+| 53.61 | Message: a kind of buyer that bought nothing | No sales in these months, so no price. | Nothing was sold in these months, so there is no price. | |
+| 53.62 | Message: a county whose authority is not known | No authority named | none named | |
+| 53.63 | Message: a law that gives no size | not stated | not stated in the law | |
 
 **Kept as they are:** State; Side by side with; Show; What its homes, businesses and industry buy and pay; The ten largest plants; "none".
 
@@ -83,7 +83,7 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - full power in summer heat: the most it can deliver on a hot day, when plants lose some power
 - full-service and energy-only: a full-service utility sells and delivers power; an energy-only seller only sells it
 - source not named by EIA: power EIA counts in the total without saying what made it
-- very large power user: one site that asks for as much power as a small city
+- very large power user: one site that asks for as much power as a whole town
 - being built or planned: on EIA's list and not yet in service; some are never built
 - nominal dollars: dollars as they were spent that year, not adjusted for inflation
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators

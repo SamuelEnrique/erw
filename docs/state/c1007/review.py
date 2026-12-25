@@ -51,6 +51,9 @@ def same(a, b):
     return cell(a).lower().strip(" .") == cell(b).lower().strip(" .")
 
 
+NEEDS = {r["file"]: r["needs"] for r in rows("needs.csv")}  # what code must do before the new words are true
+
+
 def parts(p):
     """What a visitor meets first; then the labels and messages that change; then what is kept as it is."""
     first, rest, kept, seen = [], [], [], set()
@@ -76,7 +79,7 @@ def parts(p):
         if same(m.get("today"), m["new"]):
             kept.append(f"\"{cell(m['new'])}\"")
         else:
-            rest.append(("Message, " + (when if when.lower().startswith(("when", "while", "before", "after", "always", "in ", "on ", "under ")) else f"when {when}"), m.get("today"), m["new"]))
+            rest.append((f"Message: {when}", m.get("today"), m["new"]))
     return first, rest, kept
 
 
@@ -138,6 +141,8 @@ def page(name, meta, five, no, readers):
         out.append(f"| {no}.{len(first) + 1} on | The rest | {link} | side by side | |")
     if figures(p):
         out += ["", figures(p)]
+    if name in NEEDS:
+        out += ["", f"**Code first:** {NEEDS[name]}"]
     return out + [""], len(first) + bool(rest), len(rest)
 
 

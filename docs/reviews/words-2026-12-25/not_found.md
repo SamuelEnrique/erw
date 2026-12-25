@@ -18,3 +18,9 @@ A visitor asks: Where did the page go, and where do I go now?
 **To know:**
 
 - The link to Ask is new and needs one line of code; without it the first instruction must end at 'Go to the home page.'
+
+**What its last readers took it for:**
+
+- The venture partner, who would click: It tells me the link I tapped is dead and gives me three ways on: the front page, a place to ask for a number on US power, and the list of where their data comes from.
+- The graduate student, who would click: It tells me the link I was sent is dead and offers a few ways back into the site.
+- The grid engineer, who would click: It tells me the link I followed leads nowhere on this site, and gives me three other ways in: the front page, a place to ask a question, and the list of where the numbers come from.

@@ -38,12 +38,12 @@ A visitor asks: Can I work out for myself how the Texas and California power gri
 | 76.30 | in the box for teachers | the edition of {day}; its teacher's copy | Students' copy of {21 November 2026}, without answers; Teacher's copy, with every answer | |
 | 76.31 | a students' copy: under each question | The {n} rows this question needs (CSV) | The data for this question, {48} lines (CSV) | |
 | 76.32 | a students' copy: under the title | the teacher's copy; The live set | Teacher's copy; The same questions with the newest figures | |
-| 76.33 | Message, always, under the opening line | Every answer is computed from the warehouse's tables when the page is built, so the numbers move as the data updates. Each answer is computed from the unrounded figures and printed as a whole number or to two decimals, so a student who works from the printed figures, or from a legend that prints fewer decimals, can differ in ... (62 words in all) | The figures change as new data comes in. We work with unrounded numbers, so an answer worked out from the rounded ones may differ in the last digit. | |
-| 76.34 | Message, always, after that | After this set a student can {can}. | After this set you can read a day of any US grid, hour by hour, and compare two of them by a difference, a ratio and a share. | |
-| 76.35 | Message, always, in the box for teachers | About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data. | About {45} minutes. Students should already tell power from energy (megawatts from megawatt-hours) and be able to read a table. It helps to open the pages below first. | |
-| 76.36 | Message, always, under a question about one day | Figures of {day}: {note}. | Figures of {19 November 2026}, the newest day we have complete for both grids. The day runs by UTC. | |
-| 76.37 | Message, when the set did not load | No data | The set did not load: our database did not answer. Please open the page again in a few minutes, or take the students' copy, which does not need it. | |
-| 76.38 | Message, always, on a students' copy | The edition of {day}: the questions as the warehouse's tables stood that day. Its numbers do not move, so a class answers what its teacher prepared. | The figures of this copy were fixed on {21 November 2026} and do not change, so the whole class has the same answers as its teacher. | |
+| 76.33 | Message: always, under the opening line | Every answer is computed from the warehouse's tables when the page is built, so the numbers move as the data updates. Each answer is computed from the unrounded figures and printed as a whole number or to two decimals, so a student who works from the printed figures, or from a legend that prints fewer decimals, can differ in ... (62 words in all) | The figures change as new data comes in. We work with unrounded numbers, so an answer worked out from the rounded ones may differ in the last digit. | |
+| 76.34 | Message: always, after that | After this set a student can {can}. | After this set you can read a day of any US grid, hour by hour, and compare two of them by a difference, a ratio and a share. | |
+| 76.35 | Message: always, in the box for teachers | About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data. | About {45} minutes. Students should already tell power from energy (megawatts from megawatt-hours) and be able to read a table. It helps to open the pages below first. | |
+| 76.36 | Message: always, under a question about one day | Figures of {day}: {note}. | Figures of {19 November 2026}, the newest day we have complete for both grids. The day runs by UTC. | |
+| 76.37 | Message: the set did not load | No data | The set did not load: our database did not answer. Please open the page again in a few minutes, or take the students' copy, which does not need it. | |
+| 76.38 | Message: always, on a students' copy | The edition of {day}: the questions as the warehouse's tables stood that day. Its numbers do not move, so a class answers what its teacher prepared. | The figures of this copy were fixed on {21 November 2026} and do not change, so the whole class has the same answers as its teacher. | |
 
 **Kept as they are:** Worked example; Show answer.
 
@@ -66,6 +66,6 @@ A visitor asks: Can I work out for myself how the Texas and California power gri
 **To know:**
 
 - The questions themselves are full of our own words, such as 'the latest day both are held'. They need the same care, set by set.
-- Question 2 of Networks and money adds up flows in a way our review of the figures found wrong. It should be checked before 4 January.
-- In the copy of 21 November the batteries of Texas gave back 3,755 megawatt-hours against 24,833 taken in, a day our review marks as incomplete. The line does not use it.
+- Question 3 of Networks and money names the area that sent out most power, a sum of flows between neighbors. Our review of the figures doubts such sums. Please have it checked before 4 January.
+- The copy of 21 November still holds a part day: Texas's batteries on 14 November. Three answers rest on it, two here and one in Storage and taxes. The data are mended, so a new copy would put them right.
 - A twelfth set, on an oil company's accounts, waits for approval and is not in this list.

@@ -11,15 +11,15 @@ A visitor asks: What happened to demand for power in the eastern heat wave of Ju
 | 70.3 | **Try first** | (nothing) | In the first chart, follow New England and New York: they stand highest for two days, then fall back at once. | |
 | 70.4 | the lines of the charts, the small headings and the tables: two of the four places | PJM; MISO | Mid-Atlantic to Illinois (PJM); Midwest to Louisiana (MISO) | |
 | 70.5 | the lines of the charts, the small headings and the tables: the other two | NYISO; ISO-NE | New York (NYISO); New England (ISO-NE) | |
-| 70.6 | Message, always, under the opening line | This page was chosen from that data, not from a news account: it sets the demand served by four eastern grids, their peak hour each day and the carbon intensity of their generation over 2025-06-20 to 2025-06-28 against the same weekdays 364 and 728 days earlier. | The charts run from {20} to {28 June 2025}. We chose these days from EIA's hourly figures, not from the news: from the Mid-Atlantic to New England, demand reached its highest hour in a year on {23} or {24 June}. | |
-| 70.7 | Message, always, where a price chart would stand | its prices come from the second year of the hub price history. PJM's prices are not public in the warehouse. | There are no prices here. For PJM, New York and New England we need a license; MISO's are not shown while we review its terms. | |
-| 70.8 | Message, always, last under the opening line | Demand here is demand served. The baseline days (the same weekdays of June 2024 and June 2023) are summer days with heat of their own. No weather is held for this event, so no estimate controls for temperature. The hubs have no baseline days. | The same weeks of {2024} and {2023} had hot days of their own, so a small difference does not mean a cool week. We have no temperatures for these days. | |
-| 70.9 | Message, always, under the first chart | PJM's highest hour of the window was {n} MW on {day}. Against the baseline, NYISO's peak hour stood highest on {day}, {n}% above it, and ISO-NE's on {day}, {n}%. | Peak demand stood furthest above earlier years in New England, by {n} percent on {day}, and in New York, by {n} percent on {day}. From the Mid-Atlantic to Illinois it reached {n} MW, on {day}. | |
-| 70.10 | Message, when a reader points at why the Mid-Atlantic comes first | PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first. | The Mid-Atlantic comes first, as in the charts above. | |
+| 70.6 | Message: always, under the opening line | This page was chosen from that data, not from a news account: it sets the demand served by four eastern grids, their peak hour each day and the carbon intensity of their generation over 2025-06-20 to 2025-06-28 against the same weekdays 364 and 728 days earlier. | The charts run from {20} to {28 June 2025}. We chose these days from EIA's hourly figures, not from the news: from the Mid-Atlantic to New England, demand reached its highest hour in a year on {23} or {24 June}. | |
+| 70.7 | Message: always, where a price chart would stand | its prices come from the second year of the hub price history. PJM's prices are not public in the warehouse. | There are no prices here. Those of PJM, New York and New England are not shown without their publishers' permission; MISO's are not shown while we review its terms. | |
+| 70.8 | Message: always, last under the opening line | Demand here is demand served. The baseline days (the same weekdays of June 2024 and June 2023) are summer days with heat of their own. No weather is held for this event, so no estimate controls for temperature. The hubs have no baseline days. | The same weeks of {2024} and {2023} had hot days of their own, so a small difference does not mean a cool week. We have no temperatures for these days. | |
+| 70.9 | Message: always, under the first chart | PJM's highest hour of the window was {n} MW on {day}. Against the baseline, NYISO's peak hour stood highest on {day}, {n}% above it, and ISO-NE's on {day}, {n}%. | Peak demand stood furthest above earlier years in New England, by {n} percent on {day}, and in New York, by {n} percent on {day}. From the Mid-Atlantic to Illinois it reached {n} MW, on {day}. | |
+| 70.10 | Message: a reader points at why the Mid-Atlantic comes first | PJM, the first grid of the page above, is among the Mid-Atlantic's balancing authorities, so the Mid-Atlantic is drawn first. | The Mid-Atlantic comes first, as in the charts above. You can choose any other region in the menu. | |
 
 **Defined on this page, on pointing at the word:**
 
-- earlier years: the same days of the two years before, averaged
+- earlier years: the same weekdays of the two years before, averaged
 - demand: the power customers are using at one moment
 - megawatt (MW): one million watts of power, the average use of about eight hundred US homes
 - carbon intensity: the CO2 released for each megawatt-hour made
@@ -29,7 +29,7 @@ A visitor asks: What happened to demand for power in the eastern heat wave of Ju
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
-- we need a license: the publisher's permission is needed before we can show this figure
+- not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 
 **Where the figure comes from:**
 

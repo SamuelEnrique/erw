@@ -168,8 +168,8 @@
    "kind": "box label",
    "today": "Under construction",
    "at": "site/app/storage/page.tsx:95",
-   "new": "Being built, or built and not yet running",
-   "why": "EIA's code for a finished battery that has not started is counted here too, and a reader would quote the box wrongly."
+   "new": "Being built, or built and not yet in commercial operation",
+   "why": "EIA's code for a finished battery that is not yet in regular service is counted here too, and a reader would quote the box wrongly."
   },
   {
    "where": "the first block of figures",
@@ -388,7 +388,7 @@
   },
   {
    "term": "under construction",
-   "means": "being built, or built and not yet running"
+   "means": "being built, or built and not yet in commercial operation"
   },
   {
    "term": "planned, not started",

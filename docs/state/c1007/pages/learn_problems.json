@@ -24,8 +24,8 @@
  "line": {
   "today": "Questions for an undergraduate class, answered from the warehouse's own tables. Each question names its tables, and each answer opens to a worked solution with the actual numbers and a line on why it matters.",
   "at": "site/app/learn/problems/page.tsx:21",
-  "new": "On the average day of October 2026 wholesale power in Texas cost USD 40.81 a megawatt-hour more in the early evening than in the late morning. Students work out such figures from real data.",
-  "template": "On the average day of {month} wholesale power in Texas cost USD {gap} a megawatt-hour more in the {most_expensive_hour} than in the {cheapest_hour}. Students work out such figures from real data.",
+  "new": "In October 2026 the real-time wholesale price of power in Texas averaged USD 40.81 a megawatt-hour higher at seven in the evening than at eleven in the morning. Students work out such figures themselves.",
+  "template": "In {month} the real-time wholesale price of power in Texas averaged USD {gap} a megawatt-hour higher at {most_expensive_hour} than at {cheapest_hour}. Students work out such figures themselves.",
   "figures": [
    {
     "text": "40.81",
@@ -34,7 +34,7 @@
     "raw": 40.8103,
     "date": "October 2026",
     "date_expr": "re.search('[0-9]{4}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'])).group(0)",
-    "how": "The answer to one of the questions: the average real-time price of power in Texas for each hour of the day, over October 2026. The hour from 7 p.m. averaged USD 62.40 and the hour from 11 a.m. USD 21.59, Texas time."
+    "how": "The answer to a question of the set on power prices and a home bill: the average real-time price in Texas for each hour of the day over October 2026. The hour from 7 p.m. averaged USD 62.40 and the hour from 11 a.m. USD 21.59, Texas time."
    }
   ]
  },
@@ -121,6 +121,10 @@
   {
    "term": "real-time price",
    "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "USD per megawatt-hour",
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   }
  ],
  "messages": [
@@ -185,7 +189,7 @@
  },
  "doubts": [
   "The set on the forecast's report card has no dated copy yet. The other ten have those of 21 November 2026.",
-  "A new dated copy before 4 January would let a class begin the year with figures of December.",
+  "The dated copies of 21 November hold three answers that rest on a part day of battery data, mended since. A new copy before 4 January would put them right.",
   "If a twelfth set is approved, the title changes with it: the page can count them."
  ]
 }

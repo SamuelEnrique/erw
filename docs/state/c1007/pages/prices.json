@@ -11,7 +11,7 @@
  "data": [
   "site/data/board.json"
  ],
- "question": "What does wholesale power cost at this hour in each part of the country?",
+ "question": "What does wholesale power cost at this hour in Texas, California and the central plains?",
  "menu": {
   "today": "Prices",
   "new": "Power prices"
@@ -19,29 +19,38 @@
  "title": {
   "today": "Power prices",
   "at": "site/app/prices/page.tsx:92",
-  "new": "US wholesale power prices, hour by hour"
+  "new": "Wholesale power prices in Texas, California and the central plains"
  },
  "line": {
   "today": "The newest real-time and day-ahead power prices at every public hub and zone of six ISOs, refreshed every 15 minutes, from each ISO's market data.",
   "at": "site/app/prices/page.tsx:96",
-  "new": "Wholesale power cost 4.8 times as much in Northern California as in Texas on 25 December 2026; each grid sets its own price, every few minutes.",
-  "template": "Wholesale power cost {times} times as much in {dear_place} as in {cheap_place} on {date}; each grid sets its own price, every few minutes.",
+  "new": "On Christmas Day, 25 December 2026, the day-ahead price of wholesale power averaged USD 44.93 per megawatt-hour in Northern California and USD 9.37 in Texas.",
+  "template": "On {date}, the day-ahead price of wholesale power averaged USD {price} per megawatt-hour in {place} and USD {second_price} in {second_place}.",
   "figures": [
    {
-    "text": "4.8",
+    "text": "44.93",
     "file": "site/data/board.json",
-    "expr": "next(w for w in d['week'] if w['hub'] == 'caiso-th-np15-gen-apnd')['last_da']['v'] / next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['v']",
-    "raw": 4.793,
+    "expr": "next(w for w in d['week'] if w['hub'] == 'caiso-th-np15-gen-apnd')['last_da']['v']",
+    "raw": 44.9254,
+    "date": "25 December 2026",
+    "date_expr": "next(w for w in d['week'] if w['hub'] == 'caiso-th-np15-gen-apnd')['last_da']['t']",
+    "how": "The price board's table of the week, the day's average day-ahead price in Northern California (NP15): the mean of the 24 hours of California's own day. This page reads a database, so the figure comes from the board's own file."
+   },
+   {
+    "text": "9.37",
+    "file": "site/data/board.json",
+    "expr": "next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['v']",
+    "raw": 9.3729,
     "date": "25 December 2026",
     "date_expr": "next(w for w in d['week'] if w['hub'] == 'ercot-hb-hubavg')['last_da']['t']",
-    "how": "One division of two numbers the price board prints for the same day, in its table of the week: the day's average day-ahead price, USD 44.93 in Northern California (NP15) and USD 9.37 for the Texas average (HB_HUBAVG). The numbers review calls 9.37 the right figure for 25 December (C1003-11). This page reads a database, so the two come from the board's own file. The two places are fixed; {dear_place} is whichever is dearer on the day."
+    "how": "The same table and the same day, the Texas average (HB_HUBAVG). The numbers review calls 9.37 the right figure for 25 December (C1003-11). 'Christmas Day' is the calendar's word and is printed only on a holiday; the two places stay the same from day to day."
    }
   ]
  },
  "first": {
   "today": "Select a hub or zone for its last 30 days.",
   "at": "site/app/prices/page.tsx:102",
-  "new": "Press the name of the place nearest you to see its last month of prices, hour by hour."
+  "new": "Press Texas average, in the first table: a chart shows its last thirty days, hour by hour."
  },
  "controls": [
   {
@@ -49,16 +58,16 @@
    "kind": "tab",
    "today": "Every hub and zone",
    "at": "site/lib/tabs.ts:23",
-   "new": "Newest prices, every place",
-   "why": "Says what the tab holds before the visitor knows a hub from a zone."
+   "new": "Newest prices, every place we show",
+   "why": "Says what the tab holds before the visitor knows a hub from a zone, and does not promise the whole country."
   },
   {
    "where": "above the title",
    "kind": "tab",
    "today": "ERCOT",
    "at": "site/lib/tabs.ts:23",
-   "new": "Texas (ERCOT), evening against midday",
-   "why": "The tab is not Texas prices in general; it is what the evening costs over the middle of the day."
+   "new": "Texas prices, evening against early afternoon",
+   "why": "'Evening against midday' did not say what was compared, and the hours it means by midday are noon to 4 pm."
   },
   {
    "where": "under the title",
@@ -81,7 +90,7 @@
    "kind": "link",
    "today": "Method",
    "at": "site/app/prices/page.tsx:103",
-   "new": "How these prices are gathered",
+   "new": "How these figures are worked out",
    "why": "'Method' of what, it did not say."
   },
   {
@@ -106,7 +115,7 @@
    "today": "HB_HUBAVG",
    "at": "site/data/markets.json:1",
    "new": "Texas average",
-   "why": "The page prints the operator's code and keeps the name for the hover. Turn that round, on every row: the name printed, the code in the hover."
+   "why": "The page prints the operator's code and keeps the name for the hover. Turn that round, on every row: the name printed, the code in the hover. The hover adds: the plain average of four of ERCOT's hubs, North, South, Houston and West."
   },
   {
    "where": "California's table, first column",
@@ -127,18 +136,18 @@
   {
    "where": "Texas's table, first column",
    "kind": "link",
-   "today": "Houston load zone",
+   "today": "Houston hub",
    "at": "site/lib/pricecompare.ts:113",
-   "new": "Houston, price buyers pay",
-   "why": "LZ_HOUSTON stands beside HB_HOUSTON, which becomes: Houston, price sellers trade at. Two prices for one city need two plain names. The other zones and hubs the same way."
+   "new": "Houston hub",
+   "why": "HB_HOUSTON, named. The others: North Texas hub, South Texas hub, West Texas hub, and Texas average over single points for HB_BUSAVG. Zones stand on other pages: Houston zone there, with the hover: what its utilities pay."
   },
   {
    "where": "every table, beside one place",
    "kind": "mark",
    "today": "main",
    "at": "site/app/prices/page.tsx:168",
-   "new": "the price quoted for this grid",
-   "why": "'Main' after a name read as part of it."
+   "new": "our pick to stand for this grid",
+   "why": "'Main' after a name read as part of it, and nobody quotes one price for a grid: the choice is ours."
   },
   {
    "where": "every table",
@@ -153,8 +162,8 @@
    "kind": "column head",
    "today": "Interval start (UTC)",
    "at": "site/app/prices/page.tsx:151",
-   "new": "From this time (UTC)",
-   "why": "An interval is a word of the trade. The local time beside it would help most: see the doubts."
+   "new": "Starting at, {Texas} time",
+   "why": "An interval is a word of the trade, and UTC sends a reader in Dallas six hours wrong. Each table in its own place's time: Texas, California, US Central for the plains."
   },
   {
    "where": "every table, after the time",
@@ -177,8 +186,8 @@
    "kind": "column head",
    "today": "Hour start (UTC)",
    "at": "site/app/prices/page.tsx:153",
-   "new": "Hour starting (UTC)",
-   "why": "Plainer."
+   "new": "Hour starting, {Texas} time",
+   "why": "Plainer, and in the place's own time."
   },
   {
    "where": "every table, beside the hour",
@@ -196,15 +205,19 @@
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "Texas average (ERCOT)",
+   "means": "the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -212,19 +225,19 @@
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area whose utilities pay one average price; hubs are for trading"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "ERCOT",
@@ -255,12 +268,12 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
-   "term": "not in ERW",
-   "means": "we do not have this figure"
+   "term": "we have no figure",
+   "means": "nobody has published one that we have found, or we have not collected it"
   }
  ],
  "messages": [
@@ -268,21 +281,28 @@
    "when": "always, under the title: the grid with no table",
    "today": "prices are licensed for internal use and are not shown.",
    "at": "site/app/prices/page.tsx:102",
-   "new": "Prices for the Mid-Atlantic (PJM) are missing. Anyone can read them on PJM's own site; showing them here takes a license, and we do not have one yet.",
-   "why": "Says where the gap is and why, before a visitor from Philadelphia looks for it."
+   "new": "We show Texas, California and the central plains. Prices for PJM (New Jersey to Illinois), New York and New England need their publishers' permission to be shown here, and we are reviewing MISO's terms. Most of the Southeast and West have no such market.",
+   "why": "All that is missing, in one place: a reader takes such a list for complete. Anyone may read PJM's prices; it is showing them again that needs its word."
+  },
+  {
+   "when": "always, under the title",
+   "today": "refreshed every 15 minutes",
+   "at": "site/app/prices/page.tsx:96",
+   "new": "Real-time prices are read every 15 minutes, day-ahead prices once a day, at {eleven} hubs.",
+   "why": "'Every public hub and zone of six ISOs, refreshed every 15 minutes' is not so: eleven hubs of three grids, no zone, and the day-ahead price is read once a day (C1003-96)."
   },
   {
    "when": "New York and New England: both price cells",
    "today": "license needed",
    "at": "site/lib/license.ts:15",
-   "new": "license needed",
+   "new": "not shown without its publisher's permission",
    "why": "Kept: Samuel's words. The hover becomes: We have these prices and may not show them until {grid} gives its permission in writing."
   },
   {
    "when": "the Midwest (MISO): both price cells",
    "today": "license needed",
    "at": "site/lib/license.ts:15",
-   "new": "paused while terms are reviewed",
+   "new": "not shown while we review MISO's terms",
    "why": "Samuel's words for MISO, which the price board prints and this table does not. Hover: MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026."
   },
   {
@@ -317,14 +337,14 @@
    "when": "a place with no day-ahead price in the last day",
    "today": "row since",
    "at": "site/app/prices/page.tsx:36",
-   "new": "no day-ahead price since {time} UTC",
+   "new": "no day-ahead price since {time}, {Texas} time",
    "why": "The same fact without the table's name."
   },
   {
    "when": "the hover of an earlier hour's day-ahead price",
    "today": "no data: this hour is not in",
    "at": "site/app/prices/page.tsx:38",
-   "new": "The day-ahead price for this hour has not reached us yet. The newest we have is for the hour starting {time} UTC.",
+   "new": "The day-ahead price for this hour has not reached us yet. The newest we have is for the hour starting {time}, {Texas} time.",
    "why": "The words that filled the column for the reader of 22 December, made into one sentence on hover."
   }
  ],
@@ -416,13 +436,14 @@
  ],
  "gain": {
   "score": 5,
-  "why": "Codes such as TH_ZP26_GEN-APND stand where names should, and a column of 'no data' names our tables. A stranger cannot find the nearest city; with names, a figure and one instruction they can."
+  "why": "Codes such as TH_ZP26_GEN-APND stand where names should, and a column of 'no data' names our tables. A stranger cannot find the nearest city; with names, two prices in dollars and one instruction they can."
  },
  "doubts": [
   "Menu: 'Prices' sits beside 'Price board' and is read as the same thing, so 'Power prices' is offered. Samuel chose the old name; his word decides.",
-  "The Texas hubs and zones: 'price sellers trade at' and 'price buyers pay' are true to how ERCOT settles them (generators and traders at hubs, customers at load zones), and are this file's own words. If they are too long for a row, 'Houston hub' and 'Houston zone' do, with the terms beside them.",
-  "All times are in UTC. A visitor in Dallas reads 07:30 and is wrong by six hours; the place's own time, which the page can already work out (whenWords in site/lib/pricehub.ts), would help more than any word here.",
-  "On a day when the cheaper of the two places has a price at or below zero, the ratio in the line means nothing: print instead 'cost USD {gap} more per megawatt-hour in {dear_place} than in {cheap_place}'.",
+  "All times on the page are in UTC. The words above give the place's own time, which the code must work out (whenWords in site/lib/pricehub.ts does it already). Until then the heads must read: Starting at (UTC).",
+  "C1003-96 is mended in the words: the count of hubs must come from the rows. C1003-95 and 97 to 99 stand with the comparison and the Texas tab.",
+  "Two places are fixed in the line so that a reader meets the same pair each day. Texas can fall to zero or below; then the sentence still holds, since it gives dollars and no ratio.",
+  "The readers asked why California cost so much more. No file of ours says why, so the line does not either.",
   "The table of MISO prints 'license needed' because its rows go through the same gate as New York's; the words for MISO are Samuel's own and are already on the price board."
  ]
 }

@@ -447,7 +447,7 @@
    "kind": "note",
    "today": "Computed {day}.",
    "at": "site/components/analysis/FindingCard.tsx:200",
-   "new": "Worked out on {day}.",
+   "new": "Calculated on {day}.",
    "why": "Plainer."
   }
  ],
@@ -562,7 +562,7 @@
    "when": "a study leaves out the Mid-Atlantic",
    "today": "PJM: licensed source needed",
    "at": "site/data/findings/gas_sets_price.json:282",
-   "new": "Mid-Atlantic to Illinois (PJM): we need a license",
+   "new": "Mid-Atlantic to Illinois (PJM): not shown without its publisher's permission",
    "why": "The settled words, with the place first."
   },
   {

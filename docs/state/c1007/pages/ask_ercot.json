@@ -250,8 +250,8 @@
    "means": "one price for Texas: the plain average of the prices at its trading hubs"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
@@ -429,7 +429,7 @@
  "doubts": [
   "The panel is a shared piece, and the shared pieces are in another file. The words here and in ask.json are meant to be one set; where the shared file differs, one of the two must give way.",
   "/ask?grid=ercot gives the general box for Texas under the same new title as this page. One of the two addresses should lead to the other.",
-  "The four questions to press are new. The one on the last thirty days is in the tool's own list of question kinds (docs/methods/ask_ercot.md) and the second was answered in its October test; each must be asked once in these words before they go up.",
+  "The four questions to press are new. Each must be asked once in these words before they go up. The box can look back to 2015 for Texas prices, so the one on February 2021 should have its answer.",
   "'A few seconds' and 'half a minute' rest on that October test: a median of 4.6 seconds for questions about numbers, and 28 seconds for the slowest.",
   "'The menu' has no line for this page today; the name is a proposal for any link to it."
  ]

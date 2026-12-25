@@ -30,18 +30,18 @@ A visitor asks: Is electricity use really growing, or was it just a hot year?
 | 35.22 | the table of airports | Stands for | City it stands for | |
 | 35.23 | under the table | New England under two rules | New England, with one airport's gaps left out | |
 | 35.24 | under the table | California across December 2025 | Did the federal count of California change in December 2025 | |
-| 35.25 | Message, when the sentence over the chart | grew by more than the temperature explains in of the grids that hold the figure | In {year}, {n} of the seven big grids used more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is too small to tell. | |
-| 35.26 | Message, when the same sentence, a grid that grew by less | and by less than it explains in | {grid} used {percent} percent less than its weather would explain. | |
-| 35.27 | Message, when a busiest hour hotter or colder than the method knows | beyond the weather the fit saw, so the figure is not called a finding | In {grid} that hour was hotter than any from 2019 to 2021, so the method has nothing to compare it with, and we do not count it. | |
-| 35.28 | Message, when what the rest could be | What the remainder is not. | What the weather does not explain is everything else at once: people, heat pumps, cars, factories and datacenters on one side, rooftop solar and thrift on the other. We cannot tell them apart, and we do not guess. | |
-| 35.29 | Message, when the newest year, not yet whole | The newest year stops on | {year} runs to {date}, and is compared with the same days of 2019 to 2021. | |
-| 35.30 | Message, when how to read the bars | How to read the bars | Grey: the growth the weather explains. Red: the rest. The black line is the give or take: a red bar that does not clear it tells nothing. | |
-| 35.31 | Message, when how far off it is | What this check is | The method learns from 2019, 2020 and 2021. Here each is hidden in turn and guessed from the other two. The largest of the three misses is the give or take. 2020 had the lockdowns in it, which makes the test a hard one. | |
-| 35.32 | Message, when how the airports were chosen | How the stations were chosen and weighted | Five airports for each grid: the main one of each of its five largest metropolitan areas, counted by their people in 2020. An hour counts only when all five reported. | |
-| 35.33 | Message, when New England counted in two ways | What the two rules are | Bridgeport's airport lacks hours in 2025 and 2026. By our rule some of New England's figures then fall away. The second pair of columns counts an hour when four of the five airports reported. | |
-| 35.34 | Message, when California's count checked | the error is smallest with demand as it is read | EIA dated California's hours one hour late until December 2025; we move them back. If we had it wrong, demand would fit the weather better an hour earlier or later. It does not, by more than {n} points. | |
-| 35.35 | Message, when a missing figure | not held | we have no figure | |
-| 35.36 | Message, when the list of airports is missing | not held in this copy | The list of airports is missing for the moment. The figures above do not change without it. | |
+| 35.25 | Message: the sentence over the chart | grew by more than the temperature explains in of the grids that hold the figure | In {year}, {n} of the seven big grids used more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is too small to tell. | |
+| 35.26 | Message: the same sentence, a grid that grew by less | and by less than it explains in | {grid} used {percent} percent less than its weather would explain. | |
+| 35.27 | Message: a busiest hour hotter or colder than the method knows | beyond the weather the fit saw, so the figure is not called a finding | In {grid} that hour was hotter than any from 2019 to 2021, so the method has nothing to compare it with, and we do not count it. | |
+| 35.28 | Message: what the rest could be | What the remainder is not. | What the weather does not explain is everything else at once: people, heat pumps, cars, factories and datacenters on one side, rooftop solar and thrift on the other. We cannot tell them apart, and we do not guess. | |
+| 35.29 | Message: the newest year, not yet whole | The newest year stops on | {year} runs to {date}, and is compared with the same days of 2019 to 2021. | |
+| 35.30 | Message: how to read the bars | How to read the bars | Grey: the growth the weather explains. Red: the rest. The black line is the give or take: a red bar that does not clear it tells nothing. | |
+| 35.31 | Message: how far off it is | What this check is | The method learns from 2019, 2020 and 2021. Here each is hidden in turn and guessed from the other two. The largest of the three misses is the give or take. 2020 had the lockdowns in it, which makes the test a hard one. | |
+| 35.32 | Message: how the airports were chosen | How the stations were chosen and weighted | Five airports for each grid: the main one of each of its five largest metropolitan areas, counted by their people in 2020. An hour counts only when all five reported. | |
+| 35.33 | Message: New England counted in two ways | What the two rules are | Bridgeport's airport lacks hours in 2025 and 2026. By our rule some of New England's figures then fall away. The second pair of columns counts an hour when four of the five airports reported. | |
+| 35.34 | Message: California's count checked | the error is smallest with demand as it is read | EIA dated California's hours one hour late until December 2025; we move them back. If we had it wrong, demand would fit the weather better an hour earlier or later. It does not, by more than {n} points. | |
+| 35.35 | Message: a missing figure | not held | we have no figure | |
+| 35.36 | Message: the list of airports is missing | not held in this copy | The list of airports is missing for the moment. The figures above do not change without it. | |
 
 **Kept as they are:** Give or take.
 

@@ -59,7 +59,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Point at a word with a dotted line under it, and its meaning appears."
+  "new": "Open States in the menu and pick your own: you see what electricity costs there and what its power plants run on."
  },
  "controls": [
   {
@@ -387,8 +387,8 @@
    "kind": "link",
    "today": "AI energy use",
    "at": "site/lib/pages.ts:147",
-   "new": "AI energy use",
-   "why": "Kept."
+   "new": "Energy one AI question takes",
+   "why": "As in ai_energy.json, which says why."
   },
   {
    "where": "the menu, Games",
@@ -411,8 +411,8 @@
    "kind": "link",
    "today": "What is on a bill",
    "at": "site/lib/pages.ts:163",
-   "new": "What is on a bill",
-   "why": "Kept."
+   "new": "What a power bill pays for",
+   "why": "As in learn_bill.json, which says why."
   },
   {
    "where": "the menu, Games",
@@ -427,8 +427,8 @@
    "kind": "link",
    "today": "The EV game",
    "at": "site/lib/pages.ts:167",
-   "new": "The EV game",
-   "why": "Kept."
+   "new": "Electric or gasoline car",
+   "why": "As in play_ev.json, which says why."
   },
   {
    "where": "the menu, About",
@@ -455,6 +455,22 @@
    "why": "Kept."
   },
   {
+   "where": "on each name in the menu",
+   "kind": "hover",
+   "today": "",
+   "at": "",
+   "new": "{the title of that page}",
+   "why": "New. Deals, Spare power, Severance tax and Curtailment stopped all three readers. The names are Samuel's; the title on pointing settles them: What a state takes from an oil or gas well."
+  },
+  {
+   "where": "in small type, by the first dotted word of a page",
+   "kind": "hint",
+   "today": "",
+   "at": "",
+   "new": "Tap or point at a dotted word for its meaning",
+   "why": "New. Nothing on the site says that a dotted word opens. On a phone one taps."
+  },
+  {
    "where": "a link to a page that is still shut",
    "kind": "label",
    "today": "in review",
@@ -467,8 +483,8 @@
    "kind": "text",
    "today": "Every number on this site is read from the ERW tables and names the table it came from. Public tables only.",
    "at": "site/app/layout.tsx:52",
-   "new": "Every number here names the public source it came from.",
-   "why": "The promise is the source, not our tables. 'Public tables only' answers a question no visitor has."
+   "new": "Every number's source is on its page or under Data and methods.",
+   "why": "'Names the public source it came from' is untrue of a number we worked out ourselves; Data and methods says how those were made."
   },
   {
    "where": "the foot of every page",
@@ -627,7 +643,7 @@
    "kind": "label",
    "today": "held for {grids}: license needed",
    "at": "site/lib/license.ts:181",
-   "new": "{New York (NYISO)}: we need a license",
+   "new": "{New York (NYISO)}: needs the publisher's permission",
    "why": "'Held' reads as 'we have it', which is the one thing the visitor cannot use."
   },
   {
@@ -635,7 +651,7 @@
    "kind": "label",
    "today": "held: license needed",
    "at": "site/lib/license.ts:182",
-   "new": "we need a license",
+   "new": "needs the publisher's permission",
    "why": "The settled words alone."
   },
   {
@@ -675,8 +691,8 @@
    "kind": "hover",
    "today": "base 10: equal steps are equal ratios; drawn only when every value is above zero",
    "at": "site/components/tool/SeriesChart.tsx:37",
-   "new": "Each step up is ten times the one below: small bars can be read",
-   "why": "Says why anyone would choose it."
+   "new": "Each step up is ten times the one below, so heights cannot be compared",
+   "why": "An engineer: a bar twice as tall is not twice as much on this scale. Say so."
   },
   {
    "where": "on Tallest bar cut short",
@@ -715,8 +731,8 @@
    "kind": "text",
    "today": "",
    "at": "",
-   "new": "Times are in UTC, the world's standard clock",
-   "why": "New. The hours on the axis carry no mark at all, and a reader in Texas is wrong by six hours (row C1003-35). Local time would be better still."
+   "new": "Hours in {Texas} time, each named by when it starts",
+   "why": "All three readers: a US chart in UTC puts the evening on the next day. These words are for the day the chart turns its hours. Until then: 'Times are in UTC, six hours ahead of Texas in winter.'"
   },
   {
    "where": "under a table of many rows",
@@ -731,23 +747,23 @@
    "kind": "button",
    "today": "Earlier",
    "at": "site/components/TimeChart.tsx:277",
-   "new": "Earlier",
-   "why": "Kept."
+   "new": "Previous rows",
+   "why": "Earlier rows or earlier dates? In a list with the newest first, the old word meant the opposite."
   },
   {
    "where": "under a table of many rows",
    "kind": "button",
    "today": "Later",
    "at": "site/components/TimeChart.tsx:278",
-   "new": "Later",
-   "why": "Kept."
+   "new": "Next rows",
+   "why": "As above."
   },
   {
    "where": "a bar chart, read aloud",
    "kind": "label",
    "today": "Bar chart: the left and right arrows read each group's figures; Escape hides them",
    "at": "site/components/tool/BarsHover.tsx:44",
-   "new": "Bar chart. The left and right arrow keys read each bar; Escape closes.",
+   "new": "Bar chart. Left and right arrow keys move between bars; Escape closes.",
    "why": "Shorter to hear."
   },
   {
@@ -755,8 +771,8 @@
    "kind": "text",
    "today": "Arrow keys read each year.",
    "at": "site/components/look/YearBars.tsx:157",
-   "new": "The arrow keys read each year.",
-   "why": "A small word that makes it a sentence."
+   "new": "Tap a bar, or use the arrow keys, to read a year.",
+   "why": "Keys do not read, and a phone has none."
   },
   {
    "where": "a chart of years, the year not yet over",
@@ -939,8 +955,8 @@
    "kind": "text",
    "today": "Every row fetched is a point of the chart.",
    "at": "site/components/ask/AskPanel.tsx:80",
-   "new": "The chart draws every figure that was looked up.",
-   "why": "No machine words. The panel's other words stand in ask_ercot.json."
+   "new": "Nothing is left off this chart.",
+   "why": "Two readers: the program is reporting on itself. Better not drawn at all; the next line speaks when something is left out."
   },
   {
    "where": "an answer of the Ask panel, under its chart",
@@ -978,7 +994,7 @@
  "terms": [
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "ERCOT",
@@ -1014,11 +1030,11 @@
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "local price",
@@ -1026,11 +1042,27 @@
   },
   {
    "term": "PADD",
-   "means": "one of the five areas the government uses for oil figures"
+   "means": "one of five federal oil regions, such as the Gulf Coast or East Coast"
+  },
+  {
+   "term": "curtailment",
+   "means": "wind or solar power that was available and not taken"
+  },
+  {
+   "term": "congestion",
+   "means": "full lines that keep cheap power from reaching some places"
+  },
+  {
+   "term": "severance tax",
+   "means": "a state tax on oil and gas as it leaves the ground"
+  },
+  {
+   "term": "carbon intensity",
+   "means": "the CO2 released for each megawatt-hour made"
   },
   {
    "term": "capacity market",
-   "means": "yearly auctions that pay power plants to be ready in years to come"
+   "means": "auctions that pay power plants, batteries and others to be ready when needed"
   },
   {
    "term": "available wind and solar output",
@@ -1038,7 +1070,7 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "CSV",
@@ -1057,8 +1089,8 @@
    "means": "a free statistics program; the file reads the data into it"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "needs the publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
@@ -1078,11 +1110,11 @@
    "when": "a figure waits for its publisher's permission",
    "today": "license needed",
    "at": "site/lib/license.ts:15",
-   "new": "we need a license",
-   "why": "Kept: decided by Samuel."
+   "new": "needs the publisher's permission",
+   "why": "Six readers asked whose license; one took 'we need a license' for a legal fault of ours."
   },
   {
-   "when": "the reader points at we need a license",
+   "when": "the reader points at needs the publisher's permission",
    "today": "the publisher's own page asks for permission; none is recorded yet",
    "at": "site/lib/license.ts:45",
    "new": "The publisher asks for written permission before its figures are shown here, and we do not have it yet.",
@@ -1106,21 +1138,21 @@
    "when": "the reason: our database answered with an error",
    "today": "Supabase {table}: HTTP {status}",
    "at": "site/lib/supabase.ts:227",
-   "new": "our database did not answer. Please open the page again in a few minutes.",
-   "why": "As above: one sentence for both."
+   "new": "our database returned an error. Please open the page again later.",
+   "why": "A different failure from the one above, and waiting a few minutes may not cure it."
   },
   {
    "when": "the reason: the site is not connected to its database",
    "today": "SUPABASE_URL or SUPABASE_ANON_KEY is not set on the server",
    "at": "site/lib/supabase.ts:123",
-   "new": "the site is not connected to its data. The fault is ours, and we are told of it.",
-   "why": "The names of our settings must not be printed to visitors."
+   "new": "the site is not connected to its data. The error is ours; please try again later.",
+   "why": "The names of our settings must not be printed to visitors. On a site about power a fault is a short circuit."
   },
   {
    "when": "a page fails altogether",
    "today": "",
    "at": "",
-   "new": "This page did not load. The fault is ours, not yours. Please try again in a minute; the other pages still work.",
+   "new": "This page did not load. The error is ours, not yours. Please try again in a minute; the other pages still work.",
    "why": "New. The site has no page of its own for this, so a visitor would read the framework's words: Application error, a server-side exception has occurred."
   },
   {
@@ -1141,8 +1173,8 @@
    "when": "some rows of a list wait for a license",
    "today": "Some rows are held for a license. {n} rows of {table} rest on a source whose own page asks for permission, which is not yet recorded, and are held from {date}. The {n} shown each rest on a source whose terms the ERW reads as public; each names its source.",
    "at": "site/components/tool/HeldRows.tsx:19",
-   "new": "Not every line is here. {n} more come from publishers who have not yet let us show them. The {shown} below each name their source.",
-   "why": "One idea a sentence, and the count that matters first."
+   "new": "Not every row is here. {n} more come from publishers who have not yet let us show them. The {shown} below each name their source.",
+   "why": "One idea a sentence, and the count that matters first. On a site about the grid a line is a transmission line."
   },
   {
    "when": "a page is read by our own people before it opens",
@@ -1169,7 +1201,7 @@
    "when": "a file waits for its publisher's permission",
    "today": "held: license needed",
    "at": "site/components/tool/TableDownloads.tsx:42",
-   "new": "we need a license",
+   "new": "needs the publisher's permission",
    "why": "The settled words alone."
   },
   {
@@ -1197,8 +1229,8 @@
    "when": "always, under the counts of our data",
    "today": "The site's tools read {n} tables with public rows, {n} rows, from {n} publishers and {n} source reports.",
    "at": "site/components/look/WarehouseCounts.tsx:48",
-   "new": "The pages of this site draw on {tables} of those tables: {rows} rows, from {reports} reports by {publishers} publishers.",
-   "why": "The second count is a part of the first, which today's sentence leaves unsaid."
+   "new": "The figures on this site come from {reports} reports by {publishers} publishers.",
+   "why": "The number of tables and rows is our stock-taking; a reader judges a source by who published it."
   },
   {
    "when": "always, under the counts of our data",
@@ -1211,22 +1243,22 @@
    "when": "a figure of California's carbon intensity stands above",
    "today": "California's carbon intensity of generation is EIA's CO2 over CAISO's own generation from {date}, and EIA's CO2 over EIA's generation in the years before the days named next, joined and not blended.",
    "at": "site/components/CaisoBreakNote.tsx:20",
-   "new": "California's carbon intensity is counted two ways. From {date} we divide by the electricity its own grid operator reports; before that, by the federal count (EIA's), which has run low since. How this was worked out.",
-   "why": "Says what changed and why, once."
+   "new": "California's carbon intensity (CO2 for each megawatt-hour made there) is counted two ways. From {date} we divide EIA's CO2 by the electricity its grid operator (CAISO) reports; before that, by EIA's own count. A jump at that date may come from the counting alone.",
+   "why": "Says what is divided by what, whose count changed, and how to read the jump. Two readers asked: divide what?"
   },
   {
    "when": "California's electricity by source is drawn from the federal count",
    "today": "California's generation by fuel here is EIA-930's, whose solar and wind have read below CAISO's own supply since {date}",
    "at": "site/components/CaisoBreakNote.tsx:21",
-   "new": "California: this is the federal count (EIA's). Since {date} it has shown less wind and solar than the state's own grid operator does.",
-   "why": "No form numbers."
+   "new": "California: this is the federal count (EIA's). Since {date} it has shown less wind and solar than the grid operator (CAISO) does.",
+   "why": "No form numbers. CAISO is not the state."
   },
   {
    "when": "California's electricity by source is left out",
    "today": "Not shown: {what}. Since {date} the generation EIA-930 reports for California is not the series it was, and this page reads only EIA-930.",
    "at": "site/components/CaisoMixWithheld.tsx:21",
-   "new": "Not shown: {California's electricity by source}. Since {date} the federal count (EIA's), the only one this page uses, has been too low for California. The state's own figures are under The grid.",
-   "why": "Ends with where to go."
+   "new": "Not shown: {California's electricity by source}. Since {date} the federal count (EIA's), the only one this page uses, has been too low for California. CAISO's own figures, for most of the state, are under The grid.",
+   "why": "Ends with where to go. CAISO's figures are not the state's, and leave out Los Angeles and Sacramento."
   }
  ],
  "uses": [
@@ -1308,13 +1340,15 @@
   "why": "These lines stand on every page. Today they say 'held', 'live set', 'status file' and the names of tables and suppliers; a stranger meets them wherever something is missing, which is where he decides whether to trust the rest."
  },
  "doubts": [
-  "The one-line description keeps Samuel's sentence of 18 October 2026 whole and trades the eleven nouns after it for three plain clauses.",
+  "The one-line description keeps Samuel's sentence of 18 October 2026 whole and trades the eleven nouns after it for three plain clauses. All three readers stopped at 'live' (the labels say 'collected on {date}') and at 'the record', which they take for EIA's. If he agrees: 'Published figures on the US energy system, each with its source: what power, gas and oil cost, how electricity is made and used, and what is being built.'",
   "The words of the Ask panel stand in ask_ercot.json, and those of the scenarios, the price years and the three scales in battery.json. They serve every page that draws the same piece, and are not repeated here.",
   "'Source: {publisher}, {name of its report}' needs both names where the page has only a table's name today. The Data and methods page has them for every table.",
   "The glossary (site/lib/glossary.ts) should take the settled definitions as they are. Its entry ISO becomes 'grid operator'; DAM, RTM and LMP become day-ahead, real-time and local price; HSL and RPM have plain names in the terms above.",
   "The site has no page of its own for a failure (no error.tsx in site/app). The words for one are under messages.",
   "A few pages end with 'reads the site's own copy of ...'. It says nothing a visitor can use.",
   "Two sub-groups of the menu get new names (Project costs and earnings; By state and place). Samuel's word settles them; the six groups keep theirs.",
-  "'License needed' was Samuel's word. Six readers asked whose license, so the settled words are now 'we need a license'; they stand on almost every page and want his yes."
+  "'License needed' was Samuel's word. Readers asked whose license, and one took 'we need a license' for a legal fault of ours. The settled words are now 'needs the publisher's permission'; they stand on almost every page and want his yes.",
+  "Hours: every chart by the hour prints UTC today. The new words need code that turns the hour and the day to the grid's own time; the hour is named by its start in our tables (docs/datastandard.md:131).",
+  "Games: Problem sets, What is on a bill and The tour are not games, all three readers said, and an investor would not look there. 'Learn' would fit all five names. Samuel's to say (also in home.json)."
  ]
 }

@@ -22,8 +22,8 @@
  "line": {
   "today": "Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as the storage page counts them. What one earns is on the battery tab.",
   "at": "site/app/storage/places/page.tsx:72",
-  "new": "Texas had more large-battery power than any other state in November 2026, 19,855 MW, but a full battery in California runs for about twice as many hours.",
-  "template": "{first_state} had more large-battery power than any other state in {inventory_month}, {operating_mw} MW, but a full battery in {second_state} runs for {times_in_words} as many hours.",
+  "new": "Texas's large batteries could give more power at once than any other state's in November 2026, 19,855 MW, but a full battery in California runs about twice as many hours.",
+  "template": "{first_state}'s large batteries could give more power at once than any other state's in {inventory_month}, {operating_mw} MW, but a full battery in {second_state} runs {times_in_words} as many hours.",
   "figures": [
    {
     "text": "19,855",
@@ -32,14 +32,14 @@
     "raw": 19855.3,
     "date": "November 2026",
     "date_expr": "d['vintage']",
-    "how": "The first row of the page's own table of states; California is second with 16,534 MW. 'Last about twice as long': the same file's MWh over the MW that report it, 3.43 hours in California and 1.68 in Texas. Where the second state's hours are not longer, the template ends at the MW."
+    "how": "The first row of the page's own table of states; California is second with 16,534 MW. 'About twice as many hours': the same file's MWh over the MW that report it, 3.43 hours in California and 1.68 in Texas. Where the second state's hours are not longer, the template ends at the MW."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state under Place A and see how its large batteries compare with California's."
+  "new": "Pick your own state under Place A and another under Place B to set their large batteries side by side."
  },
  "controls": [
   {
@@ -67,12 +67,20 @@
    "why": "What a stranger asks. The rest of the rule belongs under Method."
   },
   {
+   "today": "",
+   "at": "",
+   "why": "Two readers could not say what these batteries are for.",
+   "where": "under the first sentences",
+   "kind": "note, new",
+   "new": "They store power when it is plentiful and sell it when it is scarce."
+  },
+  {
    "where": "under the title",
    "kind": "note",
    "today": "License: public (EIA). EIA-860M edition 2026-11; file built 2026-12-25.",
    "at": "site/app/storage/places/page.tsx:74",
-   "new": "Federal figures, free to reuse: the list of {month}",
-   "why": "Three codes and a build date say nothing to a visitor."
+   "new": "From EIA's monthly list of power plants and batteries, {month}; free to reuse",
+   "why": "Says whose list, and of what."
   },
   {
    "where": "above the first table",
@@ -95,16 +103,16 @@
    "kind": "options",
    "today": "Authority: {name} ({code}), {grid}",
    "at": "site/app/storage/places/page.tsx:57",
-   "new": "Balancing authority: Texas (ERCOT)",
-   "why": "The settled names for the seven large operators; the others keep EIA's own name, without the code. Put the states first in the list: a visitor knows his state."
+   "new": "Balancing authority: ERCOT, for most of Texas",
+   "why": "The state of Texas stands in the same menu, and the two figures differ."
   },
   {
    "where": "both menus",
    "kind": "option",
    "today": "No authority named in EIA-860M",
    "at": "site/app/storage/places/page.tsx:37",
-   "new": "Balancing authority: none on EIA's list",
-   "why": "Plainer."
+   "new": "Batteries with no balancing authority given",
+   "why": "All three asked whether it was a place."
   },
   {
    "where": "beside the two menus, needed only when a browser runs no scripts",
@@ -127,15 +135,15 @@
    "kind": "row label",
    "today": "Operating, MW",
    "at": "site/app/storage/places/page.tsx:85",
-   "new": "Battery power operating, MW",
-   "why": "Says what is counted."
+   "new": "Most they can give at once, MW",
+   "why": "'Battery power' was read as the charge left, and as what they give right now."
   },
   {
    "where": "the first table",
    "kind": "row label",
    "today": "Operating units",
    "at": "site/app/storage/places/page.tsx:85",
-   "new": "Battery units operating",
+   "new": "Battery units already built",
    "why": "As above."
   },
   {
@@ -151,8 +159,8 @@
    "kind": "row label",
    "today": "MW of the units that give MWh",
    "at": "site/app/storage/places/page.tsx:87",
-   "new": "Hours a full battery lasts, on average",
-   "why": "The reader of 22 December was lost here. The MW is only the divisor; the row a visitor wants is the MWh over it, which this file already allows. The divisor goes to the hover."
+   "new": "Hours a full battery runs, on average (MWh over MW)",
+   "why": "'Lasts' was read as years of life. The bracket says how the average is made."
   },
   {
    "where": "the first table",
@@ -175,8 +183,8 @@
    "kind": "chart title",
    "today": "Operating battery MW by year of start (units operating today)",
    "at": "site/app/storage/places/page.tsx:90",
-   "new": "Battery power at each year's end, MW, counting only batteries still operating",
-   "why": "The line adds up year by year; 'by year of start' reads as each year alone."
+   "new": "Batteries in place in {month}, added up by the year they started, MW",
+   "why": "It is not what stood at each year's end: batteries since retired are not in the file."
   },
   {
    "where": "after the chart's title",
@@ -191,8 +199,16 @@
    "kind": "heading",
    "today": "Planned battery MW by EIA's planned year",
    "at": "site/app/storage/places/page.tsx:93",
-   "new": "Being built or planned, MW, by the year its developer gives",
-   "why": "These words are in the page and drawn for no one but a screen reader: the reader of 22 December met a table with no title. Print them."
+   "new": "Being built or planned, MW, by the year it is due to start",
+   "why": "All three asked: the year of what?"
+  },
+  {
+   "today": "Of which under construction: {mw} MW.",
+   "at": "site/app/storage/places/page.tsx:95",
+   "why": "Plainer.",
+   "where": "on a number of that table",
+   "kind": "hover",
+   "new": "{mw} MW of it is being built already."
   },
   {
    "where": "the list of balancing authorities",
@@ -207,8 +223,8 @@
    "kind": "column head",
    "today": "Grid",
    "at": "site/app/storage/places/page.tsx:100",
-   "new": "One of the seven large grid operators",
-   "why": "Under it: the operator's name, or 'no' where today's cell reads 'none of the seven'."
+   "new": "Its regional power market, if any",
+   "why": "Size is not what sets the seven apart: they run a market."
   },
   {
    "where": "both lists",
@@ -247,8 +263,8 @@
    "kind": "hover",
    "today": "edition 2026-11, as the ERW's tables eia860m_operating_generators and eia860m_planned_generators hold it.",
    "at": "site/app/storage/places/page.tsx:31",
-   "new": "From EIA's list of generators, {month}",
-   "why": "Seventy words and two table names stand behind every number today."
+   "new": "From EIA's monthly list of generators (Form EIA-860M), {month}",
+   "why": "The form's number is what an engineer looks for first."
   }
  ],
  "terms": [
@@ -314,16 +330,17 @@
    "why": "The hover already says 'None planned for this year', and the cell says ERW lacks the figure."
   },
   {
-   "when": "a balancing authority that is not one of the seven large grid operators",
+   "when": "a balancing authority in no regional market",
    "today": "none of the seven",
    "at": "site/app/storage/places/page.tsx:103",
-   "new": "no"
+   "new": "none"
   },
   {
    "when": "under the list: batteries that name no balancing authority",
    "today": "Units with no authority in EIA-860M: {mw} MW operating.",
    "at": "site/app/storage/places/page.tsx:105",
-   "new": "Batteries adding up to {mw} MW name no balancing authority on EIA's list."
+   "new": "For batteries adding up to {mw} MW, EIA's list gives no balancing authority.",
+   "why": "Batteries do not name anything."
   }
  ],
  "uses": [
@@ -383,6 +400,9 @@
  "doubts": [
   "The page also lists 45 balancing authorities; the title names only the states, because that is what a visitor looks for. If both must stand: 'Large batteries by state and balancing authority'.",
   "The page opens on ERCOT and CAISO as balancing authorities, 19,655 and 17,502 MW; the sentence speaks of the states of Texas and California, 19,855 and 16,534. Opening on the two states would keep the sentence and the table alike.",
-  "'Hours a full battery lasts' replaces a row the page prints today; the figure is not on the page yet, but both its parts are in the file."
+  "'Hours a full battery runs' replaces a row the page prints today; the figure is not on the page yet, but both its parts are in the file.",
+  "Two of three readers want what is being built apart from what is only planned. The data file has it for every year (under_construction_mw), and today it shows only on hover: two rows in place of one (code).",
+  "An investor looks first for growth. The file has it: Texas put in 5,816 MW in 2025 and 5,746 MW so far in 2026.",
+  "All three found 'one battery on EIA's list' circular. A truer definition of a battery unit: one entry on EIA's list, from a single container to a whole site."
  ]
 }
