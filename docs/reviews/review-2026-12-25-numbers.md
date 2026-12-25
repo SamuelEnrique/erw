@@ -17,7 +17,11 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
 
-**So far: 16 read. Right: 0. Right with a named mend: 13. Do not open: 3.**
+**The supply page (`/supply`) should not open as it stands.** Gas in storage reads 265 Bcf over normal and is 221 by EIA's own method, which the page says it follows; its oil, gas and production rows are a report behind (C1003-100 to 102).
+
+**The forecast page (`/forecast`) should not open as it stands.** It says the ERW beat the operator in 19 places and the claim stands in 2; the operators of California and SPP are closer than the ERW. The mend is words and one condition (C1003-105).
+
+**So far: 20 read. Right: 0. Right with a named mend: 15. Do not open: 5.**
 
 ## One line a page
 
@@ -26,6 +30,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/cost-of-power/seller` | **Do not open** | Texas solar, the page's first view, is shown producing and earning about a fifth too much; California solar about an eighth too little; California wind and SPP solar are wrong too (C1003-19). Texas wind, the battery and the gas peaker are sound |
 | `/grid?view=network` | **Do not open** | Its first sentence says how much each grid sent out and took in, and is far from EIA's own totals for California and PJM (C1003-41). With the sentence taken out it is right with named mends |
 | `/grid?grid=caiso` | **Do not open** | California's demand counts batteries charging under the words "how much power customers use", its forecast error and evening ramps are therefore not real (C1003-51), and the clean view's 2024 and 2025 lack the CO2 rate you ruled (C1003-52) |
+| `/supply` | **Do not open** | Its first figure, gas in storage against normal, is not worked the way EIA does, and the page says it is (C1003-100); half its rows are a report behind |
+| `/forecast` | **Do not open** | It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -39,10 +45,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/cost-of-power` | **Right with a named mend** | Choosing 2026 charges ten months as a whole year, for twenty years (C1003-75); "Off in the 100 most expensive hours of each year" (C1003-76); A method note prints figures of prices held for a license (C1003-81) |
 | `/queues` | **Right with a named mend** | Build the table again with each request once before it opens (C1003-83): the default view moves by 0.4 of a point, New York's by half |
 | `/demand, as metered and with the weather taken out` | **Right with a named mend** | Texas, the view a visitor meets, has no fault; California's growth is batteries (C1003-87) |
+| `/demand, consumption by state and by region` | **Right with a named mend** | "Oregon +17.3 percent" heads a list and is not growth (C1003-91) |
+| `/prices, /prices?tab=ercot, /prices/compare` | **Right with a named mend** | The comparison of hubs is a month old, and a name changes (C1003-95); The page says it prices more than it does (C1003-96); One hub's December stops three days early (C1003-97) |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (15)
+### A main figure or sentence is wrong (22)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -78,6 +86,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: No held price for any visitor. Shown by running the site's own functions, not on the live site. The files and the way in are in `runs/c1003/held_page_files.md` on lab-desktop, not here, because this repository is public.
 - Cause: `site/proxy.ts` lets a live page through before it reads the address's choices, and one drawing function has no license test.
 - Mend: The license test in that function, and the held values out of the page files and their builder.
+
+**C1003-105. The ERW is said to beat operators whose forecast is scored against another demand** (`/forecast`)
+
+- It says: The ERW's was closer, in 19 of 64 places: California 3.30 percent against 10.02, SPP 3.75 against 9.09
+- Right: The claim stands in 2 (PacifiCorp East and Western Lower Colorado). Against its own demand California's operator misses by 2.25 percent, and SPP's by 1.43: both closer than the ERW. The page's own check flags 17 of the 19. "The operator's was closer" held in all 45 places where it is said.
+- Cause: `site/app/forecast/view.tsx:329-357` never reads the flag. The problem set "A forecast's report card" repeats it for California (4.08 against 4.71; on sound months the operator is closer).
+- Mend: Name no winner where a month of the 30 days is flagged. In the problem set take Tennessee, or sound months only.
+
+**C1003-100. Gas in storage against "Normal" is not EIA's comparison** (`/supply`)
+
+- It says: Lower 48, 11 December: 265 Bcf over normal (+7.6 percent), 187 over the year before (+5.2)
+- Right: 221 (+6.3) and 163 (+4.5) by EIA's method: the same calendar date, worked between two weeks. The method gives the figures EIA printed for 16 January 2026 (2,924 and 2,888 Bcf); the page's gives 2,892 and 2,791. One region's word turns from looser to tighter; in five weeks of 2026 the national word would reverse.
+- Cause: `back()` in `supply_page.py:138` steps 364 days. The hover (`page.tsx:34`), the method note and `decisions.ts` say it is EIA's way. Also `board_page.py:199` (the board's gas storage), `gas_balance_weekly.py`, `q_gas_storage.py:135`, `q_crude_stocks.py:72`.
+- Mend: The calendar date for gas, in `compare()` and `season()`, and the three sentences.
 
 **C1003-51. California's demand counts batteries charging, and calls it what customers use** (`/grid?grid=caiso`)
 
@@ -135,6 +157,41 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Berkeley Lab's file repeats them (New York 104, TVA 29, Puget 3, Duke 2) against its own codebook, and `prepared()` in `warehouse/derived/queue_summary.py` counts rows. Also `/queues/places` (TVA in operation 31,683 MW, should be 18,850), New York on `/cost-of-power`'s regions (withdrawn 87.1, should be 93.1), the finding `queue_divorce` (its 85 percent becomes 86) and the draft `ai-gigawatts`.
 - Mend: One row for each operator and request number, the fuller one; build again. `queue_outcomes` must equal Berkeley Lab's own sheets and needs its own decision.
 
+**C1003-91. The fastest growing industrial load is a change of billing class** (`/demand, consumption by state and by region`)
+
+- It says: Oregon, industrial: +17.3 percent, first of the list
+- Right: Flat on like months (+0.1 and +0.3 percent), and -1.6 over two years. Oregon's growth is commercial, printed as +0.9. Texas's commercial +8.0 is +0.6 with industrial added; South Dakota is +6.2 over one year and -0.8 over two. The other rows stand.
+- Cause: EIA has revised 2025's months and not yet those to August 2026; one utility filed 1,263 GWh as industrial in 2024 and 1,790 as commercial in 2025. `site/app/consumption/view.tsx:84-88` and `:155` rank one class alone.
+- Mend: Both classes together and the two-year change in each row; leave out a row whose two-year sign is opposite.
+
+**C1003-92. An operator is said to miss a peak by 50 percent on one bad hour** (`/demand, consumption by state and by region`)
+
+- It says: Tennessee, COVID-19: the peak missed by -50.26 percent
+- Right: -1.77. EIA prints 43,225 MW for 21 April 2020, 14:00 UTC, between 14,516 and 14,733; the page's own table of years leaves it out. Seven more places move, among them Nevada in January 2026 (-33.69, should be -7.36) and Sacramento's area in Uri (-29.24, should be -1.77).
+- Cause: `warehouse/derived/forecast_error.py:92-101` and `:182-183` do not screen demand.
+- Mend: `impossible_hours.screen` first, with a test of one lone hour for small places, whose real hours the rule would drop.
+
+**C1003-101. Last week's reports are shown as the newest** (`/supply`)
+
+- It says: Gas and crude of 11 December, futures positions of 16 December; crude -2.1, tighter
+- Right: 18 and 21 December, out on 23 December: crude turned looser, West Coast refineries went from -8.0 to +5.6.
+- Cause: Read on Saturdays only (`run_daily.sh:404`, `run_data_machine.sh:412`). The commission also issues more than one report a week now, and "period before" skips one.
+- Mend: Refresh before it opens, then run when a report's hour has passed.
+
+**C1003-102. Oil and gas production is from November's Outlook** (`/supply`)
+
+- It says: Bakken crude 1,208 thousand barrels a day, -10, outside its range; Permian +15, looser
+- Right: December's Outlook came out on 8 December: 1,227 and +3.5; Permian -1. All 12 rows moved and six words reverse.
+- Cause: `classify()` in `scripts/sync.py:159` calls a table current when its rows and newest date are equal, so **any table a publisher revises in place can stay old on the data machine**.
+- Mend: Compare the time it was read too; print the issue.
+
+**C1003-106. "The last 30 days" were not forecast ahead** (`/forecast`)
+
+- It says: Over the last 30 days the ERW's forecast missed by 4.68 percent
+- Right: All 30 were run afterwards, as if made the day before. Texas has 9 made ahead, 4.56 percent (its operator 1.24); SPP 9, 6.08.
+- Cause: `warehouse/predict/run.py:447`.
+- Mend: Say so, and give the count and the error of those made ahead.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -149,7 +206,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (34)
+### A statement is untrue (40)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -242,6 +299,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Lines chosen by hand in `lines_980.csv`; `UtilityFilings.tsx:56` prints "none stated" for any gap.
 - Mend: Add both lines; print "not shown" where a figure is held and not drawn.
 
+**C1003-93. "The three coldest whole days" leave out the coldest** (`/demand, consumption by state and by region`)
+
+- It says: Tennessee: 16 January 2024, 14.1 F
+- Right: 23 December 2022, 7.4 F, the page's own day of most demand. The Carolinas lack 24 December 2022, and Texas lacks 15 and 16 February 2021. No reader is told.
+- Cause: An hour of weather counts only if every station holds it (`noaa_region_weather.py`), and a day needs 20 of them (`forecast_error.py:138-147`).
+- Mend: Take hours with 80 percent of the stations' weight, and name the days left out. The weather table itself feeds other fits: change it only by a ruling.
+
 **C1003-53. California's evening ramps of the 2022 and 2024 peaks are read an hour late** (`/grid?grid=caiso`)
 
 - It says: 6 September 2022: 6,269 MW; 5 September 2024: 9,530
@@ -284,12 +348,33 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: EIA's national total lacks it. Also `/explore/demand-growth`, `q_demand_growth`, and `/events` on COVID-19 (-6.06 percent, about -5.3 with Puget).
 - Mend: Add Puget's daily figures, or a note beside both years.
 
+**C1003-107. "The filed forecast is not the operator's own" is false for California and Texas** (`/forecast`)
+
+- It says: In those months the filed forecast is not the operator's own forecast
+- Right: California's equals its own in 720 of 720 hours; EIA's demand is what differs. In February 2021 Texas cut load. True for SPP.
+- Cause: `lines.tsx:307`; `tests/test_session10409_forecast_lines.py:60` holds the words.
+- Mend: "The two do not measure the same demand, or demand was cut".
+
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
 - It says: Brent 116.80; LNG Japan 14.25; Europe less US 22.47, Japan less US 11.30, Japan less Europe -11.17
 - Right: November is published: Brent 95.3, LNG Japan 16.66 (September itself revised to 16.26), spreads 25.43, 13.72 and -11.71. 16 rows.
 - Cause: No schedule runs `wb_pink_sheet.py`, and its line 126 would use October's saved workbook again. The 132-day limit marks the rows only from 12 January.
 - Mend: Ask for the workbook afresh, on a schedule, with a limit of about 75 days.
+
+**C1003-95. The comparison of hubs is a month old, and a name changes** (`/prices, /prices?tab=ercot, /prices/compare`)
+
+- It says: Twelve months to October 2026: most hours below zero, SP15, 11.79 percent
+- Right: To November: SPP South, 12.27 (SP15 11.87). In real time for the month the widest day goes from SPP North to ERCOT's West zone.
+- Cause: `price_compare` runs only on GitHub's machine, which lacks one table and skips it; the file is of 30 November.
+- Mend: A step in `run_data_machine.sh`, and one rebuild. ERCOT's hubs then read "not held" for November until C1003-80 is answered.
+
+**C1003-108. California's highest hour is demand with batteries charging** (`/forecast`)
+
+- It says: 27,016 MW at 14:00
+- Right: Customers' demand was highest from 17:00 to 19:00 on all 30 days, 27,266 MW on average.
+- Cause: As C1003-51; the page never names batteries.
+- Mend: Say so under the figure, or leave it out.
 
 **C1003-21. "Every month held" is only the full years** (`/cost-of-power/seller`)
 
@@ -304,6 +389,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 53 values; 79.6187, May 2025. The answer on SP15 for March 2025 is partly old too.
 - Cause: q12 and q15 in `eval_s302_fixtures.json`.
 - Mend: Take both off, or run them again.
+
+**C1003-109. PJM's operator is said to miss the peak's hour, on clocks that differ** (`/forecast`)
+
+- It says: Its hour, exactly: the ERW 50.5 percent, PJM 12.4
+- Right: With PJM's filing moved by one hour it is 63.2, and the order turns. California before December 2025 and Arizona are the same. Which clock is wrong is not settled.
+- Cause: The two series are stamped an hour apart.
+- Mend: "Not compared" for PJM, Arizona, California and their regions.
 
 **C1003-47. Five companies with figures are left out and not named** (`/datacenters`)
 
@@ -332,6 +424,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Tariff I.G.S. only. Rate DCP is East Kentucky Power Cooperative's.
 - Cause: `site/lib/datacenter/filings.ts:29`, `includes("Kentucky Power")`.
 - Mend: `startsWith`.
+
+**C1003-96. The page says it prices more than it does** (`/prices, /prices?tab=ercot, /prices/compare`)
+
+- It says: Every public hub and zone of six ISOs, refreshed every 15 minutes
+- Right: 11 hubs of three grids and no zone; day-ahead is read once a day, and MISO not since 4 October.
+- Cause: `site/app/prices/page.tsx:96`.
+- Mend: Say it from the rows.
 
 **C1003-27. "Longer than any Texas then had" is untrue at 2 and 4 hours** (`/cost-of-power/battery`)
 
@@ -389,7 +488,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (23)
+### A date, a label or a small sum is wrong (27)
 
 **C1003-81. A method note prints figures of prices held for a license** (`/cost-of-power`)
 
@@ -468,6 +567,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `YourGrid.tsx:293`, `Emissions.tsx:93`; the list, `carbon_left_out.json`, is of 5 October.
 - Mend: "No whole-month figure", and build the list again.
 
+**C1003-110. "The last 30 days" are six for the Carolinas** (`/forecast`)
+
+- It says: The last 30 days
+- Right: 144 of 720 hours, none after 1 December; 15 of 64 places hold fewer than 720. The count is in the table and not in the sentence.
+- Cause: `view.tsx`.
+- Mend: The days held in the sentence; no sentence under half.
+
+**C1003-97. One hub's December stops three days early** (`/prices, /prices?tab=ercot, /prices/compare`)
+
+- It says: ERCOT West, peak median 28.475 and spread 14.05, "last input 2026-12-25"
+- Right: 28.74 and 14.40; the points stop at 22 December. They are sent to the browser and not drawn at first.
+- Cause: `site/lib/supabase.ts` keeps each 1,000 rows apart, as C1003-79; by the code, the same can happen at `GridsView.tsx:63`, `consumption/view.tsx:67`, `EventWindow.tsx:54`, `Emissions.tsx:118`.
+- Mend: Keep the whole read as one.
+
 **C1003-79. The hourly CO2 lacks 98 hours** (`/cost-of-power`)
 
 - It says: 9,994 hours, 306.08 kg per MWh
@@ -509,6 +622,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Hourly from June 2018.
 - Cause: `AGAINST_SALES`, `explore/demand-growth/Decisions.tsx:68`, `Charging.tsx:19`, `demand_growth.md`.
 - Mend: The date, and whole years.
+
+**C1003-98. A sentence on hubs "held since late August 2026" fits none** (`/prices, /prices?tab=ercot, /prices/compare`)
+
+- It says: They are in the month and not in the twelve months
+- Right: Month and year hold the same 19 names.
+- Cause: Fixed words at `compare/page.tsx:205` and `:101`.
+- Mend: Draw it only when the lists differ.
+
+**C1003-103. Eight of 21 are drawn as if they were all** (`/supply`)
+
+- It says: Changes outside the five years' range
+- Right: 21 are outside; the 8 farthest are drawn.
+- Cause: `page.tsx:212`.
+- Mend: "The 8 farthest of 21".
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
@@ -552,7 +679,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (18)
+### True, and unclear (22)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -679,3 +806,31 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Right for the file. Berkeley Lab prints 2,061 GW, with its own estimate of unsized batteries added.
 - Cause: `site/app/queues/page.tsx`.
 - Mend: One sentence under the figure.
+
+**C1003-94. Two small sentences** (`/demand, consumption by state and by region`)
+
+- It says: The review lags by a few months; no change shown where the earlier total is zero
+- Right: One month today, and it will grow (EIA has paused the review until spring 2027); Rhode Island's commercial lacks a month at EIA.
+- Cause: `view.tsx:250`, `:187`, `:197`.
+- Mend: Print both months from the rows; "or a month has no value".
+
+**C1003-99. SPP's day-ahead lacks two days** (`/prices, /prices?tab=ercot, /prices/compare`)
+
+- It says: South 28.95, North 34.27
+- Right: 28.92 and 34.20 with 4 June and 15 October, which SPP publishes. No order moves.
+- Cause: Rows missing in `iso_hub_prices_history`.
+- Mend: Read the two days.
+
+**C1003-104. A percent of a position that changes sign** (`/supply`)
+
+- It says: Oil futures: -971.6 percent
+- Right: The base was 74 contracts: the arithmetic is right and says nothing.
+- Cause: `supply_page.py:164` and `:170`.
+- Mend: No percent for net positions or net imports.
+
+**C1003-111. Texas's price forecast is compared with itself** (`/forecast`)
+
+- It says: 9.80 against 9.80 USD, did equally well
+- Right: Both are yesterday's price.
+- Cause: The method chosen for Texas is the simple one.
+- Mend: "The ERW's forecast is the day before's price, repeated".

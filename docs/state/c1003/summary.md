@@ -12,3 +12,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 22 December (C1003-51 and 52). The same demand makes the ERW's forecast look better than California's own on `/forecast`.
 
 **No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
+
+**The supply page (`/supply`) should not open as it stands.** Gas in storage reads 265 Bcf over normal and is 221 by EIA's own method, which the page says it follows; its oil, gas and production rows are a report behind (C1003-100 to 102).
+
+**The forecast page (`/forecast`) should not open as it stands.** It says the ERW beat the operator in 19 places and the claim stands in 2; the operators of California and SPP are closer than the ERW. The mend is words and one condition (C1003-105).

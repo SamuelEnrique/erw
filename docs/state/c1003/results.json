@@ -119,6 +119,37 @@
    "why": "Texas, the view a visitor meets, has no fault; California's growth is batteries (C1003-87)",
    "counts": "24,042 of 24,060 metered values equal EIA's six-month files (the rest are later revisions and one hour); 680 of 680 values of the weather view by a second fit",
    "publisher": "EIA's API: Texas's peak of 2026, 91,075 MW, and retail sales 2019 to 2025 (equal); California's own list of peaks (the hour of 2022 and 2023 apart); daily highs of five Texas stations"
+  },
+  {
+   "slug": "demand_country",
+   "page": "/demand, consumption by state and by region",
+   "verdict": "right with a named mend",
+   "why": "\"Oregon +17.3 percent\" heads a list and is not growth (C1003-91)",
+   "counts": "The national totals and shares, 304 of 306 cells of the states' table and 6,192 of 6,196 daily values equal EIA's; sectors add once, and every comparison is twelve whole months against twelve. Not worked: the month and hour bars",
+   "publisher": "EIA's API: national sales of October 2026, Oregon's industrial in all 24 months, Tennessee's peak of 35,086 MW and its seven newest days (equal); the Carolinas' peak within 0.08 percent"
+  },
+  {
+   "slug": "prices",
+   "page": "/prices, /prices?tab=ercot, /prices/compare",
+   "verdict": "right with a named mend",
+   "counts": "544 of 544 figures of the comparison and 26,208 of 26,208 of the ERCOT tab equal their tables; days of 23 and 25 hours are right, no day repeats the one before, and no hour is held twice. Weekends and holidays are off-peak where a peak is shown",
+   "publisher": "California's own prices (three of real time, 147 hours of day-ahead) and SPP's (two and 48), all equal. ERCOT's site could not be read"
+  },
+  {
+   "slug": "supply",
+   "page": "/supply",
+   "verdict": "do not open",
+   "why": "Its first figure, gas in storage against normal, is not worked the way EIA does, and the page says it is (C1003-100); half its rows are a report behind",
+   "counts": "518 of 518 cells and 13,640 of 13,640 points follow from the tables by the page's own rule; 345 of 346 reports of trade. Not worked: the five-year averages of gas burned for power, and that burn for SPP, New England and California",
+   "publisher": "EIA's storage, crude, product trade, LNG and pipeline figures and seven of daily generation (equal for the page's dates); the futures commission's oil position of 16 December (equal); EIA's Outlook of December (all 12 production rows apart). EIA's own print for 11 December could not be read"
+  },
+  {
+   "slug": "forecast",
+   "page": "/forecast",
+   "verdict": "do not open",
+   "why": "It says the ERW's forecast beat the operator's in 19 places and the claim stands in 2 (C1003-105). The mend is words and one condition, no new data; Texas, the view a visitor meets, is right on who was closer",
+   "counts": "18,810 cells of 64 places, 309 apart (another two years for three small places). No hindsight: with all later demand changed, a forecast moves by 0.0 MW. Not worked: scores before December 2024, wind, solar and net demand, days two to six ahead",
+   "publisher": "EIA's API (192 figures for Texas, Southern, California and SPP, all equal). California's own error is about 2 percent where the page says 8 to 10; SPP's own 1.43 where it says 9.09"
   }
  ],
  "faults": [
@@ -1174,6 +1205,254 @@
    "cause": "`AGAINST_SALES`, `explore/demand-growth/Decisions.tsx:68`, `Charging.tsx:19`, `demand_growth.md`",
    "mend": "The date, and whole years",
    "test": "The words are gone"
+  },
+  {
+   "id": 91,
+   "slug": "demand_country",
+   "rank": 1,
+   "order": 10,
+   "title": "The fastest growing industrial load is a change of billing class",
+   "says": "Oregon, industrial: +17.3 percent, first of the list",
+   "right": "Flat on like months (+0.1 and +0.3 percent), and -1.6 over two years. Oregon's growth is commercial, printed as +0.9. Texas's commercial +8.0 is +0.6 with industrial added; South Dakota is +6.2 over one year and -0.8 over two. The other rows stand",
+   "cause": "EIA has revised 2025's months and not yet those to August 2026; one utility filed 1,263 GWh as industrial in 2024 and 1,790 as commercial in 2025. `site/app/consumption/view.tsx:84-88` and `:155` rank one class alone",
+   "mend": "Both classes together and the two-year change in each row; leave out a row whose two-year sign is opposite",
+   "test": "No ranked row has an opposite two-year sign (Oregon and South Dakota fail today)"
+  },
+  {
+   "id": 92,
+   "slug": "demand_country",
+   "rank": 1,
+   "order": 11,
+   "title": "An operator is said to miss a peak by 50 percent on one bad hour",
+   "says": "Tennessee, COVID-19: the peak missed by -50.26 percent",
+   "right": "-1.77. EIA prints 43,225 MW for 21 April 2020, 14:00 UTC, between 14,516 and 14,733; the page's own table of years leaves it out. Seven more places move, among them Nevada in January 2026 (-33.69, should be -7.36) and Sacramento's area in Uri (-29.24, should be -1.77)",
+   "cause": "`warehouse/derived/forecast_error.py:92-101` and `:182-183` do not screen demand",
+   "mend": "`impossible_hours.screen` first, with a test of one lone hour for small places, whose real hours the rule would drop",
+   "test": "That hour is dropped, and Tennessee's peak for COVID-19 is under 25,000 MW"
+  },
+  {
+   "id": 93,
+   "slug": "demand_country",
+   "rank": 2,
+   "order": 13,
+   "title": "\"The three coldest whole days\" leave out the coldest",
+   "says": "Tennessee: 16 January 2024, 14.1 F",
+   "right": "23 December 2022, 7.4 F, the page's own day of most demand. The Carolinas lack 24 December 2022, and Texas lacks 15 and 16 February 2021. No reader is told",
+   "cause": "An hour of weather counts only if every station holds it (`noaa_region_weather.py`), and a day needs 20 of them (`forecast_error.py:138-147`)",
+   "mend": "Take hours with 80 percent of the stations' weight, and name the days left out. The weather table itself feeds other fits: change it only by a ruling",
+   "test": "Tennessee's coldest is 2022-12-23, Texas's 2021-02-15"
+  },
+  {
+   "id": 94,
+   "slug": "demand_country",
+   "rank": 4,
+   "title": "Two small sentences",
+   "says": "The review lags by a few months; no change shown where the earlier total is zero",
+   "right": "One month today, and it will grow (EIA has paused the review until spring 2027); Rhode Island's commercial lacks a month at EIA",
+   "cause": "`view.tsx:250`, `:187`, `:197`",
+   "mend": "Print both months from the rows; \"or a month has no value\"",
+   "test": "A table with one month missing says so"
+  },
+  {
+   "id": 95,
+   "slug": "prices",
+   "rank": 2,
+   "order": 20,
+   "title": "The comparison of hubs is a month old, and a name changes",
+   "says": "Twelve months to October 2026: most hours below zero, SP15, 11.79 percent",
+   "right": "To November: SPP South, 12.27 (SP15 11.87). In real time for the month the widest day goes from SPP North to ERCOT's West zone",
+   "cause": "`price_compare` runs only on GitHub's machine, which lacks one table and skips it; the file is of 30 November",
+   "mend": "A step in `run_data_machine.sh`, and one rebuild. ERCOT's hubs then read \"not held\" for November until C1003-80 is answered",
+   "test": "Its last month is the last whole month"
+  },
+  {
+   "id": 96,
+   "slug": "prices",
+   "rank": 2,
+   "order": 33,
+   "title": "The page says it prices more than it does",
+   "says": "Every public hub and zone of six ISOs, refreshed every 15 minutes",
+   "right": "11 hubs of three grids and no zone; day-ahead is read once a day, and MISO not since 4 October",
+   "cause": "`site/app/prices/page.tsx:96`",
+   "mend": "Say it from the rows",
+   "test": "The count in the sentence equals the rows with a price"
+  },
+  {
+   "id": 97,
+   "slug": "prices",
+   "rank": 3,
+   "order": 37,
+   "title": "One hub's December stops three days early",
+   "says": "ERCOT West, peak median 28.475 and spread 14.05, \"last input 2026-12-25\"",
+   "right": "28.74 and 14.40; the points stop at 22 December. They are sent to the browser and not drawn at first",
+   "cause": "`site/lib/supabase.ts` keeps each 1,000 rows apart, as C1003-79; by the code, the same can happen at `GridsView.tsx:63`, `consumption/view.tsx:67`, `EventWindow.tsx:54`, `Emissions.tsx:118`",
+   "mend": "Keep the whole read as one",
+   "test": "An older fourth part is not mixed in"
+  },
+  {
+   "id": 98,
+   "slug": "prices",
+   "rank": 3,
+   "order": 44,
+   "title": "A sentence on hubs \"held since late August 2026\" fits none",
+   "says": "They are in the month and not in the twelve months",
+   "right": "Month and year hold the same 19 names",
+   "cause": "Fixed words at `compare/page.tsx:205` and `:101`",
+   "mend": "Draw it only when the lists differ",
+   "test": "Equal lists, no \"late August\""
+  },
+  {
+   "id": 99,
+   "slug": "prices",
+   "rank": 4,
+   "title": "SPP's day-ahead lacks two days",
+   "says": "South 28.95, North 34.27",
+   "right": "28.92 and 34.20 with 4 June and 15 October, which SPP publishes. No order moves",
+   "cause": "Rows missing in `iso_hub_prices_history`",
+   "mend": "Read the two days",
+   "test": "Every day is whole"
+  },
+  {
+   "id": 100,
+   "slug": "supply",
+   "rank": 1,
+   "order": 2,
+   "title": "Gas in storage against \"Normal\" is not EIA's comparison",
+   "says": "Lower 48, 11 December: 265 Bcf over normal (+7.6 percent), 187 over the year before (+5.2)",
+   "right": "221 (+6.3) and 163 (+4.5) by EIA's method: the same calendar date, worked between two weeks. The method gives the figures EIA printed for 16 January 2026 (2,924 and 2,888 Bcf); the page's gives 2,892 and 2,791. One region's word turns from looser to tighter; in five weeks of 2026 the national word would reverse",
+   "cause": "`back()` in `supply_page.py:138` steps 364 days. The hover (`page.tsx:34`), the method note and `decisions.ts` say it is EIA's way. Also `board_page.py:199` (the board's gas storage), `gas_balance_weekly.py`, `q_gas_storage.py:135`, `q_crude_stocks.py:72`",
+   "mend": "The calendar date for gas, in `compare()` and `season()`, and the three sentences",
+   "test": "16 January 2026 gives 2,924 and 2,888"
+  },
+  {
+   "id": 101,
+   "slug": "supply",
+   "rank": 1,
+   "order": 12,
+   "title": "Last week's reports are shown as the newest",
+   "says": "Gas and crude of 11 December, futures positions of 16 December; crude -2.1, tighter",
+   "right": "18 and 21 December, out on 23 December: crude turned looser, West Coast refineries went from -8.0 to +5.6",
+   "cause": "Read on Saturdays only (`run_daily.sh:404`, `run_data_machine.sh:412`). The commission also issues more than one report a week now, and \"period before\" skips one",
+   "mend": "Refresh before it opens, then run when a report's hour has passed",
+   "test": "A file built on 22 December is due on 24 December"
+  },
+  {
+   "id": 102,
+   "slug": "supply",
+   "rank": 1,
+   "order": 13,
+   "title": "Oil and gas production is from November's Outlook",
+   "says": "Bakken crude 1,208 thousand barrels a day, -10, outside its range; Permian +15, looser",
+   "right": "December's Outlook came out on 8 December: 1,227 and +3.5; Permian -1. All 12 rows moved and six words reverse",
+   "cause": "`classify()` in `scripts/sync.py:159` calls a table current when its rows and newest date are equal, so **any table a publisher revises in place can stay old on the data machine**",
+   "mend": "Compare the time it was read too; print the issue",
+   "test": "A later reading returns \"behind\""
+  },
+  {
+   "id": 103,
+   "slug": "supply",
+   "rank": 3,
+   "order": 45,
+   "title": "Eight of 21 are drawn as if they were all",
+   "says": "Changes outside the five years' range",
+   "right": "21 are outside; the 8 farthest are drawn",
+   "cause": "`page.tsx:212`",
+   "mend": "\"The 8 farthest of 21\"",
+   "test": "The count is in the text"
+  },
+  {
+   "id": 104,
+   "slug": "supply",
+   "rank": 4,
+   "title": "A percent of a position that changes sign",
+   "says": "Oil futures: -971.6 percent",
+   "right": "The base was 74 contracts: the arithmetic is right and says nothing",
+   "cause": "`supply_page.py:164` and `:170`",
+   "mend": "No percent for net positions or net imports",
+   "test": "Those are empty"
+  },
+  {
+   "id": 105,
+   "slug": "forecast",
+   "rank": 1,
+   "order": 1.5,
+   "title": "The ERW is said to beat operators whose forecast is scored against another demand",
+   "says": "The ERW's was closer, in 19 of 64 places: California 3.30 percent against 10.02, SPP 3.75 against 9.09",
+   "right": "The claim stands in 2 (PacifiCorp East and Western Lower Colorado). Against its own demand California's operator misses by 2.25 percent, and SPP's by 1.43: both closer than the ERW. The page's own check flags 17 of the 19. \"The operator's was closer\" held in all 45 places where it is said",
+   "cause": "`site/app/forecast/view.tsx:329-357` never reads the flag. The problem set \"A forecast's report card\" repeats it for California (4.08 against 4.71; on sound months the operator is closer)",
+   "mend": "Name no winner where a month of the 30 days is flagged. In the problem set take Tennessee, or sound months only",
+   "test": "`data-fc-closer` is `not-compared` there; 19 places fail today"
+  },
+  {
+   "id": 106,
+   "slug": "forecast",
+   "rank": 1,
+   "order": 14,
+   "title": "\"The last 30 days\" were not forecast ahead",
+   "says": "Over the last 30 days the ERW's forecast missed by 4.68 percent",
+   "right": "All 30 were run afterwards, as if made the day before. Texas has 9 made ahead, 4.56 percent (its operator 1.24); SPP 9, 6.08",
+   "cause": "`warehouse/predict/run.py:447`",
+   "mend": "Say so, and give the count and the error of those made ahead",
+   "test": "The words are there when a row is `backtest`"
+  },
+  {
+   "id": 107,
+   "slug": "forecast",
+   "rank": 2,
+   "order": 19,
+   "title": "\"The filed forecast is not the operator's own\" is false for California and Texas",
+   "says": "In those months the filed forecast is not the operator's own forecast",
+   "right": "California's equals its own in 720 of 720 hours; EIA's demand is what differs. In February 2021 Texas cut load. True for SPP",
+   "cause": "`lines.tsx:307`; `tests/test_session10409_forecast_lines.py:60` holds the words",
+   "mend": "\"The two do not measure the same demand, or demand was cut\"",
+   "test": "The new words"
+  },
+  {
+   "id": 108,
+   "slug": "forecast",
+   "rank": 2,
+   "order": 21,
+   "title": "California's highest hour is demand with batteries charging",
+   "says": "27,016 MW at 14:00",
+   "right": "Customers' demand was highest from 17:00 to 19:00 on all 30 days, 27,266 MW on average",
+   "cause": "As C1003-51; the page never names batteries",
+   "mend": "Say so under the figure, or leave it out",
+   "test": "The line is there for California's two places"
+  },
+  {
+   "id": 109,
+   "slug": "forecast",
+   "rank": 2,
+   "order": 27,
+   "title": "PJM's operator is said to miss the peak's hour, on clocks that differ",
+   "says": "Its hour, exactly: the ERW 50.5 percent, PJM 12.4",
+   "right": "With PJM's filing moved by one hour it is 63.2, and the order turns. California before December 2025 and Arizona are the same. Which clock is wrong is not settled",
+   "cause": "The two series are stamped an hour apart",
+   "mend": "\"Not compared\" for PJM, Arizona, California and their regions",
+   "test": "No operator's figure there"
+  },
+  {
+   "id": 110,
+   "slug": "forecast",
+   "rank": 3,
+   "order": 36,
+   "title": "\"The last 30 days\" are six for the Carolinas",
+   "says": "The last 30 days",
+   "right": "144 of 720 hours, none after 1 December; 15 of 64 places hold fewer than 720. The count is in the table and not in the sentence",
+   "cause": "`view.tsx`",
+   "mend": "The days held in the sentence; no sentence under half",
+   "test": "Under 720 hours shows the count"
+  },
+  {
+   "id": 111,
+   "slug": "forecast",
+   "rank": 4,
+   "title": "Texas's price forecast is compared with itself",
+   "says": "9.80 against 9.80 USD, did equally well",
+   "right": "Both are yesterday's price",
+   "cause": "The method chosen for Texas is the simple one",
+   "mend": "\"The ERW's forecast is the day before's price, repeated\"",
+   "test": "No \"equally well\" when both are one method"
   }
  ]
 }

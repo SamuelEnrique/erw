@@ -43,3 +43,8 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 22:37 `/supply`: first read done, with its second helper (gas storage against normal is not by EIA's rule).
 - 22:39 `/queues`: right with a named mend, four rows (C1003-83 to 86).
 - 22:45 `/demand`, metered and weather: right with a named mend, four rows (C1003-87 to 90).
+- 22:46 `/demand`, consumption and region: right with a named mend, four rows (C1003-91 to 94).
+- 22:46 `/prices` and `/prices/compare`: right with a named mend, five rows (C1003-95 to 99).
+- 22:47 `/supply`: **do not open** as it stands, five rows (C1003-100 to 104).
+- 22:48 `/forecast`: **do not open** as it stands, seven rows (C1003-105 to 111).
+- 22:49 ERCOT's prices by hour: first read done, with its second helper, which also looks for what breaks on 1 January.
