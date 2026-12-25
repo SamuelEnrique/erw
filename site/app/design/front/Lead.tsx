@@ -221,8 +221,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
       <ul className="sr-only" aria-label={avg ? "Every exchange, the week's average" : "Every exchange, this hour"}>{playing ? null : links.map((l, i) => { const v = flow(i); return <li key={i}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}, {gw(v)} gigawatts</li>; })}</ul>
       <ul className="f-key">
-        <li><i className="k-gives" />Sends more</li>
-        <li><i className="k-takes" />Takes more</li>
+        <li><i className="k-gives" /><span>Sends more<span className="k-long"> than it takes</span></span></li>
+        <li><i className="k-takes" /><span>Takes more<span className="k-long"> than it sends</span></span></li>
         {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
         <li className="k-line">{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
         {other && <li className="k-line">{dots("#EC6A5A")}{name(other)} and {name(home)}</li>}
@@ -233,7 +233,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p>{avg && <i className="d-dash" aria-hidden="true" />}<b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>{lo > 0 && `Scale starts at ${lo / 1000}\u00a0GW`}</em>}{avg && <em className="d-drag">Drag for any hour</em>}</p>
+          <p>{avg && <i className="d-dash" aria-hidden="true" />}<b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>{lo > 0 && `Scale starts at ${lo / 1000}\u00a0GW. `}Eastern&nbsp;time</em>}{avg && <em className="d-drag">Drag for any hour</em>}</p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={avg ? `The week's average: ${Math.round(using / 1000)} gigawatts in use` : `${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) stop(); }}
             onPointerDown={(e) => { swipe.down(e); drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current && swipe.along(e)) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>

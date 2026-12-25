@@ -993,3 +993,26 @@ Not changed. The editor would strengthen the map's region borders: pass 36 made 
 took it out at a reader's word, and the star answers it.
 
 Before: `stills/p37_1440.jpg`, `stills/p37_390.jpg`. After: `stills/p38_1440.jpg`, `stills/p38_390.jpg`.
+
+## Pass 39 (sessions 43000)
+
+Three fresh readers on pass 38, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing stops the page", five refinements. Venture partner: yes; its three points (the makers' names, what the lead means, 24 tools at one weight)
+are Samuel's. Designer: five faults and a matter of taste. Fact checker: **one wrong number, made in pass 38**, and one loose note.
+
+What a reader sees:
+
+1. The line "-$50 a MWh in Southern California, 8 April 2026, 7 am to 8 am: its cheapest hour of the year, boxed" is gone from above the calendars, with its two rules. The hour is named on the calendar itself, with a leader to its box, as the cold spells
+   are. The three calendars now stand at one distance from their headings. Under the pointer the hour and its price are beside the pointer, as before; a screen reader still hears the sentence.
+2. The storage picture: pass 38 headed it "Total battery capacity at each year's end", which it is not. It adds up the batteries still running by the year each started, so those retired since are missing: 0.2 GW for 2015, where the ERW's own
+   month-by-month table has 0.4. It now says "Batteries running now, GW, added up by start year", and note 6 says that retired ones are left out.
+3. The lead paragraph says where the Northwest is: "The Northwest, where EIA also counts Nevada and Colorado". That stood only in the small print under the bars.
+4. Three of the map's keys are gone from the desktop, two from the phone: the lines they explained have their ends named on the map. The two that are left say it whole: "Sends more than it takes", "Takes more than it sends".
+5. "Eastern time" beside the demand line's scale.
+6. The price board says that EIA gives no reasons with its prices. The editor doubted Brent's fall of $18.03. EIA's daily prices have it over five trading days: 101.36, 95.70, 90.83, 84.37, 84.28, 83.33.
+7. The Research picture's red bar is named in red in its key.
+8. The head of the index is "24 tools over one set of tables, with a figure for each". The dates of the figures without one are in note 6.
+9. Three clipped endings are sentences: the project map, What AI uses, Every state. A region's card has air under its name.
+
+Not changed. The designer would set the day's table at 34 pixels a row: it is drawn so that its total stands level with the chart's zero, at an earlier reader's word.
+
+Before: `stills/p38_1440.jpg`, `stills/p38_390.jpg`. After: `stills/p39_1440.jpg`, `stills/p39_390.jpg`.
