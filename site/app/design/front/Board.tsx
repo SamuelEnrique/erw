@@ -20,6 +20,7 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
   // under a mouse the line gives the value and the day beneath it
   const [pick, setPick] = useState<number | null>(null);
   const seek = (e: PointerEvent<SVGSVGElement>) => { if (e.pointerType === "touch") return; const b = e.currentTarget.getBoundingClientRect(), q = ((e.clientX - b.left) / b.width) * 100; setPick(days.reduce((m, _, i) => (Math.abs(x(i) - q) < Math.abs(x(m) - q) ? i : m), 0)); };
+  const mean = r.unit === "USD/MWh" && !!r.week;   // a day's power price swings, so its week's change is the seven-day mean's, and the mean stands beside it
   const path = (a: number, b: number) => v.slice(a, b).map((q, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)},${y(q).toFixed(1)}`).join("");
   return (
     <li data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onPointerUp={(e) => { if (e.pointerType === "touch") setOpen(!open); }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
@@ -35,9 +36,8 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
       </svg>
         <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
       </div>
-        <p className={r.unit === "USD/MWh" && r.week ? "b-range b-two" : "b-range"}>
-          <span className="b-move">{open ? <>60 days: {fig(v[kl], whole)} to {fig(v[kh], whole)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{" in a week"}</>}</span>
-          {r.unit === "USD/MWh" && r.week && <span>{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : <>7-day mean {fig(r.week.v + r.week.ch, whole)}</>}</span>}
+        <p className={mean ? "b-range b-two" : "b-range"}>
+          <span className="b-move">{open ? <>60 days: {fig(v[kl], whole)} to {fig(v[kh], whole)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <>{mean && <>7-day mean {fig(r.week.v + r.week.ch, whole)} </>}<i><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{mean ? "" : " in a week"}</i></>}</span>
         </p>
     </li>
   );

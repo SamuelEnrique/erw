@@ -799,3 +799,21 @@ Not changed. A handle on the week's line at rest: readers of pass 22 took it for
 bars: its smallest year is 0.1, and its figure would have nowhere to stand. The sections as a row that scrolls on the phone. Two headlines to weigh, from editors: "down from 32% a year ago", and "the third lowest since 2019".
 
 Before: `stills/p28_1440.jpg`, `stills/p28_390.jpg`. After: `stills/p29_1440.jpg`, `stills/p29_390.jpg`.
+
+## Pass 30 (sessions 43000)
+
+Three fresh readers on pass 29. Verdicts. Graphics editor: **no**, for one line in three cells: "Fix that line and I would run it today". Venture partner: yes; only Samuel's items. Designer: seven faults and a matter of taste.
+
+What a reader sees:
+
+1. A power cell reads "7-day mean 18.47, down 22.4%" on one line, the mean first. Pass 28 put the change first and alone under a price it does not describe; the northern Plains' own price had fallen 82% in that week. One line
+   also closes the gap in the other four cells, which is why the change had been moved.
+2. Six entries of the index are written by hand, and say what a reader can do there: "Find any of 28,927 generators", "Look up any of 12,708 companies", "See what made yours". Five readers had called the entries a filled-in form.
+3. The day's table has rows of 46px, from 52, beside a shorter chart. The gas and sun charts are twice as tall.
+4. "midnight" stands level with its line, so the hours of a strip are evenly spaced.
+5. The map says "Point to a line for its figure": only the large flows carry one.
+6. Note 6 is five sentences. The datacenter chart names north Texas again.
+
+Not changed. A sentence in the lead on the cause: editors ask for it back, partners and designers asked for it to go; note 1 has it. The Southwest's lighter red on ink. The confession's size.
+
+Before: `stills/p29_1440.jpg`, `stills/p29_390.jpg`. After: `stills/p30_1440.jpg`, `stills/p30_390.jpg`.
