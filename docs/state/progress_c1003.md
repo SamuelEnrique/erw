@@ -35,3 +35,10 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 22:21 `/grid?grid=spp`: right with a named mend, six rows (C1003-65 to 70). C1003-65 closes the whole of `/grid` until it is mended; its details are on this machine only.
 - 22:23 `/demos` (public now): right with a named mend, four rows (C1003-71 to 74); no film has to come down. `wip/c970-demos` must not land as written.
 - 22:24 `/cost-of-power`: right with a named mend, eight rows (C1003-75 to 82).
+- 22:27 `/queues`: first read done, with its second helper (requests counted twice in New York).
+- 22:29 Drive C fell to 4.2 GB at 22:27 (Windows' page file grew by 3.8 GB with the nightly run and another window's tests beside this one), back to 7.1 at 22:31. From here at most four helpers at once. `/forecast`: first read done; its second helper waits for a place.
+- 22:30 `/demand`: first read done; its second helper waits for a place, after `/forecast`'s.
+- 22:33 `/prices` and `/prices/compare`: first read done; its second helper waits for a place, after `/demand`'s. `/forecast`: second helper at work.
+- 22:35 `/demand`, consumption and country: first read done; its second helper waits for a place. `/demand` and `/prices`: second helpers at work.
+- 22:37 `/supply`: first read done, with its second helper (gas storage against normal is not by EIA's rule).
+- 22:39 `/queues`: right with a named mend, four rows (C1003-83 to 86).

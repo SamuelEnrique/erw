@@ -74,6 +74,24 @@ def view(v):
     return dict(years=years, on={y: dict(on_median_years_to_operation=med(a), on_requests_dated=len(a)) for y, a in on.items() if len(a) >= 5}, whole=w)
 
 
+def once(d):
+    """One row a request: Berkeley Lab's codebook says q_id with entity is unique; 138 pairs repeat. Of a pair, the row
+    with a request date, then an operation date, then a county is kept."""
+    k = 4 * pl.col("q").is_null().cast(pl.Int8) + 2 * pl.col("on").is_null().cast(pl.Int8) + pl.col("county").is_null().cast(pl.Int8)
+    return d.with_columns(k=k).sort("k", maintain_order=True).unique(["lbnl_entity", "q_id"], keep="first", maintain_order=True)
+
+
+def repeats(d):
+    u = once(d)
+    print("rows", d.height, "requests", u.height)
+    for g in ("us", "nyiso", "southeast", "west"):
+        for t in ("all", *TEC.values(), "other"):
+            f = lambda x: x.filter((pl.lit(g == "us") | (pl.col("g") == g)) & (pl.lit(t == "all") | (pl.col("t") == t)))
+            a, b = view(f(d))["whole"], view(f(u))["whole"]
+            if a["operating_requests"] != b["operating_requests"]:
+                print(g, t, {k: (round(a[k], 2), round(b[k], 2)) for k in ("operating_requests", "past_requests", "past_operating_share_pct", "past_withdrawn_share_pct", "past_mw_operating_share_pct", "past_mw_withdrawn_share_pct") if k in a})
+
+
 def main():
     d = load()
     page = json.load(open(PAGE, encoding="utf-8"))
@@ -103,7 +121,12 @@ def main():
         print("active part", kind, round(sum((act.filter((pl.col(f"type_{i}") == kind) & (pl.col(f"m{i}") > 0))[f"m{i}"].sum() or 0) for i in (1, 2, 3)), 1))
     uns = act.filter(pl.any_horizontal([(pl.col(f"type_{i}") == "Battery") & ~(pl.col(f"m{i}").fill_null(0) > 0) for i in (1, 2, 3)]))
     print("active with an unsized battery part", uns.height, round(uns["mw"].sum(), 1))
+    b = uns.filter(pl.col("type_1") == "Battery")
+    print("of them the battery's own request, sized in mw_1:", b.height, round(b["mw"].sum(), 1), b["g"].unique().to_list())
+    e = uns.filter(pl.col("g") == "ercot")
+    print("of them ERCOT's:", e.height, round(e["mw"].sum(), 1))
     print("counts", page["counts"])
+    repeats(d)
 
 
 if __name__ == "__main__":

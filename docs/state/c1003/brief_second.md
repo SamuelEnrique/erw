@@ -16,3 +16,8 @@ For each statement:
    file that takes the same input (grep for the table, the function and the words), each looked at, not guessed.
 
 Your final message: at most 25 lines, one block a statement: number, verdict, the page's figure, the right figure, the cause, the mend, the test, other pages.
+
+## Memory and disk (added 25 December, 22:30 UTC)
+
+Drive C fell to 4.2 GB for some minutes when Windows' page file grew. Other windows and the nightly run share this machine. Read big tables with polars lazily (`scan_csv`, only the columns and rows needed), one at a time, never a
+whole table of over 500 MB in memory; set `POLARS_MAX_THREADS=2`; keep your files under 100 MB in all. Before a heavy step, read the free space of C: under 5 GB, wait two minutes and read again, at most ten times; then stop and say so.

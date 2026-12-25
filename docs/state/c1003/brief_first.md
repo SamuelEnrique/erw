@@ -76,3 +76,8 @@ lines (words, right figure, cause, mend). No praise, no history of what you trie
 - Solar output per MW in `merchant_revenue_monthly` is a fifth too high for Texas and an eighth too low for California.
 - `price_years_by_window`, `mixplus`, `ba_supply_monthly`, `iso_queue_snapshot_summary` and the clean view's files are built by hand and weeks old.
 - `technology_group` of ERCOT's queue calls two nuclear projects hybrid and a hydrogen project hydro. Net flows between grids are read from the authority first in the alphabet.
+
+## Memory and disk (added 25 December, 22:30 UTC)
+
+Drive C fell to 4.2 GB for some minutes when Windows' page file grew. Other windows and the nightly run share this machine. Read big tables with polars lazily (`scan_csv`, only the columns and rows needed), one at a time, never a
+whole table of over 500 MB in memory; set `POLARS_MAX_THREADS=2`; keep your files under 100 MB in all. Before a heavy step, read the free space of C: under 5 GB, wait two minutes and read again, at most ten times; then stop and say so.

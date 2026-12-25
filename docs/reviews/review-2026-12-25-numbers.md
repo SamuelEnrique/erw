@@ -17,7 +17,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
 
-**So far: 14 read. Right: 0. Right with a named mend: 11. Do not open: 3.**
+**So far: 15 read. Right: 0. Right with a named mend: 12. Do not open: 3.**
 
 ## One line a page
 
@@ -37,10 +37,11 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/grid?grid=spp` | **Right with a named mend** | No grid page may open before C1003-65 is mended |
 | `/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)` | **Right with a named mend** | One line under each film makes it true; no film has to come down (C1003-71 to 73) |
 | `/cost-of-power` | **Right with a named mend** | Choosing 2026 charges ten months as a whole year, for twenty years (C1003-75); "Off in the 100 most expensive hours of each year" (C1003-76); A method note prints figures of prices held for a license (C1003-81) |
+| `/queues` | **Right with a named mend** | Build the table again with each request once before it opens (C1003-83): the default view moves by 0.4 of a point, New York's by half |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (13)
+### A main figure or sentence is wrong (14)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -119,6 +120,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/cost-of-power/model.ts:81` (k = 1); fixed words in `LoadScenarios.tsx`. By reading, the same in `seller/model.ts` and `battery/Scenarios.tsx:96`.
 - Mend: Scale by the hours held, and take the labels from the window.
 
+**C1003-83. 138 requests are counted twice, 104 of them in New York** (`/queues`)
+
+- It says: A request is counted once. New York: 19.42 percent of 1,035 reached operation, 71.98 withdrawn; the United States 18.78
+- Right: New York 11.09 percent of 938, and 79.42 withdrawn (gas 25, not 40; wind 17, not 29); the United States 18.41. Active MW and the median waits do not move.
+- Cause: Berkeley Lab's file repeats them (New York 104, TVA 29, Puget 3, Duke 2) against its own codebook, and `prepared()` in `warehouse/derived/queue_summary.py` counts rows. Also `/queues/places` (TVA in operation 31,683 MW, should be 18,850), New York on `/cost-of-power`'s regions (withdrawn 87.1, should be 93.1), the finding `queue_divorce` (its 85 percent becomes 86) and the draft `ai-gigawatts`.
+- Mend: One row for each operator and request number, the fuller one; build again. `queue_outcomes` must equal Berkeley Lab's own sheets and needs its own decision.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -133,7 +141,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (31)
+### A statement is untrue (32)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -282,6 +290,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Typed words in `UtilityFilings.tsx`, and `lines_980.csv`.
 - Mend: Draw Arizona and Wisconsin, name the rest.
 
+**C1003-84. The words on hybrids are not true of ERCOT** (`/queues`)
+
+- It says: ERCOT's count one figure; 1,507 requests, 326.2 GW, with a battery of no stated size; the summary does not say how
+- Right: ERCOT files the solar and the battery as two requests, each with its MW. Without them it is 968 requests and 210.6 GW. The file's codebook does say how.
+- Cause: `site/app/queues/page.tsx` lines 32, 246, 271, 286, `site/lib/decisions.ts`, the method note; `tests/test_audit_queues_1.py` holds the wrong words.
+- Mend: Words only.
+
 **C1003-14. Off-peak moves compare a holiday's 24 hours with a night's 8** (`/board`)
 
 - It says: SP15 off-peak: day -25.63, week -24.06; SPP North 7-day average 10.11
@@ -352,7 +367,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (21)
+### A date, a label or a small sum is wrong (22)
 
 **C1003-81. A method note prints figures of prices held for a license** (`/cost-of-power`)
 
@@ -459,6 +474,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `grid_network.py:167-169`; a neighbor still files zeros for them.
 - Mend: Leave out codes EIA lists as retired.
 
+**C1003-85. 62 sums are one MW high** (`/queues`)
+
+- It says: Active requests of 2005: 1,289 MW
+- Right: 1,288 (1,288.45, rounded twice).
+- Cause: The builder was mended on 29 November (7365a6c25b); the table and `site/data/queues.json` were not built again.
+- Mend: With C1003-83.
+
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 
 - It says: the last 88 days
@@ -501,7 +523,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (17)
+### True, and unclear (18)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -621,3 +643,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Two are California's and one New England's, day-ahead peak hours, January to September. The summer peaks also leave out 2021, unsaid.
 - Cause: `crossWords` in `crosschecks.ts:70`.
 - Mend: Name them; one clause for 2021.
+
+**C1003-86. Active capacity is 196 GW below Berkeley Lab's own total, said far from the figure** (`/queues`)
+
+- It says: 1,864,963 MW active
+- Right: Right for the file. Berkeley Lab prints 2,061 GW, with its own estimate of unsized batteries added.
+- Cause: `site/app/queues/page.tsx`.
+- Mend: One sentence under the figure.

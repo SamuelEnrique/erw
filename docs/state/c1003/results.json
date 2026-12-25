@@ -103,6 +103,14 @@
    "verdict": "right with a named mend",
    "counts": "The headline (USD 33.93 per MWh flat, USD 29.72 million for 100 MW), all years, summer peaks and yearly CO2 agree; 419,784 hours of prices, 38 of 38 figures of ERCOT's report, 72 of 72 statement megawatts. The price is a flat load's and the page says so. Not worked: what the rules in motion say, the GPU and overhead defaults",
    "publisher": "The Texas commission's rates of 1 December 2026 (Oncor 8.81 and AEP 8.39 equal, two others apart), EIA's Texas industrial price for July 2026 (equal). ERCOT's site could not be read, so the last twelve months' price is not checked against ERCOT"
+  },
+  {
+   "slug": "queues",
+   "page": "/queues",
+   "verdict": "right with a named mend",
+   "why": "Build the table again with each request once before it opens (C1003-83): the default view moves by 0.4 of a point, New York's by half",
+   "counts": "All 17,246 figures of its 76 views follow from the rows; the fault is in the rows. Only the default view was read as drawn",
+   "publisher": "Berkeley Lab's own file: 38,201 rows, 26 years of entries and seven operators' status counts, repeats included (equal); its report's 19 percent of projects and 13 percent of capacity (page 18.78 and 12.83). The page reads no operator's held list"
   }
  ],
  "faults": [
@@ -1063,6 +1071,53 @@
    "cause": "`crossWords` in `crosschecks.ts:70`",
    "mend": "Name them; one clause for 2021",
    "test": "The sentence names each grid that agrees"
+  },
+  {
+   "id": 83,
+   "slug": "queues",
+   "rank": 1,
+   "order": 9,
+   "title": "138 requests are counted twice, 104 of them in New York",
+   "says": "A request is counted once. New York: 19.42 percent of 1,035 reached operation, 71.98 withdrawn; the United States 18.78",
+   "right": "New York 11.09 percent of 938, and 79.42 withdrawn (gas 25, not 40; wind 17, not 29); the United States 18.41. Active MW and the median waits do not move",
+   "cause": "Berkeley Lab's file repeats them (New York 104, TVA 29, Puget 3, Duke 2) against its own codebook, and `prepared()` in `warehouse/derived/queue_summary.py` counts rows. Also `/queues/places` (TVA in operation 31,683 MW, should be 18,850), New York on `/cost-of-power`'s regions (withdrawn 87.1, should be 93.1), the finding `queue_divorce` (its 85 percent becomes 86) and the draft `ai-gigawatts`",
+   "mend": "One row for each operator and request number, the fuller one; build again. `queue_outcomes` must equal Berkeley Lab's own sheets and needs its own decision",
+   "test": "New York has 938 past requests, 11.09 percent in operation"
+  },
+  {
+   "id": 84,
+   "slug": "queues",
+   "rank": 2,
+   "order": 29,
+   "title": "The words on hybrids are not true of ERCOT",
+   "says": "ERCOT's count one figure; 1,507 requests, 326.2 GW, with a battery of no stated size; the summary does not say how",
+   "right": "ERCOT files the solar and the battery as two requests, each with its MW. Without them it is 968 requests and 210.6 GW. The file's codebook does say how",
+   "cause": "`site/app/queues/page.tsx` lines 32, 246, 271, 286, `site/lib/decisions.ts`, the method note; `tests/test_audit_queues_1.py` holds the wrong words",
+   "mend": "Words only",
+   "test": "No battery of ERCOT's is counted as unsized"
+  },
+  {
+   "id": 85,
+   "slug": "queues",
+   "rank": 3,
+   "order": 42,
+   "title": "62 sums are one MW high",
+   "says": "Active requests of 2005: 1,289 MW",
+   "right": "1,288 (1,288.45, rounded twice)",
+   "cause": "The builder was mended on 29 November (7365a6c25b); the table and `site/data/queues.json` were not built again",
+   "mend": "With C1003-83",
+   "test": "Each MW equals the sum rounded once"
+  },
+  {
+   "id": 86,
+   "slug": "queues",
+   "rank": 4,
+   "title": "Active capacity is 196 GW below Berkeley Lab's own total, said far from the figure",
+   "says": "1,864,963 MW active",
+   "right": "Right for the file. Berkeley Lab prints 2,061 GW, with its own estimate of unsized batteries added",
+   "cause": "`site/app/queues/page.tsx`",
+   "mend": "One sentence under the figure",
+   "test": "The page names 2,061 GW there"
   }
  ]
 }
