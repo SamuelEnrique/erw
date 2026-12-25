@@ -21,6 +21,8 @@ What the readers gave, out of ten. Every one is a fresh reader who saw only the 
 | | Read | Venture partner | Design director, desk and phone | "What looks machine-made" |
 |---|---|---|---|---|
 | **AI power** | pass 1, 25 December | 7 | 7.5 and 6.5 | 6 |
+| **AI power** | pass 2 | 7 | 7.5 and 6.5 | 7 |
+| **AI power** | pass 3 | 7.5 | 8 and 7 | 7.5 |
 | Landing page | pass 7, 24 December | 7 | 8.5 and 8 | 8 |
 | LNG report | pass 7, 24 December | 7.5 | 8.5 and 8 | 7.5 |
 | Geothermal, on the older draft | pass 10, 24 December | 6.5 | 7.5 and 7 | 6.5 |
@@ -62,8 +64,8 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 
 ## Choices made without you
 
-- **AI power's words were edited, not only drawn.** About a hundred lines that sounded like a program ("told", "by its page", "not to be added") were rewritten, companies are "it" and not "he", and four headlines that said something kinder than their drawings were corrected. No figure was changed. The scripts that did it are in `docs/state/c1002/tools/window1/`, so chain 998's editor can take the same words.
-- Its Sources page lists 266: the pages' own 248, and the lines that only the full text cites, so that every mark opens one.
+- **AI power's words were edited, not only drawn.** About a hundred lines that sounded like a program ("told", "by its page", "not to be added") were rewritten, companies are "it" and not "he", and four headlines that said something kinder than their drawings were corrected. No figure of the thesis was changed; two counts were corrected to what the evidence says ("put back" and not "late" for five promises none of which had passed its first date; about 990 MW unsold at two sellers and not 500 at one). The scripts that did it are in `docs/state/c1002/tools/window1/`, so chain 998's editor can take the same words.
+- Its Sources page lists 266: the pages' own 250, and the lines that only the full text cites, so that every mark opens one.
 - Geothermal's figure files are named by their captions in Full text, because the pages draw them.
 - Geothermal's headline says the federal loan's payment is covered 1.10 times in its weakest first year. On the operating cost of today's plants the same sum gives 0.72. That figure is only in the table that opens under the drawing; the headline is the thesis's own.
 - The tool pages keep the front page's sections, with a line of that section's tools under them.
@@ -73,7 +75,8 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 - No map: no table or source gives a plant's coordinates, only its state, so none was drawn.
 - No picture of anything but drawings. We hold no rights to a photograph.
 - Most pages open in one form: headline, paragraph, rule, chart. A reader sees the mold by the sixth.
-- Four figures of AI power's text that a reader doubted are drawn as the thesis has them; they are listed under pass 1 in `thesis_passes.md`.
+- AI power's readers asked for three things the thesis has no figure for: the return after new engine cores, the wait of a plant that must build its own pipeline, and a second plant's return beside Socrates South's. The pages say what is left out.
+- Figures of AI power's text that a reader doubted are drawn as the thesis has them; they are listed under passes 1 and 2 in `thesis_passes.md`.
 - LNG's T4 mark opens EIA's page of volumes and not of prices; its T8 link asks for a key.
 - There is no "Hallmark" tool on this machine. That audit was done by hand.
 
@@ -83,4 +86,4 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 - The full site build last passed on 24 December. It is to be run once more before this window ends.
 - The whole test suite was not run.
 
-Last true: 25 December 2026, 22:50 UTC.
+Last true: 25 December 2026, 23:38 UTC.
