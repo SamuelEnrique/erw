@@ -1039,3 +1039,24 @@ Not changed. A price's high and low under the pointer are of the last sixty days
 the other places tried. Twenty small entries at one length is the spec's own index, and Samuel's to weigh.
 
 Before: `stills/p39_1440.jpg`, `stills/p39_390.jpg`. After: `stills/p40_1440.jpg`, `stills/p40_390.jpg`.
+
+## Pass 41 (sessions 43000)
+
+Three fresh readers on pass 40, and a fact checker on what had changed. Graphics editor: **yes**, "I found no chart that misleads", six refinements. Venture partner: yes; its three points (datacenters or a consequence in the lead, the makers' names,
+24 tools at one weight) are Samuel's. Designer: seven faults and a matter of taste. Fact checker: no wrong number, one wrong wording, in the fine print.
+
+What a reader sees:
+
+1. The price board's head stands on the board's own columns: the oil chart is over the two oil prices, from their left edge to the right margin, and "Every price" is under the paragraph. The chart of pass 40 had floated between columns.
+2. The index says what each tool is for before it gives its figure: "Where the wires were full, and what that did to prices", "Whether a new plant covers its debt at market prices", "What makes each state's power, by month and by year". Several had given only a figure.
+3. Point at a day on a price's line and only the price and its date change. The line, its high and its low stay as they were. The sixty-day range the spec asks for comes when the pointer is elsewhere on the cell. Two editors running had asked for this.
+4. "7-day mean, 22.4%": what fell comes before how far, in the three power prices.
+5. The bars' title says what the percentages under them are: "average gigawatts, and share of its use". That stood in the small print.
+6. Southern California's red days in January, which match the cold spell on the other two calendars, are explained: it "had 25 hours at $80 or more on the same days". The figure is computed.
+7. "In the latest year, 87% of those hours came between 8 am and 5 pm", for a sentence nobody would write.
+8. "Water" stands on its own color on the phone, and off the pale band of the wind. "Eastern time; scale starts at 400 GW" is one phrase. The Play button's sides are equal. The two notes under the board have air between them.
+9. The fine print names the Texas prices that are ERCOT's average of its hubs, the board's own among them.
+
+Not changed. The table of the eight largest flows stays on the desktop, where the editor would cut it: the spec asks for it. The red capitals over the stories stay, for the same reason.
+
+Before: `stills/p40_1440.jpg`, `stills/p40_390.jpg`. After: `stills/p41_1440.jpg`, `stills/p41_390.jpg`.

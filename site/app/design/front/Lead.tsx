@@ -234,7 +234,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p>{avg && <i className="d-dash" aria-hidden="true" />}<b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>{lo > 0 && `Scale starts at ${lo / 1000}\u00a0GW. `}Eastern&nbsp;time</em>}{avg && <em className="d-drag">Drag for any hour</em>}</p>
+          <p>{avg && <i className="d-dash" aria-hidden="true" />}<b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>Eastern&nbsp;time{lo > 0 && `; scale starts at ${lo / 1000}\u00a0GW`}</em>}{avg && <em className="d-drag">Drag for any hour</em>}</p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={avg ? `The week's average: ${Math.round(using / 1000)} gigawatts in use` : `${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) stop(); }}
             onPointerDown={(e) => { swipe.down(e); drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current && swipe.along(e)) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>

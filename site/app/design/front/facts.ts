@@ -100,9 +100,10 @@ export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board
 // ---- the year of prices, sent to the page as tenths of a dollar in 16 bits
 const PLACE: Record<string, string> = { ercot: "North Texas", caiso: "Southern California", spp: "The northern Plains" };
 const pack = (p: (number | null)[]) => Buffer.from(Int16Array.from(p, (v) => (v === null ? -32768 : Math.max(-32767, Math.min(32767, Math.round(v * 10))))).buffer).toString("base64");
+const dayIn = (t: string, from: string) => Math.max(0, Math.round((Date.parse(t.slice(0, 10)) - Date.parse(`${from}-01`)) / 864e5));   // the day of the strip a date stands on
 export const years = (Object.keys(PLACE) as (keyof typeof home.years)[]).map((k) => {
   const y = home.years[k], p = y.price as (number | null)[], held = p.filter((v): v is number => v !== null), top = Math.max(...held);
-  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), held: held.length, below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), low: Math.min(...held), lowAt: p.indexOf(Math.min(...held)), noon: held.length ? p.filter((v, k) => v !== null && v < 0 && k % 24 >= 8 && k % 24 < 17).length / held.filter((v) => v < 0).length : 0, missing: p.length - held.length };
+  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), held: held.length, below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), low: Math.min(...held), lowAt: p.indexOf(Math.min(...held)), noon: held.length ? p.filter((v, k) => v !== null && v < 0 && k % 24 >= 8 && k % 24 < 17).length / held.filter((v) => v < 0).length : 0, missing: p.length - held.length, hot: p.slice(24 * dayIn(extra.cold.from, y.from), 24 * (dayIn(extra.cold.to, y.from) + 1)).filter((v) => v !== null && v >= 80).length };
 });
 export type Year = (typeof years)[number];
 /** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
