@@ -1,0 +1,13 @@
+# Ten suppliers against four proofs, in the order of the seed list (least private money first) and in no order of merit. A cell says 'shown' with its source for the first tier, 'reported' with the paper's id for what a named paper reported, or 'no page says'.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,a_named_run,hours_at_circulating_temperature,a_price_a_day_against_the_incumbents_rental,a_second_customer
+400C Energy,no page says,no page says,no page says,no page says
+Ozark Integrated Circuits,no page says,no page says,no page says,no page says
+TerraFerno,no page says,no page says,no page says,no page says
+Teverra,no page says,no page says,no page says,"shown, not a well: the Department of Defense (S250)"
+GTO Technologies,no page says: surface tests of seals (S388),no page says,no page says,no page says
+Eden GeoPower,no page says in the United States; shown: a pilot in Oman (S247),no page says,no page says,no page says
+Hephae Energy Technology,"reported: at the leader's Cape Station, 'for the first time commercially', by its chief executive (R32); shown: an abstract with no operator, well or date (S389)",no page says,"no page says; reported: renting is the stated purpose of tools to be built, with no rate given (R32)",reported: a tool 'will soon ship' to Mazama Energy (R32)
+Critical Energy,not a downhole product (S292),no page says,no page says,no page says
+TerraWave Energy,no page says: a one-metre bore by laser (S311),no page says,no page says,no page says
+GA Drilling,no page says: tests in Norway (S389),no page says,no page says,"shown, neither a geothermal well: Petrobras offshore; 400C Energy as partner (S372, S243)"

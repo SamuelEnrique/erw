@@ -1,5 +1,6 @@
 # Ratings and measured temperatures side by side: the level standard tools reach, what incumbents stated, what the federal test site asked for, what the toolmakers of this thesis state, and what wells have measured.
 # A rating is its maker's statement of a ceiling; none of the startups' rows has a run in a geothermal well on a page read. Sources by id in geothermal_2026_sources_list.csv.
+# Version 6: the 229 C of Project Cape is worded as page 18 words it, a reading at rest in an observation well (S387).
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 kind,who,item,temperature_c,as_the_page_words_it,what_the_figure_is,field_record_on_a_page_read,source,in_the_page_table
 benchmark,"Sandia National Laboratories, 2017",commercial off-the-shelf electronics,175,relatively few products rated for use above 175 C,the level above which few standard products are rated,,S361,yes
@@ -15,5 +16,5 @@ startup,400C Energy,a fracturing system,600,rated to 600 C,a maker's rating,"no 
 startup,GA Drilling,"NexTitan, a downhole drive tool",,takes pre-orders ahead of commercial deployment; no price,no temperature on the page read,"a development with Petrobras, offshore; partner of 400C Energy at Salt Cove","S371, S372, S243",yes
 startup,Ozark Integrated Circuits,XNode electronics,200,built for 200 C and beyond; its older page: from -180 to 800 C,"a maker's rating; readiness level 9 earned in orbit, not in a well",no geothermal customer or well named,"S373, S256",yes
 well,Utah FORGE,a deviated well of 2020 to 2021,228,about 228 C at its toe,measured in a well,drilled in 74 days against 136 planned,S370,yes
-well,Fervo Energy,"Cape Station, 15 wells of June 2023 to September 2024",229,highest temperature met downhole 444 F (229 C),measured in wells,drilled with mud coolers,"S365, S364",yes
+well,Fervo Energy,"Project Cape, observation well Delano 1-OB",229,"444 F (229 C) at 9,647 ft after over a month of thermal recovery","the rock at rest, read in an observation well: not what a tool met",no page gives a circulating temperature at Cape Station,S387,yes
 well,Fervo Energy,"Sawtooth 7, its newest design",238,460 F,measured in a well,drilled in 21 days,S38,yes

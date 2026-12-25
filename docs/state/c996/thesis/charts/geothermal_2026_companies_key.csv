@@ -1,5 +1,6 @@
 # The key of the companies: segment, core or edge, country and state of the head office as the pages give them, the company's domain, and its stage.
 # stage is the latest round as its page words it; development is how far the product or project is. Countries by ISO code.
+# Version 6: Critical Energy's country is 'no page says': its own pages and its investor's page name no office, project or customer place, which is why it fails the test of work in the United States.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,segment,core_or_edge,country,state,domain,stage,development
 Zanskar,Find the resource,core,US,UT,zanskar.com,Series C,plant operating
@@ -25,7 +26,7 @@ XGS Energy,Build and run the wells: closed loop,core,US,CA,xgsenergy.com,Series 
 Eavor Technologies,Build and run the wells: closed loop,core,CA,,eavor.com,equity round of 2023,"first plant delivering, in Germany"
 Rodatherm Energy,Build and run the wells: closed loop,core,CA and US,UT,rodatherm.com,Series A,pilot loop running
 GreenFire Energy,Build and run the wells: closed loop,core,US,OK,greenfireenergy.com,Series A,before first well
-Critical Energy,Convert and store,edge,US,,criticalenergy.com,no round: no page says,demonstration unit
+Critical Energy,Convert and store,edge,no page says,,criticalenergy.com,no round: no page says,demonstration unit
 Sage Geosystems,Convert and store,core,US,TX,sagegeosystems.com,Series B,first storage facility
 Quidnet Energy,Convert and store,edge,US,TX,quidnetenergy.com,"Series B, then a strategic investment",technology acquired
 Gradient Geothermal,Reuse old wells,edge,US,CO,gradientgeothermal.com,federal selection only,pilot

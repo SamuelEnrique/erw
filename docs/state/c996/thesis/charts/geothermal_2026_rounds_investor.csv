@@ -3,6 +3,7 @@
 # round_usd_million is the whole round's sum, not the investor's part.
 # tier: first = on the round's own page, a portfolio page, an agency's list or a filing; reported = what a named paper reported, with the paper's R id as source. No count of the first tier uses a reported row.
 # oil_and_gas_name is yes for the names this thesis classes as oil and gas companies or their venture arms: Nabors Industries; Helmerich & Payne; Baker Hughes; Vallourec; ConocoPhillips; Shell Ventures; Devon Energy; bp Ventures; Chevron Technology Ventures; Patterson-UTI; Schlumberger; OMV AG; GEOLOG; Select Energy Services.
+# Version 6 adds one row: Helmerich & Payne's own page says it was among the existing investors in Fervo Energy's round of USD 138 million (S409).
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 investor,company,date,class_or_what,round_usd_million,lead,basis,source,tier,oil_and_gas_name
 Union Square Ventures,Zanskar,2022-08-26,venture equity,12.0,no,round page,S236,first,
@@ -262,3 +263,4 @@ Construct Capital,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R
 Point72 Ventures,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R22,reported,
 First Round Capital,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R22,reported,
 Ascend,Endurance Energy,2026-06-17,Series A,,no,reported by a paper,R22,reported,
+Helmerich & Payne,Fervo Energy,"2022, late summer (the page is undated in its text)",venture equity,,no,its own page,S409,first,yes

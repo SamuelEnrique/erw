@@ -1,0 +1,13 @@
+# A range of ours beside the floor, each step a row, so that a reader can take the step they trust. The floor is the first tier of the 27 companies in scope.
+# The reported tier under one rule: where a named paper gives a company's total raised and no filing or page of the company gives a later one, the paper's total stands for the company (Zanskar USD 180 million, R29; Quaise Energy USD 280 million, R2; Hephae Energy Technology USD 24.7 million, R4; Endurance Energy USD 63 million, R22 and R23); elsewhere each reported round stands in place of or beside the first tier's.
+# The leader's own total is the 'approximately $1.2 billion in corporate-level capital' of its prospectus at 31 December 2025 (S201); USD 174.8 million of it is explained by no line of the filing. No step converts a currency: no page settles one.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+step,in_scope_total_usd_million,the_leader_usd_million,the_leaders_share_percent,tier
+"the floor: the first tier, 27 companies",1898.0,1012.6,53.3,first
+"the reported tier under one rule, 27 companies",2008.2,1020.5,50.8,reported
+"the reported tier under one rule, with the 28th company",2071.2,1020.5,49.3,reported
+the first tier with the leader at its own total of about USD 1.2 billion,2085.4,1200.0,57.5,"first, the leader's own total"
+"the reported tier under one rule with the leader at its own total, 27 companies",2187.7,1200.0,54.9,"reported, the leader's own total"
+the same with the 28th company,2250.7,1200.0,53.3,"reported, the leader's own total"
+"memo, in no step: Eavor Technologies' round of 2023 if its dollars are Canadian (our inference from two of the company's own pages, S408 and S221)",132.2,,,memo
+"memo, in no step: a paper's 'about USD 1.5 billion overall since 2017' for the leader (R27), a wider count than its filing's total of the same month",1500.0,,,"memo, reported"
