@@ -20,3 +20,8 @@ Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
 
 ## Results
 
+<!-- results start -->
+| Page | Verdict | Faults | What was worked again | Checked against the publisher |
+|---|---|---|---|---|
+| `/curtailment` | right with a named mend | C1003-1, C1003-2, C1003-3, C1003-4, C1003-5, C1003-6 | about 9,100 figures worked again; every sum agrees; SPP's mended total is right wherever it shows. Not worked: Texas by zone (internal), the monthly fleet bars, most hours of Below the system | CAISO's 2026 MWh (5,599,140 against 5,599,122), EIA's SPP wind and solar for November (equal), SPP's file of 11 November (equal), CAISO's SP15 prices of 20 November (within USD 0.36) |
+<!-- results end -->

@@ -13,3 +13,4 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 21:15 Start. Drive C 17 GB free. No commit names a session from 45000 to 45999. No freeze.
 - 21:17 106 addresses of production read once with the internal view open (one unlock), to `runs/c1003/pages/` (not in git).
 - 21:20 The shared tools: `pub.py` (one request a host every ten seconds across all helpers, robots and terms first), `live.py` (the live set, read only).
+- 21:41 `/curtailment`: right with a named mend, six rows (C1003-1 to 6). The first six pages went out at 21:22; five are with their second helper.

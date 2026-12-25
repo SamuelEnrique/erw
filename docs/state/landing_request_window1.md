@@ -1944,3 +1944,20 @@ Samuel's word, 24 December: go on. Branch `wip/c997-labs`, main merged at `b5aaa
 - `/board`: the closed days leave the WTI and Henry Hub lines, so a mean or a rank within the year can move in the last digit.
 - `/equities`: the same days leave its price lines. `/ask` and `/data`: the rows themselves.
 - `/internal/decisions`: Henry Hub's monthly means. `/cost-of-power/seller`: no figure moves, since it carries Friday's price over a day without one, and all seven Henry Hub rows repeated it.
+
+<!-- chain 1003 start -->
+## Chain 1003: numbers a visitor will read, worst first (25 December 2026 on)
+
+Each fault was found by one helper and worked out again by a second, who had not seen the first one's work. Nothing here is built or landed: window 1 mends and marks the row.
+
+| id | Rank | Page | What it says | What is right | Cause | Mend | Test |
+|---|---|---|---|---|---|---|---|
+| C1003-1 | 2 | `/curtailment` | In 2026, January to November ... 6.52 percent | The MWh cover eleven months, the share ten. With the 28 days of November held it is 6.44 percent | `site/app/curtailment/page.tsx:291` writes the months of the MWh beside a share with fewer. November will not fill by waiting: CAISO's Outlook lacks the clock-change day and 16 November | Name the share's own months in the sentence | A year whose share holds fewer months than its MWh must name the share's months |
+| C1003-2 | 2 | `/curtailment` | no hourly wind and solar output is held | It is held since 1 April 2026 (`eia930_ba_wind_solar_hourly`, `eia930:SWPW`). What falls short is SPP's own curtailment, with 24 days missing; only August passes the 95 percent rule, at 2.89 percent | A fixed sentence at `warehouse/derived/curtailment_shares.py:298`; it is also in `shares.json`, in Ask (`pagefiles.ts:395`) and in `docs/methods/curtailment.md:99` | Give the true reason, or compute the share for the months that pass | The reason may not say "not held" while the table holds the area |
+| C1003-3 | 3 | `/curtailment` | the last 88 days | 19 September to 24 December is 97 days; nine are missing (15, 30, 31 October; 1, 5, 6, 7, 8, 16 November) and the axis hides the gaps. The sums are right for the 88 | `site/app/curtailment/page.tsx:98` and `:117`, on `ercot_wind_solar_hsl_daily` | Draw every calendar day and write "88 of 97 days" in the title | A list of days with a hole keeps the hole and counts it |
+| C1003-4 | 3 | `/curtailment` | 7.53 percent | 7.49 percent; wind below its limit 642,712 MWh, not 649,105; 1 November alone 4.53 percent, not 5.84 | ERCOT's limit for the second 01:00 hour of the clock change (11,385.93 MW) looks like both hours added. `build()` in `warehouse/derived/ercot_estimate_page.py` keeps it because it filters each fuel alone. `docs/reviews/curtailment-faults-2026-11-16.md` row 3 says the day "enters no month"; it does. Also `ercot_wind_solar_hsl_monthly` and Ask | Keep only hours that both fuels hold; correct the faults file; name the hour in the site's known faults | An hour with a wind limit and no solar limit enters no sum |
+| C1003-5 | 4 | `/curtailment` | Cheapest against dearest place ... LZ WEST 35.53 | The card is right for real-time prices. The table shows LZ AEN at 38.63 and three more zones above it, which are day-ahead prices | The hub and zone table in `site/app/curtailment/Sections.tsx` has no column for the market | A Market column | Each row names its market |
+| C1003-6 | 4 | `/curtailment` | 15.81 percent for April 2026 | Right by CAISO's metered output (15.89 in its monthly report). CAISO's daily report prints 18.44 for the same month, so a reader who looks it up finds another figure | The line for CAISO at `site/lib/freeenergy.ts:35`; the question still stands open in `docs/methods/curtailment.md` | One clause: ERW's share, over metered output; CAISO's daily report uses a smaller one | CAISO's line names whose share it is |
+
+Rank 1: a main figure or sentence is wrong. 2: a statement is untrue. 3: a date, a label or a small sum is wrong. 4: true, and unclear.
+<!-- chain 1003 end -->
