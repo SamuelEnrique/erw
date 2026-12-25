@@ -1,6 +1,6 @@
 """Chain 1003, pages /explore/demand-growth, /explore/interconnection and /learn/bill: own recount, no code of the site or the builders.
 Run from the worktree's root: python docs/state/c1003/code/explore.py demand|charging|queue|bill|wholesale
-Demand: the workbooks' hourly extracts of 22 December 2026 (EIA-930, the page's own source) and EIA's six-month files (another route)."""
+Demand: the workbooks' hourly extracts of 22 December 2026 (EIA-930 as first reported, so it differs a little from the page) and EIA's six-month files (adjusted, the page's basis: the comparison that counts)."""
 import sys, json, re, html
 import numpy as np, pandas as pd, polars as pl
 O = "C:/Users/Shared/Documents/erw/warehouse/output/"
@@ -117,6 +117,36 @@ def wholesale():
         q = pl.read_parquet("runs/c1003/tmp/demand/ba.parquet").filter((pl.col("ba") == a.lower()) & (pl.col("ts_utc") >= "2026-08-31")).to_pandas(); q.index = q.ts_utc.str[:13]
         z = pd.DataFrame({"p": x, "d": q["value"], "b": b}); i = pd.to_datetime(z.index + ":00Z", utc=True).tz_convert(TZ[a]); z = z[i.strftime("%Y-%m") == m]
         print(e, m, "hours", len(z.dropna(subset=["p", "d"])), "simple", round(z.p.mean(), 4), "load-weighted", round((z.p * z.d).sum() / z.d.sum(), 4), "" if a != "CISO" else ("less charging", round((z.p * (z.d + z.b.clip(upper=0))).sum() / (z.d + z.b.clip(upper=0)).sum(), 4)))
+
+
+def queue():
+    """iso_queue_statistics again from the three public queue tables; the page as served against it; ERCOT's list beside Berkeley Lab's"""
+    st = {(r["entity"], r["variable"]): float(r["value"]) for r in read("iso_queue_statistics").to_dicts()}
+    D = lambda c: pl.col(c).str.slice(0, 10).str.to_date(strict=False)
+    n = bad = 0; Q = {}
+    for g in ("caiso", "ercot", "spp"):
+        q = Q[g] = read(g + "_interconnection_queue").with_columns(y=pl.col("queue_date").str.slice(0, 4), w=(D("actual_in_service_date") - D("queue_date")).dt.total_days() / 365.25, mw=pl.col("capacity_mw").cast(float))
+        for y in q["y"].drop_nulls().unique().to_list():
+            s = q.filter(pl.col("y") == y); m = {"positions_entered": s.height, "mw_entered": s["mw"].sum()}
+            for k, v in dict(operating=["completed"], withdrawn=["withdrawn"], waiting=["active", "suspended"]).items():
+                x = s.filter(pl.col("status").is_in(v)); m["positions_" + k] = x.height; m["mw_" + k] = x["mw"].sum()
+            w = s.filter((pl.col("status") == "completed") & (pl.col("w") >= 0))["w"]
+            m |= {"withdrawal_rate": m["positions_withdrawn"] / s.height, "wait_positions": w.len(), "wait_years_median": w.median()}
+            for k, v in m.items():
+                t = st.get((f"{g}:queue_{y}", k))
+                if t is not None: n += 1; bad += abs(t - (v or 0)) > 1e-3
+    print("table against the queue rows:", n, "compared,", bad, "differ")
+    h = open(PAGES + "explore_interconnection.html", encoding="utf8").read()
+    for k, v in sorted(set(re.findall(r'data-check="(series[|][^"]*)"[^>]*?data-raw="([^"]*)"', h))):
+        p = html.unescape(k).split("|"); t = st.get((p[2], p[3]))
+        if t is None or abs(t - float(v)) > 1e-6: print("   page as served", p[2], p[3], v, "table", t)
+    L = read("lbnl_interconnection_queue").filter(pl.col("region") == "ERCOT"); E = Q["ercot"]; ids = set(E["queue_id"])
+    for s in ("operational", "active"): x = L.filter(pl.col("q_status") == s)["q_id"].to_list(); print("Berkeley Lab, ERCOT,", s, len(x), "of them still in ERCOT's report", sum(i in ids for i in x))
+    a = E.filter(pl.col("status") == "completed"); print("approved in ERCOT's report", a.height, "projected commercial day still to come", a.filter(pl.col("proposed_in_service_date") > "2026-12-21").height)
+    o = L.filter(pl.col("q_status") == "operational").select(q=D("q_date"), o=D("on_date"))
+    j = pl.concat([o.with_columns(k=pl.lit("left")), a.select(q=D("queue_date"), o=D("actual_in_service_date"), k=pl.lit("in"))]).with_columns(y=pl.col("q").dt.year(), w=(pl.col("o") - pl.col("q")).dt.total_days() / 365.25)
+    print("ERCOT by entry year: approved in the report, operating and gone, median of the first, of both, counts the median holds")
+    for y in range(2015, 2025): s = j.filter(pl.col("y") == y); i = s.filter(pl.col("k") == "in"); print("  ", y, i.height, s.height - i.height, i["w"].median() and round(i["w"].median(), 2), round(s["w"].median(), 2), s["w"].count())
 
 
 if __name__ == "__main__":

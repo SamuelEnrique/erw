@@ -211,4 +211,78 @@ def authority():
         x = d.filter(c("entity") == e).with_columns(c("ts_utc").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", time_zone="UTC").dt.convert_time_zone("America/Chicago").dt.year().alias("y")); y = {r[0]: (r[1], r[2]) for r in x.group_by("y").agg(c("value").sum(), pl.len()).iter_rows()}
         print(e, x.sort("value").tail(2).rows(), "2019", y[2019], "2025", y[2025], "growth of the mean hour", 100 * (y[2025][0] / y[2025][1] / (y[2019][0] / y[2019][1]) - 1), "of the sums", 100 * (y[2025][0] / y[2019][0] - 1))
 
+def hub(years):
+    H = pl.scan_csv(OUT + "ercot_all_hub_prices_history.csv", comment_prefix="#", infer_schema_length=0).filter((c("entity") == "ercot:HB_HUBAVG") & (c("variable") == "spp_rtm") & c("year").is_in(years)).select("ts_utc", "value").collect(engine="streaming")
+    h = {}
+    for t, v in H.iter_rows(): h.setdefault(T(t).replace(minute=0), []).append(float(v))
+    for _, _, t, v in rows("iso_rtm_hub_prices", c("entity") == "ercot:HB_HUBAVG", c("variable") == "spp_rtm").iter_rows():
+        if T(t).year >= 2026 and str(T(t).year) in years: h.setdefault(T(t).replace(minute=0), []).append(v)
+    return {k: sum(v) / len(v) for k, v in h.items()}
+def e():
+    """Set E: the capture price (no need of the fleet's size: it cancels), Uri against its baseline days, the battery's months."""
+    S = pl.scan_csv(OUT + "eia930_region_fuel_hourly.csv", comment_prefix="#", infer_schema_length=0).filter((c("entity") == "eia930:TEX") & (c("variable") == "net_generation_solar_mw") & c("ts_utc").str.contains("^2026-(09|1)|^20(19|20|21)-02")).select("ts_utc", c("value").cast(pl.Float64)).collect(engine="streaming")
+    s = {T(t): v for t, v in S.iter_rows()}; h = hub(["2019", "2020", "2021", "2026"])
+    for m in (9, 10, 11):
+        k = [t for t in h if t in s and t.astimezone(CT).year == 2026 and t.astimezone(CT).month == m]
+        a = [v for t, v in h.items() if t.astimezone(CT).year == 2026 and t.astimezone(CT).month == m]
+        if k: cp = sum(h[t] * s[t] for t in k) / sum(s[t] for t in k); print("2026-%02d" % m, "hours", len(k), "capture", round(cp, 2), "flat", round(sum(a) / len(a), 2), "rate", round(100 * cp / (sum(a) / len(a)), 2))
+    r = {}
+    for t, v in h.items():
+        l = t.astimezone(CT)
+        if t in s and l.month == 2 and 7 <= l.day <= 24 and l.year < 2022: r[l.year] = r.get(l.year, 0) + v * s[t]
+    g = {y: sum(s[t] for t in s if t.astimezone(CT).year == y and t.astimezone(CT).month == 2 and 7 <= t.astimezone(CT).day <= 24) for y in r}
+    print("whole fleet's money, 7 to 24 February", {y: round(v) for y, v in r.items()}, "MWh", g)
+    D = json.load(open(SITE + "merchant_snapshot.json", encoding="utf8"))["isos"]["ercot"]; M = D["months"]
+    ds = 1110 * 1000 * .6 * .08 / (1 - 1.08 ** -20); n = u = 0; near = []
+    for m, z in sorted(M.items()):
+        b = z.get("battery_4h"); y, q = int(m[:4]), int(m[5:]); days = (datetime(y + (q == 12), q % 12 + 1, 1) - datetime(y, q, 1)).days
+        if not b or b["hours"] / days < .9 - 1e-9: continue
+        n += 1; x = (b["revenue_per_mw"] - 22000 / 12) / (ds / 12); u += x < 1
+        if .93 < x < 1.07: near.append((m, round(x, 3)))
+        if m >= "2026-10": print(m, "days", b["hours"], "of", days, "cover", round(x, 3), "solar hours", z["solar"]["hours"], "of", z["him"])
+    print("debt service a year for 100 MW", round(ds * 100), "months held", n, "short", u, "covered", n - u, "close calls", near)
+    st = D["stress"]["uri_2021"]; w = [d for d in st["days"] if d["window"]]; b = [d for d in st["days"] if not d["window"]]
+    print("Uri days", len(w), w[0]["day"], w[-1]["day"], "baseline days", len(b), b[0]["day"], b[-1]["day"], "solar USD", 100 * sum(d["solar"] for d in w), 100 * sum(d["solar"] for d in b) / len(b))
+def e_battery():
+    """A one-cycle-a-day battery (4 hours, 86 percent round trip, whole hours, from empty) on four months: the snapshot's revenue again."""
+    h = hub(["2021", "2026"]); M = json.load(open(SITE + "merchant_snapshot.json", encoding="utf8"))["isos"]["ercot"]["months"]
+    for y, m in ((2026, 10), (2026, 11), (2021, 2)):
+        dy = {}
+        for t, v in h.items():
+            l = t.astimezone(CT)
+            if (l.year, l.month) == (y, m): dy.setdefault(l.day, []).append((t, v))
+        tot = 0; nd = 0
+        for d, x in dy.items():
+            if len(x) < 23: continue
+            p = [v for _, v in sorted(x)]; nd += 1
+            # state: hours charged so far, hours sold so far (at most four each, sold never above charged)
+            best = {(0, 0): 0.0}
+            for q in p:
+                nx = dict(best)
+                for (a, b), v in best.items():
+                    if a < 4: nx[(a + 1, b)] = max(nx.get((a + 1, b), -1e18), v - q)
+                    if b < a: nx[(a, b + 1)] = max(nx.get((a, b + 1), -1e18), v + .86 * q)
+                best = nx
+            tot += max(best.values())
+        b = M["%d-%02d" % (y, m)]["battery_4h"]; print(y, m, "days", nd, "USD per MW", round(tot, 1), "| snapshot", b)
+
+def ties():
+    """The hour of the network questions: each authority's own filed ties added up, and EIA's own total beside it where held."""
+    H = "2026-12-24T04:00:00Z"
+    q = pl.scan_csv(OUT + "eia930_all_interchange.csv", comment_prefix="#", infer_schema_length=0).filter(c("ts_utc") == H).select("entity", "ba", "x_to_ba", c("value").cast(pl.Float64), "variable").collect(engine="streaming")
+    print(len(q), q.head(2).rows()); own = {}
+    for n, ba, to, v, _ in q.iter_rows():
+        a, b = n.split(":")[1].split("-", 1); own.setdefault(a, {})[b] = v
+    net = {a: sum(z.values()) for a, z in own.items()}; agg = {"US48", "CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX", "CAN", "MEX"}
+    print("by its own reports", sorted(((v, a) for a, v in net.items() if a not in agg), reverse=True)[:6])
+    alp = {}
+    for a, z in own.items():
+        if a in agg: continue
+        for b, v in z.items():
+            if b in agg: continue
+            if a < b or a not in own.get(b, {}): alp[a] = alp.get(a, 0) + v; alp[b] = alp.get(b, 0) - v
+    print("each tie from the first in the alphabet", sorted(((v, a) for a, v in alp.items()), reverse=True)[:5])
+    print("ERCO", own.get("ERCO"), "SRP own", own.get("SRP"))
+    print("others' reports of SRP", {a: z["SRP"] for a, z in own.items() if "SRP" in z})
+
 if __name__ == "__main__": globals()[sys.argv[1]]()

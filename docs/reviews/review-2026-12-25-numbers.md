@@ -30,7 +30,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The policy monitor (`/policy`) should not open as it stands.** Its first line of the month ahead says that a reactor rule takes effect on 28 December; it was withdrawn on 4 December. Five of its ten lines to 31 January are false (C1003-159).
 
-**So far: 34 read. Right: 0. Right with a named mend: 26. Do not open: 8.**
+**So far: 37 read. Right: 0. Right with a named mend: 29. Do not open: 8.**
 
 ## One line a page
 
@@ -70,6 +70,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/states` | **Right with a named mend** | Build generation again without its old rows, and read gas again, before it opens (C1003-153, 154). Texas, the state it opens on, has only the gas |
 | `/companies` | **Right with a named mend** | 61 generators are counted both as working and as planned (C1003-163); A hydrogen project is listed as hydro (C1003-164) |
 | `/industry` | **Right with a named mend** | Rounding only |
+| `/severance` | **Right with a named mend** | The "latest" certified price for Texas wells is three months old (C1003-166); New Mexico's rates are last year's (C1003-167) |
+| `/impact` | **Right with a named mend** | Three states are said to have no property tax rule held, and have one (C1003-168); "First full calendar year from today" is typed as 2027 (C1003-169) |
+| `/ai-energy` | **Right with a named mend** | Two of Google's figures carry one description and measure two things (C1003-170); Three figures of whole fleets show no year (C1003-171) |
 
 ## For Samuel to rule
 
@@ -87,7 +90,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (41)
+### A main figure or sentence is wrong (42)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -341,6 +344,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/congestion/page.tsx:164-167` leaves the contingency out.
 - Mend: Name the contingency in the sentence.
 
+**C1003-166. The "latest" certified price for Texas wells is three months old** (`/severance`)
+
+- It says: Gas 1.36 dollars, oil 53.55, for August 2026; a gas well of 60 Mcf a day owes 1,266.03 dollars for later months
+- Right: September 1.23 and 48.59, October 1.24 and 50.29, November 1.36 and 53.83; that well owes nothing.
+- Cause: `site/data/severance_rules.json` (`certified`), typed again at `site/app/severance/Decisions.tsx:33`. Found on 16 November (`severance-faults-2026-11-16.md`, row 2) and not mended. Also a set of `/learn/problems` and `severance_screen.py`.
+- Mend: Add the three months for both, and read them each month.
+
 **C1003-137. 15 of the 38 alert days are read an hour late** (`/grid/caiso/alerts`)
 
 - It says: -503 MW (-1,275 to 247); 6 September 2022 -1,452; 2020 +103; value USD -5.47 million
@@ -376,7 +386,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (58)
+### A statement is untrue (62)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -524,6 +534,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 211.9, 2,033.1 and 9,016.0; 221 of 260 cells move.
 - Cause: Both tables were read once, on 21 October, and are on no schedule. Also `gas_balance_weekly.py`.
 - Mend: Read both now and again after EIA's release of 31 December, then put them on a schedule.
+
+**C1003-167. New Mexico's rates are last year's** (`/severance`)
+
+- It says: Latest published table; Rio Arriba, 1,000 barrels: 7,489.60 dollars
+- Right: A table for September 2026 to August 2027 is out; 7,691.33. 11 of 35 district rates moved; the state's own did not, so the page's opening figure of 6,381.73 stands.
+- Cause: The same file; words at `page.tsx:87`, `lease/view.tsx:46` and `Decisions.tsx:53`.
+- Mend: The new rates and dates.
 
 **C1003-68. SPP's highest hour of wind is not the highest** (`/grid?grid=spp`)
 
@@ -679,12 +696,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/prices/page.tsx:96`.
 - Mend: Say it from the rows.
 
+**C1003-168. Three states are said to have no property tax rule held, and have one** (`/impact`)
+
+- It says: Texas, Illinois and Montana: no property tax rule held
+- Right: The rule is held and the local levy is not. All nine amounts agree; Montana's 2.4 million dollars leaves out a tax of 0.20 dollars a MWh that is held (1.73 million, present value).
+- Cause: `site/app/impact/Forecast.tsx:518` tests for a figure, not a rule; `test_session4221_forecast_readers.py:37` holds the old words.
+- Mend: "Rule held, local levy not"; Montana's tax added or named.
+
 **C1003-114. Why the data stop is not said, and what is said is not so** (`/cost-of-power/battery/awards`)
 
 - It says: The most recent months that fit were taken
 - Right: Day-ahead stops on 31 August and real time on 27 August because the pull met its own limit of 12 GB and the daily step has brought nothing since 21 November.
 - Cause: `RealTime.tsx:71-73`.
 - Mend: Both last days, and the limit.
+
+**C1003-169. "First full calendar year from today" is typed as 2027** (`/impact`)
+
+- It says: 2027
+- Right: 2028 from 2 January 2027, so it is untrue on the day the site opens.
+- Cause: `forecast.ts:21`, `dcimpact.ts:16`, `forecastui.ts:93`.
+- Mend: Name the year without "from today".
 
 **C1003-27. "Longer than any Texas then had" is untrue at 2 and 4 hours** (`/cost-of-power/battery`)
 
@@ -699,6 +730,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The Lazard page it cites gives 88 to 92 percent for commercial batteries: 12,031 to 12,407 a year in the example.
 - Cause: `Decisions.tsx`, `round-trip`, and the method note; `test-battery-customer-read.mjs:114` holds the sentence.
 - Mend: State both.
+
+**C1003-170. Two of Google's figures carry one description and measure two things** (`/ai-energy`)
+
+- It says: 0.24 Wh and 0.10 Wh, both the median text prompt
+- Right: 0.24 counts all that serves the prompt; 0.10 a narrower part, on busier machines. Said on hover only.
+- Cause: `x_measures` in `ai_energy_published/rows.csv`; `site/app/ai-energy/page.tsx:76`.
+- Mend: "(a narrower boundary)" on the face.
 
 **C1003-124. "SPP prints shadow prices as negative numbers, California as positive"** (`/congestion`)
 
@@ -784,7 +822,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (38)
+### A date, a label or a small sum is wrong (39)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -967,6 +1005,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Month and year hold the same 19 names.
 - Cause: Fixed words at `compare/page.tsx:205` and `:101`.
 - Mend: Draw it only when the lists differ.
+
+**C1003-171. Three figures of whole fleets show no year** (`/ai-energy`)
+
+- It says: 10.8 TWh; 18,061,781 MWh; 37,026,353 MWh
+- Right: 2020, 2024 and fiscal 2025. Meta's report of 19 November gives 24,523,035 MWh for 2025, and the page says "Newest".
+- Cause: `page.tsx:78` puts the year in a hover.
+- Mend: Draw the year; add Meta's 2025.
 
 **C1003-103. Eight of 21 are drawn as if they were all** (`/supply`)
 

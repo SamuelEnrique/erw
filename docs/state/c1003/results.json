@@ -258,6 +258,27 @@
    "why": "Rounding only",
    "counts": "486 of 489 figures as drawn agree",
    "publisher": "EIA: industry's energy in September 2026, sales in Texas and Louisiana, three industries of the 2022 survey (equal)"
+  },
+  {
+   "slug": "severance",
+   "page": "/severance",
+   "verdict": "right with a named mend",
+   "counts": "All 40 tax cases agree; 92 of 96 monthly prices agree with our table, and the other four with EIA's newer figures. Louisiana's gas rate could not be read again",
+   "publisher": "EIA's oil and gas prices of November (equal); the Texas Comptroller's rates (equal) and certified prices (three newer months); New Mexico's rates (a newer table)"
+  },
+  {
+   "slug": "impact",
+   "page": "/impact",
+   "verdict": "right with a named mend",
+   "counts": "All 107 keyed figures, 79 amounts of the states' chart and the planned plants agree; no job is counted twice. Only the technology and state it opens on were read as drawn",
+   "publisher": "EIA's wind cost for Houston (equal); the Tax Foundation and the national laboratory's model were not read"
+  },
+  {
+   "slug": "ai_energy",
+   "page": "/ai-energy",
+   "verdict": "right with a named mend",
+   "counts": "All 23 figures equal the table and the saved publications",
+   "publisher": "Meta, Microsoft, OpenAI and the training paper of 2021 (equal)"
   }
  ],
  "faults": [
@@ -2203,6 +2224,78 @@
    "cause": "Rounded twice, `industry_page.py:137` and `industry.ts:252`",
    "mend": "Keep three decimals in the file",
    "test": "Each cell is rounded once"
+  },
+  {
+   "id": 166,
+   "slug": "severance",
+   "rank": 1,
+   "order": 16.7,
+   "title": "The \"latest\" certified price for Texas wells is three months old",
+   "says": "Gas 1.36 dollars, oil 53.55, for August 2026; a gas well of 60 Mcf a day owes 1,266.03 dollars for later months",
+   "right": "September 1.23 and 48.59, October 1.24 and 50.29, November 1.36 and 53.83; that well owes nothing",
+   "cause": "`site/data/severance_rules.json` (`certified`), typed again at `site/app/severance/Decisions.tsx:33`. Found on 16 November (`severance-faults-2026-11-16.md`, row 2) and not mended. Also a set of `/learn/problems` and `severance_screen.py`",
+   "mend": "Add the three months for both, and read them each month",
+   "test": "The newest month is no more than two months old"
+  },
+  {
+   "id": 167,
+   "slug": "severance",
+   "rank": 2,
+   "order": 16.8,
+   "title": "New Mexico's rates are last year's",
+   "says": "Latest published table; Rio Arriba, 1,000 barrels: 7,489.60 dollars",
+   "right": "A table for September 2026 to August 2027 is out; 7,691.33. 11 of 35 district rates moved; the state's own did not, so the page's opening figure of 6,381.73 stands",
+   "cause": "The same file; words at `page.tsx:87`, `lease/view.tsx:46` and `Decisions.tsx:53`",
+   "mend": "The new rates and dates",
+   "test": "The table's last day is not past"
+  },
+  {
+   "id": 168,
+   "slug": "impact",
+   "rank": 2,
+   "order": 33,
+   "title": "Three states are said to have no property tax rule held, and have one",
+   "says": "Texas, Illinois and Montana: no property tax rule held",
+   "right": "The rule is held and the local levy is not. All nine amounts agree; Montana's 2.4 million dollars leaves out a tax of 0.20 dollars a MWh that is held (1.73 million, present value)",
+   "cause": "`site/app/impact/Forecast.tsx:518` tests for a figure, not a rule; `test_session4221_forecast_readers.py:37` holds the old words",
+   "mend": "\"Rule held, local levy not\"; Montana's tax added or named",
+   "test": "No state with a rule reads that none is held"
+  },
+  {
+   "id": 169,
+   "slug": "impact",
+   "rank": 2,
+   "order": 34,
+   "title": "\"First full calendar year from today\" is typed as 2027",
+   "says": "2027",
+   "right": "2028 from 2 January 2027, so it is untrue on the day the site opens",
+   "cause": "`forecast.ts:21`, `dcimpact.ts:16`, `forecastui.ts:93`",
+   "mend": "Name the year without \"from today\"",
+   "test": "Run with the clock at 4 January"
+  },
+  {
+   "id": 170,
+   "slug": "ai_energy",
+   "rank": 2,
+   "order": 35,
+   "title": "Two of Google's figures carry one description and measure two things",
+   "says": "0.24 Wh and 0.10 Wh, both the median text prompt",
+   "right": "0.24 counts all that serves the prompt; 0.10 a narrower part, on busier machines. Said on hover only",
+   "cause": "`x_measures` in `ai_energy_published/rows.csv`; `site/app/ai-energy/page.tsx:76`",
+   "mend": "\"(a narrower boundary)\" on the face",
+   "test": "No two rows of a publication share measure and subject"
+  },
+  {
+   "id": 171,
+   "slug": "ai_energy",
+   "rank": 3,
+   "order": 44,
+   "title": "Three figures of whole fleets show no year",
+   "says": "10.8 TWh; 18,061,781 MWh; 37,026,353 MWh",
+   "right": "2020, 2024 and fiscal 2025. Meta's report of 19 November gives 24,523,035 MWh for 2025, and the page says \"Newest\"",
+   "cause": "`page.tsx:78` puts the year in a hover",
+   "mend": "Draw the year; add Meta's 2025",
+   "test": "Each figure has its year on the face"
   }
  ]
 }
