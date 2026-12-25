@@ -12,7 +12,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **California's grid page (`/grid?grid=caiso`) should not open as it stands.** Its demand counts batteries charging and calls it what customers use, and its clean view lacks the CO2 rate you ruled on
 22 December (C1003-51 and 52). The same demand makes the ERW's forecast look better than California's own on `/forecast`.
 
-**So far: 10 read. Right: 0. Right with a named mend: 7. Do not open: 3.**
+**No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.
+
+**So far: 12 read. Right: 0. Right with a named mend: 9. Do not open: 3.**
 
 ## One line a page
 
@@ -28,10 +30,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/grid?grid=ercot` | **Right with a named mend** | Records set on days when the data was misfiled (C1003-31); What is being built: nuclear shown as hybrid, hydrogen as hydro (C1003-32); California's row shows the EIA series the site says it withholds (C1003-33) |
 | `/grid (the Lower 48)` | **Right with a named mend** | "The latest day EIA has published" was two days old (C1003-38); A visitor's "other" is not EIA's, under the head "Fuel, as EIA names it" (C1003-39); Regions count authorities that closed years ago (C1003-40) |
 | `/datacenters` | **Right with a named mend** | Two utilities with signed load are shown as "none stated" (C1003-46); Five companies with figures are left out and not named (C1003-47); Kentucky Power is given another company's tariff (C1003-48) |
+| `/cost-of-power?view=allgrids and view=grids` | **Right with a named mend** | Rebuild `headroom.json` before it opens (C1003-57) |
+| `/grid?grid=spp` | **Right with a named mend** | No grid page may open before C1003-65 is mended |
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (6)
+### A main figure or sentence is wrong (9)
 
 **C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
 
@@ -39,6 +43,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Texas 2,067 to 2,238 MWh, USD 47.73 to 51.65, coverage 0.50 to 0.55. California 2,306 to 2,329, USD 34.44 to 35.14, 0.31 to 0.32. For 2025, page against EIA's plant survey: Texas solar 2,597 and 2,114; California solar 2,080 and 2,362; SPP solar 2,334 and 2,003; California wind 3,128 and 2,361. Texas wind is right (2,902 and 2,951). The page has Texas sun ahead of California's; the survey has it behind.
 - Cause: `warehouse/derived/merchant_revenue.py:112-116` and `:219-224` divide the hourly output of one set of plants by the nameplate of another. In Texas EIA lists 7,269 MW as not yet in commercial operation, much of it already generating: its output is counted and its size is not (this explains 2025 and 2026, less of 2023 and 2024). In California EIA-930 holds 12 percent less solar than CAISO's own supply and the survey. `page.tsx:441` says CAISO's own supply is used; it feeds only the price received.
 - Mend: California solar: CAISO's own hours. Texas: count those plants from the month they generate, or scale each year to the survey. California wind: show none until plants and output match. Correct the source line. **If not done by 4 January, open the page without solar and without California wind, or keep it shut**.
+
+**C1003-65. Once `/grid` is live, a visitor can reach prices held for a license** (`/grid?grid=spp`)
+
+- It says: Nothing today: the page is in review
+- Right: No held price for any visitor. Shown by running the site's own functions, not on the live site. The files and the way in are in `runs/c1003/held_page_files.md` on lab-desktop, not here, because this repository is public.
+- Cause: `site/proxy.ts` lets a live page through before it reads the address's choices, and one drawing function has no license test.
+- Mend: The license test in that function, and the held values out of the page files and their builder.
 
 **C1003-51. California's demand counts batteries charging, and calls it what customers use** (`/grid?grid=caiso`)
 
@@ -61,6 +72,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Each tie is read from the authority first in the alphabet (`warehouse/derived/grid_network.py:161-164`, `pair_flows` in `network_hourly.py`), and the two ends can differ even in direction. It is said only in a closed fold. The ruling of 29 November (`rulings-decided-2026-11-29.md`) asked for the grid's own total beside the sum; it is not built. Also the network and exchange views of every grid, `/learn/problems` set E question 2, the replication file, and **the film on `/demos/network`, which is public now** (by its written list of figures; the film was not watched).
 - Mend: Read EIA's total interchange (type TI) for the sentence and the table's first column. With no time, take the sentence out.
 
+**C1003-57. ERCOT's queue is short by 131,627 MW** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: 298,606 MW and 1,169 requests waiting, on all 14 ERCOT rows
+- Right: 430,233 MW and 1,639 requests, as `/datacenters` prints for the same queue. SPP's and California's are two months old and dated.
+- Cause: Signed agreements were counted as completed. The connector was mended on 16 November; `iso_queue_snapshot_summary` (6 November) and `headroom.json` (22 October) were not built again, and nothing schedules them.
+- Mend: Build both, in that order, and put them in the daily run.
+
+**C1003-66. SPP's wind and carbon-free shares are up to six points low** (`/grid?grid=spp`)
+
+- It says: Wind: October 2025 38.3 percent, December 41.1, January 2026 33.3; carbon-free in January 42.3; solar in March 0.86
+- Right: SPP's own file: 42.4, 43.3, 39.1; 47.3; 1.59. Months without repeats agree to about 0.1.
+- Cause: EIA repeats whole hours for days (243 hours in January 2026), and `flags()` (`warehouse/derived/mix_profile.py:245`) counts them as real. Also the clean view, `/cost-of-power/seller`, the Central region and `carbon_intensity_monthly`.
+- Mend: **A choice for Samuel:** SPP's own file for the shares (better), or leave repeated hours out, which blanks five of the last 14 months.
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -75,7 +100,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (24)
+### A statement is untrue (30)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -112,6 +137,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `Network.tsx:167`, `latest()` in `grid_network.py:182-198`; also the map, the gravity view, the hover and the panel.
 - Mend: Color by `carbon_intensity_daily` of the day shown, as the stories do.
 
+**C1003-58. Orders that only open a case are shown as the newest decided rule** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: Newest decided: SPP, docket 60332; California, EL26-71
+- Right: The first is a procedural order and the second opens a proceeding. SPP's newest decided in the file is ER26-247-000, 14 January 2026; California has none.
+- Cause: `status_class` in `data/datacenter/rules.json`, read at `lib/siting.ts:636`; "Your load" reads the same file.
+- Mend: Set six such rows to open.
+
 **C1003-7. The owners tab is two inventories old, under the words "Operating MW today"** (`/storage`)
 
 - It says: 56,121 MW, 662 companies, ten largest hold 18.1 percent; Florida Power & Light fifth with 1,014.5 MW
@@ -125,6 +157,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The sum is right and the sentence leaves out that 2021 is repeated 20 times. 2021 once, then the last twelve months, gives 178 million. The lead and three more sentences say "earned" of a modeled plant.
 - Cause: `Scenarios.tsx:537`, `:542`, `:196`; `page.tsx:214`, `:274`.
 - Mend: "If every year were like it", and "would have earned".
+
+**C1003-59. Gaps in what a utility files are shown as its forecast error** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: Operator's forecast error: Duke Energy Florida 23.68 percent, Colorado 14.12, SPP 8.53
+- Right: Duke's filing is below demand in every hour (3.85 percent once set to the same level). Colorado, Salt River, California, SPP and LG&E are largely gaps of level too. ERCOT, PJM, MISO and Southern stand.
+- Cause: `siting_regions.py:1125-1141` drops the flag that `/forecast` prints.
+- Mend: Carry the flag into the cell.
+
+**C1003-67. SPP's forecast error is not a miss** (`/grid?grid=spp`)
+
+- It says: Forecast 47,178 MW, demand 40,669, error -16.0 percent
+- Right: SPP's own forecast for the hour was 40,131, a miss of 1.0 percent. What is filed with EIA has run 4 to 14 percent above SPP's own since May 2025; why is not known.
+- Cause: `site/components/grid/Conditions.tsx:133-187`; `/conditions` reads the same filing.
+- Mend: Read `spp_mtlf_hourly`, or show no error and say why.
 
 **C1003-26. California's "Price years" disagree with the page's own figures** (`/cost-of-power/battery`)
 
@@ -153,6 +199,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: EIA's figures for California broke on 16 December 2025 (554 to 454 GWh a day). By CAISO's own supply gas was 40.6 percent on 23 December where EIA gives 43.9. The California page withholds the series for this reason.
 - Cause: `MixTable`, `site/components/grid/Conditions.tsx:288`, lacks the test that line 229 has. It stands on every grid's mix view, the Lower 48's and California's own.
 - Mend: Withhold the row, or draw `caiso_fuel_supply`.
+
+**C1003-60. The Northwest's carbon rate is a tenth too high** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: 256.2 kg per MWh; peak 60,319 MW
+- Right: 233.9, from EIA's own sheet; 66,146. The other twelve regions are within 0.4 percent.
+- Cause: `siting_regions.py:1296` divides the whole region's CO2 by 91.4 percent of its demand; 2021 to 2025 are high too.
+- Mend: Divide by the demand in EIA's workbook.
+
+**C1003-68. SPP's highest hour of wind is not the highest** (`/grid?grid=spp`)
+
+- It says: 24,779 MW, 3 September 2026
+- Right: 26,086 MW, 20 December 2025, 00:00 UTC, in SPP's own files. EIA repeated 15,786 through that storm. Solar's highest hour is out of date too (2,724; EIA now 3,011).
+- Cause: `warehouse/derived/mix_views.py:221-233`; files of 6 October, as C1003-31.
+- Mend: Build again with SPP's file, or with a note. A plain rebuild would make 10 December 2026 the top day of solar on a bad figure of EIA's.
 
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
@@ -224,6 +284,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `NowView.tsx:208`; the same head at `YourGrid.tsx:172`.
 - Mend: Head it "Fuel" for a visitor and say what "other" holds.
 
+**C1003-69. SPP's prices are two days old** (`/grid?grid=spp`)
+
+- It says: Day-ahead 23 December 5.27; real time 22 December 6.40
+- Right: 25 December, 15.93, held since 15:55 UTC that day.
+- Cause: `site/lib/grid.ts:127` asks with no date, so an old kept answer is served first (inferred), as C1003-38. Every grid page uses it; Texas and California were current.
+- Mend: `since: daysAgo(45)`.
+
 **C1003-1. The California share is said to cover January to November and covers January to October** (`/curtailment`)
 
 - It says: In 2026, January to November ... 6.52 percent
@@ -245,7 +312,28 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (13)
+### A date, a label or a small sum is wrong (16)
+
+**C1003-61. Capacity "coming" is counted from a past month** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: ERCOT 24,269 MW, California 8,276, SPP 3,870
+- Right: 24,512, 7,664 and 2,683 for December 2026 to November 2027. The page counts from September 2026.
+- Cause: `headroom.json`, as C1003-57.
+- Mend: Build it after each EIA inventory.
+
+**C1003-62. "Cost against carbon, 2026-12" is a part of a month** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: 2026-12
+- Right: 498 of 744 hours for ERCOT, 496 for California, 378 for SPP, unsaid. The newest month held for all is October.
+- Cause: `GridsView.tsx:119`, and the three "cheapest hour" lines.
+- Mend: The newest month at least 90 percent held.
+
+**C1003-63. "The last 90 days" ended on 20 November** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: 95 changes in the last 90 days
+- Right: They run from 18 August to 20 November; 58 fall in the 90 days to 25 December.
+- Cause: Fixed words at `LargeLoadSection.tsx:131` and `LargeLoadRules.tsx:207`.
+- Mend: `changesInWords()`, with the dates.
 
 **C1003-49. ERCOT's cheapest and dearest zones are picked across two markets** (`/datacenters`)
 
@@ -338,7 +426,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (13)
+### True, and unclear (15)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -430,3 +518,17 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The clean view is right: the earlier figure was wrong (EIA's gas 252 GWh a day, CAISO's 178).
 - Cause: `CaisoMixWithheld.tsx:21`.
 - Mend: One sentence.
+
+**C1003-64. Six ERCOT hubs cover another twelve months than the other rows** (`/cost-of-power?view=allgrids and view=grids`)
+
+- It says: One ranking by price
+- Right: The hubs run November to October, the rest December to November. On the same months they fall by 0.02 to 0.28 USD, and LZ_NORTH and HB_HOUSTON change places.
+- Cause: 7 and 8 November are empty by ruling, so November is 93.3 percent held, under `NEAR = 0.95` (`lib/datacenter.ts:29`). The hubs stay at October until November 2027.
+- Mend: One window for all, with a floor of 0.9.
+
+**C1003-70. SPP's western area is counted in the queue and nowhere else, unsaid** (`/grid?grid=spp`)
+
+- It says: 133,648 MW, 621 projects
+- Right: 71 of them, 14,054 MW, are in SPP's western expansion; demand, mix and price leave that area out.
+- Cause: `docs/grids/spp.md`; the queue's note in `YourGrid.tsx`.
+- Mend: One sentence in each.

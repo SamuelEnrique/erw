@@ -7,3 +7,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **California's grid page (`/grid?grid=caiso`) should not open as it stands.** Its demand counts batteries charging and calls it what customers use, and its clean view lacks the CO2 rate you ruled on
 22 December (C1003-51 and 52). The same demand makes the ERW's forecast look better than California's own on `/forecast`.
+
+**No `/grid` page may open before row C1003-65 is mended:** a visitor could reach prices held for a license. The details are on lab-desktop in `runs/c1003/held_page_files.md` and not in this public file.

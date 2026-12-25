@@ -31,3 +31,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 22:14 `/datacenters`: right with a named mend, five rows (C1003-46 to 50).
 - 22:15 `/demos` (public now): first read done, with its second helper.
 - 22:17 `/grid?grid=caiso`: **do not open** as it stands, six rows (C1003-51 to 56).
+- 22:19 `/cost-of-power`, all grids: right with a named mend, eight rows (C1003-57 to 64).
+- 22:21 `/grid?grid=spp`: right with a named mend, six rows (C1003-65 to 70). C1003-65 closes the whole of `/grid` until it is mended; its details are on this machine only.
