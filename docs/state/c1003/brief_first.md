@@ -66,3 +66,13 @@ Work from `C:/Users/Shared/Documents/erw-c1003` (a worktree of origin/main). Pyt
 
 Your final message to me: at most 30 lines. First line `VERDICT: ...`. Then the counts, the publisher checks in one line each, and each fault in at most four
 lines (words, right figure, cause, mend). No praise, no history of what you tried.
+
+## Settled since (do not find these again; say only whether your page has them)
+
+- EIA's hourly demand for California (CISO) counts batteries charging and pumps, about 8,900 MW at noon in December 2026, while the day-ahead forecast filed with EIA does not: a "forecast error" or an evening ramp made from it is
+  not real. It is also an hour late from 14 June 2022 to 2 December 2025 (generation: from 1 November 2023).
+- EIA's fuel figures for California counted geothermal, biomass and battery charging as gas from 12 December 2023 to 15 December 2025. CAISO's own supply is right.
+- EIA's hourly file repeats one value for many hours for SPP and some others (sun at night). ERCOT's gas is filed under "Other" on five days (18 December 2019; 8, 15, 22 January, 18 March 2020).
+- Solar output per MW in `merchant_revenue_monthly` is a fifth too high for Texas and an eighth too low for California.
+- `price_years_by_window`, `mixplus`, `ba_supply_monthly`, `iso_queue_snapshot_summary` and the clean view's files are built by hand and weeks old.
+- `technology_group` of ERCOT's queue calls two nuclear projects hybrid and a hydrogen project hydro. Net flows between grids are read from the authority first in the alphabet.

@@ -4,3 +4,6 @@ and the gas peaker are sound. The mend is row C1003-19.
 
 **The network page (`/grid?view=network`) should not open with its first sentence.** It says PJM sent out 3,577 MW; EIA's own total for that hour is 1,124. The same way of adding is behind the
 film on `/demos/network`, which visitors can watch today (C1003-41).
+
+**California's grid page (`/grid?grid=caiso`) should not open as it stands.** Its demand counts batteries charging and calls it what customers use, and its clean view lacks the CO2 rate you ruled on
+22 December (C1003-51 and 52). The same demand makes the ERW's forecast look better than California's own on `/forecast`.

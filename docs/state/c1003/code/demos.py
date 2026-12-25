@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Chain 1003, first read of /demos: every figure of the three films, worked out again. No code of the site or the builders is used.
 
-    python docs/state/c1003/code/demos.py network | supply | uri | colors | datacenter | grids | batteryin | battery STRAT HOURS | batteryout
+    python docs/state/c1003/code/demos.py network | supply | uri | colors | datacenter | foreseen | grids | batteryin | battery STRAT HOURS | batteryout
 
 Run from the worktree's root; read only. EIA's answers are in runs/c1003/tmp/demos/ (each fetched with runs/c1003/pub.py eia ...; an EIA period is
 the hour's END, so the film's 18:00 Pacific on 26 November 2026, 02:00 UTC on the 27th, is period 2026-11-27T03). The battery's daily program is the one
@@ -140,14 +140,22 @@ def batteryout():
         q = {r[0]: r[1:] for r in d.group_by("m").agg((pl.col("state") == "held").sum().alias("n"), pl.col("energy").sum(), pl.col("ancillary").sum(), pl.col("regup").sum(), pl.col("regdn").sum(), pl.col("rrs").sum()).iter_rows()}
         wide = max((abs(r[1] + r[2] - L[f"{st}_{h}h_revenue_total_usd_per_mw", m]), m) for m, r in q.items()); print("==", st, h, "hours;", len(q), "months; widest gap to the table, USD per MW:", wide)
         ms = sorted(q); l12 = ms[-12:]; e, a = (sum(q[m][k] for m in l12) for k in (1, 2)); t = e + a
-        debt = {4: 1110.0, 2: None}[h]
         print("  twelve months %s to %s: %.4f per kW, ancillary %.1f%%; energy %.0f, ancillary %.0f, regup %.0f, regdn %.0f, rrs %.0f for 100 MW" % (l12[0], l12[-1], t / 1e3, 100 * a / t, e * 100, a * 100, *(100 * sum(q[m][k] for m in l12) for k in (3, 4, 5))))
         r = sorted(ms[-36:], key=lambda m: q[m][1] + q[m][2]); print("  36 months from", ms[-36], "ranks 3 to 5:", [(m, round(100 * (q[m][1] + q[m][2]))) for m in r[2:5]])
         print("  by year:", {y: (round(sum(q[m][1] + q[m][2] for m in ms if m[:4] == y) / 1e3), round(100 * sum(q[m][1] for m in ms if m[:4] == y)), round(100 * sum(q[m][2] for m in ms if m[:4] == y))) for y in sorted({m[:4] for m in ms})})
         print("  2018 products, 100 MW:", [round(100 * sum(q[m][k] for m in ms if m[:4] == "2018")) for k in (3, 4, 5)])
-        F = B.irr_npv
-        cap, fom = ({4: (1110.0, 22.0)}.get(h) or (None, None))
-        if cap: ds = cap * 1e5 * .2 * .08 / (1 - 1.08 ** -20); print("  debt a year %.0f, coverage %.3f, NPV %.2f million" % (ds, (t * 100 - fom * 1e5) / ds, F(t / 1e3)[0] / 10))
+        cap, fom = {4: (1110.0, 22.0), 2: (610.0, 11.2)}[h]   # Lazard, June 2025: the midpoints of the 100 MW cases, USD per kW and per kW-year
+        ds = cap * 1e5 * .2 * .08 / (1 - 1.08 ** -20)
+        print("  debt a year %.0f, coverage %.3f, NPV to equity after tax %.2f million" % (ds, (t * 100 - fom * 1e5) / ds, B.irr_npv(t / 1e3, capex=cap, fom=fom)[0] / 10))
 
+
+def foreseen():
+    """How many hours are off behind "USD 29.70 if perfectly foreseen": the 100 dearest of 2025 and the 100 dearest of 2026 to October, both inside one window."""
+    six = dt.timedelta(hours=6); rt = {t - six: p for t, p in hourly("ercot_zone_prices_history", "LZ_NORTH")["spp_rtm"].items()}
+    b = dt.datetime(2026, 11, 1); w = {t: p for t, p in rt.items() if dt.datetime(2025, 11, 1) <= t < b}; flat = sum(w.values()) / len(w)
+    two = set().union(*(set(sorted((t for t in rt if t.year == y and t < b), key=lambda t: -rt[t])[:100]) for y in (2025, 2026))) & set(w)
+    for name, off in (("two calendar years' lists", two), ("the window's own 100", set(sorted(w, key=lambda t: -w[t])[:100]))):
+        on = [p for t, p in w.items() if t not in off]; print(name, len(off), "hours off, %.4f, less than flat by %.4f" % (sum(on) / len(on), flat - sum(on) / len(on)))
+    v = sorted((p for t, p in rt.items() if t.year == 2015), reverse=True); print("2015, the hover: flat %.2f, foreseen %.2f" % (sum(v) / len(v), sum(v[100:]) / len(v[100:])))
 
 if __name__ == "__main__": globals()[sys.argv[1]]()

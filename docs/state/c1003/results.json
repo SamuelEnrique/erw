@@ -64,6 +64,14 @@
    "verdict": "right with a named mend",
    "counts": "89 of 89 figures of the view by grid: 47 of utilities, 22 prices, 5 of queues, 15 of grids. The list of facilities is held for a license and was not read",
    "publisher": "SEC filings of PPL, LG&E and KU, AEP, FirstEnergy, NIPSCO, ComEd, CenterPoint, Florida Power & Light and Montana-Dakota (all equal); EIA's 2025 peak hours for ERCOT and PJM (equal). ERCOT's site could not be read"
+  },
+  {
+   "slug": "grid_caiso",
+   "page": "/grid?grid=caiso",
+   "verdict": "do not open",
+   "why": "California's demand counts batteries charging under the words \"how much power customers use\", its forecast error and evening ramps are therefore not real (C1003-51), and the clean view's 2024 and 2025 lack the CO2 rate you ruled (C1003-52)",
+   "counts": "About 680 figures and points agree with their tables; all 53 monthly CO2 rates of the live table are right. Not worked: the 24-hour CO2 charts, annual matching",
+   "publisher": "EIA's API and CAISO's own files: batteries of 23 December (equal), the day-ahead forecast (equal), demand on 24 December at 9:00 (EIA 30,618 MW, CAISO's own 23,212)"
   }
  ],
  "faults": [
@@ -645,6 +653,77 @@
    "cause": "`lines_980.csv` has the caution for PPL Electric only",
    "mend": "Two cautions, and \"do not add\" over that table",
    "test": "Every line whose filing says \"of this load\" carries the caution"
+  },
+  {
+   "id": 51,
+   "slug": "grid_caiso",
+   "rank": 1,
+   "order": 3,
+   "title": "California's demand counts batteries charging, and calls it what customers use",
+   "says": "How much power customers use: peak 30,618 MW at 9:00 on 24 December; forecast error +7,272 MW (23.8 percent); evening ramps from -2,314 to +2,035 MW",
+   "right": "CAISO's own demand at 9:00 was 23,212 and its peak 26,473 at 17:00. EIA's figure also holds batteries charging and pumps: 2,776 MW on average on 1 to 18 December, 8,890 at noon. Like for like, the forecast error is 0.6 percent, and the ramps are +5,789 to +10,329",
+   "cause": "`YourGrid.tsx:117`; `Conditions.tsx:175-187` sets that demand against a forecast without charging; `caiso_reliability.py:52`. Also `/conditions`, cost of power's load weights (a little low), and **`/forecast`, which shows the operator missing by 5.14 percent and the ERW by 4.14: the comparison flatters the ERW**",
+   "mend": "Say it beside the figure, take California's forecast error off, take the ramp less charging, take the operator's line for California off `/forecast`",
+   "test": "The ramp of 18 December is above 7,000 MW (today -2,078)"
+  },
+  {
+   "id": 52,
+   "slug": "grid_caiso",
+   "rank": 1,
+   "order": 4,
+   "title": "The CO2 rate Samuel ruled for California is missing from \"How clean, and when\"",
+   "says": "Flat load 188.2 kg per MWh in 2024 and 178.4 in 2025; carbon-free 53.2 and 54.7 percent; cleanest hours of April 2024 at 8, 15, 16 and 17",
+   "right": "146.4 and 127.9; 60.0 and 65.3 percent; 12 to 15. The live monthly table is right, so the view disagrees with itself (May 2025: 79.6 and 139.7)",
+   "cause": "`mix_clean.py:141` reads an old local carbon table, `mix_profile.py:267` keeps EIA's generation to December 2025, and no job runs the snapshot. Also `/cost-of-power`, \"How clean?\" and its row of seven grids",
+   "mend": "Refresh the table, take CAISO's supply from 12 December 2023, build and load. **A trap: `mix_clean.py:150` would shift the refreshed hours a second time; take it out.** Until then hide 2024 and 2025",
+   "test": "2024's flat load is within 1 percent of the hourly table's mean"
+  },
+  {
+   "id": 53,
+   "slug": "grid_caiso",
+   "rank": 2,
+   "order": 14,
+   "title": "California's evening ramps of the 2022 and 2024 peaks are read an hour late",
+   "says": "6 September 2022: 6,269 MW; 5 September 2024: 9,530",
+   "right": "3,485 and 7,477. EIA's California demand is an hour late from 14 June 2022 to 2 December 2025; the site's known faults say from 1 November 2023, which is right for generation only",
+   "cause": "`caiso_reliability.py` never calls `true_hours`. The late hours are also in `/grid/caiso/alerts`, `/demand` for 2022 and 2023, and the hourly curve of the 2022 heat event",
+   "mend": "A start date of its own for demand, there and in the known faults",
+   "test": "6 September 2022 gives 3,485 MW and hour 16"
+  },
+  {
+   "id": 54,
+   "slug": "grid_caiso",
+   "rank": 2,
+   "order": 26,
+   "title": "A stored answer of Ask is no longer true",
+   "says": "69 monthly values; the lowest before 2026 is 94.5725, May 2019",
+   "right": "53 values; 79.6187, May 2025. The answer on SP15 for March 2025 is partly old too",
+   "cause": "q12 and q15 in `eval_s302_fixtures.json`",
+   "mend": "Take both off, or run them again",
+   "test": "q12 equals the live table"
+  },
+  {
+   "id": 55,
+   "slug": "grid_caiso",
+   "rank": 3,
+   "order": 30,
+   "title": "Months \"left out though the table still holds them\" are not in the table",
+   "says": "though the table still holds them",
+   "right": "The live table holds none of California's ten. Eight can now be computed from CAISO's own supply (May 2020: 111.1)",
+   "cause": "`YourGrid.tsx:293`, `Emissions.tsx:93`; the list, `carbon_left_out.json`, is of 5 October",
+   "mend": "\"No whole-month figure\", and build the list again",
+   "test": "A month called held is in the table"
+  },
+  {
+   "id": 56,
+   "slug": "grid_caiso",
+   "rank": 4,
+   "title": "Two views explain California's break of December 2025 in opposite ways",
+   "says": "The mix view takes EIA's earlier gas as right",
+   "right": "The clean view is right: the earlier figure was wrong (EIA's gas 252 GWh a day, CAISO's 178)",
+   "cause": "`CaisoMixWithheld.tsx:21`",
+   "mend": "One sentence",
+   "test": "Both views name 12 December 2023"
   }
  ]
 }

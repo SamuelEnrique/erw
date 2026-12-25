@@ -9,7 +9,10 @@ and the gas peaker are sound. The mend is row C1003-19.
 **The network page (`/grid?view=network`) should not open with its first sentence.** It says PJM sent out 3,577 MW; EIA's own total for that hour is 1,124. The same way of adding is behind the
 film on `/demos/network`, which visitors can watch today (C1003-41).
 
-**So far: 9 read. Right: 0. Right with a named mend: 7. Do not open: 2.**
+**California's grid page (`/grid?grid=caiso`) should not open as it stands.** Its demand counts batteries charging and calls it what customers use, and its clean view lacks the CO2 rate you ruled on
+22 December (C1003-51 and 52). The same demand makes the ERW's forecast look better than California's own on `/forecast`.
+
+**So far: 10 read. Right: 0. Right with a named mend: 7. Do not open: 3.**
 
 ## One line a page
 
@@ -17,6 +20,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 |---|---|---|
 | `/cost-of-power/seller` | **Do not open** | Texas solar, the page's first view, is shown producing and earning about a fifth too much; California solar about an eighth too little; California wind and SPP solar are wrong too (C1003-19). Texas wind, the battery and the gas peaker are sound |
 | `/grid?view=network` | **Do not open** | Its first sentence says how much each grid sent out and took in, and is far from EIA's own totals for California and PJM (C1003-41). With the sentence taken out it is right with named mends |
+| `/grid?grid=caiso` | **Do not open** | California's demand counts batteries charging under the words "how much power customers use", its forecast error and evening ramps are therefore not real (C1003-51), and the clean view's 2024 and 2025 lack the CO2 rate you ruled (C1003-52) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -27,7 +31,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (4)
+### A main figure or sentence is wrong (6)
 
 **C1003-19. Solar plants produce and earn the wrong amount: Texas a fifth too much, California an eighth too little** (`/cost-of-power/seller`)
 
@@ -35,6 +39,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Texas 2,067 to 2,238 MWh, USD 47.73 to 51.65, coverage 0.50 to 0.55. California 2,306 to 2,329, USD 34.44 to 35.14, 0.31 to 0.32. For 2025, page against EIA's plant survey: Texas solar 2,597 and 2,114; California solar 2,080 and 2,362; SPP solar 2,334 and 2,003; California wind 3,128 and 2,361. Texas wind is right (2,902 and 2,951). The page has Texas sun ahead of California's; the survey has it behind.
 - Cause: `warehouse/derived/merchant_revenue.py:112-116` and `:219-224` divide the hourly output of one set of plants by the nameplate of another. In Texas EIA lists 7,269 MW as not yet in commercial operation, much of it already generating: its output is counted and its size is not (this explains 2025 and 2026, less of 2023 and 2024). In California EIA-930 holds 12 percent less solar than CAISO's own supply and the survey. `page.tsx:441` says CAISO's own supply is used; it feeds only the price received.
 - Mend: California solar: CAISO's own hours. Texas: count those plants from the month they generate, or scale each year to the survey. California wind: show none until plants and output match. Correct the source line. **If not done by 4 January, open the page without solar and without California wind, or keep it shut**.
+
+**C1003-51. California's demand counts batteries charging, and calls it what customers use** (`/grid?grid=caiso`)
+
+- It says: How much power customers use: peak 30,618 MW at 9:00 on 24 December; forecast error +7,272 MW (23.8 percent); evening ramps from -2,314 to +2,035 MW
+- Right: CAISO's own demand at 9:00 was 23,212 and its peak 26,473 at 17:00. EIA's figure also holds batteries charging and pumps: 2,776 MW on average on 1 to 18 December, 8,890 at noon. Like for like, the forecast error is 0.6 percent, and the ramps are +5,789 to +10,329.
+- Cause: `YourGrid.tsx:117`; `Conditions.tsx:175-187` sets that demand against a forecast without charging; `caiso_reliability.py:52`. Also `/conditions`, cost of power's load weights (a little low), and **`/forecast`, which shows the operator missing by 5.14 percent and the ERW by 4.14: the comparison flatters the ERW**.
+- Mend: Say it beside the figure, take California's forecast error off, take the ramp less charging, take the operator's line for California off `/forecast`.
+
+**C1003-52. The CO2 rate Samuel ruled for California is missing from "How clean, and when"** (`/grid?grid=caiso`)
+
+- It says: Flat load 188.2 kg per MWh in 2024 and 178.4 in 2025; carbon-free 53.2 and 54.7 percent; cleanest hours of April 2024 at 8, 15, 16 and 17
+- Right: 146.4 and 127.9; 60.0 and 65.3 percent; 12 to 15. The live monthly table is right, so the view disagrees with itself (May 2025: 79.6 and 139.7).
+- Cause: `mix_clean.py:141` reads an old local carbon table, `mix_profile.py:267` keeps EIA's generation to December 2025, and no job runs the snapshot. Also `/cost-of-power`, "How clean?" and its row of seven grids.
+- Mend: Refresh the table, take CAISO's supply from 12 December 2023, build and load. **A trap: `mix_clean.py:150` would shift the refreshed hours a second time; take it out.** Until then hide 2024 and 2025.
 
 **C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
 
@@ -57,7 +75,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (22)
+### A statement is untrue (24)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -122,6 +140,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Lines chosen by hand in `lines_980.csv`; `UtilityFilings.tsx:56` prints "none stated" for any gap.
 - Mend: Add both lines; print "not shown" where a figure is held and not drawn.
 
+**C1003-53. California's evening ramps of the 2022 and 2024 peaks are read an hour late** (`/grid?grid=caiso`)
+
+- It says: 6 September 2022: 6,269 MW; 5 September 2024: 9,530
+- Right: 3,485 and 7,477. EIA's California demand is an hour late from 14 June 2022 to 2 December 2025; the site's known faults say from 1 November 2023, which is right for generation only.
+- Cause: `caiso_reliability.py` never calls `true_hours`. The late hours are also in `/grid/caiso/alerts`, `/demand` for 2022 and 2023, and the hourly curve of the 2022 heat event.
+- Mend: A start date of its own for demand, there and in the known faults.
+
 **C1003-33. California's row shows the EIA series the site says it withholds** (`/grid?grid=ercot`)
 
 - It says: California: natural gas 43.5 percent, solar 22.2 percent (24 December)
@@ -142,6 +167,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 130.80 averages 84 of 100 months; all 100 give 121.51. California's is 2025 alone, 12 of 39 months.
 - Cause: `price-years.mjs:124`, `site/lib/priceyears.ts:83`.
 - Mend: Say "Every full year held, averaged".
+
+**C1003-54. A stored answer of Ask is no longer true** (`/grid?grid=caiso`)
+
+- It says: 69 monthly values; the lowest before 2026 is 94.5725, May 2019
+- Right: 53 values; 79.6187, May 2025. The answer on SP15 for March 2025 is partly old too.
+- Cause: q12 and q15 in `eval_s302_fixtures.json`.
+- Mend: Take both off, or run them again.
 
 **C1003-47. Five companies with figures are left out and not named** (`/datacenters`)
 
@@ -213,7 +245,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (12)
+### A date, a label or a small sum is wrong (13)
 
 **C1003-49. ERCOT's cheapest and dearest zones are picked across two markets** (`/datacenters`)
 
@@ -242,6 +274,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 47.26 to November, held in the table. All seven grids' files stop at September: California 71.58 against 68.14, SPP has no 2026 bar.
 - Cause: `CleanView` in `site/components/mix/views.tsx`; nothing schedules `mix_clean.py --snapshot`. `/cost-of-power` reads these files.
 - Mend: Write the months on the bar, and schedule the step.
+
+**C1003-55. Months "left out though the table still holds them" are not in the table** (`/grid?grid=caiso`)
+
+- It says: though the table still holds them
+- Right: The live table holds none of California's ten. Eight can now be computed from CAISO's own supply (May 2020: 111.1).
+- Cause: `YourGrid.tsx:293`, `Emissions.tsx:93`; the list, `carbon_left_out.json`, is of 5 October.
+- Mend: "No whole-month figure", and build the list again.
 
 **C1003-40. Regions count authorities that closed years ago** (`/grid (the Lower 48)`)
 
@@ -299,7 +338,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:190` asks the year and not the grid.
 - Mend: Ask for the grid.
 
-### True, and unclear (12)
+### True, and unclear (13)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -384,3 +423,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The filing calls the 2,300 part of its pipeline, and AEP Texas is inside AEP's 84,000. "Do not add" stands in the next section.
 - Cause: `lines_980.csv` has the caution for PPL Electric only.
 - Mend: Two cautions, and "do not add" over that table.
+
+**C1003-56. Two views explain California's break of December 2025 in opposite ways** (`/grid?grid=caiso`)
+
+- It says: The mix view takes EIA's earlier gas as right
+- Right: The clean view is right: the earlier figure was wrong (EIA's gas 252 GWh a day, CAISO's 178).
+- Cause: `CaisoMixWithheld.tsx:21`.
+- Mend: One sentence.
