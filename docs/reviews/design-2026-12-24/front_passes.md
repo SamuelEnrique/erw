@@ -860,3 +860,23 @@ script that pushes now stops when any check has failed.
 Not changed. The headline, for which the editor offers another; the Southwest's lighter red on ink; the arrow after the mean in the power cells.
 
 Before: `stills/p31_1440.jpg`, `stills/p31_390.jpg`. After: `stills/p32_1440.jpg`, `stills/p32_390.jpg`.
+
+## Pass 33 (sessions 43000)
+
+Three fresh readers on pass 32, and a fact checker. Verdicts. Graphics editor: **yes**, "Nothing stops the page", with Brent's fall rechecked first. Venture partner: yes, "closer to a newspaper's data desk than a university page". Designer: six
+faults and a matter of taste. Fact checker: no wrong number, two wrong wordings and two loose ones.
+
+What a reader sees:
+
+1. The Northwest stands on the baseline of the yearly bars, so its fall from 5.7 to 1.2 is read at a glance. Four editors had asked for it. What stopped it was 2023's 0.1, which had no place for its label; it now stands in orange just above its sliver.
+2. The 1,130 hours have a yardstick: "up from 952 the year before; the year before that had 1,259". Counted from the same files as the year itself. Counted again from the warehouse's own table, unrounded, last year is 953.
+3. The board says again that Brent's gap with US oil went from $17.15 to $5.60. Pass 32 had dropped it, and the editor took the two falls, 17.8% and 7.7%, for a mistake. The board's own days were looked at: Brent went 101.36, 95.70, 90.83, 84.37, 84.28, 83.33.
+4. Twelve index entries are rewritten by hand. The forecast says its range is of EIA's regions; single authorities miss by more. Industry no longer says its monthly figure is split by industry.
+5. "Storage that EIA reports separately" for "The storage EIA counts apart". Storage is teal, not a pale purple beside nuclear's.
+6. The research picture lays 2019's outline over 2025's bars, at twice the height, so the move from 4 pm to 7 pm shows.
+7. The line no longer runs through "Tennessee". The confession and the faults stand on the notes' columns.
+8. The map's note says "2 of 168 hours left out: use not all held", since one operator of the region was missing, not all of its use.
+
+Not changed. The price under the mouse gives the sixty-day range, as the spec asks, and the day's price when the pointer is on the line. Nuclear's plum is the thesis's.
+
+Before: `stills/p32_1440.jpg`, `stills/p32_390.jpg`. After: `stills/p33_1440.jpg`, `stills/p33_390.jpg`.

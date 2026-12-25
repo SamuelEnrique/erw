@@ -64,7 +64,7 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
   );
 }
 
-const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", storage: "#B07FAE", other: "#E4DFD3" };
+const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", storage: "#175E54", other: "#E4DFD3" };
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null), finger = useAlong(), chart = useRef<HTMLDivElement | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0));

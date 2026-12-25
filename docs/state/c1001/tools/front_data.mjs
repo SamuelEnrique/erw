@@ -90,13 +90,21 @@ const out = { about: "Chain 1001's front page: each region's demand in the week 
 // two of the index's small pictures: the battery fleet of today by the year each unit started (MW, added up), and one study's result
 { let sum = 0; out.batteries = Object.entries(read("storage/places.json").us.by_year_of_start).map(([y, v]) => { sum += v.mw; return [Number(y), Math.round(sum)]; }); }
 // the research entry's picture: one study's own result, the hour in which each Texas day's highest price fell, its first full year and its last
-{ const s = read("findings/peak_hour_moved.json"), n = s.numbers, of = (y) => s.chart.series.find((q) => q.name === `ERCOT ${y}`).values;
+{ const s = read("findings/peak_hour_moved.json"), n = s.numbers, newer = read("findings/peak_hour_grids.json").numbers; for (const k of ["ercot_first_year", "ercot_last_year", "ercot_first_modal_hour", "ercot_last_modal_hour", "ercot_first_modal_pct", "ercot_last_modal_pct"]) if (n[k] !== newer[k]) throw new Error(`${k}: the study that holds every hour's share says ${n[k]}, the one that took its place ${newer[k]}`);
+  const of = (y) => s.chart.series.find((q) => q.name === `ERCOT ${y}`).values;
   out.peak_hour = { from: n.ercot_first_year, to: n.ercot_last_year, then: of(n.ercot_first_year), now: of(n.ercot_last_year), median_then: n.ercot_first_median_hour, median_now: n.ercot_last_median_hour, file: "site/data/findings/peak_hour_moved.json" };
   if (![out.peak_hour.median_then, out.peak_hour.median_now].every(Number.isFinite) || out.peak_hour.then.length !== 24 || out.peak_hour.now.length !== 24) throw new Error("peak hour"); }
 // the year's cold spell, dated by the warehouse's own event record (docs/methods/events.md), and which of the three strips' grids that record covers
 { const e = read("conditions/index.json").events.find((q) => q.id === "cold_2026"), src = fs.readFileSync(path.join(DATA, "..", "..", "warehouse", "derived", "event_window.py"), "utf-8"), a = src.indexOf("COLD_2026 = dict("), bas = src.slice(a, a + 700).match(/bas=\{[^}]*for k in \(([^)]*)\)/);
   if (!e || a < 0 || !bas) throw new Error("the cold spell's record");
   out.cold = { from: e.start, to: e.end, on: [["erco", "ercot"], ["swpp", "spp"], ["ciso", "caiso"]].filter(([k]) => bas[1].includes(`"${k}"`)).map(([, k]) => k) }; console.log("cold", JSON.stringify(out.cold)); }
+// the hours below zero at each hub in the same twelve months of the two years before, from the files home.json's year is cut from; a year with an hour missing is left out
+{ const at = (y, m) => (Date.UTC(y, m - 1, 1) - Date.UTC(y, 0, 1)) / 36e5; out.before = {};
+  for (const [g, h] of Object.entries(home.years)) { const [fy, fm] = h.from.split("-").map(Number), [ty, tm] = h.to.split("-").map(Number); out.before[g] = [];
+    const count = (k) => { const part = (y, f, t) => { const file = path.join(DATA, "datacenter", `${g}_${y}.json`), r = fs.existsSync(file) && JSON.parse(fs.readFileSync(file, "utf-8")).regions[h.place]?.rt; return Array.from({ length: t - f }, (_, i) => (r ? r.v[f + i - r.s] ?? null : null)); }; const p = [...part(fy - k, at(fy - k, fm), at(fy - k + 1, 1) + (Date.UTC(fy - k + 1, 0, 1) - Date.UTC(fy - k, 0, 1)) / 36e5), ...part(ty - k, 0, at(ty - k, tm + 1))]; return { from: `${fy - k}-${String(fm).padStart(2, "0")}`, to: `${ty - k}-${String(tm).padStart(2, "0")}`, below: p.filter((v) => v !== null && v < 0).length, held: p.filter((v) => v !== null).length, of: p.length }; };
+    const now = count(0), want = h.price.filter((v) => v !== null && v < 0).length; if (now.below !== want) throw new Error(`${g}: ${now.below} hours below zero by this count, ${want} in home.json`);
+    for (const k of [1, 2]) { const c = count(k); if (c.held !== c.of) break; out.before[g].push(c); } }
+  console.log("hours below zero before", JSON.stringify(out.before)); }
 fs.mkdirSync(path.join(DATA, "design1001"), { recursive: true });
 fs.writeFileSync(path.join(DATA, "design1001", "front.json"), JSON.stringify(out) + "\n");
 

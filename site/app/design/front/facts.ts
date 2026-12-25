@@ -112,6 +112,8 @@ export const unseen = without.length === 0 ? null : { names: (without.length > 1
 /** The year's cold spell, as the warehouse's own event record dates it, on the strips of the grids it names. */
 const into = (t: string) => (Date.parse(t) - Date.parse(years[0].from)) / 864e5;
 export const cold = { ...extra.cold, on: into(extra.cold.from) >= 0 && into(extra.cold.to) < 300 ? extra.cold.on : [] };
+/** Hours below zero at the same place in the same twelve months of the years before, the nearest first, as far back as every hour is held. */
+export const before = extra.before as Record<string, { from: string; to: string; below: number; held: number }[]>;
 export const cheapFirst = [...years].sort((a, b) => b.below - a.below);
 
 // ---- one day's generation, by source, in the order it is stacked: the steady ones first, so wind has a flat base and gas shows the sun's dent
