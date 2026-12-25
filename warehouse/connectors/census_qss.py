@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""The Census Bureau's Quarterly Services Survey (QSS), its annual benchmark dataset: the quarterly revenue and expenses
+"""The Census Bureau's Quarterly Services Survey (QSS), the dataset of its current release: the quarterly revenue and expenses
 of the utilities (NAICS 22: electric power, natural gas distribution, water) and of data processing, hosting and related
 services (NAICS 518, the data center industry), from 2003 (session 2264, chain 102: what the utilities and the hosting
 industry take in and spend, quarter by quarter).
 
-Energy Research Warehouse (ERW) connector. One series table from the benchmark dataset (the Census Bureau's economic
-time series format: sections of categories, data types, error types, periods and data), the latest year's:
+Energy Research Warehouse (ERW) connector. One series table from the survey's whole dataset (the Census Bureau's economic
+time series format: sections of categories, data types, error types, periods and data), which the Census Bureau writes again
+at each quarterly release, in a zip whose address does not name the release:
 
-    https://www2.census.gov/services/qss/2024/qss-mf-24.csv   (fourth quarter 2003 to fourth quarter 2024)
+    https://www.census.gov/econ_getzippedfile/?programCode=QSS   (QSS-mf.csv; listed on https://www.census.gov/econ_datasets/)
+
+Until session 30103 the table was the yearly benchmark dataset (qss-mf-24.csv), which stops at the fourth quarter of 2024. The
+quarters since are not joined to it from the release's workbook: from the release of the third quarter of 2026 the estimates are
+benchmarked to the 2023 and 2024 Annual Integrated Economic Survey, about 5 percent higher for the quarters both levels
+give, and only this dataset gives the whole history on the new level.
 
     census_qss_utilities_hosting_quarterly   entity census_qss:<NAICS code> (22, 2211, 2212, 2213, 518); variable the
                data type's description as a slug (total_revenue, total_expenses, revenue_from_businesses,
@@ -17,15 +23,16 @@ time series format: sections of categories, data types, error types, periods and
                coefficient of variation QSS gives for that figure (percent), where it gives one
 
 Percent changes are not taken (they follow from the levels). A figure QSS marks S, N or Z, or leaves out, has no row,
-counted in the header. The dataset must hold its sections (CATEGORIES, DATA TYPES, ERROR TYPES, TIME PERIODS, DATA), the
-five categories by their codes, and periods as Qn-YYYY; a key given twice or a figure that does not read stops the run.
-Nothing is filled. The quarters after the benchmark's last are in the current release's workbook, not taken here.
+counted in the header. The dataset must hold its sections (CATEGORIES, DATA TYPES, ERROR TYPES, TIME PERIODS, DATA) and the
+day it was written (DATA UPDATED ON), the five categories by their codes, and periods as Qn-YYYY; a key given twice or a
+figure that does not read stops the run. Nothing is filled. A quarter's first figures are preliminary, and a benchmark
+restates the history: the table is the current release's throughout.
 
     python warehouse/connectors/census_qss.py [--offline] [--out-dir DIR]
 
-Ceiling: one request (the dataset, asked again unless --offline). www2.census.gov's robots file sets rules for named
-crawlers only (none for others); www.census.gov has no robots file. License: public (the Census Bureau's verdict on
-record; a work of the U.S. government).
+Ceiling: one request (the dataset, asked again unless --offline). www.census.gov's robots file is read before it at each
+refresh; its time series page asks robots not to be excessive (several requests a second). License: public (the Census
+Bureau's verdict on record; a work of the U.S. government).
 """
 
 import argparse
@@ -36,6 +43,7 @@ import os
 import re
 import sys
 import traceback
+import zipfile
 
 import pandas as pd
 
@@ -44,9 +52,9 @@ import iso_prices as ip  # noqa: E402
 
 CONNECTOR = "census_qss"
 SOURCE = "census:qss_benchmark"
-HOST = "www2.census.gov"
-PAGE = "https://www.census.gov/services/qss/benchmark.html"
-URL = "https://www2.census.gov/services/qss/2024/qss-mf-24.csv"
+HOST = "www.census.gov"
+PAGE = "https://www.census.gov/econ_datasets/"
+URL = "https://www.census.gov/econ_getzippedfile/?programCode=QSS"
 TABLE = "census_qss_utilities_hosting_quarterly"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 CATS = {"22T": "22", "2211T": "2211", "22121T": "2212", "2213T": "2213", "518T": "518"}
@@ -64,6 +72,20 @@ def sections(text):
         if lines:
             out[lines[0].strip()] = lines[1:]
     return out
+
+
+def dataset(content):
+    """The survey's dataset out of the zip (its one CSV), and when the Census Bureau wrote it (UTC)."""
+    with zipfile.ZipFile(io.BytesIO(content)) as z:
+        names = [n for n in z.namelist() if n.lower().endswith(".csv")]
+        if len(names) != 1:
+            raise RuntimeError(f"the zip does not hold one CSV: {z.namelist()}")
+        body = z.read(names[0])
+    said = " ".join(sections(body.decode("utf-8-sig", errors="replace")).get("DATA UPDATED ON", []))
+    m = re.search(r"\b(\d{1,2}-[A-Z][a-z]{2}-\d{2} \d{2}:\d{2}:\d{2}) (E[SD]T)\b", said)
+    if not m:
+        raise RuntimeError(f"the day the dataset was written does not read: {said[:80]!r}")
+    return body, dt.datetime.strptime(m.group(1), "%d-%b-%y %H:%M:%S") + dt.timedelta(hours=5 if m.group(2) == "EST" else 4)
 
 
 def parse(content, base, counts):
@@ -119,7 +141,7 @@ def parse(content, base, counts):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Census Bureau QSS benchmark: utilities' and hosting's revenue and expenses, a quarter")
+    ap = argparse.ArgumentParser(description="Census Bureau QSS: utilities' and hosting's revenue and expenses, a quarter")
     ap.add_argument("--offline", action="store_true", help="the saved file only, no request")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
     args = ap.parse_args(argv)
@@ -136,25 +158,26 @@ def main(argv=None):
         if ip.paused(CONNECTOR) or ip.paused_host(HOST):
             raise RuntimeError(f"{HOST} is paused (warehouse/metadata/paused_sources.csv): no request made")
         content, rec = ip.fetch_raw(CONNECTOR, URL, log, offline=args.offline, fresh=not args.offline, headers=UA, timeout=180, pause=1)
-        base = dict(source=SOURCE, source_url=URL, retrieved_at=rec.get("retrieved_at") or "", vintage=ip.vintage_of(rec))
+        body, written = dataset(content)
+        base = dict(source=SOURCE, source_url=URL, retrieved_at=rec.get("retrieved_at") or "", vintage=f"{written:%Y-%m-%dT%H:%M:%SZ}")
         counts = {}
-        s = pd.DataFrame(parse(content, base, counts))
+        s = pd.DataFrame(parse(body, base, counts))
         if s.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a key given twice")
         cols = ip.SERIES_COLS + X_COLS
         s = s[cols].sort_values(["entity", "variable", "ts_utc"]).reset_index(drop=True)
         head = [
-            f"Energy Research Warehouse (ERW): U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark dataset, the revenue and expenses of "
-            f"the utilities (NAICS 22, 2211, 2212, 2213) and of data processing and hosting (518), {s.ts_utc.min()[:7]} to {s.ts_utc.max()[:7]} (session 2264)",
+            f"Energy Research Warehouse (ERW): U.S. Census Bureau, Quarterly Services Survey, the dataset of the release of {written:%Y-%m-%d}, the revenue and expenses of "
+            f"the utilities (NAICS 22, 2211, 2212, 2213) and of data processing and hosting (518), {s.ts_utc.min()[:7]} to {s.ts_utc.max()[:7]} (sessions 2264 and 30103)",
             "Shape: series (docs/datastandard.md v0). entity census_qss:<NAICS>; variable the data type as a slug (total_revenue, total_expenses, "
             "revenue_from_businesses, revenue_from_governments, revenue_from_households, ...), _sa where seasonally adjusted; unit USD (millions "
             "times 1,000,000); freq P3M; ts_utc the quarter's first day; geo US; x_cv the coefficient of variation, percent, where QSS gives one.",
             f"Not taken: percent changes; figures marked or left out: {', '.join(f'{k} {v:,}' for k, v in sorted(counts.items())) or 'none'}. "
-            "Quarters after the benchmark's last are in the current release, not here. Nothing is filled.",
+            "The whole history is that release's: a quarter's first figures are preliminary, and a benchmark restates the years before. Nothing is filled.",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/census_qss.py; the dataset retrieved {base['retrieved_at']}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
-            f"Source: {SOURCE} U.S. Census Bureau, Quarterly Services Survey, Historical Annual Benchmark Dataset (2024), {PAGE}",
+            f"Source: {SOURCE} U.S. Census Bureau, Quarterly Services Survey, time series dataset of the current release (QSS-mf.csv), {PAGE}",
             f"  access: {URL}",
             "License: public (a work of the U.S. government; see license_verdicts.csv). Source: U.S. Census Bureau, Quarterly Services Survey.",
         ]
@@ -168,7 +191,7 @@ def main(argv=None):
         results.append(dict(table=TABLE, market="all", status="failed", detail=tb.strip().splitlines()[-1][:300]))
     if not args.out_dir:
         if results and results[0]["status"] == "ok":
-            ip.update_sources([dict(source=SOURCE, publisher="U.S. Census Bureau", report="Quarterly Services Survey, Historical Annual Benchmark Dataset (2024)",
+            ip.update_sources([dict(source=SOURCE, publisher="U.S. Census Bureau", report="Quarterly Services Survey, time series dataset of the current release (QSS-mf.csv)",
                                     report_url=PAGE, document_list=PAGE, license="public", tables=[TABLE])])
         ip.write_status(CONNECTOR, run_id, results)
     log.close()

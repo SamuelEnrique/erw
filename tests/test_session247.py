@@ -54,7 +54,7 @@ class TheBlock(unittest.TestCase):
             ("dm_caiso_emergencies", "caiso_grid_emergencies", "daily"),
             ("dm_caiso_reliability", "caiso_reliability_daily", "daily"),
             ("dm_caiso_curtailment", "caiso_curtailment_intervals", "monthly pull"),
-            ("dm_storage_owners", "storage_owners_monthly", "monthly"),
+            ("dm_storage_owners", "storage_owners_monthly", "weekly"),
             ("dm_shoulder_hours", "shoulder_hours_monthly", "monthly"),
             ("dm_scarcity_hours", "scarcity_hours_by_grid", "monthly")])                           # session 254: a tenth step, derived, no request
         for name, table, cadence, cmd in self.steps:

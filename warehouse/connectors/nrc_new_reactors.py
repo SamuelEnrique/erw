@@ -5,9 +5,13 @@ applicant, kind, place, design, power and milestones, and the applicants and ven
 
 Energy Research Warehouse (ERW) connector. Two tables from the NRC's public pages:
 
-    https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/advanced-reactor-application-projects
+    https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj
         and each project's page linked there
-    https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/pre-application-activities
+    https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities
+
+The NRC moved these pages in the autumn of 2026: the old addresses, under /facilities-safety/new-reactors/, redirect, and its
+list still links some projects by them beside the new ones. The new ones write "app" for "application", also at the end of a
+page's name; an event_id keeps the name as first read (session 30103).
 
     nrc_new_reactor_applications    events, one row an application under review: event_id nrc_app:<the page's name>;
                                     event_date the application's submittal ("When:", or "Application Tendered" where the
@@ -28,7 +32,7 @@ given twice stops the run; a field the page leaves out stays blank; nothing is f
 
     python warehouse/connectors/nrc_new_reactors.py [--offline] [--out-dir DIR]
 
-Ceiling: eight requests (the two lists and the application pages they link, six on 23 October 2026), saved in
+Ceiling: fourteen requests (the two lists and the application pages they link, twelve at most), saved in
 warehouse/raw/nrc_new_reactors/ and reused offline. nrc.gov's robots file disallows only its search pages, ads.txt and
 autodiscover for every reader. License: public (NRC, read 16 of license_reads.csv: "a U.S. Government Work ... not
 subject to copyright").
@@ -50,9 +54,9 @@ import iso_prices as ip  # noqa: E402
 CONNECTOR = "nrc_new_reactors"
 SOURCE = "nrc:new_reactors"
 HOST = "https://www.nrc.gov"
-WHO = HOST + "/facilities-safety/new-reactors/advanced-reactors/who-were-working-with"
-APPS = WHO + "/advanced-reactor-application-projects"
-PRE = WHO + "/pre-application-activities"
+WHO = HOST + "/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with"
+APPS = WHO + "/advanced-reactor-app-proj"
+PRE = WHO + "/pre-app-activities"
 APP_TABLE, PRE_TABLE = "nrc_new_reactor_applications", "nrc_advanced_reactor_preapplicants"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 MAX_PAGES = 12
@@ -112,13 +116,20 @@ def main_part(html):
     return main
 
 
+def page_name(url):
+    """A project page's name, for its id: the same for the NRC's old address of it and the new one."""
+    return re.sub(r"-app$", "-application", url.rstrip("/").rsplit("/", 1)[-1])
+
+
 def project_links(html):
     main = main_part(html)
-    out = []
+    found = {}
     for a in main.find_all("a", href=True):
         h = a["href"].split("#")[0].rstrip("/")
-        if "/advanced-reactor-application-projects/" in h and h not in out:
-            out.append(h)
+        if re.search(r"/advanced-reactor-(?:app-proj|application-projects)/[^/]+$", h):
+            found.setdefault(page_name(h), []).append(h)
+    # a project linked by both its addresses is one: the new one is asked
+    out = [next((h for h in hs if "/advanced-reactor-app-proj/" in h), hs[0]) for hs in found.values()]
     if not out:
         raise RuntimeError("no application project linked from the list")
     if len(out) > MAX_PAGES:
@@ -172,9 +183,8 @@ def application(html, url, base):
     power = chars.get("Power Level", "")
     mwe = re.findall(r"([\d,.]+)\s*MWe\b", power)
     state = next((v for k, v in STATES.items() if re.search(r"(^|[ ,])" + re.escape(k) + r"($|[ ,.])", where)), "")
-    slug = url.rstrip("/").rsplit("/", 1)[-1]
     return dict(
-        event_id=f"nrc_app:{slug}", event_date=date, event_type=kind, parties=who, entity_ids="",
+        event_id=f"nrc_app:{page_name(url)}", event_date=date, event_type=kind, parties=who, entity_ids="",
         mw=mwe[-1].replace(",", "") if mwe else "", price="", currency="", status=done[-1][0] if done else "",
         source=base["source"], source_url=url, retrieved_at=base["retrieved_at"], vintage=base["vintage"],
         x_project=title, x_when=when, x_place=where, x_state=state, x_what=what, x_reactor_type=chars.get("Reactor Type", ""),

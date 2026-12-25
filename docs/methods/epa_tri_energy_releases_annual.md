@@ -8,9 +8,11 @@ Tables: `epa_tri_energy_releases_annual`
 
 U.S. Environmental Protection Agency (EPA), Toxics Release Inventory (TRI) Program, the TRI Basic Data Files (`https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present`): one CSV a reporting year, one row a form, 122 columns (counted in every saved file), at `https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/<year>_US/csv`. Source id `epa:tri_basic`. The nine files are saved under `warehouse/raw/epa_tri_energy/` (2015 to 2022: 61,239,948 to 64,742,430 bytes; 2023: 61,601,087).
 
-Connector: `warehouse/connectors/epa_tri_energy.py` (session 2121): `[--first-year 2015] [--last-year 2023] [--offline] [--out-dir DIR]`, one request a year, each file read in chunks of 20,000 rows. **No schedule runs it**: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh`, `warehouse/scheduled.py` or `.github/workflows/` names it. `coverage.csv` gives the sectors power, oil, gas and coal.
+Connector: `warehouse/connectors/epa_tri_energy.py` (session 2121): `[--first-year 2015] [--last-year YYYY] [--offline] [--out-dir DIR]`, one request a year, each file read in chunks of 20,000 rows. **No schedule runs it**: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh`, `warehouse/scheduled.py` or `.github/workflows/` names it. `coverage.csv` gives the sectors power, oil, gas and coal.
 
 ## Vintage and revision
+
+Since session 30103 (25 December 2026) a run reads every year to the last EPA has posted (2025 on that day). A column is known by its name, not by the number EPA puts before it: a new column, `49. CSC`, had moved every number after it. A held form that a year's file no longer gives leaves the table, because a revised form has a new document control number and would count twice beside the old one: 134 forms on that day, 118 of them replaced under a new number.
 
 Last written by run `20261023T231642Z`, offline from the saved files: "This run wrote 384483 rows: 0 new, 384483 replacing earlier rows with the same (entity, variable, ts_utc)". The files were retrieved from 2026-10-23T22:33:49Z (2023) to 22:41:56Z (2022); `vintage` is empty (the service gave no last-modified time). A later run replaces each form's rows by its key and keeps rows it does not restate.
 

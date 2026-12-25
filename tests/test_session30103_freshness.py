@@ -703,6 +703,20 @@ class WhatIsDue(unittest.TestCase):
             self.assertFalse(rd.takes_out_dir(p, "import iso_prices as ip\n"), "every connector imports that one: it says nothing of this one")
 
 
+class TheTableItExtends(unittest.TestCase):
+    def test_a_trial_extends_the_table_in_its_own_folder(self):
+        """eia_epa_tables --extend-monthly read the checkout's own table, whatever folder the trial named."""
+        import eia_epa_tables as E
+        for seeded in (True, False):
+            with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out, \
+                 mock.patch.multiple(ip, OUT_DIR=out, LOG_DIR=out, RAW_DIR=out, METADATA_DIR=out, STATUS_DIR=out), \
+                 mock.patch.object(ip.RAW, "open"), mock.patch.object(E, "run_extension", return_value="x") as ran, redirect_stdout(io.StringIO()):
+                if seeded:
+                    open(os.path.join(d, E.CF + ".csv"), "w").close()
+                E.main(["--extend-monthly", "--out-dir", d])
+            self.assertEqual(os.path.dirname(ran.call_args[0][1]), d if seeded else out)
+
+
 class OneFieldTwoHeadings(unittest.TestCase):
     """EIA's workbook of 2025 heads a plant's authority "Balancing Authority Code", the one of 2026 BA_CODE: one column."""
 

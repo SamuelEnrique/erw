@@ -5,30 +5,31 @@
 table: lbnl_solar_projects
 family: lbnl
 shape: entities
-row: One utility-scale solar project (PV or concentrating solar) in Berkeley Lab's Utility-Scale Solar, 2025 Data Update,
-  with its place, technology, size, design, storage, offtaker, value, cost, PPA price and yearly capacity factors.
+row: One utility-scale solar project (PV or concentrating solar) in the newest edition of Berkeley Lab's Utility-Scale Solar
+  data file, with its place, technology, size, design, storage, offtaker, value, cost, PPA price and yearly capacity factors.
 time: No time column; status_date is the solar commercial operation date. vintage is the data file's time (UTC).
-vintage_rule: Rewritten whole by each run from the data file lbnl_ppa_prices.py saves; one edition.
+vintage_rule: Rewritten whole by each run from the newest edition's data file. An edition gives one year's value, cost and
+  PPA price, in columns that name the year; the years earlier editions gave stay as they gave them.
 keys:
 - entity_id
 license: public
 tier: source
 interval: snapshot
 source:
-- name: lbnl:solar_projects Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025)
-  url: https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data
+- name: lbnl:solar_projects Lawrence Berkeley National Laboratory, U.S. Utility-Scale Solar, 2026 Edition
+  url: https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2026-edition
 cite: Lawrence Berkeley National Laboratory (Berkeley Lab). Utility-Scale Solar Data Update (Individual_Project_Data). Via
   the Energy Research Warehouse (ERW), table `lbnl_solar_projects`.
 method: docs/methods/forecast.md
-header_title: Berkeley Lab, utility-scale solar projects (Utility-Scale Solar, 2025 Data Update, Individual_Project_Data)
+header_title: Berkeley Lab, utility-scale solar projects (U.S. Utility-Scale Solar, 2026 Edition, Individual_Project_Data)
   (session 939)
 header_shape: 'Shape: entities (docs/datastandard.md v0). entity_id lbnl_solar:<EIA ID as LBNL writes it, suffixes kept> (none-<name>
   where it gives none); entity_type plant; geo US-<state>; capacity_mw the AC capacity; status empty; status_date the solar
-  commercial operation date; x columns LBNL''s, renamed with units: values, LCOE and PPA in 2024 USD/MWh; cf_<year> the capacity
-  factor (a fraction) of 2008 to 2024.'
+  commercial operation date; the other columns LBNL''s, renamed with units: the values, LCOE and PPA price of 2025, in 2025
+  USD/MWh, in the columns that name 2025; cf_<year> and x_cf_<year> the capacity factor (a fraction) of 2008 to 2025.'
 read:
-  date: '2026-11-20'
-  rows: 1775
+  date: '2026-12-25'
+  rows: 2005
   key_duplicates: 0
 columns:
 - name: entity_id
@@ -37,13 +38,13 @@ columns:
     none
   type: text
   values:
-    distinct: 1775
+    distinct: 2005
     examples:
+    - lbnl_solar:10287
     - lbnl_solar:10437
     - lbnl_solar:10437ret
     - lbnl_solar:10438
     - lbnl_solar:10438ret
-    - lbnl_solar:10439
   missing_cells: 0
 - name: entity_type
   shared: true
@@ -51,14 +52,14 @@ columns:
   type: text
   values:
     list:
-      plant: 1775
+      plant: 2005
   missing_cells: 0
 - name: name
   shared: true
   particular: The project's name
   type: text
   values:
-    distinct: 1775
+    distinct: 2005
     examples:
     - (City of) Corcoran Solar (formerly Cottonwood 2)
     - (City of) Phoenix (Desert Star) (Landfill SR85)
@@ -82,7 +83,7 @@ columns:
   shared: true
   type: number
   values:
-    distinct: 1758
+    distinct: 1987
     lowest: 19.90201
     highest: 61.587441
   missing_cells: 0
@@ -90,7 +91,7 @@ columns:
   shared: true
   type: number
   values:
-    distinct: 1760
+    distinct: 1987
     lowest: -159.759451
     highest: -68.364341
   missing_cells: 0
@@ -99,7 +100,7 @@ columns:
   particular: The AC capacity (MW-AC)
   type: number
   values:
-    distinct: 497
+    distinct: 534
     lowest: 5.001
     highest: 690.0
   missing_cells: 0
@@ -109,62 +110,62 @@ columns:
   type: empty
   values:
     note: no cell holds a value
-  missing_cells: 1775
+  missing_cells: 2005
 - name: status_date
   shared: true
   particular: The solar commercial operation date
   type: date
   values:
-    distinct: 367
+    distinct: 378
     earliest: '1984-12-31'
-    latest: '2024-12-31'
+    latest: '2025-12-31'
   missing_cells: 0
 - name: operator
   shared: true
   type: empty
   values:
     note: no cell holds a value
-  missing_cells: 1775
+  missing_cells: 2005
 - name: source
   shared: true
   type: text
   values:
     list:
-      lbnl:solar_projects: 1775
+      lbnl:solar_projects: 2005
   missing_cells: 0
 - name: source_url
   shared: true
   type: text
   values:
     list:
-      https://eta-publications.lbl.gov/sites/default/files/2025-10/2025_utility-scale_solar_data_update.xlsx: 1775
+      https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_datafile.xlsx: 2005
   missing_cells: 0
 - name: retrieved_at
   shared: true
   type: utc time
   values:
     list:
-      '2026-10-23T08:30:21Z': 1775
+      '2026-12-25T22:29:23Z': 2005
   missing_cells: 0
 - name: vintage
   shared: true
   type: utc time
   values:
     list:
-      '2025-10-15T19:03:15Z': 1775
+      '2026-10-21T20:19:47Z': 2005
   missing_cells: 0
 - name: eia_id
   label: The project's EIA ID as LBNL writes it (a suffix such as 'ret' kept)
   unit: none
   type: text
   values:
-    distinct: 1772
+    distinct: 2002
     examples:
+    - '10287'
     - '10437'
     - 10437ret
     - '10438'
     - 10438ret
-    - '10439'
   missing_cells: 3
   missing_meaning: LBNL gives no EIA id
   source_name: EIA ID
@@ -174,32 +175,9 @@ columns:
   unit: none
   type: integer
   values:
-    list:
-      '1984': 1
-      '1985': 1
-      '1986': 2
-      '1987': 1
-      '1988': 2
-      '1989': 1
-      '1990': 1
-      '2007': 3
-      '2008': 1
-      '2009': 2
-      '2010': 11
-      '2011': 35
-      '2012': 44
-      '2013': 39
-      '2014': 68
-      '2015': 90
-      '2016': 152
-      '2017': 167
-      '2018': 96
-      '2019': 110
-      '2020': 164
-      '2021': 157
-      '2022': 156
-      '2023': 223
-      '2024': 248
+    distinct: 26
+    lowest: 1984
+    highest: 2025
   missing_cells: 0
   missing_meaning: never empty
   source_name: Solar COD Year
@@ -211,16 +189,16 @@ columns:
   values:
     list:
       AK: 1
-      CAISO: 296
-      ERCOT: 150
-      HI: 19
-      ISO-NE: 76
-      MISO: 179
-      NYISO: 39
-      PJM: 293
-      SPP: 28
-      Southeast (non-ISO): 381
-      West (non-ISO): 313
+      CAISO: 306
+      ERCOT: 191
+      HI: 21
+      ISO-NE: 81
+      MISO: 232
+      NYISO: 42
+      PJM: 334
+      SPP: 34
+      Southeast (non-ISO): 414
+      West (non-ISO): 349
   missing_cells: 0
   missing_meaning: never empty
   source_name: Region
@@ -246,7 +224,7 @@ columns:
   unit: kWh/m2/day
   type: number
   values:
-    distinct: 1300
+    distinct: 1468
     lowest: 3.4574997717
     highest: 5.9509810502
   missing_cells: 1
@@ -260,7 +238,7 @@ columns:
   values:
     list:
       CSP: 16
-      PV: 1759
+      PV: 1989
   missing_cells: 0
   missing_meaning: never empty
   source_name: Solar Tech Main
@@ -274,11 +252,11 @@ columns:
       CPV: 4
       Combo (c-Si, CPV): 1
       Combo (c-Si, Thin-Film, CPV): 1
-      Thin-Film: 359
+      Thin-Film: 394
       Tower: 2
       Trough: 14
-      c-Si: 1388
-  missing_cells: 6
+      c-Si: 1579
+  missing_cells: 10
   missing_meaning: LBNL's cell is blank
   source_name: Solar Tech Sub
   documented_by: connector lbnl_solar_projects.py; data
@@ -287,10 +265,10 @@ columns:
   unit: MW
   type: number
   values:
-    distinct: 1210
-    lowest: 5.4
+    distinct: 1369
+    lowest: 5.11
     highest: 966.8
-  missing_cells: 49
+  missing_cells: 24
   missing_meaning: LBNL's cell is blank
   source_name: Solar Capacity MW-DC
   documented_by: connector lbnl_solar_projects.py
@@ -299,10 +277,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 1229
+    distinct: 1381
     lowest: 1.0
     highest: 2.3291341731653668
-  missing_cells: 49
+  missing_cells: 24
   missing_meaning: LBNL's cell is blank
   source_name: ILR
   documented_by: connector lbnl_solar_projects.py
@@ -313,8 +291,8 @@ columns:
   values:
     list:
       Combo: 2
-      Fixed Tilt: 413
-      Tracking: 1360
+      Fixed Tilt: 436
+      Tracking: 1567
   missing_cells: 0
   missing_meaning: never empty
   source_name: Mount
@@ -325,13 +303,11 @@ columns:
   type: text
   values:
     list:
-      Dual Axis: 1
-      Dual-Axis: 10
-      Fixed Tilt: 413
+      Dual Axis: 10
+      Fixed Tilt: 436
       Fixed, Single: 1
       Fixed, Single, Double: 1
-      Single Asis: 1
-      Single Axis: 1348
+      Single Axis: 1557
   missing_cells: 0
   missing_meaning: never empty
   source_name: Tracking Type
@@ -348,7 +324,7 @@ columns:
     - '12'
     - '14'
     - '15'
-  missing_cells: 189
+  missing_cells: 340
   missing_meaning: LBNL's cell is blank
   source_name: Tilt
   documented_by: connector lbnl_solar_projects.py
@@ -357,10 +333,10 @@ columns:
   unit: degree
   type: number
   values:
-    distinct: 48
-    lowest: 52.0
-    highest: 238.0
-  missing_cells: 21
+    distinct: 50
+    lowest: 60.0
+    highest: 360.0
+  missing_cells: 10
   missing_meaning: LBNL's cell is blank
   source_name: Azimuth
   documented_by: connector lbnl_solar_projects.py
@@ -375,14 +351,13 @@ columns:
       PV+Geothermal: 5
       PV+Geothermal+CSP: 2
       PV+Hydrogen: 1
-      PV+Storage: 160
+      PV+Storage: 174
       PV+Storage+Backup Generator: 2
       PV+Storage+Fossil: 1
       PV+Wind: 1
       Wind+PV: 5
       Wind+PV+Storage: 2
-      colocated with nearby Atrisco Energy Storage - not sure whether they share same POI, has different EIA ID: 1
-  missing_cells: 1577
+  missing_cells: 1794
   missing_meaning: Not a hybrid
   source_name: Hybrid?
   documented_by: header; connector lbnl_solar_projects.py
@@ -394,15 +369,16 @@ columns:
     list:
       Battery: 3
       LFP: 3
-      LIB: 127
+      LIB: 179
       Lead Acid: 1
       Lithium iron phosphate: 2
       Lithium-Ion: 35
       Lithium-ion: 14
       Molten Salt: 2
       NIB: 1
+      OTH: 1
       Zinc: 1
-  missing_cells: 1586
+  missing_cells: 1763
   missing_meaning: No storage, or not given
   source_name: Storage Tech
   documented_by: connector lbnl_solar_projects.py; data
@@ -412,9 +388,9 @@ columns:
   type: text
   values:
     list:
-      AC: 127
-      DC: 55
-  missing_cells: 1593
+      AC: 197
+      DC: 63
+  missing_cells: 1745
   missing_meaning: No storage, or not given
   source_name: Storage Coupling
   documented_by: connector lbnl_solar_projects.py; data
@@ -433,10 +409,11 @@ columns:
       '2019': 12
       '2020': 3
       '2021': 39
-      '2022': 37
-      '2023': 53
-      '2024': 47
-  missing_cells: 1570
+      '2022': 38
+      '2023': 54
+      '2024': 46
+      '2025': 48
+  missing_cells: 1751
   missing_meaning: No storage, or not given
   source_name: Storage COD Year
   documented_by: connector lbnl_solar_projects.py
@@ -445,10 +422,10 @@ columns:
   unit: MW
   type: number
   values:
-    distinct: 97
-    lowest: 0.0
-    highest: 409.0
-  missing_cells: 1569
+    distinct: 119
+    lowest: 1.0
+    highest: 500.0
+  missing_cells: 1751
   missing_meaning: No storage, or not given
   source_name: Storage Capacity MW
   documented_by: connector lbnl_solar_projects.py
@@ -457,10 +434,10 @@ columns:
   unit: MWh
   type: number
   values:
-    distinct: 122
-    lowest: 0.0
-    highest: 1680.0
-  missing_cells: 1571
+    distinct: 140
+    lowest: 0.25
+    highest: 2000.0
+  missing_cells: 1750
   missing_meaning: No storage, or not given
   source_name: Storage Energy MWh
   documented_by: connector lbnl_solar_projects.py
@@ -472,7 +449,7 @@ columns:
     distinct: 1061
     lowest: -56.23
     highest: 174.08
-  missing_cells: 322
+  missing_cells: 554
   missing_meaning: LBNL's cell is blank
   source_name: 2024 Energy Value ($/MWh)
   documented_by: header; connector lbnl_solar_projects.py
@@ -481,10 +458,10 @@ columns:
   unit: USD/MWh
   type: number
   values:
-    distinct: 979
+    distinct: 977
     lowest: 0.64
     highest: 51.16
-  missing_cells: 453
+  missing_cells: 685
   missing_meaning: LBNL's cell is blank
   source_name: 2024 Capacity Value ($/MWh)
   documented_by: header; connector lbnl_solar_projects.py
@@ -493,10 +470,10 @@ columns:
   unit: USD/MWh
   type: number
   values:
-    distinct: 1508
+    distinct: 1507
     lowest: 20.35
     highest: 484.76
-  missing_cells: 146
+  missing_cells: 378
   missing_meaning: LBNL's cell is blank
   source_name: PV LCOE no Tax Credits (2024$/MWh)
   documented_by: header; connector lbnl_solar_projects.py
@@ -505,10 +482,10 @@ columns:
   unit: USD/MWh
   type: number
   values:
-    distinct: 1460
+    distinct: 1458
     lowest: 14.88
     highest: 315.1
-  missing_cells: 146
+  missing_cells: 378
   missing_meaning: LBNL's cell is blank
   source_name: PV LCOE with Federal Tax Credits (2024$/MWh)
   documented_by: header; connector lbnl_solar_projects.py
@@ -518,19 +495,24 @@ columns:
   type: text
   values:
     list:
-      Corporate: 211
-      Education: 29
-      Investor-owned Utility: 551
+      Corporate: 284
+      Education: 30
+      Federal Government (Non-Military): 1
+      Investor-owned Utility: 605
       Investor-owned Utility and Corporate: 1
-      Merchant: 23
+      Investor-owned Utility and Public Utilities (Munis, Coops...): 2
+      Merchant: 27
       Military: 23
-      Monopoly Investor-owned Utility: 379
-      Non-IOU Retailer: 18
+      Monopoly Investor-owned Utility: 414
+      Native American: 2
+      Non-IOU Retailer: 20
+      Non-IOU Retailer and Investor-owned Utility: 1
       Other: 9
-      Public Utilities: 333
-      Public Utilities and Corporate: 4
-      Unknown: 194
-  missing_cells: 0
+      Public Utilities (Munis, Coops...): 377
+      Public Utilities (Munis, Coops...) and Corporate: 6
+      Public Utilities (Munis, Coops...) and Education: 1
+      Public Utilities (Munis, Coops...) and Non-IOU Retailer: 1
+  missing_cells: 201
   missing_meaning: never empty
   source_name: Offtaker Type
   documented_by: connector lbnl_solar_projects.py; data
@@ -542,7 +524,7 @@ columns:
     distinct: 412
     lowest: 15.864736186255652
     highest: 363.3954928781191
-  missing_cells: 1350
+  missing_cells: 1580
   missing_meaning: No PPA price given
   source_name: Levelized PV PPA 2024$/MWh
   documented_by: header; connector lbnl_solar_projects.py
@@ -552,18 +534,12 @@ columns:
   type: number
   values:
     list:
-      '0.0883110926321902': 1
-      '0.106405585913782': 1
-      '0.175282538499751': 1
-      '0.19451947756251': 1
-      '0.212025110590684': 1
-      '0.218235926115664': 1
-      '0.218436117616445': 1
-      '0.229723899913718': 1
-      '0.23073584081637': 1
-      '0.230809073381693': 1
-      '0.308325743776563': 1
-  missing_cells: 1764
+      '0.08831109': 1
+      '0.10640559': 1
+      '0.17528254': 1
+      '0.21823593': 1
+      '0.30832574': 1
+  missing_cells: 2000
   missing_meaning: LBNL's cell for 2008 is blank
   source_name: 2008 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -573,19 +549,13 @@ columns:
   type: number
   values:
     list:
-      '0.0709094368340943': 1
-      '0.0747220567798292': 1
-      '0.170550539643005': 1
-      '0.181294105437941': 1
-      '0.192270058708414': 1
-      '0.199671553312504': 1
-      '0.204664057403783': 1
-      '0.210189190632593': 1
-      '0.211449482628081': 1
-      '0.212165211354108': 1
-      '0.247271689497716': 1
-      '0.30441400304414': 1
-  missing_cells: 1763
+      '0.07090944': 1
+      '0.07472206': 1
+      '0.17055054': 1
+      '0.21144948': 1
+      '0.24727169': 1
+      '0.304414': 1
+  missing_cells: 1999
   missing_meaning: LBNL's cell for 2009 is blank
   source_name: 2009 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -595,21 +565,15 @@ columns:
   type: number
   values:
     list:
-      '0.0868683409436834': 1
-      '0.08808153001125': 1
-      '0.181339955673048': 1
-      '0.191898238747553': 1
-      '0.200369168736147': 1
-      '0.202279213366542': 1
-      '0.207358121330724': 1
-      '0.210566370263558': 1
-      '0.212612858032378': 1
-      '0.221644502216445': 1
-      '0.241392694063926': 1
-      '0.243566210045662': 1
-      '0.271010002174385': 1
-      '0.297762842465753': 1
-  missing_cells: 1761
+      '0.08686834': 1
+      '0.08808153': 1
+      '0.20227921': 1
+      '0.2216445': 1
+      '0.24139269': 1
+      '0.24356621': 1
+      '0.27101': 1
+      '0.29776284': 1
+  missing_cells: 1997
   missing_meaning: LBNL's cell for 2010 is blank
   source_name: 2010 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -619,29 +583,23 @@ columns:
   type: number
   values:
     list:
-      '0.0923499437495863': 1
-      '0.0996879756468797': 1
-      '0.159319054867': 1
-      '0.187142857142857': 1
-      '0.192541856925418': 1
-      '0.193499673842139': 1
-      '0.194575895945758': 1
-      '0.197777864259028': 1
-      '0.201777751074795': 1
-      '0.204778498758311': 1
-      '0.208211394769613': 1
-      '0.209511125607016': 1
-      '0.213750291637502': 1
-      '0.215091324200913': 1
-      '0.235200880391577': 1
-      '0.236735159817351': 1
-      '0.245958904109589': 1
-      '0.253265197849231': 1
-      '0.256953957382039': 1
-      '0.27872907153729': 1
-      '0.293571256909396': 1
-      '0.305598458904109': 1
-  missing_cells: 1753
+      '0.09234994': 1
+      '0.09968798': 1
+      '0.15931905': 1
+      '0.1945759': 1
+      '0.19777786': 1
+      '0.20951113': 1
+      '0.21375029': 1
+      '0.21509132': 1
+      '0.23520088': 1
+      '0.23673516': 1
+      '0.2459589': 1
+      '0.2532652': 1
+      '0.25695396': 1
+      '0.27872907': 1
+      '0.29357126': 1
+      '0.30559846': 1
+  missing_cells: 1989
   missing_meaning: LBNL's cell for 2011 is blank
   source_name: 2011 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -650,10 +608,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 51
-    lowest: 0.0953476017000607
-    highest: 0.3091985428051
-  missing_cells: 1724
+    distinct: 45
+    lowest: 0.0953476
+    highest: 0.30919854
+  missing_cells: 1960
   missing_meaning: LBNL's cell for 2012 is blank
   source_name: 2012 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -662,10 +620,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 91
-    lowest: 0.0777827410495665
-    highest: 0.32707248297594
-  missing_cells: 1684
+    distinct: 85
+    lowest: 0.07778274
+    highest: 0.32707248
+  missing_cells: 1920
   missing_meaning: LBNL's cell for 2013 is blank
   source_name: 2013 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -674,10 +632,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 133
-    lowest: 0.0289611872146118
-    highest: 0.349160143509458
-  missing_cells: 1642
+    distinct: 127
+    lowest: 0.02896119
+    highest: 0.34916014
+  missing_cells: 1878
   missing_meaning: LBNL's cell for 2014 is blank
   source_name: 2014 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -686,10 +644,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 192
-    lowest: 0.103914367017404
-    highest: 0.357354859752119
-  missing_cells: 1583
+    distinct: 186
+    lowest: 0.10391437
+    highest: 0.35735486
+  missing_cells: 1819
   missing_meaning: LBNL's cell for 2015 is blank
   source_name: 2015 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -698,10 +656,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 271
-    lowest: 0.0991412958626073
-    highest: 0.373428961748633
-  missing_cells: 1500
+    distinct: 265
+    lowest: 0.13210712
+    highest: 0.37342896
+  missing_cells: 1736
   missing_meaning: LBNL's cell for 2016 is blank
   source_name: 2016 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -710,10 +668,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 414
-    lowest: 0.0436166459111664
-    highest: 0.352345890410958
-  missing_cells: 1354
+    distinct: 408
+    lowest: 0.04361665
+    highest: 0.35234589
+  missing_cells: 1590
   missing_meaning: LBNL's cell for 2017 is blank
   source_name: 2017 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -722,10 +680,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 568
-    lowest: 0.0826247834986616
-    highest: 0.354343835616438
-  missing_cells: 1205
+    distinct: 561
+    lowest: 0.08262478
+    highest: 0.35434384
+  missing_cells: 1442
   missing_meaning: LBNL's cell for 2018 is blank
   source_name: 2018 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -734,10 +692,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 664
-    lowest: 0.0232800608828006
-    highest: 0.361480365296803
-  missing_cells: 1110
+    distinct: 658
+    lowest: 0.0520631
+    highest: 0.36148037
+  missing_cells: 1346
   missing_meaning: LBNL's cell for 2019 is blank
   source_name: 2019 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -746,10 +704,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 765
-    lowest: 0.0528460837887067
-    highest: 0.364961986220004
-  missing_cells: 1009
+    distinct: 763
+    lowest: 0.05284608
+    highest: 0.36496199
+  missing_cells: 1241
   missing_meaning: LBNL's cell for 2020 is blank
   source_name: 2020 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -758,10 +716,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 918
-    lowest: 0.0469634703196347
-    highest: 0.350644977168949
-  missing_cells: 852
+    distinct: 916
+    lowest: 0.04696347
+    highest: 0.35064498
+  missing_cells: 1084
   missing_meaning: LBNL's cell for 2021 is blank
   source_name: 2021 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -770,10 +728,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 1052
-    lowest: 0.0361757990867579
-    highest: 0.369908675799086
-  missing_cells: 720
+    distinct: 1050
+    lowest: 0.0361758
+    highest: 0.36990868
+  missing_cells: 952
   missing_meaning: LBNL's cell for 2022 is blank
   source_name: 2022 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -782,10 +740,10 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 1237
-    lowest: 0.0620267614588752
-    highest: 0.353754794520547
-  missing_cells: 533
+    distinct: 1236
+    lowest: 0.06202676
+    highest: 0.35375479
+  missing_cells: 764
   missing_meaning: LBNL's cell for 2023 is blank
   source_name: 2023 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
@@ -794,11 +752,83 @@ columns:
   unit: ratio
   type: number
   values:
-    distinct: 1417
-    lowest: 0.0699704295496991
-    highest: 0.377132513661202
-  missing_cells: 355
+    distinct: 1453
+    lowest: 0.06997043
+    highest: 0.37713251
+  missing_cells: 549
   missing_meaning: LBNL's cell for 2024 is blank
   source_name: 2024 Capacity Factor
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_energy_value_2025_usd_mwh
+  label: The project's 2025 energy value, in 2025 USD per MWh
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: 1280
+    lowest: -54.52
+    highest: 135.45
+  missing_cells: 306
+  missing_meaning: LBNL's cell is blank
+  source_name: 2025 Energy Value ($/MWh)
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_capacity_value_2025_usd_mwh
+  label: The project's 2025 capacity value, in 2025 USD per MWh
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: 1197
+    lowest: 0.0
+    highest: 97.36
+  missing_cells: 306
+  missing_meaning: LBNL's cell is blank
+  source_name: 2025 Capacity Value ($/MWh)
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_lcoe_no_credits_2025_usd_mwh
+  label: The PV levelized cost of energy without tax credits, in 2025 USD per MWh
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: 1524
+    lowest: 21.91
+    highest: 516.83
+  missing_cells: 343
+  missing_meaning: LBNL's cell is blank
+  source_name: PV LCOE no Tax Credits (2025$/MWh)
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_lcoe_with_credits_2025_usd_mwh
+  label: The PV levelized cost of energy with federal tax credits, in 2025 USD per MWh
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: 1466
+    lowest: 9.16
+    highest: 335.94
+  missing_cells: 343
+  missing_meaning: LBNL's cell is blank
+  source_name: PV LCOE with Federal Tax Credits (2025$/MWh)
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_ppa_2025_usd_mwh
+  label: The levelized PPA (power purchase agreement) price, in 2025 USD per MWh
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: 451
+    lowest: 16.16
+    highest: 372.89
+  missing_cells: 1517
+  missing_meaning: No PPA price given
+  source_name: Levelized PV PPA 2025$/MWh
+  documented_by: header; connector lbnl_solar_projects.py
+- name: x_cf_2025
+  label: The project's capacity factor in 2025, a fraction, as LBNL gives it
+  unit: ratio
+  type: number
+  values:
+    distinct: 1669
+    lowest: 0.04492643
+    highest: 0.40309475
+  missing_cells: 327
+  missing_meaning: LBNL's cell for 2025 is blank
+  source_name: 2025 Capacity Factor
   documented_by: header; connector lbnl_solar_projects.py
 second_look: null

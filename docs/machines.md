@@ -547,7 +547,7 @@ Session 218 found 33 public tables behind their cadence and listed the line each
 | `dm_caiso_emergencies` | `caiso_grid_emergencies` | every day | CAISO's Grid Emergencies History Report: one document. California's battery stress days are made from it |
 | `dm_caiso_reliability` | `caiso_reliability_daily` | every day | nothing: derived |
 | `dm_caiso_curtailment` | `caiso_curtailment_intervals` | once a month | `--new-only`: the library's index, a page a month of the year, and the daily reports no earlier run saved (about 11 requests and a month's days; it was about 290 before the option) |
-| `dm_storage_owners` | `storage_owners_monthly` | once a month | nothing: derived |
+| `dm_storage_owners` | `storage_owners_monthly` | once a week (session 30103: EIA's inventory comes about the 23rd) | nothing: derived |
 | `dm_shoulder_hours` | `shoulder_hours_monthly` | once a month | nothing: derived |
 | `dm_live_set` | the five of these tables and of session 244's that the live set holds | every day | nothing of a publisher: `load.py --no-vacuum --only` for the tables only this machine builds, so the site's copy follows |
 
