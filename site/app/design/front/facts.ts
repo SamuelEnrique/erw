@@ -89,6 +89,10 @@ export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
 const moves = board14.filter((r) => r.daily && r.unit !== "USD/MWh" && r.unit.startsWith("USD/") && r.week).sort((a, b) => Number(a.late) - Number(b.late) || Math.abs(b.week!.pct) - Math.abs(a.week!.pct));
 export const mover = moves[0];   // if every one is late, the largest of the late ones: the sentence gives its date
+/** The oil and fuel prices that stand at the bottom (or the top) of the three months their lines draw, on the mover's own day: the board's plainest fact, when three or more do. */
+const CALL: Record<string, string> = { "Oil, world": "Brent", "Oil, US": "US oil" };
+const edge = (pick: (...v: number[]) => number, what: string) => ({ what, on: moves.filter((r) => /bbl|gal/.test(r.unit) && r.last.t === mover.last.t && r.last.v === pick(...r.v) && Math.round((Date.parse(r.last.t) - Date.parse(r.days[0])) / 864e5 / 30.4) === 3).sort((a, b) => Number(b.id === mover.id) - Number(a.id === mover.id) || Number(b.unit === "USD/bbl") - Number(a.unit === "USD/bbl") || a.name.localeCompare(b.name)).map((r) => CALL[r.name] ?? r.name.toLowerCase()) });
+export const edges = [edge(Math.min, "lows"), edge(Math.max, "highs")].find((e) => e.on.length >= 3) ?? null;
 export const boardBuilt = board.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
 export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name.startsWith("Power, ") ? `${r.name.slice(7).replace("The ", "")} power` : r.name.replace(/^(?!California)./, (c) => c.toLowerCase()), t: r.last.t }));

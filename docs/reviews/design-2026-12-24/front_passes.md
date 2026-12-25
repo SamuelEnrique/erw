@@ -838,3 +838,23 @@ Not changed. The arrow before the mean in the power cells: the last editor stopp
 Datacenters, the names, the robot and Brent as the lead are Samuel's.
 
 Before: `stills/p30_1440.jpg`, `stills/p30_390.jpg`. After: `stills/p31_1440.jpg`, `stills/p31_390.jpg`.
+
+## Pass 32 (sessions 43000)
+
+Three fresh readers on pass 31. Verdicts. Graphics editor: **yes**, "I found no chart that misleads and none a careful reader cannot decode", four refinements. Venture partner: yes, "Best free front page on US power I've seen"; the names, the
+lead's meaning, datacenters, the missing Mid-Atlantic price. Designer: seven faults and a matter of taste.
+
+What a reader sees:
+
+1. The story opens on the share the headline gives: "the third lowest for this week of the year since 2019; a year ago it was 32%". The Northwest and the Southwest follow. The line on Nevada and Colorado moved to the caption under the bars.
+2. The price board opens on its plainest fact: Brent, US oil, diesel, gasoline and jet fuel all stood at three-month lows on 15 December. What the lines and the shaded ends are is said above the prices, not under them.
+3. With a region under the mouse, the figures of other lines go, and the note no longer covers the lines it speaks of. Its last line reads "2 of 168 hours of use not reported".
+4. "What is on a bill" stands under costs, and "Tighter or looser", which is about stocks, under supply. The four columns no longer hold six entries each.
+5. "Point to a line for its figure", which pass 30 had floated over the Gulf, is gone from the map; note 2 says it.
+6. Three of the index's "See ..." endings are gone. The confession is set at 21px, from 25.
+
+A fault made and caught here: with seven entries in one column, the last two printed over each other. No check saw it. `overlap.mjs` now looks for words printed over words at four widths, in every pass.
+
+Not changed. The headline, for which the editor offers another; the Southwest's lighter red on ink; the arrow after the mean in the power cells.
+
+Before: `stills/p31_1440.jpg`, `stills/p31_390.jpg`. After: `stills/p32_1440.jpg`, `stills/p32_390.jpg`.
