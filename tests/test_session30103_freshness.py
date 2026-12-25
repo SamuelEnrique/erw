@@ -349,6 +349,37 @@ def body(rows, retrieved="2026-10-21T00:00:00Z", unit="MW", source="x:y"):
     return HEAD + "".join(f"e,v,{t}T00:00:00Z,{v},{unit},{source},{retrieved}\n" for t, v in rows)
 
 
+class TheCertificates(unittest.TestCase):
+    """GFZ, Destatis and Statistics Denmark answer, and the reader of robots files could not check their certificates."""
+
+    def test_the_reader_knows_every_authority_the_connectors_know_and_checks_as_strictly(self):
+        import ssl
+        import certifi
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("pages_30103", os.path.join(ROOT, "warehouse", "thesis", "pages.py"))
+        pages = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pages)
+        ctx = pages.certificates()
+        self.assertEqual((ctx.verify_mode, ctx.check_hostname), (ssl.CERT_REQUIRED, True))
+        known = {c["serialNumber"] for c in ctx.get_ca_certs()}
+        theirs = {c["serialNumber"] for c in ssl.create_default_context(cafile=certifi.where()).get_ca_certs()}
+        self.assertEqual(theirs - known, set())
+        sent = {}
+
+        class Opener:
+            addheaders = []
+
+            def open(self, req, timeout):
+                raise pages.urllib.error.URLError("no request in a test")
+
+        def build(*handlers):
+            sent["contexts"] = [h._context for h in handlers if isinstance(h, pages.urllib.request.HTTPSHandler)]
+            return Opener()
+        with mock.patch.object(pages.urllib.request, "build_opener", build), self.assertRaises(pages.urllib.error.URLError):
+            pages.transport("https://www.example.org/robots.txt")
+        self.assertEqual(sent["contexts"], [ctx])
+
+
 class TheHeldTableIsSafe(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -392,6 +423,16 @@ class TheHeldTableIsSafe(unittest.TestCase):
         ended = [r for r in old if r != ("diesel", "2026-09")]
         self.held = self.m(two(ended))
         self.assertEqual(self.weigh(two([(v, t) for v, t in renamed if (v, t) != ("diesel", "2026-09")]))[0], "ok", "a series that had stopped before is no rename")
+
+    def test_a_rolling_table_s_start_moves_with_its_end_and_no_further(self):
+        """rrc_production writes the newest 24 months: a month on, its first month is gone too."""
+        months = lambda a, b: HEAD + "".join(f"e,v,{y}-{m:02d}-01T00:00:00Z,1,MW,x:y,\n" for y in (2024, 2025, 2026) for m in range(1, 13) if a <= f"{y}-{m:02d}" <= b)
+        self.held = self.m(months("2024-08", "2026-07"))
+        roll = lambda text: rd.weigh(self.held, self.m(text), "period", {"x:y"}, rolling=True)
+        self.assertIn("its history starts on 2024-10-01", self.weigh(months("2024-10", "2026-09"))[1], "any other table is refused")
+        self.assertEqual(roll(months("2024-10", "2026-09"))[0], "ok")
+        self.assertIn("its history starts on 2024-12-01", roll(months("2024-12", "2026-08") + "".join(f"f,v,2026-0{m}-01T00:00:00Z,1,MW,x:y,\n" for m in range(1, 5)))[1], "four months lost, one gained")
+        self.assertIn("it ends on 2026-06-01", roll(months("2024-07", "2026-06"))[1])
 
     def test_entities_that_are_gone_are_named(self):
         two = lambda es: HEAD + "".join(f"e{i},v,2026-{m:02d}-01T00:00:00Z,1,MW,x:y,\n" for i in es for m in range(1, 13))

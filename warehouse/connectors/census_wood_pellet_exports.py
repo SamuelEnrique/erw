@@ -230,6 +230,7 @@ def main(argv=None):
         if asked[0] >= CEILING:
             raise RuntimeError(f"the ceiling of {CEILING} requests is reached; run again, the months read are saved")
         asked[0] += 1
+        ip.refresh_gate(url)      # session 30103: the plain session goes round the shared check of robots, pauses and closed hosts
         time.sleep(PAUSE)
         return web.request(method, url, headers=UA, timeout=ip.budget_timeout(url, 180), stream=True, allow_redirects=False)
 

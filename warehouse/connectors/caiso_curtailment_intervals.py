@@ -34,7 +34,9 @@ The clock: Date is the Pacific day; a 5-minute interval starts at (Hour - 1) hou
 that day's clock. On the autumn day the clock hour 01:00 to 02:00 happens twice and the workbook does not say which;
 such a row is dated the first (daylight time), and the log counts them.
 
-The ceiling: the run stops before writing if the table would hold more than 500,000 rows.
+The ceiling: the run stops before writing if the table would hold more than 500,000 rows. What is counted is the table
+with this run's rows merged in (session 30103): a --new-only run reads the days from 2026 on alone, and until then its own
+rows were the ones counted (19,653 on 4 December 2026, when the table held 487,933), so the ceiling could not be met.
 """
 
 import argparse
@@ -173,10 +175,23 @@ def js_array(html, name):
     return out
 
 
-def saved_reports(parent):
+def saved_reports(*parents):
     """{day: path} of every daily report an earlier run saved (parent/<run>/drr_<day>.html). The run folders are named
-    by their time, so sorted they are oldest first and the newest run's copy of a day is the one kept (session 247)."""
-    return {os.path.basename(f)[4:14]: f for f in sorted(glob.glob(os.path.join(parent, "*", "drr_*.html")))}
+    by their time, so sorted they are oldest first and the newest run's copy of a day is the one kept (session 247).
+    Several parents: a staged run's own raw folder and the machine's (session 30103)."""
+    found = {f for p in parents for f in glob.glob(os.path.join(p, "*", "drr_*.html"))}
+    return {os.path.basename(f)[4:14]: f for f in sorted(found, key=lambda f: (os.path.basename(os.path.dirname(f)), f))}
+
+
+def merged(out):
+    """(rows, first day) of the table once this run's rows are merged into those held beside it (ip.write_csv's merge)."""
+    path, key = os.path.join(ip.OUT_DIR, NAME + ".csv"), ["entity", "variable", "ts_utc"]
+    first = out["ts_utc"].min()
+    if not os.path.exists(path):
+        return len(out), first[:10]
+    held = ip.read_series(path)[key]
+    stay = ~pd.MultiIndex.from_frame(held).isin(pd.MultiIndex.from_frame(out[key]))
+    return len(out) + int(stay.sum()), min(first, held["ts_utc"].min())[:10]
 
 
 def report_days(log, since, until):
@@ -281,7 +296,8 @@ def main(argv=None):
             log(f"  daily renewable reports read from {a.reports_dir}: {len(urls)} (requested by an earlier run of this session; no second request)")
         elif a.new_only:
             # every day an earlier run saved, the newest run's copy of a day last (the run folders sort by their time)
-            saved = saved_reports(os.path.dirname(raw_dir))
+            # (the refresh names the data machine's raw folder in ERW_RAW_SAVED, for a run from another checkout)
+            saved = saved_reports(os.path.dirname(raw_dir), os.path.join(os.environ.get("ERW_RAW_SAVED") or ip.RAW_DIR, NAME))
             urls = report_days(log, DRR_FROM, until)
             log(f"  daily renewable reports {DRR_FROM} to {until}: {len(urls)} listed; {sum(1 for d in urls if d in saved)} read from the files of earlier runs, "
                 f"{sum(1 for d in urls if d not in saved)} to request")
@@ -314,15 +330,16 @@ def main(argv=None):
                 time.sleep(0.3)
     out = pd.DataFrame(rows)[ip.SERIES_COLS]
     by = out.groupby("freq").size().to_dict()
-    log(f"  rows: {len(out):,} ({by}); daily reports read {n_reports}, not written {n_bad}; ceiling {CEILING:,}")
-    if len(out) > CEILING:
-        log(f"  STOPPED: {len(out):,} rows would pass the pull's ceiling of {CEILING:,}; nothing written")
-        log.close()
-        print(f"{NAME}: STOPPED, {len(out):,} rows would pass the ceiling of {CEILING:,}; nothing written")
-        return 1
     if a.out_dir:
         ip.set_out_dir(a.out_dir)
-    first, last = out[out["freq"] == "P1D"]["ts_utc"].min()[:10], out[out["freq"] == "P1D"]["ts_utc"].max()[:10]
+    total, first = merged(out)
+    log(f"  rows: {len(out):,} ({by}), {total:,} in the table with them; daily reports read {n_reports}, not written {n_bad}; ceiling {CEILING:,}")
+    if total > CEILING:
+        log(f"  STOPPED: {total:,} rows would pass the pull's ceiling of {CEILING:,}; nothing written")
+        log.close()
+        print(f"{NAME}: STOPPED, {total:,} rows would pass the ceiling of {CEILING:,}; nothing written")
+        return 1
+    last = out[out["freq"] == "P1D"]["ts_utc"].max()[:10]
     ip.write_csv(out, NAME, [
         "Energy Research Warehouse (ERW): CAISO wind and solar curtailment at the finest interval CAISO publishes, by reason, from 2019 (session 98)",
         "Shape: series (docs/datastandard.md v0). Entity caiso:ISO. freq PT5M (MW, the interval's average; to 2025-12-31): curtailed_<fuel>_mw (no reason "
@@ -330,11 +347,11 @@ def main(argv=None):
         "(economic, self-schedule cut, operator instruction). freq P1D (MWh): curtailed_<fuel>_day_mwh, one row for every day covered, zero included; ts_utc is "
         "the Pacific day at 00:00:00Z. ts_utc of an interval is its start, UTC. Only intervals with a curtailment are written. Definitions: "
         "docs/methods/caiso_curtailment_intervals.md.",
-        f"Window: {first} to {last}. An approved pull (session 98): from {FIRST_YEAR}, ceiling {CEILING:,} rows; this file holds {len(out):,}.",
+        f"Window: {first} to {last}. An approved pull (session 98): from {FIRST_YEAR}, ceiling {CEILING:,} rows; this file holds {total:,}.",
         f"Retrieved: {run_id} (UTC) by warehouse/connectors/caiso_curtailment_intervals.py"
         + (f"; the workbooks were requested earlier in the session and read from {a.from_dir}" if a.from_dir else "")
         + (f"; the daily reports were requested by an earlier run and read from {a.reports_dir.replace(os.sep, '/')}" if a.reports_dir else ""),
-        f"Run log: warehouse/output/logs/caiso_curtailment_intervals_{run_id}.log", f"Raw files: {os.path.relpath(raw_dir, os.path.dirname(os.path.dirname(ip.OUT_DIR)))} (not in git)",
+        f"Run log: warehouse/output/logs/caiso_curtailment_intervals_{run_id}.log", f"Raw files: warehouse/raw/{NAME}/{run_id}/ (not in git)",
         f"Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), {PAGE}; {len(books)} workbooks",
         f"Source: caiso:daily_renewable_report California ISO, Daily Renewable Report, {DRR_PAGE}; {n_reports} daily reports ({n_bad} not written)",
         f"License: public, with credit to the California ISO. {TERMS}",

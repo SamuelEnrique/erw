@@ -24,7 +24,8 @@ For each connector, in this order:
      validator blocks it. A run whose line has a number under keep gives a part of its table: the publisher posts its
      newest edition only, or has withdrawn series it once gave. The held rows the new table does not give stay beside the
      new ones, as they were read ("N before": only those of the periods before the new table's first), and the new table
-     must have at least N rows of its own.
+     must have at least N rows of its own. "rolling" under keep: the connector writes the newest months only, so the
+     table's start may move on, by no more days than its end does.
   3. A table equal in every value is "nothing newer": the held file stays as it is and the ask is recorded.
   4. A newer table replaces the held one, under the data lock; its raw files and log join warehouse/raw and the logs.
 Then the tables taken get their coverage rows, the archive and the live set (the loader takes only those a live-set rule
@@ -228,7 +229,13 @@ def some(names, n=3):
     return ", ".join(names[:n]) + (f" and {len(names) - n} more" if len(names) > n else "")
 
 
-def weigh(held, new, basis, registry):
+def moved(held, new):
+    """Whether a table's start moved on by no more days than its end did: the newest N months, asked again."""
+    days = lambda a, b: (dt.date.fromisoformat(b[:10]) - dt.date.fromisoformat(a[:10])).days
+    return days(held["first"], new["first"]) <= days(held["newest"], new["newest"]) + 3    # months are of unlike lengths
+
+
+def weigh(held, new, basis, registry, rolling=False):
     """(outcome, detail): "ok" (newer or revised), "nothing newer", or "refused" with why. held may be None (a first build)."""
     if not new["rows"]:
         return "refused", "the new table has no rows"
@@ -254,7 +261,7 @@ def weigh(held, new, basis, registry):
     if new["rows"] < held["rows"] * THINNEST[basis] and not (basis != "period" and held["rows"] - new["rows"] <= 2):
         return "refused", f"thinner: {new['rows']:,} rows where {held['rows']:,} are held"
     if basis == "period":
-        if held["first"] and new["first"][:10] > held["first"][:10]:
+        if held["first"] and new["first"][:10] > held["first"][:10] and not (rolling and moved(held, new)):
             return "refused", f"its history starts on {new['first'][:10]}, the held one's on {held['first'][:10]}"
         if new["newest"][:10] < held["newest"][:10]:
             return "refused", f"it ends on {new['newest'][:10]}, the held one on {held['newest'][:10]}"
@@ -377,13 +384,13 @@ class Refresh:
         held = measure(held_path) if os.path.exists(held_path) else None
         same = held is not None and os.path.samefile(held_path, new_path)   # the seed stands: the run wrote nothing
         keep, kept = self.conf.get(name, {}).get("keep"), 0
-        if keep and held is not None and not same:
+        if keep and keep != "rolling" and held is not None and not same:
             try:
                 kept = keep_rows(held_path, new_path, keep)
             except ValueError as exc:
                 return {"outcome": "refused", "detail": str(exc)}
         new = held if same else measure(new_path)
-        outcome, detail = ("nothing newer", "the run kept the held table") if same else weigh(held, new, basis, registry)
+        outcome, detail = ("nothing newer", "the run kept the held table") if same else weigh(held, new, basis, registry, rolling=keep == "rolling")
         if kept:
             detail += f"; {kept:,} held rows kept beside the run's own"
         if outcome == "ok":
