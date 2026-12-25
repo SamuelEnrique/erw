@@ -1108,3 +1108,24 @@ Not changed. The designer, for the third pass running, would take the figure out
 passes 42 and 43 name it among what to keep, or build on it.
 
 Before: `stills/p42_1440.jpg`, `stills/p42_390.jpg`. After: `stills/p43_1440.jpg`, `stills/p43_390.jpg`.
+
+## Pass 44 (sessions 43000)
+
+Three fresh readers on pass 43, and a fact checker on what had changed. Graphics editor: **yes**, "Nothing on the page stops it. I found no chart drawn falsely", four refinements. Venture partner: yes, "closer to a good newspaper's data desk than a template".
+Designer: six faults and two matters of taste. Fact checker: no wrong number, one wrong wording and four loose ones.
+
+What a reader sees:
+
+1. The price board has a sturdier headline: "Brent fell to $83.33 a barrel on 15 December, a three-month low". Editor and partner both said that a headline of $18.03 which its own text had to take back was the wrong headline. The jump that made it is told in one
+   sentence, and the gap with US oil is counted from before the jump: $11.61, then $5.60. When no jump opens the week, the old headline returns by itself.
+2. What the storage figures leave out is said beside the chart, not in note 5 alone: "California's batteries are counted in 'Everything else'; New York and the Mid-Atlantic report none."
+3. The day's table is as close-set as the page's other tables, with the storage note under it and the source beside the second chart. The column had read as leftover space.
+4. On the calendars the box is the dearest hour's alone, with its hour in the heading. **Pass 43 had given the same box to the dearest and the cheapest**; the cheapest has its line and no box.
+5. The year's story opens with a sentence that has a subject: "From December 2025 to November 2026, 13% of hours there were priced below zero." Three stories had opened with "That".
+6. The index has no holes: its entries are three lines each at 1440 pixels. On the phone a date is no longer left alone on a line where the words can be broken otherwise.
+7. Five prices read "low: latest", not "now": they are of 15 December. Policy counts "proceedings", which hold 2,307 documents. Note 4 names the grids the cold spell is dated from.
+8. The bars' title says where the percentages are: "under the year, share of its use".
+
+Not changed. A total above each bar: the two parts are written in it, and the percentage under it. The designer's first point, the figure in every index entry, is the brief's. The mascot and the red foot's first line are Samuel's.
+
+Before: `stills/p43_1440.jpg`, `stills/p43_390.jpg`. After: `stills/p44_1440.jpg`, `stills/p44_390.jpg`.

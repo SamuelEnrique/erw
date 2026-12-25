@@ -46,16 +46,16 @@ export function YearStrips({ years, cold }: { years: Year[]; cold: { from: strin
       <p className="f-unit">Dollars a MWh<span><i className="f-miss" />Hours missing</span></p>
       <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} /><span aria-hidden="true">{x.edge}</span><span className="sr-only">{x.words}</span></li>)}</ul>
       <p className="f-read sr-only" aria-live="polite">
-        {v === NONE ? <b>No price held</b> : <><b>{usd(v / 10)}</b> a MWh</>} {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year, boxed."}
+        {v === NONE ? <b>No price held</b> : <><b>{usd(v / 10)}</b> a MWh</>} {y.id === "spp" ? "on the northern Plains" : `in ${y.place}`}, {d.getUTCDate()}&nbsp;{MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": its cheapest hour of the year."}
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">
-          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br"><i className="h-box" aria-hidden="true" />Highest {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]} {dateOf(Math.floor(q.topAt / 24)).getUTCFullYear()}</span></em></h4>
+          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero <span className="h-br"><i className="h-box" aria-hidden="true" />Highest {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]} {dateOf(Math.floor(q.topAt / 24)).getUTCFullYear()}, {hourWords(q.topAt % 24)}</span></em></h4>
           {cold.on.includes(q.id) && <p className="f-cold" style={{ left: 0, marginLeft: `${(100 * chill[0]) / 365}%`, "--w": `${(100 * (chill[1] - chill[0])) / (365 - chill[0])}%` } as CSSProperties}><i />Cold spell, {dm(cold.from)} to {dm(cold.to)} {cold.to.slice(0, 4)}</p>}
           {s === 0 && !cold.on.includes(q.id) && <p className="f-cold" style={{ marginLeft: `${(100 * (Math.floor(q.lowAt / 24) + 0.5)) / 365}%` }} aria-hidden="true">Cheapest hour, {usd(data[0][q.lowAt] / 10)}, {dateOf(Math.floor(q.lowAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.lowAt / 24)).getUTCMonth()]}, {hourWords(q.lowAt % 24)}</p>}
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour and the day, Page Up and Page Down thirty days. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={(e) => { if (finger.along(e)) read(s)(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onPointerLeave={(e) => { if (e.pointerType !== "touch") rest(); }} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
-            {s === 0 && <><s style={{ left: `${(100 * (Math.floor(q.lowAt / 24) + 0.5)) / 365}%`, height: `calc(${(100 * (q.lowAt % 24)) / 24}% + 4px)` }} /><i style={{ left: `${(100 * Math.floor(q.lowAt / 24)) / 365}%`, top: `${(100 * (q.lowAt % 24)) / 24}%` }} /></>}
+            {s === 0 && <><s style={{ left: `${(100 * (Math.floor(q.lowAt / 24) + 0.5)) / 365}%`, height: `calc(${(100 * (q.lowAt % 24 + 0.5)) / 24}% + 6px)` }} /></>}
             <i style={{ left: `${(100 * Math.floor(q.topAt / 24)) / 365}%`, top: `${(100 * (q.topAt % 24)) / 24}%` }} />
             {touched && at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
           </div>
@@ -110,6 +110,7 @@ export function OneDay({ mix, aside }: { aside: ReactNode; mix: Mix }) {
         <tbody>{[...mix.sources].reverse().map((s) => { const v = at === null ? s.gwh : s.mw[at] / 1000; return <tr key={s.id}><th scope="row"><i style={{ background: FILL[s.id] }} />{s.name}</th><td>{Math.round(v).toLocaleString("en-US").replace("-", "\u2212")}</td><td>{Math.round((100 * v) / all).toString().replace(/^-0$/, "0").replace("-", "\u2212")}%</td></tr>; })}</tbody>
         <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td>100%</td></tr></tfoot>
       </table>
+      <p className="f-by-the-by">{aside}</p>
     </div>
     <figure className="f-pair">
       <figcaption>Natural gas and the sun on one scale, gigawatts</figcaption>
@@ -126,7 +127,7 @@ export function OneDay({ mix, aside }: { aside: ReactNode; mix: Mix }) {
         <b style={{ left: `${((100 * two[1].mw.indexOf(Math.max(...two[1].mw))) / (n - 1)).toFixed(1)}%`, bottom: "8%", transform: "translateX(-50%)" }}>Sun <i>{at === null ? `0 to ${Math.round(Math.max(...two[1].mw) / 1000)}` : Math.round(two[1].mw[at] / 1000)}</i></b>
       </div>
       <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
-      <p className="f-by-the-by">{aside}</p>
+      <p className="f-src">Hours are Eastern standard time. Shares are rounded. EIA, Form EIA&#8209;930.</p>
     </figure>
   </>);
 }

@@ -171,8 +171,8 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 .f-day table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .f-day caption { text-align: left; font-weight: 600; font-size: 14px; line-height: 1.2; padding-bottom: 8px; }
 .f-day thead th { font-size: 12px; font-weight: 400; color: var(--quiet); border-bottom: 1px solid var(--ink); padding: 0 0 4px; text-align: left; }
-.f-day :is(th, td):not(:first-child) { text-align: right; } .f-day td { font: 400 14px var(--sans); font-variant-numeric: tabular-nums; padding: 11.8px 0 11.8px 14px; border-bottom: 1px solid var(--rule); }
-.f-day tbody th { font-weight: 400; text-align: left; border-bottom: 1px solid var(--rule); padding: 12px 0; white-space: nowrap; } .f-day tbody i { display: inline-block; width: 11px; height: 11px; margin-right: 9px; }
+.f-day :is(th, td):not(:first-child) { text-align: right; } .f-day td { font: 400 14px var(--sans); font-variant-numeric: tabular-nums; padding: 5px 0 5px 14px; border-bottom: 1px solid var(--rule); }
+.f-day tbody th { font-weight: 400; text-align: left; border-bottom: 1px solid var(--rule); padding: 5px 0; white-space: nowrap; } .f-day tbody i { display: inline-block; width: 11px; height: 11px; margin-right: 9px; }
 .f-day tfoot :is(th, td) { font-weight: 600; border-bottom: 0; } .f-day tfoot th { text-align: left; font-size: 14px; } .f-day tr > * { vertical-align: baseline; }
 
 /* ---- the index of tools */
@@ -267,9 +267,10 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 
 /* the day's two charts on one width, so noon stands under noon; what was said about storage beside the second */
 .f-pair { display: grid; grid-template-columns: minmax(0, 1fr) 236px; column-gap: 20px; } .f-pair figcaption { grid-column: 1 / -1; } .f-pair > :is(div, p[aria-hidden]) { grid-column: 1; }
-.f-two .f-pair .f-by-the-by { grid-area: 2 / 2; display: block; margin: 8px 0 0; padding-top: 9px; font-size: 14px; line-height: 1.45; color: var(--ink); border-top: 1px solid var(--rule); align-self: start; }
-@media (max-width: 640px), (min-width: 1181px) and (max-width: 1399px) { .f-pair { grid-template-columns: minmax(0, 1fr); } .f-two .f-pair .f-by-the-by { grid-area: auto; margin-top: 12px; padding-top: 0; border-top: 0; } }
+.f-day .f-stack { grid-row: 1 / 3; } .f-day .f-by-the-by { grid-column: 2; margin: 14px 0 0; font-size: 14px; line-height: 1.45; } .f-two .f-pair .f-src { grid-area: 2 / 2; display: block; margin: 12px 0 0; padding: 0; font-size: 13px; line-height: 1.45; align-self: end; }
+@media (max-width: 640px), (min-width: 1181px) and (max-width: 1399px) { .f-pair { grid-template-columns: minmax(0, 1fr); } .f-day .f-stack, .f-day .f-by-the-by, .f-two .f-pair .f-src { grid-area: auto; } .f-day .f-by-the-by { margin-top: 0; } .f-two .f-pair .f-src { margin-top: 12px; } }
 .h-box { display: inline-block; width: 8px; height: 10px; border: 2px solid var(--ink); margin-right: 6px; }
 .f-net li i u { position: relative; } .f-net li i u::after { content: ""; position: absolute; left: 50%; top: 100%; height: 5px; border-left: 1px solid var(--poppy); }
 .f-col .f-tables { padding-top: 15px; margin-bottom: -7px; }
 .f-pair .s-by { top: var(--under); } @media (min-width: 1400px) { .f-pair svg { height: 192px; } } @media (min-width: 641px) { .h-box { margin-left: 9px; } }
+@media (max-width: 640px) { .front .f-index li:not(:first-child) p { text-wrap: pretty; } }
