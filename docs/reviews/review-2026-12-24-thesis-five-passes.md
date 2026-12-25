@@ -1,6 +1,6 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 and 25 December 2026 (last written 02:38 UTC on 25 December; **the chain is still running**, and this
+Chain 996, second window, 24 and 25 December 2026 (last written 02:56 UTC on 25 December; **the chain is still running**, and this
 page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
 `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
 
@@ -8,13 +8,16 @@ The page before this one is `docs/reviews/review-2026-12-23-thesis-best.md` (ver
 
 ## Where it stands
 
-**Passes 1 and 2 of five are read: no 8. Pass 3 (version 6) is being made.** All three readers of version 5 would pay; none would forward it without a note of caution. Every sum each rebuilt agreed with `sums.py`, and every filing read the growth reader tested stood. What holds each at 6.5 is on its own ground: a named run and a unit of sale in one press article the gather missed (seed); the cover worked on the smaller debt, and comparables that each hold more than one thing (growth); a headline total that is a floor, and a scope sentence that admits names the list omits (map). The verdicts are `docs/state/c996/readers/p4_*.md` and `p5_*.md`; what version 6 must do is `docs/state/c996/v6_directions.md`.
+**Passes 1 to 3 of five are read: no 8. Pass 4 (version 7) is being made.** All three readers of version 6 would pay; none would forward it without a note of caution. Each rebuilt sums and counts and found them right: the map reader every count and total of the map to the decimal, the growth reader every figure it set against the Form 8-K and the quarterly report. What holds each under 8 is on its own ground. Seed: the seed list and the suppliers' table have the right frame and empty cells (no price, no named paying customer, no hours at temperature on any page open to us), and nobody to call. Growth: returns before tax, a funding answer that is a range around zero, megawatts, blocks and wires told on three pages and never as one table, and the reservoir left as claim against claim (the state's well record, which our reader cannot open, would settle it). Map: a floor with no best estimate, one count that fails its own rule, one status behind the page it cites. The verdicts are `docs/state/c996/readers/p4_*.md`, `p5_*.md` and `p6_*.md`; what version 7 must do is `docs/state/c996/v7_directions.md`.
 
 | Pass | Version | Seed climate investor | Growth infrastructure investor | Market-map analyst |
 |---|---|---|---|---|
 | (first window) | 3 | 6.0 | 7.0 | 7.0 |
 | 1 | 4 | 6.0 | 6.5 | 7 |
 | 2 | 5 | 6.5 | 6.5 | 6.5 |
+| 3 | 6 | 6.5 | 6.5 | 7 |
+
+**What three passes show.** The scores are level while the text under them changed a great deal: each pass's readers find the last pass's faults gone and name the next layer. Two things recur in every verdict and neither is a matter of writing. First, the facts a paying reader most wants sit on hosts this chain may not open (six companies' own sites, three newswires, the deal databases, the state's well record) or in no public page at all (a tool's price, a customer's name); the seed reader of version 6 says it in so many words: "write to the companies and the closed hosts, and print a marked tier". Second, each new reader checks a different tenth of a long text against its sources, so a fault rate that is low still yields two or three finds a reader. Your ruling on the closed hosts and on asking the companies would move the score more than a further pass of editing.
 
 The readers of a pass are new each time and read alone, so a score moves with the reader as well as with the
 text: version 5's map reader rebuilt every count (61 names, 27 in scope, 58 rows, each year and box) and found
@@ -23,9 +26,9 @@ them right, and still scored under version 4's, on faults version 4 also had.
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
 when all three give 8 or more on two versions running, or after version 8.
 
-**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v5.md` (22 pages in five parts, 19,359 words before
+**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v6.md` (22 pages in five parts, 21,659 words before
 the references, 20 figures under `thesis/figures/`). The same version in chain 1002's pages format:
-`docs/state/c996/pages/geothermal_thesis_v5.pages.json`. Version 4 and its pages file stay beside them.
+`docs/state/c996/pages/geothermal_thesis_v6.pages.json`. Versions 4 and 5 and their pages files stay beside them.
 
 ## Not meant, and reported first
 

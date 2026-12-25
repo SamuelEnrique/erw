@@ -1,0 +1,27 @@
+# What could impair the leader's megawatts, dated: the public earthquake catalogue for the last months, the deadlines of its contracts and the one date of the federal loan. The catalogue names no cause for any event.
+# Each of the 14 events of the catalogue's answer has its row, with its day (as the answer gives it, the day alone) and its magnitude; in_the_page_table is yes for the rows page 11 prints.
+# Version 6 adds the two maturities of the leader's debt that a filing dates.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+day,what,figure,source,tier,in_the_page_table,kind
+2026-09-12,"earthquake, 16 km north-east of Milford, Utah, depth 3.65 km (the catalogue names no cause)",3.13,S399,first,yes,event of magnitude 3.0 or more
+2026-11-07,"earthquake, 13 km north-east of Milford, Utah, depth 3.50 km (the catalogue names no cause)",3.12,S399,first,yes,event of magnitude 3.0 or more
+2026-11-29,"earthquake, 15 km north-north-east of Milford, Utah, depth 3.94 km (the catalogue names no cause)",3.21,S399,first,yes,event of magnitude 3.0 or more
+2026-09-03,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.52,S399,first,no,event of magnitude 2.5 to 2.99
+2026-09-15,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.63,S399,first,no,event of magnitude 2.5 to 2.99
+2026-10-24,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.61,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-02,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.58,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-04,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.53,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-07,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.71,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-07,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.66,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-08,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.55,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-17,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.63,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-19,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.78,S399,first,no,event of magnitude 2.5 to 2.99
+2026-11-28,earthquake of magnitude 2.5 or more in the same answer of the catalogue (it names no cause),2.51,S399,first,no,event of magnitude 2.5 to 2.99
+2026-09-03 to 2026-11-29,"events of magnitude 2.5 or more within 30 km of latitude 38.5067, longitude -112.9175, near Milford, Utah",14,S399,first,yes,count
+2026-11-24,a paper: more than 200 earthquakes of magnitude 0.2 to 3.1 near Milford over two weeks,200,R31,reported,yes,paper
+2026-10-01,deadline of Unit 1 of Cape Station Phase I under its contracts; damages owed after it,,S201,first,yes,deadline
+2027-01-01,deadline of Units 2 and 3; the buyer may end the contract six months after a deadline,,S201,first,yes,deadline
+2027-09-30,"the federal loan: the day by which the company must elect its second part; the loan is a conditional commitment, has not closed and its closing has no date",,S148,first,yes,loan
+2028-06-01,deadline of Phase II,,S201,first,yes,deadline
+2027-11-20,"maturity of the Mercuria credit facility: a commitment of USD 100.0 million, USD 30.0 million of it drawn",100.0,S202,first,yes,maturity of a loan
+2031-03-31,maturity of the Phase I project loan: USD 287.5 million of loans drawn at SOFR plus 3.0%,287.5,S202,first,yes,maturity of a loan

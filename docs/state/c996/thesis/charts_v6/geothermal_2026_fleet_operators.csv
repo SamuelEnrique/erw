@@ -1,0 +1,34 @@
+# Operating geothermal generators in the United States by operator name, net summer MW, as of November 2026.
+# Source: ERW table eia860m_operating_generators (T4), EIA-860M, https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+operator,net_summer_mw,units
+Geysers Power Co LLC,812.0,17
+Ormat Nevada Inc,515.4,49
+CalEnergy Operating Corporation,354.1,13
+Coso Operating Co LLC,229.3,9
+Northern California Power Agny,125.0,4
+"ORCAL Geothermal, Inc",115.6,9
+Hudson Ranch Power I LLC,49.9,1
+Puna Geothermal Venture,43.0,12
+Tungsten Mountain,41.4,2
+Ormat Stillwater LLC,40.4,4
+PacifiCorp,31.7,2
+NGP Blue Mountain I LLC,30.0,3
+Cape HoldCo LLC,30.0,1
+"Patua Acquisition Company, LLC",30.0,3
+CD4,29.6,1
+US Geothermal Inc.,28.4,4
+Steamboat Development Corp,27.6,4
+Ormat Cove Fort LLC,25.0,2
+Star Peak Geothermal LLC.,21.9,5
+North Valley,21.0,1
+Ormat Salt Wells LLC,20.2,2
+"AMOR IX, LLC",20.0,1
+Thermo No 1 BE 01 LLC,14.0,1
+"ORNI 47, LLC",13.3,1
+ORNI 37 LLC,13.3,1
+Mayacma Geothermal,9.0,1
+"Lightning Dock Geothermal HI-01, LLC",8.6,5
+Open Mountain Energy LLC.,6.4,4
+USG Nevada LLC,6.0,1
+Surprise Valley Electrification,1.8,1

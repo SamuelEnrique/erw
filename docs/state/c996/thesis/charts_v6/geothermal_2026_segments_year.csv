@@ -1,0 +1,11 @@
+# The first tier by segment of the chain and by year, USD million, with the count of companies in each segment.
+# From geothermal_2026_rounds_class.csv and geothermal_2026_map_segments.csv.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+segment,companies,of_them_core,usd_to_2020,usd_2021,usd_2022,usd_2023,usd_2024,usd_2025,usd_2026,usd_undated,usd_all_years
+Find the resource,3,3,0,0,12.0,0,30.0,13.6,115.0,0,170.6
+"Drill, complete and measure",8,4,0,0,8.0,12.0,8.0,0,36.2,25.3,89.5
+Build and run the wells,12,7,6.0,78.3,190.2,0,409.3,513.0,314.3,17.7,1528.8
+Convert and store,3,1,10.0,12.0,0,0,10.0,0,97.0,0,129.0
+Reuse old wells,4,0,0,0,0,0,0,0,0,0,0.0
+Minerals beside power,2,0,0,0,0,100.0,0,0,0,0,100.0
+Heat for buildings,4,0,32.7,31.0,69.7,8.5,40.0,17.0,24.0,15.0,237.9

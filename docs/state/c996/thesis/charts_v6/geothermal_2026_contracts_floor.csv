@@ -1,0 +1,13 @@
+# Price floors worked out from Fervo Energy's contracted revenue, beside the prices that public pages give.
+# A floor divides contracted revenue by the energy of the contracted megawatts in every hour of the term; less output means a higher price.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+contract_or_benchmark,usd_per_mwh,basis,source
+"Fervo and Google, 396 MW, floor at full output",90.3,"approximately USD 4.7 billion added (our subtraction of the release's two figures) over 396 MW, every hour of 15 years, if the whole sum added is this contract's",S14
+"Fervo's earlier contracts, 658 MW, floor at full output",83.3,"USD 7.2 billion over 658 MW, every hour of 15 years","S14, S201"
+"Google, at a capacity factor of 83%",108.8,the floor divided by the capacity factor of the prospectus's illustrative project,"S14, S201"
+"Earlier contracts, at a capacity factor of 83%",100.3,the same,"S14, S201"
+"Fervo's prospectus, illustrative project",115.0,"an assumption of the prospectus, not a contract",S201
+"Public geothermal contracts with a stated price, November 2019 to June 2025: seven of eight",67.5 to 75,the national laboratory's list,S327
+"The eighth: 100 MW from The Geysers, 10 years",99,the same list,S327
+Geothermal contracts as the Department of Energy described them in March 2024,70 to 100,the liftoff report,S324
+"Coso, revenue of 2025 over its average output",66.0,old contracts its buyer calls well below the market's,S7
