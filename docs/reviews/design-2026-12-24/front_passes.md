@@ -1187,7 +1187,7 @@ What a reader sees:
 5. "Brent" stands above its line, clear of it. On the phone map "Southeast" no longer covers the way to Florida.
 6. The three power prices' last line stays inside the cell's rule on the phone, and every triangle on the board is one size. `cells.mjs` now measures to the rule and not to the cell's edge.
 7. The map's key says that smaller flows are not numbered. The caption under the bars says who adds up the days: EIA, from the operators' reports.
-8. Two entries of the index in plainer words: "Stocks against past years", "with the weather's effect and without".
+8. Two entries of the index in plainer words: "Stocks against past years", "with the weather and without it".
 
 Not changed. The board's story is still oil's, nine days old and dated: the editor would lead with the northern Plains' power, whose mean moves this much in many weeks. It is on Samuel's list, with the lead's subject, the names and the word "live".
 

@@ -36,7 +36,7 @@ const TOOLS: { group: string; items: [string, string, string][] }[] = [
   { group: "Supply and demand", items: [
     ["/grid", "The grid", "The Lower 48 used {f} in the week\u2019s highest hour, on {d}, {p} of it in {m}. See who makes it, who moves it and who uses it."],
     ["/congestion", "Congestion", "Where the wires were full, and what it did to prices: {f} limits reached in SPP\u2019s day-ahead market in {y}."],
-    ["/demand", "Demand growth", "Each grid\u2019s growth, with the weather\u2019s effect and without. Texas\u2019s main grid used {f} more power in {t} than in {y}."],
+    ["/demand", "Demand growth", "Growth by grid, with the weather and without it. Texas\u2019s main grid used {f} more power in {t} than in {y}."],
     ["/forecast", "The ERW forecast", "Our forecast of the next day\u2019s demand. On average it misses by {q}."],
     ["/curtailment", "Curtailment", "Sun and wind switched off: on California\u2019s main grid, at least {f} from {t}."],
     ["/supply", "Tighter or looser", "Stocks against past years. Commercial crude: {f} barrels on {t}, {y} than a year before."]] },
