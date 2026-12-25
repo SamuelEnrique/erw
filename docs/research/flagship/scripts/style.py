@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
-INK, CARDINAL, BLUE, GREY, LIGHT = "#2E2D29", "#8C1515", "#3C6E9E", "#6B675F", "#8F8A80"
+INK, CARDINAL, BLUE, GREY, LIGHT = "#2E2D29", "#8C1515", "#2F6DB0", "#6B675F", "#8F8A80"
 RULE, PALE, PAGE = "#E3DED1", "#C9C3B4", "#FFFFFF"
 
 
@@ -62,7 +62,7 @@ def figure(title, sub, source, size=(8.4, 5.2), left=0.08, right=0.97, bottom=0.
     for ln in textwrap.wrap(sub, int(wrap * 1.62)):
         fig.text(x0, y, ln, fontsize=9.8, va="top", ha="left", color=GREY)
         y -= 0.19 / h
-    src = textwrap.wrap(source, int(wrap * 1.86))
+    src = textwrap.wrap(source, int(wrap * 2.12))
     ys = 0.07 / h + 0.155 / h * (len(src) - 1)
     for ln in src:
         fig.text(x0, ys, ln, fontsize=8, va="bottom", ha="left", color=GREY)
