@@ -62,3 +62,7 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:12 Five idle `python -` processes of this chain's helpers were ended after window 1 pointed to them (a sixth had ended); the briefs now forbid the form.
 - 23:14 `/conditions`: **do not open** as it stands, five rows (C1003-140 to 144).
 - 23:15 `/states`: first read done, with its second helper.
+- 23:17 `/storage/places`, `/queues/places`, `/map`: first read done, with their second helper.
+- 23:22 `/companies`, `/policy`, `/industry`: first read done, with their second helper.
+- 23:24 `/impact`, `/severance`, `/ai-energy`: first read done, with their second helper.
+- 23:25 `/queues/places`, `/storage/places`, `/map`: each right with a named mend, eight rows (C1003-145 to 152).

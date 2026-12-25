@@ -28,7 +28,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Grid conditions (`/conditions`) should not open as it stands.** It opens on California's demand with batteries charging in it: a peak of 31,755 MW on 3 December, where California's own is 28,798 on 22 December (C1003-140).
 
-**So far: 27 read. Right: 0. Right with a named mend: 20. Do not open: 7.**
+**So far: 30 read. Right: 0. Right with a named mend: 23. Do not open: 7.**
 
 ## One line a page
 
@@ -61,6 +61,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/congestion` | **Right with a named mend** | "The costliest limit" is one case of a line, and not the costliest element (C1003-122); SPP's 2014 counts limits that were only watched (C1003-123); "SPP prints shadow prices as negative numbers, California as positive" (C1003-124) |
 | `/explore/ercot-peak-premium and /prices/ercot:HB_HUBAVG` | **Right with a named mend** | The numbers are right today. **On 1 and 2 January their builder and ERCOT's real-time pull stop (C1003-131 to 133), three days before the site opens** |
 | `/grid/caiso/alerts` | **Right with a named mend** | Its main sentence, that it cannot say whether Flex Alerts lowered demand, holds with the hours set right |
+| `/queues/places` | **Right with a named mend** | The share of each state's people outside the grids is wrong (C1003-145), and the repeats of C1003-83 are here |
+| `/storage/places` | **Right with a named mend** | A Washington utility is shown with batteries that stand in Texas and Arizona (C1003-147) |
+| `/map` | **Right with a named mend** | 14 marks stand in another state or in the sea (C1003-148); ERCOT's reactors are drawn as hybrids (C1003-149); The page sends the browser how many rows the held lists have (C1003-150) |
 
 ## For Samuel to rule
 
@@ -73,10 +76,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 6. **EIA's archive of state sales.** EIA's robots file now refuses `/electricity/data/eia861m/archive/`, which `eia861m_sales.py` reads. The copy held stays good; the connector should not ask again without your word.
 7. **The customer's battery under four hours** (C1003-121): your decision of 29 November makes 399 kWh save more than 400. Put 85 percent at every length, or keep it with a warning?
 8. **The price explorer's first sentence** (C1003-135): it says evening prices run "wider" than midday's, and midday's were the wider in 7 of 12 years. The new words are in the row.
+9. **A publisher's own error** (C1003-147): EIA gives four Texas and Arizona batteries the code of a Washington utility. Correct it in the ERW, or print a note beside it?
+10. **Counts of held rows** (C1003-150): `/data` and `/deals` tell a visitor how many rows a held table has. Is that meant?
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (34)
+### A main figure or sentence is wrong (36)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -232,6 +237,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Berkeley Lab's file repeats them (New York 104, TVA 29, Puget 3, Duke 2) against its own codebook, and `prepared()` in `warehouse/derived/queue_summary.py` counts rows. Also `/queues/places` (TVA in operation 31,683 MW, should be 18,850), New York on `/cost-of-power`'s regions (withdrawn 87.1, should be 93.1), the finding `queue_divorce` (its 85 percent becomes 86) and the draft `ai-gigawatts`.
 - Mend: One row for each operator and request number, the fuller one; build again. `queue_outcomes` must equal Berkeley Lab's own sheets and needs its own decision.
 
+**C1003-146. Operating MW of three utilities count requests twice** (`/queues/places`)
+
+- It says: TVA 31,683, Duke 14,448, Puget Sound 783
+- Right: 18,850, 13,180 and 545.
+- Cause: C1003-83.
+- Mend: C1003-83.
+
 **C1003-91. The fastest growing industrial load is a change of billing class** (`/demand, consumption by state and by region`)
 
 - It says: Oregon, industrial: +17.3 percent, first of the list
@@ -302,6 +314,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: EIA repeats a value, and `impossible_hours.py` cannot see a run of equal hours. Also SPP's page file of `/demand`, `event_window_daily` (`/events`) and `eia930_daily_demand`.
 - Mend: Leave out runs of six equal hours or more, there, for all who read it.
 
+**C1003-145. The share of people outside the seven grids is worked from the wrong thing** (`/queues/places`)
+
+- It says: California 0.1 percent, Kentucky 82.1, Missouri 5.1; Oklahoma and Maine not listed
+- Right: By customers in EIA's survey: 18.1, 57.1, 24.9, 8.0 and 6.5; Arkansas and Iowa are missing too.
+- Cause: `eia_county_region.py:154-157` gives a whole county to the utility area with the most customers in the whole state, so Los Angeles goes to California's operator. `/states`, "Who operates its grid", takes the same (California 99.93 percent).
+- Mend: `queue_places.py:81` from the survey's customers by state, and the column renamed. `ba_counties.csv` is no mend (it gives California 30.6).
+
 **C1003-20. "Price years" offers part of a year as a whole one** (`/cost-of-power/seller`)
 
 - It says: California 2024: 11.26; 2026: 21.83. Texas 2026: 47.04
@@ -316,7 +335,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (51)
+### A statement is untrue (54)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -570,6 +589,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `board_page.py:185` gives a day of 24 off-peak hours the weight of a night of 8.
 - Mend: Weigh the averages by hours. Whether to leave a move blank between a holiday and a weekday is Samuel's to say.
 
+**C1003-147. A Washington utility is shown with batteries that stand in Texas and Arizona** (`/storage/places`)
+
+- It says: PUD No. 1 of Douglas County: 350 MW in operation, 383 planned; ERCOT 19,655 and 23,174
+- Right: None. ERCOT has 19,855 (272 units) and 23,407 planned with Pine Forest and Hoke; the others are in Arizona.
+- Cause: EIA's own code for those plants. Also `/storage`, home, `/play/battery`, Texas's grid page, `/map` and two cards of Research.
+- Mend: Corrected codes by plant at `eia860.py:268`. **For Samuel:** to correct a publisher's code, or to print a note.
+
+**C1003-148. 14 marks stand in another state or in the sea** (`/map`)
+
+- It says: Big Creek Solar (Arkansas, 400 MW) in California; Mullin Creek (Missouri, 490 MW) in Kansas; Cobalt (250 MW) in the Pacific
+- Right: 12 plants, 1,953 MW, and two of California's requests are more than five miles out of their state; seven more at sea are wind farms and stand right.
+- Cause: EIA's own places or states; `project_map.py:163` draws them.
+- Mend: Leave such marks off and say how many.
+
 **C1003-48. Kentucky Power is given another company's tariff** (`/datacenters`)
 
 - It says: Rate DCP (in effect)
@@ -626,6 +659,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: The first sentence, and `docs/methods/ercot_peak_premium.md:112` and `:199`. It was kept by default on 17 November, without this count.
 - Mend: **For Samuel:** "how much higher the price runs from 16:00 to 21:00 than at midday, and how widely it ranges in those hours".
 
+**C1003-149. ERCOT's reactors are drawn as hybrids** (`/map`)
+
+- It says: Nuclear 4 requests, 162 MW; hybrid 287, 77,019
+- Right: Nuclear 6 and 2,819; hybrid 285 and 74,363; hydro 10 and 1,282.
+- Cause: `energy_projects.py:117`, as C1003-32.
+- Mend: As C1003-32.
+
 **C1003-15. "The week's highest real-time intervals" is ten from each grid** (`/board`)
 
 - It says: The week's highest real-time intervals
@@ -675,7 +715,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (32)
+### A date, a label or a small sum is wrong (35)
+
+**C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
+
+- It says: Counts of held rows in the page's data, not drawn
+- Right: None sent. No held row itself reaches a visitor, and no deal can be reached from the map.
+- Cause: `faceOf()` in `site/lib/projectmap.ts:32`.
+- Mend: Drop those counts there. **For Samuel:** `/data` and `/deals` print such counts by design.
 
 **C1003-120. The example's rates end in January** (`/battery/customer`)
 
@@ -810,6 +857,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `grid_network.py:167-169`; a neighbor still files zeros for them.
 - Mend: Leave out codes EIA lists as retired.
 
+**C1003-151. "Datacenters not read" where the list is held for a license** (`/map`)
+
+- It says: Datacenters not read
+- Right: License needed, which is said on hover only.
+- Cause: `ResourceMap.tsx:547` and `:801`.
+- Mend: "License needed".
+
 **C1003-85. 62 sums are one MW high** (`/queues`)
 
 - It says: Active requests of 2005: 1,289 MW
@@ -858,6 +912,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 2.3 cents; 1.6 is from June 2014.
 - Cause: Typed at `page.tsx:102`, in `grid_conditions.md:12`, and held by `test_audit_conditions_6.py:28`.
 - Mend: 2.3.
+
+**C1003-152. Three totals are one too high** (`/map`)
+
+- It says: 749,584; 106,809; 192,376
+- Right: 749,583; 106,808; 192,375.
+- Cause: `project_map.py:282` rounds each row first.
+- Mend: Round once.
 
 **C1003-3. Texas, "the last 88 days" are 88 of 97** (`/curtailment`)
 

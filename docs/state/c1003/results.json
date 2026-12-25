@@ -205,6 +205,28 @@
    "why": "It opens on California's demand with batteries charging in it (C1003-140). With that mended, or opened on Texas with California's demand blank, it can open",
    "counts": "99,246 of 99,261 daily and 127,927 of 128,102 hourly figures agree with their tables; the rest is a day EIA filled later. Planned and forced outages add to the total in every hour. One view was read as drawn, the others from their files",
    "publisher": "California's outages of 9 December, limits of 25 November and newest notice (equal); its own demand (apart, C1003-140); SPP's outages and limits of 20 November (equal); EIA's Texas peak (equal). ERCOT's notices could not be read"
+  },
+  {
+   "slug": "queues_places",
+   "page": "/queues/places",
+   "verdict": "right with a named mend",
+   "why": "The share of each state's people outside the grids is wrong (C1003-145), and the repeats of C1003-83 are here",
+   "counts": "All 833 figures follow from the rows. No figure of active or withdrawn requests moves with the repeats",
+   "publisher": "EIA's survey of utilities for 2025 (customers by state, apart); California's own queue report (four days newer, within two requests)"
+  },
+  {
+   "slug": "storage_places",
+   "page": "/storage/places",
+   "verdict": "right with a named mend",
+   "counts": "All 1,246 figures agree",
+   "publisher": "EIA's November inventory: all 31,326 units equal in MW, authority, state, county and place"
+  },
+  {
+   "slug": "map",
+   "page": "/map",
+   "verdict": "right with a named mend",
+   "counts": "242,221 fields of the map's rows and 566 figures of its queues agree. Not worked: the resource layers and the lines",
+   "publisher": "EIA's November inventory (equal)"
   }
  ],
  "faults": [
@@ -1899,6 +1921,102 @@
    "cause": "`conditions_page.py:155`",
    "mend": "Leave the peak out when its hour or more than three hours are missing, and say so",
    "test": "New York's 9 February 2026 is empty"
+  },
+  {
+   "id": 145,
+   "slug": "queues_places",
+   "rank": 1,
+   "order": 19,
+   "title": "The share of people outside the seven grids is worked from the wrong thing",
+   "says": "California 0.1 percent, Kentucky 82.1, Missouri 5.1; Oklahoma and Maine not listed",
+   "right": "By customers in EIA's survey: 18.1, 57.1, 24.9, 8.0 and 6.5; Arkansas and Iowa are missing too",
+   "cause": "`eia_county_region.py:154-157` gives a whole county to the utility area with the most customers in the whole state, so Los Angeles goes to California's operator. `/states`, \"Who operates its grid\", takes the same (California 99.93 percent)",
+   "mend": "`queue_places.py:81` from the survey's customers by state, and the column renamed. `ba_counties.csv` is no mend (it gives California 30.6)",
+   "test": "California is between 17 and 19, and Oklahoma and Maine are listed"
+  },
+  {
+   "id": 146,
+   "slug": "queues_places",
+   "rank": 1,
+   "order": 9.5,
+   "title": "Operating MW of three utilities count requests twice",
+   "says": "TVA 31,683, Duke 14,448, Puget Sound 783",
+   "right": "18,850, 13,180 and 545",
+   "cause": "C1003-83",
+   "mend": "C1003-83",
+   "test": "As there"
+  },
+  {
+   "id": 147,
+   "slug": "storage_places",
+   "rank": 2,
+   "order": 30,
+   "title": "A Washington utility is shown with batteries that stand in Texas and Arizona",
+   "says": "PUD No. 1 of Douglas County: 350 MW in operation, 383 planned; ERCOT 19,655 and 23,174",
+   "right": "None. ERCOT has 19,855 (272 units) and 23,407 planned with Pine Forest and Hoke; the others are in Arizona",
+   "cause": "EIA's own code for those plants. Also `/storage`, home, `/play/battery`, Texas's grid page, `/map` and two cards of Research",
+   "mend": "Corrected codes by plant at `eia860.py:268`. **For Samuel:** to correct a publisher's code, or to print a note",
+   "test": "No Texas unit is outside the grids that serve Texas"
+  },
+  {
+   "id": 148,
+   "slug": "map",
+   "rank": 2,
+   "order": 31,
+   "title": "14 marks stand in another state or in the sea",
+   "says": "Big Creek Solar (Arkansas, 400 MW) in California; Mullin Creek (Missouri, 490 MW) in Kansas; Cobalt (250 MW) in the Pacific",
+   "right": "12 plants, 1,953 MW, and two of California's requests are more than five miles out of their state; seven more at sea are wind farms and stand right",
+   "cause": "EIA's own places or states; `project_map.py:163` draws them",
+   "mend": "Leave such marks off and say how many",
+   "test": "None but wind at sea is over five miles out"
+  },
+  {
+   "id": 149,
+   "slug": "map",
+   "rank": 2,
+   "order": 39,
+   "title": "ERCOT's reactors are drawn as hybrids",
+   "says": "Nuclear 4 requests, 162 MW; hybrid 287, 77,019",
+   "right": "Nuclear 6 and 2,819; hybrid 285 and 74,363; hydro 10 and 1,282",
+   "cause": "`energy_projects.py:117`, as C1003-32",
+   "mend": "As C1003-32",
+   "test": "ERCOT has two nuclear requests"
+  },
+  {
+   "id": 150,
+   "slug": "map",
+   "rank": 3,
+   "order": 2,
+   "title": "The page sends the browser how many rows the held lists have",
+   "says": "Counts of held rows in the page's data, not drawn",
+   "right": "None sent. No held row itself reaches a visitor, and no deal can be reached from the map",
+   "cause": "`faceOf()` in `site/lib/projectmap.ts:32`",
+   "mend": "Drop those counts there. **For Samuel:** `/data` and `/deals` print such counts by design",
+   "test": "None of them is in the page's data"
+  },
+  {
+   "id": 151,
+   "slug": "map",
+   "rank": 3,
+   "order": 41,
+   "title": "\"Datacenters not read\" where the list is held for a license",
+   "says": "Datacenters not read",
+   "right": "License needed, which is said on hover only",
+   "cause": "`ResourceMap.tsx:547` and `:801`",
+   "mend": "\"License needed\"",
+   "test": "The word is drawn for a held list"
+  },
+  {
+   "id": 152,
+   "slug": "map",
+   "rank": 3,
+   "order": 49,
+   "title": "Three totals are one too high",
+   "says": "749,584; 106,809; 192,376",
+   "right": "749,583; 106,808; 192,375",
+   "cause": "`project_map.py:282` rounds each row first",
+   "mend": "Round once",
+   "test": "The file's sum equals the table's"
   }
  ]
 }
