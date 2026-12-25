@@ -75,3 +75,6 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:42 Heat events: 2020 **do not open** as it stands; 2022, 2023 and 2025 right with a named mend; the method notes **do not open** (C1003-172 to 182).
 - 23:43 Research's first seven findings and the problem sets and games: first reads done, with their second helpers.
 - 23:46 `/explore/interconnection`, `/explore/demand-growth`, `/learn/bill`: each right with a named mend, nine rows (C1003-182 to 190).
+- 23:48 Home, about, start, tour, known faults and ask: first read done, with their second helper.
+- 23:53 `/play/ev`: **do not open** as it stands; `/learn/problems` and `/play/battery`: right with a named mend. Seven rows (C1003-191 to 197).
+- 23:55 Storm and cold events: COVID **do not open** as it stands, the list and the other four right with a named mend; Research's first seven findings: two right, five with a named mend. Eleven rows (C1003-198 to 208).

@@ -80,7 +80,7 @@ def counts():
     print("of the public, the license record's own word is public:", len(clear), n(clear), "| not:", len(pub) - len(clear), n(pub) - n(clear),
           "| license needed:", sum(r["table"] in status for r in pub))
     out, why = counted(catalogue())
-    print("counted", len(out), n(out), dict(why), dict(collections.Counter(r["tier"] for r in out)), "newest", max(r["last_run"] for r in out))
+    print("counted", len(out), n(out), dict(why), dict(collections.Counter(r["tier"] for r in out)), "newest", max(r["last_run"] or "" for r in out))
     no = [r for r in out if r["in_live_set"] == "no"]
     print("of these the catalogue marks not in the live set:", len(no), n(no), "| held for some grids or rows:", sum(r["table_name"] in status for r in out))
     names = {r["table_name"] for r in out}

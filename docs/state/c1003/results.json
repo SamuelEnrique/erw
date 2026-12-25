@@ -340,6 +340,125 @@
    "why": "Its numbers are right. The words on what a bill is made of (C1003-186, 187), a charge that ends on 31 December (188), and Samuel's answer to question 13 on the utilities' terms come first",
    "counts": "All 32 figures agree; the opening bill, 229.63 dollars, worked by hand on 17 lines",
    "publisher": "EIA: Texas's price and a home's use (equal); San Diego's tariff (equal); CenterPoint 14 of 15 lines. PG&E, Edison and Oncor were not read, by their terms or robots files, or could not be reached"
+  },
+  {
+   "slug": "play_ev",
+   "page": "/play/ev",
+   "verdict": "do not open",
+   "why": "Its prices are those of August and early November under the word \"newest\", and ten places change their answer (C1003-191). One script mends it",
+   "counts": "All 104 prices equal the tables at their own dates, and the arithmetic agrees",
+   "publisher": "EIA: the newest power price (18.64 cents, October) and gasoline (3.324 dollars, 21 December), both apart. The government's page of cars refused"
+  },
+  {
+   "slug": "learn_problems",
+   "page": "/learn/problems",
+   "verdict": "right with a named mend",
+   "why": "A new edition after the mends; the storm set's flows and the 5 kW battery come first (C1003-192, 193)",
+   "counts": "Every question of every listed set was worked again, live and in the edition of 21 November; all but those below agree. The report card's scores and two figures of CO2 were not",
+   "publisher": "EIA: peaks of 24 December, ERCOT's batteries of 14 November, industry's energy (equal). California's demand holds charging (C1003-51): 28,977 MW and 1.84 times in the edition, not 32,785 and 1.63"
+  },
+  {
+   "slug": "play_battery",
+   "page": "/play/battery",
+   "verdict": "right with a named mend",
+   "counts": "All 672 prices of the seven days agree in day, hub, market and clock, and so does the perfect score of each. The hard scores were not worked",
+   "publisher": "EIA (batteries, equal). ERCOT's total here is C1003-147"
+  },
+  {
+   "slug": "covid_2020",
+   "page": "/events/covid-2020",
+   "verdict": "do not open",
+   "why": "Its headline fall and the direction of its power between regions are wrong (C1003-198, 199), and it has the carbon and hydro faults of C1003-172 and 173",
+   "counts": "On the storm and cold pages about 10,000 figures were worked again and agree with their tables within rounding; 57 figures with the temperature taken out were not",
+   "publisher": "EIA: PJM and ERCOT peaks (equal); California's order of 19 March 2020 (equal)"
+  },
+  {
+   "slug": "events_list",
+   "page": "/events",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/covid-2020`",
+   "publisher": "With the pages of each event"
+  },
+  {
+   "slug": "uri_2021",
+   "page": "/events/uri-2021",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/covid-2020`",
+   "publisher": "EIA: 77 hours and ERCOT's 69,215 MW (equal); the Texas commission's order (read; it adds to the page's words)"
+  },
+  {
+   "slug": "elliott_2022",
+   "page": "/events/elliott-2022",
+   "verdict": "right with a named mend",
+   "why": "Its count of regions reached only (C1003-200)",
+   "counts": "With `/events/covid-2020`",
+   "publisher": "The federal report on Elliott: 90,500 MW (equal); PJM's peak at EIA (equal)"
+  },
+  {
+   "slug": "cold_2025",
+   "page": "/events/cold-2025",
+   "verdict": "right with a named mend",
+   "why": "Words on hubs that are not drawn (C1003-180)",
+   "counts": "With `/events/covid-2020`",
+   "publisher": "EIA: PJM's peak (equal)"
+  },
+  {
+   "slug": "cold_2026",
+   "page": "/events/cold-2026",
+   "verdict": "right with a named mend",
+   "counts": "With `/events/covid-2020`",
+   "publisher": "EIA: PJM's 139,410 MW (equal)"
+  },
+  {
+   "slug": "f_datacenter",
+   "page": "Research: U.S. private datacenter construction",
+   "verdict": "right",
+   "why": "",
+   "counts": "On the first seven findings all 624 figures agree with their tables",
+   "publisher": "The Census Bureau, all twelve years (equal)"
+  },
+  {
+   "slug": "f_mix",
+   "page": "Research: sources of U.S. electricity",
+   "verdict": "right",
+   "why": "",
+   "counts": "With the finding on datacenter construction. Small solar is left out and the source line says so",
+   "publisher": "EIA, 2025 (equal)"
+  },
+  {
+   "slug": "f_lng",
+   "page": "Research: LNG exports as a share of gas production",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on datacenter construction",
+   "publisher": "EIA (2025 apart)"
+  },
+  {
+   "slug": "f_reactors",
+   "page": "Research: reactor power level by week",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on datacenter construction",
+   "publisher": "The Nuclear Regulatory Commission, every row of 2020 and 2025 (equal)"
+  },
+  {
+   "slug": "f_virginia",
+   "page": "Research: commercial electricity in Virginia",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on datacenter construction",
+   "publisher": "EIA, all 35 years (equal)"
+  },
+  {
+   "slug": "f_midday",
+   "page": "Research: ERCOT's midday price",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on datacenter construction; the clock and the means are right",
+   "publisher": "ERCOT's workbook, from the saved copy (equal)"
+  },
+  {
+   "slug": "f_liquids",
+   "page": "Research: U.S. share of the world's oil and liquids",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on datacenter construction",
+   "publisher": "EIA: 2025 equal, 2017, 2023 and 2024 apart"
   }
  ],
  "faults": [
@@ -2367,7 +2486,7 @@
    "says": "No carbon intensity is drawn; then 305.93 kg a MWh, and a line of 14 days",
    "right": "Neither the figure nor the line. `/events/covid-2020` too",
    "cause": "`event_window_daily` was built on 19 October; the ruling of 30 November is in the code and the table was never built again",
-   "mend": "Run `event_window.py` and `event_study.py`, then load; compare before and after",
+   "mend": "Run `event_window.py` and `event_study.py`, then load; compare before and after. First make the build drop the same weekday on both sides when an hour is out, or California's lowest week of the COVID page moves from 12 April (right) to 29 March",
    "test": "No row of California's intensity inside the hole"
   },
   {
@@ -2585,6 +2704,222 @@
    "cause": "`cost_of_power.py:142-150`; also `/cost-of-power`",
    "mend": "Weight without charging, or say so",
    "test": "September in the north is 45.65"
+  },
+  {
+   "id": 191,
+   "slug": "play_ev",
+   "rank": 1,
+   "order": 4.97,
+   "title": "The car's prices are not the newest, and ten places turn",
+   "says": "Power 18.16 cents (August), gasoline 3.995 dollars (9 November), called the newest; paid back in 3.6 years, worth 3,887 dollars",
+   "right": "18.64 cents (October) and 3.324 (21 December): 5.1 years and 1,333 dollars. 39 of 51 places are worth it, not 49: New York, Massachusetts, Illinois, Ohio, Michigan, Connecticut, New Hampshire, Rhode Island, Vermont and the District of Columbia turn",
+   "cause": "`site/data/ev_prices.json` is built by hand (17 November); prices also typed at `play/ev/Decisions.tsx:19` and `:23`",
+   "mend": "Build it each day and read the typed figures from it",
+   "test": "Each date equals its price's newest row"
+  },
+  {
+   "id": 192,
+   "slug": "learn_problems",
+   "rank": 1,
+   "order": 18.95,
+   "title": "Four flows do not add to the total beside them",
+   "says": "Tennessee's neighbors: 57, 2,561, 4,827 and -52 MW; total 5,807",
+   "right": "Tennessee's own reports, 57, 732, 5,070 and -52, add to 5,807; the page gives the neighbors' reports, which add to 7,393",
+   "cause": "`storm-across-the-country.ts:118` reads `flow_mw`",
+   "mend": "`flow_mw_b`, and say whose report it is",
+   "test": "The flows add to the total"
+  },
+  {
+   "id": 193,
+   "slug": "learn_problems",
+   "rank": 1,
+   "order": 18.96,
+   "title": "The home battery does what its power cannot",
+   "says": "A 5 kW battery earns 0.492 dollars a day in October and 0.404 in November",
+   "right": "0.471 and 0.382: the answer moves all its power in one hour, which needs 14.2 kW",
+   "cause": "`battery.ts:610`; `check-values.mjs:913-920` repeats it",
+   "mend": "Spread it over hours at 5 kW",
+   "test": "No hour above 5 kW"
+  },
+  {
+   "id": 194,
+   "slug": "learn_problems",
+   "rank": 2,
+   "order": 17.5,
+   "title": "\"The latest complete month\" is not",
+   "says": "October 2026: solar's price is 72.25 percent of the mean",
+   "right": "Right for October. November is whole: 59.95 percent",
+   "cause": "`merchant_snapshot.json` is of 30 November and its builder is switched off (`run_data_machine.sh:605-632`). Also `/cost-of-power/seller`",
+   "mend": "Build it again, or give its date",
+   "test": "It is the last whole month of `cost_of_power_monthly`"
+  },
+  {
+   "id": 195,
+   "slug": "learn_problems",
+   "rank": 2,
+   "order": 42,
+   "title": "A rule on average cost that is not one",
+   "says": "Average cost is above the simple average price",
+   "right": "Not in Southern California in 7 of 39 months (November too), nor in the north in 2",
+   "cause": "`problems.ts:231`",
+   "mend": "\"In Texas, in most months\"",
+   "test": "No general claim while a hub breaks it"
+  },
+  {
+   "id": 196,
+   "slug": "learn_problems",
+   "rank": 3,
+   "order": 53,
+   "title": "Hours apart below zero, and question numbers that do not match",
+   "says": "\"-7 hours apart\" on some days; questions named by number",
+   "right": "The order turns on 11 of 48 days since 4 November (today's answer is right). Six of the fold's numbers name another question, and it names the edition of 15 October",
+   "cause": "`problems.ts:449`; `learn/problems/Decisions.tsx:23-69`, `docs/methods/problem_sets.md`",
+   "mend": "Say which came first; name questions by subject and the edition from the list",
+   "test": "18 December"
+  },
+  {
+   "id": 197,
+   "slug": "play_battery",
+   "rank": 3,
+   "order": 54,
+   "title": "The solar-heavy day is no longer the most",
+   "says": "The most of the days the warehouse holds",
+   "right": "19.5 percent on 29 August led the days held when it was chosen; 17 October had 25.7",
+   "cause": "Words frozen in `battery_levels.json` (`battery_levels.py:184`)",
+   "mend": "\"Of the days held when the level was chosen\"",
+   "test": "No claim on all days unless the table bears it"
+  },
+  {
+   "id": 198,
+   "slug": "covid_2020",
+   "rank": 1,
+   "order": 4.91,
+   "title": "The country's fall in demand counts a utility in one year and not the other",
+   "says": "10.62 percent below at the lowest, 11.82 in one week, 6.06 in all; on the card of `/events` too",
+   "right": "About 10.0, 11.1 and 5.35",
+   "cause": "Puget Sound has 48 of 2,207 hours of 2020 (`event_window.py:67-84`), as on `/demand` and `/explore/demand-growth`",
+   "mend": "Puget Sound's daily series, or the same authorities in both years",
+   "test": "The same authorities in both years"
+  },
+  {
+   "id": 199,
+   "slug": "covid_2020",
+   "rank": 1,
+   "order": 4.92,
+   "title": "Power is shown going the wrong way",
+   "says": "The Midwest sends 3,892 MW to the central region",
+   "right": "The central region sends 970 MW to the Midwest (2,140 GWh)",
+   "cause": "Two hours of about 5.4 million MW on 17 March 2020; `region_files.py:624` does not screen pairs. Ten such hours in all, one in June 2025. The files behind `/supply` and the regions' trade on `/grid` hold them too; their figures were not read",
+   "mend": "Take the other side's report beyond 20,000 MW",
+   "test": "No hour of a pair above that"
+  },
+  {
+   "id": 200,
+   "slug": "events_list",
+   "rank": 2,
+   "order": 43,
+   "title": "How many regions an event reached rests on uneven years",
+   "says": "Uri 9 of 12, Elliott 10 of 13; the COVID page speaks of 364 and 728 days",
+   "right": "Uri 8: the Northwest rests on one year alone. Elliott 10 or 11. Every region of the COVID page rests on 2019 alone",
+   "cause": "`region_files.py:444-450` averages whichever years exist; a set of `/learn/problems` too",
+   "mend": "Equal years, or name them",
+   "test": "The years compared hold the same hours within 2 percent"
+  },
+  {
+   "id": 201,
+   "slug": "uri_2021",
+   "rank": 3,
+   "order": 55,
+   "title": "Who held the price, and two numbers that do not subtract",
+   "says": "Held at the ceiling; 155,794.96 MWh above, 16.24 percent",
+   "right": "True, but by order of the Texas commission, until 19 February 09:00, 33 hours after the load shed ended. The two printed figures subtract to 143,553.5, 14.96 percent: the other is weighted by weekday",
+   "cause": "`uri-2021/page.tsx:35`; `EventStudy.tsx:102`, in every event study",
+   "mend": "One sentence for each",
+   "test": "Both are on the page"
+  },
+  {
+   "id": 202,
+   "slug": "cold_2026",
+   "rank": 1,
+   "order": 18.97,
+   "title": "SPP's peaks of late January are repeated hours, and a sentence is broken",
+   "says": "28 to 30 January: 35.4, 33.1 and 31.4 percent above; the highest carbon intensity \"not held on .\"",
+   "right": "About 23.7, 24.3 and 26.8 (an estimate from SPP's forecast); 565.79 kg a MWh on 28 January",
+   "cause": "C1003-141; `eia930_all_emissions` lacks SPP from December 2025 to February 2026 by a rule since mended, and `EventWindow.tsx:113` has no guard",
+   "mend": "As C1003-141; write those days again; guard the sentence",
+   "test": "No text reads \"not held on .\""
+  },
+  {
+   "id": 203,
+   "slug": "demand",
+   "rank": 1,
+   "order": 9.8,
+   "title": "A forecast stands as demand, and is a record on other pages",
+   "says": "`/demand` with the weather taken out: SPP's winter peak grew 21.0 percent, marked a finding; 49,924 MW on 20 January 2026. `/datacenters`: MISO's peak of 2025, 120,343 MW",
+   "right": "10.6 percent; 45,624 on 26 January; EIA now has 118,661",
+   "cause": "EIA's adjusted column holds the forecast for whole days and `eia930_region_hourly.py:158` takes it as it is. Also `/demand` by country and `/conditions`; on this page the Midwest moves from 25.1 to about 25.2",
+   "mend": "Leave out six or more adjusted hours in a row that equal the forecast",
+   "test": "SPP's winter peak of 2026 is 26 January"
+  },
+  {
+   "id": 204,
+   "slug": "f_lng",
+   "rank": 2,
+   "order": 19,
+   "title": "LNG's share of 2025 is from before EIA's revision, and its date is not the publisher's",
+   "says": "14.0 percent, taken from the publisher on 6 November 2026",
+   "right": "13.9 (13.929). Production was read on 21 October; 6 November is when our table was made. Three more findings give a wrong day: ERCOT's midday price, net trade by region, and the reactors",
+   "cause": "`facts()` of `build_queue.py:65` takes the newest day of any row in the table; production is on no schedule (C1003-154)",
+   "mend": "Read production again, build again, and date a finding by the rows it draws",
+   "test": "The day is no later than the newest drawn row"
+  },
+  {
+   "id": 205,
+   "slug": "f_reactors",
+   "rank": 2,
+   "order": 20,
+   "title": "Closed reactors count as reactors at zero",
+   "says": "Highest week 97.4 percent, lowest 78.7",
+   "right": "98.1 and 79.1 without the five that had closed; the weeks stay. 2020 goes from 89.4 to 91.4 and 2021 from 90.2 to 91.7",
+   "cause": "`f_reactor_weeks` (`build_queue.py:259`): the regulator goes on listing a closed unit at 0. `test_r6` of `test_session12603_hostile.py` holds the old figure",
+   "mend": "Leave out a unit's days after it closed",
+   "test": "No counted day after a closing"
+  },
+  {
+   "id": 206,
+   "slug": "f_virginia",
+   "rank": 3,
+   "order": 56,
+   "title": "Virginia ends in 2024 beside a finding that gives 2025",
+   "says": "78.7 TWh in 2024",
+   "right": "Right. EIA's sales have 86.6 for 2025, and the finding of 16 December on the same page says 87",
+   "cause": "The long series ends in 2024",
+   "mend": "Add 2025 from `eia_retail_sales_monthly`, or say so",
+   "test": "The two findings agree"
+  },
+  {
+   "id": 207,
+   "slug": "f_midday",
+   "rank": 3,
+   "order": 57,
+   "title": "The title does not name the grid",
+   "says": "Midday real-time price as a percent of the all-hours mean",
+   "right": "ERCOT's; each zone's own mean",
+   "cause": "`build_queue.py:246`; `test_r7` holds the old title",
+   "mend": "\"ERCOT midday real-time price, percent of all-hours mean\"",
+   "test": "A finding on one grid names it"
+  },
+  {
+   "id": 208,
+   "slug": "f_liquids",
+   "rank": 3,
+   "order": 58,
+   "title": "Three years have been revised, and \"liquids\" is not explained",
+   "says": "15.9 percent in 2017, 21.5 in 2023, 22.2 in 2024",
+   "right": "15.7, 21.4 and 22.1; 22.3 for 2025 stands and is not final. It holds crude, gas liquids, biofuels and refinery gain",
+   "cause": "`eia_world_oil_monthly` was read before the revision",
+   "mend": "Read again; name the parts",
+   "test": "Each year equals the table"
   }
  ]
 }

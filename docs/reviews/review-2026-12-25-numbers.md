@@ -34,7 +34,11 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The method notes (`/data/methods`) should not open** until some held figures are out of them (C1003-181).
 
-**So far: 45 read. Right: 0. Right with a named mend: 35. Do not open: 10.**
+**The electric car game (`/play/ev`) should not open as it stands.** It calls prices of August and early November the newest. With today's, a car pays back in 5.1 years and not 3.6, and ten places turn from worth it to not (C1003-191).
+
+**The COVID page (`/events/covid-2020`) should not open as it stands.** The country's fall is about 10.0 percent at the lowest and not 10.62, because one utility is counted in 2019 and not in 2020, and power between two regions is drawn the wrong way (C1003-198, 199).
+
+**So far: 61 read. Right: 2. Right with a named mend: 47. Do not open: 12.**
 
 ## One line a page
 
@@ -50,6 +54,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/policy` | **Do not open** | Three kinds of line in its first view are untrue (C1003-159 to 161). With those and the count of open comments mended it can open |
 | `/events/caiso-heat-2020` | **Do not open** | It prints the carbon figure and line it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173) |
 | `/data/methods` | **Do not open** | One or more notes hold what no visitor may see (C1003-181) |
+| `/play/ev` | **Do not open** | Its prices are those of August and early November under the word "newest", and ten places change their answer (C1003-191). One script mends it |
+| `/events/covid-2020` | **Do not open** | Its headline fall and the direction of its power between regions are wrong (C1003-198, 199), and it has the carbon and hydro faults of C1003-172 and 173 |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -85,6 +91,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/explore/interconnection` | **Right with a named mend** | ERCOT's wait is not a wait to operation (C1003-182) |
 | `/explore/demand-growth` | **Right with a named mend** | It opens with no word that California's growth is batteries charging (C1003-51, 185) |
 | `/learn/bill` | **Right with a named mend** | Its numbers are right. The words on what a bill is made of (C1003-186, 187), a charge that ends on 31 December (188), and Samuel's answer to question 13 on the utilities' terms come first |
+| `/learn/problems` | **Right with a named mend** | A new edition after the mends; the storm set's flows and the 5 kW battery come first (C1003-192, 193) |
+| `/play/battery` | **Right with a named mend** | The solar-heavy day is no longer the most (C1003-197) |
+| `/events` | **Right with a named mend** | How many regions an event reached rests on uneven years (C1003-200) |
+| `/events/uri-2021` | **Right with a named mend** | Who held the price, and two numbers that do not subtract (C1003-201) |
+| `/events/elliott-2022` | **Right with a named mend** | Its count of regions reached only (C1003-200) |
+| `/events/cold-2025` | **Right with a named mend** | Words on hubs that are not drawn (C1003-180) |
+| `/events/cold-2026` | **Right with a named mend** | SPP's peaks of late January are repeated hours, and a sentence is broken (C1003-202) |
+| `Research: LNG exports as a share of gas production` | **Right with a named mend** | LNG's share of 2025 is from before EIA's revision, and its date is not the publisher's (C1003-204) |
+| `Research: reactor power level by week` | **Right with a named mend** | Closed reactors count as reactors at zero (C1003-205) |
+| `Research: commercial electricity in Virginia` | **Right with a named mend** | Virginia ends in 2024 beside a finding that gives 2025 (C1003-206) |
+| `Research: ERCOT's midday price` | **Right with a named mend** | The title does not name the grid (C1003-207) |
+| `Research: U.S. share of the world's oil and liquids` | **Right with a named mend** | Three years have been revised, and "liquids" is not explained (C1003-208) |
+| `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
+| `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 
 ## For Samuel to rule
 
@@ -106,7 +126,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (49)
+### A main figure or sentence is wrong (56)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -232,7 +252,21 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - It says: No carbon intensity is drawn; then 305.93 kg a MWh, and a line of 14 days
 - Right: Neither the figure nor the line. `/events/covid-2020` too.
 - Cause: `event_window_daily` was built on 19 October; the ruling of 30 November is in the code and the table was never built again.
-- Mend: Run `event_window.py` and `event_study.py`, then load; compare before and after.
+- Mend: Run `event_window.py` and `event_study.py`, then load; compare before and after. First make the build drop the same weekday on both sides when an hour is out, or California's lowest week of the COVID page moves from 12 April (right) to 29 March.
+
+**C1003-198. The country's fall in demand counts a utility in one year and not the other** (`/events/covid-2020`)
+
+- It says: 10.62 percent below at the lowest, 11.82 in one week, 6.06 in all; on the card of `/events` too
+- Right: About 10.0, 11.1 and 5.35.
+- Cause: Puget Sound has 48 of 2,207 hours of 2020 (`event_window.py:67-84`), as on `/demand` and `/explore/demand-growth`.
+- Mend: Puget Sound's daily series, or the same authorities in both years.
+
+**C1003-199. Power is shown going the wrong way** (`/events/covid-2020`)
+
+- It says: The Midwest sends 3,892 MW to the central region
+- Right: The central region sends 970 MW to the Midwest (2,140 GWh).
+- Cause: Two hours of about 5.4 million MW on 17 March 2020; `region_files.py:624` does not screen pairs. Ten such hours in all, one in June 2025. The files behind `/supply` and the regions' trade on `/grid` hold them too; their figures were not read.
+- Mend: Take the other side's report beyond 20,000 MW.
 
 **C1003-173. California's hydro did not fall so** (`/events/caiso-heat-2020`)
 
@@ -240,6 +274,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: About 235 below and 1,736 above, with the operator's own hydro. EIA has it in 13 of the window's 363 hours.
 - Cause: `region_files.py` (`screened_region`, `event_doc`) does not know EIA's hole; `/events/covid-2020` too.
 - Mend: Leave both cells out and say why.
+
+**C1003-191. The car's prices are not the newest, and ten places turn** (`/play/ev`)
+
+- It says: Power 18.16 cents (August), gasoline 3.995 dollars (9 November), called the newest; paid back in 3.6 years, worth 3,887 dollars
+- Right: 18.64 cents (October) and 3.324 (21 December): 5.1 years and 1,333 dollars. 39 of 51 places are worth it, not 49: New York, Massachusetts, Illinois, Ohio, Michigan, Connecticut, New Hampshire, Rhode Island, Vermont and the District of Columbia turn.
+- Cause: `site/data/ev_prices.json` is built by hand (17 November); prices also typed at `play/ev/Decisions.tsx:19` and `:23`.
+- Mend: Build it each day and read the typed figures from it.
 
 **C1003-41. Who sent out the most power: the figures are far from EIA's own totals** (`/grid?view=network`)
 
@@ -324,6 +365,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 1,221 and 5,130. 5,907 MW at 51 companies.
 - Cause: The working list is October's and the planned one was read on 24 October (September's); `companies_page.py:177` takes the month from newer tables, so the page calls both October and its own warning stays blank.
 - Mend: Run `companies.py`, then `companies_page.py`, from tables of one month, keep each list's month with the links, and put both on a schedule.
+
+**C1003-203. A forecast stands as demand, and is a record on other pages** (`/demand, as metered and with the weather taken out`)
+
+- It says: `/demand` with the weather taken out: SPP's winter peak grew 21.0 percent, marked a finding; 49,924 MW on 20 January 2026. `/datacenters`: MISO's peak of 2025, 120,343 MW
+- Right: 10.6 percent; 45,624 on 26 January; EIA now has 118,661.
+- Cause: EIA's adjusted column holds the forecast for whole days and `eia930_region_hourly.py:158` takes it as it is. Also `/demand` by country and `/conditions`; on this page the Midwest moves from 25.1 to about 25.2.
+- Mend: Leave out six or more adjusted hours in a row that equal the forecast.
 
 **C1003-91. The fastest growing industrial load is a change of billing class** (`/demand, consumption by state and by region`)
 
@@ -430,6 +478,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `learn/bill/page.tsx:80` and `:109`; also `problems.ts:280`.
 - Mend: Say so in the first lines and on the two cards.
 
+**C1003-192. Four flows do not add to the total beside them** (`/learn/problems`)
+
+- It says: Tennessee's neighbors: 57, 2,561, 4,827 and -52 MW; total 5,807
+- Right: Tennessee's own reports, 57, 732, 5,070 and -52, add to 5,807; the page gives the neighbors' reports, which add to 7,393.
+- Cause: `storm-across-the-country.ts:118` reads `flow_mw`.
+- Mend: `flow_mw_b`, and say whose report it is.
+
+**C1003-193. The home battery does what its power cannot** (`/learn/problems`)
+
+- It says: A 5 kW battery earns 0.492 dollars a day in October and 0.404 in November
+- Right: 0.471 and 0.382: the answer moves all its power in one hour, which needs 14.2 kW.
+- Cause: `battery.ts:610`; `check-values.mjs:913-920` repeats it.
+- Mend: Spread it over hours at 5 kW.
+
+**C1003-202. SPP's peaks of late January are repeated hours, and a sentence is broken** (`/events/cold-2026`)
+
+- It says: 28 to 30 January: 35.4, 33.1 and 31.4 percent above; the highest carbon intensity "not held on ."
+- Right: About 23.7, 24.3 and 26.8 (an estimate from SPP's forecast); 565.79 kg a MWh on 28 January.
+- Cause: C1003-141; `eia930_all_emissions` lacks SPP from December 2025 to February 2026 by a rule since mended, and `EventWindow.tsx:113` has no guard.
+- Mend: As C1003-141; write those days again; guard the sentence.
+
 **C1003-145. The share of people outside the seven grids is worked from the wrong thing** (`/queues/places`)
 
 - It says: California 0.1 percent, Kentucky 82.1, Missouri 5.1; Oklahoma and Maine not listed
@@ -451,7 +520,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (69)
+### A statement is untrue (74)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -642,6 +711,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/policy/fields.py:209`, `policymonitor.ts:29`.
 - Mend: "Comments closed" by the day the page is read.
 
+**C1003-194. "The latest complete month" is not** (`/learn/problems`)
+
+- It says: October 2026: solar's price is 72.25 percent of the mean
+- Right: Right for October. November is whole: 59.95 percent.
+- Cause: `merchant_snapshot.json` is of 30 November and its builder is switched off (`run_data_machine.sh:605-632`). Also `/cost-of-power/seller`.
+- Mend: Build it again, or give its date.
+
 **C1003-89. The Lower 48's fall of 2020 leaves out Puget Sound Energy** (`/demand, as metered and with the weather taken out`)
 
 - It says: 2020 -3.30 percent, 2021 +3.26
@@ -656,6 +732,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `lines.tsx:307`; `tests/test_session10409_forecast_lines.py:60` holds the words.
 - Mend: "The two do not measure the same demand, or demand was cut".
 
+**C1003-204. LNG's share of 2025 is from before EIA's revision, and its date is not the publisher's** (`Research: LNG exports as a share of gas production`)
+
+- It says: 14.0 percent, taken from the publisher on 6 November 2026
+- Right: 13.9 (13.929). Production was read on 21 October; 6 November is when our table was made. Three more findings give a wrong day: ERCOT's midday price, net trade by region, and the reactors.
+- Cause: `facts()` of `build_queue.py:65` takes the newest day of any row in the table; production is on no schedule (C1003-154).
+- Mend: Read production again, build again, and date a finding by the rows it draws.
+
 **C1003-13. World Bank prices stop at September and are not marked old** (`/board`)
 
 - It says: Brent 116.80; LNG Japan 14.25; Europe less US 22.47, Japan less US 11.30, Japan less Europe -11.17
@@ -669,6 +752,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: To November: SPP South, 12.27 (SP15 11.87). In real time for the month the widest day goes from SPP North to ERCOT's West zone.
 - Cause: `price_compare` runs only on GitHub's machine, which lacks one table and skips it; the file is of 30 November.
 - Mend: A step in `run_data_machine.sh`, and one rebuild. ERCOT's hubs then read "not held" for November until C1003-80 is answered.
+
+**C1003-205. Closed reactors count as reactors at zero** (`Research: reactor power level by week`)
+
+- It says: Highest week 97.4 percent, lowest 78.7
+- Right: 98.1 and 79.1 without the five that had closed; the weeks stay. 2020 goes from 89.4 to 91.4 and 2021 from 90.2 to 91.7.
+- Cause: `f_reactor_weeks` (`build_queue.py:259`): the regulator goes on listing a closed unit at 0. `test_r6` of `test_session12603_hostile.py` holds the old figure.
+- Mend: Leave out a unit's days after it closed.
 
 **C1003-108. California's highest hour is demand with batteries charging** (`/forecast`)
 
@@ -894,6 +984,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `learn/bill/page.tsx:69`, `Decisions.tsx:34`, `bill_rules.json:818`.
 - Mend: "Winter (November to May)".
 
+**C1003-195. A rule on average cost that is not one** (`/learn/problems`)
+
+- It says: Average cost is above the simple average price
+- Right: Not in Southern California in 7 of 39 months (November too), nor in the north in 2.
+- Cause: `problems.ts:231`.
+- Mend: "In Texas, in most months".
+
+**C1003-200. How many regions an event reached rests on uneven years** (`/events`)
+
+- It says: Uri 9 of 12, Elliott 10 of 13; the COVID page speaks of 364 and 728 days
+- Right: Uri 8: the Northwest rests on one year alone. Elliott 10 or 11. Every region of the COVID page rests on 2019 alone.
+- Cause: `region_files.py:444-450` averages whichever years exist; a set of `/learn/problems` too.
+- Mend: Equal years, or name them.
+
 **C1003-38. "The latest day EIA has published" was two days old** (`/grid (the Lower 48)`)
 
 - It says: the latest day EIA has published, so far: 2026-12-23 ... 2,012,931 MWh
@@ -936,7 +1040,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (44)
+### A date, a label or a small sum is wrong (50)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1245,6 +1349,48 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 45.65 and 39.78 without it. October lacks 24 hours of demand, so "a price in every hour" is not the whole of it.
 - Cause: `cost_of_power.py:142-150`; also `/cost-of-power`.
 - Mend: Weight without charging, or say so.
+
+**C1003-196. Hours apart below zero, and question numbers that do not match** (`/learn/problems`)
+
+- It says: "-7 hours apart" on some days; questions named by number
+- Right: The order turns on 11 of 48 days since 4 November (today's answer is right). Six of the fold's numbers name another question, and it names the edition of 15 October.
+- Cause: `problems.ts:449`; `learn/problems/Decisions.tsx:23-69`, `docs/methods/problem_sets.md`.
+- Mend: Say which came first; name questions by subject and the edition from the list.
+
+**C1003-197. The solar-heavy day is no longer the most** (`/play/battery`)
+
+- It says: The most of the days the warehouse holds
+- Right: 19.5 percent on 29 August led the days held when it was chosen; 17 October had 25.7.
+- Cause: Words frozen in `battery_levels.json` (`battery_levels.py:184`).
+- Mend: "Of the days held when the level was chosen".
+
+**C1003-201. Who held the price, and two numbers that do not subtract** (`/events/uri-2021`)
+
+- It says: Held at the ceiling; 155,794.96 MWh above, 16.24 percent
+- Right: True, but by order of the Texas commission, until 19 February 09:00, 33 hours after the load shed ended. The two printed figures subtract to 143,553.5, 14.96 percent: the other is weighted by weekday.
+- Cause: `uri-2021/page.tsx:35`; `EventStudy.tsx:102`, in every event study.
+- Mend: One sentence for each.
+
+**C1003-206. Virginia ends in 2024 beside a finding that gives 2025** (`Research: commercial electricity in Virginia`)
+
+- It says: 78.7 TWh in 2024
+- Right: Right. EIA's sales have 86.6 for 2025, and the finding of 16 December on the same page says 87.
+- Cause: The long series ends in 2024.
+- Mend: Add 2025 from `eia_retail_sales_monthly`, or say so.
+
+**C1003-207. The title does not name the grid** (`Research: ERCOT's midday price`)
+
+- It says: Midday real-time price as a percent of the all-hours mean
+- Right: ERCOT's; each zone's own mean.
+- Cause: `build_queue.py:246`; `test_r7` holds the old title.
+- Mend: "ERCOT midday real-time price, percent of all-hours mean".
+
+**C1003-208. Three years have been revised, and "liquids" is not explained** (`Research: U.S. share of the world's oil and liquids`)
+
+- It says: 15.9 percent in 2017, 21.5 in 2023, 22.2 in 2024
+- Right: 15.7, 21.4 and 22.1; 22.3 for 2025 stands and is not final. It holds crude, gas liquids, biofuels and refinery gain.
+- Cause: `eia_world_oil_monthly` was read before the revision.
+- Mend: Read again; name the parts.
 
 ### True, and unclear (28)
 

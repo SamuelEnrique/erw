@@ -29,3 +29,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **The page of California's heat of 2020 (`/events/caiso-heat-2020`) should not open as it stands.** It prints the carbon figure it says it does not have, and a fall in hydro that is EIA's missing hours (C1003-172, 173).
 
 **The method notes (`/data/methods`) should not open** until some held figures are out of them (C1003-181).
+
+**The electric car game (`/play/ev`) should not open as it stands.** It calls prices of August and early November the newest. With today's, a car pays back in 5.1 years and not 3.6, and ten places turn from worth it to not (C1003-191).
+
+**The COVID page (`/events/covid-2020`) should not open as it stands.** The country's fall is about 10.0 percent at the lowest and not 10.62, because one utility is counted in 2019 and not in 2020, and power between two regions is drawn the wrong way (C1003-198, 199).

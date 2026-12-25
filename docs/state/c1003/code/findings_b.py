@@ -87,6 +87,22 @@ def regional_net_interchange():
     chart_equals_table(i)
 
 
+def region_pairs():
+    """The regions' totals against EIA's own flows between regions (daily interchange), 2024; and the Northwest's ties as its neighbours report them."""
+    R = "CAL CAR CENT FLA MIDA MIDW NE NW NY SE SW TEN TEX".split()
+    IN = "AVA AVRN BPAT CHPD DOPD GCPD GRID GWA IPCO NEVP NWMT PACE PACW PGE PSCO PSEI SCL TPWR WACM WAUW WWA".split()
+    up = pl.col("ba").str.to_uppercase()
+    d = scan("eia930_daily_interchange").select("ts_utc", "value", "ba", "x_to_ba").filter(pl.col("ts_utc").str.starts_with("2024")).with_columns(pl.col("value").cast(pl.Float64), up, to=pl.col("x_to_ba").str.to_uppercase()).collect()
+    t = scan("eia930_daily_total_interchange").select("ts_utc", "value", "ba").filter(pl.col("ts_utc").str.starts_with("2024")).with_columns(pl.col("value").cast(pl.Float64).alias("total"), up).collect()
+    p = d.filter(pl.col("ba").is_in(R)).group_by("ba", "ts_utc").agg(pl.col("value").sum().alias("ties"))
+    print(p.join(t, on=["ba", "ts_utc"]).group_by("ba").agg((pl.col("total").mean() / 24).round(0), (pl.col("ties").mean() / 24).round(0), pl.len().alias("days")).sort("total", descending=True))
+    a = {(x, y): v for x, y, v in d.group_by("ba", "to").agg(pl.col("value").sum() / 366 / 24).rows()}
+    print("   the Northwest's ties, its own report:", {y: round(v) for (x, y), v in a.items() if x == "NW"})
+    print("   the same ties as the neighbours report them (Canada files nothing):", round(-sum(v for (x, y), v in a.items() if y in IN and x not in IN + R + ["US48"])))
+    inside = {(x, y): v + a.get((y, x), 0) for (x, y), v in a.items() if x in IN and y in IN and x < y}
+    print("   flows inside the Northwest that do not cancel, MW:", round(sum(inside.values())), {k: round(v) for k, v in sorted(inside.items(), key=lambda r: -abs(r[1]))[:4]})
+
+
 def queue_wait_to_operation():
     i = "queue_wait_to_operation"
     q = scan("lbnl_interconnection_queue").select("entity_id", "q_id", "status", "q_status", "q_date", "on_date", "region", "lbnl_entity", "state", "county", "project_type", "service", "type_clean", "capacity_mw", "poi_name").filter(pl.col("status") == "operating").collect()
@@ -184,5 +200,5 @@ def coal_consumption_by_country():
 
 
 if __name__ == "__main__":
-    for n in sys.argv[1:] or ["power_co2_per_mwh", "regional_net_interchange", "queue_wait_to_operation", "gasoline_over_crude", "gas_share_by_state", "commercial_sales_by_state", "coal_consumption_by_country"]:
+    for n in sys.argv[1:] or ["power_co2_per_mwh", "regional_net_interchange", "region_pairs", "queue_wait_to_operation", "gasoline_over_crude", "gas_share_by_state", "commercial_sales_by_state", "coal_consumption_by_country"]:
         print("=====", n); globals()[n]()
