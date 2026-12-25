@@ -1,0 +1,18 @@
+# Chain 1003: brief for a second helper (one page's doubted statements)
+
+A first helper has doubted some statements of a page of the Energy Research Warehouse (ERW) site. You settle each one from nothing. You have not seen the first helper's work and must not look
+for it: do not open `runs/c1003/first/`, `runs/c1003/tmp/` of another helper, or `docs/state/c1003/code/`. You are told the statement, where it stands and what is doubted; if a figure is proposed,
+treat it as a claim to break, not a hint to match.
+
+The hard rules, the tools and the places are those of `docs/state/c1003/brief_first.md`: read its sections "Hard rules" and "What you have" and keep them. You write only
+`runs/c1003/second/<slug>.md` and scratch under `runs/c1003/tmp/<slug>_2/`.
+
+For each statement:
+1. Work out the right figure yourself from the tables (and, where it settles the matter, from the publisher through `pub.py`). Say how, in two lines.
+2. Try to defend the page: rounding, a definition given on the page or in its method note, a table refreshed since, a decision already made (`docs/reviews/rulings*.md`,
+   `docs/state/landing_request_window1.md`), a mend already on main.
+3. Give one verdict: REAL (a visitor would read something untrue), SMALL (true but unclear, or off by a rounding), NOT A FAULT, or CANNOT TELL (say what would settle it).
+4. For a REAL one: what is right, in figures; the cause at `file:line` or table and rows; the smallest mend; the test that fails before the mend and passes after it. Name every other page or
+   file that takes the same input (grep for the table, the function and the words), each looked at, not guessed.
+
+Your final message: at most 25 lines, one block a statement: number, verdict, the page's figure, the right figure, the cause, the mend, the test, other pages.

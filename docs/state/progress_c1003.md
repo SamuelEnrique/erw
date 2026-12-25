@@ -1,0 +1,15 @@
+# Chain 1003 progress (lab-desktop, sessions 45000 to 45999): the numbers a visitor will read on 4 January
+
+Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, worktree `erw-c1003`. Nothing lands from here. The review for Samuel:
+`docs/reviews/review-2026-12-25-numbers.md`.
+
+## If this window stops here (kept current)
+
+- Helpers' reports are on lab-desktop in `runs/c1003/first/` and `runs/c1003/second/` (not in git); what was settled is in `docs/state/c1003/pages.md`.
+  Go on with the first line of "The queue" that has no result there. The pages were read once, 25 December 21:17 UTC, into `runs/c1003/pages/`.
+
+## Steps
+
+- 21:15 Start. Drive C 17 GB free. No commit names a session from 45000 to 45999. No freeze.
+- 21:17 106 addresses of production read once with the internal view open (one unlock), to `runs/c1003/pages/` (not in git).
+- 21:20 The shared tools: `pub.py` (one request a host every ten seconds across all helpers, robots and terms first), `live.py` (the live set, read only).

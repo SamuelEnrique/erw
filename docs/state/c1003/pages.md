@@ -1,0 +1,22 @@
+# Chain 1003: the queue and the result of each page
+
+One line a page. "Waits" means no helper has read it. A fault is written here only after a second helper, who had not seen the first one's work, checked it.
+
+## The queue
+
+Pages first, by how soon a visitor meets them; then the Research findings and cards; then the sixteen findings proposed for 4 to 19 January.
+
+curtailment, battery, seller, grid_ercot, storage, board, grid_us48, grid_caiso, grid_spp, grid_network, datacenters_pay, datacenters_allgrids, datacenter_tracker, demand, demand_country,
+queues, supply, prices, prices_ercot, awards, battery_customer, curtailment_where_when, congestion, conditions, forecast, alerts, states, storage_places, queues_places, map, companies, policy,
+industry, impact, severance, ai_energy, events_storms, events_heat, events_cold_covid, explore_demand, bill, problems, play_battery, play_ev, home_about_tour, data_faults, demos, ask, research_page
+
+Findings: datacenter_construction, lng_share_of_gas, virginia_commercial_electricity, ercot_midday_price, reactor_output_by_week, us_generation_mix, us_share_world_liquids, power_co2_per_mwh,
+regional_net_interchange, queue_wait_to_operation, gasoline_over_crude, gas_share_by_state, commercial_sales_by_state, coal_consumption_by_country
+
+Cards: gas_sets_price, batteries_lunch, batteries_lunch_grids, queue_divorce, peak_hour_moved, peak_hour_grids, negative_prices_west, who_rescues_whom, batteries_curtailment, batteries_curtailment_hourly,
+siting_battery_swing, siting_flexible, siting_gigawatt
+
+Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
+
+## Results
+
