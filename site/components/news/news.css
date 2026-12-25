@@ -671,3 +671,5 @@ body:has(.np) > main { max-width: none; padding: 0; }
 /* the two figures the return's headline rests on are read first */
 .np .deck { text-wrap: pretty; }
 @media (max-width: 899px) { .np .ledger .grp.part { border-top: 0; margin-top: 30px; } .np .ledger .grp.part + .grp { margin-top: 4px; } .np .and-second { padding-bottom: 34px; } }
+/* chain 1002 (session 44109): on a phone a source mark can be hit with a finger, and the line keeps its spacing */
+@media (max-width: 899px) { .np .mark :is(a, button) { position: relative !important; } .np .mark :is(a, button)::after { content: ""; position: absolute; inset: -14px -6px -3px; } .np .mark > * + * { margin-left: 10px; } .np .mark > [data-src="a"] + * { margin-left: 5px; } }

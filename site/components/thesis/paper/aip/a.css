@@ -81,3 +81,4 @@
 .np .a-deal > .a-deal-ticks.near { grid-column: 1 / -1; } @media (max-width: 899px) { .np .a-deal > .a-deal-ticks.near { display: block; order: -1; margin-right: 84px; height: 16px; font-size: 12.5px; color: var(--grey); } }
 @media (min-width: 900px) { .np .a-deal > .a-deal-ticks.near { display: none; } }
 .np .a-line li .fig { font-family: var(--font-sans); letter-spacing: -0.03em; }
+@media (max-width: 899px) { .np .a-sold-bar > .rng-part > .fig { left: 6px; padding-left: 0; } }

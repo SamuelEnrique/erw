@@ -502,3 +502,23 @@ Not done, and why:
 - New engine cores would take about a point off the return, by the partner's own sum. The thesis gives no figure for it, so the page says only that they are left out.
 - GW Ranch is permitted, and its developer plans first power in the first quarter of 2027. Both are now said beside it; which one is likely is for the editor.
 - The thesis cites a page about the 89th Texas Legislature for the session of 2027 (source 476). For the editor to check.
+
+## The AI power thesis, pass 3 (session 44109, 25 December, read 23:06 to 23:11 UTC, mended by 23:32)
+
+Three new readers, each alone, on the pages as pass 2 left them (`readers/a3_*.md`): venture partner **7.5**, design director **8** at the desk and **7** on a phone, machine-made reader **7.5**.
+
+The three worst, and what was done:
+
+1. **An axis with numbers missing.** On Cost the words "Texas industry pays 71.9" stood on the axis and hid 75 and 100; on a phone they cut 125 down to 25. The words now stand on a line of their own over the axis, on every drawing that has such a line, and the line is drawn over the bars it is there to judge.
+2. **Headlines and red that did not agree with their drawings.** The wait compared one count for a seller with another for a landlord: both are now months of a contract that starts later (7 to 19 against 13 to 32), those three bars are red and the other count is gray. The first headline joins its two cases in one breath, and the text under it says that at the one utility measured the grid would have come first. What runs opens with its ten sites as ten squares. Afterwards gives the prices of machines alone, 0.75 to 1.73, with the two whole firms in gray. A signed deal is filled, not hollow.
+3. **An ending that was a tool describing its own run.** The section on closed sites is on Sources. Not known ends on what would settle the owner's, the landlord's and the young firm's case, and by when.
+
+Also: the first drawing is in months only; ProPetro's 590 MW is drawn as in talks, like Solaris' 400; the owner's return stands beside what lenders ask; "by" no longer means "according to"; the early firms' claims are told once, in the main table; "none named" is back in the empty cells, because all three readers of this pass took a blank for a slip; large figures are in one face; dates have their year on a phone; Capital says why Antares is left out.
+
+A fault of the session's own, found by the browser check and mended: the invisible area around a source mark pushed geothermal's Return sideways on a phone.
+
+Not done, and why:
+
+- The wait of a plant that needs its own pipeline: 55 to 88 months from the order by the partner's own sum. The thesis has no such figure, so the page says only that the wait is far longer.
+- The Ohio plant's 5.4 years in the first drawing: it counts from the opening and the other bars from the order, so it would be read wrong.
+- Column names again over each group on Companies: pass 2 asked for them once, pass 3 for all. They stay once.

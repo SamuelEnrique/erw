@@ -60,12 +60,12 @@
 
 /* the second read's mends (session 44108): words for a phone only, and marks a finger can tell apart */
 .np .near { display: none; } .np .turn a.next:has(.next-says) { text-align: right; max-width: 640px; margin-left: auto; text-decoration: none; } .np .next-says { display: block; font-size: 16px; font-weight: 400; line-height: 1.35; margin-top: 3px; }
-@media (max-width: 899px) { .np .near { display: inline; } .np .far { display: none; } .np .turn a.next { margin-left: auto; text-align: right; } .np .mark a, .np .mark button { position: relative; } .np .mark :is(a, button)::after { content: ""; position: absolute; inset: -9px -6px; } .np .mark > * + * { margin-left: 10px; } .np .mark > [data-src="a"] + * { margin-left: 5px; } .np .more { text-decoration: underline; text-underline-offset: 4px; } }
+@media (max-width: 899px) { .np .near { display: inline; } .np .far { display: none; } .np .turn a.next { margin-left: auto; text-align: right; }  .np .more { text-decoration: underline; text-underline-offset: 4px; } }
 .np .pm-fog p { max-width: 120ch; }
 
 /* the third read's mends (session 44109) */
 .np :is(.rng-bar, .rng-part, .sqs i, .sw, .mini i, .d-in i, .marks i)[data-c="firm"], .np .marks [data-mark="firm"] { background: var(--pale); border: 1px solid var(--ink); box-sizing: border-box; }
-.np .rng-in > u.rng-mark { z-index: 2; box-shadow: 0 0 0 1px #FFFFFF; } .np .rng-in > .rng-lane { z-index: 1; } .np .rng-say { z-index: 3; }
+.np .rng-in > u.rng-mark { z-index: 2; box-shadow: 0 0 0 1px #FFFFFF; } .np .rng-say { z-index: 3; }
 .np :is(.answer b, .c-median, .c-five .fig, .a-step .fig, .e-when .fig) { font-family: var(--font-sans); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.03em; }
 .np .belief.five.heads { border-top-width: 1px; font-weight: 400; color: var(--grey); font-size: 13px; }
 .np .turn a.next:has(.next-says) { text-decoration: none; }
