@@ -65,4 +65,7 @@ Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
 | `/events/ercot-heat-2023` | right with a named mend | C1003-176, C1003-177, C1003-178 | With `/events/caiso-heat-2020` | EIA's 85,432 MW (equal); the market monitor's report (apart, below). ERCOT's site was not asked |
 | `/events/east-heat-2025` | right with a named mend | C1003-179, C1003-180 | With `/events/caiso-heat-2020` | EIA's PJM peak of 23 June 2025, 160,560 MW (equal) |
 | `/data/methods` | do not open | C1003-181 | Searched for that only; the notes' own figures were not worked | none asked |
+| `/explore/interconnection` | right with a named mend | C1003-182, C1003-183, C1003-184 | All 686 figures of the tables agree; 195 of 198 of the page as served | California's queue report (2019 equal; 2021 two requests newer). ERCOT's site was not asked |
+| `/explore/demand-growth` | right with a named mend | C1003-185 | All 55 figures of the page and 472 of 475 yearly rows agree; its windows by month and hour were not worked | EIA: demand of 2019 and 2025, summer peaks (equal) |
+| `/learn/bill` | right with a named mend | C1003-186, C1003-187, C1003-188, C1003-189, C1003-190 | All 32 figures agree; the opening bill, 229.63 dollars, worked by hand on 17 lines | EIA: Texas's price and a home's use (equal); San Diego's tariff (equal); CenterPoint 14 of 15 lines. PG&E, Edison and Oncor were not read, by their terms or robots files, or could not be reached |
 <!-- results end -->

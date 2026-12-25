@@ -34,7 +34,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The method notes (`/data/methods`) should not open** until some held figures are out of them (C1003-181).
 
-**So far: 42 read. Right: 0. Right with a named mend: 32. Do not open: 10.**
+**So far: 45 read. Right: 0. Right with a named mend: 35. Do not open: 10.**
 
 ## One line a page
 
@@ -82,6 +82,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/events/caiso-heat-2022` | **Right with a named mend** | California's highest hour is one hour late, in three event pages (C1003-175) |
 | `/events/ercot-heat-2023` | **Right with a named mend** | "The price tells the emergency" is untrue (C1003-176); The central region's rise rests on repeated hours (C1003-177); The record of 2023 has fallen (C1003-178) |
 | `/events/east-heat-2025` | **Right with a named mend** | California's demand and gas are not compared like with like (C1003-179); Words on prices that the page does not show (C1003-180) |
+| `/explore/interconnection` | **Right with a named mend** | ERCOT's wait is not a wait to operation (C1003-182) |
+| `/explore/demand-growth` | **Right with a named mend** | It opens with no word that California's growth is batteries charging (C1003-51, 185) |
+| `/learn/bill` | **Right with a named mend** | Its numbers are right. The words on what a bill is made of (C1003-186, 187), a charge that ends on 31 December (188), and Samuel's answer to question 13 on the utilities' terms come first |
 
 ## For Samuel to rule
 
@@ -98,10 +101,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 10. **Counts of held rows** (C1003-150): `/data` and `/deals` tell a visitor how many rows a held table has. Is that meant?
 11. **Held figures in words** (C1003-65 and 181): the places are in `runs/c1003/held_page_files.md` on lab-desktop. Taking them out of the files does not take them out of git's history. Is that enough?
 12. **Hours that EIA filled later.** Its six-month files now hold four hours that the events leave blank. With them California's effect of 2020 goes from 11.47 to 9.92 percent and New England's of 2025 from 6.75 to 9.69. The pages say that nothing is filled: keep that, or take them?
+13. **Rates of utilities whose terms are strict** (`/learn/bill`). As written: PG&E bars programs that copy for use on a website; Edison's host refuses all robots; San Diego allows personal use and no republication without leave; Oncor and CenterPoint are in the license record as "needs written permission". Your ruling of session 140 calls tariff lines public filings and is on CenterPoint's record only. Does it cover all five? Without a yes, the page should wait.
+14. **San Diego's season** (C1003-189): by the letter of your ruling of 14 October the page would open on summer.
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (45)
+### A main figure or sentence is wrong (49)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -397,6 +402,34 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: EIA repeats a value, and `impossible_hours.py` cannot see a run of equal hours. Also SPP's page file of `/demand`, `event_window_daily` (`/events`) and `eia930_daily_demand`.
 - Mend: Leave out runs of six equal hours or more, there, for all who read it.
 
+**C1003-182. ERCOT's wait leaves out every project that works** (`/explore/interconnection`)
+
+- It says: 2021: 15 approved, a wait of 5.02 years; active and completed positions only
+- Right: None of the 613 working projects that Berkeley Lab lists for ERCOT is in ERCOT's report, so the wait is of projects approved and not yet working. Berkeley Lab's median is 3.13 years on 45 projects; both together 3.45 on 60.
+- Cause: `site/lib/explore/interconnection.ts:25`, `Decisions.tsx:27`, `queue_statistics.py:18`. Also `/map?tab=queues&iso=ercot` and "Completed" on Texas's grid page.
+- Mend: Say that working projects leave the report; no wait for ERCOT, or another name for it.
+
+**C1003-185. California's growth is batteries charging, unsaid** (`/explore/demand-growth`)
+
+- It says: 2025 on 2019: 4.45 percent above; the Lower 48's 2020 3.30 below and 2021 3.26 above
+- Right: About 2.1 below without charging; about 2.6 below and 2.5 above with the same authorities each year.
+- Cause: C1003-51, and Puget Sound's missing 2020.
+- Mend: As there; until then a sentence on the opening view.
+
+**C1003-186. "Everything else" holds power as well as wires** (`/learn/bill`)
+
+- It says: Everything else, 202.72 dollars: the wires, programs and credits
+- Right: 36.48 of it is PG&E's charge for power above the wholesale price; Edison 44.03 of 201.65, San Diego 86.84 of 309.80, Oncor 35.01 and CenterPoint 31.77 of 75.87 each.
+- Cause: `BillCalc.tsx:167`, `learn/bill/page.tsx:117`.
+- Mend: The words of `site/lib/problems.ts:284`.
+
+**C1003-187. More than half of each Texas bill is in no tariff** (`/learn/bill`)
+
+- It says: Five real bills from the utilities' own tariffs
+- Right: The energy charge, 54.42 of 95.27 dollars at Oncor and 51.18 of 95.28 at CenterPoint, is set so that the bill equals EIA's average for July.
+- Cause: `learn/bill/page.tsx:80` and `:109`; also `problems.ts:280`.
+- Mend: Say so in the first lines and on the two cards.
+
 **C1003-145. The share of people outside the seven grids is worked from the wrong thing** (`/queues/places`)
 
 - It says: California 0.1 percent, Kentucky 82.1, Missouri 5.1; Oklahoma and Maine not listed
@@ -418,7 +451,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (66)
+### A statement is untrue (69)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -447,6 +480,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 3.39 on 249 trading days; the board's series holds 7 closed days, 3 July and 7 September 2026 among them. The live set is mended.
 - Cause: `scripts/sync.py:159` calls the longer, unmended local `eia_fuel_spot_prices` "ahead" and never replaces it; its log advises uploading it, which would undo the mend. Inferred, not seen: after EIA's next release the table reads as "diverged" and Henry Hub and the spark rows could stand at 22 December across the opening.
 - Mend: **Before the next nightly run: do not upload it; build `eia_fuel_spot_prices` from the archive on the data machine.** Then let the later retrieval win in `classify`.
+
+**C1003-188. Charges that end, still in the bill** (`/learn/bill`)
+
+- It says: Oncor 95.27 dollars; CenterPoint 95.28
+- Right: 93.09 from 1 January, when a surcharge has ended; 95.45 since 13 November, when a refund did. California's rates often change on 1 January too.
+- Cause: `bill_rules.json:556`: a line has no last day.
+- Mend: A last day on such lines; read the five tariffs again in January where their terms allow it.
 
 **C1003-32. What is being built: nuclear shown as hybrid, hydrogen as hydro** (`/grid?grid=ercot`)
 
@@ -819,6 +859,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: The first sentence, and `docs/methods/ercot_peak_premium.md:112` and `:199`. It was kept by default on 17 November, without this count.
 - Mend: **For Samuel:** "how much higher the price runs from 16:00 to 21:00 than at midday, and how widely it ranges in those hours".
 
+**C1003-183. Points and a headline that rest on one project** (`/explore/interconnection`)
+
+- It says: California's wait falls from 6.10 to 1.20 years; 361 requests against the first year's
+- Right: Of 22 points 11 rest on fewer than ten projects and two on one; the first year, 1999, has one request.
+- Cause: `explore/interconnection/page.tsx:207` and `:224-228`; also `/map?tab=queues`.
+- Mend: Compare with 2006, the first year of 50 or more; no point under five waits, the rule of `/queues`.
+
 **C1003-149. ERCOT's reactors are drawn as hybrids** (`/map`)
 
 - It says: Nuclear 4 requests, 162 MW; hybrid 287, 77,019
@@ -839,6 +886,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Both ended on 1 April 2026, when SPP's western area began; how their people divide since cannot be told.
 - Cause: `build_serving` in `states_page.py` does not read `retired`; California's share here is C1003-145.
 - Mend: Print the end date.
+
+**C1003-189. San Diego's winter does not hold 1 October** (`/learn/bill`)
+
+- It says: Winter, the season on 2026-10-01; 332.91 dollars
+- Right: Its summer runs to 31 October. 332.91 stands as a winter's bill; a summer's is 310.97.
+- Cause: `learn/bill/page.tsx:69`, `Decisions.tsx:34`, `bill_rules.json:818`.
+- Mend: "Winter (November to May)".
 
 **C1003-38. "The latest day EIA has published" was two days old** (`/grid (the Lower 48)`)
 
@@ -882,7 +936,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (42)
+### A date, a label or a small sum is wrong (44)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1177,6 +1231,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 1,034, 1,110 and 1,038; 261 of 17,424 cells of the outlook in all.
 - Cause: Rounded twice, `industry_page.py:137` and `industry.ts:252`.
 - Mend: Keep three decimals in the file.
+
+**C1003-184. The page's date is newer than its rows** (`/explore/interconnection`)
+
+- It says: 21 December: 257 withdrawn, 102 waiting
+- Right: 258 and 101 on that day.
+- Cause: The header and the rows are kept in two caches (`site/lib/data.ts:115`); how they came apart is not proven. Any page made the same way can do so.
+- Mend: Date the page from its rows.
+
+**C1003-190. California's wholesale price is weighted with charging** (`/learn/bill`)
+
+- It says: September: 44.85 and 38.52 dollars
+- Right: 45.65 and 39.78 without it. October lacks 24 hours of demand, so "a price in every hour" is not the whole of it.
+- Cause: `cost_of_power.py:142-150`; also `/cost-of-power`.
+- Mend: Weight without charging, or say so.
 
 ### True, and unclear (28)
 

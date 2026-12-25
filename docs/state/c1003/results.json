@@ -316,6 +316,30 @@
    "why": "One or more notes hold what no visitor may see (C1003-181)",
    "counts": "Searched for that only; the notes' own figures were not worked",
    "publisher": "none asked"
+  },
+  {
+   "slug": "explore_interconnection",
+   "page": "/explore/interconnection",
+   "verdict": "right with a named mend",
+   "why": "ERCOT's wait is not a wait to operation (C1003-182)",
+   "counts": "All 686 figures of the tables agree; 195 of 198 of the page as served",
+   "publisher": "California's queue report (2019 equal; 2021 two requests newer). ERCOT's site was not asked"
+  },
+  {
+   "slug": "explore_demand",
+   "page": "/explore/demand-growth",
+   "verdict": "right with a named mend",
+   "why": "It opens with no word that California's growth is batteries charging (C1003-51, 185)",
+   "counts": "All 55 figures of the page and 472 of 475 yearly rows agree; its windows by month and hour were not worked",
+   "publisher": "EIA: demand of 2019 and 2025, summer peaks (equal)"
+  },
+  {
+   "slug": "learn_bill",
+   "page": "/learn/bill",
+   "verdict": "right with a named mend",
+   "why": "Its numbers are right. The words on what a bill is made of (C1003-186, 187), a charge that ends on 31 December (188), and Samuel's answer to question 13 on the utilities' terms come first",
+   "counts": "All 32 figures agree; the opening bill, 229.63 dollars, worked by hand on 17 lines",
+   "publisher": "EIA: Texas's price and a home's use (equal); San Diego's tariff (equal); CenterPoint 14 of 15 lines. PG&E, Edison and Oncor were not read, by their terms or robots files, or could not be reached"
   }
  ],
  "faults": [
@@ -2453,6 +2477,114 @@
    "cause": "`held_public.py` reads tables and not sentences, and the site draws every method note as a page",
    "mend": "Take the held figures out, and look for such sentences in every note before `/data/methods` opens. **For Samuel:** see question 11",
    "test": "No sentence of a method note gives a held grid's price"
+  },
+  {
+   "id": 182,
+   "slug": "explore_interconnection",
+   "rank": 1,
+   "order": 18.5,
+   "title": "ERCOT's wait leaves out every project that works",
+   "says": "2021: 15 approved, a wait of 5.02 years; active and completed positions only",
+   "right": "None of the 613 working projects that Berkeley Lab lists for ERCOT is in ERCOT's report, so the wait is of projects approved and not yet working. Berkeley Lab's median is 3.13 years on 45 projects; both together 3.45 on 60",
+   "cause": "`site/lib/explore/interconnection.ts:25`, `Decisions.tsx:27`, `queue_statistics.py:18`. Also `/map?tab=queues&iso=ercot` and \"Completed\" on Texas's grid page",
+   "mend": "Say that working projects leave the report; no wait for ERCOT, or another name for it",
+   "test": "The words are gone, and the tip's count is the drawn year's (it gives 2022's)"
+  },
+  {
+   "id": 183,
+   "slug": "explore_interconnection",
+   "rank": 2,
+   "order": 38,
+   "title": "Points and a headline that rest on one project",
+   "says": "California's wait falls from 6.10 to 1.20 years; 361 requests against the first year's",
+   "right": "Of 22 points 11 rest on fewer than ten projects and two on one; the first year, 1999, has one request",
+   "cause": "`explore/interconnection/page.tsx:207` and `:224-228`; also `/map?tab=queues`",
+   "mend": "Compare with 2006, the first year of 50 or more; no point under five waits, the rule of `/queues`",
+   "test": "Both floors"
+  },
+  {
+   "id": 184,
+   "slug": "explore_interconnection",
+   "rank": 3,
+   "order": 51,
+   "title": "The page's date is newer than its rows",
+   "says": "21 December: 257 withdrawn, 102 waiting",
+   "right": "258 and 101 on that day",
+   "cause": "The header and the rows are kept in two caches (`site/lib/data.ts:115`); how they came apart is not proven. Any page made the same way can do so",
+   "mend": "Date the page from its rows",
+   "test": "A header and rows of two builds"
+  },
+  {
+   "id": 185,
+   "slug": "explore_demand",
+   "rank": 1,
+   "order": 18.7,
+   "title": "California's growth is batteries charging, unsaid",
+   "says": "2025 on 2019: 4.45 percent above; the Lower 48's 2020 3.30 below and 2021 3.26 above",
+   "right": "About 2.1 below without charging; about 2.6 below and 2.5 above with the same authorities each year",
+   "cause": "C1003-51, and Puget Sound's missing 2020",
+   "mend": "As there; until then a sentence on the opening view",
+   "test": "California's row has the note"
+  },
+  {
+   "id": 186,
+   "slug": "learn_bill",
+   "rank": 1,
+   "order": 18.8,
+   "title": "\"Everything else\" holds power as well as wires",
+   "says": "Everything else, 202.72 dollars: the wires, programs and credits",
+   "right": "36.48 of it is PG&E's charge for power above the wholesale price; Edison 44.03 of 201.65, San Diego 86.84 of 309.80, Oncor 35.01 and CenterPoint 31.77 of 75.87 each",
+   "cause": "`BillCalc.tsx:167`, `learn/bill/page.tsx:117`",
+   "mend": "The words of `site/lib/problems.ts:284`",
+   "test": "The sentence names it for all five bills"
+  },
+  {
+   "id": 187,
+   "slug": "learn_bill",
+   "rank": 1,
+   "order": 18.9,
+   "title": "More than half of each Texas bill is in no tariff",
+   "says": "Five real bills from the utilities' own tariffs",
+   "right": "The energy charge, 54.42 of 95.27 dollars at Oncor and 51.18 of 95.28 at CenterPoint, is set so that the bill equals EIA's average for July",
+   "cause": "`learn/bill/page.tsx:80` and `:109`; also `problems.ts:280`",
+   "mend": "Say so in the first lines and on the two cards",
+   "test": "They do"
+  },
+  {
+   "id": 188,
+   "slug": "learn_bill",
+   "rank": 2,
+   "order": 5.5,
+   "title": "Charges that end, still in the bill",
+   "says": "Oncor 95.27 dollars; CenterPoint 95.28",
+   "right": "93.09 from 1 January, when a surcharge has ended; 95.45 since 13 November, when a refund did. California's rates often change on 1 January too",
+   "cause": "`bill_rules.json:556`: a line has no last day",
+   "mend": "A last day on such lines; read the five tariffs again in January where their terms allow it",
+   "test": "No surcharge on 1 January 2027"
+  },
+  {
+   "id": 189,
+   "slug": "learn_bill",
+   "rank": 2,
+   "order": 41,
+   "title": "San Diego's winter does not hold 1 October",
+   "says": "Winter, the season on 2026-10-01; 332.91 dollars",
+   "right": "Its summer runs to 31 October. 332.91 stands as a winter's bill; a summer's is 310.97",
+   "cause": "`learn/bill/page.tsx:69`, `Decisions.tsx:34`, `bill_rules.json:818`",
+   "mend": "\"Winter (November to May)\"",
+   "test": "The note does not call 1 October winter"
+  },
+  {
+   "id": 190,
+   "slug": "learn_bill",
+   "rank": 3,
+   "order": 52,
+   "title": "California's wholesale price is weighted with charging",
+   "says": "September: 44.85 and 38.52 dollars",
+   "right": "45.65 and 39.78 without it. October lacks 24 hours of demand, so \"a price in every hour\" is not the whole of it",
+   "cause": "`cost_of_power.py:142-150`; also `/cost-of-power`",
+   "mend": "Weight without charging, or say so",
+   "test": "September in the north is 45.65"
   }
  ]
 }
