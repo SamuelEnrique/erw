@@ -5,6 +5,10 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 
 ## The second window (25 December 2026, sessions 43500 to 43999): the grid page and the price board
 
+**Stopped on 26 December 2026 (UTC) at Samuel's word, to save the allowance. Start nothing here until Samuel says so.** Grid: pass 9 of 10 sent (43508). Board: pass 6 of 10 sent (43706).
+Both were read by three readers after that and only one label was mended. What they named, in the order to mend it, is under "After pass 9" in `grid_passes.md` and "After pass 6" in `board_passes.md`.
+The review is `docs/reviews/review-2026-12-25-grid-board.md`. Left undone: grid pass 10, board passes 7 to 10, their readers, and the review's final version. No code is half written. Next sessions: 43509 and 43707, each checked free first.
+
 The front page is finished at pass 48 and waits for Samuel: leave it. This window builds `site/app/design/grid` (A) and `site/app/design/board` (B) as section pages. To go on:
 
 1. Read `docs/reviews/design-2026-12-24/grid_passes.md` and `board_passes.md`: the next pass is the number after the last "## Pass". Ten each at least.

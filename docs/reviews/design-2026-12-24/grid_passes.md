@@ -203,3 +203,21 @@ Mended:
 5. Regions with a disputed border carry a dagger; "none" is now "n/a"; the phone's percentages have their heading; each small week prints what was made and used, and says when the wind fell.
 
 Not changed: the Northwest stays one region, as EIA draws it.
+
+## After pass 9: read, not mended
+
+Three readers read pass 9. Work stopped here at Samuel's word (26 December, UTC), so nothing below is mended.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | California's highest and lowest hours leave charging out; the line beside them does not | No |
+| Trader | The country's batteries are netted across regions: its charging equals California's alone | Yes |
+| Designer | On the phone, six fuel bars of one length: 5% sun is as long as 40% gas | (not asked) |
+
+To mend first, in this order:
+
+1. **Batteries.** (a) The country's -1.9 GW is one region set off against another; add each region's giving and taking hour by hour. (b) California shows 2.9 given and 1.9 taken, which batteries cannot do. Its band averages 0.98 GW net over the week, so at least that much is other plants, not the 0.8 of 2019; with it, both giving and taking come to 2.2. "Up to 26%" and "29.1" change with it. (c) Draw use with and without charging as two lines, and mark the highest and lowest hours.
+2. **The phone's fuel bar** in proportion, and the 3% the national bar does not name.
+3. **"Taken in, net"** split by neighbor, hour by hour; yearly averages of power taken in hang down, as the hourly strip does.
+
+Also named: the opening chart shows an ordinary December week while the yearly fall from 4.8 to 2.8 is in small type; the records chart does not say which year held the record before; peak hours and steepest rises for every region side by side; the Northwest's 2.1 GW gap needs a mark on its row; the table of larger borders could fold; "Press a region's name" belongs under its heading.

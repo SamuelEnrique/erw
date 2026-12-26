@@ -128,3 +128,26 @@ Mended:
 4. On the phone the week's mean is back in the hub table.
 
 Not changed: peak and off-peak at all hubs (the warehouse has three); reserves of October and last year's summer peaks stay, dated, and are for the review.
+
+Corrected after the readers: the gas table had two rows named "Japan LNG"; the second is now "Japan LNG, over Europe". It still stands under "How much more it costs abroad".
+
+## After pass 6: read, not mended
+
+Three readers read pass 6. Work stopped here at Samuel's word (26 December, UTC), so nothing below is mended except the label above.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | Two rows named "Japan LNG", one of them Japan less Europe | No |
+| Trader | 25 December's prices are in a footnote | No |
+| Designer | Treasury yields headed "Price" | (not asked) |
+
+To mend first, in this order:
+
+1. **The phone's hub table** sets Texas's day-ahead of 24 December beside its real time of 23 December, and leaves out the matching $14.52. Show one day's pair.
+2. **Charts against their headlines.** The lead says "lowest since July" over a chart that starts on 16 November. The pump chart gives the country and Cleveland one gray, and they cross. The power headline ranks three grids and the chart draws two. The oil section measures from October's peak, the lead from April's.
+3. **Labels.** "Yield" for Treasuries; "a thousand cubic feet" for liquefied gas; "Day-ahead less real time" for "Difference"; heat rate and coal margin out from under "On and off the peak"; Japan over Europe out from under "abroad"; "Each small line has a scale of its own" moved to a table that has small lines; "September" in the heading of monthly prices.
+
+Also named: California's gas margin after its carbon; Texas over the northern Plains uses 22 December's real time though both grids have the 23rd; pump differences that do not subtract as printed (3.33 less 3.32 is given as +0.00); blank areas below the short power tables; the phone's $83.33 over its dates.
+To check in the data: Mont Belvieu propane near $0.97 in late October; Los Angeles diesel up 24% against 7% to 8% elsewhere; lithium's grade.
+
+Two readers disagree: this trader wants a 25 December column back, and pass 5's trader, editor and designer objected to the one it had.
