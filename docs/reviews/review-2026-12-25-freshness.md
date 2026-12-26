@@ -41,12 +41,12 @@ Another 50 tables are held for a license and were not judged. Six helpers read t
 - **EIA stopped four of its data interfaces** while its reports went on. Three tables now read the reports. The fourth, dry gas reserves, stays at 2021: the report gives 2024 alone, so there is no year in both to prove the two agree.
 - **EIA renamed a heading** in its fuel receipts, and one field was landing in a second column.
 
-41 connectors and derived scripts are mended, with 149 new tests. The refresh brought 181 newer tables, about a million rows more than before.
+42 connectors and derived scripts are mended, with 154 new tests. The refresh brought 181 newer tables, about a million rows more than before.
 
 ## What keeps it from happening again
 
 - **A list of every publisher's rhythm:** `warehouse/metadata/rhythms.csv`, one line a table, with who asks and when the publisher was last read.
-- **A nightly step** on the data machine asks for whatever is due, for an hour at most, the furthest behind first. A new copy replaces the held one only if it is no thinner, no shorter and passes the validator. The first take showed one fault in the step itself: it called a night without a table of the live set a failure. That is mended.
+- **A nightly step** on the data machine asks for whatever is due, for an hour at most, the furthest behind first. A new copy replaces the held one only if it is no thinner, no shorter and passes the validator. The first take showed one fault in the step itself: it called a night without a table of the live set a failure. That is mended. It also showed one page file that no schedule built: each grid's capacity, on two pages in review, still drew August. The night now keeps it level.
 - **The health gate fails when a table is behind by more than its rhythm allows:** 4 days for a daily table, 7 for a weekly one, 31 for a monthly one, 45 for the rest. A closed gate stops no page and no run. It tells the next session to mend before it builds.
 
 On 25 December, before anything was taken, the gate named 105 tables. Left alone, it would have named 209 on 4 January. After the refresh of 26 December it names six.
