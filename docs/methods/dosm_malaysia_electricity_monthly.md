@@ -1,4 +1,4 @@
-# Malaysia's electricity supply and consumption a month, January 2018 to June 2026: supply from public and private installations and imports, consumption by sector, exports and losses (DOSM, data.gov.my)
+# Malaysia's electricity supply and consumption a month, from January 2018: supply from public and private installations and imports, consumption by sector, exports and losses (DOSM, data.gov.my)
 
 Energy Research Warehouse (ERW), method note written in session 2326 (chain 108) for a table first written on 24 October 2026 (session 2322 of chain 108, its report `archive/sessions/SESSION_2322_REPORT.md`).
 

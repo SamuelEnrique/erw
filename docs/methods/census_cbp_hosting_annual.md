@@ -1,4 +1,4 @@
-# Data processing and hosting by state, a year, 2012 to 2023: establishments, employment and payroll (Census Bureau, County Business Patterns, NAICS 518210)
+# Data processing and hosting by state, a year, from 2012: establishments, employment and payroll (Census Bureau, County Business Patterns, NAICS 518210)
 
 Energy Research Warehouse (ERW), method note written in session 2222 (chain 098) for a table first written on 24 October 2026 (session 2160 of chain 092, `archive/sessions/SESSION_2160_REPORT.md`).
 

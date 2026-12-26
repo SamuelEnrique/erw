@@ -267,6 +267,22 @@ class SurinamesNextEdition(unittest.TestCase):
                 self.m.parse_texts(texts[:k] + texts[k + 1:], dict(source="s", source_url="u", retrieved_at="r", vintage="v"))
 
 
+class APeakAgainstACapacityReadLater(unittest.TestCase):
+    """grid_peak_vs_capacity: on 26 December 2026 the rows made with November's generators still bore the date the peaks were
+    read, 4 October, and the live set refused them as older than its own of August's generators."""
+
+    def test_the_later_of_the_two_reads_dates_the_rows(self):
+        m = load("grid_peak_vs_capacity")
+        def dates(peak_read, list_read):
+            peaks = pd.DataFrame([dict(entity=f"eia930:{ba}", variable="peak_demand_mw", ts_utc="2025-01-01T00:00:00Z", value="100", retrieved_at=peak_read,
+                                       x_at="2025-07-01T21:00:00Z") for ba in m.GRIDS.values()])
+            gens = pd.DataFrame([dict(state="TX", balancing_authority=ba, net_summer_mw="150", operating_year="2020", energy_source="NG", vintage="2026-11",
+                                      retrieved_at=list_read) for ba in m.GRIDS.values()])
+            return set(m.build(peaks, gens, "u")["retrieved_at"])
+        self.assertEqual(dates("2026-10-04T17:15:46Z", "2026-12-25T15:42:12Z"), {"2026-12-25T15:42:12Z"})
+        self.assertEqual(dates("2027-01-03T16:39:26Z", "2026-12-25T15:42:12Z"), {"2027-01-03T16:39:26Z"})
+
+
 class AFuelStatisticsCanadaRenamed(unittest.TestCase):
     """statcan_energy_balance: the same vectors under a longer name since the file of 10 November 2026."""
 
@@ -286,7 +302,7 @@ class AFuelStatisticsCanadaRenamed(unittest.TestCase):
 
 class TheFilesOfThisSession(unittest.TestCase):
     def test_no_dash(self):
-        for f in ("derived/generator_pipeline_by_grid", "derived/price_years", "derived/mix_stress", "connectors/abs_suriname_electricity", "connectors/statcan_energy_balance"):
+        for f in ("derived/generator_pipeline_by_grid", "derived/price_years", "derived/mix_stress", "derived/grid_peak_vs_capacity", "connectors/abs_suriname_electricity", "connectors/statcan_energy_balance"):
             with open(os.path.join(ROOT, "warehouse", *(f + ".py").split("/")), encoding="utf-8") as h:
                 text = h.read()
             self.assertFalse([d for d in DASHES if d in text], f)

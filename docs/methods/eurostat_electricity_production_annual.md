@@ -1,4 +1,4 @@
-# Europe's gross electricity production by fuel, a year, 1990 to 2024: each country's electricity generated from each energy product, all producers (Eurostat, nrg_bal_peh, GEP)
+# Europe's gross electricity production by fuel, a year, from 1990: each country's electricity generated from each energy product, all producers (Eurostat, nrg_bal_peh, GEP)
 
 Energy Research Warehouse (ERW), method note written in session 2415 (chain 114) for a table first written on 24 October 2026 (session 2413 of chain 114, its report `archive/sessions/SESSION_2413_REPORT.md`).
 

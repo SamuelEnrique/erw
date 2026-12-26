@@ -1,4 +1,4 @@
-# Europe's non-household electricity by consumption band, 2017 to 2025 (Eurostat's nrg_pc_205_v)
+# Europe's non-household electricity by consumption band, from 2017 (Eurostat's nrg_pc_205_v)
 
 Energy Research Warehouse (ERW), method note written in session 2829 (chain 144) for a table first written on 26 October 2026 (session 2820).
 

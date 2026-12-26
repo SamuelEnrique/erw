@@ -2909,12 +2909,18 @@
     "y": 11.387129999999999,
     "label": "2026-12-22",
     "solar": 133.4669169
+   },
+   {
+    "x": 63.766416666666665,
+    "y": 8.920527,
+    "label": "2026-12-23",
+    "solar": 137.9971665
    }
   ],
   "fit": {
    "name": "Fit, charging alone",
-   "intercept": -13.355272421607996,
-   "slope": 0.5330398812117688,
+   "intercept": -13.167488854097641,
+   "slope": 0.528753833197507,
    "x_min": 11.064416666666666,
    "x_max": 65.756
   },
@@ -2930,7 +2936,7 @@
    },
    "after": {
     "period": "above it",
-    "text": "17,560"
+    "text": "17,525"
    },
    "unit": ""
   },
@@ -2938,7 +2944,7 @@
    "label": "MWh curtailed per GWh charged",
    "before": {
     "period": "charging alone",
-    "text": "533"
+    "text": "529"
    },
    "after": {
     "period": "solar and month fixed",
@@ -2959,43 +2965,43 @@
    "unit": ""
   }
  ],
- "why": "Over 481 days from 2025-08-24 to 2026-12-22, CAISO curtailed 13,005 MWh a day on average while its batteries charged 49,453 MWh a day. On the days with charging at or below the median (52,110 MWh), curtailment averaged 8,469 MWh; above it, 17,560. Day by day the two correlate at r = 0.25 (R2 0.06, charging alone). Charging alone goes with 533 MWh of curtailment per GWh charged; with solar output held fixed, 492; with the month too, 925 (standard error 153, p 0.000, R2 0.63). Solar output itself goes with -248 MWh of curtailment per GWh (standard error 47). The raw association and the controlled one can differ in sign: sunny spring days bring both charging and curtailment, so the question is what charging adds on a day like any other, and that is the third estimate. What it cannot separate is the batteries' dispatch from the prices that call for it. The hour-by-hour finding (BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR) holds other things fixed (net load, the hour and the month, not solar output by the day) and finds, on average, the other sign: the two can differ without either being wrong.",
- "footnote": "Data: caiso_curtailment_daily (CAISO production and curtailment report, MWh a day; 'solar and wind' is curtailed_solar_mwh plus curtailed_wind_mwh, 'solar only' the first), caiso_battery_storage (Today's Outlook, batteries MW every 5 minutes; charging is the negative values summed times 5/60, a day needs at least 276 of its 288 intervals), caiso_fuel_supply (Today's Outlook, solar MW by hour summed to MWh, at least 23 hours), all on America/Los_Angeles days, 2025-08-24 to 2026-12-22, 481 days in 17 calendar months (the battery series begins 2025-08-24). Regressions: OLS of daily curtailment (MWh) on charging (GWh); on charging and solar (GWh); on both and month-of-sample dummies; HC1 standard errors (Stata's vce(robust)), p from Student's t. The split at the median charging day is a plain comparison of means. r is the Pearson correlation of daily curtailment with daily charging over these days, 0.248; its square, 0.062, is the R2 of the charging-alone fit. No instrument, no event window: an association.",
+ "why": "Over 482 days from 2025-08-24 to 2026-12-23, CAISO curtailed 12,997 MWh a day on average while its batteries charged 49,483 MWh a day. On the days with charging at or below the median (52,123 MWh), curtailment averaged 8,469 MWh; above it, 17,525. Day by day the two correlate at r = 0.25 (R2 0.06, charging alone). Charging alone goes with 529 MWh of curtailment per GWh charged; with solar output held fixed, 484; with the month too, 925 (standard error 153, p 0.000, R2 0.63). Solar output itself goes with -248 MWh of curtailment per GWh (standard error 47). The raw association and the controlled one can differ in sign: sunny spring days bring both charging and curtailment, so the question is what charging adds on a day like any other, and that is the third estimate. What it cannot separate is the batteries' dispatch from the prices that call for it. The hour-by-hour finding (BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR) holds other things fixed (net load, the hour and the month, not solar output by the day) and finds, on average, the other sign: the two can differ without either being wrong.",
+ "footnote": "Data: caiso_curtailment_daily (CAISO production and curtailment report, MWh a day; 'solar and wind' is curtailed_solar_mwh plus curtailed_wind_mwh, 'solar only' the first), caiso_battery_storage (Today's Outlook, batteries MW every 5 minutes; charging is the negative values summed times 5/60, a day needs at least 276 of its 288 intervals), caiso_fuel_supply (Today's Outlook, solar MW by hour summed to MWh, at least 23 hours), all on America/Los_Angeles days, 2025-08-24 to 2026-12-23, 482 days in 17 calendar months (the battery series begins 2025-08-24). Regressions: OLS of daily curtailment (MWh) on charging (GWh); on charging and solar (GWh); on both and month-of-sample dummies; HC1 standard errors (Stata's vce(robust)), p from Student's t. The split at the median charging day is a plain comparison of means. r is the Pearson correlation of daily curtailment with daily charging over these days, 0.247; its square, 0.061, is the R2 of the charging-alone fit. No instrument, no event window: an association.",
  "numbers": {
-  "n_days": 481,
+  "n_days": 482,
   "n_months": 17,
   "first_day": "2025-08-24",
-  "last_day": "2026-12-22",
-  "mean_curtailed_mwh": 13005.369076923078,
-  "mean_charging_mwh": 49453.4132016632,
-  "mean_solar_mwh": 158038.6380891892,
-  "median_charging_mwh": 52110.5,
+  "last_day": "2026-12-23",
+  "mean_curtailed_mwh": 12996.894300829876,
+  "mean_charging_mwh": 49483.10822959889,
+  "mean_solar_mwh": 157997.05827261411,
+  "median_charging_mwh": 52122.70833333333,
   "curtailed_low_charging_days": 8469.186817427386,
-  "curtailed_high_charging_days": 17560.452095833334,
+  "curtailed_high_charging_days": 17524.601784232367,
   "n_low_days": 241,
-  "n_high_days": 240,
+  "n_high_days": 241,
   "max_charging_mwh": 65756.0,
   "max_curtailed_mwh": 112882.332,
-  "charging_coef": 533.0398812117688,
-  "charging_se": 58.34850834289466,
-  "charging_p": 1.8402956811463242e-18,
-  "charging_r2": 0.061592500012337625,
-  "charging_n": 481,
-  "charging_solar_coef": 491.61949219539605,
-  "charging_solar_se": 89.17564625564866,
-  "charging_solar_p": 5.78333310247334e-08,
-  "charging_solar_r2": 0.06208023954303088,
-  "charging_solar_n": 481,
-  "charging_solar_month_coef": 925.121098046093,
-  "charging_solar_month_se": 153.45107833343482,
-  "charging_solar_month_p": 3.3835470705760646e-09,
-  "charging_solar_month_r2": 0.6285267828546,
-  "charging_solar_month_n": 481,
-  "solar_coef": -247.69612554794693,
-  "solar_se": 47.48817986965172,
-  "solar_p": 2.765685015631186e-07,
-  "corr_curtailed_charging": 0.24817836330417206,
-  "corr_squared": 0.06159250001233762
+  "charging_coef": 528.753833197507,
+  "charging_se": 57.9334910425349,
+  "charging_p": 1.955942047070938e-18,
+  "charging_r2": 0.06091937598170716,
+  "charging_n": 482,
+  "charging_solar_coef": 483.51205182305455,
+  "charging_solar_se": 87.92863049319327,
+  "charging_solar_p": 6.22663328499928e-08,
+  "charging_solar_r2": 0.06151413568341102,
+  "charging_solar_n": 482,
+  "charging_solar_month_coef": 925.1912937598968,
+  "charging_solar_month_se": 153.35215555902346,
+  "charging_solar_month_p": 3.2953510897463834e-09,
+  "charging_solar_month_r2": 0.6285611211353792,
+  "charging_solar_month_n": 482,
+  "solar_coef": -247.698313641102,
+  "solar_se": 47.48532298014528,
+  "solar_p": 2.7582429165887616e-07,
+  "corr_curtailed_charging": 0.24681850818305173,
+  "corr_squared": 0.06091937598170717
  },
  "effect_table": {
   "columns": [
@@ -3009,27 +3015,27 @@
   "rows": [
    {
     "measure": "charging alone",
-    "coef_per_gw": 533.0398812117688,
-    "se": 58.34850834289466,
-    "p": 1.8402956811463242e-18,
-    "n": 481,
-    "r2": 0.061592500012337625
+    "coef_per_gw": 528.753833197507,
+    "se": 57.9334910425349,
+    "p": 1.955942047070938e-18,
+    "n": 482,
+    "r2": 0.06091937598170716
    },
    {
     "measure": "charging, solar output held fixed",
-    "coef_per_gw": 491.61949219539605,
-    "se": 89.17564625564866,
-    "p": 5.78333310247334e-08,
-    "n": 481,
-    "r2": 0.06208023954303088
+    "coef_per_gw": 483.51205182305455,
+    "se": 87.92863049319327,
+    "p": 6.22663328499928e-08,
+    "n": 482,
+    "r2": 0.06151413568341102
    },
    {
     "measure": "charging, solar output and month held fixed",
-    "coef_per_gw": 925.121098046093,
-    "se": 153.45107833343482,
-    "p": 3.3835470705760646e-09,
-    "n": 481,
-    "r2": 0.6285267828546
+    "coef_per_gw": 925.1912937598968,
+    "se": 153.35215555902346,
+    "p": 3.2953510897463834e-09,
+    "n": 482,
+    "r2": 0.6285611211353792
    }
   ],
   "in_words": "each extra GWh a day of charging goes with 925 MWh more curtailment, solar output and the month held fixed (standard error 153, p 0.000): the batteries charge on the days the grid has most to spare"
@@ -3040,32 +3046,32 @@
   "caiso_battery_storage",
   "caiso_fuel_supply"
  ],
- "computed_at": "2026-12-25T01:17:19Z",
+ "computed_at": "2026-12-26T01:10:09Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_curtailment, BY HOW MUCH DO BATTERIES CUT CURTAILMENT",
-  "Computed 2026-12-25T01:17:19Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-26T01:10:09Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per Pacific day: curtailed MWh (as counted), solar and wind curtailed, battery charging and discharging MWh, solar generation MWh, intervals and hours held",
-  "Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.248178 (r squared 0.061593, the R2 of the charging-alone fit)"
+  "Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.246819 (r squared 0.060919, the R2 of the charging-alone fit)"
  ],
  "card_id": "batteries_curtailment",
  "meta": {
   "curtailed": "solar_and_wind",
   "first_month": "2025-08",
   "first_day": "2025-08-24",
-  "last_day": "2026-12-22",
-  "n_days": 481
+  "last_day": "2026-12-23",
+  "n_days": 482
  },
  "downloads": {
   "csv": "erw_2026_caiso_curtailment_batteries.csv",
   "python": "batteries_curtailment.py",
   "stata": "batteries_curtailment.do"
  },
- "csv_sha256": "6fe7b27b9ab976370449de2882d936e081fcbc3866bba0f509787ca40f3f21bf",
+ "csv_sha256": "875f737e229bac9b9b6189466e7fc22949f5b6918312336561d729da6dd8d49b",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-25",
+   "name": "the findings library's cards as computed by 2026-12-26",
    "claims_tested": 20,
    "claims_passing": 14,
    "alpha": 0.05,
@@ -3073,10 +3079,10 @@
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 4,
    "q_bh": {
-    "charging_p": 7.361182724585297e-18,
-    "charging_solar_p": 1.6523808864209543e-07,
-    "charging_solar_month_p": 1.1278490235253549e-08,
-    "solar_p": 6.914212539077964e-07
+    "charging_p": 7.823768188283753e-18,
+    "charging_solar_p": 1.7790380814283654e-07,
+    "charging_solar_month_p": 1.0984503632487945e-08,
+    "solar_p": 6.895607291471904e-07
    }
   },
   "newey_west": {
@@ -3085,49 +3091,49 @@
      "spec": "charging",
      "label": "charging: MWh curtailed per GWh charged",
      "numbers_key": "charging",
-     "coef": 533.0398812117654,
-     "se_hc1": 58.34850834289264,
-     "p_hc1": 1.840295681142569e-18,
-     "se_nw": 92.02005772344616,
-     "p_nw": 1.256152565690468e-08,
+     "coef": 528.7538331975065,
+     "se_hc1": 57.933491042533504,
+     "p_hc1": 1.95594204706767e-18,
+     "se_nw": 91.27043075588571,
+     "p_nw": 1.2503647646845024e-08,
      "nw_lag": 5,
-     "n": 481
+     "n": 482
     },
     {
      "spec": "charging_solar",
      "label": "charging solar: MWh curtailed per GWh charged",
      "numbers_key": "charging_solar",
-     "coef": 491.61949219538394,
-     "se_hc1": 89.17564625564195,
-     "p_hc1": 5.783333102464717e-08,
-     "se_nw": 147.58003697711712,
-     "p_nw": 0.0009316838435676436,
+     "coef": 483.5120518230548,
+     "se_hc1": 87.92863049319224,
+     "p_hc1": 6.226633284997094e-08,
+     "se_nw": 145.27073356920556,
+     "p_nw": 0.0009409189413867055,
      "nw_lag": 5,
-     "n": 481
+     "n": 482
     },
     {
      "spec": "charging_solar_month",
      "label": "charging solar month: MWh curtailed per GWh charged",
      "numbers_key": "charging_solar_month",
-     "coef": 925.1210980461223,
-     "se_hc1": 153.45107833343124,
-     "p_hc1": 3.3835470705696375e-09,
-     "se_nw": 213.97705822565814,
-     "p_nw": 1.8828128633662793e-05,
+     "coef": 925.1912937598217,
+     "se_hc1": 153.35215555902047,
+     "p_hc1": 3.2953510897534517e-09,
+     "se_nw": 213.828625334593,
+     "p_nw": 1.8548860546480574e-05,
      "nw_lag": 5,
-     "n": 481
+     "n": 482
     },
     {
      "spec": "solar",
      "label": "solar: MWh curtailed per GWh of solar (with charging and the month)",
      "numbers_key": "solar",
-     "coef": -247.69612554795157,
-     "se_hc1": 47.488179869651354,
-     "p_hc1": 2.7656850156292535e-07,
-     "se_nw": 66.89088352751844,
-     "p_nw": 0.00023881915883364576,
+     "coef": -247.69831364109717,
+     "se_hc1": 47.48532298014443,
+     "p_hc1": 2.758242916588881e-07,
+     "se_nw": 66.8861919256165,
+     "p_nw": 0.000238494202663823,
      "nw_lag": 5,
-     "n": 481
+     "n": 482
     }
    ],
    "rule": "the Bartlett kernel to floor(4 (n / 100) ^ (2 / 9)) lags (Newey and West, 1994), with HC1's n / (n - k)",

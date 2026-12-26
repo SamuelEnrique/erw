@@ -1,4 +1,4 @@
-# European data centres' electricity consumption, 2020 to 2024 (Eurostat's isoc_env_ict_nrg)
+# European data centres' electricity consumption, from 2020 (Eurostat's isoc_env_ict_nrg)
 
 Energy Research Warehouse (ERW), method note written in session 2801 (chain 142) for a table first written on 26 October 2026 (session 2799).
 

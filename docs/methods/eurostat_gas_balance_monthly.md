@@ -1,4 +1,4 @@
-# Europe's monthly natural gas balance, January 2015 to September 2026: production, trade, stock changes, inland consumption and its uses by country (Eurostat, nrg_cb_gasm)
+# Europe's monthly natural gas balance, from January 2015: production, trade, stock changes, inland consumption and its uses by country (Eurostat, nrg_cb_gasm)
 
 Energy Research Warehouse (ERW), method note written in session 2331 (chain 108) for a table first written on 24 October 2026 (session 2329 of chain 108, its report `archive/sessions/SESSION_2329_REPORT.md`).
 

@@ -1,4 +1,4 @@
-# The CO2 intensity of the UK's electricity supplied, 1996 to 2025 (DESNZ's DUKES 5.14)
+# The CO2 intensity of the UK's electricity supplied, from 1996 (DESNZ's DUKES 5.14)
 
 Energy Research Warehouse (ERW), method note written in session 2731 (chain 137) for a table first written on 25 October 2026 (session 2729).
 
