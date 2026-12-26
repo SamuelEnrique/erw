@@ -320,10 +320,9 @@ class Views(unittest.TestCase):
         self.assertEqual(mv.by_hour(thin, "America/Chicago")["months"], {})
 
     def test_miso_and_pjm_have_no_price_factor(self):
-        self.assertEqual(set(mv.NO_PRICE), {"miso", "pjm"})
-        self.assertNotIn("miso", mv.HUB)
-        self.assertNotIn("pjm", mv.HUB)
-        for g, status in (("miso", "paused"), ("pjm", "licensed")):
+        self.assertEqual(set(mv.NO_PRICE), {"miso", "pjm", "nyiso", "isone"})   # session 30104: the grids that ask for permission too
+        self.assertFalse(set(mv.NO_PRICE) & set(mv.HUB))
+        for g, status in (("miso", "paused"), ("pjm", "licensed"), ("nyiso", "licensed"), ("isone", "licensed")):
             with open(os.path.join(SITE, "data", "mixplus", f"{g}.json"), encoding="utf-8") as f:
                 p = json.load(f)["factors"]
             self.assertEqual((p["price_da"]["status"], p["price_da"]["months"], p["price_rt"]["years"]), (status, {}, {}))

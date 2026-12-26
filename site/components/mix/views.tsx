@@ -13,7 +13,7 @@ import type { ReactNode } from "react";
 import { Bars, Heat, HourStack, Lines, type Series } from "@/components/mix/Charts";
 import { Missing } from "@/components/mix/Now";
 import * as clean from "@/lib/clean";
-import { LICENSE_NEEDED, licenseHeldRow, licenseTitle } from "@/lib/license";  // session 215
+import { LICENSE_NEEDED, licenseGridTitle, licenseHeldGrid, licenseHeldRow, licenseTitle } from "@/lib/license";  // session 215
 import * as mix from "@/lib/mix2";
 import { CLEAN, FORECAST, HISTORY, MIX, PLUS, STRESS, type Hourly, type Slug } from "@/lib/mixdata";
 import { DASHES, FUEL_COLOR, FUEL_WORDS, GRID_COLORS, HOURS, SEASON_NAMES, n0, n1, n2, ofPeak, peakOf, yearShade, type Choice } from "@/lib/mixpage";
@@ -72,6 +72,8 @@ function factorLines(g: Slug, c: Choice, period: string, demand: (number | null)
   const gone = (h: Hourly, what: string) => ({ lines: [], missing: h.status === "paused" ? { words: "paused while terms are reviewed", why: h.note ?? "" } : h.status === "licensed" ? { words: "licensed source needed", why: h.note ?? "" }
     : { words: "not held yet", why: `${what} is not held for ${nameOf(g)} in ${mix.periodName(period)}: a period is drawn when every hour of the day holds enough days.` } });
   if (c.factor === "price") {
+    // session 30104: a grid whose prices wait for a license draws none, whatever its page file holds
+    if (!f.price_da.status && licenseHeldGrid(g)) return gone({ ...f.price_da, status: "licensed", note: licenseGridTitle(g) }, "The hub price");
     const da = at(f.price_da), rt = at(f.price_rt);
     if (!da && !rt) return gone(f.price_da, "The hub price");
     return { unit2: "USD/MWh", lines: [...(da ? [{ name: "Price, day-ahead", color: "var(--color-ink)", values: da, axis: 1 as const, dash: "dashed" as const, unit: "USD/MWh" }] : []),

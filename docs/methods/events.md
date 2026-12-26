@@ -118,7 +118,7 @@ Both are on the Elliott template (each grid's local day; the same weekdays 364 a
 - **Window:** 2025-01-17 to 2025-01-26. **Grids:** PJM, MISO, SPP, NYISO, ISO-NE and ERCOT. **Prices:** ERCOT's hub (full), and the four hubs above.
 - **Why these days:** PJM's highest winter hour of 2024-09 to 2025-08 was 144,420 MW on 2025-01-22, MISO's 104,434 MW on 2025-01-21, NYISO's 23,521 MW on 2025-01-22 and ISO-NE's 19,582 MW on 2025-01-21. SPP's and ERCOT's highest winter hours came on 2025-02-20, but 2025-01-21 and 22 were their second highest.
 - **What the window shows:** PJM's peak hour stood 38.57 percent above the baseline on 2025-01-22, ERCOT's 47.97 percent the same day. The event study's pooled effect on daily demand served: PJM +412,096 MWh a day (95 percent interval 230,840 to 593,352), 17.51 percent of the counterfactual; ERCOT +21.63 percent; SPP +13.70; MISO +12.73; NYISO +9.68; ISO-NE +9.46.
-- **Prices:** ERCOT's hub stayed calm (highest 15 minutes 192.08 USD/MWh on 2025-01-23; the pooled effect on its daily mean, +4.93 USD/MWh, has an interval that spans zero), while the eastern hubs rose: NYISO N.Y.C. 714.25 USD/MWh on 2025-01-21, SPP North 800.22 on 2025-01-23, ISO-NE 456.57 on 2025-01-17, MISO Indiana 393.10 (an hour) on 2025-01-21.
+- **Prices:** ERCOT's hub stayed calm (highest 15 minutes 192.08 USD/MWh on 2025-01-23; the pooled effect on its daily mean, +4.93 USD/MWh, has an interval that spans zero), while SPP North rose to 800.22 on 2025-01-23. The eastern hubs rose too; New York's, New England's and MISO's prices wait for a license and are not given here.
 - **Left out:** NYISO's carbon intensity on 2025-01-17 (CO2 in 5 of 24 hours).
 
 ### The June 2025 heat (`east_heat_2025`)
@@ -126,7 +126,7 @@ Both are on the Elliott template (each grid's local day; the same weekdays 364 a
 - **Window:** 2025-06-20 to 2025-06-28. **Grids:** PJM, NYISO, ISO-NE and MISO. **Prices:** NYISO N.Y.C., ISO-NE and MISO Indiana (no ERCOT hub: ERCOT is not in it).
 - **Why these days:** the highest hours of 2024-09 to 2025-08: PJM 160,560 MW on 2025-06-23, NYISO 31,857 MW and ISO-NE 25,898 MW on 2025-06-24.
 - **What the window shows:** on 2025-06-24 ISO-NE's daily demand stood 39.93 percent above the baseline, NYISO's 35.23 and PJM's 35.05. Pooled effects on daily demand: PJM +15.35 percent (380,844 MWh a day, interval 195,313 to 566,376), NYISO +9.98, MISO +8.53, ISO-NE +6.75 (interval -15,756 to 61,785 MWh: it spans zero, and 2025-06-25 is missing an hour).
-- **Prices:** every hub's highest came on 2025-06-24: NYISO N.Y.C. 2,960.11 USD/MWh (15 minutes), ISO-NE 1,240.24, MISO Indiana 1,202.05 (an hour).
+- **Prices:** every hub's highest came on 2025-06-24. New York's, New England's and MISO's prices wait for a license and are not given here.
 - **Left out, the ISOs' own gaps:** ISO-NE's demand on 2025-06-25 (23 of 24 hours); NYISO's real-time price on 2025-06-27 and ISO-NE's on 2025-06-22 and 2025-06-26 (days the history does not hold complete).
 
 ## Session 308: the late January 2026 cold (`cold_2026`)
@@ -135,7 +135,7 @@ The owner's default of 18 October 2026 to ruling 6 of `docs/state/morning_2026-1
 
 - **Window:** 2026-01-23 to 2026-02-02. **Why these days, from the data:** the highest winter hour of demand served (EIA-930, November 2025 to March 2026) came on 2026-01-26 in ERCOT (75,599 MW) and SPP (45,624 MW), 2026-01-25 in ISO-NE (20,279 MW), 2026-01-27 in MISO (101,013 MW) and 2026-01-29 in PJM (139,410 MW); NYISO's came on 2026-02-07 (24,317 MW), outside the window. The window opens on 23 January, when MISO's and SPP's demand rose, and closes on 2 February, PJM's and ERCOT's last high day.
 - **What the window shows:** daily demand above the baseline at most by 49.95 percent in ERCOT (2026-01-25), 40.46 in PJM and 37.47 in SPP (2026-01-31), 30.49 in MISO (2026-02-01), 29.68 in ISO-NE (2026-01-25) and 22.43 in NYISO (2026-01-31). The event study's pooled effect on daily demand served: PJM +677,815 MWh a day (95 percent interval 579,490 to 776,140), MISO +401,424, ERCOT +346,005, SPP +200,299, NYISO +74,910, ISO-NE +67,430.
-- **Prices:** the highest real-time 15 minutes (MISO: an hour) were NYISO N.Y.C. 3,768.68 USD/MWh and MISO Indiana 2,001.11 on 2026-01-24, ERCOT 1,281.45 on 2026-01-28, ISO-NE 847.69 on 2026-01-25 and SPP North 790.62 on 2026-01-23. The pooled effect on the daily real-time mean: MISO +192.39 USD/MWh, NYISO +167.19, ISO-NE +130.29, SPP +95.19, ERCOT +78.12, every interval above zero.
+- **Prices:** the highest real-time 15 minutes were ERCOT 1,281.45 USD/MWh on 2026-01-28 and SPP North 790.62 on 2026-01-23. The pooled effect on the daily real-time mean: SPP +95.19 USD/MWh and ERCOT +78.12, both intervals above zero. The other three grids' hubs rose too, every interval above zero; New York's, New England's and MISO's prices wait for a license and are not given here.
 - **No weather:** as for `cold_2025`, no estimate controls for temperature.
 - **The rebuild moved the older events' figures by rounding only:** 15 of `event_window_daily`'s ERCOT hub means by 0.0001 USD/MWh, and 146 of `event_study_estimates`' figures by at most 0.0003 USD/MWh (relative 7 in 100,000), from inputs rebuilt since the table's last build on 2 October 2026.
 

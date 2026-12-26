@@ -74,9 +74,13 @@ SEASONS = {"winter": (1, 2, 12), "spring": (3, 4, 5), "summer": (6, 7, 8), "autu
 AV_FUELS = ["natural_gas", "coal", "nuclear", "wind", "solar", "hydro_storage"]
 TOGETHER = ("hydro", "storage")
 CAP_FUELS = ["natural_gas", "coal", "nuclear", "wind", "solar", "hydro", "storage"]
-HUB = {"ercot": "HB_HUBAVG", "caiso": "TH_SP15_GEN-APND", "nyiso": "N.Y.C.", "isone": ".H.INTERNAL_HUB", "spp": "SPPNORTH_HUB"}
+HUB = {"ercot": "HB_HUBAVG", "caiso": "TH_SP15_GEN-APND", "spp": "SPPNORTH_HUB"}
 NO_PRICE = {"miso": ("paused", "MISO's prices are paused while its terms are reviewed; none is read."),
-            "pjm": ("licensed", "PJM publishes its prices under a license the ERW does not hold.")}
+            "pjm": ("licensed", "PJM publishes its prices under a license the ERW does not hold."),
+            # session 30104 (row C1003-65): these page files are in a public repository, so a grid whose own page asks for
+            # permission has no price in them either (warehouse/metadata/license_status.csv; tests/test_session30104_grid.py)
+            "nyiso": ("licensed", "NYISO's own page asks for permission to republish its prices; none is recorded yet."),
+            "isone": ("licensed", "ISO-NE's own page asks for permission to republish its prices; none is recorded yet.")}
 PER_HOUR = {"PT1H": 1, "PT15M": 4, "PT5M": 12}
 NRC_ALIAS = {"d c cook": "donald c cook", "saint lucie": "st lucie", "fitzpatrick": "james a fitzpatrick", "ginna": "r e ginna", "summer": "v c summer",
              "river bend station": "river bend", "harris": "harris", "robinson": "h b robinson", "farley": "joseph m farley", "hatch": "edwin i hatch", "lasalle": "lasalle"}
