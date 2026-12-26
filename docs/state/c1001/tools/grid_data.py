@@ -147,6 +147,9 @@ def main():
         g = dem["growth"]
         r["growth"] = {"since": g["base"], "through": g["ytd_through"], "pct": g["years"].get(new, {}).get(f"ytd_avg_demand_growth_since_{g['base']}_pct"), "gw": g["years"].get(new, {}).get("ytd_avg_demand_mw")}
         r["use"] = {y: round(v["ytd_avg_demand_mw"]) for y, v in g["years"].items() if v.get("ytd_avg_demand_mw")}   # each year's average use, January to the month the newest year holds
+        # the power its batteries took to charge, a year's average over the months of `use`: what storage and other fall below zero in each month's average day, so a floor
+        low = lambda k: monthrange(int(k[:4]), int(k[5:]))[1] * sum(-min(0, (a or 0) + (b or 0)) for a, b in zip(*(mix["months"][k]["avg"].get(s) or [0] * 24 for s in ("storage", "other")))) / 24
+        r["charged"] = {y: round(sum(map(low, ks)) / sum(monthrange(int(k[:4]), int(k[5:]))[1] for k in ks)) for y in r["use"] if (ks := [k for k in mix["months"] if k[:4] == y and k <= f"{y}-{g['ytd_through'][5:]}"])}
         r["bas"] = [[b["code"], b["name"]] for b in index["bas"] if b["region"] == c and b.get("active") and not b.get("generation_only")]
         out["regions"][c] = r
     # the Lower 48, by the front page's own groups of EIA's sources

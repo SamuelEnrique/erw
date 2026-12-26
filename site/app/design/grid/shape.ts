@@ -12,7 +12,7 @@ export type Over = { plant: string; mw: number; vintage: string; years: string[]
 export type Twice = { idle: number; idleGap: number; busy: number; busyGap: number; busyCharge: number; charge: number };
 export type Near = { id: string; name: string; gw: number; year: Record<string, number> };
 export type Region = {
-  twice: Twice | null; heavy: number | null;   // the week's use against the same week a year before, percent
+  plain?: number; twice: Twice | null; heavy: number | null;   // the week's use against the same week a year before, percent
   id: string; name: string; tz: string; week: Packed; blank: string[]; use: number; made: number; net: number; missing: number; head: string; deck: string;
   years: Record<string, { months: number; gwh: Partial<Record<Src, number>> }>; day: { month: string; then: Record<string, number[]>; now: Record<string, number[]> };
   peaks: [string, number, string][]; top: [number, string]; record: boolean; then: number; now: number; sameMonths: number; base: string; growth: number | null; useBy: [string, number][]; over: Over | null; who: string; bas: [string, string][]; near: Near[];

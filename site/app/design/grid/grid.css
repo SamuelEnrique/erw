@@ -127,3 +127,10 @@
 .g-one .r-tag { background: rgb(247 243 234 / 0.85); } .g-table .c-ch { white-space: nowrap; }
 @media (max-width: 640px) { .sheet .m-say.m-sole { transform: translate(84px, -106px); } .sheet .m-say.m-also:not(.m-east):not(.m-past) { transform: translate(25px, 17px); } }
 .front .n-yrs h4 { margin-bottom: 20px; }
+
+/* pass 9 */
+.g-nat { margin-top: 26px; max-width: 700px; } .g-nat figcaption { font: 600 14px/1.35 var(--sans); margin-bottom: 9px; } .g-nat ul { display: flex; } .g-nat li { flex: 0 1 0; min-width: 0; font-size: 13px; line-height: 1.3; } .g-nat li i { display: block; height: 22px; margin-bottom: 6px; } .g-nat li b { display: block; font-weight: 600; font-size: 14px; font-variant-numeric: tabular-nums; } .g-nat li span { white-space: nowrap; color: var(--quiet); }
+.g-table th s { text-decoration: none; margin-left: 2px; } .r-by .b-took :is(th, td) { color: var(--quiet); } .g-weeks h3 span { white-space: nowrap; } .g-weeks h3 { gap: 6px; } .g-table .t-all button { font-weight: 600; }
+.g-key sup { font-size: 10.5px; vertical-align: 0.4em; line-height: 0; margin-left: -4px; align-self: flex-start; position: relative; top: 5px; }
+.b-small summary { list-style: none; text-decoration: underline; text-underline-offset: 4px; } .b-small summary::-webkit-details-marker { display: none; } .b-small[open] summary { margin-bottom: 8px; }
+@media (max-width: 640px) { .g-nat ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 14px; } .g-nat li { font-size: 14px; } .g-nat li i { height: 8px; } .g-nat li b { display: inline; margin-right: 5px; } .front .g-weeks h3 { display: block; } .g-weeks h3 span { display: block; margin-top: 2px; } }

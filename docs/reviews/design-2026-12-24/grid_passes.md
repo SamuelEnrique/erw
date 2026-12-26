@@ -183,3 +183,23 @@ Mended:
 5. Regions with fewer than ten months of both years are listed apart. The Northwest, whose reports miss by 4% of its use, is named in note 1 as one to read with care.
 
 Not changed: the weather. The station table on this machine ends in September, so the East's 8 to 11% fall in use is not explained; that is for the review.
+
+## Pass 9
+
+Before: `stills/grid_p8_1440.jpg`, `stills/grid_p8_390.jpg`. After: `stills/grid_p9_1440.jpg`, `stills/grid_p9_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | It answers for thirteen regions and never plainly for the country | No |
+| Trader | California's net load and its steepest rise still count charging as load | Yes |
+| Designer | Four unrelated facts under California, and a headline that repeats the lead's | (not asked) |
+
+Mended:
+
+1. **The country is answered.** Under the headline a bar gives what made the Lower 48's power (gas 40%, nuclear 19%, coal 16%, wind 12%) and its use against last year. "The Lower 48" is the first name in the row of regions, with its own week, sources, highest hour and trade with Canada and Mexico.
+2. **Charging is out of California's use wherever the page works from it**: use without charging 29.1 GW; less wind and sun 21.4, not 23.3; highest hour 33.9 GW at 6 pm Tuesday, not 36.5 at 9 am Monday; the steepest three hours 22.8 GW, not 17.9. Read from the average day of each month, charging went from nothing in 2019 to 1.5 GW in 2026, so use has grown about 4% since 2019, not 9%. What the batteries took and what they gave are separate rows, and gas is 42% of what was made before charging.
+3. **California's panel has one subject**, its batteries, in place of four facts and a repeat of the lead. What the batteries gave is their band less the 0.8 GW other plants filed there made in 2019.
+4. The opening chart's caption no longer argues with its bars: these weeks held steady while the whole year's average fell from 4.8 to 2.8.
+5. Regions with a disputed border carry a dagger; "none" is now "n/a"; the phone's percentages have their heading; each small week prints what was made and used, and says when the wind fell.
+
+Not changed: the Northwest stays one region, as EIA draws it.
