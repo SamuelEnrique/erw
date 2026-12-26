@@ -547,7 +547,7 @@ Session 218 found 33 public tables behind their cadence and listed the line each
 | `dm_caiso_emergencies` | `caiso_grid_emergencies` | every day | CAISO's Grid Emergencies History Report: one document. California's battery stress days are made from it |
 | `dm_caiso_reliability` | `caiso_reliability_daily` | every day | nothing: derived |
 | `dm_caiso_curtailment` | `caiso_curtailment_intervals` | once a month | `--new-only`: the library's index, a page a month of the year, and the daily reports no earlier run saved (about 11 requests and a month's days; it was about 290 before the option) |
-| `dm_storage_owners` | `storage_owners_monthly` | once a month | nothing: derived |
+| `dm_storage_owners` | `storage_owners_monthly` | once a week (session 30103: EIA's inventory comes about the 23rd) | nothing: derived |
 | `dm_shoulder_hours` | `shoulder_hours_monthly` | once a month | nothing: derived |
 | `dm_live_set` | the five of these tables and of session 244's that the live set holds | every day | nothing of a publisher: `load.py --no-vacuum --only` for the tables only this machine builds, so the site's copy follows |
 
@@ -563,6 +563,14 @@ Session 271 (the owner's rulings of 14 October 2026) adds eight steps after them
 | `dm_clean_energy` | `clean_energy_hourly`, `clean_energy_summary` | once a week | nothing: derived from those workbooks; the site's copy under `site/data/clean/` is not rebuilt here |
 | `dm_noaa_weather` | the four NOAA weather tables | once a week | NOAA: the days since a week before the newest hour held, under the ceiling of 6,000,000 rows a year (`warehouse/raw/noaa_grid_weather/ceiling.json`) |
 | `dm_live_set_weekly` | every table this machine's steps write that a live-set rule names | once a week | nothing of a publisher |
+
+Session 30103 (the owner's word of 25 December 2026) puts one step before them all, `dm_refresh_due`, for the public tables no schedule asked for: `python warehouse/refresh_due.py --minutes 60 --workers 2`.
+
+- **What it asks for:** the runs of `warehouse/config/refresh.csv` that have a table whose publisher should have posted since (`warehouse/metadata/rhythms.csv`), the one furthest behind first, for `REFRESH_MINUTES` (60) at most. The rest wait for the next night. `--list` prints what is due and asks nobody.
+- **How it asks:** a saved raw file does not stand in for the publisher (`ERW_FRESH=1` in `warehouse/connectors/iso_prices.py`); each host's robots file is read first and its pause kept; two runs never share a host.
+- **What it takes:** each run writes into `runs/refresh/<run>/`, and the new table replaces the held one only when it is better: the same columns, units, sources and variables, no thinner, no shorter, and past the validator. Otherwise the held one stays and `warehouse/metadata/refresh_status.csv` says why. A table built from other tables comes after them, and each is put in place before the next is built.
+- **By hand:** `python warehouse/refresh_due.py --pull-only --only '^<run>$' --all` stages and weighs without the data lock; `--take-staged` takes what is staged, under it.
+- **Tables taken but not stored** (coverage, the archive or the live set failed) wait in `runs/refresh/to_store.txt` and are stored first by the next run.
 
 - **"Once a week"** is the first run of each ISO week (the stamp `runs/dm_weekly_<YYYY-Www>.done`), or any run with `WEEKLY=1`.
 - **The CARB rule (session 271):** a step that fails only because a publisher has not published within the connector's limit ("<n> days old (limit <m>)") is recorded as skipped, "stale at source", is not tried again, and is a yellow row (`stale` in `site/data/health_days.json`), never a failed step or a red day.

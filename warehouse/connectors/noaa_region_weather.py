@@ -10,7 +10,14 @@ Energy Research Warehouse (ERW) connector. Writes:
 
     python warehouse/connectors/noaa_region_weather.py --fetch-only     # the pulls, to warehouse/raw (no data lock)
     python warehouse/connectors/noaa_region_weather.py                  # the tables, from the raw files, under the lock
+    python warehouse/connectors/noaa_region_weather.py --extend         # the newest hours joined to the held tables
     python warehouse/connectors/noaa_region_weather.py --out-dir DIR    # a trial
+
+A first build asks NOAA for some 3,700 files. --extend (session 30103), for a refresh, asks one a station: the stations, their
+offsets and weights are those noaa_region_stations holds, and Local Climatological Data v2 is asked from BACK days before the
+newest hour held. Those days are read again, for the reports that came late, and prove the join: a station that gives fewer
+than 90 percent of its held hours the same (ngw.AGREE) stops the run, unless it holds less than a day of them, too few to
+judge by. Earlier hours, and the stations table, stay as they are.
 
 THE RULE (chain 401 part C, item 6). For each region, its counties (eia_county_region's primary region) in order of
 population (census_county_population, the estimate of 1 July 2025), until 80 percent of the region's population is
@@ -65,6 +72,7 @@ SHARE, MAX_COUNTIES, MIN_HOURS, MAX_KM = 0.80, 25, 0.95, 150.0
 UA = ngw.UA
 RAW_READ = ip.RAW_DIR
 END = (pd.Timestamp.now(tz="UTC") - pd.Timedelta(days=2)).date()  # the last day of LCD asked for
+BACK = 30  # --extend: the days before the newest hour held that are read again
 OFFSETS = {}  # station: (its local standard time offset, its July 2025 agreement)
 
 
@@ -82,6 +90,8 @@ def get(url, timeout=120):
                 return b""
             if r.status_code == 200:
                 return r.content
+            if r.status_code >= 500:  # the data service's own trouble: asked again, as a lost connection is
+                raise requests.HTTPError(f"{url}: HTTP {r.status_code}")
             raise RuntimeError(f"{url}: HTTP {r.status_code}")
         except requests.RequestException:
             if attempt == 2:
@@ -136,15 +146,20 @@ def complete(s):
     return True
 
 
-def lcd_series(wban, lite, end, log):
-    """LCD v2 from 2025-07-01 to `end` (a date), its offset read against ISD-Lite over July 2025; the hours from the seam."""
+def lcd_texts(wban, start, end):
+    """The data service's answers for a station from the day `start` to `end` (a date), three months a request."""
     frames = []
-    start = pd.Timestamp("2025-07-01")
     while start.date() <= end:
         stop = min(start + pd.DateOffset(months=3) - pd.Timedelta(days=1), pd.Timestamp(end))
         text = get(ngw.lcd_url(wban, start.strftime("%Y-%m-%d"), stop.strftime("%Y-%m-%d")), timeout=300)
         frames.append(text.decode("utf-8", "replace") if isinstance(text, bytes) else text)
         start = stop + pd.Timedelta(days=1)
+    return frames
+
+
+def lcd_series(wban, lite, end, log):
+    """LCD v2 from 2025-07-01 to `end` (a date), its offset read against ISD-Lite over July 2025; the hours from the seam."""
+    frames = lcd_texts(wban, pd.Timestamp("2025-07-01"), end)
     best, share = None, 0.0
     jul = lite[(lite.index >= pd.Timestamp("2025-07-01T00:00:00Z")) & (lite.index < SEAM)]
     for off in (5, 6, 7, 8):
@@ -220,9 +235,62 @@ def select(log):
     return pd.DataFrame(rows), series
 
 
+def held_hours(name):
+    """A held table of hours, its repeated words kept once each (a year of the stations is 1.6 million rows); None if not held."""
+    path = os.path.join(ip.OUT_DIR, name + ".csv")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        skip = next(i for i, line in enumerate(f) if not line.startswith("#"))
+    words = {c: "category" for c in ("entity", "variable", "ts_utc", "unit", "freq", "source")}
+    return pd.read_csv(path, skiprows=skip, dtype=words, keep_default_na=False, float_precision="round_trip")
+
+
+def extend(log):
+    """What select gives, from the held tables and the newest LCD: (the counties and their stations, {station: hours in
+    degrees C}, the hour the new ones begin at, {table: its held rows before that hour})."""
+    st = read_table(STATIONS_TABLE)
+    sel = pd.DataFrame({"region": st["x_region"], "station": st["node"], "pop": pd.to_numeric(st["x_population_2025"])})
+    sel["region_pop_chosen"] = sel.groupby("region")["pop"].transform("sum")
+    name, old = next(((n, t) for n, t in ((n, held_hours(n)) for n in (f"{HOURLY_PREFIX}_{y}" for y in (END.year, END.year - 1))) if t is not None), (None, None))
+    regions = held_hours(REGION_TABLE)
+    if old is None or regions is None:
+        raise RuntimeError("--extend needs the held tables of this feed: make them first with a run without it")
+    when = old["ts_utc"].astype(str)
+    newest = when.max()
+    # an answer begins at midnight of local standard time, so the hours are taken from the day after the first one asked for
+    begin = max(pd.Timestamp(newest).floor("D") - pd.Timedelta(days=BACK), pd.Timestamp(f"{newest[:4]}-01-02T00:00:00Z"))
+    cut = begin.strftime("%Y-%m-%dT%H:%M:%SZ")
+    near = old[when >= (begin - pd.Timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")]
+    near = pd.Series((near["value"].to_numpy() - 32) * 5 / 9, index=[near["entity"].astype(str), pd.to_datetime(near["ts_utc"].astype(str), utc=True)])
+    series, added, unlike = {}, 0, []
+    for sid, off in dict(zip(st["node"], st["x_lst_offset"])).items():
+        texts = lcd_texts(sid.split("-")[1], (begin - pd.Timedelta(days=1)).tz_localize(None), END)
+        new = pd.concat([pd.Series(dtype=float, index=pd.DatetimeIndex([], tz="UTC"))] + [ngw.parse_lcd(t, -int(float(off)))[0]["temp_c"] for t in texts if t.strip()]).dropna()
+        new = new[(new.index >= begin) & ~new.index.duplicated()]
+        was = near.xs(f"noaa:{sid}") if f"noaa:{sid}" in near.index.get_level_values(0) else new[:0]
+        s = pd.concat([was[was.index < begin], new]).sort_index()
+        if s.empty:   # a station silent all this while: with no hour in it the index forgets that it holds times
+            s = pd.Series(dtype=float, index=pd.DatetimeIndex([], tz="UTC"))
+        was = was[was.index >= begin]
+        if len(was) >= 24:
+            now = ngw.fill_short(s.asfreq("h"))[0].reindex(was.index) if len(s) else was * np.nan
+            same = float((abs(now - was) <= 0.05).mean())
+            if same < ngw.AGREE:
+                unlike.append(f"{sid} {same:.0%} of {len(was)}")
+        added += int((new.index > pd.Timestamp(newest)).sum())
+        series[sid] = s
+    if unlike:
+        raise RuntimeError(f"of the hours held from {cut}, fewer than {ngw.AGREE:.0%} read the same today, not joined: " + "; ".join(unlike))
+    log(f"  {len(series)} stations asked from {cut}; {added:,} station-hours after {newest}, the newest held")
+    regions = regions.astype({c: str for c in regions.columns if isinstance(regions[c].dtype, pd.CategoricalDtype)})
+    return sel, series, begin, {name: old[when < cut], REGION_TABLE: regions[regions["ts_utc"] < cut]}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW region weather (session 7803)")
     ap.add_argument("--fetch-only", action="store_true")
+    ap.add_argument("--extend", action="store_true", help="the newest hours joined to the held tables: one request a station")
     ap.add_argument("--out-dir")
     args = ap.parse_args(argv)
     if args.out_dir:
@@ -233,7 +301,11 @@ def main(argv=None):
     results = []
     try:
         ip.RAW.open(NAME, run_id)
-        sel, series = select(log)
+        begin, kept = START, {}
+        if args.extend:
+            sel, series, begin, kept = extend(log)
+        else:
+            sel, series = select(log)
         offsets = {sid: v[0] for sid, v in OFFSETS.items()}
         lcd_share = {sid: v[1] for sid, v in OFFSETS.items()}
         if args.fetch_only:
@@ -242,23 +314,24 @@ def main(argv=None):
         retrieved = ip.utc_iso(pd.Timestamp.now(tz="UTC"))
         # the stations table: one row per county chosen
         sel["weight"] = sel["pop"] / sel["region_pop_chosen"]
-        st = pd.DataFrame({
-            "entity": "census:county:" + sel["fips"], "variable": "station_weight", "ts_utc": "2025-07-01T00:00:00Z",
-            "value": sel["weight"].round(8), "unit": "ratio", "freq": "", "geo": "", "market": "", "node": sel["station"],
-            "source": SOURCE_STATIONS, "source_url": METHOD, "retrieved_at": retrieved, "vintage": "",
-            "x_region": sel["region"], "x_county": sel["county"], "x_population_2025": sel["pop"].astype(int),
-            "x_station_name": sel["station_name"], "x_km": sel["km"],
-            "x_lst_offset": sel["station"].map(lambda s: offsets.get(s)), "x_lcd_agreement_jul2025": sel["station"].map(lambda s: round(lcd_share.get(s, 0), 3))})
-        st = st[st["node"] != ""]
-        cols_st = list(st.columns)
-        ip.write_snapshot(st, STATIONS_TABLE, [
-            "Energy Research Warehouse (ERW): the counties chosen for each EIA region's weather and their stations (session 7803)",
-            "Shape: series (docs/datastandard.md v0). entity the county, variable station_weight (its population over its region's "
-            "chosen counties', 1 July 2025 estimates), node the station (USAF-WBAN). Rule and method: docs/methods/region_weather.md.",
-            f"Retrieved: {run_id} (UTC) by warehouse/connectors/noaa_region_weather.py",
-            f"Source: {SOURCE_STATIONS} the ERW's choice of counties and stations, {METHOD}",
-            f"  read from: eia_county_region, census_county_population; {SOURCE_CENPOP} {CENPOP}; NOAA isd-history.csv {ngw.HISTORY}",
-            "License: public (derived by the ERW from Census Bureau, EIA and NOAA data)."], log, cols_st)
+        if not args.extend:
+            st = pd.DataFrame({
+                "entity": "census:county:" + sel["fips"], "variable": "station_weight", "ts_utc": "2025-07-01T00:00:00Z",
+                "value": sel["weight"].round(8), "unit": "ratio", "freq": "", "geo": "", "market": "", "node": sel["station"],
+                "source": SOURCE_STATIONS, "source_url": METHOD, "retrieved_at": retrieved, "vintage": "",
+                "x_region": sel["region"], "x_county": sel["county"], "x_population_2025": sel["pop"].astype(int),
+                "x_station_name": sel["station_name"], "x_km": sel["km"],
+                "x_lst_offset": sel["station"].map(lambda s: offsets.get(s)), "x_lcd_agreement_jul2025": sel["station"].map(lambda s: round(lcd_share.get(s, 0), 3))})
+            st = st[st["node"] != ""]
+            cols_st = list(st.columns)
+            ip.write_snapshot(st, STATIONS_TABLE, [
+                "Energy Research Warehouse (ERW): the counties chosen for each EIA region's weather and their stations (session 7803)",
+                "Shape: series (docs/datastandard.md v0). entity the county, variable station_weight (its population over its region's "
+                "chosen counties', 1 July 2025 estimates), node the station (USAF-WBAN). Rule and method: docs/methods/region_weather.md.",
+                f"Retrieved: {run_id} (UTC) by warehouse/connectors/noaa_region_weather.py",
+                f"Source: {SOURCE_STATIONS} the ERW's choice of counties and stations, {METHOD}",
+                f"  read from: eia_county_region, census_county_population; {SOURCE_CENPOP} {CENPOP}; NOAA isd-history.csv {ngw.HISTORY}",
+                "License: public (derived by the ERW from Census Bureau, EIA and NOAA data)."], log, cols_st)
         # station-hours by UTC year; then the regions
         filled = {}
         for sid, s in series.items():
@@ -266,7 +339,8 @@ def main(argv=None):
                 f, _ = ngw.fill_short(s.asfreq("h"))
                 filled[sid] = f
         frame = pd.DataFrame(filled)
-        for y in range(2018, pd.Timestamp.now(tz="UTC").year + 1):
+        frame = frame[frame.index >= begin]
+        for y in range(begin.year, pd.Timestamp.now(tz="UTC").year + 1):
             part = frame[(frame.index.year == y)]
             long = part.stack().rename("temp_c").reset_index()
             long.columns = ["ts", "station", "temp_c"]
@@ -277,7 +351,8 @@ def main(argv=None):
                                 "value": (long["temp_c"] * 9 / 5 + 32).round(2), "unit": "degF", "freq": "PT1H",
                                 "source": np.where(long["ts"] < SEAM, SOURCE_LITE, SOURCE_LCD)})
             cols = ["entity", "variable", "ts_utc", "value", "unit", "freq", "source"]
-            ip.write_snapshot(out[cols], t, [
+            out = pd.concat([kept[t], out[cols]]) if t in kept else out[cols]
+            ip.write_snapshot(out, t, [
                 f"Energy Research Warehouse (ERW): hourly temperature at the stations of EIA's regions, the hours of {y} (UTC) (session 7803)",
                 "Shape: series (docs/datastandard.md v0). entity noaa:<USAF-WBAN>, temperature_f; ISD-Lite before 2025-08-01, "
                 "Local Climatological Data v2 from it on ISD-Lite's hour rule (source); runs of at most three missing hours "
@@ -297,6 +372,8 @@ def main(argv=None):
                                       "unit": "degF", "freq": "PT1H", "source": SOURCE_REGION, "x_stations": len(g)}))
             log(f"  {region}: {int(ok.sum()):,} hours with every station, {int((~ok).sum()):,} without")
         rg = pd.concat(rows, ignore_index=True)
+        if args.extend:
+            rg = pd.concat([t for t in (kept[REGION_TABLE], rg) if len(t)]).sort_values(["entity", "ts_utc"], ignore_index=True)
         ip.write_snapshot(rg, REGION_TABLE, [
             "Energy Research Warehouse (ERW): each EIA region's temperature by hour, its stations weighted by county population (session 7803)",
             "Shape: series (docs/datastandard.md v0). entity eia930:<region>, temperature_f, the weighted mean of the region's "
@@ -308,7 +385,7 @@ def main(argv=None):
             dict(source=SOURCE_LITE, publisher="NOAA National Centers for Environmental Information", report="ISD-Lite (Integrated Surface Database, hourly)",
                  report_url=ngw.PAGE_LITE, document_list=ngw.LITE, license="public", tables=[f"{HOURLY_PREFIX}_{y}" for y in range(2018, 2026)]),
             dict(source=SOURCE_LCD, publisher="NOAA National Centers for Environmental Information", report="Local Climatological Data v2",
-                 report_url=ngw.PAGE_LCD, document_list=ngw.API, license="public", tables=[f"{HOURLY_PREFIX}_{y}" for y in (2025, 2026)]),
+                 report_url=ngw.PAGE_LCD, document_list=ngw.API, license="public", tables=[f"{HOURLY_PREFIX}_{y}" for y in range(2025, int(rg["ts_utc"].max()[:4]) + 1)]),
             dict(source=SOURCE_STATIONS, publisher="Energy Research Warehouse", report="Counties and stations of EIA's regions",
                  report_url=METHOD, document_list="", license="public", tables=[STATIONS_TABLE]),
             dict(source=SOURCE_REGION, publisher="Energy Research Warehouse", report="Region temperature, population weighted",

@@ -35,6 +35,7 @@ that the contents are not modified and that you maintain all copyright and other
 robots file (read 19 October 2026) disallows neither page.
 
     python warehouse/connectors/ercot_grid_notices.py --pull                 # the listings, new releases, six months
+                                                                             # (two seconds between requests, session 30103)
     python warehouse/connectors/ercot_grid_notices.py --from-raw DIR         # the pages saved in DIR, no request
 """
 
@@ -46,6 +47,7 @@ import html
 import os
 import re
 import sys
+import time
 import traceback
 
 import pandas as pd
@@ -63,6 +65,7 @@ TERMS = BASE + "/help/terms"
 TZ = "America/Chicago"
 FIRST_YEAR = 2010
 CEILING = 200  # requests a run
+PAUSE = 2  # seconds between them (session 30103: the pull is on a schedule now)
 UA = {"User-Agent": "Mozilla/5.0 (Energy Research Warehouse; https://github.com/SamuelEnrique/erw)"}
 # a release whose title says one of these is read; a forecast of the season, an app or a test of the system is not
 TITLE = re.compile(r"conserv|emergency|weather|cold|heat|storm|hurricane|demand record|peak demand|grid conditions|\beea\b|power watch|power warning|weather watch|rotating outages|level [123]|"
@@ -178,7 +181,7 @@ def release_kind(title, para):
     """(event_type, region) from a release's own words."""
     t, both = title.lower(), f"{title} {para}".lower()
     region = "Rio Grande Valley" if re.search(r"rio grande valley|\bthe valley\b|valley area|in valley", t) else "ERCOT"
-    if re.search(r"cancel|no longer in emergency|will end emergency|has exited|discontinues|thank|restored|ended|update: emergency", t):
+    if re.search(r"cancel|no longer in emergency|will end emergency|has exited|discontinues|thank|restored|\bended\b|update: emergency", t):  # "ended" whole: not "Extended Forecast"
         return "update", region
     if re.search(r"rotating outages", t) or re.search(r"\beea 3\b|eea3|level 3", t):
         return ("rotating_outages" if "rotating outages" in t else "eea3"), region
@@ -302,6 +305,13 @@ def build(raw_dir, retrieved):
     return out.sort_values(["event_date", "event_type", "event_id"]).reset_index(drop=True)
 
 
+def read_before():
+    """Every release page an earlier run saved: under this run's raw folder and, for a staged run, under the machine's
+    (ERW_RAW_SAVED, warehouse/refresh_due.py), so that a release once read is not asked again."""
+    places = dict.fromkeys([ip.RAW_DIR, os.environ.get("ERW_RAW_SAVED") or ip.RAW_DIR])
+    return [p for d in places for p in sorted(glob.glob(os.path.join(d, NAME, "*", "rel_*.html")))]
+
+
 def pull(raw_dir, log, months=6):
     """The listings of every year, each wanted release not saved yet, and the last `months` months of operations
     messages, into raw_dir. Returns the number of requests."""
@@ -314,6 +324,7 @@ def pull(raw_dir, log, months=6):
         nonlocal n
         if n >= CEILING:
             raise RuntimeError(f"the ceiling of {CEILING} requests a run is reached")
+        time.sleep(PAUSE if n else 0)
         r = s.get(url, timeout=60)
         n += 1
         if r.status_code != 200:
@@ -358,7 +369,7 @@ def main(argv=None):
             raise RuntimeError(ip.pause_line("ercot"))
         raw = args.from_raw or os.path.join(ip.RAW_DIR, NAME, run_id)
         if args.pull:
-            prev = sorted(glob.glob(os.path.join(ip.RAW_DIR, NAME, "*", "rel_*.html")))
+            prev = read_before()
             os.makedirs(raw, exist_ok=True)
             for p in prev:  # a release once read is not asked again
                 dst = os.path.join(raw, os.path.basename(p))
@@ -387,7 +398,7 @@ def main(argv=None):
             "day appears only where a news release announced it",
             f"Retrieved: {retrieved or run_id} (UTC) by warehouse/connectors/ercot_grid_notices.py",
             f"Run log: warehouse/output/logs/ercot_grid_notices_{run_id}.log",
-            f"Raw files: {os.path.relpath(raw, ip.ROOT).replace(os.sep, '/')}/ (not in git; manifest.csv lists each page, "
+            f"Raw files: {f'warehouse/raw/{NAME}/{run_id}' if args.pull else os.path.relpath(raw, ip.ROOT).replace(os.sep, '/')}/ (not in git; manifest.csv lists each page, "
             "its address, time and sha256)",
             f"Source: ercot:news_releases ERCOT, News Releases, {RELEASES}; ercot:operations_messages ERCOT, Operations "
             f"Messages, {OPS}",
@@ -401,7 +412,9 @@ def main(argv=None):
             old = ip.read_series(path, cols)
             os.remove(path)
         if old is not None and not old.empty:  # the control room's months roll off ERCOT's page: rows once read are kept
-            out = pd.concat([old[~old["event_id"].isin(out["event_id"])], out], ignore_index=True)
+            # session 30103: a release read again is written again whole, so a kind or a day read better replaces the held row (its id names the kind)
+            again = old["source"].eq("ercot:news_releases") & old["source_url"].isin(out["source_url"])
+            out = pd.concat([old[~old["event_id"].isin(out["event_id"]) & ~again], out], ignore_index=True)
         ip.write_csv(out, NAME, header, log, cols=cols, key=["event_id"], time_col="event_date")
         ip.update_sources([dict(source="ercot:news_releases", publisher="Electric Reliability Council of Texas (ERCOT)",
                                 report="News Releases (grid conditions: EEAs, conservation appeals, watches)", report_url=RELEASES,

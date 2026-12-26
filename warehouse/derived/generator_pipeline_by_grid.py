@@ -3,9 +3,11 @@
 year, each snapshot month, and what moved between two consecutive snapshots (session 2951, chain 157).
 
 Energy Research Warehouse (ERW). One derived table, generator_pipeline_by_grid, from what this machine holds of EIA-860M:
-the current snapshot (eia860m_planned_generators and eia860m_operating_generators, one vintage each) and an earlier
-month's workbook kept in the raw files (warehouse/raw/eia860m_retired_all/<run>/*_<month>_generator<year>.xlsx, the
-Planned, Planned_PR, Operating and Operating_PR sheets). Method: docs/methods/generator_pipeline_by_grid.md. No request.
+the current snapshot (eia860m_planned_generators and eia860m_operating_generators, one vintage each) and the workbook of
+the month directly before, kept in the raw files (warehouse/raw/eia860m_retired_all/<run>/*_<month>_generator<year>.xlsx,
+the Planned, Planned_PR, Operating and Operating_PR sheets). EIA's next list replaces the current snapshot, so a build
+keeps the rows the table already holds of every other month (session 30103); a month with no workbook of the month before
+it gets its cells and no moves. Method: docs/methods/generator_pipeline_by_grid.md. No request.
 
     python warehouse/derived/generator_pipeline_by_grid.py               # the table (data lock)
     python warehouse/derived/generator_pipeline_by_grid.py --out-dir DIR # a trial
@@ -76,17 +78,26 @@ def workbook_vintage(path):
     return f"{m.group(2)}-{MONTHS[m.group(1)]:02d}" if m and m.group(1) in MONTHS else None
 
 
+def month_before(vintage):
+    return str(pd.Period(vintage, freq="M") - 1)
+
+
 def earlier(before, raw=RAW):
-    """The newest raw workbook of a month before `before` ('YYYY-MM'): (path, vintage) or (None, None)."""
-    found = {}
-    for p in sorted(glob.glob(os.path.join(raw, "*", "*_generator*.xlsx"))):
-        v = workbook_vintage(p)
-        if v and v < before:
-            found[v] = p
-    if not found:
-        return None, None
-    v = max(found)
-    return found[v], v
+    """The newest raw workbook of the month directly before `before` ('YYYY-MM'): (path, vintage) or (None, None). An older
+    one gives no move: a move is from one month to the next (session 30103; August's list set against November's would have
+    written three months' moves as one month's)."""
+    want = month_before(before)
+    found = [p for p in sorted(glob.glob(os.path.join(raw, "*", "*_generator*.xlsx"))) if workbook_vintage(p) == want]
+    return (found[-1], want) if found else (None, None)
+
+
+def held(folder):
+    """The rows the table already holds, as they were written (none before its first build)."""
+    p = os.path.join(folder, f"{NAME}.csv")
+    if not os.path.exists(p):
+        return pd.DataFrame(columns=COLS)
+    h = pd.read_csv(p, skiprows=ip.header_rows(p), dtype=str, keep_default_na=False)[COLS]
+    return h.assign(value=pd.to_numeric(h["value"]))
 
 
 def sheet(wb, name):
@@ -154,21 +165,28 @@ def move_rows(mv, vintage, from_vintage, source_url):
     return rows
 
 
-def build(folder=None, raw=RAW):
+def build(folder=None, raw=RAW, stamp=""):
     folder = folder or ip.OUT_DIR
     now, now_op, vint = current(folder)
     path, prev = earlier(vint, raw)
     url = f"https://www.eia.gov/electricity/data/eia860m/"
     rows = cells(now, vint, url)
     info = {"vintage": vint, "earlier": prev, "earlier_path": path, "tagged": int(now["tag"].sum())}
+    # every other month stays as it was written, and so do the moves into this one when this run cannot make them
+    kept = held(folder)
+    kept = kept[(kept["vintage"] != vint) | ((kept["x_from_vintage"] != "") & (path is None))]
+    info["kept"] = sorted(set(kept["vintage"]))
     if path:
         before, before_op = from_workbook(path)
-        rows += cells(before, prev, url)
+        if prev not in info["kept"]:
+            rows += cells(before, prev, url)
         mv = moves(before, before_op, now, now_op)
         rows += move_rows(mv, vint, prev, url)
         info["moves"] = {k: (len(v), round(float(v["mw"].sum()), 1)) for k, v in mv.items()}
         info["tagged_earlier"] = int(before["tag"].sum())
-    t = pd.DataFrame(rows, columns=COLS)
+    t = pd.DataFrame(rows, columns=COLS).assign(retrieved_at=stamp)
+    if len(kept):
+        t = pd.concat([t, kept], ignore_index=True)
     return t.sort_values(["ts_utc", "entity", "variable"]).reset_index(drop=True), info
 
 
@@ -183,16 +201,18 @@ def main(argv=None):
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     log = ip.Log(os.path.join(ip.LOG_DIR, f"{NAME}_{run_id}.log"))
     try:
-        t, info = build(folder)
-        t["retrieved_at"] = f"{run_id[:4]}-{run_id[4:6]}-{run_id[6:8]}T{run_id[9:11]}:{run_id[11:13]}:{run_id[13:15]}Z"
+        t, info = build(folder, stamp=f"{run_id[:4]}-{run_id[4:6]}-{run_id[6:8]}T{run_id[9:11]}:{run_id[11:13]}:{run_id[13:15]}Z")
         mv = info.get("moves", {})
         header = [
             "Energy Research Warehouse (ERW): EIA-860M's planned generators by balancing authority, state, fuel, status and planned year, each snapshot month, and the moves between two months (derived, session 2951)",
             "Shape: series (docs/datastandard.md v0). entity eia860m_pipeline:<BA>:<state>:<energy source>:<status>:<year> (a cell) or eia860m_pipeline:<BA> and :US (the moves); "
             "ts_utc the snapshot month; variables planned_mw, planned_count, datacenter_mw for a cell; entered_, online_, left_, status_moved_, slipped_ (mw and count) for the moves.",
-            f"Snapshots: {info['vintage']} (eia860m_planned_generators and eia860m_operating_generators) and {info.get('earlier') or 'none earlier held'}"
-            + (f" ({os.path.relpath(info['earlier_path'], ROOT).replace(os.sep, '/')})" if info.get("earlier_path") else "") + ".",
-            "Moves " + (f"{info['earlier']} to {info['vintage']}: " + "; ".join(f"{k} {n} generators, {mw} MW" for k, (n, mw) in mv.items()) if mv else "none: no earlier month held") + ".",
+            f"Snapshots: {info['vintage']} (eia860m_planned_generators and eia860m_operating_generators)"
+            + (f"; {info['earlier']} ({os.path.relpath(info['earlier_path'], ROOT).replace(os.sep, '/')})" if info["earlier_path"] else "")
+            + (f"; kept as earlier builds of this table wrote them: {', '.join(info['kept'])}" if info["kept"] else "") + ".",
+            f"Moves {info['earlier'] or month_before(info['vintage'])} to {info['vintage']}: "
+            + ("; ".join(f"{k} {n} generators, {mw} MW" for k, (n, mw) in mv.items()) if mv
+               else "an earlier build's" if info["vintage"] in info["kept"] else "none, the workbook of the month before is not held") + ".",
             f"Datacenter-tagged (plant or owner name matching {DATACENTER.pattern!r}): {info['tagged']} planned generators in {info['vintage']}"
             + (f", {info.get('tagged_earlier', 0)} in {info['earlier']}" if mv else "") + ".",
             f"Derived from: {PLANNED}; {OPERATING}",   # the earlier month's workbook is named in the Snapshots line (a raw file, not a table)

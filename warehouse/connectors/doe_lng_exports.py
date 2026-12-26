@@ -5,9 +5,9 @@ its applicant, quantity, and the status and docket of its free trade (FTA) and n
 
 Energy Research Warehouse (ERW) connector. One entities table, warehouse/output/doe_lng_export_applications.csv, from
 the Summary of LNG Export Applications of the Lower 48 States, a PDF the Department's Hydrocarbons and Geothermal
-Energy Office (formerly the Office of Fossil Energy and Carbon Management) posts each quarter:
+Energy Office (formerly the Office of Fossil Energy and Carbon Management, whose address, /fecm/, redirects) posts each quarter:
 
-    https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states
+    https://www.energy.gov/hgeo/articles/summary-lng-export-applications-lower-48-states
 
 The summary has three tables, kept apart in x_section: the Lower-48 applications (lower48), the applications to export
 U.S. gas as LNG from Canada and Mexico (canada_mexico), and the small-scale applications (small_scale). Its pages of
@@ -54,7 +54,7 @@ import iso_prices as ip  # noqa: E402
 NAME = "doe_lng_export_applications"
 CONNECTOR = "doe_lng_exports"
 SOURCE = "doe:lng_export_applications"
-PAGE = "https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states"
+PAGE = "https://www.energy.gov/hgeo/articles/summary-lng-export-applications-lower-48-states"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 ENTITY_COLS = ["entity_id", "entity_type", "name", "geo", "lat", "lon", "capacity_mw", "status", "status_date",
                "operator", "source"]

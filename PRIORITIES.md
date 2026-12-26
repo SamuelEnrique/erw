@@ -8,11 +8,12 @@ Session 28 rewrote it as two layers, after Ben Domingue's review (`docs/feedback
 
 ## The health gate
 
-**No new source and no new tool while the latest daily run has failures outside the known-gap list.**
+**No new source and no new tool while the latest daily run has failures outside the known-gap list, or a public table is behind its publisher by more than its own rhythm allows.**
 
 - The latest daily run is the last scheduled run on GitHub.
 - The known-gap list is `warehouse/metadata/known_gaps.csv`, which a human edits and `STATUS.md` shows under "Health gate".
-- `python warehouse/metadata/build_status.py --gate` exits 1 while the gate is closed.
+- Behind its publisher (session 30103): `warehouse/metadata/rhythms.csv` says for every public table how often its publisher posts and which of our schedules asks; `python warehouse/freshness.py` lists the tables behind, worst first. A new public table needs a line there, and its connector a line in `warehouse/config/refresh.csv` when no other schedule asks for it.
+- `python warehouse/metadata/build_status.py --gate` exits 1 while the gate is closed, by either half.
 
 While it is closed, a session fixes the failures (layer 1, order 1 or 2), or asks a human to accept one as a known gap. It does not start a connector or a platform tool. Fixes, gates, documentation and work a human asks for directly are not blocked.
 

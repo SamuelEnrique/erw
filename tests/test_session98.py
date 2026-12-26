@@ -120,7 +120,7 @@ class TheConnector(unittest.TestCase):
         self.assertEqual((cc.CEILING, cc.FIRST_YEAR), (500_000, 2019))
         code = src("warehouse", "connectors", "caiso_curtailment_intervals.py")
         self.assertLess(code.index('if ip.paused("caiso")'), code.index("books = workbooks("))                 # before any request
-        self.assertLess(code.index("if len(out) > CEILING"), code.index("ip.write_csv(out"))                   # and it stops before it writes
+        self.assertLess(code.index("if total > CEILING"), code.index("ip.write_csv(out"))                      # and it stops before it writes (session 30103: the rows of the table, not of the run)
         self.assertIn("credit the California ISO", cc.TERMS)
 
 

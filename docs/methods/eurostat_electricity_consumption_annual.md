@@ -16,6 +16,8 @@ Source id `eurostat:nrg_cb_e`. Connector: `warehouse/connectors/eurostat_electri
 
 Written by run `20261025T222857Z` (the write under the lock, offline), which read the file retrieved at 2026-10-25T22:25:36Z; Eurostat's last update, as the file gives it (no time zone), 22/10/26 23:00:00. Eurostat revises the energy balances each year, and the latest year's sectors arrive after its totals: 2025 so far gives the totals only.
 
+Since session 30103 each run writes the whole dataset as one snapshot, so a value that Eurostat withdraws leaves the table. October 2026's file gave six EU totals of 2025; the file read on 25 December 2026 gives none.
+
 ## Shape and variables
 
 Series, 15,667 rows, 40 areas (`entity` `eurostat_electricity_consumption:<geo>`), twelve variables, 1990 to 2025, in MWh (Eurostat's GWh times 1,000):

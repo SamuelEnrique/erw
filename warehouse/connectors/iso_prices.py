@@ -414,6 +414,8 @@ class RawStore:
                 row = [utc_iso(now), str(status), str(len(content)), digest, lm or "", fname, url]
                 f.write(",".join('"' + v.replace('"', '""') + '"' for v in row) + "\n")
         rec = {"url": url, "retrieved_at": now, "last_modified": lm, "file": fname, "status": status}
+        if status == 200:
+            ASKED_NOW.add(url)
         for bucket in getattr(self.local, "stack", []):
             bucket.append(rec)
         return rec
@@ -432,6 +434,7 @@ class RawStore:
             with open(self.manifest, "a", encoding="utf-8", newline="\n") as f:
                 row = [utc_iso(pd.Timestamp.now(tz="UTC")), "200", str(len(content)), digest, lm or "", fname, redact(asked)]
                 f.write(",".join('"' + v.replace('"', '""') + '"' for v in row) + "\n")
+            ASKED_NOW.add(redact(asked))
 
     def collect(self):
         store = self
@@ -451,6 +454,98 @@ class RawStore:
 
 
 RAW = RawStore()
+
+# Session 30103 (chain 970, 25 December 2026): the nightly refresh. A connector written for one pull answers its second run
+# from the file its first run saved (so that no document is pulled twice), so a scheduled rerun gave October's table again
+# and nobody was told. warehouse/refresh_due.py runs connectors with ERW_FRESH=1, and only then:
+#   a saved file counts only once this run has asked its publisher for it (raw_cached, fetch_raw); where the saved copy has
+#   a Last-Modified, fetch_raw asks If-Modified-Since, and the publisher's 304 means the saved file is still its newest;
+#   every request passes the publisher's robots file and the lists of paused and closed hosts first (refresh_refusal), and
+#   keeps the crawl delay that file asks for;
+#   no table is written in place (keep_links): the staged tables are links to the held ones until a new one replaces them.
+# Without ERW_FRESH=1 nothing here changes: the daily runs, a session's own run and --offline are as they were.
+ASKED_NOW = set()  # the addresses this process has had an answer for
+CLOSED_YEAR = re.compile(r"^https://www\.eia\.gov/.*/archive/", re.I)  # EIA moves a finished year there: a saved copy stands
+
+
+def refreshing():
+    return os.environ.get("ERW_FRESH") == "1"
+
+
+class RefreshRefused(RuntimeError):
+    """The nightly refresh may not ask this address. Never retried, and never asked by another way."""
+
+
+def keep_links(event, args):
+    """An audit hook: under the refresh, a file that has a second name (a staged table linked to the held one) is never
+    opened to write, which would change the held table too. The ERW's writers replace a file, which leaves the link's
+    other end as it was."""
+    if event != "open" or not isinstance(args[0], (str, bytes, os.PathLike)):
+        return
+    mode, flags = args[1], args[2]
+    if (any(c in mode for c in "wa+") if isinstance(mode, str) else flags & (os.O_WRONLY | os.O_RDWR | os.O_TRUNC)):
+        try:
+            linked = os.stat(args[0]).st_nlink > 1
+        except OSError:
+            return
+        if linked:
+            raise RuntimeError(f"{os.path.basename(os.fsdecode(args[0]))} would be written in place: under the refresh a table is replaced, never opened to write")
+
+
+if refreshing():
+    sys.addaudithook(keep_links)
+
+
+_reader, _delay, _sent = {}, {}, {}
+KEYED_APIS = {"api.eia.gov"}  # it answers HTTP 403 API_KEY_MISSING to every address without a key, its robots address too: it has no robots file (docs/licenses.md, records 151, 160 and 262)
+
+
+def refresh_refusal(url, reader=None):
+    """Why the nightly refresh may not ask this address, or "": a paused, licensed or closed host, a robots file that
+    disallows the path to every agent or to one of Anthropic's by name, or one that cannot be read. The rules are the
+    house reader's (warehouse/thesis/read_page.py), which keeps each host's robots file for the day."""
+    if reader is None:
+        if "rp" not in _reader:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("erw_read_page", os.path.join(ROOT, "warehouse", "thesis", "read_page.py"))
+            _reader["rp"] = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(_reader["rp"])
+        reader = _reader["rp"]
+    why = reader.never(url)
+    if why:
+        return why
+    if urllib.parse.urlsplit(url).hostname in KEYED_APIS:
+        return ""
+    rules, delay, robots, refused = reader.robots_of(url)
+    if refused:
+        return refused
+    if not reader.pg.robots_allows(rules, url):
+        return "robots.txt disallows it"
+    named = reader.shuts_us_out(robots, url)
+    if named:
+        return f"robots.txt shuts {named} out by name"
+    if (delay or 0) > reader.pg.MAX_CRAWL_DELAY:
+        return f"robots.txt asks for {delay:.0f} seconds between requests"
+    _delay[urllib.parse.urlsplit(url).hostname] = delay or 0
+    return ""
+
+
+def refresh_gate(url):
+    """Raise RefreshRefused where the nightly refresh may not ask; nothing at all outside it."""
+    if not refreshing():
+        return
+    host = (urllib.parse.urlsplit(str(url)).hostname or "").lower()
+    if any(host == h or host.endswith("." + h) for h in NOT_PUBLISHERS):
+        return
+    why = refresh_refusal(str(url))
+    if why:
+        raise RefreshRefused(f"not asked: {redact(url)[:200]}: {why}")
+    wait = _delay.get(host, 0) - (time.monotonic() - _sent.get(host, float("-inf")))
+    if wait > 0:
+        time.sleep(wait)
+    _sent[host] = time.monotonic()
+
+
 _orig_send = requests.Session.send
 _orig_urlopen = urllib.request.urlopen
 
@@ -512,6 +607,7 @@ _send_depth = threading.local()
 def _send(self, request, **kwargs):
     # requests re-enters Session.send to follow redirects and the outer call
     # returns the same final response, so record at the outermost call only
+    refresh_gate(request.url)  # session 30103: the nightly refresh only; a redirect's target is checked as well
     if "timeout" in kwargs or pull_deadline() is not None:
         kwargs["timeout"] = budget_timeout(request.url, kwargs.get("timeout"))
     depth = getattr(_send_depth, "n", 0)
@@ -541,6 +637,9 @@ class _Buffered(io.BytesIO):
 
 
 def _urlopen(*args, **kwargs):
+    if refreshing():  # session 30103
+        asked = args[0] if args else kwargs.get("url")
+        refresh_gate(getattr(asked, "full_url", asked))
     if pull_deadline() is not None:  # session 321: the step's budget
         url = args[0] if args else kwargs.get("url")
         url = getattr(url, "full_url", url)
@@ -574,10 +673,21 @@ def raw_cached(connector, url):
     """Session 65: the newest raw file an earlier run of `connector` saved for `url` with HTTP 200, as
     (bytes, record), or None. Raw files stay on the machine that downloaded them (warehouse/raw/<connector>/<run>/,
     each run with its manifest.csv), so a document is never pulled twice. The record keeps the first download's
-    retrieved_at and Last-Modified: a row cites when the document was really fetched, not when it was re-read."""
+    retrieved_at and Last-Modified: a row cites when the document was really fetched, not when it was re-read.
+    Session 30103: under the nightly refresh (ERW_FRESH=1) only a file this run has asked for counts."""
+    if refreshing() and redact(url) not in ASKED_NOW and not CLOSED_YEAR.search(url):
+        return None
+    return raw_saved(connector, url)
+
+
+def raw_saved(connector, url):
+    """The newest saved raw file for `url`, whoever asks (raw_cached before session 30103). A refresh runs in a trial
+    folder: ERW_RAW_SAVED names the raw files the table was built from."""
     import csv
     import glob
-    for manifest in sorted(glob.glob(os.path.join(RAW_DIR, connector, "*", "manifest.csv")), reverse=True):
+    places = {RAW_DIR, os.environ.get("ERW_RAW_SAVED") or RAW_DIR}
+    manifests = [m for p in places for m in glob.glob(os.path.join(p, connector, "*", "manifest.csv"))]
+    for manifest in sorted(manifests, key=lambda m: os.path.basename(os.path.dirname(m)), reverse=True):
         with open(manifest, encoding="utf-8", newline="") as f:
             rows = [r for r in csv.DictReader(f) if r["url"] == redact(url) and r["status"] == "200"]
         for r in reversed(rows):
@@ -605,14 +715,26 @@ def fetch_raw(connector, url, log, offline=False, fresh=False, pause=0, timeout=
         if offline:
             raise RuntimeError(f"offline: {url} is not in warehouse/raw/{connector}/")
 
+    held = raw_saved(connector, url) if refreshing() else None  # session 30103: ask only for what is newer than ours
+    if held and held[1]["last_modified"]:
+        headers = {**(headers or {}), "If-Modified-Since": held[1]["last_modified"]}
+    else:
+        held = None
+
     def call():
         r = requests.get(url, timeout=timeout, headers=headers)
         if r.status_code == 404:
             raise SourceGap(f"HTTP 404 for {url}")
+        if r.status_code == 304 and held:
+            return r
         if r.status_code != 200:
             raise RuntimeError(f"HTTP {r.status_code} for {url}")
         return r
     r = with_retries(url, call, log)
+    if r.status_code == 304:
+        ASKED_NOW.add(redact(url))
+        log(f"  GET {url}: not modified since {held[1]['last_modified']}; the saved file stands")
+        return held
     if redact(r.url) != redact(url):  # answered at another address: keep the file findable by the one asked for
         RAW.alias(url, r.content, r.headers)
     rec = {"url": redact(r.url), "retrieved_at": utc_iso(pd.Timestamp.now(tz="UTC")),
@@ -916,7 +1038,7 @@ def with_retries(what, fn, log, attempts=RETRIES, wait=5):
     for attempt in range(attempts):
         try:
             return fn()
-        except (SourceGap, BudgetExhausted):
+        except (SourceGap, BudgetExhausted, RefreshRefused):
             raise
         except Exception as exc:
             last = exc

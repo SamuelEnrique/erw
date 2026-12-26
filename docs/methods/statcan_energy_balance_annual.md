@@ -58,6 +58,8 @@ The header and docstring give no sign convention. The metadata's notes and the f
 
 ## Canada's hydro and nuclear production against the generation table
 
+**The fuel's name since StatCan's file of 10 November 2026** is "Primary electricity, hydro, nuclear, and other renewables" (read on 25 December 2026): it now says what the figures below had shown. The series are the same, with the same vectors: of the 8,244 rows held from the file of November 2025, 7,951 are equal in the new one, and 293 are revised, 145 of them 2024's. The entity keeps the id it was first given, `primary_electricity_hydro_and_nuclear`; `node` and `x_fuel` give StatCan's words of the day. What follows was written of the earlier name.
+
 Session 2383 found the balance's production of "Primary electricity, hydro and nuclear" 33 to 55 TWh a year above the hydraulic and nuclear turbines of `statcan_electricity_generation_monthly`. **StatCan's metadata does not say why.** Member 7, the fuel, has no note; the only electricity note, 43 on secondary electricity, says gases from oil sands upgrading used for electricity are reported as still gas; nothing defines what primary electricity includes.
 
 The figures, without explaining them (`runs/c112/s2375/notes/eb2.out`, TWh; the generation table's class "all", years of 12 months):

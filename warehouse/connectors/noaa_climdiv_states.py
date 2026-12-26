@@ -4,7 +4,8 @@ average temperature and precipitation, with the 1901 to 2000 mean NCEI publishes
 (session 2045, chain 059: the climate that moves demand; the data behind NCEI's Climate at a Glance).
 
 Energy Research Warehouse (ERW) connector. One series table, warehouse/output/noaa_climdiv_state_monthly.csv, from four
-files of NCEI's nClimDiv directory (https://www.ncei.noaa.gov/pub/data/cirs/climdiv/), named by their processing date:
+files of NCEI's nClimDiv directory (https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/; until late 2026
+/pub/data/cirs/climdiv/, which redirects to it), named by their processing date:
 
     climdiv-tmpcst-v1.0.0-<YYYYMMDD>         statewide monthly average temperature, deg F, 1895 to the latest month
     climdiv-pcpnst-v1.0.0-<YYYYMMDD>         statewide monthly precipitation, inches
@@ -48,7 +49,7 @@ import iso_prices as ip  # noqa: E402
 NAME = "noaa_climdiv_state_monthly"
 CONNECTOR = "noaa_climdiv_states"
 SOURCE = "noaa:climdiv"
-DIR = "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/"
+DIR = "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 COLS = ["entity", "variable", "ts_utc", "value", "unit", "freq", "geo", "market", "node", "source", "source_url",
         "retrieved_at", "vintage", "x_mean_1901_2000"]

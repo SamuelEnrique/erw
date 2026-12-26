@@ -6,8 +6,14 @@ small-scale capacity by state).
 Energy Research Warehouse (ERW) connector. One series table from the public data file Berkeley Lab publishes on the Open
 Energy Data Initiative's data lake (OEDI submission 3, "Tracking the Sun"), one Parquet file a state:
 
-    https://oedi-data-lake.s3.amazonaws.com/?list-type=2&prefix=tracking-the-sun/<EDITION>/     the listing
+    https://oedi-data-lake.s3.amazonaws.com/?list-type=2&prefix=tracking-the-sun/&delimiter=/   the editions, a folder a year
+    https://oedi-data-lake.s3.amazonaws.com/?list-type=2&prefix=tracking-the-sun/<EDITION>/     the edition's files
     https://oedi-data-lake.s3.amazonaws.com/tracking-the-sun/<EDITION>/state=<ST>/part-....snappy.parquet
+
+Each run takes the newest edition the lake lists (session 30103), or the one --edition names. On 25 December 2026 that was still
+2024's: the later ones (Berkeley Lab's page of August 2026, "U.S. Distributed Solar and Storage Data: 2026 Update", systems to
+the end of 2025) are a CSV behind a short link, https://bit.ly/trackingthesun2026, whose host's robots file could not be read,
+so it was not asked and this connector does not read that form.
 
 The file holds one row a system (1.9 million in California's file alone; 118 MB as Parquet for the 2024 edition): too
 large to hold whole, so the table is its summary, as its header says:
@@ -28,10 +34,10 @@ battery_rated_capacity_kwh above zero. The price is not Berkeley Lab's: its repo
 systems' appraised values, and this table does not. A file whose columns lack those read, a listing that is truncated or
 names a state twice, or an (entity, variable, ts_utc) given twice stops the run; nothing is filled.
 
-    python warehouse/connectors/lbnl_tracking_the_sun.py [--offline] [--out-dir DIR] [--edition 2024]
+    python warehouse/connectors/lbnl_tracking_the_sun.py [--offline] [--out-dir DIR] [--edition YEAR]
                                                          [--fetch-only --states AR AZ ...]
 
-Ceiling: one request for the listing and one a state (28 for the 2024 edition). Sessions 2015 and 2020 fetched them
+Ceiling: two requests for the listings and one a state (29 for the 2024 edition). Sessions 2015 and 2020 fetched them
 under their own ceilings (8 and 19 files: --fetch-only --states), and the write reads the saved files only. The data
 lake's host has no robots file (HTTP 404, NoSuchKey); data.openei.org has none either (HTTP 404). License: CC BY 4.0,
 as the OEDI submission states ("license": https://creativecommons.org/licenses/by/4.0/); cite Berkeley Lab.
@@ -57,7 +63,6 @@ PAGE = "https://data.openei.org/submissions/3"
 LAKE = "https://oedi-data-lake.s3.amazonaws.com/"
 TABLE = "lbnl_tracking_the_sun"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
-EDITION = "2024"
 COLS = ["installation_date", "pv_system_size_dc", "total_installed_price", "customer_segment", "battery_rated_capacity_kwh"]
 UNITS = {"systems": "count", "systems_priced": "count", "systems_battery": "count", "capacity_dc": "MW", "price_median": "USD/kW"}
 X_COLS = ["x_segment"]
@@ -68,10 +73,20 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", str(s).lower()).strip("_")
 
 
+def newest_edition(log, offline):
+    """The newest edition the data lake holds, from its folders: tracking-the-sun/<year>/."""
+    content, _ = ip.fetch_raw(CONNECTOR, f"{LAKE}?list-type=2&prefix=tracking-the-sun/&delimiter=/", log, offline=offline, fresh=True, headers=UA, timeout=60, pause=1)
+    years = re.findall(r"<Prefix>tracking-the-sun/(20\d\d)/</Prefix>", content.decode("utf-8", errors="replace"))
+    if not years:
+        raise RuntimeError("the data lake lists no edition of Tracking the Sun")
+    log(f"  the lake's editions: {', '.join(sorted(years))}")
+    return max(years)
+
+
 def listing(edition, log, offline):
     """The edition's Parquet files, one a state: [(state, url)]."""
     url = f"{LAKE}?list-type=2&prefix=tracking-the-sun/{edition}/"
-    content, rec = ip.fetch_raw(CONNECTOR, url, log, offline=offline, headers=UA, timeout=60, pause=1)
+    content, rec = ip.fetch_raw(CONNECTOR, url, log, offline=offline, fresh=True, headers=UA, timeout=60, pause=1)
     t = content.decode("utf-8", errors="replace")
     if re.search(r"<IsTruncated>true</IsTruncated>", t):
         raise RuntimeError(f"the listing of {edition} is truncated: more than one page of files")
@@ -133,7 +148,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Berkeley Lab's Tracking the Sun, by state, segment and year")
     ap.add_argument("--offline", action="store_true", help="the saved files only, no request")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
-    ap.add_argument("--edition", default=EDITION)
+    ap.add_argument("--edition", help="the edition's year (default: the newest the data lake lists)")
     ap.add_argument("--fetch-only", action="store_true", help="save the files of --states and write nothing")
     ap.add_argument("--states", nargs="+", help="with --fetch-only: the states whose files to fetch")
     args = ap.parse_args(argv)
@@ -150,6 +165,7 @@ def main(argv=None):
         # session 2066: the pause list first (CLAUDE.md), as boem_ogor.py asks it
         if ip.paused(CONNECTOR) or ip.paused_host("oedi-data-lake.s3.amazonaws.com"):
             raise RuntimeError("oedi-data-lake.s3.amazonaws.com is paused (warehouse/metadata/paused_sources.csv): no request made")
+        args.edition = args.edition or newest_edition(log, args.offline)
         files, _ = listing(args.edition, log, args.offline)
         if args.fetch_only:
             want = set(args.states or [])

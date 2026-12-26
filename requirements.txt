@@ -17,6 +17,7 @@ pyyaml>=6.0
 anthropic>=1.8
 pdfplumber>=0.11   # CARB auction PDF (session 7)
 openpyxl>=3.1      # PJM capacity workbook (session 7)
+xlrd>=2.0          # .xls workbooks (session 30103): eight connectors read one, BPA's load and EIA's rigs among them
 lxml>=5.3          # RGGI HTML table via pandas.read_html (session 7)
 redivis>=0.20
 supabase>=2.31

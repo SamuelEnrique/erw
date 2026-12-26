@@ -23,8 +23,9 @@ PLANT_TEC codelist (the items' names):
     x_*         Eurostat's geo and item codes, its unit, the observation's flag and confidentiality status
 
 Not written: the annual average burnup of discharged fuel (BAA_IRRADF, GWd/tHM), a unit the ERW does not hold. A blank (flag m,
-or a confidential observation, status C) has no row and is counted; zeros are kept (most countries have no fuel cycle plant);
-nothing is filled. Compared: each plant type's production against its capacity, a production above its capacity counted in the
+or a confidential observation, status C) has no row and is counted; zeros are kept (most countries have no fuel cycle plant),
+but a newest year in which no area has given anything but a zero is not there yet: its zeros are not written and are counted
+(session 30103: in December 2026 the file held nine cells of 2026, all zeros and all Turkey's). Nothing is filled. Compared: each plant type's production against its capacity, a production above its capacity counted in the
 header and listed in the run log, kept as published. Checks that stop the run: a header not Eurostat's; an item or unit not
 expected, or an item in another unit; a value not a number, or negative; a period not a year; a key given twice. Countries
 kept: the EU's members, EFTA's and the official candidates, with EU27_2020, as eurostat_electricity_consumption_annual keeps
@@ -124,7 +125,10 @@ def build(content, names, url, retrieved, vintage):
                      "node": f"{r.geo} nuclear facilities, {names[r.plant_tec]}", "source": SOURCE, "source_url": url,
                      "retrieved_at": retrieved, "vintage": vintage, "x_geo_code": r.geo, "x_plant_tec": r.plant_tec,
                      "x_unit": r.unit, "x_flag": r.OBS_FLAG.strip(), "x_conf_status": r.CONF_STATUS.strip()})
-    t = pd.DataFrame(rows, columns=COLS)
+    last = max((r["ts_utc"] for r in rows if r["value"]), default="9999")     # the newest year with a figure other than 0
+    counts["early"] = sum(r["ts_utc"] > last for r in rows)
+    counts["zero"] -= counts["early"]
+    t = pd.DataFrame([r for r in rows if r["ts_utc"] <= last], columns=COLS)
     twice = t[t.duplicated(["entity", "variable", "ts_utc"], keep=False)]
     if len(twice):
         raise RuntimeError(f"a key given twice: {twice.entity.iloc[0]} {twice.variable.iloc[0]} {twice.ts_utc.iloc[0]}")
@@ -172,7 +176,7 @@ def main(argv=None):
             f"Energy Research Warehouse (ERW): Eurostat, nuclear energy facilities, annual (nrg_inf_nuc): enrichment capacity, fresh and MOX fuel and reprocessing plants' production and capacity, nuclear heat production, {t.ts_utc.min()[:4]} to {t.ts_utc.max()[:4]} (session 2812)",
             "Shape: series (docs/datastandard.md v0). entity eurostat_nuclear:<geo>; variable enrichment_capacity (unit SWU, Eurostat's tSWU times 1,000), fresh_fuel_production, fresh_fuel_production_capacity, mox_fuel_production, mox_fuel_production_capacity, reprocessing_production, reprocessing_capacity (unit t, tonnes of heavy metal), "
             "nuclear_heat_production (unit MWh, Eurostat's ktoe times 11,630); ts_utc the year's 1 January; freq P1Y; geo ISO alpha-2 (EL is GR), blank for EU27_2020; x_plant_tec and x_unit Eurostat's codes.",
-            f"{len(t)} rows, {t.x_geo_code.nunique()} areas, {t.variable.nunique()} items. Production against capacity in {n:,} country-year-plant comparisons: {len(above)} above, kept as published and listed in the run log. Zeros are kept ({counts['zero']:,}); {counts['blank']} blanks and {counts['confidential']} confidential observations have no row; "
+            f"{len(t)} rows, {t.x_geo_code.nunique()} areas, {t.variable.nunique()} items. Production against capacity in {n:,} country-year-plant comparisons: {len(above)} above, kept as published and listed in the run log. Zeros are kept ({counts['zero']:,}), but not the {counts['early']} of a newest year for which no area has given another figure yet; {counts['blank']} blanks and {counts['confidential']} confidential observations have no row; "
             f"the burnup (BAA_IRRADF, GWd/tHM, {counts['not_written']} observations) is not written, its unit not the ERW's; nothing is filled. Areas left out: {' '.join(counts['left_out_geo']) or 'none'}. Eurostat's last update, as its file gives it (no time zone): {counts['last_update']}.",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/eurostat_nuclear_facilities.py; the file retrieved {rec.get('retrieved_at') or ''}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",

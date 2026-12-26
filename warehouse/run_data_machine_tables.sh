@@ -131,6 +131,8 @@ fi
 # 6 October), with its site copy. dm_load_queues_pull, dm_load_waits and dm_load_wait_summary (session 30095, Samuel's ruling
 # of 17 December 2026): the week's copies of the four public queues of large power users (NYISO, Grant County PUD, Bonneville,
 # Alberta; about 6 requests under the connector's ceiling of 1,500) and the two internal tables of waits made from them.
+# Session 30103: dm_storage_owners every week. EIA's inventory comes about the 23rd, so the month's first run built it from
+# the month before last's and it stood a month behind until the next one.
 TABLE_STEPS=(
   "dm_eia930_total_interchange|eia930_daily_total_interchange|daily|warehouse/connectors/eia930_daily_total_interchange.py"
   "dm_caiso_ws_forecast|caiso_wind_solar_forecast|daily|warehouse/connectors/caiso_wind_solar_forecast.py --start SINCE"
@@ -139,7 +141,7 @@ TABLE_STEPS=(
   "dm_caiso_emergencies|caiso_grid_emergencies|daily|warehouse/connectors/caiso_emergencies.py"
   "dm_caiso_reliability|caiso_reliability_daily|daily|warehouse/derived/caiso_reliability.py"
   "dm_caiso_curtailment|caiso_curtailment_intervals|monthly pull|warehouse/connectors/caiso_curtailment_intervals.py --new-only"
-  "dm_storage_owners|storage_owners_monthly|monthly|warehouse/derived/storage_owners.py --snapshot"
+  "dm_storage_owners|storage_owners_monthly|weekly|warehouse/derived/storage_owners.py --snapshot"
   "dm_shoulder_hours|shoulder_hours_monthly|monthly|warehouse/derived/shoulder_hours.py"
   "dm_scarcity_hours|scarcity_hours_by_grid|monthly|warehouse/derived/scarcity_hours_by_grid.py"
   "dm_ercot_large_load|ercot_large_load_status|daily|warehouse/connectors/ercot_large_load_status.py"
@@ -179,6 +181,7 @@ if [ "${1:-}" = "--list" ]; then
     IFS='|' read -r name table cadence cmd <<< "$line"
     echo "$name: $table ($cadence): python $cmd"
   done
+  echo "dm_refresh_due: python warehouse/refresh_due.py --minutes ${REFRESH_MINUTES:-60} --workers 2"
   echo "dm_live_set: python warehouse/supabase/load.py --no-vacuum --only '$LIVE_ONLY'"
   echo "dm_live_set_weekly (weekly): python warehouse/supabase/load.py --no-vacuum --only '$WEEKLY_LIVE'"
   exit 0
@@ -200,6 +203,11 @@ if [ "${WEEKLY:-0}" = "1" ] || [ ! -f "$wstamp" ]; then
   weekly=1
 fi
 SINCE="$("$PYTHON" -c "import datetime as d; print((d.datetime.now(d.timezone.utc) - d.timedelta(days=10)).date())")"
+# Session 30103 (chain 970, 25 December 2026): the public tables that no schedule asked for until now
+# (warehouse/config/refresh.csv). Each is asked on its publisher's own rhythm (warehouse/metadata/rhythms.csv), the one
+# furthest behind first, for REFRESH_MINUTES at most; it runs before the steps below, so what they derive reads the newer
+# tables. A new table that is not better than the held one is refused, and the held one stays (warehouse/refresh_due.py).
+soft_step dm_refresh_due "$PYTHON" warehouse/refresh_due.py --minutes "${REFRESH_MINUTES:-60}" --workers 2
 echo "== the tables no other schedule refreshes (session 247): the daily steps$([ "$monthly" = "1" ] && echo ", and the monthly ones ($month)")$([ "$weekly" = "1" ] && echo ", and the weekly ones ($week)")"
 for line in "${TABLE_STEPS[@]}"; do
   IFS='|' read -r name table cadence cmd <<< "$line"

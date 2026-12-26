@@ -1,8 +1,19 @@
-# Shale gas proved reserves and their yearly changes, the U.S., the states and the reporting districts, 2007 to 2021, a closed record (EIA, U.S. Crude Oil and Natural Gas Proved Reserves)
+# Shale gas proved reserves and their yearly changes, the U.S., the states and the reporting districts, from 2007 (EIA, U.S. Crude Oil and Natural Gas Proved Reserves)
 
 Energy Research Warehouse (ERW), method note written in session 2247 (chain 101) for a table first written on 24 October 2026 (session 2250 of chain 101, its report `archive/sessions/SESSION_2250_REPORT.md`).
 
 Tables: `eia_shale_gas_reserves_annual`
+
+## Since 25 December 2026: the years after 2021
+
+EIA's API route stands at 2021; its yearly report goes on. Session 30103 made the connector read 2022 to 2024 from Table 9 of the newest report's workbook, linked on `https://www.eia.gov/naturalgas/crudeoilreserves/` (an address under `/archive/` is never asked). The table went from 4,455 to 4,623 rows, none gone and none changed.
+
+- **What goes on:** `proved_reserves` and `reserves_based_production`, the measures both give. A run joins them only when the year in both agrees: for 2021 all 56 figures were equal.
+- **What stops at 2021:** the yearly changes, for the report gives them for its last year alone and nets revisions and adjustments into one figure; and nine small areas that were all zero in 2021, which the report puts together as "Other States".
+- **The report covers four years**, so an earlier edition's years stay as read when the next one no longer gives them (`warehouse/config/refresh.csv`, the `keep` column).
+- The nightly refresh asks it on EIA's rhythm (`warehouse/refresh_due.py`).
+
+The rest of this note describes the route's years, 2007 to 2021, as they were read in October 2026.
 
 ## Publisher and address
 
@@ -12,7 +23,7 @@ Eleven processes, all of product EPG0 "Natural Gas", unit "BCF": R5301 "Shale, P
 
 Session 2250 listed the petroleum and natural gas routes (`runs/c101/s2250/routes.json`; `routes.py`, `routes2.py`), and asked the shale route's metadata and one page of all its data (`sample.py`, saved as `sample.json`: 5,000 of EIA's 5,247 records, with EIA's warning "incomplete return"). No page of EIA's was saved under `runs/license_reads/`; EIA's verdict is read 1. The trial's two data pages are in `warehouse/raw/eia_shale_gas_reserves/20261024T035058Z/`.
 
-Connector: `warehouse/connectors/eia_shale_gas_reserves.py` (session 2250, made from the crude quality connector): `[--from 2007] [--offline | --fresh] [--out-dir DIR]`, at most 10 requests a run, 3 seconds apart; a page saved in `warehouse/raw` is reused unless `--fresh`. A process, unit or area not in its map, or a key given twice, stops the run; a record without a number has no row. **No schedule runs it**: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh`, `warehouse/run_monthly.sh`, `warehouse/refresh_supply.sh`, `warehouse/scheduled.py` or `.github/workflows/` names it.
+Connector: `warehouse/connectors/eia_shale_gas_reserves.py` (session 2250, made from the crude quality connector): `[--from 2007] [--offline | --fresh] [--out-dir DIR]`, at most 10 requests a run, 3 seconds apart; a page saved in `warehouse/raw` is reused unless `--fresh`. A process, unit or area not in its map, or a key given twice, stops the run; a record without a number has no row. In October 2026 no schedule ran it: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh`, `warehouse/run_monthly.sh`, `warehouse/refresh_supply.sh`, `warehouse/scheduled.py` or `.github/workflows/` names it.
 
 ## Vintage and revision
 
@@ -111,4 +122,4 @@ Every figure of `SESSION_2250_REPORT.md` checked against the table, the saved pa
 
 ## What it does not hold
 
-- Years after 2021 (the route has none) and before 2007, the changes for 2007 and 2008, New York and Utah, the other proved reserves EIA publishes (all gas, crude oil, coalbed methane), and shale gas production other than the reserves-based figure.
+- The yearly changes after 2021, any figure before 2007, the changes for 2007 and 2008, New York and Utah, the other proved reserves EIA publishes (all gas, crude oil, coalbed methane), and shale gas production other than the reserves-based figure.

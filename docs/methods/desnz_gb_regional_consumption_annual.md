@@ -6,7 +6,7 @@ Tables: `desnz_gb_regional_consumption_annual`
 
 ## Publisher and address
 
-The Department for Energy Security and Net Zero (DESNZ), Regional and local authority electricity consumption statistics (`https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics`). The table reads the workbook "Subnational electricity consumption statistics 2005-2024", `https://assets.publishing.service.gov.uk/media/69426e905431f4f94d7f0b5e/Subnational_electricity_consumption_statistics_2005-2024.xlsx`, a sheet a year, no key. Source id `desnz:subnational_electricity_consumption_2005_2024`. Connector: `warehouse/connectors/desnz_subnational_consumption.py` (session 2693), whose raw store is `warehouse/raw/desnz_regional/`. www.gov.uk's robots file closes only print and search paths (read 1419); the assets host has none (read 1393).
+The Department for Energy Security and Net Zero (DESNZ), Regional and local authority electricity consumption statistics (`https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics`). The table reads the workbook "Subnational electricity consumption statistics 2005-<last year>", a sheet a year, no key: since session 30103 the newest edition that the page links at each run, and until then the first one read, `https://assets.publishing.service.gov.uk/media/69426e905431f4f94d7f0b5e/Subnational_electricity_consumption_statistics_2005-2024.xlsx`. Source id `desnz:subnational_electricity_consumption_2005_2024`. Connector: `warehouse/connectors/desnz_subnational_consumption.py` (session 2693), whose raw store is `warehouse/raw/desnz_regional/`. www.gov.uk's robots file closes only print and search paths (read 1419); the assets host has none (read 1393).
 
 ## Vintage and revision
 
@@ -31,8 +31,9 @@ Series, 2,608 rows, 190 entities, each year from 2005 to 2024. `entity` `desnz_s
 
 ## Reading the source
 
-- The run stops at once, asking nothing, while `desnz_regional` or the assets host is paused.
-- One request a run, saved and reused unless `--fresh`; `--offline` asks nothing.
+- The run stops at once, asking nothing, while `desnz_regional`, www.gov.uk or the assets host is paused.
+- Two requests a run, the page and the workbook it links, saved and reused unless `--fresh`; `--offline` asks nothing. A page that links no such workbook, or two of the newest year, stops the run.
+- Session 30103 (25 December 2026) read the edition of 2005 to 2025, published on 17 December 2026. It gives every row of the edition before it, and 2025. The figures of 2015 to 2024 are revised, none by more than 0.21 percent, and Great Britain's totals of those years are unchanged.
 - Only the rows of whole countries and regions ("All local authorities") are read; the local authorities are not taken.
 - **The areas are not joined across 2014 and 2015:** from 2015 DESNZ adds the unallocated consumption to Great Britain's and Scotland's rows, which earlier sheets give in a row of their own. The names are separate series and nothing is moved between them.
 - **Columns are read by their headings.** "Domestic" (to 2011) and "All Domestic" (from 2012) are one item, as are "Non-Domestic" and "All Non-Domestic". The means, medians and consumption per household are not taken.

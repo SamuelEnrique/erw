@@ -10,6 +10,8 @@ Lawrence Berkeley National Laboratory (Berkeley Lab), Tracking the Sun, public d
 
 ## Vintage and revision
 
+Since session 30103 (25 December 2026) a run asks the data lake for its folders and reads the newest edition there; it was still the 2024 one. LBNL's 2026 update (August 2026, systems to the end of 2025) is not in the lake: its user guide gives one CSV behind a short link, not read.
+
 The 2024 edition, its files last modified 28 February 2025 (17:44:25 to 17:44:41 UTC). Session 2015 fetched eight states' files and session 2020 the other nineteen (`--fetch-only --states`), retrieved 23 October 2026 18:22:00 to 18:50:50 UTC; run `20261023T185321Z` wrote the table from the saved files (`--offline`).
 
 The listing and the files are taken from the saved files whenever a run has saved them, so a run without `--offline` asks only for what is not yet on the machine; another edition is read with `--edition`. The table is written whole each time. The edition holds systems installed to 2023; its 2024 rows are a partial year (15,138 systems).

@@ -15,7 +15,9 @@ Connector: `warehouse/connectors/lbnl_ppa_prices.py` (session 915).
 
 ## Vintage and revision
 
-Retrieved 2026-10-23 08:30 UTC (the same files session 253 saved on 13 October). A snapshot: each run replaces the table whole (ceiling: four requests, the two pages and the two files, 34 and 57 MB; `--offline` reads the saved ones). Each page must link one data file on its own host. LBNL publishes each report once a year; a new edition is a new page, so the connector's `FILES` needs the new page's address.
+Retrieved 2026-10-23 08:30 UTC (the same files session 253 saved on 13 October). A snapshot: each run replaces the table whole (ceiling: four requests, the two pages and the two files, 34 and 57 MB; `--offline` reads the saved ones). Each page must link one data file on its own host. LBNL publishes each report once a year, each edition on a page of its own.
+
+Since session 30103 (25 December 2026) each run finds the newest edition that links a data file, from the report's list of publications (`https://eta-publications.lbl.gov/research-areas/utility-scale-solar` and `/research-areas/land-based-wind-market-report`), and reads the dollar year from the sheet. The solar half is then the 2026 Edition (October 2026): 636 PPAs in 2025 dollars, levelized at a weighted average cost of capital and no longer at 4 percent real, so every solar price and `event_id` differs from the 2025 edition's described below. In `lbnl_hybrid_ppa_prices` (141 PPAs) the 113 rows LBNL already had stand in 2024 dollars and the 28 it added in 2025 dollars; `x_dollar_year` gives each row's own.
 
 ## Shape and variables
 

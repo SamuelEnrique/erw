@@ -430,3 +430,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 18:54 The nightly run's sync put the archive's `spp_curtailment_daily` over this machine's right copy, so tonight's page files count 73 MWh too much of November 2026's 944,514 (0.008%).
 - 18:58 Session 30102: `archive.py settle`. The rule of 30101 tells a value that goes back from a stale copy by the time a row was read; `--retotal` keeps that time, so it needs a person's word.
 - 19:13 Gate 82 clean, not pushed: GitHub's health summary (`22d32e4fd8`, 18:20) had moved main. 30102 joins it and the gate is made again on that main.
+
+## Session 30103: is every public table level with its publisher? (Samuel's word of 25 December 2026)
+
+- 21:43 Begun, with nothing waiting to land. 616 public tables listed (coverage, the site's reads, Ask, the connector); 50 are held by license. Six helpers read the other 566 publishers' own pages, terms
+  and robots files first: 337 level, 193 behind, 27 stopped by a rule, 9 not to be told.
+- Why behind: 188 because no schedule asked for the table (a session built it once, in October mostly), 5 because our feed looked in the wrong place. Where the publisher itself was late (22), we were level.
+- 22:51 `a28e787a63`: `warehouse/metadata/rhythms.csv` (how often each publisher posts, who asks), `warehouse/freshness.py` (the health gate's second half), `warehouse/refresh_due.py` with
+  `warehouse/config/refresh.csv` (the nightly step for the tables nobody asked for). 23:10 `21c2cdb708`, 23:19 `21a32fc939`, 23:27 `f4ffb62b7b`, 23:41 `957d2c1382`: 40 connectors and derived scripts mended.
+- Two causes under many of them: a reader that names one edition's file or one last year, and our own list of certificate authorities (Windows' alone), so that GFZ and Destatis "did not answer".
+- 174 newer tables staged in the main checkout's `runs/refresh/`, about a million rows more than held; none taken yet: the data lock is the nightly run's.
+- Room on the drive was needed. Under ruling 23 of 17 December (thin, never delete) eleven finished work folders, each clean, pushed and idle for over a day, were thinned with `git sparse-checkout`:
+  erw-w3-4100, erw-posts, erw-w2-predict, erw-w3-chk, erw-s141-freeze, erw-s141-notes, erw-w4, erw-w2-c906, erw-w3, erw-c980, erw-c975. `git -C <folder> sparse-checkout disable` brings one back whole.
