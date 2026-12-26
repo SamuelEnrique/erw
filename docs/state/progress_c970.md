@@ -460,6 +460,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   live set refused it; the codebook lacked `planned_retirement_year`, a column of session 30072.
 - `ercot_node_planned_generation` counts 39 percent more projects a node. The queue did not grow (1,758 rows in October, 1,747 now): since session 7022 its reader calls a signed agreement active, not completed.
 - The freshness gate named 110 tables before the take and names 6 after it: five of Energy-Charts and the Texas production dump. On 25 December 193 were behind; 182 of those are level now.
+- 02:50 Gate 84 started on `68e55892cc` (the take's records, the three mends, the review); its suite passed at 03:01 (15,627 tests, 683 skipped).
+- **Landing 84's first gate (03:13 UTC) found one fault:** `site/data/siting/headroom.json`, which no schedule built, still held August's capacity of each grid while the live set held November's. `siting_page.py --peak-capacity` levels that one key and the night now runs it. The second gate (`d4f4538e28`, 03:21 to 03:48 UTC) passed every step.
+- **Landing 84** merged 04:08 and live 04:11 UTC (`b718b4ed10`). The deployment before it, of the night's page files (`f9ea0b2c8d`), had run 46 minutes on Vercel and failed at 02:51; its log cannot be read from this machine. The same files are live with landing 84.
+- The data machine's folder is level with main since 04:12 UTC, with the mended refresh step in it for the night of 26 December. The freshness gate there names six tables: the five of Energy-Charts and Texas's December file.
 
 ### Session 30103: the 21 written findings whose figures move with the refreshed tables
 
@@ -498,3 +502,5 @@ states. None of the 21 has been posted. The publishers' revisions are taken; the
   two published figures that now wait for a license beside the others. The private details stay on the data machine.
 - **C1003-71 to 73.** One line under each public film says what its figures leave unsaid. Each figure was counted again first, and all agree with the rows: 38 of the 100 dearest hours, USD 30.10 and 125 hours; 6,931 and
   7,434 MW (31.46 percent) in EIA's own file; USD 58.4, 24.6 and 28.4 million lost over twenty years. 7 tests.
+- **Landing 85** (rows 131 to 133) merged 04:32 and live 04:35 UTC on 26 December (`eef8aaf948`): 29 pages before and after, 0 differences. Landing 86 carries row 65 and landing 87 rows 71 to 73.
+- **After them the landing desk stops and waits for Samuel**, on his word of 26 December. `wip/c970-demos` and every other row of chain 1003 stay where they are.
